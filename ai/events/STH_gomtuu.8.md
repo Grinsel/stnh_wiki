@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.8`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.8](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.8)
 
 ## Properties
@@ -64,11 +64,11 @@ Button text key: `STH_gomtuu.8.a`
 
 ### Effects
 
-- Trigger event [STH_gomtuu.10](STH_gomtuu.10.md) after 4 days
+- Trigger event [STH_gomtuu.10](https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.md) after 4 days
 
 ### Triggers events
 
-- [Communication from Gomtuu](STH_gomtuu.10.md) (`STH_gomtuu.10`)
+- [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.md) (`STH_gomtuu.10`)
 
 ## Option 2 of 3: Now is our chance, attack!
 
@@ -83,13 +83,13 @@ The option can only be picked if:
 ### Effects
 
 - Medium Fixed Influence Cost: **yes**
-- Trigger event [STH_gomtuu.19](STH_gomtuu.19.md) after 4 days
+- Trigger event [STH_gomtuu.19](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) after 4 days
 - **The owner:**
   - Large Fixed Unity Cost: **yes**
 
 ### Triggers events
 
-- [Gomtuu seeks revenge](STH_gomtuu.19.md) (`STH_gomtuu.19`)
+- [Gomtuu seeks revenge](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) (`STH_gomtuu.19`)
 
 ## Option 3 of 3: We cannot let filth like this live.
 
@@ -105,35 +105,35 @@ The option is only shown if:
 
 - **Target "gomtuu fleet":**
   - +25 Reduce Hp Percent
-- Trigger event [STH_gomtuu.19](STH_gomtuu.19.md) after 4 days
+- Trigger event [STH_gomtuu.19](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) after 4 days
 - **The owner:**
   - Large Fixed Unity Cost: **yes**
 
 ### Triggers events
 
-- [Gomtuu seeks revenge](STH_gomtuu.19.md) (`STH_gomtuu.19`)
+- [Gomtuu seeks revenge](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) (`STH_gomtuu.19`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_gomtuu.7`](STH_gomtuu.7.md) - via its own effects (not a specific option)
+- [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Communication from Gomtuu](STH_gomtuu.10.md) (`STH_gomtuu.10`) - from option 1
-- [Gomtuu seeks revenge](STH_gomtuu.19.md) (`STH_gomtuu.19`) - from option 2, option 3
+- [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.md) (`STH_gomtuu.10`) - from option 1
+- [Gomtuu seeks revenge](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) (`STH_gomtuu.19`) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](STH_gomtuu.7.md); this event is at depth 1.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_gomtuu.7`](STH_gomtuu.7.md)
-- depth 1: [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`) <- **this event**
+- depth 0: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md)
+- depth 1: [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -141,4 +141,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

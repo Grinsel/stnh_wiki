@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.4000`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.4000](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.4000)
 
 ## Properties
@@ -120,11 +120,11 @@ The option is only shown if:
   - Remove country flag *"drydock_kdf_raptor_qoj"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ## Option 2 of 12: Retire Qoj-Class.
 
@@ -149,11 +149,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_kdf_raptor_qoj"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ### Flags set
 
@@ -231,11 +231,11 @@ The option is only shown if:
   - Remove country flag *"drydock_kdf_raider_sech"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ## Option 4 of 12: Retire Sech-Class.
 
@@ -260,11 +260,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_kdf_raider_sech"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ### Flags set
 
@@ -342,11 +342,11 @@ The option is only shown if:
   - Remove country flag *"drydock_kdf_battlecruiser_jach"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ## Option 6 of 12: Retire Jach-Class.
 
@@ -371,11 +371,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_kdf_battlecruiser_jach"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ### Flags set
 
@@ -453,11 +453,11 @@ The option is only shown if:
   - Remove country flag *"drydock_kdf_warship_jejha"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ## Option 8 of 12: Retire Jejha-Class.
 
@@ -482,11 +482,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_kdf_warship_jejha"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ### Flags set
 
@@ -564,11 +564,11 @@ The option is only shown if:
   - Remove country flag *"drydock_kdf_raider_klalath"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ## Option 10 of 12: Retire Klalath-Class
 
@@ -593,11 +593,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_kdf_raider_klalath"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ### Flags set
 
@@ -611,12 +611,12 @@ Button text key: `STH_naval_museum.1004.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1100](STH_naval_museum.1100.md)
+  - Trigger event [STH_naval_museum.1100](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md)
   - Remove country flag *"naval_museum_diplomacy_engaged"*
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
 
 ## Option 12 of 12: Goodbye.
 
@@ -632,33 +632,33 @@ Button text key: `STH_naval_museum.1004.z`
 
 Events that fire this event:
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`) - via option 1 "Recommission Qoj-Class.", option 2 "Retire Qoj-Class.", option 3 "Recommission Sech-Class.", option 4 "Retire Sech-Class.", option 5 "Recommission Jach-Class.", option 6 "Retire Jach-Class.", option 7 "Recommission Jejha-Class.", option 8 "Retire Jejha-Class.", option 9 "Recommission Klalath-Class", option 10 "Retire Klalath-Class"
-- [wo' noH 'angweD](STH_naval_museum.4001.md) (`STH_naval_museum.4001`) - via option 4 "Show Great House Ships."
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`) - via option 1 "Recommission Qoj-Class.", option 2 "Retire Qoj-Class.", option 3 "Recommission Sech-Class.", option 4 "Retire Sech-Class.", option 5 "Recommission Jach-Class.", option 6 "Retire Jach-Class.", option 7 "Recommission Jejha-Class.", option 8 "Retire Jejha-Class.", option 9 "Recommission Klalath-Class", option 10 "Retire Klalath-Class"
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md) (`STH_naval_museum.4001`) - via option 4 "Show Great House Ships."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - from option 11
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - from option 11
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
-- depth 10: [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
+- depth 10: [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`) <- **this event**
 
 ## Flags set by this event
 
@@ -666,4 +666,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

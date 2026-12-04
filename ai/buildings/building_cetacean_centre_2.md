@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_cetacean_centre_2`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cetacean_centre_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cetacean_centre_2)
 
 ## Properties
@@ -24,16 +24,16 @@ Research Facility The Cetacean Operations Centre tasks the joint Cetacean and la
 
 All of these technologies must be researched before the building becomes available:
 
-- [Cetacean Operation Centres](../tech/tech_physics_cetacean.md) (`tech_physics_cetacean`)
+- [Cetacean Operation Centres](https://www.stnewhorizons.org/ai/tech/tech_physics_cetacean.md) (`tech_physics_cetacean`)
 
 ## Upgraded from
 
-- [Cetacean Research Centre](building_cetacean_centre_1.md) (`building_cetacean_centre_1`)
+- [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`)
 
 ## Upgrade chain (2 levels)
 
-1. [Cetacean Research Centre](building_cetacean_centre_1.md) (`building_cetacean_centre_1`)
-2. [Cetacean Operations Centre](building_cetacean_centre_2.md) (`building_cetacean_centre_2`) (this building)
+1. [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`)
+2. [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`) (this building)
 
 ## Resources
 
@@ -52,17 +52,17 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Head Researcher](../jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
-- [Biologist](../jobs/researcher_society.md) (`researcher_society`): +200 (planet modifier)
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +200 (planet modifier)
-- [Chemist](../jobs/researcher_engineering.md) (`researcher_engineering`): +200 (planet modifier)
-- [Biologist](../jobs/researcher_society.md) (`researcher_society`): +100 (triggered planet modifier, only while its condition is met)
+- [Head Researcher](https://www.stnewhorizons.org/ai/jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
+- [Biologist](https://www.stnewhorizons.org/ai/jobs/researcher_society.md) (`researcher_society`): +200 (planet modifier)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +200 (planet modifier)
+- [Chemist](https://www.stnewhorizons.org/ai/jobs/researcher_engineering.md) (`researcher_engineering`): +200 (planet modifier)
+- [Biologist](https://www.stnewhorizons.org/ai/jobs/researcher_society.md) (`researcher_society`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +1, [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](../resources/physics_research.md) (`physics_research`) +1, [Society Research](../resources/society_research.md) (`society_research`) +1
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +1, [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +1, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1
 
 ## Modifiers
 
@@ -97,4 +97,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_tactical_duderstadt`
-- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](groups/utility.small.component-set-required-tactical.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_duderstadt](https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_duderstadt)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Next Generation Excelsior Project](../tech/tech_engineering_12352.md) (`tech_engineering_12352`)
+- [Next Generation Excelsior Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_12352.md) (`tech_engineering_12352`)
 
 ## Resources
 
@@ -62,4 +62,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

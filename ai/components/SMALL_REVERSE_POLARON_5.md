@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_REVERSE_POLARON_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_REVERSE_POLARON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_REVERSE_POLARON_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Phased Polaron Beam: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Phased Neutronic-Polaron Beam](../tech/tech_physics_02004.md) (`tech_physics_02004`)
+- [Phased Neutronic-Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02004.md) (`tech_physics_02004`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Superluminal Neutronic Beam](SMALL_REVERSE_POLARON_6.md) (`SMALL_REVERSE_POLARON_6`)
-- **Upgraded from:** [Light Neutronic Beam IV](SMALL_REVERSE_POLARON_4.md) (`SMALL_REVERSE_POLARON_4`)
+- **Upgrades to:** [Light Superluminal Neutronic Beam](https://www.stnewhorizons.org/ai/components/SMALL_REVERSE_POLARON_6.md) (`SMALL_REVERSE_POLARON_6`)
+- **Upgraded from:** [Light Neutronic Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_REVERSE_POLARON_4.md) (`SMALL_REVERSE_POLARON_4`)
 
 ## Same component set (2)
 
 Other components in set `REVERSE_POLARON_5`:
 
-- [`LARGE_REVERSE_POLARON_5`](LARGE_REVERSE_POLARON_5.md) - Large
-- [Medium Phased Polaron Beam](MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`) - Medium
+- [`LARGE_REVERSE_POLARON_5`](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_5.md) - Large
+- [Medium Phased Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

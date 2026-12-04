@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theSilentEnemy_event.12`
-- **Listed in:** [Events > STH_theSilentEnemy_event](groups/sth-thesilentenemy-event.md)
+- **Listed in:** [Events > STH_theSilentEnemy_event](https://www.stnewhorizons.org/ai/events/groups/sth-thesilentenemy-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.12](https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.12)
 
 ## Properties
@@ -50,20 +50,20 @@ Button text key: `STH_theSilentEnemy_event.12.a`
 
 Events that fire this event:
 
-- [The Silent Enemy](STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`) - via option 2 "Full power to the weapons. Engage!"
-- [The Silent Enemy](STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`) - via option 2 "Full power to the weapons. Engage!"
-- [The Silent Enemy](STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`) - via option 2 "Full power to the weapons. Engage!"
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`) - via option 2 "Full power to the weapons. Engage!"
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`) - via option 2 "Full power to the weapons. Engage!"
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`) - via option 2 "Full power to the weapons. Engage!"
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`); this event is at depth 2.
+Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`)
-- depth 2: [The Silent Enemy](STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`) <- **this event**
+- depth 0: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`)
+- depth 2: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

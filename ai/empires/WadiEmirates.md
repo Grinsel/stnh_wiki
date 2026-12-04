@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `WadiEmirates`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=WadiEmirates](https://www.stnewhorizons.org/empires.html?tab=empires&select=WadiEmirates)
 
 ## Overview
@@ -28,8 +28,8 @@ They have an unusual preoccupation with games and gambling, including the game C
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Gaming Clans](../governments/gov_wadi_surchid.md) (`gov_wadi_surchid`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Gaming Clans](https://www.stnewhorizons.org/ai/governments/gov_wadi_surchid.md) (`gov_wadi_surchid`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Culture:** `generic_02`
 - **Homeworld:** Tomerela
@@ -44,8 +44,8 @@ They have an unusual preoccupation with games and gambling, including the game C
 
 ## Civics
 
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
 
 ## Species
 
@@ -70,11 +70,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Weak](../traits/trait_weak.md) (`trait_weak`)
-- [Solitary](../traits/trait_solitary.md) (`trait_solitary`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Solitary](https://www.stnewhorizons.org/ai/traits/trait_solitary.md) (`trait_solitary`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Falow
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `High Surchid`
 
 ## Galaxy maps
@@ -115,4 +115,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

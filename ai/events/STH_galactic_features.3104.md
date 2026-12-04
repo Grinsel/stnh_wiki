@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3104`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3104](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3104)
 
 ## Properties
@@ -55,32 +55,32 @@ Button text key: `STH_galactic_features.3104.a`
   - Gain Unity +50, Influence +150
 - **Randomly choose one of:**
   - **70:**
-    - Trigger event [STH_galactic_features.3106](STH_galactic_features.3106.md) after 2 days
+    - Trigger event [STH_galactic_features.3106](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3106.md) after 2 days
   - **30:**
-    - Trigger event [STH_galactic_features.3105](STH_galactic_features.3105.md) after 2 days
+    - Trigger event [STH_galactic_features.3105](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3105.md) after 2 days
 
 ### Triggers events
 
-- [Smugglers Captured](STH_galactic_features.3105.md) (`STH_galactic_features.3105`)
-- [Reinforcements arrive for the Smugglers](STH_galactic_features.3106.md) (`STH_galactic_features.3106`)
+- [Smugglers Captured](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3105.md) (`STH_galactic_features.3105`)
+- [Reinforcements arrive for the Smugglers](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3106.md) (`STH_galactic_features.3106`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Smugglers Captured](STH_galactic_features.3105.md) (`STH_galactic_features.3105`) - from option 1
-- [Reinforcements arrive for the Smugglers](STH_galactic_features.3106.md) (`STH_galactic_features.3106`) - from option 1
+- [Smugglers Captured](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3105.md) (`STH_galactic_features.3105`) - from option 1
+- [Reinforcements arrive for the Smugglers](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3106.md) (`STH_galactic_features.3106`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Smuggler Ring Found](STH_galactic_features.3104.md) (`STH_galactic_features.3104`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Smuggler Ring Found](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3104.md) (`STH_galactic_features.3104`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Smuggler Ring Found](STH_galactic_features.3104.md) (`STH_galactic_features.3104`) <- **this event**
-- depth 1: [Smugglers Captured](STH_galactic_features.3105.md) (`STH_galactic_features.3105`)
-- depth 1: [Reinforcements arrive for the Smugglers](STH_galactic_features.3106.md) (`STH_galactic_features.3106`)
+- depth 0: [Smuggler Ring Found](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3104.md) (`STH_galactic_features.3104`) <- **this event**
+- depth 1: [Smugglers Captured](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3105.md) (`STH_galactic_features.3105`)
+- depth 1: [Reinforcements arrive for the Smugglers](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3106.md) (`STH_galactic_features.3106`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

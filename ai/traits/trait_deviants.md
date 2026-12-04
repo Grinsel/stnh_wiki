@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_deviants`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_deviants](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_deviants)
 
 ## Description
@@ -26,21 +26,21 @@ These people are rebellious in nature and constantly try to challenge the status
 
 Cannot be combined with:
 
-- [Conformists](trait_conformists.md) (`trait_conformists`)
-- [Hive-Minded](trait_hive_mind.md) (`trait_hive_mind`)
-- [Machine](trait_machine_unit.md) (`trait_machine_unit`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Hive-Minded](https://www.stnewhorizons.org/ai/traits/trait_hive_mind.md) (`trait_hive_mind`)
+- [Machine](https://www.stnewhorizons.org/ai/traits/trait_machine_unit.md) (`trait_machine_unit`)
 
 ## Pre-scripted empires with this trait (8)
 
-- [Antedean Shoals](../empires/AntedianShoals.md) (`AntedianShoals`) - species trait
-- [Bolian League](../empires/BolianLeague.md) (`BolianLeague`) - species trait
-- [Lyridian Diaspora](../empires/LyridianDiaspora.md) (`LyridianDiaspora`) - species trait
-- [Norcadian Harmony](../empires/NorcadianHarmony.md) (`NorcadianHarmony`) - species trait
-- [Norcadian Harmony](../empires/NorcadianHarmony_B.md) (`NorcadianHarmony_B`) - species trait
-- [Orion Trade Union](../empires/OrionFreeStates.md) (`OrionFreeStates`) - species trait
-- [Orion Trade Union](../empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - species trait
-- [Xepolite Guilds](../empires/XepoliteGuilds.md) (`XepoliteGuilds`) - species trait
+- [Antedean Shoals](https://www.stnewhorizons.org/ai/empires/AntedianShoals.md) (`AntedianShoals`) - species trait
+- [Bolian League](https://www.stnewhorizons.org/ai/empires/BolianLeague.md) (`BolianLeague`) - species trait
+- [Lyridian Diaspora](https://www.stnewhorizons.org/ai/empires/LyridianDiaspora.md) (`LyridianDiaspora`) - species trait
+- [Norcadian Harmony](https://www.stnewhorizons.org/ai/empires/NorcadianHarmony.md) (`NorcadianHarmony`) - species trait
+- [Norcadian Harmony](https://www.stnewhorizons.org/ai/empires/NorcadianHarmony_B.md) (`NorcadianHarmony_B`) - species trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates.md) (`OrionFreeStates`) - species trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - species trait
+- [Xepolite Guilds](https://www.stnewhorizons.org/ai/empires/XepoliteGuilds.md) (`XepoliteGuilds`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

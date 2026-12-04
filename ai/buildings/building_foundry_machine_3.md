@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_foundry_machine_3`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_machine_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_machine_3)
 
 ## Properties
@@ -24,17 +24,17 @@ Manufacturing Building The creation of large pressure forges containing a vast r
 
 All of these technologies must be researched before the building becomes available:
 
-- [Nano Motivators](../tech/tech_engineering_22650.md) (`tech_engineering_22650`)
+- [Nano Motivators](https://www.stnewhorizons.org/ai/tech/tech_engineering_22650.md) (`tech_engineering_22650`)
 
 ## Upgraded from
 
-- [Alloy Mega-Forges](building_foundry_machine_2.md) (`building_foundry_machine_2`)
+- [Alloy Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_2.md) (`building_foundry_machine_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Alloy Foundries](building_foundry_machine_1.md) (`building_foundry_machine_1`)
-2. [Alloy Mega-Forges](building_foundry_machine_2.md) (`building_foundry_machine_2`)
-3. [Alloy Forge Complex](building_foundry_machine_3.md) (`building_foundry_machine_3`) (this building)
+1. [Alloy Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_1.md) (`building_foundry_machine_1`)
+2. [Alloy Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_2.md) (`building_foundry_machine_2`)
+3. [Alloy Forge Complex](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_3.md) (`building_foundry_machine_3`) (this building)
 
 ## Resources
 
@@ -48,7 +48,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Fabricator](../jobs/fabricator.md) (`fabricator`): +300 (planet modifier)
+- [Fabricator](https://www.stnewhorizons.org/ai/jobs/fabricator.md) (`fabricator`): +300 (planet modifier)
 
 ## Modifiers
 
@@ -73,4 +73,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

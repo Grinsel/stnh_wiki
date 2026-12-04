@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `starbase_starport`
-- **Listed in:** [Ship types > Starbase](groups/starbase.md)
+- **Listed in:** [Ship types > Starbase](https://www.stnewhorizons.org/ai/ships/groups/starbase.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_starport](https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_starport)
 
 ## Properties
@@ -30,7 +30,7 @@
 
 Technologies required to build this ship type:
 
-- [Starbase Construction](../tech/tech_starbase_1.md) (`tech_starbase_1`)
+- [Starbase Construction](https://www.stnewhorizons.org/ai/tech/tech_starbase_1.md) (`tech_starbase_1`)
 
 ## Resources
 
@@ -67,4 +67,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

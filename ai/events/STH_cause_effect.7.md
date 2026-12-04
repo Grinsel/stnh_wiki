@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.7`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.7](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.7)
 
 ## Properties
@@ -33,13 +33,13 @@ Button text key: `STH_cause_effect.7.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.8](STH_cause_effect.8.md)
+  - Trigger event [STH_cause_effect.8](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md)
   - **The owner:**
     - Set country flag *"STH_CnE_fullreverse_1"*
 
 ### Triggers events
 
-- [Deja Vu](STH_cause_effect.8.md) (`STH_cause_effect.8`)
+- [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md) (`STH_cause_effect.8`)
 
 ### Flags set
 
@@ -52,13 +52,13 @@ Button text key: `STH_cause_effect.7.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.8](STH_cause_effect.8.md)
+  - Trigger event [STH_cause_effect.8](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md)
   - **The owner:**
     - Set country flag *"STH_CnE_tractor_1"*
 
 ### Triggers events
 
-- [Deja Vu](STH_cause_effect.8.md) (`STH_cause_effect.8`)
+- [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md) (`STH_cause_effect.8`)
 
 ### Flags set
 
@@ -68,24 +68,24 @@ Button text key: `STH_cause_effect.7.b`
 
 Events that fire this event:
 
-- [Deja Vu](STH_cause_effect.6.md) (`STH_cause_effect.6`) - via option 1 "The ship is destroyed."
+- [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.md) (`STH_cause_effect.6`) - via option 1 "The ship is destroyed."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Deja Vu](STH_cause_effect.8.md) (`STH_cause_effect.8`) - from option 1, option 2
+- [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md) (`STH_cause_effect.8`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 3.
+Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`)
-- depth 1: [Cause and Effect](STH_cause_effect.5.md) (`STH_cause_effect.5`)
-- depth 2: [Deja Vu](STH_cause_effect.6.md) (`STH_cause_effect.6`)
-- depth 3: [Deja Vu](STH_cause_effect.7.md) (`STH_cause_effect.7`) <- **this event**
+- depth 0: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`)
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md) (`STH_cause_effect.5`)
+- depth 2: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.md) (`STH_cause_effect.6`)
+- depth 3: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.md) (`STH_cause_effect.7`) <- **this event**
 
 ## Flags set by this event
 
@@ -93,4 +93,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

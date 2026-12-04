@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_983`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_983](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_983)
 
 ## Properties
@@ -26,15 +26,15 @@ Detecting damage early and repairing it without needing to confirm with the Coll
 
 All of these must be researched first:
 
-- [Defense Node](tech_society_12355.md) (`tech_society_12355`)
-- [Armoured Exo-Plating](tech_society_statecraft_1764.md) (`tech_society_statecraft_1764`)
-- [Cortical Processing Unit](tech_cortical_processing.md) (`tech_cortical_processing`)
+- [Defense Node](https://www.stnewhorizons.org/ai/tech/tech_society_12355.md) (`tech_society_12355`)
+- [Armoured Exo-Plating](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1764.md) (`tech_society_statecraft_1764`)
+- [Cortical Processing Unit](https://www.stnewhorizons.org/ai/tech/tech_cortical_processing.md) (`tech_cortical_processing`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Will of the Collective](tech_society_statecraft_984.md) (`tech_society_statecraft_984`)
+- [Will of the Collective](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_984.md) (`tech_society_statecraft_984`)
 
 ## Effects (5)
 
@@ -42,17 +42,17 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +12.00 Daily Hull Regen (`ship_hull_regen_add_static` = `12`; via component [Alcove Bay II](../components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`))
-- +12.00 Daily Armor Regen (`ship_armor_regen_add_static` = `12`; via component [Alcove Bay II](../components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Alcove Bay II](../components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`))
+- +12.00 Daily Hull Regen (`ship_hull_regen_add_static` = `12`; via component [Alcove Bay II](https://www.stnewhorizons.org/ai/components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`))
+- +12.00 Daily Armor Regen (`ship_armor_regen_add_static` = `12`; via component [Alcove Bay II](https://www.stnewhorizons.org/ai/components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Alcove Bay II](https://www.stnewhorizons.org/ai/components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`))
 - +4.00 Daily Hull Regen (`ship_hull_regen_add_static` = `4`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Nanite Projector II](../components/required_aura_destroyer_borg_repair_2.md) (`required_aura_destroyer_borg_repair_2`)
-  - [Nanite Projector II](../components/required_aura_cruiser_borg_repair_2.md) (`required_aura_cruiser_borg_repair_2`)
-  - [Nanite Projector II](../components/required_aura_battleship_borg_repair_2.md) (`required_aura_battleship_borg_repair_2`)
+  - [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_repair_2.md) (`required_aura_destroyer_borg_repair_2`)
+  - [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_borg_repair_2.md) (`required_aura_cruiser_borg_repair_2`)
+  - [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_repair_2.md) (`required_aura_battleship_borg_repair_2`)
 - +4.00 Daily Armor Regen (`ship_armor_regen_add_static` = `4`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Nanite Projector II](../components/required_aura_destroyer_borg_repair_2.md) (`required_aura_destroyer_borg_repair_2`)
-  - [Nanite Projector II](../components/required_aura_cruiser_borg_repair_2.md) (`required_aura_cruiser_borg_repair_2`)
-  - [Nanite Projector II](../components/required_aura_battleship_borg_repair_2.md) (`required_aura_battleship_borg_repair_2`)
+  - [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_repair_2.md) (`required_aura_destroyer_borg_repair_2`)
+  - [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_borg_repair_2.md) (`required_aura_cruiser_borg_repair_2`)
+  - [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_repair_2.md) (`required_aura_battleship_borg_repair_2`)
 
 ## Unlocks
 
@@ -69,10 +69,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Nanite Projector II](../components/required_aura_battleship_borg_repair_2.md) (`required_aura_battleship_borg_repair_2`)
-- [Nanite Projector II](../components/required_aura_cruiser_borg_repair_2.md) (`required_aura_cruiser_borg_repair_2`)
-- [Nanite Projector II](../components/required_aura_destroyer_borg_repair_2.md) (`required_aura_destroyer_borg_repair_2`)
-- [Alcove Bay II](../components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`)
+- [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_repair_2.md) (`required_aura_battleship_borg_repair_2`)
+- [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_borg_repair_2.md) (`required_aura_cruiser_borg_repair_2`)
+- [Nanite Projector II](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_repair_2.md) (`required_aura_destroyer_borg_repair_2`)
+- [Alcove Bay II](https://www.stnewhorizons.org/ai/components/utility_aux_borg_alcove_2.md) (`utility_aux_borg_alcove_2`)
 
 ## Faction availability
 
@@ -82,4 +82,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

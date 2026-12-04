@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03604`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03604](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03604)
 
 ## Properties
@@ -26,13 +26,13 @@ The plans have been laid down on the drawing boards for a larger and more potent
 
 All of these must be researched first:
 
-- [Advanced B-Series Bird-of-Prey](tech_engineering_13604.md) (`tech_engineering_13604`)
+- [Advanced B-Series Bird-of-Prey](https://www.stnewhorizons.org/ai/tech/tech_engineering_13604.md) (`tech_engineering_13604`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Battlecruiser Blueprints](tech_engineering_03605.md) (`tech_engineering_03605`)
+- [Battlecruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03605.md) (`tech_engineering_03605`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +2% Evasion Chance (`ship_evasion_mult` = `0.02`; via component [B2 Series Bird of Prey](../components/required_data_kdf_bop_blasrika_2.md) (`required_data_kdf_bop_blasrika_2`))
+- +2% Evasion Chance (`ship_evasion_mult` = `0.02`; via component [B2 Series Bird of Prey](https://www.stnewhorizons.org/ai/components/required_data_kdf_bop_blasrika_2.md) (`required_data_kdf_bop_blasrika_2`))
 
 ## Unlocks
 
@@ -64,15 +64,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [B2 Series Bird of Prey](../components/required_data_kdf_bop_blasrika_2.md) (`required_data_kdf_bop_blasrika_2`)
+- [B2 Series Bird of Prey](https://www.stnewhorizons.org/ai/components/required_data_kdf_bop_blasrika_2.md) (`required_data_kdf_bop_blasrika_2`)
 
 ### Ship types (5)
 
-- [Great House Battlecruiser](../ships/kdf_battlecruiser_jach.md) (`kdf_battlecruiser_jach`)
-- [Raider](../ships/kdf_raider_d6.md) (`kdf_raider_d6`)
-- [Great House Warship](../ships/kdf_warship_jejha.md) (`kdf_warship_jejha`)
-- [Great House Battlecruiser II](../ships/klingon_houses_battlecruiser_jach.md) (`klingon_houses_battlecruiser_jach`)
-- [Great House Warship](../ships/klingon_houses_warship_jejha.md) (`klingon_houses_warship_jejha`)
+- [Great House Battlecruiser](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_jach.md) (`kdf_battlecruiser_jach`)
+- [Raider](https://www.stnewhorizons.org/ai/ships/kdf_raider_d6.md) (`kdf_raider_d6`)
+- [Great House Warship](https://www.stnewhorizons.org/ai/ships/kdf_warship_jejha.md) (`kdf_warship_jejha`)
+- [Great House Battlecruiser II](https://www.stnewhorizons.org/ai/ships/klingon_houses_battlecruiser_jach.md) (`klingon_houses_battlecruiser_jach`)
+- [Great House Warship](https://www.stnewhorizons.org/ai/ships/klingon_houses_warship_jejha.md) (`klingon_houses_warship_jejha`)
 
 ## Faction availability
 
@@ -82,4 +82,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_attack_ship_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_attack_ship_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_attack_ship_1)
 
 ## Properties
@@ -37,8 +37,8 @@ None (no technology required).
 
 Other components in set `required_data_attack_ship`:
 
-- [Gorn Hunter Pack](required_data_gorn_01_attack_ship_1.md) (`required_data_gorn_01_attack_ship_1`) - Small
+- [Gorn Hunter Pack](https://www.stnewhorizons.org/ai/components/required_data_gorn_01_attack_ship_1.md) (`required_data_gorn_01_attack_ship_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

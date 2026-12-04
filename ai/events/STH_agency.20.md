@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_agency.20`
-- **Listed in:** [Events > STH_agency](groups/sth-agency.md)
+- **Listed in:** [Events > STH_agency](https://www.stnewhorizons.org/ai/events/groups/sth-agency.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.20](https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.20)
 
 ## Properties
@@ -59,4 +59,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

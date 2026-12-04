@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1704`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1704](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1704)
 
 ## Properties
@@ -26,13 +26,13 @@ Transwarp Communications allow rapid communication and data transmission between
 
 All of these must be researched first:
 
-- [Genome Purification & Optimisation](tech_society_biology_1749.md) (`tech_society_biology_1749`)
+- [Genome Purification & Optimisation](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1749.md) (`tech_society_biology_1749`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Atmospheric Nanite Dispersal](tech_assimilation_1.md) (`tech_assimilation_1`)
+- [Atmospheric Nanite Dispersal](https://www.stnewhorizons.org/ai/tech/tech_assimilation_1.md) (`tech_assimilation_1`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Drone Repurposing Centre III](../buildings/building_borg_mustering_3.md) (`building_borg_mustering_3`)
-- [Nanite Foundry III](../buildings/building_nanite_factory_3.md) (`building_nanite_factory_3`)
+- [Drone Repurposing Centre III](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_3.md) (`building_borg_mustering_3`)
+- [Nanite Foundry III](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_3.md) (`building_nanite_factory_3`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

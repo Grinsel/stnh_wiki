@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_advanced_124`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_advanced_124](https://www.stnewhorizons.org/tech.html?focus=tech_physics_advanced_124)
 
 ## Properties
@@ -26,13 +26,13 @@ With our advancements in quantum physics we have gained a better understanding o
 
 All of these must be researched first:
 
-- [Inertial Nullifier](tech_physics_field_manipulation_236.md) (`tech_physics_field_manipulation_236`)
+- [Inertial Nullifier](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_236.md) (`tech_physics_field_manipulation_236`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Manheim Gravity/Time interactions](tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
+- [Manheim Gravity/Time interactions](https://www.stnewhorizons.org/ai/tech/tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
 
 ## Effects (4)
 
@@ -40,17 +40,17 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +6 Evasion Chance (`ship_evasion_add` = `6`; via component [Higgs Inertial Damper](../components/utility_large_damper_3.md) (`utility_large_damper_3`))
+- +6 Evasion Chance (`ship_evasion_add` = `6`; via component [Higgs Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_3.md) (`utility_large_damper_3`))
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Higgs Inertial Damper](../components/utility_large_damper_3.md) (`utility_large_damper_3`)
-  - [Impulse Afterburner](../components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
+  - [Higgs Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_3.md) (`utility_large_damper_3`)
+  - [Impulse Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Higgs Inertial Damper](../components/utility_large_damper_3.md) (`utility_large_damper_3`)
-  - [Impulse Afterburner](../components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
+  - [Higgs Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_3.md) (`utility_large_damper_3`)
+  - [Impulse Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
 
 ### Ships
 
-- +12% Sublight Speed (`ship_speed_mult` = `0.12`; via component [Impulse Afterburner](../components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`))
+- +12% Sublight Speed (`ship_speed_mult` = `0.12`; via component [Impulse Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`))
 
 ## Unlocks
 
@@ -62,9 +62,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Impulse Afterburner](../components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
-- [Higgs Inertial Damper](../components/utility_large_damper_3.md) (`utility_large_damper_3`)
+- [Impulse Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
+- [Higgs Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_3.md) (`utility_large_damper_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

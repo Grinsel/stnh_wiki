@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_fighter_hangar_1`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_fighter_hangar_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_fighter_hangar_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Military Facility Hidden hangars are located across the planet containing sub or
 
 All of these technologies must be researched before the building becomes available:
 
-- [Mobile Air Defenses](../tech/tech_engineering_02925.md) (`tech_engineering_02925`)
+- [Mobile Air Defenses](https://www.stnewhorizons.org/ai/tech/tech_engineering_02925.md) (`tech_engineering_02925`)
 
 ## Resources
 
@@ -41,13 +41,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Technician Drone](../jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
+- [Technician Drone](https://www.stnewhorizons.org/ai/jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Alloys](../resources/alloys.md) (`alloys`) -1, [Trained Officers](../resources/sr_crew.md) (`sr_crew`) -5
+- **Upkeep:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) -1, [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) -5
 
 ## Modifiers
 
@@ -74,4 +74,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

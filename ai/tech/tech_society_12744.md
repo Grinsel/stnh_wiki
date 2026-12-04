@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12744`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12744](https://www.stnewhorizons.org/tech.html?focus=tech_society_12744)
 
 ## Properties
@@ -26,7 +26,7 @@ The production methods where waste is eliminated and every member of the collect
 
 All of these must be researched first:
 
-- [Deviancy Elimination Algorithm](tech_society_12722.md) (`tech_society_12722`)
+- [Deviancy Elimination Algorithm](https://www.stnewhorizons.org/ai/tech/tech_society_12722.md) (`tech_society_12722`)
 
 ## Leads to
 
@@ -50,10 +50,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Alpha Hub](../buildings/building_alpha_hub_4.md) (`building_alpha_hub_4`)
-- [Hive Hub](../buildings/space_building_queen_4.md) (`space_building_queen_4`)
-- [Undine Hive Hub](../buildings/space_building_undine_4.md) (`space_building_undine_4`)
+- [Alpha Hub](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_4.md) (`building_alpha_hub_4`)
+- [Hive Hub](https://www.stnewhorizons.org/ai/buildings/space_building_queen_4.md) (`space_building_queen_4`)
+- [Undine Hive Hub](https://www.stnewhorizons.org/ai/buildings/space_building_undine_4.md) (`space_building_undine_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

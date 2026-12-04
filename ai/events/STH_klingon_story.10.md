@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.10`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.10](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.10)
 
 ## Properties
@@ -66,8 +66,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `sword_of_kahless_clues` (goal 5)
 - **Picture:** `sth_GFX_evt_theSwordOfKahless11`
 - **Source file:** `STH_klingon_event_chains.txt`
-- **Other events referring to it (6):** [The Sword of Kahless](STH_klingon_story.1.md) (`STH_klingon_story.1`), [The Sword of Kahless](STH_klingon_story.21.md) (`STH_klingon_story.21`), [The Sword of Kahless](STH_klingon_story.31.md) (`STH_klingon_story.31`), [The Sword of Kahless](STH_klingon_story.41.md) (`STH_klingon_story.41`), [The Sword of Kahless](STH_klingon_story.51.md) (`STH_klingon_story.51`), [The Sword of Kahless](STH_klingon_story.52.md) (`STH_klingon_story.52`)
+- **Other events referring to it (6):** [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1.md) (`STH_klingon_story.1`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.21.md) (`STH_klingon_story.21`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.31.md) (`STH_klingon_story.31`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.41.md) (`STH_klingon_story.41`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.51.md) (`STH_klingon_story.51`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

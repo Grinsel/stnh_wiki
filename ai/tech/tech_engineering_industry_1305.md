@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1305`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1305](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1305)
 
 ## Properties
@@ -26,13 +26,13 @@ The Delta Flyer is a vessel that is designed to handle environments that would b
 
 All of these must be researched first:
 
-- [Type 7 Shuttlecraft](tech_engineering_13551.md) (`tech_engineering_13551`)
+- [Type 7 Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_13551.md) (`tech_engineering_13551`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [SC-Type Fighter](tech_engineering_13554.md) (`tech_engineering_13554`)
+- [SC-Type Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_13554.md) (`tech_engineering_13554`)
 
 ## Effects (2)
 
@@ -40,11 +40,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +25% Evasion Chance (`ship_evasion_mult` = `0.25`; via component [`required_data_fed_shuttle_type_7_shuttle_2`](../components/required_data_fed_shuttle_type_7_shuttle_2.md))
+- +25% Evasion Chance (`ship_evasion_mult` = `0.25`; via component [`required_data_fed_shuttle_type_7_shuttle_2`](https://www.stnewhorizons.org/ai/components/required_data_fed_shuttle_type_7_shuttle_2.md))
 
 ### Ships
 
-- +55% Base Ship Speed (`ship_base_speed_mult` = `0.55`; via component [`required_data_fed_shuttle_type_7_shuttle_2`](../components/required_data_fed_shuttle_type_7_shuttle_2.md))
+- +55% Base Ship Speed (`ship_base_speed_mult` = `0.55`; via component [`required_data_fed_shuttle_type_7_shuttle_2`](https://www.stnewhorizons.org/ai/components/required_data_fed_shuttle_type_7_shuttle_2.md))
 
 ## Unlocks
 
@@ -58,11 +58,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Delta Flyer Wing](../components/HANGAR_FEDERATION_DELTA_4_LARGE.md) (`HANGAR_FEDERATION_DELTA_4_LARGE`)
-- [Delta Flyer Wing](../components/HANGAR_FEDERATION_DELTA_4_MEDIUM.md) (`HANGAR_FEDERATION_DELTA_4_MEDIUM`)
-- [Delta Flyer Wing](../components/HANGAR_FEDERATION_DELTA_4_SMALL.md) (`HANGAR_FEDERATION_DELTA_4_SMALL`)
-- [`required_data_fed_shuttle_type_7_shuttle_2`](../components/required_data_fed_shuttle_type_7_shuttle_2.md)
+- [Delta Flyer Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_DELTA_4_LARGE.md) (`HANGAR_FEDERATION_DELTA_4_LARGE`)
+- [Delta Flyer Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_DELTA_4_MEDIUM.md) (`HANGAR_FEDERATION_DELTA_4_MEDIUM`)
+- [Delta Flyer Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_DELTA_4_SMALL.md) (`HANGAR_FEDERATION_DELTA_4_SMALL`)
+- [`required_data_fed_shuttle_type_7_shuttle_2`](https://www.stnewhorizons.org/ai/components/required_data_fed_shuttle_type_7_shuttle_2.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

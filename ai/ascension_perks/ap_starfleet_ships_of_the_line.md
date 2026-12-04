@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_starfleet_ships_of_the_line`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_starfleet_ships_of_the_line](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_starfleet_ships_of_the_line)
 
 ## Properties
@@ -36,7 +36,7 @@ Conditions for this perk to be shown at all (potential):
 
 Tradition entries that must be adopted:
 
-- [Ships of the Line Traditions Finished](../traditions/tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`)
+- [Ships of the Line Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`)
 
 ## On enabled
 
@@ -56,8 +56,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Ships of the Line Traditions Finished](../traditions/tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`) - in: requirements
+- [Ships of the Line Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`) - in: requirements
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

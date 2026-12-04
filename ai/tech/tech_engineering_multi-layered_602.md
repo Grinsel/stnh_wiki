@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_multi-layered_602`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_multi-layered_602](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_multi-layered_602)
 
 ## Properties
@@ -40,4 +40,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

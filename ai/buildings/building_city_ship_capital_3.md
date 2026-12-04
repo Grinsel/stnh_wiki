@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_city_ship_capital_3`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_city_ship_capital_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_city_ship_capital_3)
 
 ## Properties
@@ -24,23 +24,23 @@ Capitol Building Capitol Building The central command centre for the entire City
 
 All of these technologies must be researched before the building becomes available:
 
-- [Streamlined Planetary Bureaucracy](../tech/tech_society_21201.md) (`tech_society_21201`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Upgrades To
 
-- [City Ship Administration Complex](building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
+- [City Ship Administration Complex](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
 
 ## Upgraded from
 
-- [City Ship Operations Post](building_city_ship_capital_2.md) (`building_city_ship_capital_2`)
+- [City Ship Operations Post](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_2.md) (`building_city_ship_capital_2`)
 
 ## Upgrade chain (5 levels)
 
-1. [City Ship Main Bridge](building_city_ship_capital_1.md) (`building_city_ship_capital_1`)
-2. [City Ship Operations Post](building_city_ship_capital_2.md) (`building_city_ship_capital_2`)
-3. [City Ship Command Centre](building_city_ship_capital_3.md) (`building_city_ship_capital_3`) (this building)
-4. [City Ship Administration Complex](building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
-5. [Citadel of Elders](building_city_ship_capital_5.md) (`building_city_ship_capital_5`)
+1. [City Ship Main Bridge](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_1.md) (`building_city_ship_capital_1`)
+2. [City Ship Operations Post](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_2.md) (`building_city_ship_capital_2`)
+3. [City Ship Command Centre](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_3.md) (`building_city_ship_capital_3`) (this building)
+4. [City Ship Administration Complex](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
+5. [Citadel of Elders](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_5.md) (`building_city_ship_capital_5`)
 
 ## Resources
 
@@ -56,7 +56,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3
 
 ## Modifiers
 
@@ -93,4 +93,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

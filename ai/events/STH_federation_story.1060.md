@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1060`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1060](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1060)
 
 ## Properties
@@ -53,33 +53,33 @@ Button text key: `STH_federation_story.1060.c`
 
 Events that fire this event:
 
-- [Cry havoc, and let slip the Dogs of War](STH_federation_story.1045.md) (`STH_federation_story.1045`) - via option 1 "To be or not to be?"
+- [Cry havoc, and let slip the Dogs of War](https://www.stnewhorizons.org/ai/events/STH_federation_story.1045.md) (`STH_federation_story.1045`) - via option 1 "To be or not to be?"
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](STH_federation_story.1000.md); this event is at depth 17.
+Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md); this event is at depth 17.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.1000`](STH_federation_story.1000.md)
-- depth 1: [A new beginning for the Empire](STH_federation_story.1001.md) (`STH_federation_story.1001`)
-- depth 2: [General Chang](STH_federation_story.1002.md) (`STH_federation_story.1002`)
-- depth 3: [A Brave New World](STH_federation_story.1003.md) (`STH_federation_story.1003`)
-- depth 4: [The Undiscovered Country](STH_federation_story.1010.md) (`STH_federation_story.1010`)
-- depth 5: [Guess who's coming to dinner?](STH_federation_story.1011.md) (`STH_federation_story.1011`)
-- depth 6: [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
-- depth 7: [The Undiscovered Country](STH_federation_story.1013.md) (`STH_federation_story.1013`)
-- depth 8: [`STH_federation_story.1014`](STH_federation_story.1014.md)
-- depth 9: [Asassination attempted foiled](STH_federation_story.1027.md) (`STH_federation_story.1027`)
-- depth 10: [`STH_federation_story.1029`](STH_federation_story.1029.md)
-- depth 11: [The Undiscovered Country](STH_federation_story.1053.md) (`STH_federation_story.1053`)
-- depth 12: [The Khitomer Conference](STH_federation_story.1035.md) (`STH_federation_story.1035`)
-- depth 13: [Wrong us... shall we not revenge?](STH_federation_story.1037.md) (`STH_federation_story.1037`)
-- depth 14: [Constant as the northern star...](STH_federation_story.1038.md) (`STH_federation_story.1038`)
-- depth 15: [Assassin Captured!](STH_federation_story.1055.md) (`STH_federation_story.1055`)
-- depth 16: [Cry havoc, and let slip the Dogs of War](STH_federation_story.1045.md) (`STH_federation_story.1045`)
-- depth 17: [We've been Betrayed!](STH_federation_story.1060.md) (`STH_federation_story.1060`) <- **this event**
+- depth 0: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md)
+- depth 1: [A new beginning for the Empire](https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.md) (`STH_federation_story.1001`)
+- depth 2: [General Chang](https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.md) (`STH_federation_story.1002`)
+- depth 3: [A Brave New World](https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.md) (`STH_federation_story.1003`)
+- depth 4: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.md) (`STH_federation_story.1010`)
+- depth 5: [Guess who's coming to dinner?](https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.md) (`STH_federation_story.1011`)
+- depth 6: [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- depth 7: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.md) (`STH_federation_story.1013`)
+- depth 8: [`STH_federation_story.1014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md)
+- depth 9: [Asassination attempted foiled](https://www.stnewhorizons.org/ai/events/STH_federation_story.1027.md) (`STH_federation_story.1027`)
+- depth 10: [`STH_federation_story.1029`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1029.md)
+- depth 11: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1053.md) (`STH_federation_story.1053`)
+- depth 12: [The Khitomer Conference](https://www.stnewhorizons.org/ai/events/STH_federation_story.1035.md) (`STH_federation_story.1035`)
+- depth 13: [Wrong us... shall we not revenge?](https://www.stnewhorizons.org/ai/events/STH_federation_story.1037.md) (`STH_federation_story.1037`)
+- depth 14: [Constant as the northern star...](https://www.stnewhorizons.org/ai/events/STH_federation_story.1038.md) (`STH_federation_story.1038`)
+- depth 15: [Assassin Captured!](https://www.stnewhorizons.org/ai/events/STH_federation_story.1055.md) (`STH_federation_story.1055`)
+- depth 16: [Cry havoc, and let slip the Dogs of War](https://www.stnewhorizons.org/ai/events/STH_federation_story.1045.md) (`STH_federation_story.1045`)
+- depth 17: [We've been Betrayed!](https://www.stnewhorizons.org/ai/events/STH_federation_story.1060.md) (`STH_federation_story.1060`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

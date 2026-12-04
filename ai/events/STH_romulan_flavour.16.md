@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.16`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.16](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.16)
 
 ## Properties
@@ -55,22 +55,22 @@ Button text key: `STH_romulan_flavour.16.a`
 
 Events that fire this event:
 
-- [Tal Shiar Investigation](STH_romulan_flavour.14.md) (`STH_romulan_flavour.14`) - via option 1 "This is preposterous!"
+- [Tal Shiar Investigation](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.14.md) (`STH_romulan_flavour.14`) - via option 1 "This is preposterous!"
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_romulan_flavour.10`](STH_romulan_flavour.10.md); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_romulan_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.10.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_romulan_flavour.10`](STH_romulan_flavour.10.md)
-- depth 1: [Tal Shiar Investigation](STH_romulan_flavour.11.md) (`STH_romulan_flavour.11`)
-- depth 1: [Tal Shiar Investigation](STH_romulan_flavour.14.md) (`STH_romulan_flavour.14`)
-- depth 2: [Tal Shiar Trial](STH_romulan_flavour.12.md) (`STH_romulan_flavour.12`)
-- depth 2: [Tal Shiar Trial](STH_romulan_flavour.13.md) (`STH_romulan_flavour.13`)
-- depth 2: [Tal Shiar Trial](STH_romulan_flavour.15.md) (`STH_romulan_flavour.15`)
-- depth 2: [Tal Shiar Trial](STH_romulan_flavour.16.md) (`STH_romulan_flavour.16`) <- **this event**
+- depth 0: [`STH_romulan_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.10.md)
+- depth 1: [Tal Shiar Investigation](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.11.md) (`STH_romulan_flavour.11`)
+- depth 1: [Tal Shiar Investigation](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.14.md) (`STH_romulan_flavour.14`)
+- depth 2: [Tal Shiar Trial](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.12.md) (`STH_romulan_flavour.12`)
+- depth 2: [Tal Shiar Trial](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.13.md) (`STH_romulan_flavour.13`)
+- depth 2: [Tal Shiar Trial](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.15.md) (`STH_romulan_flavour.15`)
+- depth 2: [Tal Shiar Trial](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.16.md) (`STH_romulan_flavour.16`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

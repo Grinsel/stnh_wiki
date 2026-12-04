@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02313`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02313](https://www.stnewhorizons.org/tech.html?focus=tech_society_02313)
 
 ## Properties
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Denobulan Xenological Centre](../buildings/building_xeno_zoo_denobulan.md) (`building_xeno_zoo_denobulan`)
+- [Denobulan Xenological Centre](https://www.stnewhorizons.org/ai/buildings/building_xeno_zoo_denobulan.md) (`building_xeno_zoo_denobulan`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

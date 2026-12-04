@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `commerce_smuggler`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=commerce_smuggler](https://www.stnewhorizons.org/economy.html?tab=jobs&select=commerce_smuggler)
 
 ## Info
@@ -30,10 +30,10 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +7
-- **Upkeep:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) -1
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +7
+- **Upkeep:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) -1
 - **Modifies resources (1):**
-  - +2% Output of [Supplies](../resources/consumer_goods.md) (`consumer_goods`) (`planet_buildings_consumer_goods_produces_mult`, planet modifier)
+  - +2% Output of [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) (`planet_buildings_consumer_goods_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -69,4 +69,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

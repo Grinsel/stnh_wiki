@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_bulky`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_bulky](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_bulky)
 
 ## Description
@@ -28,8 +28,8 @@ These highly advanced mega-machines were not designed to traverse the universe i
 
 Cannot be combined with:
 
-- [Double-Jointed](trait_cyborg_double_jointed.md) (`trait_cyborg_double_jointed`)
+- [Double-Jointed](https://www.stnewhorizons.org/ai/traits/trait_cyborg_double_jointed.md) (`trait_cyborg_double_jointed`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

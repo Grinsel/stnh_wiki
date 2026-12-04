@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_auto-phaser_173`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_auto-phaser_173](https://www.stnewhorizons.org/tech.html?focus=tech_physics_auto-phaser_173)
 
 ## Properties
@@ -26,14 +26,14 @@ Using the overflowing plasma from the warp drives plasma injectors we can augmen
 
 All of these must be researched first:
 
-- [Nadion-Enriched Plasma Weaponry](tech_physics_nadion_172.md) (`tech_physics_nadion_172`)
-- [Dedicated Oscillating Phaser Weaponry](tech_physics_01626.md) (`tech_physics_01626`)
+- [Nadion-Enriched Plasma Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_nadion_172.md) (`tech_physics_nadion_172`)
+- [Dedicated Oscillating Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_01626.md) (`tech_physics_01626`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multiphased Plasma Beam](tech_physics_particles_418.md) (`tech_physics_particles_418`)
+- [Multiphased Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_418.md) (`tech_physics_particles_418`)
 
 ## Effects
 
@@ -49,11 +49,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Particle Phaser V](../components/EXTRA_LARGE_VULCAN_PHASER_5.md) (`EXTRA_LARGE_VULCAN_PHASER_5`)
-- [`LARGE_VULCAN_PHASER_5`](../components/LARGE_VULCAN_PHASER_5.md)
-- [Medium Particle Phaser V](../components/MEDIUM_VULCAN_PHASER_5.md) (`MEDIUM_VULCAN_PHASER_5`)
-- [Light Particle Phaser V](../components/SMALL_VULCAN_PHASER_5.md) (`SMALL_VULCAN_PHASER_5`)
+- [Very Heavy Particle Phaser V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_5.md) (`EXTRA_LARGE_VULCAN_PHASER_5`)
+- [`LARGE_VULCAN_PHASER_5`](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_5.md)
+- [Medium Particle Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_5.md) (`MEDIUM_VULCAN_PHASER_5`)
+- [Light Particle Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_5.md) (`SMALL_VULCAN_PHASER_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

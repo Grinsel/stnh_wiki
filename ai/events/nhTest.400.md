@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `nhTest.400`
-- **Listed in:** [Events > nhTest](groups/nhtest.md)
+- **Listed in:** [Events > nhTest](https://www.stnewhorizons.org/ai/events/groups/nhtest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.400](https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.400)
 
 ## Properties
@@ -29,4 +29,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

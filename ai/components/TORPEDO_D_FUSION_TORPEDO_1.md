@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_FUSION_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_FUSION_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_FUSION_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Fusion Warhead: 22 IsotonsHeavy Gluon Cannon: 390 Isotons
 
 Technologies required to use this component:
 
-- [Fusion Warhead](../tech/tech_fusion_torpedo.md) (`tech_fusion_torpedo`)
+- [Fusion Warhead](https://www.stnewhorizons.org/ai/tech/tech_fusion_torpedo.md) (`tech_fusion_torpedo`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Plasma Torpedo](TORPEDO_D_PLASMA_TORPEDO_1.md) (`TORPEDO_D_PLASMA_TORPEDO_1`)
-- **Upgrade path from here:** Heavy Fusion Warhead -> [Heavy Plasma Torpedo](TORPEDO_D_PLASMA_TORPEDO_1.md) (`TORPEDO_D_PLASMA_TORPEDO_1`) -> [Heavy Plasma Torpedo II](TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`) -> [Heavy Plasma Torpedo III](TORPEDO_D_PLASMA_TORPEDO_3.md) (`TORPEDO_D_PLASMA_TORPEDO_3`)
+- **Upgrades to:** [Heavy Plasma Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_1.md) (`TORPEDO_D_PLASMA_TORPEDO_1`)
+- **Upgrade path from here:** Heavy Fusion Warhead -> [Heavy Plasma Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_1.md) (`TORPEDO_D_PLASMA_TORPEDO_1`) -> [Heavy Plasma Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`) -> [Heavy Plasma Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_3.md) (`TORPEDO_D_PLASMA_TORPEDO_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

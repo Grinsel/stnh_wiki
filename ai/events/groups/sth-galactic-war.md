@@ -4,108 +4,108 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Galactic Wars](../STH_galactic_war.2.md) - `STH_galactic_war.2` - Country event, 2 options, triggered only
-- [STH_galactic_war.10](../STH_galactic_war.10.md) - `STH_galactic_war.10` - Country event, 0 options, hidden, triggered only, fires once
-- [Federation-Cardassian Border Tension](../STH_galactic_war.11.md) - `STH_galactic_war.11` - Country event, 3 options, triggered only
-- [Federation War Conference](../STH_galactic_war.12.md) - `STH_galactic_war.12` - Country event, 4 options, triggered only
-- [STH_galactic_war.13](../STH_galactic_war.13.md) - `STH_galactic_war.13` - Country event, 0 options, hidden, triggered only
-- [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](../STH_galactic_war.14.md) - `STH_galactic_war.14` - Country event, 3 options, triggered only, fires once
-- [Sabotage Operation](../STH_galactic_war.15.md) - `STH_galactic_war.15` - Country event, 1 option, triggered only, fires once
-- [Starbase over \[bw_ufp_planet_target_02.GetName\] sabotaged!](../STH_galactic_war.16.md) - `STH_galactic_war.16` - Country event, 2 options, triggered only, fires once
-- [Embassy Bombing](../STH_galactic_war.17.md) - `STH_galactic_war.17` - Country event, 2 options, triggered only, fires once
-- [Federation-Cardassian Border Tension](../STH_galactic_war.18.md) - `STH_galactic_war.18` - Country event, 1 option, triggered only, fires once
-- [Incoming Transmission from Cardassia Prime](../STH_galactic_war.19.md) - `STH_galactic_war.19` - Country event, 3 options, triggered only
-- [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](../STH_galactic_war.20.md) - `STH_galactic_war.20` - Country event, 2 options, triggered only, fires once
-- [Federation Arming Civillians](../STH_galactic_war.21.md) - `STH_galactic_war.21` - Country event, 1 option, triggered only, fires once
-- [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](../STH_galactic_war.22.md) - `STH_galactic_war.22` - Country event, 4 options, triggered only, fires once
-- [STH_galactic_war.23](../STH_galactic_war.23.md) - `STH_galactic_war.23` - Ship event, 0 options, hidden, triggered only, fires once
-- [Tension rises between the UFP and Cardassia Prime](../STH_galactic_war.24.md) - `STH_galactic_war.24` - Country event, 1 option, triggered only, fires once
-- [Transmission from Starfleet](../STH_galactic_war.25.md) - `STH_galactic_war.25` - Country event, 1 option, triggered only, fires once
-- [The final straw](../STH_galactic_war.26.md) - `STH_galactic_war.26` - Country event, 2 options, triggered only, fires once
-- [A declaration of War](../STH_galactic_war.27.md) - `STH_galactic_war.27` - Country event, 2 options, triggered only
-- [War between Cardassia and the Federation](../STH_galactic_war.28.md) - `STH_galactic_war.28` - Country event, 1 option, triggered only, fires once
-- [UFP cedes worlds to Cardassia](../STH_galactic_war.29.md) - `STH_galactic_war.29` - Country event, 1 option, triggered only, fires once
-- [Massacre on \[bw_massacre_planet.GetName\]](../STH_galactic_war.31.md) - `STH_galactic_war.31` - Country event, 1 option, triggered only
-- [STH_galactic_war.32](../STH_galactic_war.32.md) - `STH_galactic_war.32` - Situation event, 0 options, hidden, triggered only, fires once
-- [Peace Achieved](../STH_galactic_war.33.md) - `STH_galactic_war.33` - Situation event, 1 option, triggered only, fires once
-- [Peace Achieved](../STH_galactic_war.34.md) - `STH_galactic_war.34` - Situation event, 1 option, triggered only, fires once
-- [Demilitarised Zone Created](../STH_galactic_war.35.md) - `STH_galactic_war.35` - Country event, 1 option, triggered only, fires once
-- [\[Root.GetName\] - \[From.GetName\] DMZ Dismantled](../STH_galactic_war.36.md) - `STH_galactic_war.36` - Country event, 1 option, triggered only
-- [STH_galactic_war.37](../STH_galactic_war.37.md) - `STH_galactic_war.37` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_war.38](../STH_galactic_war.38.md) - `STH_galactic_war.38` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_war.39](../STH_galactic_war.39.md) - `STH_galactic_war.39` - Country event, 0 options, hidden, triggered only
-- [Time to set up a demilitarized zone](../STH_galactic_war.40.md) - `STH_galactic_war.40` - Country event, 3 options, triggered only, fires once
-- [Proposed DMZ](../STH_galactic_war.42.md) - `STH_galactic_war.42` - Country event, 2 options, triggered only
-- [Proposed DMZ](../STH_galactic_war.43.md) - `STH_galactic_war.43` - Country event, 2 options, triggered only
-- [Proposed DMZ](../STH_galactic_war.44.md) - `STH_galactic_war.44` - Country event, 2 options, triggered only
-- [\[From.GetName\] - \[FromFrom.GetName\] DMZ Established](../STH_galactic_war.45.md) - `STH_galactic_war.45` - Country event, 2 options, triggered only
-- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](../STH_galactic_war.46.md) - `STH_galactic_war.46` - Country event, 1 option, triggered only
-- [STH_galactic_war.47](../STH_galactic_war.47.md) - `STH_galactic_war.47` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_war.48](../STH_galactic_war.48.md) - `STH_galactic_war.48` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_war.49](../STH_galactic_war.49.md) - `STH_galactic_war.49` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_war.50](../STH_galactic_war.50.md) - `STH_galactic_war.50` - Country event, 0 options, hidden, triggered only, fires once
-- [Suspicious Activities within the Cardassian Union](../STH_galactic_war.51.md) - `STH_galactic_war.51` - Country event, 3 options, triggered only
-- [Incoming Message from Q'onoS](../STH_galactic_war.52.md) - `STH_galactic_war.52` - Country event, 3 options, triggered only
-- [Cardassia executes its leaders](../STH_galactic_war.53.md) - `STH_galactic_war.53` - Country event, 1 option, triggered only, fires once
-- [Cardassia defies the Klingon Empire](../STH_galactic_war.54.md) - `STH_galactic_war.54` - Country event, 1 option, triggered only, fires once
-- [Fleet destroyed by renegade warrior](../STH_galactic_war.55.md) - `STH_galactic_war.55` - Country event, 1 option, triggered only, fires once
-- [Cowardly attack on \[klingon_bombed_planet.GetName\]](../STH_galactic_war.56.md) - `STH_galactic_war.56` - Country event, 1 option, triggered only, fires once
-- [Ship Sabotaged](../STH_galactic_war.57.md) - `STH_galactic_war.57` - Country event, 1 option, triggered only, fires once
-- [Cardassia Caves to our demands](../STH_galactic_war.58.md) - `STH_galactic_war.58` - Country event, 1 option, triggered only, fires once
-- [Cardassia rejects our demands](../STH_galactic_war.59.md) - `STH_galactic_war.59` - Country event, 2 options, triggered only, fires once
-- [Incoming Message from Q'onoS](../STH_galactic_war.60.md) - `STH_galactic_war.60` - Country event, 1 option, triggered only
-- [STH_galactic_war.61](../STH_galactic_war.61.md) - `STH_galactic_war.61` - Country event, 0 options, hidden, triggered only, fires once
-- [Call ally to war](../STH_galactic_war.62.md) - `STH_galactic_war.62` - Country event, 6 options, triggered only, fires once
-- [Incoming Message from Q'onoS](../STH_galactic_war.63.md) - `STH_galactic_war.63` - Country event, 3 options, triggered only
-- [Ally joins the War](../STH_galactic_war.64.md) - `STH_galactic_war.64` - Country event, 1 option, triggered only, fires once
-- [Concerning news from Q'onoS](../STH_galactic_war.65.md) - `STH_galactic_war.65` - Country event, 2 options, triggered only, fires once
-- [Changeling Presence Revealed](../STH_galactic_war.66.md) - `STH_galactic_war.66` - Country event, 3 options, triggered only, fires once
-- [Changeling uncovered in our ranks!](../STH_galactic_war.67.md) - `STH_galactic_war.67` - Country event, 3 options, triggered only, fires once
-- [Klingons withdraw from War](../STH_galactic_war.68.md) - `STH_galactic_war.68` - Country event, 1 option, triggered only, fires once
-- [Klingons withdraw from War](../STH_galactic_war.69.md) - `STH_galactic_war.69` - Country event, 1 option, triggered only, fires once
-- [Klingons remain at war](../STH_galactic_war.70.md) - `STH_galactic_war.70` - Country event, 1 option, triggered only, fires once
-- [Klingons remain at war](../STH_galactic_war.71.md) - `STH_galactic_war.71` - Country event, 1 option, triggered only, fires once
-- [Covert team fails in its mission](../STH_galactic_war.72.md) - `STH_galactic_war.72` - Country event, 1 option, triggered only, fires once
-- [Undercover team captured](../STH_galactic_war.73.md) - `STH_galactic_war.73` - Country event, 1 option, triggered only, fires once
-- [Failed to complete Operation](../STH_galactic_war.74.md) - `STH_galactic_war.74` - Country event, 1 option, triggered only, fires once
-- [Changeling in our ranks?](../STH_galactic_war.75.md) - `STH_galactic_war.75` - Country event, 2 options, triggered only, fires once
-- [STH_galactic_war.76](../STH_galactic_war.76.md) - `STH_galactic_war.76` - Ship event, 0 options, hidden, triggered only, fires once
-- [The Klingon Empire declares war against Cardassia](../STH_galactic_war.77.md) - `STH_galactic_war.77` - Country event, 1 option, triggered only, fires once
-- [STH_galactic_war.100](../STH_galactic_war.100.md) - `STH_galactic_war.100` - Country event, 0 options, hidden, triggered only, fires once
-- [An audiance with the House of T'Kuvma](../STH_galactic_war.101.md) - `STH_galactic_war.101` - Country event, 3 options, triggered only
-- [STH_galactic_war.102](../STH_galactic_war.102.md) - `STH_galactic_war.102` - Country event, 0 options, hidden, triggered only
-- [The House of T'Kuvma](../STH_galactic_war.103.md) - `STH_galactic_war.103` - Country event, 4 options, triggered only
-- [T'Kuvma Rebels](../STH_galactic_war.104.md) - `STH_galactic_war.104` - Country event, 1 option, triggered only, fires once
-- [T'Kuvma Defeated](../STH_galactic_war.105.md) - `STH_galactic_war.105` - Country event, 1 option, triggered only
-- [T'Kuvma Executed](../STH_galactic_war.106.md) - `STH_galactic_war.106` - Country event, 1 option, triggered only
-- [STH_galactic_war.107](../STH_galactic_war.107.md) - `STH_galactic_war.107` - Country event, 0 options, hidden, triggered only
-- [Contact lost with remote relay station](../STH_galactic_war.108.md) - `STH_galactic_war.108` - Country event, 11 options, triggered only
-- [Binary Stars](../STH_galactic_war.109.md) - `STH_galactic_war.109` - Country event, 1 option, triggered only
-- [The Vulcan Hello](../STH_galactic_war.110.md) - `STH_galactic_war.110` - Country event, 1 option, triggered only
-- [Battle of the Binary Stars](../STH_galactic_war.111.md) - `STH_galactic_war.111` - Country event, 2 options, triggered only
-- [Skirmish between Klingon and Federation Forces](../STH_galactic_war.112.md) - `STH_galactic_war.112` - Country event, 1 option, triggered only, fires once
-- [Battle of the Binary Stars](../STH_galactic_war.113.md) - `STH_galactic_war.113` - Country event, 1 option, triggered only, fires once
-- [Battle of the Binary Stars](../STH_galactic_war.114.md) - `STH_galactic_war.114` - Country event, 1 option, triggered only
-- [Fleets flock to T'Kuvma](../STH_galactic_war.115.md) - `STH_galactic_war.115` - Country event, 1 option, triggered only, fires once
-- [STH_galactic_war.116](../STH_galactic_war.116.md) - `STH_galactic_war.116` - Country event, 0 options, hidden, triggered only, fires once
-- [STH_galactic_war.117](../STH_galactic_war.117.md) - `STH_galactic_war.117` - Country event, 0 options, hidden, triggered only
-- [T'Kuvma Defeated](../STH_galactic_war.118.md) - `STH_galactic_war.118` - Country event, 1 option, triggered only, fires once
-- [STH_galactic_war.119](../STH_galactic_war.119.md) - `STH_galactic_war.119` - Country event, 0 options, hidden, triggered only
-- [Federation Loses](../STH_galactic_war.120.md) - `STH_galactic_war.120` - Country event, 1 option, triggered only, fires once
-- [Remain Klingon](../STH_galactic_war.121.md) - `STH_galactic_war.121` - Country event, 2 options, triggered only, fires once
-- [Klingons Declare War](../STH_galactic_war.122.md) - `STH_galactic_war.122` - Country event, 1 option, triggered only, fires once
-- [Klingons Back Down](../STH_galactic_war.123.md) - `STH_galactic_war.123` - Country event, 1 option, triggered only, fires once
-- [The Beacon of Kahless](../STH_galactic_war.126.md) - `STH_galactic_war.126` - Country event, 2 options, triggered only
-- [The Beacon of Kahless](../STH_galactic_war.127.md) - `STH_galactic_war.127` - Country event, 1 option, triggered only
-- [Contact lost with remote relay station](../STH_galactic_war.128.md) - `STH_galactic_war.128` - Country event, 1 option, triggered only, fires once
-- [Battle of the Binary Stars](../STH_galactic_war.129.md) - `STH_galactic_war.129` - Country event, 1 option, triggered only
-- [Klingons Declare War](../STH_galactic_war.130.md) - `STH_galactic_war.130` - Country event, 1 option, triggered only, fires once
-- [Ship of the Dead recovered](../STH_galactic_war.131.md) - `STH_galactic_war.131` - Ship event, 2 options, triggered only, fires once
-- [STH_galactic_war.132](../STH_galactic_war.132.md) - `STH_galactic_war.132` - Country event, 0 options, hidden, triggered only
-- [Klingon War Leader Killed](../STH_galactic_war.133.md) - `STH_galactic_war.133` - Country event, 1 option, triggered only, fires once
-- [Kol Killed in combat](../STH_galactic_war.134.md) - `STH_galactic_war.134` - Country event, 2 options, triggered only, fires once
-- [DMZ Created](../STH_galactic_war.135.md) - `STH_galactic_war.135` - Country event, 1 option, triggered only
-- [STH_galactic_war.136](../STH_galactic_war.136.md) - `STH_galactic_war.136` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_war.9000](../STH_galactic_war.9000.md) - `STH_galactic_war.9000` - Country event, 0 options, hidden, triggered only
+- [Galactic Wars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.md) - `STH_galactic_war.2` - Country event, 2 options, triggered only
+- [STH_galactic_war.10](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md) - `STH_galactic_war.10` - Country event, 0 options, hidden, triggered only, fires once
+- [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) - `STH_galactic_war.11` - Country event, 3 options, triggered only
+- [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) - `STH_galactic_war.12` - Country event, 4 options, triggered only
+- [STH_galactic_war.13](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) - `STH_galactic_war.13` - Country event, 0 options, hidden, triggered only
+- [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.md) - `STH_galactic_war.14` - Country event, 3 options, triggered only, fires once
+- [Sabotage Operation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.md) - `STH_galactic_war.15` - Country event, 1 option, triggered only, fires once
+- [Starbase over \[bw_ufp_planet_target_02.GetName\] sabotaged!](https://www.stnewhorizons.org/ai/events/STH_galactic_war.16.md) - `STH_galactic_war.16` - Country event, 2 options, triggered only, fires once
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.md) - `STH_galactic_war.17` - Country event, 2 options, triggered only, fires once
+- [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.md) - `STH_galactic_war.18` - Country event, 1 option, triggered only, fires once
+- [Incoming Transmission from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_galactic_war.19.md) - `STH_galactic_war.19` - Country event, 3 options, triggered only
+- [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.md) - `STH_galactic_war.20` - Country event, 2 options, triggered only, fires once
+- [Federation Arming Civillians](https://www.stnewhorizons.org/ai/events/STH_galactic_war.21.md) - `STH_galactic_war.21` - Country event, 1 option, triggered only, fires once
+- [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](https://www.stnewhorizons.org/ai/events/STH_galactic_war.22.md) - `STH_galactic_war.22` - Country event, 4 options, triggered only, fires once
+- [STH_galactic_war.23](https://www.stnewhorizons.org/ai/events/STH_galactic_war.23.md) - `STH_galactic_war.23` - Ship event, 0 options, hidden, triggered only, fires once
+- [Tension rises between the UFP and Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_galactic_war.24.md) - `STH_galactic_war.24` - Country event, 1 option, triggered only, fires once
+- [Transmission from Starfleet](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) - `STH_galactic_war.25` - Country event, 1 option, triggered only, fires once
+- [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) - `STH_galactic_war.26` - Country event, 2 options, triggered only, fires once
+- [A declaration of War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.md) - `STH_galactic_war.27` - Country event, 2 options, triggered only
+- [War between Cardassia and the Federation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.28.md) - `STH_galactic_war.28` - Country event, 1 option, triggered only, fires once
+- [UFP cedes worlds to Cardassia](https://www.stnewhorizons.org/ai/events/STH_galactic_war.29.md) - `STH_galactic_war.29` - Country event, 1 option, triggered only, fires once
+- [Massacre on \[bw_massacre_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.31.md) - `STH_galactic_war.31` - Country event, 1 option, triggered only
+- [STH_galactic_war.32](https://www.stnewhorizons.org/ai/events/STH_galactic_war.32.md) - `STH_galactic_war.32` - Situation event, 0 options, hidden, triggered only, fires once
+- [Peace Achieved](https://www.stnewhorizons.org/ai/events/STH_galactic_war.33.md) - `STH_galactic_war.33` - Situation event, 1 option, triggered only, fires once
+- [Peace Achieved](https://www.stnewhorizons.org/ai/events/STH_galactic_war.34.md) - `STH_galactic_war.34` - Situation event, 1 option, triggered only, fires once
+- [Demilitarised Zone Created](https://www.stnewhorizons.org/ai/events/STH_galactic_war.35.md) - `STH_galactic_war.35` - Country event, 1 option, triggered only, fires once
+- [\[Root.GetName\] - \[From.GetName\] DMZ Dismantled](https://www.stnewhorizons.org/ai/events/STH_galactic_war.36.md) - `STH_galactic_war.36` - Country event, 1 option, triggered only
+- [STH_galactic_war.37](https://www.stnewhorizons.org/ai/events/STH_galactic_war.37.md) - `STH_galactic_war.37` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_war.38](https://www.stnewhorizons.org/ai/events/STH_galactic_war.38.md) - `STH_galactic_war.38` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_war.39](https://www.stnewhorizons.org/ai/events/STH_galactic_war.39.md) - `STH_galactic_war.39` - Country event, 0 options, hidden, triggered only
+- [Time to set up a demilitarized zone](https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.md) - `STH_galactic_war.40` - Country event, 3 options, triggered only, fires once
+- [Proposed DMZ](https://www.stnewhorizons.org/ai/events/STH_galactic_war.42.md) - `STH_galactic_war.42` - Country event, 2 options, triggered only
+- [Proposed DMZ](https://www.stnewhorizons.org/ai/events/STH_galactic_war.43.md) - `STH_galactic_war.43` - Country event, 2 options, triggered only
+- [Proposed DMZ](https://www.stnewhorizons.org/ai/events/STH_galactic_war.44.md) - `STH_galactic_war.44` - Country event, 2 options, triggered only
+- [\[From.GetName\] - \[FromFrom.GetName\] DMZ Established](https://www.stnewhorizons.org/ai/events/STH_galactic_war.45.md) - `STH_galactic_war.45` - Country event, 2 options, triggered only
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/STH_galactic_war.46.md) - `STH_galactic_war.46` - Country event, 1 option, triggered only
+- [STH_galactic_war.47](https://www.stnewhorizons.org/ai/events/STH_galactic_war.47.md) - `STH_galactic_war.47` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_war.48](https://www.stnewhorizons.org/ai/events/STH_galactic_war.48.md) - `STH_galactic_war.48` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_war.49](https://www.stnewhorizons.org/ai/events/STH_galactic_war.49.md) - `STH_galactic_war.49` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_war.50](https://www.stnewhorizons.org/ai/events/STH_galactic_war.50.md) - `STH_galactic_war.50` - Country event, 0 options, hidden, triggered only, fires once
+- [Suspicious Activities within the Cardassian Union](https://www.stnewhorizons.org/ai/events/STH_galactic_war.51.md) - `STH_galactic_war.51` - Country event, 3 options, triggered only
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.md) - `STH_galactic_war.52` - Country event, 3 options, triggered only
+- [Cardassia executes its leaders](https://www.stnewhorizons.org/ai/events/STH_galactic_war.53.md) - `STH_galactic_war.53` - Country event, 1 option, triggered only, fires once
+- [Cardassia defies the Klingon Empire](https://www.stnewhorizons.org/ai/events/STH_galactic_war.54.md) - `STH_galactic_war.54` - Country event, 1 option, triggered only, fires once
+- [Fleet destroyed by renegade warrior](https://www.stnewhorizons.org/ai/events/STH_galactic_war.55.md) - `STH_galactic_war.55` - Country event, 1 option, triggered only, fires once
+- [Cowardly attack on \[klingon_bombed_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.56.md) - `STH_galactic_war.56` - Country event, 1 option, triggered only, fires once
+- [Ship Sabotaged](https://www.stnewhorizons.org/ai/events/STH_galactic_war.57.md) - `STH_galactic_war.57` - Country event, 1 option, triggered only, fires once
+- [Cardassia Caves to our demands](https://www.stnewhorizons.org/ai/events/STH_galactic_war.58.md) - `STH_galactic_war.58` - Country event, 1 option, triggered only, fires once
+- [Cardassia rejects our demands](https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.md) - `STH_galactic_war.59` - Country event, 2 options, triggered only, fires once
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.60.md) - `STH_galactic_war.60` - Country event, 1 option, triggered only
+- [STH_galactic_war.61](https://www.stnewhorizons.org/ai/events/STH_galactic_war.61.md) - `STH_galactic_war.61` - Country event, 0 options, hidden, triggered only, fires once
+- [Call ally to war](https://www.stnewhorizons.org/ai/events/STH_galactic_war.62.md) - `STH_galactic_war.62` - Country event, 6 options, triggered only, fires once
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.63.md) - `STH_galactic_war.63` - Country event, 3 options, triggered only
+- [Ally joins the War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.64.md) - `STH_galactic_war.64` - Country event, 1 option, triggered only, fires once
+- [Concerning news from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.65.md) - `STH_galactic_war.65` - Country event, 2 options, triggered only, fires once
+- [Changeling Presence Revealed](https://www.stnewhorizons.org/ai/events/STH_galactic_war.66.md) - `STH_galactic_war.66` - Country event, 3 options, triggered only, fires once
+- [Changeling uncovered in our ranks!](https://www.stnewhorizons.org/ai/events/STH_galactic_war.67.md) - `STH_galactic_war.67` - Country event, 3 options, triggered only, fires once
+- [Klingons withdraw from War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.68.md) - `STH_galactic_war.68` - Country event, 1 option, triggered only, fires once
+- [Klingons withdraw from War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.69.md) - `STH_galactic_war.69` - Country event, 1 option, triggered only, fires once
+- [Klingons remain at war](https://www.stnewhorizons.org/ai/events/STH_galactic_war.70.md) - `STH_galactic_war.70` - Country event, 1 option, triggered only, fires once
+- [Klingons remain at war](https://www.stnewhorizons.org/ai/events/STH_galactic_war.71.md) - `STH_galactic_war.71` - Country event, 1 option, triggered only, fires once
+- [Covert team fails in its mission](https://www.stnewhorizons.org/ai/events/STH_galactic_war.72.md) - `STH_galactic_war.72` - Country event, 1 option, triggered only, fires once
+- [Undercover team captured](https://www.stnewhorizons.org/ai/events/STH_galactic_war.73.md) - `STH_galactic_war.73` - Country event, 1 option, triggered only, fires once
+- [Failed to complete Operation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.74.md) - `STH_galactic_war.74` - Country event, 1 option, triggered only, fires once
+- [Changeling in our ranks?](https://www.stnewhorizons.org/ai/events/STH_galactic_war.75.md) - `STH_galactic_war.75` - Country event, 2 options, triggered only, fires once
+- [STH_galactic_war.76](https://www.stnewhorizons.org/ai/events/STH_galactic_war.76.md) - `STH_galactic_war.76` - Ship event, 0 options, hidden, triggered only, fires once
+- [The Klingon Empire declares war against Cardassia](https://www.stnewhorizons.org/ai/events/STH_galactic_war.77.md) - `STH_galactic_war.77` - Country event, 1 option, triggered only, fires once
+- [STH_galactic_war.100](https://www.stnewhorizons.org/ai/events/STH_galactic_war.100.md) - `STH_galactic_war.100` - Country event, 0 options, hidden, triggered only, fires once
+- [An audiance with the House of T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.101.md) - `STH_galactic_war.101` - Country event, 3 options, triggered only
+- [STH_galactic_war.102](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md) - `STH_galactic_war.102` - Country event, 0 options, hidden, triggered only
+- [The House of T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.103.md) - `STH_galactic_war.103` - Country event, 4 options, triggered only
+- [T'Kuvma Rebels](https://www.stnewhorizons.org/ai/events/STH_galactic_war.104.md) - `STH_galactic_war.104` - Country event, 1 option, triggered only, fires once
+- [T'Kuvma Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_war.105.md) - `STH_galactic_war.105` - Country event, 1 option, triggered only
+- [T'Kuvma Executed](https://www.stnewhorizons.org/ai/events/STH_galactic_war.106.md) - `STH_galactic_war.106` - Country event, 1 option, triggered only
+- [STH_galactic_war.107](https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.md) - `STH_galactic_war.107` - Country event, 0 options, hidden, triggered only
+- [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.md) - `STH_galactic_war.108` - Country event, 11 options, triggered only
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) - `STH_galactic_war.109` - Country event, 1 option, triggered only
+- [The Vulcan Hello](https://www.stnewhorizons.org/ai/events/STH_galactic_war.110.md) - `STH_galactic_war.110` - Country event, 1 option, triggered only
+- [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.111.md) - `STH_galactic_war.111` - Country event, 2 options, triggered only
+- [Skirmish between Klingon and Federation Forces](https://www.stnewhorizons.org/ai/events/STH_galactic_war.112.md) - `STH_galactic_war.112` - Country event, 1 option, triggered only, fires once
+- [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.113.md) - `STH_galactic_war.113` - Country event, 1 option, triggered only, fires once
+- [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.114.md) - `STH_galactic_war.114` - Country event, 1 option, triggered only
+- [Fleets flock to T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.115.md) - `STH_galactic_war.115` - Country event, 1 option, triggered only, fires once
+- [STH_galactic_war.116](https://www.stnewhorizons.org/ai/events/STH_galactic_war.116.md) - `STH_galactic_war.116` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_galactic_war.117](https://www.stnewhorizons.org/ai/events/STH_galactic_war.117.md) - `STH_galactic_war.117` - Country event, 0 options, hidden, triggered only
+- [T'Kuvma Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_war.118.md) - `STH_galactic_war.118` - Country event, 1 option, triggered only, fires once
+- [STH_galactic_war.119](https://www.stnewhorizons.org/ai/events/STH_galactic_war.119.md) - `STH_galactic_war.119` - Country event, 0 options, hidden, triggered only
+- [Federation Loses](https://www.stnewhorizons.org/ai/events/STH_galactic_war.120.md) - `STH_galactic_war.120` - Country event, 1 option, triggered only, fires once
+- [Remain Klingon](https://www.stnewhorizons.org/ai/events/STH_galactic_war.121.md) - `STH_galactic_war.121` - Country event, 2 options, triggered only, fires once
+- [Klingons Declare War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.122.md) - `STH_galactic_war.122` - Country event, 1 option, triggered only, fires once
+- [Klingons Back Down](https://www.stnewhorizons.org/ai/events/STH_galactic_war.123.md) - `STH_galactic_war.123` - Country event, 1 option, triggered only, fires once
+- [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.md) - `STH_galactic_war.126` - Country event, 2 options, triggered only
+- [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) - `STH_galactic_war.127` - Country event, 1 option, triggered only
+- [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.128.md) - `STH_galactic_war.128` - Country event, 1 option, triggered only, fires once
+- [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.129.md) - `STH_galactic_war.129` - Country event, 1 option, triggered only
+- [Klingons Declare War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.130.md) - `STH_galactic_war.130` - Country event, 1 option, triggered only, fires once
+- [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) - `STH_galactic_war.131` - Ship event, 2 options, triggered only, fires once
+- [STH_galactic_war.132](https://www.stnewhorizons.org/ai/events/STH_galactic_war.132.md) - `STH_galactic_war.132` - Country event, 0 options, hidden, triggered only
+- [Klingon War Leader Killed](https://www.stnewhorizons.org/ai/events/STH_galactic_war.133.md) - `STH_galactic_war.133` - Country event, 1 option, triggered only, fires once
+- [Kol Killed in combat](https://www.stnewhorizons.org/ai/events/STH_galactic_war.134.md) - `STH_galactic_war.134` - Country event, 2 options, triggered only, fires once
+- [DMZ Created](https://www.stnewhorizons.org/ai/events/STH_galactic_war.135.md) - `STH_galactic_war.135` - Country event, 1 option, triggered only
+- [STH_galactic_war.136](https://www.stnewhorizons.org/ai/events/STH_galactic_war.136.md) - `STH_galactic_war.136` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_war.9000](https://www.stnewhorizons.org/ai/events/STH_galactic_war.9000.md) - `STH_galactic_war.9000` - Country event, 0 options, hidden, triggered only

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.43`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.43](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.43)
 
 ## Properties
@@ -70,7 +70,7 @@ Button text key: `STH_war_story.43.b`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_war_story.44](STH_war_story.44.md) after 10 days
+  - Trigger event [STH_war_story.44](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) after 10 days
 
 ### AI weight
 
@@ -82,28 +82,28 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`) - via option 1 "We must wait."
+- [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`) - via option 1 "We must wait."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`) - from option 2
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 1.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`) <- **this event**
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

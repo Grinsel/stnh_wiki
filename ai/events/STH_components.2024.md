@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.2024`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2024](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2024)
 
 ## Properties
@@ -102,11 +102,11 @@ The option is only shown if:
 - Set country flag *"captured_leader_decision_postponed"*
 - *@fromfrom = true*
 - ***Behind the scenes:***
-  - Trigger event [STH_components.2024](STH_components.2024.md) after 180 days
+  - Trigger event [STH_components.2024](https://www.stnewhorizons.org/ai/events/STH_components.2024.md) after 180 days
 
 ### Triggers events
 
-- [\[fromfrom.GetName\] Captured](STH_components.2024.md) (`STH_components.2024`)
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2024.md) (`STH_components.2024`)
 
 ### Flags set
 
@@ -121,35 +121,35 @@ Button text key: `grand_archive.9005.c`
 - Tag: Dismiss Leader
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_components.2026](STH_components.2026.md) after 2 days
+    - Trigger event [STH_components.2026](https://www.stnewhorizons.org/ai/events/STH_components.2026.md) after 2 days
 
 ### Triggers events
 
-- [Walk the Plank](STH_components.2026.md) (`STH_components.2026`)
+- [Walk the Plank](https://www.stnewhorizons.org/ai/events/STH_components.2026.md) (`STH_components.2026`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[fromfrom.GetName\] Captured](STH_components.2024.md) (`STH_components.2024`) - via option 2 "We should think about it."
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2024.md) (`STH_components.2024`) - via option 2 "We should think about it."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[fromfrom.GetName\] Captured](STH_components.2024.md) (`STH_components.2024`) - from option 2
-- [Walk the Plank](STH_components.2026.md) (`STH_components.2026`) - from option 3
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2024.md) (`STH_components.2024`) - from option 2
+- [Walk the Plank](https://www.stnewhorizons.org/ai/events/STH_components.2026.md) (`STH_components.2026`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [\[fromfrom.GetName\] Captured](STH_components.2029.md) (`STH_components.2029`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2029.md) (`STH_components.2029`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[fromfrom.GetName\] Captured](STH_components.2029.md) (`STH_components.2029`)
-- depth 1: [Walk the Plank](STH_components.2026.md) (`STH_components.2026`)
-- depth 1: [\[fromfrom.GetName\] Captured](STH_components.2027.md) (`STH_components.2027`)
-- depth 2: [\[fromfrom.GetName\] Captured](STH_components.2024.md) (`STH_components.2024`) <- **this event**
+- depth 0: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2029.md) (`STH_components.2029`)
+- depth 1: [Walk the Plank](https://www.stnewhorizons.org/ai/events/STH_components.2026.md) (`STH_components.2026`)
+- depth 1: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2027.md) (`STH_components.2027`)
+- depth 2: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2024.md) (`STH_components.2024`) <- **this event**
 
 ## Flags set by this event
 
@@ -157,4 +157,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

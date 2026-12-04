@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_story.102`
-- **Listed in:** [Events > STH_cardassian_story](groups/sth-cardassian-story.md)
+- **Listed in:** [Events > STH_cardassian_story](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.102](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.102)
 
 ## Properties
@@ -81,7 +81,7 @@ The option can only be picked if:
         - Country flag *"the_dominion"* is set
       - **Otherwise:**
         - Country flag *"bajoran_republic"* is set
-    - Trigger event [STH_cardassian_story.105](STH_cardassian_story.105.md)
+    - Trigger event [STH_cardassian_story.105](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.105.md)
     - Apply opinion modifier *"triggered_opinion_bajoran_lightship"* towards Target "lightship revealed"
 
 ### AI weight
@@ -98,7 +98,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ancient Contact](STH_cardassian_story.105.md) (`STH_cardassian_story.105`)
+- [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.105.md) (`STH_cardassian_story.105`)
 
 ### Flags set
 
@@ -144,16 +144,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Ancient Contact](STH_cardassian_story.105.md) (`STH_cardassian_story.105`) - from option 1
+- [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.105.md) (`STH_cardassian_story.105`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Ancient Contact](STH_cardassian_story.102.md) (`STH_cardassian_story.102`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.102.md) (`STH_cardassian_story.102`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ancient Contact](STH_cardassian_story.102.md) (`STH_cardassian_story.102`) <- **this event**
-- depth 1: [Ancient Contact](STH_cardassian_story.105.md) (`STH_cardassian_story.105`)
+- depth 0: [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.102.md) (`STH_cardassian_story.102`) <- **this event**
+- depth 1: [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.105.md) (`STH_cardassian_story.105`)
 
 ## Flags set by this event
 
@@ -161,4 +161,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

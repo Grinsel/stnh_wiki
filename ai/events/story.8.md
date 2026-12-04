@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.8`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.8](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.8)
 
 ## Properties
@@ -165,4 +165,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

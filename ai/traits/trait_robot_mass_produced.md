@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_mass_produced`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_mass_produced](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_mass_produced)
 
 ## Description
@@ -26,12 +26,12 @@ Streamlined production cycles and modular designs allow for unit mass-production
 
 Cannot be combined with:
 
-- [Custom-Made](trait_robot_custom_made.md) (`trait_robot_custom_made`)
+- [Custom-Made](https://www.stnewhorizons.org/ai/traits/trait_robot_custom_made.md) (`trait_robot_custom_made`)
 
 ## Pre-scripted empires with this trait (1)
 
-- [Cravic Imperative](../empires/CravicImperative.md) (`CravicImperative`) - species trait
+- [Cravic Imperative](https://www.stnewhorizons.org/ai/empires/CravicImperative.md) (`CravicImperative`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

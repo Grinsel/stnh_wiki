@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_high_command`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_high_command](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_high_command)
 
 ## Properties
@@ -37,15 +37,15 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [High Command](../governments/gov_high_command.md) (`gov_high_command`) - in: requirements
+- [High Command](https://www.stnewhorizons.org/ai/governments/gov_high_command.md) (`gov_high_command`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Republic of Hope (2300s)](../empires/tngCoalitionHope.md) (`tngCoalitionHope`) - as civic
-- [Vulcan High Command](../empires/VulcanHighCommand.md) (`VulcanHighCommand`) - as civic
+- [Republic of Hope (2300s)](https://www.stnewhorizons.org/ai/empires/tngCoalitionHope.md) (`tngCoalitionHope`) - as civic
+- [Vulcan High Command](https://www.stnewhorizons.org/ai/empires/VulcanHighCommand.md) (`VulcanHighCommand`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_war.1`
-- **Listed in:** [Events > STH_dominion_war](groups/sth-dominion-war.md)
+- **Listed in:** [Events > STH_dominion_war](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&selectedEvent=STH_dominion_war.1](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&selectedEvent=STH_dominion_war.1)
 
 ## Properties
@@ -39,7 +39,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Is Dominion Member: **yes**
     - **Not:** Country flag *"sth_dominion_forward_deployment_complete"* is set
   - **Then do:**
-    - Trigger event [STH_dominion_war.10](STH_dominion_war.10.md) after 1 days
+    - Trigger event [STH_dominion_war.10](https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.md) after 1 days
   - **If the following is true:**
     - Global flag *"sth_dominion_war_in_progress"* is set
     - Target "cardassian union" exists
@@ -59,7 +59,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Not:** Country flag *"sth_dominion_reinforcement_cooldown"* is set
   - **Then do:**
     - Set country flag *"sth_dominion_reinforcement_cooldown"* (720 days)
-    - Trigger event [STH_dominion_war.11](STH_dominion_war.11.md) after 5 days
+    - Trigger event [STH_dominion_war.11](https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.md) after 5 days
   - **If the following is true:**
     - Global flag *"sth_dominion_war_in_progress"* is set
     - Global flag *"bajoran_wormhole_mined"* is set
@@ -69,7 +69,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Not:** Country flag *"sth_dominion_local_reinforcement_cooldown"* is set
   - **Then do:**
     - Set country flag *"sth_dominion_local_reinforcement_cooldown"* (1080 days)
-    - Trigger event [STH_dominion_war.12](STH_dominion_war.12.md) after 5 days
+    - Trigger event [STH_dominion_war.12](https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.md) after 5 days
   - **If the following is true:**
     - Global flag *"sth_dominion_war_in_progress"* is set
     - Target "united federation of planets" exists
@@ -79,7 +79,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **Not:** Is at war with Target "the dominion"
   - **Then do:**
     - **Target "united federation of planets":**
-      - Trigger event [STH_dominion_war.20](STH_dominion_war.20.md) after 5 days
+      - Trigger event [STH_dominion_war.20](https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.md) after 5 days
   - **If the following is true:**
     - Global flag *"sth_dominion_war_in_progress"* is set
     - Target "klingon empire" exists
@@ -89,7 +89,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **Not:** Is at war with Target "the dominion"
   - **Then do:**
     - **Target "klingon empire":**
-      - Trigger event [STH_dominion_war.20](STH_dominion_war.20.md) after 8 days
+      - Trigger event [STH_dominion_war.20](https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.md) after 8 days
   - **If the following is true:**
     - Global flag *"sth_dominion_war_in_progress"* is set
     - Target "romulan star empire" exists
@@ -101,7 +101,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **Not:** Country flag *"sth_pale_moonlight_offered"* is set
   - **Then do:**
     - **Target "quadrant invasion target":**
-      - Trigger event [STH_dominion_war.30](STH_dominion_war.30.md) after 30 days
+      - Trigger event [STH_dominion_war.30](https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.md) after 30 days
 - **Otherwise:**
   - Sth Dominion War Cleanup Expansion: **yes**
   - **For every country:**
@@ -119,25 +119,25 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_dominion_war.10`](STH_dominion_war.10.md) - from the event's own effects (not a specific option)
-- [`STH_dominion_war.11`](STH_dominion_war.11.md) - from the event's own effects (not a specific option)
-- [`STH_dominion_war.12`](STH_dominion_war.12.md) - from the event's own effects (not a specific option)
-- [The Alpha Quadrant Stands Together](STH_dominion_war.20.md) (`STH_dominion_war.20`) - from the event's own effects (not a specific option)
-- [In the Pale Moonlight](STH_dominion_war.30.md) (`STH_dominion_war.30`) - from the event's own effects (not a specific option)
+- [`STH_dominion_war.10`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.md) - from the event's own effects (not a specific option)
+- [`STH_dominion_war.11`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.md) - from the event's own effects (not a specific option)
+- [`STH_dominion_war.12`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.md) - from the event's own effects (not a specific option)
+- [The Alpha Quadrant Stands Together](https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.md) (`STH_dominion_war.20`) - from the event's own effects (not a specific option)
+- [In the Pale Moonlight](https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.md) (`STH_dominion_war.30`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_war.1`](STH_dominion_war.1.md) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_war.1`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_war.1`](STH_dominion_war.1.md) <- **this event**
-- depth 1: [`STH_dominion_war.10`](STH_dominion_war.10.md)
-- depth 1: [`STH_dominion_war.11`](STH_dominion_war.11.md)
-- depth 1: [`STH_dominion_war.12`](STH_dominion_war.12.md)
-- depth 1: [The Alpha Quadrant Stands Together](STH_dominion_war.20.md) (`STH_dominion_war.20`)
-- depth 1: [In the Pale Moonlight](STH_dominion_war.30.md) (`STH_dominion_war.30`)
-- depth 2: [The Dominion Arrives](STH_dominion_war.13.md) (`STH_dominion_war.13`)
+- depth 0: [`STH_dominion_war.1`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.md) <- **this event**
+- depth 1: [`STH_dominion_war.10`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.md)
+- depth 1: [`STH_dominion_war.11`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.md)
+- depth 1: [`STH_dominion_war.12`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.md)
+- depth 1: [The Alpha Quadrant Stands Together](https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.md) (`STH_dominion_war.20`)
+- depth 1: [In the Pale Moonlight](https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.md) (`STH_dominion_war.30`)
+- depth 2: [The Dominion Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_war.13.md) (`STH_dominion_war.13`)
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

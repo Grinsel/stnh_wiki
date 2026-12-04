@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `UnitedEarth`
-- **Listed in:** [Empires > Major Powers](index.md)
+- **Listed in:** [Empires > Major Powers](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=UnitedEarth](https://www.stnewhorizons.org/empires.html?tab=empires&select=UnitedEarth)
 
 ## Overview
@@ -28,8 +28,8 @@ In contrast to many other species, humans are difficult to assign specific attri
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Federal Republic](../governments/gov_federal_republic.md) (`gov_federal_republic`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Federal Republic](https://www.stnewhorizons.org/ai/governments/gov_federal_republic.md) (`gov_federal_republic`)
 - **Origin:** To Boldly Go (`origin_earth`)
 - **Ship Prefix:** USS
 - **Culture:** `federation`
@@ -45,8 +45,8 @@ In contrast to many other species, humans are difficult to assign specific attri
 
 ## Civics
 
-- [Drive for Self Improvement](../civics/civic_post_scarcity.md) (`civic_post_scarcity`)
-- [Spirit of Exploration](../civics/civic_spirit_exploration.md) (`civic_spirit_exploration`)
+- [Drive for Self Improvement](https://www.stnewhorizons.org/ai/civics/civic_post_scarcity.md) (`civic_post_scarcity`)
+- [Spirit of Exploration](https://www.stnewhorizons.org/ai/civics/civic_spirit_exploration.md) (`civic_spirit_exploration`)
 
 ## Species
 
@@ -71,9 +71,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -109,4 +109,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.56`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.56](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.56)
 
 ## Properties
@@ -129,8 +129,8 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Has communications with Target "synthetic revolution country"
     - **Not:** Is the same as Target "synthetic revolution country"
-  - Trigger event [STH_synthetics.101](STH_synthetics.101.md)
-  - Trigger event [STH_synthetics.208](STH_synthetics.208.md) after 2 days
+  - Trigger event [STH_synthetics.101](https://www.stnewhorizons.org/ai/events/STH_synthetics.101.md)
+  - Trigger event [STH_synthetics.208](https://www.stnewhorizons.org/ai/events/STH_synthetics.208.md) after 2 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"awakened_synthetics"* is set
@@ -169,7 +169,7 @@ Button text key: `STH_synthetics.56.a`
 
 ### Effects
 
-- Trigger event [STH_synthetics.57](STH_synthetics.57.md)
+- Trigger event [STH_synthetics.57](https://www.stnewhorizons.org/ai/events/STH_synthetics.57.md)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"awakened_synthetics"* is set
@@ -190,12 +190,12 @@ Button text key: `STH_synthetics.56.a`
 - **The newly created fleet:**
   - Set fleet flag *"synth_ai_start_fleet"*
 - End event chain: *"picard_1_chain"*
-- Trigger event [STH_synthetics.102](STH_synthetics.102.md) after 30 days
+- Trigger event [STH_synthetics.102](https://www.stnewhorizons.org/ai/events/STH_synthetics.102.md) after 30 days
 
 ### Triggers events
 
-- [Day of Annihilation](STH_synthetics.57.md) (`STH_synthetics.57`)
-- [The End is the Beginning](STH_synthetics.102.md) (`STH_synthetics.102`)
+- [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.57.md) (`STH_synthetics.57`)
+- [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.102.md) (`STH_synthetics.102`)
 
 ### Flags set
 
@@ -205,34 +205,34 @@ Button text key: `STH_synthetics.56.a`
 
 Events that fire this event:
 
-- [The Day of Judgement](STH_synthetics.51.md) (`STH_synthetics.51`) - via option 2 "Attempt to persuade the Androids against the plan.", option 3 "We will face any threat you can throw at us.", option 4 "Do this and we will destroy you."
-- [The Day of Judgement](STH_synthetics.52.md) (`STH_synthetics.52`) - via option 3 "Reconsider your decision.", option 4 "We will face any threat you can throw at us."
-- [The Day of Judgement](STH_synthetics.53.md) (`STH_synthetics.53`) - via option 2 "Reconsider your actions.", option 3 "We will face any threat you can throw at us."
+- [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.51.md) (`STH_synthetics.51`) - via option 2 "Attempt to persuade the Androids against the plan.", option 3 "We will face any threat you can throw at us.", option 4 "Do this and we will destroy you."
+- [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.52.md) (`STH_synthetics.52`) - via option 3 "Reconsider your decision.", option 4 "We will face any threat you can throw at us."
+- [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.53.md) (`STH_synthetics.53`) - via option 2 "Reconsider your actions.", option 3 "We will face any threat you can throw at us."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Day of Annihilation](STH_synthetics.57.md) (`STH_synthetics.57`) - from option 1
-- [Planet of Androids found on Coppelius](STH_synthetics.101.md) (`STH_synthetics.101`) - from the event's own effects (not a specific option)
-- [The End is the Beginning](STH_synthetics.102.md) (`STH_synthetics.102`) - from option 1
-- [The Old Machines](STH_synthetics.208.md) (`STH_synthetics.208`) - from the event's own effects (not a specific option)
+- [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.57.md) (`STH_synthetics.57`) - from option 1
+- [Planet of Androids found on Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.101.md) (`STH_synthetics.101`) - from the event's own effects (not a specific option)
+- [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.102.md) (`STH_synthetics.102`) - from option 1
+- [The Old Machines](https://www.stnewhorizons.org/ai/events/STH_synthetics.208.md) (`STH_synthetics.208`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 8.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](theFederation.119.md) (`theFederation.119`)
-- depth 2: [Time to join the Federation](theFederation.1170.md) (`theFederation.1170`)
-- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.1171.md) (`theFederation.1171`)
-- depth 4: [Federation Membership](STH_observation.600.md) (`STH_observation.600`)
-- depth 5: [The United Federation of Planets](theFederation.1010.md) (`theFederation.1010`)
-- depth 6: [The revolution ends](STH_synthetics.55.md) (`STH_synthetics.55`)
-- depth 7: [The Day of Judgement](STH_synthetics.51.md) (`STH_synthetics.51`)
-- depth 8: [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.119.md) (`theFederation.119`)
+- depth 2: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.1170.md) (`theFederation.1170`)
+- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.1171.md) (`theFederation.1171`)
+- depth 4: [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_observation.600.md) (`STH_observation.600`)
+- depth 5: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1010.md) (`theFederation.1010`)
+- depth 6: [The revolution ends](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) (`STH_synthetics.55`)
+- depth 7: [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.51.md) (`STH_synthetics.51`)
+- depth 8: [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`) <- **this event**
 
 ## Situation log event chains
 
@@ -244,7 +244,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `crew_recruited` (goal 5)
 - **Picture:** `sth_GFX_evt_LaSirena`
 - **Source file:** `STH_picard_1_event_chains.txt`
-- **Other events referring to it (8):** [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`), [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`), [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](STH_synthetics.41.md) (`STH_synthetics.41`), [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- **Other events referring to it (8):** [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`), [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`), [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.41.md) (`STH_synthetics.41`), [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ## Flags set by this event
 
@@ -252,4 +252,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

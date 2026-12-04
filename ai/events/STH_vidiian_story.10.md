@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vidiian_story.10`
-- **Listed in:** [Events > STH_vidiian_story](groups/sth-vidiian-story.md)
+- **Listed in:** [Events > STH_vidiian_story](https://www.stnewhorizons.org/ai/events/groups/sth-vidiian-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_story&selectedEvent=STH_vidiian_story.10](https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_story&selectedEvent=STH_vidiian_story.10)
 
 ## Properties
@@ -106,4 +106,4 @@ Button text key: `STH_vidiian_story.10.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

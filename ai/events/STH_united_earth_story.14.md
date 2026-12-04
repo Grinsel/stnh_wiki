@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.14`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.14](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.14)
 
 ## Properties
@@ -72,32 +72,32 @@ Button text key: `STH_united_earth_story.14.a`
             - `factor = 1000`
             - Ship flag *"flag_ship_nx"* is set OR Ship flag *"flag_ship"* is set
         - **The fleet:**
-          - Trigger event [STH_united_earth_story.15](STH_united_earth_story.15.md) after 15 days
+          - Trigger event [STH_united_earth_story.15](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.md) after 15 days
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_united_earth_story.10`](STH_united_earth_story.10.md) - via its own effects (not a specific option)
+- [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Expanse](STH_united_earth_story.15.md) (`STH_united_earth_story.15`) - from option 1
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.md) (`STH_united_earth_story.15`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](STH_united_earth_story.10.md); this event is at depth 1.
+Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_united_earth_story.10`](STH_united_earth_story.10.md)
-- depth 1: [Alien Probe](STH_united_earth_story.14.md) (`STH_united_earth_story.14`) <- **this event**
+- depth 0: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md)
+- depth 1: [Alien Probe](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.md) (`STH_united_earth_story.14`) <- **this event**
 
 ## Flags set by this event
 
@@ -105,4 +105,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

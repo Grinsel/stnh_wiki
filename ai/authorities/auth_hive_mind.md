@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_hive_mind`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_hive_mind](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_hive_mind)
 
 ## Properties
@@ -40,50 +40,50 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (4)
 
-- [Collective Consciousness](../governments/gov_hive_mind.md) (`gov_hive_mind`) - in: requirements
-- [Integrated Hive](../governments/gov_cyber_hive_integrated.md) (`gov_cyber_hive_integrated`) - in: requirements
-- [Ravenous Hive](../governments/gov_devouring_swarm.md) (`gov_devouring_swarm`) - in: requirements
-- [Volitional Hive](../governments/gov_cyber_hive_volitional.md) (`gov_cyber_hive_volitional`) - in: requirements
+- [Collective Consciousness](https://www.stnewhorizons.org/ai/governments/gov_hive_mind.md) (`gov_hive_mind`) - in: requirements
+- [Integrated Hive](https://www.stnewhorizons.org/ai/governments/gov_cyber_hive_integrated.md) (`gov_cyber_hive_integrated`) - in: requirements
+- [Ravenous Hive](https://www.stnewhorizons.org/ai/governments/gov_devouring_swarm.md) (`gov_devouring_swarm`) - in: requirements
+- [Volitional Hive](https://www.stnewhorizons.org/ai/governments/gov_cyber_hive_volitional.md) (`gov_cyber_hive_volitional`) - in: requirements
 
 ### Civics (32)
 
-- [Aerospace Adaptation](../civics/civic_hive_aerospace_adaptation.md) (`civic_hive_aerospace_adaptation`) - in: potential
-- [Alternating Torpor](../civics/civic_hive_deep_sleep.md) (`civic_hive_deep_sleep`) - in: potential
-- [Ascetic](../civics/civic_hive_ascetic.md) (`civic_hive_ascetic`) - in: potential
-- [Atmospheric Pollution](../civics/civic_hive_atmospheric_pollution.md) (`civic_hive_atmospheric_pollution`) - in: potential
-- [Bodysnatcher](../civics/civic_hive_bodysnatcher.md) (`civic_hive_bodysnatcher`) - in: potential
-- [Burgeoning Nodes](../civics/civic_hive_burgeoning_nodes.md) (`civic_hive_burgeoning_nodes`) - in: potential
-- [Centralized Consciousness](../civics/civic_hive_centralized_consciousness.md) (`civic_hive_centralized_consciousness`) - in: potential
-- [Cordyceptic Drones](../civics/civic_hive_cordyceptic_drones.md) (`civic_hive_cordyceptic_drones`) - in: potential
-- [Devouring Swarm](../civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: potential
-- [Divided Attention](../civics/civic_hive_divided_attention.md) (`civic_hive_divided_attention`) - in: potential
-- [Elevational Contemplations](../civics/civic_hive_ascensionists.md) (`civic_hive_ascensionists`) - in: potential
-- [Empath](../civics/civic_hive_empath.md) (`civic_hive_empath`) - in: potential
-- [Ever-Seeking Swarm](../civics/civic_hive_star_seekers.md) (`civic_hive_star_seekers`) - in: potential
-- [Familiar Face](../civics/civic_hive_familiar_face.md) (`civic_hive_familiar_face`) - in: potential
-- [Flat World Theory](../civics/civic_hive_flat_world_theory.md) (`civic_hive_flat_world_theory`) - in: potential
-- [Genesis Architects](../civics/civic_machine_guided_sapience.md) (`civic_machine_guided_sapience`) - in: potential
-- [Guardian Cluster](../civics/civic_hive_sovereign_guardianship.md) (`civic_hive_sovereign_guardianship`) - in: potential
-- [Hyperspace Synchronicity](../civics/civic_hive_hyperspace_specialty.md) (`civic_hive_hyperspace_specialty`) - in: potential
-- [Memorialist](../civics/civic_hive_memorialist.md) (`civic_hive_memorialist`) - in: potential
-- [Mycorrhizal Ideal](../civics/civic_hive_idyllic_bloom.md) (`civic_hive_idyllic_bloom`) - in: potential
-- [Natural Neural Network](../civics/civic_hive_natural_neural_network.md) (`civic_hive_natural_neural_network`) - in: potential
-- [One Mind](../civics/civic_hive_one_mind.md) (`civic_hive_one_mind`) - in: potential
-- [Organic Reprocessing](../civics/civic_hive_catalytic_processing.md) (`civic_hive_catalytic_processing`) - in: potential
-- [Permutation Pools](../civics/civic_hive_toxic_baths.md) (`civic_hive_toxic_baths`) - in: potential
-- [Pooled Knowledge](../civics/civic_hive_pooled_knowledge.md) (`civic_hive_pooled_knowledge`) - in: potential
-- [Secret of Fire](../civics/civic_hive_secret_of_fire.md) (`civic_hive_secret_of_fire`) - in: potential
-- [Shared Burdens](../civics/civic_shared_burden.md) (`civic_shared_burden`) - in: potential
-- [Shared Genetics](../civics/civic_hive_shared_genetics.md) (`civic_hive_shared_genetics`) - in: potential
-- [Strength of Legions](../civics/civic_hive_strength_of_legions.md) (`civic_hive_strength_of_legions`) - in: potential
-- [Subspace Ephapse](../civics/civic_hive_subspace_ephapse.md) (`civic_hive_subspace_ephapse`) - in: potential
-- [Subsumed Will](../civics/civic_hive_subsumed_will.md) (`civic_hive_subsumed_will`) - in: potential
-- [The Wheel](../civics/civic_hive_the_wheel.md) (`civic_hive_the_wheel`) - in: potential
+- [Aerospace Adaptation](https://www.stnewhorizons.org/ai/civics/civic_hive_aerospace_adaptation.md) (`civic_hive_aerospace_adaptation`) - in: potential
+- [Alternating Torpor](https://www.stnewhorizons.org/ai/civics/civic_hive_deep_sleep.md) (`civic_hive_deep_sleep`) - in: potential
+- [Ascetic](https://www.stnewhorizons.org/ai/civics/civic_hive_ascetic.md) (`civic_hive_ascetic`) - in: potential
+- [Atmospheric Pollution](https://www.stnewhorizons.org/ai/civics/civic_hive_atmospheric_pollution.md) (`civic_hive_atmospheric_pollution`) - in: potential
+- [Bodysnatcher](https://www.stnewhorizons.org/ai/civics/civic_hive_bodysnatcher.md) (`civic_hive_bodysnatcher`) - in: potential
+- [Burgeoning Nodes](https://www.stnewhorizons.org/ai/civics/civic_hive_burgeoning_nodes.md) (`civic_hive_burgeoning_nodes`) - in: potential
+- [Centralized Consciousness](https://www.stnewhorizons.org/ai/civics/civic_hive_centralized_consciousness.md) (`civic_hive_centralized_consciousness`) - in: potential
+- [Cordyceptic Drones](https://www.stnewhorizons.org/ai/civics/civic_hive_cordyceptic_drones.md) (`civic_hive_cordyceptic_drones`) - in: potential
+- [Devouring Swarm](https://www.stnewhorizons.org/ai/civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: potential
+- [Divided Attention](https://www.stnewhorizons.org/ai/civics/civic_hive_divided_attention.md) (`civic_hive_divided_attention`) - in: potential
+- [Elevational Contemplations](https://www.stnewhorizons.org/ai/civics/civic_hive_ascensionists.md) (`civic_hive_ascensionists`) - in: potential
+- [Empath](https://www.stnewhorizons.org/ai/civics/civic_hive_empath.md) (`civic_hive_empath`) - in: potential
+- [Ever-Seeking Swarm](https://www.stnewhorizons.org/ai/civics/civic_hive_star_seekers.md) (`civic_hive_star_seekers`) - in: potential
+- [Familiar Face](https://www.stnewhorizons.org/ai/civics/civic_hive_familiar_face.md) (`civic_hive_familiar_face`) - in: potential
+- [Flat World Theory](https://www.stnewhorizons.org/ai/civics/civic_hive_flat_world_theory.md) (`civic_hive_flat_world_theory`) - in: potential
+- [Genesis Architects](https://www.stnewhorizons.org/ai/civics/civic_machine_guided_sapience.md) (`civic_machine_guided_sapience`) - in: potential
+- [Guardian Cluster](https://www.stnewhorizons.org/ai/civics/civic_hive_sovereign_guardianship.md) (`civic_hive_sovereign_guardianship`) - in: potential
+- [Hyperspace Synchronicity](https://www.stnewhorizons.org/ai/civics/civic_hive_hyperspace_specialty.md) (`civic_hive_hyperspace_specialty`) - in: potential
+- [Memorialist](https://www.stnewhorizons.org/ai/civics/civic_hive_memorialist.md) (`civic_hive_memorialist`) - in: potential
+- [Mycorrhizal Ideal](https://www.stnewhorizons.org/ai/civics/civic_hive_idyllic_bloom.md) (`civic_hive_idyllic_bloom`) - in: potential
+- [Natural Neural Network](https://www.stnewhorizons.org/ai/civics/civic_hive_natural_neural_network.md) (`civic_hive_natural_neural_network`) - in: potential
+- [One Mind](https://www.stnewhorizons.org/ai/civics/civic_hive_one_mind.md) (`civic_hive_one_mind`) - in: potential
+- [Organic Reprocessing](https://www.stnewhorizons.org/ai/civics/civic_hive_catalytic_processing.md) (`civic_hive_catalytic_processing`) - in: potential
+- [Permutation Pools](https://www.stnewhorizons.org/ai/civics/civic_hive_toxic_baths.md) (`civic_hive_toxic_baths`) - in: potential
+- [Pooled Knowledge](https://www.stnewhorizons.org/ai/civics/civic_hive_pooled_knowledge.md) (`civic_hive_pooled_knowledge`) - in: potential
+- [Secret of Fire](https://www.stnewhorizons.org/ai/civics/civic_hive_secret_of_fire.md) (`civic_hive_secret_of_fire`) - in: potential
+- [Shared Burdens](https://www.stnewhorizons.org/ai/civics/civic_shared_burden.md) (`civic_shared_burden`) - in: potential
+- [Shared Genetics](https://www.stnewhorizons.org/ai/civics/civic_hive_shared_genetics.md) (`civic_hive_shared_genetics`) - in: potential
+- [Strength of Legions](https://www.stnewhorizons.org/ai/civics/civic_hive_strength_of_legions.md) (`civic_hive_strength_of_legions`) - in: potential
+- [Subspace Ephapse](https://www.stnewhorizons.org/ai/civics/civic_hive_subspace_ephapse.md) (`civic_hive_subspace_ephapse`) - in: potential
+- [Subsumed Will](https://www.stnewhorizons.org/ai/civics/civic_hive_subsumed_will.md) (`civic_hive_subsumed_will`) - in: potential
+- [The Wheel](https://www.stnewhorizons.org/ai/civics/civic_hive_the_wheel.md) (`civic_hive_the_wheel`) - in: potential
 
 ### Policies (1)
 
-- [Pre-Sapients](../policies/pre_sapients.md) (`pre_sapients`) - in: policy options
+- [Pre-Sapients](https://www.stnewhorizons.org/ai/policies/pre_sapients.md) (`pre_sapients`) - in: policy options
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

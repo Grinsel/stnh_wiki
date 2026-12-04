@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_SUBSPACE_ANTI_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SUBSPACE_ANTI_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SUBSPACE_ANTI_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Subspace Surge Projector: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Isolytic Charge](../tech/tech_physics_01961.md) (`tech_physics_01961`)
+- [Isolytic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_01961.md) (`tech_physics_01961`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Subspace Fracture Projector](MEDIUM_SUBSPACE_ANTI_6.md) (`MEDIUM_SUBSPACE_ANTI_6`)
-- **Upgraded from:** [Medium Subspace Disruption Field Projector](MEDIUM_SUBSPACE_ANTI_4.md) (`MEDIUM_SUBSPACE_ANTI_4`)
+- **Upgrades to:** [Medium Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_6.md) (`MEDIUM_SUBSPACE_ANTI_6`)
+- **Upgraded from:** [Medium Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_4.md) (`MEDIUM_SUBSPACE_ANTI_4`)
 
 ## Same component set (2)
 
 Other components in set `SUBSPACE_ANTI_5`:
 
-- [Heavy Subspace Surge Projector](LARGE_SUBSPACE_ANTI_5.md) (`LARGE_SUBSPACE_ANTI_5`) - Large
-- [Light Subspace Surge Projector](SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`) - Small
+- [Heavy Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_5.md) (`LARGE_SUBSPACE_ANTI_5`) - Large
+- [Light Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

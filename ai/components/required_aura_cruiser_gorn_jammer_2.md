@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_cruiser_gorn_jammer_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_gorn_jammer_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_gorn_jammer_2)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Gorn Mk. III Gravimetric Jammer](../tech/tech_physics_20101.md) (`tech_physics_20101`)
+- [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20101.md) (`tech_physics_20101`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Gorn Mk. IV Subspace Jammer](required_aura_cruiser_gorn_jammer_3.md) (`required_aura_cruiser_gorn_jammer_3`)
-- **Upgraded from:** [Gorn Mk. II Optical Jammer](required_aura_cruiser_gorn_jammer_1.md) (`required_aura_cruiser_gorn_jammer_1`)
-- **Upgrade path from here:** Gorn Mk. III Gravimetric Jammer -> [Gorn Mk. IV Subspace Jammer](required_aura_cruiser_gorn_jammer_3.md) (`required_aura_cruiser_gorn_jammer_3`) -> [Gorn Mk. V Holographic Spoofing Jammer](required_aura_cruiser_gorn_jammer_4.md) (`required_aura_cruiser_gorn_jammer_4`)
+- **Upgrades to:** [Gorn Mk. IV Subspace Jammer](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_gorn_jammer_3.md) (`required_aura_cruiser_gorn_jammer_3`)
+- **Upgraded from:** [Gorn Mk. II Optical Jammer](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_gorn_jammer_1.md) (`required_aura_cruiser_gorn_jammer_1`)
+- **Upgrade path from here:** Gorn Mk. III Gravimetric Jammer -> [Gorn Mk. IV Subspace Jammer](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_gorn_jammer_3.md) (`required_aura_cruiser_gorn_jammer_3`) -> [Gorn Mk. V Holographic Spoofing Jammer](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_gorn_jammer_4.md) (`required_aura_cruiser_gorn_jammer_4`)
 
 ## Same component set
 
@@ -59,4 +59,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

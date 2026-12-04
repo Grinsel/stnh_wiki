@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_small_borg_armor_3`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_borg_armor_3](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_borg_armor_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Duranium Buckybull Sheeting](../tech/tech_engineering_materials_1515.md) (`tech_engineering_materials_1515`)
+- [Duranium Buckybull Sheeting](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1515.md) (`tech_engineering_materials_1515`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Regenerative Armour Plating II](utility_small_borg_armor_4.md) (`utility_small_borg_armor_4`)
-- **Upgraded from:** [Adaptive Armour Plating](utility_small_borg_armor_2.md) (`utility_small_borg_armor_2`)
-- **Upgrade path from here:** Regenerative Armour Plating -> [Regenerative Armour Plating II](utility_small_borg_armor_4.md) (`utility_small_borg_armor_4`) -> [Regenerative Armour Plating III](utility_small_borg_armor_5.md) (`utility_small_borg_armor_5`)
+- **Upgrades to:** [Regenerative Armour Plating II](https://www.stnewhorizons.org/ai/components/utility_small_borg_armor_4.md) (`utility_small_borg_armor_4`)
+- **Upgraded from:** [Adaptive Armour Plating](https://www.stnewhorizons.org/ai/components/utility_small_borg_armor_2.md) (`utility_small_borg_armor_2`)
+- **Upgrade path from here:** Regenerative Armour Plating -> [Regenerative Armour Plating II](https://www.stnewhorizons.org/ai/components/utility_small_borg_armor_4.md) (`utility_small_borg_armor_4`) -> [Regenerative Armour Plating III](https://www.stnewhorizons.org/ai/components/utility_small_borg_armor_5.md) (`utility_small_borg_armor_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

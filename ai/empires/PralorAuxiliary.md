@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `PralorAuxiliary`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=PralorAuxiliary](https://www.stnewhorizons.org/empires.html?tab=empires&select=PralorAuxiliary)
 
 ## Overview
@@ -24,8 +24,8 @@ The Pralor, in conjunction with their long-time rivals the Cravic, are a now ind
 
 ## Info
 
-- **Authority:** [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`)
-- **Government:** [Intelligent Research Link](../governments/gov_machine_research.md) (`gov_machine_research`)
+- **Authority:** [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`)
+- **Government:** [Intelligent Research Link](https://www.stnewhorizons.org/ai/governments/gov_machine_research.md) (`gov_machine_research`)
 - **Origin:** Machine (`origin_machine_race`)
 - **Culture:** `pralor_01`
 - **Homeworld:** Pralor Prime
@@ -38,8 +38,8 @@ The Pralor, in conjunction with their long-time rivals the Cravic, are a now ind
 
 ## Civics
 
-- [Introspective](../civics/civic_machine_introspective.md) (`civic_machine_introspective`)
-- [Constructobot](../civics/civic_machine_builder.md) (`civic_machine_builder`)
+- [Introspective](https://www.stnewhorizons.org/ai/civics/civic_machine_introspective.md) (`civic_machine_introspective`)
+- [Constructobot](https://www.stnewhorizons.org/ai/civics/civic_machine_builder.md) (`civic_machine_builder`)
 
 ## Species
 
@@ -63,10 +63,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Machine](../traits/trait_machine_unit.md) (`trait_machine_unit`)
-- [Enhanced Memory](../traits/trait_robot_enhanced_memory.md) (`trait_robot_enhanced_memory`)
-- [Learning Algorithms](../traits/trait_robot_learning_algorithms.md) (`trait_robot_learning_algorithms`)
-- [Chromodynamic Reactor](../traits/trait_chromodynamic_power_module.md) (`trait_chromodynamic_power_module`)
+- [Machine](https://www.stnewhorizons.org/ai/traits/trait_machine_unit.md) (`trait_machine_unit`)
+- [Enhanced Memory](https://www.stnewhorizons.org/ai/traits/trait_robot_enhanced_memory.md) (`trait_robot_enhanced_memory`)
+- [Learning Algorithms](https://www.stnewhorizons.org/ai/traits/trait_robot_learning_algorithms.md) (`trait_robot_learning_algorithms`)
+- [Chromodynamic Reactor](https://www.stnewhorizons.org/ai/traits/trait_chromodynamic_power_module.md) (`trait_chromodynamic_power_module`)
 
 ## Ruler
 
@@ -83,7 +83,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Automated General A1
-- **Ruler trait:** [Feedback Loop](../traits/trait_ruler_feedback_loop.md) (`trait_ruler_feedback_loop`)
+- **Ruler trait:** [Feedback Loop](https://www.stnewhorizons.org/ai/traits/trait_ruler_feedback_loop.md) (`trait_ruler_feedback_loop`)
 - **Ruler title:** `Elite Admin Substrate`
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

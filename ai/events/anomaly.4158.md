@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4158`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4158](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4158)
 
 ## Properties
@@ -140,11 +140,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4161](anomaly.4161.md)
+  - Trigger event [anomaly.4161](https://www.stnewhorizons.org/ai/events/anomaly.4161.md)
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4161.md) (`anomaly.4161`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4161.md) (`anomaly.4161`)
 
 ## Option 7 of 10: Will you join us?
 
@@ -168,11 +168,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4160](anomaly.4160.md)
+  - Trigger event [anomaly.4160](https://www.stnewhorizons.org/ai/events/anomaly.4160.md)
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4160.md) (`anomaly.4160`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4160.md) (`anomaly.4160`)
 
 ## Option 8 of 10: Will you join us?
 
@@ -195,11 +195,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4162](anomaly.4162.md)
+  - Trigger event [anomaly.4162](https://www.stnewhorizons.org/ai/events/anomaly.4162.md)
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4162.md) (`anomaly.4162`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4162.md) (`anomaly.4162`)
 
 ## Option 9 of 10: Leave. Your fate is your own.
 
@@ -214,11 +214,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4163](anomaly.4163.md)
+  - Trigger event [anomaly.4163](https://www.stnewhorizons.org/ai/events/anomaly.4163.md)
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4163.md) (`anomaly.4163`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4163.md) (`anomaly.4163`)
 
 ## Option 10 of 10: You are of no use to us. Leave!
 
@@ -233,38 +233,38 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4163](anomaly.4163.md)
+  - Trigger event [anomaly.4163](https://www.stnewhorizons.org/ai/events/anomaly.4163.md)
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4163.md) (`anomaly.4163`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4163.md) (`anomaly.4163`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Cryopod Warrior](anomaly.4157.md) (`anomaly.4157`) - via option 1 "You are on \[HomePlanet.GetName\]. You are safe here.", option 2 "Your home planet was ruined by the war, only you remain."
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4157.md) (`anomaly.4157`) - via option 1 "You are on \[HomePlanet.GetName\]. You are safe here.", option 2 "Your home planet was ruined by the war, only you remain."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Cryopod Warrior](anomaly.4160.md) (`anomaly.4160`) - from option 7
-- [Cryopod Warrior](anomaly.4161.md) (`anomaly.4161`) - from option 6
-- [Cryopod Warrior](anomaly.4162.md) (`anomaly.4162`) - from option 8
-- [Cryopod Warrior](anomaly.4163.md) (`anomaly.4163`) - from option 9, option 10
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4160.md) (`anomaly.4160`) - from option 7
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4161.md) (`anomaly.4161`) - from option 6
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4162.md) (`anomaly.4162`) - from option 8
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4163.md) (`anomaly.4163`) - from option 9, option 10
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Cryopod Warrior](anomaly.4157.md) (`anomaly.4157`)
-- depth 3: [Cryopod Warrior](anomaly.4158.md) (`anomaly.4158`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4157.md) (`anomaly.4157`)
+- depth 3: [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4158.md) (`anomaly.4158`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

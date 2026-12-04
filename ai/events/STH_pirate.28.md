@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.28`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.28](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.28)
 
 ## Properties
@@ -76,7 +76,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"raiding_country_overlord"* is set
     - Set country flag *"raiding_outcome_1"* (30 days)
-    - Trigger event [STH_pirate.29](STH_pirate.29.md) after 2 days
+    - Trigger event [STH_pirate.29](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) after 2 days
 - **Pick a random owned planet:**
   - **Where:**
     - **The planet:**
@@ -86,7 +86,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`)
+- [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`)
 
 ### Flags set
 
@@ -110,7 +110,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"raiding_country_overlord"* is set
     - Set country flag *"raiding_outcome_2"* (30 days)
-    - Trigger event [STH_pirate.29](STH_pirate.29.md) after 2 days
+    - Trigger event [STH_pirate.29](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) after 2 days
 - **Pick a random owned planet:**
   - **Where:**
     - **The planet:**
@@ -120,7 +120,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`)
+- [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`)
 
 ### Flags set
 
@@ -144,7 +144,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"raiding_country_overlord"* is set
     - Set country flag *"raiding_outcome_3"* (30 days)
-    - Trigger event [STH_pirate.29](STH_pirate.29.md) after 2 days
+    - Trigger event [STH_pirate.29](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) after 2 days
 - **Pick a random owned planet:**
   - **Where:**
     - **The planet:**
@@ -154,7 +154,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`)
+- [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`)
 
 ### Flags set
 
@@ -178,7 +178,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"raiding_country_overlord"* is set
     - Set country flag *"raiding_outcome_4"* (30 days)
-    - Trigger event [STH_pirate.29](STH_pirate.29.md) after 2 days
+    - Trigger event [STH_pirate.29](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) after 2 days
 - **Pick a random owned planet:**
   - **Where:**
     - **The planet:**
@@ -188,7 +188,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`)
+- [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`)
 
 ### Flags set
 
@@ -212,7 +212,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"raiding_country_overlord"* is set
     - Set country flag *"raiding_outcome_5"* (30 days)
-    - Trigger event [STH_pirate.29](STH_pirate.29.md) after 2 days
+    - Trigger event [STH_pirate.29](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) after 2 days
 - **Pick a random owned planet:**
   - **Where:**
     - **The planet:**
@@ -222,7 +222,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`)
+- [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`)
 
 ### Flags set
 
@@ -232,16 +232,16 @@ The option is only shown if:
 
 Events this event fires:
 
-- [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`) - from option 1, option 2, option 3, option 4, option 5
+- [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`) - from option 1, option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [\[raiding_target_planet.GetName\] Raided!](STH_pirate.28.md) (`STH_pirate.28`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [\[raiding_target_planet.GetName\] Raided!](https://www.stnewhorizons.org/ai/events/STH_pirate.28.md) (`STH_pirate.28`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[raiding_target_planet.GetName\] Raided!](STH_pirate.28.md) (`STH_pirate.28`) <- **this event**
-- depth 1: [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`)
+- depth 0: [\[raiding_target_planet.GetName\] Raided!](https://www.stnewhorizons.org/ai/events/STH_pirate.28.md) (`STH_pirate.28`) <- **this event**
+- depth 1: [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`)
 
 ## Flags set by this event
 
@@ -249,4 +249,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

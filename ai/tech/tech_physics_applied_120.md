@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_applied_120`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_applied_120](https://www.stnewhorizons.org/tech.html?focus=tech_physics_applied_120)
 
 ## Properties
@@ -26,7 +26,7 @@ Minor improvements to transmission efficiency adds up to a sizeable reduction in
 
 All of these must be researched first:
 
-- [Industrial Scale Antimatter Production](tech_physics_industrial_108.md) (`tech_physics_industrial_108`)
+- [Industrial Scale Antimatter Production](https://www.stnewhorizons.org/ai/tech/tech_physics_industrial_108.md) (`tech_physics_industrial_108`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

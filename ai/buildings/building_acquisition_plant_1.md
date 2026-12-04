@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_acquisition_plant_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_acquisition_plant_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_acquisition_plant_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Manufacturing Building Providing supplies across the Dominion requires incredibl
 
 All of these technologies must be researched before the building becomes available:
 
-- [Urban Planning](../tech/tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
+- [Urban Planning](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
 
 ## Upgrades To
 
-- [Supply Acquisition Site II](building_acquisition_plant_2.md) (`building_acquisition_plant_2`)
+- [Supply Acquisition Site II](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_2.md) (`building_acquisition_plant_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Supply Acquisition Site I](building_acquisition_plant_1.md) (`building_acquisition_plant_1`) (this building)
-2. [Supply Acquisition Site II](building_acquisition_plant_2.md) (`building_acquisition_plant_2`)
-3. [Supply Acquisition Site III](building_acquisition_plant_3.md) (`building_acquisition_plant_3`)
-4. [Supply Acquisition Site IV](building_acquisition_plant_4.md) (`building_acquisition_plant_4`)
+1. [Supply Acquisition Site I](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_1.md) (`building_acquisition_plant_1`) (this building)
+2. [Supply Acquisition Site II](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_2.md) (`building_acquisition_plant_2`)
+3. [Supply Acquisition Site III](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`)
+4. [Supply Acquisition Site IV](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_4.md) (`building_acquisition_plant_4`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Artisan](../jobs/artisan.md) (`artisan`): +50 (planet modifier)
+- [Artisan](https://www.stnewhorizons.org/ai/jobs/artisan.md) (`artisan`): +50 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -75,4 +75,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

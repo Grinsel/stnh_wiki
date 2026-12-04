@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.870`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.870](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.870)
 
 ## Properties
@@ -43,7 +43,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **The source's source -> Space Owner:**
   - Set country flag *"arkship_open_borders"*
-  - Trigger event [arkship.875](arkship.875.md)
+  - Trigger event [arkship.875](https://www.stnewhorizons.org/ai/events/arkship.875.md)
 
 ## Triggered by On-Actions
 
@@ -55,16 +55,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Nomadic Empire Sighted](arkship.875.md) (`arkship.875`) - from the event's own effects (not a specific option)
+- [Nomadic Empire Sighted](https://www.stnewhorizons.org/ai/events/arkship.875.md) (`arkship.875`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`arkship.870`](arkship.870.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`arkship.870`](https://www.stnewhorizons.org/ai/events/arkship.870.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`arkship.870`](arkship.870.md) <- **this event**
-- depth 1: [Nomadic Empire Sighted](arkship.875.md) (`arkship.875`)
+- depth 0: [`arkship.870`](https://www.stnewhorizons.org/ai/events/arkship.870.md) <- **this event**
+- depth 1: [Nomadic Empire Sighted](https://www.stnewhorizons.org/ai/events/arkship.875.md) (`arkship.875`)
 
 ## Flags set by this event
 
@@ -72,4 +72,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

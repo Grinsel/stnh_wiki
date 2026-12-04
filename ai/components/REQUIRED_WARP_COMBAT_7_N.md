@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_COMBAT_7_N`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_COMBAT_7_N](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_COMBAT_7_N)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Bi-Polar Flow Junction Array](../tech/tech_physics_bipolar_77.md) (`tech_physics_bipolar_77`)
+- [Bi-Polar Flow Junction Array](https://www.stnewhorizons.org/ai/tech/tech_physics_bipolar_77.md) (`tech_physics_bipolar_77`)
 
 ## Resources
 
@@ -64,9 +64,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-18 Hyper-Injection Combat Warp Engine](REQUIRED_WARP_COMBAT_8_N.md) (`REQUIRED_WARP_COMBAT_8_N`)
-- **Upgraded from:** [Type-18 Theta-Class Combat Warp Engine](REQUIRED_WARP_COMBAT_6_N.md) (`REQUIRED_WARP_COMBAT_6_N`)
-- **Upgrade path from here:** Type-18 Bi-Polar Combat Warp Engine -> [Type-18 Hyper-Injection Combat Warp Engine](REQUIRED_WARP_COMBAT_8_N.md) (`REQUIRED_WARP_COMBAT_8_N`) -> [Type-18 Coaxial Combat Warp Engine](REQUIRED_WARP_COMBAT_9_N.md) (`REQUIRED_WARP_COMBAT_9_N`)
+- **Upgrades to:** [Type-18 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_N.md) (`REQUIRED_WARP_COMBAT_8_N`)
+- **Upgraded from:** [Type-18 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_N.md) (`REQUIRED_WARP_COMBAT_6_N`)
+- **Upgrade path from here:** Type-18 Bi-Polar Combat Warp Engine -> [Type-18 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_N.md) (`REQUIRED_WARP_COMBAT_8_N`) -> [Type-18 Coaxial Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_9_N.md) (`REQUIRED_WARP_COMBAT_9_N`)
 
 ## Same component set
 
@@ -74,4 +74,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

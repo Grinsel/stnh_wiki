@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly_failure.4037`
-- **Listed in:** [Events > anomaly_failure](groups/anomaly-failure.md)
+- **Listed in:** [Events > anomaly_failure](https://www.stnewhorizons.org/ai/events/groups/anomaly-failure.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.4037](https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.4037)
 
 ## Properties
@@ -33,18 +33,18 @@ Button text key: `anomaly_failure.4037.a`
 
 Events that fire this event:
 
-- [`anomaly.4036`](anomaly.4036.md) - via its own effects (not a specific option)
+- [`anomaly.4036`](https://www.stnewhorizons.org/ai/events/anomaly.4036.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`anomaly.4036`](anomaly.4036.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`anomaly.4036`](https://www.stnewhorizons.org/ai/events/anomaly.4036.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`anomaly.4036`](anomaly.4036.md)
-- depth 1: [Fire of the Furnace](anomaly.4037.md) (`anomaly.4037`)
-- depth 1: [Fire of the Furnace](anomaly_failure.4037.md) (`anomaly_failure.4037`) <- **this event**
+- depth 0: [`anomaly.4036`](https://www.stnewhorizons.org/ai/events/anomaly.4036.md)
+- depth 1: [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly.4037.md) (`anomaly.4037`)
+- depth 1: [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly_failure.4037.md) (`anomaly_failure.4037`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

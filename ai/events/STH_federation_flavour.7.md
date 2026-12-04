@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.7`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.7](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.7)
 
 ## Properties
@@ -61,11 +61,11 @@ Button text key: `STH_federation_flavour.7.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_flavour.8](STH_federation_flavour.8.md) after 30 days (random delay up to 6 days)
+  - Trigger event [STH_federation_flavour.8](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) after 30 days (random delay up to 6 days)
 
 ### Triggers events
 
-- [Message from the Nagus](STH_federation_flavour.8.md) (`STH_federation_flavour.8`)
+- [Message from the Nagus](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) (`STH_federation_flavour.8`)
 
 ## Option 2 of 2: There will be no negotiations.
 
@@ -83,18 +83,18 @@ Button text key: `STH_federation_flavour.7.b`
 
 Events this event fires:
 
-- [Message from the Nagus](STH_federation_flavour.8.md) (`STH_federation_flavour.8`) - from option 1
+- [Message from the Nagus](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) (`STH_federation_flavour.8`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](STH_federation_flavour.7.md) (`STH_federation_flavour.7`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) (`STH_federation_flavour.7`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Klingon House Markings](STH_federation_flavour.7.md) (`STH_federation_flavour.7`) <- **this event**
-- depth 1: [Message from the Nagus](STH_federation_flavour.8.md) (`STH_federation_flavour.8`)
-- depth 2: [Urgent Message from \[objecting_country.GetName\] Ambassador](STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
+- depth 0: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) (`STH_federation_flavour.7`) <- **this event**
+- depth 1: [Message from the Nagus](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) (`STH_federation_flavour.8`)
+- depth 2: [Urgent Message from \[objecting_country.GetName\] Ambassador](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_integrated_weaponry`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_integrated_weaponry](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_integrated_weaponry)
 
 ## Description
@@ -26,8 +26,8 @@ Fusing armaments with cybernetic limbs offers instant firepower for the army and
 
 Cannot be combined with:
 
-- [Delicate Frames](trait_cyborg_delicate_frames.md) (`trait_cyborg_delicate_frames`)
+- [Delicate Frames](https://www.stnewhorizons.org/ai/traits/trait_cyborg_delicate_frames.md) (`trait_cyborg_delicate_frames`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

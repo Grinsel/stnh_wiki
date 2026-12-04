@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_BORG_2_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BORG_2_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BORG_2_L)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Transwarp Coil](../tech/tech_physics_field_manipulation_172.md) (`tech_physics_field_manipulation_172`)
+- [Transwarp Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_172.md) (`tech_physics_field_manipulation_172`)
 
 ## Resources
 
@@ -62,9 +62,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Transwarp Conduit III](REQUIRED_WARP_BORG_3_L.md) (`REQUIRED_WARP_BORG_3_L`)
-- **Upgraded from:** [Type-14 Transwarp Conduit](REQUIRED_WARP_BORG_1_L.md) (`REQUIRED_WARP_BORG_1_L`)
-- **Upgrade path from here:** Type-14 Transwarp Conduit II -> [Type-14 Transwarp Conduit III](REQUIRED_WARP_BORG_3_L.md) (`REQUIRED_WARP_BORG_3_L`) -> [Type-14 Transwarp Conduit IV](REQUIRED_WARP_BORG_4_L.md) (`REQUIRED_WARP_BORG_4_L`) -> [Type-14 Transwarp Conduit V](REQUIRED_WARP_BORG_5_L.md) (`REQUIRED_WARP_BORG_5_L`) -> [Type-14 Transwarp Conduit VI](REQUIRED_WARP_BORG_6_L.md) (`REQUIRED_WARP_BORG_6_L`) -> [Type-14 Transwarp Conduit VII](REQUIRED_WARP_BORG_7_L.md) (`REQUIRED_WARP_BORG_7_L`) -> [Type-14 Interlinked Transwarp Conduit](REQUIRED_WARP_BORG_8_L.md) (`REQUIRED_WARP_BORG_8_L`) -> [Type-14 Multi-Adaptive Transwarp Hub](REQUIRED_WARP_BORG_9_L.md) (`REQUIRED_WARP_BORG_9_L`)
+- **Upgrades to:** [Type-14 Transwarp Conduit III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_3_L.md) (`REQUIRED_WARP_BORG_3_L`)
+- **Upgraded from:** [Type-14 Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_1_L.md) (`REQUIRED_WARP_BORG_1_L`)
+- **Upgrade path from here:** Type-14 Transwarp Conduit II -> [Type-14 Transwarp Conduit III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_3_L.md) (`REQUIRED_WARP_BORG_3_L`) -> [Type-14 Transwarp Conduit IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_4_L.md) (`REQUIRED_WARP_BORG_4_L`) -> [Type-14 Transwarp Conduit V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_5_L.md) (`REQUIRED_WARP_BORG_5_L`) -> [Type-14 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_L.md) (`REQUIRED_WARP_BORG_6_L`) -> [Type-14 Transwarp Conduit VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_7_L.md) (`REQUIRED_WARP_BORG_7_L`) -> [Type-14 Interlinked Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_8_L.md) (`REQUIRED_WARP_BORG_8_L`) -> [Type-14 Multi-Adaptive Transwarp Hub](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_9_L.md) (`REQUIRED_WARP_BORG_9_L`)
 
 ## Same component set
 
@@ -72,4 +72,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

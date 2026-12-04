@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PLASMA_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PLASMA_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PLASMA_3)
 
 ## Properties
@@ -28,15 +28,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Large Plasma Accelerator](LARGE_PLASMA_2.md) (`LARGE_PLASMA_2`)
+- **Upgraded from:** [Large Plasma Accelerator](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_2.md) (`LARGE_PLASMA_2`)
 
 ## Same component set (2)
 
 Other components in set `PLASMA_3`:
 
-- [Medium Plasma Cannon](MEDIUM_PLASMA_3.md) (`MEDIUM_PLASMA_3`) - Medium
-- [Small Plasma Cannon](SMALL_PLASMA_3.md) (`SMALL_PLASMA_3`) - Small
+- [Medium Plasma Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_3.md) (`MEDIUM_PLASMA_3`) - Medium
+- [Small Plasma Cannon](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_3.md) (`SMALL_PLASMA_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

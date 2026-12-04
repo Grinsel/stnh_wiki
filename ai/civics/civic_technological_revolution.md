@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_technological_revolution`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_technological_revolution](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_technological_revolution)
 
 ## Properties
@@ -56,24 +56,24 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (4)
 
-- [Aristocratic Elite](civic_aristocratic_elite.md) (`civic_aristocratic_elite`) - in: requirements
-- [Byzantine Bureaucracy](civic_byzantine_bureaucracy.md) (`civic_byzantine_bureaucracy`) - in: requirements
-- [Exalted Priesthood](civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
-- [Merchant Guilds](civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
+- [Aristocratic Elite](https://www.stnewhorizons.org/ai/civics/civic_aristocratic_elite.md) (`civic_aristocratic_elite`) - in: requirements
+- [Byzantine Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_byzantine_bureaucracy.md) (`civic_byzantine_bureaucracy`) - in: requirements
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
+- [Merchant Guilds](https://www.stnewhorizons.org/ai/civics/civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Empires starting with this (4)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Kobali Republic](../empires/KobaliRepublic.md) (`KobaliRepublic`) - as civic
-- [Kraylor Sanctum](../empires/KraylorRepublic.md) (`KraylorRepublic`) - as civic
-- [Lyridian Diaspora](../empires/LyridianDiaspora.md) (`LyridianDiaspora`) - as civic
-- [Zakdornian Comity](../empires/ZakdornAlliance.md) (`ZakdornAlliance`) - as civic
+- [Kobali Republic](https://www.stnewhorizons.org/ai/empires/KobaliRepublic.md) (`KobaliRepublic`) - as civic
+- [Kraylor Sanctum](https://www.stnewhorizons.org/ai/empires/KraylorRepublic.md) (`KraylorRepublic`) - as civic
+- [Lyridian Diaspora](https://www.stnewhorizons.org/ai/empires/LyridianDiaspora.md) (`LyridianDiaspora`) - as civic
+- [Zakdornian Comity](https://www.stnewhorizons.org/ai/empires/ZakdornAlliance.md) (`ZakdornAlliance`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

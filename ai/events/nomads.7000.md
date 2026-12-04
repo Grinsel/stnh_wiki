@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `nomads.7000`
-- **Listed in:** [Events > nomads](groups/nomads.md)
+- **Listed in:** [Events > nomads](https://www.stnewhorizons.org/ai/events/groups/nomads.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=nomads&selectedEvent=nomads.7000](https://www.stnewhorizons.org/events.html?namespace=nomads&selectedEvent=nomads.7000)
 
 ## Properties
@@ -39,7 +39,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - **Not:** Country flag *"migration_information"* is set
 - **Then do:**
-  - Trigger event [STH_nomads.7005](STH_nomads.7005.md)
+  - Trigger event [STH_nomads.7005](https://www.stnewhorizons.org/ai/events/STH_nomads.7005.md)
 - **Otherwise, if:**
   - Has policy: *"refugees_allowed"*
 - **Then do:**
@@ -82,24 +82,24 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`arkship.1`](arkship.1.md) - via its own effects (not a specific option)
+- [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Drifters and Settlers](STH_nomads.7005.md) (`STH_nomads.7005`) - from the event's own effects (not a specific option)
+- [Drifters and Settlers](https://www.stnewhorizons.org/ai/events/STH_nomads.7005.md) (`STH_nomads.7005`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`)
-- depth 1: [`arkship.1`](arkship.1.md)
-- depth 2: [`nomads.7000`](nomads.7000.md) <- **this event**
-- depth 3: [Drifters and Settlers](STH_nomads.7005.md) (`STH_nomads.7005`)
+- depth 0: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`)
+- depth 1: [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md)
+- depth 2: [`nomads.7000`](https://www.stnewhorizons.org/ai/events/nomads.7000.md) <- **this event**
+- depth 3: [Drifters and Settlers](https://www.stnewhorizons.org/ai/events/STH_nomads.7005.md) (`STH_nomads.7005`)
 
 ## Flags set by this event
 
@@ -107,4 +107,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

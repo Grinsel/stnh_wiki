@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1028`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1028](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1028)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Mind-Training Leadership Programs](tech_society_biology_1040.md) (`tech_society_biology_1040`)
+- [Mind-Training Leadership Programs](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1040.md) (`tech_society_biology_1040`)
 
 ## Effects
 
@@ -70,18 +70,18 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (11)
 
-- [Regional Academy](../buildings/building_school_1.md) (`building_school_1`)
-- [Andorian Art Academy I](../buildings/building_school_1_andor.md) (`building_school_1_andor`)
-- [University of Bajor I](../buildings/building_school_1_bajor.md) (`building_school_1_bajor`)
-- [Banean Engineering Institute I](../buildings/building_school_1_banea.md) (`building_school_1_banea`)
-- [University of Betazed I](../buildings/building_school_1_betazed.md) (`building_school_1_betazed`)
-- [University of Culat I](../buildings/building_school_1_cardassia.md) (`building_school_1_cardassia`)
-- [Denobulan Science Academy I](../buildings/building_school_1_denobulan.md) (`building_school_1_denobulan`)
-- [University of Cambridge I](../buildings/building_school_1_earth.md) (`building_school_1_earth`)
-- [Orion Institute of Cosmology I](../buildings/building_school_1_orion.md) (`building_school_1_orion`)
-- [Romulan Astrophysical Academy I](../buildings/building_school_1_rom.md) (`building_school_1_rom`)
-- [Vulcan Science Academy I](../buildings/building_school_1_vulcan.md) (`building_school_1_vulcan`)
+- [Regional Academy](https://www.stnewhorizons.org/ai/buildings/building_school_1.md) (`building_school_1`)
+- [Andorian Art Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_andor.md) (`building_school_1_andor`)
+- [University of Bajor I](https://www.stnewhorizons.org/ai/buildings/building_school_1_bajor.md) (`building_school_1_bajor`)
+- [Banean Engineering Institute I](https://www.stnewhorizons.org/ai/buildings/building_school_1_banea.md) (`building_school_1_banea`)
+- [University of Betazed I](https://www.stnewhorizons.org/ai/buildings/building_school_1_betazed.md) (`building_school_1_betazed`)
+- [University of Culat I](https://www.stnewhorizons.org/ai/buildings/building_school_1_cardassia.md) (`building_school_1_cardassia`)
+- [Denobulan Science Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_denobulan.md) (`building_school_1_denobulan`)
+- [University of Cambridge I](https://www.stnewhorizons.org/ai/buildings/building_school_1_earth.md) (`building_school_1_earth`)
+- [Orion Institute of Cosmology I](https://www.stnewhorizons.org/ai/buildings/building_school_1_orion.md) (`building_school_1_orion`)
+- [Romulan Astrophysical Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_rom.md) (`building_school_1_rom`)
+- [Vulcan Science Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_vulcan.md) (`building_school_1_vulcan`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

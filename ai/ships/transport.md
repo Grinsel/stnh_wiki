@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `transport`
-- **Listed in:** [Ship types > Transport](groups/transport.md)
+- **Listed in:** [Ship types > Transport](https://www.stnewhorizons.org/ai/ships/groups/transport.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=transport](https://www.stnewhorizons.org/ships.html?tab=ships&select=transport)
 
 ## Properties
@@ -54,4 +54,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

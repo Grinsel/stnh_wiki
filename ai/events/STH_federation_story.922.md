@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.922`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.922](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.922)
 
 ## Properties
@@ -34,19 +34,19 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [The Needs Of The Many](STH_federation_story.921.md) (`STH_federation_story.921`) - via option 1 "Genesis unleashed."
+- [The Needs Of The Many](https://www.stnewhorizons.org/ai/events/STH_federation_story.921.md) (`STH_federation_story.921`) - via option 1 "Genesis unleashed."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [A No-Win Scenario](STH_federation_story.919.md) (`STH_federation_story.919`); this event is at depth 3.
+Part of a chain of 4 events linked by triggering. Chain start: [A No-Win Scenario](https://www.stnewhorizons.org/ai/events/STH_federation_story.919.md) (`STH_federation_story.919`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A No-Win Scenario](STH_federation_story.919.md) (`STH_federation_story.919`)
-- depth 1: [Khhhaaaaaaaaan](STH_federation_story.920.md) (`STH_federation_story.920`)
-- depth 2: [The Needs Of The Many](STH_federation_story.921.md) (`STH_federation_story.921`)
-- depth 3: [Human Augments](STH_federation_story.922.md) (`STH_federation_story.922`) <- **this event**
+- depth 0: [A No-Win Scenario](https://www.stnewhorizons.org/ai/events/STH_federation_story.919.md) (`STH_federation_story.919`)
+- depth 1: [Khhhaaaaaaaaan](https://www.stnewhorizons.org/ai/events/STH_federation_story.920.md) (`STH_federation_story.920`)
+- depth 2: [The Needs Of The Many](https://www.stnewhorizons.org/ai/events/STH_federation_story.921.md) (`STH_federation_story.921`)
+- depth 3: [Human Augments](https://www.stnewhorizons.org/ai/events/STH_federation_story.922.md) (`STH_federation_story.922`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

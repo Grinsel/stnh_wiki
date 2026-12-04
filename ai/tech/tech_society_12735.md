@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12735`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12735](https://www.stnewhorizons.org/tech.html?focus=tech_society_12735)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [APU Hive Node](tech_society_12736.md) (`tech_society_12736`)
+- [APU Hive Node](https://www.stnewhorizons.org/ai/tech/tech_society_12736.md) (`tech_society_12736`)
 
 ## Effects
 
@@ -50,9 +50,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [APU Refitting Centre I](../buildings/building_apu_mustering_1.md) (`building_apu_mustering_1`)
-- [CPM Manufactury I](../buildings/building_cpm_factory_1.md) (`building_cpm_factory_1`)
-- [Assembly Yard](../buildings/building_robot_assembly_plant_1.md) (`building_robot_assembly_plant_1`)
+- [APU Refitting Centre I](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_1.md) (`building_apu_mustering_1`)
+- [CPM Manufactury I](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_1.md) (`building_cpm_factory_1`)
+- [Assembly Yard](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_1.md) (`building_robot_assembly_plant_1`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

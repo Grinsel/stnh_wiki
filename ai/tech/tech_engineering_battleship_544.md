@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_battleship_544`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_battleship_544](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_battleship_544)
 
 ## Properties
@@ -26,14 +26,14 @@ The battleship is one of the the largest vessels to serve in the navy of any emp
 
 All of these must be researched first:
 
-- [Battlecruiser Blueprints](tech_engineering_battlecruiser_543.md) (`tech_engineering_battlecruiser_543`)
-- [Planetary Scale Construction](tech_starbase_4.md) (`tech_starbase_4`)
+- [Battlecruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_battlecruiser_543.md) (`tech_engineering_battlecruiser_543`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_starbase_4.md) (`tech_starbase_4`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Superior Starship Construction](tech_engineering_12824.md) (`tech_engineering_12824`)
+- [Superior Starship Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12824.md) (`tech_engineering_12824`)
 
 ## Effects
 
@@ -60,8 +60,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Battleship](../ships/adv_cruiser.md) (`adv_cruiser`)
+- [Battleship](https://www.stnewhorizons.org/ai/ships/adv_cruiser.md) (`adv_cruiser`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

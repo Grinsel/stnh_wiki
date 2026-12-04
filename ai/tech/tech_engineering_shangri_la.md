@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_shangri_la`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_shangri_la](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_shangri_la)
 
 ## Properties
@@ -36,7 +36,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +10% Sublight Speed (`ship_speed_mult` = `0.1`; via component [Prototype Impulse Boosters](../components/required_tactical_shangri_la.md) (`required_tactical_shangri_la`))
+- +10% Sublight Speed (`ship_speed_mult` = `0.1`; via component [Prototype Impulse Boosters](https://www.stnewhorizons.org/ai/components/required_tactical_shangri_la.md) (`required_tactical_shangri_la`))
 
 ## Unlocks
 
@@ -55,12 +55,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Prototype Impulse Boosters](../components/required_tactical_shangri_la.md) (`required_tactical_shangri_la`)
+- [Prototype Impulse Boosters](https://www.stnewhorizons.org/ai/components/required_tactical_shangri_la.md) (`required_tactical_shangri_la`)
 
 ### Ship types (1)
 
-- [Fast Response Heavy Cruiser](../ships/fed_heavy_cruiser_shangri_la.md) (`fed_heavy_cruiser_shangri_la`)
+- [Fast Response Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_shangri_la.md) (`fed_heavy_cruiser_shangri_la`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

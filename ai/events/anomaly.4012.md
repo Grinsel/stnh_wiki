@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4012`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4012](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4012)
 
 ## Properties
@@ -65,13 +65,13 @@ Button text key: `anomaly.4012.a`
   - **The owner:**
     - Set country flag *"day_0"* (7 days)
     - Establish Communications: Event Target:Contact Empire
-    - Trigger event [action.1](action.1.md) after 1 days
+    - Trigger event [action.1](https://www.stnewhorizons.org/ai/events/action.1.md) after 1 days
   - **The source's source:**
     - Destroy Ambient Object: This
 
 ### Triggers events
 
-- [First Contact](action.1.md) (`action.1`)
+- [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
 
 ### Flags set
 
@@ -91,17 +91,17 @@ Button text key: `anomaly.4012.b`
 
 Events this event fires:
 
-- [First Contact](action.1.md) (`action.1`) - from option 1
+- [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 2.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [Special Project Completed](anomaly.4012.md) (`anomaly.4012`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.4012.md) (`anomaly.4012`) <- **this event**
 
 ## Flags set by this event
 
@@ -109,4 +109,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

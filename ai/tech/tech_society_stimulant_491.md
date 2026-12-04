@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_stimulant_491`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_stimulant_491](https://www.stnewhorizons.org/tech.html?focus=tech_society_stimulant_491)
 
 ## Properties
@@ -26,14 +26,14 @@ Regimens of periodic cell revitalisation treatments keep the leader class spry a
 
 All of these must be researched first:
 
-- [Birth Pools](tech_society_biology_1078.md) (`tech_society_biology_1078`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Birth Pools](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1078.md) (`tech_society_biology_1078`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Alpha Jem'Hadar Programme](tech_society_enhanced_478.md) (`tech_society_enhanced_478`)
+- [Alpha Jem'Hadar Programme](https://www.stnewhorizons.org/ai/tech/tech_society_enhanced_478.md) (`tech_society_enhanced_478`)
 
 ## Effects
 
@@ -51,7 +51,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Jem'Hadar Simulation Matrix](../buildings/building_jemhadar_mustering_3.md) (`building_jemhadar_mustering_3`)
+- [Jem'Hadar Simulation Matrix](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_3.md) (`building_jemhadar_mustering_3`)
 
 ## Faction availability
 
@@ -61,4 +61,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

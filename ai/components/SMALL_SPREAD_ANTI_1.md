@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_SPREAD_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SPREAD_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SPREAD_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Anti-Proton Beam Turret: 8 Megawatts
 
 Technologies required to use this component:
 
-- [Anti-Proton Beam](../tech/tech_antiproton_cannon_1.md) (`tech_antiproton_cannon_1`)
+- [Anti-Proton Beam](https://www.stnewhorizons.org/ai/tech/tech_antiproton_cannon_1.md) (`tech_antiproton_cannon_1`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Antimatter Spread](SMALL_SPREAD_ANTI_2.md) (`SMALL_SPREAD_ANTI_2`)
-- **Upgrade path from here:** Light Anti-Proton Beam -> [Light Antimatter Spread](SMALL_SPREAD_ANTI_2.md) (`SMALL_SPREAD_ANTI_2`) -> [Light Antimatter Gun](SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`) -> [Light Antimatter Gauss Cannon II](SMALL_RAILGUN_ANTI_2.md) (`SMALL_RAILGUN_ANTI_2`) -> [Light Antimatter Railgun III](SMALL_RAILGUN_ANTI_3.md) (`SMALL_RAILGUN_ANTI_3`)
+- **Upgrades to:** [Light Antimatter Spread](https://www.stnewhorizons.org/ai/components/SMALL_SPREAD_ANTI_2.md) (`SMALL_SPREAD_ANTI_2`)
+- **Upgrade path from here:** Light Anti-Proton Beam -> [Light Antimatter Spread](https://www.stnewhorizons.org/ai/components/SMALL_SPREAD_ANTI_2.md) (`SMALL_SPREAD_ANTI_2`) -> [Light Antimatter Gun](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`) -> [Light Antimatter Gauss Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_2.md) (`SMALL_RAILGUN_ANTI_2`) -> [Light Antimatter Railgun III](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_3.md) (`SMALL_RAILGUN_ANTI_3`)
 
 ## Same component set (3)
 
 Other components in set `SPREAD_ANTI_1`:
 
-- [Anti-Proton Beam Turret](POINT_DEFENCE_SPREAD_ANTI_1.md) (`POINT_DEFENCE_SPREAD_ANTI_1`) - Point Defence
-- [Heavy Anti-Proton Beam](LARGE_SPREAD_ANTI_1.md) (`LARGE_SPREAD_ANTI_1`) - Large
-- [Medium Anti-Proton Beam](MEDIUM_SPREAD_ANTI_1.md) (`MEDIUM_SPREAD_ANTI_1`) - Medium
+- [Anti-Proton Beam Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_SPREAD_ANTI_1.md) (`POINT_DEFENCE_SPREAD_ANTI_1`) - Point Defence
+- [Heavy Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_1.md) (`LARGE_SPREAD_ANTI_1`) - Large
+- [Medium Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_1.md) (`MEDIUM_SPREAD_ANTI_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

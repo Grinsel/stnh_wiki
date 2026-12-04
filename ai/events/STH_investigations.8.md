@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_investigations.8`
-- **Listed in:** [Events > STH_investigations](groups/sth-investigations.md)
+- **Listed in:** [Events > STH_investigations](https://www.stnewhorizons.org/ai/events/groups/sth-investigations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.8](https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.8)
 
 ## Properties
@@ -80,17 +80,17 @@ Button text key: `STH_investigations.8.b`
 
 Events that fire this event:
 
-- [`STH_investigations.1`](STH_investigations.1.md) - via its own effects (not a specific option)
+- [`STH_investigations.1`](https://www.stnewhorizons.org/ai/events/STH_investigations.1.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_investigations.1`](STH_investigations.1.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_investigations.1`](https://www.stnewhorizons.org/ai/events/STH_investigations.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_investigations.1`](STH_investigations.1.md)
-- depth 1: [Nebula Investigation](STH_investigations.2.md) (`STH_investigations.2`)
-- depth 1: [Black Hole Investigation](STH_investigations.8.md) (`STH_investigations.8`) <- **this event**
+- depth 0: [`STH_investigations.1`](https://www.stnewhorizons.org/ai/events/STH_investigations.1.md)
+- depth 1: [Nebula Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.2.md) (`STH_investigations.2`)
+- depth 1: [Black Hole Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.8.md) (`STH_investigations.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -98,4 +98,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

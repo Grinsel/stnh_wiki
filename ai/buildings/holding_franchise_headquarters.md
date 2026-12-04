@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_franchise_headquarters`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_franchise_headquarters](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_franchise_headquarters)
 
 ## Properties
@@ -39,16 +39,16 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Overlord Manager](../jobs/overlord_manager.md) (`overlord_manager`): +200 (planet modifier)
+- [Overlord Manager](https://www.stnewhorizons.org/ai/jobs/overlord_manager.md) (`overlord_manager`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 - **Modifies resources (1):**
-  - +15% Output of [Latinum](../resources/sr_latinum.md) (`sr_latinum`) (`country_sr_latinum_produces_mult`, country modifier)
+  - +15% Output of [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) (`country_sr_latinum_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -85,4 +85,4 @@ Tooltip texts attached to the conditions above (shown in game when a condition a
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

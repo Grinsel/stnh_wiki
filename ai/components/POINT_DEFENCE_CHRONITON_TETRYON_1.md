@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_CHRONITON_TETRYON_1`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_CHRONITON_TETRYON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_CHRONITON_TETRYON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Chroniton Cannon Turret: 12.5 Megawatts
 
 Technologies required to use this component:
 
-- [Chroniton Cannon](../tech/tech_physics_particles_763.md) (`tech_physics_particles_763`)
+- [Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_763.md) (`tech_physics_particles_763`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Tetryonic Turret II](POINT_DEFENCE_TURRET_TETRYON_2.md) (`POINT_DEFENCE_TURRET_TETRYON_2`)
-- **Upgrade path from here:** Chroniton Cannon Turret -> [Dedicated Tetryonic Turret II](POINT_DEFENCE_TURRET_TETRYON_2.md) (`POINT_DEFENCE_TURRET_TETRYON_2`) -> [Dedicated Tetryonic Turret III](POINT_DEFENCE_TURRET_TETRYON_3.md) (`POINT_DEFENCE_TURRET_TETRYON_3`) -> [Dedicated Tetryonic Turret VI](POINT_DEFENCE_TURRET_TETRYON_4.md) (`POINT_DEFENCE_TURRET_TETRYON_4`)
+- **Upgrades to:** [Dedicated Tetryonic Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_2.md) (`POINT_DEFENCE_TURRET_TETRYON_2`)
+- **Upgrade path from here:** Chroniton Cannon Turret -> [Dedicated Tetryonic Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_2.md) (`POINT_DEFENCE_TURRET_TETRYON_2`) -> [Dedicated Tetryonic Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_3.md) (`POINT_DEFENCE_TURRET_TETRYON_3`) -> [Dedicated Tetryonic Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_4.md) (`POINT_DEFENCE_TURRET_TETRYON_4`)
 
 ## Same component set (3)
 
 Other components in set `CHRONITON_TETRYON_1`:
 
-- [Heavy Chroniton Cannon](LARGE_CHRONITON_TETRYON_1.md) (`LARGE_CHRONITON_TETRYON_1`) - Large
-- [Light Chroniton Cannon](SMALL_CHRONITON_TETRYON_1.md) (`SMALL_CHRONITON_TETRYON_1`) - Small
-- [Medium Chroniton Cannon](MEDIUM_CHRONITON_TETRYON_1.md) (`MEDIUM_CHRONITON_TETRYON_1`) - Medium
+- [Heavy Chroniton Cannon](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_1.md) (`LARGE_CHRONITON_TETRYON_1`) - Large
+- [Light Chroniton Cannon](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_1.md) (`SMALL_CHRONITON_TETRYON_1`) - Small
+- [Medium Chroniton Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_1.md) (`MEDIUM_CHRONITON_TETRYON_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

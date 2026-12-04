@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_hirogen_hunter`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_hirogen_hunter](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_hirogen_hunter)
 
 ## Properties
 
 - **Leader classes:** commander, legend
-- **Civic:** [Warrior Bandits](../civics/civic_bandits_hirogen.md) (`civic_bandits_hirogen`) (the data ties this position to this civic)
+- **Civic:** [Warrior Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits_hirogen.md) (`civic_bandits_hirogen`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `sth_councilors.txt`
 - **Icon:** `icon_councilor_defense`
@@ -36,4 +36,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

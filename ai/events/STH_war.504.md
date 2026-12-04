@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.504`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.504](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.504)
 
 ## Properties
@@ -32,21 +32,21 @@ Button text key: `STH_war.503.a`
 
 Events that fire this event:
 
-- [A call for help](STH_war.502.md) (`STH_war.502`) - via option 2 "This war is not our concern."
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`) - via option 2 "This war is not our concern."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.500`](STH_war.500.md); this event is at depth 3.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.500`](https://www.stnewhorizons.org/ai/events/STH_war.500.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_war.500`](STH_war.500.md)
-- depth 1: [A call for help](STH_war.501.md) (`STH_war.501`)
-- depth 2: [A call for help](STH_war.502.md) (`STH_war.502`)
-- depth 3: [Aid in our darkest hour](STH_war.503.md) (`STH_war.503`)
-- depth 3: [Abandoned by our neighbours](STH_war.504.md) (`STH_war.504`) <- **this event**
-- depth 3: [\[war_sos_help_country.GetName\] joins the war against us](STH_war.505.md) (`STH_war.505`)
+- depth 0: [`STH_war.500`](https://www.stnewhorizons.org/ai/events/STH_war.500.md)
+- depth 1: [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.501.md) (`STH_war.501`)
+- depth 2: [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`)
+- depth 3: [Aid in our darkest hour](https://www.stnewhorizons.org/ai/events/STH_war.503.md) (`STH_war.503`)
+- depth 3: [Abandoned by our neighbours](https://www.stnewhorizons.org/ai/events/STH_war.504.md) (`STH_war.504`) <- **this event**
+- depth 3: [\[war_sos_help_country.GetName\] joins the war against us](https://www.stnewhorizons.org/ai/events/STH_war.505.md) (`STH_war.505`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

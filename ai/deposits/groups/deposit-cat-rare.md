@@ -4,130 +4,130 @@
 
 Grouped by deposit category (raw category ID as in the wiki filter; most deposits have none); sorted by name. Each line: name, ID, category, flags, production.
 
-Up: [Deposits](../index.md) | [All areas](../../index.md)
+Up: [Deposits](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Abandoned Homesteads](../d_abandoned_primitive_homesteads.md) - `d_abandoned_primitive_homesteads` - deposit_cat_rare, colonizable
-- [Ancient Battlefield](../d_ancient_battlefield.md) - `d_ancient_battlefield` - deposit_cat_rare, colonizable
-- [Ancient Bombardment Craters](../d_ancient_bombardment_craters.md) - `d_ancient_bombardment_craters` - deposit_cat_rare, colonizable
-- [Ancient Mining Site](../d_ancient_mining_site.md) - `d_ancient_mining_site` - deposit_cat_rare, colonizable, produces +1 Alloys +3 Minerals
-- [Ancient One](../d_ancient_one.md) - `d_ancient_one` - deposit_cat_rare, colonizable, produces +4 Society Research
-- [Ancient Particle Accelerator](../d_ancient_particle_accelerator.md) - `d_ancient_particle_accelerator` - deposit_cat_rare, colonizable
-- [Ancient Ruins](../d_relics_deposit.md) - `d_relics_deposit` - deposit_cat_rare, colonizable
-- [Avian Reserve](../d_avian_reserve.md) - `d_avian_reserve` - deposit_cat_rare, colonizable, produces +4 Society Research
-- [Black Soil](../d_black_soil.md) - `d_black_soil` - deposit_cat_rare, colonizable
-- [Botanical Wing](../d_helix_botanical.md) - `d_helix_botanical` - deposit_cat_rare, colonizable, provides jobs
-- [Bunnicorns](../d_nepenthe_bunnicorn.md) - `d_nepenthe_bunnicorn` - deposit_cat_rare, colonizable, produces +10 Society Research
-- [Cavern Network](../d_asteroid_cavern.md) - `d_asteroid_cavern` - deposit_cat_rare, colonizable
-- [Central Spire](../d_central_spire.md) - `d_central_spire` - deposit_cat_rare, colonizable
-- [Compact Module Space](../d_compact_modules.md) - `d_compact_modules` - deposit_cat_rare, colonizable
-- [Compacted Plains](../d_gravity_storm_1_districts.md) - `d_gravity_storm_1_districts` - deposit_cat_rare, colonizable
-- [Crashed Cargo Ship](../d_admirals_bickering_crashed_cargo_ship.md) - `d_admirals_bickering_crashed_cargo_ship` - deposit_cat_rare, colonizable, produces +3 Minerals
-- [Cryonic Clones Monument](../d_cryonic_clones.md) - `d_cryonic_clones` - deposit_cat_rare, colonizable, produces +6 Society Research
-- [Crystal Caves](../d_lab_engineering.md) - `d_lab_engineering` - deposit_cat_rare, colonizable
-- [Crystalline Anomaly](../d_asteroid_anomaly.md) - `d_asteroid_anomaly` - deposit_cat_rare, colonizable
-- [Crystalline Quills](../d_celestial_storm_1_mines.md) - `d_celestial_storm_1_mines` - deposit_cat_rare, colonizable
-- [Dark Matter Monolith](../d_dark_matter_monolith.md) - `d_dark_matter_monolith` - deposit_cat_rare, colonizable
-- [Deactivated Tarakis Monument](../d_tarakis_monument_deactivated.md) - `d_tarakis_monument_deactivated` - deposit_cat_rare, colonizable, produces +2 Society Research +1 Unity
-- [Degraded Ozone Layer](../d_solar_storm_1_energy.md) - `d_solar_storm_1_energy` - deposit_cat_rare, colonizable
-- [Dense Ruins](../d_relic_dense_ruins.md) - `d_relic_dense_ruins` - deposit_cat_rare, colonizable
-- [Destroyed Tarakis Monument](../d_tarakis_monument_destroyed.md) - `d_tarakis_monument_destroyed` - deposit_cat_rare, colonizable
-- [Dilithium Caverns](../d_asteroid_dilithium_caverns.md) - `d_asteroid_dilithium_caverns` - deposit_cat_rare, colonizable
-- [Dilithium Caverns](../d_sr_dilithium_surface_deposit.md) - `d_sr_dilithium_surface_deposit` - deposit_cat_rare, colonizable
-- [Electrified Oceans](../d_electrified_oceans.md) - `d_electrified_oceans` - deposit_cat_rare, colonizable
-- [Empty Progenitor Nest](../d_progenitor_empty.md) - `d_progenitor_empty` - deposit_cat_rare, colonizable
-- [Energy Collection Wing](../d_helix_energy.md) - `d_helix_energy` - deposit_cat_rare, colonizable, provides jobs
-- [Entity of the Lake](../d_shroud_storm_3_happy.md) - `d_shroud_storm_3_happy` - deposit_cat_rare, colonizable
-- [Faulty Tarakis Monument](../d_tarakis_monument_faulty.md) - `d_tarakis_monument_faulty` - deposit_cat_rare, colonizable, produces +4 Society Research +2 Unity
-- [Fields of Zro](../d_shroud_storm_2_zro.md) - `d_shroud_storm_2_zro` - deposit_cat_rare, colonizable, produces +2 Zro
-- [Fissionable Deposits](../d_asteroid_fissionable.md) - `d_asteroid_fissionable` - deposit_cat_rare, colonizable
-- [Flooded Mounds](../d_flooded_mounds.md) - `d_flooded_mounds` - deposit_cat_rare, colonizable
-- [Foreign Holdings](../d_landgrab_blocker.md) - `d_landgrab_blocker` - deposit_cat_rare, colonizable
-- [Former Relic World](../d_former_relic_world.md) - `d_former_relic_world` - deposit_cat_rare, colonizable
-- [Gemstone Veins](../d_asteroid_gemstones.md) - `d_asteroid_gemstones` - deposit_cat_rare, colonizable
-- [Ghostly Canyon](../d_ghostly_canyon.md) - `d_ghostly_canyon` - deposit_cat_rare, colonizable, produces +1 Zro
-- [Glowing Desert](../d_solar_storm_3_output.md) - `d_solar_storm_3_output` - deposit_cat_rare, colonizable
-- [Gravitational Caves](../d_gravity_storm_3_engineering.md) - `d_gravity_storm_3_engineering` - deposit_cat_rare, colonizable
-- [Harvester Fields](../d_harvester_fields.md) - `d_harvester_fields` - deposit_cat_rare, colonizable
-- [Heavy Water Pockets](../d_asteroid_water_pockets.md) - `d_asteroid_water_pockets` - deposit_cat_rare, colonizable
-- [Helix Expansion](../d_helix_expansion.md) - `d_helix_expansion` - deposit_cat_rare, colonizable
-- [Historic Sedimentation](../d_celestial_storm_2_society.md) - `d_celestial_storm_2_society` - deposit_cat_rare, colonizable
-- [Hollow Pockets](../d_asteroid_pocket.md) - `d_asteroid_pocket` - deposit_cat_rare, colonizable
-- [Hyperfertile Valley](../d_hyperfertile_valley.md) - `d_hyperfertile_valley` - deposit_cat_rare, colonizable
-- [Ice Caps](../d_sr_water.md) - `d_sr_water` - deposit_cat_rare, colonizable
-- [Ice Field](../d_asteroid_ice_field.md) - `d_asteroid_ice_field` - deposit_cat_rare, colonizable
-- [Iconian Gateway](../d_iconian_gateway_deposit.md) - `d_iconian_gateway_deposit` - deposit_cat_rare, colonizable
-- [Iconian Ruins](../d_iconian_ruins_deposit.md) - `d_iconian_ruins_deposit` - deposit_cat_rare, colonizable
-- [Impact Crater](../d_impact_crater.md) - `d_impact_crater` - deposit_cat_rare, colonizable
-- [Impure Trellium Deposits](../d_trellium_deposit.md) - `d_trellium_deposit` - deposit_cat_rare, colonizable
-- [Industrial Sector](../d_industrial_sector.md) - `d_industrial_sector` - deposit_cat_rare, colonizable
-- [Industrial Wing](../d_helix_industry.md) - `d_helix_industry` - deposit_cat_rare, colonizable, provides jobs
-- [Irradiated Ruins](../d_irradiated_ruins.md) - `d_irradiated_ruins` - deposit_cat_rare, colonizable
-- [Irradiated Valley](../d_irradiated_valley.md) - `d_irradiated_valley` - deposit_cat_rare, colonizable
-- [Isolated Valley](../d_alien_pets_deposit.md) - `d_alien_pets_deposit` - deposit_cat_rare, colonizable
-- [Jevonite Caverns](../d_jevonite_deposit.md) - `d_jevonite_deposit` - deposit_cat_rare, colonizable
-- [Kemocite Deposits](../d_kemocite_caverns.md) - `d_kemocite_caverns` - deposit_cat_rare, colonizable
-- [Lightning Struck Ruins](../d_electric_storm_1_engineering.md) - `d_electric_storm_1_engineering` - deposit_cat_rare, colonizable
-- [Loop-Plowed Farm](../d_worm_farm.md) - `d_worm_farm` - deposit_cat_rare, colonizable
-- [Magnetized Ore](../d_magnetic_storm_1_minerals.md) - `d_magnetic_storm_1_minerals` - deposit_cat_rare, colonizable
-- [Medicinal Herbs](../d_medicinial_herbs.md) - `d_medicinial_herbs` - deposit_cat_rare, colonizable
-- [Metal Boneyards](../d_metal_boneyard.md) - `d_metal_boneyard` - deposit_cat_rare, colonizable, produces +1 Alloys +1 Minerals
-- [Metallic Deposits](../d_asteroid_metallic.md) - `d_asteroid_metallic` - deposit_cat_rare, colonizable
-- [Migrating Forest Reserve](../d_migrating_forest_reserve.md) - `d_migrating_forest_reserve` - deposit_cat_rare, colonizable
-- [Migrating Forests](../d_migrating_forests.md) - `d_migrating_forests` - deposit_cat_rare, colonizable
-- [Mining Wing](../d_helix_mining.md) - `d_helix_mining` - deposit_cat_rare, colonizable
-- [Mountains in the Sky](../d_sky_mountain.md) - `d_sky_mountain` - deposit_cat_rare, colonizable
-- [Mugato World](../d_mugato_world.md) - `d_mugato_world` - deposit_cat_rare, colonizable, produces +10 Supplies +10 Society Research
-- [Mutant Landfill](../d_mutant_landfill.md) - `d_mutant_landfill` - deposit_cat_rare, colonizable
-- [Nanite Cache](../d_nanite_cache.md) - `d_nanite_cache` - deposit_cat_rare, colonizable, produces +25 Supplies
-- [Natural Attraction](../d_resort_deposit.md) - `d_resort_deposit` - deposit_cat_rare, colonizable
-- [Numa's Breath](../d_numas_breath.md) - `d_numas_breath` - deposit_cat_rare, colonizable
-- [Odd Factory](../d_odd_factory.md) - `d_odd_factory` - deposit_cat_rare, colonizable, provides jobs
-- [Organic Landfills](../d_organic_landfill.md) - `d_organic_landfill` - deposit_cat_rare, colonizable
-- [Pergium Deposits](../d_pergium_deposit.md) - `d_pergium_deposit` - deposit_cat_rare, colonizable
-- [Planetary Scar](../d_electric_storm_2_unity.md) - `d_electric_storm_2_unity` - deposit_cat_rare, colonizable
-- [Portal Research Area](../d_portal_research_zone.md) - `d_portal_research_zone` - deposit_cat_rare, colonizable
-- [Portal Research Area](../d_portal_research_zone_gestalt.md) - `d_portal_research_zone_gestalt` - deposit_cat_rare, colonizable
-- [Processing Pens](../d_processing_pens.md) - `d_processing_pens` - deposit_cat_rare, colonizable, produces +14 Food
-- [Progenitor Nest](../d_progenitor.md) - `d_progenitor` - deposit_cat_rare, colonizable
-- [Providence Valley](../d_neural_providence.md) - `d_neural_providence` - deposit_cat_rare, colonizable
-- [Pulverized Monuments](../d_gravity_storm_2_unity.md) - `d_gravity_storm_2_unity` - deposit_cat_rare, colonizable
-- [Radiated Highlands](../d_solar_storm_2_districts.md) - `d_solar_storm_2_districts` - deposit_cat_rare, colonizable
-- [Reclaimed Level](../d_forgotten_level.md) - `d_forgotten_level` - deposit_cat_rare, colonizable
-- [Regolith Fields](../d_asteroid_regolith.md) - `d_asteroid_regolith` - deposit_cat_rare, colonizable
-- [Remote Holdings](../d_landgrab_foreign_holdings.md) - `d_landgrab_foreign_holdings` - deposit_cat_rare, colonizable
-- [Renewed Cryo Pods](../d_deep_sleep_cryo_pods_renewed.md) - `d_deep_sleep_cryo_pods_renewed` - deposit_cat_rare, colonizable
-- [Research Wing](../d_helix_research.md) - `d_helix_research` - deposit_cat_rare, colonizable, provides jobs
-- [Savage Wildlands](../d_savage_wildlands.md) - `d_savage_wildlands` - deposit_cat_rare, colonizable
-- [Shroud Parasites](../d_shroud_storm_1_society.md) - `d_shroud_storm_1_society` - deposit_cat_rare, colonizable
-- [Silent Armada](../d_electric_storm_3_physics.md) - `d_electric_storm_3_physics` - deposit_cat_rare, colonizable
-- [Skybound Plateaus](../d_magnetic_storm_3_mix.md) - `d_magnetic_storm_3_mix` - deposit_cat_rare, colonizable
-- [Sodium Sediment](../d_sodium_deposit.md) - `d_sodium_deposit` - deposit_cat_rare, colonizable
-- [Spatial Anomaly](../d_lab_physics.md) - `d_lab_physics` - deposit_cat_rare, colonizable
-- [Spiral-Hewn Mine](../d_worm_mine.md) - `d_worm_mine` - deposit_cat_rare, colonizable
-- [Stardust Dunes](../d_celestial_storm_3_crystal.md) - `d_celestial_storm_3_crystal` - deposit_cat_rare, colonizable
-- [Storm-Forged Foundry](../d_magnetic_storm_2_alloys.md) - `d_magnetic_storm_2_alloys` - deposit_cat_rare, colonizable
-- [Storm-ruined Suburbs](../d_particle_storm_1_society.md) - `d_particle_storm_1_society` - deposit_cat_rare, colonizable
-- [Strategic Location](../d_strategic_location_deposit.md) - `d_strategic_location_deposit` - deposit_cat_rare, colonizable
-- [Subterranean Contact Zone](../d_underground_contact_zone.md) - `d_underground_contact_zone` - deposit_cat_rare, colonizable
-- [Subterranean Farming Caverns](../d_underground_farm.md) - `d_underground_farm` - deposit_cat_rare, colonizable
-- [Subterranean Generator Areas](../d_underground_generator.md) - `d_underground_generator` - deposit_cat_rare, colonizable
-- [Subterranean Mining Sites](../d_underground_mine.md) - `d_underground_mine` - deposit_cat_rare, colonizable, produces +3 Minerals
-- [Tarakis Monument](../d_tarakis_monument.md) - `d_tarakis_monument` - deposit_cat_rare, colonizable, produces +4 Society Research +2 Unity
-- [Teeming Farming Caverns](../d_underground_farm_blocked.md) - `d_underground_farm_blocked` - deposit_cat_rare, colonizable
-- [Teeming Generator Areas](../d_underground_generator_blocked.md) - `d_underground_generator_blocked` - deposit_cat_rare, colonizable
-- [Teeming Mining Sites](../d_underground_mine_blocked.md) - `d_underground_mine_blocked` - deposit_cat_rare, colonizable, produces +1 Minerals
-- [The Big One](../d_particle_storm_2_unity.md) - `d_particle_storm_2_unity` - deposit_cat_rare, colonizable
-- [Thermal Vent](../d_geothermal_vent.md) - `d_geothermal_vent` - deposit_cat_rare, colonizable
-- [Time Crystals Cluster](../d_time_crystals_deposit.md) - `d_time_crystals_deposit` - deposit_cat_rare, colonizable
-- [Toy Factory Complex](../d_toy_factory_complex.md) - `d_toy_factory_complex` - deposit_cat_rare, colonizable
-- [Trade Wing](../d_helix_trade.md) - `d_helix_trade` - deposit_cat_rare, colonizable
-- [Tribble Haven](../d_tribbles_deposit.md) - `d_tribbles_deposit` - deposit_cat_rare, colonizable
-- [Trophy Hall](../d_trophy_hall.md) - `d_trophy_hall` - deposit_cat_rare, colonizable
-- [Underground Vault](../d_underground_vault.md) - `d_underground_vault` - deposit_cat_rare, colonizable
-- [Underground Vault](../d_underground_vault_2.md) - `d_underground_vault_2` - deposit_cat_rare, colonizable
-- [Unstable Planes](../d_particle_storm_3_motes.md) - `d_particle_storm_3_motes` - deposit_cat_rare, colonizable
-- [Valley of Zanaam](../d_valley_of_zanaam.md) - `d_valley_of_zanaam` - deposit_cat_rare, colonizable
-- [Verdant Wildlife](../d_lab_society.md) - `d_lab_society` - deposit_cat_rare, colonizable
-- [Volatile Deposits](../d_asteroid_volatile.md) - `d_asteroid_volatile` - deposit_cat_rare, colonizable
-- [Wetware Computer](../d_wetware_computer.md) - `d_wetware_computer` - deposit_cat_rare, colonizable
-- [Zone A](../d_the_zone.md) - `d_the_zone` - deposit_cat_rare, colonizable, produces +3 Unity
+- [Abandoned Homesteads](https://www.stnewhorizons.org/ai/deposits/d_abandoned_primitive_homesteads.md) - `d_abandoned_primitive_homesteads` - deposit_cat_rare, colonizable
+- [Ancient Battlefield](https://www.stnewhorizons.org/ai/deposits/d_ancient_battlefield.md) - `d_ancient_battlefield` - deposit_cat_rare, colonizable
+- [Ancient Bombardment Craters](https://www.stnewhorizons.org/ai/deposits/d_ancient_bombardment_craters.md) - `d_ancient_bombardment_craters` - deposit_cat_rare, colonizable
+- [Ancient Mining Site](https://www.stnewhorizons.org/ai/deposits/d_ancient_mining_site.md) - `d_ancient_mining_site` - deposit_cat_rare, colonizable, produces +1 Alloys +3 Minerals
+- [Ancient One](https://www.stnewhorizons.org/ai/deposits/d_ancient_one.md) - `d_ancient_one` - deposit_cat_rare, colonizable, produces +4 Society Research
+- [Ancient Particle Accelerator](https://www.stnewhorizons.org/ai/deposits/d_ancient_particle_accelerator.md) - `d_ancient_particle_accelerator` - deposit_cat_rare, colonizable
+- [Ancient Ruins](https://www.stnewhorizons.org/ai/deposits/d_relics_deposit.md) - `d_relics_deposit` - deposit_cat_rare, colonizable
+- [Avian Reserve](https://www.stnewhorizons.org/ai/deposits/d_avian_reserve.md) - `d_avian_reserve` - deposit_cat_rare, colonizable, produces +4 Society Research
+- [Black Soil](https://www.stnewhorizons.org/ai/deposits/d_black_soil.md) - `d_black_soil` - deposit_cat_rare, colonizable
+- [Botanical Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_botanical.md) - `d_helix_botanical` - deposit_cat_rare, colonizable, provides jobs
+- [Bunnicorns](https://www.stnewhorizons.org/ai/deposits/d_nepenthe_bunnicorn.md) - `d_nepenthe_bunnicorn` - deposit_cat_rare, colonizable, produces +10 Society Research
+- [Cavern Network](https://www.stnewhorizons.org/ai/deposits/d_asteroid_cavern.md) - `d_asteroid_cavern` - deposit_cat_rare, colonizable
+- [Central Spire](https://www.stnewhorizons.org/ai/deposits/d_central_spire.md) - `d_central_spire` - deposit_cat_rare, colonizable
+- [Compact Module Space](https://www.stnewhorizons.org/ai/deposits/d_compact_modules.md) - `d_compact_modules` - deposit_cat_rare, colonizable
+- [Compacted Plains](https://www.stnewhorizons.org/ai/deposits/d_gravity_storm_1_districts.md) - `d_gravity_storm_1_districts` - deposit_cat_rare, colonizable
+- [Crashed Cargo Ship](https://www.stnewhorizons.org/ai/deposits/d_admirals_bickering_crashed_cargo_ship.md) - `d_admirals_bickering_crashed_cargo_ship` - deposit_cat_rare, colonizable, produces +3 Minerals
+- [Cryonic Clones Monument](https://www.stnewhorizons.org/ai/deposits/d_cryonic_clones.md) - `d_cryonic_clones` - deposit_cat_rare, colonizable, produces +6 Society Research
+- [Crystal Caves](https://www.stnewhorizons.org/ai/deposits/d_lab_engineering.md) - `d_lab_engineering` - deposit_cat_rare, colonizable
+- [Crystalline Anomaly](https://www.stnewhorizons.org/ai/deposits/d_asteroid_anomaly.md) - `d_asteroid_anomaly` - deposit_cat_rare, colonizable
+- [Crystalline Quills](https://www.stnewhorizons.org/ai/deposits/d_celestial_storm_1_mines.md) - `d_celestial_storm_1_mines` - deposit_cat_rare, colonizable
+- [Dark Matter Monolith](https://www.stnewhorizons.org/ai/deposits/d_dark_matter_monolith.md) - `d_dark_matter_monolith` - deposit_cat_rare, colonizable
+- [Deactivated Tarakis Monument](https://www.stnewhorizons.org/ai/deposits/d_tarakis_monument_deactivated.md) - `d_tarakis_monument_deactivated` - deposit_cat_rare, colonizable, produces +2 Society Research +1 Unity
+- [Degraded Ozone Layer](https://www.stnewhorizons.org/ai/deposits/d_solar_storm_1_energy.md) - `d_solar_storm_1_energy` - deposit_cat_rare, colonizable
+- [Dense Ruins](https://www.stnewhorizons.org/ai/deposits/d_relic_dense_ruins.md) - `d_relic_dense_ruins` - deposit_cat_rare, colonizable
+- [Destroyed Tarakis Monument](https://www.stnewhorizons.org/ai/deposits/d_tarakis_monument_destroyed.md) - `d_tarakis_monument_destroyed` - deposit_cat_rare, colonizable
+- [Dilithium Caverns](https://www.stnewhorizons.org/ai/deposits/d_asteroid_dilithium_caverns.md) - `d_asteroid_dilithium_caverns` - deposit_cat_rare, colonizable
+- [Dilithium Caverns](https://www.stnewhorizons.org/ai/deposits/d_sr_dilithium_surface_deposit.md) - `d_sr_dilithium_surface_deposit` - deposit_cat_rare, colonizable
+- [Electrified Oceans](https://www.stnewhorizons.org/ai/deposits/d_electrified_oceans.md) - `d_electrified_oceans` - deposit_cat_rare, colonizable
+- [Empty Progenitor Nest](https://www.stnewhorizons.org/ai/deposits/d_progenitor_empty.md) - `d_progenitor_empty` - deposit_cat_rare, colonizable
+- [Energy Collection Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_energy.md) - `d_helix_energy` - deposit_cat_rare, colonizable, provides jobs
+- [Entity of the Lake](https://www.stnewhorizons.org/ai/deposits/d_shroud_storm_3_happy.md) - `d_shroud_storm_3_happy` - deposit_cat_rare, colonizable
+- [Faulty Tarakis Monument](https://www.stnewhorizons.org/ai/deposits/d_tarakis_monument_faulty.md) - `d_tarakis_monument_faulty` - deposit_cat_rare, colonizable, produces +4 Society Research +2 Unity
+- [Fields of Zro](https://www.stnewhorizons.org/ai/deposits/d_shroud_storm_2_zro.md) - `d_shroud_storm_2_zro` - deposit_cat_rare, colonizable, produces +2 Zro
+- [Fissionable Deposits](https://www.stnewhorizons.org/ai/deposits/d_asteroid_fissionable.md) - `d_asteroid_fissionable` - deposit_cat_rare, colonizable
+- [Flooded Mounds](https://www.stnewhorizons.org/ai/deposits/d_flooded_mounds.md) - `d_flooded_mounds` - deposit_cat_rare, colonizable
+- [Foreign Holdings](https://www.stnewhorizons.org/ai/deposits/d_landgrab_blocker.md) - `d_landgrab_blocker` - deposit_cat_rare, colonizable
+- [Former Relic World](https://www.stnewhorizons.org/ai/deposits/d_former_relic_world.md) - `d_former_relic_world` - deposit_cat_rare, colonizable
+- [Gemstone Veins](https://www.stnewhorizons.org/ai/deposits/d_asteroid_gemstones.md) - `d_asteroid_gemstones` - deposit_cat_rare, colonizable
+- [Ghostly Canyon](https://www.stnewhorizons.org/ai/deposits/d_ghostly_canyon.md) - `d_ghostly_canyon` - deposit_cat_rare, colonizable, produces +1 Zro
+- [Glowing Desert](https://www.stnewhorizons.org/ai/deposits/d_solar_storm_3_output.md) - `d_solar_storm_3_output` - deposit_cat_rare, colonizable
+- [Gravitational Caves](https://www.stnewhorizons.org/ai/deposits/d_gravity_storm_3_engineering.md) - `d_gravity_storm_3_engineering` - deposit_cat_rare, colonizable
+- [Harvester Fields](https://www.stnewhorizons.org/ai/deposits/d_harvester_fields.md) - `d_harvester_fields` - deposit_cat_rare, colonizable
+- [Heavy Water Pockets](https://www.stnewhorizons.org/ai/deposits/d_asteroid_water_pockets.md) - `d_asteroid_water_pockets` - deposit_cat_rare, colonizable
+- [Helix Expansion](https://www.stnewhorizons.org/ai/deposits/d_helix_expansion.md) - `d_helix_expansion` - deposit_cat_rare, colonizable
+- [Historic Sedimentation](https://www.stnewhorizons.org/ai/deposits/d_celestial_storm_2_society.md) - `d_celestial_storm_2_society` - deposit_cat_rare, colonizable
+- [Hollow Pockets](https://www.stnewhorizons.org/ai/deposits/d_asteroid_pocket.md) - `d_asteroid_pocket` - deposit_cat_rare, colonizable
+- [Hyperfertile Valley](https://www.stnewhorizons.org/ai/deposits/d_hyperfertile_valley.md) - `d_hyperfertile_valley` - deposit_cat_rare, colonizable
+- [Ice Caps](https://www.stnewhorizons.org/ai/deposits/d_sr_water.md) - `d_sr_water` - deposit_cat_rare, colonizable
+- [Ice Field](https://www.stnewhorizons.org/ai/deposits/d_asteroid_ice_field.md) - `d_asteroid_ice_field` - deposit_cat_rare, colonizable
+- [Iconian Gateway](https://www.stnewhorizons.org/ai/deposits/d_iconian_gateway_deposit.md) - `d_iconian_gateway_deposit` - deposit_cat_rare, colonizable
+- [Iconian Ruins](https://www.stnewhorizons.org/ai/deposits/d_iconian_ruins_deposit.md) - `d_iconian_ruins_deposit` - deposit_cat_rare, colonizable
+- [Impact Crater](https://www.stnewhorizons.org/ai/deposits/d_impact_crater.md) - `d_impact_crater` - deposit_cat_rare, colonizable
+- [Impure Trellium Deposits](https://www.stnewhorizons.org/ai/deposits/d_trellium_deposit.md) - `d_trellium_deposit` - deposit_cat_rare, colonizable
+- [Industrial Sector](https://www.stnewhorizons.org/ai/deposits/d_industrial_sector.md) - `d_industrial_sector` - deposit_cat_rare, colonizable
+- [Industrial Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_industry.md) - `d_helix_industry` - deposit_cat_rare, colonizable, provides jobs
+- [Irradiated Ruins](https://www.stnewhorizons.org/ai/deposits/d_irradiated_ruins.md) - `d_irradiated_ruins` - deposit_cat_rare, colonizable
+- [Irradiated Valley](https://www.stnewhorizons.org/ai/deposits/d_irradiated_valley.md) - `d_irradiated_valley` - deposit_cat_rare, colonizable
+- [Isolated Valley](https://www.stnewhorizons.org/ai/deposits/d_alien_pets_deposit.md) - `d_alien_pets_deposit` - deposit_cat_rare, colonizable
+- [Jevonite Caverns](https://www.stnewhorizons.org/ai/deposits/d_jevonite_deposit.md) - `d_jevonite_deposit` - deposit_cat_rare, colonizable
+- [Kemocite Deposits](https://www.stnewhorizons.org/ai/deposits/d_kemocite_caverns.md) - `d_kemocite_caverns` - deposit_cat_rare, colonizable
+- [Lightning Struck Ruins](https://www.stnewhorizons.org/ai/deposits/d_electric_storm_1_engineering.md) - `d_electric_storm_1_engineering` - deposit_cat_rare, colonizable
+- [Loop-Plowed Farm](https://www.stnewhorizons.org/ai/deposits/d_worm_farm.md) - `d_worm_farm` - deposit_cat_rare, colonizable
+- [Magnetized Ore](https://www.stnewhorizons.org/ai/deposits/d_magnetic_storm_1_minerals.md) - `d_magnetic_storm_1_minerals` - deposit_cat_rare, colonizable
+- [Medicinal Herbs](https://www.stnewhorizons.org/ai/deposits/d_medicinial_herbs.md) - `d_medicinial_herbs` - deposit_cat_rare, colonizable
+- [Metal Boneyards](https://www.stnewhorizons.org/ai/deposits/d_metal_boneyard.md) - `d_metal_boneyard` - deposit_cat_rare, colonizable, produces +1 Alloys +1 Minerals
+- [Metallic Deposits](https://www.stnewhorizons.org/ai/deposits/d_asteroid_metallic.md) - `d_asteroid_metallic` - deposit_cat_rare, colonizable
+- [Migrating Forest Reserve](https://www.stnewhorizons.org/ai/deposits/d_migrating_forest_reserve.md) - `d_migrating_forest_reserve` - deposit_cat_rare, colonizable
+- [Migrating Forests](https://www.stnewhorizons.org/ai/deposits/d_migrating_forests.md) - `d_migrating_forests` - deposit_cat_rare, colonizable
+- [Mining Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_mining.md) - `d_helix_mining` - deposit_cat_rare, colonizable
+- [Mountains in the Sky](https://www.stnewhorizons.org/ai/deposits/d_sky_mountain.md) - `d_sky_mountain` - deposit_cat_rare, colonizable
+- [Mugato World](https://www.stnewhorizons.org/ai/deposits/d_mugato_world.md) - `d_mugato_world` - deposit_cat_rare, colonizable, produces +10 Supplies +10 Society Research
+- [Mutant Landfill](https://www.stnewhorizons.org/ai/deposits/d_mutant_landfill.md) - `d_mutant_landfill` - deposit_cat_rare, colonizable
+- [Nanite Cache](https://www.stnewhorizons.org/ai/deposits/d_nanite_cache.md) - `d_nanite_cache` - deposit_cat_rare, colonizable, produces +25 Supplies
+- [Natural Attraction](https://www.stnewhorizons.org/ai/deposits/d_resort_deposit.md) - `d_resort_deposit` - deposit_cat_rare, colonizable
+- [Numa's Breath](https://www.stnewhorizons.org/ai/deposits/d_numas_breath.md) - `d_numas_breath` - deposit_cat_rare, colonizable
+- [Odd Factory](https://www.stnewhorizons.org/ai/deposits/d_odd_factory.md) - `d_odd_factory` - deposit_cat_rare, colonizable, provides jobs
+- [Organic Landfills](https://www.stnewhorizons.org/ai/deposits/d_organic_landfill.md) - `d_organic_landfill` - deposit_cat_rare, colonizable
+- [Pergium Deposits](https://www.stnewhorizons.org/ai/deposits/d_pergium_deposit.md) - `d_pergium_deposit` - deposit_cat_rare, colonizable
+- [Planetary Scar](https://www.stnewhorizons.org/ai/deposits/d_electric_storm_2_unity.md) - `d_electric_storm_2_unity` - deposit_cat_rare, colonizable
+- [Portal Research Area](https://www.stnewhorizons.org/ai/deposits/d_portal_research_zone.md) - `d_portal_research_zone` - deposit_cat_rare, colonizable
+- [Portal Research Area](https://www.stnewhorizons.org/ai/deposits/d_portal_research_zone_gestalt.md) - `d_portal_research_zone_gestalt` - deposit_cat_rare, colonizable
+- [Processing Pens](https://www.stnewhorizons.org/ai/deposits/d_processing_pens.md) - `d_processing_pens` - deposit_cat_rare, colonizable, produces +14 Food
+- [Progenitor Nest](https://www.stnewhorizons.org/ai/deposits/d_progenitor.md) - `d_progenitor` - deposit_cat_rare, colonizable
+- [Providence Valley](https://www.stnewhorizons.org/ai/deposits/d_neural_providence.md) - `d_neural_providence` - deposit_cat_rare, colonizable
+- [Pulverized Monuments](https://www.stnewhorizons.org/ai/deposits/d_gravity_storm_2_unity.md) - `d_gravity_storm_2_unity` - deposit_cat_rare, colonizable
+- [Radiated Highlands](https://www.stnewhorizons.org/ai/deposits/d_solar_storm_2_districts.md) - `d_solar_storm_2_districts` - deposit_cat_rare, colonizable
+- [Reclaimed Level](https://www.stnewhorizons.org/ai/deposits/d_forgotten_level.md) - `d_forgotten_level` - deposit_cat_rare, colonizable
+- [Regolith Fields](https://www.stnewhorizons.org/ai/deposits/d_asteroid_regolith.md) - `d_asteroid_regolith` - deposit_cat_rare, colonizable
+- [Remote Holdings](https://www.stnewhorizons.org/ai/deposits/d_landgrab_foreign_holdings.md) - `d_landgrab_foreign_holdings` - deposit_cat_rare, colonizable
+- [Renewed Cryo Pods](https://www.stnewhorizons.org/ai/deposits/d_deep_sleep_cryo_pods_renewed.md) - `d_deep_sleep_cryo_pods_renewed` - deposit_cat_rare, colonizable
+- [Research Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_research.md) - `d_helix_research` - deposit_cat_rare, colonizable, provides jobs
+- [Savage Wildlands](https://www.stnewhorizons.org/ai/deposits/d_savage_wildlands.md) - `d_savage_wildlands` - deposit_cat_rare, colonizable
+- [Shroud Parasites](https://www.stnewhorizons.org/ai/deposits/d_shroud_storm_1_society.md) - `d_shroud_storm_1_society` - deposit_cat_rare, colonizable
+- [Silent Armada](https://www.stnewhorizons.org/ai/deposits/d_electric_storm_3_physics.md) - `d_electric_storm_3_physics` - deposit_cat_rare, colonizable
+- [Skybound Plateaus](https://www.stnewhorizons.org/ai/deposits/d_magnetic_storm_3_mix.md) - `d_magnetic_storm_3_mix` - deposit_cat_rare, colonizable
+- [Sodium Sediment](https://www.stnewhorizons.org/ai/deposits/d_sodium_deposit.md) - `d_sodium_deposit` - deposit_cat_rare, colonizable
+- [Spatial Anomaly](https://www.stnewhorizons.org/ai/deposits/d_lab_physics.md) - `d_lab_physics` - deposit_cat_rare, colonizable
+- [Spiral-Hewn Mine](https://www.stnewhorizons.org/ai/deposits/d_worm_mine.md) - `d_worm_mine` - deposit_cat_rare, colonizable
+- [Stardust Dunes](https://www.stnewhorizons.org/ai/deposits/d_celestial_storm_3_crystal.md) - `d_celestial_storm_3_crystal` - deposit_cat_rare, colonizable
+- [Storm-Forged Foundry](https://www.stnewhorizons.org/ai/deposits/d_magnetic_storm_2_alloys.md) - `d_magnetic_storm_2_alloys` - deposit_cat_rare, colonizable
+- [Storm-ruined Suburbs](https://www.stnewhorizons.org/ai/deposits/d_particle_storm_1_society.md) - `d_particle_storm_1_society` - deposit_cat_rare, colonizable
+- [Strategic Location](https://www.stnewhorizons.org/ai/deposits/d_strategic_location_deposit.md) - `d_strategic_location_deposit` - deposit_cat_rare, colonizable
+- [Subterranean Contact Zone](https://www.stnewhorizons.org/ai/deposits/d_underground_contact_zone.md) - `d_underground_contact_zone` - deposit_cat_rare, colonizable
+- [Subterranean Farming Caverns](https://www.stnewhorizons.org/ai/deposits/d_underground_farm.md) - `d_underground_farm` - deposit_cat_rare, colonizable
+- [Subterranean Generator Areas](https://www.stnewhorizons.org/ai/deposits/d_underground_generator.md) - `d_underground_generator` - deposit_cat_rare, colonizable
+- [Subterranean Mining Sites](https://www.stnewhorizons.org/ai/deposits/d_underground_mine.md) - `d_underground_mine` - deposit_cat_rare, colonizable, produces +3 Minerals
+- [Tarakis Monument](https://www.stnewhorizons.org/ai/deposits/d_tarakis_monument.md) - `d_tarakis_monument` - deposit_cat_rare, colonizable, produces +4 Society Research +2 Unity
+- [Teeming Farming Caverns](https://www.stnewhorizons.org/ai/deposits/d_underground_farm_blocked.md) - `d_underground_farm_blocked` - deposit_cat_rare, colonizable
+- [Teeming Generator Areas](https://www.stnewhorizons.org/ai/deposits/d_underground_generator_blocked.md) - `d_underground_generator_blocked` - deposit_cat_rare, colonizable
+- [Teeming Mining Sites](https://www.stnewhorizons.org/ai/deposits/d_underground_mine_blocked.md) - `d_underground_mine_blocked` - deposit_cat_rare, colonizable, produces +1 Minerals
+- [The Big One](https://www.stnewhorizons.org/ai/deposits/d_particle_storm_2_unity.md) - `d_particle_storm_2_unity` - deposit_cat_rare, colonizable
+- [Thermal Vent](https://www.stnewhorizons.org/ai/deposits/d_geothermal_vent.md) - `d_geothermal_vent` - deposit_cat_rare, colonizable
+- [Time Crystals Cluster](https://www.stnewhorizons.org/ai/deposits/d_time_crystals_deposit.md) - `d_time_crystals_deposit` - deposit_cat_rare, colonizable
+- [Toy Factory Complex](https://www.stnewhorizons.org/ai/deposits/d_toy_factory_complex.md) - `d_toy_factory_complex` - deposit_cat_rare, colonizable
+- [Trade Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_trade.md) - `d_helix_trade` - deposit_cat_rare, colonizable
+- [Tribble Haven](https://www.stnewhorizons.org/ai/deposits/d_tribbles_deposit.md) - `d_tribbles_deposit` - deposit_cat_rare, colonizable
+- [Trophy Hall](https://www.stnewhorizons.org/ai/deposits/d_trophy_hall.md) - `d_trophy_hall` - deposit_cat_rare, colonizable
+- [Underground Vault](https://www.stnewhorizons.org/ai/deposits/d_underground_vault.md) - `d_underground_vault` - deposit_cat_rare, colonizable
+- [Underground Vault](https://www.stnewhorizons.org/ai/deposits/d_underground_vault_2.md) - `d_underground_vault_2` - deposit_cat_rare, colonizable
+- [Unstable Planes](https://www.stnewhorizons.org/ai/deposits/d_particle_storm_3_motes.md) - `d_particle_storm_3_motes` - deposit_cat_rare, colonizable
+- [Valley of Zanaam](https://www.stnewhorizons.org/ai/deposits/d_valley_of_zanaam.md) - `d_valley_of_zanaam` - deposit_cat_rare, colonizable
+- [Verdant Wildlife](https://www.stnewhorizons.org/ai/deposits/d_lab_society.md) - `d_lab_society` - deposit_cat_rare, colonizable
+- [Volatile Deposits](https://www.stnewhorizons.org/ai/deposits/d_asteroid_volatile.md) - `d_asteroid_volatile` - deposit_cat_rare, colonizable
+- [Wetware Computer](https://www.stnewhorizons.org/ai/deposits/d_wetware_computer.md) - `d_wetware_computer` - deposit_cat_rare, colonizable
+- [Zone A](https://www.stnewhorizons.org/ai/deposits/d_the_zone.md) - `d_the_zone` - deposit_cat_rare, colonizable, produces +3 Unity

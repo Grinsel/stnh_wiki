@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_dauntless`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_dauntless](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_dauntless)
 
 ## Properties
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Quantum slipstream Explorer](../ships/fed_explorer_dauntless.md) (`fed_explorer_dauntless`)
+- [Quantum slipstream Explorer](https://www.stnewhorizons.org/ai/ships/fed_explorer_dauntless.md) (`fed_explorer_dauntless`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

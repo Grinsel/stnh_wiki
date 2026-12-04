@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_military_academy_hirogen_2`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_hirogen_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_hirogen_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Military Facility Simple firing ranges and combat courses are part of the hunter
 
 All of these technologies must be researched before the building becomes available:
 
-- [Global Defense Initiative](../tech/tech_society_global_394.md) (`tech_society_global_394`)
+- [Global Defense Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_global_394.md) (`tech_society_global_394`)
 
 ## Upgrades To
 
-- [Hunter Training Complex](building_military_academy_hirogen_3.md) (`building_military_academy_hirogen_3`)
+- [Hunter Training Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_3.md) (`building_military_academy_hirogen_3`)
 
 ## Upgraded from
 
-- [Hunter Training Centre](building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`)
+- [Hunter Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Hunter Training Centre](building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`)
-2. [Hunter Training Academy](building_military_academy_hirogen_2.md) (`building_military_academy_hirogen_2`) (this building)
-3. [Hunter Training Complex](building_military_academy_hirogen_3.md) (`building_military_academy_hirogen_3`)
-4. [Holographic Training Centre](building_military_academy_hirogen_4.md) (`building_military_academy_hirogen_4`)
+1. [Hunter Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`)
+2. [Hunter Training Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_2.md) (`building_military_academy_hirogen_2`) (this building)
+3. [Hunter Training Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_3.md) (`building_military_academy_hirogen_3`)
+4. [Holographic Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_4.md) (`building_military_academy_hirogen_4`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Commodore](../jobs/commodore.md) (`commodore`): +200 (planet modifier)
+- [Commodore](https://www.stnewhorizons.org/ai/jobs/commodore.md) (`commodore`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

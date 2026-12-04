@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.101`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.101](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.101)
 
 ## Properties
@@ -55,20 +55,20 @@ Button text key: `OK`
 
 Events that fire this event:
 
-- [Galactic Market: Established in \[market_founder_planet.GetStarName\]](action.104.md) (`action.104`) - via its own effects (not a specific option)
+- [Galactic Market: Established in \[market_founder_planet.GetStarName\]](https://www.stnewhorizons.org/ai/events/action.104.md) (`action.104`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Birth of the Galactic Market](action.96.md) (`action.96`); this event is at depth 4.
+Part of a chain of 6 events linked by triggering. Chain start: [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.96.md) (`action.96`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Birth of the Galactic Market](action.96.md) (`action.96`)
-- depth 1: [Birth of the Galactic Market](action.97.md) (`action.97`)
-- depth 1: [`action.98`](action.98.md)
-- depth 2: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](action.99.md) (`action.99`)
-- depth 3: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](action.104.md) (`action.104`)
-- depth 4: [Galactic Market: Established](action.101.md) (`action.101`) <- **this event**
+- depth 0: [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.96.md) (`action.96`)
+- depth 1: [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.97.md) (`action.97`)
+- depth 1: [`action.98`](https://www.stnewhorizons.org/ai/events/action.98.md)
+- depth 2: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](https://www.stnewhorizons.org/ai/events/action.99.md) (`action.99`)
+- depth 3: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](https://www.stnewhorizons.org/ai/events/action.104.md) (`action.104`)
+- depth 4: [Galactic Market: Established](https://www.stnewhorizons.org/ai/events/action.101.md) (`action.101`) <- **this event**
 
 ## Flags set by this event
 
@@ -76,4 +76,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

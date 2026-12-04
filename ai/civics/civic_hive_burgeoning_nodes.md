@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_hive_burgeoning_nodes`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_burgeoning_nodes](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_burgeoning_nodes)
 
 ## Properties
@@ -34,8 +34,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
+- [Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

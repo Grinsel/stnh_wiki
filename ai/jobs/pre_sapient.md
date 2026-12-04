@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `pre_sapient`
-- **Listed in:** [Jobs > pre_sapients](index.md)
+- **Listed in:** [Jobs > pre_sapients](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=pre_sapient](https://www.stnewhorizons.org/economy.html?tab=jobs&select=pre_sapient)
 
 ## Info
@@ -40,4 +40,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_emitter_3`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_emitter_3](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_emitter_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Immersion Shielding](../tech/tech_physics_immersion_104.md) (`tech_physics_immersion_104`)
+- [Immersion Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_immersion_104.md) (`tech_physics_immersion_104`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Nano-Shield Capacitor Emitter](utility_aux_emitter_4.md) (`utility_aux_emitter_4`)
-- **Upgraded from:** [Shield Emitter II](utility_aux_emitter_2.md) (`utility_aux_emitter_2`)
+- **Upgrades to:** [Nano-Shield Capacitor Emitter](https://www.stnewhorizons.org/ai/components/utility_aux_emitter_4.md) (`utility_aux_emitter_4`)
+- **Upgraded from:** [Shield Emitter II](https://www.stnewhorizons.org/ai/components/utility_aux_emitter_2.md) (`utility_aux_emitter_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

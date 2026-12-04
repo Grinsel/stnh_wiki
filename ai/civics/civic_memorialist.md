@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_memorialist`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_memorialist](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_memorialist)
 
 ## Properties
@@ -41,14 +41,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (3)
 
-- [Entropy Drinkers](civic_entropy_drinkers.md) (`civic_entropy_drinkers`) - in: requirements
-- [Relentless Industrialists](civic_relentless_industrialists.md) (`civic_relentless_industrialists`) - in: requirements
-- [Shareholder Values](civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
+- [Entropy Drinkers](https://www.stnewhorizons.org/ai/civics/civic_entropy_drinkers.md) (`civic_entropy_drinkers`) - in: requirements
+- [Relentless Industrialists](https://www.stnewhorizons.org/ai/civics/civic_relentless_industrialists.md) (`civic_relentless_industrialists`) - in: requirements
+- [Shareholder Values](https://www.stnewhorizons.org/ai/civics/civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
 
 ### Councilors (1)
 
-- [High Curator](../councilors/councilor_memorialist.md) (`councilor_memorialist`) - in: civic
+- [High Curator](https://www.stnewhorizons.org/ai/councilors/councilor_memorialist.md) (`councilor_memorialist`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1011`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1011](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1011)
 
 ## Properties
@@ -104,7 +104,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1011](STH_technology.1011.md) after 180 days
+  - Trigger event [STH_technology.1011](https://www.stnewhorizons.org/ai/events/STH_technology.1011.md) after 180 days
 
 ### AI weight
 
@@ -114,30 +114,30 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Materials Technology Breakthrough](STH_technology.1011.md) (`STH_technology.1011`)
+- [Materials Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1011.md) (`STH_technology.1011`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_technology.10`](STH_technology.10.md) - via its own effects (not a specific option)
-- [Materials Technology Breakthrough](STH_technology.1011.md) (`STH_technology.1011`) - via option 6 "Ask again in six months."
+- [`STH_technology.10`](https://www.stnewhorizons.org/ai/events/STH_technology.10.md) - via its own effects (not a specific option)
+- [Materials Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1011.md) (`STH_technology.1011`) - via option 6 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Materials Technology Breakthrough](STH_technology.1011.md) (`STH_technology.1011`) - from option 6
+- [Materials Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1011.md) (`STH_technology.1011`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_technology.10`](STH_technology.10.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_technology.10`](https://www.stnewhorizons.org/ai/events/STH_technology.10.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.10`](STH_technology.10.md)
-- depth 1: [Materials Technology Breakthrough](STH_technology.1011.md) (`STH_technology.1011`) <- **this event**
+- depth 0: [`STH_technology.10`](https://www.stnewhorizons.org/ai/events/STH_technology.10.md)
+- depth 1: [Materials Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1011.md) (`STH_technology.1011`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

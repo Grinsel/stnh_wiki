@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_council.4`
-- **Listed in:** [Events > STH_federation_council](groups/sth-federation-council.md)
+- **Listed in:** [Events > STH_federation_council](https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.4](https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.4)
 
 ## Properties
@@ -64,24 +64,24 @@ Button text key: `STH_federation_council.4.a`
 
 Events that fire this event:
 
-- [United Federation of Planets Council Session](STH_federation_council.1.md) (`STH_federation_council.1`) - via option 1 "We wage this war to defend the ideals of the Federation.", option 2 "Give a passionate speach in favour of unity."
-- [Federation War Council Emergency Session](STH_federation_council.3.md) (`STH_federation_council.3`) - via option 1 "We will arrange a council session."
+- [United Federation of Planets Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.1.md) (`STH_federation_council.1`) - via option 1 "We wage this war to defend the ideals of the Federation.", option 2 "Give a passionate speach in favour of unity."
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.3.md) (`STH_federation_council.3`) - via option 1 "We will arrange a council session."
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [United Federation of Planets Council Session](STH_federation_council.1.md) (`STH_federation_council.1`); this event is at depth 1.
+Part of a chain of 8 events linked by triggering. Chain start: [United Federation of Planets Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.1.md) (`STH_federation_council.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [United Federation of Planets Council Session](STH_federation_council.1.md) (`STH_federation_council.1`)
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.4.md) (`STH_federation_council.4`) <- **this event**
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.5.md) (`STH_federation_council.5`)
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.8.md) (`STH_federation_council.8`)
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.9.md) (`STH_federation_council.9`)
-- depth 2: [Federation War Council Emergency Session](STH_federation_council.6.md) (`STH_federation_council.6`)
-- depth 2: [Federation War Council Emergency Session](STH_federation_council.3.md) (`STH_federation_council.3`)
-- depth 3: [`STH_federation_council.2`](STH_federation_council.2.md)
+- depth 0: [United Federation of Planets Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.1.md) (`STH_federation_council.1`)
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.4.md) (`STH_federation_council.4`) <- **this event**
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.5.md) (`STH_federation_council.5`)
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) (`STH_federation_council.8`)
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.9.md) (`STH_federation_council.9`)
+- depth 2: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.6.md) (`STH_federation_council.6`)
+- depth 2: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.3.md) (`STH_federation_council.3`)
+- depth 3: [`STH_federation_council.2`](https://www.stnewhorizons.org/ai/events/STH_federation_council.2.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

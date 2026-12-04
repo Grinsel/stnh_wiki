@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_a_matter_of_time.10`
-- **Listed in:** [Events > STH_a_matter_of_time](groups/sth-a-matter-of-time.md)
+- **Listed in:** [Events > STH_a_matter_of_time](https://www.stnewhorizons.org/ai/events/groups/sth-a-matter-of-time.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_a_matter_of_time&selectedEvent=STH_a_matter_of_time.10](https://www.stnewhorizons.org/events.html?namespace=STH_a_matter_of_time&selectedEvent=STH_a_matter_of_time.10)
 
 ## Properties
@@ -69,17 +69,17 @@ Button text key: `STH_a_matter_of_time.10.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_a_matter_of_time.20](STH_a_matter_of_time.20.md)
+      - Trigger event [STH_a_matter_of_time.20](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.20.md)
     - **10:**
-      - Trigger event [STH_a_matter_of_time.25](STH_a_matter_of_time.25.md)
+      - Trigger event [STH_a_matter_of_time.25](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.25.md)
     - **10:**
-      - Trigger event [STH_a_matter_of_time.30](STH_a_matter_of_time.30.md)
+      - Trigger event [STH_a_matter_of_time.30](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.30.md)
 
 ### Triggers events
 
-- [A Matter of Time](STH_a_matter_of_time.20.md) (`STH_a_matter_of_time.20`)
-- [A Matter of Time](STH_a_matter_of_time.25.md) (`STH_a_matter_of_time.25`)
-- [A Matter of Time](STH_a_matter_of_time.30.md) (`STH_a_matter_of_time.30`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.20.md) (`STH_a_matter_of_time.20`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.25.md) (`STH_a_matter_of_time.25`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.30.md) (`STH_a_matter_of_time.30`)
 
 ## Option 2 of 3: Refuse to be studied.
 
@@ -90,14 +90,14 @@ Button text key: `STH_a_matter_of_time.10.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_a_matter_of_time.40](STH_a_matter_of_time.40.md)
+      - Trigger event [STH_a_matter_of_time.40](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.40.md)
     - **10:**
-      - Trigger event [STH_a_matter_of_time.41](STH_a_matter_of_time.41.md)
+      - Trigger event [STH_a_matter_of_time.41](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.41.md)
 
 ### Triggers events
 
-- [A Matter of Time](STH_a_matter_of_time.40.md) (`STH_a_matter_of_time.40`)
-- [A Matter of Time](STH_a_matter_of_time.41.md) (`STH_a_matter_of_time.41`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.40.md) (`STH_a_matter_of_time.40`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.41.md) (`STH_a_matter_of_time.41`)
 
 ## Option 3 of 3: Seize the time traveller.
 
@@ -115,45 +115,45 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_a_matter_of_time.50](STH_a_matter_of_time.50.md)
+      - Trigger event [STH_a_matter_of_time.50](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.50.md)
     - **10:**
-      - Trigger event [STH_a_matter_of_time.51](STH_a_matter_of_time.51.md)
+      - Trigger event [STH_a_matter_of_time.51](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.51.md)
     - **10:**
-      - Trigger event [STH_a_matter_of_time.52](STH_a_matter_of_time.52.md)
+      - Trigger event [STH_a_matter_of_time.52](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.52.md)
 
 ### Triggers events
 
-- [A Matter of Time](STH_a_matter_of_time.50.md) (`STH_a_matter_of_time.50`)
-- [A Matter of Time](STH_a_matter_of_time.51.md) (`STH_a_matter_of_time.51`)
-- [A Matter of Time](STH_a_matter_of_time.52.md) (`STH_a_matter_of_time.52`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.50.md) (`STH_a_matter_of_time.50`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.51.md) (`STH_a_matter_of_time.51`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.52.md) (`STH_a_matter_of_time.52`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`) - via option 1 "Open hailing frequencies."
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`) - via option 1 "Open hailing frequencies."
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [A Matter of Time](STH_a_matter_of_time.20.md) (`STH_a_matter_of_time.20`) - from option 1
-- [A Matter of Time](STH_a_matter_of_time.25.md) (`STH_a_matter_of_time.25`) - from option 1
-- [A Matter of Time](STH_a_matter_of_time.30.md) (`STH_a_matter_of_time.30`) - from option 1
-- [A Matter of Time](STH_a_matter_of_time.40.md) (`STH_a_matter_of_time.40`) - from option 2
-- [A Matter of Time](STH_a_matter_of_time.41.md) (`STH_a_matter_of_time.41`) - from option 2
-- [A Matter of Time](STH_a_matter_of_time.50.md) (`STH_a_matter_of_time.50`) - from option 3
-- [A Matter of Time](STH_a_matter_of_time.51.md) (`STH_a_matter_of_time.51`) - from option 3
-- [A Matter of Time](STH_a_matter_of_time.52.md) (`STH_a_matter_of_time.52`) - from option 3
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.20.md) (`STH_a_matter_of_time.20`) - from option 1
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.25.md) (`STH_a_matter_of_time.25`) - from option 1
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.30.md) (`STH_a_matter_of_time.30`) - from option 1
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.40.md) (`STH_a_matter_of_time.40`) - from option 2
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.41.md) (`STH_a_matter_of_time.41`) - from option 2
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.50.md) (`STH_a_matter_of_time.50`) - from option 3
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.51.md) (`STH_a_matter_of_time.51`) - from option 3
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.52.md) (`STH_a_matter_of_time.52`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`); this event is at depth 1.
+Part of a chain of 19 events linked by triggering. Chain start: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`)
-- depth 1: [A Matter of Time](STH_a_matter_of_time.10.md) (`STH_a_matter_of_time.10`) <- **this event**
+- depth 0: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`)
+- depth 1: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.10.md) (`STH_a_matter_of_time.10`) <- **this event**
 
 ## Flags set by this event
 
@@ -161,4 +161,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

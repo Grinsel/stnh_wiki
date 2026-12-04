@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_subterfuge_operational_security`
-- **Listed in:** [Traditions > Subterfuge Traditions](index.md)
+- **Listed in:** [Traditions > Subterfuge Traditions](https://www.stnewhorizons.org/ai/traditions/groups/subterfuge-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_subterfuge_operational_security](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_subterfuge_operational_security)
 
 ## Properties
@@ -36,18 +36,18 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Double Agents](tr_subterfuge_double_agents.md) (`tr_subterfuge_double_agents`)
-- [Shadow Recruits](tr_subterfuge_shadow_recruits.md) (`tr_subterfuge_shadow_recruits`)
+- [Double Agents](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_double_agents.md) (`tr_subterfuge_double_agents`)
+- [Shadow Recruits](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_shadow_recruits.md) (`tr_subterfuge_shadow_recruits`)
 
 The whole tree:
 
-- Adoption bonus: [Subterfuge Traditions](tr_subterfuge_adopt.md) (`tr_subterfuge_adopt`)
-- Level 1: [Information Security](tr_subterfuge_information_security.md) (`tr_subterfuge_information_security`)
-- Level 1: [Operational Security](tr_subterfuge_operational_security.md) (`tr_subterfuge_operational_security`)
-- Level 2: [Non-Disclosure Agreement](tr_subterfuge_nda.md) (`tr_subterfuge_nda`) - after Information Security
-- Level 2: [Double Agents](tr_subterfuge_double_agents.md) (`tr_subterfuge_double_agents`) - after Information Security, Operational Security
-- Level 2: [Shadow Recruits](tr_subterfuge_shadow_recruits.md) (`tr_subterfuge_shadow_recruits`) - after Operational Security
-- Completion bonus: [Subterfuge Traditions Finished](tr_subterfuge_finish.md) (`tr_subterfuge_finish`)
+- Adoption bonus: [Subterfuge Traditions](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_adopt.md) (`tr_subterfuge_adopt`)
+- Level 1: [Information Security](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_information_security.md) (`tr_subterfuge_information_security`)
+- Level 1: [Operational Security](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_operational_security.md) (`tr_subterfuge_operational_security`)
+- Level 2: [Non-Disclosure Agreement](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_nda.md) (`tr_subterfuge_nda`) - after Information Security
+- Level 2: [Double Agents](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_double_agents.md) (`tr_subterfuge_double_agents`) - after Information Security, Operational Security
+- Level 2: [Shadow Recruits](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_shadow_recruits.md) (`tr_subterfuge_shadow_recruits`) - after Operational Security
+- Completion bonus: [Subterfuge Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_finish.md) (`tr_subterfuge_finish`)
 
 ## AI weight
 
@@ -61,9 +61,9 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (2)
 
-- [Double Agents](tr_subterfuge_double_agents.md) (`tr_subterfuge_double_agents`) - in: requirements
-- [Shadow Recruits](tr_subterfuge_shadow_recruits.md) (`tr_subterfuge_shadow_recruits`) - in: requirements
+- [Double Agents](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_double_agents.md) (`tr_subterfuge_double_agents`) - in: requirements
+- [Shadow Recruits](https://www.stnewhorizons.org/ai/traditions/tr_subterfuge_shadow_recruits.md) (`tr_subterfuge_shadow_recruits`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

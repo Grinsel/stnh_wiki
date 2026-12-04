@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_minor_anomaly.305`
-- **Listed in:** [Events > STH_minor_anomaly](groups/sth-minor-anomaly.md)
+- **Listed in:** [Events > STH_minor_anomaly](https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.305](https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.305)
 
 ## Properties
@@ -48,4 +48,4 @@ Button text key: `STH_minor_anomaly.305.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

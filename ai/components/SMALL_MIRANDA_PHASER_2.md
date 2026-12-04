@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_MIRANDA_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MIRANDA_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MIRANDA_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Burst Phaser Type-3: 1060 Megawatts
 
 Technologies required to use this component:
 
-- [Burst Phaser Mk. II](../tech/tech_physics_01670.md) (`tech_physics_01670`)
+- [Burst Phaser Mk. II](https://www.stnewhorizons.org/ai/tech/tech_physics_01670.md) (`tech_physics_01670`)
 
 ## Resources
 
@@ -50,10 +50,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Burst Phaser Type-4](SMALL_MIRANDA_PHASER_3.md) (`SMALL_MIRANDA_PHASER_3`)
-- **Upgraded from:** [Light Burst Phaser Type-2](SMALL_MIRANDA_PHASER_1.md) (`SMALL_MIRANDA_PHASER_1`)
-- **Upgrade path from here:** Light Burst Phaser Type-3 -> [Light Burst Phaser Type-4](SMALL_MIRANDA_PHASER_3.md) (`SMALL_MIRANDA_PHASER_3`) -> [Light Compression Wave Assault Phaser](SMALL_ASSAULT_PHASER_3.md) (`SMALL_ASSAULT_PHASER_3`)
+- **Upgrades to:** [Light Burst Phaser Type-4](https://www.stnewhorizons.org/ai/components/SMALL_MIRANDA_PHASER_3.md) (`SMALL_MIRANDA_PHASER_3`)
+- **Upgraded from:** [Light Burst Phaser Type-2](https://www.stnewhorizons.org/ai/components/SMALL_MIRANDA_PHASER_1.md) (`SMALL_MIRANDA_PHASER_1`)
+- **Upgrade path from here:** Light Burst Phaser Type-3 -> [Light Burst Phaser Type-4](https://www.stnewhorizons.org/ai/components/SMALL_MIRANDA_PHASER_3.md) (`SMALL_MIRANDA_PHASER_3`) -> [Light Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/SMALL_ASSAULT_PHASER_3.md) (`SMALL_ASSAULT_PHASER_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

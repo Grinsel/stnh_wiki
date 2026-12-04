@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_capacity_472`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_capacity_472](https://www.stnewhorizons.org/tech.html?focus=tech_society_capacity_472)
 
 ## Properties
@@ -26,13 +26,13 @@ We leave nothing to chance, no matter the cost. Through exacting curation of DNA
 
 All of these must be researched first:
 
-- [Selected Lineage](tech_society_selected_470.md) (`tech_society_selected_470`)
+- [Selected Lineage](https://www.stnewhorizons.org/ai/tech/tech_society_selected_470.md) (`tech_society_selected_470`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Perfect Soldier](tech_society_the_476.md) (`tech_society_the_476`)
+- [The Perfect Soldier](https://www.stnewhorizons.org/ai/tech/tech_society_the_476.md) (`tech_society_the_476`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

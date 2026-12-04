@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01081`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01081](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01081)
 
 ## Properties
@@ -26,13 +26,13 @@ Improvements to our targeting and control algorithms can lead to more rapid and 
 
 All of these must be researched first:
 
-- [Research Drone Academic Optimization](tech_physics_11103.md) (`tech_physics_11103`)
+- [Research Drone Academic Optimization](https://www.stnewhorizons.org/ai/tech/tech_physics_11103.md) (`tech_physics_11103`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Local Node Resource Processing Algorithms](tech_physics_11102.md) (`tech_physics_11102`)
+- [Local Node Resource Processing Algorithms](https://www.stnewhorizons.org/ai/tech/tech_physics_11102.md) (`tech_physics_11102`)
 
 ## Effects (2)
 
@@ -40,8 +40,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Central Interlink Node](../components/utility_large_borg_tracking_4.md) (`utility_large_borg_tracking_4`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Central Interlink Node](../components/utility_large_borg_tracking_4.md) (`utility_large_borg_tracking_4`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Central Interlink Node](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_4.md) (`utility_large_borg_tracking_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Central Interlink Node](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_4.md) (`utility_large_borg_tracking_4`))
 
 ## Unlocks
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Central Interlink Node](../components/utility_large_borg_tracking_4.md) (`utility_large_borg_tracking_4`)
+- [Central Interlink Node](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_4.md) (`utility_large_borg_tracking_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

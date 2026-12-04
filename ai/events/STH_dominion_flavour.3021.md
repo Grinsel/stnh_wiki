@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.3021`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.3021](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.3021)
 
 ## Properties
@@ -60,31 +60,31 @@ Button text key: `STH_dominion_flavour.3021.a`
 
 Events that fire this event:
 
-- [Naval Provisions](STH_dominion_flavour.3020.md) (`STH_dominion_flavour.3020`) - via option 1 "Commission a Small Fleet."
+- [Naval Provisions](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3020.md) (`STH_dominion_flavour.3020`) - via option 1 "Commission a Small Fleet."
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 15.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 15.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [`STH_onaction.550`](STH_onaction.550.md)
-- depth 11: [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
-- depth 12: [On the Subject of Solids](STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`)
-- depth 13: [Solid Administration](STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`)
-- depth 14: [Naval Provisions](STH_dominion_flavour.3020.md) (`STH_dominion_flavour.3020`)
-- depth 15: [Requisitioned Fleet Arrives](STH_dominion_flavour.3021.md) (`STH_dominion_flavour.3021`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
+- depth 11: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
+- depth 12: [On the Subject of Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`)
+- depth 13: [Solid Administration](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`)
+- depth 14: [Naval Provisions](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3020.md) (`STH_dominion_flavour.3020`)
+- depth 15: [Requisitioned Fleet Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3021.md) (`STH_dominion_flavour.3021`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

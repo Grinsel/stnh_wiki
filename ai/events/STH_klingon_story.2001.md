@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2001`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2001](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2001)
 
 ## Properties
@@ -33,11 +33,11 @@ Button text key: `STH_klingon_story.2001.a`
 
 - ***Behind the scenes:***
   - **Target "klingon empire":**
-    - Trigger event [STH_klingon_story.2003](STH_klingon_story.2003.md) after 7 days
+    - Trigger event [STH_klingon_story.2003](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.md) after 7 days
 
 ### Triggers events
 
-- [Devastating Attack in Khitomer System](STH_klingon_story.2003.md) (`STH_klingon_story.2003`)
+- [Devastating Attack in Khitomer System](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.md) (`STH_klingon_story.2003`)
 
 ## Option 2 of 2: Leave the Klingons to deal with the situation.
 
@@ -47,39 +47,39 @@ Button text key: `STH_klingon_story.2001.b`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_klingon_story.2003](STH_klingon_story.2003.md) after 7 days
+    - Trigger event [STH_klingon_story.2003](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.md) after 7 days
 
 ### Triggers events
 
-- [Devastating Attack in Khitomer System](STH_klingon_story.2003.md) (`STH_klingon_story.2003`)
+- [Devastating Attack in Khitomer System](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.md) (`STH_klingon_story.2003`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Khitomer System under attack](STH_klingon_story.2000.md) (`STH_klingon_story.2000`) - via option 1 "Request help from the UFP.", option 2 "Request help from the Son'a.", option 3 "Request help from the Gorn.", option 4 "Request help from the Suliban."
+- [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.md) (`STH_klingon_story.2000`) - via option 1 "Request help from the UFP.", option 2 "Request help from the Son'a.", option 3 "Request help from the Gorn.", option 4 "Request help from the Suliban."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Devastating Attack in Khitomer System](STH_klingon_story.2003.md) (`STH_klingon_story.2003`) - from option 1, option 2
+- [Devastating Attack in Khitomer System](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.md) (`STH_klingon_story.2003`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Khitomer System under attack](STH_klingon_story.2000.md) (`STH_klingon_story.2000`); this event is at depth 1.
+Part of a chain of 8 events linked by triggering. Chain start: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.md) (`STH_klingon_story.2000`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer System under attack](STH_klingon_story.2000.md) (`STH_klingon_story.2000`)
-- depth 1: [Khitomer System under attack](STH_klingon_story.2001.md) (`STH_klingon_story.2001`) <- **this event**
-- depth 1: [Khitomer System under attack](STH_klingon_story.2002.md) (`STH_klingon_story.2002`)
-- depth 2: [Devastating Attack in Khitomer System](STH_klingon_story.2003.md) (`STH_klingon_story.2003`)
-- depth 3: [Klingons call for aid](STH_klingon_story.2004.md) (`STH_klingon_story.2004`)
-- depth 3: [Khitomer: Arrived too late](STH_klingon_story.2007.md) (`STH_klingon_story.2007`)
-- depth 4: [Khitomer: Arrived too late](STH_klingon_story.2005.md) (`STH_klingon_story.2005`)
-- depth 5: [Khitomer: Arrived too late](STH_klingon_story.2006.md) (`STH_klingon_story.2006`)
+- depth 0: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.md) (`STH_klingon_story.2000`)
+- depth 1: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.md) (`STH_klingon_story.2001`) <- **this event**
+- depth 1: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2002.md) (`STH_klingon_story.2002`)
+- depth 2: [Devastating Attack in Khitomer System](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.md) (`STH_klingon_story.2003`)
+- depth 3: [Klingons call for aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.md) (`STH_klingon_story.2004`)
+- depth 3: [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.md) (`STH_klingon_story.2007`)
+- depth 4: [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2005.md) (`STH_klingon_story.2005`)
+- depth 5: [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2006.md) (`STH_klingon_story.2006`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

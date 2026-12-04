@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.2`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.2](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.2)
 
 ## Properties
@@ -84,11 +84,11 @@ Button text key: `STH_espionage_mechanic.2.e`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.9](STH_espionage_mechanic.9.md)
+  - Trigger event [STH_espionage_mechanic.9](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md)
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
 
 ## Option 2 of 5: Domestic Suppression.
 
@@ -97,11 +97,11 @@ Button text key: `STH_espionage_mechanic.2.g`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.30](STH_espionage_mechanic.30.md)
+  - Trigger event [STH_espionage_mechanic.30](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.md)
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.30.md) (`STH_espionage_mechanic.30`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.md) (`STH_espionage_mechanic.30`)
 
 ## Option 3 of 5: Tal Shiar Operative Missions.
 
@@ -124,11 +124,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_espionage_mechanic.50](STH_espionage_mechanic.50.md)
+- Trigger event [STH_espionage_mechanic.50](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.md)
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.50.md) (`STH_espionage_mechanic.50`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.md) (`STH_espionage_mechanic.50`)
 
 ## Option 4 of 5: Secret Agency recruitment.
 
@@ -149,11 +149,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_admonition.1002](STH_admonition.1002.md)
+  - Trigger event [STH_admonition.1002](https://www.stnewhorizons.org/ai/events/STH_admonition.1002.md)
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_admonition.1002.md) (`STH_admonition.1002`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_admonition.1002.md) (`STH_admonition.1002`)
 
 ## Option 5 of 5: End committee session.
 
@@ -163,35 +163,35 @@ Button text key: `STH_espionage_mechanic.2.f`
 
 Events that fire this event:
 
-- [Intelligence Oversight Committee](STH_admonition.1002.md) (`STH_admonition.1002`) - via option 3 "Back."
-- [Tal Shiar Recruitment Candidate](STH_admonition.1003.md) (`STH_admonition.1003`) - via option 2 "Back."
-- [Zhat Vash recruitment candidate](STH_admonition.1006.md) (`STH_admonition.1006`) - via option 2 "Back."
-- [Intelligence Oversight Committee](STH_espionage_mechanic.3.md) (`STH_espionage_mechanic.3`) - via option 7 "Back."
-- [Intelligence Oversight Committee](STH_espionage_mechanic.5.md) (`STH_espionage_mechanic.5`) - via option 7 "Back."
-- [Intelligence Oversight Committee](STH_espionage_mechanic.7.md) (`STH_espionage_mechanic.7`) - via option 7 "Back."
-- [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - via option 7 "Back."
-- [Intelligence Oversight Committee](STH_espionage_mechanic.30.md) (`STH_espionage_mechanic.30`) - via option 4 "Back."
-- [Intelligence Oversight Committee](STH_espionage_mechanic.50.md) (`STH_espionage_mechanic.50`) - via option 2 "Back."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_admonition.1002.md) (`STH_admonition.1002`) - via option 3 "Back."
+- [Tal Shiar Recruitment Candidate](https://www.stnewhorizons.org/ai/events/STH_admonition.1003.md) (`STH_admonition.1003`) - via option 2 "Back."
+- [Zhat Vash recruitment candidate](https://www.stnewhorizons.org/ai/events/STH_admonition.1006.md) (`STH_admonition.1006`) - via option 2 "Back."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.3.md) (`STH_espionage_mechanic.3`) - via option 7 "Back."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.md) (`STH_espionage_mechanic.5`) - via option 7 "Back."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.7.md) (`STH_espionage_mechanic.7`) - via option 7 "Back."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - via option 7 "Back."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.md) (`STH_espionage_mechanic.30`) - via option 4 "Back."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.md) (`STH_espionage_mechanic.50`) - via option 2 "Back."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Intelligence Oversight Committee](STH_admonition.1002.md) (`STH_admonition.1002`) - from option 4
-- [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - from option 1
-- [Intelligence Oversight Committee](STH_espionage_mechanic.30.md) (`STH_espionage_mechanic.30`) - from option 2
-- [Intelligence Oversight Committee](STH_espionage_mechanic.50.md) (`STH_espionage_mechanic.50`) - from option 3
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_admonition.1002.md) (`STH_admonition.1002`) - from option 4
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - from option 1
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.30.md) (`STH_espionage_mechanic.30`) - from option 2
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.50.md) (`STH_espionage_mechanic.50`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 3.
+Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
-- depth 2: [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
-- depth 3: [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`) <- **this event**
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
+- depth 2: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- depth 3: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`) <- **this event**
 
 ## Flags set by this event
 
@@ -199,4 +199,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

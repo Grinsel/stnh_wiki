@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.1014`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1014](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1014)
 
 ## Properties
@@ -50,8 +50,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_klingonAugmentProject`
 - **Source file:** `STH_klingon_event_chains.txt`
-- **Other events referring to it (2):** [Incoming Transmission - Doctor Antaak](STH_klingon_story.1000.md) (`STH_klingon_story.1000`), [Incoming Transmission - Doctor Antaak](STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
+- **Other events referring to it (2):** [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.md) (`STH_klingon_story.1000`), [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.7`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.7](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.7)
 
 ## Properties
@@ -44,7 +44,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Source: Event Target:DoomsdayMachinePlanet
         - Max Distance: at most 100
     - **Not:** Is the same as The root scope
-  - Trigger event [STH_galactic_features.8](STH_galactic_features.8.md)
+  - Trigger event [STH_galactic_features.8](https://www.stnewhorizons.org/ai/events/STH_galactic_features.8.md)
 
 ## Options (1)
 
@@ -69,16 +69,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Strange Readings](STH_galactic_features.8.md) (`STH_galactic_features.8`) - from the event's own effects (not a specific option)
+- [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.8.md) (`STH_galactic_features.8`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Doomsday Averted](STH_galactic_features.7.md) (`STH_galactic_features.7`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Doomsday Averted](https://www.stnewhorizons.org/ai/events/STH_galactic_features.7.md) (`STH_galactic_features.7`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Doomsday Averted](STH_galactic_features.7.md) (`STH_galactic_features.7`) <- **this event**
-- depth 1: [Strange Readings](STH_galactic_features.8.md) (`STH_galactic_features.8`)
+- depth 0: [Doomsday Averted](https://www.stnewhorizons.org/ai/events/STH_galactic_features.7.md) (`STH_galactic_features.7`) <- **this event**
+- depth 1: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.8.md) (`STH_galactic_features.8`)
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

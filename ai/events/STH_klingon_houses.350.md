@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.350`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.350](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.350)
 
 ## Properties
@@ -37,7 +37,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_klingon_houses.351](STH_klingon_houses.351.md) after 1 days
+  - Trigger event [STH_klingon_houses.351](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.351.md) after 1 days
 
 ## Triggered by On-Actions
 
@@ -49,17 +49,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [A Great House Claims a New System](STH_klingon_houses.351.md) (`STH_klingon_houses.351`) - from the event's own effects (not a specific option)
+- [A Great House Claims a New System](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.351.md) (`STH_klingon_houses.351`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_houses.350`](STH_klingon_houses.350.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_houses.350`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.350.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_houses.350`](STH_klingon_houses.350.md) <- **this event**
-- depth 1: [A Great House Claims a New System](STH_klingon_houses.351.md) (`STH_klingon_houses.351`)
+- depth 0: [`STH_klingon_houses.350`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.350.md) <- **this event**
+- depth 1: [A Great House Claims a New System](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.351.md) (`STH_klingon_houses.351`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

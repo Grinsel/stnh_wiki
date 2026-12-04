@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.142`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.142](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.142)
 
 ## Properties
@@ -115,27 +115,27 @@ Button text key: `STH_militaryship.142.e`
 
 ### Effects
 
-- Trigger event [STH_militaryship.148](STH_militaryship.148.md) after 4 days
+- Trigger event [STH_militaryship.148](https://www.stnewhorizons.org/ai/events/STH_militaryship.148.md) after 4 days
 
 ### Triggers events
 
-- [This kind of behaviour is not tolerated](STH_militaryship.148.md) (`STH_militaryship.148`)
+- [This kind of behaviour is not tolerated](https://www.stnewhorizons.org/ai/events/STH_militaryship.148.md) (`STH_militaryship.148`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [This kind of behaviour is not tolerated](STH_militaryship.148.md) (`STH_militaryship.148`) - from option 5
+- [This kind of behaviour is not tolerated](https://www.stnewhorizons.org/ai/events/STH_militaryship.148.md) (`STH_militaryship.148`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [No emergency detected](STH_militaryship.142.md) (`STH_militaryship.142`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [No emergency detected](https://www.stnewhorizons.org/ai/events/STH_militaryship.142.md) (`STH_militaryship.142`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [No emergency detected](STH_militaryship.142.md) (`STH_militaryship.142`) <- **this event**
-- depth 1: [This kind of behaviour is not tolerated](STH_militaryship.148.md) (`STH_militaryship.148`)
+- depth 0: [No emergency detected](https://www.stnewhorizons.org/ai/events/STH_militaryship.142.md) (`STH_militaryship.142`) <- **this event**
+- depth 1: [This kind of behaviour is not tolerated](https://www.stnewhorizons.org/ai/events/STH_militaryship.148.md) (`STH_militaryship.148`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

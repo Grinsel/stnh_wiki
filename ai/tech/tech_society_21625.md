@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21625`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21625](https://www.stnewhorizons.org/tech.html?focus=tech_society_21625)
 
 ## Properties
@@ -26,13 +26,13 @@ Large-scale agricultural drones can harvest, reseed and gather crops from across
 
 All of these must be researched first:
 
-- [Xenology](tech_alien_life_studies.md) (`tech_alien_life_studies`)
+- [Xenology](https://www.stnewhorizons.org/ai/tech/tech_alien_life_studies.md) (`tech_alien_life_studies`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Biomass Farm](tech_society_12549.md) (`tech_society_12549`)
+- [Biomass Farm](https://www.stnewhorizons.org/ai/tech/tech_society_12549.md) (`tech_society_12549`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

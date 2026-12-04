@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_trill_mechanics.110`
-- **Listed in:** [Events > STH_trill_mechanics](groups/sth-trill-mechanics.md)
+- **Listed in:** [Events > STH_trill_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.110](https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.110)
 
 ## Properties
@@ -82,15 +82,15 @@ The option is only shown if:
       - `add = -5`
       - Has researched **Long-Term Medical Holographic Program**
     - ***Behind the scenes:***
-      - Trigger event [STH_trill_mechanics.101](STH_trill_mechanics.101.md)
+      - Trigger event [STH_trill_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.md)
   - **75:**
     - ***Behind the scenes:***
-      - Trigger event [STH_trill_mechanics.102](STH_trill_mechanics.102.md)
+      - Trigger event [STH_trill_mechanics.102](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.md)
 
 ### Triggers events
 
-- [Emergency Joining a Success](STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`)
-- [Death of a Symbiont](STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`)
+- [Emergency Joining a Success](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`)
+- [Death of a Symbiont](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`)
 
 ## Option 2 of 2: Allow \[deadLeaderTemp.GetName\] to pass peacefully.
 
@@ -133,18 +133,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Emergency Joining a Success](STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`) - from option 1
-- [Death of a Symbiont](STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`) - from option 1
+- [Emergency Joining a Success](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`) - from option 1
+- [Death of a Symbiont](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [A joined Trill has died](STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A joined Trill has died](STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`) <- **this event**
-- depth 1: [Emergency Joining a Success](STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`)
-- depth 1: [Death of a Symbiont](STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`)
+- depth 0: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`) <- **this event**
+- depth 1: [Emergency Joining a Success](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`)
+- depth 1: [Death of a Symbiont](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`)
 
 ## Flags set by this event
 
@@ -152,4 +152,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

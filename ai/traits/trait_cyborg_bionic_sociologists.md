@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_bionic_sociologists`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_bionic_sociologists](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_bionic_sociologists)
 
 ## Description
@@ -26,9 +26,9 @@ Empathy drivers and behavioral heuristics open a fast track to sociological rese
 
 Cannot be combined with:
 
-- [Bionic Physicists](trait_cyborg_bionic_physicists.md) (`trait_cyborg_bionic_physicists`)
-- [Bionic Engineers](trait_cyborg_bionic_engineers.md) (`trait_cyborg_bionic_engineers`)
+- [Bionic Physicists](https://www.stnewhorizons.org/ai/traits/trait_cyborg_bionic_physicists.md) (`trait_cyborg_bionic_physicists`)
+- [Bionic Engineers](https://www.stnewhorizons.org/ai/traits/trait_cyborg_bionic_engineers.md) (`trait_cyborg_bionic_engineers`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

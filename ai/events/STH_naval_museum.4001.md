@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.4001`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.4001](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.4001)
 
 ## Properties
@@ -75,11 +75,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1104](STH_naval_museum.1104.md)
+  - Trigger event [STH_naval_museum.1104](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1104.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.1104.md) (`STH_naval_museum.1104`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1104.md) (`STH_naval_museum.1104`)
 
 ## Option 3 of 9: Show Warships.
 
@@ -101,11 +101,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1105](STH_naval_museum.1105.md)
+  - Trigger event [STH_naval_museum.1105](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1105.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.1105.md) (`STH_naval_museum.1105`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1105.md) (`STH_naval_museum.1105`)
 
 ## Option 4 of 9: Show Great House Ships.
 
@@ -127,11 +127,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.4000](STH_naval_museum.4000.md)
+  - Trigger event [STH_naval_museum.4000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`)
 
 ## Option 5 of 9: Mothball a Fleet.
 
@@ -148,11 +148,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5030](STH_naval_museum.5030.md)
+  - Trigger event [STH_naval_museum.5030](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.md)
 
 ### Triggers events
 
-- [Fleet Mothballing Operations](STH_naval_museum.5030.md) (`STH_naval_museum.5030`)
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.md) (`STH_naval_museum.5030`)
 
 ## Option 6 of 9: Reactive a Mothballed Fleet.
 
@@ -172,11 +172,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5033](STH_naval_museum.5033.md)
+  - Trigger event [STH_naval_museum.5033](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5033.md)
 
 ### Triggers events
 
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5033.md) (`STH_naval_museum.5033`)
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5033.md) (`STH_naval_museum.5033`)
 
 ## Option 7 of 9: Convert Fleet to Historical Museum.
 
@@ -201,11 +201,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5040](STH_naval_museum.5040.md)
+  - Trigger event [STH_naval_museum.5040](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md)
 
 ### Triggers events
 
-- [Convert to a Museum](STH_naval_museum.5040.md) (`STH_naval_museum.5040`)
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) (`STH_naval_museum.5040`)
 
 ## Option 8 of 9: Back.
 
@@ -215,12 +215,12 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1100](STH_naval_museum.1100.md)
+  - Trigger event [STH_naval_museum.1100](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md)
   - Remove country flag *"naval_museum_diplomacy_engaged"*
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
 
 ## Option 9 of 9: Goodbye.
 
@@ -243,41 +243,41 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - via option 5 "Next"
-- [Fleet Mothballing Operations](STH_naval_museum.5030.md) (`STH_naval_museum.5030`) - via option 8 "Back."
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5033.md) (`STH_naval_museum.5033`) - via option 6 "Back."
-- [Convert to a Museum](STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - via option 6 "Back."
-- [Museum Fleet](STH_naval_museum.5041.md) (`STH_naval_museum.5041`) - via option 5 "Back."
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - via option 5 "Next"
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.md) (`STH_naval_museum.5030`) - via option 8 "Back."
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5033.md) (`STH_naval_museum.5033`) - via option 6 "Back."
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - via option 6 "Back."
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5041.md) (`STH_naval_museum.5041`) - via option 5 "Back."
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - from option 8
-- [wo' noH 'angweD](STH_naval_museum.1104.md) (`STH_naval_museum.1104`) - from option 2
-- [wo' noH 'angweD](STH_naval_museum.1105.md) (`STH_naval_museum.1105`) - from option 3
-- [wo' noH 'angweD](STH_naval_museum.4000.md) (`STH_naval_museum.4000`) - from option 4
-- [Fleet Mothballing Operations](STH_naval_museum.5030.md) (`STH_naval_museum.5030`) - from option 5
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5033.md) (`STH_naval_museum.5033`) - from option 6
-- [Convert to a Museum](STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - from option 7
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - from option 8
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1104.md) (`STH_naval_museum.1104`) - from option 2
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1105.md) (`STH_naval_museum.1105`) - from option 3
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) (`STH_naval_museum.4000`) - from option 4
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.md) (`STH_naval_museum.5030`) - from option 5
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5033.md) (`STH_naval_museum.5033`) - from option 6
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - from option 7
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
-- depth 10: [wo' noH 'angweD](STH_naval_museum.4001.md) (`STH_naval_museum.4001`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
+- depth 10: [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md) (`STH_naval_museum.4001`) <- **this event**
 
 ## Flags set by this event
 
@@ -285,4 +285,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

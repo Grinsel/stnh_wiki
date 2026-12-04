@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_ark_waystation_trade`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_ark_waystation_trade](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_ark_waystation_trade)
 
 ## Properties
@@ -26,4 +26,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

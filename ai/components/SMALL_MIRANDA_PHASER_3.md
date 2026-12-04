@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_MIRANDA_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MIRANDA_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MIRANDA_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Burst Phaser Type-4: 1570 Megawatts
 
 Technologies required to use this component:
 
-- [Burst Phaser Mk. III](../tech/tech_physics_01671.md) (`tech_physics_01671`)
+- [Burst Phaser Mk. III](https://www.stnewhorizons.org/ai/tech/tech_physics_01671.md) (`tech_physics_01671`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Compression Wave Assault Phaser](SMALL_ASSAULT_PHASER_3.md) (`SMALL_ASSAULT_PHASER_3`)
-- **Upgraded from:** [Light Burst Phaser Type-3](SMALL_MIRANDA_PHASER_2.md) (`SMALL_MIRANDA_PHASER_2`)
+- **Upgrades to:** [Light Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/SMALL_ASSAULT_PHASER_3.md) (`SMALL_ASSAULT_PHASER_3`)
+- **Upgraded from:** [Light Burst Phaser Type-3](https://www.stnewhorizons.org/ai/components/SMALL_MIRANDA_PHASER_2.md) (`SMALL_MIRANDA_PHASER_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

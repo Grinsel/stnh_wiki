@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.48`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.48](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.48)
 
 ## Properties
@@ -75,21 +75,21 @@ Button text key: `STH_MirrorUniverse_tng_event.48.a`
 
 Events that fire this event:
 
-- [Shattered Mirror](STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`) - via option 1 "Bring the plans to us."
-- [Victory](STH_MirrorUniverse_tng_event.44.md) (`STH_MirrorUniverse_tng_event.44`) - via option 1 "Bring the plans to us."
-- [Victory](STH_MirrorUniverse_tng_event.45.md) (`STH_MirrorUniverse_tng_event.45`) - via option 1 "Recruit Eddington.", option 4 "Kill Eddington."
-- [Victory](STH_MirrorUniverse_tng_event.47.md) (`STH_MirrorUniverse_tng_event.47`) - via option 1 "Build the Defiant."
+- [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`) - via option 1 "Bring the plans to us."
+- [Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.44.md) (`STH_MirrorUniverse_tng_event.44`) - via option 1 "Bring the plans to us."
+- [Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.45.md) (`STH_MirrorUniverse_tng_event.45`) - via option 1 "Recruit Eddington.", option 4 "Kill Eddington."
+- [Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.47.md) (`STH_MirrorUniverse_tng_event.47`) - via option 1 "Build the Defiant."
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md); this event is at depth 3.
+Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md)
-- depth 1: [Shattered Mirror](STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`)
-- depth 2: [Shattered Mirror](STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`)
-- depth 3: [The ISS Defiant](STH_MirrorUniverse_tng_event.48.md) (`STH_MirrorUniverse_tng_event.48`) <- **this event**
+- depth 0: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md)
+- depth 1: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`)
+- depth 2: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`)
+- depth 3: [The ISS Defiant](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.48.md) (`STH_MirrorUniverse_tng_event.48`) <- **this event**
 
 ## Flags set by this event
 
@@ -97,4 +97,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

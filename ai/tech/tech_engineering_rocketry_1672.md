@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1672`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1672](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1672)
 
 ## Properties
@@ -26,7 +26,7 @@ Utilising ultra-high energy rails, we can launch tricobalt slugs at enemy vessel
 
 All of these must be researched first:
 
-- [Tricobalt Torpedo](tech_engineering_rocketry_1657.md) (`tech_engineering_rocketry_1657`)
+- [Tricobalt Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1657.md) (`tech_engineering_rocketry_1657`)
 
 ## Leads to
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Tricobalt Railgun](../components/TORPEDO_A_TRICOBALT_TORPEDO_5.md) (`TORPEDO_A_TRICOBALT_TORPEDO_5`)
-- [Light Tricobalt Railgun](../components/TORPEDO_B_TRICOBALT_TORPEDO_5.md) (`TORPEDO_B_TRICOBALT_TORPEDO_5`)
-- [Medium Tricobalt Railgun](../components/TORPEDO_C_TRICOBALT_TORPEDO_5.md) (`TORPEDO_C_TRICOBALT_TORPEDO_5`)
-- [Very Heavy Tricobalt Railgun](../components/TORPEDO_D_TRICOBALT_TORPEDO_5.md) (`TORPEDO_D_TRICOBALT_TORPEDO_5`)
-- [Torpedo E Tricobalt Torpedo 5](../components/TORPEDO_E_TRICOBALT_TORPEDO_5.md) (`TORPEDO_E_TRICOBALT_TORPEDO_5`)
+- [Miniaturised Tricobalt Railgun](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_5.md) (`TORPEDO_A_TRICOBALT_TORPEDO_5`)
+- [Light Tricobalt Railgun](https://www.stnewhorizons.org/ai/components/TORPEDO_B_TRICOBALT_TORPEDO_5.md) (`TORPEDO_B_TRICOBALT_TORPEDO_5`)
+- [Medium Tricobalt Railgun](https://www.stnewhorizons.org/ai/components/TORPEDO_C_TRICOBALT_TORPEDO_5.md) (`TORPEDO_C_TRICOBALT_TORPEDO_5`)
+- [Very Heavy Tricobalt Railgun](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_5.md) (`TORPEDO_D_TRICOBALT_TORPEDO_5`)
+- [Torpedo E Tricobalt Torpedo 5](https://www.stnewhorizons.org/ai/components/TORPEDO_E_TRICOBALT_TORPEDO_5.md) (`TORPEDO_E_TRICOBALT_TORPEDO_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

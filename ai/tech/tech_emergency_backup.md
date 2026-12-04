@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_emergency_backup`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_emergency_backup](https://www.stnewhorizons.org/tech.html?focus=tech_emergency_backup)
 
 ## Properties
@@ -30,9 +30,9 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Form-Fitting Forcefields](tech_engineering_materials_1448.md) (`tech_engineering_materials_1448`)
-- [Inertia Manipulation](tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
-- [Polarised Hull Plating](tech_engineering_polarized_603.md) (`tech_engineering_polarized_603`)
+- [Form-Fitting Forcefields](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1448.md) (`tech_engineering_materials_1448`)
+- [Inertia Manipulation](https://www.stnewhorizons.org/ai/tech/tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
+- [Polarised Hull Plating](https://www.stnewhorizons.org/ai/tech/tech_engineering_polarized_603.md) (`tech_engineering_polarized_603`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +480 Armor Hit Points (`ship_armor_add` = `480`; via component [Armour Plating](../components/utility_small_armor_1.md) (`utility_small_armor_1`))
+- +480 Armor Hit Points (`ship_armor_add` = `480`; via component [Armour Plating](https://www.stnewhorizons.org/ai/components/utility_small_armor_1.md) (`utility_small_armor_1`))
 
 ## Unlocks
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Armour Plating](../components/utility_small_armor_1.md) (`utility_small_armor_1`)
+- [Armour Plating](https://www.stnewhorizons.org/ai/components/utility_small_armor_1.md) (`utility_small_armor_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

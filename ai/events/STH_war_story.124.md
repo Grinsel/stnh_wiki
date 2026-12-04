@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.124`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.124](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.124)
 
 ## Properties
@@ -52,41 +52,41 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - Country flag *"cheron_romulan_commit"* is set
 - **Then do:**
-  - Trigger event [STH_war_story.121](STH_war_story.121.md) after 20 days (random delay up to 10 days)
+  - Trigger event [STH_war_story.121](https://www.stnewhorizons.org/ai/events/STH_war_story.121.md) after 20 days (random delay up to 10 days)
 - **Otherwise, if:**
   - Country flag *"cheron_romulan_trap"* is set
 - **Then do:**
-  - Trigger event [STH_war_story.122](STH_war_story.122.md) after 35 days (random delay up to 15 days)
+  - Trigger event [STH_war_story.122](https://www.stnewhorizons.org/ai/events/STH_war_story.122.md) after 35 days (random delay up to 15 days)
 - **Otherwise:**
-  - Trigger event [STH_war_story.123](STH_war_story.123.md) after 20 days (random delay up to 10 days)
+  - Trigger event [STH_war_story.123](https://www.stnewhorizons.org/ai/events/STH_war_story.123.md) after 20 days (random delay up to 10 days)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_war_story.119`](STH_war_story.119.md) - via its own effects (not a specific option)
-- [Romulan Operational Briefing](STH_war_story.120.md) (`STH_war_story.120`) - via option 1 "Commit the staging fleets.", option 2 "Turn Cheron into a trap.", option 3 "Use Cheron as a feint."
+- [`STH_war_story.119`](https://www.stnewhorizons.org/ai/events/STH_war_story.119.md) - via its own effects (not a specific option)
+- [Romulan Operational Briefing](https://www.stnewhorizons.org/ai/events/STH_war_story.120.md) (`STH_war_story.120`) - via option 1 "Commit the staging fleets.", option 2 "Turn Cheron into a trap.", option 3 "Use Cheron as a feint."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Cheron Concentration](STH_war_story.121.md) (`STH_war_story.121`) - from the event's own effects (not a specific option)
-- [The Cheron Trap](STH_war_story.122.md) (`STH_war_story.122`) - from the event's own effects (not a specific option)
-- [The Cheron Feint](STH_war_story.123.md) (`STH_war_story.123`) - from the event's own effects (not a specific option)
+- [The Cheron Concentration](https://www.stnewhorizons.org/ai/events/STH_war_story.121.md) (`STH_war_story.121`) - from the event's own effects (not a specific option)
+- [The Cheron Trap](https://www.stnewhorizons.org/ai/events/STH_war_story.122.md) (`STH_war_story.122`) - from the event's own effects (not a specific option)
+- [The Cheron Feint](https://www.stnewhorizons.org/ai/events/STH_war_story.123.md) (`STH_war_story.123`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 4.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [`STH_war_story.119`](STH_war_story.119.md)
-- depth 4: [`STH_war_story.124`](STH_war_story.124.md) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [`STH_war_story.119`](https://www.stnewhorizons.org/ai/events/STH_war_story.119.md)
+- depth 4: [`STH_war_story.124`](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

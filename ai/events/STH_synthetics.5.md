@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.5`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.5](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.5)
 
 ## Properties
@@ -44,25 +44,25 @@ Button text key: `STH_synthetics.5.a`
           - Leader flag *"la_sirena_crew_leader"* is set
           - Is Hero: OR Is Heroic Leader: OR Leader flag *"sthero"* is set OR Leader flag *"sthero1"* is set OR Leader flag *"jeanlucPicard"* is set
       - Set country flag *"la_sirena_crew_AD_alive_LS_good"*
-      - Trigger event [STH_synthetics.6](STH_synthetics.6.md) after 5 days
+      - Trigger event [STH_synthetics.6](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) after 5 days
       - Set country flag *"la_sirena_good"*
     - **30:**
       - Set country flag *"la_sirena_crew_AD_alive_LS_bad"*
-      - Trigger event [STH_synthetics.6](STH_synthetics.6.md) after 5 days
+      - Trigger event [STH_synthetics.6](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) after 5 days
       - Set country flag *"la_sirena_bad"*
     - **15:**
       - Set country flag *"la_sirena_crew_AD_dead_LS_good"*
-      - Trigger event [STH_synthetics.7](STH_synthetics.7.md) after 5 days
+      - Trigger event [STH_synthetics.7](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) after 5 days
       - Set country flag *"la_sirena_good"*
     - **5:**
       - Set country flag *"la_sirena_crew_AD_dead_LS_bad"*
-      - Trigger event [STH_synthetics.7](STH_synthetics.7.md) after 5 days
+      - Trigger event [STH_synthetics.7](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) after 5 days
       - Set country flag *"la_sirena_bad"*
 
 ### Triggers events
 
-- [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`)
-- [Dahj Asha Dies!](STH_synthetics.7.md) (`STH_synthetics.7`)
+- [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`)
+- [Dahj Asha Dies!](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) (`STH_synthetics.7`)
 
 ### Flags set
 
@@ -85,16 +85,16 @@ Button text key: `STH_synthetics.5.b`
           - Is Hero: OR Is Heroic Leader: OR Leader flag *"sthero"* is set OR Leader flag *"sthero1"* is set OR Leader flag *"jeanlucPicard"* is set
       - Set country flag *"la_sirena_crew_AD_alive_LS_good"*
       - Set country flag *"la_sirena_good"*
-      - Trigger event [STH_synthetics.6](STH_synthetics.6.md) after 5 days
+      - Trigger event [STH_synthetics.6](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) after 5 days
     - **70:**
       - Set country flag *"la_sirena_crew_AD_dead_LS_good"*
       - Set country flag *"la_sirena_good"*
-      - Trigger event [STH_synthetics.7](STH_synthetics.7.md) after 5 days
+      - Trigger event [STH_synthetics.7](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) after 5 days
 
 ### Triggers events
 
-- [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`)
-- [Dahj Asha Dies!](STH_synthetics.7.md) (`STH_synthetics.7`)
+- [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`)
+- [Dahj Asha Dies!](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) (`STH_synthetics.7`)
 
 ### Flags set
 
@@ -104,22 +104,22 @@ Button text key: `STH_synthetics.5.b`
 
 Events this event fires:
 
-- [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`) - from option 1, option 2
-- [Dahj Asha Dies!](STH_synthetics.7.md) (`STH_synthetics.7`) - from option 1, option 2
+- [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`) - from option 1, option 2
+- [Dahj Asha Dies!](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) (`STH_synthetics.7`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`) <- **this event**
-- depth 1: [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`)
-- depth 1: [Dahj Asha Dies!](STH_synthetics.7.md) (`STH_synthetics.7`)
-- depth 2: [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`)
-- depth 3: [`STH_synthetics.9`](STH_synthetics.9.md)
-- depth 4: [Stardust City Rag](STH_synthetics.10.md) (`STH_synthetics.10`)
-- depth 4: [Stardust City Rag](STH_synthetics.11.md) (`STH_synthetics.11`)
+- depth 0: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`) <- **this event**
+- depth 1: [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`)
+- depth 1: [Dahj Asha Dies!](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) (`STH_synthetics.7`)
+- depth 2: [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`)
+- depth 3: [`STH_synthetics.9`](https://www.stnewhorizons.org/ai/events/STH_synthetics.9.md)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.10.md) (`STH_synthetics.10`)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.11.md) (`STH_synthetics.11`)
 
 ## Flags set by this event
 
@@ -127,4 +127,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

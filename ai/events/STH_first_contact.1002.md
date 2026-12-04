@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_first_contact.1002`
-- **Listed in:** [Events > STH_first_contact](groups/sth-first-contact.md)
+- **Listed in:** [Events > STH_first_contact](https://www.stnewhorizons.org/ai/events/groups/sth-first-contact.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_first_contact&selectedEvent=STH_first_contact.1002](https://www.stnewhorizons.org/events.html?namespace=STH_first_contact&selectedEvent=STH_first_contact.1002)
 
 ## Properties
@@ -29,25 +29,25 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - **The source:**
-  - Trigger event [STH_warpcapable.6](STH_warpcapable.6.md)
+  - Trigger event [STH_warpcapable.6](https://www.stnewhorizons.org/ai/events/STH_warpcapable.6.md)
   - Remember this as target *"contact_empire"*
-- Trigger event [STH_warpcapable.6](STH_warpcapable.6.md)
+- Trigger event [STH_warpcapable.6](https://www.stnewhorizons.org/ai/events/STH_warpcapable.6.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Pre-Warp Cultures](STH_warpcapable.6.md) (`STH_warpcapable.6`) - from the event's own effects (not a specific option)
+- [Pre-Warp Cultures](https://www.stnewhorizons.org/ai/events/STH_warpcapable.6.md) (`STH_warpcapable.6`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_first_contact.1002`](STH_first_contact.1002.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_first_contact.1002`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1002.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_first_contact.1002`](STH_first_contact.1002.md) <- **this event**
-- depth 1: [Pre-Warp Cultures](STH_warpcapable.6.md) (`STH_warpcapable.6`)
+- depth 0: [`STH_first_contact.1002`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1002.md) <- **this event**
+- depth 1: [Pre-Warp Cultures](https://www.stnewhorizons.org/ai/events/STH_warpcapable.6.md) (`STH_warpcapable.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

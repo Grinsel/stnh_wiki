@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_vulcan_1`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_vulcan_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_vulcan_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Vulcan Gravimetric Sensor Techniques](../tech/tech_physics_01350.md) (`tech_physics_01350`)
+- [Vulcan Gravimetric Sensor Techniques](https://www.stnewhorizons.org/ai/tech/tech_physics_01350.md) (`tech_physics_01350`)
 
 ## Resources
 
@@ -50,4 +50,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

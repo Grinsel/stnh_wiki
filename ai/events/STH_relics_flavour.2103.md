@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2103`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2103](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2103)
 
 ## Properties
@@ -41,36 +41,36 @@ Button text key: `STH_relics_flavour.2103.a`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_relics_flavour.2104](STH_relics_flavour.2104.md)
+    - Trigger event [STH_relics_flavour.2104](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2104.md)
   - Sth Register Espionage Detection: **yes**
 
 ### Triggers events
 
-- [Tantalus Field](STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`)
+- [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Tantalus Field](STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`) - via option 1 "Proceed."
+- [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`) - via option 1 "Proceed."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Tantalus Field](STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`) - from option 1
+- [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Tantalus Field](STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Tantalus Field](STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`)
-- depth 1: [Tantalus Device](STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`)
-- depth 1: [Leader Killed!](STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`) <- **this event**
-- depth 2: [Tantalus Field](STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`)
+- depth 0: [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`)
+- depth 1: [Tantalus Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`)
+- depth 1: [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`) <- **this event**
+- depth 2: [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

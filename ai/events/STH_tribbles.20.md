@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tribbles.20`
-- **Listed in:** [Events > STH_tribbles](groups/sth-tribbles.md)
+- **Listed in:** [Events > STH_tribbles](https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.20](https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.20)
 
 ## Properties
@@ -48,7 +48,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Randomly choose one of:**
   - **60:**
   - **40:**
-    - Trigger event [STH_tribbles.21](STH_tribbles.21.md) after 30 days (random delay up to 25 days)
+    - Trigger event [STH_tribbles.21](https://www.stnewhorizons.org/ai/events/STH_tribbles.21.md) after 30 days (random delay up to 25 days)
 
 ## Triggered by On-Actions
 
@@ -60,17 +60,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The Great Tribble Hunt](STH_tribbles.21.md) (`STH_tribbles.21`) - from the event's own effects (not a specific option)
+- [The Great Tribble Hunt](https://www.stnewhorizons.org/ai/events/STH_tribbles.21.md) (`STH_tribbles.21`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_tribbles.20`](STH_tribbles.20.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_tribbles.20`](https://www.stnewhorizons.org/ai/events/STH_tribbles.20.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tribbles.20`](STH_tribbles.20.md) <- **this event**
-- depth 1: [The Great Tribble Hunt](STH_tribbles.21.md) (`STH_tribbles.21`)
+- depth 0: [`STH_tribbles.20`](https://www.stnewhorizons.org/ai/events/STH_tribbles.20.md) <- **this event**
+- depth 1: [The Great Tribble Hunt](https://www.stnewhorizons.org/ai/events/STH_tribbles.21.md) (`STH_tribbles.21`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

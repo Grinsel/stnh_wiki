@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_synchronicity_borg_3`
-- **Listed in:** [Traditions > Synchronicity Traditions](index.md)
+- **Listed in:** [Traditions > Synchronicity Traditions](https://www.stnewhorizons.org/ai/traditions/groups/synchronicity-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_synchronicity_borg_3](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_synchronicity_borg_3)
 
 ## Properties
@@ -26,17 +26,17 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Four-Dimensional Organizational Heuristics](tr_synchronicity_borg_5.md) (`tr_synchronicity_borg_5`)
+- [Four-Dimensional Organizational Heuristics](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_5.md) (`tr_synchronicity_borg_5`)
 
 The whole tree:
 
-- Adoption bonus: [Synchronicity Traditions](tr_synchronicity_borg_adopt.md) (`tr_synchronicity_borg_adopt`)
-- Level 1: [Tactical Drone Retrofitting](tr_synchronicity_borg_1.md) (`tr_synchronicity_borg_1`)
-- Level 1: [Geometric Self-Assembly Algorithms](tr_synchronicity_borg_2.md) (`tr_synchronicity_borg_2`)
-- Level 1: [Nanoprobe Prefabrication](tr_synchronicity_borg_3.md) (`tr_synchronicity_borg_3`)
-- Level 2: [Parallel Neural Synchronisation](tr_synchronicity_borg_4.md) (`tr_synchronicity_borg_4`) - after Tactical Drone Retrofitting, Geometric Self-Assembly Algorithms
-- Level 2: [Four-Dimensional Organizational Heuristics](tr_synchronicity_borg_5.md) (`tr_synchronicity_borg_5`) - after Nanoprobe Prefabrication
-- Completion bonus: [Synchronicity Traditions Finished](tr_synchronicity_borg_finish.md) (`tr_synchronicity_borg_finish`)
+- Adoption bonus: [Synchronicity Traditions](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_adopt.md) (`tr_synchronicity_borg_adopt`)
+- Level 1: [Tactical Drone Retrofitting](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_1.md) (`tr_synchronicity_borg_1`)
+- Level 1: [Geometric Self-Assembly Algorithms](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_2.md) (`tr_synchronicity_borg_2`)
+- Level 1: [Nanoprobe Prefabrication](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_3.md) (`tr_synchronicity_borg_3`)
+- Level 2: [Parallel Neural Synchronisation](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_4.md) (`tr_synchronicity_borg_4`) - after Tactical Drone Retrofitting, Geometric Self-Assembly Algorithms
+- Level 2: [Four-Dimensional Organizational Heuristics](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_5.md) (`tr_synchronicity_borg_5`) - after Nanoprobe Prefabrication
+- Completion bonus: [Synchronicity Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_finish.md) (`tr_synchronicity_borg_finish`)
 
 ## AI weight
 
@@ -50,8 +50,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (1)
 
-- [Four-Dimensional Organizational Heuristics](tr_synchronicity_borg_5.md) (`tr_synchronicity_borg_5`) - in: requirements
+- [Four-Dimensional Organizational Heuristics](https://www.stnewhorizons.org/ai/traditions/tr_synchronicity_borg_5.md) (`tr_synchronicity_borg_5`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

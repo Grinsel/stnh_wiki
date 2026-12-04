@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.330`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.330](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.330)
 
 ## Properties
@@ -52,22 +52,22 @@ Button text key: `sth_voth_distant_origin.330.a`
 
 Events that fire this event:
 
-- [The Distant Origin Accord](sth_voth_distant_origin.321.md) (`sth_voth_distant_origin.321`) - via option 1 "Approve a joint scientific accord."
+- [The Distant Origin Accord](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.321.md) (`sth_voth_distant_origin.321`) - via option 1 "Approve a joint scientific accord."
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [The Great Remembering](sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`); this event is at depth 5.
+Part of a chain of 8 events linked by triggering. Chain start: [The Great Remembering](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`); this event is at depth 5.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Great Remembering](sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`)
-- depth 1: [The Distant Origin Institute](sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
-- depth 2: [`sth_voth_distant_origin.319`](sth_voth_distant_origin.319.md)
-- depth 3: [Envoys to the Cradle](sth_voth_distant_origin.320.md) (`sth_voth_distant_origin.320`)
-- depth 4: [The Distant Origin Accord](sth_voth_distant_origin.321.md) (`sth_voth_distant_origin.321`)
-- depth 5: [Children of the Distant Origin](sth_voth_distant_origin.330.md) (`sth_voth_distant_origin.330`) <- **this event**
-- depth 5: [A Measured Exchange](sth_voth_distant_origin.331.md) (`sth_voth_distant_origin.331`)
-- depth 5: [sth_voth_distant_origin.332.name](sth_voth_distant_origin.332.md) (`sth_voth_distant_origin.332`)
+- depth 0: [The Great Remembering](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`)
+- depth 1: [The Distant Origin Institute](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
+- depth 2: [`sth_voth_distant_origin.319`](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.319.md)
+- depth 3: [Envoys to the Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.320.md) (`sth_voth_distant_origin.320`)
+- depth 4: [The Distant Origin Accord](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.321.md) (`sth_voth_distant_origin.321`)
+- depth 5: [Children of the Distant Origin](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.330.md) (`sth_voth_distant_origin.330`) <- **this event**
+- depth 5: [A Measured Exchange](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.331.md) (`sth_voth_distant_origin.331`)
+- depth 5: [sth_voth_distant_origin.332.name](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.332.md) (`sth_voth_distant_origin.332`)
 
 ## Flags set by this event
 
@@ -75,4 +75,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

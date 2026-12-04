@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1266`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1266](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1266)
 
 ## Properties
@@ -26,7 +26,7 @@ Requiring the largest vessels available to the Dominion, the fleet carrier desig
 
 All of these must be researched first:
 
-- [Supercarrier Blueprints](tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`)
+- [Supercarrier Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`)
 
 ## Leads to
 
@@ -46,4 +46,4 @@ Unlocks Sections: Supercarrier Construction
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.108`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.108](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.108)
 
 ## Properties
@@ -272,11 +272,11 @@ The option is only shown if:
   - Remember this globally as target *"battle_binary_leader_selected"*
   - Gain trait: **Repair Mission**
   - Gain trait: **Committed**
-- Trigger event [STH_galactic_war.109](STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.109](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
 
 ### Flags set
 
@@ -306,11 +306,11 @@ The option is only shown if:
   - Remember this globally as target *"battle_binary_leader_selected"*
   - Gain trait: **Repair Mission**
   - Gain trait: **Committed**
-- Trigger event [STH_galactic_war.109](STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.109](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
 
 ### Flags set
 
@@ -340,11 +340,11 @@ The option is only shown if:
   - Remember this globally as target *"battle_binary_leader_selected"*
   - Gain trait: **Repair Mission**
   - Gain trait: **Committed**
-- Trigger event [STH_galactic_war.109](STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.109](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
 
 ### Flags set
 
@@ -374,11 +374,11 @@ The option is only shown if:
   - Remember this globally as target *"battle_binary_leader_selected"*
   - Gain trait: **Repair Mission**
   - Gain trait: **Committed**
-- Trigger event [STH_galactic_war.109](STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.109](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
 
 ### Flags set
 
@@ -408,11 +408,11 @@ The option is only shown if:
   - Remember this globally as target *"battle_binary_leader_selected"*
   - Gain trait: **Repair Mission**
   - Gain trait: **Committed**
-- Trigger event [STH_galactic_war.109](STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.109](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
 
 ### Flags set
 
@@ -436,11 +436,11 @@ The option is only shown if:
   - Set leader flag *"battle_binary_leader_selected"*
   - Remember this globally as target *"battle_binary_leader_selected"*
   - Gain trait: **Repair Mission**
-- Trigger event [STH_galactic_war.109](STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.109](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
 
 ### Flags set
 
@@ -450,25 +450,25 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_galactic_war.102`](STH_galactic_war.102.md) - via its own effects (not a specific option)
-- [`STH_galactic_war.107`](STH_galactic_war.107.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.107`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`) - from option 6, option 7, option 8, option 9, option 10, option 11
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`) - from option 6, option 7, option 8, option 9, option 10, option 11
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 3.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [Contact lost with remote relay station](STH_galactic_war.108.md) (`STH_galactic_war.108`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.md) (`STH_galactic_war.108`) <- **this event**
 
 ## Flags set by this event
 
@@ -476,4 +476,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

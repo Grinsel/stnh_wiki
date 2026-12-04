@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.10100`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.10100](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.10100)
 
 ## Properties
@@ -114,4 +114,4 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

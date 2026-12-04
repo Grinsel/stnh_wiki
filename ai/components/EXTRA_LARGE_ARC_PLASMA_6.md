@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_ARC_PLASMA_6`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ARC_PLASMA_6](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ARC_PLASMA_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Warp Plasma Solar Arc: 4090 Gigawatts
 
 Technologies required to use this component:
 
-- [Warp Plasma Solar Arc](../tech/tech_physics_01830.md) (`tech_physics_01830`)
+- [Warp Plasma Solar Arc](https://www.stnewhorizons.org/ai/tech/tech_physics_01830.md) (`tech_physics_01830`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [`EXTRA_LARGE_ARC_PLASMA_5`](EXTRA_LARGE_ARC_PLASMA_5.md)
+- **Upgraded from:** [`EXTRA_LARGE_ARC_PLASMA_5`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ARC_PLASMA_5.md)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

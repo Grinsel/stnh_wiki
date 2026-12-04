@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_multiphasic_43`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_multiphasic_43](https://www.stnewhorizons.org/tech.html?focus=tech_physics_multiphasic_43)
 
 ## Properties
@@ -26,8 +26,8 @@ Sensors that penetrate even the most advanced interference caused by natural and
 
 All of these must be researched first:
 
-- [Subspace Plaxan Sensors](tech_physics_20037.md) (`tech_physics_20037`)
-- [Galactic Research Centre](tech_society_21654.md) (`tech_society_21654`)
+- [Subspace Plaxan Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_20037.md) (`tech_physics_20037`)
+- [Galactic Research Centre](https://www.stnewhorizons.org/ai/tech/tech_society_21654.md) (`tech_society_21654`)
 
 ## Leads to
 
@@ -45,4 +45,4 @@ The in-game tooltip of this technology has 2 hand-written unlock entries (game s
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

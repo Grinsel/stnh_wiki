@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_destroyer_541`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_destroyer_541](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_destroyer_541)
 
 ## Properties
@@ -26,14 +26,14 @@ Significantly larger than the patrol frigate, the destroyer is a very cheap and 
 
 All of these must be researched first:
 
-- [Patrol Frigate Blueprints](tech_patrol_frigate.md) (`tech_patrol_frigate`)
+- [Patrol Frigate Blueprints](https://www.stnewhorizons.org/ai/tech/tech_patrol_frigate.md) (`tech_patrol_frigate`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Cruiser Blueprints](tech_engineering_cruiser_542.md) (`tech_engineering_cruiser_542`)
-- [Next-Level Destroyer Prototype](tech_engineering_advanced_547.md) (`tech_engineering_advanced_547`)
+- [Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_cruiser_542.md) (`tech_engineering_cruiser_542`)
+- [Next-Level Destroyer Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_advanced_547.md) (`tech_engineering_advanced_547`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Destroyer](../ships/saber.md) (`saber`)
+- [Destroyer](https://www.stnewhorizons.org/ai/ships/saber.md) (`saber`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

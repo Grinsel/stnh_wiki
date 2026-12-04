@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.202`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.202](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.202)
 
 ## Properties
@@ -30,7 +30,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **Randomly choose one of:**
   - **60:**
-    - Trigger event [STH_relics_flavour.204](STH_relics_flavour.204.md) after 30 days (random delay up to 10 days)
+    - Trigger event [STH_relics_flavour.204](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.204.md) after 30 days (random delay up to 10 days)
   - **40:**
 
 ## Options (1)
@@ -67,25 +67,25 @@ Button text key: `STH_relics_flavour.202.a`
 
 Events that fire this event:
 
-- [`STH_relics_flavour.200`](STH_relics_flavour.200.md) - via its own effects (not a specific option)
+- [`STH_relics_flavour.200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.200.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Doomsday fragment destroyed](STH_relics_flavour.204.md) (`STH_relics_flavour.204`) - from the event's own effects (not a specific option)
+- [Doomsday fragment destroyed](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.204.md) (`STH_relics_flavour.204`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_relics_flavour.200`](STH_relics_flavour.200.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_relics_flavour.200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.200.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.200`](STH_relics_flavour.200.md)
-- depth 1: [Doomsday Machine Fragment](STH_relics_flavour.201.md) (`STH_relics_flavour.201`)
-- depth 1: [Doomsday Machine Fragment](STH_relics_flavour.202.md) (`STH_relics_flavour.202`) <- **this event**
-- depth 1: [Doomsday Machine Fragment](STH_relics_flavour.203.md) (`STH_relics_flavour.203`)
-- depth 2: [Doomsday fragment destroyed](STH_relics_flavour.204.md) (`STH_relics_flavour.204`)
+- depth 0: [`STH_relics_flavour.200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.200.md)
+- depth 1: [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.201.md) (`STH_relics_flavour.201`)
+- depth 1: [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.202.md) (`STH_relics_flavour.202`) <- **this event**
+- depth 1: [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.203.md) (`STH_relics_flavour.203`)
+- depth 2: [Doomsday fragment destroyed](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.204.md) (`STH_relics_flavour.204`)
 
 ## Flags set by this event
 
@@ -93,4 +93,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

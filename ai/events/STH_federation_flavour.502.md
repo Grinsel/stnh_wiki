@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.502`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.502](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.502)
 
 ## Properties
@@ -49,18 +49,18 @@ Button text key: `STH_federation_flavour.502.a`
 
 Events that fire this event:
 
-- [Anbo-jytsu](STH_federation_flavour.500.md) (`STH_federation_flavour.500`) - via option 1 "Understood."
+- [Anbo-jytsu](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.500.md) (`STH_federation_flavour.500`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_federation_flavour.503`](STH_federation_flavour.503.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_federation_flavour.503`](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.503.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_flavour.503`](STH_federation_flavour.503.md)
-- depth 1: [Anbo-jytsu](STH_federation_flavour.500.md) (`STH_federation_flavour.500`)
-- depth 2: [Anbo-jytsu](STH_federation_flavour.501.md) (`STH_federation_flavour.501`)
-- depth 2: [Anbo-jytsu](STH_federation_flavour.502.md) (`STH_federation_flavour.502`) <- **this event**
+- depth 0: [`STH_federation_flavour.503`](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.503.md)
+- depth 1: [Anbo-jytsu](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.500.md) (`STH_federation_flavour.500`)
+- depth 2: [Anbo-jytsu](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.501.md) (`STH_federation_flavour.501`)
+- depth 2: [Anbo-jytsu](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.502.md) (`STH_federation_flavour.502`) <- **this event**
 
 ## Flags set by this event
 
@@ -68,4 +68,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

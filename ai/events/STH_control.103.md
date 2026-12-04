@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_control.103`
-- **Listed in:** [Events > STH_control](groups/sth-control.md)
+- **Listed in:** [Events > STH_control](https://www.stnewhorizons.org/ai/events/groups/sth-control.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.103](https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.103)
 
 ## Properties
@@ -50,4 +50,4 @@ Button text key: `STH_control.103.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

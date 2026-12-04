@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PULSE_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_PHASER_3)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Phase-Modulated Particle Weaponry](../tech/tech_physics_phase-modulated_157.md) (`tech_physics_phase-modulated_157`)
+- [Phase-Modulated Particle Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-modulated_157.md) (`tech_physics_phase-modulated_157`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_PULSE_PHASER_4`](LARGE_PULSE_PHASER_4.md)
-- **Upgraded from:** [`LARGE_PULSE_PHASER_2`](LARGE_PULSE_PHASER_2.md)
-- **Upgrade path from here:** LARGE_PULSE_PHASER_3 -> [`LARGE_PULSE_PHASER_4`](LARGE_PULSE_PHASER_4.md) -> [`LARGE_PULSE_PHASER_5`](LARGE_PULSE_PHASER_5.md)
+- **Upgrades to:** [`LARGE_PULSE_PHASER_4`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_4.md)
+- **Upgraded from:** [`LARGE_PULSE_PHASER_2`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_2.md)
+- **Upgrade path from here:** LARGE_PULSE_PHASER_3 -> [`LARGE_PULSE_PHASER_4`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_4.md) -> [`LARGE_PULSE_PHASER_5`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_5.md)
 
 ## Same component set (2)
 
 Other components in set `PULSE_PHASER_3`:
 
-- [Light Pulse Phaser III](SMALL_PULSE_PHASER_3.md) (`SMALL_PULSE_PHASER_3`) - Small
-- [Medium Pulse Phase Cannon](MEDIUM_PULSE_PHASER_3.md) (`MEDIUM_PULSE_PHASER_3`) - Medium
+- [Light Pulse Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_PHASER_3.md) (`SMALL_PULSE_PHASER_3`) - Small
+- [Medium Pulse Phase Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_3.md) (`MEDIUM_PULSE_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

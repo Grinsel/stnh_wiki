@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_SHIELD_B_5_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 2)](groups/utility.small.component-set-required-defense.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_B_5_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_B_5_O)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Immersion Shielding](../tech/tech_physics_immersion_104.md) (`tech_physics_immersion_104`)
+- [Immersion Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_immersion_104.md) (`tech_physics_immersion_104`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-20 Regenerative Shields VI](REQUIRED_DEFENSE_SHIELD_B_6_O.md) (`REQUIRED_DEFENSE_SHIELD_B_6_O`)
-- **Upgraded from:** [Type-20 Regenerative Shields IV](REQUIRED_DEFENSE_SHIELD_B_4_O.md) (`REQUIRED_DEFENSE_SHIELD_B_4_O`)
-- **Upgrade path from here:** Type-20 Regenerative Shields V -> [Type-20 Regenerative Shields VI](REQUIRED_DEFENSE_SHIELD_B_6_O.md) (`REQUIRED_DEFENSE_SHIELD_B_6_O`) -> [Type-20 Unimatrix Regenerative Mk. VII Shields](REQUIRED_DEFENSE_SHIELD_B_7_O.md) (`REQUIRED_DEFENSE_SHIELD_B_7_O`) -> [Type-20 Paratrinic Shields](REQUIRED_DEFENSE_SHIELD_B_8_O.md) (`REQUIRED_DEFENSE_SHIELD_B_8_O`) -> [Type-20 Temporal Shields v1b](REQUIRED_DEFENSE_SHIELD_B_9_O.md) (`REQUIRED_DEFENSE_SHIELD_B_9_O`)
+- **Upgrades to:** [Type-20 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_O.md) (`REQUIRED_DEFENSE_SHIELD_B_6_O`)
+- **Upgraded from:** [Type-20 Regenerative Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_4_O.md) (`REQUIRED_DEFENSE_SHIELD_B_4_O`)
+- **Upgrade path from here:** Type-20 Regenerative Shields V -> [Type-20 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_O.md) (`REQUIRED_DEFENSE_SHIELD_B_6_O`) -> [Type-20 Unimatrix Regenerative Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_7_O.md) (`REQUIRED_DEFENSE_SHIELD_B_7_O`) -> [Type-20 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_O.md) (`REQUIRED_DEFENSE_SHIELD_B_8_O`) -> [Type-20 Temporal Shields v1b](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_9_O.md) (`REQUIRED_DEFENSE_SHIELD_B_9_O`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

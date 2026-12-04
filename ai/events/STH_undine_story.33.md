@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.33`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.33](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.33)
 
 ## Properties
@@ -93,8 +93,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `mastery_objects_gained` (goal 4)
 - **Picture:** `sth_GFX_evt_undineThreat`
 - **Source file:** `STH_undine_event_chains.txt`
-- **Other events referring to it (10):** [Parasitic Lifeforms detected](STH_undine_story.2.md) (`STH_undine_story.2`), [`STH_undine_story.3`](STH_undine_story.3.md), [Lifeforms eradicated](STH_undine_story.4.md) (`STH_undine_story.4`), [Victory](STH_undine_story.24.md) (`STH_undine_story.24`), [No information found](STH_undine_story.30.md) (`STH_undine_story.30`), [Under Attack!](STH_undine_story.31.md) (`STH_undine_story.31`), [Ancient Relic Found](STH_undine_story.34.md) (`STH_undine_story.34`), [Fluidic Rift Detected](STH_undine_story.50.md) (`STH_undine_story.50`), [Victory](STH_undine_story.87.md) (`STH_undine_story.87`), [Fluidic Rift Detected](STH_undine_story.3001.md) (`STH_undine_story.3001`)
+- **Other events referring to it (10):** [Parasitic Lifeforms detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2.md) (`STH_undine_story.2`), [`STH_undine_story.3`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3.md), [Lifeforms eradicated](https://www.stnewhorizons.org/ai/events/STH_undine_story.4.md) (`STH_undine_story.4`), [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.24.md) (`STH_undine_story.24`), [No information found](https://www.stnewhorizons.org/ai/events/STH_undine_story.30.md) (`STH_undine_story.30`), [Under Attack!](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) (`STH_undine_story.31`), [Ancient Relic Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.34.md) (`STH_undine_story.34`), [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.50.md) (`STH_undine_story.50`), [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.87.md) (`STH_undine_story.87`), [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.md) (`STH_undine_story.3001`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

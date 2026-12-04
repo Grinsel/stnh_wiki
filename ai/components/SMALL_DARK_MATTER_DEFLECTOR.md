@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_DARK_MATTER_DEFLECTOR`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_DARK_MATTER_DEFLECTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_DARK_MATTER_DEFLECTOR)
 
 ## Properties
@@ -42,15 +42,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Small Hyper Shields](SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`)
+- **Upgraded from:** [Small Hyper Shields](https://www.stnewhorizons.org/ai/components/SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`)
 
 ## Same component set (2)
 
 Other components in set `DARK_MATTER_DEFLECTOR`:
 
-- [Large Dark Matter Deflectors](LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`) - Large
-- [Medium Dark Matter Deflectors](MEDIUM_DARK_MATTER_DEFLECTOR.md) (`MEDIUM_DARK_MATTER_DEFLECTOR`) - Medium
+- [Large Dark Matter Deflectors](https://www.stnewhorizons.org/ai/components/LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`) - Large
+- [Medium Dark Matter Deflectors](https://www.stnewhorizons.org/ai/components/MEDIUM_DARK_MATTER_DEFLECTOR.md) (`MEDIUM_DARK_MATTER_DEFLECTOR`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

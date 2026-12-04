@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `merchant`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=merchant](https://www.stnewhorizons.org/economy.html?tab=jobs&select=merchant)
 
 ## Info
@@ -32,7 +32,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -71,13 +71,13 @@ Buildings, districts and deposits whose modifiers add this job (`job_merchant_ad
 
 ### Buildings (6)
 
-- [Bank of Bolias Headquarters](../buildings/building_bolias_bank_HQ_1.md) (`building_bolias_bank_HQ_1`): +100 (planet modifier)
-- [Commercial Complex](../buildings/building_commercial_capital_3.md) (`building_commercial_capital_3`): +100 (planet modifier)
-- [Commercial Capital](../buildings/building_commercial_capital_4.md) (`building_commercial_capital_4`): +100 (planet modifier)
-- [Main Commercial Capital](../buildings/building_commercial_capital_5.md) (`building_commercial_capital_5`): +100 (planet modifier)
-- [Commercial Forum](../buildings/building_commercial_forum.md) (`building_commercial_forum`): +100 (planet modifier)
-- [Galactic Stock Exchange](../buildings/building_galactic_exchange.md) (`building_galactic_exchange`): +100 (planet modifier)
+- [Bank of Bolias Headquarters](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_HQ_1.md) (`building_bolias_bank_HQ_1`): +100 (planet modifier)
+- [Commercial Complex](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_3.md) (`building_commercial_capital_3`): +100 (planet modifier)
+- [Commercial Capital](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_4.md) (`building_commercial_capital_4`): +100 (planet modifier)
+- [Main Commercial Capital](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_5.md) (`building_commercial_capital_5`): +100 (planet modifier)
+- [Commercial Forum](https://www.stnewhorizons.org/ai/buildings/building_commercial_forum.md) (`building_commercial_forum`): +100 (planet modifier)
+- [Galactic Stock Exchange](https://www.stnewhorizons.org/ai/buildings/building_galactic_exchange.md) (`building_galactic_exchange`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

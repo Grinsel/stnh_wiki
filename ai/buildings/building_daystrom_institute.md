@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_daystrom_institute`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_daystrom_institute](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_daystrom_institute)
 
 ## Properties
@@ -38,13 +38,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Head Researcher](../jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
+- [Head Researcher](https://www.stnewhorizons.org/ai/jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -53,4 +53,4 @@ How this building appears in the wiki's resource index (each resource page lists
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

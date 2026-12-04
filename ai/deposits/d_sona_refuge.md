@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_sona_refuge`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 2 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_sona_refuge](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_sona_refuge)
 
 ## Info
@@ -30,7 +30,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`) +5, [Ketracel White](../resources/sr_ketracel_white.md) (`sr_ketracel_white`) +1
+- **Produces:** [Dilithium](https://www.stnewhorizons.org/ai/resources/sr_dilithium.md) (`sr_dilithium`) +5, [Ketracel White](https://www.stnewhorizons.org/ai/resources/sr_ketracel_white.md) (`sr_ketracel_white`) +1
 
 ## Modifiers
 
@@ -45,4 +45,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.34`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.34](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.34)
 
 ## Properties
@@ -126,17 +126,17 @@ Button text key: `STH_synthetics.34.a`
       - Min Distance: at least 40
       - Max Distance: at most 80
       - Initializer: Coppelius
-- Trigger event [STH_synthetics.35](STH_synthetics.35.md) after 2 days
+- Trigger event [STH_synthetics.35](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) after 2 days
 - **Every Playable Country:**
   - **Where:**
     - Has communications with Target "synthetic revolution country"
     - **Not:** Is the same as Target "synthetic revolution country"
-  - Trigger event [STH_synthetics.100](STH_synthetics.100.md)
+  - Trigger event [STH_synthetics.100](https://www.stnewhorizons.org/ai/events/STH_synthetics.100.md)
 
 ### Triggers events
 
-- [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`)
-- [Planet of Androids found on Coppelius](STH_synthetics.100.md) (`STH_synthetics.100`)
+- [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`)
+- [Planet of Androids found on Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.100.md) (`STH_synthetics.100`)
 
 ### Flags set
 
@@ -146,32 +146,32 @@ Button text key: `STH_synthetics.34.a`
 
 Events that fire this event:
 
-- [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`) - via option 4 "Hang on, we will find you."
-- [Soji Asha Recruited](STH_synthetics.32.md) (`STH_synthetics.32`) - via option 1 "Open the conduit."
-- [Soji Asha dies](STH_synthetics.33.md) (`STH_synthetics.33`) - via option 1 "Open the conduit."
+- [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`) - via option 4 "Hang on, we will find you."
+- [Soji Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.32.md) (`STH_synthetics.32`) - via option 1 "Open the conduit."
+- [Soji Asha dies](https://www.stnewhorizons.org/ai/events/STH_synthetics.33.md) (`STH_synthetics.33`) - via option 1 "Open the conduit."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`) - from option 1
-- [Planet of Androids found on Coppelius](STH_synthetics.100.md) (`STH_synthetics.100`) - from option 1
+- [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`) - from option 1
+- [Planet of Androids found on Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.100.md) (`STH_synthetics.100`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 8.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`)
-- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`)
-- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.125.md) (`STH_admonition.125`)
-- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.126.md) (`STH_admonition.126`)
-- depth 6: [`STH_synthetics.1`](STH_synthetics.1.md)
-- depth 7: [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`)
-- depth 8: [Broken Pieces](STH_synthetics.34.md) (`STH_synthetics.34`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`)
+- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`)
+- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.125.md) (`STH_admonition.125`)
+- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.126.md) (`STH_admonition.126`)
+- depth 6: [`STH_synthetics.1`](https://www.stnewhorizons.org/ai/events/STH_synthetics.1.md)
+- depth 7: [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`)
+- depth 8: [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.34.md) (`STH_synthetics.34`) <- **this event**
 
 ## Flags set by this event
 
@@ -179,4 +179,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

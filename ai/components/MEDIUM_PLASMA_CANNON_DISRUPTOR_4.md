@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PLASMA_CANNON_DISRUPTOR_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_CANNON_DISRUPTOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_CANNON_DISRUPTOR_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Disruptor Cannon IV: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Disruptor Type-4 Cannon](../tech/tech_physics_particles_559.md) (`tech_physics_particles_559`)
+- [Plasma Disruptor Type-4 Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_559.md) (`tech_physics_particles_559`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Plasma Disruptor Cannon III](MEDIUM_PLASMA_CANNON_DISRUPTOR_3.md) (`MEDIUM_PLASMA_CANNON_DISRUPTOR_3`)
+- **Upgraded from:** [Medium Plasma Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_3.md) (`MEDIUM_PLASMA_CANNON_DISRUPTOR_3`)
 
 ## Same component set (2)
 
 Other components in set `PLASMA_CANNON_DISRUPTOR_4`:
 
-- [Heavy Plasma Disruptor Cannon IV](LARGE_PLASMA_CANNON_DISRUPTOR_4.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_4`) - Large
-- [Light Plasma Disruptor Cannon IV](SMALL_PLASMA_CANNON_DISRUPTOR_4.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_4`) - Small
+- [Heavy Plasma Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_4.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_4`) - Large
+- [Light Plasma Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_CANNON_DISRUPTOR_4.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

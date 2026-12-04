@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.2022`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.2022](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.2022)
 
 ## Properties
@@ -56,22 +56,22 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Crash Site](STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`) - via option 1 "Reject \[changelingEmpire.GetName\]'s demands."
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`) - via option 1 "Reject \[changelingEmpire.GetName\]'s demands."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Crash Site](STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Crash Site](STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`)
-- depth 1: [Crash Site](STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`)
-- depth 1: [Recovered Founder](STH_dominion_flavour.2024.md) (`STH_dominion_flavour.2024`)
-- depth 2: [Crash Site](STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`) <- **this event**
-- depth 2: [Crash Site](STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`)
-- depth 2: [Crash Site](STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`)
-- depth 2: [Recovered Founder](STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`)
+- depth 0: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`)
+- depth 1: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`)
+- depth 1: [Recovered Founder](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2024.md) (`STH_dominion_flavour.2024`)
+- depth 2: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`) <- **this event**
+- depth 2: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`)
+- depth 2: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`)
+- depth 2: [Recovered Founder](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

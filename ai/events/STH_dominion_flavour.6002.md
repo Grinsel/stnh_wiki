@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.6002`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.6002](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.6002)
 
 ## Properties
@@ -94,11 +94,11 @@ The option is only shown if:
   - **Where:**
     - Country flag *"dominion_member_tribute_country"* is set
   - Remember this as target *"dominion_member_tribute_country1"*
-  - Trigger event [STH_dominion_flavour.6003](STH_dominion_flavour.6003.md) after 3 days
+  - Trigger event [STH_dominion_flavour.6003](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6003.md) after 3 days
 
 ### Triggers events
 
-- [A tribute to the Founders](STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
+- [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
 
 ## Option 2 of 2: The price has been paid.
 
@@ -116,40 +116,40 @@ The option is only shown if:
   - **Where:**
     - Country flag *"dominion_member_tribute_country"* is set
   - Remember this as target *"dominion_member_tribute_country1"*
-  - Trigger event [STH_dominion_flavour.6004](STH_dominion_flavour.6004.md) after 3 days
+  - Trigger event [STH_dominion_flavour.6004](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6004.md) after 3 days
 
 ### Triggers events
 
-- [A tribute to the Founders](STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`)
+- [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [A tribute to the Founders](STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`) - via option 2 "Present Energy to run their worlds.", option 3 "Gift a sum of materials from our stockpiles.", option 4 "Build them a fleet of warships.", option 5 "Offer \[tribute_system.GetName\].", option 6 "They shall have nothing from us."
-- [`STH_dominion_flavour.6005`](STH_dominion_flavour.6005.md) - via its own effects (not a specific option)
+- [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`) - via option 2 "Present Energy to run their worlds.", option 3 "Gift a sum of materials from our stockpiles.", option 4 "Build them a fleet of warships.", option 5 "Offer \[tribute_system.GetName\].", option 6 "They shall have nothing from us."
+- [`STH_dominion_flavour.6005`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [A tribute to the Founders](STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`) - from option 1
-- [A tribute to the Founders](STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`) - from option 2
+- [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`) - from option 1
+- [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_flavour.6000`](STH_dominion_flavour.6000.md); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_flavour.6000`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_flavour.6000`](STH_dominion_flavour.6000.md)
-- depth 1: [A tribute to the Founders](STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`)
-- depth 2: [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`) <- **this event**
-- depth 2: [`STH_dominion_flavour.6005`](STH_dominion_flavour.6005.md)
-- depth 2: [A tribute to the Founders](STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
-- depth 3: [A tribute to the Founders](STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
-- depth 3: [A tribute to the Founders](STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`)
+- depth 0: [`STH_dominion_flavour.6000`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.md)
+- depth 1: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`)
+- depth 2: [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`) <- **this event**
+- depth 2: [`STH_dominion_flavour.6005`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.md)
+- depth 2: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
+- depth 3: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
+- depth 3: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

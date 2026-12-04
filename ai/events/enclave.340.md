@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.340`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.340](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.340)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:salvager_enclave_system`
-- **Based on event:** [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) (inherits its definition)
+- **Based on event:** [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) (inherits its definition)
 - **Picture:** `salvagers_room` ([image](https://www.stnewhorizons.org/pictures/salvagers_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -90,11 +90,11 @@ Button text key: `enclave.340.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.305](enclave.305.md)
+  - Trigger event [enclave.305](https://www.stnewhorizons.org/ai/events/enclave.305.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
 
 ## Option 2 of 4: It's a deal!
 
@@ -121,7 +121,7 @@ The option can only be picked if:
     - **Count Available Debris:**
       - Count: fewer than 1
   - **Then do:**
-    - Trigger event [enclave.342](enclave.342.md)
+    - Trigger event [enclave.342](https://www.stnewhorizons.org/ai/events/enclave.342.md)
   - **Otherwise:**
     - **Target "salvager enclave country":**
       - **Add Trust:**
@@ -150,14 +150,14 @@ The option can only be picked if:
         - **Pass Debris Ownership:**
           - Owner: Event Target:Salvager Enclave Country
       - Set variable *"salvage_commission_debris_taken"* = 1
-    - Trigger event [enclave.341](enclave.341.md)
-    - Trigger event [enclave.365](enclave.365.md) after 60 days (random delay up to 30 days)
+    - Trigger event [enclave.341](https://www.stnewhorizons.org/ai/events/enclave.341.md)
+    - Trigger event [enclave.365](https://www.stnewhorizons.org/ai/events/enclave.365.md) after 60 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.341.md) (`enclave.341`)
-- [\[salvager_enclave_country.GetName\]](enclave.342.md) (`enclave.342`)
-- [Commissioned Salvage](enclave.365.md) (`enclave.365`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.341.md) (`enclave.341`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.342.md) (`enclave.342`)
+- [Commissioned Salvage](https://www.stnewhorizons.org/ai/events/enclave.365.md) (`enclave.365`)
 
 ### Flags set
 
@@ -179,11 +179,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.305](enclave.305.md)
+  - Trigger event [enclave.305](https://www.stnewhorizons.org/ai/events/enclave.305.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
 
 ## Option 4 of 4: Goodbye.
 
@@ -200,31 +200,31 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) - via option 4 "We'd like you to salvage some debris."
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`) - via option 4 "We'd like you to salvage some debris."
-- [\[salvager_enclave_country.GetName\]](enclave.325.md) (`enclave.325`) - via option 4 "We'd like you to salvage some debris."
-- [\[salvager_enclave_country.GetName\]](enclave.341.md) (`enclave.341`) - via option 4 "We'd like you to salvage some debris."
-- [\[salvager_enclave_country.GetName\]](enclave.342.md) (`enclave.342`) - via option 4 "We'd like you to salvage some debris."
-- [Commissioned Salvage](enclave.365.md) (`enclave.365`) - via option 4 "Hail them! We have more debris they could handle."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) - via option 4 "We'd like you to salvage some debris."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`) - via option 4 "We'd like you to salvage some debris."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.325.md) (`enclave.325`) - via option 4 "We'd like you to salvage some debris."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.341.md) (`enclave.341`) - via option 4 "We'd like you to salvage some debris."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.342.md) (`enclave.342`) - via option 4 "We'd like you to salvage some debris."
+- [Commissioned Salvage](https://www.stnewhorizons.org/ai/events/enclave.365.md) (`enclave.365`) - via option 4 "Hail them! We have more debris they could handle."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) - from option 1, option 3
-- [\[salvager_enclave_country.GetName\]](enclave.341.md) (`enclave.341`) - from option 2
-- [\[salvager_enclave_country.GetName\]](enclave.342.md) (`enclave.342`) - from option 2
-- [Commissioned Salvage](enclave.365.md) (`enclave.365`) - from option 2
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) - from option 1, option 3
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.341.md) (`enclave.341`) - from option 2
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.342.md) (`enclave.342`) - from option 2
+- [Commissioned Salvage](https://www.stnewhorizons.org/ai/events/enclave.365.md) (`enclave.365`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](enclave.300.md); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`enclave.300`](enclave.300.md)
-- depth 1: [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
-- depth 2: [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`) <- **this event**
+- depth 0: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md)
+- depth 1: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
+- depth 2: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`) <- **this event**
 
 ## Flags set by this event
 
@@ -232,4 +232,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

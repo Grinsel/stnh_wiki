@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_981`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_981](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_981)
 
 ## Properties
@@ -26,13 +26,13 @@ Rather than teaching new warriors the dangerous and time-consuming nature of see
 
 All of these must be researched first:
 
-- [Command School](tech_society_02247.md) (`tech_society_02247`)
+- [Command School](https://www.stnewhorizons.org/ai/tech/tech_society_02247.md) (`tech_society_02247`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tsunkatse Broadcasting Network](tech_society_21290.md) (`tech_society_21290`)
+- [Tsunkatse Broadcasting Network](https://www.stnewhorizons.org/ai/tech/tech_society_21290.md) (`tech_society_21290`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

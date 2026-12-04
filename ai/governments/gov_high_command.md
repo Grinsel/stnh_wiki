@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_high_command`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_high_command](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_high_command)
 
 ## Properties
@@ -32,15 +32,15 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [High Command](../civics/civic_high_command.md) (`civic_high_command`) - in: requirements
+- [High Command](https://www.stnewhorizons.org/ai/civics/civic_high_command.md) (`civic_high_command`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Republic of Hope (2300s)](../empires/tngCoalitionHope.md) (`tngCoalitionHope`) - as government
-- [Vulcan High Command](../empires/VulcanHighCommand.md) (`VulcanHighCommand`) - as government
+- [Republic of Hope (2300s)](https://www.stnewhorizons.org/ai/empires/tngCoalitionHope.md) (`tngCoalitionHope`) - as government
+- [Vulcan High Command](https://www.stnewhorizons.org/ai/empires/VulcanHighCommand.md) (`VulcanHighCommand`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

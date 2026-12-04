@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `leader.310`
-- **Listed in:** [Events > leader](groups/leader.md)
+- **Listed in:** [Events > leader](https://www.stnewhorizons.org/ai/events/groups/leader.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=leader&selectedEvent=leader.310](https://www.stnewhorizons.org/events.html?namespace=leader&selectedEvent=leader.310)
 
 ## Properties
@@ -54,4 +54,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

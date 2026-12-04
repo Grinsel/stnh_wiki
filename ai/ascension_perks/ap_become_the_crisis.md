@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_become_the_crisis`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_become_the_crisis](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_become_the_crisis)
 
 ## Properties
@@ -69,10 +69,10 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Policies (3)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
-- [Orbital Bombardment](../policies/orbital_bombardment.md) (`orbital_bombardment`) - in: policy options
-- [Total War Behavior](../policies/nomad_total_war.md) (`nomad_total_war`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Orbital Bombardment](https://www.stnewhorizons.org/ai/policies/orbital_bombardment.md) (`orbital_bombardment`) - in: policy options
+- [Total War Behavior](https://www.stnewhorizons.org/ai/policies/nomad_total_war.md) (`nomad_total_war`) - in: policy options
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

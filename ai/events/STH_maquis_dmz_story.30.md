@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_dmz_story.30`
-- **Listed in:** [Events > STH_maquis_dmz_story](groups/sth-maquis-dmz-story.md)
+- **Listed in:** [Events > STH_maquis_dmz_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.30](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.30)
 
 ## Properties
@@ -38,34 +38,34 @@ Button text key: `STH_maquis_dmz_story.30.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_maquis_dmz_story.34](STH_maquis_dmz_story.34.md)
+  - Trigger event [STH_maquis_dmz_story.34](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.34.md)
 
 ### Triggers events
 
-- [The \[FromFrom.GetName\]](STH_maquis_dmz_story.34.md) (`STH_maquis_dmz_story.34`)
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.34.md) (`STH_maquis_dmz_story.34`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_maquis_dmz_story.4`](STH_maquis_dmz_story.4.md) - via its own effects (not a specific option)
+- [`STH_maquis_dmz_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The \[FromFrom.GetName\]](STH_maquis_dmz_story.34.md) (`STH_maquis_dmz_story.34`) - from option 2
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.34.md) (`STH_maquis_dmz_story.34`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md)
-- depth 1: [`STH_maquis_dmz_story.4`](STH_maquis_dmz_story.4.md)
-- depth 2: [The Maquis](STH_maquis_dmz_story.30.md) (`STH_maquis_dmz_story.30`) <- **this event**
+- depth 0: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md)
+- depth 1: [`STH_maquis_dmz_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md)
+- depth 2: [The Maquis](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.30.md) (`STH_maquis_dmz_story.30`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

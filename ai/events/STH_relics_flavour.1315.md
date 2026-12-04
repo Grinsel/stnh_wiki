@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.1315`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1315](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1315)
 
 ## Properties
@@ -50,17 +50,17 @@ Button text key: `STH_relics_flavour.1315.a`
 
 Events that fire this event:
 
-- [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) - via option 6 "Time crystals must be nurtured, not exploited."
+- [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) - via option 6 "Time crystals must be nurtured, not exploited."
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`)
-- depth 1: [Time Crystal Nurture](STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`) <- **this event**
+- depth 0: [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`)
+- depth 1: [Time Crystal Nurture](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

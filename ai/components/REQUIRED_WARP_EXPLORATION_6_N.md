@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_EXPLORATION_6_N`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_EXPLORATION_6_N](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_EXPLORATION_6_N)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Dicyclic Warp Field Rotation](../tech/tech_physics_dicyclic_73.md) (`tech_physics_dicyclic_73`)
+- [Dicyclic Warp Field Rotation](https://www.stnewhorizons.org/ai/tech/tech_physics_dicyclic_73.md) (`tech_physics_dicyclic_73`)
 
 ## Resources
 
@@ -64,9 +64,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-18 Tricyclic Warp Engine](REQUIRED_WARP_EXPLORATION_7_N.md) (`REQUIRED_WARP_EXPLORATION_7_N`)
-- **Upgraded from:** [Type-18 Cyclic Warp Engine](REQUIRED_WARP_EXPLORATION_5_N.md) (`REQUIRED_WARP_EXPLORATION_5_N`)
-- **Upgrade path from here:** Type-18 Dicyclic Warp Engine -> [Type-18 Tricyclic Warp Engine](REQUIRED_WARP_EXPLORATION_7_N.md) (`REQUIRED_WARP_EXPLORATION_7_N`) -> [Type-18 Isodynamic Warp Engine](REQUIRED_WARP_EXPLORATION_8_N.md) (`REQUIRED_WARP_EXPLORATION_8_N`) -> [Type-18 Coaxial Warp Engine](REQUIRED_WARP_EXPLORATION_9_N.md) (`REQUIRED_WARP_EXPLORATION_9_N`)
+- **Upgrades to:** [Type-18 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_N.md) (`REQUIRED_WARP_EXPLORATION_7_N`)
+- **Upgraded from:** [Type-18 Cyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_5_N.md) (`REQUIRED_WARP_EXPLORATION_5_N`)
+- **Upgrade path from here:** Type-18 Dicyclic Warp Engine -> [Type-18 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_N.md) (`REQUIRED_WARP_EXPLORATION_7_N`) -> [Type-18 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_N.md) (`REQUIRED_WARP_EXPLORATION_8_N`) -> [Type-18 Coaxial Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_9_N.md) (`REQUIRED_WARP_EXPLORATION_9_N`)
 
 ## Same component set
 
@@ -74,4 +74,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

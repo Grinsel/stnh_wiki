@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terran_story.116`
-- **Listed in:** [Events > STH_terran_story](groups/sth-terran-story.md)
+- **Listed in:** [Events > STH_terran_story](https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.116](https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.116)
 
 ## Properties
@@ -47,17 +47,17 @@ Button text key: `STH_terran_story.116.a`
   - Set country flag *"chose_MACO"*
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_terran_story.123](STH_terran_story.123.md)
+      - Trigger event [STH_terran_story.123](https://www.stnewhorizons.org/ai/events/STH_terran_story.123.md)
     - **15:**
-      - Trigger event [STH_terran_story.124](STH_terran_story.124.md)
+      - Trigger event [STH_terran_story.124](https://www.stnewhorizons.org/ai/events/STH_terran_story.124.md)
     - **5:**
-      - Trigger event [STH_terran_story.125](STH_terran_story.125.md)
+      - Trigger event [STH_terran_story.125](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md)
 
 ### Triggers events
 
-- [To Boldly Conquer](STH_terran_story.123.md) (`STH_terran_story.123`)
-- [The NX No More](STH_terran_story.124.md) (`STH_terran_story.124`)
-- [The NX No More](STH_terran_story.125.md) (`STH_terran_story.125`)
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.123.md) (`STH_terran_story.123`)
+- [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.124.md) (`STH_terran_story.124`)
+- [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md) (`STH_terran_story.125`)
 
 ### Flags set
 
@@ -73,17 +73,17 @@ Button text key: `STH_terran_story.116.b`
   - Set country flag *"chose_disable"*
   - **Randomly choose one of:**
     - **55:**
-      - Trigger event [STH_terran_story.123](STH_terran_story.123.md)
+      - Trigger event [STH_terran_story.123](https://www.stnewhorizons.org/ai/events/STH_terran_story.123.md)
     - **35:**
-      - Trigger event [STH_terran_story.124](STH_terran_story.124.md)
+      - Trigger event [STH_terran_story.124](https://www.stnewhorizons.org/ai/events/STH_terran_story.124.md)
     - **10:**
-      - Trigger event [STH_terran_story.125](STH_terran_story.125.md)
+      - Trigger event [STH_terran_story.125](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md)
 
 ### Triggers events
 
-- [To Boldly Conquer](STH_terran_story.123.md) (`STH_terran_story.123`)
-- [The NX No More](STH_terran_story.124.md) (`STH_terran_story.124`)
-- [The NX No More](STH_terran_story.125.md) (`STH_terran_story.125`)
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.123.md) (`STH_terran_story.123`)
+- [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.124.md) (`STH_terran_story.124`)
+- [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md) (`STH_terran_story.125`)
 
 ### Flags set
 
@@ -93,27 +93,27 @@ Button text key: `STH_terran_story.116.b`
 
 Events that fire this event:
 
-- [Triumph in Peril](STH_terran_story.112.md) (`STH_terran_story.112`) - via option 1 "Accelerate the Project.", option 3 "The \[Root.GetName\] will not be intimidated!"
+- [Triumph in Peril](https://www.stnewhorizons.org/ai/events/STH_terran_story.112.md) (`STH_terran_story.112`) - via option 1 "Accelerate the Project.", option 3 "The \[Root.GetName\] will not be intimidated!"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [To Boldly Conquer](STH_terran_story.123.md) (`STH_terran_story.123`) - from option 1, option 2
-- [The NX No More](STH_terran_story.124.md) (`STH_terran_story.124`) - from option 1, option 2
-- [The NX No More](STH_terran_story.125.md) (`STH_terran_story.125`) - from option 1, option 2
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.123.md) (`STH_terran_story.123`) - from option 1, option 2
+- [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.124.md) (`STH_terran_story.124`) - from option 1, option 2
+- [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md) (`STH_terran_story.125`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 4.
+Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
-- depth 1: [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
-- depth 2: [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
-- depth 3: [The NX No More](STH_terran_story.125.md) (`STH_terran_story.125`)
-- depth 4: [Mutiny!](STH_terran_story.116.md) (`STH_terran_story.116`) <- **this event**
+- depth 0: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
+- depth 1: [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
+- depth 2: [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
+- depth 3: [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md) (`STH_terran_story.125`)
+- depth 4: [Mutiny!](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) (`STH_terran_story.116`) <- **this event**
 
 ## Flags set by this event
 
@@ -121,4 +121,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.60`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.60](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.60)
 
 ## Properties
@@ -88,7 +88,7 @@ Button text key: `STH_war_story.58.b`
   - `days = 360`
 - Apply opinion modifier *"opinion_very_concerned"* towards Target "united federation of planets"
 - **Target "united federation of planets":**
-  - Trigger event [STH_war_story.59](STH_war_story.59.md) after 2 days
+  - Trigger event [STH_war_story.59](https://www.stnewhorizons.org/ai/events/STH_war_story.59.md) after 2 days
 
 ### AI weight
 
@@ -100,33 +100,33 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Romulan Empire Stands Down](STH_war_story.59.md) (`STH_war_story.59`)
+- [Romulan Empire Stands Down](https://www.stnewhorizons.org/ai/events/STH_war_story.59.md) (`STH_war_story.59`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`) - via option 1 "This is your final and only warning."
+- [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`) - via option 1 "This is your final and only warning."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Romulan Empire Stands Down](STH_war_story.59.md) (`STH_war_story.59`) - from option 2
+- [Romulan Empire Stands Down](https://www.stnewhorizons.org/ai/events/STH_war_story.59.md) (`STH_war_story.59`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 5.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [Federation War Council](STH_war_story.110.md) (`STH_war_story.110`)
-- depth 4: [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`)
-- depth 5: [Message from Earth](STH_war_story.60.md) (`STH_war_story.60`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [Federation War Council](https://www.stnewhorizons.org/ai/events/STH_war_story.110.md) (`STH_war_story.110`)
+- depth 4: [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`)
+- depth 5: [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.60.md) (`STH_war_story.60`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

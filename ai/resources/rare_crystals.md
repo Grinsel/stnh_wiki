@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `rare_crystals`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=rare_crystals](https://www.stnewhorizons.org/economy.html?tab=resources&select=rare_crystals)
 
 ## Info
@@ -27,7 +27,7 @@ These crystals have properties that make them extremely effective at focusing la
 
 All of these technologies must be researched before the resource becomes available:
 
-- [Rare Crystal Mining](../tech/tech_mine_rare_crystals.md) (`tech_mine_rare_crystals`)
+- [Rare Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_mine_rare_crystals.md) (`tech_mine_rare_crystals`)
 
 ## Consumers (3)
 
@@ -35,10 +35,10 @@ Entries whose upkeep includes this resource, with the flat amount:
 
 ### Buildings (3)
 
-- [Voyage Hall](../buildings/building_forever_cruise_passenger_unity.md) (`building_forever_cruise_passenger_unity`) -1
-- [Indulgence Reprocessors](../buildings/building_forever_cruise_passenger_consumer_goods.md) (`building_forever_cruise_passenger_consumer_goods`) -4
-- [Holo-Production Studios](../buildings/building_forever_cruise_crew_service.md) (`building_forever_cruise_crew_service`) -1
+- [Voyage Hall](https://www.stnewhorizons.org/ai/buildings/building_forever_cruise_passenger_unity.md) (`building_forever_cruise_passenger_unity`) -1
+- [Indulgence Reprocessors](https://www.stnewhorizons.org/ai/buildings/building_forever_cruise_passenger_consumer_goods.md) (`building_forever_cruise_passenger_consumer_goods`) -4
+- [Holo-Production Studios](https://www.stnewhorizons.org/ai/buildings/building_forever_cruise_crew_service.md) (`building_forever_cruise_crew_service`) -1
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

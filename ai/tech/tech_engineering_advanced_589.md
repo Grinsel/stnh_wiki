@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_advanced_589`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_advanced_589](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_advanced_589)
 
 ## Properties
@@ -26,13 +26,13 @@ Topaline is a rare mineral critical to the function of key systems. Naturally-oc
 
 All of these must be researched first:
 
-- [Industrial Mining](tech_basic_industry.md) (`tech_basic_industry`)
+- [Industrial Mining](https://www.stnewhorizons.org/ai/tech/tech_basic_industry.md) (`tech_basic_industry`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Shield Emitter Array](tech_physics_shield_88.md) (`tech_physics_shield_88`)
+- [Shield Emitter Array](https://www.stnewhorizons.org/ai/tech/tech_physics_shield_88.md) (`tech_physics_shield_88`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Resources (1)
 
-- [Topaline](../resources/sr_topaline.md) (`sr_topaline`)
+- [Topaline](https://www.stnewhorizons.org/ai/resources/sr_topaline.md) (`sr_topaline`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

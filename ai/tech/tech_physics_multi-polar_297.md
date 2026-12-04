@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_multi-polar_297`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_multi-polar_297](https://www.stnewhorizons.org/tech.html?focus=tech_physics_multi-polar_297)
 
 ## Properties
@@ -26,14 +26,14 @@ We have long aspired to create a weapon capable of firing a beam composed of mul
 
 All of these must be researched first:
 
-- [Focused Polaron Beam](tech_physics_focused_296.md) (`tech_physics_focused_296`)
-- [Polaron Emitter](tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
+- [Focused Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_focused_296.md) (`tech_physics_focused_296`)
+- [Polaron Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Reverse-Polarity Charged Beam](tech_physics_reverse-polarity_298.md) (`tech_physics_reverse-polarity_298`)
+- [Reverse-Polarity Charged Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_reverse-polarity_298.md) (`tech_physics_reverse-polarity_298`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Focused Polaron Beam II](../components/MEDIUM_FOCUS_POLARON_2.md) (`MEDIUM_FOCUS_POLARON_2`)
-- [Light Focused Polaron Beam II](../components/SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`)
+- [Medium Focused Polaron Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_FOCUS_POLARON_2.md) (`MEDIUM_FOCUS_POLARON_2`)
+- [Light Focused Polaron Beam II](https://www.stnewhorizons.org/ai/components/SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

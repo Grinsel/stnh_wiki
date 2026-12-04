@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.11`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.11](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.11)
 
 ## Properties
@@ -36,12 +36,12 @@ Button text key: `STH_caretaker.11.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_caretaker.13](STH_caretaker.13.md) after 7 days
+  - Trigger event [STH_caretaker.13](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) after 7 days
   - Set country flag *"VOY_health_good"*
 
 ### Triggers events
 
-- [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`)
+- [An intervention](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) (`STH_caretaker.13`)
 
 ### Flags set
 
@@ -51,23 +51,23 @@ Button text key: `STH_caretaker.11.a`
 
 Events that fire this event:
 
-- [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`) - via option 1 "Open hailing frequencies, it holds the answers."
+- [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`) - via option 1 "Open hailing frequencies, it holds the answers."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`) - from option 1
+- [An intervention](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) (`STH_caretaker.13`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 2.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -75,4 +75,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

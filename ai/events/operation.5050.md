@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5050`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5050](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5050)
 
 ## Properties
@@ -132,7 +132,7 @@ Button text key: `DISAVOW`
         - **The source:**
           - Has Espionage Asset Sabotage: **yes**
       - **The source -> Target -> The owner:**
-        - Trigger event [espionage.1070](espionage.1070.md)
+        - Trigger event [espionage.1070](https://www.stnewhorizons.org/ai/events/espionage.1070.md)
 - **The source:**
   - **If the following is true:**
     - Has Espionage Asset Sabotage: **yes**
@@ -155,7 +155,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
 
 ### Flags set
 
@@ -165,17 +165,17 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`) - from option 3
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 2.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- depth 2: [Grisly Countermeasures](operation.5050.md) (`operation.5050`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- depth 2: [Grisly Countermeasures](https://www.stnewhorizons.org/ai/events/operation.5050.md) (`operation.5050`) <- **this event**
 
 ## Flags set by this event
 
@@ -183,4 +183,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

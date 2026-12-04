@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_resolute.9`
-- **Listed in:** [Events > STH_resolute](groups/sth-resolute.md)
+- **Listed in:** [Events > STH_resolute](https://www.stnewhorizons.org/ai/events/groups/sth-resolute.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.9](https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.9)
 
 ## Properties
@@ -51,24 +51,24 @@ Button text key: `STH_resolute.9.a`
 
 Events that fire this event:
 
-- [Scientist has een Rescued Successfully](STH_resolute.7.md) (`STH_resolute.7`) - via option 1 "Good work."
+- [Scientist has een Rescued Successfully](https://www.stnewhorizons.org/ai/events/STH_resolute.7.md) (`STH_resolute.7`) - via option 1 "Good work."
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Scientist rescued, hostiles in pursuit!](STH_resolute.10.md) (`STH_resolute.10`); this event is at depth 5.
+Part of a chain of 10 events linked by triggering. Chain start: [Scientist rescued, hostiles in pursuit!](https://www.stnewhorizons.org/ai/events/STH_resolute.10.md) (`STH_resolute.10`); this event is at depth 5.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Scientist rescued, hostiles in pursuit!](STH_resolute.10.md) (`STH_resolute.10`)
-- depth 1: [Ship and Crew Lost](STH_resolute.11.md) (`STH_resolute.11`)
-- depth 1: [Ship and Crew Safe](STH_resolute.12.md) (`STH_resolute.12`)
-- depth 1: [Minor damage sustained](STH_resolute.13.md) (`STH_resolute.13`)
-- depth 1: [Critical damage sustained](STH_resolute.14.md) (`STH_resolute.14`)
-- depth 1: [Ship destroyed](STH_resolute.15.md) (`STH_resolute.15`)
-- depth 2: [USS Resolute Refit Complete](STH_shipyards.530.md) (`STH_shipyards.530`)
-- depth 3: [Incoming Message](STH_resolute.8.md) (`STH_resolute.8`)
-- depth 4: [Scientist has een Rescued Successfully](STH_resolute.7.md) (`STH_resolute.7`)
-- depth 5: [Incoming Message](STH_resolute.9.md) (`STH_resolute.9`) <- **this event**
+- depth 0: [Scientist rescued, hostiles in pursuit!](https://www.stnewhorizons.org/ai/events/STH_resolute.10.md) (`STH_resolute.10`)
+- depth 1: [Ship and Crew Lost](https://www.stnewhorizons.org/ai/events/STH_resolute.11.md) (`STH_resolute.11`)
+- depth 1: [Ship and Crew Safe](https://www.stnewhorizons.org/ai/events/STH_resolute.12.md) (`STH_resolute.12`)
+- depth 1: [Minor damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.13.md) (`STH_resolute.13`)
+- depth 1: [Critical damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.14.md) (`STH_resolute.14`)
+- depth 1: [Ship destroyed](https://www.stnewhorizons.org/ai/events/STH_resolute.15.md) (`STH_resolute.15`)
+- depth 2: [USS Resolute Refit Complete](https://www.stnewhorizons.org/ai/events/STH_shipyards.530.md) (`STH_shipyards.530`)
+- depth 3: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_resolute.8.md) (`STH_resolute.8`)
+- depth 4: [Scientist has een Rescued Successfully](https://www.stnewhorizons.org/ai/events/STH_resolute.7.md) (`STH_resolute.7`)
+- depth 5: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_resolute.9.md) (`STH_resolute.9`) <- **this event**
 
 ## Flags set by this event
 
@@ -76,4 +76,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

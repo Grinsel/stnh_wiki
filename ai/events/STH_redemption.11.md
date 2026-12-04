@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.11`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.11](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.11)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `sth_understood`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.1510`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1510](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1510)
 
 ## Properties
@@ -143,4 +143,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

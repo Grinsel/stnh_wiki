@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.40`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.40](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.40)
 
 ## Properties
@@ -72,11 +72,11 @@ Button text key: `STH_MirrorUniverse_event.40.a`
     - Is an Earth story empire OR Is Any Starfleet Empire:
   - **Then do:**
     - ***Behind the scenes:***
-      - Trigger event [STH_MirrorUniverse_event.54](STH_MirrorUniverse_event.54.md)
+      - Trigger event [STH_MirrorUniverse_event.54](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.md)
 
 ### Triggers events
 
-- [The Mirror Darkens](STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`)
+- [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`)
 
 ### Flags set
 
@@ -86,20 +86,20 @@ Button text key: `STH_MirrorUniverse_event.40.a`
 
 Events this event fires:
 
-- [The Mirror Darkens](STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`) - from option 1
+- [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Future Imperfect](STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`); this event is at depth 3.
+Part of a chain of 6 events linked by triggering. Chain start: [Future Imperfect](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Future Imperfect](STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`)
-- depth 1: [Crush the Rebellion](STH_MirrorUniverse_event.39.md) (`STH_MirrorUniverse_event.39`)
-- depth 1: [Bright Future Ahead](STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`)
-- depth 2: [The Mirror Darkens](STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`)
-- depth 3: [Rebellion Crushed](STH_MirrorUniverse_event.40.md) (`STH_MirrorUniverse_event.40`) <- **this event**
-- depth 3: [New Leadership](STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`)
+- depth 0: [Future Imperfect](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`)
+- depth 1: [Crush the Rebellion](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.39.md) (`STH_MirrorUniverse_event.39`)
+- depth 1: [Bright Future Ahead](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`)
+- depth 2: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`)
+- depth 3: [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.md) (`STH_MirrorUniverse_event.40`) <- **this event**
+- depth 3: [New Leadership](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`)
 
 ## Situation log event chains
 
@@ -110,7 +110,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_defiant_in_base2`
 - **Source file:** `STH_MirrorUniverse_event_chains.txt`
-- **Other events referring to it (17):** [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`), [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`), [Failed Capture](STH_MirrorUniverse_event.8.md) (`STH_MirrorUniverse_event.8`), [No Deal](STH_MirrorUniverse_event.12.md) (`STH_MirrorUniverse_event.12`), [Shattered](STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`), [Shattered Hopes](STH_MirrorUniverse_event.15.md) (`STH_MirrorUniverse_event.15`), [Shattered Hopes](STH_MirrorUniverse_event.16.md) (`STH_MirrorUniverse_event.16`), [Alien Victory](STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`), [Alien Victory](STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`), [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`), [Upgrade Denied](STH_MirrorUniverse_event.36.md) (`STH_MirrorUniverse_event.36`), [Rebel Resolve](STH_MirrorUniverse_event.37.md) (`STH_MirrorUniverse_event.37`), [Bright Future Ahead](STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`), [Upgrade Denied](STH_MirrorUniverse_event.44.md) (`STH_MirrorUniverse_event.44`), [Failed Insurrection](STH_MirrorUniverse_event.45.md) (`STH_MirrorUniverse_event.45`), [New Leadership](STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`), [Failed Future](STH_MirrorUniverse_event.47.md) (`STH_MirrorUniverse_event.47`)
+- **Other events referring to it (17):** [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`), [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`), [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.8.md) (`STH_MirrorUniverse_event.8`), [No Deal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.12.md) (`STH_MirrorUniverse_event.12`), [Shattered](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`), [Shattered Hopes](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.15.md) (`STH_MirrorUniverse_event.15`), [Shattered Hopes](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.16.md) (`STH_MirrorUniverse_event.16`), [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`), [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`), [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`), [Upgrade Denied](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.36.md) (`STH_MirrorUniverse_event.36`), [Rebel Resolve](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.37.md) (`STH_MirrorUniverse_event.37`), [Bright Future Ahead](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`), [Upgrade Denied](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.44.md) (`STH_MirrorUniverse_event.44`), [Failed Insurrection](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.45.md) (`STH_MirrorUniverse_event.45`), [New Leadership](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`), [Failed Future](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.47.md) (`STH_MirrorUniverse_event.47`)
 
 ## Flags set by this event
 
@@ -118,4 +118,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

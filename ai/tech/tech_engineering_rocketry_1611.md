@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1611`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1611](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1611)
 
 ## Properties
@@ -26,7 +26,7 @@ By detonating ultra-heavy tricobalt devices at specific frequencies, we can crea
 
 All of these must be researched first:
 
-- [Gravity-Shear Torpedo](tech_engineering_gravity-sheer_698.md) (`tech_engineering_gravity-sheer_698`)
+- [Gravity-Shear Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_gravity-sheer_698.md) (`tech_engineering_gravity-sheer_698`)
 
 ## Leads to
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Gravimetric-Maelstrom Torpedo](../components/TORPEDO_A_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_4`)
-- [Light Gravimetric-Maelstrom Torpedo](../components/TORPEDO_B_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_B_GRAVIMETRIC_TORPEDO_4`)
-- [Medium Gravimetric-Maelstrom Torpedo](../components/TORPEDO_C_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_C_GRAVIMETRIC_TORPEDO_4`)
-- [Heavy Gravimetric-Maelstrom Torpedo](../components/TORPEDO_D_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_D_GRAVIMETRIC_TORPEDO_4`)
-- [Very Heavy Gravimetric-Maelstrom Torpedo](../components/TORPEDO_E_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_E_GRAVIMETRIC_TORPEDO_4`)
+- [Miniaturised Gravimetric-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_4`)
+- [Light Gravimetric-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_B_GRAVIMETRIC_TORPEDO_4`)
+- [Medium Gravimetric-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_C_GRAVIMETRIC_TORPEDO_4`)
+- [Heavy Gravimetric-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_D_GRAVIMETRIC_TORPEDO_4`)
+- [Very Heavy Gravimetric-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_E_GRAVIMETRIC_TORPEDO_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

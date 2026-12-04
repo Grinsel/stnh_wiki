@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_14030`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14030](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14030)
 
 ## Properties
@@ -26,7 +26,7 @@ We have concluded that upgrading the quality of Dilithium at the core of our wea
 
 All of these must be researched first:
 
-- [Triaxiliation-Modified Guided Charge](tech_physics_particles_710.md) (`tech_physics_particles_710`)
+- [Triaxiliation-Modified Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_710.md) (`tech_physics_particles_710`)
 
 ## Leads to
 
@@ -46,11 +46,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Interspatial Charge VII](../components/TORPEDO_A_BORG_TORPEDO_7.md) (`TORPEDO_A_BORG_TORPEDO_7`)
-- [Light Interspatial Charge VII](../components/TORPEDO_B_BORG_TORPEDO_7.md) (`TORPEDO_B_BORG_TORPEDO_7`)
-- [Medium Interspatial Charge VII](../components/TORPEDO_C_BORG_TORPEDO_7.md) (`TORPEDO_C_BORG_TORPEDO_7`)
-- [Heavy Interspatial Charge VII](../components/TORPEDO_D_BORG_TORPEDO_7.md) (`TORPEDO_D_BORG_TORPEDO_7`)
-- [Very Heavy Interspatial Charge VII](../components/TORPEDO_E_BORG_TORPEDO_7.md) (`TORPEDO_E_BORG_TORPEDO_7`)
+- [Miniaturised Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_A_BORG_TORPEDO_7.md) (`TORPEDO_A_BORG_TORPEDO_7`)
+- [Light Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_7.md) (`TORPEDO_B_BORG_TORPEDO_7`)
+- [Medium Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_C_BORG_TORPEDO_7.md) (`TORPEDO_C_BORG_TORPEDO_7`)
+- [Heavy Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_D_BORG_TORPEDO_7.md) (`TORPEDO_D_BORG_TORPEDO_7`)
+- [Very Heavy Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_BORG_TORPEDO_7.md) (`TORPEDO_E_BORG_TORPEDO_7`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

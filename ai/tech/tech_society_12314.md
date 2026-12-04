@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12314`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12314](https://www.stnewhorizons.org/tech.html?focus=tech_society_12314)
 
 ## Properties
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Information Broker](../buildings/building_information_broker.md) (`building_information_broker`)
-- [Smuggling Rings](../buildings/building_smuggling_rings.md) (`building_smuggling_rings`)
-- [Underground Chemists](../buildings/building_underground_chemists.md) (`building_underground_chemists`)
+- [Information Broker](https://www.stnewhorizons.org/ai/buildings/building_information_broker.md) (`building_information_broker`)
+- [Smuggling Rings](https://www.stnewhorizons.org/ai/buildings/building_smuggling_rings.md) (`building_smuggling_rings`)
+- [Underground Chemists](https://www.stnewhorizons.org/ai/buildings/building_underground_chemists.md) (`building_underground_chemists`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

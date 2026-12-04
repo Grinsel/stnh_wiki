@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.101`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.101](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.101)
 
 ## Properties
@@ -35,20 +35,20 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Gomtuu Returns](STH_gomtuu.25.md) (`STH_gomtuu.25`) - via its own effects (not a specific option)
+- [Gomtuu Returns](https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.md) (`STH_gomtuu.25`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](STH_gomtuu.7.md); this event is at depth 5.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_gomtuu.7`](STH_gomtuu.7.md)
-- depth 1: [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`)
-- depth 2: [Gomtuu seeks revenge](STH_gomtuu.19.md) (`STH_gomtuu.19`)
-- depth 3: [`STH_gomtuu.29`](STH_gomtuu.29.md)
-- depth 4: [Gomtuu Returns](STH_gomtuu.25.md) (`STH_gomtuu.25`)
-- depth 5: [`STH_gomtuu.101`](STH_gomtuu.101.md) <- **this event**
+- depth 0: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md)
+- depth 1: [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`)
+- depth 2: [Gomtuu seeks revenge](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) (`STH_gomtuu.19`)
+- depth 3: [`STH_gomtuu.29`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.29.md)
+- depth 4: [Gomtuu Returns](https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.md) (`STH_gomtuu.25`)
+- depth 5: [`STH_gomtuu.101`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.101.md) <- **this event**
 
 ## Flags set by this event
 
@@ -56,4 +56,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

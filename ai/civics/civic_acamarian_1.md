@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_acamarian_1`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_acamarian_1](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_acamarian_1)
 
 ## Properties
@@ -36,15 +36,15 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Elected Sovereign](../governments/gov_aca_sovereignty.md) (`gov_aca_sovereignty`) - in: requirements
+- [Elected Sovereign](https://www.stnewhorizons.org/ai/governments/gov_aca_sovereignty.md) (`gov_aca_sovereignty`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Acamarian Sovereignty](../empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - as civic
-- [Paradan Commonwealth](../empires/ParadanCommonwealth.md) (`ParadanCommonwealth`) - as civic
+- [Acamarian Sovereignty](https://www.stnewhorizons.org/ai/empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - as civic
+- [Paradan Commonwealth](https://www.stnewhorizons.org/ai/empires/ParadanCommonwealth.md) (`ParadanCommonwealth`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

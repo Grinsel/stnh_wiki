@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5045`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5045](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5045)
 
 ## Properties
@@ -122,7 +122,7 @@ The option can only be picked if:
       - **The owner:**
         - Remember this as target *"insidious_plot_country"*
       - **Target:**
-        - Trigger event [espionage.1070](espionage.1070.md) after 10 days
+        - Trigger event [espionage.1070](https://www.stnewhorizons.org/ai/events/espionage.1070.md) after 10 days
     - **Otherwise, if:**
       - **No Scope:**
         - **Any Spynetwork:**
@@ -134,7 +134,7 @@ The option can only be picked if:
       - **The owner:**
         - Remember this as target *"insidious_plot_country"*
       - **Target:**
-        - Trigger event [espionage.1080](espionage.1080.md) after 10 days
+        - Trigger event [espionage.1080](https://www.stnewhorizons.org/ai/events/espionage.1080.md) after 10 days
 
 ### AI weight
 
@@ -144,8 +144,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- [`espionage.1080`](espionage.1080.md)
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md)
 
 ## Option 2 of 3: Get your house in order, \[from.spynetwork.leader.GetName\]!
 
@@ -181,7 +181,7 @@ The option is only shown if:
           - **The owner:**
             - Remember this as target *"insidious_plot_country"*
           - **Target:**
-            - Trigger event [espionage.1070](espionage.1070.md) after 10 days
+            - Trigger event [espionage.1070](https://www.stnewhorizons.org/ai/events/espionage.1070.md) after 10 days
         - **Otherwise, if:**
           - **No Scope:**
             - **Any Spynetwork:**
@@ -193,7 +193,7 @@ The option is only shown if:
           - **The owner:**
             - Remember this as target *"insidious_plot_country"*
           - **Target:**
-            - Trigger event [espionage.1080](espionage.1080.md) after 10 days
+            - Trigger event [espionage.1080](https://www.stnewhorizons.org/ai/events/espionage.1080.md) after 10 days
     - **1:**
 
 ### AI weight
@@ -205,8 +205,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- [`espionage.1080`](espionage.1080.md)
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md)
 
 ## Option 3 of 3: Disavow.
 
@@ -245,18 +245,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`) - from option 1, option 2
-- [`espionage.1080`](espionage.1080.md) - from option 1, option 2
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`) - from option 1, option 2
+- [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 2.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- depth 2: [Operative Defects](operation.5045.md) (`operation.5045`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- depth 2: [Operative Defects](https://www.stnewhorizons.org/ai/events/operation.5045.md) (`operation.5045`) <- **this event**
 
 ## Flags set by this event
 
@@ -264,4 +264,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

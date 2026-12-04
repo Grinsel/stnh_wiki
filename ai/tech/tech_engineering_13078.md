@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13078`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13078](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13078)
 
 ## Properties
@@ -26,7 +26,7 @@ New asteroid tunneling methods allow for upgrades to our asteroid bases.
 
 All of these must be researched first:
 
-- [Automated Asteroid Mining](tech_engineering_13001.md) (`tech_engineering_13001`)
+- [Automated Asteroid Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_13001.md) (`tech_engineering_13001`)
 
 ## Leads to
 
@@ -53,4 +53,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_kdf_marines_1`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_kdf_marines_1](https://www.stnewhorizons.org/tech.html?focus=tech_society_kdf_marines_1)
 
 ## Properties
@@ -26,13 +26,13 @@ The honour and glory of ship to ship combat is bountiful, but nothing comes clos
 
 All of these must be researched first:
 
-- [Space Superiority](tech_society_space_393.md) (`tech_society_space_393`)
+- [Space Superiority](https://www.stnewhorizons.org/ai/tech/tech_society_space_393.md) (`tech_society_space_393`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Klingon Boarding Squadrons](tech_society_kdf_marines_2.md) (`tech_society_kdf_marines_2`)
+- [Klingon Boarding Squadrons](https://www.stnewhorizons.org/ai/tech/tech_society_kdf_marines_2.md) (`tech_society_kdf_marines_2`)
 
 ## Effects
 
@@ -48,7 +48,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Klingon Boarding Party I](../components/required_tactical_kdf_marines_1.md) (`required_tactical_kdf_marines_1`)
+- [Klingon Boarding Party I](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_marines_1.md) (`required_tactical_kdf_marines_1`)
 
 ## Alternate names
 
@@ -60,4 +60,4 @@ Faction-specific names of this technology:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

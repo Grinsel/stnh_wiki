@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng.25`
-- **Listed in:** [Events > STH_tng](groups/sth-tng.md)
+- **Listed in:** [Events > STH_tng](https://www.stnewhorizons.org/ai/events/groups/sth-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.25](https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.25)
 
 ## Properties
@@ -52,4 +52,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

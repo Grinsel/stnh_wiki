@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11105`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11105](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11105)
 
 ## Properties
@@ -26,13 +26,13 @@ Nodes dedicated to real-time data in ground battles can process, simulate, and c
 
 All of these must be researched first:
 
-- [Synthetic Thought Patterns](tech_physics_01080.md) (`tech_physics_01080`)
+- [Synthetic Thought Patterns](https://www.stnewhorizons.org/ai/tech/tech_physics_01080.md) (`tech_physics_01080`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Autonomous Agents](tech_physics_01078.md) (`tech_physics_01078`)
+- [Autonomous Agents](https://www.stnewhorizons.org/ai/tech/tech_physics_01078.md) (`tech_physics_01078`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

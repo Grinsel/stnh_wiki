@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ARC_PLASMA_2`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARC_PLASMA_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARC_PLASMA_2)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Modulating Plasma Pulse Cannon](../tech/tech_physics_modulating_241.md) (`tech_physics_modulating_241`)
+- [Modulating Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulating_241.md) (`tech_physics_modulating_241`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_ARC_PLASMA_3`](LARGE_ARC_PLASMA_3.md)
-- **Upgraded from:** [Heavy Plasma Arc](LARGE_ARC_PLASMA_1.md) (`LARGE_ARC_PLASMA_1`)
-- **Upgrade path from here:** LARGE_ARC_PLASMA_2 -> [`LARGE_ARC_PLASMA_3`](LARGE_ARC_PLASMA_3.md) -> [`LARGE_ARC_PLASMA_4`](LARGE_ARC_PLASMA_4.md) -> [`LARGE_ARC_PLASMA_5`](LARGE_ARC_PLASMA_5.md) -> [`LARGE_ARC_PLASMA_6`](LARGE_ARC_PLASMA_6.md)
+- **Upgrades to:** [`LARGE_ARC_PLASMA_3`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_3.md)
+- **Upgraded from:** [Heavy Plasma Arc](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_1.md) (`LARGE_ARC_PLASMA_1`)
+- **Upgrade path from here:** LARGE_ARC_PLASMA_2 -> [`LARGE_ARC_PLASMA_3`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_3.md) -> [`LARGE_ARC_PLASMA_4`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_4.md) -> [`LARGE_ARC_PLASMA_5`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_5.md) -> [`LARGE_ARC_PLASMA_6`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_6.md)
 
 ## Same component set (2)
 
 Other components in set `ARC_PLASMA_2`:
 
-- [Light Plasma Arc II](SMALL_ARC_PLASMA_2.md) (`SMALL_ARC_PLASMA_2`) - Small
-- [Medium Plasma Arc II](MEDIUM_ARC_PLASMA_2.md) (`MEDIUM_ARC_PLASMA_2`) - Medium
+- [Light Plasma Arc II](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_2.md) (`SMALL_ARC_PLASMA_2`) - Small
+- [Medium Plasma Arc II](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_2.md) (`MEDIUM_ARC_PLASMA_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

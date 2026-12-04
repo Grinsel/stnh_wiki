@@ -273,3 +273,22 @@ Was sich geändert hat:
 - Bekannte Grenze: Die Events- und Techtree-Läufe erneuern `search_index.json` nicht. Der
   KI-Spiegel folgt dort dem alten Suchindex; ist ein Eintrag im Mod entfallen, scheitert der
   Generator (Warnung, alter Stand bleibt) bis zum nächsten `UPDATE.bat`/`UPDATE_QUICK.bat`.
+
+## Testbefund ChatGPT: absolute Links (04.12.)
+
+ChatGPT holte `/ai/index.md` von der Live-Seite, kam aber nicht zu `/ai/ships/index.md`, obwohl
+die Seite erreichbar ist (curl: 200, `text/markdown; charset=utf-8`). Ursache: Das Web-Werkzeug
+öffnet nur URLs, die wörtlich in bereits geholtem Text stehen; relative Markdown-Ziele
+(`ships/index.md`, `../tech/x.md`) in einer `text/markdown`-Antwort zählen nicht.
+
+- Generator: Jeder Link zwischen Spiegelseiten ist jetzt die volle URL
+  `https://www.stnewhorizons.org/ai/<pfad>.md` (eine Stelle: `mirrorUrl()` in
+  `update/ai/lib/config.mjs`, genutzt von `pageHref()` in `lib/site.mjs` und `lib/rootfiles.mjs`).
+  Neue Option `--base-url <url>` für lokal navigierbare Testausgaben; Standard und
+  committeter Stand = Produktions-URL. Hinweistext in `ai/index.md` und `llms.txt` angepasst.
+- Prüfung (c) bildet absolute Spiegel-URLs auf Dateien ab; ein relativer Link ist jetzt ein Fehler.
+- Lauf `--strict`: Exit 0, (a)-(e) grün, zwei Läufe byte-gleich. Vorher -> nachher:
+  22.174 -> 22.277 Seiten, 63.125.539 -> 72.286.373 Bytes (+14,5 %), Gruppenseiten 370 -> 472
+  (davon Teilseiten 21 -> 34), geteilte Einträge 11 -> 11 (Teildateien 22 -> 23),
+  relative `.md`-Linkziele 234.976 -> 0.
+- Offen: erneuter ChatGPT-Test gegen die Live-Seite nach dem nächsten Push.

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_iconian_crisis.27`
-- **Listed in:** [Events > sth_iconian_crisis](groups/sth-iconian-crisis.md)
+- **Listed in:** [Events > sth_iconian_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.27](https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.27)
 
 ## Properties
@@ -36,7 +36,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"iconian_crisis_starting_country"* is set
-  - Trigger event [sth_iconian_crisis.30](sth_iconian_crisis.30.md) after 10 days (random delay up to 5 days)
+  - Trigger event [sth_iconian_crisis.30](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.md) after 10 days (random delay up to 5 days)
 
 ## Triggered by On-Actions
 
@@ -48,22 +48,22 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`sth_iconian_crisis.30`](sth_iconian_crisis.30.md) - from the event's own effects (not a specific option)
+- [`sth_iconian_crisis.30`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Iconian Gateway](sth_iconian_crisis.14.md) (`sth_iconian_crisis.14`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Iconian Gateway](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.md) (`sth_iconian_crisis.14`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Iconian Gateway](sth_iconian_crisis.14.md) (`sth_iconian_crisis.14`)
-- depth 1: [`sth_iconian_crisis.30`](sth_iconian_crisis.30.md)
-- depth 2: [Concerning Activity at Iconian Sites](sth_iconian_crisis.32.md) (`sth_iconian_crisis.32`)
-- depth 2: [Signal vanishes without a trace](sth_iconian_crisis.18.md) (`sth_iconian_crisis.18`)
-- depth 2: [An Iconian Site!](sth_iconian_crisis.21.md) (`sth_iconian_crisis.21`)
-- depth 2: [Iconian Gateway](sth_iconian_crisis.26.md) (`sth_iconian_crisis.26`)
-- depth 2: [`sth_iconian_crisis.27`](sth_iconian_crisis.27.md) <- **this event**
+- depth 0: [Iconian Gateway](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.md) (`sth_iconian_crisis.14`)
+- depth 1: [`sth_iconian_crisis.30`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.md)
+- depth 2: [Concerning Activity at Iconian Sites](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.32.md) (`sth_iconian_crisis.32`)
+- depth 2: [Signal vanishes without a trace](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.18.md) (`sth_iconian_crisis.18`)
+- depth 2: [An Iconian Site!](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.21.md) (`sth_iconian_crisis.21`)
+- depth 2: [Iconian Gateway](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.26.md) (`sth_iconian_crisis.26`)
+- depth 2: [`sth_iconian_crisis.27`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.27.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

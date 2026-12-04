@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2018`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2018](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2018)
 
 ## Properties
@@ -72,20 +72,20 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Khitomer defended](STH_klingon_story.2016.md) (`STH_klingon_story.2016`) - via option 1 "Condemn the Romulans and provide help.", option 2 "Provide help only."
+- [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2016.md) (`STH_klingon_story.2016`) - via option 1 "Condemn the Romulans and provide help.", option 2 "Provide help only."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_klingon_story.2010`](STH_klingon_story.2010.md); this event is at depth 3.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_klingon_story.2010`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_story.2010`](STH_klingon_story.2010.md)
-- depth 1: [Khitomer defended](STH_klingon_story.2015.md) (`STH_klingon_story.2015`)
-- depth 2: [Khitomer defended](STH_klingon_story.2016.md) (`STH_klingon_story.2016`)
-- depth 2: [Khitomer defended](STH_klingon_story.2017.md) (`STH_klingon_story.2017`)
-- depth 3: [Send a team to Khitomer](STH_klingon_story.2018.md) (`STH_klingon_story.2018`) <- **this event**
+- depth 0: [`STH_klingon_story.2010`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.md)
+- depth 1: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.md) (`STH_klingon_story.2015`)
+- depth 2: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2016.md) (`STH_klingon_story.2016`)
+- depth 2: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2017.md) (`STH_klingon_story.2017`)
+- depth 3: [Send a team to Khitomer](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) (`STH_klingon_story.2018`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

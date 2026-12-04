@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12312`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12312](https://www.stnewhorizons.org/tech.html?focus=tech_society_12312)
 
 ## Properties
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Pirate Haven](../buildings/building_pirate_haven.md) (`building_pirate_haven`)
-- [Slave Bazaar](../buildings/building_slave_bazaar.md) (`building_slave_bazaar`)
-- [Underground Club](../buildings/building_underground_clubs.md) (`building_underground_clubs`)
+- [Pirate Haven](https://www.stnewhorizons.org/ai/buildings/building_pirate_haven.md) (`building_pirate_haven`)
+- [Slave Bazaar](https://www.stnewhorizons.org/ai/buildings/building_slave_bazaar.md) (`building_slave_bazaar`)
+- [Underground Club](https://www.stnewhorizons.org/ai/buildings/building_underground_clubs.md) (`building_underground_clubs`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

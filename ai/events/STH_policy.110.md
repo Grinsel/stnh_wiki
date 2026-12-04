@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.110`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.110](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.110)
 
 ## Properties
@@ -172,11 +172,11 @@ The option is only shown if:
   - Set country flag *"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate1"* (720 days)
   - **Target "coalitionOutreachCandidate1":**
     - Set country flag *"coalition_outreach_recent_offer:@Root"* (720 days)
-    - Trigger event [STH_policy.115](STH_policy.115.md) after 2 days
+    - Trigger event [STH_policy.115](https://www.stnewhorizons.org/ai/events/STH_policy.115.md) after 2 days
 
 ### Triggers events
 
-- [`STH_policy.115`](STH_policy.115.md)
+- [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md)
 
 ### Flags set
 
@@ -212,11 +212,11 @@ The option is only shown if:
   - Set country flag *"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate2"* (720 days)
   - **Target "coalitionOutreachCandidate2":**
     - Set country flag *"coalition_outreach_recent_offer:@Root"* (720 days)
-    - Trigger event [STH_policy.115](STH_policy.115.md) after 2 days
+    - Trigger event [STH_policy.115](https://www.stnewhorizons.org/ai/events/STH_policy.115.md) after 2 days
 
 ### Triggers events
 
-- [`STH_policy.115`](STH_policy.115.md)
+- [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md)
 
 ### Flags set
 
@@ -252,11 +252,11 @@ The option is only shown if:
   - Set country flag *"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate3"* (720 days)
   - **Target "coalitionOutreachCandidate3":**
     - Set country flag *"coalition_outreach_recent_offer:@Root"* (720 days)
-    - Trigger event [STH_policy.115](STH_policy.115.md) after 2 days
+    - Trigger event [STH_policy.115](https://www.stnewhorizons.org/ai/events/STH_policy.115.md) after 2 days
 
 ### Triggers events
 
-- [`STH_policy.115`](STH_policy.115.md)
+- [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md)
 
 ### Flags set
 
@@ -292,11 +292,11 @@ The option is only shown if:
   - Set country flag *"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate4"* (720 days)
   - **Target "coalitionOutreachCandidate4":**
     - Set country flag *"coalition_outreach_recent_offer:@Root"* (720 days)
-    - Trigger event [STH_policy.115](STH_policy.115.md) after 2 days
+    - Trigger event [STH_policy.115](https://www.stnewhorizons.org/ai/events/STH_policy.115.md) after 2 days
 
 ### Triggers events
 
-- [`STH_policy.115`](STH_policy.115.md)
+- [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md)
 
 ### Flags set
 
@@ -332,11 +332,11 @@ The option is only shown if:
   - Set country flag *"coalition_outreach_cooldown:@event_target:coalitionOutreachCandidate5"* (720 days)
   - **Target "coalitionOutreachCandidate5":**
     - Set country flag *"coalition_outreach_recent_offer:@Root"* (720 days)
-    - Trigger event [STH_policy.115](STH_policy.115.md) after 2 days
+    - Trigger event [STH_policy.115](https://www.stnewhorizons.org/ai/events/STH_policy.115.md) after 2 days
 
 ### Triggers events
 
-- [`STH_policy.115`](STH_policy.115.md)
+- [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md)
 
 ### Flags set
 
@@ -349,11 +349,11 @@ Button text key: `STH_policy.110.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.110](STH_policy.110.md)
+  - Trigger event [STH_policy.110](https://www.stnewhorizons.org/ai/events/STH_policy.110.md)
 
 ### Triggers events
 
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`)
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`)
 
 ## Option 7 of 8: Back.
 
@@ -362,11 +362,11 @@ Button text key: `STH_policy.110.g`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.999](STH_policy.999.md)
+  - Trigger event [STH_policy.999](https://www.stnewhorizons.org/ai/events/STH_policy.999.md)
 
 ### Triggers events
 
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
 
 ## Option 8 of 8: Exit
 
@@ -376,34 +376,34 @@ Button text key: `EXIT`
 
 Events that fire this event:
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) - via option 11 "Coalition Outreach."
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`) - via option 6 "Refresh the List."
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 21 "Coalition Outreach."
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) - via option 11 "Coalition Outreach."
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`) - via option 6 "Refresh the List."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 21 "Coalition Outreach."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`) - from option 6
-- [`STH_policy.115`](STH_policy.115.md) - from option 1, option 2, option 3, option 4, option 5
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - from option 7
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`) - from option 6
+- [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md) - from option 1, option 2, option 3, option 4, option 5
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - from option 7
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`) <- **this event**
 
 ## Flags set by this event
 
@@ -411,4 +411,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

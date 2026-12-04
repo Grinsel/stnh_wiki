@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_bio_hive_mustering`
-- **Listed in:** [Deposits > No category (part 2 of 2)](groups/no-category.part-2.md)
+- **Listed in:** [Deposits > No category (part 2 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_bio_hive_mustering](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_bio_hive_mustering)
 
 ## Info
@@ -31,7 +31,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +5, [Physics Research](../resources/physics_research.md) (`physics_research`) +5, [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +2
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +5, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +5, [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +2
 
 ## Drop Weight
 
@@ -41,4 +41,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

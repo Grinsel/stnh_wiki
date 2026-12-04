@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operations_fail.110`
-- **Listed in:** [Events > STH_operations_fail](groups/sth-operations-fail.md)
+- **Listed in:** [Events > STH_operations_fail](https://www.stnewhorizons.org/ai/events/groups/sth-operations-fail.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operations_fail&selectedEvent=STH_operations_fail.110](https://www.stnewhorizons.org/events.html?namespace=STH_operations_fail&selectedEvent=STH_operations_fail.110)
 
 ## Properties
@@ -47,19 +47,19 @@ Button text key: `STH_operations_fail.110.a`
 
 Events that fire this event:
 
-- [Contact lost with infiltration team](STH_operations_fail.100.md) (`STH_operations_fail.100`) - via option 1 "We must recover the Founder."
+- [Contact lost with infiltration team](https://www.stnewhorizons.org/ai/events/STH_operations_fail.100.md) (`STH_operations_fail.100`) - via option 1 "We must recover the Founder."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Contact lost with infiltration team](STH_operations_fail.100.md) (`STH_operations_fail.100`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Contact lost with infiltration team](https://www.stnewhorizons.org/ai/events/STH_operations_fail.100.md) (`STH_operations_fail.100`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Contact lost with infiltration team](STH_operations_fail.100.md) (`STH_operations_fail.100`)
-- depth 1: [Contact Reestablished](STH_operations_fail.110.md) (`STH_operations_fail.110`) <- **this event**
-- depth 1: [Failed to recover our team](STH_operations_fail.111.md) (`STH_operations_fail.111`)
-- depth 1: [Changeling infiltrator uncovered](STH_operations_fail.112.md) (`STH_operations_fail.112`)
+- depth 0: [Contact lost with infiltration team](https://www.stnewhorizons.org/ai/events/STH_operations_fail.100.md) (`STH_operations_fail.100`)
+- depth 1: [Contact Reestablished](https://www.stnewhorizons.org/ai/events/STH_operations_fail.110.md) (`STH_operations_fail.110`) <- **this event**
+- depth 1: [Failed to recover our team](https://www.stnewhorizons.org/ai/events/STH_operations_fail.111.md) (`STH_operations_fail.111`)
+- depth 1: [Changeling infiltrator uncovered](https://www.stnewhorizons.org/ai/events/STH_operations_fail.112.md) (`STH_operations_fail.112`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

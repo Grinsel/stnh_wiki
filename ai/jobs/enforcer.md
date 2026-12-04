@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `enforcer`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=enforcer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=enforcer)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -92,25 +92,25 @@ Buildings, districts and deposits whose modifiers add this job (`job_enforcer_ad
 
 ### Buildings (18)
 
-- [Presidential Complex](../buildings/building_capital_confederacy_4.md) (`building_capital_confederacy_4`): +100 (planet modifier)
-- [Presidential Mega-Complex](../buildings/building_capital_confederacy_5.md) (`building_capital_confederacy_5`): +200 (planet modifier)
-- [Imperial Complex](../buildings/building_capital_terran_4.md) (`building_capital_terran_4`): +100 (planet modifier)
-- [Imperial Mega-Complex](../buildings/building_capital_terran_5.md) (`building_capital_terran_5`): +200 (planet modifier)
-- [Aegis Complex](../buildings/building_fe_stronghold.md) (`building_fe_stronghold`): +500 (planet modifier)
-- [Labour Camp](../buildings/building_labor_camp_1.md) (`building_labor_camp_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Rura Penthe Penal HQ](../buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`): +100 (planet modifier)
-- [Rura Penthe Penal Complex](../buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +200 (planet modifier)
-- [Rura Penthe Penal Citadel](../buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +300 (planet modifier)
-- [Policing System](../buildings/building_police_1.md) (`building_police_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Rehabilitation and Re-Education Centre](../buildings/building_police_2.md) (`building_police_2`): +300 (triggered planet modifier, only while its condition is met)
-- [Psychotectic Rehabilitation Centre](../buildings/building_police_3.md) (`building_police_3`): +400 (triggered planet modifier, only while its condition is met)
-- [Psionic Crime Detection Centre](../buildings/building_police_4.md) (`building_police_4`): +500 (triggered planet modifier, only while its condition is met)
-- [Obsidian Order HQ](../buildings/building_secret_1_cardassian.md) (`building_secret_1_cardassian`): +100 (planet modifier)
-- [Starfleet Intelligence HQ](../buildings/building_secret_1_starfleet.md) (`building_secret_1_starfleet`): +100 (planet modifier)
-- [Renovated Obsidian Order HQ](../buildings/building_secret_2_cardassian.md) (`building_secret_2_cardassian`): +200 (planet modifier)
-- [Advanced Starfleet Intelligence HQ](../buildings/building_secret_2_starfleet.md) (`building_secret_2_starfleet`): +200 (planet modifier)
-- [Enhanced Obsidian Order HQ](../buildings/building_secret_3_cardassian.md) (`building_secret_3_cardassian`): +300 (planet modifier)
+- [Presidential Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_confederacy_4.md) (`building_capital_confederacy_4`): +100 (planet modifier)
+- [Presidential Mega-Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_confederacy_5.md) (`building_capital_confederacy_5`): +200 (planet modifier)
+- [Imperial Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_terran_4.md) (`building_capital_terran_4`): +100 (planet modifier)
+- [Imperial Mega-Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_terran_5.md) (`building_capital_terran_5`): +200 (planet modifier)
+- [Aegis Complex](https://www.stnewhorizons.org/ai/buildings/building_fe_stronghold.md) (`building_fe_stronghold`): +500 (planet modifier)
+- [Labour Camp](https://www.stnewhorizons.org/ai/buildings/building_labor_camp_1.md) (`building_labor_camp_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Rura Penthe Penal HQ](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`): +100 (planet modifier)
+- [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +200 (planet modifier)
+- [Rura Penthe Penal Citadel](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +300 (planet modifier)
+- [Policing System](https://www.stnewhorizons.org/ai/buildings/building_police_1.md) (`building_police_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Rehabilitation and Re-Education Centre](https://www.stnewhorizons.org/ai/buildings/building_police_2.md) (`building_police_2`): +300 (triggered planet modifier, only while its condition is met)
+- [Psychotectic Rehabilitation Centre](https://www.stnewhorizons.org/ai/buildings/building_police_3.md) (`building_police_3`): +400 (triggered planet modifier, only while its condition is met)
+- [Psionic Crime Detection Centre](https://www.stnewhorizons.org/ai/buildings/building_police_4.md) (`building_police_4`): +500 (triggered planet modifier, only while its condition is met)
+- [Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_cardassian.md) (`building_secret_1_cardassian`): +100 (planet modifier)
+- [Starfleet Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_starfleet.md) (`building_secret_1_starfleet`): +100 (planet modifier)
+- [Renovated Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_cardassian.md) (`building_secret_2_cardassian`): +200 (planet modifier)
+- [Advanced Starfleet Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_starfleet.md) (`building_secret_2_starfleet`): +200 (planet modifier)
+- [Enhanced Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_cardassian.md) (`building_secret_3_cardassian`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

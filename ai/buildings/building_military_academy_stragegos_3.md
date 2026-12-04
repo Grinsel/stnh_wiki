@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_military_academy_stragegos_3`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_stragegos_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_stragegos_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Military Facility An elite institution that serves as the final filter before a 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Corporate Ethos](../tech/tech_society_12287.md) (`tech_society_12287`)
+- [Corporate Ethos](https://www.stnewhorizons.org/ai/tech/tech_society_12287.md) (`tech_society_12287`)
 
 ## Upgrades To
 
-- [Zakdornian Grand Strategos](building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
+- [Zakdornian Grand Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
 
 ## Upgraded from
 
-- [Zakdornian Strategium](building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
+- [Zakdornian Strategium](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Zakdornian Military College](building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`)
-2. [Zakdornian Strategium](building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
-3. [Zakdornian High Strategos](building_military_academy_stragegos_3.md) (`building_military_academy_stragegos_3`) (this building)
-4. [Zakdornian Grand Strategos](building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
+1. [Zakdornian Military College](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`)
+2. [Zakdornian Strategium](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
+3. [Zakdornian High Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_3.md) (`building_military_academy_stragegos_3`) (this building)
+4. [Zakdornian Grand Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Commodore](../jobs/commodore.md) (`commodore`): +300 (planet modifier)
+- [Commodore](https://www.stnewhorizons.org/ai/jobs/commodore.md) (`commodore`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -90,4 +90,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

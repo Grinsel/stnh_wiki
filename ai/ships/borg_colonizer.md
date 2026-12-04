@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `borg_colonizer`
-- **Listed in:** [Ship types > Colonizer](groups/colonizer.md)
+- **Listed in:** [Ship types > Colonizer](https://www.stnewhorizons.org/ai/ships/groups/colonizer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_colonizer](https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_colonizer)
 
 ## Properties
@@ -31,7 +31,7 @@
 
 Technologies required to build this ship type:
 
-- [Nanite Transformation](../tech/tech_society_12553.md) (`tech_society_12553`)
+- [Nanite Transformation](https://www.stnewhorizons.org/ai/tech/tech_society_12553.md) (`tech_society_12553`)
 
 ## Resources
 
@@ -63,4 +63,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

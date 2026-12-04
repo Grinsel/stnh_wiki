@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.46`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.46](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.46)
 
 ## Properties
@@ -37,7 +37,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"terran_empire"* is set
-  - Trigger event [STH_MirrorUniverse_tng_event.47](STH_MirrorUniverse_tng_event.47.md) after 1 days
+  - Trigger event [STH_MirrorUniverse_tng_event.47](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.47.md) after 1 days
 
 ## Triggered by On-Actions
 
@@ -49,21 +49,21 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Victory](STH_MirrorUniverse_tng_event.47.md) (`STH_MirrorUniverse_tng_event.47`) - from the event's own effects (not a specific option)
+- [Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.47.md) (`STH_MirrorUniverse_tng_event.47`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md); this event is at depth 5.
+Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md)
-- depth 1: [Shattered Mirror](STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`)
-- depth 2: [Shattered Mirror](STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`)
-- depth 3: [The ISS Defiant](STH_MirrorUniverse_tng_event.48.md) (`STH_MirrorUniverse_tng_event.48`)
-- depth 4: [Victory](STH_MirrorUniverse_tng_event.47.md) (`STH_MirrorUniverse_tng_event.47`)
-- depth 5: [`STH_MirrorUniverse_tng_event.46`](STH_MirrorUniverse_tng_event.46.md) <- **this event**
+- depth 0: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md)
+- depth 1: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`)
+- depth 2: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`)
+- depth 3: [The ISS Defiant](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.48.md) (`STH_MirrorUniverse_tng_event.48`)
+- depth 4: [Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.47.md) (`STH_MirrorUniverse_tng_event.47`)
+- depth 5: [`STH_MirrorUniverse_tng_event.46`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.46.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

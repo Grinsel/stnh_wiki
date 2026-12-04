@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.70`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.70](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.70)
 
 ## Properties
@@ -32,20 +32,20 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`) - via option 1 "Understood."
-- [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.129.md) (`STH_borg_story.129`) - via option 1 "Understood."
+- [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`) - via option 1 "Understood."
+- [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.129.md) (`STH_borg_story.129`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`)
-- depth 1: [Assimilation of \[borg_planet_target.GetName\] Failed](STH_borg_story.69.md) (`STH_borg_story.69`)
-- depth 1: [Borg Defeated on \[borg_planet_target.GetName\]](STH_borg_story.70.md) (`STH_borg_story.70`) <- **this event**
-- depth 2: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.129.md) (`STH_borg_story.129`)
+- depth 0: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`)
+- depth 1: [Assimilation of \[borg_planet_target.GetName\] Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.69.md) (`STH_borg_story.69`)
+- depth 1: [Borg Defeated on \[borg_planet_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.70.md) (`STH_borg_story.70`) <- **this event**
+- depth 2: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.129.md) (`STH_borg_story.129`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

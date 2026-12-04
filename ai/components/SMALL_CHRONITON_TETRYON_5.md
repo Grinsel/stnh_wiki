@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_CHRONITON_TETRYON_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CHRONITON_TETRYON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CHRONITON_TETRYON_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Chroniton Cannon V: 10 Gigawatts
 
 Technologies required to use this component:
 
-- [Chronometric Focusing Array](../tech/tech_physics_particles_769.md) (`tech_physics_particles_769`)
+- [Chronometric Focusing Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_769.md) (`tech_physics_particles_769`)
 
 ## Resources
 
@@ -48,16 +48,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Chroniton Cannon VI](SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`)
-- **Upgraded from:** [Light Chroniton Cannon IV](SMALL_CHRONITON_TETRYON_4.md) (`SMALL_CHRONITON_TETRYON_4`)
+- **Upgrades to:** [Light Chroniton Cannon VI](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`)
+- **Upgraded from:** [Light Chroniton Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_4.md) (`SMALL_CHRONITON_TETRYON_4`)
 
 ## Same component set (2)
 
 Other components in set `CHRONITON_TETRYON_5`:
 
-- [`LARGE_CHRONITON_TETRYON_5`](LARGE_CHRONITON_TETRYON_5.md) - Large
-- [Medium Chroniton Cannon V](MEDIUM_CHRONITON_TETRYON_5.md) (`MEDIUM_CHRONITON_TETRYON_5`) - Medium
+- [`LARGE_CHRONITON_TETRYON_5`](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_5.md) - Large
+- [Medium Chroniton Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_5.md) (`MEDIUM_CHRONITON_TETRYON_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

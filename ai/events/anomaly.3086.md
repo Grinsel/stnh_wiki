@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3086`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3086](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3086)
 
 ## Properties
@@ -70,11 +70,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [anomaly.3087](anomaly.3087.md)
+- Trigger event [anomaly.3087](https://www.stnewhorizons.org/ai/events/anomaly.3087.md)
 
 ### Triggers events
 
-- [\[book_writer.GetName\]](anomaly.3087.md) (`anomaly.3087`)
+- [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3087.md) (`anomaly.3087`)
 
 ## Option 3 of 3: Their prose is pedestrian, their ideas weak. Hail them.
 
@@ -95,30 +95,30 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [anomaly.3088](anomaly.3088.md)
+- Trigger event [anomaly.3088](https://www.stnewhorizons.org/ai/events/anomaly.3088.md)
 
 ### Triggers events
 
-- [\[book_writer.GetName\]](anomaly.3088.md) (`anomaly.3088`)
+- [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3088.md) (`anomaly.3088`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[book_writer.GetName\]](anomaly.3087.md) (`anomaly.3087`) - from option 2
-- [\[book_writer.GetName\]](anomaly.3088.md) (`anomaly.3088`) - from option 3
+- [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3087.md) (`anomaly.3087`) - from option 2
+- [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3088.md) (`anomaly.3088`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The Prince, Legible](anomaly.3086.md) (`anomaly.3086`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [The Prince, Legible](https://www.stnewhorizons.org/ai/events/anomaly.3086.md) (`anomaly.3086`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Prince, Legible](anomaly.3086.md) (`anomaly.3086`) <- **this event**
-- depth 1: [\[book_writer.GetName\]](anomaly.3087.md) (`anomaly.3087`)
-- depth 1: [\[book_writer.GetName\]](anomaly.3088.md) (`anomaly.3088`)
-- depth 2: [\[book_writer.GetName\]](anomaly.3089.md) (`anomaly.3089`)
+- depth 0: [The Prince, Legible](https://www.stnewhorizons.org/ai/events/anomaly.3086.md) (`anomaly.3086`) <- **this event**
+- depth 1: [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3087.md) (`anomaly.3087`)
+- depth 1: [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3088.md) (`anomaly.3088`)
+- depth 2: [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3089.md) (`anomaly.3089`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_story.2`
-- **Listed in:** [Events > STH_maquis_story](groups/sth-maquis-story.md)
+- **Listed in:** [Events > STH_maquis_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&selectedEvent=STH_maquis_story.2](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&selectedEvent=STH_maquis_story.2)
 
 ## Properties
@@ -141,7 +141,7 @@ The option can only be picked if:
   - **Randomly choose one of:**
     - **10:**
       - **The source:**
-        - Trigger event [STH_maquis_story.10](STH_maquis_story.10.md) after 28 days (random delay up to 7 days)
+        - Trigger event [STH_maquis_story.10](https://www.stnewhorizons.org/ai/events/STH_maquis_story.10.md) after 28 days (random delay up to 7 days)
     - **10:**
 
 ### AI weight
@@ -152,7 +152,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[FromFromFromFrom.GetName\]](STH_maquis_story.10.md) (`STH_maquis_story.10`)
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.10.md) (`STH_maquis_story.10`)
 
 ## Option 2 of 4: Offer political support.
 
@@ -167,7 +167,7 @@ Button text key: `STH_maquis_story.2.b`
   - **Randomly choose one of:**
     - **10:**
       - **The source:**
-        - Trigger event [STH_maquis_story.11](STH_maquis_story.11.md) after 14 days (random delay up to 4 days)
+        - Trigger event [STH_maquis_story.11](https://www.stnewhorizons.org/ai/events/STH_maquis_story.11.md) after 14 days (random delay up to 4 days)
     - **10:**
 
 ### AI weight
@@ -178,7 +178,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[FromFromFromFrom.GetName\]](STH_maquis_story.11.md) (`STH_maquis_story.11`)
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.11.md) (`STH_maquis_story.11`)
 
 ## Option 3 of 4: Condemn the agitators.
 
@@ -198,7 +198,7 @@ The option can only be picked if:
     - Small Fixed Influence Reward: **yes**
     - Set variable *"nzTension"* = -5
   - **The source:**
-    - Trigger event [STH_maquis_story.12](STH_maquis_story.12.md) after 7 days (random delay up to 2 days)
+    - Trigger event [STH_maquis_story.12](https://www.stnewhorizons.org/ai/events/STH_maquis_story.12.md) after 7 days (random delay up to 2 days)
 
 ### AI weight
 
@@ -208,7 +208,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[FromFromFromFrom.GetName\]](STH_maquis_story.12.md) (`STH_maquis_story.12`)
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.12.md) (`STH_maquis_story.12`)
 
 ## Option 4 of 4: Do not respond.
 
@@ -224,25 +224,25 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_maquis_story.1`](STH_maquis_story.1.md) - via its own effects (not a specific option)
+- [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[FromFromFromFrom.GetName\]](STH_maquis_story.10.md) (`STH_maquis_story.10`) - from option 1
-- [\[FromFromFromFrom.GetName\]](STH_maquis_story.11.md) (`STH_maquis_story.11`) - from option 2
-- [\[FromFromFromFrom.GetName\]](STH_maquis_story.12.md) (`STH_maquis_story.12`) - from option 3
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.10.md) (`STH_maquis_story.10`) - from option 1
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.11.md) (`STH_maquis_story.11`) - from option 2
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.12.md) (`STH_maquis_story.12`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [`STH_maquis_story.1`](STH_maquis_story.1.md); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_story.1`](STH_maquis_story.1.md)
-- depth 1: [\[FromFromFromFrom.GetName\]](STH_maquis_story.2.md) (`STH_maquis_story.2`) <- **this event**
+- depth 0: [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md)
+- depth 1: [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.2.md) (`STH_maquis_story.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

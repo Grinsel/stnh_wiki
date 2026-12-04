@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21659`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21659](https://www.stnewhorizons.org/tech.html?focus=tech_society_21659)
 
 ## Properties
@@ -26,8 +26,8 @@ A slave that is born and dies a slave knows nothing of what lies beyond the wall
 
 All of these must be researched first:
 
-- [Agony Chambers](tech_society_21634.md) (`tech_society_21634`)
-- [Counter-Espionage](tech_society_21517.md) (`tech_society_21517`)
+- [Agony Chambers](https://www.stnewhorizons.org/ai/tech/tech_society_21634.md) (`tech_society_21634`)
+- [Counter-Espionage](https://www.stnewhorizons.org/ai/tech/tech_society_21517.md) (`tech_society_21517`)
 
 ## Leads to
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

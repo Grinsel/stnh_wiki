@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_ARC_PLASMA_6`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARC_PLASMA_6](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARC_PLASMA_6)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Wave Disruptor: 310 Megawatts
 
 Technologies required to use this component:
 
-- [Warp Plasma Solar Arc](../tech/tech_physics_01830.md) (`tech_physics_01830`)
+- [Warp Plasma Solar Arc](https://www.stnewhorizons.org/ai/tech/tech_physics_01830.md) (`tech_physics_01830`)
 
 ## Resources
 
@@ -51,15 +51,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Plasma Arc Thrower V](MEDIUM_ARC_PLASMA_5.md) (`MEDIUM_ARC_PLASMA_5`)
+- **Upgraded from:** [Medium Plasma Arc Thrower V](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_5.md) (`MEDIUM_ARC_PLASMA_5`)
 
 ## Same component set (2)
 
 Other components in set `ARC_PLASMA_6`:
 
-- [`LARGE_ARC_PLASMA_6`](LARGE_ARC_PLASMA_6.md) - Large
-- [Light Warp Plasma Arc Thrower VI](SMALL_ARC_PLASMA_6.md) (`SMALL_ARC_PLASMA_6`) - Small
+- [`LARGE_ARC_PLASMA_6`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_6.md) - Large
+- [Light Warp Plasma Arc Thrower VI](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_6.md) (`SMALL_ARC_PLASMA_6`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

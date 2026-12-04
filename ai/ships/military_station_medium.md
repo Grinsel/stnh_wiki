@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `military_station_medium`
-- **Listed in:** [Ship types > Military Station](groups/military-station.md)
+- **Listed in:** [Ship types > Military Station](https://www.stnewhorizons.org/ai/ships/groups/military-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=military_station_medium](https://www.stnewhorizons.org/ships.html?tab=ships&select=military_station_medium)
 
 ## Properties
@@ -31,7 +31,7 @@
 
 Technologies required to build this ship type:
 
-- [Coordinated System Defenses Initiative](../tech/tech_engineering_industry_1278.md) (`tech_engineering_industry_1278`)
+- [Coordinated System Defenses Initiative](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1278.md) (`tech_engineering_industry_1278`)
 
 ## Resources
 
@@ -68,4 +68,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

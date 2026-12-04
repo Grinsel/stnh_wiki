@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_machine_guided_sapience`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_guided_sapience](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_guided_sapience)
 
 ## Properties
@@ -68,14 +68,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Determined Exterminator](civic_machine_terminator.md) (`civic_machine_terminator`) - in: requirements
-- [Exploration Protocols](civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
+- [Determined Exterminator](https://www.stnewhorizons.org/ai/civics/civic_machine_terminator.md) (`civic_machine_terminator`) - in: requirements
+- [Exploration Protocols](https://www.stnewhorizons.org/ai/civics/civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
 
 ### Authorities (3)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
 
 ## Referenced by (2)
 
@@ -83,9 +83,9 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (2)
 
-- [Industrial Production Core](../governments/gov_machine_industrial.md) (`gov_machine_industrial`) - in: requirements
-- [Intelligent Research Link](../governments/gov_machine_research.md) (`gov_machine_research`) - in: requirements
+- [Industrial Production Core](https://www.stnewhorizons.org/ai/governments/gov_machine_industrial.md) (`gov_machine_industrial`) - in: requirements
+- [Intelligent Research Link](https://www.stnewhorizons.org/ai/governments/gov_machine_research.md) (`gov_machine_research`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

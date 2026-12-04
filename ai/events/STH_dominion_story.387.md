@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.387`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.387](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.387)
 
 ## Properties
@@ -45,18 +45,18 @@ Button text key: `STH_dominion_story.387.a`
 
 Events that fire this event:
 
-- [`STH_dominion_story.385`](STH_dominion_story.385.md) - via its own effects (not a specific option)
+- [`STH_dominion_story.385`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.385.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_dominion_story.385`](STH_dominion_story.385.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_dominion_story.385`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.385.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_story.385`](STH_dominion_story.385.md)
-- depth 1: [Victory at the Battle of Bajor](STH_dominion_story.386.md) (`STH_dominion_story.386`)
-- depth 1: [Defeat at the Battle of Bajor](STH_dominion_story.387.md) (`STH_dominion_story.387`) <- **this event**
+- depth 0: [`STH_dominion_story.385`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.385.md)
+- depth 1: [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.386.md) (`STH_dominion_story.386`)
+- depth 1: [Defeat at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.387.md) (`STH_dominion_story.387`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

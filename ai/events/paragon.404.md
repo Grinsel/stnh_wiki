@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `paragon.404`
-- **Listed in:** [Events > paragon](groups/paragon.md)
+- **Listed in:** [Events > paragon](https://www.stnewhorizons.org/ai/events/groups/paragon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.404](https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.404)
 
 ## Properties
@@ -34,4 +34,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

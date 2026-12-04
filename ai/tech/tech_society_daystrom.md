@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_daystrom`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_daystrom](https://www.stnewhorizons.org/tech.html?focus=tech_society_daystrom)
 
 ## Properties
@@ -26,8 +26,8 @@ Daystrom Station was a Federation space station that served as a high-security b
 
 All of these must be researched first:
 
-- [Advanced Field Prototypes](tech_engineering_22319.md) (`tech_engineering_22319`)
-- [Sub-Quantum Teleportation](tech_physics_01038.md) (`tech_physics_01038`)
+- [Advanced Field Prototypes](https://www.stnewhorizons.org/ai/tech/tech_engineering_22319.md) (`tech_engineering_22319`)
+- [Sub-Quantum Teleportation](https://www.stnewhorizons.org/ai/tech/tech_physics_01038.md) (`tech_physics_01038`)
 
 ## Leads to
 
@@ -46,4 +46,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

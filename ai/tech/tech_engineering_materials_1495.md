@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1495`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1495](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1495)
 
 ## Properties
@@ -26,13 +26,13 @@ The success of Shange shunt interfaces has opened new opportunities for impulse 
 
 All of these must be researched first:
 
-- [Shange Shunt Interface](tech_engineering_materials_1494.md) (`tech_engineering_materials_1494`)
+- [Shange Shunt Interface](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1494.md) (`tech_engineering_materials_1494`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hyper-Impulse Engine](tech_engineering_hyper-impulse_637.md) (`tech_engineering_hyper-impulse_637`)
+- [Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/tech/tech_engineering_hyper-impulse_637.md) (`tech_engineering_hyper-impulse_637`)
 
 ## Effects (1)
 
@@ -41,21 +41,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 15 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 15 times this value):
-  - [Type-1 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_A.md) (`REQUIRED_THRUSTER_A_7_A`)
-  - [Type-2 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_B.md) (`REQUIRED_THRUSTER_A_7_B`)
-  - [Type-3 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_C.md) (`REQUIRED_THRUSTER_A_7_C`)
-  - [Type-4 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_D.md) (`REQUIRED_THRUSTER_A_7_D`)
-  - [Type-5 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_E.md) (`REQUIRED_THRUSTER_A_7_E`)
-  - [Type-6 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_F.md) (`REQUIRED_THRUSTER_A_7_F`)
-  - [Type-7 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_G.md) (`REQUIRED_THRUSTER_A_7_G`)
-  - [Type-8 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_H.md) (`REQUIRED_THRUSTER_A_7_H`)
-  - [Type-9 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_I.md) (`REQUIRED_THRUSTER_A_7_I`)
-  - [Type-10 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_J.md) (`REQUIRED_THRUSTER_A_7_J`)
-  - [Type-12 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_K.md) (`REQUIRED_THRUSTER_A_7_K`)
-  - [Type-14 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_L.md) (`REQUIRED_THRUSTER_A_7_L`)
-  - [Type-16 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_M.md) (`REQUIRED_THRUSTER_A_7_M`)
-  - [Type-18 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_N.md) (`REQUIRED_THRUSTER_A_7_N`)
-  - [Type-20 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_O.md) (`REQUIRED_THRUSTER_A_7_O`)
+  - [Type-1 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_A.md) (`REQUIRED_THRUSTER_A_7_A`)
+  - [Type-2 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_B.md) (`REQUIRED_THRUSTER_A_7_B`)
+  - [Type-3 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_C.md) (`REQUIRED_THRUSTER_A_7_C`)
+  - [Type-4 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_D.md) (`REQUIRED_THRUSTER_A_7_D`)
+  - [Type-5 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_E.md) (`REQUIRED_THRUSTER_A_7_E`)
+  - [Type-6 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_F.md) (`REQUIRED_THRUSTER_A_7_F`)
+  - [Type-7 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_G.md) (`REQUIRED_THRUSTER_A_7_G`)
+  - [Type-8 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_H.md) (`REQUIRED_THRUSTER_A_7_H`)
+  - [Type-9 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_I.md) (`REQUIRED_THRUSTER_A_7_I`)
+  - [Type-10 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_J.md) (`REQUIRED_THRUSTER_A_7_J`)
+  - [Type-12 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_K.md) (`REQUIRED_THRUSTER_A_7_K`)
+  - [Type-14 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_L.md) (`REQUIRED_THRUSTER_A_7_L`)
+  - [Type-16 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_M.md) (`REQUIRED_THRUSTER_A_7_M`)
+  - [Type-18 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_N.md) (`REQUIRED_THRUSTER_A_7_N`)
+  - [Type-20 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_O.md) (`REQUIRED_THRUSTER_A_7_O`)
 
 ## Unlocks
 
@@ -69,22 +69,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_A.md) (`REQUIRED_THRUSTER_A_7_A`)
-- [Type-2 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_B.md) (`REQUIRED_THRUSTER_A_7_B`)
-- [Type-3 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_C.md) (`REQUIRED_THRUSTER_A_7_C`)
-- [Type-4 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_D.md) (`REQUIRED_THRUSTER_A_7_D`)
-- [Type-5 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_E.md) (`REQUIRED_THRUSTER_A_7_E`)
-- [Type-6 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_F.md) (`REQUIRED_THRUSTER_A_7_F`)
-- [Type-7 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_G.md) (`REQUIRED_THRUSTER_A_7_G`)
-- [Type-8 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_H.md) (`REQUIRED_THRUSTER_A_7_H`)
-- [Type-9 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_I.md) (`REQUIRED_THRUSTER_A_7_I`)
-- [Type-10 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_J.md) (`REQUIRED_THRUSTER_A_7_J`)
-- [Type-12 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_K.md) (`REQUIRED_THRUSTER_A_7_K`)
-- [Type-14 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_L.md) (`REQUIRED_THRUSTER_A_7_L`)
-- [Type-16 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_M.md) (`REQUIRED_THRUSTER_A_7_M`)
-- [Type-18 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_N.md) (`REQUIRED_THRUSTER_A_7_N`)
-- [Type-20 Compound Impulse Manifold](../components/REQUIRED_THRUSTER_A_7_O.md) (`REQUIRED_THRUSTER_A_7_O`)
+- [Type-1 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_A.md) (`REQUIRED_THRUSTER_A_7_A`)
+- [Type-2 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_B.md) (`REQUIRED_THRUSTER_A_7_B`)
+- [Type-3 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_C.md) (`REQUIRED_THRUSTER_A_7_C`)
+- [Type-4 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_D.md) (`REQUIRED_THRUSTER_A_7_D`)
+- [Type-5 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_E.md) (`REQUIRED_THRUSTER_A_7_E`)
+- [Type-6 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_F.md) (`REQUIRED_THRUSTER_A_7_F`)
+- [Type-7 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_G.md) (`REQUIRED_THRUSTER_A_7_G`)
+- [Type-8 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_H.md) (`REQUIRED_THRUSTER_A_7_H`)
+- [Type-9 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_I.md) (`REQUIRED_THRUSTER_A_7_I`)
+- [Type-10 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_J.md) (`REQUIRED_THRUSTER_A_7_J`)
+- [Type-12 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_K.md) (`REQUIRED_THRUSTER_A_7_K`)
+- [Type-14 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_L.md) (`REQUIRED_THRUSTER_A_7_L`)
+- [Type-16 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_M.md) (`REQUIRED_THRUSTER_A_7_M`)
+- [Type-18 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_N.md) (`REQUIRED_THRUSTER_A_7_N`)
+- [Type-20 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_O.md) (`REQUIRED_THRUSTER_A_7_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

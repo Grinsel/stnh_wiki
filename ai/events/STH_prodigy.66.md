@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.66`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.66](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.66)
 
 ## Properties
@@ -33,7 +33,7 @@ Button text key: `STH_prodigy.66.a`
 
 ### Effects
 
-- Trigger event [STH_prodigy.63](STH_prodigy.63.md) after 1 days
+- Trigger event [STH_prodigy.63](https://www.stnewhorizons.org/ai/events/STH_prodigy.63.md) after 1 days
 
 ## Option 2 of 2: The risk is too high.
 
@@ -55,4 +55,4 @@ Button text key: `STH_prodigy.66.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `over.10`
-- **Listed in:** [Events > over](groups/over.md)
+- **Listed in:** [Events > over](https://www.stnewhorizons.org/ai/events/groups/over.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=over&selectedEvent=over.10](https://www.stnewhorizons.org/events.html?namespace=over&selectedEvent=over.10)
 
 ## Properties
@@ -33,4 +33,4 @@ Button text key: `over_borg.10.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

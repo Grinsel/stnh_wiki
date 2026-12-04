@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21618`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21618](https://www.stnewhorizons.org/tech.html?focus=tech_society_21618)
 
 ## Properties
@@ -26,14 +26,14 @@ The rapid growth process of Jem'Hadar no longer provides defective and useless c
 
 All of these must be researched first:
 
-- [Alpha Jem'Hadar Programme](tech_society_enhanced_478.md) (`tech_society_enhanced_478`)
-- [Jem'Hadar Fully Automated Cloning Vault](tech_society_12536.md) (`tech_society_12536`)
+- [Alpha Jem'Hadar Programme](https://www.stnewhorizons.org/ai/tech/tech_society_enhanced_478.md) (`tech_society_enhanced_478`)
+- [Jem'Hadar Fully Automated Cloning Vault](https://www.stnewhorizons.org/ai/tech/tech_society_12536.md) (`tech_society_12536`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Synthetic White Procedures](tech_society_12501.md) (`tech_society_12501`)
+- [Synthetic White Procedures](https://www.stnewhorizons.org/ai/tech/tech_society_12501.md) (`tech_society_12501`)
 
 ## Effects
 
@@ -52,9 +52,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Jem'Hadar Armaments Depot](../buildings/building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`)
-- [Fully Automated Cloning Facility](../buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`)
+- [Jem'Hadar Armaments Depot](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`)
+- [Fully Automated Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

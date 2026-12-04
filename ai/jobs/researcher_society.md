@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `researcher_society`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=researcher_society](https://www.stnewhorizons.org/economy.html?tab=jobs&select=researcher_society)
 
 ## Info
@@ -28,9 +28,9 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +6.5
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +6.5
 - **Modifies resources (1):**
-  - +15% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
+  - +15% Output of [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -73,23 +73,23 @@ Buildings, districts and deposits whose modifiers add this job (`job_researcher_
 
 ### Buildings (16)
 
-- [Cetacean Research Centre](../buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`): +100 (planet modifier)
-- [Cetacean Operations Centre](../buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`): +200 (planet modifier)
-- [Cetacean Operations Centre](../buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`): +100 (triggered planet modifier, only while its condition is met)
-- [Bio Lab](../buildings/building_lab_society_1.md) (`building_lab_society_1`): +100 (planet modifier)
-- [Bio Lab](../buildings/building_lab_society_1.md) (`building_lab_society_1`): +100 (triggered planet modifier, only while its condition is met)
-- [The Great Link](../buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
-- [Master Archive](../buildings/building_master_archive.md) (`building_master_archive`): +500 (triggered planet modifier, only while its condition is met)
-- [Memory Alpha](../buildings/building_memory_alpha.md) (`building_memory_alpha`): +300 (planet modifier)
-- [Memory Alpha](../buildings/building_memory_alpha.md) (`building_memory_alpha`): +100 (triggered planet modifier, only while its condition is met)
-- [Luna Monitoring Base](../buildings/building_monitor_station.md) (`building_monitor_station`): +100 (triggered planet modifier, only while its condition is met)
-- [Campus Centre](../buildings/building_university_capital_2.md) (`building_university_capital_2`): +200 (planet modifier)
-- [Campus Complex](../buildings/building_university_capital_3.md) (`building_university_capital_3`): +200 (planet modifier)
-- [Campus Capital](../buildings/building_university_capital_4.md) (`building_university_capital_4`): +200 (planet modifier)
-- [Campus Nexus](../buildings/building_university_capital_5.md) (`building_university_capital_5`): +200 (planet modifier)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
+- [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`): +100 (planet modifier)
+- [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`): +200 (planet modifier)
+- [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`): +100 (triggered planet modifier, only while its condition is met)
+- [Bio Lab](https://www.stnewhorizons.org/ai/buildings/building_lab_society_1.md) (`building_lab_society_1`): +100 (planet modifier)
+- [Bio Lab](https://www.stnewhorizons.org/ai/buildings/building_lab_society_1.md) (`building_lab_society_1`): +100 (triggered planet modifier, only while its condition is met)
+- [The Great Link](https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
+- [Master Archive](https://www.stnewhorizons.org/ai/buildings/building_master_archive.md) (`building_master_archive`): +500 (triggered planet modifier, only while its condition is met)
+- [Memory Alpha](https://www.stnewhorizons.org/ai/buildings/building_memory_alpha.md) (`building_memory_alpha`): +300 (planet modifier)
+- [Memory Alpha](https://www.stnewhorizons.org/ai/buildings/building_memory_alpha.md) (`building_memory_alpha`): +100 (triggered planet modifier, only while its condition is met)
+- [Luna Monitoring Base](https://www.stnewhorizons.org/ai/buildings/building_monitor_station.md) (`building_monitor_station`): +100 (triggered planet modifier, only while its condition is met)
+- [Campus Centre](https://www.stnewhorizons.org/ai/buildings/building_university_capital_2.md) (`building_university_capital_2`): +200 (planet modifier)
+- [Campus Complex](https://www.stnewhorizons.org/ai/buildings/building_university_capital_3.md) (`building_university_capital_3`): +200 (planet modifier)
+- [Campus Capital](https://www.stnewhorizons.org/ai/buildings/building_university_capital_4.md) (`building_university_capital_4`): +200 (planet modifier)
+- [Campus Nexus](https://www.stnewhorizons.org/ai/buildings/building_university_capital_5.md) (`building_university_capital_5`): +200 (planet modifier)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

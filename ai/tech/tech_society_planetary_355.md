@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_planetary_355`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_planetary_355](https://www.stnewhorizons.org/tech.html?focus=tech_society_planetary_355)
 
 ## Properties
@@ -26,14 +26,14 @@ Administration teams will help to streamline processes in the economic and logis
 
 All of these must be researched first:
 
-- [Party Competition Theory](tech_society_02217.md) (`tech_society_02217`)
+- [Party Competition Theory](https://www.stnewhorizons.org/ai/tech/tech_society_02217.md) (`tech_society_02217`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Planetary Unification](tech_society_planetary_367.md) (`tech_society_planetary_367`)
-- [Virtual Intelligence](tech_physics_administrative_3.md) (`tech_physics_administrative_3`)
+- [Planetary Unification](https://www.stnewhorizons.org/ai/tech/tech_society_planetary_367.md) (`tech_society_planetary_367`)
+- [Virtual Intelligence](https://www.stnewhorizons.org/ai/tech/tech_physics_administrative_3.md) (`tech_physics_administrative_3`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

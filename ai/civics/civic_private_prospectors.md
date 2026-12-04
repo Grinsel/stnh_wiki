@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_private_prospectors`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_private_prospectors](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_private_prospectors)
 
 ## Properties
@@ -46,11 +46,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -58,12 +58,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Policies (1)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
 
 ### Councilors (1)
 
-- [Expansion Coordinator](../councilors/councilor_private_prospectors.md) (`councilor_private_prospectors`) - in: civic
+- [Expansion Coordinator](https://www.stnewhorizons.org/ai/councilors/councilor_private_prospectors.md) (`councilor_private_prospectors`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

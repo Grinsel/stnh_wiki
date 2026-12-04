@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_museam_darsay_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_museam_darsay_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_museam_darsay_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Cultural Building The Halls of Masaka and Korgano celebrate the lost civilisatio
 
 All of these technologies must be researched before the building becomes available:
 
-- [The Secret History of the D'Arsay](../tech/tech_darsay_history.md) (`tech_darsay_history`)
+- [The Secret History of the D'Arsay](https://www.stnewhorizons.org/ai/tech/tech_darsay_history.md) (`tech_darsay_history`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Curator](../jobs/curator.md) (`curator`): +100 (planet modifier)
+- [Curator](https://www.stnewhorizons.org/ai/jobs/curator.md) (`curator`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

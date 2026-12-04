@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.27`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.27](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.27)
 
 ## Properties
@@ -112,7 +112,7 @@ Executed after the player has picked an option (whichever it is):
 - **Pick a random country:**
   - **Where:**
     - Country flag *"sona_command"* is set
-  - Trigger event [STH_sona_story.28](STH_sona_story.28.md) after 3 days
+  - Trigger event [STH_sona_story.28](https://www.stnewhorizons.org/ai/events/STH_sona_story.28.md) after 3 days
 - **Pick a random owned fleet:**
   - **Where:**
     - Fleet flag *"insurrection_fleet1"* is set
@@ -128,18 +128,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Our forces were defeated](STH_sona_story.28.md) (`STH_sona_story.28`) - from the event's own effects (not a specific option)
+- [Our forces were defeated](https://www.stnewhorizons.org/ai/events/STH_sona_story.28.md) (`STH_sona_story.28`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [We're getting too old for this!](STH_sona_story.27.md) (`STH_sona_story.27`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [We're getting too old for this!](https://www.stnewhorizons.org/ai/events/STH_sona_story.27.md) (`STH_sona_story.27`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [We're getting too old for this!](STH_sona_story.27.md) (`STH_sona_story.27`) <- **this event**
-- depth 1: [Our forces were defeated](STH_sona_story.28.md) (`STH_sona_story.28`)
-- depth 2: [The Son'a wish to negotiate a cease-fire](STH_sona_story.29.md) (`STH_sona_story.29`)
-- depth 2: [Message from Son'a Prime](STH_sona_story.30.md) (`STH_sona_story.30`)
+- depth 0: [We're getting too old for this!](https://www.stnewhorizons.org/ai/events/STH_sona_story.27.md) (`STH_sona_story.27`) <- **this event**
+- depth 1: [Our forces were defeated](https://www.stnewhorizons.org/ai/events/STH_sona_story.28.md) (`STH_sona_story.28`)
+- depth 2: [The Son'a wish to negotiate a cease-fire](https://www.stnewhorizons.org/ai/events/STH_sona_story.29.md) (`STH_sona_story.29`)
+- depth 2: [Message from Son'a Prime](https://www.stnewhorizons.org/ai/events/STH_sona_story.30.md) (`STH_sona_story.30`)
 
 ## Flags set by this event
 
@@ -147,4 +147,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

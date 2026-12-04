@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21892`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21892](https://www.stnewhorizons.org/tech.html?focus=tech_society_21892)
 
 ## Properties
@@ -26,13 +26,13 @@ The creation of new automation techniques will allow for massive assembly plant 
 
 All of these must be researched first:
 
-- [Deviancy Reduction Algorithm](tech_society_12721.md) (`tech_society_12721`)
+- [Deviancy Reduction Algorithm](https://www.stnewhorizons.org/ai/tech/tech_society_12721.md) (`tech_society_12721`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Biomechanics](tech_society_12743.md) (`tech_society_12743`)
+- [Biomechanics](https://www.stnewhorizons.org/ai/tech/tech_society_12743.md) (`tech_society_12743`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [APU Refitting Centre III](../buildings/building_apu_mustering_3.md) (`building_apu_mustering_3`)
-- [CPM Manufactury III](../buildings/building_cpm_factory_3.md) (`building_cpm_factory_3`)
+- [APU Refitting Centre III](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_3.md) (`building_apu_mustering_3`)
+- [CPM Manufactury III](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_3.md) (`building_cpm_factory_3`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

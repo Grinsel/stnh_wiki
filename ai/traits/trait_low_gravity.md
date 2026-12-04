@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_low_gravity`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_low_gravity](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_low_gravity)
 
 ## Description
@@ -28,4 +28,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

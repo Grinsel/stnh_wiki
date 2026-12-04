@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.50`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.50](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.50)
 
 ## Properties
@@ -155,20 +155,20 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [The New Chancellor](STH_redemption.47.md) (`STH_redemption.47`) - via option 2 "Send the invites."
-- [Message from the Klingon Empire](STH_redemption.48.md) (`STH_redemption.48`) - via option 2 "We have served our part."
-- [`STH_redemption.49`](STH_redemption.49.md) - via its own effects (not a specific option)
+- [The New Chancellor](https://www.stnewhorizons.org/ai/events/STH_redemption.47.md) (`STH_redemption.47`) - via option 2 "Send the invites."
+- [Message from the Klingon Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.48.md) (`STH_redemption.48`) - via option 2 "We have served our part."
+- [`STH_redemption.49`](https://www.stnewhorizons.org/ai/events/STH_redemption.49.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The New Chancellor](STH_redemption.47.md) (`STH_redemption.47`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [The New Chancellor](https://www.stnewhorizons.org/ai/events/STH_redemption.47.md) (`STH_redemption.47`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The New Chancellor](STH_redemption.47.md) (`STH_redemption.47`)
-- depth 1: [Message from the Klingon Empire](STH_redemption.48.md) (`STH_redemption.48`)
-- depth 1: [Rebel Attack](STH_redemption.50.md) (`STH_redemption.50`) <- **this event**
-- depth 2: [`STH_redemption.49`](STH_redemption.49.md)
+- depth 0: [The New Chancellor](https://www.stnewhorizons.org/ai/events/STH_redemption.47.md) (`STH_redemption.47`)
+- depth 1: [Message from the Klingon Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.48.md) (`STH_redemption.48`)
+- depth 1: [Rebel Attack](https://www.stnewhorizons.org/ai/events/STH_redemption.50.md) (`STH_redemption.50`) <- **this event**
+- depth 2: [`STH_redemption.49`](https://www.stnewhorizons.org/ai/events/STH_redemption.49.md)
 
 ## Flags set by this event
 
@@ -176,4 +176,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

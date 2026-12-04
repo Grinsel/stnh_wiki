@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_minor_anomaly.100`
-- **Listed in:** [Events > STH_minor_anomaly](groups/sth-minor-anomaly.md)
+- **Listed in:** [Events > STH_minor_anomaly](https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.100](https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.100)
 
 ## Properties
@@ -67,7 +67,7 @@ Button text key: `STH_minor_anomaly.100.a`
       - `factor = 2`
       - **The leader:**
         - Has Total Skill: at least 5
-    - Trigger event [STH_minor_anomaly.101](STH_minor_anomaly.101.md) after 2 days
+    - Trigger event [STH_minor_anomaly.101](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.md) after 2 days
   - **10:**
     - **Modifier:**
       - `factor = 1.1`
@@ -85,35 +85,35 @@ Button text key: `STH_minor_anomaly.100.a`
       - `factor = 1.4`
       - **The leader:**
         - Has Total Skill: at least 5
-    - Trigger event [STH_minor_anomaly.102](STH_minor_anomaly.102.md) after 2 days
+    - Trigger event [STH_minor_anomaly.102](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.md) after 2 days
   - **10:**
-    - Trigger event [STH_minor_anomaly.103](STH_minor_anomaly.103.md) after 2 days
+    - Trigger event [STH_minor_anomaly.103](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.md) after 2 days
 
 ### Triggers events
 
-- [Alien Ruins](STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`)
-- [Alien Ruins](STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`)
-- [Alien Ruins](STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`)
+- [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`)
+- [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`)
+- [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Alien Ruins](STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`) - from option 1
-- [Alien Ruins](STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`) - from option 1
-- [Alien Ruins](STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`) - from option 1
+- [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`) - from option 1
+- [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`) - from option 1
+- [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Alien Ruins](STH_minor_anomaly.100.md) (`STH_minor_anomaly.100`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.100.md) (`STH_minor_anomaly.100`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Alien Ruins](STH_minor_anomaly.100.md) (`STH_minor_anomaly.100`) <- **this event**
-- depth 1: [Alien Ruins](STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`)
-- depth 1: [Alien Ruins](STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`)
-- depth 1: [Alien Ruins](STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`)
+- depth 0: [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.100.md) (`STH_minor_anomaly.100`) <- **this event**
+- depth 1: [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`)
+- depth 1: [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`)
+- depth 1: [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.22`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.22](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.22)
 
 ## Properties
@@ -125,40 +125,40 @@ Button text key: `STH_synthetics.22.a`
       - **Modifier:**
         - `factor = 10`
         - Global flag *"STH_canon_mode_on"* is set
-      - Trigger event [STH_synthetics.23](STH_synthetics.23.md) after 1 days
+      - Trigger event [STH_synthetics.23](https://www.stnewhorizons.org/ai/events/STH_synthetics.23.md) after 1 days
     - **50:**
-      - Trigger event [STH_synthetics.24](STH_synthetics.24.md) after 1 days
+      - Trigger event [STH_synthetics.24](https://www.stnewhorizons.org/ai/events/STH_synthetics.24.md) after 1 days
 
 ### Triggers events
 
-- [Sirena under attack](STH_synthetics.23.md) (`STH_synthetics.23`)
-- [Sirena under attack](STH_synthetics.24.md) (`STH_synthetics.24`)
+- [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.23.md) (`STH_synthetics.23`)
+- [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.24.md) (`STH_synthetics.24`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`) - via option 1 "Good Luck."
-- [\[admonition_scientist_exile_2.GetName\] dies](STH_synthetics.21.md) (`STH_synthetics.21`) - via option 1 "Good Luck."
+- [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`) - via option 1 "Good Luck."
+- [\[admonition_scientist_exile_2.GetName\] dies](https://www.stnewhorizons.org/ai/events/STH_synthetics.21.md) (`STH_synthetics.21`) - via option 1 "Good Luck."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Sirena under attack](STH_synthetics.23.md) (`STH_synthetics.23`) - from option 1
-- [Sirena under attack](STH_synthetics.24.md) (`STH_synthetics.24`) - from option 1
+- [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.23.md) (`STH_synthetics.23`) - from option 1
+- [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.24.md) (`STH_synthetics.24`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`)
-- depth 1: [Sirena under attack](STH_synthetics.22.md) (`STH_synthetics.22`) <- **this event**
-- depth 2: [Sirena under attack](STH_synthetics.23.md) (`STH_synthetics.23`)
-- depth 2: [Sirena under attack](STH_synthetics.24.md) (`STH_synthetics.24`)
-- depth 2: [\[admonition_scientist_exile_2.GetName\] dies](STH_synthetics.21.md) (`STH_synthetics.21`)
+- depth 0: [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`)
+- depth 1: [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.22.md) (`STH_synthetics.22`) <- **this event**
+- depth 2: [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.23.md) (`STH_synthetics.23`)
+- depth 2: [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.24.md) (`STH_synthetics.24`)
+- depth 2: [\[admonition_scientist_exile_2.GetName\] dies](https://www.stnewhorizons.org/ai/events/STH_synthetics.21.md) (`STH_synthetics.21`)
 
 ## Flags set by this event
 
@@ -166,4 +166,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

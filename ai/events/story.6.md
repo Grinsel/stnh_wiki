@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.6`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.6](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.6)
 
 ## Properties
@@ -140,25 +140,25 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [\[primitive_civ.GetName\] Encountered](action.5.md) (`action.5`) - via option 1 "Interesting."
-- [\[primitive_civ.GetName\] Encountered](action.6.md) (`action.6`) - via option 1 "Interesting."
-- [Special Project Completed](anomaly.5001.md) (`anomaly.5001`) - via its own effects (not a specific option)
+- [\[primitive_civ.GetName\] Encountered](https://www.stnewhorizons.org/ai/events/action.5.md) (`action.5`) - via option 1 "Interesting."
+- [\[primitive_civ.GetName\] Encountered](https://www.stnewhorizons.org/ai/events/action.6.md) (`action.6`) - via option 1 "Interesting."
+- [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5001.md) (`anomaly.5001`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [Special Project Completed](anomaly.5001.md) (`anomaly.5001`); this event is at depth 1.
+Part of a chain of 9 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5001.md) (`anomaly.5001`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](anomaly.5001.md) (`anomaly.5001`)
-- depth 1: [Gas Giant Transmission](anomaly.5003.md) (`anomaly.5003`)
-- depth 1: [Contact Report: \[GetPreFTLUpperPlural\]](story.6.md) (`story.6`) <- **this event**
-- depth 2: [\[primitive_civ.GetName\] Encountered](action.5.md) (`action.5`)
-- depth 2: [\[primitive_civ.GetName\] Encountered](action.6.md) (`action.6`)
-- depth 3: [`action.12`](action.12.md)
-- depth 4: [Alien Proto-Civilization Encountered](galactic_features.101.md) (`galactic_features.101`)
-- depth 4: [Alien Proto-Civilization Encountered](galactic_features.102.md) (`galactic_features.102`)
-- depth 4: [Alien Proto-Civilization Encountered](galactic_features.103.md) (`galactic_features.103`)
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5001.md) (`anomaly.5001`)
+- depth 1: [Gas Giant Transmission](https://www.stnewhorizons.org/ai/events/anomaly.5003.md) (`anomaly.5003`)
+- depth 1: [Contact Report: \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/story.6.md) (`story.6`) <- **this event**
+- depth 2: [\[primitive_civ.GetName\] Encountered](https://www.stnewhorizons.org/ai/events/action.5.md) (`action.5`)
+- depth 2: [\[primitive_civ.GetName\] Encountered](https://www.stnewhorizons.org/ai/events/action.6.md) (`action.6`)
+- depth 3: [`action.12`](https://www.stnewhorizons.org/ai/events/action.12.md)
+- depth 4: [Alien Proto-Civilization Encountered](https://www.stnewhorizons.org/ai/events/galactic_features.101.md) (`galactic_features.101`)
+- depth 4: [Alien Proto-Civilization Encountered](https://www.stnewhorizons.org/ai/events/galactic_features.102.md) (`galactic_features.102`)
+- depth 4: [Alien Proto-Civilization Encountered](https://www.stnewhorizons.org/ai/events/galactic_features.103.md) (`galactic_features.103`)
 
 ## Flags set by this event
 
@@ -166,4 +166,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

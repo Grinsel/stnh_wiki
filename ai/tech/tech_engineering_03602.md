@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03602`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03602](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03602)
 
 ## Properties
@@ -26,14 +26,14 @@ The Great Houses clamour for a new vessel capable of scouting out enemy defences
 
 All of these must be researched first:
 
-- [Borghel-Class Bird-of-Prey](tech_borghel_prey.md) (`tech_borghel_prey`)
-- [Warriors of Kahless Design Principles](tech_kdf_design.md) (`tech_kdf_design`)
+- [Borghel-Class Bird-of-Prey](https://www.stnewhorizons.org/ai/tech/tech_borghel_prey.md) (`tech_borghel_prey`)
+- [Warriors of Kahless Design Principles](https://www.stnewhorizons.org/ai/tech/tech_kdf_design.md) (`tech_kdf_design`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The D5 Project](tech_engineering_03603.md) (`tech_engineering_03603`)
+- [The D5 Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03603.md) (`tech_engineering_03603`)
 
 ## Effects
 
@@ -57,9 +57,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (3)
 
-- [Raptor](../ships/kdf_raptor_somraw.md) (`kdf_raptor_somraw`)
-- [Strike Ship](../ships/kdf_strike_ship_grethor.md) (`kdf_strike_ship_grethor`)
-- [Great House Raptor](../ships/klingon_houses_raptor_somraw.md) (`klingon_houses_raptor_somraw`)
+- [Raptor](https://www.stnewhorizons.org/ai/ships/kdf_raptor_somraw.md) (`kdf_raptor_somraw`)
+- [Strike Ship](https://www.stnewhorizons.org/ai/ships/kdf_strike_ship_grethor.md) (`kdf_strike_ship_grethor`)
+- [Great House Raptor](https://www.stnewhorizons.org/ai/ships/klingon_houses_raptor_somraw.md) (`klingon_houses_raptor_somraw`)
 
 ## Faction availability
 
@@ -69,4 +69,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

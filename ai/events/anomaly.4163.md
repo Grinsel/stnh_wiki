@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4163`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4163](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4163)
 
 ## Properties
@@ -66,21 +66,21 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Cryopod Warrior](anomaly.4158.md) (`anomaly.4158`) - via option 9 "Leave. Your fate is your own.", option 10 "You are of no use to us. Leave!"
-- [Cryopod Warrior](anomaly.4159.md) (`anomaly.4159`) - via option 9 "Leave. Your fate is your own.", option 10 "You are of no use to us. Leave!"
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4158.md) (`anomaly.4158`) - via option 9 "Leave. Your fate is your own.", option 10 "You are of no use to us. Leave!"
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4159.md) (`anomaly.4159`) - via option 9 "Leave. Your fate is your own.", option 10 "You are of no use to us. Leave!"
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 4.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Cryopod Warrior](anomaly.4157.md) (`anomaly.4157`)
-- depth 3: [Cryopod Warrior](anomaly.4158.md) (`anomaly.4158`)
-- depth 4: [Cryopod Warrior](anomaly.4163.md) (`anomaly.4163`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4157.md) (`anomaly.4157`)
+- depth 3: [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4158.md) (`anomaly.4158`)
+- depth 4: [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4163.md) (`anomaly.4163`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_operation.1101`
-- **Listed in:** [Events > STH_borg_operation](groups/sth-borg-operation.md)
+- **Listed in:** [Events > STH_borg_operation](https://www.stnewhorizons.org/ai/events/groups/sth-borg-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1101](https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1101)
 
 ## Properties
@@ -113,11 +113,11 @@ The option is only shown if:
   - **The source:**
     - Set Espionage Operation Progress Locked: **no**
   - **The source's source:**
-    - Trigger event [STH_borg_operation.1151](STH_borg_operation.1151.md)
+    - Trigger event [STH_borg_operation.1151](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md)
 
 ### Triggers events
 
-- [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
+- [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
 
 ## Option 2 of 5: Assimilate \[colony_harvest_target_2.GetName\] (\[colony_harvest_target_2.pops_to_harvest\] Pops).
 
@@ -140,11 +140,11 @@ The option is only shown if:
   - **The source:**
     - Set Espionage Operation Progress Locked: **no**
   - **The source's source:**
-    - Trigger event [STH_borg_operation.1151](STH_borg_operation.1151.md)
+    - Trigger event [STH_borg_operation.1151](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md)
 
 ### Triggers events
 
-- [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
+- [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
 
 ## Option 3 of 5: Assimilate \[colony_harvest_target_3.GetName\] (\[colony_harvest_target_3.pops_to_harvest\] Pops).
 
@@ -167,11 +167,11 @@ The option is only shown if:
   - **The source:**
     - Set Espionage Operation Progress Locked: **no**
   - **The source's source:**
-    - Trigger event [STH_borg_operation.1151](STH_borg_operation.1151.md)
+    - Trigger event [STH_borg_operation.1151](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md)
 
 ### Triggers events
 
-- [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
+- [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
 
 ## Option 4 of 5: Revise list.
 
@@ -180,11 +180,11 @@ Button text key: `STH_borg_operation.1101.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_operation.1101](STH_borg_operation.1101.md)
+  - Trigger event [STH_borg_operation.1101](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md)
 
 ### Triggers events
 
-- [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`)
+- [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`)
 
 ## Option 5 of 5: Abort operation.
 
@@ -198,25 +198,25 @@ Button text key: `STH_borg_operation.1101.e`
 
 Events that fire this event:
 
-- [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`) - via option 4 "Revise list."
+- [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`) - via option 4 "Revise list."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`) - from option 4
-- [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`) - from option 1, option 2, option 3
+- [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`) - from option 4
+- [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`) <- **this event**
-- depth 1: [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
-- depth 2: [Colony Rescue](STH_borg_operation.1154.md) (`STH_borg_operation.1154`)
+- depth 0: [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`) <- **this event**
+- depth 1: [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
+- depth 2: [Colony Rescue](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1154.md) (`STH_borg_operation.1154`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_story.104`
-- **Listed in:** [Events > STH_cardassian_story](groups/sth-cardassian-story.md)
+- **Listed in:** [Events > STH_cardassian_story](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.104](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.104)
 
 ## Properties
@@ -48,4 +48,4 @@ Button text key: `STH_cardassian_story.104.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

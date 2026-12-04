@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `espionage_policy_dominion`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=espionage_policy_dominion](https://www.stnewhorizons.org/governments.html?tab=policies&select=espionage_policy_dominion)
 
 ## Properties
@@ -107,4 +107,4 @@ Effects while this option is active:
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

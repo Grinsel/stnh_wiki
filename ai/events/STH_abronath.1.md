@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath.1`
-- **Listed in:** [Events > STH_abronath](groups/sth-abronath.md)
+- **Listed in:** [Events > STH_abronath](https://www.stnewhorizons.org/ai/events/groups/sth-abronath.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.1](https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.1)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `STH_abronath.1.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

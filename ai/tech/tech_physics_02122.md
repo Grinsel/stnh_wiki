@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_02122`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_02122](https://www.stnewhorizons.org/tech.html?focus=tech_physics_02122)
 
 ## Properties
@@ -26,17 +26,17 @@ The tertiary subspace manifold is one of many domains located in the myriad laye
 
 All of these must be researched first:
 
-- [Secondary Subspace Manifold Extruder](tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
+- [Secondary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
 
 ## Leads to (5)
 
 Technologies that list this one as a prerequisite:
 
-- [Annoraxian Temporal Wake Weapon](tech_physics_02153.md) (`tech_physics_02153`)
-- [Phase-Conjugate Graviton Beam](tech_physics_phase-conjugate_328.md) (`tech_physics_phase-conjugate_328`)
-- [Planck Temperature Thermic Charge](tech_physics_particles_762.md) (`tech_physics_particles_762`)
-- [Quantum D-Brane Resonance Charge](tech_physics_particles_754.md) (`tech_physics_particles_754`)
-- [Tachyon Lance](tech_physics_tachyon_329.md) (`tech_physics_tachyon_329`)
+- [Annoraxian Temporal Wake Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_02153.md) (`tech_physics_02153`)
+- [Phase-Conjugate Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-conjugate_328.md) (`tech_physics_phase-conjugate_328`)
+- [Planck Temperature Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_762.md) (`tech_physics_particles_762`)
+- [Quantum D-Brane Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_754.md) (`tech_physics_particles_754`)
+- [Tachyon Lance](https://www.stnewhorizons.org/ai/tech/tech_physics_tachyon_329.md) (`tech_physics_tachyon_329`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Dedicated Tetryonic Turret VI](../components/POINT_DEFENCE_TURRET_TETRYON_4.md) (`POINT_DEFENCE_TURRET_TETRYON_4`)
+- [Dedicated Tetryonic Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_4.md) (`POINT_DEFENCE_TURRET_TETRYON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

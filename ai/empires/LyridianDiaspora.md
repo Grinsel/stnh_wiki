@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `LyridianDiaspora`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=LyridianDiaspora](https://www.stnewhorizons.org/empires.html?tab=empires&select=LyridianDiaspora)
 
 ## Overview
@@ -26,8 +26,8 @@ Little is known of the Lyridians, however traders report that their transgalacti
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Technocratic Dictatorship](../governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Technocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Culture:** `generic_03`
 - **Homeworld:** Lyridia Prime
@@ -42,8 +42,8 @@ Little is known of the Lyridians, however traders report that their transgalacti
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Technological Revolution](../civics/civic_technological_revolution.md) (`civic_technological_revolution`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Technological Revolution](https://www.stnewhorizons.org/ai/civics/civic_technological_revolution.md) (`civic_technological_revolution`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Fleeting](../traits/trait_fleeting.md) (`trait_fleeting`)
-- [Deviants](../traits/trait_deviants.md) (`trait_deviants`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Fleeting](https://www.stnewhorizons.org/ai/traits/trait_fleeting.md) (`trait_fleeting`)
+- [Deviants](https://www.stnewhorizons.org/ai/traits/trait_deviants.md) (`trait_deviants`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Raylah
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Chancellor`
 
 ## Galaxy maps
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

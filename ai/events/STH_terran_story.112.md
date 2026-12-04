@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terran_story.112`
-- **Listed in:** [Events > STH_terran_story](groups/sth-terran-story.md)
+- **Listed in:** [Events > STH_terran_story](https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.112](https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.112)
 
 ## Properties
@@ -82,17 +82,17 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_terran_story.115](STH_terran_story.115.md) after 7 days
+      - Trigger event [STH_terran_story.115](https://www.stnewhorizons.org/ai/events/STH_terran_story.115.md) after 7 days
     - **30:**
-      - Trigger event [STH_terran_story.116](STH_terran_story.116.md) after 7 days
+      - Trigger event [STH_terran_story.116](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) after 7 days
     - **60:**
-      - Trigger event [STH_terran_story.114](STH_terran_story.114.md) after 7 days
+      - Trigger event [STH_terran_story.114](https://www.stnewhorizons.org/ai/events/STH_terran_story.114.md) after 7 days
 
 ### Triggers events
 
-- [To Boldly Conquer](STH_terran_story.114.md) (`STH_terran_story.114`)
-- [Intruders!](STH_terran_story.115.md) (`STH_terran_story.115`)
-- [Mutiny!](STH_terran_story.116.md) (`STH_terran_story.116`)
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.114.md) (`STH_terran_story.114`)
+- [Intruders!](https://www.stnewhorizons.org/ai/events/STH_terran_story.115.md) (`STH_terran_story.115`)
+- [Mutiny!](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) (`STH_terran_story.116`)
 
 ## Option 2 of 3: Improve security.
 
@@ -114,39 +114,39 @@ Button text key: `STH_terran_story.112.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **30:**
-      - Trigger event [STH_terran_story.115](STH_terran_story.115.md) after 7 days
+      - Trigger event [STH_terran_story.115](https://www.stnewhorizons.org/ai/events/STH_terran_story.115.md) after 7 days
     - **30:**
-      - Trigger event [STH_terran_story.116](STH_terran_story.116.md) after 7 days
+      - Trigger event [STH_terran_story.116](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) after 7 days
     - **40:**
-      - Trigger event [STH_terran_story.114](STH_terran_story.114.md) after 7 days
+      - Trigger event [STH_terran_story.114](https://www.stnewhorizons.org/ai/events/STH_terran_story.114.md) after 7 days
 
 ### Triggers events
 
-- [To Boldly Conquer](STH_terran_story.114.md) (`STH_terran_story.114`)
-- [Intruders!](STH_terran_story.115.md) (`STH_terran_story.115`)
-- [Mutiny!](STH_terran_story.116.md) (`STH_terran_story.116`)
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.114.md) (`STH_terran_story.114`)
+- [Intruders!](https://www.stnewhorizons.org/ai/events/STH_terran_story.115.md) (`STH_terran_story.115`)
+- [Mutiny!](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) (`STH_terran_story.116`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [To Boldly Conquer](STH_terran_story.114.md) (`STH_terran_story.114`) - from option 1, option 3
-- [Intruders!](STH_terran_story.115.md) (`STH_terran_story.115`) - from option 1, option 3
-- [Mutiny!](STH_terran_story.116.md) (`STH_terran_story.116`) - from option 1, option 3
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.114.md) (`STH_terran_story.114`) - from option 1, option 3
+- [Intruders!](https://www.stnewhorizons.org/ai/events/STH_terran_story.115.md) (`STH_terran_story.115`) - from option 1, option 3
+- [Mutiny!](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) (`STH_terran_story.116`) - from option 1, option 3
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 5.
+Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
-- depth 1: [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
-- depth 2: [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
-- depth 3: [The NX No More](STH_terran_story.125.md) (`STH_terran_story.125`)
-- depth 4: [Mutiny!](STH_terran_story.116.md) (`STH_terran_story.116`)
-- depth 5: [Triumph in Peril](STH_terran_story.112.md) (`STH_terran_story.112`) <- **this event**
+- depth 0: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
+- depth 1: [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
+- depth 2: [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
+- depth 3: [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md) (`STH_terran_story.125`)
+- depth 4: [Mutiny!](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) (`STH_terran_story.116`)
+- depth 5: [Triumph in Peril](https://www.stnewhorizons.org/ai/events/STH_terran_story.112.md) (`STH_terran_story.112`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.306`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.306](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.306)
 
 ## Properties
@@ -45,20 +45,20 @@ Button text key: `STH_dominion_story.306.a`
 - **Response text:** As do we...
 - Set country flag *"quadrant_invasion_chamberlin"*
 - Set global flag *"dominion_war_free_passage"*
-- Trigger event [STH_dominion_story.307](STH_dominion_story.307.md) after 3 days
+- Trigger event [STH_dominion_story.307](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) after 3 days
 - ***Behind the scenes:***
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_dominion"* is set
-    - Trigger event [STH_dominion_story.308](STH_dominion_story.308.md) after 14 days (random delay up to 5 days)
+    - Trigger event [STH_dominion_story.308](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) after 14 days (random delay up to 5 days)
     - Set country flag *"quadrant_invasion_chamberlin"*
-  - Trigger event [STH_dominion_story.324](STH_dominion_story.324.md) after 6 days (random delay up to 1 days)
+  - Trigger event [STH_dominion_story.324](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) after 6 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [A Time to Stand](STH_dominion_story.307.md) (`STH_dominion_story.307`)
-- [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`)
-- [Mine the Wormhole?](STH_dominion_story.324.md) (`STH_dominion_story.324`)
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) (`STH_dominion_story.307`)
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`)
+- [Mine the Wormhole?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) (`STH_dominion_story.324`)
 
 ### Flags set
 
@@ -73,25 +73,25 @@ Button text key: `STH_dominion_story.306.b`
 - **Response text:** Whatever do you mean?
 - Set country flag *"quadrant_invasion_prepare"*
 - Set global flag *"dominion_war_stall"*
-- Trigger event [STH_dominion_story.307](STH_dominion_story.307.md) after 3 days
+- Trigger event [STH_dominion_story.307](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) after 3 days
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [STH_dominion_story.230](STH_dominion_story.230.md) after 30 days
+    - Trigger event [STH_dominion_story.230](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) after 30 days
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_dominion"* is set
-    - Trigger event [STH_dominion_story.308](STH_dominion_story.308.md) after 14 days (random delay up to 5 days)
+    - Trigger event [STH_dominion_story.308](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) after 14 days (random delay up to 5 days)
     - Set country flag *"quadrant_invasion_prepare"*
     - Apply opinion modifier *"opinion_threat_order"* towards Target "quadrant invasion gatekeeper"
     - Apply opinion modifier *"opinion_threat_order"* towards Target "cardassian dom enemy"
-  - Trigger event [STH_dominion_story.324](STH_dominion_story.324.md) after 6 days (random delay up to 1 days)
+  - Trigger event [STH_dominion_story.324](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) after 6 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
-- [A Time to Stand](STH_dominion_story.307.md) (`STH_dominion_story.307`)
-- [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`)
-- [Mine the Wormhole?](STH_dominion_story.324.md) (`STH_dominion_story.324`)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) (`STH_dominion_story.307`)
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`)
+- [Mine the Wormhole?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) (`STH_dominion_story.324`)
 
 ### Flags set
 
@@ -106,25 +106,25 @@ Button text key: `STH_dominion_story.306.c`
 - **Response text:** So be it...
 - Set country flag *"quadrant_invasion_war"*
 - Set global flag *"dominion_war_no_bs"*
-- Trigger event [STH_dominion_story.307](STH_dominion_story.307.md) after 3 days
+- Trigger event [STH_dominion_story.307](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) after 3 days
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [STH_dominion_story.230](STH_dominion_story.230.md) after 30 days
+    - Trigger event [STH_dominion_story.230](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) after 30 days
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_dominion"* is set
-    - Trigger event [STH_dominion_story.308](STH_dominion_story.308.md) after 5 days (random delay up to 2 days)
+    - Trigger event [STH_dominion_story.308](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) after 5 days (random delay up to 2 days)
     - Set country flag *"quadrant_invasion_war"*
     - Apply opinion modifier *"opinion_threat_order"* towards Target "quadrant invasion gatekeeper"
     - Apply opinion modifier *"opinion_threat_order"* towards Target "cardassian dom enemy"
-  - Trigger event [STH_dominion_story.324](STH_dominion_story.324.md) after 6 days (random delay up to 1 days)
+  - Trigger event [STH_dominion_story.324](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) after 6 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
-- [A Time to Stand](STH_dominion_story.307.md) (`STH_dominion_story.307`)
-- [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`)
-- [Mine the Wormhole?](STH_dominion_story.324.md) (`STH_dominion_story.324`)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) (`STH_dominion_story.307`)
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`)
+- [Mine the Wormhole?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) (`STH_dominion_story.324`)
 
 ### Flags set
 
@@ -134,35 +134,35 @@ Button text key: `STH_dominion_story.306.c`
 
 Events that fire this event:
 
-- [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`) - via option 1 "Proceed with the invasion."
+- [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`) - via option 1 "Proceed with the invasion."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`) - from option 2, option 3
-- [A Time to Stand](STH_dominion_story.307.md) (`STH_dominion_story.307`) - from option 1, option 2, option 3
-- [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`) - from option 1, option 2, option 3
-- [Mine the Wormhole?](STH_dominion_story.324.md) (`STH_dominion_story.324`) - from option 1, option 2, option 3
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`) - from option 2, option 3
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) (`STH_dominion_story.307`) - from option 1, option 2, option 3
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`) - from option 1, option 2, option 3
+- [Mine the Wormhole?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) (`STH_dominion_story.324`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [A Time to Stand](STH_dominion_story.306.md) (`STH_dominion_story.306`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.md) (`STH_dominion_story.306`) <- **this event**
 
 ## Flags set by this event
 
@@ -170,4 +170,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

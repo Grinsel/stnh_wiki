@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_science_directorate`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_science_directorate](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_science_directorate)
 
 ## Properties
@@ -34,12 +34,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Technocracy](../civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
 
 ### Authorities (1)
 
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

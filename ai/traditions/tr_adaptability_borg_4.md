@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_adaptability_borg_4`
-- **Listed in:** [Traditions > Adaptation Traditions](index.md)
+- **Listed in:** [Traditions > Adaptation Traditions](https://www.stnewhorizons.org/ai/traditions/groups/adaptation-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_adaptability_borg_4](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_adaptability_borg_4)
 
 ## Properties
@@ -28,18 +28,18 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [Redundant Adaptation Algorithms](tr_adaptability_borg_1.md) (`tr_adaptability_borg_1`)
-- [Threat Extrapolation Matrices](tr_adaptability_borg_2.md) (`tr_adaptability_borg_2`)
+- [Redundant Adaptation Algorithms](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_1.md) (`tr_adaptability_borg_1`)
+- [Threat Extrapolation Matrices](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_2.md) (`tr_adaptability_borg_2`)
 
 The whole tree:
 
-- Adoption bonus: [Adaptation Traditions](tr_adaptability_borg_adopt.md) (`tr_adaptability_borg_adopt`)
-- Level 1: [Redundant Adaptation Algorithms](tr_adaptability_borg_1.md) (`tr_adaptability_borg_1`)
-- Level 1: [Threat Extrapolation Matrices](tr_adaptability_borg_2.md) (`tr_adaptability_borg_2`)
-- Level 1: [Tricyclic Data Processing Arrays](tr_adaptability_borg_3.md) (`tr_adaptability_borg_3`)
-- Level 2: [Folded-Subspace Field Emitters](tr_adaptability_borg_4.md) (`tr_adaptability_borg_4`) - after Redundant Adaptation Algorithms, Threat Extrapolation Matrices
-- Level 2: [Emergency Plexus Signal](tr_adaptability_borg_5.md) (`tr_adaptability_borg_5`) - after Tricyclic Data Processing Arrays
-- Completion bonus: [Adaptation Traditions Finished](tr_adaptability_borg_finish.md) (`tr_adaptability_borg_finish`)
+- Adoption bonus: [Adaptation Traditions](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_adopt.md) (`tr_adaptability_borg_adopt`)
+- Level 1: [Redundant Adaptation Algorithms](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_1.md) (`tr_adaptability_borg_1`)
+- Level 1: [Threat Extrapolation Matrices](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_2.md) (`tr_adaptability_borg_2`)
+- Level 1: [Tricyclic Data Processing Arrays](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_3.md) (`tr_adaptability_borg_3`)
+- Level 2: [Folded-Subspace Field Emitters](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_4.md) (`tr_adaptability_borg_4`) - after Redundant Adaptation Algorithms, Threat Extrapolation Matrices
+- Level 2: [Emergency Plexus Signal](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_5.md) (`tr_adaptability_borg_5`) - after Tricyclic Data Processing Arrays
+- Completion bonus: [Adaptation Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_finish.md) (`tr_adaptability_borg_finish`)
 
 ## AI weight
 
@@ -53,9 +53,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (2)
 
-- [Redundant Adaptation Algorithms](tr_adaptability_borg_1.md) (`tr_adaptability_borg_1`) - in: requirements
-- [Threat Extrapolation Matrices](tr_adaptability_borg_2.md) (`tr_adaptability_borg_2`) - in: requirements
+- [Redundant Adaptation Algorithms](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_1.md) (`tr_adaptability_borg_1`) - in: requirements
+- [Threat Extrapolation Matrices](https://www.stnewhorizons.org/ai/traditions/tr_adaptability_borg_2.md) (`tr_adaptability_borg_2`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

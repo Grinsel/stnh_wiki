@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hurq_curator_collection`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hurq_curator_collection](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hurq_curator_collection)
 
 ## Properties
@@ -24,7 +24,7 @@ Unity Building A vast contained ecosystem, along with display areas and exhibiti
 
 All of these technologies must be researched before the building becomes available:
 
-- [Planetary Museum](../tech/tech_society_new_worlds_1172.md) (`tech_society_new_worlds_1172`)
+- [Planetary Museum](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1172.md) (`tech_society_new_worlds_1172`)
 
 ## Resources
 
@@ -42,7 +42,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -10, [Water-Ice](../resources/sr_water.md) (`sr_water`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -10, [Water-Ice](https://www.stnewhorizons.org/ai/resources/sr_water.md) (`sr_water`) -5
 
 ## Modifiers
 
@@ -63,4 +63,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

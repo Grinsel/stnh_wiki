@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `STH_abronath_1_site`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=STH_abronath_1_site](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=STH_abronath_1_site)
 
 ## Description
@@ -20,11 +20,11 @@ Strange sensor nullzones lacking in all organic material have appeared on the pl
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [Subterranean Nullzone](../events/STH_abronath_site.101.md) (`STH_abronath_site.101`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
-- Stage 2: event [Subterranean Nullzone](../events/STH_abronath_site.102.md) (`STH_abronath_site.102`) (difficulty 2, icon `GFX_archaeology_runes_F2`)
-- Stage 3: event [Subterranean Nullzone](../events/STH_abronath_site.103.md) (`STH_abronath_site.103`) (difficulty 3, icon `GFX_archaeology_runes_F3`)
-- Stage 4: event [Subterranean Nullzone](../events/STH_abronath_site.104.md) (`STH_abronath_site.104`) (difficulty 4, icon `GFX_archaeology_runes_F4`)
-- Stage 5: event [Subterranean Nullzone](../events/STH_abronath_site.105.md) (`STH_abronath_site.105`) (difficulty 5, icon `GFX_archaeology_runes_F5`) - leads to: [Social Butterfly](../events/STH_abronath_site.106.md) (`STH_abronath_site.106`), [Social Butterfly](../events/STH_abronath_site.107.md) (`STH_abronath_site.107`), [Social Butterfly](../events/STH_abronath_site.108.md) (`STH_abronath_site.108`)
+- Stage 1: event [Subterranean Nullzone](https://www.stnewhorizons.org/ai/events/STH_abronath_site.101.md) (`STH_abronath_site.101`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
+- Stage 2: event [Subterranean Nullzone](https://www.stnewhorizons.org/ai/events/STH_abronath_site.102.md) (`STH_abronath_site.102`) (difficulty 2, icon `GFX_archaeology_runes_F2`)
+- Stage 3: event [Subterranean Nullzone](https://www.stnewhorizons.org/ai/events/STH_abronath_site.103.md) (`STH_abronath_site.103`) (difficulty 3, icon `GFX_archaeology_runes_F3`)
+- Stage 4: event [Subterranean Nullzone](https://www.stnewhorizons.org/ai/events/STH_abronath_site.104.md) (`STH_abronath_site.104`) (difficulty 4, icon `GFX_archaeology_runes_F4`)
+- Stage 5: event [Subterranean Nullzone](https://www.stnewhorizons.org/ai/events/STH_abronath_site.105.md) (`STH_abronath_site.105`) (difficulty 5, icon `GFX_archaeology_runes_F5`) - leads to: [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.106.md) (`STH_abronath_site.106`), [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.107.md) (`STH_abronath_site.107`), [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.108.md) (`STH_abronath_site.108`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -48,4 +48,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

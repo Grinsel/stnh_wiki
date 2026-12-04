@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_cetacean`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_cetacean](https://www.stnewhorizons.org/tech.html?focus=tech_physics_cetacean)
 
 ## Properties
@@ -26,8 +26,8 @@ In partnership with our Cetacean allies specially operated operation centres are
 
 All of these must be researched first:
 
-- [Cetacean Studies](tech_society_14520.md) (`tech_society_14520`)
-- [Android Assembly](tech_engineering_buildable_599.md) (`tech_engineering_buildable_599`)
+- [Cetacean Studies](https://www.stnewhorizons.org/ai/tech/tech_society_14520.md) (`tech_society_14520`)
+- [Android Assembly](https://www.stnewhorizons.org/ai/tech/tech_engineering_buildable_599.md) (`tech_engineering_buildable_599`)
 
 ## Leads to
 
@@ -39,9 +39,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +1 Evasion Chance (`ship_evasion_add` = `1`; via component [Cetacean Ops](../components/utility_large_tracking_5.md) (`utility_large_tracking_5`))
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Cetacean Ops](../components/utility_large_tracking_5.md) (`utility_large_tracking_5`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Cetacean Ops](../components/utility_large_tracking_5.md) (`utility_large_tracking_5`))
+- +1 Evasion Chance (`ship_evasion_add` = `1`; via component [Cetacean Ops](https://www.stnewhorizons.org/ai/components/utility_large_tracking_5.md) (`utility_large_tracking_5`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Cetacean Ops](https://www.stnewhorizons.org/ai/components/utility_large_tracking_5.md) (`utility_large_tracking_5`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Cetacean Ops](https://www.stnewhorizons.org/ai/components/utility_large_tracking_5.md) (`utility_large_tracking_5`))
 
 ## Unlocks
 
@@ -57,12 +57,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Cetacean Operations Centre](../buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`)
+- [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`)
 
 ### Ship components (1)
 
-- [Cetacean Ops](../components/utility_large_tracking_5.md) (`utility_large_tracking_5`)
+- [Cetacean Ops](https://www.stnewhorizons.org/ai/components/utility_large_tracking_5.md) (`utility_large_tracking_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

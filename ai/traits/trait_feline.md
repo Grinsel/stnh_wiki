@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_feline`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_feline](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_feline)
 
 ## Description
@@ -33,10 +33,10 @@ None.
 
 ## Pre-scripted empires with this trait (3)
 
-- [Caitian Union](../empires/CaitianUnion.md) (`CaitianUnion`) - species trait
-- [Kzinti Patriarchy](../empires/KzintiEmpire.md) (`KzintiEmpire`) - species trait
-- [Lyran Star Empire](../empires/LyranStarEmpire.md) (`LyranStarEmpire`) - species trait
+- [Caitian Union](https://www.stnewhorizons.org/ai/empires/CaitianUnion.md) (`CaitianUnion`) - species trait
+- [Kzinti Patriarchy](https://www.stnewhorizons.org/ai/empires/KzintiEmpire.md) (`KzintiEmpire`) - species trait
+- [Lyran Star Empire](https://www.stnewhorizons.org/ai/empires/LyranStarEmpire.md) (`LyranStarEmpire`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

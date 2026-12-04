@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `SulibanCabal`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=SulibanCabal](https://www.stnewhorizons.org/empires.html?tab=empires&select=SulibanCabal)
 
 ## Overview
@@ -28,8 +28,8 @@ Though rumours persist of the involvement of a hidden benefactor.
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Technocratic Dictatorship](../governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Technocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
 - **Origin:** Suliban Cabal (`origin_suliban`)
 - **Ship Prefix:** SCS
 - **Culture:** `suliban_01`
@@ -45,8 +45,8 @@ Though rumours persist of the involvement of a hidden benefactor.
 
 ## Civics
 
-- [Nomadic Culture](../civics/civic_nomadic.md) (`civic_nomadic`)
-- [Tech Bandits](../civics/civic_bandits_suliban.md) (`civic_bandits_suliban`)
+- [Nomadic Culture](https://www.stnewhorizons.org/ai/civics/civic_nomadic.md) (`civic_nomadic`)
+- [Tech Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits_suliban.md) (`civic_bandits_suliban`)
 
 ## Species
 
@@ -71,11 +71,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Survivors](../traits/trait_survivor.md) (`trait_survivor`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Master Geneticists](../traits/trait_master_geneticist.md) (`trait_master_geneticist`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Survivors](https://www.stnewhorizons.org/ai/traits/trait_survivor.md) (`trait_survivor`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Master Geneticists](https://www.stnewhorizons.org/ai/traits/trait_master_geneticist.md) (`trait_master_geneticist`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -92,7 +92,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Melik
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Commissioner`
 
 ## Galaxy maps
@@ -117,4 +117,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

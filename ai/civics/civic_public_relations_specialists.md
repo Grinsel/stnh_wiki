@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_public_relations_specialists`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_public_relations_specialists](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_public_relations_specialists)
 
 ## Properties
@@ -60,12 +60,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
-- [Diplomatic Corps](civic_diplomatic_corps.md) (`civic_diplomatic_corps`) - in: requirements
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Diplomatic Corps](https://www.stnewhorizons.org/ai/civics/civic_diplomatic_corps.md) (`civic_diplomatic_corps`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -73,8 +73,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Exopublic Relations Officer](../councilors/councilor_public_relations_specialists.md) (`councilor_public_relations_specialists`) - in: civic
+- [Exopublic Relations Officer](https://www.stnewhorizons.org/ai/councilors/councilor_public_relations_specialists.md) (`councilor_public_relations_specialists`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

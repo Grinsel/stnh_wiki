@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_open-standard_430`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_open-standard_430](https://www.stnewhorizons.org/tech.html?focus=tech_society_open-standard_430)
 
 ## Properties
@@ -26,14 +26,14 @@ If we allow the ability to share these upgraded matrixes of our universal transl
 
 All of these must be researched first:
 
-- [Adaptive Linguacode Translator](tech_society_adapting_429.md) (`tech_society_adapting_429`)
+- [Adaptive Linguacode Translator](https://www.stnewhorizons.org/ai/tech/tech_society_adapting_429.md) (`tech_society_adapting_429`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Forum](tech_society_12521.md) (`tech_society_12521`)
-- [Talent Nurturing](tech_society_talent_463.md) (`tech_society_talent_463`)
+- [Galactic Forum](https://www.stnewhorizons.org/ai/tech/tech_society_12521.md) (`tech_society_12521`)
+- [Talent Nurturing](https://www.stnewhorizons.org/ai/tech/tech_society_talent_463.md) (`tech_society_talent_463`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

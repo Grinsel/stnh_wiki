@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.140`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.140](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.140)
 
 ## Properties
@@ -90,7 +90,7 @@ The option can only be picked if:
 
 ### Effects
 
-- Trigger event [STH_shipyards.141](STH_shipyards.141.md) after 390 days
+- Trigger event [STH_shipyards.141](https://www.stnewhorizons.org/ai/events/STH_shipyards.141.md) after 390 days
 - Large Fixed Alloys Reward: **yes**
 - Set country flag *"fed_exploration_cruiser_exc_decom"*
 - Set country flag *"flag_ship_owned"*
@@ -101,7 +101,7 @@ The option can only be picked if:
 
 ### Triggers events
 
-- [USS Enterprise NCC-1701-C Commissioned](STH_shipyards.141.md) (`STH_shipyards.141`)
+- [USS Enterprise NCC-1701-C Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.141.md) (`STH_shipyards.141`)
 
 ### Flags set
 
@@ -157,7 +157,7 @@ The option can only be picked if:
 
 ### Effects
 
-- Trigger event [STH_shipyards.142](STH_shipyards.142.md) after 390 days
+- Trigger event [STH_shipyards.142](https://www.stnewhorizons.org/ai/events/STH_shipyards.142.md) after 390 days
 - Large Fixed Alloys Reward: **yes**
 - Set country flag *"flag_ship_owned"*
 - Set country flag *"fed_exploration_cruiser_exc_decom"*
@@ -168,7 +168,7 @@ The option can only be picked if:
 
 ### Triggers events
 
-- [USS Enterprise NCC-1701-C Commissioned](STH_shipyards.142.md) (`STH_shipyards.142`)
+- [USS Enterprise NCC-1701-C Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.142.md) (`STH_shipyards.142`)
 
 ### Flags set
 
@@ -181,42 +181,42 @@ Button text key: `STH_naval_museum.1001.y`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_shipyards.10](STH_shipyards.10.md)
+  - Trigger event [STH_shipyards.10](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md)
   - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Flagship Designs](STH_shipyards.100.md) (`STH_shipyards.100`) - via option 5 "Ambassador-Class."
+- [Flagship Designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.100.md) (`STH_shipyards.100`) - via option 5 "Ambassador-Class."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`) - from option 3
-- [USS Enterprise NCC-1701-C Commissioned](STH_shipyards.141.md) (`STH_shipyards.141`) - from option 1
-- [USS Enterprise NCC-1701-C Commissioned](STH_shipyards.142.md) (`STH_shipyards.142`) - from option 2
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`) - from option 3
+- [USS Enterprise NCC-1701-C Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.141.md) (`STH_shipyards.141`) - from option 1
+- [USS Enterprise NCC-1701-C Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.142.md) (`STH_shipyards.142`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Ambassador-Class Explorer](STH_shipyards.140.md) (`STH_shipyards.140`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Ambassador-Class Explorer](https://www.stnewhorizons.org/ai/events/STH_shipyards.140.md) (`STH_shipyards.140`) <- **this event**
 
 ## Flags set by this event
 
@@ -224,4 +224,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_BIO_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_BIO_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_BIO_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Bio-Pulse Weapon Turret: 72 Megawatts
 
 Technologies required to use this component:
 
-- [Bio-Pulse Weapon](../tech/tech_physics_01945.md) (`tech_physics_01945`)
+- [Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01945.md) (`tech_physics_01945`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Antimatter Pylon Turret II](POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
-- **Upgrade path from here:** Bio-Pulse Weapon Turret -> [Dedicated Antimatter Pylon Turret II](POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`) -> [Dedicated Antimatter Pylon Turret III](POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
+- **Upgrades to:** [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
+- **Upgrade path from here:** Bio-Pulse Weapon Turret -> [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`) -> [Dedicated Antimatter Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
 
 ## Same component set (3)
 
 Other components in set `BIO_ANTI_1`:
 
-- [Heavy Bio-Pulse Weapon](LARGE_BIO_ANTI_1.md) (`LARGE_BIO_ANTI_1`) - Large
-- [Light Bio-Pulse Weapon](SMALL_BIO_ANTI_1.md) (`SMALL_BIO_ANTI_1`) - Small
-- [Medium Bio-Pulse Weapon](MEDIUM_BIO_ANTI_1.md) (`MEDIUM_BIO_ANTI_1`) - Medium
+- [Heavy Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_1.md) (`LARGE_BIO_ANTI_1`) - Large
+- [Light Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_1.md) (`SMALL_BIO_ANTI_1`) - Small
+- [Medium Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_1.md) (`MEDIUM_BIO_ANTI_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

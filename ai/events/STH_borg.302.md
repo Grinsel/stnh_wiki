@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.302`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.302](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.302)
 
 ## Properties
@@ -37,19 +37,19 @@ Button text key: `STH_borg.301.a`
 
 Events that fire this event:
 
-- [`STH_borg.300`](STH_borg.300.md) - via its own effects (not a specific option)
+- [`STH_borg.300`](https://www.stnewhorizons.org/ai/events/STH_borg.300.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_borg.300`](STH_borg.300.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_borg.300`](https://www.stnewhorizons.org/ai/events/STH_borg.300.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.300`](STH_borg.300.md)
-- depth 1: [De-assimilation](STH_borg.301.md) (`STH_borg.301`)
-- depth 1: [De-assimilation](STH_borg.302.md) (`STH_borg.302`) <- **this event**
-- depth 2: [De-assimilation](STH_borg.303.md) (`STH_borg.303`)
+- depth 0: [`STH_borg.300`](https://www.stnewhorizons.org/ai/events/STH_borg.300.md)
+- depth 1: [De-assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.301.md) (`STH_borg.301`)
+- depth 1: [De-assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.302.md) (`STH_borg.302`) <- **this event**
+- depth 2: [De-assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.303.md) (`STH_borg.303`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.211`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.211](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.211)
 
 ## Properties
@@ -100,16 +100,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Zhat Vash Fleet Reaches Coppelius](STH_synthetics.209.md) (`STH_synthetics.209`) - via option 2 "Abandon the attack."
+- [Zhat Vash Fleet Reaches Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.209.md) (`STH_synthetics.209`) - via option 2 "Abandon the attack."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Zhat Vash Fleet Reaches Coppelius](STH_synthetics.209.md) (`STH_synthetics.209`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Zhat Vash Fleet Reaches Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.209.md) (`STH_synthetics.209`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Zhat Vash Fleet Reaches Coppelius](STH_synthetics.209.md) (`STH_synthetics.209`)
-- depth 1: [Coppelius Colony Destroyed](STH_synthetics.211.md) (`STH_synthetics.211`) <- **this event**
+- depth 0: [Zhat Vash Fleet Reaches Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.209.md) (`STH_synthetics.209`)
+- depth 1: [Coppelius Colony Destroyed](https://www.stnewhorizons.org/ai/events/STH_synthetics.211.md) (`STH_synthetics.211`) <- **this event**
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

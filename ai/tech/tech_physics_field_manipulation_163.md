@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_163`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_163](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_163)
 
 ## Properties
@@ -26,14 +26,14 @@ Logic dictates that if arcs of different sizes can be arranged across the hull t
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Triple Coleopteric Ring Arrangement](tech_physics_field_manipulation_162.md) (`tech_physics_field_manipulation_162`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Triple Coleopteric Ring Arrangement](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_162.md) (`tech_physics_field_manipulation_162`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Pivot-Spin Coleopteric Ring](tech_physics_field_manipulation_164.md) (`tech_physics_field_manipulation_164`)
+- [Pivot-Spin Coleopteric Ring](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_164.md) (`tech_physics_field_manipulation_164`)
 
 ## Effects (13)
 
@@ -42,20 +42,20 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +5% Shield Hit Points (`ship_shield_mult` = `0.05`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Type-1 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_A.md) (`REQUIRED_WARP_RING_6_A`)
-  - [Type-2 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_B.md) (`REQUIRED_WARP_RING_6_B`)
-- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-3 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_C.md) (`REQUIRED_WARP_RING_6_C`))
-- +8% Shield Hit Points (`ship_shield_mult` = `0.08`; via component [Type-5 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_E.md) (`REQUIRED_WARP_RING_6_E`))
-- +9% Shield Hit Points (`ship_shield_mult` = `0.09`; via component [Type-6 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_F.md) (`REQUIRED_WARP_RING_6_F`))
-- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Type-7 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_G.md) (`REQUIRED_WARP_RING_6_G`))
-- +11% Shield Hit Points (`ship_shield_mult` = `0.11`; via component [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_H.md) (`REQUIRED_WARP_RING_6_H`))
-- +13% Shield Hit Points (`ship_shield_mult` = `0.13`; via component [Type-9 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_I.md) (`REQUIRED_WARP_RING_6_I`))
-- +15% Shield Hit Points (`ship_shield_mult` = `0.15`; via component [Type-10 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_J.md) (`REQUIRED_WARP_RING_6_J`))
-- +17% Shield Hit Points (`ship_shield_mult` = `0.17`; via component [Type-12 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_K.md) (`REQUIRED_WARP_RING_6_K`))
-- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Type-14 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_L.md) (`REQUIRED_WARP_RING_6_L`))
-- +23% Shield Hit Points (`ship_shield_mult` = `0.23`; via component [Type-16 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_M.md) (`REQUIRED_WARP_RING_6_M`))
-- +27% Shield Hit Points (`ship_shield_mult` = `0.27`; via component [Type-18 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_N.md) (`REQUIRED_WARP_RING_6_N`))
-- +31% Shield Hit Points (`ship_shield_mult` = `0.31`; via component [Type-20 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_O.md) (`REQUIRED_WARP_RING_6_O`))
+  - [Type-1 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_A.md) (`REQUIRED_WARP_RING_6_A`)
+  - [Type-2 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_B.md) (`REQUIRED_WARP_RING_6_B`)
+- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-3 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_C.md) (`REQUIRED_WARP_RING_6_C`))
+- +8% Shield Hit Points (`ship_shield_mult` = `0.08`; via component [Type-5 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_E.md) (`REQUIRED_WARP_RING_6_E`))
+- +9% Shield Hit Points (`ship_shield_mult` = `0.09`; via component [Type-6 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_F.md) (`REQUIRED_WARP_RING_6_F`))
+- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Type-7 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_G.md) (`REQUIRED_WARP_RING_6_G`))
+- +11% Shield Hit Points (`ship_shield_mult` = `0.11`; via component [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_H.md) (`REQUIRED_WARP_RING_6_H`))
+- +13% Shield Hit Points (`ship_shield_mult` = `0.13`; via component [Type-9 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_I.md) (`REQUIRED_WARP_RING_6_I`))
+- +15% Shield Hit Points (`ship_shield_mult` = `0.15`; via component [Type-10 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_J.md) (`REQUIRED_WARP_RING_6_J`))
+- +17% Shield Hit Points (`ship_shield_mult` = `0.17`; via component [Type-12 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_K.md) (`REQUIRED_WARP_RING_6_K`))
+- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Type-14 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_L.md) (`REQUIRED_WARP_RING_6_L`))
+- +23% Shield Hit Points (`ship_shield_mult` = `0.23`; via component [Type-16 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_M.md) (`REQUIRED_WARP_RING_6_M`))
+- +27% Shield Hit Points (`ship_shield_mult` = `0.27`; via component [Type-18 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_N.md) (`REQUIRED_WARP_RING_6_N`))
+- +31% Shield Hit Points (`ship_shield_mult` = `0.31`; via component [Type-20 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_O.md) (`REQUIRED_WARP_RING_6_O`))
 
 ## Unlocks
 
@@ -69,21 +69,21 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (14)
 
-- [Type-1 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_A.md) (`REQUIRED_WARP_RING_6_A`)
-- [Type-2 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_B.md) (`REQUIRED_WARP_RING_6_B`)
-- [Type-3 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_C.md) (`REQUIRED_WARP_RING_6_C`)
-- [Type-5 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_E.md) (`REQUIRED_WARP_RING_6_E`)
-- [Type-6 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_F.md) (`REQUIRED_WARP_RING_6_F`)
-- [Type-7 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_G.md) (`REQUIRED_WARP_RING_6_G`)
-- [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_H.md) (`REQUIRED_WARP_RING_6_H`)
-- [Type-9 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_I.md) (`REQUIRED_WARP_RING_6_I`)
-- [Type-10 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_J.md) (`REQUIRED_WARP_RING_6_J`)
-- [Type-12 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_K.md) (`REQUIRED_WARP_RING_6_K`)
-- [Type-14 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_L.md) (`REQUIRED_WARP_RING_6_L`)
-- [Type-16 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_M.md) (`REQUIRED_WARP_RING_6_M`)
-- [Type-18 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_N.md) (`REQUIRED_WARP_RING_6_N`)
-- [Type-20 Dynamic Arc Mk. VI Coleopteric Warp Engine](../components/REQUIRED_WARP_RING_6_O.md) (`REQUIRED_WARP_RING_6_O`)
+- [Type-1 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_A.md) (`REQUIRED_WARP_RING_6_A`)
+- [Type-2 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_B.md) (`REQUIRED_WARP_RING_6_B`)
+- [Type-3 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_C.md) (`REQUIRED_WARP_RING_6_C`)
+- [Type-5 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_E.md) (`REQUIRED_WARP_RING_6_E`)
+- [Type-6 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_F.md) (`REQUIRED_WARP_RING_6_F`)
+- [Type-7 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_G.md) (`REQUIRED_WARP_RING_6_G`)
+- [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_H.md) (`REQUIRED_WARP_RING_6_H`)
+- [Type-9 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_I.md) (`REQUIRED_WARP_RING_6_I`)
+- [Type-10 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_J.md) (`REQUIRED_WARP_RING_6_J`)
+- [Type-12 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_K.md) (`REQUIRED_WARP_RING_6_K`)
+- [Type-14 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_L.md) (`REQUIRED_WARP_RING_6_L`)
+- [Type-16 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_M.md) (`REQUIRED_WARP_RING_6_M`)
+- [Type-18 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_N.md) (`REQUIRED_WARP_RING_6_N`)
+- [Type-20 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_O.md) (`REQUIRED_WARP_RING_6_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

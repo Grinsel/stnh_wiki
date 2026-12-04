@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `AntedianShoals`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=AntedianShoals](https://www.stnewhorizons.org/empires.html?tab=empires&select=AntedianShoals)
 
 ## Overview
@@ -26,8 +26,8 @@ Whilst Antedeans have discovered warp, they find spaceflight extremely traumatic
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Shoal Assembly](../governments/gov_ate_shoalassembly.md) (`gov_ate_shoalassembly`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Shoal Assembly](https://www.stnewhorizons.org/ai/governments/gov_ate_shoalassembly.md) (`gov_ate_shoalassembly`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Culture:** `generic_06`
 - **Homeworld:** Antede III
@@ -42,8 +42,8 @@ Whilst Antedeans have discovered warp, they find spaceflight extremely traumatic
 
 ## Civics
 
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
-- [Aquatic Bliss](../civics/civic_antede_1.md) (`civic_antede_1`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Aquatic Bliss](https://www.stnewhorizons.org/ai/civics/civic_antede_1.md) (`civic_antede_1`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Catatonia](../traits/trait_catatonia.md) (`trait_catatonia`)
-- [Agrarian](../traits/trait_agrarian.md) (`trait_agrarian`)
-- [Nonadaptive](../traits/trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Deviants](../traits/trait_deviants.md) (`trait_deviants`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Catatonia](https://www.stnewhorizons.org/ai/traits/trait_catatonia.md) (`trait_catatonia`)
+- [Agrarian](https://www.stnewhorizons.org/ai/traits/trait_agrarian.md) (`trait_agrarian`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Deviants](https://www.stnewhorizons.org/ai/traits/trait_deviants.md) (`trait_deviants`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.60`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.60](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.60)
 
 ## Properties
@@ -64,11 +64,11 @@ Button text key: `STH_undine_story.60.c`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_undine_story.61](STH_undine_story.61.md) after 5 days
+  - Trigger event [STH_undine_story.61](https://www.stnewhorizons.org/ai/events/STH_undine_story.61.md) after 5 days
 
 ### Triggers events
 
-- [The Undine Supremacy](STH_undine_story.61.md) (`STH_undine_story.61`)
+- [The Undine Supremacy](https://www.stnewhorizons.org/ai/events/STH_undine_story.61.md) (`STH_undine_story.61`)
 
 ## Option 4 of 4: The old ways serve us best.
 
@@ -78,26 +78,26 @@ Button text key: `STH_undine_story.60.d`
 
 Events that fire this event:
 
-- [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`) - via option 2 "No War."
+- [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`) - via option 2 "No War."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Undine Supremacy](STH_undine_story.61.md) (`STH_undine_story.61`) - from option 3
+- [The Undine Supremacy](https://www.stnewhorizons.org/ai/events/STH_undine_story.61.md) (`STH_undine_story.61`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 4.
+Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`)
-- depth 1: [Incoming Transmission](STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
-- depth 2: [`STH_fix.29`](STH_fix.29.md)
-- depth 3: [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`)
-- depth 4: [Message from the Psi Commune](STH_undine_story.60.md) (`STH_undine_story.60`) <- **this event**
+- depth 0: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
+- depth 2: [`STH_fix.29`](https://www.stnewhorizons.org/ai/events/STH_fix.29.md)
+- depth 3: [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`)
+- depth 4: [Message from the Psi Commune](https://www.stnewhorizons.org/ai/events/STH_undine_story.60.md) (`STH_undine_story.60`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

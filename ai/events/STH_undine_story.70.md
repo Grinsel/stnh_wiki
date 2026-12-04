@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.70`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.70](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.70)
 
 ## Properties
@@ -114,11 +114,11 @@ Button text key: `STH_undine_story.70.a`
   - Type: Cb Undine Purge
   - Who: Event Target:Delta Target 1
   - `days = 600`
-- Trigger event [STH_undine_story.71](STH_undine_story.71.md) after 3 days
+- Trigger event [STH_undine_story.71](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) after 3 days
 
 ### Triggers events
 
-- [Open Rifts to invade](STH_undine_story.71.md) (`STH_undine_story.71`)
+- [Open Rifts to invade](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) (`STH_undine_story.71`)
 
 ### Flags set
 
@@ -152,11 +152,11 @@ Button text key: `STH_undine_story.70.b`
   - Type: Cb Undine Purge
   - Who: Event Target:Alpha Beta Target 3
   - `days = 600`
-- Trigger event [STH_undine_story.71](STH_undine_story.71.md) after 3 days
+- Trigger event [STH_undine_story.71](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) after 3 days
 
 ### Triggers events
 
-- [Open Rifts to invade](STH_undine_story.71.md) (`STH_undine_story.71`)
+- [Open Rifts to invade](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) (`STH_undine_story.71`)
 
 ### Flags set
 
@@ -185,11 +185,11 @@ Button text key: `STH_undine_story.70.c`
   - Type: Cb Undine Purge
   - Who: Event Target:Gamma Target 2
   - `days = 600`
-- Trigger event [STH_undine_story.71](STH_undine_story.71.md) after 3 days
+- Trigger event [STH_undine_story.71](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) after 3 days
 
 ### Triggers events
 
-- [Open Rifts to invade](STH_undine_story.71.md) (`STH_undine_story.71`)
+- [Open Rifts to invade](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) (`STH_undine_story.71`)
 
 ### Flags set
 
@@ -204,7 +204,7 @@ Button text key: `STH_undine_story.70.d`
 - Set country flag *"undine_invasion_war_all"*
 - Activate Crisis Progression: Nemesis Path
 - Gain Menace +5000
-- Trigger event [STH_undine_story.71](STH_undine_story.71.md) after 3 days
+- Trigger event [STH_undine_story.71](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) after 3 days
 - Gain Unity +1000, Influence +200, Energy Credits +1000, Minerals +1000
 - Establish Communications No Message: Event Target:Borg Target 1
 - Establish Communications No Message: Event Target:Alpha Beta Target 1
@@ -244,7 +244,7 @@ Button text key: `STH_undine_story.70.d`
 
 ### Triggers events
 
-- [Open Rifts to invade](STH_undine_story.71.md) (`STH_undine_story.71`)
+- [Open Rifts to invade](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) (`STH_undine_story.71`)
 
 ### Flags set
 
@@ -254,25 +254,25 @@ Button text key: `STH_undine_story.70.d`
 
 Events that fire this event:
 
-- [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`) - via option 1 "War."
+- [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`) - via option 1 "War."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Open Rifts to invade](STH_undine_story.71.md) (`STH_undine_story.71`) - from option 1, option 2, option 3, option 4
+- [Open Rifts to invade](https://www.stnewhorizons.org/ai/events/STH_undine_story.71.md) (`STH_undine_story.71`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 4.
+Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`)
-- depth 1: [Incoming Transmission](STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
-- depth 2: [`STH_fix.29`](STH_fix.29.md)
-- depth 3: [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`)
-- depth 4: [The Purge](STH_undine_story.70.md) (`STH_undine_story.70`) <- **this event**
+- depth 0: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
+- depth 2: [`STH_fix.29`](https://www.stnewhorizons.org/ai/events/STH_fix.29.md)
+- depth 3: [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`)
+- depth 4: [The Purge](https://www.stnewhorizons.org/ai/events/STH_undine_story.70.md) (`STH_undine_story.70`) <- **this event**
 
 ## Flags set by this event
 
@@ -280,4 +280,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

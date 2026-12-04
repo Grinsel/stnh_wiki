@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_slow_learners`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_slow_learners](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_slow_learners)
 
 ## Description
@@ -26,14 +26,14 @@ Members of this species are slow to learn from their experiences.
 
 Cannot be combined with:
 
-- [Quick Learners](trait_quick_learners.md) (`trait_quick_learners`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
 
 ## Pre-scripted empires with this trait (3)
 
-- [Dosi Confederacy](../empires/DosiConfederacy.md) (`DosiConfederacy`) - species trait
-- [Kazon Sects](../empires/KazonSects.md) (`KazonSects`) - species trait
-- [Trabe Alliance](../empires/TrabeAlliance.md) (`TrabeAlliance`) - species trait
+- [Dosi Confederacy](https://www.stnewhorizons.org/ai/empires/DosiConfederacy.md) (`DosiConfederacy`) - species trait
+- [Kazon Sects](https://www.stnewhorizons.org/ai/empires/KazonSects.md) (`KazonSects`) - species trait
+- [Trabe Alliance](https://www.stnewhorizons.org/ai/empires/TrabeAlliance.md) (`TrabeAlliance`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

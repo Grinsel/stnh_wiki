@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_frontier_clinic_2_earth`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_2_earth](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_2_earth)
 
 ## Properties
@@ -24,22 +24,22 @@ Amenity Building Representing a significant upgrade in Starfleet's commitment to
 
 All of these technologies must be researched before the building becomes available:
 
-- [Frontier Medicine](../tech/tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
+- [Frontier Medicine](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
 
 ## Upgrades To
 
-- [Starfleet Cybernetic & Organics Centre](building_frontier_clinic_3_earth.md) (`building_frontier_clinic_3_earth`)
+- [Starfleet Cybernetic & Organics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_earth.md) (`building_frontier_clinic_3_earth`)
 
 ## Upgraded from
 
-- [Starfleet Medical](building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`)
+- [Starfleet Medical](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`)
 
 ## Upgrade chain (4 levels)
 
-1. [Starfleet Medical](building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`)
-2. [Starfleet Advanced Medical Unit](building_frontier_clinic_2_earth.md) (`building_frontier_clinic_2_earth`) (this building)
-3. [Starfleet Cybernetic & Organics Centre](building_frontier_clinic_3_earth.md) (`building_frontier_clinic_3_earth`)
-4. [Starfleet Universal Health Directorate](building_frontier_clinic_4_earth.md) (`building_frontier_clinic_4_earth`)
+1. [Starfleet Medical](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`)
+2. [Starfleet Advanced Medical Unit](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_earth.md) (`building_frontier_clinic_2_earth`) (this building)
+3. [Starfleet Cybernetic & Organics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_earth.md) (`building_frontier_clinic_3_earth`)
+4. [Starfleet Universal Health Directorate](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_earth.md) (`building_frontier_clinic_4_earth`)
 
 ## Resources
 
@@ -59,13 +59,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Doctor](../jobs/healthcare.md) (`healthcare`): +200 (triggered planet modifier, only while its condition is met)
+- [Doctor](https://www.stnewhorizons.org/ai/jobs/healthcare.md) (`healthcare`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Cordrazine](../resources/sr_cordrazine.md) (`sr_cordrazine`) -2
+- **Upkeep:** [Cordrazine](https://www.stnewhorizons.org/ai/resources/sr_cordrazine.md) (`sr_cordrazine`) -2
 
 ## Modifiers
 
@@ -96,4 +96,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

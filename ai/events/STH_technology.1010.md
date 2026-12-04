@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1010`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1010](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1010)
 
 ## Properties
@@ -98,7 +98,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1010](STH_technology.1010.md) after 180 days
+  - Trigger event [STH_technology.1010](https://www.stnewhorizons.org/ai/events/STH_technology.1010.md) after 180 days
 
 ### AI weight
 
@@ -108,20 +108,20 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Colonisation Technology Breakthrough](STH_technology.1010.md) (`STH_technology.1010`)
+- [Colonisation Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1010.md) (`STH_technology.1010`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Colonisation Technology Breakthrough](STH_technology.1010.md) (`STH_technology.1010`) - via option 4 "Ask again in six months."
+- [Colonisation Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1010.md) (`STH_technology.1010`) - via option 4 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Colonisation Technology Breakthrough](STH_technology.1010.md) (`STH_technology.1010`) - from option 4
+- [Colonisation Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1010.md) (`STH_technology.1010`) - from option 4
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

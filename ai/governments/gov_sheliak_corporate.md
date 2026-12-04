@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_sheliak_corporate`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_sheliak_corporate](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_sheliak_corporate)
 
 ## Properties
@@ -34,18 +34,18 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Attention to Detail](../civics/civic_attention_detail.md) (`civic_attention_detail`) - in: requirements
+- [Attention to Detail](https://www.stnewhorizons.org/ai/civics/civic_attention_detail.md) (`civic_attention_detail`) - in: requirements
 
 ### Authorities (1)
 
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Sheliak Corporate](../empires/SheliakCorporate.md) (`SheliakCorporate`) - as government
+- [Sheliak Corporate](https://www.stnewhorizons.org/ai/empires/SheliakCorporate.md) (`SheliakCorporate`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

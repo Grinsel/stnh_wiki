@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_borg_admiral_1`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_borg_admiral_1](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_borg_admiral_1)
 
 ## Description
@@ -55,4 +55,4 @@ Cannot be combined with:
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

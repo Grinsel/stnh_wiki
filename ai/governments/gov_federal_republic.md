@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_federal_republic`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_federal_republic](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_federal_republic)
 
 ## Properties
@@ -36,16 +36,16 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Drive for Self Improvement](../civics/civic_post_scarcity.md) (`civic_post_scarcity`) - in: requirements
-- [Prime Directive](../civics/civic_prime_directive.md) (`civic_prime_directive`) - in: requirements
+- [Drive for Self Improvement](https://www.stnewhorizons.org/ai/civics/civic_post_scarcity.md) (`civic_post_scarcity`) - in: requirements
+- [Prime Directive](https://www.stnewhorizons.org/ai/civics/civic_prime_directive.md) (`civic_prime_directive`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [United Earth](../empires/UnitedEarth.md) (`UnitedEarth`) - as government
-- [United Federation of Planets (2300s)](../empires/tngUnitedFederationofPlanets.md) (`tngUnitedFederationofPlanets`) - as government
+- [United Earth](https://www.stnewhorizons.org/ai/empires/UnitedEarth.md) (`UnitedEarth`) - as government
+- [United Federation of Planets (2300s)](https://www.stnewhorizons.org/ai/empires/tngUnitedFederationofPlanets.md) (`tngUnitedFederationofPlanets`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

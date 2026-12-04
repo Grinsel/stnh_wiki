@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.3011`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3011](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3011)
 
 ## Properties
@@ -124,7 +124,7 @@ The option can only be picked if:
             - Has Total Skill: at least 4
             - Leader flag *"jamesKirk"* is set
       - **The owner:**
-        - Trigger event [STH_federation_story.3013](STH_federation_story.3013.md) after 1 days
+        - Trigger event [STH_federation_story.3013](https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.md) after 1 days
     - **10:**
       - **Modifier:**
         - `factor = 2`
@@ -132,12 +132,12 @@ The option can only be picked if:
         - **The leader:**
           - Has Total Skill: at most 2
       - **The owner:**
-        - Trigger event [STH_federation_story.3016](STH_federation_story.3016.md) after 2 days
+        - Trigger event [STH_federation_story.3016](https://www.stnewhorizons.org/ai/events/STH_federation_story.3016.md) after 2 days
 
 ### Triggers events
 
-- [V'Ger departs the Sol System](STH_federation_story.3013.md) (`STH_federation_story.3013`)
-- [V'Ger turns hostile!](STH_federation_story.3016.md) (`STH_federation_story.3016`)
+- [V'Ger departs the Sol System](https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.md) (`STH_federation_story.3013`)
+- [V'Ger turns hostile!](https://www.stnewhorizons.org/ai/events/STH_federation_story.3016.md) (`STH_federation_story.3016`)
 
 ## Option 5 of 6: \[vger_scientist.GetName\] offers to merge with V'Ger to complete it's mission.
 
@@ -160,11 +160,11 @@ The option is only shown if:
 - Set Event Locked: **no**
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_federation_story.3017](STH_federation_story.3017.md) after 3 days
+    - Trigger event [STH_federation_story.3017](https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.md) after 3 days
 
 ### Triggers events
 
-- [V'Ger and \[vger_scientist.GetName\] vanish!](STH_federation_story.3017.md) (`STH_federation_story.3017`)
+- [V'Ger and \[vger_scientist.GetName\] vanish!](https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.md) (`STH_federation_story.3017`)
 
 ## Option 6 of 6: We must destroy V'Ger now!
 
@@ -186,42 +186,42 @@ The option is only shown if:
 
 - Set Event Locked: **no**
 - **The owner:**
-  - Trigger event [STH_federation_story.3012](STH_federation_story.3012.md)
+  - Trigger event [STH_federation_story.3012](https://www.stnewhorizons.org/ai/events/STH_federation_story.3012.md)
 
 ### Triggers events
 
-- [V'Ger becomes hostile](STH_federation_story.3012.md) (`STH_federation_story.3012`)
+- [V'Ger becomes hostile](https://www.stnewhorizons.org/ai/events/STH_federation_story.3012.md) (`STH_federation_story.3012`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Into the belly of the beast](STH_federation_story.3010.md) (`STH_federation_story.3010`) - via option 1 "Head inside the main chamber of V'Ger."
+- [Into the belly of the beast](https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.md) (`STH_federation_story.3010`) - via option 1 "Head inside the main chamber of V'Ger."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [V'Ger becomes hostile](STH_federation_story.3012.md) (`STH_federation_story.3012`) - from option 6
-- [V'Ger departs the Sol System](STH_federation_story.3013.md) (`STH_federation_story.3013`) - from option 4
-- [V'Ger turns hostile!](STH_federation_story.3016.md) (`STH_federation_story.3016`) - from option 4
-- [V'Ger and \[vger_scientist.GetName\] vanish!](STH_federation_story.3017.md) (`STH_federation_story.3017`) - from option 5
+- [V'Ger becomes hostile](https://www.stnewhorizons.org/ai/events/STH_federation_story.3012.md) (`STH_federation_story.3012`) - from option 6
+- [V'Ger departs the Sol System](https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.md) (`STH_federation_story.3013`) - from option 4
+- [V'Ger turns hostile!](https://www.stnewhorizons.org/ai/events/STH_federation_story.3016.md) (`STH_federation_story.3016`) - from option 4
+- [V'Ger and \[vger_scientist.GetName\] vanish!](https://www.stnewhorizons.org/ai/events/STH_federation_story.3017.md) (`STH_federation_story.3017`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](STH_federation_story.2000.md); this event is at depth 8.
+Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.2000`](STH_federation_story.2000.md)
-- depth 1: [`STH_federation_story.3000`](STH_federation_story.3000.md)
-- depth 2: [Mysterious Vessel Detected](STH_federation_story.3001.md) (`STH_federation_story.3001`)
-- depth 3: [`STH_federation_story.3003`](STH_federation_story.3003.md)
-- depth 4: [`STH_federation_story.3005`](STH_federation_story.3005.md)
-- depth 5: [We have rendezvoused with V'Ger](STH_federation_story.3007.md) (`STH_federation_story.3007`)
-- depth 6: [Docked with V'Ger](STH_federation_story.3008.md) (`STH_federation_story.3008`)
-- depth 7: [Into the belly of the beast](STH_federation_story.3010.md) (`STH_federation_story.3010`)
-- depth 8: [The avatar of V'Ger](STH_federation_story.3011.md) (`STH_federation_story.3011`) <- **this event**
+- depth 0: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md)
+- depth 1: [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md)
+- depth 2: [Mysterious Vessel Detected](https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.md) (`STH_federation_story.3001`)
+- depth 3: [`STH_federation_story.3003`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.md)
+- depth 4: [`STH_federation_story.3005`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3005.md)
+- depth 5: [We have rendezvoused with V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3007.md) (`STH_federation_story.3007`)
+- depth 6: [Docked with V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3008.md) (`STH_federation_story.3008`)
+- depth 7: [Into the belly of the beast](https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.md) (`STH_federation_story.3010`)
+- depth 8: [The avatar of V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.md) (`STH_federation_story.3011`) <- **this event**
 
 ## Flags set by this event
 
@@ -229,4 +229,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

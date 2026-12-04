@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_focused_296`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_focused_296](https://www.stnewhorizons.org/tech.html?focus=tech_physics_focused_296)
 
 ## Properties
@@ -26,13 +26,13 @@ Polaron beams were found to have an unexpected quality; they can partially penet
 
 All of these must be researched first:
 
-- [Polaron Pylon](tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
+- [Polaron Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multi-Polar Charged Beam](tech_physics_multi-polar_297.md) (`tech_physics_multi-polar_297`)
+- [Multi-Polar Charged Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_multi-polar_297.md) (`tech_physics_multi-polar_297`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Focused Polaron Beam](../components/MEDIUM_FOCUS_POLARON_1.md) (`MEDIUM_FOCUS_POLARON_1`)
-- [Light Focused Polaron Beam](../components/SMALL_FOCUS_POLARON_1.md) (`SMALL_FOCUS_POLARON_1`)
+- [Medium Focused Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_FOCUS_POLARON_1.md) (`MEDIUM_FOCUS_POLARON_1`)
+- [Light Focused Polaron Beam](https://www.stnewhorizons.org/ai/components/SMALL_FOCUS_POLARON_1.md) (`SMALL_FOCUS_POLARON_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

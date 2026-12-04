@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_9_LARGE`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_9_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_9_LARGE)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Chroniton Reactor Core](../tech/tech_engineering_17018.md) (`tech_engineering_17018`)
+- [Chroniton Reactor Core](https://www.stnewhorizons.org/ai/tech/tech_engineering_17018.md) (`tech_engineering_17018`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 Other components in set `utility_reactor_9`:
 
-- [Utility Reactor 9 Medium](UTILITY_REACTOR_9_MEDIUM.md) (`UTILITY_REACTOR_9_MEDIUM`) - Medium
-- [Utility Reactor 9 Small](UTILITY_REACTOR_9_SMALL.md) (`UTILITY_REACTOR_9_SMALL`) - Small
+- [Utility Reactor 9 Medium](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_MEDIUM.md) (`UTILITY_REACTOR_9_MEDIUM`) - Medium
+- [Utility Reactor 9 Small](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_SMALL.md) (`UTILITY_REACTOR_9_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

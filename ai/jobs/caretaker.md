@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `caretaker`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=caretaker](https://www.stnewhorizons.org/economy.html?tab=jobs&select=caretaker)
 
 ## Info
@@ -30,7 +30,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +3, [Food](../resources/food.md) (`food`) +3, [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) +3
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +3, [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +3, [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) +3
 
 ## Modifiers
 
@@ -69,15 +69,15 @@ Buildings, districts and deposits whose modifiers add this job (`job_caretaker_a
 
 ### Buildings (8)
 
-- [Resort Location](../buildings/building_resort_1.md) (`building_resort_1`): +100 (planet modifier)
-- [Resort Centre](../buildings/building_resort_capital_2.md) (`building_resort_capital_2`): +100 (planet modifier)
-- [Resort Nexus](../buildings/building_resort_capital_3.md) (`building_resort_capital_3`): +100 (planet modifier)
-- [Galactic Leisure Hub](../buildings/building_resort_capital_4.md) (`building_resort_capital_4`): +100 (planet modifier)
-- [The Omni-Resort](../buildings/building_resort_capital_5.md) (`building_resort_capital_5`): +100 (planet modifier)
-- [Risian Resorts](../buildings/building_resort_risa.md) (`building_resort_risa`): +100 (planet modifier)
-- [Xeno Zoo](../buildings/building_xeno_zoo_1.md) (`building_xeno_zoo_1`): +100 (planet modifier)
-- [Denobulan Xenological Centre](../buildings/building_xeno_zoo_denobulan.md) (`building_xeno_zoo_denobulan`): +100 (planet modifier)
+- [Resort Location](https://www.stnewhorizons.org/ai/buildings/building_resort_1.md) (`building_resort_1`): +100 (planet modifier)
+- [Resort Centre](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_2.md) (`building_resort_capital_2`): +100 (planet modifier)
+- [Resort Nexus](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_3.md) (`building_resort_capital_3`): +100 (planet modifier)
+- [Galactic Leisure Hub](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_4.md) (`building_resort_capital_4`): +100 (planet modifier)
+- [The Omni-Resort](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_5.md) (`building_resort_capital_5`): +100 (planet modifier)
+- [Risian Resorts](https://www.stnewhorizons.org/ai/buildings/building_resort_risa.md) (`building_resort_risa`): +100 (planet modifier)
+- [Xeno Zoo](https://www.stnewhorizons.org/ai/buildings/building_xeno_zoo_1.md) (`building_xeno_zoo_1`): +100 (planet modifier)
+- [Denobulan Xenological Centre](https://www.stnewhorizons.org/ai/buildings/building_xeno_zoo_denobulan.md) (`building_xeno_zoo_denobulan`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

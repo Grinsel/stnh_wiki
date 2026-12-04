@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1003`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1003](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1003)
 
 ## Properties
@@ -56,4 +56,4 @@ Button text key: `UNFORTUNATE`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_primitive_factory`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_primitive_factory](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_primitive_factory)
 
 ## Properties
@@ -27,7 +27,7 @@ No technology required.
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Manufacturers](../jobs/primitive_laborer.md) (`primitive_laborer`): +200 (planet modifier)
+- [Manufacturers](https://www.stnewhorizons.org/ai/jobs/primitive_laborer.md) (`primitive_laborer`): +200 (planet modifier)
 
 ## Modifiers
 
@@ -51,4 +51,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

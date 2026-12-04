@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_558`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_558](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_558)
 
 ## Properties
@@ -26,13 +26,13 @@ We can now experiment with creating tetryonic beam matrix. Cavities lined with a
 
 All of these must be researched first:
 
-- [Tetryonic Disruptor Beam Array](tech_physics_tetryonic_233.md) (`tech_physics_tetryonic_233`)
+- [Tetryonic Disruptor Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_233.md) (`tech_physics_tetryonic_233`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tetryonic Disruptor Grid](tech_physics_particles_562.md) (`tech_physics_particles_562`)
+- [Tetryonic Disruptor Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_562.md) (`tech_physics_particles_562`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Pulse Disruptor Cannon IV](../components/LARGE_PULSE_DISRUPTOR_4.md) (`LARGE_PULSE_DISRUPTOR_4`)
-- [Medium Pulse Disruptor Cannon IV](../components/MEDIUM_PULSE_DISRUPTOR_4.md) (`MEDIUM_PULSE_DISRUPTOR_4`)
-- [Light Pulse Disruptor Cannon IV](../components/SMALL_PULSE_DISRUPTOR_4.md) (`SMALL_PULSE_DISRUPTOR_4`)
+- [Heavy Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_4.md) (`LARGE_PULSE_DISRUPTOR_4`)
+- [Medium Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_4.md) (`MEDIUM_PULSE_DISRUPTOR_4`)
+- [Light Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_4.md) (`SMALL_PULSE_DISRUPTOR_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

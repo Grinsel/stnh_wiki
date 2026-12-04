@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_psionic_democracy`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_psionic_democracy](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_psionic_democracy)
 
 ## Properties
@@ -34,12 +34,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [The Last Survivors of Talos](../civics/civic_post_apocalyptic_talos.md) (`civic_post_apocalyptic_talos`) - in: requirements
+- [The Last Survivors of Talos](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic_talos.md) (`civic_post_apocalyptic_talos`) - in: requirements
 
 ### Authorities (1)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

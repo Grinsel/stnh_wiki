@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_non_corporeal`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_non_corporeal](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_non_corporeal)
 
 ## Description
@@ -30,8 +30,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [Medusan Corporium](../empires/MedusanCorporium.md) (`MedusanCorporium`) - species trait
+- [Medusan Corporium](https://www.stnewhorizons.org/ai/empires/MedusanCorporium.md) (`MedusanCorporium`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

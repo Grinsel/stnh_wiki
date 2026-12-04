@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1319`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1319](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1319)
 
 ## Properties
@@ -26,13 +26,13 @@ Jem'Hadar Assault Craft are armed with improved polaron beams and are very fast 
 
 All of these must be researched first:
 
-- [Short-Range Jem'Hadar Fighter](tech_engineering_industry_1318.md) (`tech_engineering_industry_1318`)
+- [Short-Range Jem'Hadar Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1318.md) (`tech_engineering_industry_1318`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Jem'Hadar Heavy Patrol Boat](tech_engineering_industry_1320.md) (`tech_engineering_industry_1320`)
+- [Jem'Hadar Heavy Patrol Boat](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1320.md) (`tech_engineering_industry_1320`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Jem'Hadar Assault Craft](../components/HANGAR_DOMINION_2_LARGE.md) (`HANGAR_DOMINION_2_LARGE`)
-- [Jem'Hadar Assault Craft](../components/HANGAR_DOMINION_2_MEDIUM.md) (`HANGAR_DOMINION_2_MEDIUM`)
-- [Jem'Hadar Assault Craft](../components/HANGAR_DOMINION_2_SMALL.md) (`HANGAR_DOMINION_2_SMALL`)
+- [Jem'Hadar Assault Craft](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_2_LARGE.md) (`HANGAR_DOMINION_2_LARGE`)
+- [Jem'Hadar Assault Craft](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_2_MEDIUM.md) (`HANGAR_DOMINION_2_MEDIUM`)
+- [Jem'Hadar Assault Craft](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_2_SMALL.md) (`HANGAR_DOMINION_2_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

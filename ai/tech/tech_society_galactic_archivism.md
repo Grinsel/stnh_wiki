@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_galactic_archivism`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_galactic_archivism](https://www.stnewhorizons.org/tech.html?focus=tech_society_galactic_archivism)
 
 ## Properties
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Megastructures (1)
 
-- [Eternal Gallery and Archive](../megastructures/STH_grand_archive.md) (`STH_grand_archive`)
+- [Eternal Gallery and Archive](https://www.stnewhorizons.org/ai/megastructures/STH_grand_archive.md) (`STH_grand_archive`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

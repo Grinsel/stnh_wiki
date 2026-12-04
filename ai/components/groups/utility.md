@@ -4,9 +4,9 @@
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [Ship components](../index.md) | [All areas](../../index.md)
+Up: [Ship components](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Aux](utility.aux.md) (42 entries)
-- [Large](utility.large.md) (89 entries)
-- [Medium](utility.medium.md) (193 entries)
-- [Small](utility.small.md) (4,676 entries)
+- [Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md) (42 entries)
+- [Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md) (89 entries)
+- [Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md) (193 entries)
+- [Small](https://www.stnewhorizons.org/ai/components/groups/utility.small.md) (4,676 entries)

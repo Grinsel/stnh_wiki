@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02294`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02294](https://www.stnewhorizons.org/tech.html?focus=tech_society_02294)
 
 ## Properties
@@ -26,13 +26,13 @@ Research is underway into refining the algorithms necessary to constantly evalua
 
 All of these must be researched first:
 
-- [Emergency Hive Defensive Protocols](tech_society_12353.md) (`tech_society_12353`)
+- [Emergency Hive Defensive Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_12353.md) (`tech_society_12353`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Shielded Thoracic Assembly](tech_society_statecraft_989.md) (`tech_society_statecraft_989`)
+- [Shielded Thoracic Assembly](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_989.md) (`tech_society_statecraft_989`)
 
 ## Effects
 
@@ -50,7 +50,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [System Defense Node](../buildings/building_military_camp_borg_3.md) (`building_military_camp_borg_3`)
+- [System Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_3.md) (`building_military_camp_borg_3`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

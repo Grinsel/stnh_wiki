@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BASIC_TETRYON_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_TETRYON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_TETRYON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Tetryonic Cannon: 20 Gigawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Cannon](../tech/tech_tetryon_cannon_1.md) (`tech_tetryon_cannon_1`)
+- [Tetryonic Cannon](https://www.stnewhorizons.org/ai/tech/tech_tetryon_cannon_1.md) (`tech_tetryon_cannon_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Turbo-Tetryon Emplacement](STARBASE_TURRET_TETRYON_2.md) (`STARBASE_TURRET_TETRYON_2`)
-- **Upgrade path from here:** Mounted Tetryonic Cannon -> [Mounted Turbo-Tetryon Emplacement](STARBASE_TURRET_TETRYON_2.md) (`STARBASE_TURRET_TETRYON_2`) -> [Mounted Graviton Beam Emplacement](STARBASE_TURRET_TETRYON_3.md) (`STARBASE_TURRET_TETRYON_3`) -> [Mounted Tachyon Beam Emplacement](STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
+- **Upgrades to:** [Mounted Turbo-Tetryon Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_2.md) (`STARBASE_TURRET_TETRYON_2`)
+- **Upgrade path from here:** Mounted Tetryonic Cannon -> [Mounted Turbo-Tetryon Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_2.md) (`STARBASE_TURRET_TETRYON_2`) -> [Mounted Graviton Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_3.md) (`STARBASE_TURRET_TETRYON_3`) -> [Mounted Tachyon Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

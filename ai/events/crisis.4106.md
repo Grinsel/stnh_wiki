@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `crisis.4106`
-- **Listed in:** [Events > crisis](groups/crisis.md)
+- **Listed in:** [Events > crisis](https://www.stnewhorizons.org/ai/events/groups/crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4106](https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4106)
 
 ## Properties
@@ -78,4 +78,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

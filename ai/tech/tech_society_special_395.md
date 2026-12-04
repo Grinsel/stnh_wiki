@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_special_395`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_special_395](https://www.stnewhorizons.org/tech.html?focus=tech_society_special_395)
 
 ## Properties
@@ -26,13 +26,13 @@ Let us come up with better methods to improve our armies for when the situation 
 
 All of these must be researched first:
 
-- [Fortress World](tech_society_21244.md) (`tech_society_21244`)
+- [Fortress World](https://www.stnewhorizons.org/ai/tech/tech_society_21244.md) (`tech_society_21244`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Solar Defense Perimeter](tech_society_statecraft_980.md) (`tech_society_statecraft_980`)
+- [Solar Defense Perimeter](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_980.md) (`tech_society_statecraft_980`)
 
 ## Effects
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Fleet Conscription](../edicts/edict_conscription_campaign.md) (`edict_conscription_campaign`)
+- [Fleet Conscription](https://www.stnewhorizons.org/ai/edicts/edict_conscription_campaign.md) (`edict_conscription_campaign`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

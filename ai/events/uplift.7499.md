@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `uplift.7499`
-- **Listed in:** [Events > uplift](groups/uplift.md)
+- **Listed in:** [Events > uplift](https://www.stnewhorizons.org/ai/events/groups/uplift.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=uplift&selectedEvent=uplift.7499](https://www.stnewhorizons.org/events.html?namespace=uplift&selectedEvent=uplift.7499)
 
 ## Properties
@@ -60,4 +60,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

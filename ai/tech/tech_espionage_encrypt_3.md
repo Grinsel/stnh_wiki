@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_espionage_encrypt_3`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_espionage_encrypt_3](https://www.stnewhorizons.org/tech.html?focus=tech_espionage_encrypt_3)
 
 ## Properties
@@ -26,13 +26,13 @@ The latest in security engineering has devised the most complex encryption proto
 
 All of these must be researched first:
 
-- [Improved Encryption Protocols](tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`)
+- [Improved Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Decryption Protocols](tech_espionage_decrypt_3.md) (`tech_espionage_decrypt_3`)
+- [Advanced Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_3.md) (`tech_espionage_decrypt_3`)
 
 ## Effects (1)
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Maximum Internal Security Measures](../edicts/edict_counter_esp_3.md) (`edict_counter_esp_3`)
+- [Maximum Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_3.md) (`edict_counter_esp_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

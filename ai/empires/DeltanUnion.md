@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `DeltanUnion`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=DeltanUnion](https://www.stnewhorizons.org/empires.html?tab=empires&select=DeltanUnion)
 
 ## Overview
@@ -24,8 +24,8 @@ The Deltans are a humanoid species originating from the planet Delta IV. They ar
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** PRESCRIPTED_ship_prefix_DeltanUnion
 - **Culture:** `generic_01`
@@ -41,8 +41,8 @@ The Deltans are a humanoid species originating from the planet Delta IV. They ar
 
 ## Civics
 
-- [Free Haven](../civics/civic_free_haven.md) (`civic_free_haven`)
-- [Environmentalist](../civics/civic_environmentalist.md) (`civic_environmentalist`)
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) (`civic_free_haven`)
+- [Environmentalist](https://www.stnewhorizons.org/ai/civics/civic_environmentalist.md) (`civic_environmentalist`)
 
 ## Species
 
@@ -68,10 +68,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Telepaths](../traits/trait_telepathy.md) (`trait_telepathy`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Telepaths](https://www.stnewhorizons.org/ai/traits/trait_telepathy.md) (`trait_telepathy`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Ila
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** Prime Minister (`PRESCRIPTED_ruler_title_male_DeltanUnion`)
 
 ## Galaxy maps
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

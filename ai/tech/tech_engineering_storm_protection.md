@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_storm_protection`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_storm_protection](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_storm_protection)
 
 ## Properties
@@ -30,9 +30,9 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Cosmic Storm Defense II](tech_engineering_storm_protection_2.md) (`tech_engineering_storm_protection_2`)
-- [Galactic Weather Control](tech_physics_storm_manipulation.md) (`tech_physics_storm_manipulation`)
-- [Weather Forecasting](tech_physics_storm_prediction_1.md) (`tech_physics_storm_prediction_1`)
+- [Cosmic Storm Defense II](https://www.stnewhorizons.org/ai/tech/tech_engineering_storm_protection_2.md) (`tech_engineering_storm_protection_2`)
+- [Galactic Weather Control](https://www.stnewhorizons.org/ai/tech/tech_physics_storm_manipulation.md) (`tech_physics_storm_manipulation`)
+- [Weather Forecasting](https://www.stnewhorizons.org/ai/tech/tech_physics_storm_prediction_1.md) (`tech_physics_storm_prediction_1`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Climate Control Facility](../buildings/building_weather_control_facility.md) (`building_weather_control_facility`)
+- [Climate Control Facility](https://www.stnewhorizons.org/ai/buildings/building_weather_control_facility.md) (`building_weather_control_facility`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

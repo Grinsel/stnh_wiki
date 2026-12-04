@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.3024`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3024](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3024)
 
 ## Properties
@@ -44,21 +44,21 @@ Button text key: `STH_technology.3010.a`
 
 Events that fire this event:
 
-- [`STH_technology.3021`](STH_technology.3021.md) - via its own effects (not a specific option)
+- [`STH_technology.3021`](https://www.stnewhorizons.org/ai/events/STH_technology.3021.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_technology.3020`](STH_technology.3020.md); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_technology.3020`](https://www.stnewhorizons.org/ai/events/STH_technology.3020.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.3020`](STH_technology.3020.md)
-- depth 1: [`STH_technology.3021`](STH_technology.3021.md)
-- depth 2: [Warp Drive Overload - Hull Damage](STH_technology.3022.md) (`STH_technology.3022`)
-- depth 2: [Warp Drive Overload - Warp Drive](STH_technology.3023.md) (`STH_technology.3023`)
-- depth 2: [Warp Drive Overload - Major Power loss!](STH_technology.3024.md) (`STH_technology.3024`) <- **this event**
-- depth 2: [Warp Drive Overload](STH_technology.3025.md) (`STH_technology.3025`)
+- depth 0: [`STH_technology.3020`](https://www.stnewhorizons.org/ai/events/STH_technology.3020.md)
+- depth 1: [`STH_technology.3021`](https://www.stnewhorizons.org/ai/events/STH_technology.3021.md)
+- depth 2: [Warp Drive Overload - Hull Damage](https://www.stnewhorizons.org/ai/events/STH_technology.3022.md) (`STH_technology.3022`)
+- depth 2: [Warp Drive Overload - Warp Drive](https://www.stnewhorizons.org/ai/events/STH_technology.3023.md) (`STH_technology.3023`)
+- depth 2: [Warp Drive Overload - Major Power loss!](https://www.stnewhorizons.org/ai/events/STH_technology.3024.md) (`STH_technology.3024`) <- **this event**
+- depth 2: [Warp Drive Overload](https://www.stnewhorizons.org/ai/events/STH_technology.3025.md) (`STH_technology.3025`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

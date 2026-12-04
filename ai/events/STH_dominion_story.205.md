@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.205`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.205](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.205)
 
 ## Properties
@@ -74,20 +74,20 @@ Button text key: `STH_dominion_story.205.b`
 
 Events that fire this event:
 
-- [Vessel damaged whilst in the Gamma Quadrant](STH_dominion_story.204.md) (`STH_dominion_story.204`) - via its own effects (not a specific option)
+- [Vessel damaged whilst in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.204.md) (`STH_dominion_story.204`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](STH_dominion_story.200.md); this event is at depth 5.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_dominion_story.200`](STH_dominion_story.200.md)
-- depth 1: [Incursion into the Gamma Quadrant](STH_dominion_story.201.md) (`STH_dominion_story.201`)
-- depth 2: [Encroaching Threat from the Solids](STH_dominion_story.232.md) (`STH_dominion_story.232`)
-- depth 3: [`STH_dominion_story.203`](STH_dominion_story.203.md)
-- depth 4: [Vessel damaged whilst in the Gamma Quadrant](STH_dominion_story.204.md) (`STH_dominion_story.204`)
-- depth 5: [Enemy Ship Ambushed](STH_dominion_story.205.md) (`STH_dominion_story.205`) <- **this event**
+- depth 0: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md)
+- depth 1: [Incursion into the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.md) (`STH_dominion_story.201`)
+- depth 2: [Encroaching Threat from the Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.md) (`STH_dominion_story.232`)
+- depth 3: [`STH_dominion_story.203`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.203.md)
+- depth 4: [Vessel damaged whilst in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.204.md) (`STH_dominion_story.204`)
+- depth 5: [Enemy Ship Ambushed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.205.md) (`STH_dominion_story.205`) <- **this event**
 
 ## Flags set by this event
 
@@ -95,4 +95,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

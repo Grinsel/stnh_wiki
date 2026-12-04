@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_WAVE_PLASMA_1`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_PLASMA_1](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_PLASMA_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Plasma Wave: 2080 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Wave](../tech/tech_physics_plasma_251.md) (`tech_physics_plasma_251`)
+- [Plasma Wave](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_251.md) (`tech_physics_plasma_251`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Plasma Fog](EXTRA_LARGE_WAVE_PLASMA_2.md) (`EXTRA_LARGE_WAVE_PLASMA_2`)
-- **Upgrade path from here:** Very Heavy Plasma Wave -> [Very Heavy Plasma Fog](EXTRA_LARGE_WAVE_PLASMA_2.md) (`EXTRA_LARGE_WAVE_PLASMA_2`) -> [Very Heavy Plasma Miasma](EXTRA_LARGE_WAVE_PLASMA_3.md) (`EXTRA_LARGE_WAVE_PLASMA_3`) -> [Very Heavy Plasma Nimbus](EXTRA_LARGE_WAVE_PLASMA_4.md) (`EXTRA_LARGE_WAVE_PLASMA_4`)
+- **Upgrades to:** [Very Heavy Plasma Fog](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_2.md) (`EXTRA_LARGE_WAVE_PLASMA_2`)
+- **Upgrade path from here:** Very Heavy Plasma Wave -> [Very Heavy Plasma Fog](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_2.md) (`EXTRA_LARGE_WAVE_PLASMA_2`) -> [Very Heavy Plasma Miasma](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_3.md) (`EXTRA_LARGE_WAVE_PLASMA_3`) -> [Very Heavy Plasma Nimbus](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_4.md) (`EXTRA_LARGE_WAVE_PLASMA_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

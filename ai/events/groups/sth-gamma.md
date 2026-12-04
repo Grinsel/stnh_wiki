@@ -4,78 +4,78 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [STH_gamma.1](../STH_gamma.1.md) - `STH_gamma.1` - Country event, 0 options, hidden, triggered only
-- [Expedition to the Gamma Quadrant](../STH_gamma.2.md) - `STH_gamma.2` - Country event, 3 options, triggered only
-- [STH_gamma.3](../STH_gamma.3.md) - `STH_gamma.3` - Country event, 0 options, hidden, triggered only, fires once
-- [Expedition to the Gamma Quadrant](../STH_gamma.4.md) - `STH_gamma.4` - Ship event, 4 options, triggered only
-- [STH_gamma.101](../STH_gamma.101.md) - `STH_gamma.101` - Ship event, 0 options, hidden, triggered only
-- [STH_gamma.102](../STH_gamma.102.md) - `STH_gamma.102` - Ship event, 0 options, hidden, triggered only
-- [STH_gamma.103](../STH_gamma.103.md) - `STH_gamma.103` - Ship event, 0 options, hidden, triggered only
-- [Gamma Quadrant... Intresting Planet on sensors](../STH_gamma.110.md) - `STH_gamma.110` - Ship event, 2 options, triggered only
-- [Primitive Culture Found](../STH_gamma.111.md) - `STH_gamma.111` - Ship event, 3 options, triggered only
-- [Mission Successful](../STH_gamma.112.md) - `STH_gamma.112` - Ship event, 1 option, triggered only
-- [Away team captured!](../STH_gamma.113.md) - `STH_gamma.113` - Ship event, 2 options, triggered only
-- [Away team rescued](../STH_gamma.114.md) - `STH_gamma.114` - Ship event, 1 option, triggered only
-- [Mission a disaster](../STH_gamma.115.md) - `STH_gamma.115` - Ship event, 1 option, triggered only
-- [New Culture Discovered](../STH_gamma.116.md) - `STH_gamma.116` - Ship event, 1 option, triggered only
-- [A lifeless planet found](../STH_gamma.117.md) - `STH_gamma.117` - Ship event, 1 option, triggered only
-- [MIneral rich planet found](../STH_gamma.118.md) - `STH_gamma.118` - Ship event, 1 option, triggered only
-- [The Quickening](../STH_gamma.120.md) - `STH_gamma.120` - Ship event, 1 option, triggered only
-- [The Quickening](../STH_gamma.121.md) - `STH_gamma.121` - Ship event, 2 options, triggered only
-- [The Quickening](../STH_gamma.122.md) - `STH_gamma.122` - Ship event, 2 options, triggered only
-- [STH_gamma.123](../STH_gamma.123.md) - `STH_gamma.123` - Ship event, 0 options, hidden, triggered only
-- [Unable to find a cure for the Quickening](../STH_gamma.124.md) - `STH_gamma.124` - Ship event, 1 option, triggered only
-- [Interference detected on Teplan](../STH_gamma.125.md) - `STH_gamma.125` - Country event, 2 options, triggered only, fires once
-- [Incoming Transmission from the Dominion](../STH_gamma.126.md) - `STH_gamma.126` - Country event, 3 options, triggered only
-- [Response to our message](../STH_gamma.127.md) - `STH_gamma.127` - Country event, 3 options, triggered only, fires once
-- [The Quickening, a cure found](../STH_gamma.129.md) - `STH_gamma.129` - Ship event, 1 option, triggered only
-- [Unusual Asteroid Detected](../STH_gamma.130.md) - `STH_gamma.130` - Ship event, 7 options, triggered only
-- [Asteroid Facility](../STH_gamma.131.md) - `STH_gamma.131` - Ship event, 1 option, triggered only
-- [Asteroid Facility](../STH_gamma.132.md) - `STH_gamma.132` - Ship event, 1 option, triggered only
-- [Asteroid Colony](../STH_gamma.133.md) - `STH_gamma.133` - Ship event, 2 options, triggered only
-- [Asteroid Colony](../STH_gamma.134.md) - `STH_gamma.134` - Ship event, 2 options, triggered only
-- [Asteroid Colony](../STH_gamma.135.md) - `STH_gamma.135` - Ship event, 1 option, triggered only
-- [Fleet Under Attack](../STH_gamma.136.md) - `STH_gamma.136` - Ship event, 1 option, triggered only
-- [Fleet Under Attack](../STH_gamma.137.md) - `STH_gamma.137` - Ship event, 1 option, triggered only
-- [STH_gamma.140](../STH_gamma.140.md) - `STH_gamma.140` - Ship event, 0 options, hidden, triggered only
-- [A new nebula discovered](../STH_gamma.141.md) - `STH_gamma.141` - Ship event, 1 option, triggered only
-- [A new nebula discovered](../STH_gamma.142.md) - `STH_gamma.142` - Ship event, 1 option, triggered only
-- [Ambush at the Nebula](../STH_gamma.143.md) - `STH_gamma.143` - Ship event, 2 options, triggered only
-- [Fleet Victory](../STH_gamma.144.md) - `STH_gamma.144` - Ship event, 1 option, triggered only
-- [Fleet Defeat](../STH_gamma.145.md) - `STH_gamma.145` - Ship event, 1 option, triggered only
-- [Fleet Under Attack](../STH_gamma.150.md) - `STH_gamma.150` - Ship event, 2 options, triggered only
-- [Fleet Victory](../STH_gamma.151.md) - `STH_gamma.151` - Ship event, 1 option, triggered only
-- [Fleet Defeated](../STH_gamma.152.md) - `STH_gamma.152` - Ship event, 1 option, triggered only
-- [STH_gamma.201](../STH_gamma.201.md) - `STH_gamma.201` - Ship event, 0 options, hidden, triggered only
-- [STH_gamma.202](../STH_gamma.202.md) - `STH_gamma.202` - Ship event, 0 options, hidden, triggered only
-- [STH_gamma.203](../STH_gamma.203.md) - `STH_gamma.203` - Ship event, 0 options, hidden, triggered only
-- [Karemma Traders](../STH_gamma.210.md) - `STH_gamma.210` - Ship event, 7 options, triggered only
-- [SOS Call Recieved](../STH_gamma.220.md) - `STH_gamma.220` - Ship event, 2 options, triggered only
-- [STH_gamma.221](../STH_gamma.221.md) - `STH_gamma.221` - Ship event, 0 options, hidden, triggered only
-- [SOS Call Recieved](../STH_gamma.222.md) - `STH_gamma.222` - Ship event, 4 options, triggered only
-- [SOS Call Recieved](../STH_gamma.223.md) - `STH_gamma.223` - Ship event, 4 options, triggered only
-- [SOS Call Recieved](../STH_gamma.224.md) - `STH_gamma.224` - Ship event, 2 options, triggered only
-- [Fleet Victorious](../STH_gamma.225.md) - `STH_gamma.225` - Ship event, 1 option, triggered only
-- [Fleet Defeated](../STH_gamma.226.md) - `STH_gamma.226` - Ship event, 1 option, triggered only
-- [Communications from the Tosk](../STH_gamma.230.md) - `STH_gamma.230` - Ship event, 2 options, triggered only
-- [Inbound Communications](../STH_gamma.231.md) - `STH_gamma.231` - Ship event, 4 options, triggered only
-- [Fleet under Attack](../STH_gamma.232.md) - `STH_gamma.232` - Ship event, 1 option, triggered only
-- [Ship defence complete](../STH_gamma.233.md) - `STH_gamma.233` - Ship event, 1 option, triggered only
-- [Ship's defences breached](../STH_gamma.234.md) - `STH_gamma.234` - Ship event, 1 option, triggered only
-- [Freedom for the Tosk](../STH_gamma.235.md) - `STH_gamma.235` - Ship event, 3 options, triggered only
-- [STH_gamma.301](../STH_gamma.301.md) - `STH_gamma.301` - Ship event, 0 options, hidden, triggered only
-- [STH_gamma.302](../STH_gamma.302.md) - `STH_gamma.302` - Ship event, 0 options, hidden, triggered only
-- [STH_gamma.303](../STH_gamma.303.md) - `STH_gamma.303` - Ship event, 0 options, hidden, triggered only
-- [Children of Time](../STH_gamma.310.md) - `STH_gamma.310` - Ship event, 1 option, triggered only
-- [Children of Time](../STH_gamma.311.md) - `STH_gamma.311` - Ship event, 1 option, triggered only
-- [Children of Time](../STH_gamma.312.md) - `STH_gamma.312` - Ship event, 1 option, triggered only
-- [Children of Time](../STH_gamma.313.md) - `STH_gamma.313` - Ship event, 2 options, triggered only
-- [Children of Time](../STH_gamma.314.md) - `STH_gamma.314` - Ship event, 1 option, triggered only
-- [Children of Time](../STH_gamma.315.md) - `STH_gamma.315` - Ship event, 1 option, triggered only
-- [Time to return home](../STH_gamma.400.md) - `STH_gamma.400` - Ship event, 1 option, triggered only
-- [Fleet has returned home](../STH_gamma.401.md) - `STH_gamma.401` - Ship event, 1 option, triggered only
-- [Fleet has returned home](../STH_gamma.402.md) - `STH_gamma.402` - Country event, 1 option, triggered only
-- [Fleet has returned home](../STH_gamma.403.md) - `STH_gamma.403` - Country event, 1 option, triggered only
-- [Fleet has returned home](../STH_gamma.404.md) - `STH_gamma.404` - Country event, 1 option, triggered only
+- [STH_gamma.1](https://www.stnewhorizons.org/ai/events/STH_gamma.1.md) - `STH_gamma.1` - Country event, 0 options, hidden, triggered only
+- [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.2.md) - `STH_gamma.2` - Country event, 3 options, triggered only
+- [STH_gamma.3](https://www.stnewhorizons.org/ai/events/STH_gamma.3.md) - `STH_gamma.3` - Country event, 0 options, hidden, triggered only, fires once
+- [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) - `STH_gamma.4` - Ship event, 4 options, triggered only
+- [STH_gamma.101](https://www.stnewhorizons.org/ai/events/STH_gamma.101.md) - `STH_gamma.101` - Ship event, 0 options, hidden, triggered only
+- [STH_gamma.102](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md) - `STH_gamma.102` - Ship event, 0 options, hidden, triggered only
+- [STH_gamma.103](https://www.stnewhorizons.org/ai/events/STH_gamma.103.md) - `STH_gamma.103` - Ship event, 0 options, hidden, triggered only
+- [Gamma Quadrant... Intresting Planet on sensors](https://www.stnewhorizons.org/ai/events/STH_gamma.110.md) - `STH_gamma.110` - Ship event, 2 options, triggered only
+- [Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_gamma.111.md) - `STH_gamma.111` - Ship event, 3 options, triggered only
+- [Mission Successful](https://www.stnewhorizons.org/ai/events/STH_gamma.112.md) - `STH_gamma.112` - Ship event, 1 option, triggered only
+- [Away team captured!](https://www.stnewhorizons.org/ai/events/STH_gamma.113.md) - `STH_gamma.113` - Ship event, 2 options, triggered only
+- [Away team rescued](https://www.stnewhorizons.org/ai/events/STH_gamma.114.md) - `STH_gamma.114` - Ship event, 1 option, triggered only
+- [Mission a disaster](https://www.stnewhorizons.org/ai/events/STH_gamma.115.md) - `STH_gamma.115` - Ship event, 1 option, triggered only
+- [New Culture Discovered](https://www.stnewhorizons.org/ai/events/STH_gamma.116.md) - `STH_gamma.116` - Ship event, 1 option, triggered only
+- [A lifeless planet found](https://www.stnewhorizons.org/ai/events/STH_gamma.117.md) - `STH_gamma.117` - Ship event, 1 option, triggered only
+- [MIneral rich planet found](https://www.stnewhorizons.org/ai/events/STH_gamma.118.md) - `STH_gamma.118` - Ship event, 1 option, triggered only
+- [The Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.120.md) - `STH_gamma.120` - Ship event, 1 option, triggered only
+- [The Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.121.md) - `STH_gamma.121` - Ship event, 2 options, triggered only
+- [The Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.122.md) - `STH_gamma.122` - Ship event, 2 options, triggered only
+- [STH_gamma.123](https://www.stnewhorizons.org/ai/events/STH_gamma.123.md) - `STH_gamma.123` - Ship event, 0 options, hidden, triggered only
+- [Unable to find a cure for the Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.124.md) - `STH_gamma.124` - Ship event, 1 option, triggered only
+- [Interference detected on Teplan](https://www.stnewhorizons.org/ai/events/STH_gamma.125.md) - `STH_gamma.125` - Country event, 2 options, triggered only, fires once
+- [Incoming Transmission from the Dominion](https://www.stnewhorizons.org/ai/events/STH_gamma.126.md) - `STH_gamma.126` - Country event, 3 options, triggered only
+- [Response to our message](https://www.stnewhorizons.org/ai/events/STH_gamma.127.md) - `STH_gamma.127` - Country event, 3 options, triggered only, fires once
+- [The Quickening, a cure found](https://www.stnewhorizons.org/ai/events/STH_gamma.129.md) - `STH_gamma.129` - Ship event, 1 option, triggered only
+- [Unusual Asteroid Detected](https://www.stnewhorizons.org/ai/events/STH_gamma.130.md) - `STH_gamma.130` - Ship event, 7 options, triggered only
+- [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.131.md) - `STH_gamma.131` - Ship event, 1 option, triggered only
+- [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) - `STH_gamma.132` - Ship event, 1 option, triggered only
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.133.md) - `STH_gamma.133` - Ship event, 2 options, triggered only
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.134.md) - `STH_gamma.134` - Ship event, 2 options, triggered only
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.135.md) - `STH_gamma.135` - Ship event, 1 option, triggered only
+- [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.136.md) - `STH_gamma.136` - Ship event, 1 option, triggered only
+- [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.137.md) - `STH_gamma.137` - Ship event, 1 option, triggered only
+- [STH_gamma.140](https://www.stnewhorizons.org/ai/events/STH_gamma.140.md) - `STH_gamma.140` - Ship event, 0 options, hidden, triggered only
+- [A new nebula discovered](https://www.stnewhorizons.org/ai/events/STH_gamma.141.md) - `STH_gamma.141` - Ship event, 1 option, triggered only
+- [A new nebula discovered](https://www.stnewhorizons.org/ai/events/STH_gamma.142.md) - `STH_gamma.142` - Ship event, 1 option, triggered only
+- [Ambush at the Nebula](https://www.stnewhorizons.org/ai/events/STH_gamma.143.md) - `STH_gamma.143` - Ship event, 2 options, triggered only
+- [Fleet Victory](https://www.stnewhorizons.org/ai/events/STH_gamma.144.md) - `STH_gamma.144` - Ship event, 1 option, triggered only
+- [Fleet Defeat](https://www.stnewhorizons.org/ai/events/STH_gamma.145.md) - `STH_gamma.145` - Ship event, 1 option, triggered only
+- [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.150.md) - `STH_gamma.150` - Ship event, 2 options, triggered only
+- [Fleet Victory](https://www.stnewhorizons.org/ai/events/STH_gamma.151.md) - `STH_gamma.151` - Ship event, 1 option, triggered only
+- [Fleet Defeated](https://www.stnewhorizons.org/ai/events/STH_gamma.152.md) - `STH_gamma.152` - Ship event, 1 option, triggered only
+- [STH_gamma.201](https://www.stnewhorizons.org/ai/events/STH_gamma.201.md) - `STH_gamma.201` - Ship event, 0 options, hidden, triggered only
+- [STH_gamma.202](https://www.stnewhorizons.org/ai/events/STH_gamma.202.md) - `STH_gamma.202` - Ship event, 0 options, hidden, triggered only
+- [STH_gamma.203](https://www.stnewhorizons.org/ai/events/STH_gamma.203.md) - `STH_gamma.203` - Ship event, 0 options, hidden, triggered only
+- [Karemma Traders](https://www.stnewhorizons.org/ai/events/STH_gamma.210.md) - `STH_gamma.210` - Ship event, 7 options, triggered only
+- [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.220.md) - `STH_gamma.220` - Ship event, 2 options, triggered only
+- [STH_gamma.221](https://www.stnewhorizons.org/ai/events/STH_gamma.221.md) - `STH_gamma.221` - Ship event, 0 options, hidden, triggered only
+- [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.222.md) - `STH_gamma.222` - Ship event, 4 options, triggered only
+- [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.223.md) - `STH_gamma.223` - Ship event, 4 options, triggered only
+- [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.224.md) - `STH_gamma.224` - Ship event, 2 options, triggered only
+- [Fleet Victorious](https://www.stnewhorizons.org/ai/events/STH_gamma.225.md) - `STH_gamma.225` - Ship event, 1 option, triggered only
+- [Fleet Defeated](https://www.stnewhorizons.org/ai/events/STH_gamma.226.md) - `STH_gamma.226` - Ship event, 1 option, triggered only
+- [Communications from the Tosk](https://www.stnewhorizons.org/ai/events/STH_gamma.230.md) - `STH_gamma.230` - Ship event, 2 options, triggered only
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_gamma.231.md) - `STH_gamma.231` - Ship event, 4 options, triggered only
+- [Fleet under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.232.md) - `STH_gamma.232` - Ship event, 1 option, triggered only
+- [Ship defence complete](https://www.stnewhorizons.org/ai/events/STH_gamma.233.md) - `STH_gamma.233` - Ship event, 1 option, triggered only
+- [Ship's defences breached](https://www.stnewhorizons.org/ai/events/STH_gamma.234.md) - `STH_gamma.234` - Ship event, 1 option, triggered only
+- [Freedom for the Tosk](https://www.stnewhorizons.org/ai/events/STH_gamma.235.md) - `STH_gamma.235` - Ship event, 3 options, triggered only
+- [STH_gamma.301](https://www.stnewhorizons.org/ai/events/STH_gamma.301.md) - `STH_gamma.301` - Ship event, 0 options, hidden, triggered only
+- [STH_gamma.302](https://www.stnewhorizons.org/ai/events/STH_gamma.302.md) - `STH_gamma.302` - Ship event, 0 options, hidden, triggered only
+- [STH_gamma.303](https://www.stnewhorizons.org/ai/events/STH_gamma.303.md) - `STH_gamma.303` - Ship event, 0 options, hidden, triggered only
+- [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.310.md) - `STH_gamma.310` - Ship event, 1 option, triggered only
+- [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.311.md) - `STH_gamma.311` - Ship event, 1 option, triggered only
+- [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.312.md) - `STH_gamma.312` - Ship event, 1 option, triggered only
+- [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.313.md) - `STH_gamma.313` - Ship event, 2 options, triggered only
+- [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.314.md) - `STH_gamma.314` - Ship event, 1 option, triggered only
+- [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.315.md) - `STH_gamma.315` - Ship event, 1 option, triggered only
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) - `STH_gamma.400` - Ship event, 1 option, triggered only
+- [Fleet has returned home](https://www.stnewhorizons.org/ai/events/STH_gamma.401.md) - `STH_gamma.401` - Ship event, 1 option, triggered only
+- [Fleet has returned home](https://www.stnewhorizons.org/ai/events/STH_gamma.402.md) - `STH_gamma.402` - Country event, 1 option, triggered only
+- [Fleet has returned home](https://www.stnewhorizons.org/ai/events/STH_gamma.403.md) - `STH_gamma.403` - Country event, 1 option, triggered only
+- [Fleet has returned home](https://www.stnewhorizons.org/ai/events/STH_gamma.404.md) - `STH_gamma.404` - Country event, 1 option, triggered only

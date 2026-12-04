@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operations_fail.122`
-- **Listed in:** [Events > STH_operations_fail](groups/sth-operations-fail.md)
+- **Listed in:** [Events > STH_operations_fail](https://www.stnewhorizons.org/ai/events/groups/sth-operations-fail.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operations_fail&selectedEvent=STH_operations_fail.122](https://www.stnewhorizons.org/events.html?namespace=STH_operations_fail&selectedEvent=STH_operations_fail.122)
 
 ## Properties
@@ -62,16 +62,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Suspicious Activity Detected](STH_operations_fail.120.md) (`STH_operations_fail.120`) - via option 1 "Investigate immediately."
+- [Suspicious Activity Detected](https://www.stnewhorizons.org/ai/events/STH_operations_fail.120.md) (`STH_operations_fail.120`) - via option 1 "Investigate immediately."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Suspicious Activity Detected](STH_operations_fail.120.md) (`STH_operations_fail.120`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Suspicious Activity Detected](https://www.stnewhorizons.org/ai/events/STH_operations_fail.120.md) (`STH_operations_fail.120`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Suspicious Activity Detected](STH_operations_fail.120.md) (`STH_operations_fail.120`)
-- depth 1: [Internal Security Operations Completed](STH_operations_fail.122.md) (`STH_operations_fail.122`) <- **this event**
+- depth 0: [Suspicious Activity Detected](https://www.stnewhorizons.org/ai/events/STH_operations_fail.120.md) (`STH_operations_fail.120`)
+- depth 1: [Internal Security Operations Completed](https://www.stnewhorizons.org/ai/events/STH_operations_fail.122.md) (`STH_operations_fail.122`) <- **this event**
 
 ## Flags set by this event
 
@@ -79,4 +79,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

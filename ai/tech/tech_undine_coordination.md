@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_coordination`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_coordination](https://www.stnewhorizons.org/tech.html?focus=tech_undine_coordination)
 
 ## Properties
@@ -26,7 +26,7 @@ Bio field coordination allows our vessels to synchronise quantum-level emissions
 
 All of these must be researched first:
 
-- [The Determination of the Cruiser](tech_engineering_undine_cruiser.md) (`tech_engineering_undine_cruiser`)
+- [The Determination of the Cruiser](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_cruiser.md) (`tech_engineering_undine_cruiser`)
 
 ## Leads to
 
@@ -38,12 +38,12 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.10 Ship Weapons Damage (`ship_weapon_damage` = `0.1`; via component [Mind Merge](../components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`))
-- +5 Accuracy (`ship_accuracy_add` = `5`; via component [Mind Merge](../components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`))
+- +0.10 Ship Weapons Damage (`ship_weapon_damage` = `0.1`; via component [Mind Merge](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`))
+- +5 Accuracy (`ship_accuracy_add` = `5`; via component [Mind Merge](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`))
 
 ### Ships
 
-- +5 Tracking (`ship_tracking_add` = `5`; via component [Mind Merge](../components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`))
+- +5 Tracking (`ship_tracking_add` = `5`; via component [Mind Merge](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`))
 
 ## Unlocks
 
@@ -55,8 +55,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mind Merge](../components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`)
+- [Mind Merge](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_bio_damage.md) (`required_aura_cruiser_bio_damage`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

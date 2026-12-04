@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12382`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12382](https://www.stnewhorizons.org/tech.html?focus=tech_society_12382)
 
 ## Properties
@@ -26,15 +26,15 @@ By synchronising all of our orbiting defense satellites and ground-to-space weap
 
 All of these must be researched first:
 
-- [Field Testing](tech_society_12319.md) (`tech_society_12319`)
-- [Tallonian Crystal Mining](tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
+- [Field Testing](https://www.stnewhorizons.org/ai/tech/tech_society_12319.md) (`tech_society_12319`)
+- [Tallonian Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Centralised Army Command](tech_society_centralized_403.md) (`tech_society_centralized_403`)
-- [Planetary Shielding](tech_engineering_planetary_601.md) (`tech_engineering_planetary_601`)
+- [Centralised Army Command](https://www.stnewhorizons.org/ai/tech/tech_society_centralized_403.md) (`tech_society_centralized_403`)
+- [Planetary Shielding](https://www.stnewhorizons.org/ai/tech/tech_engineering_planetary_601.md) (`tech_engineering_planetary_601`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Active Planetary Defense System](../buildings/building_planetary_shield_2.md) (`building_planetary_shield_2`)
+- [Active Planetary Defense System](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_2.md) (`building_planetary_shield_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.19`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.19](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.19)
 
 ## Properties
@@ -38,36 +38,36 @@ Button text key: `STH_united_earth_story.19.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_united_earth_story.30](STH_united_earth_story.30.md) after 20 days (random delay up to 10 days)
+  - Trigger event [STH_united_earth_story.30](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.30.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Expanse](STH_united_earth_story.16.md) (`STH_united_earth_story.16`) - via option 3 "Offer to purchase Xindi worker's contract."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.16.md) (`STH_united_earth_story.16`) - via option 3 "Offer to purchase Xindi worker's contract."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Expanse](STH_united_earth_story.30.md) (`STH_united_earth_story.30`) - from option 1
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.30.md) (`STH_united_earth_story.30`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](STH_united_earth_story.10.md); this event is at depth 4.
+Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_united_earth_story.10`](STH_united_earth_story.10.md)
-- depth 1: [Alien Probe](STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
-- depth 2: [The Expanse](STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
-- depth 3: [The Expanse](STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
-- depth 4: [The Expanse](STH_united_earth_story.19.md) (`STH_united_earth_story.19`) <- **this event**
+- depth 0: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md)
+- depth 1: [Alien Probe](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
+- depth 2: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
+- depth 3: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
+- depth 4: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.19.md) (`STH_united_earth_story.19`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

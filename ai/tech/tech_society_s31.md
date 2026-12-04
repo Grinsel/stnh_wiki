@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_s31`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_s31](https://www.stnewhorizons.org/tech.html?focus=tech_society_s31)
 
 ## Properties
@@ -53,9 +53,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Advanced Starfleet Intelligence HQ](../buildings/building_secret_2_starfleet.md) (`building_secret_2_starfleet`)
-- [Section 31 Bureau](../buildings/building_secret_s31_starfleet.md) (`building_secret_s31_starfleet`)
+- [Advanced Starfleet Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_starfleet.md) (`building_secret_2_starfleet`)
+- [Section 31 Bureau](https://www.stnewhorizons.org/ai/buildings/building_secret_s31_starfleet.md) (`building_secret_s31_starfleet`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

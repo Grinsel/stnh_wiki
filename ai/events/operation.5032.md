@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5032`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5032](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5032)
 
 ## Properties
@@ -55,4 +55,4 @@ Button text key: `ACKNOWLEDGED`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

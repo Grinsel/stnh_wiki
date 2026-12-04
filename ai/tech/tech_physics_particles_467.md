@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_467`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_467](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_467)
 
 ## Properties
@@ -26,7 +26,7 @@ This pioneering technology harnesses the regenerative capabilities of phaser sys
 
 All of these must be researched first:
 
-- [Graviton-Phaser Rotating-Freq Matrix](tech_physics_particles_463.md) (`tech_physics_particles_463`)
+- [Graviton-Phaser Rotating-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_463.md) (`tech_physics_particles_463`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

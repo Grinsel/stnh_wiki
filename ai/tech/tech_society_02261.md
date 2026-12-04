@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02261`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02261](https://www.stnewhorizons.org/tech.html?focus=tech_society_02261)
 
 ## Properties
@@ -26,14 +26,14 @@ In the event that the crew aboard a starship is incapacitated or otherwise unabl
 
 All of these must be researched first:
 
-- [Mobile Repair Depot](tech_society_mobile_409.md) (`tech_society_mobile_409`)
-- [Holographic Command Centre](tech_society_statecraft_965.md) (`tech_society_statecraft_965`)
+- [Mobile Repair Depot](https://www.stnewhorizons.org/ai/tech/tech_society_mobile_409.md) (`tech_society_mobile_409`)
+- [Holographic Command Centre](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_965.md) (`tech_society_statecraft_965`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Nano-Repair Bots Injectors](tech_society_statecraft_964.md) (`tech_society_statecraft_964`)
+- [Nano-Repair Bots Injectors](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_964.md) (`tech_society_statecraft_964`)
 
 ## Effects (1)
 
@@ -41,7 +41,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Emergency Command System](../components/utility_aux_backup_4.md) (`utility_aux_backup_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Emergency Command System](https://www.stnewhorizons.org/ai/components/utility_aux_backup_4.md) (`utility_aux_backup_4`))
 
 ## Unlocks
 
@@ -55,8 +55,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Emergency Command System](../components/utility_aux_backup_4.md) (`utility_aux_backup_4`)
+- [Emergency Command System](https://www.stnewhorizons.org/ai/components/utility_aux_backup_4.md) (`utility_aux_backup_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

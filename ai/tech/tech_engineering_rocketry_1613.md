@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1613`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1613](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1613)
 
 ## Properties
@@ -26,20 +26,20 @@ Breeder chambers allow for the rapid creation of unstable antimatter, which can 
 
 All of these must be researched first:
 
-- [Exotic Matter Bombardment](tech_engineering_rocketry_1604.md) (`tech_engineering_rocketry_1604`)
+- [Exotic Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1604.md) (`tech_engineering_rocketry_1604`)
 
 ## Leads to (8)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Polaron Warhead Technology](tech_specialization_polaron_torpedo.md) (`tech_specialization_polaron_torpedo`)
-- [Advanced Warhead Technologies](tech_advanced_warheads.md) (`tech_advanced_warheads`)
-- [Anicium Torpedo](tech_engineering_03212.md) (`tech_engineering_03212`)
-- [Chroniton Torpedo](tech_engineering_rocketry_1678.md) (`tech_engineering_rocketry_1678`)
-- [Directed Concussive Charge](tech_engineering_03226.md) (`tech_engineering_03226`)
-- [Gravity-Shear Torpedo](tech_engineering_gravity-sheer_698.md) (`tech_engineering_gravity-sheer_698`)
-- [Quantum Torpedo](tech_specialization_quantum_torpedo.md) (`tech_specialization_quantum_torpedo`)
-- [Tricobalt Warhead](tech_engineering_tricobalt_696.md) (`tech_engineering_tricobalt_696`)
+- [Advanced Polaron Warhead Technology](https://www.stnewhorizons.org/ai/tech/tech_specialization_polaron_torpedo.md) (`tech_specialization_polaron_torpedo`)
+- [Advanced Warhead Technologies](https://www.stnewhorizons.org/ai/tech/tech_advanced_warheads.md) (`tech_advanced_warheads`)
+- [Anicium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03212.md) (`tech_engineering_03212`)
+- [Chroniton Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1678.md) (`tech_engineering_rocketry_1678`)
+- [Directed Concussive Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03226.md) (`tech_engineering_03226`)
+- [Gravity-Shear Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_gravity-sheer_698.md) (`tech_engineering_gravity-sheer_698`)
+- [Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_specialization_quantum_torpedo.md) (`tech_specialization_quantum_torpedo`)
+- [Tricobalt Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricobalt_696.md) (`tech_engineering_tricobalt_696`)
 
 ## Effects
 
@@ -59,4 +59,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

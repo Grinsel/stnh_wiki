@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.83`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.83](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.83)
 
 ## Properties
@@ -63,9 +63,9 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"cardassian_union"* is set
-  - Trigger event [STH_occupation_situation.87](STH_occupation_situation.87.md) after 200 days (random delay up to 90 days)
-  - Trigger event [STH_occupation_situation.87](STH_occupation_situation.87.md) after 500 days (random delay up to 90 days)
-  - Trigger event [STH_occupation_situation.87](STH_occupation_situation.87.md) after 800 days (random delay up to 90 days)
+  - Trigger event [STH_occupation_situation.87](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) after 200 days (random delay up to 90 days)
+  - Trigger event [STH_occupation_situation.87](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) after 500 days (random delay up to 90 days)
+  - Trigger event [STH_occupation_situation.87](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) after 800 days (random delay up to 90 days)
   - Set country flag *"bajor_freedom"*
 - **Every Relation:**
   - **Where:**
@@ -74,7 +74,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"cardassian_union"* is set
       - Country flag *"the_borg_collective"* is set
       - Country flag *"the_dominion"* is set
-  - Trigger event [STH_occupation_situation.85](STH_occupation_situation.85.md) after 5 days
+  - Trigger event [STH_occupation_situation.85](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.85.md) after 5 days
 
 ## Options (1)
 
@@ -86,7 +86,7 @@ Button text key: `STH_occupation_situation.83.a`
 
 ### Effects
 
-- Trigger event [STH_occupation_situation.70](STH_occupation_situation.70.md) after 900 days (random delay up to 10 days)
+- Trigger event [STH_occupation_situation.70](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.70.md) after 900 days (random delay up to 10 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"cardassian_union"* is set
@@ -105,7 +105,7 @@ Button text key: `STH_occupation_situation.83.a`
 
 ### Triggers events
 
-- [Bajoran Freedom](STH_occupation_situation.70.md) (`STH_occupation_situation.70`)
+- [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.70.md) (`STH_occupation_situation.70`)
 
 ## Triggered by On-Actions
 
@@ -117,21 +117,21 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Bajoran Freedom](STH_occupation_situation.70.md) (`STH_occupation_situation.70`) - from option 1
-- [Trouble brewing on Bajor](STH_occupation_situation.85.md) (`STH_occupation_situation.85`) - from the event's own effects (not a specific option)
-- [`STH_occupation_situation.87`](STH_occupation_situation.87.md) - from the event's own effects (not a specific option)
+- [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.70.md) (`STH_occupation_situation.70`) - from option 1
+- [Trouble brewing on Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.85.md) (`STH_occupation_situation.85`) - from the event's own effects (not a specific option)
+- [`STH_occupation_situation.87`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 4.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran population pacified](STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
-- depth 2: [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
-- depth 3: [`STH_occupation_situation.87`](STH_occupation_situation.87.md)
-- depth 4: [The Occupation must end](STH_occupation_situation.83.md) (`STH_occupation_situation.83`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran population pacified](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
+- depth 2: [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
+- depth 3: [`STH_occupation_situation.87`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md)
+- depth 4: [The Occupation must end](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.83.md) (`STH_occupation_situation.83`) <- **this event**
 
 ## Flags set by this event
 
@@ -139,4 +139,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

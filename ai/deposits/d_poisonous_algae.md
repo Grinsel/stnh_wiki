@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_poisonous_algae`
-- **Listed in:** [Deposits > deposit_cat_blockers](groups/deposit-cat-blockers.md)
+- **Listed in:** [Deposits > deposit_cat_blockers](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-blockers.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_poisonous_algae](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_poisonous_algae)
 
 ## Info
@@ -30,7 +30,7 @@ Production (and cost to clear, for blockers):
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - -15% Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
+  - -15% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -46,4 +46,4 @@ Conditions for the deposit to be possible on a planet (`potential`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

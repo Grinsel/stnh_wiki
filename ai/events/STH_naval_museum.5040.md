@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.5040`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5040](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5040)
 
 ## Properties
@@ -156,11 +156,11 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5040](STH_naval_museum.5040.md)
+  - Trigger event [STH_naval_museum.5040](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md)
 
 ### Triggers events
 
-- [Convert to a Museum](STH_naval_museum.5040.md) (`STH_naval_museum.5040`)
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) (`STH_naval_museum.5040`)
 
 ## Option 6 of 6: Back.
 
@@ -170,45 +170,45 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.4001](STH_naval_museum.4001.md)
+  - Trigger event [STH_naval_museum.4001](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md)
   - Remove country flag *"naval_museum_diplomacy_engaged"*
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.4001.md) (`STH_naval_museum.4001`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md) (`STH_naval_museum.4001`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [wo' noH 'angweD](STH_naval_museum.4001.md) (`STH_naval_museum.4001`) - via option 7 "Convert Fleet to Historical Museum."
-- [Convert to a Museum](STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - via option 5 "Revise list."
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md) (`STH_naval_museum.4001`) - via option 7 "Convert Fleet to Historical Museum."
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - via option 5 "Revise list."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [wo' noH 'angweD](STH_naval_museum.4001.md) (`STH_naval_museum.4001`) - from option 6
-- [Convert to a Museum](STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - from option 5
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md) (`STH_naval_museum.4001`) - from option 6
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) (`STH_naval_museum.5040`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
-- depth 10: [wo' noH 'angweD](STH_naval_museum.4001.md) (`STH_naval_museum.4001`)
-- depth 11: [Convert to a Museum](STH_naval_museum.5040.md) (`STH_naval_museum.5040`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
+- depth 10: [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md) (`STH_naval_museum.4001`)
+- depth 11: [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) (`STH_naval_museum.5040`) <- **this event**
 
 ## Flags set by this event
 
@@ -216,4 +216,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tomed.8`
-- **Listed in:** [Events > STH_tomed](groups/sth-tomed.md)
+- **Listed in:** [Events > STH_tomed](https://www.stnewhorizons.org/ai/events/groups/sth-tomed.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.8](https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.8)
 
 ## Properties
@@ -59,11 +59,11 @@ Button text key: `STH_tomed.8.c`
 - **Response text:** You will learn to respect us Starfleet.
 - **Target "romulan star empire":**
   - Set country flag *"romulan_tomed_incident_ufp_escalate"*
-  - Trigger event [STH_tomed.9](STH_tomed.9.md) after 2 days
+  - Trigger event [STH_tomed.9](https://www.stnewhorizons.org/ai/events/STH_tomed.9.md) after 2 days
 
 ### Triggers events
 
-- [Reponse from Starfleet Command](STH_tomed.9.md) (`STH_tomed.9`)
+- [Reponse from Starfleet Command](https://www.stnewhorizons.org/ai/events/STH_tomed.9.md) (`STH_tomed.9`)
 
 ### Flags set
 
@@ -78,11 +78,11 @@ Button text key: `STH_tomed.8.d`
 - **Response text:** It is good that you know your place.
 - **Target "romulan star empire":**
   - Set country flag *"romulan_tomed_incident_ufp_backdown"*
-  - Trigger event [STH_tomed.9](STH_tomed.9.md) after 2 days
+  - Trigger event [STH_tomed.9](https://www.stnewhorizons.org/ai/events/STH_tomed.9.md) after 2 days
 
 ### Triggers events
 
-- [Reponse from Starfleet Command](STH_tomed.9.md) (`STH_tomed.9`)
+- [Reponse from Starfleet Command](https://www.stnewhorizons.org/ai/events/STH_tomed.9.md) (`STH_tomed.9`)
 
 ### Flags set
 
@@ -92,30 +92,30 @@ Button text key: `STH_tomed.8.d`
 
 Events that fire this event:
 
-- [Federation Cloaking Technology](STH_tomed.6.md) (`STH_tomed.6`) - via option 1 "Confront them."
-- [`STH_tomed.54`](STH_tomed.54.md) - via its own effects (not a specific option)
+- [Federation Cloaking Technology](https://www.stnewhorizons.org/ai/events/STH_tomed.6.md) (`STH_tomed.6`) - via option 1 "Confront them."
+- [`STH_tomed.54`](https://www.stnewhorizons.org/ai/events/STH_tomed.54.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Reponse from Starfleet Command](STH_tomed.9.md) (`STH_tomed.9`) - from option 3, option 4
+- [Reponse from Starfleet Command](https://www.stnewhorizons.org/ai/events/STH_tomed.9.md) (`STH_tomed.9`) - from option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [Reponse from Starfleet Command](STH_tomed.9.md) (`STH_tomed.9`)
-- depth 8: [Transmission From Romulus](STH_tomed.8.md) (`STH_tomed.8`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [Reponse from Starfleet Command](https://www.stnewhorizons.org/ai/events/STH_tomed.9.md) (`STH_tomed.9`)
+- depth 8: [Transmission From Romulus](https://www.stnewhorizons.org/ai/events/STH_tomed.8.md) (`STH_tomed.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -123,4 +123,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_14048`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_14048](https://www.stnewhorizons.org/tech.html?focus=tech_society_14048)
 
 ## Properties
@@ -52,9 +52,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Undine Infestation Chamber I](../buildings/building_infestation_chamber_1.md) (`building_infestation_chamber_1`)
-- [Ancient Undine Temple](../buildings/building_undine_temple.md) (`building_undine_temple`)
+- [Undine Infestation Chamber I](https://www.stnewhorizons.org/ai/buildings/building_infestation_chamber_1.md) (`building_infestation_chamber_1`)
+- [Ancient Undine Temple](https://www.stnewhorizons.org/ai/buildings/building_undine_temple.md) (`building_undine_temple`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

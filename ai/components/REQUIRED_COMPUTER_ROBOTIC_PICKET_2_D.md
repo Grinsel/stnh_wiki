@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_ROBOTIC_PICKET_2_D`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_PICKET_2_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_PICKET_2_D)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Main Plexus](../tech/tech_physics_11043.md) (`tech_physics_11043`)
+- [Main Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_11043.md) (`tech_physics_11043`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-4 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D`)
-- **Upgraded from:** [Type-4 AI Core](REQUIRED_COMPUTER_ROBOTIC_PICKET_1_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_1_D`)
-- **Upgrade path from here:** Type-4 Main AI Core II -> [Type-4 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D`) -> [Type-4 High Capacity AI Core IV](REQUIRED_COMPUTER_ROBOTIC_PICKET_4_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_4_D`)
+- **Upgrades to:** [Type-4 Central AI Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D`)
+- **Upgraded from:** [Type-4 AI Core](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_PICKET_1_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_1_D`)
+- **Upgrade path from here:** Type-4 Main AI Core II -> [Type-4 Central AI Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_3_D`) -> [Type-4 High Capacity AI Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_PICKET_4_D.md) (`REQUIRED_COMPUTER_ROBOTIC_PICKET_4_D`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

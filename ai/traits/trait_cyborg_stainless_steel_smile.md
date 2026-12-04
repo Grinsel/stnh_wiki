@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_stainless_steel_smile`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_stainless_steel_smile](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_stainless_steel_smile)
 
 ## Description
@@ -26,8 +26,8 @@ This species favors custom engravings, aftermarket components and paint schemes 
 
 Cannot be combined with:
 
-- [Utilitarian Augments](trait_cyborg_welded_countenance.md) (`trait_cyborg_welded_countenance`)
+- [Utilitarian Augments](https://www.stnewhorizons.org/ai/traits/trait_cyborg_welded_countenance.md) (`trait_cyborg_welded_countenance`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

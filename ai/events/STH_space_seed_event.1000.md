@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_space_seed_event.1000`
-- **Listed in:** [Events > STH_space_seed_event](groups/sth-space-seed-event.md)
+- **Listed in:** [Events > STH_space_seed_event](https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.1000](https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.1000)
 
 ## Properties
@@ -37,11 +37,11 @@ Button text key: `STH_space_seed_event.1.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_space_seed_event.2](STH_space_seed_event.2.md) after 2 days
+  - Trigger event [STH_space_seed_event.2](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) after 2 days
 
 ### Triggers events
 
-- [Unknown Vessel](STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
 
 ## Option 2 of 2: Come alongside of the vessel.
 
@@ -52,33 +52,33 @@ Button text key: `STH_space_seed_event.1.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **75:**
-      - Trigger event [STH_space_seed_event.1001](STH_space_seed_event.1001.md) after 1 days
+      - Trigger event [STH_space_seed_event.1001](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1001.md) after 1 days
     - **25:**
-      - Trigger event [STH_space_seed_event.6](STH_space_seed_event.6.md) after 1 days
+      - Trigger event [STH_space_seed_event.6](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.md) after 1 days
 
 ### Triggers events
 
-- [Unknown Vessel](STH_space_seed_event.6.md) (`STH_space_seed_event.6`)
-- [Unknown Vessel](STH_space_seed_event.1001.md) (`STH_space_seed_event.1001`)
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.md) (`STH_space_seed_event.6`)
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1001.md) (`STH_space_seed_event.1001`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Unknown Vessel](STH_space_seed_event.2.md) (`STH_space_seed_event.2`) - from option 1
-- [Unknown Vessel](STH_space_seed_event.6.md) (`STH_space_seed_event.6`) - from option 2
-- [Unknown Vessel](STH_space_seed_event.1001.md) (`STH_space_seed_event.1001`) - from option 2
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) (`STH_space_seed_event.2`) - from option 1
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.md) (`STH_space_seed_event.6`) - from option 2
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1001.md) (`STH_space_seed_event.1001`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 2.
+Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
-- depth 1: [Unknown Vessel](STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
-- depth 2: [Unknown Vessel](STH_space_seed_event.1000.md) (`STH_space_seed_event.1000`) <- **this event**
+- depth 0: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
+- depth 1: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
+- depth 2: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1000.md) (`STH_space_seed_event.1000`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

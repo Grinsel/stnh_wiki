@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_ARC_PLASMA_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ARC_PLASMA_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ARC_PLASMA_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Arc Thrower III: 7.2 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Thrower](../tech/tech_physics_plasmatic_242.md) (`tech_physics_plasmatic_242`)
+- [Plasma Thrower](https://www.stnewhorizons.org/ai/tech/tech_physics_plasmatic_242.md) (`tech_physics_plasmatic_242`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Plasma Arc Thrower IV](SMALL_ARC_PLASMA_4.md) (`SMALL_ARC_PLASMA_4`)
-- **Upgraded from:** [Light Plasma Arc II](SMALL_ARC_PLASMA_2.md) (`SMALL_ARC_PLASMA_2`)
-- **Upgrade path from here:** Light Plasma Arc Thrower III -> [Light Plasma Arc Thrower IV](SMALL_ARC_PLASMA_4.md) (`SMALL_ARC_PLASMA_4`) -> [Light Plasma Arc Thrower V](SMALL_ARC_PLASMA_5.md) (`SMALL_ARC_PLASMA_5`) -> [Light Warp Plasma Arc Thrower VI](SMALL_ARC_PLASMA_6.md) (`SMALL_ARC_PLASMA_6`)
+- **Upgrades to:** [Light Plasma Arc Thrower IV](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_4.md) (`SMALL_ARC_PLASMA_4`)
+- **Upgraded from:** [Light Plasma Arc II](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_2.md) (`SMALL_ARC_PLASMA_2`)
+- **Upgrade path from here:** Light Plasma Arc Thrower III -> [Light Plasma Arc Thrower IV](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_4.md) (`SMALL_ARC_PLASMA_4`) -> [Light Plasma Arc Thrower V](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_5.md) (`SMALL_ARC_PLASMA_5`) -> [Light Warp Plasma Arc Thrower VI](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_6.md) (`SMALL_ARC_PLASMA_6`)
 
 ## Same component set (2)
 
 Other components in set `ARC_PLASMA_3`:
 
-- [`LARGE_ARC_PLASMA_3`](LARGE_ARC_PLASMA_3.md) - Large
-- [Medium Plasma Arc Thrower III](MEDIUM_ARC_PLASMA_3.md) (`MEDIUM_ARC_PLASMA_3`) - Medium
+- [`LARGE_ARC_PLASMA_3`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_3.md) - Large
+- [Medium Plasma Arc Thrower III](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_3.md) (`MEDIUM_ARC_PLASMA_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

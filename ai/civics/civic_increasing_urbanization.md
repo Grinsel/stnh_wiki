@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_increasing_urbanization`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_increasing_urbanization](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_increasing_urbanization)
 
 ## Properties
@@ -34,8 +34,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Fragmented Nation States](../governments/gov_fragmented_nation_states.md) (`gov_fragmented_nation_states`) - in: requirements
+- [Fragmented Nation States](https://www.stnewhorizons.org/ai/governments/gov_fragmented_nation_states.md) (`gov_fragmented_nation_states`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.43`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.43](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.43)
 
 ## Properties
@@ -46,36 +46,36 @@ Button text key: `STH_occupation_situation.43.a`
     - Owner: Event Target:Cardassian Union
 - Apply modifier **"Labor Camps"** for 40 years
 - **Target "cardassian union":**
-  - Trigger event [STH_occupation_situation.44](STH_occupation_situation.44.md) after 6 days
+  - Trigger event [STH_occupation_situation.44](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.44.md) after 6 days
 
 ### Triggers events
 
-- [Labor Camps Open](STH_occupation_situation.44.md) (`STH_occupation_situation.44`)
+- [Labor Camps Open](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.44.md) (`STH_occupation_situation.44`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Terok Nor](STH_occupation_situation.41.md) (`STH_occupation_situation.41`) - via option 1 "Terok Nor is contructed."
+- [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.md) (`STH_occupation_situation.41`) - via option 1 "Terok Nor is contructed."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Labor Camps Open](STH_occupation_situation.44.md) (`STH_occupation_situation.44`) - from option 1
+- [Labor Camps Open](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.44.md) (`STH_occupation_situation.44`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Terok Nor](STH_occupation_situation.40.md) (`STH_occupation_situation.40`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.40.md) (`STH_occupation_situation.40`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Terok Nor](STH_occupation_situation.40.md) (`STH_occupation_situation.40`)
-- depth 1: [Terok Nor](STH_occupation_situation.41.md) (`STH_occupation_situation.41`)
-- depth 2: [Terok Nor](STH_occupation_situation.42.md) (`STH_occupation_situation.42`)
-- depth 2: [Labor Camps Open](STH_occupation_situation.43.md) (`STH_occupation_situation.43`) <- **this event**
-- depth 3: [Labor Camps Open](STH_occupation_situation.44.md) (`STH_occupation_situation.44`)
+- depth 0: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.40.md) (`STH_occupation_situation.40`)
+- depth 1: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.md) (`STH_occupation_situation.41`)
+- depth 2: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.42.md) (`STH_occupation_situation.42`)
+- depth 2: [Labor Camps Open](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.43.md) (`STH_occupation_situation.43`) <- **this event**
+- depth 3: [Labor Camps Open](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.44.md) (`STH_occupation_situation.44`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

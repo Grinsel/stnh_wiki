@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21643`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21643](https://www.stnewhorizons.org/tech.html?focus=tech_society_21643)
 
 ## Properties
@@ -26,13 +26,13 @@ Shifting and ever flowing, the self-arranging compounds can be used to improve t
 
 All of these must be researched first:
 
-- [Bio-Adaptive Hull](tech_society_02493.md) (`tech_society_02493`)
+- [Bio-Adaptive Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02493.md) (`tech_society_02493`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Organic Learning Material](tech_society_02494.md) (`tech_society_02494`)
+- [Organic Learning Material](https://www.stnewhorizons.org/ai/tech/tech_society_02494.md) (`tech_society_02494`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

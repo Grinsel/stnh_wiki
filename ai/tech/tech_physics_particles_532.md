@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_532`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_532](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_532)
 
 ## Properties
@@ -26,7 +26,7 @@ We can attack the atomic structure of the targets hull to weaken its molecular b
 
 All of these must be researched first:
 
-- [Harmonics Disruptor](tech_physics_particles_531.md) (`tech_physics_particles_531`)
+- [Harmonics Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_531.md) (`tech_physics_particles_531`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Photonic Disruptor](../components/LARGE_PHASE_DISRUPTOR_3.md) (`LARGE_PHASE_DISRUPTOR_3`)
-- [Medium Photonic Disruptor](../components/MEDIUM_PHASE_DISRUPTOR_3.md) (`MEDIUM_PHASE_DISRUPTOR_3`)
-- [Light Photonic Disruptor](../components/SMALL_PHASE_DISRUPTOR_3.md) (`SMALL_PHASE_DISRUPTOR_3`)
+- [Heavy Photonic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_3.md) (`LARGE_PHASE_DISRUPTOR_3`)
+- [Medium Photonic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_3.md) (`MEDIUM_PHASE_DISRUPTOR_3`)
+- [Light Photonic Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_PHASE_DISRUPTOR_3.md) (`SMALL_PHASE_DISRUPTOR_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

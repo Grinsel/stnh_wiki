@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_frontier`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_frontier](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_frontier)
 
 ## Properties
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Private Colony Ship](../ships/sponsored_colonizer.md) (`sponsored_colonizer`)
+- [Private Colony Ship](https://www.stnewhorizons.org/ai/ships/sponsored_colonizer.md) (`sponsored_colonizer`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

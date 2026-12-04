@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_undine_tactical_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_undine_tactical_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_undine_tactical_2)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Improved Telepathic Tracing Node](../tech/tech_undine_tracking_2.md) (`tech_undine_tracking_2`)
+- [Improved Telepathic Tracing Node](https://www.stnewhorizons.org/ai/tech/tech_undine_tracking_2.md) (`tech_undine_tracking_2`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Superior Suppression Node](utility_undine_tactical_3.md) (`utility_undine_tactical_3`)
-- **Upgraded from:** [Suppression Node](utility_undine_tactical_1.md) (`utility_undine_tactical_1`)
+- **Upgrades to:** [Superior Suppression Node](https://www.stnewhorizons.org/ai/components/utility_undine_tactical_3.md) (`utility_undine_tactical_3`)
+- **Upgraded from:** [Suppression Node](https://www.stnewhorizons.org/ai/components/utility_undine_tactical_1.md) (`utility_undine_tactical_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

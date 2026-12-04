@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `refugees`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=refugees](https://www.stnewhorizons.org/governments.html?tab=policies&select=refugees)
 
 ## Properties
@@ -96,8 +96,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Rogue Servitor](../civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: policy options, potential
+- [Rogue Servitor](https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: policy options, potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

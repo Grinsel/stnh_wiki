@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.508`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.508](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.508)
 
 ## Properties
@@ -47,22 +47,22 @@ Button text key: `STH_MirrorUniverse_event.508.a`
 
 Events that fire this event:
 
-- [Alliance Proposal](STH_MirrorUniverse_event.503.md) (`STH_MirrorUniverse_event.503`) - via option 2 "We do not need help from others..."
+- [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.503.md) (`STH_MirrorUniverse_event.503`) - via option 2 "We do not need help from others..."
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [Alliance Proposal](STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`); this event is at depth 6.
+Part of a chain of 14 events linked by triggering. Chain start: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Alliance Proposal](STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`)
-- depth 1: [Alliance Proposal](STH_MirrorUniverse_event.504.md) (`STH_MirrorUniverse_event.504`)
-- depth 2: [Alliance Proposal](STH_MirrorUniverse_event.505.md) (`STH_MirrorUniverse_event.505`)
-- depth 3: [Formation of the Alliance](STH_MirrorUniverse_event.509.md) (`STH_MirrorUniverse_event.509`)
-- depth 4: [Formation of the Alliance](STH_MirrorUniverse_event.506.md) (`STH_MirrorUniverse_event.506`)
-- depth 5: [Alliance Proposal](STH_MirrorUniverse_event.503.md) (`STH_MirrorUniverse_event.503`)
-- depth 6: [Rejection](STH_MirrorUniverse_event.508.md) (`STH_MirrorUniverse_event.508`) <- **this event**
+- depth 0: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`)
+- depth 1: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.504.md) (`STH_MirrorUniverse_event.504`)
+- depth 2: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.505.md) (`STH_MirrorUniverse_event.505`)
+- depth 3: [Formation of the Alliance](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.509.md) (`STH_MirrorUniverse_event.509`)
+- depth 4: [Formation of the Alliance](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.506.md) (`STH_MirrorUniverse_event.506`)
+- depth 5: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.503.md) (`STH_MirrorUniverse_event.503`)
+- depth 6: [Rejection](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.508.md) (`STH_MirrorUniverse_event.508`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TellarianTechnocracy`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TellarianTechnocracy](https://www.stnewhorizons.org/empires.html?tab=empires&select=TellarianTechnocracy)
 
 ## Overview
@@ -28,8 +28,8 @@ Due to their abilities to argue about anything, they make excellent politicians.
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Deliberative Democracy](../governments/gov_deliberative_democracy.md) (`gov_deliberative_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Deliberative Democracy](https://www.stnewhorizons.org/ai/governments/gov_deliberative_democracy.md) (`gov_deliberative_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** TSC
 - **Culture:** `tellarite_01`
@@ -44,8 +44,8 @@ Due to their abilities to argue about anything, they make excellent politicians.
 
 ## Civics
 
-- [Stubborn Pride](../civics/civic_stubborn_pride.md) (`civic_stubborn_pride`)
-- [Cyclic Arguments](../civics/civic_cyclic_arguments.md) (`civic_cyclic_arguments`)
+- [Stubborn Pride](https://www.stnewhorizons.org/ai/civics/civic_stubborn_pride.md) (`civic_stubborn_pride`)
+- [Cyclic Arguments](https://www.stnewhorizons.org/ai/civics/civic_cyclic_arguments.md) (`civic_cyclic_arguments`)
 
 ## Species
 
@@ -70,11 +70,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Natural Engineers](../traits/trait_natural_engineers.md) (`trait_natural_engineers`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Grel
-- **Ruler trait:** [Eye for Talent](../traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
+- **Ruler trait:** [Eye for Talent](https://www.stnewhorizons.org/ai/traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
 - **Ruler title:** `Administrator`
 
 ## Galaxy maps
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.1601`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1601](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1601)
 
 ## Properties
@@ -301,11 +301,11 @@ Button text key: `STH_klingon_mechanics.1600.a`
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1600](STH_klingon_mechanics.1600.md)
+  - Trigger event [STH_klingon_mechanics.1600](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md)
 
 ### Triggers events
 
-- [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
 
 ## Option 2 of 19: Select \[antaak_candidate.GetName\].
 
@@ -1050,7 +1050,7 @@ The option is only shown if:
 Executed after the player has picked an option (whichever it is):
 
 - Set Klingon Ruling House: **yes**
-- Trigger event [STH_klingon_houses.401](STH_klingon_houses.401.md) after 2 days
+- Trigger event [STH_klingon_houses.401](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.401.md) after 2 days
 
 ## Triggered by On-Actions
 
@@ -1062,51 +1062,51 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_klingon_houses.401`](STH_klingon_houses.401.md) - from the event's own effects (not a specific option)
-- [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`) - from option 1
+- [`STH_klingon_houses.401`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.401.md) - from the event's own effects (not a specific option)
+- [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`) (this event); this event is at depth 0.
+Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`) <- **this event**
-- depth 1: [`STH_klingon_houses.401`](STH_klingon_houses.401.md)
-- depth 1: [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
-- depth 2: [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1030.md) (`STH_klingon_mechanics.1030`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1504.md) (`STH_klingon_mechanics.1504`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1505.md) (`STH_klingon_mechanics.1505`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1510.md) (`STH_klingon_mechanics.1510`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1031.md) (`STH_klingon_mechanics.1031`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
-- depth 3: [Commision a new House Shipyard](STH_klingon_mechanics.1507.md) (`STH_klingon_mechanics.1507`)
-- depth 3: [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
-- depth 4: [\[FromFrom.GetName\]'s Commission](STH_klingon_mechanics.1022.md) (`STH_klingon_mechanics.1022`)
-- depth 5: [Klingon High Council](STH_klingon_mechanics.1032.md) (`STH_klingon_mechanics.1032`)
-- depth 6: [Klingon High Council](STH_klingon_mechanics.1033.md) (`STH_klingon_mechanics.1033`)
-- depth 6: [Klingon High Council](STH_klingon_mechanics.1034.md) (`STH_klingon_mechanics.1034`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1011.md) (`STH_klingon_mechanics.1011`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1041.md) (`STH_klingon_mechanics.1041`)
+- depth 0: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`) <- **this event**
+- depth 1: [`STH_klingon_houses.401`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.401.md)
+- depth 1: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- depth 2: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1030.md) (`STH_klingon_mechanics.1030`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1504.md) (`STH_klingon_mechanics.1504`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.md) (`STH_klingon_mechanics.1505`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1510.md) (`STH_klingon_mechanics.1510`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1031.md) (`STH_klingon_mechanics.1031`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- depth 3: [Commision a new House Shipyard](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1507.md) (`STH_klingon_mechanics.1507`)
+- depth 3: [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- depth 4: [\[FromFrom.GetName\]'s Commission](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1022.md) (`STH_klingon_mechanics.1022`)
+- depth 5: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1032.md) (`STH_klingon_mechanics.1032`)
+- depth 6: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1033.md) (`STH_klingon_mechanics.1033`)
+- depth 6: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1034.md) (`STH_klingon_mechanics.1034`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.md) (`STH_klingon_mechanics.1011`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1041.md) (`STH_klingon_mechanics.1041`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

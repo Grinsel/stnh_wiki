@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.4010`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.4010](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.4010)
 
 ## Properties
@@ -35,18 +35,18 @@ Button text key: `BATTLESTATIONS`
 
 Events that fire this event:
 
-- [The \[crisis_beacon_crisis_country.GetName\], Hooked](operation.4005.md) (`operation.4005`) - via its own effects (not a specific option)
+- [The \[crisis_beacon_crisis_country.GetName\], Hooked](https://www.stnewhorizons.org/ai/events/operation.4005.md) (`operation.4005`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [The \[crisis_beacon_crisis_country.GetName\], Hooked](operation.4005.md) (`operation.4005`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [The \[crisis_beacon_crisis_country.GetName\], Hooked](https://www.stnewhorizons.org/ai/events/operation.4005.md) (`operation.4005`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The \[crisis_beacon_crisis_country.GetName\], Hooked](operation.4005.md) (`operation.4005`)
-- depth 1: [`operation.4006`](operation.4006.md)
-- depth 1: [\[crisis_beacon_crisis_fleet.GetName\] on Course for \[root.capital_scope.GetName\]](operation.4010.md) (`operation.4010`) <- **this event**
+- depth 0: [The \[crisis_beacon_crisis_country.GetName\], Hooked](https://www.stnewhorizons.org/ai/events/operation.4005.md) (`operation.4005`)
+- depth 1: [`operation.4006`](https://www.stnewhorizons.org/ai/events/operation.4006.md)
+- depth 1: [\[crisis_beacon_crisis_fleet.GetName\] on Course for \[root.capital_scope.GetName\]](https://www.stnewhorizons.org/ai/events/operation.4010.md) (`operation.4010`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

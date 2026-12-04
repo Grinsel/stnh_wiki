@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_junk_wastes`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 1 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_junk_wastes](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_junk_wastes)
 
 ## Info
@@ -30,7 +30,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +1, [Minerals](../resources/minerals.md) (`minerals`) +2
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +1, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +2
 
 ## Modifiers
 
@@ -44,4 +44,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

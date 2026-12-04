@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `AnticanPacks`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=AnticanPacks](https://www.stnewhorizons.org/empires.html?tab=empires&select=AnticanPacks)
 
 ## Overview
@@ -26,8 +26,8 @@ Anticans have a long and brutally violent history with their close neighbours, t
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Military Commissariat](../governments/gov_military_commissariat.md) (`gov_military_commissariat`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Military Commissariat](https://www.stnewhorizons.org/ai/governments/gov_military_commissariat.md) (`gov_military_commissariat`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Culture:** `antican_01`
 - **Homeworld:** Beta Renner VI
@@ -42,8 +42,8 @@ Anticans have a long and brutally violent history with their close neighbours, t
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
 
 ## Species
 
@@ -66,9 +66,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Resilient](../traits/trait_resilient.md) (`trait_resilient`)
-- [Skilled Hunters](../traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Resilient](https://www.stnewhorizons.org/ai/traits/trait_resilient.md) (`trait_resilient`)
+- [Skilled Hunters](https://www.stnewhorizons.org/ai/traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -85,7 +85,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Graden
-- **Ruler trait:** [Eye for Talent](../traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
+- **Ruler trait:** [Eye for Talent](https://www.stnewhorizons.org/ai/traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
 - **Ruler title female:** Pack Leader (`PRESCRIPTED_ruler_title_female_AnticanPacks`)
 
 ## Galaxy maps
@@ -109,4 +109,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13001`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13001](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13001)
 
 ## Properties
@@ -26,16 +26,16 @@ The ability to automate the mining process of simple rocks, such as asteroids, s
 
 All of these must be researched first:
 
-- [Industrial Mining](tech_basic_industry.md) (`tech_basic_industry`)
-- [Duranium Plating](tech_engineering_22101.md) (`tech_engineering_22101`)
-- [Deep Core Mining](tech_mineral_processing_1.md) (`tech_mineral_processing_1`)
+- [Industrial Mining](https://www.stnewhorizons.org/ai/tech/tech_basic_industry.md) (`tech_basic_industry`)
+- [Duranium Plating](https://www.stnewhorizons.org/ai/tech/tech_engineering_22101.md) (`tech_engineering_22101`)
+- [Deep Core Mining](https://www.stnewhorizons.org/ai/tech/tech_mineral_processing_1.md) (`tech_mineral_processing_1`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Asteroid Tunneling Techniques](tech_engineering_13078.md) (`tech_engineering_13078`)
-- [Gouge Mining](tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
+- [Asteroid Tunneling Techniques](https://www.stnewhorizons.org/ai/tech/tech_engineering_13078.md) (`tech_engineering_13078`)
+- [Gouge Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
 
 ## Effects
 
@@ -57,13 +57,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Deep Mining Network](../buildings/building_mining_network_2.md) (`building_mining_network_2`)
-- [Astro-Mining Complex](../buildings/space_building_mining_network_1.md) (`space_building_mining_network_1`)
+- [Deep Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_2.md) (`building_mining_network_2`)
+- [Astro-Mining Complex](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_1.md) (`space_building_mining_network_1`)
 
 ### Ship components (1)
 
-- [Prospector Bay](../components/utility_small_prospecting_1.md) (`utility_small_prospecting_1`)
+- [Prospector Bay](https://www.stnewhorizons.org/ai/components/utility_small_prospecting_1.md) (`utility_small_prospecting_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

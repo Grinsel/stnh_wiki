@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.501`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.501](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.501)
 
 ## Properties
@@ -88,11 +88,11 @@ Button text key: `sth_voth_distant_origin.501.b`
 - Gain Unity +75, Influence +50
 - **The source:**
   - Set country flag *"sth_voth_limited_custodianship_offered"*
-  - Trigger event [sth_voth_distant_origin.510](sth_voth_distant_origin.510.md) after 30 days
+  - Trigger event [sth_voth_distant_origin.510](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.md) after 30 days
 
 ### Triggers events
 
-- [Custodianship Offered](sth_voth_distant_origin.510.md) (`sth_voth_distant_origin.510`)
+- [Custodianship Offered](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.md) (`sth_voth_distant_origin.510`)
 
 ### Flags set
 
@@ -108,11 +108,11 @@ Button text key: `sth_voth_distant_origin.501.c`
 - Gain Society Research +250, Unity +50
 - **The source:**
   - Set country flag *"sth_voth_scientific_claim_only"*
-  - Trigger event [sth_voth_distant_origin.511](sth_voth_distant_origin.511.md) after 30 days
+  - Trigger event [sth_voth_distant_origin.511](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.md) after 30 days
 
 ### Triggers events
 
-- [A Scientific Claim Only](sth_voth_distant_origin.511.md) (`sth_voth_distant_origin.511`)
+- [A Scientific Claim Only](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.md) (`sth_voth_distant_origin.511`)
 
 ### Flags set
 
@@ -141,18 +141,18 @@ Button text key: `sth_voth_distant_origin.501.d`
 
 Events this event fires:
 
-- [Custodianship Offered](sth_voth_distant_origin.510.md) (`sth_voth_distant_origin.510`) - from option 2
-- [A Scientific Claim Only](sth_voth_distant_origin.511.md) (`sth_voth_distant_origin.511`) - from option 3
+- [Custodianship Offered](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.md) (`sth_voth_distant_origin.510`) - from option 2
+- [A Scientific Claim Only](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.md) (`sth_voth_distant_origin.511`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [The Voth Ultimatum](sth_voth_distant_origin.501.md) (`sth_voth_distant_origin.501`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [The Voth Ultimatum](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.501.md) (`sth_voth_distant_origin.501`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Voth Ultimatum](sth_voth_distant_origin.501.md) (`sth_voth_distant_origin.501`) <- **this event**
-- depth 1: [Custodianship Offered](sth_voth_distant_origin.510.md) (`sth_voth_distant_origin.510`)
-- depth 1: [A Scientific Claim Only](sth_voth_distant_origin.511.md) (`sth_voth_distant_origin.511`)
+- depth 0: [The Voth Ultimatum](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.501.md) (`sth_voth_distant_origin.501`) <- **this event**
+- depth 1: [Custodianship Offered](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.510.md) (`sth_voth_distant_origin.510`)
+- depth 1: [A Scientific Claim Only](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.511.md) (`sth_voth_distant_origin.511`)
 
 ## Flags set by this event
 
@@ -160,4 +160,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

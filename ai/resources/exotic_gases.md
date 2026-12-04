@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `exotic_gases`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=exotic_gases](https://www.stnewhorizons.org/economy.html?tab=resources&select=exotic_gases)
 
 ## Info
@@ -28,7 +28,7 @@ Rare and exotic gases with a variety of different uses, particularly in the oper
 
 All of these technologies must be researched before the resource becomes available:
 
-- [Exotic Gas Extraction](../tech/tech_mine_exotic_gases.md) (`tech_mine_exotic_gases`)
+- [Exotic Gas Extraction](https://www.stnewhorizons.org/ai/tech/tech_mine_exotic_gases.md) (`tech_mine_exotic_gases`)
 
 ## Consumers (2)
 
@@ -36,9 +36,9 @@ Entries whose upkeep includes this resource, with the flat amount:
 
 ### Buildings (2)
 
-- [Paradise Dome](../buildings/building_passenger_paradise.md) (`building_passenger_paradise`) -1
-- [Enrichment Labs](../buildings/building_forever_cruise_passenger_research.md) (`building_forever_cruise_passenger_research`) -1
+- [Paradise Dome](https://www.stnewhorizons.org/ai/buildings/building_passenger_paradise.md) (`building_passenger_paradise`) -1
+- [Enrichment Labs](https://www.stnewhorizons.org/ai/buildings/building_forever_cruise_passenger_research.md) (`building_forever_cruise_passenger_research`) -1
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

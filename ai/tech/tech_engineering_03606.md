@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03606`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03606](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03606)
 
 ## Properties
@@ -26,13 +26,13 @@ The Great Houses have begun to fight amongst themselves to determine what makes 
 
 All of these must be researched first:
 
-- [Imperial Space Militia](tech_engineering_13607.md) (`tech_engineering_13607`)
+- [Imperial Space Militia](https://www.stnewhorizons.org/ai/tech/tech_engineering_13607.md) (`tech_engineering_13607`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Next Generation Rapid Deployment Gunboat](tech_engineering_03607.md) (`tech_engineering_03607`)
+- [Next Generation Rapid Deployment Gunboat](https://www.stnewhorizons.org/ai/tech/tech_engineering_03607.md) (`tech_engineering_03607`)
 
 ## Effects
 
@@ -60,9 +60,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (3)
 
-- [Battlecruiser II](../ships/kdf_battlecruiser_ktinga.md) (`kdf_battlecruiser_ktinga`)
-- [Raider III](../ships/kdf_raider_klalath.md) (`kdf_raider_klalath`)
-- [Great House Raider II](../ships/klingon_houses_raider_klalath.md) (`klingon_houses_raider_klalath`)
+- [Battlecruiser II](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_ktinga.md) (`kdf_battlecruiser_ktinga`)
+- [Raider III](https://www.stnewhorizons.org/ai/ships/kdf_raider_klalath.md) (`kdf_raider_klalath`)
+- [Great House Raider II](https://www.stnewhorizons.org/ai/ships/klingon_houses_raider_klalath.md) (`klingon_houses_raider_klalath`)
 
 ## Faction availability
 
@@ -72,4 +72,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

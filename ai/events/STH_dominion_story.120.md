@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.120`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.120](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.120)
 
 ## Properties
@@ -42,33 +42,33 @@ Button text key: `STH_dominion_story.120.a`
 
 - ***Behind the scenes:***
   - **Target "changeling empire":**
-    - Trigger event [STH_dominion_story.121](STH_dominion_story.121.md) after 1 days
+    - Trigger event [STH_dominion_story.121](https://www.stnewhorizons.org/ai/events/STH_dominion_story.121.md) after 1 days
 
 ### Triggers events
 
-- [The Changeling](STH_dominion_story.121.md) (`STH_dominion_story.121`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.121.md) (`STH_dominion_story.121`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Anomalous Substance](STH_dominion_story.102.md) (`STH_dominion_story.102`) - via option 2 "Return the changeling to the \[changeling_empire.GetName\]."
+- [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.md) (`STH_dominion_story.102`) - via option 2 "Return the changeling to the \[changeling_empire.GetName\]."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Changeling](STH_dominion_story.121.md) (`STH_dominion_story.121`) - from option 1
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.121.md) (`STH_dominion_story.121`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Anomalous Substance](STH_dominion_story.102.md) (`STH_dominion_story.102`); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.md) (`STH_dominion_story.102`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Anomalous Substance](STH_dominion_story.102.md) (`STH_dominion_story.102`)
-- depth 1: [The Changeling](STH_dominion_story.120.md) (`STH_dominion_story.120`) <- **this event**
+- depth 0: [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.md) (`STH_dominion_story.102`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.md) (`STH_dominion_story.120`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

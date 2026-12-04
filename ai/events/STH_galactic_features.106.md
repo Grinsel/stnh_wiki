@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.106`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.106](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.106)
 
 ## Properties
@@ -77,31 +77,31 @@ Executed as soon as the event fires, before the player picks an option:
           - Is the same as Target "altamidPlayerCountry"
       - **Found Planet:**
         - Orbit Planet: THIS
-- Trigger event [STH_galactic_features.106](STH_galactic_features.106.md) after 90 days
+- Trigger event [STH_galactic_features.106](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md) after 90 days
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [The Swarm](STH_galactic_features.105.md) (`STH_galactic_features.105`) - via its own effects (not a specific option)
-- [`STH_galactic_features.106`](STH_galactic_features.106.md) - via its own effects (not a specific option)
+- [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.105.md) (`STH_galactic_features.105`) - via its own effects (not a specific option)
+- [`STH_galactic_features.106`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_galactic_features.106`](STH_galactic_features.106.md) - from the event's own effects (not a specific option)
+- [`STH_galactic_features.106`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.112`](STH_galactic_features.112.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.112`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.112.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.112`](STH_galactic_features.112.md)
-- depth 1: [The Swarm](STH_galactic_features.105.md) (`STH_galactic_features.105`)
-- depth 2: [`STH_galactic_features.106`](STH_galactic_features.106.md) <- **this event**
+- depth 0: [`STH_galactic_features.112`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.112.md)
+- depth 1: [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.105.md) (`STH_galactic_features.105`)
+- depth 2: [`STH_galactic_features.106`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

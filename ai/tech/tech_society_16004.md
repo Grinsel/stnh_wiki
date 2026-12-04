@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_16004`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_16004](https://www.stnewhorizons.org/tech.html?focus=tech_society_16004)
 
 ## Properties
@@ -26,14 +26,14 @@ Improved scientific method has allowed an increase in the number of research bas
 
 All of these must be researched first:
 
-- [Planetary Scale Construction](tech_engineering_22106.md) (`tech_engineering_22106`)
-- [Advanced Production Techniques](tech_society_16003.md) (`tech_society_16003`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22106.md) (`tech_engineering_22106`)
+- [Advanced Production Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_16003.md) (`tech_society_16003`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Administration](tech_society_16005.md) (`tech_society_16005`)
+- [Advanced Administration](https://www.stnewhorizons.org/ai/tech/tech_society_16005.md) (`tech_society_16005`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_undine_police_hive_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_police_hive_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_police_hive_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Law Enforcement Facility Order is maintained within the hive via the local order
 
 All of these technologies must be researched before the building becomes available:
 
-- [Hive Cluster](../tech/tech_society_12705.md) (`tech_society_12705`)
+- [Hive Cluster](https://www.stnewhorizons.org/ai/tech/tech_society_12705.md) (`tech_society_12705`)
 
 ## Upgrades To
 
-- [Hive Order Node](building_undine_police_hive_2.md) (`building_undine_police_hive_2`)
+- [Hive Order Node](https://www.stnewhorizons.org/ai/buildings/building_undine_police_hive_2.md) (`building_undine_police_hive_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Hive Order Depot](building_undine_police_hive_1.md) (`building_undine_police_hive_1`) (this building)
-2. [Hive Order Node](building_undine_police_hive_2.md) (`building_undine_police_hive_2`)
-3. [Hive Order Segment](building_undine_police_hive_3.md) (`building_undine_police_hive_3`)
-4. [Hive Order Complex](building_undine_police_hive_4.md) (`building_undine_police_hive_4`)
+1. [Hive Order Depot](https://www.stnewhorizons.org/ai/buildings/building_undine_police_hive_1.md) (`building_undine_police_hive_1`) (this building)
+2. [Hive Order Node](https://www.stnewhorizons.org/ai/buildings/building_undine_police_hive_2.md) (`building_undine_police_hive_2`)
+3. [Hive Order Segment](https://www.stnewhorizons.org/ai/buildings/building_undine_police_hive_3.md) (`building_undine_police_hive_3`)
+4. [Hive Order Complex](https://www.stnewhorizons.org/ai/buildings/building_undine_police_hive_4.md) (`building_undine_police_hive_4`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Order Drone](../jobs/patrol_drone_undine.md) (`patrol_drone_undine`): +200 (triggered planet modifier, only while its condition is met)
+- [Order Drone](https://www.stnewhorizons.org/ai/jobs/patrol_drone_undine.md) (`patrol_drone_undine`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -86,4 +86,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

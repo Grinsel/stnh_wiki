@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_ambassador_kdf`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_ambassador_kdf](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_ambassador_kdf)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Unity](../resources/unity.md) (`unity`) -0.5
+- **Upkeep:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) -0.5
 
 ## Modifiers
 
@@ -63,8 +63,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_am
 
 ### Buildings (1)
 
-- [Imperials Halls](../buildings/holding_great_halls_kdf.md) (`holding_great_halls_kdf`): +200 (triggered planet modifier, only while its condition is met)
+- [Imperials Halls](https://www.stnewhorizons.org/ai/buildings/holding_great_halls_kdf.md) (`holding_great_halls_kdf`): +200 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

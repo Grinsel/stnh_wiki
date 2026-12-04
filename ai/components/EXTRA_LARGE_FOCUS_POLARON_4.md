@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_FOCUS_POLARON_4`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_FOCUS_POLARON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_FOCUS_POLARON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Polaron Spear: 12600 Gigawatts
 
 Technologies required to use this component:
 
-- [Polaron Spear](../tech/tech_physics_02012.md) (`tech_physics_02012`)
+- [Polaron Spear](https://www.stnewhorizons.org/ai/tech/tech_physics_02012.md) (`tech_physics_02012`)
 
 ## Resources
 
@@ -49,4 +49,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

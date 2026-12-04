@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_POSITRON_CANNON_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_POSITRON_CANNON_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_POSITRON_CANNON_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Muon Cannon: 100 Gigawatts
 
 Technologies required to use this component:
 
-- [Muon Blaster Cannon](../tech/tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
+- [Muon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Gluon Cannon](MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`)
-- **Upgraded from:** [Medium Antimatter Spread II](MEDIUM_SPREAD_ANTI_3.md) (`MEDIUM_SPREAD_ANTI_3`), [Medium Positron Cannon](MEDIUM_POSITRON_CANNON_ANTI_1.md) (`MEDIUM_POSITRON_CANNON_ANTI_1`)
+- **Upgrades to:** [Medium Gluon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`)
+- **Upgraded from:** [Medium Antimatter Spread II](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_3.md) (`MEDIUM_SPREAD_ANTI_3`), [Medium Positron Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_1.md) (`MEDIUM_POSITRON_CANNON_ANTI_1`)
 
 ## Same component set (1)
 
 Other components in set `POSITRON_CANNON_ANTI_2`:
 
-- [Heavy Muon Cannon](LARGE_POSITRON_CANNON_ANTI_2.md) (`LARGE_POSITRON_CANNON_ANTI_2`) - Large
+- [Heavy Muon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_2.md) (`LARGE_POSITRON_CANNON_ANTI_2`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

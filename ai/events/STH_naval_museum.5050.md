@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.5050`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5050](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5050)
 
 ## Properties
@@ -122,14 +122,14 @@ The option is only shown if:
 - Set country flag *"fleet_mothball_cooldown"* (360 days)
 - **Target "rom mothball fleet potential 1":**
   - Set fleet flag *"fleet_mothballing_in_progress"*
-  - Trigger event [STH_naval_museum.5051](STH_naval_museum.5051.md)
+  - Trigger event [STH_naval_museum.5051](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md)
   - **The leader:**
     - Unassign leader
   - Rename to **"Fleet Due For Mothballing"**
 
 ### Triggers events
 
-- [Fleet Ready for Mothballing](STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
 
 ### Flags set
 
@@ -150,14 +150,14 @@ The option is only shown if:
 - Set country flag *"fleet_mothball_cooldown"* (360 days)
 - **Target "rom mothball fleet potential 2":**
   - Set fleet flag *"fleet_mothballing_in_progress"*
-  - Trigger event [STH_naval_museum.5051](STH_naval_museum.5051.md)
+  - Trigger event [STH_naval_museum.5051](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md)
   - **The leader:**
     - Unassign leader
   - Rename to **"Fleet Due For Mothballing"**
 
 ### Triggers events
 
-- [Fleet Ready for Mothballing](STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
 
 ### Flags set
 
@@ -178,14 +178,14 @@ The option is only shown if:
 - Set country flag *"fleet_mothball_cooldown"* (360 days)
 - **Target "rom mothball fleet potential 3":**
   - Set fleet flag *"fleet_mothballing_in_progress"*
-  - Trigger event [STH_naval_museum.5051](STH_naval_museum.5051.md)
+  - Trigger event [STH_naval_museum.5051](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md)
   - **The leader:**
     - Unassign leader
   - Rename to **"Fleet Due For Mothballing"**
 
 ### Triggers events
 
-- [Fleet Ready for Mothballing](STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
 
 ### Flags set
 
@@ -206,14 +206,14 @@ The option is only shown if:
 - Set country flag *"fleet_mothball_cooldown"* (360 days)
 - **Target "rom mothball fleet potential 4":**
   - Set fleet flag *"fleet_mothballing_in_progress"*
-  - Trigger event [STH_naval_museum.5051](STH_naval_museum.5051.md)
+  - Trigger event [STH_naval_museum.5051](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md)
   - **The leader:**
     - Unassign leader
   - Rename to **"Fleet Due For Mothballing"**
 
 ### Triggers events
 
-- [Fleet Ready for Mothballing](STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
 
 ### Flags set
 
@@ -234,14 +234,14 @@ The option is only shown if:
 - Set country flag *"fleet_mothball_cooldown"* (360 days)
 - **Target "rom mothball fleet potential 5":**
   - Set fleet flag *"fleet_mothballing_in_progress"*
-  - Trigger event [STH_naval_museum.5051](STH_naval_museum.5051.md)
+  - Trigger event [STH_naval_museum.5051](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md)
   - **The leader:**
     - Unassign leader
   - Rename to **"Fleet Due For Mothballing"**
 
 ### Triggers events
 
-- [Fleet Ready for Mothballing](STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
 
 ### Flags set
 
@@ -261,14 +261,14 @@ The option is only shown if:
 
 - **Target "rom mothball fleet potential 6":**
   - Set fleet flag *"fleet_mothballing_in_progress"*
-  - Trigger event [STH_naval_museum.5051](STH_naval_museum.5051.md)
+  - Trigger event [STH_naval_museum.5051](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md)
   - **The leader:**
     - Unassign leader
   - Rename to **"Fleet Due For Mothballing"**
 
 ### Triggers events
 
-- [Fleet Ready for Mothballing](STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) (`STH_naval_museum.5051`)
 
 ### Flags set
 
@@ -281,11 +281,11 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5050](STH_naval_museum.5050.md)
+  - Trigger event [STH_naval_museum.5050](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5050.md)
 
 ### Triggers events
 
-- [Fleet Mothballing Operations](STH_naval_museum.5050.md) (`STH_naval_museum.5050`)
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5050.md) (`STH_naval_museum.5050`)
 
 ## Option 8 of 8: Back.
 
@@ -295,45 +295,45 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1200](STH_naval_museum.1200.md)
+  - Trigger event [STH_naval_museum.1200](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md)
   - Remove country flag *"naval_museum_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Praetorian Naval Museum](STH_naval_museum.1200.md) (`STH_naval_museum.1200`)
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md) (`STH_naval_museum.1200`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Praetorian Naval Museum](STH_naval_museum.1200.md) (`STH_naval_museum.1200`) - via option 6 "Mothball a Fleet."
-- [Fleet Mothballing Operations](STH_naval_museum.5050.md) (`STH_naval_museum.5050`) - via option 7 "Revise list."
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md) (`STH_naval_museum.1200`) - via option 6 "Mothball a Fleet."
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5050.md) (`STH_naval_museum.5050`) - via option 7 "Revise list."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Praetorian Naval Museum](STH_naval_museum.1200.md) (`STH_naval_museum.1200`) - from option 8
-- [Fleet Mothballing Operations](STH_naval_museum.5050.md) (`STH_naval_museum.5050`) - from option 7
-- [Fleet Ready for Mothballing](STH_naval_museum.5051.md) (`STH_naval_museum.5051`) - from option 1, option 2, option 3, option 4, option 5, option 6
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md) (`STH_naval_museum.1200`) - from option 8
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5050.md) (`STH_naval_museum.5050`) - from option 7
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) (`STH_naval_museum.5051`) - from option 1, option 2, option 3, option 4, option 5, option 6
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Praetorian Naval Museum](STH_naval_museum.1200.md) (`STH_naval_museum.1200`)
-- depth 10: [Fleet Mothballing Operations](STH_naval_museum.5050.md) (`STH_naval_museum.5050`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md) (`STH_naval_museum.1200`)
+- depth 10: [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5050.md) (`STH_naval_museum.5050`) <- **this event**
 
 ## Flags set by this event
 
@@ -341,4 +341,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_story.656`
-- **Listed in:** [Events > STH_romulan_story](groups/sth-romulan-story.md)
+- **Listed in:** [Events > STH_romulan_story](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.656](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.656)
 
 ## Properties
@@ -64,21 +64,21 @@ Button text key: `STH_romulan_story.656.a`
         - `factor = 1.5`
         - **The leader:**
           - Has Total Skill: more than 3
-      - Trigger event [STH_romulan_story.657](STH_romulan_story.657.md) after 3 days
+      - Trigger event [STH_romulan_story.657](https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.md) after 3 days
     - **35:**
       - **Modifier:**
         - `factor = 1.5`
         - **The leader:**
           - Has trait **Aggressive**
-      - Trigger event [STH_romulan_story.658](STH_romulan_story.658.md) after 3 days
+      - Trigger event [STH_romulan_story.658](https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.md) after 3 days
     - **25:**
-      - Trigger event [STH_romulan_story.659](STH_romulan_story.659.md) after 3 days
+      - Trigger event [STH_romulan_story.659](https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.md) after 3 days
 
 ### Triggers events
 
-- [Mine diffused!](STH_romulan_story.657.md) (`STH_romulan_story.657`)
-- [Mine explodes!](STH_romulan_story.658.md) (`STH_romulan_story.658`)
-- [Mine explodes destroying the ship](STH_romulan_story.659.md) (`STH_romulan_story.659`)
+- [Mine diffused!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.md) (`STH_romulan_story.657`)
+- [Mine explodes!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.md) (`STH_romulan_story.658`)
+- [Mine explodes destroying the ship](https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.md) (`STH_romulan_story.659`)
 
 ## Option 2 of 2: Detach the hull plating.
 
@@ -103,33 +103,33 @@ Button text key: `STH_romulan_story.656.b`
 
 Events that fire this event:
 
-- [Minefield](STH_romulan_story.653.md) (`STH_romulan_story.653`) - via option 1 "Send the Captain to the mine."
+- [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.653.md) (`STH_romulan_story.653`) - via option 1 "Send the Captain to the mine."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Mine diffused!](STH_romulan_story.657.md) (`STH_romulan_story.657`) - from option 1
-- [Mine explodes!](STH_romulan_story.658.md) (`STH_romulan_story.658`) - from option 1
-- [Mine explodes destroying the ship](STH_romulan_story.659.md) (`STH_romulan_story.659`) - from option 1
+- [Mine diffused!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.md) (`STH_romulan_story.657`) - from option 1
+- [Mine explodes!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.md) (`STH_romulan_story.658`) - from option 1
+- [Mine explodes destroying the ship](https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.md) (`STH_romulan_story.659`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [External threats to the Empire](STH_romulan_story.650.md) (`STH_romulan_story.650`); this event is at depth 4.
+Part of a chain of 10 events linked by triggering. Chain start: [External threats to the Empire](https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.md) (`STH_romulan_story.650`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [External threats to the Empire](STH_romulan_story.650.md) (`STH_romulan_story.650`)
-- depth 1: [Mysterious signal detected](STH_romulan_story.651.md) (`STH_romulan_story.651`)
-- depth 2: [Minefield](STH_romulan_story.652.md) (`STH_romulan_story.652`)
-- depth 3: [Minefield](STH_romulan_story.653.md) (`STH_romulan_story.653`)
-- depth 4: [Enemy caught in minefield](STH_romulan_story.654.md) (`STH_romulan_story.654`)
-- depth 4: [Enemy caught in minefield](STH_romulan_story.655.md) (`STH_romulan_story.655`)
-- depth 4: [Minefield](STH_romulan_story.656.md) (`STH_romulan_story.656`) <- **this event**
-- depth 5: [Mine diffused!](STH_romulan_story.657.md) (`STH_romulan_story.657`)
-- depth 5: [Mine explodes!](STH_romulan_story.658.md) (`STH_romulan_story.658`)
-- depth 5: [Mine explodes destroying the ship](STH_romulan_story.659.md) (`STH_romulan_story.659`)
+- depth 0: [External threats to the Empire](https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.md) (`STH_romulan_story.650`)
+- depth 1: [Mysterious signal detected](https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.md) (`STH_romulan_story.651`)
+- depth 2: [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.md) (`STH_romulan_story.652`)
+- depth 3: [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.653.md) (`STH_romulan_story.653`)
+- depth 4: [Enemy caught in minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.654.md) (`STH_romulan_story.654`)
+- depth 4: [Enemy caught in minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.655.md) (`STH_romulan_story.655`)
+- depth 4: [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.656.md) (`STH_romulan_story.656`) <- **this event**
+- depth 5: [Mine diffused!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.md) (`STH_romulan_story.657`)
+- depth 5: [Mine explodes!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.md) (`STH_romulan_story.658`)
+- depth 5: [Mine explodes destroying the ship](https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.md) (`STH_romulan_story.659`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

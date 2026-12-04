@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ValteseSenate`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ValteseSenate](https://www.stnewhorizons.org/empires.html?tab=empires&select=ValteseSenate)
 
 ## Overview
@@ -24,8 +24,8 @@ Centuries ago the Kriosian Empire was a rich two planet empire that was known ac
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Senate of Akadar](../governments/gov_val_senate.md) (`gov_val_senate`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Senate of Akadar](https://www.stnewhorizons.org/ai/governments/gov_val_senate.md) (`gov_val_senate`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** VS
 - **Culture:** `generic_05`
@@ -41,8 +41,8 @@ Centuries ago the Kriosian Empire was a rich two planet empire that was known ac
 
 ## Civics
 
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
-- [True Home of Valt](../civics/civic_valt_1.md) (`civic_valt_1`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [True Home of Valt](https://www.stnewhorizons.org/ai/civics/civic_valt_1.md) (`civic_valt_1`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Agrarian](../traits/trait_agrarian.md) (`trait_agrarian`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Quarrelsome](../traits/trait_quarrelsome.md) (`trait_quarrelsome`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Agrarian](https://www.stnewhorizons.org/ai/traits/trait_agrarian.md) (`trait_agrarian`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Quarrelsome](https://www.stnewhorizons.org/ai/traits/trait_quarrelsome.md) (`trait_quarrelsome`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Altok
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Chancellor`
 
 ## Galaxy maps
@@ -106,4 +106,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

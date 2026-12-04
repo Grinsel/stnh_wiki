@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.82`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.82](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.82)
 
 ## Properties
@@ -31,7 +31,7 @@ Button text key: `STH_prodigy.82.a`
 
 ### Effects
 
-- Trigger event [STH_prodigy.82](STH_prodigy.82.md) after 1 days
+- Trigger event [STH_prodigy.82](https://www.stnewhorizons.org/ai/events/STH_prodigy.82.md) after 1 days
 
 ## Option 2 of 2: Run!
 
@@ -42,10 +42,10 @@ Button text key: `STH_prodigy.82.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_prodigy.83](STH_prodigy.83.md) after 1 days
+      - Trigger event [STH_prodigy.83](https://www.stnewhorizons.org/ai/events/STH_prodigy.83.md) after 1 days
     - **50:**
-      - Trigger event [STH_prodigy.84](STH_prodigy.84.md) after 1 days
+      - Trigger event [STH_prodigy.84](https://www.stnewhorizons.org/ai/events/STH_prodigy.84.md) after 1 days
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

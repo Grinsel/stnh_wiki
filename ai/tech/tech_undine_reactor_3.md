@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_reactor_3`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_3](https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_3)
 
 ## Properties
@@ -26,13 +26,13 @@ Specially mixed concentrations of fluidic matter and bio-matter generates powerf
 
 All of these must be researched first:
 
-- [Fluidic Amplification Reactor](tech_undine_reactor_2.md) (`tech_undine_reactor_2`)
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_2.md) (`tech_undine_reactor_2`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Psi Projection Generator](tech_undine_reactor_pk.md) (`tech_undine_reactor_pk`)
+- [Psi Projection Generator](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_pk.md) (`tech_undine_reactor_pk`)
 
 ## Effects
 
@@ -50,10 +50,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Fluidic Bio Reactor](../components/UTILITY_REACTOR_UNDINE_3_LARGE.md) (`UTILITY_REACTOR_UNDINE_3_LARGE`)
-- [Fluidic Bio Reactor](../components/UTILITY_REACTOR_UNDINE_3_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_3_MEDIUM`)
-- [Fluidic Bio Reactor](../components/UTILITY_REACTOR_UNDINE_3_SMALL.md) (`UTILITY_REACTOR_UNDINE_3_SMALL`)
+- [Fluidic Bio Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_3_LARGE.md) (`UTILITY_REACTOR_UNDINE_3_LARGE`)
+- [Fluidic Bio Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_3_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_3_MEDIUM`)
+- [Fluidic Bio Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_3_SMALL.md) (`UTILITY_REACTOR_UNDINE_3_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

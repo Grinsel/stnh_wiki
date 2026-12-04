@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_20061`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_20061](https://www.stnewhorizons.org/tech.html?focus=tech_physics_20061)
 
 ## Properties
@@ -26,13 +26,13 @@ The vast amounts of data and reports stored within the archives of a civilizatio
 
 All of these must be researched first:
 
-- [ODN Relays](tech_physics_computing_10.md) (`tech_physics_computing_10`)
+- [ODN Relays](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_10.md) (`tech_physics_computing_10`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [M5 Multitronic Computer Experiment](tech_physics_computing_17.md) (`tech_physics_computing_17`)
+- [M5 Multitronic Computer Experiment](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_17.md) (`tech_physics_computing_17`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_military_academy_andoria_2`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_andoria_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_andoria_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Instalación Militar The Laikan Military Academy is an educational institute loc
 
 All of these technologies must be researched before the building becomes available:
 
-- [Global Defense Initiative](../tech/tech_society_global_394.md) (`tech_society_global_394`)
+- [Global Defense Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_global_394.md) (`tech_society_global_394`)
 
 ## Upgrades To
 
-- [Laikan Military Complex](building_military_academy_andoria_3.md) (`building_military_academy_andoria_3`)
+- [Laikan Military Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_3.md) (`building_military_academy_andoria_3`)
 
 ## Upgraded from
 
-- [Laikan Military Centre](building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`)
+- [Laikan Military Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Laikan Military Centre](building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`)
-2. [Laikan Military Academy](building_military_academy_andoria_2.md) (`building_military_academy_andoria_2`) (this building)
-3. [Laikan Military Complex](building_military_academy_andoria_3.md) (`building_military_academy_andoria_3`)
-4. [Laikan Military Nexus](building_military_academy_andoria_4.md) (`building_military_academy_andoria_4`)
+1. [Laikan Military Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`)
+2. [Laikan Military Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_2.md) (`building_military_academy_andoria_2`) (this building)
+3. [Laikan Military Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_3.md) (`building_military_academy_andoria_3`)
+4. [Laikan Military Nexus](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_4.md) (`building_military_academy_andoria_4`)
 
 ## Resources
 
@@ -55,14 +55,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Commodore](../jobs/commodore.md) (`commodore`): +200 (planet modifier)
-- [ECH](../jobs/holo_commodore.md) (`holo_commodore`): +300 (triggered planet modifier, only while its condition is met)
+- [Commodore](https://www.stnewhorizons.org/ai/jobs/commodore.md) (`commodore`): +200 (planet modifier)
+- [ECH](https://www.stnewhorizons.org/ai/jobs/holo_commodore.md) (`holo_commodore`): +300 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 
 ## Modifiers
 
@@ -98,4 +98,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

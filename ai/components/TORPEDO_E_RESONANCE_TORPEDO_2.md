@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_RESONANCE_TORPEDO_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_RESONANCE_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_RESONANCE_TORPEDO_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Harmonic Resonance Torpedo: 910 Isotons
 
 Technologies required to use this component:
 
-- [Harmonic Resonance Torpedo](../tech/tech_engineering_rocketry_1682.md) (`tech_engineering_rocketry_1682`)
+- [Harmonic Resonance Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1682.md) (`tech_engineering_rocketry_1682`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Calabi-Yau Manifold Torpedo](TORPEDO_E_RESONANCE_TORPEDO_3.md) (`TORPEDO_E_RESONANCE_TORPEDO_3`)
-- **Upgraded from:** [Very Heavy Resonance Torpedo](TORPEDO_E_RESONANCE_TORPEDO_1.md) (`TORPEDO_E_RESONANCE_TORPEDO_1`)
-- **Upgrade path from here:** Very Heavy Harmonic Resonance Torpedo -> [Very Heavy Calabi-Yau Manifold Torpedo](TORPEDO_E_RESONANCE_TORPEDO_3.md) (`TORPEDO_E_RESONANCE_TORPEDO_3`) -> [Very Heavy Hyper-Harmonics Torpedo](TORPEDO_E_RESONANCE_TORPEDO_4.md) (`TORPEDO_E_RESONANCE_TORPEDO_4`)
+- **Upgrades to:** [Very Heavy Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_RESONANCE_TORPEDO_3.md) (`TORPEDO_E_RESONANCE_TORPEDO_3`)
+- **Upgraded from:** [Very Heavy Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_RESONANCE_TORPEDO_1.md) (`TORPEDO_E_RESONANCE_TORPEDO_1`)
+- **Upgrade path from here:** Very Heavy Harmonic Resonance Torpedo -> [Very Heavy Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_RESONANCE_TORPEDO_3.md) (`TORPEDO_E_RESONANCE_TORPEDO_3`) -> [Very Heavy Hyper-Harmonics Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_RESONANCE_TORPEDO_4.md) (`TORPEDO_E_RESONANCE_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

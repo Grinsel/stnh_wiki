@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.100`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.100](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.100)
 
 ## Properties
@@ -109,7 +109,7 @@ Button text key: `STH_klingon_mechanics_new.100.a`
 
 ### Effects
 
-- Trigger event [STH_klingon_mechanics_new.101](STH_klingon_mechanics_new.101.md)
+- Trigger event [STH_klingon_mechanics_new.101](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md)
 - **FROMFROM:**
   - Set country flag *"factionCountryTemp"* (1 days)
 
@@ -121,7 +121,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
+- [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
 
 ### Flags set
 
@@ -133,7 +133,7 @@ Button text key: `STH_klingon_mechanics_new.100.b`
 
 ### Effects
 
-- Trigger event [STH_klingon_mechanics_new.102](STH_klingon_mechanics_new.102.md)
+- Trigger event [STH_klingon_mechanics_new.102](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.102.md)
 - **FROMFROM:**
   - Set country flag *"factionCountryTemp"* (1 days)
 
@@ -145,7 +145,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Remove planet from Great House](STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`)
+- [Remove planet from Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`)
 
 ### Flags set
 
@@ -157,7 +157,7 @@ Button text key: `STH_klingon_mechanics_new.100.e`
 
 ### Effects
 
-- Trigger event [STH_klingon_mechanics_new.110](STH_klingon_mechanics_new.110.md)
+- Trigger event [STH_klingon_mechanics_new.110](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.110.md)
 - **FROMFROM:**
   - Set country flag *"factionCountryTemp"* (1 days)
 
@@ -169,7 +169,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Remove Great House Control of a System](STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`)
+- [Remove Great House Control of a System](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`)
 
 ### Flags set
 
@@ -181,7 +181,7 @@ Button text key: `STH_klingon_mechanics.100.c`
 
 ### Effects
 
-- Trigger event [STH_klingon_mechanics_new.103](STH_klingon_mechanics_new.103.md)
+- Trigger event [STH_klingon_mechanics_new.103](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.103.md)
 - **Target "factionCountryTemp":**
   - Set country flag *"great_house_temp_bestow"* (2 days)
 
@@ -193,7 +193,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Award Titles and Honours](STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`)
+- [Award Titles and Honours](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`)
 
 ### Flags set
 
@@ -221,11 +221,11 @@ The option is only shown if:
 
 - **Target "factionCountryTemp":**
   - Set country flag *"great_house_temp_discom"* (1 days)
-- Trigger event [STH_klingon_mechanics_new.104](STH_klingon_mechanics_new.104.md)
+- Trigger event [STH_klingon_mechanics_new.104](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.104.md)
 
 ### Triggers events
 
-- [Dispense Discommendation](STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`)
+- [Dispense Discommendation](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`)
 
 ### Flags set
 
@@ -253,11 +253,11 @@ The option is only shown if:
 
 - **Target "factionCountryTemp":**
   - Set country flag *"factionCountryTemp"* (1 days)
-- Trigger event [STH_klingon_mechanics_new.105](STH_klingon_mechanics_new.105.md)
+- Trigger event [STH_klingon_mechanics_new.105](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.105.md)
 
 ### Triggers events
 
-- [Restore House Honour](STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`)
+- [Restore House Honour](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`)
 
 ### Flags set
 
@@ -271,11 +271,11 @@ Button text key: `STH_klingon_mechanics_new.100.c`
 
 - **FROMFROM:**
   - Set country flag *"factionCountryTemp"* (1 days)
-- Trigger event [STH_klingon_mechanics_new.106](STH_klingon_mechanics_new.106.md)
+- Trigger event [STH_klingon_mechanics_new.106](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.106.md)
 
 ### Triggers events
 
-- [Commandeer a Fleet](STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`)
+- [Commandeer a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`)
 
 ### Flags set
 
@@ -289,11 +289,11 @@ Button text key: `STH_klingon_mechanics_new.100.d`
 
 - **FROMFROM:**
   - Set country flag *"factionCountryTemp"* (1 days)
-- Trigger event [STH_klingon_mechanics_new.107](STH_klingon_mechanics_new.107.md)
+- Trigger event [STH_klingon_mechanics_new.107](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.107.md)
 
 ### Triggers events
 
-- [Gift a Fleet](STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`)
+- [Gift a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`)
 
 ### Flags set
 
@@ -314,40 +314,40 @@ Button text key: `STH_klingon_mechanics.100.z`
 
 Events that fire this event:
 
-- [`STH_klingon_mechanics.90`](STH_klingon_mechanics.90.md) - via its own effects (not a specific option)
-- [`STH_klingon_mechanics_new.90`](STH_klingon_mechanics_new.90.md) - via its own effects (not a specific option)
-- [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`) - via option 7 "Back."
-- [Remove planet from Great House](STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`) - via option 7 "Back."
-- [Award Titles and Honours](STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`) - via option 13 "Back."
-- [Dispense Discommendation](STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`) - via option 2 "Back."
-- [Restore House Honour](STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`) - via option 2 "Back."
-- [Commandeer a Fleet](STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`) - via option 4 "Back."
-- [Gift a Fleet](STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`) - via option 4 "Back."
-- [Remove Great House Control of a System](STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`) - via option 7 "Back."
+- [`STH_klingon_mechanics.90`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.90.md) - via its own effects (not a specific option)
+- [`STH_klingon_mechanics_new.90`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.md) - via its own effects (not a specific option)
+- [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`) - via option 7 "Back."
+- [Remove planet from Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`) - via option 7 "Back."
+- [Award Titles and Honours](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`) - via option 13 "Back."
+- [Dispense Discommendation](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`) - via option 2 "Back."
+- [Restore House Honour](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`) - via option 2 "Back."
+- [Commandeer a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`) - via option 4 "Back."
+- [Gift a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`) - via option 4 "Back."
+- [Remove Great House Control of a System](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`) - via option 7 "Back."
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`) - from option 1
-- [Remove planet from Great House](STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`) - from option 2
-- [Award Titles and Honours](STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`) - from option 4
-- [Dispense Discommendation](STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`) - from option 5
-- [Restore House Honour](STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`) - from option 6
-- [Commandeer a Fleet](STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`) - from option 7
-- [Gift a Fleet](STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`) - from option 8
-- [Remove Great House Control of a System](STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`) - from option 3
+- [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`) - from option 1
+- [Remove planet from Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`) - from option 2
+- [Award Titles and Honours](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`) - from option 4
+- [Dispense Discommendation](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`) - from option 5
+- [Restore House Honour](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`) - from option 6
+- [Commandeer a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`) - from option 7
+- [Gift a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`) - from option 8
+- [Remove Great House Control of a System](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 3.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
-- depth 2: [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
-- depth 3: [The \[Root.GetName\]](STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`) <- **this event**
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
+- depth 2: [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
+- depth 3: [The \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`) <- **this event**
 
 ## Flags set by this event
 
@@ -355,4 +355,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

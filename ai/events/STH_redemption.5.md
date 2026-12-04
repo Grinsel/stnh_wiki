@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.5`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.5](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.5)
 
 ## Properties
@@ -83,11 +83,11 @@ Button text key: `STH_redemption.5.a`
 
 - *Dialog only - no gameplay effects*
 - **Response text:** Chancellor \[klingon_leader.GetName\] requires our help to oversee the Rite of Succession, a process which selects the next Chancellor of the Empire, a role which I am told he feels he can trust no one within the Empire.
-- Trigger event [STH_redemption.6](STH_redemption.6.md) after 3 days
+- Trigger event [STH_redemption.6](https://www.stnewhorizons.org/ai/events/STH_redemption.6.md) after 3 days
 
 ### Triggers events
 
-- [Rite of Succession](STH_redemption.6.md) (`STH_redemption.6`)
+- [Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_redemption.6.md) (`STH_redemption.6`)
 
 ## Option 2 of 2: Proceed.
 
@@ -95,39 +95,39 @@ Button text key: `STH_redemption.5.b`
 
 ### Effects
 
-- Trigger event [STH_redemption.6](STH_redemption.6.md) after 3 days
+- Trigger event [STH_redemption.6](https://www.stnewhorizons.org/ai/events/STH_redemption.6.md) after 3 days
 
 ### Triggers events
 
-- [Rite of Succession](STH_redemption.6.md) (`STH_redemption.6`)
+- [Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_redemption.6.md) (`STH_redemption.6`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [High Council Meeting](STH_redemption.4.md) (`STH_redemption.4`) - via option 2 "Qapla'."
+- [High Council Meeting](https://www.stnewhorizons.org/ai/events/STH_redemption.4.md) (`STH_redemption.4`) - via option 2 "Qapla'."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Rite of Succession](STH_redemption.6.md) (`STH_redemption.6`) - from option 1, option 2
+- [Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_redemption.6.md) (`STH_redemption.6`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [`STH_redemption.1`](STH_redemption.1.md)
-- depth 5: [Message from the Tal Shiar](STH_redemption.2.md) (`STH_redemption.2`)
-- depth 6: [A meeting with Sela](STH_redemption.3.md) (`STH_redemption.3`)
-- depth 7: [High Council Meeting](STH_redemption.4.md) (`STH_redemption.4`)
-- depth 8: [Inbound Message from the Klingon Ambassador](STH_redemption.5.md) (`STH_redemption.5`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [`STH_redemption.1`](https://www.stnewhorizons.org/ai/events/STH_redemption.1.md)
+- depth 5: [Message from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_redemption.2.md) (`STH_redemption.2`)
+- depth 6: [A meeting with Sela](https://www.stnewhorizons.org/ai/events/STH_redemption.3.md) (`STH_redemption.3`)
+- depth 7: [High Council Meeting](https://www.stnewhorizons.org/ai/events/STH_redemption.4.md) (`STH_redemption.4`)
+- depth 8: [Inbound Message from the Klingon Ambassador](https://www.stnewhorizons.org/ai/events/STH_redemption.5.md) (`STH_redemption.5`) <- **this event**
 
 ## Flags set by this event
 
@@ -135,4 +135,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

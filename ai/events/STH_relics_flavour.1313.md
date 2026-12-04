@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.1313`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1313](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1313)
 
 ## Properties
@@ -51,33 +51,33 @@ Button text key: `STH_relics_flavour.1313.a`
   - **Randomly choose one of:**
     - **9:**
     - **1:**
-      - Trigger event [STH_relics_flavour.1302](STH_relics_flavour.1302.md) after 21 days
+      - Trigger event [STH_relics_flavour.1302](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1302.md) after 21 days
 
 ### Triggers events
 
-- [Time Crystal Device Destroyed](STH_relics_flavour.1302.md) (`STH_relics_flavour.1302`)
+- [Time Crystal Device Destroyed](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1302.md) (`STH_relics_flavour.1302`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) - via option 5 "Attempt rare experiments."
+- [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) - via option 5 "Attempt rare experiments."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Time Crystal Device Destroyed](STH_relics_flavour.1302.md) (`STH_relics_flavour.1302`) - from option 1
+- [Time Crystal Device Destroyed](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1302.md) (`STH_relics_flavour.1302`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`)
-- depth 1: [Time Crystal Experiments](STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`) <- **this event**
+- depth 0: [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`)
+- depth 1: [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

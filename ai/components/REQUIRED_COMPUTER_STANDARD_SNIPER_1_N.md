@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_STANDARD_SNIPER_1_N`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_1_N](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_1_N)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Spintronics Computers](../tech/tech_basic_science_lab_1.md) (`tech_basic_science_lab_1`)
+- [Spintronics Computers](https://www.stnewhorizons.org/ai/tech/tech_basic_science_lab_1.md) (`tech_basic_science_lab_1`)
 
 ## Resources
 
@@ -57,8 +57,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-18 Optical Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_2_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_2_N`)
-- **Upgrade path from here:** Type-18 Spintronic Computer -> [Type-18 Optical Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_2_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_2_N`) -> [Type-18 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_3_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_N`) -> [Type-18 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_4_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_4_N`) -> [Type-18 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_5_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_5_N`) -> [Type-18 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_6_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_N`) -> [Type-18 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_SNIPER_7_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_7_N`)
+- **Upgrades to:** [Type-18 Optical Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_2_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_2_N`)
+- **Upgrade path from here:** Type-18 Spintronic Computer -> [Type-18 Optical Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_2_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_2_N`) -> [Type-18 Duotronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_3_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_3_N`) -> [Type-18 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_4_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_4_N`) -> [Type-18 Isolinear Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_5_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_5_N`) -> [Type-18 Neural Gel Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_6_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_N`) -> [Type-18 Direct Mind-to-Computer Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_7_N.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_7_N`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

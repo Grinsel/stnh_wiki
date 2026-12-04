@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.500`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.500](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.500)
 
 ## Properties
@@ -44,22 +44,22 @@ Button text key: `sth_voth_distant_origin.500.a`
 
 Events that fire this event:
 
-- [The Ultimatum Prepared](sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`) - via option 1 "Then let the ultimatum wait only on our word."
+- [The Ultimatum Prepared](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`) - via option 1 "Then let the ultimatum wait only on our word."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [sth_voth_distant_origin.400.name](sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`); this event is at depth 4.
+Part of a chain of 7 events linked by triggering. Chain start: [sth_voth_distant_origin.400.name](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [sth_voth_distant_origin.400.name](sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`)
-- depth 1: [War Councils of the Ministry](sth_voth_distant_origin.410.md) (`sth_voth_distant_origin.410`)
-- depth 2: [The Claim to the Cradle](sth_voth_distant_origin.420.md) (`sth_voth_distant_origin.420`)
-- depth 3: [The Voth Claim Earth](sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`)
-- depth 3: [The Cradle Claim Broadcast](sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`)
-- depth 3: [The Ultimatum Prepared](sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
-- depth 4: [The Ultimatum to the Cradle](sth_voth_distant_origin.500.md) (`sth_voth_distant_origin.500`) <- **this event**
+- depth 0: [sth_voth_distant_origin.400.name](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`)
+- depth 1: [War Councils of the Ministry](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.410.md) (`sth_voth_distant_origin.410`)
+- depth 2: [The Claim to the Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.md) (`sth_voth_distant_origin.420`)
+- depth 3: [The Voth Claim Earth](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`)
+- depth 3: [The Cradle Claim Broadcast](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`)
+- depth 3: [The Ultimatum Prepared](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
+- depth 4: [The Ultimatum to the Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.md) (`sth_voth_distant_origin.500`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

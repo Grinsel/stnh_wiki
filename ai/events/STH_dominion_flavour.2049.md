@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.2049`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.2049](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.2049)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Randomly choose one of:**
     - **80:**
     - **20:**
-      - Trigger event [STH_dominion_flavour.2050](STH_dominion_flavour.2050.md) after 30 days (random delay up to 10 days)
+      - Trigger event [STH_dominion_flavour.2050](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2050.md) after 30 days (random delay up to 10 days)
 
 ## Triggered by On-Actions
 
@@ -57,17 +57,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Violent Disagreement](STH_dominion_flavour.2050.md) (`STH_dominion_flavour.2050`) - from the event's own effects (not a specific option)
+- [Violent Disagreement](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2050.md) (`STH_dominion_flavour.2050`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_flavour.2049`](STH_dominion_flavour.2049.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_flavour.2049`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2049.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_flavour.2049`](STH_dominion_flavour.2049.md) <- **this event**
-- depth 1: [Violent Disagreement](STH_dominion_flavour.2050.md) (`STH_dominion_flavour.2050`)
+- depth 0: [`STH_dominion_flavour.2049`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2049.md) <- **this event**
+- depth 1: [Violent Disagreement](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2050.md) (`STH_dominion_flavour.2050`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

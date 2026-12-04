@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12732`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12732](https://www.stnewhorizons.org/tech.html?focus=tech_society_12732)
 
 ## Properties
@@ -26,17 +26,17 @@ Further iterative improvements to the nanite production facilities should enable
 
 All of these must be researched first:
 
-- [Empress of All Space](tech_society_statecraft_1715.md) (`tech_society_statecraft_1715`)
-- [Slaved Drone Hives](tech_society_12707.md) (`tech_society_12707`)
+- [Empress of All Space](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1715.md) (`tech_society_statecraft_1715`)
+- [Slaved Drone Hives](https://www.stnewhorizons.org/ai/tech/tech_society_12707.md) (`tech_society_12707`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [A Perfect Unity: Hands of the Queen](tech_society_statecraft_1721.md) (`tech_society_statecraft_1721`)
-- [Primary Matrix Adjunct Autonomy Protocols](tech_society_12664.md) (`tech_society_12664`)
-- [Protector of the Uni-Realm](tech_society_statecraft_1714.md) (`tech_society_statecraft_1714`)
-- [Rapid-Dispersal Nanite Carpet Bombing](tech_assimilation_2.md) (`tech_assimilation_2`)
+- [A Perfect Unity: Hands of the Queen](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1721.md) (`tech_society_statecraft_1721`)
+- [Primary Matrix Adjunct Autonomy Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_12664.md) (`tech_society_12664`)
+- [Protector of the Uni-Realm](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1714.md) (`tech_society_statecraft_1714`)
+- [Rapid-Dispersal Nanite Carpet Bombing](https://www.stnewhorizons.org/ai/tech/tech_assimilation_2.md) (`tech_assimilation_2`)
 
 ## Effects
 
@@ -56,4 +56,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

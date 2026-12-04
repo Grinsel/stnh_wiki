@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_ARC_PLASMA_3`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ARC_PLASMA_3](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ARC_PLASMA_3)
 
 ## Properties
@@ -37,7 +37,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Plasma Thrower](../tech/tech_physics_plasmatic_242.md) (`tech_physics_plasmatic_242`)
+- [Plasma Thrower](https://www.stnewhorizons.org/ai/tech/tech_physics_plasmatic_242.md) (`tech_physics_plasmatic_242`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`EXTRA_LARGE_ARC_PLASMA_4`](EXTRA_LARGE_ARC_PLASMA_4.md)
-- **Upgraded from:** [`EXTRA_LARGE_ARC_PLASMA_2`](EXTRA_LARGE_ARC_PLASMA_2.md)
-- **Upgrade path from here:** EXTRA_LARGE_ARC_PLASMA_3 -> [`EXTRA_LARGE_ARC_PLASMA_4`](EXTRA_LARGE_ARC_PLASMA_4.md) -> [`EXTRA_LARGE_ARC_PLASMA_5`](EXTRA_LARGE_ARC_PLASMA_5.md) -> [Very Heavy Warp Plasma Solar Arc](EXTRA_LARGE_ARC_PLASMA_6.md) (`EXTRA_LARGE_ARC_PLASMA_6`)
+- **Upgrades to:** [`EXTRA_LARGE_ARC_PLASMA_4`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ARC_PLASMA_4.md)
+- **Upgraded from:** [`EXTRA_LARGE_ARC_PLASMA_2`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ARC_PLASMA_2.md)
+- **Upgrade path from here:** EXTRA_LARGE_ARC_PLASMA_3 -> [`EXTRA_LARGE_ARC_PLASMA_4`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ARC_PLASMA_4.md) -> [`EXTRA_LARGE_ARC_PLASMA_5`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ARC_PLASMA_5.md) -> [Very Heavy Warp Plasma Solar Arc](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ARC_PLASMA_6.md) (`EXTRA_LARGE_ARC_PLASMA_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

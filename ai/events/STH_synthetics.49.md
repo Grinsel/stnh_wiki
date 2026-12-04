@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.49`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.49](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.49)
 
 ## Properties
@@ -30,30 +30,30 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [STH_synthetics.51](STH_synthetics.51.md) after 3 days
+- Trigger event [STH_synthetics.51](https://www.stnewhorizons.org/ai/events/STH_synthetics.51.md) after 3 days
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Day of Judgement](STH_synthetics.51.md) (`STH_synthetics.51`) - from the event's own effects (not a specific option)
+- [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.51.md) (`STH_synthetics.51`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 8.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](theFederation.119.md) (`theFederation.119`)
-- depth 2: [Time to join the Federation](theFederation.1170.md) (`theFederation.1170`)
-- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.1171.md) (`theFederation.1171`)
-- depth 4: [Federation Membership](STH_observation.600.md) (`STH_observation.600`)
-- depth 5: [The United Federation of Planets](theFederation.1010.md) (`theFederation.1010`)
-- depth 6: [The revolution ends](STH_synthetics.55.md) (`STH_synthetics.55`)
-- depth 7: [The Day of Judgement](STH_synthetics.51.md) (`STH_synthetics.51`)
-- depth 8: [`STH_synthetics.49`](STH_synthetics.49.md) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.119.md) (`theFederation.119`)
+- depth 2: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.1170.md) (`theFederation.1170`)
+- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.1171.md) (`theFederation.1171`)
+- depth 4: [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_observation.600.md) (`STH_observation.600`)
+- depth 5: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1010.md) (`theFederation.1010`)
+- depth 6: [The revolution ends](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) (`STH_synthetics.55`)
+- depth 7: [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.51.md) (`STH_synthetics.51`)
+- depth 8: [`STH_synthetics.49`](https://www.stnewhorizons.org/ai/events/STH_synthetics.49.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

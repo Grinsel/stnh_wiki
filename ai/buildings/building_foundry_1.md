@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_foundry_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_1)
 
 ## Properties
@@ -24,17 +24,17 @@ Manufacturing Building Foundries are large scale manufacturing centres using exc
 
 All of these technologies must be researched before the building becomes available:
 
-- [Urban Planning](../tech/tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
+- [Urban Planning](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
 
 ## Upgrades To
 
-- [Alloy Mega-Forges](building_foundry_2.md) (`building_foundry_2`)
+- [Alloy Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_2.md) (`building_foundry_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Alloy Foundries](building_foundry_1.md) (`building_foundry_1`) (this building)
-2. [Alloy Mega-Forges](building_foundry_2.md) (`building_foundry_2`)
-3. [Alloy Forge Complex](building_foundry_3.md) (`building_foundry_3`)
+1. [Alloy Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_1.md) (`building_foundry_1`) (this building)
+2. [Alloy Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_2.md) (`building_foundry_2`)
+3. [Alloy Forge Complex](https://www.stnewhorizons.org/ai/buildings/building_foundry_3.md) (`building_foundry_3`)
 
 ## Resources
 
@@ -50,13 +50,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Factory Worker](../jobs/foundry.md) (`foundry`): +100 (planet modifier)
+- [Factory Worker](https://www.stnewhorizons.org/ai/jobs/foundry.md) (`foundry`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -75,4 +75,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_flavour.102`
-- **Listed in:** [Events > STH_tellarite_flavour](groups/sth-tellarite-flavour.md)
+- **Listed in:** [Events > STH_tellarite_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.102](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.102)
 
 ## Properties
@@ -38,4 +38,4 @@ Button text key: `STH_tellarite_flavour.102.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

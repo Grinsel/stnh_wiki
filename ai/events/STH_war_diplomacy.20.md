@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_diplomacy.20`
-- **Listed in:** [Events > STH_war_diplomacy](groups/sth-war-diplomacy.md)
+- **Listed in:** [Events > STH_war_diplomacy](https://www.stnewhorizons.org/ai/events/groups/sth-war-diplomacy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_diplomacy&selectedEvent=STH_war_diplomacy.20](https://www.stnewhorizons.org/events.html?namespace=STH_war_diplomacy&selectedEvent=STH_war_diplomacy.20)
 
 ## Properties
@@ -65,4 +65,4 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

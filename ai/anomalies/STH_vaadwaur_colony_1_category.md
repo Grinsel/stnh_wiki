@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_vaadwaur_colony_1_category`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_vaadwaur_colony_1_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_vaadwaur_colony_1_category)
 
 ## Description
@@ -20,7 +20,7 @@
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Ancient Ruins](../events/STH_vaadwaur_story.100.md) (`STH_vaadwaur_story.100`) (weight: 50 = 100% of the total weight 50)
+- [Ancient Ruins](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.100.md) (`STH_vaadwaur_story.100`) (weight: 50 = 100% of the total weight 50)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -30,4 +30,4 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

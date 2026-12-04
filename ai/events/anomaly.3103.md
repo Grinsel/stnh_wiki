@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3103`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3103](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3103)
 
 ## Properties
@@ -47,36 +47,36 @@ Button text key: `anomaly.3103.b`
 
 ### Effects
 
-- Trigger event [anomaly.3104](anomaly.3104.md)
+- Trigger event [anomaly.3104](https://www.stnewhorizons.org/ai/events/anomaly.3104.md)
 
 ### Triggers events
 
-- [The Ransomeers: Smoke and Ashes](anomaly.3104.md) (`anomaly.3104`)
+- [The Ransomeers: Smoke and Ashes](https://www.stnewhorizons.org/ai/events/anomaly.3104.md) (`anomaly.3104`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Ransomeers: Picking Up the Pieces](anomaly.3101.md) (`anomaly.3101`) - via option 1 "Scan all frequencies."
+- [The Ransomeers: Picking Up the Pieces](https://www.stnewhorizons.org/ai/events/anomaly.3101.md) (`anomaly.3101`) - via option 1 "Scan all frequencies."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Ransomeers: Smoke and Ashes](anomaly.3104.md) (`anomaly.3104`) - from option 2
+- [The Ransomeers: Smoke and Ashes](https://www.stnewhorizons.org/ai/events/anomaly.3104.md) (`anomaly.3104`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Ransomeers: Picking Up the Pieces](anomaly.3101.md) (`anomaly.3101`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [The Ransomeers: Picking Up the Pieces](https://www.stnewhorizons.org/ai/events/anomaly.3101.md) (`anomaly.3101`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Ransomeers: Picking Up the Pieces](anomaly.3101.md) (`anomaly.3101`)
-- depth 1: [Freed \[Root.GetSpeciesAdj\] Captives](anomaly.3102.md) (`anomaly.3102`)
-- depth 1: [\[Root.GetSpeciesAdj\] Captives](anomaly.3103.md) (`anomaly.3103`) <- **this event**
-- depth 2: [The Ransomeers: All's Well?](anomaly.3105.md) (`anomaly.3105`)
-- depth 2: [The Ransomeers: Smoke and Ashes](anomaly.3104.md) (`anomaly.3104`)
+- depth 0: [The Ransomeers: Picking Up the Pieces](https://www.stnewhorizons.org/ai/events/anomaly.3101.md) (`anomaly.3101`)
+- depth 1: [Freed \[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3102.md) (`anomaly.3102`)
+- depth 1: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3103.md) (`anomaly.3103`) <- **this event**
+- depth 2: [The Ransomeers: All's Well?](https://www.stnewhorizons.org/ai/events/anomaly.3105.md) (`anomaly.3105`)
+- depth 2: [The Ransomeers: Smoke and Ashes](https://www.stnewhorizons.org/ai/events/anomaly.3104.md) (`anomaly.3104`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

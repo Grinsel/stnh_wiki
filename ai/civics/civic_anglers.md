@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_anglers`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_anglers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_anglers)
 
 ## Properties
@@ -51,11 +51,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -63,14 +63,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Minister of the Seas](../councilors/councilor_anglers.md) (`councilor_anglers`) - in: civic
+- [Minister of the Seas](https://www.stnewhorizons.org/ai/councilors/councilor_anglers.md) (`councilor_anglers`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Chelarian Sovereignty](../empires/ChelarianSovereignty.md) (`ChelarianSovereignty`) - as civic
+- [Chelarian Sovereignty](https://www.stnewhorizons.org/ai/empires/ChelarianSovereignty.md) (`ChelarianSovereignty`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

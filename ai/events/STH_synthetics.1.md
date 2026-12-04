@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.1`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.1](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.1)
 
 ## Properties
@@ -45,8 +45,8 @@ Executed as soon as the event fires, before the player picks an option:
 
 - Set country flag *"synthetic_revolution_started"*
 - Set country flag *"synthetic_revolution_country"*
-- Trigger event [STH_synthetics.2](STH_synthetics.2.md) after 2 days
-- Trigger event [STH_synthetics.3](STH_synthetics.3.md) after 50 days (random delay up to 20 days)
+- Trigger event [STH_synthetics.2](https://www.stnewhorizons.org/ai/events/STH_synthetics.2.md) after 2 days
+- Trigger event [STH_synthetics.3](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) after 50 days (random delay up to 20 days)
 
 ## Triggered by On-Actions
 
@@ -58,28 +58,28 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.126.md) (`STH_admonition.126`) - via option 1 "The planet burns."
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.126.md) (`STH_admonition.126`) - via option 1 "The planet burns."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_synthetics.2`](STH_synthetics.2.md) - from the event's own effects (not a specific option)
-- [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`) - from the event's own effects (not a specific option)
+- [`STH_synthetics.2`](https://www.stnewhorizons.org/ai/events/STH_synthetics.2.md) - from the event's own effects (not a specific option)
+- [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 6.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`)
-- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`)
-- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.125.md) (`STH_admonition.125`)
-- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.126.md) (`STH_admonition.126`)
-- depth 6: [`STH_synthetics.1`](STH_synthetics.1.md) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`)
+- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`)
+- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.125.md) (`STH_admonition.125`)
+- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.126.md) (`STH_admonition.126`)
+- depth 6: [`STH_synthetics.1`](https://www.stnewhorizons.org/ai/events/STH_synthetics.1.md) <- **this event**
 
 ## Flags set by this event
 
@@ -87,4 +87,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_cutting_beam_1`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_cutting_beam_1](https://www.stnewhorizons.org/tech.html?focus=tech_cutting_beam_1)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Enhanced Cutting Beam](tech_physics_particles_703.md) (`tech_physics_particles_703`)
+- [Enhanced Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_703.md) (`tech_physics_particles_703`)
 
 ## Effects (3)
 
@@ -38,9 +38,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.02 Ship Weapons Damage (`ship_weapon_damage` = `0.02`; via component [EPS Conduit](../components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`))
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [EPS Conduit](../components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [EPS Conduit](../components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`))
+- +0.02 Ship Weapons Damage (`ship_weapon_damage` = `0.02`; via component [EPS Conduit](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [EPS Conduit](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [EPS Conduit](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`))
 
 ## Unlocks
 
@@ -52,13 +52,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (7)
 
-- [Very Heavy Cutting Beam](../components/EXTRA_LARGE_BORG_ANTI_1.md) (`EXTRA_LARGE_BORG_ANTI_1`)
-- [Heavy Cutting Beam](../components/LARGE_BORG_ANTI_1.md) (`LARGE_BORG_ANTI_1`)
-- [Medium Cutting Beam](../components/MEDIUM_BORG_ANTI_1.md) (`MEDIUM_BORG_ANTI_1`)
-- [Cutting Beam Turret](../components/POINT_DEFENCE_BORG_ANTI_1.md) (`POINT_DEFENCE_BORG_ANTI_1`)
-- [Light Cutting Beam](../components/SMALL_BORG_ANTI_1.md) (`SMALL_BORG_ANTI_1`)
-- [Mounted Cutting Beam](../components/STARBASE_BORG_ANTI_1.md) (`STARBASE_BORG_ANTI_1`)
-- [EPS Conduit](../components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`)
+- [Very Heavy Cutting Beam](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_1.md) (`EXTRA_LARGE_BORG_ANTI_1`)
+- [Heavy Cutting Beam](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_1.md) (`LARGE_BORG_ANTI_1`)
+- [Medium Cutting Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_1.md) (`MEDIUM_BORG_ANTI_1`)
+- [Cutting Beam Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BORG_ANTI_1.md) (`POINT_DEFENCE_BORG_ANTI_1`)
+- [Light Cutting Beam](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_1.md) (`SMALL_BORG_ANTI_1`)
+- [Mounted Cutting Beam](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_1.md) (`STARBASE_BORG_ANTI_1`)
+- [EPS Conduit](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_1.md) (`utility_medium_borg_eps_1`)
 
 ## Faction availability
 
@@ -68,4 +68,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

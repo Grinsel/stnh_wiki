@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_science.200`
-- **Listed in:** [Events > STH_science](groups/sth-science.md)
+- **Listed in:** [Events > STH_science](https://www.stnewhorizons.org/ai/events/groups/sth-science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.200](https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.200)
 
 ## Properties
@@ -56,12 +56,12 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.214](STH_science.214.md) after 3 days
+- Trigger event [STH_science.214](https://www.stnewhorizons.org/ai/events/STH_science.214.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.214.md) (`STH_science.214`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.214.md) (`STH_science.214`)
 
 ### Flags set
 
@@ -90,12 +90,12 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.210](STH_science.210.md) after 3 days
+- Trigger event [STH_science.210](https://www.stnewhorizons.org/ai/events/STH_science.210.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.210.md) (`STH_science.210`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.210.md) (`STH_science.210`)
 
 ### Flags set
 
@@ -117,12 +117,12 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.212](STH_science.212.md) after 3 days
+- Trigger event [STH_science.212](https://www.stnewhorizons.org/ai/events/STH_science.212.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.212.md) (`STH_science.212`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.212.md) (`STH_science.212`)
 
 ### Flags set
 
@@ -151,13 +151,13 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.213](STH_science.213.md) after 3 days
+- Trigger event [STH_science.213](https://www.stnewhorizons.org/ai/events/STH_science.213.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 - Set country flag *"paulmanheim_recruited"*
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.213.md) (`STH_science.213`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.213.md) (`STH_science.213`)
 
 ### Flags set
 
@@ -188,14 +188,14 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.215](STH_science.215.md) after 3 days
+- Trigger event [STH_science.215](https://www.stnewhorizons.org/ai/events/STH_science.215.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 - Set country flag *"zimmerman_recruited"*
 - Set country flag *"has_country_flag"*
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.215.md) (`STH_science.215`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.215.md) (`STH_science.215`)
 
 ### Flags set
 
@@ -225,13 +225,13 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.216](STH_science.216.md) after 3 days
+- Trigger event [STH_science.216](https://www.stnewhorizons.org/ai/events/STH_science.216.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 - Set country flag *"erinhansen_recruited"*
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.216.md) (`STH_science.216`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.216.md) (`STH_science.216`)
 
 ### Flags set
 
@@ -257,13 +257,13 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.217](STH_science.217.md) after 3 days
+- Trigger event [STH_science.217](https://www.stnewhorizons.org/ai/events/STH_science.217.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 - Set country flag *"kirikintha"*
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.217.md) (`STH_science.217`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.217.md) (`STH_science.217`)
 
 ### Flags set
 
@@ -293,13 +293,13 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_science.218](STH_science.218.md) after 3 days
+- Trigger event [STH_science.218](https://www.stnewhorizons.org/ai/events/STH_science.218.md) after 3 days
 - Set country flag *"naval_science_researching"* (30 days)
 - Set country flag *"has_melorapazlar"*
 
 ### Triggers events
 
-- [Career decision to be made](STH_science.218.md) (`STH_science.218`)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.218.md) (`STH_science.218`)
 
 ### Flags set
 
@@ -312,12 +312,12 @@ Button text key: `STH_science.10.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_science.10](STH_science.10.md)
+  - Trigger event [STH_science.10](https://www.stnewhorizons.org/ai/events/STH_science.10.md)
   - Remove country flag *"naval_science_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`)
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`)
 
 ## After Effects
 
@@ -330,39 +330,39 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`) - via option 6 "Recruit Scientists from the Science Division."
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`) - via option 6 "Recruit Scientists from the Science Division."
 
 ## Triggers (9)
 
 Events this event fires:
 
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`) - from option 9
-- [Career decision to be made](STH_science.210.md) (`STH_science.210`) - from option 2
-- [Career decision to be made](STH_science.212.md) (`STH_science.212`) - from option 3
-- [Career decision to be made](STH_science.213.md) (`STH_science.213`) - from option 4
-- [Career decision to be made](STH_science.214.md) (`STH_science.214`) - from option 1
-- [Career decision to be made](STH_science.215.md) (`STH_science.215`) - from option 5
-- [Career decision to be made](STH_science.216.md) (`STH_science.216`) - from option 6
-- [Career decision to be made](STH_science.217.md) (`STH_science.217`) - from option 7
-- [Career decision to be made](STH_science.218.md) (`STH_science.218`) - from option 8
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`) - from option 9
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.210.md) (`STH_science.210`) - from option 2
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.212.md) (`STH_science.212`) - from option 3
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.213.md) (`STH_science.213`) - from option 4
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.214.md) (`STH_science.214`) - from option 1
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.215.md) (`STH_science.215`) - from option 5
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.216.md) (`STH_science.216`) - from option 6
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.217.md) (`STH_science.217`) - from option 7
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_science.218.md) (`STH_science.218`) - from option 8
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`)
-- depth 10: [Starfleet Science and Engineering](STH_science.200.md) (`STH_science.200`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`)
+- depth 10: [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.200.md) (`STH_science.200`) <- **this event**
 
 ## Flags set by this event
 
@@ -370,4 +370,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

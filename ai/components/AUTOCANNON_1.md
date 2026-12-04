@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `AUTOCANNON_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=AUTOCANNON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=AUTOCANNON_1)
 
 ## Properties
@@ -28,9 +28,9 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Ripper Autocannon](AUTOCANNON_2.md) (`AUTOCANNON_2`)
-- **Upgrade path from here:** Autocannon -> [Ripper Autocannon](AUTOCANNON_2.md) (`AUTOCANNON_2`) -> [Stormfire Autocannon](AUTOCANNON_3.md) (`AUTOCANNON_3`)
+- **Upgrades to:** [Ripper Autocannon](https://www.stnewhorizons.org/ai/components/AUTOCANNON_2.md) (`AUTOCANNON_2`)
+- **Upgrade path from here:** Autocannon -> [Ripper Autocannon](https://www.stnewhorizons.org/ai/components/AUTOCANNON_2.md) (`AUTOCANNON_2`) -> [Stormfire Autocannon](https://www.stnewhorizons.org/ai/components/AUTOCANNON_3.md) (`AUTOCANNON_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

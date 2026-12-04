@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.37`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.37](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.37)
 
 ## Properties
@@ -45,11 +45,11 @@ Button text key: `STH_redemption.37.a`
 - ***Behind the scenes:***
   - **Target "klingon empire":**
     - Set country flag *"redemption_event_gowron_suggestion"*
-    - Trigger event [STH_redemption.39](STH_redemption.39.md) after 2 days
+    - Trigger event [STH_redemption.39](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) after 2 days
 
 ### Triggers events
 
-- [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`)
+- [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`)
 
 ### Flags set
 
@@ -64,11 +64,11 @@ Button text key: `STH_redemption.37.b`
 - ***Behind the scenes:***
   - **Target "klingon empire":**
     - Set country flag *"redemption_event_duras_suggestion"*
-    - Trigger event [STH_redemption.39](STH_redemption.39.md) after 2 days
+    - Trigger event [STH_redemption.39](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) after 2 days
 
 ### Triggers events
 
-- [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`)
+- [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`)
 
 ### Flags set
 
@@ -78,27 +78,27 @@ Button text key: `STH_redemption.37.b`
 
 Events that fire this event:
 
-- [`STH_fix.266`](STH_fix.266.md) - via its own effects (not a specific option)
-- [Explosion Rocks the Chamber!](STH_redemption.24.md) (`STH_redemption.24`) - via option 2 "Ignore the attack."
-- [No Evidence Found](STH_redemption.26.md) (`STH_redemption.26`) - via option 2 "Unfortunate."
-- [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`) - via option 1 "Ambassador K'Ehleyr has been murdered.", option 2 "Ambassador K'Ehleyr dies in the arms of Worf.", option 3 "Ambassador K'Ehleyr lies critically wounded.", option 4 "Ambassador K'Ehleyr lies unconscious."
-- [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`) - via option 4 "Stand Down."
-- [Duras Emerges Victorious](STH_redemption.32.md) (`STH_redemption.32`) - via option 1 "We must investigate this attack."
+- [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md) - via its own effects (not a specific option)
+- [Explosion Rocks the Chamber!](https://www.stnewhorizons.org/ai/events/STH_redemption.24.md) (`STH_redemption.24`) - via option 2 "Ignore the attack."
+- [No Evidence Found](https://www.stnewhorizons.org/ai/events/STH_redemption.26.md) (`STH_redemption.26`) - via option 2 "Unfortunate."
+- [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`) - via option 1 "Ambassador K'Ehleyr has been murdered.", option 2 "Ambassador K'Ehleyr dies in the arms of Worf.", option 3 "Ambassador K'Ehleyr lies critically wounded.", option 4 "Ambassador K'Ehleyr lies unconscious."
+- [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`) - via option 4 "Stand Down."
+- [Duras Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.32.md) (`STH_redemption.32`) - via option 1 "We must investigate this attack."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`) - from option 1, option 2
+- [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 1.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`) <- **this event**
 
 ## Flags set by this event
 
@@ -106,4 +106,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

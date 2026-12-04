@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `warden`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=warden](https://www.stnewhorizons.org/economy.html?tab=jobs&select=warden)
 
 ## Info
@@ -51,13 +51,13 @@ Buildings, districts and deposits whose modifiers add this job (`job_warden_add`
 
 ### Buildings (6)
 
-- [Prison Headquarters I](../buildings/building_penal_capital_2.md) (`building_penal_capital_2`): +100 (planet modifier)
-- [Prison Headquarters II](../buildings/building_penal_capital_3.md) (`building_penal_capital_3`): +200 (planet modifier)
-- [Prison Headquarters III](../buildings/building_penal_capital_4.md) (`building_penal_capital_4`): +300 (planet modifier)
-- [Rura Penthe Penal HQ](../buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`): +100 (planet modifier)
-- [Rura Penthe Penal Complex](../buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +200 (planet modifier)
-- [Rura Penthe Penal Citadel](../buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +300 (planet modifier)
+- [Prison Headquarters I](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_2.md) (`building_penal_capital_2`): +100 (planet modifier)
+- [Prison Headquarters II](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_3.md) (`building_penal_capital_3`): +200 (planet modifier)
+- [Prison Headquarters III](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_4.md) (`building_penal_capital_4`): +300 (planet modifier)
+- [Rura Penthe Penal HQ](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`): +100 (planet modifier)
+- [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +200 (planet modifier)
+- [Rura Penthe Penal Citadel](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

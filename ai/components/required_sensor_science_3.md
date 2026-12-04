@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_sensor_science_3`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_sensor_science_3](https://www.stnewhorizons.org/ships.html?tab=components&select=required_sensor_science_3)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Tachyon Detection Grid](../tech/tech_sensors_3.md) (`tech_sensors_3`)
+- [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/tech/tech_sensors_3.md) (`tech_sensors_3`)
 
 ## Resources
 
@@ -54,30 +54,30 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Multiphasic Sensor Array](required_sensor_science_4.md) (`required_sensor_science_4`)
-- **Upgraded from:** [Gravitic Sensor Array](required_sensor_science_2.md) (`required_sensor_science_2`)
+- **Upgrades to:** [Multiphasic Sensor Array](https://www.stnewhorizons.org/ai/components/required_sensor_science_4.md) (`required_sensor_science_4`)
+- **Upgraded from:** [Gravitic Sensor Array](https://www.stnewhorizons.org/ai/components/required_sensor_science_2.md) (`required_sensor_science_2`)
 
 ## Same component set (16)
 
 Other components in set `required_sensor`:
 
-- [Fixed-Mount Gravitic Sensors](required_sensor_starbase_2.md) (`required_sensor_starbase_2`) - Small
-- [Fixed-Mount Gravitic Sensors](required_sensor_station_2.md) (`required_sensor_station_2`) - Small
-- [Fixed-Mount Inverse Tachyon Sensors](required_sensor_starbase_3.md) (`required_sensor_starbase_3`) - Small
-- [Fixed-Mount Inverse Tachyon Sensors](required_sensor_station_3.md) (`required_sensor_station_3`) - Small
-- [Fixed-Mount Multiphasic Sensors](required_sensor_starbase_4.md) (`required_sensor_starbase_4`) - Small
-- [Fixed-Mount Multiphasic Sensors](required_sensor_station_4.md) (`required_sensor_station_4`) - Small
-- [Fixed-Mount Radar System](required_sensor_starbase_1.md) (`required_sensor_starbase_1`) - Small
-- [Fixed-Mount Radar System](required_sensor_station_1.md) (`required_sensor_station_1`) - Small
-- [Gravitic Sensor Array](required_sensor_science_2.md) (`required_sensor_science_2`) - Small
-- [Light Gravitic Sensors](required_sensor_mobile_station_2.md) (`required_sensor_mobile_station_2`) - Small
-- [Light Inverse Tachyon Sensors](required_sensor_mobile_station_3.md) (`required_sensor_mobile_station_3`) - Small
-- [Light Multiphasic Sensors](required_sensor_mobile_station_4.md) (`required_sensor_mobile_station_4`) - Small
-- [Light Radar System](required_sensor_mobile_station_1.md) (`required_sensor_mobile_station_1`) - Small
-- [Multiphasic Sensor Array](required_sensor_science_4.md) (`required_sensor_science_4`) - Small
-- [Optical Sensor Array](required_sensor_science_1.md) (`required_sensor_science_1`) - Small
-- [Radar System](required_sensor_civilian_1.md) (`required_sensor_civilian_1`) - Small
+- [Fixed-Mount Gravitic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_starbase_2.md) (`required_sensor_starbase_2`) - Small
+- [Fixed-Mount Gravitic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_station_2.md) (`required_sensor_station_2`) - Small
+- [Fixed-Mount Inverse Tachyon Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_starbase_3.md) (`required_sensor_starbase_3`) - Small
+- [Fixed-Mount Inverse Tachyon Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_station_3.md) (`required_sensor_station_3`) - Small
+- [Fixed-Mount Multiphasic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_starbase_4.md) (`required_sensor_starbase_4`) - Small
+- [Fixed-Mount Multiphasic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_station_4.md) (`required_sensor_station_4`) - Small
+- [Fixed-Mount Radar System](https://www.stnewhorizons.org/ai/components/required_sensor_starbase_1.md) (`required_sensor_starbase_1`) - Small
+- [Fixed-Mount Radar System](https://www.stnewhorizons.org/ai/components/required_sensor_station_1.md) (`required_sensor_station_1`) - Small
+- [Gravitic Sensor Array](https://www.stnewhorizons.org/ai/components/required_sensor_science_2.md) (`required_sensor_science_2`) - Small
+- [Light Gravitic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_mobile_station_2.md) (`required_sensor_mobile_station_2`) - Small
+- [Light Inverse Tachyon Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_mobile_station_3.md) (`required_sensor_mobile_station_3`) - Small
+- [Light Multiphasic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_mobile_station_4.md) (`required_sensor_mobile_station_4`) - Small
+- [Light Radar System](https://www.stnewhorizons.org/ai/components/required_sensor_mobile_station_1.md) (`required_sensor_mobile_station_1`) - Small
+- [Multiphasic Sensor Array](https://www.stnewhorizons.org/ai/components/required_sensor_science_4.md) (`required_sensor_science_4`) - Small
+- [Optical Sensor Array](https://www.stnewhorizons.org/ai/components/required_sensor_science_1.md) (`required_sensor_science_1`) - Small
+- [Radar System](https://www.stnewhorizons.org/ai/components/required_sensor_civilian_1.md) (`required_sensor_civilian_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_ANTIMATTER_REACTOR`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_ANTIMATTER_REACTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_ANTIMATTER_REACTOR)
 
 ## Properties
@@ -34,13 +34,13 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Upgrade path
 
-- **Upgrades to:** [Zero Point Reactor](STARBASE_ZERO_POINT_REACTOR.md) (`STARBASE_ZERO_POINT_REACTOR`)
-- **Upgraded from:** [Cold Fusion Reactor](STARBASE_COLD_FUSION_REACTOR.md) (`STARBASE_COLD_FUSION_REACTOR`)
-- **Upgrade path from here:** Antimatter Reactor -> [Zero Point Reactor](STARBASE_ZERO_POINT_REACTOR.md) (`STARBASE_ZERO_POINT_REACTOR`) -> [Dark Matter Reactor](STARBASE_DARK_MATTER_REACTOR.md) (`STARBASE_DARK_MATTER_REACTOR`)
+- **Upgrades to:** [Zero Point Reactor](https://www.stnewhorizons.org/ai/components/STARBASE_ZERO_POINT_REACTOR.md) (`STARBASE_ZERO_POINT_REACTOR`)
+- **Upgraded from:** [Cold Fusion Reactor](https://www.stnewhorizons.org/ai/components/STARBASE_COLD_FUSION_REACTOR.md) (`STARBASE_COLD_FUSION_REACTOR`)
+- **Upgrade path from here:** Antimatter Reactor -> [Zero Point Reactor](https://www.stnewhorizons.org/ai/components/STARBASE_ZERO_POINT_REACTOR.md) (`STARBASE_ZERO_POINT_REACTOR`) -> [Dark Matter Reactor](https://www.stnewhorizons.org/ai/components/STARBASE_DARK_MATTER_REACTOR.md) (`STARBASE_DARK_MATTER_REACTOR`)
 
 ## Same component set
 
@@ -48,4 +48,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_BORG_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BORG_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BORG_ANTI_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Reinforced Cutting Beam IV: 5090 Gigawatts
 
 Technologies required to use this component:
 
-- [Modulated Cutting Beam](../tech/tech_physics_particles_707.md) (`tech_physics_particles_707`)
+- [Modulated Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_707.md) (`tech_physics_particles_707`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Resonance Cutting Beam V](EXTRA_LARGE_BORG_ANTI_5.md) (`EXTRA_LARGE_BORG_ANTI_5`)
-- **Upgraded from:** [Very Heavy Reinforced Cutting Beam III](EXTRA_LARGE_BORG_ANTI_3.md) (`EXTRA_LARGE_BORG_ANTI_3`)
-- **Upgrade path from here:** Very Heavy Reinforced Cutting Beam IV -> [Very Heavy Resonance Cutting Beam V](EXTRA_LARGE_BORG_ANTI_5.md) (`EXTRA_LARGE_BORG_ANTI_5`) -> [Very Heavy Resonance Cutting Beam VI](EXTRA_LARGE_BORG_ANTI_6.md) (`EXTRA_LARGE_BORG_ANTI_6`) -> [Very Heavy Resonance Cutting Beam VII](EXTRA_LARGE_BORG_ANTI_7.md) (`EXTRA_LARGE_BORG_ANTI_7`)
+- **Upgrades to:** [Very Heavy Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_5.md) (`EXTRA_LARGE_BORG_ANTI_5`)
+- **Upgraded from:** [Very Heavy Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_3.md) (`EXTRA_LARGE_BORG_ANTI_3`)
+- **Upgrade path from here:** Very Heavy Reinforced Cutting Beam IV -> [Very Heavy Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_5.md) (`EXTRA_LARGE_BORG_ANTI_5`) -> [Very Heavy Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_6.md) (`EXTRA_LARGE_BORG_ANTI_6`) -> [Very Heavy Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_7.md) (`EXTRA_LARGE_BORG_ANTI_7`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

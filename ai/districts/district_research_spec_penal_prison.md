@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_research_spec_penal_prison`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_spec_penal_prison](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_spec_penal_prison)
 
 ## Properties
@@ -34,13 +34,13 @@ Cost to build, upkeep and production:
 
 Job slots this district adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Prisoner](../jobs/prisoner.md) (`prisoner`): +500 (planet modifier)
+- [Prisoner](https://www.stnewhorizons.org/ai/jobs/prisoner.md) (`prisoner`): +500 (planet modifier)
 
 ## Resource links
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -58,4 +58,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `borg_unimatrix_defense_small`
-- **Listed in:** [Ship types > Military Station](groups/military-station.md)
+- **Listed in:** [Ship types > Military Station](https://www.stnewhorizons.org/ai/ships/groups/military-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_unimatrix_defense_small](https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_unimatrix_defense_small)
 
 ## Properties
@@ -30,7 +30,7 @@
 
 Technologies required to build this ship type:
 
-- [Unimatrix Defense Grid](../tech/tech_engineering_12900.md) (`tech_engineering_12900`)
+- [Unimatrix Defense Grid](https://www.stnewhorizons.org/ai/tech/tech_engineering_12900.md) (`tech_engineering_12900`)
 
 ## Modifiers
 
@@ -60,4 +60,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

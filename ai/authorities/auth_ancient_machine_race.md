@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_ancient_machine_race`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_ancient_machine_race](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_ancient_machine_race)
 
 ## Properties
@@ -28,4 +28,4 @@ Conditions to choose this authority (possible):
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

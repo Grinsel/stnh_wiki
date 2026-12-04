@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `site_pahvo_music`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=site_pahvo_music](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=site_pahvo_music)
 
 ## Description
@@ -20,11 +20,11 @@ An alien spire emitting a beautiful lyrical sound.
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [The Crystal Spire](../events/STH_site_pahvo_music.1.md) (`STH_site_pahvo_music.1`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
-- Stage 2: event [Rock Music](../events/STH_site_pahvo_music.2.md) (`STH_site_pahvo_music.2`) (difficulty 3, icon `GFX_archaeology_runes_F2`)
-- Stage 3: event [The Blues](../events/STH_site_pahvo_music.3.md) (`STH_site_pahvo_music.3`) (difficulty 4, icon `GFX_archaeology_runes_F3`)
-- Stage 4: event [Pahvan Parley](../events/STH_site_pahvo_music.4.md) (`STH_site_pahvo_music.4`) (difficulty 5, icon `GFX_archaeology_runes_F4`)
-- Stage 5: event [Crystalline Transmitter](../events/STH_site_pahvo_music.5.md) (`STH_site_pahvo_music.5`) (difficulty 6, icon `GFX_archaeology_runes_F4`)
+- Stage 1: event [The Crystal Spire](https://www.stnewhorizons.org/ai/events/STH_site_pahvo_music.1.md) (`STH_site_pahvo_music.1`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
+- Stage 2: event [Rock Music](https://www.stnewhorizons.org/ai/events/STH_site_pahvo_music.2.md) (`STH_site_pahvo_music.2`) (difficulty 3, icon `GFX_archaeology_runes_F2`)
+- Stage 3: event [The Blues](https://www.stnewhorizons.org/ai/events/STH_site_pahvo_music.3.md) (`STH_site_pahvo_music.3`) (difficulty 4, icon `GFX_archaeology_runes_F3`)
+- Stage 4: event [Pahvan Parley](https://www.stnewhorizons.org/ai/events/STH_site_pahvo_music.4.md) (`STH_site_pahvo_music.4`) (difficulty 5, icon `GFX_archaeology_runes_F4`)
+- Stage 5: event [Crystalline Transmitter](https://www.stnewhorizons.org/ai/events/STH_site_pahvo_music.5.md) (`STH_site_pahvo_music.5`) (difficulty 6, icon `GFX_archaeology_runes_F4`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -48,4 +48,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

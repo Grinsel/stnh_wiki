@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PLASMA_BEAM_DISRUPTOR_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_BEAM_DISRUPTOR_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_BEAM_DISRUPTOR_5)
 
 ## Properties
@@ -18,7 +18,7 @@
 
 Technologies required to use this component:
 
-- [Plasma Disruptor Grid](../tech/tech_physics_particles_564.md) (`tech_physics_particles_564`)
+- [Plasma Disruptor Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_564.md) (`tech_physics_particles_564`)
 
 ## Resources
 
@@ -39,9 +39,9 @@ Technologies required to use this component:
 
 Other components in set `PLASMA_BEAM_DISRUPTOR_5`:
 
-- [Large Plasma Beam Disruptor 5](LARGE_PLASMA_BEAM_DISRUPTOR_5.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_5`) - Large
-- [Small Plasma Beam Disruptor 5](SMALL_PLASMA_BEAM_DISRUPTOR_5.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_5`) - Small
+- [Large Plasma Beam Disruptor 5](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_5.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_5`) - Large
+- [Small Plasma Beam Disruptor 5](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_BEAM_DISRUPTOR_5.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

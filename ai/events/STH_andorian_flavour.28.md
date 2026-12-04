@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andorian_flavour.28`
-- **Listed in:** [Events > STH_andorian_flavour](groups/sth-andorian-flavour.md)
+- **Listed in:** [Events > STH_andorian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.28](https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.28)
 
 ## Properties
@@ -196,16 +196,16 @@ The option is only shown if:
 
 - **The owner:**
   - Tiny Fixed Influence Cost: **yes**
-- Trigger event [STH_andorian_flavour.33](STH_andorian_flavour.33.md) after 3 days
+- Trigger event [STH_andorian_flavour.33](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.33.md) after 3 days
 - ***Behind the scenes:***
   - **Pick a random country:**
     - **Where:**
       - Country flag *"vulcan_high_command"* is set
-    - Trigger event [STH_andorian_flavour.33](STH_andorian_flavour.33.md) after 3 days
+    - Trigger event [STH_andorian_flavour.33](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.33.md) after 3 days
   - **Pick a random country:**
     - **Where:**
       - Country flag *"andorian_empire"* is set
-    - Trigger event [STH_andorian_flavour.33](STH_andorian_flavour.33.md) after 3 days
+    - Trigger event [STH_andorian_flavour.33](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.33.md) after 3 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"vulcan_high_command"* is set
@@ -247,7 +247,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Weytahn Demilitarised](STH_andorian_flavour.33.md) (`STH_andorian_flavour.33`)
+- [Weytahn Demilitarised](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.33.md) (`STH_andorian_flavour.33`)
 
 ## Option 4 of 4: Refuse to implement the agreement.
 
@@ -261,16 +261,16 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_andorian_flavour.34](STH_andorian_flavour.34.md) after 3 days
+- Trigger event [STH_andorian_flavour.34](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.34.md) after 3 days
 - ***Behind the scenes:***
   - **Pick a random country:**
     - **Where:**
       - Country flag *"vulcan_high_command"* is set
-    - Trigger event [STH_andorian_flavour.34](STH_andorian_flavour.34.md) after 3 days
+    - Trigger event [STH_andorian_flavour.34](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.34.md) after 3 days
   - **Pick a random country:**
     - **Where:**
       - Country flag *"andorian_empire"* is set
-    - Trigger event [STH_andorian_flavour.34](STH_andorian_flavour.34.md) after 3 days
+    - Trigger event [STH_andorian_flavour.34](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.34.md) after 3 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"vulcan_high_command"* is set
@@ -312,38 +312,38 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Weytahn not Demilitarised](STH_andorian_flavour.34.md) (`STH_andorian_flavour.34`)
+- [Weytahn not Demilitarised](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.34.md) (`STH_andorian_flavour.34`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Negotiations](STH_andorian_flavour.26.md) (`STH_andorian_flavour.26`) - via option 1 "Andoria has the original claim."
-- [`STH_andorian_flavour.27`](STH_andorian_flavour.27.md) - via its own effects (not a specific option)
+- [Negotiations](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.26.md) (`STH_andorian_flavour.26`) - via option 1 "Andoria has the original claim."
+- [`STH_andorian_flavour.27`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.27.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Weytahn Demilitarised](STH_andorian_flavour.33.md) (`STH_andorian_flavour.33`) - from option 3
-- [Weytahn not Demilitarised](STH_andorian_flavour.34.md) (`STH_andorian_flavour.34`) - from option 4
+- [Weytahn Demilitarised](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.33.md) (`STH_andorian_flavour.33`) - from option 3
+- [Weytahn not Demilitarised](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.34.md) (`STH_andorian_flavour.34`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md); this event is at depth 8.
+Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md)
-- depth 1: [Weytahn](STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
-- depth 2: [Incoming Message from Andorian Empire](STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
-- depth 3: [Weytahn request rejected](STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
-- depth 4: [Andorian troops on Paan Mokar](STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`)
-- depth 5: [Incoming communication from Vulcan](STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`)
-- depth 6: [`STH_andorian_flavour.25`](STH_andorian_flavour.25.md)
-- depth 7: [`STH_andorian_flavour.27`](STH_andorian_flavour.27.md)
-- depth 8: [Andoria to keep Weytahn](STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`) <- **this event**
+- depth 0: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md)
+- depth 1: [Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
+- depth 2: [Incoming Message from Andorian Empire](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
+- depth 3: [Weytahn request rejected](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
+- depth 4: [Andorian troops on Paan Mokar](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`)
+- depth 5: [Incoming communication from Vulcan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`)
+- depth 6: [`STH_andorian_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.25.md)
+- depth 7: [`STH_andorian_flavour.27`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.27.md)
+- depth 8: [Andoria to keep Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_CHRONITON_TETRYON_5`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_CHRONITON_TETRYON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_CHRONITON_TETRYON_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Temporal Wake Cannon: 4770 Gigawatts
 
 Technologies required to use this component:
 
-- [Temporal Wake Cannon](../tech/tech_physics_02152.md) (`tech_physics_02152`)
+- [Temporal Wake Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02152.md) (`tech_physics_02152`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Anoraxian Temporal Wake Weapon](EXTRA_LARGE_CHRONITON_TETRYON_6.md) (`EXTRA_LARGE_CHRONITON_TETRYON_6`)
-- **Upgraded from:** [`EXTRA_LARGE_CHRONITON_TETRYON_4`](EXTRA_LARGE_CHRONITON_TETRYON_4.md)
+- **Upgrades to:** [Very Heavy Anoraxian Temporal Wake Weapon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_6.md) (`EXTRA_LARGE_CHRONITON_TETRYON_6`)
+- **Upgraded from:** [`EXTRA_LARGE_CHRONITON_TETRYON_4`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_4.md)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

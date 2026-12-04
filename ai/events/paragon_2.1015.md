@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `paragon_2.1015`
-- **Listed in:** [Events > paragon_2](groups/paragon-2.md)
+- **Listed in:** [Events > paragon_2](https://www.stnewhorizons.org/ai/events/groups/paragon-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=paragon_2&selectedEvent=paragon_2.1015](https://www.stnewhorizons.org/events.html?namespace=paragon_2&selectedEvent=paragon_2.1015)
 
 ## Properties
@@ -53,4 +53,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

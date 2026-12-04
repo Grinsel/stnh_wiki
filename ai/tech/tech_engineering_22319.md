@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22319`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22319](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22319)
 
 ## Properties
@@ -26,15 +26,15 @@ Older designs that are still capable can be further improved by advanced retrofi
 
 All of these must be researched first:
 
-- [Third Generation Starship Technologies](tech_engineering_03516.md) (`tech_engineering_03516`)
-- [Planetary Scale Construction](tech_engineering_22106.md) (`tech_engineering_22106`)
+- [Third Generation Starship Technologies](https://www.stnewhorizons.org/ai/tech/tech_engineering_03516.md) (`tech_engineering_03516`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22106.md) (`tech_engineering_22106`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Exploration Cruiser Blueprints](tech_engineering_03517.md) (`tech_engineering_03517`)
-- [High Security Black Site](tech_society_daystrom.md) (`tech_society_daystrom`)
+- [Exploration Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03517.md) (`tech_engineering_03517`)
+- [High Security Black Site](https://www.stnewhorizons.org/ai/tech/tech_society_daystrom.md) (`tech_society_daystrom`)
 
 ## Effects (2)
 
@@ -42,11 +42,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +40% Shield Hit Points (`ship_shield_mult` = `0.4`; via component [Miranda Third Generation Heavy Explorer](../components/required_data_fed_explorer_miranda_3.md) (`required_data_fed_explorer_miranda_3`))
+- +40% Shield Hit Points (`ship_shield_mult` = `0.4`; via component [Miranda Third Generation Heavy Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_miranda_3.md) (`required_data_fed_explorer_miranda_3`))
 
 ### Economy
 
-- -10% Ships Upkeep (`ships_upkeep_mult` = `-0.1`; via component [Miranda Third Generation Heavy Explorer](../components/required_data_fed_explorer_miranda_3.md) (`required_data_fed_explorer_miranda_3`))
+- -10% Ships Upkeep (`ships_upkeep_mult` = `-0.1`; via component [Miranda Third Generation Heavy Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_miranda_3.md) (`required_data_fed_explorer_miranda_3`))
 
 ## Unlocks
 
@@ -62,8 +62,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Miranda Third Generation Heavy Explorer](../components/required_data_fed_explorer_miranda_3.md) (`required_data_fed_explorer_miranda_3`)
+- [Miranda Third Generation Heavy Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_miranda_3.md) (`required_data_fed_explorer_miranda_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

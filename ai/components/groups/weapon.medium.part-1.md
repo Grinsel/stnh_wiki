@@ -1,0 +1,292 @@
+# Ship components > Weapon > Medium (part 1 of 2)
+
+284 entries.
+
+Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
+
+Up: [Ship components > Weapon > Medium](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.md) | [Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
+
+- [Cloud Lightning](https://www.stnewhorizons.org/ai/components/SPACE_CLOUD_LIGHTNING.md) - `SPACE_CLOUD_LIGHTNING` - Weapon, Medium
+- [Medium Advanced Railgun](https://www.stnewhorizons.org/ai/components/MEDIUM_MASS_DRIVER_4.md) - `MEDIUM_MASS_DRIVER_4` - Weapon, Medium
+- [Medium Andorian Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_1.md) - `MEDIUM_ANDORIAN_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Andorian Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_2.md) - `MEDIUM_ANDORIAN_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Andorian Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_3.md) - `MEDIUM_ANDORIAN_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_4.md) - `MEDIUM_ANDORIAN_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Andorian Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_5.md) - `MEDIUM_ANDORIAN_PHASER_5` - Weapon, Medium, Tech: 1
+- [Medium Andorian Phaser VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_6.md) - `MEDIUM_ANDORIAN_PHASER_6` - Weapon, Medium, Tech: 1
+- [Medium Anti-Photon Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_1.md) - `MEDIUM_BEAM_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Anti-Photon Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_2.md) - `MEDIUM_BEAM_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Anti-Photon Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_3.md) - `MEDIUM_BEAM_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Anti-Photon Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_4.md) - `MEDIUM_BEAM_ANTI_4` - Weapon, Medium, Tech: 1
+- [Medium Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_1.md) - `MEDIUM_SPREAD_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Antimatter Gauss Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_RAILGUN_ANTI_2.md) - `MEDIUM_RAILGUN_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Antimatter Gun](https://www.stnewhorizons.org/ai/components/MEDIUM_RAILGUN_ANTI_1.md) - `MEDIUM_RAILGUN_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Antimatter Railgun III](https://www.stnewhorizons.org/ai/components/MEDIUM_RAILGUN_ANTI_3.md) - `MEDIUM_RAILGUN_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Antimatter Spread](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_2.md) - `MEDIUM_SPREAD_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Antimatter Spread II](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_3.md) - `MEDIUM_SPREAD_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Assault Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_1.md) - `MEDIUM_LONG_RANGE_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Assault Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ASSAULT_PHASER_1.md) - `MEDIUM_ASSAULT_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Bach'Hich Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_3.md) - `MEDIUM_KANG_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_4.md) - `MEDIUM_BIO_ANTI_4` - Weapon, Medium, Tech: 1
+- [Medium Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_3.md) - `MEDIUM_BIO_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_1.md) - `MEDIUM_BIO_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Blue Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_BLUE_LASER.md) - `MEDIUM_BLUE_LASER` - Weapon, Medium
+- [Medium Breaching Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_TETRYON_1.md) - `MEDIUM_TUNNELING_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Breaching Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_TETRYON_2.md) - `MEDIUM_TUNNELING_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Breaching Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_TETRYON_3.md) - `MEDIUM_TUNNELING_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Breaching Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_TETRYON_4.md) - `MEDIUM_TUNNELING_TETRYON_4` - Weapon, Medium, Tech: 1
+- [Medium Charged Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_1.md) - `MEDIUM_PHASED_POLARON_1` - Weapon, Medium, Tech: 1
+- [Medium Charged Polaron Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_2.md) - `MEDIUM_PHASED_POLARON_2` - Weapon, Medium, Tech: 1
+- [Medium Charged Polaron Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_3.md) - `MEDIUM_PHASED_POLARON_3` - Weapon, Medium, Tech: 1
+- [Medium Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_4.md) - `MEDIUM_PHASED_POLARON_4` - Weapon, Medium, Tech: 1
+- [Medium Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_5.md) - `MEDIUM_PHASED_POLARON_5` - Weapon, Medium, Tech: 1
+- [Medium Chroniton Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_1.md) - `MEDIUM_CHRONITON_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Chroniton Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_2.md) - `MEDIUM_CHRONITON_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Chroniton Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_3.md) - `MEDIUM_CHRONITON_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Chroniton Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_4.md) - `MEDIUM_CHRONITON_TETRYON_4` - Weapon, Medium, Tech: 1
+- [Medium Chroniton Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_5.md) - `MEDIUM_CHRONITON_TETRYON_5` - Weapon, Medium, Tech: 1
+- [Medium Chroniton Cannon VI](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_6.md) - `MEDIUM_CHRONITON_TETRYON_6` - Weapon, Medium, Tech: 1
+- [Medium Co-Variant Hull-Breacher Phasers III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_3.md) - `MEDIUM_PLASMA_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_4.md) - `MEDIUM_PLASMA_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Coherent Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_1.md) - `MEDIUM_SHUTTLECRAFT_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) - `MEDIUM_SHUTTLECRAFT_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Coherent Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_3.md) - `MEDIUM_SHUTTLECRAFT_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Coilgun](https://www.stnewhorizons.org/ai/components/MEDIUM_MASS_DRIVER_2.md) - `MEDIUM_MASS_DRIVER_2` - Weapon, Medium
+- [Medium Compressed Assault Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ASSAULT_PHASER_2.md) - `MEDIUM_ASSAULT_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Compressed Plasma Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_1.md) - `MEDIUM_COMPRESSED_PLASMA_1` - Weapon, Medium, Tech: 1
+- [Medium Compressed Plasma Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_2.md) - `MEDIUM_COMPRESSED_PLASMA_2` - Weapon, Medium, Tech: 1
+- [Medium Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_3.md) - `MEDIUM_COMPRESSED_PLASMA_3` - Weapon, Medium, Tech: 1
+- [Medium Compressed Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_4.md) - `MEDIUM_COMPRESSED_PLASMA_4` - Weapon, Medium, Tech: 1
+- [Medium Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ASSAULT_PHASER_3.md) - `MEDIUM_ASSAULT_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Crescent-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_6.md) - `MEDIUM_KANG_DISRUPTOR_6` - Weapon, Medium, Tech: 1
+- [Medium Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_6.md) - `MEDIUM_WAVE_DISRUPTOR_PHASER_6` - Weapon, Medium, Tech: 1
+- [Medium Cutting Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_1.md) - `MEDIUM_BORG_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Cutting Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_MINING_LASER.md) - `MEDIUM_MINING_LASER` - Weapon, Medium
+- [Medium Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_DISRUPTOR_1.md) - `MEDIUM_DISRUPTOR_1` - Weapon, Medium
+- [Medium Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_4.md) - `MEDIUM_BARRAGE_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Disruptor Barbette](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_2.md) - `MEDIUM_BARRAGE_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Disruptor Barrage](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_1.md) - `MEDIUM_BARRAGE_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Disruptor Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_DISRUPTOR_1.md) - `MEDIUM_BASIC_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Disruptor Gatling](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_3.md) - `MEDIUM_BARRAGE_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_5.md) - `MEDIUM_METREON_ANTI_5` - Weapon, Medium, Tech: 1
+- [Medium Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_6.md) - `MEDIUM_BIO_ANTI_6` - Weapon, Medium, Tech: 1
+- [Medium Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_5.md) - `MEDIUM_BIO_ANTI_5` - Weapon, Medium, Tech: 1
+- [Medium Focused Assault Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_2.md) - `MEDIUM_LONG_RANGE_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Focused Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_2.md) - `MEDIUM_BIO_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_4.md) - `MEDIUM_METREON_ANTI_4` - Weapon, Medium, Tech: 1
+- [Medium Focused Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_FOCUS_POLARON_1.md) - `MEDIUM_FOCUS_POLARON_1` - Weapon, Medium, Tech: 1
+- [Medium Focused Polaron Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_FOCUS_POLARON_2.md) - `MEDIUM_FOCUS_POLARON_2` - Weapon, Medium, Tech: 1
+- [Medium Focused Polaron Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_FOCUS_POLARON_3.md) - `MEDIUM_FOCUS_POLARON_3` - Weapon, Medium, Tech: 1
+- [Medium Gamma Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_GAMMA_LASER.md) - `MEDIUM_GAMMA_LASER` - Weapon, Medium
+- [Medium Gauss Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_MASS_DRIVER_5.md) - `MEDIUM_MASS_DRIVER_5` - Weapon, Medium
+- [Medium Gluon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_3.md) - `MEDIUM_POSITRON_CANNON_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Gravimetric Disruptor IV](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_4.md) - `MEDIUM_KANG_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Gravimetric Disruptor V](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_5.md) - `MEDIUM_KANG_DISRUPTOR_5` - Weapon, Medium, Tech: 1
+- [Medium Graviton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_GRAVITON_TETRYON_1.md) - `MEDIUM_GRAVITON_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Graviton-Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_1.md) - `MEDIUM_MODULAR_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Graviton-Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_2.md) - `MEDIUM_MODULAR_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Graviton-Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_3.md) - `MEDIUM_MODULAR_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_4.md) - `MEDIUM_MODULAR_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_2.md) - `MEDIUM_PHASE_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Heat Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_HEAT_PLASMA_1.md) - `MEDIUM_HEAT_PLASMA_1` - Weapon, Medium, Tech: 1
+- [Medium Heat Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_HEAT_PLASMA_2.md) - `MEDIUM_HEAT_PLASMA_2` - Weapon, Medium, Tech: 1
+- [Medium Higher-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_3.md) - `MEDIUM_SUBSPACE_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Hull-Breacher Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_1.md) - `MEDIUM_PLASMA_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_2.md) - `MEDIUM_PLASMA_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Hyper-Thermic Charge](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_1.md) - `MEDIUM_HYPER_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Hyper-Thermic Charge II](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_2.md) - `MEDIUM_HYPER_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Hyper-Thermic Charge III](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_3.md) - `MEDIUM_HYPER_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Hyper-Thermic Charge IV](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_4.md) - `MEDIUM_HYPER_TETRYON_4` - Weapon, Medium, Tech: 1
+- [Medium Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_5.md) - `MEDIUM_HYPER_TETRYON_5` - Weapon, Medium, Tech: 1
+- [Medium Hyper-Thermic Charge VI](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_6.md) - `MEDIUM_HYPER_TETRYON_6` - Weapon, Medium, Tech: 1
+- [Medium Ion Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_DISRUPTOR_2.md) - `MEDIUM_DISRUPTOR_2` - Weapon, Medium
+- [Medium Lower-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_2.md) - `MEDIUM_SUBSPACE_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Mass Driver](https://www.stnewhorizons.org/ai/components/MEDIUM_MASS_DRIVER_1.md) - `MEDIUM_MASS_DRIVER_1` - Weapon, Medium
+- [Medium Matter Disintegrator](https://www.stnewhorizons.org/ai/components/MEDIUM_ED_WEAPON.md) - `MEDIUM_ED_WEAPON` - Weapon, Medium
+- [Medium Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_1.md) - `MEDIUM_METREON_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Metreon Fountain](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_6.md) - `MEDIUM_METREON_ANTI_6` - Weapon, Medium, Tech: 1
+- [Medium Metreon Plasma Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_2.md) - `MEDIUM_METREON_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Metreon Plasma Launcher](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_3.md) - `MEDIUM_METREON_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Modular Phaser 5](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_5.md) - `MEDIUM_MODULAR_PHASER_5` - Weapon, Medium, Tech: 1
+- [Medium Modulated Graviton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_GRAVITON_TETRYON_2.md) - `MEDIUM_GRAVITON_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Modulated Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_1.md) - `MEDIUM_MODULATED_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Modulated Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_2.md) - `MEDIUM_MODULATED_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Modulated Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_3.md) - `MEDIUM_MODULATED_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Modulated Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_4.md) - `MEDIUM_MODULATED_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Modulated Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_1.md) - `MEDIUM_MODULATED_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Modulated Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_2.md) - `MEDIUM_MODULATED_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Modulated Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_3.md) - `MEDIUM_MODULATED_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Modulated Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_4.md) - `MEDIUM_MODULATED_TETRYON_4` - Weapon, Medium, Tech: 1
+- [Medium Multiphased Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_1.md) - `MEDIUM_COHERENT_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Multiphased Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_2.md) - `MEDIUM_COHERENT_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_3.md) - `MEDIUM_COHERENT_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_4.md) - `MEDIUM_COHERENT_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Multiphased Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_5.md) - `MEDIUM_COHERENT_PHASER_5` - Weapon, Medium, Tech: 1
+- [Medium Muon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_2.md) - `MEDIUM_POSITRON_CANNON_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Neutral Particle Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_1.md) - `MEDIUM_NEUTRAL_POLARON_1` - Weapon, Medium, Tech: 1
+- [Medium Neutral Particle Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_2.md) - `MEDIUM_NEUTRAL_POLARON_2` - Weapon, Medium, Tech: 1
+- [Medium Neutral Particle Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_3.md) - `MEDIUM_NEUTRAL_POLARON_3` - Weapon, Medium, Tech: 1
+- [Medium Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_4.md) - `MEDIUM_NEUTRAL_POLARON_4` - Weapon, Medium, Tech: 1
+- [Medium Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_5.md) - `MEDIUM_NEUTRAL_POLARON_5` - Weapon, Medium, Tech: 1
+- [Medium Neutronic Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_2.md) - `MEDIUM_REVERSE_POLARON_2` - Weapon, Medium, Tech: 1
+- [Medium Neutronic Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_3.md) - `MEDIUM_REVERSE_POLARON_3` - Weapon, Medium, Tech: 1
+- [Medium Neutronic Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_4.md) - `MEDIUM_REVERSE_POLARON_4` - Weapon, Medium, Tech: 1
+- [Medium Particle Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_1.md) - `MEDIUM_VULCAN_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Particle Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_2.md) - `MEDIUM_VULCAN_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Particle Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_3.md) - `MEDIUM_VULCAN_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Particle Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_4.md) - `MEDIUM_VULCAN_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Particle Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_5.md) - `MEDIUM_VULCAN_PHASER_5` - Weapon, Medium, Tech: 1
+- [Medium Particle Phaser VI](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_6.md) - `MEDIUM_VULCAN_PHASER_6` - Weapon, Medium, Tech: 1
+- [Medium Phase Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_2.md) - `MEDIUM_PULSE_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Phase Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_1.md) - `MEDIUM_PHASE_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Phased Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_DISRUPTOR_3.md) - `MEDIUM_DISRUPTOR_3` - Weapon, Medium
+- [Medium Phased Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_DISRUPTOR_2.md) - `MEDIUM_BASIC_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Phased Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_DISRUPTOR_3.md) - `MEDIUM_BASIC_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Phased Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_5.md) - `MEDIUM_REVERSE_POLARON_5` - Weapon, Medium, Tech: 1
+- [Medium Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_1.md) - `MEDIUM_BASIC_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_2.md) - `MEDIUM_BASIC_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_3.md) - `MEDIUM_BASIC_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Photonic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_3.md) - `MEDIUM_PHASE_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Plank Temperature Heat Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_HEAT_PLASMA_3.md) - `MEDIUM_HEAT_PLASMA_3` - Weapon, Medium, Tech: 1
+- [Medium Plasma Accelerator](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_2.md) - `MEDIUM_PLASMA_2` - Weapon, Medium
+- [Medium Plasma Arc](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_1.md) - `MEDIUM_ARC_PLASMA_1` - Weapon, Medium, Tech: 1
+- [Medium Plasma Arc II](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_2.md) - `MEDIUM_ARC_PLASMA_2` - Weapon, Medium, Tech: 1
+- [Medium Plasma Arc Thrower III](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_3.md) - `MEDIUM_ARC_PLASMA_3` - Weapon, Medium, Tech: 1
+- [Medium Plasma Arc Thrower IV](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_4.md) - `MEDIUM_ARC_PLASMA_4` - Weapon, Medium, Tech: 1
+- [Medium Plasma Arc Thrower V](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_5.md) - `MEDIUM_ARC_PLASMA_5` - Weapon, Medium, Tech: 1
+- [Medium Plasma Beam Disruptor 5](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_5.md) - `MEDIUM_PLASMA_BEAM_DISRUPTOR_5` - Weapon, Medium, Tech: 1
+- [Medium Plasma Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_3.md) - `MEDIUM_PLASMA_3` - Weapon, Medium
+- [Medium Plasma Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_1.md) - `MEDIUM_ANTIPROTON_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_1.md) - `MEDIUM_PLASMA_BEAM_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_2.md) - `MEDIUM_PLASMA_BEAM_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_3.md) - `MEDIUM_PLASMA_BEAM_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_4.md) - `MEDIUM_PLASMA_BEAM_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_1.md) - `MEDIUM_PLASMA_CANNON_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_2.md) - `MEDIUM_PLASMA_CANNON_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_3.md) - `MEDIUM_PLASMA_CANNON_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_4.md) - `MEDIUM_PLASMA_CANNON_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_5.md) - `MEDIUM_PLASMA_CANNON_DISRUPTOR_5` - Weapon, Medium, Tech: 1
+- [Medium Plasma Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_2.md) - `MEDIUM_ANTIPROTON_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_1.md) - `MEDIUM_PULSAR_PLASMA_1` - Weapon, Medium, Tech: 1
+- [Medium Plasma Pulse Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_2.md) - `MEDIUM_PULSAR_PLASMA_2` - Weapon, Medium, Tech: 1
+- [Medium Plasma Pulse Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_3.md) - `MEDIUM_PULSAR_PLASMA_3` - Weapon, Medium, Tech: 1
+- [Medium Plasma Pulse Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_4.md) - `MEDIUM_PULSAR_PLASMA_4` - Weapon, Medium, Tech: 1
+- [Medium Plasma Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_1.md) - `MEDIUM_PLASMA_1` - Weapon, Medium
+- [Medium Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_1.md) - `MEDIUM_REVERSE_POLARON_1` - Weapon, Medium, Tech: 1
+- [Medium Positron Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_1.md) - `MEDIUM_POSITRON_CANNON_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Positronic Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_3.md) - `MEDIUM_ANTIPROTON_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Positronic Disruptor IV](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_4.md) - `MEDIUM_ANTIPROTON_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Pulse Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_1.md) - `MEDIUM_PULSE_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_1.md) - `MEDIUM_PULSE_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_2.md) - `MEDIUM_PULSE_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_3.md) - `MEDIUM_PULSE_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_4.md) - `MEDIUM_PULSE_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_5.md) - `MEDIUM_PULSE_DISRUPTOR_5` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Type-2](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_DISRUPTOR_1.md) - `MEDIUM_DISCO_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Type-3](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_DISRUPTOR_2.md) - `MEDIUM_DISCO_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Pulse Disruptor Type-4](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_DISRUPTOR_3.md) - `MEDIUM_DISCO_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Pulse Phase Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_3.md) - `MEDIUM_PULSE_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Pulse Phaser Bank Type-2](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_PHASER_1.md) - `MEDIUM_DISCO_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Pulse Phaser Bank Type-3](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_PHASER_2.md) - `MEDIUM_DISCO_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Pulse Phaser Bank Type-4](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_PHASER_3.md) - `MEDIUM_DISCO_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_1.md) - `MEDIUM_QUANTUM_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Quantum Resonance Charge II](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_2.md) - `MEDIUM_QUANTUM_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Quantum Resonance Charge III](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_3.md) - `MEDIUM_QUANTUM_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_4.md) - `MEDIUM_QUANTUM_TETRYON_4` - Weapon, Medium, Tech: 1
+- [Medium Quantum Resonance Charge V](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_5.md) - `MEDIUM_QUANTUM_TETRYON_5` - Weapon, Medium, Tech: 1
+- [Medium Quantum Resonance Charge VI](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_6.md) - `MEDIUM_QUANTUM_TETRYON_6` - Weapon, Medium, Tech: 1
+- [Medium Quantum-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_6.md) - `MEDIUM_ANTIPROTON_DISRUPTOR_6` - Weapon, Medium, Tech: 1
+- [Medium Radiation Disruptor V](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_5.md) - `MEDIUM_ANTIPROTON_DISRUPTOR_5` - Weapon, Medium, Tech: 1
+- [Medium Railgun](https://www.stnewhorizons.org/ai/components/MEDIUM_MASS_DRIVER_3.md) - `MEDIUM_MASS_DRIVER_3` - Weapon, Medium
+- [Medium Red Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_RED_LASER.md) - `MEDIUM_RED_LASER` - Weapon, Medium
+- [Medium Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_3.md) - `MEDIUM_BORG_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Reinforced Cutting Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_4.md) - `MEDIUM_BORG_ANTI_4` - Weapon, Medium, Tech: 1
+- [Medium Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_5.md) - `MEDIUM_BORG_ANTI_5` - Weapon, Medium, Tech: 1
+- [Medium Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_6.md) - `MEDIUM_BORG_ANTI_6` - Weapon, Medium, Tech: 1
+- [Medium Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_7.md) - `MEDIUM_BORG_ANTI_7` - Weapon, Medium, Tech: 1
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING` - Weapon, Medium
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_BLUE_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_BLUE_LIGHTNING` - Weapon, Medium
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING` - Weapon, Medium
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_GREEN_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_GREEN_LIGHTNING` - Weapon, Medium
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_RED_ELITE_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_RED_ELITE_LIGHTNING` - Weapon, Medium
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_RED_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_RED_LIGHTNING` - Weapon, Medium
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING` - Weapon, Medium
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) - `MEDIUM_CRYSTAL_SHIP_YELLOW_LIGHTNING` - Weapon, Medium
+- [Medium Shearing Graviton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_GRAVITON_TETRYON_3.md) - `MEDIUM_GRAVITON_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Spiral-Wave Disruptor IV](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_4.md) - `MEDIUM_WAVE_DISRUPTOR_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/MEDIUM_PYLON_POLARON_2.md) - `MEDIUM_PYLON_POLARON_2` - Weapon, Medium, Tech: 1
+- [Medium Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/MEDIUM_PYLON_POLARON_3.md) - `MEDIUM_PYLON_POLARON_3` - Weapon, Medium, Tech: 1
+- [Medium Stabilized Polaron Emitter IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PYLON_POLARON_4.md) - `MEDIUM_PYLON_POLARON_4` - Weapon, Medium, Tech: 1
+- [Medium Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_3.md) - `MEDIUM_LONG_RANGE_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_4.md) - `MEDIUM_LONG_RANGE_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_4.md) - `MEDIUM_SUBSPACE_ANTI_4` - Weapon, Medium, Tech: 1
+- [Medium Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_6.md) - `MEDIUM_SUBSPACE_ANTI_6` - Weapon, Medium, Tech: 1
+- [Medium Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_1.md) - `MEDIUM_SUBSPACE_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_5.md) - `MEDIUM_SUBSPACE_ANTI_5` - Weapon, Medium, Tech: 1
+- [Medium Superluminal Neutronic Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_6.md) - `MEDIUM_REVERSE_POLARON_6` - Weapon, Medium, Tech: 1
+- [Medium Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_2.md) - `MEDIUM_BORG_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Burst Barbette](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_1.md) - `MEDIUM_BURST_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Burst Barbette II](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_2.md) - `MEDIUM_BURST_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Burst Barbette III](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_3.md) - `MEDIUM_BURST_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Burst Barbette IV](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_4.md) - `MEDIUM_BURST_TETRYON_4` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_TETRYON_1.md) - `MEDIUM_BASIC_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_TETRYON_2.md) - `MEDIUM_BASIC_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_TETRYON_3.md) - `MEDIUM_BASIC_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_1.md) - `MEDIUM_KANG_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Disruptor Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_1.md) - `MEDIUM_TETRYONIC_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_2.md) - `MEDIUM_TETRYONIC_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_3.md) - `MEDIUM_TETRYONIC_DISRUPTOR_3` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_4.md) - `MEDIUM_TETRYONIC_DISRUPTOR_4` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_5.md) - `MEDIUM_TETRYONIC_DISRUPTOR_5` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_2.md) - `MEDIUM_KANG_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Medium Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_TETRYON_1.md) - `MEDIUM_PULSE_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Medium Thoron Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_TETRYON_2.md) - `MEDIUM_PULSE_TETRYON_2` - Weapon, Medium, Tech: 1
+- [Medium Thoron Gatling Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_TETRYON_3.md) - `MEDIUM_PULSE_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_PHASER_1.md) - `MEDIUM_TUNNELING_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_PHASER_2.md) - `MEDIUM_TUNNELING_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_PHASER_3.md) - `MEDIUM_TUNNELING_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_PHASER_4.md) - `MEDIUM_TUNNELING_PHASER_4` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Plasma Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_PLASMA_1.md) - `MEDIUM_PHASED_PLASMA_1` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Plasma Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_PLASMA_2.md) - `MEDIUM_PHASED_PLASMA_2` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Plasma Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_PLASMA_3.md) - `MEDIUM_PHASED_PLASMA_3` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_PLASMA_4.md) - `MEDIUM_PHASED_PLASMA_4` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_1.md) - `MEDIUM_PROTON_ANTI_1` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_2.md) - `MEDIUM_PROTON_ANTI_2` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Proton Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_3.md) - `MEDIUM_PROTON_ANTI_3` - Weapon, Medium, Tech: 1
+- [Medium Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_4.md) - `MEDIUM_PROTON_ANTI_4` - Weapon, Medium, Tech: 1
+- [Medium UV Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_EVENT_UV_LASER.md) - `MEDIUM_EVENT_UV_LASER` - Weapon, Medium
+- [Medium UV Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_UV_LASER.md) - `MEDIUM_UV_LASER` - Weapon, Medium
+- [Medium Warp Plasma Arc Thrower VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_6.md) - `MEDIUM_ARC_PLASMA_6` - Weapon, Medium, Tech: 1
+- [Medium Wave Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_1.md) - `MEDIUM_WAVE_DISRUPTOR_PHASER_1` - Weapon, Medium, Tech: 1
+- [Medium Wave Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_2.md) - `MEDIUM_WAVE_DISRUPTOR_PHASER_2` - Weapon, Medium, Tech: 1
+- [Medium Wave Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_3.md) - `MEDIUM_WAVE_DISRUPTOR_PHASER_3` - Weapon, Medium, Tech: 1
+- [Medium X-Ray Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_XRAY_LASER.md) - `MEDIUM_XRAY_LASER` - Weapon, Medium
+- [MEDIUM_PULSE_PHASER_4](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_4.md) - `MEDIUM_PULSE_PHASER_4` - Weapon, Medium, Tech: 1
+- [MEDIUM_PULSE_PHASER_5](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_5.md) - `MEDIUM_PULSE_PHASER_5` - Weapon, Medium, Tech: 1
+- [Mounted Andorian Phaser](https://www.stnewhorizons.org/ai/components/STARBASE_ANDORIAN_PHASER_1.md) - `STARBASE_ANDORIAN_PHASER_1` - Weapon, Medium, Tech: 1
+- [Mounted Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/STARBASE_SPREAD_ANTI_1.md) - `STARBASE_SPREAD_ANTI_1` - Weapon, Medium, Tech: 1
+- [Mounted Antimatter Beam](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_ANTI_2.md) - `STARBASE_PYLON_ANTI_2` - Weapon, Medium, Tech: 1
+- [Mounted Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_1.md) - `STARBASE_BIO_ANTI_1` - Weapon, Medium, Tech: 1
+- [Mounted Bio-Pulse Weapon II](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_2.md) - `STARBASE_BIO_ANTI_2` - Weapon, Medium, Tech: 1
+- [Mounted Bio-Pulse Weapon III](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_3.md) - `STARBASE_BIO_ANTI_3` - Weapon, Medium, Tech: 1
+- [Mounted Bio-Pulse Weapon IV](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_4.md) - `STARBASE_BIO_ANTI_4` - Weapon, Medium, Tech: 1
+- [Mounted Bio-Pulse Weapon V](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_5.md) - `STARBASE_BIO_ANTI_5` - Weapon, Medium, Tech: 1
+- [Mounted Chroniton Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_CHRONITON_TETRYON_1.md) - `STARBASE_CHRONITON_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Mounted Cutting Beam](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_1.md) - `STARBASE_BORG_ANTI_1` - Weapon, Medium, Tech: 1
+- [Mounted Dedicated Phaser II](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_2.md) - `STARBASE_BASIC_PHASER_2` - Weapon, Medium, Tech: 1
+- [Mounted Dedicated Phaser III](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_3.md) - `STARBASE_BASIC_PHASER_3` - Weapon, Medium, Tech: 1
+- [Mounted Dedicated Phaser IV](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_4.md) - `STARBASE_BASIC_PHASER_4` - Weapon, Medium, Tech: 1
+- [Mounted Disruptor Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_1.md) - `STARBASE_BASIC_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Mounted Forced Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_3.md) - `STARBASE_HEAT_PLASMA_3` - Weapon, Medium, Tech: 1
+- [Mounted Gluon Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_ANTI_4.md) - `STARBASE_PYLON_ANTI_4` - Weapon, Medium, Tech: 1
+- [Mounted Graviton Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_3.md) - `STARBASE_TURRET_TETRYON_3` - Weapon, Medium, Tech: 1
+- [Mounted Heavy Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_2.md) - `STARBASE_BASIC_DISRUPTOR_2` - Weapon, Medium, Tech: 1
+- [Mounted Hyper-Thermic Charge](https://www.stnewhorizons.org/ai/components/STARBASE_HYPER_TETRYON_1.md) - `STARBASE_HYPER_TETRYON_1` - Weapon, Medium, Tech: 1
+- [Mounted Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/STARBASE_METREON_ANTI_1.md) - `STARBASE_METREON_ANTI_1` - Weapon, Medium, Tech: 1
+- [Mounted Muon Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_ANTI_3.md) - `STARBASE_PYLON_ANTI_3` - Weapon, Medium, Tech: 1
+- [Mounted Particle Phaser](https://www.stnewhorizons.org/ai/components/STARBASE_VULCAN_PHASER_1.md) - `STARBASE_VULCAN_PHASER_1` - Weapon, Medium, Tech: 1
+- [Mounted Phaser](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_1.md) - `STARBASE_BASIC_PHASER_1` - Weapon, Medium, Tech: 1
+- [Mounted Plasma Arc](https://www.stnewhorizons.org/ai/components/STARBASE_ARC_PLASMA_1.md) - `STARBASE_ARC_PLASMA_1` - Weapon, Medium, Tech: 1
+- [Mounted Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_2.md) - `STARBASE_HEAT_PLASMA_2` - Weapon, Medium, Tech: 1
+- [Mounted Plasma Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_ANTIPROTON_DISRUPTOR_1.md) - `STARBASE_ANTIPROTON_DISRUPTOR_1` - Weapon, Medium, Tech: 1
+- [Mounted Polaron Beam](https://www.stnewhorizons.org/ai/components/STARBASE_REVERSE_POLARON_1.md) - `STARBASE_REVERSE_POLARON_1` - Weapon, Medium, Tech: 1

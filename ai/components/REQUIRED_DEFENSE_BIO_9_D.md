@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_BIO_9_D`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 2)](groups/utility.small.component-set-required-defense.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_9_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_9_D)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Reactive Bio Field VIII](../tech/tech_undine_defense_8.md) (`tech_undine_defense_8`)
+- [Reactive Bio Field VIII](https://www.stnewhorizons.org/ai/tech/tech_undine_defense_8.md) (`tech_undine_defense_8`)
 
 ## Resources
 
@@ -57,7 +57,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Type-4 Psi Energy Field VIII](REQUIRED_DEFENSE_BIO_8_D.md) (`REQUIRED_DEFENSE_BIO_8_D`)
+- **Upgraded from:** [Type-4 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_D.md) (`REQUIRED_DEFENSE_BIO_8_D`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

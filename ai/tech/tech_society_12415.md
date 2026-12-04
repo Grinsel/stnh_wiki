@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12415`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12415](https://www.stnewhorizons.org/tech.html?focus=tech_society_12415)
 
 ## Properties
@@ -26,13 +26,13 @@ Harvesting the organs of those unaffected by the Phage allows for a healthy and 
 
 All of these must be researched first:
 
-- [Sapient Resource Management](tech_society_21518.md) (`tech_society_21518`)
+- [Sapient Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_21518.md) (`tech_society_21518`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Psionic Operatives](tech_society_biology_1067.md) (`tech_society_biology_1067`)
+- [Psionic Operatives](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1067.md) (`tech_society_biology_1067`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Harvesting Centre](../buildings/building_harvesting_centre_1.md) (`building_harvesting_centre_1`)
-- [Organ Storage Facility](../buildings/building_organ_storage_facility.md) (`building_organ_storage_facility`)
+- [Harvesting Centre](https://www.stnewhorizons.org/ai/buildings/building_harvesting_centre_1.md) (`building_harvesting_centre_1`)
+- [Organ Storage Facility](https://www.stnewhorizons.org/ai/buildings/building_organ_storage_facility.md) (`building_organ_storage_facility`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

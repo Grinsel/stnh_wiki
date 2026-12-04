@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HIVE_STRIKE_CRAFT`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HIVE_STRIKE_CRAFT](https://www.stnewhorizons.org/ships.html?tab=components&select=HIVE_STRIKE_CRAFT)
 
 ## Properties
@@ -52,8 +52,8 @@ None (no technology required).
 
 Other components in set `SWARM_STRIKE_CRAFT_1`:
 
-- [Swarm Strikers](SWARM_STRIKE_CRAFT.md) (`SWARM_STRIKE_CRAFT`) - Large
+- [Swarm Strikers](https://www.stnewhorizons.org/ai/components/SWARM_STRIKE_CRAFT.md) (`SWARM_STRIKE_CRAFT`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

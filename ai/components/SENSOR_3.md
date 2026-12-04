@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SENSOR_3`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SENSOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SENSOR_3)
 
 ## Properties
@@ -41,19 +41,19 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Tachyon Sensors](SENSOR_4.md) (`SENSOR_4`)
-- **Upgraded from:** [Gravitic Sensors](SENSOR_2.md) (`SENSOR_2`)
+- **Upgrades to:** [Tachyon Sensors](https://www.stnewhorizons.org/ai/components/SENSOR_4.md) (`SENSOR_4`)
+- **Upgraded from:** [Gravitic Sensors](https://www.stnewhorizons.org/ai/components/SENSOR_2.md) (`SENSOR_2`)
 
 ## Same component set (5)
 
 Other components in set `sensor_components`:
 
-- [Bio-Sensors](BIO_SENSORS.md) (`BIO_SENSORS`) - Small
-- [Bio-Sensors](GUARDIAN_SENSORS.md) (`GUARDIAN_SENSORS`) - Small
-- [Gravitic Sensors](SENSOR_2.md) (`SENSOR_2`) - Medium
-- [Radar System](SENSOR_1.md) (`SENSOR_1`) - Medium
-- [Tachyon Sensors](SENSOR_4.md) (`SENSOR_4`) - Medium
+- [Bio-Sensors](https://www.stnewhorizons.org/ai/components/BIO_SENSORS.md) (`BIO_SENSORS`) - Small
+- [Bio-Sensors](https://www.stnewhorizons.org/ai/components/GUARDIAN_SENSORS.md) (`GUARDIAN_SENSORS`) - Small
+- [Gravitic Sensors](https://www.stnewhorizons.org/ai/components/SENSOR_2.md) (`SENSOR_2`) - Medium
+- [Radar System](https://www.stnewhorizons.org/ai/components/SENSOR_1.md) (`SENSOR_1`) - Medium
+- [Tachyon Sensors](https://www.stnewhorizons.org/ai/components/SENSOR_4.md) (`SENSOR_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_guided_sapience`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_guided_sapience](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_guided_sapience)
 
 ## Properties
@@ -70,11 +70,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (4)
 
-- [Eager Explorers](civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
-- [Exploration Protocols](civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
-- [Privatized Exploration](civic_privatized_exploration.md) (`civic_privatized_exploration`) - in: requirements
-- [Stargazers](civic_hive_stargazers.md) (`civic_hive_stargazers`) - in: requirements
+- [Eager Explorers](https://www.stnewhorizons.org/ai/civics/civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
+- [Exploration Protocols](https://www.stnewhorizons.org/ai/civics/civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
+- [Privatized Exploration](https://www.stnewhorizons.org/ai/civics/civic_privatized_exploration.md) (`civic_privatized_exploration`) - in: requirements
+- [Stargazers](https://www.stnewhorizons.org/ai/civics/civic_hive_stargazers.md) (`civic_hive_stargazers`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

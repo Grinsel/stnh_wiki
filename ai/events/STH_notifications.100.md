@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_notifications.100`
-- **Listed in:** [Events > STH_notifications](groups/sth-notifications.md)
+- **Listed in:** [Events > STH_notifications](https://www.stnewhorizons.org/ai/events/groups/sth-notifications.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_notifications&selectedEvent=STH_notifications.100](https://www.stnewhorizons.org/events.html?namespace=STH_notifications&selectedEvent=STH_notifications.100)
 
 ## Properties
@@ -32,4 +32,4 @@ Button text key: `STH_notifications.100.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

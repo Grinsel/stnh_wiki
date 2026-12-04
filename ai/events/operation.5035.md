@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5035`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5035](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5035)
 
 ## Properties
@@ -82,7 +82,7 @@ The option can only be picked if:
         - `factor = 6`
         - **The source:**
           - Has Espionage Asset Matching Operation Theme: **yes**
-      - Trigger event [operation.5036](operation.5036.md) after 32 days
+      - Trigger event [operation.5036](https://www.stnewhorizons.org/ai/events/operation.5036.md) after 32 days
     - **1:**
       - **Modifier:**
         - `factor = 3`
@@ -105,9 +105,9 @@ The option can only be picked if:
           - **Relative Encryption Decryption:**
             - **Target:** root
             - Value: fewer than 0.85
-      - Trigger event [operation.5037](operation.5037.md) after 20 days
+      - Trigger event [operation.5037](https://www.stnewhorizons.org/ai/events/operation.5037.md) after 20 days
       - **The source -> Target:**
-        - Trigger event [espionage.1070](espionage.1070.md) after 20 days
+        - Trigger event [espionage.1070](https://www.stnewhorizons.org/ai/events/espionage.1070.md) after 20 days
 - **The source:**
   - **Spynetwork:**
     - -5 Add Spy Network Level
@@ -143,9 +143,9 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- [Successful Cover-Up](operation.5036.md) (`operation.5036`)
-- [Operation Exposed](operation.5037.md) (`operation.5037`)
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- [Successful Cover-Up](https://www.stnewhorizons.org/ai/events/operation.5036.md) (`operation.5036`)
+- [Operation Exposed](https://www.stnewhorizons.org/ai/events/operation.5037.md) (`operation.5037`)
 
 ## Option 2 of 2: Disavow.
 
@@ -174,7 +174,7 @@ Button text key: `DISAVOW`
         - Set country flag *"has_disavowed_operative"* (36000 days)
     - **1:**
       - **The source -> Target:**
-        - Trigger event [espionage.1070](espionage.1070.md)
+        - Trigger event [espionage.1070](https://www.stnewhorizons.org/ai/events/espionage.1070.md)
 - **The source:**
   - **If the following is true:**
     - Has Espionage Asset Matching Operation Category: **yes**
@@ -204,7 +204,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
 
 ### Flags set
 
@@ -214,19 +214,19 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`) - from option 1, option 2
-- [Successful Cover-Up](operation.5036.md) (`operation.5036`) - from option 1
-- [Operation Exposed](operation.5037.md) (`operation.5037`) - from option 1
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`) - from option 1, option 2
+- [Successful Cover-Up](https://www.stnewhorizons.org/ai/events/operation.5036.md) (`operation.5036`) - from option 1
+- [Operation Exposed](https://www.stnewhorizons.org/ai/events/operation.5037.md) (`operation.5037`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 2.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- depth 2: [Snuffed Out](operation.5035.md) (`operation.5035`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- depth 2: [Snuffed Out](https://www.stnewhorizons.org/ai/events/operation.5035.md) (`operation.5035`) <- **this event**
 
 ## Flags set by this event
 
@@ -234,4 +234,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_14050`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_14050](https://www.stnewhorizons.org/tech.html?focus=tech_physics_14050)
 
 ## Properties
@@ -26,7 +26,7 @@ Utilising the unique properties of Fluidic Space and the technology salvaged fro
 
 All of these must be researched first:
 
-- [Flagships](tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Leads to
 
@@ -45,4 +45,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `RomulanStarEmpire`
-- **Listed in:** [Empires > Major Powers](index.md)
+- **Listed in:** [Empires > Major Powers](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=RomulanStarEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=RomulanStarEmpire)
 
 ## Overview
@@ -28,8 +28,8 @@ The Romulans are known to be xenophobic and isolationist, and not above utilisin
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Romulan Senate](../governments/gov_romulan_senate.md) (`gov_romulan_senate`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Romulan Senate](https://www.stnewhorizons.org/ai/governments/gov_romulan_senate.md) (`gov_romulan_senate`)
 - **Origin:** Intrigue (`origin_subterfuge_secrecy`)
 - **Ship Prefix:** PRESCRIPTED_ship_prefix_RomulanStarEmpire
 - **Culture:** `romulan`
@@ -45,8 +45,8 @@ The Romulans are known to be xenophobic and isolationist, and not above utilisin
 
 ## Civics
 
-- [Tal Shiar](../civics/civic_born_of_order.md) (`civic_born_of_order`)
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [Tal Shiar](https://www.stnewhorizons.org/ai/civics/civic_born_of_order.md) (`civic_born_of_order`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
 
 ## Species
 
@@ -73,11 +73,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Devious](../traits/trait_cunning.md) (`trait_cunning`)
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Untrustworthy](../traits/trait_untrustworthy.md) (`trait_untrustworthy`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Devious](https://www.stnewhorizons.org/ai/traits/trait_cunning.md) (`trait_cunning`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Untrustworthy](https://www.stnewhorizons.org/ai/traits/trait_untrustworthy.md) (`trait_untrustworthy`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -117,4 +117,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.123`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.123](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.123)
 
 ## Properties
@@ -32,25 +32,25 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Remain Klingon](STH_galactic_war.121.md) (`STH_galactic_war.121`) - via option 2 "Now is not the time for war."
+- [Remain Klingon](https://www.stnewhorizons.org/ai/events/STH_galactic_war.121.md) (`STH_galactic_war.121`) - via option 2 "Now is not the time for war."
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 9.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [The Beacon of Kahless](STH_galactic_war.126.md) (`STH_galactic_war.126`)
-- depth 4: [The Beacon of Kahless](STH_galactic_war.127.md) (`STH_galactic_war.127`)
-- depth 5: [Contact lost with remote relay station](STH_galactic_war.128.md) (`STH_galactic_war.128`)
-- depth 6: [Battle of the Binary Stars](STH_galactic_war.129.md) (`STH_galactic_war.129`)
-- depth 7: [Fleets flock to T'Kuvma](STH_galactic_war.115.md) (`STH_galactic_war.115`)
-- depth 8: [Remain Klingon](STH_galactic_war.121.md) (`STH_galactic_war.121`)
-- depth 9: [Klingons Back Down](STH_galactic_war.123.md) (`STH_galactic_war.123`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.md) (`STH_galactic_war.126`)
+- depth 4: [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) (`STH_galactic_war.127`)
+- depth 5: [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.128.md) (`STH_galactic_war.128`)
+- depth 6: [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.129.md) (`STH_galactic_war.129`)
+- depth 7: [Fleets flock to T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.115.md) (`STH_galactic_war.115`)
+- depth 8: [Remain Klingon](https://www.stnewhorizons.org/ai/events/STH_galactic_war.121.md) (`STH_galactic_war.121`)
+- depth 9: [Klingons Back Down](https://www.stnewhorizons.org/ai/events/STH_galactic_war.123.md) (`STH_galactic_war.123`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

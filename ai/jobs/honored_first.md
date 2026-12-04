@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `honored_first`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=honored_first](https://www.stnewhorizons.org/economy.html?tab=jobs&select=honored_first)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +12, [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +12, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Modifiers
 
@@ -79,8 +79,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_honored_fir
 
 ### Buildings (1)
 
-- [The Great Link](../buildings/building_link_capital_2.md) (`building_link_capital_2`): +200 (planet modifier)
+- [The Great Link](https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.md) (`building_link_capital_2`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

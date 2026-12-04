@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_BORG_CHARGE_3_C`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_CHARGE_3_C](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_CHARGE_3_C)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Central Plexus](../tech/tech_physics_computing_23.md) (`tech_physics_computing_23`)
+- [Central Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_23.md) (`tech_physics_computing_23`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-3 Interlinked Computational Array IV](REQUIRED_COMPUTER_BORG_CHARGE_4_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_4_C`)
-- **Upgraded from:** [Type-3 Interlinked Computational Array II](REQUIRED_COMPUTER_BORG_CHARGE_2_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_2_C`)
-- **Upgrade path from here:** Type-3 Interlinked Computational Array III -> [Type-3 Interlinked Computational Array IV](REQUIRED_COMPUTER_BORG_CHARGE_4_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_4_C`) -> [Type-3 Interlinked Computational Array V](REQUIRED_COMPUTER_BORG_CHARGE_5_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_5_C`) -> [Type-3 Vinculum Basic](REQUIRED_COMPUTER_BORG_CHARGE_6_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_C`) -> [Type-3 Interlinked Vinculum](REQUIRED_COMPUTER_BORG_CHARGE_7_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_C`)
+- **Upgrades to:** [Type-3 Interlinked Computational Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_4_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_4_C`)
+- **Upgraded from:** [Type-3 Interlinked Computational Array II](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_2_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_2_C`)
+- **Upgrade path from here:** Type-3 Interlinked Computational Array III -> [Type-3 Interlinked Computational Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_4_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_4_C`) -> [Type-3 Interlinked Computational Array V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_5_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_5_C`) -> [Type-3 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_6_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_C`) -> [Type-3 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_7_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_C`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

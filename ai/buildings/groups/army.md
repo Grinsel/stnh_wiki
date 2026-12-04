@@ -4,81 +4,81 @@
 
 Grouped by building category; sorted by name. Each line: name, ID, category, build time, number of required technologies.
 
-Up: [Buildings](../index.md) | [All areas](../../index.md)
+Up: [Buildings](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Active Planetary Defense System](../building_planetary_shield_2.md) - `building_planetary_shield_2` - Army, build time 240, 1 tech prerequisite
-- [Aegis Complex](../building_fe_stronghold.md) - `building_fe_stronghold` - Army
-- [Aldea Planetary Cloak](../building_planetary_shield_4.md) - `building_planetary_shield_4` - Army, build time 480, 1 tech prerequisite
-- [Alpha Hunter Dome](../building_naval_HQ_1_hirogen.md) - `building_naval_HQ_1_hirogen` - Army, build time 480
-- [APU Refitting Centre I](../building_apu_mustering_1.md) - `building_apu_mustering_1` - Army, build time 120, 1 tech prerequisite
-- [APU Refitting Centre II](../building_apu_mustering_2.md) - `building_apu_mustering_2` - Army, build time 240, 1 tech prerequisite
-- [APU Refitting Centre III](../building_apu_mustering_3.md) - `building_apu_mustering_3` - Army, build time 360, 1 tech prerequisite
-- [APU Refitting Centre IV](../building_apu_mustering_4.md) - `building_apu_mustering_4` - Army, build time 480, 1 tech prerequisite
-- [Army Academy](../building_military_academy_3.md) - `building_military_academy_3` - Army, build time 360, 1 tech prerequisite
-- [Assimilation Facility](../building_borg_assimilation_1.md) - `building_borg_assimilation_1` - Army, build time 120, 1 tech prerequisite
-- [Bio Fortress](../building_undine_academy_4.md) - `building_undine_academy_4` - Army, build time 480, 1 tech prerequisite
-- [Bio Stronghold](../building_undine_academy_3.md) - `building_undine_academy_3` - Army, build time 360, 1 tech prerequisite
-- [Bunker Network](../building_planetary_shield_1.md) - `building_planetary_shield_1` - Army, build time 120, 1 tech prerequisite
-- [Central Command HQ](../building_naval_HQ_1_cardassian.md) - `building_naval_HQ_1_cardassian` - Army, build time 480
-- [Central Unimatrix Uplink](../building_naval_HQ_1_borg.md) - `building_naval_HQ_1_borg` - Army, build time 480
-- [City Ship Barracks](../space_building_military_camp_1_voth.md) - `space_building_military_camp_1_voth` - Army, build time 480
-- [City Ship Deflector Array](../space_building_planetary_shield_1_voth.md) - `space_building_planetary_shield_1_voth` - Army, build time 480
-- [Confederate Command](../building_naval_HQ_1_breen.md) - `building_naval_HQ_1_breen` - Army, build time 480
-- [Confederation Corp Command](../building_naval_HQ_1_confederacy.md) - `building_naval_HQ_1_confederacy` - Army, build time 480
-- [Division Headquarters](../building_military_camp_2.md) - `building_military_camp_2` - Army, build time 240, 1 tech prerequisite
-- [Division Holdings](../building_undine_academy_2.md) - `building_undine_academy_2` - Army, build time 240, 1 tech prerequisite
-- [Dread Outpost](../holding_dread_outpost.md) - `holding_dread_outpost` - Army, build time 480
-- [Drone Repurposing Centre I](../building_borg_mustering_1.md) - `building_borg_mustering_1` - Army, build time 120, 1 tech prerequisite
-- [Drone Repurposing Centre II](../building_borg_mustering_2.md) - `building_borg_mustering_2` - Army, build time 240, 1 tech prerequisite
-- [Drone Repurposing Centre III](../building_borg_mustering_3.md) - `building_borg_mustering_3` - Army, build time 360, 1 tech prerequisite
-- [Drone Repurposing Centre IV](../building_borg_mustering_4.md) - `building_borg_mustering_4` - Army, build time 480, 1 tech prerequisite
-- [Fighter Hangar](../building_fighter_hangar_1.md) - `building_fighter_hangar_1` - Army, build time 480, 1 tech prerequisite
-- [Fortress](../building_military_camp_4.md) - `building_military_camp_4` - Army, build time 480, 1 tech prerequisite
-- [Holographic Training Centre](../building_military_academy_hirogen_4.md) - `building_military_academy_hirogen_4` - Army, build time 480, 1 tech prerequisite
-- [Hunter Training Academy](../building_military_academy_hirogen_2.md) - `building_military_academy_hirogen_2` - Army, build time 240, 1 tech prerequisite
-- [Hunter Training Centre](../building_military_academy_hirogen_1.md) - `building_military_academy_hirogen_1` - Army, build time 120, 1 tech prerequisite
-- [Hunter Training Complex](../building_military_academy_hirogen_3.md) - `building_military_academy_hirogen_3` - Army, build time 360, 1 tech prerequisite
-- [Imperial Starfleet HQ](../building_naval_HQ_1_terran.md) - `building_naval_HQ_1_terran` - Army, build time 480
-- [Imperial War Rooms](../holding_garrison_kdf.md) - `holding_garrison_kdf` - Army, build time 360
-- [Jem'Hadar Armaments Depot](../building_jemhadar_mustering_4.md) - `building_jemhadar_mustering_4` - Army, build time 480, 1 tech prerequisite
-- [Jem'Hadar Elimination Grounds](../building_jemhadar_mustering_2.md) - `building_jemhadar_mustering_2` - Army, build time 240, 1 tech prerequisite
-- [Jem'Hadar Mustering Square](../building_jemhadar_mustering_1.md) - `building_jemhadar_mustering_1` - Army, build time 120, 1 tech prerequisite
-- [Jem'Hadar Simulation Matrix](../building_jemhadar_mustering_3.md) - `building_jemhadar_mustering_3` - Army, build time 360, 1 tech prerequisite
-- [Laikan Military Academy](../building_military_academy_andoria_2.md) - `building_military_academy_andoria_2` - Army, build time 240, 1 tech prerequisite
-- [Laikan Military Centre](../building_military_academy_andoria_1.md) - `building_military_academy_andoria_1` - Army, build time 120, 1 tech prerequisite
-- [Laikan Military Complex](../building_military_academy_andoria_3.md) - `building_military_academy_andoria_3` - Army, build time 360, 1 tech prerequisite
-- [Laikan Military Nexus](../building_military_academy_andoria_4.md) - `building_military_academy_andoria_4` - Army, build time 480, 1 tech prerequisite
-- [Local Defense Node](../building_military_camp_borg_1.md) - `building_military_camp_borg_1` - Army, build time 120, 1 tech prerequisite
-- [Local Garrison](../building_military_camp_1.md) - `building_military_camp_1` - Army, build time 120, 1 tech prerequisite
-- [Local Spawn](../building_undine_academy_1.md) - `building_undine_academy_1` - Army, build time 120, 1 tech prerequisite
-- [Main Tsunkatse Stadium](../building_naval_HQ_1_norcadian.md) - `building_naval_HQ_1_norcadian` - Army, build time 480
-- [Military Academy](../building_military_academy_4.md) - `building_military_academy_4` - Army, build time 480, 1 tech prerequisite
-- [Military Contractors](../building_military_contractors.md) - `building_military_contractors` - Army, build time 480, 1 tech prerequisite
-- [Military Training Centre](../building_training_centre_1.md) - `building_training_centre_1` - Army, build time 120, 1 tech prerequisite
-- [Militia Academy](../building_military_academy_2.md) - `building_military_academy_2` - Army, build time 240, 1 tech prerequisite
-- [Naval Supply Depot](../building_naval_depot_1.md) - `building_naval_depot_1` - Army, build time 240, 1 tech prerequisite
-- [Off-World Tsunkatse Arena](../building_offworld_tsunkate.md) - `building_offworld_tsunkate` - Army, build time 480, 1 tech prerequisite
-- [Order of the Bat'leth HQ](../building_naval_HQ_1_klingon.md) - `building_naval_HQ_1_klingon` - Army, build time 480
-- [Overlord Garrison](../holding_garrison.md) - `holding_garrison` - Army, build time 360
-- [Planetary Defense Node](../building_military_camp_borg_2.md) - `building_military_camp_borg_2` - Army, build time 240, 1 tech prerequisite
-- [Planetary Shield Generator](../building_planetary_shield_3.md) - `building_planetary_shield_3` - Army, build time 360, 1 tech prerequisite
-- [Planetary Warp Field Nullifier](../building_planetary_inhibitor_1.md) - `building_planetary_inhibitor_1` - Army, build time 360, 1 tech prerequisite
-- [Planetary Warp Inhibitor](../building_planetary_inhibitor_1_tholian.md) - `building_planetary_inhibitor_1_tholian` - Army, build time 240, 1 tech prerequisite
-- [Recruit Academy](../building_military_academy_1.md) - `building_military_academy_1` - Army, build time 120, 1 tech prerequisite
-- [Recruitment Office](../holding_recruitment_office.md) - `holding_recruitment_office` - Army, build time 360
-- [Romulan Navy HQ](../building_naval_HQ_1_romulan.md) - `building_naval_HQ_1_romulan` - Army, build time 480
-- [Sector Defense Node](../building_military_camp_borg_4.md) - `building_military_camp_borg_4` - Army, build time 480, 1 tech prerequisite
-- [Son'a Command](../building_naval_HQ_1_sona.md) - `building_naval_HQ_1_sona` - Army, build time 480
-- [Starfleet Garrison](../holding_garrison_fed.md) - `holding_garrison_fed` - Army, build time 360
-- [Starfleet HQ](../building_naval_HQ_1_starfleet.md) - `building_naval_HQ_1_starfleet` - Army, build time 480
-- [Stronghold](../building_military_camp_3.md) - `building_military_camp_3` - Army, build time 360, 1 tech prerequisite
-- [System Defense Node](../building_military_camp_borg_3.md) - `building_military_camp_borg_3` - Army, build time 360, 1 tech prerequisite
-- [Undine Invasion Pod](../building_naval_HQ_1_undine.md) - `building_naval_HQ_1_undine` - Army, build time 480
-- [Utopia Planitia Fleet Yards](../building_mars_utopia_planitia.md) - `building_mars_utopia_planitia` - Army, build time 350
-- [Vigil Command](../holding_overlord_vigil_command.md) - `holding_overlord_vigil_command` - Army, build time 480
-- [Vulcan High Command](../building_naval_HQ_1_vulcan.md) - `building_naval_HQ_1_vulcan` - Army, build time 480
-- [Zakdornian Grand Strategos](../building_military_academy_stragegos_4.md) - `building_military_academy_stragegos_4` - Army, build time 480, 1 tech prerequisite
-- [Zakdornian High Strategos](../building_military_academy_stragegos_3.md) - `building_military_academy_stragegos_3` - Army, build time 360, 1 tech prerequisite
-- [Zakdornian Military College](../building_military_academy_stragegos_1.md) - `building_military_academy_stragegos_1` - Army, build time 120, 1 tech prerequisite
-- [Zakdornian Strategium](../building_military_academy_stragegos_2.md) - `building_military_academy_stragegos_2` - Army, build time 240, 1 tech prerequisite
-- [Zakdornian Training Centre](../building_training_centre_2.md) - `building_training_centre_2` - Army, build time 240, 1 tech prerequisite
+- [Active Planetary Defense System](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_2.md) - `building_planetary_shield_2` - Army, build time 240, 1 tech prerequisite
+- [Aegis Complex](https://www.stnewhorizons.org/ai/buildings/building_fe_stronghold.md) - `building_fe_stronghold` - Army
+- [Aldea Planetary Cloak](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_4.md) - `building_planetary_shield_4` - Army, build time 480, 1 tech prerequisite
+- [Alpha Hunter Dome](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_hirogen.md) - `building_naval_HQ_1_hirogen` - Army, build time 480
+- [APU Refitting Centre I](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_1.md) - `building_apu_mustering_1` - Army, build time 120, 1 tech prerequisite
+- [APU Refitting Centre II](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_2.md) - `building_apu_mustering_2` - Army, build time 240, 1 tech prerequisite
+- [APU Refitting Centre III](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_3.md) - `building_apu_mustering_3` - Army, build time 360, 1 tech prerequisite
+- [APU Refitting Centre IV](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_4.md) - `building_apu_mustering_4` - Army, build time 480, 1 tech prerequisite
+- [Army Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_3.md) - `building_military_academy_3` - Army, build time 360, 1 tech prerequisite
+- [Assimilation Facility](https://www.stnewhorizons.org/ai/buildings/building_borg_assimilation_1.md) - `building_borg_assimilation_1` - Army, build time 120, 1 tech prerequisite
+- [Bio Fortress](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_4.md) - `building_undine_academy_4` - Army, build time 480, 1 tech prerequisite
+- [Bio Stronghold](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_3.md) - `building_undine_academy_3` - Army, build time 360, 1 tech prerequisite
+- [Bunker Network](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_1.md) - `building_planetary_shield_1` - Army, build time 120, 1 tech prerequisite
+- [Central Command HQ](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_cardassian.md) - `building_naval_HQ_1_cardassian` - Army, build time 480
+- [Central Unimatrix Uplink](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_borg.md) - `building_naval_HQ_1_borg` - Army, build time 480
+- [City Ship Barracks](https://www.stnewhorizons.org/ai/buildings/space_building_military_camp_1_voth.md) - `space_building_military_camp_1_voth` - Army, build time 480
+- [City Ship Deflector Array](https://www.stnewhorizons.org/ai/buildings/space_building_planetary_shield_1_voth.md) - `space_building_planetary_shield_1_voth` - Army, build time 480
+- [Confederate Command](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_breen.md) - `building_naval_HQ_1_breen` - Army, build time 480
+- [Confederation Corp Command](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_confederacy.md) - `building_naval_HQ_1_confederacy` - Army, build time 480
+- [Division Headquarters](https://www.stnewhorizons.org/ai/buildings/building_military_camp_2.md) - `building_military_camp_2` - Army, build time 240, 1 tech prerequisite
+- [Division Holdings](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_2.md) - `building_undine_academy_2` - Army, build time 240, 1 tech prerequisite
+- [Dread Outpost](https://www.stnewhorizons.org/ai/buildings/holding_dread_outpost.md) - `holding_dread_outpost` - Army, build time 480
+- [Drone Repurposing Centre I](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_1.md) - `building_borg_mustering_1` - Army, build time 120, 1 tech prerequisite
+- [Drone Repurposing Centre II](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_2.md) - `building_borg_mustering_2` - Army, build time 240, 1 tech prerequisite
+- [Drone Repurposing Centre III](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_3.md) - `building_borg_mustering_3` - Army, build time 360, 1 tech prerequisite
+- [Drone Repurposing Centre IV](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_4.md) - `building_borg_mustering_4` - Army, build time 480, 1 tech prerequisite
+- [Fighter Hangar](https://www.stnewhorizons.org/ai/buildings/building_fighter_hangar_1.md) - `building_fighter_hangar_1` - Army, build time 480, 1 tech prerequisite
+- [Fortress](https://www.stnewhorizons.org/ai/buildings/building_military_camp_4.md) - `building_military_camp_4` - Army, build time 480, 1 tech prerequisite
+- [Holographic Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_4.md) - `building_military_academy_hirogen_4` - Army, build time 480, 1 tech prerequisite
+- [Hunter Training Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_2.md) - `building_military_academy_hirogen_2` - Army, build time 240, 1 tech prerequisite
+- [Hunter Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_1.md) - `building_military_academy_hirogen_1` - Army, build time 120, 1 tech prerequisite
+- [Hunter Training Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_3.md) - `building_military_academy_hirogen_3` - Army, build time 360, 1 tech prerequisite
+- [Imperial Starfleet HQ](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_terran.md) - `building_naval_HQ_1_terran` - Army, build time 480
+- [Imperial War Rooms](https://www.stnewhorizons.org/ai/buildings/holding_garrison_kdf.md) - `holding_garrison_kdf` - Army, build time 360
+- [Jem'Hadar Armaments Depot](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_4.md) - `building_jemhadar_mustering_4` - Army, build time 480, 1 tech prerequisite
+- [Jem'Hadar Elimination Grounds](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_2.md) - `building_jemhadar_mustering_2` - Army, build time 240, 1 tech prerequisite
+- [Jem'Hadar Mustering Square](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_1.md) - `building_jemhadar_mustering_1` - Army, build time 120, 1 tech prerequisite
+- [Jem'Hadar Simulation Matrix](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_3.md) - `building_jemhadar_mustering_3` - Army, build time 360, 1 tech prerequisite
+- [Laikan Military Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_2.md) - `building_military_academy_andoria_2` - Army, build time 240, 1 tech prerequisite
+- [Laikan Military Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_1.md) - `building_military_academy_andoria_1` - Army, build time 120, 1 tech prerequisite
+- [Laikan Military Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_3.md) - `building_military_academy_andoria_3` - Army, build time 360, 1 tech prerequisite
+- [Laikan Military Nexus](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_4.md) - `building_military_academy_andoria_4` - Army, build time 480, 1 tech prerequisite
+- [Local Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_1.md) - `building_military_camp_borg_1` - Army, build time 120, 1 tech prerequisite
+- [Local Garrison](https://www.stnewhorizons.org/ai/buildings/building_military_camp_1.md) - `building_military_camp_1` - Army, build time 120, 1 tech prerequisite
+- [Local Spawn](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_1.md) - `building_undine_academy_1` - Army, build time 120, 1 tech prerequisite
+- [Main Tsunkatse Stadium](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_norcadian.md) - `building_naval_HQ_1_norcadian` - Army, build time 480
+- [Military Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_4.md) - `building_military_academy_4` - Army, build time 480, 1 tech prerequisite
+- [Military Contractors](https://www.stnewhorizons.org/ai/buildings/building_military_contractors.md) - `building_military_contractors` - Army, build time 480, 1 tech prerequisite
+- [Military Training Centre](https://www.stnewhorizons.org/ai/buildings/building_training_centre_1.md) - `building_training_centre_1` - Army, build time 120, 1 tech prerequisite
+- [Militia Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_2.md) - `building_military_academy_2` - Army, build time 240, 1 tech prerequisite
+- [Naval Supply Depot](https://www.stnewhorizons.org/ai/buildings/building_naval_depot_1.md) - `building_naval_depot_1` - Army, build time 240, 1 tech prerequisite
+- [Off-World Tsunkatse Arena](https://www.stnewhorizons.org/ai/buildings/building_offworld_tsunkate.md) - `building_offworld_tsunkate` - Army, build time 480, 1 tech prerequisite
+- [Order of the Bat'leth HQ](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_klingon.md) - `building_naval_HQ_1_klingon` - Army, build time 480
+- [Overlord Garrison](https://www.stnewhorizons.org/ai/buildings/holding_garrison.md) - `holding_garrison` - Army, build time 360
+- [Planetary Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_2.md) - `building_military_camp_borg_2` - Army, build time 240, 1 tech prerequisite
+- [Planetary Shield Generator](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_3.md) - `building_planetary_shield_3` - Army, build time 360, 1 tech prerequisite
+- [Planetary Warp Field Nullifier](https://www.stnewhorizons.org/ai/buildings/building_planetary_inhibitor_1.md) - `building_planetary_inhibitor_1` - Army, build time 360, 1 tech prerequisite
+- [Planetary Warp Inhibitor](https://www.stnewhorizons.org/ai/buildings/building_planetary_inhibitor_1_tholian.md) - `building_planetary_inhibitor_1_tholian` - Army, build time 240, 1 tech prerequisite
+- [Recruit Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_1.md) - `building_military_academy_1` - Army, build time 120, 1 tech prerequisite
+- [Recruitment Office](https://www.stnewhorizons.org/ai/buildings/holding_recruitment_office.md) - `holding_recruitment_office` - Army, build time 360
+- [Romulan Navy HQ](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_romulan.md) - `building_naval_HQ_1_romulan` - Army, build time 480
+- [Sector Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_4.md) - `building_military_camp_borg_4` - Army, build time 480, 1 tech prerequisite
+- [Son'a Command](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_sona.md) - `building_naval_HQ_1_sona` - Army, build time 480
+- [Starfleet Garrison](https://www.stnewhorizons.org/ai/buildings/holding_garrison_fed.md) - `holding_garrison_fed` - Army, build time 360
+- [Starfleet HQ](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_starfleet.md) - `building_naval_HQ_1_starfleet` - Army, build time 480
+- [Stronghold](https://www.stnewhorizons.org/ai/buildings/building_military_camp_3.md) - `building_military_camp_3` - Army, build time 360, 1 tech prerequisite
+- [System Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_3.md) - `building_military_camp_borg_3` - Army, build time 360, 1 tech prerequisite
+- [Undine Invasion Pod](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_undine.md) - `building_naval_HQ_1_undine` - Army, build time 480
+- [Utopia Planitia Fleet Yards](https://www.stnewhorizons.org/ai/buildings/building_mars_utopia_planitia.md) - `building_mars_utopia_planitia` - Army, build time 350
+- [Vigil Command](https://www.stnewhorizons.org/ai/buildings/holding_overlord_vigil_command.md) - `holding_overlord_vigil_command` - Army, build time 480
+- [Vulcan High Command](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_vulcan.md) - `building_naval_HQ_1_vulcan` - Army, build time 480
+- [Zakdornian Grand Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_4.md) - `building_military_academy_stragegos_4` - Army, build time 480, 1 tech prerequisite
+- [Zakdornian High Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_3.md) - `building_military_academy_stragegos_3` - Army, build time 360, 1 tech prerequisite
+- [Zakdornian Military College](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_1.md) - `building_military_academy_stragegos_1` - Army, build time 120, 1 tech prerequisite
+- [Zakdornian Strategium](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_2.md) - `building_military_academy_stragegos_2` - Army, build time 240, 1 tech prerequisite
+- [Zakdornian Training Centre](https://www.stnewhorizons.org/ai/buildings/building_training_centre_2.md) - `building_training_centre_2` - Army, build time 240, 1 tech prerequisite

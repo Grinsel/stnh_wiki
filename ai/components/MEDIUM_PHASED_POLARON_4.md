@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PHASED_POLARON_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PHASED_POLARON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PHASED_POLARON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Charged Polaron Beam IV: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [High-Dimension Phased Polaron Matrix](../tech/tech_physics_particles_827.md) (`tech_physics_particles_827`)
+- [High-Dimension Phased Polaron Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_827.md) (`tech_physics_particles_827`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Charged Polaron Beam V](MEDIUM_PHASED_POLARON_5.md) (`MEDIUM_PHASED_POLARON_5`)
-- **Upgraded from:** [Medium Charged Polaron Beam III](MEDIUM_PHASED_POLARON_3.md) (`MEDIUM_PHASED_POLARON_3`)
+- **Upgrades to:** [Medium Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_5.md) (`MEDIUM_PHASED_POLARON_5`)
+- **Upgraded from:** [Medium Charged Polaron Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_3.md) (`MEDIUM_PHASED_POLARON_3`)
 
 ## Same component set (2)
 
 Other components in set `PHASED_POLARON_4`:
 
-- [Heavy Charged Polaron Beam IV](LARGE_PHASED_POLARON_4.md) (`LARGE_PHASED_POLARON_4`) - Large
-- [Light Charged Polaron Beam IV](SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`) - Small
+- [Heavy Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_4.md) (`LARGE_PHASED_POLARON_4`) - Large
+- [Light Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

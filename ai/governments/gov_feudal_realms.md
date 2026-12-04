@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_feudal_realms`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_feudal_realms](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_feudal_realms)
 
 ## Properties
@@ -35,9 +35,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Flat World Theory](../civics/civic_flat_world_theory.md) (`civic_flat_world_theory`) - in: requirements
-- [Landed Nobility](../civics/civic_landed_nobility.md) (`civic_landed_nobility`) - in: requirements
+- [Flat World Theory](https://www.stnewhorizons.org/ai/civics/civic_flat_world_theory.md) (`civic_flat_world_theory`) - in: requirements
+- [Landed Nobility](https://www.stnewhorizons.org/ai/civics/civic_landed_nobility.md) (`civic_landed_nobility`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

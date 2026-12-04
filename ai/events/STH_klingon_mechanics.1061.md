@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.1061`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1061](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1061)
 
 ## Properties
@@ -351,7 +351,7 @@ Button text key: `STH_klingon_mechanics.1050.z`
 
 ### Effects
 
-- Trigger event [STH_klingon_mechanics.1042](STH_klingon_mechanics.1042.md)
+- Trigger event [STH_klingon_mechanics.1042](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.md)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_house_levy_select"* is set
@@ -359,31 +359,31 @@ Button text key: `STH_klingon_mechanics.1050.z`
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Klingon High Council](STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`) - via option 12 "Summon House K'Mpec.", option 13 "Summon House D'Ghor.", option 14 "Summon House T'Kuvma.", option 15 "Summon House Mowga.", option 16 "Summon House Gorkon.", option 17 "Summon House K'Toh-maag.", option 18 "Summon House Kruge.", option 19 "Summon House Vrag.", option 20 "Summon House Palkar.", option 21 "Summon House Noggra.", option 22 "Summon House Targesh."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`) - via option 12 "Summon House K'Mpec.", option 13 "Summon House D'Ghor.", option 14 "Summon House T'Kuvma.", option 15 "Summon House Mowga.", option 16 "Summon House Gorkon.", option 17 "Summon House K'Toh-maag.", option 18 "Summon House Kruge.", option 19 "Summon House Vrag.", option 20 "Summon House Palkar.", option 21 "Summon House Noggra.", option 22 "Summon House Targesh."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Klingon High Council](STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`) - from option 7
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`) - from option 7
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 4.
+Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
-- depth 1: [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
-- depth 2: [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`)
-- depth 4: [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`) <- **this event**
+- depth 0: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
+- depth 1: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- depth 2: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`)
+- depth 4: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`) <- **this event**
 
 ## Flags set by this event
 
@@ -391,4 +391,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

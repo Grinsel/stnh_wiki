@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BURST_TETRYON_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BURST_TETRYON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BURST_TETRYON_4)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Tetryonic Cannon: 98 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryon Autocannon Grid](../tech/tech_physics_particles_867.md) (`tech_physics_particles_867`)
+- [Tetryon Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_867.md) (`tech_physics_particles_867`)
 
 ## Resources
 
@@ -51,14 +51,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Tetryonic Burst Barbette III](MEDIUM_BURST_TETRYON_3.md) (`MEDIUM_BURST_TETRYON_3`)
+- **Upgraded from:** [Medium Tetryonic Burst Barbette III](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_3.md) (`MEDIUM_BURST_TETRYON_3`)
 
 ## Same component set (1)
 
 Other components in set `BURST_TETRYON_4`:
 
-- [Light Tetryonic Burst Barbette IV](SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`) - Small
+- [Light Tetryonic Burst Barbette IV](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.141`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.141](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.141)
 
 ## Properties
@@ -117,34 +117,34 @@ Button text key: `STH_militaryship.131.e`
 ### Effects
 
 - Medium Fixed Influence Cost: **yes**
-- Trigger event [STH_militaryship.132](STH_militaryship.132.md) after 4 days
+- Trigger event [STH_militaryship.132](https://www.stnewhorizons.org/ai/events/STH_militaryship.132.md) after 4 days
 
 ### Triggers events
 
-- [Station Abandoned](STH_militaryship.132.md) (`STH_militaryship.132`)
+- [Station Abandoned](https://www.stnewhorizons.org/ai/events/STH_militaryship.132.md) (`STH_militaryship.132`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_militaryship.130`](STH_militaryship.130.md) - via its own effects (not a specific option)
+- [`STH_militaryship.130`](https://www.stnewhorizons.org/ai/events/STH_militaryship.130.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Station Abandoned](STH_militaryship.132.md) (`STH_militaryship.132`) - from option 5
+- [Station Abandoned](https://www.stnewhorizons.org/ai/events/STH_militaryship.132.md) (`STH_militaryship.132`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_militaryship.100`](STH_militaryship.100.md); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_militaryship.100`](https://www.stnewhorizons.org/ai/events/STH_militaryship.100.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_militaryship.100`](STH_militaryship.100.md)
-- depth 1: [`STH_militaryship.130`](STH_militaryship.130.md)
-- depth 2: [Station in Danger](STH_militaryship.141.md) (`STH_militaryship.141`) <- **this event**
+- depth 0: [`STH_militaryship.100`](https://www.stnewhorizons.org/ai/events/STH_militaryship.100.md)
+- depth 1: [`STH_militaryship.130`](https://www.stnewhorizons.org/ai/events/STH_militaryship.130.md)
+- depth 2: [Station in Danger](https://www.stnewhorizons.org/ai/events/STH_militaryship.141.md) (`STH_militaryship.141`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

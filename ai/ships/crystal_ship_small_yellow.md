@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `crystal_ship_small_yellow`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=crystal_ship_small_yellow](https://www.stnewhorizons.org/ships.html?tab=ships&select=crystal_ship_small_yellow)
 
 ## Properties
@@ -57,4 +57,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

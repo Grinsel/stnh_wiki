@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.11`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.11](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.11)
 
 ## Properties
@@ -95,11 +95,11 @@ The option is only shown if:
   - +200 Add Experience
   - Gain trait: **Cardassian Prefect**
 - Set country flag *"STH_occupation_situation_prefect_cooldown"* (600 days)
-- Trigger event [STH_occupation_situation.12](STH_occupation_situation.12.md) after 2 days
+- Trigger event [STH_occupation_situation.12](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) after 2 days
 
 ### Triggers events
 
-- [The Occupation](STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
+- [The Occupation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
 
 ### Flags set
 
@@ -122,11 +122,11 @@ The option is only shown if:
   - +200 Add Experience
   - Gain trait: **Cardassian Prefect**
 - Set country flag *"STH_occupation_situation_prefect_cooldown"* (600 days)
-- Trigger event [STH_occupation_situation.12](STH_occupation_situation.12.md) after 2 days
+- Trigger event [STH_occupation_situation.12](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) after 2 days
 
 ### Triggers events
 
-- [The Occupation](STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
+- [The Occupation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
 
 ### Flags set
 
@@ -149,11 +149,11 @@ The option is only shown if:
   - +200 Add Experience
   - Gain trait: **Cardassian Prefect**
 - Set country flag *"STH_occupation_situation_prefect_cooldown"* (600 days)
-- Trigger event [STH_occupation_situation.12](STH_occupation_situation.12.md) after 2 days
+- Trigger event [STH_occupation_situation.12](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) after 2 days
 
 ### Triggers events
 
-- [The Occupation](STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
+- [The Occupation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
 
 ### Flags set
 
@@ -176,11 +176,11 @@ The option is only shown if:
   - +200 Add Experience
   - Gain trait: **Cardassian Prefect**
 - Set country flag *"STH_occupation_situation_prefect_cooldown"* (600 days)
-- Trigger event [STH_occupation_situation.12](STH_occupation_situation.12.md) after 2 days
+- Trigger event [STH_occupation_situation.12](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) after 2 days
 
 ### Triggers events
 
-- [The Occupation](STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
+- [The Occupation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) (`STH_occupation_situation.12`)
 
 ### Flags set
 
@@ -193,7 +193,7 @@ Button text key: `STH_bajoran_mechanics.102.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_occupation_situation.11](STH_occupation_situation.11.md)
+  - Trigger event [STH_occupation_situation.11](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md)
 
 ### AI weight
 
@@ -203,33 +203,33 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
 
 ## Triggered By (5)
 
 Events that fire this event:
 
-- [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`) - via option 1 "Send in an occupation force."
-- [Bajor belongs to us](STH_occupation_situation.7.md) (`STH_occupation_situation.7`) - via option 1 "Construct Terok Nor."
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - via option 5 "Back."
-- [Bajor belongs to us](STH_occupation_situation.1000.md) (`STH_occupation_situation.1000`) - via option 1 "Declare War on the Bajoran Republic."
-- [`STH_occupation_situation.2000`](STH_occupation_situation.2000.md) - via its own effects (not a specific option)
+- [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`) - via option 1 "Send in an occupation force."
+- [Bajor belongs to us](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.md) (`STH_occupation_situation.7`) - via option 1 "Construct Terok Nor."
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - via option 5 "Back."
+- [Bajor belongs to us](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1000.md) (`STH_occupation_situation.1000`) - via option 1 "Declare War on the Bajoran Republic."
+- [`STH_occupation_situation.2000`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2000.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - from option 5
-- [The Occupation](STH_occupation_situation.12.md) (`STH_occupation_situation.12`) - from option 1, option 2, option 3, option 4
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - from option 5
+- [The Occupation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) (`STH_occupation_situation.12`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 1.
+Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
-- depth 1: [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`) <- **this event**
+- depth 0: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
+- depth 1: [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -237,4 +237,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

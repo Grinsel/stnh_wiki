@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_civil_education`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_civil_education](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_civil_education)
 
 ## Properties
@@ -44,9 +44,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Oppressive Autocracy](civic_dystopian_society.md) (`civic_dystopian_society`) - in: requirements
-- [Police State](civic_police_state.md) (`civic_police_state`) - in: requirements
+- [Oppressive Autocracy](https://www.stnewhorizons.org/ai/civics/civic_dystopian_society.md) (`civic_dystopian_society`) - in: requirements
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

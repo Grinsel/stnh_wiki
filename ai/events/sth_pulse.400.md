@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_pulse.400`
-- **Listed in:** [Events > sth_pulse](groups/sth-pulse.md)
+- **Listed in:** [Events > sth_pulse](https://www.stnewhorizons.org/ai/events/groups/sth-pulse.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.400](https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.400)
 
 ## Properties
@@ -156,32 +156,32 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - **Not:** The owner exists
   - Spawn Random Trek System: **yes**
-- Trigger event [sth_start.51](sth_start.51.md)
+- Trigger event [sth_start.51](https://www.stnewhorizons.org/ai/events/sth_start.51.md)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Good. Let them keep watching the wrong stars.](sth_start.50.md) (`sth_start.50`) - via option 1 "Randomise Empires."
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - via option 12 "Continue without adding Empires."
+- [Good. Let them keep watching the wrong stars.](https://www.stnewhorizons.org/ai/events/sth_start.50.md) (`sth_start.50`) - via option 1 "Randomise Empires."
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - via option 12 "Continue without adding Empires."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`sth_start.51`](sth_start.51.md) - from the event's own effects (not a specific option)
+- [`sth_start.51`](https://www.stnewhorizons.org/ai/events/sth_start.51.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 3.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`sth_pulse.400`](sth_pulse.400.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

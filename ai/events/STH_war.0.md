@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.0`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.0](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.0)
 
 ## Properties
@@ -43,41 +43,41 @@ Executed as soon as the event fires, before the player picks an option:
 - **Randomly choose one of:**
   - **25:**
     - *Log: "STH_war.1 - triggered"*
-    - Trigger event [STH_war.1](STH_war.1.md) after 20 days
+    - Trigger event [STH_war.1](https://www.stnewhorizons.org/ai/events/STH_war.1.md) after 20 days
   - **25:**
     - *Log: "STH_war.10 - triggered"*
-    - Trigger event [STH_war.10](STH_war.10.md) after 30 days
+    - Trigger event [STH_war.10](https://www.stnewhorizons.org/ai/events/STH_war.10.md) after 30 days
   - **25:**
     - *Log: "STH_war.40 - triggered"*
-    - Trigger event [STH_war.40](STH_war.40.md) after 30 days
+    - Trigger event [STH_war.40](https://www.stnewhorizons.org/ai/events/STH_war.40.md) after 30 days
   - **20:**
     - *Log: "STH_war.1001 - triggered"*
-    - Trigger event [STH_war.1001](STH_war.1001.md) after 60 days
+    - Trigger event [STH_war.1001](https://www.stnewhorizons.org/ai/events/STH_war.1001.md) after 60 days
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [System targeted for hostile takeover](STH_war.99.md) (`STH_war.99`) - via its own effects (not a specific option)
-- [`STH_war.1001`](STH_war.1001.md) - via its own effects (not a specific option)
+- [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.99.md) (`STH_war.99`) - via its own effects (not a specific option)
+- [`STH_war.1001`](https://www.stnewhorizons.org/ai/events/STH_war.1001.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`) - from the event's own effects (not a specific option)
-- [Incoming Distress Call](STH_war.10.md) (`STH_war.10`) - from the event's own effects (not a specific option)
-- [Inbound Transmission from Enemy station](STH_war.40.md) (`STH_war.40`) - from the event's own effects (not a specific option)
-- [`STH_war.1001`](STH_war.1001.md) - from the event's own effects (not a specific option)
+- [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`) - from the event's own effects (not a specific option)
+- [Incoming Distress Call](https://www.stnewhorizons.org/ai/events/STH_war.10.md) (`STH_war.10`) - from the event's own effects (not a specific option)
+- [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.40.md) (`STH_war.40`) - from the event's own effects (not a specific option)
+- [`STH_war.1001`](https://www.stnewhorizons.org/ai/events/STH_war.1001.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`); this event is at depth 1.
+Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`)
-- depth 1: [`STH_war.0`](STH_war.0.md) <- **this event**
+- depth 0: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`)
+- depth 1: [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md) <- **this event**
 
 ## Flags set by this event
 
@@ -85,4 +85,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

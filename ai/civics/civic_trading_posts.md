@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_trading_posts`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_trading_posts](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_trading_posts)
 
 ## Properties
@@ -46,11 +46,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -58,18 +58,18 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Trade League](../governments/gov_trade_league.md) (`gov_trade_league`) - in: requirements
+- [Trade League](https://www.stnewhorizons.org/ai/governments/gov_trade_league.md) (`gov_trade_league`) - in: requirements
 
 ### Councilors (1)
 
-- [Trade Logistics Coordinator](../councilors/councilor_trading_posts.md) (`councilor_trading_posts`) - in: civic
+- [Trade Logistics Coordinator](https://www.stnewhorizons.org/ai/councilors/councilor_trading_posts.md) (`councilor_trading_posts`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Norcadian Harmony](../empires/NorcadianHarmony.md) (`NorcadianHarmony`) - as civic
+- [Norcadian Harmony](https://www.stnewhorizons.org/ai/empires/NorcadianHarmony.md) (`NorcadianHarmony`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

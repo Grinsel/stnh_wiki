@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_machine_servitor`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_machine_servitor](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_machine_servitor)
 
 ## Properties
@@ -33,12 +33,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Rogue Servitor](../civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: requirements
+- [Rogue Servitor](https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: requirements
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: requirements
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

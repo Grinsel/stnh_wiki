@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PULSE_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Pulse Disruptor Cannon III: 16 Gigawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Disruptor Beam Array](../tech/tech_physics_tetryonic_233.md) (`tech_physics_tetryonic_233`)
+- [Tetryonic Disruptor Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_233.md) (`tech_physics_tetryonic_233`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Pulse Disruptor Cannon IV](LARGE_PULSE_DISRUPTOR_4.md) (`LARGE_PULSE_DISRUPTOR_4`)
-- **Upgraded from:** [Heavy Pulse Disruptor Cannon II](LARGE_PULSE_DISRUPTOR_2.md) (`LARGE_PULSE_DISRUPTOR_2`)
+- **Upgrades to:** [Heavy Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_4.md) (`LARGE_PULSE_DISRUPTOR_4`)
+- **Upgraded from:** [Heavy Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_2.md) (`LARGE_PULSE_DISRUPTOR_2`)
 
 ## Same component set (2)
 
 Other components in set `PULSE_DISRUPTOR_3`:
 
-- [Light Pulse Disruptor Cannon III](SMALL_PULSE_DISRUPTOR_3.md) (`SMALL_PULSE_DISRUPTOR_3`) - Small
-- [Medium Pulse Disruptor Cannon III](MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`) - Medium
+- [Light Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_3.md) (`SMALL_PULSE_DISRUPTOR_3`) - Small
+- [Medium Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

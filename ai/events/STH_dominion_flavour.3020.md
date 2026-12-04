@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.3020`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.3020](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.3020)
 
 ## Properties
@@ -62,11 +62,11 @@ The option can only be picked if:
   - **The source:**
     - Apply opinion modifier *"opinion_demanded_small_fleet"* towards The root scope
     - Set country flag *"demanded_small_fleet"* (900 days)
-  - Trigger event [STH_dominion_flavour.3021](STH_dominion_flavour.3021.md) after 30 days
+  - Trigger event [STH_dominion_flavour.3021](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3021.md) after 30 days
 
 ### Triggers events
 
-- [Requisitioned Fleet Arrives](STH_dominion_flavour.3021.md) (`STH_dominion_flavour.3021`)
+- [Requisitioned Fleet Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3021.md) (`STH_dominion_flavour.3021`)
 
 ### Flags set
 
@@ -101,11 +101,11 @@ The option can only be picked if:
   - **The source:**
     - Apply opinion modifier *"opinion_demanded_medium_fleet"* towards The root scope
     - Set country flag *"demanded_medium_fleet"* (1500 days)
-  - Trigger event [STH_dominion_flavour.3022](STH_dominion_flavour.3022.md) after 90 days
+  - Trigger event [STH_dominion_flavour.3022](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3022.md) after 90 days
 
 ### Triggers events
 
-- [Requisitioned Fleet Arrives](STH_dominion_flavour.3022.md) (`STH_dominion_flavour.3022`)
+- [Requisitioned Fleet Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3022.md) (`STH_dominion_flavour.3022`)
 
 ### Flags set
 
@@ -140,11 +140,11 @@ The option can only be picked if:
   - **The source:**
     - Apply opinion modifier *"opinion_demanded_big_fleet"* towards The root scope
     - Set country flag *"demanded_big_fleet"* (2100 days)
-  - Trigger event [STH_dominion_flavour.3023](STH_dominion_flavour.3023.md) after 180 days
+  - Trigger event [STH_dominion_flavour.3023](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3023.md) after 180 days
 
 ### Triggers events
 
-- [Requisitioned Fleet Arrives](STH_dominion_flavour.3023.md) (`STH_dominion_flavour.3023`)
+- [Requisitioned Fleet Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3023.md) (`STH_dominion_flavour.3023`)
 
 ### Flags set
 
@@ -157,48 +157,48 @@ Button text key: `STH_dominion_flavour.3020.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.3001](STH_dominion_flavour.3001.md)
+  - Trigger event [STH_dominion_flavour.3001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.md)
 
 ### Triggers events
 
-- [Solid Administration](STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`)
+- [Solid Administration](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Solid Administration](STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`) - via option 2 "Requisition a Fleet from \[from.GetName\]."
+- [Solid Administration](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`) - via option 2 "Requisition a Fleet from \[from.GetName\]."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Solid Administration](STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`) - from option 4
-- [Requisitioned Fleet Arrives](STH_dominion_flavour.3021.md) (`STH_dominion_flavour.3021`) - from option 1
-- [Requisitioned Fleet Arrives](STH_dominion_flavour.3022.md) (`STH_dominion_flavour.3022`) - from option 2
-- [Requisitioned Fleet Arrives](STH_dominion_flavour.3023.md) (`STH_dominion_flavour.3023`) - from option 3
+- [Solid Administration](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`) - from option 4
+- [Requisitioned Fleet Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3021.md) (`STH_dominion_flavour.3021`) - from option 1
+- [Requisitioned Fleet Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3022.md) (`STH_dominion_flavour.3022`) - from option 2
+- [Requisitioned Fleet Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3023.md) (`STH_dominion_flavour.3023`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 14.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 14.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [`STH_onaction.550`](STH_onaction.550.md)
-- depth 11: [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
-- depth 12: [On the Subject of Solids](STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`)
-- depth 13: [Solid Administration](STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`)
-- depth 14: [Naval Provisions](STH_dominion_flavour.3020.md) (`STH_dominion_flavour.3020`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
+- depth 11: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
+- depth 12: [On the Subject of Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`)
+- depth 13: [Solid Administration](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3001.md) (`STH_dominion_flavour.3001`)
+- depth 14: [Naval Provisions](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3020.md) (`STH_dominion_flavour.3020`) <- **this event**
 
 ## Flags set by this event
 
@@ -206,4 +206,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

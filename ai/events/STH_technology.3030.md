@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.3030`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3030](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3030)
 
 ## Properties
@@ -36,4 +36,4 @@ Button text key: `STH_technology.3030.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

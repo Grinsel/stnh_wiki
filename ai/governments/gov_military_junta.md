@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_military_junta`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_military_junta](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_military_junta)
 
 ## Properties
@@ -36,20 +36,20 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Distinguished Admiralty](../civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
+- [Distinguished Admiralty](https://www.stnewhorizons.org/ai/civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
 
 ### Authorities (1)
 
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Flaxian Hegemony](../empires/FlaxianHegemony.md) (`FlaxianHegemony`) - as government
-- [Nygean Sector Authority](../empires/NygeanSectorAuthority.md) (`NygeanSectorAuthority`) - as government
+- [Flaxian Hegemony](https://www.stnewhorizons.org/ai/empires/FlaxianHegemony.md) (`FlaxianHegemony`) - as government
+- [Nygean Sector Authority](https://www.stnewhorizons.org/ai/empires/NygeanSectorAuthority.md) (`NygeanSectorAuthority`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_crisis.260`
-- **Listed in:** [Events > STH_borg_crisis](groups/sth-borg-crisis.md)
+- **Listed in:** [Events > STH_borg_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-borg-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.260](https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.260)
 
 ## Properties
@@ -44,7 +44,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Source: Event Target:Borg Assimilation Cube
         - Max Distance: at most 100
     - **Not:** Is the same as The root scope
-  - Trigger event [STH_borg_crisis.261](STH_borg_crisis.261.md)
+  - Trigger event [STH_borg_crisis.261](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.261.md)
 
 ## Options (1)
 
@@ -72,16 +72,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Borg Cube Destroyed](STH_borg_crisis.261.md) (`STH_borg_crisis.261`) - from the event's own effects (not a specific option)
+- [Borg Cube Destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.261.md) (`STH_borg_crisis.261`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Borg Assimilation Cube](STH_borg_crisis.260.md) (`STH_borg_crisis.260`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Borg Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.260.md) (`STH_borg_crisis.260`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Borg Assimilation Cube](STH_borg_crisis.260.md) (`STH_borg_crisis.260`) <- **this event**
-- depth 1: [Borg Cube Destroyed](STH_borg_crisis.261.md) (`STH_borg_crisis.261`)
+- depth 0: [Borg Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.260.md) (`STH_borg_crisis.260`) <- **this event**
+- depth 1: [Borg Cube Destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.261.md) (`STH_borg_crisis.261`)
 
 ## Flags set by this event
 
@@ -89,4 +89,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

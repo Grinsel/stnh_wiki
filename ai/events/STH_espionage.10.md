@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage.10`
-- **Listed in:** [Events > STH_espionage](groups/sth-espionage.md)
+- **Listed in:** [Events > STH_espionage](https://www.stnewhorizons.org/ai/events/groups/sth-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.10](https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.10)
 
 ## Properties
@@ -101,20 +101,20 @@ Button text key: `INTERESTING`
 
 Events that fire this event:
 
-- [`STH_espionage.2`](STH_espionage.2.md) - via its own effects (not a specific option)
+- [`STH_espionage.2`](https://www.stnewhorizons.org/ai/events/STH_espionage.2.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_espionage.2`](STH_espionage.2.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_espionage.2`](https://www.stnewhorizons.org/ai/events/STH_espionage.2.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_espionage.2`](STH_espionage.2.md)
-- depth 1: [Covert Report: Undercover Operation in place](STH_espionage.10.md) (`STH_espionage.10`) <- **this event**
-- depth 1: [Spy Network Installed](STH_espionage.11.md) (`STH_espionage.11`)
-- depth 1: [espionage.12.name](STH_espionage.12.md) (`STH_espionage.12`)
-- depth 1: [Section 31 Report](STH_espionage.14.md) (`STH_espionage.14`)
+- depth 0: [`STH_espionage.2`](https://www.stnewhorizons.org/ai/events/STH_espionage.2.md)
+- depth 1: [Covert Report: Undercover Operation in place](https://www.stnewhorizons.org/ai/events/STH_espionage.10.md) (`STH_espionage.10`) <- **this event**
+- depth 1: [Spy Network Installed](https://www.stnewhorizons.org/ai/events/STH_espionage.11.md) (`STH_espionage.11`)
+- depth 1: [espionage.12.name](https://www.stnewhorizons.org/ai/events/STH_espionage.12.md) (`STH_espionage.12`)
+- depth 1: [Section 31 Report](https://www.stnewhorizons.org/ai/events/STH_espionage.14.md) (`STH_espionage.14`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2171`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2171](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2171)
 
 ## Properties
@@ -42,17 +42,17 @@ Button text key: `STH_relics_flavour.2171.a`
 
 Events that fire this event:
 
-- [Starship Crash Site](STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`) - via option 1 "Proceed."
+- [Starship Crash Site](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`) - via option 1 "Proceed."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Starship Crash Site](STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Starship Crash Site](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Starship Crash Site](STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`)
-- depth 1: [Remove Starship Wreckage](STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`) <- **this event**
+- depth 0: [Starship Crash Site](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`)
+- depth 1: [Remove Starship Wreckage](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_silicon`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_silicon](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_silicon)
 
 ## Description
@@ -32,9 +32,9 @@ None.
 
 ## Pre-scripted empires with this trait (2)
 
-- [Kessok Heliolatry](../empires/KessokHeliolatry.md) (`KessokHeliolatry`) - species trait
-- [Sheliak Corporate](../empires/SheliakCorporate.md) (`SheliakCorporate`) - species trait
+- [Kessok Heliolatry](https://www.stnewhorizons.org/ai/empires/KessokHeliolatry.md) (`KessokHeliolatry`) - species trait
+- [Sheliak Corporate](https://www.stnewhorizons.org/ai/empires/SheliakCorporate.md) (`SheliakCorporate`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

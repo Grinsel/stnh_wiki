@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_crusader_spirit`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_crusader_spirit](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_crusader_spirit)
 
 ## Properties
@@ -76,12 +76,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Beacon of Liberty](civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Beacon of Liberty](https://www.stnewhorizons.org/ai/civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -89,8 +89,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Lord Commander](../councilors/councilor_crusader_spirit.md) (`councilor_crusader_spirit`) - in: civic
+- [Lord Commander](https://www.stnewhorizons.org/ai/councilors/councilor_crusader_spirit.md) (`councilor_crusader_spirit`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

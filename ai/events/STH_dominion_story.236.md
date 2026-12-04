@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.236`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.236](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.236)
 
 ## Properties
@@ -46,11 +46,11 @@ Button text key: `STH_dominion_story.236.a`
   - Set Event Locked: **yes**
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_dominion_story.240](STH_dominion_story.240.md) after 10 days
+    - Trigger event [STH_dominion_story.240](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) after 10 days
 
 ### Triggers events
 
-- [The Jem'Hadar](STH_dominion_story.240.md) (`STH_dominion_story.240`)
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) (`STH_dominion_story.240`)
 
 ### Flags set
 
@@ -60,17 +60,17 @@ Button text key: `STH_dominion_story.236.a`
 
 Events this event fires:
 
-- [The Jem'Hadar](STH_dominion_story.240.md) (`STH_dominion_story.240`) - from option 1
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) (`STH_dominion_story.240`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Inbound Science Report](STH_dominion_story.236.md) (`STH_dominion_story.236`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) (`STH_dominion_story.236`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Inbound Science Report](STH_dominion_story.236.md) (`STH_dominion_story.236`) <- **this event**
-- depth 1: [The Jem'Hadar](STH_dominion_story.240.md) (`STH_dominion_story.240`)
-- depth 2: [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`)
+- depth 0: [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) (`STH_dominion_story.236`) <- **this event**
+- depth 1: [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) (`STH_dominion_story.240`)
+- depth 2: [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`)
 
 ## Flags set by this event
 
@@ -78,4 +78,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

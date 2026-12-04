@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02305`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02305](https://www.stnewhorizons.org/tech.html?focus=tech_society_02305)
 
 ## Properties
@@ -46,7 +46,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [The Sacred Marketplace](../buildings/building_coporate_palace_1_ferengi.md) (`building_coporate_palace_1_ferengi`)
+- [The Sacred Marketplace](https://www.stnewhorizons.org/ai/buildings/building_coporate_palace_1_ferengi.md) (`building_coporate_palace_1_ferengi`)
 
 ## Faction availability
 
@@ -56,4 +56,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

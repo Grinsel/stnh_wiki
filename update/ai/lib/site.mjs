@@ -1,23 +1,25 @@
 // Site planning, index layout and page assembly for the /ai/ mirror.
 //
 // Paths in this module are POSIX paths relative to the ai/ root
-// (e.g. "tech/tech_lasers_1.md", "tech/groups/physics.particles.md").
-import path from 'node:path';
-import { INDEX_TARGET_BYTES, ITEM_SPLIT_BYTES, SITE_URL } from './config.mjs';
+// (e.g. "tech/tech_lasers_1.md", "tech/groups/physics.particles.md"). Links between pages are
+// written as absolute URLs (pageHref -> config.mirrorUrl), never relative.
+import { INDEX_TARGET_BYTES, ITEM_SPLIT_BYTES, SITE_URL, mirrorUrl } from './config.mjs';
 import { escapeMd, escapeLineStart, code, compareKeys, formatInt } from './markdown.mjs';
 import { htmlToMarkdown } from './html2md.mjs';
 import { renderRemainingFields } from './fallback.mjs';
 import { objectFallback } from './objectfallback.mjs';
 import { assignStems, itemKey, groupSlug } from './naming.mjs';
 
-const posix = path.posix;
 const bytes = (s) => Buffer.byteLength(s, 'utf8');
 const entries = (n) => `${formatInt(n)} ${n === 1 ? 'entry' : 'entries'}`;
 
-/** Relative Markdown href from one ai/-relative page path to another. */
-export function relHref(fromPath, toPath) {
-    const rel = posix.relative(posix.dirname(fromPath), toPath);
-    return rel || posix.basename(toPath);
+/**
+ * Href of a link to another mirror page: always the ABSOLUTE URL (mirrorUrl), never a relative
+ * path. Chat tools (e.g. ChatGPT web browsing) only open URLs that appear verbatim in fetched
+ * text; a relative target in a text/markdown response is not followable for them.
+ */
+export function pageHref(toPath) {
+    return mirrorUrl(toPath);
 }
 
 /** Absolute URL on the public site for a site-root-relative path like "tech.html?focus=x". */
@@ -112,7 +114,7 @@ export function buildAreaIndex(mod, items, registry) {
 
     const itemLine = (it, fromPath) => {
         const target = registry.get(it.m, it.t, it.id);
-        let line = `- [${escapeMd(it.name)}](${relHref(fromPath, target.path)}) - ${code(it.id)}`;
+        let line = `- [${escapeMd(it.name)}](${pageHref(target.path)}) - ${code(it.id)}`;
         if (it.summary) line += ` - ${escapeMd(it.summary)}`;
         return line;
     };
@@ -127,14 +129,14 @@ export function buildAreaIndex(mod, items, registry) {
             if (mod.description) lines.push(escapeLineStart(escapeMd(mod.description)), '');
             lines.push(`${entries(count)}. Each entry has its own page; follow the links below.`);
             if (mod.indexNote) lines.push('', escapeLineStart(escapeMd(mod.indexNote)));
-            lines.push('', `Up: [All areas](${relHref(pagePath, 'index.md')})`);
+            lines.push('', `Up: [All areas](${pageHref('index.md')})`);
         } else {
             lines.push(`# ${crumbMd(labels)}${extra ? ' ' + escapeMd(extra) : ''}`, '');
             lines.push(`${entries(count)}.`);
             if (mod.indexNote) lines.push('', escapeLineStart(escapeMd(mod.indexNote)));
-            const up = [`[${parentPath.labelMd}](${relHref(pagePath, parentPath.path)})`];
-            if (parentPath.path !== indexPath) up.push(`[${escapeMd(mod.title)} index](${relHref(pagePath, indexPath)})`);
-            up.push(`[All areas](${relHref(pagePath, 'index.md')})`);
+            const up = [`[${parentPath.labelMd}](${pageHref(parentPath.path)})`];
+            if (parentPath.path !== indexPath) up.push(`[${escapeMd(mod.title)} index](${pageHref(indexPath)})`);
+            up.push(`[All areas](${pageHref('index.md')})`);
             lines.push('', 'Up: ' + up.join(' | '));
         }
         return lines.join('\n');
@@ -199,7 +201,7 @@ export function buildAreaIndex(mod, items, registry) {
                     const ph = header(p, labels.length ? labels : ['Entries'], me, c.length, extra);
                     pages.push({ path: p, content: `${ph}\n\n${c.map(it => itemLine(it, p)).join('\n')}\n`, kind: 'index' });
                     for (const it of c) listedOn.set(itemKey(it.m, it.t, it.id), { path: p, crumbMd: `${crumbMd(labels)} ${escapeMd(extra)}` });
-                    partLinks.push(`- [Part ${i + 1}: ${escapeMd(c[0].name)} to ${escapeMd(c[c.length - 1].name)}](${relHref(pagePath, p)}) (${entries(c.length)})`);
+                    partLinks.push(`- [Part ${i + 1}: ${escapeMd(c[0].name)} to ${escapeMd(c[c.length - 1].name)}](${pageHref(p)}) (${entries(c.length)})`);
                 });
                 body.push((node.children.size ? '## Entries\n\n' : '') + partLinks.join('\n'));
             }
@@ -210,7 +212,7 @@ export function buildAreaIndex(mod, items, registry) {
             for (const c of sortedChildren(node)) {
                 const sp = [...slugPath, slugs.get(c)];
                 const cp = `${area}/groups/${sp.join('.')}.md`;
-                groupLines.push(`- [${escapeMd(c.label)}](${relHref(pagePath, cp)}) (${entries(subtreeCount(c))})`);
+                groupLines.push(`- [${escapeMd(c.label)}](${pageHref(cp)}) (${entries(subtreeCount(c))})`);
                 layout(c, cp, [...labels, c.label], me, sp);
             }
             body.push((its.length ? '## Groups\n\n' : '') + groupLines.join('\n'));
@@ -231,10 +233,10 @@ export function makePage(pagePath, ctx) {
     const page = {
         path: pagePath,
         ctx,
-        /** Relative href to the /ai/ page of (m, t, id), or null if that area is not implemented. */
+        /** Absolute URL of the /ai/ page of (m, t, id), or null if that area is not implemented. */
         href(m, t, id) {
             const r = registry.get(m, t, id);
-            return r ? relHref(pagePath, r.path) : null;
+            return r ? pageHref(r.path) : null;
         },
         /**
          * Best display name for (m, t, id): the planned page name; for an area not loaded in
@@ -379,12 +381,12 @@ export function assembleItemPages(mod, item, body, plannedPath, listed) {
     const head = [];
     head.push(`- **Type:** ${escapeMd(item.typeLabel || mod.typeLabel || item.t)}`);
     head.push(`- **ID:** ${code(item.id)}`);
-    if (listed) head.push(`- **Listed in:** [${listed.crumbMd}](${relHref(plannedPath, listed.path)})`);
+    if (listed) head.push(`- **Listed in:** [${listed.crumbMd}](${pageHref(listed.path)})`);
     if (item.humanUrl) {
         const u = siteUrl(item.humanUrl);
         head.push(`- **Interactive wiki page:** [${escapeMd(u)}](${u})`);
     }
-    const footer = `---\n\n[${escapeMd(mod.title)} index](${relHref(plannedPath, indexPath)}) | [All areas](${relHref(plannedPath, 'index.md')})`;
+    const footer = `---\n\n[${escapeMd(mod.title)} index](${pageHref(indexPath)}) | [All areas](${pageHref('index.md')})`;
     const title = `# ${escapeMd(item.name)}`;
     const trimmedBody = String(body || '').trim();
     const single = `${title}\n\n${head.join('\n')}\n\n${trimmedBody ? trimmedBody + '\n\n' : ''}${footer}\n`;
@@ -408,11 +410,11 @@ export function assembleItemPages(mod, item, body, plannedPath, listed) {
     const stemPath = plannedPath.replace(/\.md$/, '');
     const partPath = (i) => (i === 0 ? plannedPath : `${stemPath}.part-${i + 1}.md`);
     const n = chunks.length;
-    const nav = (from) => 'Parts: ' + chunks.map((_, i) => `[${i + 1}](${relHref(from, partPath(i))})`).join(' | ');
+    const nav = 'Parts: ' + chunks.map((_, i) => `[${i + 1}](${pageHref(partPath(i))})`).join(' | ');
     return chunks.map((c, i) => {
         const p = partPath(i);
         const t = i === 0 ? `${title}` : `${title} (part ${i + 1} of ${n})`;
-        const h = i === 0 ? `${head.join('\n')}\n\nThis entry is split into ${n} parts. ${nav(p)}` : `Continuation of [${escapeMd(item.name)}](${relHref(p, plannedPath)}). ${nav(p)}`;
-        return { path: p, content: `${t}\n\n${h}\n\n${c}\n\n${nav(p)}\n\n${footer}\n`, kind: 'item' };
+        const h = i === 0 ? `${head.join('\n')}\n\nThis entry is split into ${n} parts. ${nav}` : `Continuation of [${escapeMd(item.name)}](${pageHref(plannedPath)}). ${nav}`;
+        return { path: p, content: `${t}\n\n${h}\n\n${c}\n\n${nav}\n\n${footer}\n`, kind: 'item' };
     });
 }

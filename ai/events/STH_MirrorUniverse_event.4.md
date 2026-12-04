@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.4`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.4](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.4)
 
 ## Properties
@@ -215,7 +215,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Target "coalition of hope":**
   - **Every Owned Starbase:**
     - Set starbase size: **Starbase (Level I)**
-- Trigger event [STH_terran_story.100](STH_terran_story.100.md) after 180 days (random delay up to 180 days)
+- Trigger event [STH_terran_story.100](https://www.stnewhorizons.org/ai/events/STH_terran_story.100.md) after 180 days (random delay up to 180 days)
 
 ## Options (2)
 
@@ -239,36 +239,36 @@ Button text key: `STH_MirrorUniverse_event.4.b`
       - Clear Fleet Actions: This
     - Remove modifier **"Rebellion Advantage Naval Capacity Bonus"**
     - Apply modifier **"Rebellion Advantage Naval Capacity Bonus"** for 3650 days
-  - Trigger event [STH_MirrorUniverse_event.60](STH_MirrorUniverse_event.60.md) after 2 days
+  - Trigger event [STH_MirrorUniverse_event.60](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.md) after 2 days
 
 ### Triggers events
 
-- [Formation of the Alliance](STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`)
+- [Formation of the Alliance](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_MirrorUniverse_event.3`](STH_MirrorUniverse_event.3.md) - via its own effects (not a specific option)
+- [`STH_MirrorUniverse_event.3`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Formation of the Alliance](STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`) - from option 2
-- [The NX Project](STH_terran_story.100.md) (`STH_terran_story.100`) - from the event's own effects (not a specific option)
+- [Formation of the Alliance](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`) - from option 2
+- [The NX Project](https://www.stnewhorizons.org/ai/events/STH_terran_story.100.md) (`STH_terran_story.100`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_MirrorUniverse_event.3`](STH_MirrorUniverse_event.3.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_MirrorUniverse_event.3`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_MirrorUniverse_event.3`](STH_MirrorUniverse_event.3.md)
-- depth 1: [Rebellion!](STH_MirrorUniverse_event.4.md) (`STH_MirrorUniverse_event.4`) <- **this event**
-- depth 2: [Formation of the Alliance](STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`)
-- depth 2: [The NX Project](STH_terran_story.100.md) (`STH_terran_story.100`)
-- depth 3: [The NX Project](STH_terran_story.101.md) (`STH_terran_story.101`)
+- depth 0: [`STH_MirrorUniverse_event.3`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.md)
+- depth 1: [Rebellion!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.4.md) (`STH_MirrorUniverse_event.4`) <- **this event**
+- depth 2: [Formation of the Alliance](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`)
+- depth 2: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_terran_story.100.md) (`STH_terran_story.100`)
+- depth 3: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_terran_story.101.md) (`STH_terran_story.101`)
 
 ## Flags set by this event
 
@@ -276,4 +276,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

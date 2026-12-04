@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_flavour.1`
-- **Listed in:** [Events > STH_tellarite_flavour](groups/sth-tellarite-flavour.md)
+- **Listed in:** [Events > STH_tellarite_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.1](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.1)
 
 ## Properties
@@ -61,43 +61,43 @@ Button text key: `STH_tellarite_flavour.1.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_tellarite_flavour.2](STH_tellarite_flavour.2.md) after 7 days
+      - Trigger event [STH_tellarite_flavour.2](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.md) after 7 days
     - **50:**
-      - Trigger event [STH_tellarite_flavour.3](STH_tellarite_flavour.3.md) after 7 days
+      - Trigger event [STH_tellarite_flavour.3](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.3.md) after 7 days
   - **The owner:**
-    - Trigger event [STH_tellarite_flavour.0](STH_tellarite_flavour.0.md) after 10000 days (random delay up to 4500 days)
+    - Trigger event [STH_tellarite_flavour.0](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md) after 10000 days (random delay up to 4500 days)
 
 ### Triggers events
 
-- [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md)
-- [The Debate](STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
-- [The Debate](STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`)
+- [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md)
+- [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
+- [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md) - via its own effects (not a specific option)
+- [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md) - from option 1
-- [The Debate](STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`) - from option 1
-- [The Debate](STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`) - from option 1
+- [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md) - from option 1
+- [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`) - from option 1
+- [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) <- **this event**
-- depth 1: [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md)
-- depth 1: [The Debate](STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
-- depth 1: [The Debate](STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`)
+- depth 0: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) <- **this event**
+- depth 1: [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md)
+- depth 1: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
+- depth 1: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

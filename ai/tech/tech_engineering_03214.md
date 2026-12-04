@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03214`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03214](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03214)
 
 ## Properties
@@ -26,14 +26,14 @@ Chemical synthesis has led to the creation of a compound named trilithium, an ex
 
 All of these must be researched first:
 
-- [Bilitrium Torpedo](tech_engineering_03213.md) (`tech_engineering_03213`)
+- [Bilitrium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03213.md) (`tech_engineering_03213`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Decalithium Torpedo](tech_engineering_14031.md) (`tech_engineering_14031`)
-- [Red Matter Charge](tech_engineering_14003.md) (`tech_engineering_14003`)
+- [Decalithium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14031.md) (`tech_engineering_14031`)
+- [Red Matter Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_14003.md) (`tech_engineering_14003`)
 
 ## Effects
 
@@ -49,12 +49,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Trilithium Torpedo](../components/TORPEDO_A_POLARIZED_TORPEDO_5.md) (`TORPEDO_A_POLARIZED_TORPEDO_5`)
-- [Light Trilithium Torpedo](../components/TORPEDO_B_POLARIZED_TORPEDO_5.md) (`TORPEDO_B_POLARIZED_TORPEDO_5`)
-- [Medium Trilithium Torpedo](../components/TORPEDO_C_POLARIZED_TORPEDO_5.md) (`TORPEDO_C_POLARIZED_TORPEDO_5`)
-- [Heavy Trilithium Torpedo](../components/TORPEDO_D_POLARIZED_TORPEDO_5.md) (`TORPEDO_D_POLARIZED_TORPEDO_5`)
-- [Very Heavy Trilithium Torpedo](../components/TORPEDO_E_POLARIZED_TORPEDO_5.md) (`TORPEDO_E_POLARIZED_TORPEDO_5`)
+- [Miniaturised Trilithium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_POLARIZED_TORPEDO_5.md) (`TORPEDO_A_POLARIZED_TORPEDO_5`)
+- [Light Trilithium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARIZED_TORPEDO_5.md) (`TORPEDO_B_POLARIZED_TORPEDO_5`)
+- [Medium Trilithium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARIZED_TORPEDO_5.md) (`TORPEDO_C_POLARIZED_TORPEDO_5`)
+- [Heavy Trilithium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARIZED_TORPEDO_5.md) (`TORPEDO_D_POLARIZED_TORPEDO_5`)
+- [Very Heavy Trilithium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARIZED_TORPEDO_5.md) (`TORPEDO_E_POLARIZED_TORPEDO_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

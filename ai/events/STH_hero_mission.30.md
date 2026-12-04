@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mission.30`
-- **Listed in:** [Events > STH_hero_mission](groups/sth-hero-mission.md)
+- **Listed in:** [Events > STH_hero_mission](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.30](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.30)
 
 ## Properties
@@ -180,18 +180,18 @@ Button text key: `STH_hero_mission.30.f`
 
 Events that fire this event:
 
-- [`STH_hero_leader.10`](STH_hero_leader.10.md) - via its own effects (not a specific option)
-- [`STH_hero_leader_tng.10`](STH_hero_leader_tng.10.md) - via its own effects (not a specific option)
+- [`STH_hero_leader.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md) - via its own effects (not a specific option)
+- [`STH_hero_leader_tng.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 2.
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
-- depth 1: [`STH_hero_leader.10`](STH_hero_leader.10.md)
-- depth 2: [Android Research](STH_hero_mission.30.md) (`STH_hero_mission.30`) <- **this event**
+- depth 0: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md)
+- depth 2: [Android Research](https://www.stnewhorizons.org/ai/events/STH_hero_mission.30.md) (`STH_hero_mission.30`) <- **this event**
 
 ## Flags set by this event
 
@@ -199,4 +199,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

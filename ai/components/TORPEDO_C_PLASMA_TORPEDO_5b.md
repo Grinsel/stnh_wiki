@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_PLASMA_TORPEDO_5b`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PLASMA_TORPEDO_5b](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PLASMA_TORPEDO_5b)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Charged Torpedo V: 930 Isotons
 
 Technologies required to use this component:
 
-- [Radon Plasma Warhead](../tech/tech_engineering_radon_690.md) (`tech_engineering_radon_690`)
+- [Radon Plasma Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_radon_690.md) (`tech_engineering_radon_690`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Charged Torpedo VI](TORPEDO_C_PLASMA_TORPEDO_6b.md) (`TORPEDO_C_PLASMA_TORPEDO_6b`)
-- **Upgraded from:** [Medium Charged Torpedo IV](TORPEDO_C_PLASMA_TORPEDO_4b.md) (`TORPEDO_C_PLASMA_TORPEDO_4b`)
-- **Upgrade path from here:** Medium Charged Torpedo V -> [Medium Charged Torpedo VI](TORPEDO_C_PLASMA_TORPEDO_6b.md) (`TORPEDO_C_PLASMA_TORPEDO_6b`) -> [Medium Charged Torpedo VII](TORPEDO_C_PLASMA_TORPEDO_7b.md) (`TORPEDO_C_PLASMA_TORPEDO_7b`) -> [Medium Charged Torpedo VIII](TORPEDO_C_PLASMA_TORPEDO_8b.md) (`TORPEDO_C_PLASMA_TORPEDO_8b`)
+- **Upgrades to:** [Medium Charged Torpedo VI](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_6b.md) (`TORPEDO_C_PLASMA_TORPEDO_6b`)
+- **Upgraded from:** [Medium Charged Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_4b.md) (`TORPEDO_C_PLASMA_TORPEDO_4b`)
+- **Upgrade path from here:** Medium Charged Torpedo V -> [Medium Charged Torpedo VI](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_6b.md) (`TORPEDO_C_PLASMA_TORPEDO_6b`) -> [Medium Charged Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_7b.md) (`TORPEDO_C_PLASMA_TORPEDO_7b`) -> [Medium Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_8b.md) (`TORPEDO_C_PLASMA_TORPEDO_8b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

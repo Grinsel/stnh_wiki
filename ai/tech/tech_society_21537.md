@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21537`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21537](https://www.stnewhorizons.org/tech.html?focus=tech_society_21537)
 
 ## Properties
@@ -26,13 +26,13 @@ The outstanding natural beauty of many planets is a massive draw for visitors fr
 
 All of these must be researched first:
 
-- [Jevonite Jewellery](tech_engineering_materials_1427.md) (`tech_engineering_materials_1427`)
+- [Jevonite Jewellery](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1427.md) (`tech_engineering_materials_1427`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Merchant Association](tech_space_trading.md) (`tech_space_trading`)
+- [Galactic Merchant Association](https://www.stnewhorizons.org/ai/tech/tech_space_trading.md) (`tech_space_trading`)
 
 ## Effects
 
@@ -51,9 +51,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Resort Location](../buildings/building_resort_1.md) (`building_resort_1`)
-- [Resort](../buildings/holding_resort_facility.md) (`holding_resort_facility`)
+- [Resort Location](https://www.stnewhorizons.org/ai/buildings/building_resort_1.md) (`building_resort_1`)
+- [Resort](https://www.stnewhorizons.org/ai/buildings/holding_resort_facility.md) (`holding_resort_facility`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

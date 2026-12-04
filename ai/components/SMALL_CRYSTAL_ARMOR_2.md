@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_CRYSTAL_ARMOR_2`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CRYSTAL_ARMOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CRYSTAL_ARMOR_2)
 
 ## Properties
@@ -41,15 +41,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Large Crystal-Infused Plating](LARGE_CRYSTAL_ARMOR_1.md) (`LARGE_CRYSTAL_ARMOR_1`), [Medium Crystal-Infused Plating](MEDIUM_CRYSTAL_ARMOR_1.md) (`MEDIUM_CRYSTAL_ARMOR_1`), [Small Crystal-Infused Plating](SMALL_CRYSTAL_ARMOR_1.md) (`SMALL_CRYSTAL_ARMOR_1`)
+- **Upgraded from:** [Large Crystal-Infused Plating](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_ARMOR_1.md) (`LARGE_CRYSTAL_ARMOR_1`), [Medium Crystal-Infused Plating](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_ARMOR_1.md) (`MEDIUM_CRYSTAL_ARMOR_1`), [Small Crystal-Infused Plating](https://www.stnewhorizons.org/ai/components/SMALL_CRYSTAL_ARMOR_1.md) (`SMALL_CRYSTAL_ARMOR_1`)
 
 ## Same component set (2)
 
 Other components in set `CRYSTAL_ARMOR_2`:
 
-- [Large Crystal-Forged Plating](LARGE_CRYSTAL_ARMOR_2.md) (`LARGE_CRYSTAL_ARMOR_2`) - Large
-- [Medium Crystal-Forged Plating](MEDIUM_CRYSTAL_ARMOR_2.md) (`MEDIUM_CRYSTAL_ARMOR_2`) - Medium
+- [Large Crystal-Forged Plating](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_ARMOR_2.md) (`LARGE_CRYSTAL_ARMOR_2`) - Large
+- [Medium Crystal-Forged Plating](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_ARMOR_2.md) (`MEDIUM_CRYSTAL_ARMOR_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.13`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.13](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.13)
 
 ## Properties
@@ -39,23 +39,23 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **The source's source:**
   - Remember this as target *"killer_fleet"*
-- Trigger event [pirate.15](pirate.15.md)
+- Trigger event [pirate.15](https://www.stnewhorizons.org/ai/events/pirate.15.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Pirate Haven Destroyed](pirate.15.md) (`pirate.15`) - from the event's own effects (not a specific option)
+- [Pirate Haven Destroyed](https://www.stnewhorizons.org/ai/events/pirate.15.md) (`pirate.15`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`pirate.13`](pirate.13.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`pirate.13`](https://www.stnewhorizons.org/ai/events/pirate.13.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`pirate.13`](pirate.13.md) <- **this event**
-- depth 1: [Pirate Haven Destroyed](pirate.15.md) (`pirate.15`)
+- depth 0: [`pirate.13`](https://www.stnewhorizons.org/ai/events/pirate.13.md) <- **this event**
+- depth 1: [Pirate Haven Destroyed](https://www.stnewhorizons.org/ai/events/pirate.15.md) (`pirate.15`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

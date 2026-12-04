@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_typhon_cluster.1`
-- **Listed in:** [Events > STH_typhon_cluster](groups/sth-typhon-cluster.md)
+- **Listed in:** [Events > STH_typhon_cluster](https://www.stnewhorizons.org/ai/events/groups/sth-typhon-cluster.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_typhon_cluster&selectedEvent=STH_typhon_cluster.1](https://www.stnewhorizons.org/events.html?namespace=STH_typhon_cluster&selectedEvent=STH_typhon_cluster.1)
 
 ## Properties
@@ -35,7 +35,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **The owner:**
   - Set country flag *"typhon_expanse_survey_offered"*
-  - Trigger event [STH_typhon_cluster.2](STH_typhon_cluster.2.md) after 1 days
+  - Trigger event [STH_typhon_cluster.2](https://www.stnewhorizons.org/ai/events/STH_typhon_cluster.2.md) after 1 days
 - **The source:**
   - **Random System Planet:**
     - **Where:**
@@ -55,16 +55,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Opportunity: The Typhon Expanse](STH_typhon_cluster.2.md) (`STH_typhon_cluster.2`) - from the event's own effects (not a specific option)
+- [Opportunity: The Typhon Expanse](https://www.stnewhorizons.org/ai/events/STH_typhon_cluster.2.md) (`STH_typhon_cluster.2`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_typhon_cluster.1`](STH_typhon_cluster.1.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_typhon_cluster.1`](https://www.stnewhorizons.org/ai/events/STH_typhon_cluster.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_typhon_cluster.1`](STH_typhon_cluster.1.md) <- **this event**
-- depth 1: [Opportunity: The Typhon Expanse](STH_typhon_cluster.2.md) (`STH_typhon_cluster.2`)
+- depth 0: [`STH_typhon_cluster.1`](https://www.stnewhorizons.org/ai/events/STH_typhon_cluster.1.md) <- **this event**
+- depth 1: [Opportunity: The Typhon Expanse](https://www.stnewhorizons.org/ai/events/STH_typhon_cluster.2.md) (`STH_typhon_cluster.2`)
 
 ## Flags set by this event
 
@@ -72,4 +72,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

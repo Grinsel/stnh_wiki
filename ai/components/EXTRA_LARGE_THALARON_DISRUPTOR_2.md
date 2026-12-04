@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_THALARON_DISRUPTOR_2`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_THALARON_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_THALARON_DISRUPTOR_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Thalaron Array II: 22110 Gigawatts
 
 Technologies required to use this component:
 
-- [Thalaron Blaster](../tech/tech_physics_01754.md) (`tech_physics_01754`)
+- [Thalaron Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_01754.md) (`tech_physics_01754`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Thalaron Array](EXTRA_LARGE_THALARON_DISRUPTOR_1.md) (`EXTRA_LARGE_THALARON_DISRUPTOR_1`)
+- **Upgraded from:** [Very Heavy Thalaron Array](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_THALARON_DISRUPTOR_1.md) (`EXTRA_LARGE_THALARON_DISRUPTOR_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

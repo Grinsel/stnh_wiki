@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_qpedia.11`
-- **Listed in:** [Events > STH_qpedia](groups/sth-qpedia.md)
+- **Listed in:** [Events > STH_qpedia](https://www.stnewhorizons.org/ai/events/groups/sth-qpedia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&selectedEvent=STH_qpedia.11](https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&selectedEvent=STH_qpedia.11)
 
 ## Properties
@@ -34,11 +34,11 @@ Button text key: `STH_qpedia.11.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.12](STH_qpedia.12.md)
+  - Trigger event [STH_qpedia.12](https://www.stnewhorizons.org/ai/events/STH_qpedia.12.md)
 
 ### Triggers events
 
-- [Starbase One](STH_qpedia.12.md) (`STH_qpedia.12`)
+- [Starbase One](https://www.stnewhorizons.org/ai/events/STH_qpedia.12.md) (`STH_qpedia.12`)
 
 ## Option 2 of 4: What can I do with the Council?
 
@@ -47,11 +47,11 @@ Button text key: `STH_qpedia.11.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.13](STH_qpedia.13.md)
+  - Trigger event [STH_qpedia.13](https://www.stnewhorizons.org/ai/events/STH_qpedia.13.md)
 
 ### Triggers events
 
-- [The Federation Council](STH_qpedia.13.md) (`STH_qpedia.13`)
+- [The Federation Council](https://www.stnewhorizons.org/ai/events/STH_qpedia.13.md) (`STH_qpedia.13`)
 
 ## Option 3 of 4: Back.
 
@@ -60,11 +60,11 @@ Button text key: `STH_qpedia.1.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.10](STH_qpedia.10.md)
+  - Trigger event [STH_qpedia.10](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md)
 
 ### Triggers events
 
-- [The Humans](STH_qpedia.10.md) (`STH_qpedia.10`)
+- [The Humans](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md) (`STH_qpedia.10`)
 
 ## Option 4 of 4: Close
 
@@ -74,35 +74,35 @@ Button text key: `CLOSE`
 
 Events that fire this event:
 
-- [The Humans](STH_qpedia.10.md) (`STH_qpedia.10`) - via option 3 "Can I talk to the council at any time?"
+- [The Humans](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md) (`STH_qpedia.10`) - via option 3 "Can I talk to the council at any time?"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Humans](STH_qpedia.10.md) (`STH_qpedia.10`) - from option 3
-- [Starbase One](STH_qpedia.12.md) (`STH_qpedia.12`) - from option 1
-- [The Federation Council](STH_qpedia.13.md) (`STH_qpedia.13`) - from option 2
+- [The Humans](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md) (`STH_qpedia.10`) - from option 3
+- [Starbase One](https://www.stnewhorizons.org/ai/events/STH_qpedia.12.md) (`STH_qpedia.12`) - from option 1
+- [The Federation Council](https://www.stnewhorizons.org/ai/events/STH_qpedia.13.md) (`STH_qpedia.13`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](STH_qpedia.1.md) (`STH_qpedia.1`)
-- depth 10: [The Humans](STH_qpedia.10.md) (`STH_qpedia.10`)
-- depth 11: [Starbase One](STH_qpedia.11.md) (`STH_qpedia.11`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md) (`STH_qpedia.1`)
+- depth 10: [The Humans](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md) (`STH_qpedia.10`)
+- depth 11: [Starbase One](https://www.stnewhorizons.org/ai/events/STH_qpedia.11.md) (`STH_qpedia.11`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

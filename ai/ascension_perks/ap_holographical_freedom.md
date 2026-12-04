@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_holographical_freedom`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_holographical_freedom](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_holographical_freedom)
 
 ## Properties
@@ -31,7 +31,7 @@ Conditions for this perk to be shown at all (potential):
 
 Tradition entries that must be adopted:
 
-- [Holographic Mastery Traditions Finished](../traditions/tr_holographic_finish.md) (`tr_holographic_finish`)
+- [Holographic Mastery Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_holographic_finish.md) (`tr_holographic_finish`)
 
 ## On enabled
 
@@ -51,8 +51,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Holographic Mastery Traditions Finished](../traditions/tr_holographic_finish.md) (`tr_holographic_finish`) - in: potential, requirements
+- [Holographic Mastery Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_holographic_finish.md) (`tr_holographic_finish`) - in: potential, requirements
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

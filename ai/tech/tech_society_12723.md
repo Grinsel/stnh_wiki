@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12723`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12723](https://www.stnewhorizons.org/tech.html?focus=tech_society_12723)
 
 ## Properties
@@ -26,14 +26,14 @@ The Queen is one step on the way to perfection. She must be provided the best eq
 
 All of these must be researched first:
 
-- [A Perfect Unity: The Limbs of the Queen](tech_society_12724.md) (`tech_society_12724`)
-- [Third-Generation Nanites](tech_society_12730.md) (`tech_society_12730`)
+- [A Perfect Unity: The Limbs of the Queen](https://www.stnewhorizons.org/ai/tech/tech_society_12724.md) (`tech_society_12724`)
+- [Third-Generation Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_12730.md) (`tech_society_12730`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [A Perfect Unity: Hands of the Queen](tech_society_statecraft_1721.md) (`tech_society_statecraft_1721`)
+- [A Perfect Unity: Hands of the Queen](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1721.md) (`tech_society_statecraft_1721`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

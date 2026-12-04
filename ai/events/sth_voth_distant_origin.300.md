@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.300`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.300](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.300)
 
 ## Properties
@@ -53,11 +53,11 @@ Button text key: `sth_voth_distant_origin.300.a`
 - Set variable *"sth_voth_origin_truth_progress"* = 1
 - Set variable *"sth_voth_remembrance_pressure"* = 1
 - Gain Society Research +250, Physics Research +150, Unity +50
-- Trigger event [sth_voth_distant_origin.310](sth_voth_distant_origin.310.md) after 180 days
+- Trigger event [sth_voth_distant_origin.310](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) after 180 days
 
 ### Triggers events
 
-- [The Distant Origin Institute](sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
+- [The Distant Origin Institute](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
 
 ### Flags set
 
@@ -78,11 +78,11 @@ Button text key: `sth_voth_distant_origin.300.b`
 - Apply modifier **"Reconciled Doctrine"** for 7200 days
 - Set variable *"sth_voth_remembrance_pressure"* = 1
 - Gain Unity +200
-- Trigger event [sth_voth_distant_origin.310](sth_voth_distant_origin.310.md) after 180 days
+- Trigger event [sth_voth_distant_origin.310](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) after 180 days
 
 ### Triggers events
 
-- [The Distant Origin Institute](sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
+- [The Distant Origin Institute](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
 
 ### Flags set
 
@@ -103,11 +103,11 @@ Button text key: `sth_voth_distant_origin.300.c`
 - Apply modifier **"Civic Preparation"** for 7200 days
 - Set variable *"sth_voth_remembrance_pressure"* = 1
 - Gain Unity +150, Energy Credits +200, Supplies +150
-- Trigger event [sth_voth_distant_origin.310](sth_voth_distant_origin.310.md) after 180 days
+- Trigger event [sth_voth_distant_origin.310](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) after 180 days
 
 ### Triggers events
 
-- [The Distant Origin Institute](sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
+- [The Distant Origin Institute](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
 
 ### Flags set
 
@@ -117,22 +117,22 @@ Button text key: `sth_voth_distant_origin.300.c`
 
 Events this event fires:
 
-- [The Distant Origin Institute](sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`) - from option 1, option 2, option 3
+- [The Distant Origin Institute](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [The Great Remembering](sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [The Great Remembering](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Great Remembering](sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`) <- **this event**
-- depth 1: [The Distant Origin Institute](sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
-- depth 2: [`sth_voth_distant_origin.319`](sth_voth_distant_origin.319.md)
-- depth 3: [Envoys to the Cradle](sth_voth_distant_origin.320.md) (`sth_voth_distant_origin.320`)
-- depth 4: [The Distant Origin Accord](sth_voth_distant_origin.321.md) (`sth_voth_distant_origin.321`)
-- depth 5: [Children of the Distant Origin](sth_voth_distant_origin.330.md) (`sth_voth_distant_origin.330`)
-- depth 5: [A Measured Exchange](sth_voth_distant_origin.331.md) (`sth_voth_distant_origin.331`)
-- depth 5: [sth_voth_distant_origin.332.name](sth_voth_distant_origin.332.md) (`sth_voth_distant_origin.332`)
+- depth 0: [The Great Remembering](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.300.md) (`sth_voth_distant_origin.300`) <- **this event**
+- depth 1: [The Distant Origin Institute](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.310.md) (`sth_voth_distant_origin.310`)
+- depth 2: [`sth_voth_distant_origin.319`](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.319.md)
+- depth 3: [Envoys to the Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.320.md) (`sth_voth_distant_origin.320`)
+- depth 4: [The Distant Origin Accord](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.321.md) (`sth_voth_distant_origin.321`)
+- depth 5: [Children of the Distant Origin](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.330.md) (`sth_voth_distant_origin.330`)
+- depth 5: [A Measured Exchange](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.331.md) (`sth_voth_distant_origin.331`)
+- depth 5: [sth_voth_distant_origin.332.name](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.332.md) (`sth_voth_distant_origin.332`)
 
 ## Flags set by this event
 
@@ -140,4 +140,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

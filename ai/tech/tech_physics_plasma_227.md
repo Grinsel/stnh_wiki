@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_plasma_227`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_227](https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_227)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Plasma Disruptor Beam Bank](tech_physics_plasma_231.md) (`tech_physics_plasma_231`)
+- [Plasma Disruptor Beam Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_231.md) (`tech_physics_plasma_231`)
 
 ## Effects
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Plasma Disruptor Beam](../components/LARGE_PLASMA_BEAM_DISRUPTOR_1.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_1`)
-- [Medium Plasma Disruptor Beam](../components/MEDIUM_PLASMA_BEAM_DISRUPTOR_1.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_1`)
-- [Light Plasma Disruptor Beam](../components/SMALL_PLASMA_BEAM_DISRUPTOR_1.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_1`)
+- [Heavy Plasma Disruptor Beam](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_1.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_1`)
+- [Medium Plasma Disruptor Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_1.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_1`)
+- [Light Plasma Disruptor Beam](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_BEAM_DISRUPTOR_1.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

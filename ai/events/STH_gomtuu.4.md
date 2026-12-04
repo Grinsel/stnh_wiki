@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.4`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.4](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.4)
 
 ## Properties
@@ -122,26 +122,26 @@ Button text key: `STH_gomtuu.4.a`
 - **The owner:**
   - Gain Minerals +200, Alloys +200
 - ***Behind the scenes:***
-  - Trigger event [STH_gomtuu.5](STH_gomtuu.5.md) after 60 days
+  - Trigger event [STH_gomtuu.5](https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.md) after 60 days
 
 ### Triggers events
 
-- [A Vital Clue Found](STH_gomtuu.5.md) (`STH_gomtuu.5`)
+- [A Vital Clue Found](https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.md) (`STH_gomtuu.5`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A Vital Clue Found](STH_gomtuu.5.md) (`STH_gomtuu.5`) - from option 1
+- [A Vital Clue Found](https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.md) (`STH_gomtuu.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [It's a trap!](STH_gomtuu.4.md) (`STH_gomtuu.4`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [It's a trap!](https://www.stnewhorizons.org/ai/events/STH_gomtuu.4.md) (`STH_gomtuu.4`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [It's a trap!](STH_gomtuu.4.md) (`STH_gomtuu.4`) <- **this event**
-- depth 1: [A Vital Clue Found](STH_gomtuu.5.md) (`STH_gomtuu.5`)
+- depth 0: [It's a trap!](https://www.stnewhorizons.org/ai/events/STH_gomtuu.4.md) (`STH_gomtuu.4`) <- **this event**
+- depth 1: [A Vital Clue Found](https://www.stnewhorizons.org/ai/events/STH_gomtuu.5.md) (`STH_gomtuu.5`)
 
 ## Flags set by this event
 
@@ -149,4 +149,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_story.18`
-- **Listed in:** [Events > STH_bajoran_story](groups/sth-bajoran-story.md)
+- **Listed in:** [Events > STH_bajoran_story](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&selectedEvent=STH_bajoran_story.18](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&selectedEvent=STH_bajoran_story.18)
 
 ## Properties
@@ -42,16 +42,16 @@ Button text key: `STH_bajoran_story.18.a`
 
 Events that fire this event:
 
-- [`STH_bajoran_story.17`](STH_bajoran_story.17.md) - via its own effects (not a specific option)
+- [`STH_bajoran_story.17`](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.17.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_bajoran_story.17`](STH_bajoran_story.17.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_bajoran_story.17`](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.17.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_bajoran_story.17`](STH_bajoran_story.17.md)
-- depth 1: [The Orb of Prophecy](STH_bajoran_story.18.md) (`STH_bajoran_story.18`) <- **this event**
+- depth 0: [`STH_bajoran_story.17`](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.17.md)
+- depth 1: [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.18.md) (`STH_bajoran_story.18`) <- **this event**
 
 ## Flags set by this event
 
@@ -59,4 +59,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

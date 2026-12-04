@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_power_plant_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_power_plant_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_power_plant_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Power Plant Fusion generators are a reliable, clean, and efficient energy source
 
 All of these technologies must be researched before the building becomes available:
 
-- [High-Energy Capacitors](../tech/tech_power_plant_1.md) (`tech_power_plant_1`)
+- [High-Energy Capacitors](https://www.stnewhorizons.org/ai/tech/tech_power_plant_1.md) (`tech_power_plant_1`)
 
 ## Upgrades To
 
-- [Power Hub](building_power_plant_2.md) (`building_power_plant_2`)
+- [Power Hub](https://www.stnewhorizons.org/ai/buildings/building_power_plant_2.md) (`building_power_plant_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Fusion Reactors](building_power_plant_1.md) (`building_power_plant_1`) (this building)
-2. [Power Hub](building_power_plant_2.md) (`building_power_plant_2`)
-3. [Planetary Power Grid](building_power_plant_3.md) (`building_power_plant_3`)
-4. [Central Energy Complex](building_power_plant_4.md) (`building_power_plant_4`)
+1. [Fusion Reactors](https://www.stnewhorizons.org/ai/buildings/building_power_plant_1.md) (`building_power_plant_1`) (this building)
+2. [Power Hub](https://www.stnewhorizons.org/ai/buildings/building_power_plant_2.md) (`building_power_plant_2`)
+3. [Planetary Power Grid](https://www.stnewhorizons.org/ai/buildings/building_power_plant_3.md) (`building_power_plant_3`)
+4. [Central Energy Complex](https://www.stnewhorizons.org/ai/buildings/building_power_plant_4.md) (`building_power_plant_4`)
 
 ## Resources
 
@@ -59,4 +59,4 @@ Cost to build, upkeep and production:
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

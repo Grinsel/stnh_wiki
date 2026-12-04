@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_fix.165`
-- **Listed in:** [Events > STH_fix](groups/sth-fix.md)
+- **Listed in:** [Events > STH_fix](https://www.stnewhorizons.org/ai/events/groups/sth-fix.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.165](https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.165)
 
 ## Properties
@@ -43,4 +43,4 @@ Button text key: `OK`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

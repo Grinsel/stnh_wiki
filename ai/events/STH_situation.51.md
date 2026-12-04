@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_situation.51`
-- **Listed in:** [Events > STH_situation](groups/sth-situation.md)
+- **Listed in:** [Events > STH_situation](https://www.stnewhorizons.org/ai/events/groups/sth-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_situation&selectedEvent=STH_situation.51](https://www.stnewhorizons.org/events.html?namespace=STH_situation&selectedEvent=STH_situation.51)
 
 ## Properties
@@ -39,25 +39,25 @@ Executed as soon as the event fires, before the player picks an option:
 - **Randomly choose one of:**
   - **150:**
   - **5:**
-    - Trigger event [STH_situation.31](STH_situation.31.md)
+    - Trigger event [STH_situation.31](https://www.stnewhorizons.org/ai/events/STH_situation.31.md)
   - **5:**
-    - Trigger event [STH_situation.33](STH_situation.33.md)
+    - Trigger event [STH_situation.33](https://www.stnewhorizons.org/ai/events/STH_situation.33.md)
   - **2:**
-    - Trigger event [STH_situation.34](STH_situation.34.md)
+    - Trigger event [STH_situation.34](https://www.stnewhorizons.org/ai/events/STH_situation.34.md)
   - **5:**
-    - Trigger event [STH_situation.35](STH_situation.35.md)
+    - Trigger event [STH_situation.35](https://www.stnewhorizons.org/ai/events/STH_situation.35.md)
   - **5:**
-    - Trigger event [STH_situation.36](STH_situation.36.md)
+    - Trigger event [STH_situation.36](https://www.stnewhorizons.org/ai/events/STH_situation.36.md)
   - **5:**
-    - Trigger event [STH_situation.38](STH_situation.38.md)
+    - Trigger event [STH_situation.38](https://www.stnewhorizons.org/ai/events/STH_situation.38.md)
   - **5:**
-    - Trigger event [STH_situation.39](STH_situation.39.md)
+    - Trigger event [STH_situation.39](https://www.stnewhorizons.org/ai/events/STH_situation.39.md)
   - **2:**
-    - Trigger event [STH_situation.40](STH_situation.40.md)
+    - Trigger event [STH_situation.40](https://www.stnewhorizons.org/ai/events/STH_situation.40.md)
   - **5:**
-    - Trigger event [STH_situation.41](STH_situation.41.md)
+    - Trigger event [STH_situation.41](https://www.stnewhorizons.org/ai/events/STH_situation.41.md)
   - **5:**
-    - Trigger event [STH_situation.42](STH_situation.42.md)
+    - Trigger event [STH_situation.42](https://www.stnewhorizons.org/ai/events/STH_situation.42.md)
 
 ## Flags set by this event
 
@@ -65,4 +65,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

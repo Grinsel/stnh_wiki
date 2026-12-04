@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02260`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02260](https://www.stnewhorizons.org/tech.html?focus=tech_society_02260)
 
 ## Properties
@@ -26,14 +26,14 @@ Triple-redundant life support systems offer increased survivability to the crew 
 
 All of these must be researched first:
 
-- [Automated Repair Depot](tech_society_12340.md) (`tech_society_12340`)
-- [Optimal Bridge Design](tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
+- [Automated Repair Depot](https://www.stnewhorizons.org/ai/tech/tech_society_12340.md) (`tech_society_12340`)
+- [Optimal Bridge Design](https://www.stnewhorizons.org/ai/tech/tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Mobile Repair Depot](tech_society_mobile_409.md) (`tech_society_mobile_409`)
+- [Mobile Repair Depot](https://www.stnewhorizons.org/ai/tech/tech_society_mobile_409.md) (`tech_society_mobile_409`)
 
 ## Effects (1)
 
@@ -41,7 +41,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Tricyclic Life Support System](../components/utility_aux_backup_3.md) (`utility_aux_backup_3`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Tricyclic Life Support System](https://www.stnewhorizons.org/ai/components/utility_aux_backup_3.md) (`utility_aux_backup_3`))
 
 ## Unlocks
 
@@ -55,8 +55,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Tricyclic Life Support System](../components/utility_aux_backup_3.md) (`utility_aux_backup_3`)
+- [Tricyclic Life Support System](https://www.stnewhorizons.org/ai/components/utility_aux_backup_3.md) (`utility_aux_backup_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

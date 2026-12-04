@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `UnitedCongressOfBanea`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=UnitedCongressOfBanea](https://www.stnewhorizons.org/empires.html?tab=empires&select=UnitedCongressOfBanea)
 
 ## Overview
@@ -26,8 +26,8 @@ A generally pleasant people, their legal system, based in courts and trials migh
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Rational Consensus](../governments/gov_rational_consensus.md) (`gov_rational_consensus`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Rational Consensus](https://www.stnewhorizons.org/ai/governments/gov_rational_consensus.md) (`gov_rational_consensus`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** CBV
 - **Culture:** `delta_02`
@@ -43,8 +43,8 @@ A generally pleasant people, their legal system, based in courts and trials migh
 
 ## Civics
 
-- [Parliamentary System](../civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
 
 ## Species
 
@@ -67,9 +67,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Quick Learners](../traits/trait_quick_learners.md) (`trait_quick_learners`)
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Holan Swen
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Prime Minister`
 - **Ruler title female:** `Prime Minister`
 
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

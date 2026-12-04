@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.8`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.8](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.8)
 
 ## Properties
@@ -47,7 +47,7 @@ Button text key: `STH_MirrorUniverse_tng_event.8.a`
   - Tech: The Imperial Throne
   - Message: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_tng_event.11](STH_MirrorUniverse_tng_event.11.md) after 30 days (random delay up to 5 days)
+  - Trigger event [STH_MirrorUniverse_tng_event.11](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.11.md) after 30 days (random delay up to 5 days)
 - **Create a new fleet:**
   - Name: ISS Charon
   - **Settings:**
@@ -79,7 +79,7 @@ Button text key: `STH_MirrorUniverse_tng_event.8.a`
 
 ### Triggers events
 
-- [A Mirror Reforged](STH_MirrorUniverse_tng_event.11.md) (`STH_MirrorUniverse_tng_event.11`)
+- [A Mirror Reforged](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.11.md) (`STH_MirrorUniverse_tng_event.11`)
 
 ### Flags set
 
@@ -92,7 +92,7 @@ Button text key: `STH_MirrorUniverse_tng_event.8.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_tng_event.11](STH_MirrorUniverse_tng_event.11.md) after 30 days (random delay up to 5 days)
+  - Trigger event [STH_MirrorUniverse_tng_event.11](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.11.md) after 30 days (random delay up to 5 days)
 
 ### AI weight
 
@@ -102,35 +102,35 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Mirror Reforged](STH_MirrorUniverse_tng_event.11.md) (`STH_MirrorUniverse_tng_event.11`)
+- [A Mirror Reforged](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.11.md) (`STH_MirrorUniverse_tng_event.11`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Lost Relic of the Empire](STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`) - via option 2 "Bring me this ship."
+- [Lost Relic of the Empire](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`) - via option 2 "Bring me this ship."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A Mirror Reforged](STH_MirrorUniverse_tng_event.11.md) (`STH_MirrorUniverse_tng_event.11`) - from option 1, option 2
+- [A Mirror Reforged](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.11.md) (`STH_MirrorUniverse_tng_event.11`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng_mu.11`](STH_tng_mu.11.md)
-- depth 4: [Mysterious Contact](STH_MirrorUniverse_tng_event.1.md) (`STH_MirrorUniverse_tng_event.1`)
-- depth 5: [`STH_MirrorUniverse_tng_event.2`](STH_MirrorUniverse_tng_event.2.md)
-- depth 6: [Admiral Kirk!](STH_MirrorUniverse_tng_event.3.md) (`STH_MirrorUniverse_tng_event.3`)
-- depth 7: [Lost Relic of the Empire](STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`)
-- depth 8: [The ISS Charon](STH_MirrorUniverse_tng_event.8.md) (`STH_MirrorUniverse_tng_event.8`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng_mu.11`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.md)
+- depth 4: [Mysterious Contact](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.1.md) (`STH_MirrorUniverse_tng_event.1`)
+- depth 5: [`STH_MirrorUniverse_tng_event.2`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.2.md)
+- depth 6: [Admiral Kirk!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.3.md) (`STH_MirrorUniverse_tng_event.3`)
+- depth 7: [Lost Relic of the Empire](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`)
+- depth 8: [The ISS Charon](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.8.md) (`STH_MirrorUniverse_tng_event.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -138,4 +138,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

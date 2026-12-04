@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.126`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.126](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.126)
 
 ## Properties
@@ -58,18 +58,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [A message of Peace from Solum](STH_prodigy.125.md) (`STH_prodigy.125`) - via option 1 "Understood."
+- [A message of Peace from Solum](https://www.stnewhorizons.org/ai/events/STH_prodigy.125.md) (`STH_prodigy.125`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [A message of Peace from Solum](STH_prodigy.125.md) (`STH_prodigy.125`)
-- depth 3: [`STH_prodigy.126`](STH_prodigy.126.md) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [A message of Peace from Solum](https://www.stnewhorizons.org/ai/events/STH_prodigy.125.md) (`STH_prodigy.125`)
+- depth 3: [`STH_prodigy.126`](https://www.stnewhorizons.org/ai/events/STH_prodigy.126.md) <- **this event**
 
 ## Flags set by this event
 
@@ -77,4 +77,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.30`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.30](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.30)
 
 ## Properties
@@ -48,7 +48,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"lembatta_site_wreck_field_complete"* is set
   - **Then do:**
-    - Trigger event [STH_lembatta.120](STH_lembatta.120.md)
+    - Trigger event [STH_lembatta.120](https://www.stnewhorizons.org/ai/events/STH_lembatta.120.md)
 
 ## Options (1)
 
@@ -62,17 +62,17 @@ Button text key: `sth_understood`
 
 Events this event fires:
 
-- [`STH_lembatta.120`](STH_lembatta.120.md) - from the event's own effects (not a specific option)
+- [`STH_lembatta.120`](https://www.stnewhorizons.org/ai/events/STH_lembatta.120.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Fragments of the Lost](STH_lembatta.102.md) (`STH_lembatta.102`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Fragments of the Lost](https://www.stnewhorizons.org/ai/events/STH_lembatta.102.md) (`STH_lembatta.102`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Fragments of the Lost](STH_lembatta.102.md) (`STH_lembatta.102`)
-- depth 1: [`STH_lembatta.120`](STH_lembatta.120.md)
-- depth 2: [Ghosts in the Red Lane](STH_lembatta.30.md) (`STH_lembatta.30`) <- **this event**
+- depth 0: [Fragments of the Lost](https://www.stnewhorizons.org/ai/events/STH_lembatta.102.md) (`STH_lembatta.102`)
+- depth 1: [`STH_lembatta.120`](https://www.stnewhorizons.org/ai/events/STH_lembatta.120.md)
+- depth 2: [Ghosts in the Red Lane](https://www.stnewhorizons.org/ai/events/STH_lembatta.30.md) (`STH_lembatta.30`) <- **this event**
 
 ## Flags set by this event
 
@@ -80,4 +80,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12536`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12536](https://www.stnewhorizons.org/tech.html?focus=tech_society_12536)
 
 ## Properties
@@ -26,13 +26,13 @@ A fully automated complex designed to utilise the full might of the Dominion in 
 
 All of these must be researched first:
 
-- [Alpha Jem'Hadar Programme](tech_society_enhanced_478.md) (`tech_society_enhanced_478`)
+- [Alpha Jem'Hadar Programme](https://www.stnewhorizons.org/ai/tech/tech_society_enhanced_478.md) (`tech_society_enhanced_478`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Jem'Hadar Optimised Cloning Process](tech_society_21618.md) (`tech_society_21618`)
+- [Jem'Hadar Optimised Cloning Process](https://www.stnewhorizons.org/ai/tech/tech_society_21618.md) (`tech_society_21618`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

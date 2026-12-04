@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_ANDORIAN_PHASER_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANDORIAN_PHASER_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANDORIAN_PHASER_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Andorian Phaser V: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Co-Efficient Phaser Array](../tech/tech_physics_particles_412.md) (`tech_physics_particles_412`)
+- [Co-Efficient Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_412.md) (`tech_physics_particles_412`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Andorian Phaser VI](SMALL_ANDORIAN_PHASER_6.md) (`SMALL_ANDORIAN_PHASER_6`)
-- **Upgraded from:** [Light Andorian Phaser IV](SMALL_ANDORIAN_PHASER_4.md) (`SMALL_ANDORIAN_PHASER_4`)
+- **Upgrades to:** [Light Andorian Phaser VI](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_6.md) (`SMALL_ANDORIAN_PHASER_6`)
+- **Upgraded from:** [Light Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_4.md) (`SMALL_ANDORIAN_PHASER_4`)
 
 ## Same component set (2)
 
 Other components in set `ANDORIAN_PHASER_5`:
 
-- [`LARGE_ANDORIAN_PHASER_5`](LARGE_ANDORIAN_PHASER_5.md) - Large
-- [Medium Andorian Phaser V](MEDIUM_ANDORIAN_PHASER_5.md) (`MEDIUM_ANDORIAN_PHASER_5`) - Medium
+- [`LARGE_ANDORIAN_PHASER_5`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_5.md) - Large
+- [Medium Andorian Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_5.md) (`MEDIUM_ANDORIAN_PHASER_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

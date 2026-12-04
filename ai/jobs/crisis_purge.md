@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `crisis_purge`
-- **Listed in:** [Jobs > purge](index.md)
+- **Listed in:** [Jobs > purge](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=crisis_purge](https://www.stnewhorizons.org/economy.html?tab=jobs&select=crisis_purge)
 
 ## Info
@@ -57,4 +57,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

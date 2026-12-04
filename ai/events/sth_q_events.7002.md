@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_q_events.7002`
-- **Listed in:** [Events > sth_q_events](groups/sth-q-events.md)
+- **Listed in:** [Events > sth_q_events](https://www.stnewhorizons.org/ai/events/groups/sth-q-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.7002](https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.7002)
 
 ## Properties
@@ -64,16 +64,16 @@ Button text key: `OK`
 
 Events that fire this event:
 
-- [`sth_q_events.7001`](sth_q_events.7001.md) - via its own effects (not a specific option)
+- [`sth_q_events.7001`](https://www.stnewhorizons.org/ai/events/sth_q_events.7001.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_q_events.7001`](sth_q_events.7001.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_q_events.7001`](https://www.stnewhorizons.org/ai/events/sth_q_events.7001.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_q_events.7001`](sth_q_events.7001.md)
-- depth 1: [Tutorial: Diplomacy](sth_q_events.7002.md) (`sth_q_events.7002`) <- **this event**
+- depth 0: [`sth_q_events.7001`](https://www.stnewhorizons.org/ai/events/sth_q_events.7001.md)
+- depth 1: [Tutorial: Diplomacy](https://www.stnewhorizons.org/ai/events/sth_q_events.7002.md) (`sth_q_events.7002`) <- **this event**
 
 ## Flags set by this event
 
@@ -81,4 +81,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

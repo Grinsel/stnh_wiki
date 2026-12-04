@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_galactic_curators`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_galactic_curators](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_galactic_curators)
 
 ## Properties
@@ -51,8 +51,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Galactic Curators](civic_galactic_curators.md) (`civic_galactic_curators`) - in: potential
+- [Galactic Curators](https://www.stnewhorizons.org/ai/civics/civic_galactic_curators.md) (`civic_galactic_curators`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

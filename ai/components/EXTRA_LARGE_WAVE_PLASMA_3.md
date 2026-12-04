@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_WAVE_PLASMA_3`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_PLASMA_3](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_PLASMA_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Plasma Miasma: 8690 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Miasma](../tech/tech_physics_particles_622.md) (`tech_physics_particles_622`)
+- [Plasma Miasma](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_622.md) (`tech_physics_particles_622`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Plasma Nimbus](EXTRA_LARGE_WAVE_PLASMA_4.md) (`EXTRA_LARGE_WAVE_PLASMA_4`)
-- **Upgraded from:** [Very Heavy Plasma Fog](EXTRA_LARGE_WAVE_PLASMA_2.md) (`EXTRA_LARGE_WAVE_PLASMA_2`)
+- **Upgrades to:** [Very Heavy Plasma Nimbus](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_4.md) (`EXTRA_LARGE_WAVE_PLASMA_4`)
+- **Upgraded from:** [Very Heavy Plasma Fog](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_2.md) (`EXTRA_LARGE_WAVE_PLASMA_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

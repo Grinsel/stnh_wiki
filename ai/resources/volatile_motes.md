@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `volatile_motes`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=volatile_motes](https://www.stnewhorizons.org/economy.html?tab=resources&select=volatile_motes)
 
 ## Info
@@ -28,7 +28,7 @@ These preternatural particles contain a tremendous amount of energy which could 
 
 All of these technologies must be researched before the resource becomes available:
 
-- [Mote Stabilization](../tech/tech_mine_volatile_motes.md) (`tech_mine_volatile_motes`)
+- [Mote Stabilization](https://www.stnewhorizons.org/ai/tech/tech_mine_volatile_motes.md) (`tech_mine_volatile_motes`)
 
 ## Consumers (2)
 
@@ -36,9 +36,9 @@ Entries whose upkeep includes this resource, with the flat amount:
 
 ### Buildings (2)
 
-- [Service Workshops](../buildings/building_forever_cruise_crew_resources.md) (`building_forever_cruise_crew_resources`) -1
-- [Crew Coordination Center](../buildings/building_forever_cruise_crew_industry.md) (`building_forever_cruise_crew_industry`) -1
+- [Service Workshops](https://www.stnewhorizons.org/ai/buildings/building_forever_cruise_crew_resources.md) (`building_forever_cruise_crew_resources`) -1
+- [Crew Coordination Center](https://www.stnewhorizons.org/ai/buildings/building_forever_cruise_crew_industry.md) (`building_forever_cruise_crew_industry`) -1
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

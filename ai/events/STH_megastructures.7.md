@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_megastructures.7`
-- **Listed in:** [Events > STH_megastructures](groups/sth-megastructures.md)
+- **Listed in:** [Events > STH_megastructures](https://www.stnewhorizons.org/ai/events/groups/sth-megastructures.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_megastructures&selectedEvent=STH_megastructures.7](https://www.stnewhorizons.org/events.html?namespace=STH_megastructures&selectedEvent=STH_megastructures.7)
 
 ## Properties
@@ -166,28 +166,28 @@ Button text key: `STH_megastructures.3.b`
 
 Events that fire this event:
 
-- [`STH_megastructures.30`](STH_megastructures.30.md) - via its own effects (not a specific option)
-- [`STH_megastructures.31`](STH_megastructures.31.md) - via its own effects (not a specific option)
+- [`STH_megastructures.30`](https://www.stnewhorizons.org/ai/events/STH_megastructures.30.md) - via its own effects (not a specific option)
+- [`STH_megastructures.31`](https://www.stnewhorizons.org/ai/events/STH_megastructures.31.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [`STH_megastructures.30`](STH_megastructures.30.md); this event is at depth 1.
+Part of a chain of 12 events linked by triggering. Chain start: [`STH_megastructures.30`](https://www.stnewhorizons.org/ai/events/STH_megastructures.30.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_megastructures.30`](STH_megastructures.30.md)
-- depth 1: [Starship Reclamation](STH_megastructures.1.md) (`STH_megastructures.1`)
-- depth 1: [Vessel Recycling Centre](STH_megastructures.10.md) (`STH_megastructures.10`)
-- depth 1: [Starship Reclamation](STH_megastructures.2.md) (`STH_megastructures.2`)
-- depth 1: [Vessel Retirement](STH_megastructures.3.md) (`STH_megastructures.3`)
-- depth 1: [Vessel Retirement](STH_megastructures.4.md) (`STH_megastructures.4`)
-- depth 1: [Starship Reclamation](STH_megastructures.5.md) (`STH_megastructures.5`)
-- depth 1: [Starship Reclamation](STH_megastructures.6.md) (`STH_megastructures.6`)
-- depth 1: [Asset Reclamation](STH_megastructures.7.md) (`STH_megastructures.7`) <- **this event**
-- depth 1: [Asset Reclamation](STH_megastructures.8.md) (`STH_megastructures.8`)
-- depth 1: [Vessel Recycling Centre](STH_megastructures.9.md) (`STH_megastructures.9`)
-- depth 2: [`STH_megastructures.31`](STH_megastructures.31.md)
+- depth 0: [`STH_megastructures.30`](https://www.stnewhorizons.org/ai/events/STH_megastructures.30.md)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.1.md) (`STH_megastructures.1`)
+- depth 1: [Vessel Recycling Centre](https://www.stnewhorizons.org/ai/events/STH_megastructures.10.md) (`STH_megastructures.10`)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.2.md) (`STH_megastructures.2`)
+- depth 1: [Vessel Retirement](https://www.stnewhorizons.org/ai/events/STH_megastructures.3.md) (`STH_megastructures.3`)
+- depth 1: [Vessel Retirement](https://www.stnewhorizons.org/ai/events/STH_megastructures.4.md) (`STH_megastructures.4`)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.5.md) (`STH_megastructures.5`)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.6.md) (`STH_megastructures.6`)
+- depth 1: [Asset Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.7.md) (`STH_megastructures.7`) <- **this event**
+- depth 1: [Asset Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.8.md) (`STH_megastructures.8`)
+- depth 1: [Vessel Recycling Centre](https://www.stnewhorizons.org/ai/events/STH_megastructures.9.md) (`STH_megastructures.9`)
+- depth 2: [`STH_megastructures.31`](https://www.stnewhorizons.org/ai/events/STH_megastructures.31.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

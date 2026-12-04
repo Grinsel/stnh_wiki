@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_MODULAR_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULAR_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULAR_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Graviton-Phaser II: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Graviton-Phaser Bank](../tech/tech_physics_tunneling_191.md) (`tech_physics_tunneling_191`)
+- [Graviton-Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_191.md) (`tech_physics_tunneling_191`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Graviton-Phaser III](SMALL_MODULAR_PHASER_3.md) (`SMALL_MODULAR_PHASER_3`)
-- **Upgraded from:** [Light Graviton-Phaser](SMALL_MODULAR_PHASER_1.md) (`SMALL_MODULAR_PHASER_1`)
-- **Upgrade path from here:** Light Graviton-Phaser II -> [Light Graviton-Phaser III](SMALL_MODULAR_PHASER_3.md) (`SMALL_MODULAR_PHASER_3`) -> [Light Graviton-Phaser V](SMALL_MODULAR_PHASER_4.md) (`SMALL_MODULAR_PHASER_4`)
+- **Upgrades to:** [Light Graviton-Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_3.md) (`SMALL_MODULAR_PHASER_3`)
+- **Upgraded from:** [Light Graviton-Phaser](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_1.md) (`SMALL_MODULAR_PHASER_1`)
+- **Upgrade path from here:** Light Graviton-Phaser II -> [Light Graviton-Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_3.md) (`SMALL_MODULAR_PHASER_3`) -> [Light Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_4.md) (`SMALL_MODULAR_PHASER_4`)
 
 ## Same component set (2)
 
 Other components in set `MODULAR_PHASER_2`:
 
-- [Heavy Graviton-Phaser II](LARGE_MODULAR_PHASER_2.md) (`LARGE_MODULAR_PHASER_2`) - Large
-- [Medium Graviton-Phaser II](MEDIUM_MODULAR_PHASER_2.md) (`MEDIUM_MODULAR_PHASER_2`) - Medium
+- [Heavy Graviton-Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_2.md) (`LARGE_MODULAR_PHASER_2`) - Large
+- [Medium Graviton-Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_2.md) (`MEDIUM_MODULAR_PHASER_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

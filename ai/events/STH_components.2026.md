@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.2026`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2026](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2026)
 
 ## Properties
@@ -137,21 +137,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[fromfrom.GetName\] Captured](STH_components.2024.md) (`STH_components.2024`) - via option 3 "We will not pay."
-- [\[fromfrom.GetName\] Captured](STH_components.2027.md) (`STH_components.2027`) - via option 3 "We do not negoiate."
-- [\[fromfrom.GetName\] Captured](STH_components.2029.md) (`STH_components.2029`) - via option 3 "\[fromfrom.GetName\] is lost."
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2024.md) (`STH_components.2024`) - via option 3 "We will not pay."
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2027.md) (`STH_components.2027`) - via option 3 "We do not negoiate."
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2029.md) (`STH_components.2029`) - via option 3 "\[fromfrom.GetName\] is lost."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [\[fromfrom.GetName\] Captured](STH_components.2029.md) (`STH_components.2029`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2029.md) (`STH_components.2029`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[fromfrom.GetName\] Captured](STH_components.2029.md) (`STH_components.2029`)
-- depth 1: [Walk the Plank](STH_components.2026.md) (`STH_components.2026`) <- **this event**
-- depth 1: [\[fromfrom.GetName\] Captured](STH_components.2027.md) (`STH_components.2027`)
-- depth 2: [\[fromfrom.GetName\] Captured](STH_components.2024.md) (`STH_components.2024`)
+- depth 0: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2029.md) (`STH_components.2029`)
+- depth 1: [Walk the Plank](https://www.stnewhorizons.org/ai/events/STH_components.2026.md) (`STH_components.2026`) <- **this event**
+- depth 1: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2027.md) (`STH_components.2027`)
+- depth 2: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/STH_components.2024.md) (`STH_components.2024`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.1218`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1218](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1218)
 
 ## Properties
@@ -123,16 +123,16 @@ Button text key: `theFederation.1218.a`
 
 Events that fire this event:
 
-- [Branch Office Closed](theFederation.1217.md) (`theFederation.1217`) - via option 1 "Success."
+- [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1217.md) (`theFederation.1217`) - via option 1 "Success."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Branch Office Closed](theFederation.1217.md) (`theFederation.1217`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1217.md) (`theFederation.1217`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Branch Office Closed](theFederation.1217.md) (`theFederation.1217`)
-- depth 1: [Ambush](theFederation.1218.md) (`theFederation.1218`) <- **this event**
+- depth 0: [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1217.md) (`theFederation.1217`)
+- depth 1: [Ambush](https://www.stnewhorizons.org/ai/events/theFederation.1218.md) (`theFederation.1218`) <- **this event**
 
 ## Flags set by this event
 
@@ -140,4 +140,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.22`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.22](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.22)
 
 ## Properties
@@ -58,19 +58,19 @@ Button text key: `STH_war.22.a`
 
 Events that fire this event:
 
-- [War Mission: Missing Ship Found](STH_war.21.md) (`STH_war.21`) - via option 1 "Send Rescue.", option 2 "Send Rescue."
+- [War Mission: Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.21.md) (`STH_war.21`) - via option 1 "Send Rescue.", option 2 "Send Rescue."
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`); this event is at depth 4.
+Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`)
-- depth 1: [`STH_war.0`](STH_war.0.md)
-- depth 2: [Incoming Distress Call](STH_war.10.md) (`STH_war.10`)
-- depth 3: [War Mission: Missing Ship Found](STH_war.21.md) (`STH_war.21`)
-- depth 4: [Federation Flagship Ready to Respond](STH_war.22.md) (`STH_war.22`) <- **this event**
+- depth 0: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`)
+- depth 1: [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md)
+- depth 2: [Incoming Distress Call](https://www.stnewhorizons.org/ai/events/STH_war.10.md) (`STH_war.10`)
+- depth 3: [War Mission: Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.21.md) (`STH_war.21`)
+- depth 4: [Federation Flagship Ready to Respond](https://www.stnewhorizons.org/ai/events/STH_war.22.md) (`STH_war.22`) <- **this event**
 
 ## Flags set by this event
 
@@ -78,4 +78,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

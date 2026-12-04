@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_healthcare`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_healthcare](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_healthcare)
 
 ## Info
@@ -34,8 +34,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trade](../resources/trade.md) (`trade`) +4
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1
+- **Produces:** [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) +4
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

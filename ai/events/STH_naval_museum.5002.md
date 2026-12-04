@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.5002`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5002](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5002)
 
 ## Properties
@@ -99,4 +99,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

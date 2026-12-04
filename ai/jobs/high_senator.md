@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `high_senator`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=high_senator](https://www.stnewhorizons.org/economy.html?tab=jobs&select=high_senator)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +1, [Unity](../resources/unity.md) (`unity`) +4
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +1, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +4
 
 ## Modifiers
 
@@ -81,12 +81,12 @@ Buildings, districts and deposits whose modifiers add this job (`job_high_senato
 
 ### Buildings (5)
 
-- [Romulan Senate](../buildings/building_government_1_romulan.md) (`building_government_1_romulan`): +100 (planet modifier)
-- [Romulan Senate](../buildings/building_government_1_romulan.md) (`building_government_1_romulan`): +100 (triggered planet modifier, only while its condition is met)
-- [Tal Shiar HQ](../buildings/building_secret_1_romulan.md) (`building_secret_1_romulan`): +100 (planet modifier)
-- [Renovated Tal Shiar HQ](../buildings/building_secret_2_romulan.md) (`building_secret_2_romulan`): +200 (planet modifier)
-- [Enhanced Tal Shiar HQ](../buildings/building_secret_3_romulan.md) (`building_secret_3_romulan`): +300 (planet modifier)
+- [Romulan Senate](https://www.stnewhorizons.org/ai/buildings/building_government_1_romulan.md) (`building_government_1_romulan`): +100 (planet modifier)
+- [Romulan Senate](https://www.stnewhorizons.org/ai/buildings/building_government_1_romulan.md) (`building_government_1_romulan`): +100 (triggered planet modifier, only while its condition is met)
+- [Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_romulan.md) (`building_secret_1_romulan`): +100 (planet modifier)
+- [Renovated Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_romulan.md) (`building_secret_2_romulan`): +200 (planet modifier)
+- [Enhanced Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_romulan.md) (`building_secret_3_romulan`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

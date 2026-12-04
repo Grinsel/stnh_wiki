@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_space_construction`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_space_construction](https://www.stnewhorizons.org/tech.html?focus=tech_space_construction)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Traffic Command](tech_engineering_12885.md) (`tech_engineering_12885`)
+- [Traffic Command](https://www.stnewhorizons.org/ai/tech/tech_engineering_12885.md) (`tech_engineering_12885`)
 
 ## Effects
 
@@ -64,8 +64,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Light Defense Satellite](../ships/military_station_small.md) (`military_station_small`)
+- [Light Defense Satellite](https://www.stnewhorizons.org/ai/ships/military_station_small.md) (`military_station_small`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

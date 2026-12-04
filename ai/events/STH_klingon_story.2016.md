@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2016`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2016](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2016)
 
 ## Properties
@@ -34,7 +34,7 @@ Button text key: `STH_klingon_story.2016.a`
 - **The owner:**
   - Large Fixed Influence Reward: **yes**
 - **Target "rescueCountry":**
-  - Trigger event [STH_klingon_story.2018](STH_klingon_story.2018.md) after 7 days
+  - Trigger event [STH_klingon_story.2018](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) after 7 days
   - Apply opinion modifier *"opinion_very_concerned"* towards Target "romulan star empire"
   - Set country flag *"country_betrayer"* (720 days)
 - **Target "romulan star empire":**
@@ -45,7 +45,7 @@ Button text key: `STH_klingon_story.2016.a`
 
 ### Triggers events
 
-- [Send a team to Khitomer](STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
+- [Send a team to Khitomer](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
 
 ### Flags set
 
@@ -62,35 +62,35 @@ Button text key: `STH_klingon_story.2016.b`
 - **Target "klingon empire":**
   - Apply opinion modifier *"opinion_concerned"* towards Target "rescueCountry"
 - **Target "rescueCountry":**
-  - Trigger event [STH_klingon_story.2018](STH_klingon_story.2018.md) after 7 days
+  - Trigger event [STH_klingon_story.2018](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) after 7 days
 
 ### Triggers events
 
-- [Send a team to Khitomer](STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
+- [Send a team to Khitomer](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Khitomer defended](STH_klingon_story.2015.md) (`STH_klingon_story.2015`) - via option 1 "Allow Aid."
+- [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.md) (`STH_klingon_story.2015`) - via option 1 "Allow Aid."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Send a team to Khitomer](STH_klingon_story.2018.md) (`STH_klingon_story.2018`) - from option 1, option 2
+- [Send a team to Khitomer](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) (`STH_klingon_story.2018`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_klingon_story.2010`](STH_klingon_story.2010.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_klingon_story.2010`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_story.2010`](STH_klingon_story.2010.md)
-- depth 1: [Khitomer defended](STH_klingon_story.2015.md) (`STH_klingon_story.2015`)
-- depth 2: [Khitomer defended](STH_klingon_story.2016.md) (`STH_klingon_story.2016`) <- **this event**
-- depth 2: [Khitomer defended](STH_klingon_story.2017.md) (`STH_klingon_story.2017`)
-- depth 3: [Send a team to Khitomer](STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
+- depth 0: [`STH_klingon_story.2010`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.md)
+- depth 1: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.md) (`STH_klingon_story.2015`)
+- depth 2: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2016.md) (`STH_klingon_story.2016`) <- **this event**
+- depth 2: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2017.md) (`STH_klingon_story.2017`)
+- depth 3: [Send a team to Khitomer](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
 
 ## Flags set by this event
 
@@ -98,4 +98,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

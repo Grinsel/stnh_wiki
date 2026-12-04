@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_TURRET_TETRYON_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_TURRET_TETRYON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_TURRET_TETRYON_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Turbo-Tetryon Emplacement: 490 Gigawatts
 
 Technologies required to use this component:
 
-- [Turbo-Tetryon Emplacement](../tech/tech_physics_02149.md) (`tech_physics_02149`)
+- [Turbo-Tetryon Emplacement](https://www.stnewhorizons.org/ai/tech/tech_physics_02149.md) (`tech_physics_02149`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Graviton Beam Emplacement](STARBASE_TURRET_TETRYON_3.md) (`STARBASE_TURRET_TETRYON_3`)
-- **Upgraded from:** [Mounted Chroniton Cannon](STARBASE_CHRONITON_TETRYON_1.md) (`STARBASE_CHRONITON_TETRYON_1`), [Mounted Hyper-Thermic Charge](STARBASE_HYPER_TETRYON_1.md) (`STARBASE_HYPER_TETRYON_1`), [Mounted Quantum Resonance Charge](STARBASE_QUANTUM_TETRYON_1.md) (`STARBASE_QUANTUM_TETRYON_1`), [Mounted Tetryonic Cannon](STARBASE_BASIC_TETRYON_1.md) (`STARBASE_BASIC_TETRYON_1`)
-- **Upgrade path from here:** Mounted Turbo-Tetryon Emplacement -> [Mounted Graviton Beam Emplacement](STARBASE_TURRET_TETRYON_3.md) (`STARBASE_TURRET_TETRYON_3`) -> [Mounted Tachyon Beam Emplacement](STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
+- **Upgrades to:** [Mounted Graviton Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_3.md) (`STARBASE_TURRET_TETRYON_3`)
+- **Upgraded from:** [Mounted Chroniton Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_CHRONITON_TETRYON_1.md) (`STARBASE_CHRONITON_TETRYON_1`), [Mounted Hyper-Thermic Charge](https://www.stnewhorizons.org/ai/components/STARBASE_HYPER_TETRYON_1.md) (`STARBASE_HYPER_TETRYON_1`), [Mounted Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/STARBASE_QUANTUM_TETRYON_1.md) (`STARBASE_QUANTUM_TETRYON_1`), [Mounted Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_TETRYON_1.md) (`STARBASE_BASIC_TETRYON_1`)
+- **Upgrade path from here:** Mounted Turbo-Tetryon Emplacement -> [Mounted Graviton Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_3.md) (`STARBASE_TURRET_TETRYON_3`) -> [Mounted Tachyon Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

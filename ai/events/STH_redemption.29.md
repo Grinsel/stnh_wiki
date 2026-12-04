@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.29`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.29](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.29)
 
 ## Properties
@@ -82,14 +82,14 @@ The option is only shown if:
   - **If the following is true:**
     - Country flag *"redemption_worf_confronts"* is set
   - **Then do:**
-    - Trigger event [STH_redemption.30](STH_redemption.30.md) after 1 days
+    - Trigger event [STH_redemption.30](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) after 1 days
   - **Otherwise:**
-    - Trigger event [STH_redemption.37](STH_redemption.37.md) after 1 days
+    - Trigger event [STH_redemption.37](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) after 1 days
 
 ### Triggers events
 
-- [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`)
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
+- [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
 
 ## Option 2 of 4: Ambassador K'Ehleyr dies in the arms of Worf.
 
@@ -113,14 +113,14 @@ The option is only shown if:
   - **If the following is true:**
     - Country flag *"redemption_worf_confronts"* is set
   - **Then do:**
-    - Trigger event [STH_redemption.30](STH_redemption.30.md) after 1 days
+    - Trigger event [STH_redemption.30](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) after 1 days
   - **Otherwise:**
-    - Trigger event [STH_redemption.37](STH_redemption.37.md) after 1 days
+    - Trigger event [STH_redemption.37](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) after 1 days
 
 ### Triggers events
 
-- [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`)
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
+- [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
 
 ## Option 3 of 4: Ambassador K'Ehleyr lies critically wounded.
 
@@ -143,14 +143,14 @@ The option is only shown if:
   - **If the following is true:**
     - Country flag *"redemption_worf_confronts"* is set
   - **Then do:**
-    - Trigger event [STH_redemption.30](STH_redemption.30.md) after 1 days
+    - Trigger event [STH_redemption.30](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) after 1 days
   - **Otherwise:**
-    - Trigger event [STH_redemption.37](STH_redemption.37.md) after 1 days
+    - Trigger event [STH_redemption.37](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) after 1 days
 
 ### Triggers events
 
-- [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`)
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
+- [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
 
 ## Option 4 of 4: Ambassador K'Ehleyr lies unconscious.
 
@@ -172,38 +172,38 @@ The option is only shown if:
   - **If the following is true:**
     - Country flag *"redemption_worf_confronts"* is set
   - **Then do:**
-    - Trigger event [STH_redemption.30](STH_redemption.30.md) after 1 days
+    - Trigger event [STH_redemption.30](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) after 1 days
   - **Otherwise:**
-    - Trigger event [STH_redemption.37](STH_redemption.37.md) after 1 days
+    - Trigger event [STH_redemption.37](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) after 1 days
 
 ### Triggers events
 
-- [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`)
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
+- [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Evidence against Duras](STH_redemption.28.md) (`STH_redemption.28`) - via option 3 "Send Worf to confront Duras.", option 4 "Send K'Ehleyr to confront Duras.", option 5 "Send K'Ehleyr alone."
+- [Evidence against Duras](https://www.stnewhorizons.org/ai/events/STH_redemption.28.md) (`STH_redemption.28`) - via option 3 "Send Worf to confront Duras.", option 4 "Send K'Ehleyr to confront Duras.", option 5 "Send K'Ehleyr alone."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`) - from option 1, option 2, option 3, option 4
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`) - from option 1, option 2, option 3, option 4
+- [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`) - from option 1, option 2, option 3, option 4
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 2.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

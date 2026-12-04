@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_SAIL_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_SAIL_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_SAIL_L)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Will of the Prophets](../tech/tech_society_words_379.md) (`tech_society_words_379`)
+- [Will of the Prophets](https://www.stnewhorizons.org/ai/tech/tech_society_words_379.md) (`tech_society_words_379`)
 
 ## Resources
 
@@ -60,4 +60,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

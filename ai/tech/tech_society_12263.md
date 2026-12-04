@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12263`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12263](https://www.stnewhorizons.org/tech.html?focus=tech_society_12263)
 
 ## Properties
@@ -26,8 +26,8 @@ The ability to open small subspace portals for communications and orders across 
 
 All of these must be researched first:
 
-- [Solar Defense Perimeter](tech_society_statecraft_980.md) (`tech_society_statecraft_980`)
-- [Mega-Engineering](tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
+- [Solar Defense Perimeter](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_980.md) (`tech_society_statecraft_980`)
+- [Mega-Engineering](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

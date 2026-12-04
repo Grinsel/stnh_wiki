@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.53`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.53](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.53)
 
 ## Properties
@@ -41,7 +41,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_agency.101](STH_agency.101.md) after 20 days (random delay up to 5 days)
+  - Trigger event [STH_agency.101](https://www.stnewhorizons.org/ai/events/STH_agency.101.md) after 20 days (random delay up to 5 days)
 
 ## Options (1)
 
@@ -163,18 +163,18 @@ Button text key: `STH_admonition.53.a`
       - +180 Angle
     - Set Ambient Object Flag: Borg Debris
 - **The owner:**
-  - Trigger event [STH_agency.101](STH_agency.101.md) after 10 days (random delay up to 5 days)
+  - Trigger event [STH_agency.101](https://www.stnewhorizons.org/ai/events/STH_agency.101.md) after 10 days (random delay up to 5 days)
 - ***Behind the scenes:***
   - **For every country:**
     - **Where:**
       - Has communications with Target "romulan star empire"
       - **Not:** Is the same as Target "romulan star empire"
-    - Trigger event [STH_admonition.54](STH_admonition.54.md)
+    - Trigger event [STH_admonition.54](https://www.stnewhorizons.org/ai/events/STH_admonition.54.md)
 
 ### Triggers events
 
-- [Borg Cube claimed by Romulus](STH_admonition.54.md) (`STH_admonition.54`)
-- [The Borg Reclamation Project](STH_agency.101.md) (`STH_agency.101`)
+- [Borg Cube claimed by Romulus](https://www.stnewhorizons.org/ai/events/STH_admonition.54.md) (`STH_admonition.54`)
+- [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.101.md) (`STH_agency.101`)
 
 ### Flags set
 
@@ -184,25 +184,25 @@ Button text key: `STH_admonition.53.a`
 
 Events that fire this event:
 
-- [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`) - via option 1 "The Artifact is ours."
+- [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`) - via option 1 "The Artifact is ours."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Borg Cube claimed by Romulus](STH_admonition.54.md) (`STH_admonition.54`) - from option 1
-- [The Borg Reclamation Project](STH_agency.101.md) (`STH_agency.101`) - from option 1
+- [Borg Cube claimed by Romulus](https://www.stnewhorizons.org/ai/events/STH_admonition.54.md) (`STH_admonition.54`) - from option 1
+- [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.101.md) (`STH_agency.101`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 3.
+Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`)
-- depth 1: [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`)
-- depth 2: [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`)
-- depth 3: [The Borg Reclamation Project](STH_admonition.53.md) (`STH_admonition.53`) <- **this event**
+- depth 0: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`)
+- depth 1: [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`)
+- depth 2: [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`)
+- depth 3: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_admonition.53.md) (`STH_admonition.53`) <- **this event**
 
 ## Flags set by this event
 
@@ -210,4 +210,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

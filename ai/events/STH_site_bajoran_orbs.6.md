@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_site_bajoran_orbs.6`
-- **Listed in:** [Events > STH_site_iconia_probe](groups/sth-site-iconia-probe.md)
+- **Listed in:** [Events > STH_site_iconia_probe](https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_bajoran_orbs.6](https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_bajoran_orbs.6)
 
 ## Properties
@@ -47,7 +47,7 @@ Button text key: `STH_site_bajoran_orbs.6.a`
     - Gain trait: **Emissary of the Prophets**
 - **The owner:**
   - Add Relic: Orb of the Emissary
-  - Trigger event [STH_site_bajoran_orbs.7](STH_site_bajoran_orbs.7.md) after 4 days
+  - Trigger event [STH_site_bajoran_orbs.7](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.7.md) after 4 days
 - **The source -> The planet:**
   - Add deposit: **Bajoran Temple**
   - **Create Pop Group:**
@@ -55,7 +55,7 @@ Button text key: `STH_site_bajoran_orbs.6.a`
 
 ### Triggers events
 
-- [The Orb of the Emissary](STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`)
+- [The Orb of the Emissary](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`)
 
 ## After Effects
 
@@ -68,17 +68,17 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [The Orb of the Emissary](STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`) - from option 1
+- [The Orb of the Emissary](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Orb of the Emissary](STH_site_bajoran_orbs.6.md) (`STH_site_bajoran_orbs.6`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Orb of the Emissary](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.6.md) (`STH_site_bajoran_orbs.6`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Orb of the Emissary](STH_site_bajoran_orbs.6.md) (`STH_site_bajoran_orbs.6`) <- **this event**
-- depth 1: [The Orb of the Emissary](STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`)
+- depth 0: [The Orb of the Emissary](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.6.md) (`STH_site_bajoran_orbs.6`) <- **this event**
+- depth 1: [The Orb of the Emissary](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

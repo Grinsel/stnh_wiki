@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.1020`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1020](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1020)
 
 ## Properties
@@ -79,11 +79,11 @@ The option is only shown if:
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1020](STH_klingon_mechanics.1020.md)
+  - Trigger event [STH_klingon_mechanics.1020](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`)
 
 ## Option 2 of 5: Recruit a \[greatHouseCountry1.GetName\] warrior.
 
@@ -105,11 +105,11 @@ The option is only shown if:
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1021](STH_klingon_mechanics.1021.md)
+  - Trigger event [STH_klingon_mechanics.1021](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
 
 ## Option 3 of 5: Recruit a \[greatHouseCountry2.GetName\] warrior.
 
@@ -131,11 +131,11 @@ The option is only shown if:
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1021](STH_klingon_mechanics.1021.md)
+  - Trigger event [STH_klingon_mechanics.1021](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
 
 ## Option 4 of 5: Recruit a \[greatHouseCountry3.GetName\] warrior.
 
@@ -157,11 +157,11 @@ The option is only shown if:
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1021](STH_klingon_mechanics.1021.md)
+  - Trigger event [STH_klingon_mechanics.1021](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`)
 
 ## Option 5 of 5: Back.
 
@@ -171,38 +171,38 @@ Button text key: `STH_klingon_mechanics.1020.z`
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1010](STH_klingon_mechanics.1010.md)
+  - Trigger event [STH_klingon_mechanics.1010](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - via option 2 "Promote to the Imperial Navy."
-- [Klingon High Council](STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`) - via option 1 "Refresh list."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - via option 2 "Promote to the Imperial Navy."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`) - via option 1 "Refresh list."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 5
-- [Klingon High Council](STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`) - from option 1
-- [Klingon High Council](STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`) - from option 2, option 3, option 4
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 5
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`) - from option 1
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1021.md) (`STH_klingon_mechanics.1021`) - from option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
-- depth 1: [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
-- depth 2: [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`) <- **this event**
+- depth 0: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
+- depth 1: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- depth 2: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1020.md) (`STH_klingon_mechanics.1020`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

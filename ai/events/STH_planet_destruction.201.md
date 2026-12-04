@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_planet_destruction.201`
-- **Listed in:** [Events > STH_planet_destruction](groups/sth-planet-destruction.md)
+- **Listed in:** [Events > STH_planet_destruction](https://www.stnewhorizons.org/ai/events/groups/sth-planet-destruction.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_planet_destruction&selectedEvent=STH_planet_destruction.201](https://www.stnewhorizons.org/events.html?namespace=STH_planet_destruction&selectedEvent=STH_planet_destruction.201)
 
 ## Properties
@@ -45,4 +45,4 @@ Button text key: `crisis.6180.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5036`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5036](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5036)
 
 ## Properties
@@ -48,19 +48,19 @@ Button text key: `GOOD`
 
 Events that fire this event:
 
-- [Snuffed Out](operation.5035.md) (`operation.5035`) - via option 1 "Make it so."
+- [Snuffed Out](https://www.stnewhorizons.org/ai/events/operation.5035.md) (`operation.5035`) - via option 1 "Make it so."
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 3.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- depth 2: [Snuffed Out](operation.5035.md) (`operation.5035`)
-- depth 3: [Successful Cover-Up](operation.5036.md) (`operation.5036`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- depth 2: [Snuffed Out](https://www.stnewhorizons.org/ai/events/operation.5035.md) (`operation.5035`)
+- depth 3: [Successful Cover-Up](https://www.stnewhorizons.org/ai/events/operation.5036.md) (`operation.5036`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

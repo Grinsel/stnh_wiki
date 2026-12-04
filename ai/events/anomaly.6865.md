@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.6865`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.6865](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.6865)
 
 ## Properties
@@ -39,11 +39,11 @@ Button text key: `anomaly.6865.a`
   - **Give Specimen:**
     - Key: Loopmail
   - ***Behind the scenes:***
-    - Trigger event [anomaly.6870](anomaly.6870.md) after 3600 days
+    - Trigger event [anomaly.6870](https://www.stnewhorizons.org/ai/events/anomaly.6870.md) after 3600 days
 
 ### Triggers events
 
-- [Closing the Loop](anomaly.6870.md) (`anomaly.6870`)
+- [Closing the Loop](https://www.stnewhorizons.org/ai/events/anomaly.6870.md) (`anomaly.6870`)
 
 ## Option 2 of 2: This has rattled us.
 
@@ -58,17 +58,17 @@ Button text key: `anomaly.6865.b`
 
 Events this event fires:
 
-- [Closing the Loop](anomaly.6870.md) (`anomaly.6870`) - from option 1
+- [Closing the Loop](https://www.stnewhorizons.org/ai/events/anomaly.6870.md) (`anomaly.6870`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Express Mail](anomaly.6865.md) (`anomaly.6865`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Express Mail](https://www.stnewhorizons.org/ai/events/anomaly.6865.md) (`anomaly.6865`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Express Mail](anomaly.6865.md) (`anomaly.6865`) <- **this event**
-- depth 1: [Closing the Loop](anomaly.6870.md) (`anomaly.6870`)
+- depth 0: [Express Mail](https://www.stnewhorizons.org/ai/events/anomaly.6865.md) (`anomaly.6865`) <- **this event**
+- depth 1: [Closing the Loop](https://www.stnewhorizons.org/ai/events/anomaly.6870.md) (`anomaly.6870`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

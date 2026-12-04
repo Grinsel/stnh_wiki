@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.184`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.184](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.184)
 
 ## Properties
@@ -22,35 +22,35 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - Is Scope Type: Empire
 - **Then do:**
-  - Trigger event [STH_klingon_mechanics_new.185](STH_klingon_mechanics_new.185.md)
+  - Trigger event [STH_klingon_mechanics_new.185](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.md)
 - **If the following is true:**
   - The source exists
   - **The source:**
     - Is Scope Type: Empire
 - **Then do:**
   - **The source:**
-    - Trigger event [STH_klingon_mechanics_new.185](STH_klingon_mechanics_new.185.md)
+    - Trigger event [STH_klingon_mechanics_new.185](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.md)
 - **If the following is true:**
   - The source's source exists
   - **The source's source:**
     - Is Scope Type: Empire
 - **Then do:**
   - **The source's source:**
-    - Trigger event [STH_klingon_mechanics_new.185](STH_klingon_mechanics_new.185.md)
+    - Trigger event [STH_klingon_mechanics_new.185](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.md)
 - **If the following is true:**
   - The source (3rd level) exists
   - **The source (3rd level):**
     - Is Scope Type: Empire
 - **Then do:**
   - **The source (3rd level):**
-    - Trigger event [STH_klingon_mechanics_new.185](STH_klingon_mechanics_new.185.md)
+    - Trigger event [STH_klingon_mechanics_new.185](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.md)
 - **If the following is true:**
   - The source (4th level) exists
   - **The source (4th level):**
     - Is Scope Type: Empire
 - **Then do:**
   - **The source (4th level):**
-    - Trigger event [STH_klingon_mechanics_new.185](STH_klingon_mechanics_new.185.md)
+    - Trigger event [STH_klingon_mechanics_new.185](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.md)
 
 ## Triggered by On-Actions
 
@@ -64,17 +64,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_klingon_mechanics_new.185`](STH_klingon_mechanics_new.185.md) - from the event's own effects (not a specific option)
+- [`STH_klingon_mechanics_new.185`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.184`](STH_klingon_mechanics_new.184.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.184`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.184.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics_new.184`](STH_klingon_mechanics_new.184.md) <- **this event**
-- depth 1: [`STH_klingon_mechanics_new.185`](STH_klingon_mechanics_new.185.md)
+- depth 0: [`STH_klingon_mechanics_new.184`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.184.md) <- **this event**
+- depth 1: [`STH_klingon_mechanics_new.185`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.185.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

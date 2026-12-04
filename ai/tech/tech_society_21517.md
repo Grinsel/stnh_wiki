@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21517`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21517](https://www.stnewhorizons.org/tech.html?focus=tech_society_21517)
 
 ## Properties
@@ -26,13 +26,13 @@ The advance of facial masking, genetic engineering and cloaking devices forces i
 
 All of these must be researched first:
 
-- [Secret Military Police](tech_society_secret_436.md) (`tech_society_secret_436`)
+- [Secret Military Police](https://www.stnewhorizons.org/ai/tech/tech_society_secret_436.md) (`tech_society_secret_436`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Everlasting Control](tech_society_21659.md) (`tech_society_21659`)
+- [Everlasting Control](https://www.stnewhorizons.org/ai/tech/tech_society_21659.md) (`tech_society_21659`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

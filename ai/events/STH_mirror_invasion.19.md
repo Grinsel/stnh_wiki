@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mirror_invasion.19`
-- **Listed in:** [Events > STH_mirror_invasion](groups/sth-mirror-invasion.md)
+- **Listed in:** [Events > STH_mirror_invasion](https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.19](https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.19)
 
 ## Properties
@@ -111,16 +111,16 @@ Button text key: `STH_mirror_invasion.19.c`
 
 Events that fire this event:
 
-- [`STH_mirror_invasion.18`](STH_mirror_invasion.18.md) - via its own effects (not a specific option)
+- [`STH_mirror_invasion.18`](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.18.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_mirror_invasion.18`](STH_mirror_invasion.18.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_mirror_invasion.18`](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.18.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_mirror_invasion.18`](STH_mirror_invasion.18.md)
-- depth 1: [Broken Mirror](STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`) <- **this event**
+- depth 0: [`STH_mirror_invasion.18`](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.18.md)
+- depth 1: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`) <- **this event**
 
 ## Situation log event chains
 
@@ -131,21 +131,21 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_MirrorUniverse1`
 - **Source file:** `STH_MirrorUniverse_event_chains.txt`
-- **Other events referring to it (3):** [Unusual Radiation Surge](STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`), [Unusual Radiation Surge](STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
+- **Other events referring to it (3):** [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`), [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
 
 ### `mirror_invasion_kca_chain`
 
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_MirrorUniverse1b`
 - **Source file:** `STH_MirrorUniverse_event_chains.txt`
-- **Other events referring to it (4):** [Unusual Radiation Surge](STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](STH_mirror_invasion.30.md) (`STH_mirror_invasion.30`), [Unusual Radiation Surge](STH_mirror_invasion.1001.md) (`STH_mirror_invasion.1001`), [Unusual Radiation Surge](STH_mirror_invasion.1002.md) (`STH_mirror_invasion.1002`)
+- **Other events referring to it (4):** [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.30.md) (`STH_mirror_invasion.30`), [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1001.md) (`STH_mirror_invasion.1001`), [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1002.md) (`STH_mirror_invasion.1002`)
 
 ### `mirror_invasion_tho_chain`
 
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_MirrorUniverse1`
 - **Source file:** `STH_MirrorUniverse_event_chains.txt`
-- **Other events referring to it (3):** [Unusual Radiation Surge](STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](STH_mirror_invasion.40.md) (`STH_mirror_invasion.40`), [Unusual Radiation Surge](STH_mirror_invasion.1003.md) (`STH_mirror_invasion.1003`)
+- **Other events referring to it (3):** [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.40.md) (`STH_mirror_invasion.40`), [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1003.md) (`STH_mirror_invasion.1003`)
 
 ## Flags set by this event
 
@@ -153,4 +153,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

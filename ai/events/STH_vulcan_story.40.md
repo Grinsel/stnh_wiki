@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_story.40`
-- **Listed in:** [Events > STH_vulcan_story](groups/sth-vulcan-story.md)
+- **Listed in:** [Events > STH_vulcan_story](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.40](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.40)
 
 ## Properties
@@ -88,24 +88,24 @@ Button text key: `STH_vulcan_story.40.c`
 
 Events that fire this event:
 
-- [Monastery on P'Jem](STH_vulcan_story.37.md) (`STH_vulcan_story.37`) - via option 2 "Keep the listening post secret."
+- [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.37.md) (`STH_vulcan_story.37`) - via option 2 "Keep the listening post secret."
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Monastery on P'Jem](STH_vulcan_story.31.md) (`STH_vulcan_story.31`); this event is at depth 3.
+Part of a chain of 10 events linked by triggering. Chain start: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.31.md) (`STH_vulcan_story.31`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Monastery on P'Jem](STH_vulcan_story.31.md) (`STH_vulcan_story.31`)
-- depth 1: [Monastery on P'Jem](STH_vulcan_story.32.md) (`STH_vulcan_story.32`)
-- depth 1: [Monastery on P'Jem](STH_vulcan_story.33.md) (`STH_vulcan_story.33`)
-- depth 2: [Monastery on P'Jem](STH_vulcan_story.34.md) (`STH_vulcan_story.34`)
-- depth 2: [Monastery on P'Jem](STH_vulcan_story.36.md) (`STH_vulcan_story.36`)
-- depth 2: [Monastery on P'Jem](STH_vulcan_story.37.md) (`STH_vulcan_story.37`)
-- depth 3: [Monastery on P'Jem](STH_vulcan_story.35.md) (`STH_vulcan_story.35`)
-- depth 3: [Monastery on P'Jem](STH_vulcan_story.38.md) (`STH_vulcan_story.38`)
-- depth 3: [Monastery on P'Jem](STH_vulcan_story.39.md) (`STH_vulcan_story.39`)
-- depth 3: [Monastery on P'Jem](STH_vulcan_story.40.md) (`STH_vulcan_story.40`) <- **this event**
+- depth 0: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.31.md) (`STH_vulcan_story.31`)
+- depth 1: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.32.md) (`STH_vulcan_story.32`)
+- depth 1: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.33.md) (`STH_vulcan_story.33`)
+- depth 2: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.34.md) (`STH_vulcan_story.34`)
+- depth 2: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.36.md) (`STH_vulcan_story.36`)
+- depth 2: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.37.md) (`STH_vulcan_story.37`)
+- depth 3: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.35.md) (`STH_vulcan_story.35`)
+- depth 3: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.38.md) (`STH_vulcan_story.38`)
+- depth 3: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.39.md) (`STH_vulcan_story.39`)
+- depth 3: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.40.md) (`STH_vulcan_story.40`) <- **this event**
 
 ## Flags set by this event
 
@@ -113,4 +113,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

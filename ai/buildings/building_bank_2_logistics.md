@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_bank_2_logistics`
-- **Listed in:** [Buildings > Trade](groups/trade.md)
+- **Listed in:** [Buildings > Trade](https://www.stnewhorizons.org/ai/buildings/groups/trade.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_bank_2_logistics](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_bank_2_logistics)
 
 ## Properties
@@ -24,21 +24,21 @@ Commercial Building As the empire grows, so does the complexity of resource mana
 
 All of these technologies must be researched before the building becomes available:
 
-- [Interplanetary Commerce](../tech/tech_society_12418.md) (`tech_society_12418`)
+- [Interplanetary Commerce](https://www.stnewhorizons.org/ai/tech/tech_society_12418.md) (`tech_society_12418`)
 
 ## Upgrades To
 
-- [Logistics Megaplex](building_bank_3_logistics.md) (`building_bank_3_logistics`)
+- [Logistics Megaplex](https://www.stnewhorizons.org/ai/buildings/building_bank_3_logistics.md) (`building_bank_3_logistics`)
 
 ## Upgraded from
 
-- [Administration Centre](building_bank_1_logistics.md) (`building_bank_1_logistics`)
+- [Administration Centre](https://www.stnewhorizons.org/ai/buildings/building_bank_1_logistics.md) (`building_bank_1_logistics`)
 
 ## Upgrade chain (3 levels)
 
-1. [Administration Centre](building_bank_1_logistics.md) (`building_bank_1_logistics`)
-2. [Distribution Nexus](building_bank_2_logistics.md) (`building_bank_2_logistics`) (this building)
-3. [Logistics Megaplex](building_bank_3_logistics.md) (`building_bank_3_logistics`)
+1. [Administration Centre](https://www.stnewhorizons.org/ai/buildings/building_bank_1_logistics.md) (`building_bank_1_logistics`)
+2. [Distribution Nexus](https://www.stnewhorizons.org/ai/buildings/building_bank_2_logistics.md) (`building_bank_2_logistics`) (this building)
+3. [Logistics Megaplex](https://www.stnewhorizons.org/ai/buildings/building_bank_3_logistics.md) (`building_bank_3_logistics`)
 
 ## Resources
 
@@ -54,13 +54,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Clerk](../jobs/clerk.md) (`clerk`): +100 (planet modifier)
+- [Clerk](https://www.stnewhorizons.org/ai/jobs/clerk.md) (`clerk`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +2
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +2
 
 ## Modifiers
 
@@ -84,4 +84,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_sr_deuterium_deposit`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 1 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_sr_deuterium_deposit](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_sr_deuterium_deposit)
 
 ## Info
@@ -29,7 +29,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) +15
+- **Produces:** [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) +15
 
 ## Drop Weight
 
@@ -42,4 +42,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

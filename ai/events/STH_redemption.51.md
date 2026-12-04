@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.51`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.51](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.51)
 
 ## Properties
@@ -36,7 +36,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **For every country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set OR Country flag *"klingon_empire"* is set
-  - Trigger event [STH_redemption.52](STH_redemption.52.md) after 1 days
+  - Trigger event [STH_redemption.52](https://www.stnewhorizons.org/ai/events/STH_redemption.52.md) after 1 days
 - **FromFrom:**
   - **If the following is true:**
     - The leader exists
@@ -54,17 +54,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Rebel Fleet Destroyed](STH_redemption.52.md) (`STH_redemption.52`) - from the event's own effects (not a specific option)
+- [Rebel Fleet Destroyed](https://www.stnewhorizons.org/ai/events/STH_redemption.52.md) (`STH_redemption.52`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_redemption.51`](STH_redemption.51.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_redemption.51`](https://www.stnewhorizons.org/ai/events/STH_redemption.51.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_redemption.51`](STH_redemption.51.md) <- **this event**
-- depth 1: [Rebel Fleet Destroyed](STH_redemption.52.md) (`STH_redemption.52`)
+- depth 0: [`STH_redemption.51`](https://www.stnewhorizons.org/ai/events/STH_redemption.51.md) <- **this event**
+- depth 1: [Rebel Fleet Destroyed](https://www.stnewhorizons.org/ai/events/STH_redemption.52.md) (`STH_redemption.52`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

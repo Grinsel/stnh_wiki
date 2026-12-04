@@ -1,6 +1,6 @@
 // Post-build checks. Each returns { errors: string[], warnings: string[], info: {...} }.
 import path from 'node:path';
-import { MAX_PAGE_BYTES } from './config.mjs';
+import { MAX_PAGE_BYTES, mirrorBase } from './config.mjs';
 import { itemKey } from './naming.mjs';
 import { BANNED_RE, describeCodePoint } from './typography.mjs';
 
@@ -23,11 +23,11 @@ export function checkCompleteness({ searchIndex, modules, registry, renderedArea
     const owner = new Map();
     for (const mod of modules) for (const [m, t] of mod.covers) owner.set(`${m}|${t}`, mod.area);
 
-    // Links from index pages, resolved to ai/-relative paths.
+    // Mirror links from index pages, as ai/-relative paths.
     const linkedFromIndex = new Set();
-    for (const [p, page] of pages) {
+    for (const [, page] of pages) {
         if (page.kind !== 'index') continue;
-        for (const target of linksOf(page.content)) linkedFromIndex.add(posix.normalize(posix.join(posix.dirname(p), target)));
+        for (const l of linksOf(page.content)) if (l.path) linkedFromIndex.add(l.path);
     }
 
     const pending = new Map();
@@ -74,32 +74,47 @@ function stripCode(md) {
     return md.replace(/```[\s\S]*?```/g, '').replace(/(`+)[\s\S]*?\1/g, '');
 }
 
+/**
+ * Links of a page that matter for the mirror: { target, path } for every absolute link below
+ * mirrorBase() (SITE_URL + "ai/"), with `path` = the ai/-relative page path (null if the URL
+ * leaves ai/), and { target, path: null, relative: true } for every relative link (the mirror
+ * writes none; check (c) reports them). Other absolute URLs (interactive wiki, pictures) and
+ * "#" anchors are not mirror links and are skipped.
+ */
 function linksOf(md) {
+    const base = mirrorBase();
     const out = [];
     for (const m of stripCode(md).matchAll(LINK_RE)) {
         const t = m[1];
-        if (SCHEME_RE.test(t) || t.startsWith('#')) continue;
-        out.push(t.split('#')[0]);
+        if (t.startsWith('#')) continue;
+        if (!SCHEME_RE.test(t)) { out.push({ target: t, path: null, relative: true }); continue; }
+        if (!t.startsWith(base)) continue;
+        let rel;
+        try { rel = decodeURIComponent(t.slice(base.length).split('#')[0]); } catch { rel = '..'; }
+        rel = posix.normalize(rel);
+        out.push({ target: t, path: rel.startsWith('..') || rel.startsWith('/') ? null : rel });
     }
     return out;
 }
 
 /**
- * (c) Dead internal links. A relative link must hit a page written in this run or a
- * planned page of an implemented area that was not rendered in this run (--only).
+ * (c) Internal links. Every link between mirror pages is an absolute URL below mirrorBase()
+ * (relative links are errors: chat tools cannot follow them). Each must hit a page written in
+ * this run or a planned page of an implemented area that was not rendered in this run (--only).
  */
 export function checkLinks(pages, plannedPaths) {
     const errors = [];
-    const dead = [];
+    const dead = [], relative = [];
     let n = 0;
     for (const [p, page] of pages) {
-        for (const target of linksOf(page.content)) {
+        for (const l of linksOf(page.content)) {
             n++;
-            const abs = posix.normalize(posix.join(posix.dirname(p), decodeURIComponent(target)));
-            if (abs.startsWith('..')) { dead.push(`${p} -> ${target} (leaves ai/)`); continue; }
-            if (!pages.has(abs) && !plannedPaths.has(abs)) dead.push(`${p} -> ${target}`);
+            if (l.relative) { relative.push(`${p} -> ${l.target}`); continue; }
+            if (!l.path) { dead.push(`${p} -> ${l.target} (leaves ai/)`); continue; }
+            if (!pages.has(l.path) && !plannedPaths.has(l.path)) dead.push(`${p} -> ${l.target}`);
         }
     }
+    if (relative.length) errors.push(`${relative.length} relative links (links between mirror pages must be absolute URLs below ${mirrorBase()}):`, ...limit(relative).map(s => '  ' + s));
     if (dead.length) errors.push(`${dead.length} dead internal links:`, ...limit(dead).map(s => '  ' + s));
     return { errors, warnings: [], info: { links: n } };
 }

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_744`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_744](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_744)
 
 ## Properties
@@ -26,7 +26,7 @@ The creation of our honeycomb-like matrices has led to new avenues of research. 
 
 All of these must be researched first:
 
-- [Tunneling Proton Beam Array](tech_physics_proton_290.md) (`tech_physics_proton_290`)
+- [Tunneling Proton Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_290.md) (`tech_physics_proton_290`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Tunneling Proton Beam IV](../components/LARGE_PROTON_ANTI_4.md) (`LARGE_PROTON_ANTI_4`)
-- [Medium Tunneling Proton Beam IV](../components/MEDIUM_PROTON_ANTI_4.md) (`MEDIUM_PROTON_ANTI_4`)
-- [Light Tunneling Proton Beam IV](../components/SMALL_PROTON_ANTI_4.md) (`SMALL_PROTON_ANTI_4`)
+- [Heavy Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_4.md) (`LARGE_PROTON_ANTI_4`)
+- [Medium Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_4.md) (`MEDIUM_PROTON_ANTI_4`)
+- [Light Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_PROTON_ANTI_4.md) (`SMALL_PROTON_ANTI_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

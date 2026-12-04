@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `shroud.5051`
-- **Listed in:** [Events > shroud](groups/shroud.md)
+- **Listed in:** [Events > shroud](https://www.stnewhorizons.org/ai/events/groups/shroud.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.5051](https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.5051)
 
 ## Properties
@@ -28,32 +28,32 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [shroud.5054](shroud.5054.md) after 7 days
+- Trigger event [shroud.5054](https://www.stnewhorizons.org/ai/events/shroud.5054.md) after 7 days
 - **The source -> Instigator:**
   - **If the following is true:**
     - **Not:** Country flag *"proxy_war_busted_check"* is set
   - **Then do:**
     - Set country flag *"proxy_war_busted_check"*
-    - Trigger event [shroud.5059](shroud.5059.md) after 7 days
+    - Trigger event [shroud.5059](https://www.stnewhorizons.org/ai/events/shroud.5059.md) after 7 days
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`shroud.5054`](shroud.5054.md) - from the event's own effects (not a specific option)
-- [`shroud.5059`](shroud.5059.md) - from the event's own effects (not a specific option)
+- [`shroud.5054`](https://www.stnewhorizons.org/ai/events/shroud.5054.md) - from the event's own effects (not a specific option)
+- [`shroud.5059`](https://www.stnewhorizons.org/ai/events/shroud.5059.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`shroud.5051`](shroud.5051.md) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [`shroud.5051`](https://www.stnewhorizons.org/ai/events/shroud.5051.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`shroud.5051`](shroud.5051.md) <- **this event**
-- depth 1: [`shroud.5054`](shroud.5054.md)
-- depth 1: [`shroud.5059`](shroud.5059.md)
-- depth 2: [Proxy Warmongering Revealed](shroud.5055.md) (`shroud.5055`)
-- depth 2: [Proxy Warmongering Revealed](shroud.5060.md) (`shroud.5060`)
+- depth 0: [`shroud.5051`](https://www.stnewhorizons.org/ai/events/shroud.5051.md) <- **this event**
+- depth 1: [`shroud.5054`](https://www.stnewhorizons.org/ai/events/shroud.5054.md)
+- depth 1: [`shroud.5059`](https://www.stnewhorizons.org/ai/events/shroud.5059.md)
+- depth 2: [Proxy Warmongering Revealed](https://www.stnewhorizons.org/ai/events/shroud.5055.md) (`shroud.5055`)
+- depth 2: [Proxy Warmongering Revealed](https://www.stnewhorizons.org/ai/events/shroud.5060.md) (`shroud.5060`)
 
 ## Flags set by this event
 
@@ -61,4 +61,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

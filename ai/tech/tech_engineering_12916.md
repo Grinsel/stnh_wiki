@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12916`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12916](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12916)
 
 ## Properties
@@ -26,13 +26,13 @@ As the Helix grows, new designs are required in order to ensure structural integ
 
 All of these must be researched first:
 
-- [Helix Diffusion Algorithm](tech_engineering_12915.md) (`tech_engineering_12915`)
+- [Helix Diffusion Algorithm](https://www.stnewhorizons.org/ai/tech/tech_engineering_12915.md) (`tech_engineering_12915`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Conquering the Dark](tech_engineering_12917.md) (`tech_engineering_12917`)
+- [Conquering the Dark](https://www.stnewhorizons.org/ai/tech/tech_engineering_12917.md) (`tech_engineering_12917`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

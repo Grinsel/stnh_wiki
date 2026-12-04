@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.29`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.29](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.29)
 
 ## Properties
@@ -49,20 +49,20 @@ Button text key: `STH_MirrorUniverse_event.29.a`
 
 Events that fire this event:
 
-- [Loyalist Mutiny](STH_MirrorUniverse_event.25.md) (`STH_MirrorUniverse_event.25`) - via option 2 "Capture Engineering!"
+- [Loyalist Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.25.md) (`STH_MirrorUniverse_event.25`) - via option 2 "Capture Engineering!"
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 4.
+Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
-- depth 1: [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
-- depth 2: [Disobeyed Orders](STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`)
-- depth 3: [Loyalist Mutiny](STH_MirrorUniverse_event.25.md) (`STH_MirrorUniverse_event.25`)
-- depth 4: [Loyalist Defeat](STH_MirrorUniverse_event.29.md) (`STH_MirrorUniverse_event.29`) <- **this event**
+- depth 0: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
+- depth 1: [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
+- depth 2: [Disobeyed Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`)
+- depth 3: [Loyalist Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.25.md) (`STH_MirrorUniverse_event.25`)
+- depth 4: [Loyalist Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.29.md) (`STH_MirrorUniverse_event.29`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

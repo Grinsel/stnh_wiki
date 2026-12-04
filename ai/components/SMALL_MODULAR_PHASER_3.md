@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_MODULAR_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULAR_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULAR_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Graviton-Phaser III: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Graviton-Phaser Array](../tech/tech_physics_tunneling_195.md) (`tech_physics_tunneling_195`)
+- [Graviton-Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_195.md) (`tech_physics_tunneling_195`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Graviton-Phaser V](SMALL_MODULAR_PHASER_4.md) (`SMALL_MODULAR_PHASER_4`)
-- **Upgraded from:** [Light Graviton-Phaser II](SMALL_MODULAR_PHASER_2.md) (`SMALL_MODULAR_PHASER_2`)
+- **Upgrades to:** [Light Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_4.md) (`SMALL_MODULAR_PHASER_4`)
+- **Upgraded from:** [Light Graviton-Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_2.md) (`SMALL_MODULAR_PHASER_2`)
 
 ## Same component set (2)
 
 Other components in set `MODULAR_PHASER_3`:
 
-- [Heavy Graviton-Phaser III](LARGE_MODULAR_PHASER_3.md) (`LARGE_MODULAR_PHASER_3`) - Large
-- [Medium Graviton-Phaser III](MEDIUM_MODULAR_PHASER_3.md) (`MEDIUM_MODULAR_PHASER_3`) - Medium
+- [Heavy Graviton-Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_3.md) (`LARGE_MODULAR_PHASER_3`) - Large
+- [Medium Graviton-Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_3.md) (`MEDIUM_MODULAR_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

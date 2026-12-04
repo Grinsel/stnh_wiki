@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_chase_dig_site.25`
-- **Listed in:** [Events > STH_site_iconia_probe](groups/sth-site-iconia-probe.md)
+- **Listed in:** [Events > STH_site_iconia_probe](https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=sth_chase_dig_site.25](https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=sth_chase_dig_site.25)
 
 ## Properties
@@ -47,11 +47,11 @@ Button text key: `sth_chase_dig_site.25.a`
 - **The owner:**
   - **Large Scaling Research Reward:**
     - Research Type: Society Research
-  - Trigger event [sth_chase_dig_site.26](sth_chase_dig_site.26.md) after 3 days
+  - Trigger event [sth_chase_dig_site.26](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.26.md) after 3 days
 
 ### Triggers events
 
-- [The Chase](sth_chase_dig_site.26.md) (`sth_chase_dig_site.26`)
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.26.md) (`sth_chase_dig_site.26`)
 
 ## Option 2 of 4: We should share this data freely.
 
@@ -70,11 +70,11 @@ The option can only be picked if:
 - **The owner:**
   - **Large Scaling Research Reward:**
     - Research Type: Society Research
-  - Trigger event [sth_chase_dig_site.27](sth_chase_dig_site.27.md) after 3 days
+  - Trigger event [sth_chase_dig_site.27](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.27.md) after 3 days
 
 ### Triggers events
 
-- [The Chase](sth_chase_dig_site.27.md) (`sth_chase_dig_site.27`)
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.27.md) (`sth_chase_dig_site.27`)
 
 ## Option 3 of 4: This is nonsense. We are the superior race.
 
@@ -92,11 +92,11 @@ The option can only be picked if:
 - **The owner:**
   - **Large Scaling Research Reward:**
     - Research Type: Society Research
-  - Trigger event [sth_chase_dig_site.28](sth_chase_dig_site.28.md) after 3 days
+  - Trigger event [sth_chase_dig_site.28](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.28.md) after 3 days
 
 ### Triggers events
 
-- [The Chase](sth_chase_dig_site.28.md) (`sth_chase_dig_site.28`)
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.28.md) (`sth_chase_dig_site.28`)
 
 ## Option 4 of 4: We could weaponise this information.
 
@@ -114,11 +114,11 @@ The option can only be picked if:
 - **The owner:**
   - **Large Scaling Research Reward:**
     - Research Type: Society Research
-  - Trigger event [sth_chase_dig_site.29](sth_chase_dig_site.29.md) after 3 days
+  - Trigger event [sth_chase_dig_site.29](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.29.md) after 3 days
 
 ### Triggers events
 
-- [The Chase](sth_chase_dig_site.29.md) (`sth_chase_dig_site.29`)
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.29.md) (`sth_chase_dig_site.29`)
 
 ## After Effects
 
@@ -131,23 +131,23 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [The Chase](sth_chase_dig_site.26.md) (`sth_chase_dig_site.26`) - from option 1
-- [The Chase](sth_chase_dig_site.27.md) (`sth_chase_dig_site.27`) - from option 2
-- [The Chase](sth_chase_dig_site.28.md) (`sth_chase_dig_site.28`) - from option 3
-- [The Chase](sth_chase_dig_site.29.md) (`sth_chase_dig_site.29`) - from option 4
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.26.md) (`sth_chase_dig_site.26`) - from option 1
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.27.md) (`sth_chase_dig_site.27`) - from option 2
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.28.md) (`sth_chase_dig_site.28`) - from option 3
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.29.md) (`sth_chase_dig_site.29`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Chase](sth_chase_dig_site.25.md) (`sth_chase_dig_site.25`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.25.md) (`sth_chase_dig_site.25`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Chase](sth_chase_dig_site.25.md) (`sth_chase_dig_site.25`) <- **this event**
-- depth 1: [The Chase](sth_chase_dig_site.26.md) (`sth_chase_dig_site.26`)
-- depth 1: [The Chase](sth_chase_dig_site.27.md) (`sth_chase_dig_site.27`)
-- depth 1: [The Chase](sth_chase_dig_site.28.md) (`sth_chase_dig_site.28`)
-- depth 1: [The Chase](sth_chase_dig_site.29.md) (`sth_chase_dig_site.29`)
+- depth 0: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.25.md) (`sth_chase_dig_site.25`) <- **this event**
+- depth 1: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.26.md) (`sth_chase_dig_site.26`)
+- depth 1: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.27.md) (`sth_chase_dig_site.27`)
+- depth 1: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.28.md) (`sth_chase_dig_site.28`)
+- depth 1: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.29.md) (`sth_chase_dig_site.29`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

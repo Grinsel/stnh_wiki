@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.100`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.100](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.100)
 
 ## Properties
@@ -41,17 +41,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [The Acheron Signal](STH_lembatta.1.md) (`STH_lembatta.1`) - via its own effects (not a specific option)
+- [The Acheron Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.1.md) (`STH_lembatta.1`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Expedition to the Lembatta Cluster](STH_expedition_situations.50.md) (`STH_expedition_situations.50`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Expedition to the Lembatta Cluster](https://www.stnewhorizons.org/ai/events/STH_expedition_situations.50.md) (`STH_expedition_situations.50`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Expedition to the Lembatta Cluster](STH_expedition_situations.50.md) (`STH_expedition_situations.50`)
-- depth 1: [The Acheron Signal](STH_lembatta.1.md) (`STH_lembatta.1`)
-- depth 2: [`STH_lembatta.100`](STH_lembatta.100.md) <- **this event**
+- depth 0: [Expedition to the Lembatta Cluster](https://www.stnewhorizons.org/ai/events/STH_expedition_situations.50.md) (`STH_expedition_situations.50`)
+- depth 1: [The Acheron Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.1.md) (`STH_lembatta.1`)
+- depth 2: [`STH_lembatta.100`](https://www.stnewhorizons.org/ai/events/STH_lembatta.100.md) <- **this event**
 
 ## Flags set by this event
 
@@ -59,4 +59,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

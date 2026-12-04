@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_idealistic_foundation`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_idealistic_foundation](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_idealistic_foundation)
 
 ## Properties
@@ -54,7 +54,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -62,21 +62,21 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Media Conglomerate](civic_media_conglomerate.md) (`civic_media_conglomerate`) - in: requirements
+- [Media Conglomerate](https://www.stnewhorizons.org/ai/civics/civic_media_conglomerate.md) (`civic_media_conglomerate`) - in: requirements
 
 ### Councilors (1)
 
-- [Tribune of Rights](../councilors/councilor_idealistic_foundation.md) (`councilor_idealistic_foundation`) - in: civic
+- [Tribune of Rights](https://www.stnewhorizons.org/ai/councilors/councilor_idealistic_foundation.md) (`councilor_idealistic_foundation`) - in: civic
 
 ## Empires starting with this (4)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Bolian League](../empires/BolianLeague.md) (`BolianLeague`) - as civic
-- [Monean Maritime Sovereignty](../empires/MoneanMaritimeSovereignty.md) (`MoneanMaritimeSovereignty`) - as civic
-- [Monean Maritime Sovereignty](../empires/MoneanMaritimeSovereignty_B.md) (`MoneanMaritimeSovereignty_B`) - as civic
-- [Morali States](../empires/MoraliStates.md) (`MoraliStates`) - as civic
+- [Bolian League](https://www.stnewhorizons.org/ai/empires/BolianLeague.md) (`BolianLeague`) - as civic
+- [Monean Maritime Sovereignty](https://www.stnewhorizons.org/ai/empires/MoneanMaritimeSovereignty.md) (`MoneanMaritimeSovereignty`) - as civic
+- [Monean Maritime Sovereignty](https://www.stnewhorizons.org/ai/empires/MoneanMaritimeSovereignty_B.md) (`MoneanMaritimeSovereignty_B`) - as civic
+- [Morali States](https://www.stnewhorizons.org/ai/empires/MoraliStates.md) (`MoraliStates`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

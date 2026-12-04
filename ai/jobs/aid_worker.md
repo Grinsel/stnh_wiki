@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `aid_worker`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=aid_worker](https://www.stnewhorizons.org/economy.html?tab=jobs&select=aid_worker)
 
 ## Info
@@ -48,8 +48,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_aid_worker_
 
 ### Buildings (1)
 
-- [Aid Agency](../buildings/holding_aid_agency.md) (`holding_aid_agency`): +200 (triggered planet modifier, only while its condition is met)
+- [Aid Agency](https://www.stnewhorizons.org/ai/buildings/holding_aid_agency.md) (`holding_aid_agency`): +200 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

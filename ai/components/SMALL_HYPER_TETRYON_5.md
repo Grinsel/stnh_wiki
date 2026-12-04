@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_HYPER_TETRYON_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_HYPER_TETRYON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_HYPER_TETRYON_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Hyper-Thermic Charge V: 18 Gigawatts
 
 Technologies required to use this component:
 
-- [Hyper-Thermic Charge](../tech/tech_physics_particles_761.md) (`tech_physics_particles_761`)
+- [Hyper-Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_761.md) (`tech_physics_particles_761`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Hyper-Thermic Charge VI](SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`)
-- **Upgraded from:** [Light Hyper-Thermic Charge IV](SMALL_HYPER_TETRYON_4.md) (`SMALL_HYPER_TETRYON_4`)
+- **Upgrades to:** [Light Hyper-Thermic Charge VI](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`)
+- **Upgraded from:** [Light Hyper-Thermic Charge IV](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_4.md) (`SMALL_HYPER_TETRYON_4`)
 
 ## Same component set (2)
 
 Other components in set `HYPER_TETRYON_5`:
 
-- [`LARGE_HYPER_TETRYON_5`](LARGE_HYPER_TETRYON_5.md) - Large
-- [Medium Hyper-Thermic Charge V](MEDIUM_HYPER_TETRYON_5.md) (`MEDIUM_HYPER_TETRYON_5`) - Medium
+- [`LARGE_HYPER_TETRYON_5`](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_5.md) - Large
+- [Medium Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_5.md) (`MEDIUM_HYPER_TETRYON_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_imperial_heir`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_imperial_heir](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_imperial_heir)
 
 Note: the game's localisation gives this entry the name `[triggered_imperial_name]` (a placeholder or text filled in by the game at runtime), which the interactive wiki shows as is; this page uses the ID as its title.
@@ -28,4 +28,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

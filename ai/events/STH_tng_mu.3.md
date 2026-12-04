@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng_mu.3`
-- **Listed in:** [Events > STH_tng_mu](groups/sth-tng-mu.md)
+- **Listed in:** [Events > STH_tng_mu](https://www.stnewhorizons.org/ai/events/groups/sth-tng-mu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.3](https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.3)
 
 ## Properties
@@ -98,7 +98,7 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_cardassian_alliance"* is set
-  - Trigger event [STH_tng_mu.4](STH_tng_mu.4.md) after 2 days
+  - Trigger event [STH_tng_mu.4](https://www.stnewhorizons.org/ai/events/STH_tng_mu.4.md) after 2 days
 - **Random Galaxy Planet:**
   - **Where:**
     - Has Carrier Flag: Planet Bajor
@@ -110,7 +110,7 @@ The option can only be picked if:
 
 ### Triggers events
 
-- [Bajor joins the Alliance](STH_tng_mu.4.md) (`STH_tng_mu.4`)
+- [Bajor joins the Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.4.md) (`STH_tng_mu.4`)
 
 ## Option 3 of 3: Reject the Alliance.
 
@@ -126,17 +126,17 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Bajor joins the Alliance](STH_tng_mu.4.md) (`STH_tng_mu.4`) - from option 2
+- [Bajor joins the Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.4.md) (`STH_tng_mu.4`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Join the Alliance](STH_tng_mu.3.md) (`STH_tng_mu.3`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Join the Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.3.md) (`STH_tng_mu.3`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Join the Alliance](STH_tng_mu.3.md) (`STH_tng_mu.3`) <- **this event**
-- depth 1: [Bajor joins the Alliance](STH_tng_mu.4.md) (`STH_tng_mu.4`)
+- depth 0: [Join the Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.3.md) (`STH_tng_mu.3`) <- **this event**
+- depth 1: [Bajor joins the Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.4.md) (`STH_tng_mu.4`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

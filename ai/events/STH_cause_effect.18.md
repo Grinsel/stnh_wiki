@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.18`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.18](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.18)
 
 ## Properties
@@ -32,41 +32,41 @@ Button text key: `STH_cause_effect.18.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.19](STH_cause_effect.19.md)
+  - Trigger event [STH_cause_effect.19](https://www.stnewhorizons.org/ai/events/STH_cause_effect.19.md)
 
 ### Triggers events
 
-- [The final destruction](STH_cause_effect.19.md) (`STH_cause_effect.19`)
+- [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.19.md) (`STH_cause_effect.19`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`) - via option 2 "It's all just a coincidence."
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`) - via option 2 "It's all just a coincidence."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The final destruction](STH_cause_effect.19.md) (`STH_cause_effect.19`) - from option 1
+- [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.19.md) (`STH_cause_effect.19`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 9.
+Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`)
-- depth 1: [Cause and Effect](STH_cause_effect.5.md) (`STH_cause_effect.5`)
-- depth 2: [Deja Vu](STH_cause_effect.6.md) (`STH_cause_effect.6`)
-- depth 3: [Deja Vu](STH_cause_effect.7.md) (`STH_cause_effect.7`)
-- depth 4: [Deja Vu](STH_cause_effect.8.md) (`STH_cause_effect.8`)
-- depth 5: [Caught in a time loop](STH_cause_effect.9.md) (`STH_cause_effect.9`)
-- depth 6: [Caught in a time loop](STH_cause_effect.10.md) (`STH_cause_effect.10`)
-- depth 7: [Caught in a time loop](STH_cause_effect.11.md) (`STH_cause_effect.11`)
-- depth 8: [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`)
-- depth 9: [The final destruction](STH_cause_effect.18.md) (`STH_cause_effect.18`) <- **this event**
+- depth 0: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`)
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md) (`STH_cause_effect.5`)
+- depth 2: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.md) (`STH_cause_effect.6`)
+- depth 3: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.md) (`STH_cause_effect.7`)
+- depth 4: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md) (`STH_cause_effect.8`)
+- depth 5: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.md) (`STH_cause_effect.9`)
+- depth 6: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.md) (`STH_cause_effect.10`)
+- depth 7: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.md) (`STH_cause_effect.11`)
+- depth 8: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`)
+- depth 9: [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.18.md) (`STH_cause_effect.18`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

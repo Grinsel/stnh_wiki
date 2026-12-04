@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.112`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.112](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.112)
 
 ## Properties
@@ -36,4 +36,4 @@ Button text key: `STH_lembatta.112.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

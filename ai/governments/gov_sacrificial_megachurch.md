@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_sacrificial_megachurch`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_sacrificial_megachurch](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_sacrificial_megachurch)
 
 ## Properties
@@ -34,9 +34,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Corporate Death Cult](../civics/civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements, weight
-- [Gospel of the Masses](../civics/civic_gospel_of_the_masses.md) (`civic_gospel_of_the_masses`) - in: requirements, weight
+- [Corporate Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements, weight
+- [Gospel of the Masses](https://www.stnewhorizons.org/ai/civics/civic_gospel_of_the_masses.md) (`civic_gospel_of_the_masses`) - in: requirements, weight
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

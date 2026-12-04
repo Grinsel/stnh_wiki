@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_trill_mechanics.102`
-- **Listed in:** [Events > STH_trill_mechanics](groups/sth-trill-mechanics.md)
+- **Listed in:** [Events > STH_trill_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.102](https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.102)
 
 ## Properties
@@ -59,17 +59,17 @@ Button text key: `STH_trill_mechanics.102.a`
 
 Events that fire this event:
 
-- [A joined Trill has died](STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`) - via option 1 "Search for a new symbiont."
+- [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`) - via option 1 "Search for a new symbiont."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [A joined Trill has died](STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A joined Trill has died](STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`)
-- depth 1: [Emergency Joining a Success](STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`)
-- depth 1: [Death of a Symbiont](STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`) <- **this event**
+- depth 0: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.110.md) (`STH_trill_mechanics.110`)
+- depth 1: [Emergency Joining a Success](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.101.md) (`STH_trill_mechanics.101`)
+- depth 1: [Death of a Symbiont](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.102.md) (`STH_trill_mechanics.102`) <- **this event**
 
 ## Flags set by this event
 
@@ -77,4 +77,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.1171`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1171](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1171)
 
 ## Properties
@@ -31,37 +31,37 @@ Button text key: `theFederation.118.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_observation.600](STH_observation.600.md)
+  - Trigger event [STH_observation.600](https://www.stnewhorizons.org/ai/events/STH_observation.600.md)
 - **The source's source:**
   - Destroy Situation: This
 
 ### Triggers events
 
-- [Federation Membership](STH_observation.600.md) (`STH_observation.600`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_observation.600.md) (`STH_observation.600`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Time to join the Federation](theFederation.1170.md) (`theFederation.1170`) - via option 1 "Become a Member World."
+- [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.1170.md) (`theFederation.1170`) - via option 1 "Become a Member World."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Federation Membership](STH_observation.600.md) (`STH_observation.600`) - from option 1
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_observation.600.md) (`STH_observation.600`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 3.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](theFederation.119.md) (`theFederation.119`)
-- depth 2: [Time to join the Federation](theFederation.1170.md) (`theFederation.1170`)
-- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.1171.md) (`theFederation.1171`) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.119.md) (`theFederation.119`)
+- depth 2: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.1170.md) (`theFederation.1170`)
+- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.1171.md) (`theFederation.1171`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

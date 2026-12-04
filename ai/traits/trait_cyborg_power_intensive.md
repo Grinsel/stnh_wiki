@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_power_intensive`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_power_intensive](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_power_intensive)
 
 ## Description
@@ -27,4 +27,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

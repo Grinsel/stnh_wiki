@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_mechanics.1`
-- **Listed in:** [Events > STH_undine_mechanics](groups/sth-undine-mechanics.md)
+- **Listed in:** [Events > STH_undine_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-undine-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&selectedEvent=STH_undine_mechanics.1](https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&selectedEvent=STH_undine_mechanics.1)
 
 ## Properties
@@ -31,24 +31,24 @@ Executed as soon as the event fires, before the player picks an option:
 - Establish Communications: FROM
 - **FROM:**
   - Establish Communications: Root
-- Trigger event [STH_undine_mechanics.3](STH_undine_mechanics.3.md)
+- Trigger event [STH_undine_mechanics.3](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.3.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Transmission](STH_undine_mechanics.3.md) (`STH_undine_mechanics.3`) - from the event's own effects (not a specific option)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.3.md) (`STH_undine_mechanics.3`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_mechanics.1`](STH_undine_mechanics.1.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_mechanics.1`](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_mechanics.1`](STH_undine_mechanics.1.md) <- **this event**
-- depth 1: [Incoming Transmission](STH_undine_mechanics.3.md) (`STH_undine_mechanics.3`)
-- depth 2: [Aggressive Cells Detected](STH_undine_mechanics.7000.md) (`STH_undine_mechanics.7000`)
+- depth 0: [`STH_undine_mechanics.1`](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1.md) <- **this event**
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.3.md) (`STH_undine_mechanics.3`)
+- depth 2: [Aggressive Cells Detected](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.7000.md) (`STH_undine_mechanics.7000`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

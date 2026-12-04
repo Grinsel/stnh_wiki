@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_dimensional_worship`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_dimensional_worship](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_dimensional_worship)
 
 ## Properties
@@ -59,13 +59,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (3)
 
-- [Corporate Death Cult](civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements
-- [Death Cult](civic_death_cult.md) (`civic_death_cult`) - in: requirements
-- [Dimensional Enterprise](civic_corporate_dimensional_worship.md) (`civic_corporate_dimensional_worship`) - in: potential
+- [Corporate Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements
+- [Dimensional Enterprise](https://www.stnewhorizons.org/ai/civics/civic_corporate_dimensional_worship.md) (`civic_corporate_dimensional_worship`) - in: potential
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -73,12 +73,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Dimensional Covenant](../governments/gov_dimensional_covenant.md) (`gov_dimensional_covenant`) - in: requirements
+- [Dimensional Covenant](https://www.stnewhorizons.org/ai/governments/gov_dimensional_covenant.md) (`gov_dimensional_covenant`) - in: requirements
 
 ### Councilors (1)
 
-- [Astral Minister](../councilors/councilor_dimensional_worship.md) (`councilor_dimensional_worship`) - in: civic
+- [Astral Minister](https://www.stnewhorizons.org/ai/councilors/councilor_dimensional_worship.md) (`councilor_dimensional_worship`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_fragmented_nation_states`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_fragmented_nation_states](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_fragmented_nation_states)
 
 ## Properties
@@ -35,9 +35,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Atmospheric Pollution](../civics/civic_atmospheric_pollution.md) (`civic_atmospheric_pollution`) - in: requirements
-- [Increasing Urbanization](../civics/civic_increasing_urbanization.md) (`civic_increasing_urbanization`) - in: requirements
+- [Atmospheric Pollution](https://www.stnewhorizons.org/ai/civics/civic_atmospheric_pollution.md) (`civic_atmospheric_pollution`) - in: requirements
+- [Increasing Urbanization](https://www.stnewhorizons.org/ai/civics/civic_increasing_urbanization.md) (`civic_increasing_urbanization`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

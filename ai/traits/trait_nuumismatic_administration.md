@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_nuumismatic_administration`
-- **Listed in:** [Traits > Species traits > Megacorp traits](index.md)
+- **Listed in:** [Traits > Species traits > Megacorp traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.megacorp-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_nuumismatic_administration](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_nuumismatic_administration)
 
 ## Description
@@ -29,4 +29,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_control.15`
-- **Listed in:** [Events > STH_control](groups/sth-control.md)
+- **Listed in:** [Events > STH_control](https://www.stnewhorizons.org/ai/events/groups/sth-control.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.15](https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.15)
 
 ## Properties
@@ -55,11 +55,11 @@ Button text key: `STH_control.15.b`
   - Type: Physics
   - `amount = 200`
 - ***Behind the scenes:***
-  - Trigger event [STH_control.51](STH_control.51.md) after 30 days (random delay up to 50 days)
+  - Trigger event [STH_control.51](https://www.stnewhorizons.org/ai/events/STH_control.51.md) after 30 days (random delay up to 50 days)
 
 ### Triggers events
 
-- [AI Breakthrough!](STH_control.51.md) (`STH_control.51`)
+- [AI Breakthrough!](https://www.stnewhorizons.org/ai/events/STH_control.51.md) (`STH_control.51`)
 
 ## Option 2 of 3: Let our military correct the problem.
 
@@ -70,11 +70,11 @@ Button text key: `STH_control.15.a`
 - **The owner:**
   - Medium Fixed Influence Cost: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_control.150](STH_control.150.md) after 30 days (random delay up to 50 days)
+  - Trigger event [STH_control.150](https://www.stnewhorizons.org/ai/events/STH_control.150.md) after 30 days (random delay up to 50 days)
 
 ### Triggers events
 
-- [AI Breakthrough!](STH_control.150.md) (`STH_control.150`)
+- [AI Breakthrough!](https://www.stnewhorizons.org/ai/events/STH_control.150.md) (`STH_control.150`)
 
 ## Option 3 of 3: Enough, purge the program.
 
@@ -94,21 +94,21 @@ Button text key: `STH_control.15.c`
 
 Events this event fires:
 
-- [AI Breakthrough!](STH_control.51.md) (`STH_control.51`) - from option 1
-- [AI Breakthrough!](STH_control.150.md) (`STH_control.150`) - from option 2
+- [AI Breakthrough!](https://www.stnewhorizons.org/ai/events/STH_control.51.md) (`STH_control.51`) - from option 1
+- [AI Breakthrough!](https://www.stnewhorizons.org/ai/events/STH_control.150.md) (`STH_control.150`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Investigation Complete](STH_control.15.md) (`STH_control.15`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Investigation Complete](https://www.stnewhorizons.org/ai/events/STH_control.15.md) (`STH_control.15`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Investigation Complete](STH_control.15.md) (`STH_control.15`) <- **this event**
-- depth 1: [AI Breakthrough!](STH_control.150.md) (`STH_control.150`)
-- depth 1: [AI Breakthrough!](STH_control.51.md) (`STH_control.51`)
-- depth 2: [Report of Rogue AI Fleet](STH_control.151.md) (`STH_control.151`)
-- depth 2: [Reports of attacks](STH_control.100.md) (`STH_control.100`)
-- depth 3: [`STH_control.152`](STH_control.152.md)
+- depth 0: [Investigation Complete](https://www.stnewhorizons.org/ai/events/STH_control.15.md) (`STH_control.15`) <- **this event**
+- depth 1: [AI Breakthrough!](https://www.stnewhorizons.org/ai/events/STH_control.150.md) (`STH_control.150`)
+- depth 1: [AI Breakthrough!](https://www.stnewhorizons.org/ai/events/STH_control.51.md) (`STH_control.51`)
+- depth 2: [Report of Rogue AI Fleet](https://www.stnewhorizons.org/ai/events/STH_control.151.md) (`STH_control.151`)
+- depth 2: [Reports of attacks](https://www.stnewhorizons.org/ai/events/STH_control.100.md) (`STH_control.100`)
+- depth 3: [`STH_control.152`](https://www.stnewhorizons.org/ai/events/STH_control.152.md)
 
 ## Flags set by this event
 
@@ -116,4 +116,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

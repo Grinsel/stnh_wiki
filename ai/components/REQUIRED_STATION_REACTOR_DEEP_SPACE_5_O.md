@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_STATION_REACTOR_DEEP_SPACE_5_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](groups/utility.small.component-set-required-station-reactor.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-station-reactor.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_DEEP_SPACE_5_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_DEEP_SPACE_5_O)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Synchronous Fusion Injection](../tech/tech_physics_synchronous_59.md) (`tech_physics_synchronous_59`)
+- [Synchronous Fusion Injection](https://www.stnewhorizons.org/ai/tech/tech_physics_synchronous_59.md) (`tech_physics_synchronous_59`)
 
 ## Resources
 
@@ -59,4 +59,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

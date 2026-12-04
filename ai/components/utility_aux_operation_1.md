@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_operation_1`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_operation_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_operation_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Inertia Manipulation](../tech/tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
+- [Inertia Manipulation](https://www.stnewhorizons.org/ai/tech/tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Operations Station II](utility_aux_operation_2.md) (`utility_aux_operation_2`)
-- **Upgrade path from here:** Operations Station -> [Operations Station II](utility_aux_operation_2.md) (`utility_aux_operation_2`) -> [Operations Station III](utility_aux_operation_3.md) (`utility_aux_operation_3`) -> [Holographic Operations Station](utility_aux_operation_4.md) (`utility_aux_operation_4`)
+- **Upgrades to:** [Operations Station II](https://www.stnewhorizons.org/ai/components/utility_aux_operation_2.md) (`utility_aux_operation_2`)
+- **Upgrade path from here:** Operations Station -> [Operations Station II](https://www.stnewhorizons.org/ai/components/utility_aux_operation_2.md) (`utility_aux_operation_2`) -> [Operations Station III](https://www.stnewhorizons.org/ai/components/utility_aux_operation_3.md) (`utility_aux_operation_3`) -> [Holographic Operations Station](https://www.stnewhorizons.org/ai/components/utility_aux_operation_4.md) (`utility_aux_operation_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

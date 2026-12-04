@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `nhTest.6070`
-- **Listed in:** [Events > nhTest](groups/nhtest.md)
+- **Listed in:** [Events > nhTest](https://www.stnewhorizons.org/ai/events/groups/nhtest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.6070](https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.6070)
 
 ## Properties
@@ -65,20 +65,20 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`nhTest.6076`](nhTest.6076.md) - via its own effects (not a specific option)
-- [`nhTest.6081`](nhTest.6081.md) - via its own effects (not a specific option)
+- [`nhTest.6076`](https://www.stnewhorizons.org/ai/events/nhTest.6076.md) - via its own effects (not a specific option)
+- [`nhTest.6081`](https://www.stnewhorizons.org/ai/events/nhTest.6081.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`nhTest.6076`](nhTest.6076.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`nhTest.6076`](https://www.stnewhorizons.org/ai/events/nhTest.6076.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`nhTest.6076`](nhTest.6076.md)
-- depth 1: [`nhTest.6066`](nhTest.6066.md)
-- depth 1: [`nhTest.6070`](nhTest.6070.md) <- **this event**
-- depth 2: [`nhTest.6081`](nhTest.6081.md)
+- depth 0: [`nhTest.6076`](https://www.stnewhorizons.org/ai/events/nhTest.6076.md)
+- depth 1: [`nhTest.6066`](https://www.stnewhorizons.org/ai/events/nhTest.6066.md)
+- depth 1: [`nhTest.6070`](https://www.stnewhorizons.org/ai/events/nhTest.6070.md) <- **this event**
+- depth 2: [`nhTest.6081`](https://www.stnewhorizons.org/ai/events/nhTest.6081.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

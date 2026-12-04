@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_battleship_disrupt`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_disrupt](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_disrupt)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Exotic Matter Bombardment](../tech/tech_engineering_rocketry_1604.md) (`tech_engineering_rocketry_1604`)
+- [Exotic Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1604.md) (`tech_engineering_rocketry_1604`)
 
 ## Resources
 
@@ -53,4 +53,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

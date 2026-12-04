@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_astrometeorology`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_astrometeorology](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_astrometeorology)
 
 ## Properties
@@ -41,8 +41,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Prime Forecaster](../councilors/councilor_astrometeorology.md) (`councilor_astrometeorology`) - in: civic
+- [Prime Forecaster](https://www.stnewhorizons.org/ai/councilors/councilor_astrometeorology.md) (`councilor_astrometeorology`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

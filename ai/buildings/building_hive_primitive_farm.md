@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hive_primitive_farm`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_primitive_farm](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_primitive_farm)
 
 ## Properties
@@ -27,7 +27,7 @@ No technology required.
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Agri Drone](../jobs/primitive_hive_farmer.md) (`primitive_hive_farmer`): +1000 (planet modifier)
+- [Agri Drone](https://www.stnewhorizons.org/ai/jobs/primitive_hive_farmer.md) (`primitive_hive_farmer`): +1000 (planet modifier)
 
 ## Modifiers
 
@@ -47,4 +47,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

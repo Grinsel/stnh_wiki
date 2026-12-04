@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_story.12`
-- **Listed in:** [Events > STH_tellarite_story](groups/sth-tellarite-story.md)
+- **Listed in:** [Events > STH_tellarite_story](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.12](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.12)
 
 ## Properties
@@ -38,14 +38,14 @@ Button text key: `STH_tellarite_story.12.b`
 - **Response text:** I fear that our \[From.GetSpeciesName\] friends may not take kindly to that answer, \[Root.GetRulerTitle\].
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_tellarite_story.14](STH_tellarite_story.14.md) after 10 days
+    - Trigger event [STH_tellarite_story.14](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.md) after 10 days
   - **The source's source:**
-    - Trigger event [STH_tellarite_story.6](STH_tellarite_story.6.md) after 10 days
+    - Trigger event [STH_tellarite_story.6](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.md) after 10 days
 
 ### Triggers events
 
-- [The colAndor Scrolls](STH_tellarite_story.6.md) (`STH_tellarite_story.6`)
-- [The colAndor Scrolls](STH_tellarite_story.14.md) (`STH_tellarite_story.14`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.md) (`STH_tellarite_story.6`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.md) (`STH_tellarite_story.14`)
 
 ## Option 2 of 3: Perhaps we can negotiate a deal?
 
@@ -70,7 +70,7 @@ The option can only be picked if:
     - **Remove Opinion Modifier:**
       - Who: Event Target:Tellarian Technocracy
       - Modifier: Favorable Trade Deal
-    - Trigger event [STH_tellarite_story.25](STH_tellarite_story.25.md) after 10 days
+    - Trigger event [STH_tellarite_story.25](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.md) after 10 days
   - **For every country:**
     - **Where:**
       - Has communications with The root scope
@@ -78,12 +78,12 @@ The option can only be picked if:
       - **None of these:**
         - Is the same as The root scope
         - Is the same as The root scope -> The source
-    - Trigger event [STH_tellarite_story.28](STH_tellarite_story.28.md) after 10 days
+    - Trigger event [STH_tellarite_story.28](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.md) after 10 days
 
 ### Triggers events
 
-- [The colAndor Scrolls](STH_tellarite_story.25.md) (`STH_tellarite_story.25`)
-- [The colAndor Scrolls](STH_tellarite_story.28.md) (`STH_tellarite_story.28`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.md) (`STH_tellarite_story.25`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.md) (`STH_tellarite_story.28`)
 
 ## Option 3 of 3: Very well, the scrolls will return to \[From.Capital.GetName\].
 
@@ -105,12 +105,12 @@ The option can only be picked if:
   - Relic: colAndor Scrolls
 - ***Behind the scenes:***
   - Remove country flag *"colAndorScrollsStolen"*
-  - Trigger event [STH_tellarite_story.30](STH_tellarite_story.30.md) after 28 days
+  - Trigger event [STH_tellarite_story.30](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.md) after 28 days
   - **The source:**
     - **Remove Opinion Modifier:**
       - Who: Event Target:Tellarian Technocracy
       - Modifier: Stolen colAndor Scrolls
-    - Trigger event [STH_tellarite_story.26](STH_tellarite_story.26.md) after 10 days
+    - Trigger event [STH_tellarite_story.26](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.md) after 10 days
   - **For every country:**
     - **Where:**
       - Has communications with The root scope
@@ -118,43 +118,43 @@ The option can only be picked if:
       - **None of these:**
         - Is the same as The root scope
         - Is the same as The root scope -> The source
-    - Trigger event [STH_tellarite_story.27](STH_tellarite_story.27.md) after 10 days
+    - Trigger event [STH_tellarite_story.27](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.md) after 10 days
 
 ### Triggers events
 
-- [The colAndor Scrolls](STH_tellarite_story.26.md) (`STH_tellarite_story.26`)
-- [The colAndor Scrolls](STH_tellarite_story.27.md) (`STH_tellarite_story.27`)
-- [The colAndor Scrolls](STH_tellarite_story.30.md) (`STH_tellarite_story.30`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.md) (`STH_tellarite_story.26`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.md) (`STH_tellarite_story.27`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.md) (`STH_tellarite_story.30`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The colAndor Scrolls](STH_tellarite_story.11.md) (`STH_tellarite_story.11`) - via option 2 "We will assist our \[From.GetSpeciesName\] allies, of course."
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.11.md) (`STH_tellarite_story.11`) - via option 2 "We will assist our \[From.GetSpeciesName\] allies, of course."
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [The colAndor Scrolls](STH_tellarite_story.6.md) (`STH_tellarite_story.6`) - from option 1
-- [The colAndor Scrolls](STH_tellarite_story.14.md) (`STH_tellarite_story.14`) - from option 1
-- [The colAndor Scrolls](STH_tellarite_story.25.md) (`STH_tellarite_story.25`) - from option 2
-- [The colAndor Scrolls](STH_tellarite_story.26.md) (`STH_tellarite_story.26`) - from option 3
-- [The colAndor Scrolls](STH_tellarite_story.27.md) (`STH_tellarite_story.27`) - from option 3
-- [The colAndor Scrolls](STH_tellarite_story.28.md) (`STH_tellarite_story.28`) - from option 2
-- [The colAndor Scrolls](STH_tellarite_story.30.md) (`STH_tellarite_story.30`) - from option 3
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.md) (`STH_tellarite_story.6`) - from option 1
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.md) (`STH_tellarite_story.14`) - from option 1
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.md) (`STH_tellarite_story.25`) - from option 2
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.md) (`STH_tellarite_story.26`) - from option 3
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.md) (`STH_tellarite_story.27`) - from option 3
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.md) (`STH_tellarite_story.28`) - from option 2
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.md) (`STH_tellarite_story.30`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [The colAndor Scrolls](STH_tellarite_story.1.md) (`STH_tellarite_story.1`); this event is at depth 3.
+Part of a chain of 22 events linked by triggering. Chain start: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.md) (`STH_tellarite_story.1`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The colAndor Scrolls](STH_tellarite_story.1.md) (`STH_tellarite_story.1`)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.25.md) (`STH_tellarite_story.25`)
-- depth 3: [The colAndor Scrolls](STH_tellarite_story.12.md) (`STH_tellarite_story.12`) <- **this event**
+- depth 0: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.md) (`STH_tellarite_story.1`)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.md) (`STH_tellarite_story.25`)
+- depth 3: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.12.md) (`STH_tellarite_story.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_TURRET_TETRYON_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_TURRET_TETRYON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_TURRET_TETRYON_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Graviton Beam Emplacement: 1580 Gigawatts
 
 Technologies required to use this component:
 
-- [Graviton Beam Emplacement](../tech/tech_physics_02150.md) (`tech_physics_02150`)
+- [Graviton Beam Emplacement](https://www.stnewhorizons.org/ai/tech/tech_physics_02150.md) (`tech_physics_02150`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Tachyon Beam Emplacement](STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
-- **Upgraded from:** [Mounted Turbo-Tetryon Emplacement](STARBASE_TURRET_TETRYON_2.md) (`STARBASE_TURRET_TETRYON_2`)
+- **Upgrades to:** [Mounted Tachyon Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
+- **Upgraded from:** [Mounted Turbo-Tetryon Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_2.md) (`STARBASE_TURRET_TETRYON_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

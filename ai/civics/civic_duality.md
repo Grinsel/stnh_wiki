@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_duality`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_duality](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_duality)
 
 ## Properties
@@ -38,14 +38,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Virtual Democracy](../governments/gov_virtual_democracy.md) (`gov_virtual_democracy`) - in: requirements
+- [Virtual Democracy](https://www.stnewhorizons.org/ai/governments/gov_virtual_democracy.md) (`gov_virtual_democracy`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Bynar Domains](../empires/BynarDomains.md) (`BynarDomains`) - as civic
+- [Bynar Domains](https://www.stnewhorizons.org/ai/empires/BynarDomains.md) (`BynarDomains`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

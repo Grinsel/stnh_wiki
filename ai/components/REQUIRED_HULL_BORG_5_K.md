@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_BORG_5_K`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_5_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_5_K)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Kelindide-Victurium Composite Hull](../tech/tech_engineering_materials_1516.md) (`tech_engineering_materials_1516`)
+- [Kelindide-Victurium Composite Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1516.md) (`tech_engineering_materials_1516`)
 
 ## Resources
 
@@ -56,9 +56,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-12 Tetraburnium Nano-Weave Hull](REQUIRED_HULL_BORG_6_K.md) (`REQUIRED_HULL_BORG_6_K`)
-- **Upgraded from:** [Type-12 Duranium Buckyball Sheeting](REQUIRED_HULL_BORG_4_K.md) (`REQUIRED_HULL_BORG_4_K`)
-- **Upgrade path from here:** Type-12 Kelindide-Victurium Composite Hull -> [Type-12 Tetraburnium Nano-Weave Hull](REQUIRED_HULL_BORG_6_K.md) (`REQUIRED_HULL_BORG_6_K`) -> [Type-12 Tritanium Mesh Hull](REQUIRED_HULL_BORG_7_K.md) (`REQUIRED_HULL_BORG_7_K`) -> [Type-12 Tritanium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_8_K.md) (`REQUIRED_HULL_BORG_8_K`) -> [Type-12 Victurium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_9_K.md) (`REQUIRED_HULL_BORG_9_K`)
+- **Upgrades to:** [Type-12 Tetraburnium Nano-Weave Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_6_K.md) (`REQUIRED_HULL_BORG_6_K`)
+- **Upgraded from:** [Type-12 Duranium Buckyball Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_4_K.md) (`REQUIRED_HULL_BORG_4_K`)
+- **Upgrade path from here:** Type-12 Kelindide-Victurium Composite Hull -> [Type-12 Tetraburnium Nano-Weave Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_6_K.md) (`REQUIRED_HULL_BORG_6_K`) -> [Type-12 Tritanium Mesh Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_7_K.md) (`REQUIRED_HULL_BORG_7_K`) -> [Type-12 Tritanium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_8_K.md) (`REQUIRED_HULL_BORG_8_K`) -> [Type-12 Victurium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_9_K.md) (`REQUIRED_HULL_BORG_9_K`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

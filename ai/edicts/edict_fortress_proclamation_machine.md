@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_fortress_proclamation_machine`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_fortress_proclamation_machine](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_fortress_proclamation_machine)
 
 ## Properties
@@ -23,7 +23,7 @@ A large investment towards improving and upgrading our defensive starbases acros
 
 Technologies that must be researched before this edict is available:
 
-- [Hive Production Focus](../tech/tech_society_12660.md) (`tech_society_12660`)
+- [Hive Production Focus](https://www.stnewhorizons.org/ai/tech/tech_society_12660.md) (`tech_society_12660`)
 
 ## Resources
 
@@ -67,8 +67,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

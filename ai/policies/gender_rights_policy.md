@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `gender_rights_policy`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=gender_rights_policy](https://www.stnewhorizons.org/governments.html?tab=policies&select=gender_rights_policy)
 
 ## Properties
@@ -66,4 +66,4 @@ No modifiers listed.
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

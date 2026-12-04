@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `dyson_sphere_restored`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=dyson_sphere_restored](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=dyson_sphere_restored)
 
 Note: the game's localisation gives this entry the name `%N/C%` (a placeholder or text filled in by the game at runtime), which the interactive wiki shows as is; this page uses the ID as its title.
@@ -62,4 +62,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

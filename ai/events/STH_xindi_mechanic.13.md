@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_xindi_mechanic.13`
-- **Listed in:** [Events > STH_xindi_mechanic](groups/sth-xindi-mechanic.md)
+- **Listed in:** [Events > STH_xindi_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-xindi-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_xindi_mechanic&selectedEvent=STH_xindi_mechanic.13](https://www.stnewhorizons.org/events.html?namespace=STH_xindi_mechanic&selectedEvent=STH_xindi_mechanic.13)
 
 ## Properties
@@ -84,21 +84,21 @@ Button text key: `STH_xindi_mechanic.13.a`
 
 Events that fire this event:
 
-- [Xindi Council](STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`) - via option 3 "Elect Xindi-Insectoid."
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`) - via option 3 "Elect Xindi-Insectoid."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Xindi Council](STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Xindi Council](STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`) <- **this event**
-- depth 1: [Xindi Council](STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`)
+- depth 0: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`) <- **this event**
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`)
 
 ## Flags set by this event
 
@@ -106,4 +106,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_1763`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1763](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1763)
 
 ## Properties
@@ -26,7 +26,7 @@ Continual improvements to the manufacturing of the focusing, powering and emitta
 
 All of these must be researched first:
 
-- [Field Testing](tech_society_12319.md) (`tech_society_12319`)
+- [Field Testing](https://www.stnewhorizons.org/ai/tech/tech_society_12319.md) (`tech_society_12319`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_20911`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_20911](https://www.stnewhorizons.org/tech.html?focus=tech_physics_20911)
 
 ## Properties
@@ -26,13 +26,13 @@ Iterative advances in heat dispersion improving the stability and efficiency of 
 
 All of these must be researched first:
 
-- [Tri-Reinforced Cutting Beam](tech_physics_particles_711.md) (`tech_physics_particles_711`)
+- [Tri-Reinforced Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_711.md) (`tech_physics_particles_711`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Quantum coolant](tech_physics_20918.md) (`tech_physics_20918`)
+- [Quantum coolant](https://www.stnewhorizons.org/ai/tech/tech_physics_20918.md) (`tech_physics_20918`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ancient_capsule.90`
-- **Listed in:** [Events > STH_ancient_capsule](groups/sth-ancient-capsule.md)
+- **Listed in:** [Events > STH_ancient_capsule](https://www.stnewhorizons.org/ai/events/groups/sth-ancient-capsule.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ancient_capsule&selectedEvent=STH_ancient_capsule.90](https://www.stnewhorizons.org/events.html?namespace=STH_ancient_capsule&selectedEvent=STH_ancient_capsule.90)
 
 ## Properties
@@ -33,4 +33,4 @@ Button text key: `UNFORTUNATE`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

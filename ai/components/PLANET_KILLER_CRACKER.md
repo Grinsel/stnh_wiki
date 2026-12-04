@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLANET_KILLER_CRACKER`
-- **Listed in:** [Ship components > Weapon > Planet Killer](groups/weapon.planet-killer.md)
+- **Listed in:** [Ship components > Weapon > Planet Killer](https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_CRACKER](https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_CRACKER)
 
 ## Properties
@@ -22,14 +22,14 @@ A directed feed of thermic energy superheats the atmosphere and agitates the pla
 
 Technologies required to use this component:
 
-- [Core Cracking](../tech/tech_pk_cracker.md) (`tech_pk_cracker`)
+- [Core Cracking](https://www.stnewhorizons.org/ai/tech/tech_pk_cracker.md) (`tech_pk_cracker`)
 
 ## Same component set (1)
 
 Other components in set `PLANET_KILLER_CRACKER`:
 
-- [Xindi Super Weapon](PLANET_KILLER_XINDI_CRACKER.md) (`PLANET_KILLER_XINDI_CRACKER`) - Planet Killer
+- [Xindi Super Weapon](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_XINDI_CRACKER.md) (`PLANET_KILLER_XINDI_CRACKER`) - Planet Killer
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

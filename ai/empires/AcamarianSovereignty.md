@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `AcamarianSovereignty`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=AcamarianSovereignty](https://www.stnewhorizons.org/empires.html?tab=empires&select=AcamarianSovereignty)
 
 ## Overview
@@ -26,8 +26,8 @@ The Acamarians are governed by a representative government headed by a Sovereign
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Elected Sovereign](../governments/gov_aca_sovereignty.md) (`gov_aca_sovereignty`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Elected Sovereign](https://www.stnewhorizons.org/ai/governments/gov_aca_sovereignty.md) (`gov_aca_sovereignty`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Culture:** `generic_05`
 - **Homeworld:** Acamar III
@@ -42,8 +42,8 @@ The Acamarians are governed by a representative government headed by a Sovereign
 
 ## Civics
 
-- [Tribal Politics](../civics/civic_acamarian_1.md) (`civic_acamarian_1`)
-- [Parliamentary System](../civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
+- [Tribal Politics](https://www.stnewhorizons.org/ai/civics/civic_acamarian_1.md) (`civic_acamarian_1`)
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Migratory](../traits/trait_nomadic.md) (`trait_nomadic`)
-- [Traditional](../traits/trait_traditional.md) (`trait_traditional`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Fragmented Society](../traits/trait_fragmented.md) (`trait_fragmented`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Migratory](https://www.stnewhorizons.org/ai/traits/trait_nomadic.md) (`trait_nomadic`)
+- [Traditional](https://www.stnewhorizons.org/ai/traits/trait_traditional.md) (`trait_traditional`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Fragmented Society](https://www.stnewhorizons.org/ai/traits/trait_fragmented.md) (`trait_fragmented`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

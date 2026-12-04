@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_hyperonic_660`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_hyperonic_660](https://www.stnewhorizons.org/tech.html?focus=tech_society_hyperonic_660)
 
 ## Properties
@@ -26,14 +26,14 @@ Our terraforming methods have allowed us to make great engineering strides on a 
 
 All of these must be researched first:
 
-- [Silicon-Crystal Lattice Treatment](tech_society_21855.md) (`tech_society_21855`)
+- [Silicon-Crystal Lattice Treatment](https://www.stnewhorizons.org/ai/tech/tech_society_21855.md) (`tech_society_21855`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Desert Sculpting](tech_society_sheliak_517.md) (`tech_society_sheliak_517`)
-- [Hyperonic Radiation Generator](tech_society_new_worlds_1140.md) (`tech_society_new_worlds_1140`)
+- [Desert Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_sheliak_517.md) (`tech_society_sheliak_517`)
+- [Hyperonic Radiation Generator](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1140.md) (`tech_society_new_worlds_1140`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Sheliak Regenerative Centre](../buildings/building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`)
+- [Sheliak Regenerative Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

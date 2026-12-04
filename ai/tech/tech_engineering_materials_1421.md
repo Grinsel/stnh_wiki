@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1421`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1421](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1421)
 
 ## Properties
@@ -26,20 +26,20 @@ Tallonian crystals are precious gemstones which offer substantial focusing prope
 
 All of these must be researched first:
 
-- [Industrial Mining](tech_basic_industry.md) (`tech_basic_industry`)
+- [Industrial Mining](https://www.stnewhorizons.org/ai/tech/tech_basic_industry.md) (`tech_basic_industry`)
 
 ## Leads to (8)
 
 Technologies that list this one as a prerequisite:
 
-- [Antiproton Pylon](tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
-- [EPS Manifold](tech_physics_particles_301.md) (`tech_physics_particles_301`)
-- [Hadron Collimator](tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
-- [Magnetic-Constraint Plasma Chamber](tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
-- [Phaser Coil](tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
-- [Planetary Defenses Consolidation](tech_society_12382.md) (`tech_society_12382`)
-- [Polaron Pylon](tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
-- [Tetryon Turret](tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
+- [Antiproton Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
+- [EPS Manifold](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_301.md) (`tech_physics_particles_301`)
+- [Hadron Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
+- [Magnetic-Constraint Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
+- [Phaser Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
+- [Planetary Defenses Consolidation](https://www.stnewhorizons.org/ai/tech/tech_society_12382.md) (`tech_society_12382`)
+- [Polaron Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
+- [Tetryon Turret](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
 
 ## Effects
 
@@ -60,8 +60,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Resources (1)
 
-- [Tallonian Crystal](../resources/sr_tallonian.md) (`sr_tallonian`)
+- [Tallonian Crystal](https://www.stnewhorizons.org/ai/resources/sr_tallonian.md) (`sr_tallonian`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

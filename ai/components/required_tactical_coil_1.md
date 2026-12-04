@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_tactical_coil_1`
-- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](groups/utility.small.component-set-required-tactical.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_coil_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_coil_1)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Tachyon-Infused Deflector Array](../tech/tech_physics_01248.md) (`tech_physics_01248`)
+- [Tachyon-Infused Deflector Array](https://www.stnewhorizons.org/ai/tech/tech_physics_01248.md) (`tech_physics_01248`)
 
 ## Resources
 
@@ -53,7 +53,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [High-Energy Focusing Array](required_tactical_focus.md) (`required_tactical_focus`)
+- **Upgraded from:** [High-Energy Focusing Array](https://www.stnewhorizons.org/ai/components/required_tactical_focus.md) (`required_tactical_focus`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

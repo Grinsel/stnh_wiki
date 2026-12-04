@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `space_building_queen_4`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_queen_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_queen_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Unity Building The central hub, directly linked to the central harmonisation pro
 
 All of these technologies must be researched before the building becomes available:
 
-- [Collective Production Methods](../tech/tech_society_12744.md) (`tech_society_12744`)
+- [Collective Production Methods](https://www.stnewhorizons.org/ai/tech/tech_society_12744.md) (`tech_society_12744`)
 
 ## Upgraded from
 
-- [Hive Conflux](space_building_queen_3.md) (`space_building_queen_3`)
+- [Hive Conflux](https://www.stnewhorizons.org/ai/buildings/space_building_queen_3.md) (`space_building_queen_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Hive Node](space_building_queen_1.md) (`space_building_queen_1`)
-2. [Hive Junction](space_building_queen_2.md) (`space_building_queen_2`)
-3. [Hive Conflux](space_building_queen_3.md) (`space_building_queen_3`)
-4. [Hive Hub](space_building_queen_4.md) (`space_building_queen_4`) (this building)
+1. [Hive Node](https://www.stnewhorizons.org/ai/buildings/space_building_queen_1.md) (`space_building_queen_1`)
+2. [Hive Junction](https://www.stnewhorizons.org/ai/buildings/space_building_queen_2.md) (`space_building_queen_2`)
+3. [Hive Conflux](https://www.stnewhorizons.org/ai/buildings/space_building_queen_3.md) (`space_building_queen_3`)
+4. [Hive Hub](https://www.stnewhorizons.org/ai/buildings/space_building_queen_4.md) (`space_building_queen_4`) (this building)
 
 ## Resources
 
@@ -56,14 +56,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Primary Adjunct](../jobs/synapse_drone_borg.md) (`synapse_drone_borg`): +500 (planet modifier)
+- [Primary Adjunct](https://www.stnewhorizons.org/ai/jobs/synapse_drone_borg.md) (`synapse_drone_borg`): +500 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_durable`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_durable](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_durable)
 
 ## Description
@@ -26,8 +26,8 @@ Protected by exoskeletons of chrome-plated titanium, these heavy-duty machines w
 
 Cannot be combined with:
 
-- [High Maintenance](trait_cyborg_high_maintenance.md) (`trait_cyborg_high_maintenance`)
+- [High Maintenance](https://www.stnewhorizons.org/ai/traits/trait_cyborg_high_maintenance.md) (`trait_cyborg_high_maintenance`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

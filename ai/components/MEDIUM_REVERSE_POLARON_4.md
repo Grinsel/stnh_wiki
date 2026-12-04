@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_REVERSE_POLARON_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_REVERSE_POLARON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_REVERSE_POLARON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Neutronic Beam IV: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Neutronic Reverse-Polarity Beam](../tech/tech_physics_particles_806.md) (`tech_physics_particles_806`)
+- [Neutronic Reverse-Polarity Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_806.md) (`tech_physics_particles_806`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Phased Polaron Beam](MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`)
-- **Upgraded from:** [Medium Neutronic Beam III](MEDIUM_REVERSE_POLARON_3.md) (`MEDIUM_REVERSE_POLARON_3`)
-- **Upgrade path from here:** Medium Neutronic Beam IV -> [Medium Phased Polaron Beam](MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`) -> [Medium Superluminal Neutronic Beam](MEDIUM_REVERSE_POLARON_6.md) (`MEDIUM_REVERSE_POLARON_6`)
+- **Upgrades to:** [Medium Phased Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`)
+- **Upgraded from:** [Medium Neutronic Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_3.md) (`MEDIUM_REVERSE_POLARON_3`)
+- **Upgrade path from here:** Medium Neutronic Beam IV -> [Medium Phased Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`) -> [Medium Superluminal Neutronic Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_6.md) (`MEDIUM_REVERSE_POLARON_6`)
 
 ## Same component set (2)
 
 Other components in set `REVERSE_POLARON_4`:
 
-- [`LARGE_REVERSE_POLARON_4`](LARGE_REVERSE_POLARON_4.md) - Large
-- [Light Neutronic Beam IV](SMALL_REVERSE_POLARON_4.md) (`SMALL_REVERSE_POLARON_4`) - Small
+- [`LARGE_REVERSE_POLARON_4`](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_4.md) - Large
+- [Light Neutronic Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_REVERSE_POLARON_4.md) (`SMALL_REVERSE_POLARON_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

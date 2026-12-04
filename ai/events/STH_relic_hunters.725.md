@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.725`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.725](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.725)
 
 ## Properties
@@ -133,39 +133,39 @@ Button text key: `STH_relic_hunters.steal_event.onwards`
 
 ### Effects
 
-- Trigger event [STH_relic_hunters.734](STH_relic_hunters.734.md) after 7 days
+- Trigger event [STH_relic_hunters.734](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.md) after 7 days
 
 ### Triggers events
 
-- [Location Phase Successful!](STH_relic_hunters.734.md) (`STH_relic_hunters.734`)
+- [Location Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.md) (`STH_relic_hunters.734`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](STH_relic_hunters.720.md) (`STH_relic_hunters.720`) - via option 1 "Hopefully they will be willing to help the team..."
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.720.md) (`STH_relic_hunters.720`) - via option 1 "Hopefully they will be willing to help the team..."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Location Phase Successful!](STH_relic_hunters.734.md) (`STH_relic_hunters.734`) - from option 1
+- [Location Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.md) (`STH_relic_hunters.734`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 7.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
-- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
-- depth 4: [Success!](STH_relic_hunters.704.md) (`STH_relic_hunters.704`)
-- depth 5: [Insertion Phase Successful!](STH_relic_hunters.719.md) (`STH_relic_hunters.719`)
-- depth 6: [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](STH_relic_hunters.720.md) (`STH_relic_hunters.720`)
-- depth 7: [The local branch office was helpful!](STH_relic_hunters.725.md) (`STH_relic_hunters.725`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- depth 4: [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.md) (`STH_relic_hunters.704`)
+- depth 5: [Insertion Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.md) (`STH_relic_hunters.719`)
+- depth 6: [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.720.md) (`STH_relic_hunters.720`)
+- depth 7: [The local branch office was helpful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.725.md) (`STH_relic_hunters.725`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

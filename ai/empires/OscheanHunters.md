@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `OscheanHunters`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=OscheanHunters](https://www.stnewhorizons.org/empires.html?tab=empires&select=OscheanHunters)
 
 ## Overview
@@ -26,8 +26,8 @@ In the Hunters' culture, it is a socially acceptable way of life to chase and ki
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Assembly of Clans](../governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Assembly of Clans](https://www.stnewhorizons.org/ai/governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
 - **Origin:** Oschean Hunters (`origin_oschean`)
 - **Ship Prefix:** OHV
 - **Culture:** `generic_04`
@@ -43,8 +43,8 @@ In the Hunters' culture, it is a socially acceptable way of life to chase and ki
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Syncretic Evolution](../civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`)
 
 ## Species
 
@@ -69,9 +69,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Skilled Hunters](../traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Skilled Hunters](https://www.stnewhorizons.org/ai/traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Onash
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Clan Speaker`
 
 ## Galaxy maps
@@ -114,4 +114,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

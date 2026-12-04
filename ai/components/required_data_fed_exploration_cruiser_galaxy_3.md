@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_exploration_cruiser_galaxy_3`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_exploration_cruiser_galaxy_3](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_exploration_cruiser_galaxy_3)
 
 ## Properties
@@ -82,7 +82,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Advanced Exploration Cruiser Prototype](../tech/tech_engineering_03525.md) (`tech_engineering_03525`)
+- [Advanced Exploration Cruiser Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03525.md) (`tech_engineering_03525`)
 
 ## Resources
 
@@ -103,15 +103,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Venture-Type Refit](required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`)
+- **Upgraded from:** [Venture-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`)
 
 ## Same component set (2)
 
 Other components in set `required_data_fed_exploration_cruiser_galaxy`:
 
-- [Galaxy-Class Exploration Cruiser](required_data_fed_exploration_cruiser_galaxy_1.md) (`required_data_fed_exploration_cruiser_galaxy_1`) - Small
-- [Venture-Type Refit](required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`) - Small
+- [Galaxy-Class Exploration Cruiser](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_1.md) (`required_data_fed_exploration_cruiser_galaxy_1`) - Small
+- [Venture-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

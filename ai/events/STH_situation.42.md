@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_situation.42`
-- **Listed in:** [Events > STH_situation](groups/sth-situation.md)
+- **Listed in:** [Events > STH_situation](https://www.stnewhorizons.org/ai/events/groups/sth-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_situation&selectedEvent=STH_situation.42](https://www.stnewhorizons.org/events.html?namespace=STH_situation&selectedEvent=STH_situation.42)
 
 ## Properties
@@ -67,33 +67,33 @@ Button text key: `STH_situation.42.b`
   - ***Behind the scenes:***
     - **Randomly choose one of:**
       - **60:**
-        - Trigger event [STH_situation.43](STH_situation.43.md) after 30 days (random delay up to 5 days)
+        - Trigger event [STH_situation.43](https://www.stnewhorizons.org/ai/events/STH_situation.43.md) after 30 days (random delay up to 5 days)
       - **10:**
-        - Trigger event [STH_situation.44](STH_situation.44.md) after 30 days (random delay up to 5 days)
+        - Trigger event [STH_situation.44](https://www.stnewhorizons.org/ai/events/STH_situation.44.md) after 30 days (random delay up to 5 days)
       - **0:**
 
 ### Triggers events
 
-- [\[trade_route_planet.GetName\] Attacked](STH_situation.43.md) (`STH_situation.43`)
-- [\[trade_route_planet.GetName\] Envoy killed](STH_situation.44.md) (`STH_situation.44`)
+- [\[trade_route_planet.GetName\] Attacked](https://www.stnewhorizons.org/ai/events/STH_situation.43.md) (`STH_situation.43`)
+- [\[trade_route_planet.GetName\] Envoy killed](https://www.stnewhorizons.org/ai/events/STH_situation.44.md) (`STH_situation.44`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[trade_route_planet.GetName\] Attacked](STH_situation.43.md) (`STH_situation.43`) - from option 2
-- [\[trade_route_planet.GetName\] Envoy killed](STH_situation.44.md) (`STH_situation.44`) - from option 2
+- [\[trade_route_planet.GetName\] Attacked](https://www.stnewhorizons.org/ai/events/STH_situation.43.md) (`STH_situation.43`) - from option 2
+- [\[trade_route_planet.GetName\] Envoy killed](https://www.stnewhorizons.org/ai/events/STH_situation.44.md) (`STH_situation.44`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Concerns from Colony \[trade_route_planet.GetName\]](STH_situation.42.md) (`STH_situation.42`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Concerns from Colony \[trade_route_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_situation.42.md) (`STH_situation.42`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Concerns from Colony \[trade_route_planet.GetName\]](STH_situation.42.md) (`STH_situation.42`) <- **this event**
-- depth 1: [\[trade_route_planet.GetName\] Attacked](STH_situation.43.md) (`STH_situation.43`)
-- depth 1: [\[trade_route_planet.GetName\] Envoy killed](STH_situation.44.md) (`STH_situation.44`)
+- depth 0: [Concerns from Colony \[trade_route_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_situation.42.md) (`STH_situation.42`) <- **this event**
+- depth 1: [\[trade_route_planet.GetName\] Attacked](https://www.stnewhorizons.org/ai/events/STH_situation.43.md) (`STH_situation.43`)
+- depth 1: [\[trade_route_planet.GetName\] Envoy killed](https://www.stnewhorizons.org/ai/events/STH_situation.44.md) (`STH_situation.44`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

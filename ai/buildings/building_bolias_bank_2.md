@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_bolias_bank_2`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_bolias_bank_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_bolias_bank_2)
 
 ## Properties
@@ -24,16 +24,16 @@ Commercial Building The Bank of Bolias in ages past was a monetary institution, 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Bolian Economics](../tech/tech_society_bank_373.md) (`tech_society_bank_373`)
+- [Bolian Economics](https://www.stnewhorizons.org/ai/tech/tech_society_bank_373.md) (`tech_society_bank_373`)
 
 ## Upgraded from
 
-- [Storage Silo](building_resource_silo_1.md) (`building_resource_silo_1`)
+- [Storage Silo](https://www.stnewhorizons.org/ai/buildings/building_resource_silo_1.md) (`building_resource_silo_1`)
 
 ## Upgrade chain (2 levels)
 
-1. [Storage Silo](building_resource_silo_1.md) (`building_resource_silo_1`)
-2. [Bank of Bolias Branch](building_bolias_bank_2.md) (`building_bolias_bank_2`) (this building)
+1. [Storage Silo](https://www.stnewhorizons.org/ai/buildings/building_resource_silo_1.md) (`building_resource_silo_1`)
+2. [Bank of Bolias Branch](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_2.md) (`building_bolias_bank_2`) (this building)
 
 ## Resources
 
@@ -49,13 +49,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Clerk](../jobs/clerk.md) (`clerk`): +100 (planet modifier)
+- [Clerk](https://www.stnewhorizons.org/ai/jobs/clerk.md) (`clerk`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +0.1
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +0.1
 
 ## Modifiers
 
@@ -75,4 +75,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

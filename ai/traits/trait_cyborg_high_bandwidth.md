@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_high_bandwidth`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_high_bandwidth](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_high_bandwidth)
 
 ## Description
@@ -26,8 +26,8 @@ Individual units send and receive a vast amount of largely duplicate data, causi
 
 Cannot be combined with:
 
-- [Streamlined Protocols](trait_cyborg_streamlined_protocols.md) (`trait_cyborg_streamlined_protocols`)
+- [Streamlined Protocols](https://www.stnewhorizons.org/ai/traits/trait_cyborg_streamlined_protocols.md) (`trait_cyborg_streamlined_protocols`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

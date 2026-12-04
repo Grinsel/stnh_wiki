@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1025`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1025](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1025)
 
 ## Properties
@@ -26,15 +26,15 @@ Brainstorming in our public sector has come up with an extremely powerful idea. 
 
 All of these must be researched first:
 
-- [Long-Range Cargo Freighters](tech_society_21528.md) (`tech_society_21528`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Long-Range Cargo Freighters](https://www.stnewhorizons.org/ai/tech/tech_society_21528.md) (`tech_society_21528`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Communal Urban Planning](tech_society_12426.md) (`tech_society_12426`)
-- [Interstellar Trade Association](tech_society_interstellar_427.md) (`tech_society_interstellar_427`)
+- [Communal Urban Planning](https://www.stnewhorizons.org/ai/tech/tech_society_12426.md) (`tech_society_12426`)
+- [Interstellar Trade Association](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_427.md) (`tech_society_interstellar_427`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_resource_karemma`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resource_karemma](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resource_karemma)
 
 ## Properties
@@ -24,7 +24,7 @@ Commercial Building The Karemma Trading Post represents a location where all emp
 
 All of these technologies must be researched before the building becomes available:
 
-- [Karemman Trading Posts](../tech/tech_society_bank_kar.md) (`tech_society_bank_kar`)
+- [Karemman Trading Posts](https://www.stnewhorizons.org/ai/tech/tech_society_bank_kar.md) (`tech_society_bank_kar`)
 
 ## Resources
 
@@ -41,13 +41,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Clerk](../jobs/clerk.md) (`clerk`): +100 (planet modifier)
+- [Clerk](https://www.stnewhorizons.org/ai/jobs/clerk.md) (`clerk`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +5, [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) +5
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +5, [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) +5
 
 ## Modifiers
 
@@ -67,4 +67,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

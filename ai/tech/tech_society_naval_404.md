@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_naval_404`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_naval_404](https://www.stnewhorizons.org/tech.html?focus=tech_society_naval_404)
 
 ## Properties
@@ -26,17 +26,17 @@ By placing navigational markers across sectors of space we have already explored
 
 All of these must be researched first:
 
-- [Space Combat Doctrines](tech_society_space_396.md) (`tech_society_space_396`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Space Combat Doctrines](https://www.stnewhorizons.org/ai/tech/tech_society_space_396.md) (`tech_society_space_396`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Beta Hunting Party](tech_society_hir_marines_2.md) (`tech_society_hir_marines_2`)
-- [Fluid Fleet Templates](tech_society_fluid_413.md) (`tech_society_fluid_413`)
-- [Klingon Boarding Squadrons](tech_society_kdf_marines_2.md) (`tech_society_kdf_marines_2`)
-- [Modular Armada Formations](tech_society_modular_416.md) (`tech_society_modular_416`)
+- [Beta Hunting Party](https://www.stnewhorizons.org/ai/tech/tech_society_hir_marines_2.md) (`tech_society_hir_marines_2`)
+- [Fluid Fleet Templates](https://www.stnewhorizons.org/ai/tech/tech_society_fluid_413.md) (`tech_society_fluid_413`)
+- [Klingon Boarding Squadrons](https://www.stnewhorizons.org/ai/tech/tech_society_kdf_marines_2.md) (`tech_society_kdf_marines_2`)
+- [Modular Armada Formations](https://www.stnewhorizons.org/ai/tech/tech_society_modular_416.md) (`tech_society_modular_416`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

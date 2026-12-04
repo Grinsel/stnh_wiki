@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.84`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.84](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.84)
 
 ## Properties
@@ -41,11 +41,11 @@ Button text key: `STH_prodigy.84.a`
       - **Pick a random country:**
         - **Where:**
           - Country flag *"the_borg_collective"* is set
-        - Trigger event [STH_borg_story.50](STH_borg_story.50.md) after 30 days
+        - Trigger event [STH_borg_story.50](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) after 30 days
 
 ### Triggers events
 
-- [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
+- [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
 
 ### Flags set
 
@@ -55,18 +55,18 @@ Button text key: `STH_prodigy.84.a`
 
 Events this event fires:
 
-- [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`) - from option 1
+- [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 3.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
-- depth 3: [Let Sleeping Borg Lie](STH_prodigy.84.md) (`STH_prodigy.84`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
+- depth 3: [Let Sleeping Borg Lie](https://www.stnewhorizons.org/ai/events/STH_prodigy.84.md) (`STH_prodigy.84`) <- **this event**
 
 ## Flags set by this event
 
@@ -74,4 +74,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

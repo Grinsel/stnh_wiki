@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.16`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.16](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.16)
 
 ## Properties
@@ -76,11 +76,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** You have made an enemy today.
-- Trigger event [STH_caretaker.17](STH_caretaker.17.md) after 10 days
+- Trigger event [STH_caretaker.17](https://www.stnewhorizons.org/ai/events/STH_caretaker.17.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.17`](STH_caretaker.17.md)
+- [`STH_caretaker.17`](https://www.stnewhorizons.org/ai/events/STH_caretaker.17.md)
 
 ## Option 2 of 8: This technology is not safe in your hands. Destroy the Caretaker Array!
 
@@ -96,11 +96,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** Then die like your alien friend.
-- Trigger event [STH_caretaker.20](STH_caretaker.20.md) after 10 days
+- Trigger event [STH_caretaker.20](https://www.stnewhorizons.org/ai/events/STH_caretaker.20.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.20`](STH_caretaker.20.md)
+- [`STH_caretaker.20`](https://www.stnewhorizons.org/ai/events/STH_caretaker.20.md)
 
 ## Option 3 of 8: This technology is not safe in your hands. Destroy the Caretaker Array!
 
@@ -116,11 +116,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** You are in no shape to defy us.
-- Trigger event [STH_caretaker.21](STH_caretaker.21.md) after 10 days
+- Trigger event [STH_caretaker.21](https://www.stnewhorizons.org/ai/events/STH_caretaker.21.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.21`](STH_caretaker.21.md)
+- [`STH_caretaker.21`](https://www.stnewhorizons.org/ai/events/STH_caretaker.21.md)
 
 ## Option 4 of 8: This technology is not safe in your hands. Destroy the Caretaker Array!
 
@@ -136,11 +136,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** You will regret this decision.
-- Trigger event [STH_caretaker.22](STH_caretaker.22.md) after 10 days
+- Trigger event [STH_caretaker.22](https://www.stnewhorizons.org/ai/events/STH_caretaker.22.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.22`](STH_caretaker.22.md)
+- [`STH_caretaker.22`](https://www.stnewhorizons.org/ai/events/STH_caretaker.22.md)
 
 ## Option 5 of 8: We must go home; the Array is yours.
 
@@ -156,11 +156,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** You have made a wise decision, go in peace.
-- Trigger event [STH_caretaker.23](STH_caretaker.23.md) after 10 days
+- Trigger event [STH_caretaker.23](https://www.stnewhorizons.org/ai/events/STH_caretaker.23.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.23`](STH_caretaker.23.md)
+- [`STH_caretaker.23`](https://www.stnewhorizons.org/ai/events/STH_caretaker.23.md)
 
 ## Option 6 of 8: We must go home; the Array is yours.
 
@@ -176,11 +176,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** You have made the right choice.
-- Trigger event [STH_caretaker.24](STH_caretaker.24.md) after 10 days
+- Trigger event [STH_caretaker.24](https://www.stnewhorizons.org/ai/events/STH_caretaker.24.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.24`](STH_caretaker.24.md)
+- [`STH_caretaker.24`](https://www.stnewhorizons.org/ai/events/STH_caretaker.24.md)
 
 ## Option 7 of 8: We must go home; the Array is yours.
 
@@ -196,11 +196,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** A wise move, you now leave here at once.
-- Trigger event [STH_caretaker.25](STH_caretaker.25.md) after 10 days
+- Trigger event [STH_caretaker.25](https://www.stnewhorizons.org/ai/events/STH_caretaker.25.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.25`](STH_caretaker.25.md)
+- [`STH_caretaker.25`](https://www.stnewhorizons.org/ai/events/STH_caretaker.25.md)
 
 ## Option 8 of 8: We must go home; the Array is yours.
 
@@ -216,45 +216,45 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** You would never have stood a chance against our might.
-- Trigger event [STH_caretaker.26](STH_caretaker.26.md) after 10 days
+- Trigger event [STH_caretaker.26](https://www.stnewhorizons.org/ai/events/STH_caretaker.26.md) after 10 days
 
 ### Triggers events
 
-- [`STH_caretaker.26`](STH_caretaker.26.md)
+- [`STH_caretaker.26`](https://www.stnewhorizons.org/ai/events/STH_caretaker.26.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_caretaker.15`](STH_caretaker.15.md) - via its own effects (not a specific option)
+- [`STH_caretaker.15`](https://www.stnewhorizons.org/ai/events/STH_caretaker.15.md) - via its own effects (not a specific option)
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [`STH_caretaker.17`](STH_caretaker.17.md) - from option 1
-- [`STH_caretaker.20`](STH_caretaker.20.md) - from option 2
-- [`STH_caretaker.21`](STH_caretaker.21.md) - from option 3
-- [`STH_caretaker.22`](STH_caretaker.22.md) - from option 4
-- [`STH_caretaker.23`](STH_caretaker.23.md) - from option 5
-- [`STH_caretaker.24`](STH_caretaker.24.md) - from option 6
-- [`STH_caretaker.25`](STH_caretaker.25.md) - from option 7
-- [`STH_caretaker.26`](STH_caretaker.26.md) - from option 8
+- [`STH_caretaker.17`](https://www.stnewhorizons.org/ai/events/STH_caretaker.17.md) - from option 1
+- [`STH_caretaker.20`](https://www.stnewhorizons.org/ai/events/STH_caretaker.20.md) - from option 2
+- [`STH_caretaker.21`](https://www.stnewhorizons.org/ai/events/STH_caretaker.21.md) - from option 3
+- [`STH_caretaker.22`](https://www.stnewhorizons.org/ai/events/STH_caretaker.22.md) - from option 4
+- [`STH_caretaker.23`](https://www.stnewhorizons.org/ai/events/STH_caretaker.23.md) - from option 5
+- [`STH_caretaker.24`](https://www.stnewhorizons.org/ai/events/STH_caretaker.24.md) - from option 6
+- [`STH_caretaker.25`](https://www.stnewhorizons.org/ai/events/STH_caretaker.25.md) - from option 7
+- [`STH_caretaker.26`](https://www.stnewhorizons.org/ai/events/STH_caretaker.26.md) - from option 8
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 6.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`)
-- depth 3: [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`)
-- depth 4: [A debt that can never be repaid](STH_caretaker.14.md) (`STH_caretaker.14`)
-- depth 5: [`STH_caretaker.15`](STH_caretaker.15.md)
-- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](STH_caretaker.16.md) (`STH_caretaker.16`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`)
+- depth 3: [An intervention](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) (`STH_caretaker.13`)
+- depth 4: [A debt that can never be repaid](https://www.stnewhorizons.org/ai/events/STH_caretaker.14.md) (`STH_caretaker.14`)
+- depth 5: [`STH_caretaker.15`](https://www.stnewhorizons.org/ai/events/STH_caretaker.15.md)
+- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](https://www.stnewhorizons.org/ai/events/STH_caretaker.16.md) (`STH_caretaker.16`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

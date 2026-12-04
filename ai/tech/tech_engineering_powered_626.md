@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_powered_626`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_powered_626](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_powered_626)
 
 ## Properties
@@ -26,14 +26,14 @@ Wearing a powered exoskeleton suit augments the user's strength and speed. The m
 
 All of these must be researched first:
 
-- [Interplanetary Expeditionary Forces](tech_assault_armies.md) (`tech_assault_armies`)
-- [Combined Arms](tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Interplanetary Expeditionary Forces](https://www.stnewhorizons.org/ai/tech/tech_assault_armies.md) (`tech_assault_armies`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Personal Vacuum-Resistant Energy Suit](tech_engineering_personal_627.md) (`tech_engineering_personal_627`)
+- [Personal Vacuum-Resistant Energy Suit](https://www.stnewhorizons.org/ai/tech/tech_engineering_personal_627.md) (`tech_engineering_personal_627`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

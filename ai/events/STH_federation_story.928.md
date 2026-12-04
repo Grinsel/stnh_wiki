@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.928`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.928](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.928)
 
 ## Properties
@@ -41,38 +41,38 @@ Button text key: `STH_federation_story.928.a`
 ### Effects
 
 - **The owner:**
-  - Trigger event [STH_federation_story.926](STH_federation_story.926.md) after 2 days
+  - Trigger event [STH_federation_story.926](https://www.stnewhorizons.org/ai/events/STH_federation_story.926.md) after 2 days
 
 ### Triggers events
 
-- [The Genesis Planet](STH_federation_story.926.md) (`STH_federation_story.926`)
+- [The Genesis Planet](https://www.stnewhorizons.org/ai/events/STH_federation_story.926.md) (`STH_federation_story.926`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [I Have Been...And Always Shall Be... Your Friend.](STH_federation_story.923.md) (`STH_federation_story.923`) - via option 1 "The secondary access port may save us all.", option 2 "The secondary access port may save us all.", option 3 "Send the Captain into the Radiation."
+- [I Have Been...And Always Shall Be... Your Friend.](https://www.stnewhorizons.org/ai/events/STH_federation_story.923.md) (`STH_federation_story.923`) - via option 1 "The secondary access port may save us all.", option 2 "The secondary access port may save us all.", option 3 "Send the Captain into the Radiation."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Genesis Planet](STH_federation_story.926.md) (`STH_federation_story.926`) - from option 1
+- [The Genesis Planet](https://www.stnewhorizons.org/ai/events/STH_federation_story.926.md) (`STH_federation_story.926`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [I Have Been...And Always Shall Be... Your Friend.](STH_federation_story.923.md) (`STH_federation_story.923`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [I Have Been...And Always Shall Be... Your Friend.](https://www.stnewhorizons.org/ai/events/STH_federation_story.923.md) (`STH_federation_story.923`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [I Have Been...And Always Shall Be... Your Friend.](STH_federation_story.923.md) (`STH_federation_story.923`)
-- depth 1: [Abandon Ship](STH_federation_story.924.md) (`STH_federation_story.924`)
-- depth 1: [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](STH_federation_story.925.md) (`STH_federation_story.925`)
-- depth 1: [Or the one](STH_federation_story.928.md) (`STH_federation_story.928`) <- **this event**
-- depth 2: [The Genesis Planet](STH_federation_story.926.md) (`STH_federation_story.926`)
-- depth 3: [The Genesis Planet](STH_federation_story.927.md) (`STH_federation_story.927`)
-- depth 3: [Reliant Salvageable](STH_federation_story.929.md) (`STH_federation_story.929`)
+- depth 0: [I Have Been...And Always Shall Be... Your Friend.](https://www.stnewhorizons.org/ai/events/STH_federation_story.923.md) (`STH_federation_story.923`)
+- depth 1: [Abandon Ship](https://www.stnewhorizons.org/ai/events/STH_federation_story.924.md) (`STH_federation_story.924`)
+- depth 1: [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) (`STH_federation_story.925`)
+- depth 1: [Or the one](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) (`STH_federation_story.928`) <- **this event**
+- depth 2: [The Genesis Planet](https://www.stnewhorizons.org/ai/events/STH_federation_story.926.md) (`STH_federation_story.926`)
+- depth 3: [The Genesis Planet](https://www.stnewhorizons.org/ai/events/STH_federation_story.927.md) (`STH_federation_story.927`)
+- depth 3: [Reliant Salvageable](https://www.stnewhorizons.org/ai/events/STH_federation_story.929.md) (`STH_federation_story.929`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

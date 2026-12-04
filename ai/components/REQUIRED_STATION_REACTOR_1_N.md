@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_STATION_REACTOR_1_N`
-- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](groups/utility.small.component-set-required-station-reactor.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-station-reactor.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_1_N](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_1_N)
 
 ## Properties
@@ -52,8 +52,8 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-18 Electrostatic Fusion Power Core](REQUIRED_STATION_REACTOR_2_N.md) (`REQUIRED_STATION_REACTOR_2_N`)
-- **Upgrade path from here:** Type-18 Central Fusion Power Core -> [Type-18 Electrostatic Fusion Power Core](REQUIRED_STATION_REACTOR_2_N.md) (`REQUIRED_STATION_REACTOR_2_N`) -> [Type-18 Carbon Reaction Fusion Power Core](REQUIRED_STATION_REACTOR_3_N.md) (`REQUIRED_STATION_REACTOR_3_N`) -> [Type-18 Deuterium Fusion Power Core](REQUIRED_STATION_REACTOR_4_N.md) (`REQUIRED_STATION_REACTOR_4_N`) -> [Type-18 Fusion Array Power Core](REQUIRED_STATION_REACTOR_5_N.md) (`REQUIRED_STATION_REACTOR_5_N`)
+- **Upgrades to:** [Type-18 Electrostatic Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_2_N.md) (`REQUIRED_STATION_REACTOR_2_N`)
+- **Upgrade path from here:** Type-18 Central Fusion Power Core -> [Type-18 Electrostatic Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_2_N.md) (`REQUIRED_STATION_REACTOR_2_N`) -> [Type-18 Carbon Reaction Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_3_N.md) (`REQUIRED_STATION_REACTOR_3_N`) -> [Type-18 Deuterium Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_4_N.md) (`REQUIRED_STATION_REACTOR_4_N`) -> [Type-18 Fusion Array Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_5_N.md) (`REQUIRED_STATION_REACTOR_5_N`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

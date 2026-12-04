@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_VULCAN_PHASER_6`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_VULCAN_PHASER_6](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_VULCAN_PHASER_6)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Multiphased Plasma Beam](../tech/tech_physics_particles_418.md) (`tech_physics_particles_418`)
+- [Multiphased Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_418.md) (`tech_physics_particles_418`)
 
 ## Resources
 
@@ -65,8 +65,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Particle Phaser V](EXTRA_LARGE_VULCAN_PHASER_5.md) (`EXTRA_LARGE_VULCAN_PHASER_5`)
+- **Upgraded from:** [Very Heavy Particle Phaser V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_5.md) (`EXTRA_LARGE_VULCAN_PHASER_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

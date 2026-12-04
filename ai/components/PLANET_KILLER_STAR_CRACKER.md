@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLANET_KILLER_STAR_CRACKER`
-- **Listed in:** [Ship components > Weapon > Planet Killer](groups/weapon.planet-killer.md)
+- **Listed in:** [Ship components > Weapon > Planet Killer](https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_STAR_CRACKER](https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_STAR_CRACKER)
 
 ## Properties
@@ -24,8 +24,8 @@ When the star detonates, ALL colonies, megastructures, and stations in the syste
 
 Technologies required to use this component:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

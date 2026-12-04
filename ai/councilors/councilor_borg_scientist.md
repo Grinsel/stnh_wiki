@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_borg_scientist`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_borg_scientist](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_borg_scientist)
 
 ## Properties
 
 - **Leader classes:** scientist, legend
-- **Civic:** [Assimilators](../civics/civic_assimilators.md) (`civic_assimilators`) (the data ties this position to this civic)
+- **Civic:** [Assimilators](https://www.stnewhorizons.org/ai/civics/civic_assimilators.md) (`civic_assimilators`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `sth_councilors.txt`
 - **Icon:** `icon_councilor_ruler_borg`
@@ -42,8 +42,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Assimilators](../civics/civic_assimilators.md) (`civic_assimilators`) - in: requirements
+- [Assimilators](https://www.stnewhorizons.org/ai/civics/civic_assimilators.md) (`civic_assimilators`) - in: requirements
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

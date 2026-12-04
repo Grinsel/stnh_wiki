@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship_design.102`
-- **Listed in:** [Events > STH_hero_ship_design](groups/sth-hero-ship-design.md)
+- **Listed in:** [Events > STH_hero_ship_design](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship-design.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&selectedEvent=STH_hero_ship_design.102](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship_design&selectedEvent=STH_hero_ship_design.102)
 
 ## Properties
@@ -78,20 +78,20 @@ Button text key: `sth_notrightnow`
 
 Events that fire this event:
 
-- [`STH_hero_ship_design.100`](STH_hero_ship_design.100.md) - via its own effects (not a specific option)
+- [`STH_hero_ship_design.100`](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.100.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_hero_ship_design.100`](STH_hero_ship_design.100.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_hero_ship_design.100`](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.100.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship_design.100`](STH_hero_ship_design.100.md)
-- depth 1: [A new ship has been commissioned](STH_hero_ship_design.101.md) (`STH_hero_ship_design.101`)
-- depth 1: [A new ship has been commissioned](STH_hero_ship_design.102.md) (`STH_hero_ship_design.102`) <- **this event**
-- depth 1: [A new ship has been commissioned](STH_hero_ship_design.103.md) (`STH_hero_ship_design.103`)
-- depth 1: [A new ship has been commissioned](STH_hero_ship_design.104.md) (`STH_hero_ship_design.104`)
-- depth 1: [A new ship has been commissioned](STH_hero_ship_design.105.md) (`STH_hero_ship_design.105`)
+- depth 0: [`STH_hero_ship_design.100`](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.100.md)
+- depth 1: [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.101.md) (`STH_hero_ship_design.101`)
+- depth 1: [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.102.md) (`STH_hero_ship_design.102`) <- **this event**
+- depth 1: [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.103.md) (`STH_hero_ship_design.103`)
+- depth 1: [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.104.md) (`STH_hero_ship_design.104`)
+- depth 1: [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_hero_ship_design.105.md) (`STH_hero_ship_design.105`)
 
 ## Flags set by this event
 
@@ -99,4 +99,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

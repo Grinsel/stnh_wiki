@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_artificial_sociologists`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_artificial_sociologists](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_artificial_sociologists)
 
 ## Description
@@ -26,9 +26,9 @@ Advanced processing units contain dedicated sociology research algorithms for th
 
 Cannot be combined with:
 
-- [Physics Core](trait_robot_artificial_physicists.md) (`trait_robot_artificial_physicists`)
-- [Engineering Core](trait_robot_artificial_engineers.md) (`trait_robot_artificial_engineers`)
+- [Physics Core](https://www.stnewhorizons.org/ai/traits/trait_robot_artificial_physicists.md) (`trait_robot_artificial_physicists`)
+- [Engineering Core](https://www.stnewhorizons.org/ai/traits/trait_robot_artificial_engineers.md) (`trait_robot_artificial_engineers`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

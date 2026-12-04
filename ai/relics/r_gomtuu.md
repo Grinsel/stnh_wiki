@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_gomtuu`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_gomtuu](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_gomtuu)
 
 ## Description
@@ -42,7 +42,7 @@ Description: Dissected hull of the space creature Gomtuu.
 - *Speak to Gomtuu.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 3600 days
-  - Trigger event [STH_relics_flavour.2107](../events/STH_relics_flavour.2107.md)
+  - Trigger event [STH_relics_flavour.2107](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2107.md)
 
 ## Possible (conditions to activate)
 
@@ -54,4 +54,4 @@ Description: Dissected hull of the space creature Gomtuu.
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

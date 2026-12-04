@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_14058`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_14058](https://www.stnewhorizons.org/tech.html?focus=tech_society_14058)
 
 ## Properties
@@ -26,8 +26,8 @@ Dominion Intelligence was the branch responsible for information gathering withi
 
 All of these must be researched first:
 
-- [Basic Espionage](tech_society_14056.md) (`tech_society_14056`)
-- [Vorta](tech_society_12495.md) (`tech_society_12495`)
+- [Basic Espionage](https://www.stnewhorizons.org/ai/tech/tech_society_14056.md) (`tech_society_14056`)
+- [Vorta](https://www.stnewhorizons.org/ai/tech/tech_society_12495.md) (`tech_society_12495`)
 
 ## Leads to
 
@@ -51,7 +51,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Dominion Security Division](../buildings/building_secret_1_dominion.md) (`building_secret_1_dominion`)
+- [Dominion Security Division](https://www.stnewhorizons.org/ai/buildings/building_secret_1_dominion.md) (`building_secret_1_dominion`)
 
 ## Faction availability
 
@@ -61,4 +61,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

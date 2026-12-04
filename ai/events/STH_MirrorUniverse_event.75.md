@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.75`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.75](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.75)
 
 ## Properties
@@ -43,11 +43,11 @@ Button text key: `STH_MirrorUniverse_event.75.a`
       - Gain trait: **Parallel Survivor**
   - **The owner:**
     - Set country flag *"mirrorMirror_event_loyal"*
-  - Trigger event [STH_MirrorUniverse_event.77](STH_MirrorUniverse_event.77.md) after 1 days
+  - Trigger event [STH_MirrorUniverse_event.77](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.77.md) after 1 days
 
 ### Triggers events
 
-- [Orders](STH_MirrorUniverse_event.77.md) (`STH_MirrorUniverse_event.77`)
+- [Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.77.md) (`STH_MirrorUniverse_event.77`)
 
 ### Flags set
 
@@ -57,24 +57,24 @@ Button text key: `STH_MirrorUniverse_event.75.a`
 
 Events that fire this event:
 
-- [Confrontation](STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`) - via option 2 "Put an end to this charade!"
+- [Confrontation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`) - via option 2 "Put an end to this charade!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Orders](STH_MirrorUniverse_event.77.md) (`STH_MirrorUniverse_event.77`) - from option 1
+- [Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.77.md) (`STH_MirrorUniverse_event.77`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 3.
+Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
-- depth 1: [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
-- depth 2: [Confrontation](STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
-- depth 3: [Necessary Measures](STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`) <- **this event**
+- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
+- depth 1: [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
+- depth 2: [Confrontation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
+- depth 3: [Necessary Measures](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`) <- **this event**
 
 ## Flags set by this event
 
@@ -82,4 +82,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

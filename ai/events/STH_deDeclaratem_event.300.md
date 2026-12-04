@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_deDeclaratem_event.300`
-- **Listed in:** [Events > STH_deDeclaratem_event](groups/sth-dedeclaratem-event.md)
+- **Listed in:** [Events > STH_deDeclaratem_event](https://www.stnewhorizons.org/ai/events/groups/sth-dedeclaratem-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&selectedEvent=STH_deDeclaratem_event.300](https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&selectedEvent=STH_deDeclaratem_event.300)
 
 ## Properties
@@ -39,4 +39,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -1,0 +1,118 @@
+# Civics and origins > New Horizons civics (sth_civics.txt)
+
+110 entries.
+
+Origins (entries marked is_origin) in their own group "Origins", civics grouped by the mod file that defines them; sorted by name. Each line: name, ID, flags (origin, not pickable at start, cannot be changed later).
+
+Up: [Civics and origins](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
+
+- [A Watchful Eye](https://www.stnewhorizons.org/ai/civics/civic_a_close_eye.md) - `civic_a_close_eye` - not pickable at start, cannot be changed later
+- [Advanced Start](https://www.stnewhorizons.org/ai/civics/civic_advanced_start_empire.md) - `civic_advanced_start_empire` - not pickable at start, cannot be changed later
+- [Age of Decision](https://www.stnewhorizons.org/ai/civics/civic_talarian_1.md) - `civic_talarian_1` - not pickable at start, cannot be changed later
+- [Aquatic Bliss](https://www.stnewhorizons.org/ai/civics/civic_antede_1.md) - `civic_antede_1` - not pickable at start, cannot be changed later
+- [Artificial Selection](https://www.stnewhorizons.org/ai/civics/civic_khanate_2.md) - `civic_khanate_2` - not pickable at start, cannot be changed later
+- [Assimilators](https://www.stnewhorizons.org/ai/civics/civic_assimilators.md) - `civic_assimilators` - not pickable at start, cannot be changed later
+- [Attention to Detail](https://www.stnewhorizons.org/ai/civics/civic_attention_detail.md) - `civic_attention_detail` - not pickable at start, cannot be changed later
+- [Awoken Giant](https://www.stnewhorizons.org/ai/civics/civic_awakened_giant.md) - `civic_awakened_giant` - not pickable at start, cannot be changed later
+- [Awoken Giant](https://www.stnewhorizons.org/ai/civics/civic_awakened_giant_2.md) - `civic_awakened_giant_2` - not pickable at start, cannot be changed later
+- [Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits.md) - `civic_bandits` - not pickable at start, cannot be changed later
+- [Barbaric Society](https://www.stnewhorizons.org/ai/civics/civic_barbaric_society.md) - `civic_barbaric_society` - not pickable at start, cannot be changed later
+- [Biological Supremacists](https://www.stnewhorizons.org/ai/civics/civic_bio_infesters.md) - `civic_bio_infesters` - not pickable at start, cannot be changed later
+- [Black and White](https://www.stnewhorizons.org/ai/civics/civic_black_right_side.md) - `civic_black_right_side` - not pickable at start, cannot be changed later
+- [Bounty Hunters](https://www.stnewhorizons.org/ai/civics/civic_bounty_hunters.md) - `civic_bounty_hunters` - not pickable at start, cannot be changed later
+- [Bulwark of the Herd](https://www.stnewhorizons.org/ai/civics/civic_the_herd.md) - `civic_the_herd` - not pickable at start, cannot be changed later
+- [Carpe Diem](https://www.stnewhorizons.org/ai/civics/civic_carpe_diem.md) - `civic_carpe_diem` - not pickable at start, cannot be changed later
+- [Circle of Elders](https://www.stnewhorizons.org/ai/civics/civic_circle_of_elders.md) - `civic_circle_of_elders` - not pickable at start, cannot be changed later
+- [Connoisseur](https://www.stnewhorizons.org/ai/civics/civic_connoisseur.md) - `civic_connoisseur` - not pickable at start, cannot be changed later
+- [Convergent Evolution](https://www.stnewhorizons.org/ai/civics/civic_convergent_evolution.md) - `civic_convergent_evolution` - not pickable at start, cannot be changed later
+- [Cooperative](https://www.stnewhorizons.org/ai/civics/civic_cooperative.md) - `civic_cooperative` - not pickable at start, cannot be changed later
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion_stnh.md) - `civic_corporate_dominion_stnh` - cannot be changed later
+- [Cult of Personality](https://www.stnewhorizons.org/ai/civics/civic_cult_personality.md) - `civic_cult_personality` - not pickable at start, cannot be changed later
+- [Cyber Dreamers](https://www.stnewhorizons.org/ai/civics/civic_cyber_dreamer.md) - `civic_cyber_dreamer` - not pickable at start, cannot be changed later
+- [Cyclic Arguments](https://www.stnewhorizons.org/ai/civics/civic_cyclic_arguments.md) - `civic_cyclic_arguments` - not pickable at start, cannot be changed later
+- [D'jarra Caste System](https://www.stnewhorizons.org/ai/civics/civic_prophet_2.md) - `civic_prophet_2` - not pickable at start, cannot be changed later
+- [Distant Origins](https://www.stnewhorizons.org/ai/civics/civic_distant_origins.md) - `civic_distant_origins` - not pickable at start, cannot be changed later
+- [Domestic Focus](https://www.stnewhorizons.org/ai/civics/civic_static_empire.md) - `civic_static_empire` - not pickable at start, cannot be changed later
+- [Drive for Self Improvement](https://www.stnewhorizons.org/ai/civics/civic_post_scarcity.md) - `civic_post_scarcity` - not pickable at start, cannot be changed later
+- [Drug Addicts](https://www.stnewhorizons.org/ai/civics/civic_drug_addicts.md) - `civic_drug_addicts` - not pickable at start, cannot be changed later
+- [Drug Dealers](https://www.stnewhorizons.org/ai/civics/civic_drug_dealers.md) - `civic_drug_dealers` - not pickable at start, cannot be changed later
+- [Duality](https://www.stnewhorizons.org/ai/civics/civic_duality.md) - `civic_duality` - not pickable at start, cannot be changed later
+- [Enigmatic Isolationists](https://www.stnewhorizons.org/ai/civics/civic_enigmatic_isolationists.md) - `civic_enigmatic_isolationists` - not pickable at start, cannot be changed later
+- [Ethical Trading](https://www.stnewhorizons.org/ai/civics/civic_megacorp_ethical_trading.md) - `civic_megacorp_ethical_trading` - not pickable at start, cannot be changed later
+- [Exiles from Paradise](https://www.stnewhorizons.org/ai/civics/civic_sona_1.md) - `civic_sona_1` - not pickable at start, cannot be changed later
+- [Former Drones](https://www.stnewhorizons.org/ai/civics/civic_former_drones.md) - `civic_former_drones` - not pickable at start, cannot be changed later
+- [Freedom Fighters](https://www.stnewhorizons.org/ai/civics/civic_maquis_2.md) - `civic_maquis_2` - not pickable at start, cannot be changed later
+- [Frontier Spirit](https://www.stnewhorizons.org/ai/civics/civic_frontier_spirit.md) - `civic_frontier_spirit` - cannot be changed later
+- [Great House](https://www.stnewhorizons.org/ai/civics/civic_great_house.md) - `civic_great_house` - not pickable at start, cannot be changed later
+- [Great Houses](https://www.stnewhorizons.org/ai/civics/civic_great_houses.md) - `civic_great_houses` - not pickable at start, cannot be changed later
+- [Guerrilla Economics](https://www.stnewhorizons.org/ai/civics/civic_maquis_1.md) - `civic_maquis_1` - not pickable at start, cannot be changed later
+- [Habitat Dweller](https://www.stnewhorizons.org/ai/civics/civic_habitat_empire.md) - `civic_habitat_empire` - not pickable at start, cannot be changed later
+- [High Command](https://www.stnewhorizons.org/ai/civics/civic_high_command.md) - `civic_high_command` - not pickable at start, cannot be changed later
+- [Holographic Virtuoso](https://www.stnewhorizons.org/ai/civics/civic_virtuoso.md) - `civic_virtuoso` - not pickable at start, cannot be changed later
+- [Imperial Guard](https://www.stnewhorizons.org/ai/civics/civic_imperial_guard.md) - `civic_imperial_guard` - not pickable at start, cannot be changed later
+- [Information Brokers](https://www.stnewhorizons.org/ai/civics/civic_bandits_yrid.md) - `civic_bandits_yrid` - not pickable at start, cannot be changed later
+- [Information Brokers](https://www.stnewhorizons.org/ai/civics/civic_megacorp_bandits_yrid.md) - `civic_megacorp_bandits_yrid` - not pickable at start, cannot be changed later
+- [Interstellar Guard](https://www.stnewhorizons.org/ai/civics/civic_interstellar_guard.md) - `civic_interstellar_guard` - not pickable at start, cannot be changed later
+- [Kir'Shara](https://www.stnewhorizons.org/ai/civics/civic_kir_shara.md) - `civic_kir_shara` - not pickable at start, cannot be changed later
+- [Korgano](https://www.stnewhorizons.org/ai/civics/civic_korgano.md) - `civic_korgano` - not pickable at start, cannot be changed later
+- [Lethargic Leadership](https://www.stnewhorizons.org/ai/civics/civic_lethargic_democracy.md) - `civic_lethargic_democracy` - cannot be changed later
+- [Masaka](https://www.stnewhorizons.org/ai/civics/civic_masaka.md) - `civic_masaka` - not pickable at start, cannot be changed later
+- [Master Strategists](https://www.stnewhorizons.org/ai/civics/civic_master_strategy.md) - `civic_master_strategy` - not pickable at start, cannot be changed later
+- [Masters of Technology](https://www.stnewhorizons.org/ai/civics/civic_iconian_technology.md) - `civic_iconian_technology` - cannot be changed later
+- [Masters of Time](https://www.stnewhorizons.org/ai/civics/civic_master_time.md) - `civic_master_time` - not pickable at start, cannot be changed later
+- [Matriarchy](https://www.stnewhorizons.org/ai/civics/civic_matriarchy.md) - `civic_matriarchy` - not pickable at start, cannot be changed later
+- [Medical Society](https://www.stnewhorizons.org/ai/civics/civic_medical_society.md) - `civic_medical_society` - not pickable at start, cannot be changed later
+- [Nearing Extinction](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic_kobliad.md) - `civic_post_apocalyptic_kobliad` - not pickable at start, cannot be changed later
+- [Nomadic Acquisition](https://www.stnewhorizons.org/ai/civics/civic_sona_2.md) - `civic_sona_2` - not pickable at start, cannot be changed later
+- [Nomadic Culture](https://www.stnewhorizons.org/ai/civics/civic_nomadic.md) - `civic_nomadic` - not pickable at start, cannot be changed later
+- [Obsidian Order](https://www.stnewhorizons.org/ai/civics/civic_obsidian_order.md) - `civic_obsidian_order` - not pickable at start, cannot be changed later
+- [Opportunistic Traders](https://www.stnewhorizons.org/ai/civics/civic_opportunistic_traders.md) - `civic_opportunistic_traders` - not pickable at start, cannot be changed later
+- [Past Glories](https://www.stnewhorizons.org/ai/civics/civic_museums.md) - `civic_museums` - not pickable at start, cannot be changed later
+- [Philomaths](https://www.stnewhorizons.org/ai/civics/civic_philomaths.md) - `civic_philomaths` - not pickable at start, cannot be changed later
+- [Predator species in the Great Balance](https://www.stnewhorizons.org/ai/civics/civic_great_balance_pred.md) - `civic_great_balance_pred` - not pickable at start, cannot be changed later
+- [Predatory Nature](https://www.stnewhorizons.org/ai/civics/civic_predatory_nature.md) - `civic_predatory_nature` - not pickable at start, cannot be changed later
+- [Prey species in the Great Balance](https://www.stnewhorizons.org/ai/civics/civic_great_balance_prey.md) - `civic_great_balance_prey` - not pickable at start, cannot be changed later
+- [Prime Directive](https://www.stnewhorizons.org/ai/civics/civic_prime_directive.md) - `civic_prime_directive` - not pickable at start, cannot be changed later
+- [Psionic Projectors](https://www.stnewhorizons.org/ai/civics/civic_psionic_projection.md) - `civic_psionic_projection` - not pickable at start, cannot be changed later
+- [Reclaiming the Glory](https://www.stnewhorizons.org/ai/civics/civic_reclaim_the_glory.md) - `civic_reclaim_the_glory` - cannot be changed later
+- [Relentless Conquest](https://www.stnewhorizons.org/ai/civics/civic_relentless_conquest.md) - `civic_relentless_conquest` - not pickable at start, cannot be changed later
+- [Relentless Scavengers](https://www.stnewhorizons.org/ai/civics/civic_scavengers.md) - `civic_scavengers` - not pickable at start, cannot be changed later
+- [Ritualised Greed](https://www.stnewhorizons.org/ai/civics/civic_ritualized_greed.md) - `civic_ritualized_greed` - not pickable at start, cannot be changed later
+- [Rules of Acquisition](https://www.stnewhorizons.org/ai/civics/civic_megacorp_rules_acquisition.md) - `civic_megacorp_rules_acquisition` - not pickable at start, cannot be changed later
+- [Rules of Acquisition](https://www.stnewhorizons.org/ai/civics/civic_non_megacorp_rules_acquisition.md) - `civic_non_megacorp_rules_acquisition` - not pickable at start, cannot be changed later
+- [Sacred Chalice of Rixx](https://www.stnewhorizons.org/ai/civics/civic_aristocratic_elite_betazed.md) - `civic_aristocratic_elite_betazed` - not pickable at start, cannot be changed later
+- [Search for Perfection](https://www.stnewhorizons.org/ai/civics/civic_perfect_memory.md) - `civic_perfect_memory` - not pickable at start, cannot be changed later
+- [Shared Experiences](https://www.stnewhorizons.org/ai/civics/civic_a_shared_burden.md) - `civic_a_shared_burden` - not pickable at start, cannot be changed later
+- [Slave Bazaars](https://www.stnewhorizons.org/ai/civics/civic_megacorp_slave_bazaars.md) - `civic_megacorp_slave_bazaars` - not pickable at start, cannot be changed later
+- [Slave Masters](https://www.stnewhorizons.org/ai/civics/civic_slaver_superior.md) - `civic_slaver_superior` - cannot be changed later
+- [Sleeping Giants](https://www.stnewhorizons.org/ai/civics/civic_sleeping_giant.md) - `civic_sleeping_giant` - not pickable at start, cannot be changed later
+- [Smugglers](https://www.stnewhorizons.org/ai/civics/civic_bandits_smugglers.md) - `civic_bandits_smugglers` - not pickable at start, cannot be changed later
+- [Spirit of Exploration](https://www.stnewhorizons.org/ai/civics/civic_spirit_exploration.md) - `civic_spirit_exploration` - not pickable at start, cannot be changed later
+- [Strength through Purity](https://www.stnewhorizons.org/ai/civics/civic_khanate_1.md) - `civic_khanate_1` - not pickable at start, cannot be changed later
+- [Stubborn Pride](https://www.stnewhorizons.org/ai/civics/civic_stubborn_pride.md) - `civic_stubborn_pride` - not pickable at start, cannot be changed later
+- [Superiority Complex](https://www.stnewhorizons.org/ai/civics/civic_superior_democracy.md) - `civic_superior_democracy` - cannot be changed later
+- [Tal Shiar](https://www.stnewhorizons.org/ai/civics/civic_born_of_order.md) - `civic_born_of_order` - not pickable at start, cannot be changed later
+- [Tech Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits_suliban.md) - `civic_bandits_suliban` - not pickable at start, cannot be changed later
+- [Technological Revolution](https://www.stnewhorizons.org/ai/civics/civic_technological_revolution.md) - `civic_technological_revolution` - cannot be changed later
+- [Telepath Hunters](https://www.stnewhorizons.org/ai/civics/civic_telepath_hunters.md) - `civic_telepath_hunters` - not pickable at start, cannot be changed later
+- [The Art of the Surrender](https://www.stnewhorizons.org/ai/civics/civic_extreme_pacifism.md) - `civic_extreme_pacifism` - not pickable at start, cannot be changed later
+- [The Drop becomes the Ocean](https://www.stnewhorizons.org/ai/civics/civic_river_2.md) - `civic_river_2` - not pickable at start, cannot be changed later
+- [The Floating Museums of Hur'Q](https://www.stnewhorizons.org/ai/civics/civic_museums_2.md) - `civic_museums_2` - not pickable at start, cannot be changed later
+- [The Gift of Gab](https://www.stnewhorizons.org/ai/civics/civic_gift_of_gab.md) - `civic_gift_of_gab` - not pickable at start, cannot be changed later
+- [The Great Herd](https://www.stnewhorizons.org/ai/civics/civic_the_great_herd.md) - `civic_the_great_herd` - not pickable at start, cannot be changed later
+- [The Last Survivors of Talos](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic_talos.md) - `civic_post_apocalyptic_talos` - not pickable at start, cannot be changed later
+- [The Ocean becomes the Drop](https://www.stnewhorizons.org/ai/civics/civic_river_1.md) - `civic_river_1` - not pickable at start, cannot be changed later
+- [The Order](https://www.stnewhorizons.org/ai/civics/civic_the_order.md) - `civic_the_order` - not pickable at start, cannot be changed later
+- [The Strongest Survives](https://www.stnewhorizons.org/ai/civics/civic_the_strongest_survives.md) - `civic_the_strongest_survives` - not pickable at start, cannot be changed later
+- [The Weak will Perish](https://www.stnewhorizons.org/ai/civics/civic_the_weak_will_perish.md) - `civic_the_weak_will_perish` - not pickable at start, cannot be changed later
+- [Tribal Politics](https://www.stnewhorizons.org/ai/civics/civic_acamarian_1.md) - `civic_acamarian_1` - not pickable at start, cannot be changed later
+- [True Home of Krios](https://www.stnewhorizons.org/ai/civics/civic_krios_1.md) - `civic_krios_1` - not pickable at start, cannot be changed later
+- [True Home of Valt](https://www.stnewhorizons.org/ai/civics/civic_valt_1.md) - `civic_valt_1` - not pickable at start, cannot be changed later
+- [Tsunkatse Franchising](https://www.stnewhorizons.org/ai/civics/civic_megacorp_tsunkatse_franchising.md) - `civic_megacorp_tsunkatse_franchising` - not pickable at start, cannot be changed later
+- [Unrelenting Struggle](https://www.stnewhorizons.org/ai/civics/civic_unrelenting_struggle.md) - `civic_unrelenting_struggle` - not pickable at start, cannot be changed later
+- [Victims of the Quickening](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic_teplan.md) - `civic_post_apocalyptic_teplan` - not pickable at start, cannot be changed later
+- [Warrior Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits_hirogen.md) - `civic_bandits_hirogen` - not pickable at start, cannot be changed later
+- [Warriors of Kahless](https://www.stnewhorizons.org/ai/civics/civic_warrior_kahless.md) - `civic_warrior_kahless` - not pickable at start, cannot be changed later
+- [Way of the Gun](https://www.stnewhorizons.org/ai/civics/civic_way_of_the_gun.md) - `civic_way_of_the_gun` - cannot be changed later
+- [Words of the Prophets](https://www.stnewhorizons.org/ai/civics/civic_prophet_1.md) - `civic_prophet_1` - not pickable at start, cannot be changed later
+- [Xeno Vultures](https://www.stnewhorizons.org/ai/civics/civic_xeno_vultures.md) - `civic_xeno_vultures` - not pickable at start, cannot be changed later

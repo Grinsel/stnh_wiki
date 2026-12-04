@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.72`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.72](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.72)
 
 ## Properties
@@ -218,11 +218,11 @@ The option is only shown if:
       - *@root = true*
       - Set Megastructure Flag: Rift Event Spawn
       - Remember this as target *"fluidic_rift_undine_home_1"*
-- Trigger event [STH_undine_story.73](STH_undine_story.73.md) after 4 days
+- Trigger event [STH_undine_story.73](https://www.stnewhorizons.org/ai/events/STH_undine_story.73.md) after 4 days
 
 ### Triggers events
 
-- [System Captured](STH_undine_story.73.md) (`STH_undine_story.73`)
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.73.md) (`STH_undine_story.73`)
 
 ### Flags set
 
@@ -255,11 +255,11 @@ The option is only shown if:
       - *@root = true*
       - Set Megastructure Flag: Rift Event Spawn
       - Remember this as target *"fluidic_rift_undine_home_1"*
-- Trigger event [STH_undine_story.74](STH_undine_story.74.md) after 4 days
+- Trigger event [STH_undine_story.74](https://www.stnewhorizons.org/ai/events/STH_undine_story.74.md) after 4 days
 
 ### Triggers events
 
-- [System Captured](STH_undine_story.74.md) (`STH_undine_story.74`)
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.74.md) (`STH_undine_story.74`)
 
 ### Flags set
 
@@ -293,11 +293,11 @@ The option is only shown if:
       - *@root = true*
       - Set Megastructure Flag: Rift Event Spawn
       - Remember this as target *"fluidic_rift_undine_home_1"*
-- Trigger event [STH_undine_story.75](STH_undine_story.75.md) after 4 days
+- Trigger event [STH_undine_story.75](https://www.stnewhorizons.org/ai/events/STH_undine_story.75.md) after 4 days
 
 ### Triggers events
 
-- [System Captured](STH_undine_story.75.md) (`STH_undine_story.75`)
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.75.md) (`STH_undine_story.75`)
 
 ### Flags set
 
@@ -333,11 +333,11 @@ The option is only shown if:
       - *@root = true*
       - Set Megastructure Flag: Rift Event Spawn
       - Remember this as target *"fluidic_rift_undine_home_1"*
-- Trigger event [STH_undine_story.76](STH_undine_story.76.md) after 4 days
+- Trigger event [STH_undine_story.76](https://www.stnewhorizons.org/ai/events/STH_undine_story.76.md) after 4 days
 
 ### Triggers events
 
-- [System Captured](STH_undine_story.76.md) (`STH_undine_story.76`)
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.76.md) (`STH_undine_story.76`)
 
 ### Flags set
 
@@ -347,22 +347,22 @@ The option is only shown if:
 
 Events this event fires:
 
-- [System Captured](STH_undine_story.73.md) (`STH_undine_story.73`) - from option 1
-- [System Captured](STH_undine_story.74.md) (`STH_undine_story.74`) - from option 2
-- [System Captured](STH_undine_story.75.md) (`STH_undine_story.75`) - from option 3
-- [System Captured](STH_undine_story.76.md) (`STH_undine_story.76`) - from option 4
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.73.md) (`STH_undine_story.73`) - from option 1
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.74.md) (`STH_undine_story.74`) - from option 2
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.75.md) (`STH_undine_story.75`) - from option 3
+- [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.76.md) (`STH_undine_story.76`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Rifts are open](STH_undine_story.72.md) (`STH_undine_story.72`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [The Rifts are open](https://www.stnewhorizons.org/ai/events/STH_undine_story.72.md) (`STH_undine_story.72`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Rifts are open](STH_undine_story.72.md) (`STH_undine_story.72`) <- **this event**
-- depth 1: [System Captured](STH_undine_story.73.md) (`STH_undine_story.73`)
-- depth 1: [System Captured](STH_undine_story.74.md) (`STH_undine_story.74`)
-- depth 1: [System Captured](STH_undine_story.75.md) (`STH_undine_story.75`)
-- depth 1: [System Captured](STH_undine_story.76.md) (`STH_undine_story.76`)
+- depth 0: [The Rifts are open](https://www.stnewhorizons.org/ai/events/STH_undine_story.72.md) (`STH_undine_story.72`) <- **this event**
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.73.md) (`STH_undine_story.73`)
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.74.md) (`STH_undine_story.74`)
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.75.md) (`STH_undine_story.75`)
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.76.md) (`STH_undine_story.76`)
 
 ## Flags set by this event
 
@@ -370,4 +370,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

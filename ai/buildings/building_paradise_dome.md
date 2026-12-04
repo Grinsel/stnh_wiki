@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_paradise_dome`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_paradise_dome](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_paradise_dome)
 
 ## Properties
@@ -24,16 +24,16 @@ Amenity Building A fully enclosed habitation dome with a self-contained ecosyste
 
 All of these technologies must be researched before the building becomes available:
 
-- [Governor Mansion](../tech/tech_society_statecraft_930.md) (`tech_society_statecraft_930`)
+- [Governor Mansion](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_930.md) (`tech_society_statecraft_930`)
 
 ## Upgraded from
 
-- [Luxury Residence](building_luxury_residence.md) (`building_luxury_residence`)
+- [Luxury Residence](https://www.stnewhorizons.org/ai/buildings/building_luxury_residence.md) (`building_luxury_residence`)
 
 ## Upgrade chain (2 levels)
 
-1. [Luxury Residence](building_luxury_residence.md) (`building_luxury_residence`)
-2. [Paradise Dome](building_paradise_dome.md) (`building_paradise_dome`) (this building)
+1. [Luxury Residence](https://www.stnewhorizons.org/ai/buildings/building_luxury_residence.md) (`building_luxury_residence`)
+2. [Paradise Dome](https://www.stnewhorizons.org/ai/buildings/building_paradise_dome.md) (`building_paradise_dome`) (this building)
 
 ## Resources
 
@@ -51,7 +51,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1, [Energy Credits](../resources/energy.md) (`energy`) -3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3
 
 ## Modifiers
 
@@ -82,4 +82,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1033`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1033](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1033)
 
 ## Properties
@@ -95,7 +95,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1033](STH_technology.1033.md) after 180 days
+  - Trigger event [STH_technology.1033](https://www.stnewhorizons.org/ai/events/STH_technology.1033.md) after 180 days
 
 ### AI weight
 
@@ -105,20 +105,20 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Phase Interlock Specialization](STH_technology.1033.md) (`STH_technology.1033`)
+- [Phase Interlock Specialization](https://www.stnewhorizons.org/ai/events/STH_technology.1033.md) (`STH_technology.1033`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Phase Interlock Specialization](STH_technology.1033.md) (`STH_technology.1033`) - via option 4 "Ask again in six months."
+- [Phase Interlock Specialization](https://www.stnewhorizons.org/ai/events/STH_technology.1033.md) (`STH_technology.1033`) - via option 4 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Phase Interlock Specialization](STH_technology.1033.md) (`STH_technology.1033`) - from option 4
+- [Phase Interlock Specialization](https://www.stnewhorizons.org/ai/events/STH_technology.1033.md) (`STH_technology.1033`) - from option 4
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

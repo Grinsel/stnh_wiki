@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12340`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12340](https://www.stnewhorizons.org/tech.html?focus=tech_society_12340)
 
 ## Properties
@@ -26,13 +26,13 @@ A highly automated, fully stocked repair depot capable of replicating and repair
 
 All of these must be researched first:
 
-- [Interstellar Campaigns](tech_interstellar_campaigns.md) (`tech_interstellar_campaigns`)
+- [Interstellar Campaigns](https://www.stnewhorizons.org/ai/tech/tech_interstellar_campaigns.md) (`tech_interstellar_campaigns`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tricyclic Life Support System](tech_society_02260.md) (`tech_society_02260`)
+- [Tricyclic Life Support System](https://www.stnewhorizons.org/ai/tech/tech_society_02260.md) (`tech_society_02260`)
 
 ## Effects (5)
 
@@ -40,11 +40,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +7.00 Daily Armor Regen (`ship_armor_regen_add_static` = `7`; via component [Operations Station II](../components/utility_aux_operation_2.md) (`utility_aux_operation_2`))
-- +7.00 Daily Hull Regen (`ship_hull_regen_add_static` = `7`; via component [Operations Station II](../components/utility_aux_operation_2.md) (`utility_aux_operation_2`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Operations Station II](../components/utility_aux_operation_2.md) (`utility_aux_operation_2`))
-- +2.00 Daily Hull Regen (`ship_hull_regen_add_static` = `2`; via component [Field Repair Depot](../components/required_aura_battleship_repair_1.md) (`required_aura_battleship_repair_1`))
-- +2.00 Daily Armor Regen (`ship_armor_regen_add_static` = `2`; via component [Field Repair Depot](../components/required_aura_battleship_repair_1.md) (`required_aura_battleship_repair_1`))
+- +7.00 Daily Armor Regen (`ship_armor_regen_add_static` = `7`; via component [Operations Station II](https://www.stnewhorizons.org/ai/components/utility_aux_operation_2.md) (`utility_aux_operation_2`))
+- +7.00 Daily Hull Regen (`ship_hull_regen_add_static` = `7`; via component [Operations Station II](https://www.stnewhorizons.org/ai/components/utility_aux_operation_2.md) (`utility_aux_operation_2`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Operations Station II](https://www.stnewhorizons.org/ai/components/utility_aux_operation_2.md) (`utility_aux_operation_2`))
+- +2.00 Daily Hull Regen (`ship_hull_regen_add_static` = `2`; via component [Field Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_1.md) (`required_aura_battleship_repair_1`))
+- +2.00 Daily Armor Regen (`ship_armor_regen_add_static` = `2`; via component [Field Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_1.md) (`required_aura_battleship_repair_1`))
 
 ## Unlocks
 
@@ -60,9 +60,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Field Repair Depot](../components/required_aura_battleship_repair_1.md) (`required_aura_battleship_repair_1`)
-- [Operations Station II](../components/utility_aux_operation_2.md) (`utility_aux_operation_2`)
+- [Field Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_1.md) (`required_aura_battleship_repair_1`)
+- [Operations Station II](https://www.stnewhorizons.org/ai/components/utility_aux_operation_2.md) (`utility_aux_operation_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

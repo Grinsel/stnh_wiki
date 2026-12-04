@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_nanite_factory_4`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_nanite_factory_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_nanite_factory_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Manufacturing Building Vast compressed bays, where nanites are stored so close t
 
 All of these technologies must be researched before the building becomes available:
 
-- [Empress of All Space](../tech/tech_society_statecraft_1715.md) (`tech_society_statecraft_1715`)
+- [Empress of All Space](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1715.md) (`tech_society_statecraft_1715`)
 
 ## Upgraded from
 
-- [Nanite Foundry III](building_nanite_factory_3.md) (`building_nanite_factory_3`)
+- [Nanite Foundry III](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_3.md) (`building_nanite_factory_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Nanite Foundry I](building_nanite_factory_1.md) (`building_nanite_factory_1`)
-2. [Nanite Foundry II](building_nanite_factory_2.md) (`building_nanite_factory_2`)
-3. [Nanite Foundry III](building_nanite_factory_3.md) (`building_nanite_factory_3`)
-4. [Nanite Foundry IV](building_nanite_factory_4.md) (`building_nanite_factory_4`) (this building)
+1. [Nanite Foundry I](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_1.md) (`building_nanite_factory_1`)
+2. [Nanite Foundry II](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_2.md) (`building_nanite_factory_2`)
+3. [Nanite Foundry III](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_3.md) (`building_nanite_factory_3`)
+4. [Nanite Foundry IV](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_4.md) (`building_nanite_factory_4`) (this building)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Nanite Harvester](../jobs/nanite_drone.md) (`nanite_drone`): +800 (planet modifier)
+- [Nanite Harvester](https://www.stnewhorizons.org/ai/jobs/nanite_drone.md) (`nanite_drone`): +800 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -88,4 +88,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_HEAT_PLASMA_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_HEAT_PLASMA_1](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_HEAT_PLASMA_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Heat Beam: 140 Gigawatts
 
 Technologies required to use this component:
 
-- [Forced Plasma Beam](../tech/tech_physics_forced_247.md) (`tech_physics_forced_247`)
+- [Forced Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_forced_247.md) (`tech_physics_forced_247`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Heat Beam II](MEDIUM_HEAT_PLASMA_2.md) (`MEDIUM_HEAT_PLASMA_2`)
-- **Upgrade path from here:** Medium Heat Beam -> [Medium Heat Beam II](MEDIUM_HEAT_PLASMA_2.md) (`MEDIUM_HEAT_PLASMA_2`) -> [Medium Plank Temperature Heat Beam](MEDIUM_HEAT_PLASMA_3.md) (`MEDIUM_HEAT_PLASMA_3`)
+- **Upgrades to:** [Medium Heat Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_HEAT_PLASMA_2.md) (`MEDIUM_HEAT_PLASMA_2`)
+- **Upgrade path from here:** Medium Heat Beam -> [Medium Heat Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_HEAT_PLASMA_2.md) (`MEDIUM_HEAT_PLASMA_2`) -> [Medium Plank Temperature Heat Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_HEAT_PLASMA_3.md) (`MEDIUM_HEAT_PLASMA_3`)
 
 ## Same component set (1)
 
 Other components in set `HEAT_PLASMA_1`:
 
-- [Heavy Heat Beam](LARGE_HEAT_PLASMA_1.md) (`LARGE_HEAT_PLASMA_1`) - Large
+- [Heavy Heat Beam](https://www.stnewhorizons.org/ai/components/LARGE_HEAT_PLASMA_1.md) (`LARGE_HEAT_PLASMA_1`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

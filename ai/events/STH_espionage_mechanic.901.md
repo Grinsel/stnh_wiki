@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.901`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.901](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.901)
 
 ## Properties
@@ -65,18 +65,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_espionage_mechanic.900`](STH_espionage_mechanic.900.md) - via its own effects (not a specific option)
+- [`STH_espionage_mechanic.900`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.900.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_espionage_mechanic.900`](STH_espionage_mechanic.900.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_espionage_mechanic.900`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.900.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_espionage_mechanic.900`](STH_espionage_mechanic.900.md)
-- depth 1: [`STH_espionage_mechanic.901`](STH_espionage_mechanic.901.md) <- **this event**
-- depth 1: [Compromised Transponder](STH_espionage_mechanic.902.md) (`STH_espionage_mechanic.902`)
+- depth 0: [`STH_espionage_mechanic.900`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.900.md)
+- depth 1: [`STH_espionage_mechanic.901`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.901.md) <- **this event**
+- depth 1: [Compromised Transponder](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.902.md) (`STH_espionage_mechanic.902`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

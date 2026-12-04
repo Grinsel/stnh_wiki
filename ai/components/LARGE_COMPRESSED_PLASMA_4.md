@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_COMPRESSED_PLASMA_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_COMPRESSED_PLASMA_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_COMPRESSED_PLASMA_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Compressed Plasma Cannon IV: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Compressed Plasma Autocannon Grid](../tech/tech_physics_particles_635.md) (`tech_physics_particles_635`)
+- [Compressed Plasma Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_635.md) (`tech_physics_particles_635`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Compressed Plasma Cannon III](LARGE_COMPRESSED_PLASMA_3.md) (`LARGE_COMPRESSED_PLASMA_3`)
+- **Upgraded from:** [Heavy Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_3.md) (`LARGE_COMPRESSED_PLASMA_3`)
 
 ## Same component set (2)
 
 Other components in set `COMPRESSED_PLASMA_4`:
 
-- [Light Compressed Plasma Cannon IV](SMALL_COMPRESSED_PLASMA_4.md) (`SMALL_COMPRESSED_PLASMA_4`) - Small
-- [Medium Compressed Plasma Cannon IV](MEDIUM_COMPRESSED_PLASMA_4.md) (`MEDIUM_COMPRESSED_PLASMA_4`) - Medium
+- [Light Compressed Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_COMPRESSED_PLASMA_4.md) (`SMALL_COMPRESSED_PLASMA_4`) - Small
+- [Medium Compressed Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_4.md) (`MEDIUM_COMPRESSED_PLASMA_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

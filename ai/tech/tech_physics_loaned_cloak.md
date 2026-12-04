@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_loaned_cloak`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_loaned_cloak](https://www.stnewhorizons.org/tech.html?focus=tech_physics_loaned_cloak)
 
 ## Properties
@@ -36,7 +36,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +8 Cloaking Strength (`ship_cloaking_strength_add` = `8`; via component [Loaned Romulan Cloaking Device](../components/required_aura_loaned_cloak.md) (`required_aura_loaned_cloak`))
+- +8 Cloaking Strength (`ship_cloaking_strength_add` = `8`; via component [Loaned Romulan Cloaking Device](https://www.stnewhorizons.org/ai/components/required_aura_loaned_cloak.md) (`required_aura_loaned_cloak`))
 
 ## Unlocks
 
@@ -48,7 +48,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Loaned Romulan Cloaking Device](../components/required_aura_loaned_cloak.md) (`required_aura_loaned_cloak`)
+- [Loaned Romulan Cloaking Device](https://www.stnewhorizons.org/ai/components/required_aura_loaned_cloak.md) (`required_aura_loaned_cloak`)
 
 ## Faction availability
 
@@ -58,4 +58,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

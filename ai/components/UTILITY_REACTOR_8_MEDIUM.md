@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_8_MEDIUM`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_8_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_8_MEDIUM)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Decalithium Reactor](../tech/tech_physics_field_manipulation_14008.md) (`tech_physics_field_manipulation_14008`)
+- [Decalithium Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_14008.md) (`tech_physics_field_manipulation_14008`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 Other components in set `utility_reactor_8`:
 
-- [Utility Reactor 8 Large](UTILITY_REACTOR_8_LARGE.md) (`UTILITY_REACTOR_8_LARGE`) - Large
-- [Utility Reactor 8 Small](UTILITY_REACTOR_8_SMALL.md) (`UTILITY_REACTOR_8_SMALL`) - Small
+- [Utility Reactor 8 Large](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_8_LARGE.md) (`UTILITY_REACTOR_8_LARGE`) - Large
+- [Utility Reactor 8 Small](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_8_SMALL.md) (`UTILITY_REACTOR_8_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

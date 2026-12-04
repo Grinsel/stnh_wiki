@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_HYPER_TETRYON_4`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_HYPER_TETRYON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_HYPER_TETRYON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Hyper-Thermic Charge IV: 10 Gigawatts
 
 Technologies required to use this component:
 
-- [White-Hole Blaster](../tech/tech_physics_particles_760.md) (`tech_physics_particles_760`)
+- [White-Hole Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_760.md) (`tech_physics_particles_760`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Hyper-Thermic Charge V](SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`)
-- **Upgraded from:** [Light Hyper-Thermic Charge III](SMALL_HYPER_TETRYON_3.md) (`SMALL_HYPER_TETRYON_3`)
-- **Upgrade path from here:** Light Hyper-Thermic Charge IV -> [Light Hyper-Thermic Charge V](SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`) -> [Light Hyper-Thermic Charge VI](SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`)
+- **Upgrades to:** [Light Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`)
+- **Upgraded from:** [Light Hyper-Thermic Charge III](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_3.md) (`SMALL_HYPER_TETRYON_3`)
+- **Upgrade path from here:** Light Hyper-Thermic Charge IV -> [Light Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`) -> [Light Hyper-Thermic Charge VI](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`)
 
 ## Same component set (2)
 
 Other components in set `HYPER_TETRYON_4`:
 
-- [`LARGE_HYPER_TETRYON_4`](LARGE_HYPER_TETRYON_4.md) - Large
-- [Medium Hyper-Thermic Charge IV](MEDIUM_HYPER_TETRYON_4.md) (`MEDIUM_HYPER_TETRYON_4`) - Medium
+- [`LARGE_HYPER_TETRYON_4`](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_4.md) - Large
+- [Medium Hyper-Thermic Charge IV](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_4.md) (`MEDIUM_HYPER_TETRYON_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

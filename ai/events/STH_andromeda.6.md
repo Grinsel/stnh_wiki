@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.6`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.6](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.6)
 
 ## Properties
@@ -71,18 +71,18 @@ Button text key: `STH_andromeda.6.a`
 
 Events that fire this event:
 
-- [\[andromeda_pre_planet_3.GetName\] under attack](STH_andromeda.5.md) (`STH_andromeda.5`) - via option 1 "Battle Stations."
+- [\[andromeda_pre_planet_3.GetName\] under attack](https://www.stnewhorizons.org/ai/events/STH_andromeda.5.md) (`STH_andromeda.5`) - via option 1 "Battle Stations."
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`)
-- depth 1: [Clues found](STH_andromeda.3.md) (`STH_andromeda.3`)
-- depth 2: [\[andromeda_pre_planet_3.GetName\] under attack](STH_andromeda.5.md) (`STH_andromeda.5`)
-- depth 3: [There is another ship entering the battle](STH_andromeda.6.md) (`STH_andromeda.6`) <- **this event**
+- depth 0: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`)
+- depth 1: [Clues found](https://www.stnewhorizons.org/ai/events/STH_andromeda.3.md) (`STH_andromeda.3`)
+- depth 2: [\[andromeda_pre_planet_3.GetName\] under attack](https://www.stnewhorizons.org/ai/events/STH_andromeda.5.md) (`STH_andromeda.5`)
+- depth 3: [There is another ship entering the battle](https://www.stnewhorizons.org/ai/events/STH_andromeda.6.md) (`STH_andromeda.6`) <- **this event**
 
 ## Flags set by this event
 
@@ -90,4 +90,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KinshayaHolyOrder`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KinshayaHolyOrder](https://www.stnewhorizons.org/empires.html?tab=empires&select=KinshayaHolyOrder)
 
 ## Overview
@@ -26,8 +26,8 @@ A deeply emotional species, their gargoylesque appearance gives them an almost m
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Holy Order](../governments/gov_holy_order.md) (`gov_holy_order`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Holy Order](https://www.stnewhorizons.org/ai/governments/gov_holy_order.md) (`gov_holy_order`)
 - **Origin:** Spiritual Origins (`origin_spiritualist`)
 - **Ship Prefix:** HKO
 - **Culture:** `nyberite_01`
@@ -43,8 +43,8 @@ A deeply emotional species, their gargoylesque appearance gives them an almost m
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Exalted Priesthood](../civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`)
 
 ## Species
 
@@ -67,9 +67,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Ykredna
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Pontifex Maxima`
 
 ## Galaxy maps
@@ -106,4 +106,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

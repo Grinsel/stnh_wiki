@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.504`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.504](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.504)
 
 ## Properties
@@ -35,7 +35,7 @@ Button text key: `STH_MirrorUniverse_event.504.a`
 
 - ***Behind the scenes:***
   - **Target "mirror klingon empire":**
-    - Trigger event [STH_MirrorUniverse_event.505](STH_MirrorUniverse_event.505.md) after 10 days
+    - Trigger event [STH_MirrorUniverse_event.505](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.505.md) after 10 days
 
 ### AI weight
 
@@ -45,7 +45,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Alliance Proposal](STH_MirrorUniverse_event.505.md) (`STH_MirrorUniverse_event.505`)
+- [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.505.md) (`STH_MirrorUniverse_event.505`)
 
 ## Option 2 of 2: We do not need help from others...
 
@@ -55,7 +55,7 @@ Button text key: `STH_MirrorUniverse_event.504.b`
 
 - ***Behind the scenes:***
   - **Target "mirror klingon empire":**
-    - Trigger event [STH_MirrorUniverse_event.507](STH_MirrorUniverse_event.507.md) after 10 days
+    - Trigger event [STH_MirrorUniverse_event.507](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.507.md) after 10 days
 
 ### AI weight
 
@@ -65,30 +65,30 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Rejection](STH_MirrorUniverse_event.507.md) (`STH_MirrorUniverse_event.507`)
+- [Rejection](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.507.md) (`STH_MirrorUniverse_event.507`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Alliance Proposal](STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`) - via option 1 "Begin negotiations at once!"
+- [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`) - via option 1 "Begin negotiations at once!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Alliance Proposal](STH_MirrorUniverse_event.505.md) (`STH_MirrorUniverse_event.505`) - from option 1
-- [Rejection](STH_MirrorUniverse_event.507.md) (`STH_MirrorUniverse_event.507`) - from option 2
+- [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.505.md) (`STH_MirrorUniverse_event.505`) - from option 1
+- [Rejection](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.507.md) (`STH_MirrorUniverse_event.507`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [Alliance Proposal](STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`); this event is at depth 1.
+Part of a chain of 14 events linked by triggering. Chain start: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Alliance Proposal](STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`)
-- depth 1: [Alliance Proposal](STH_MirrorUniverse_event.504.md) (`STH_MirrorUniverse_event.504`) <- **this event**
+- depth 0: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.501.md) (`STH_MirrorUniverse_event.501`)
+- depth 1: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.504.md) (`STH_MirrorUniverse_event.504`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

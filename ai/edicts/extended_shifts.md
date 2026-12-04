@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `extended_shifts`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=extended_shifts](https://www.stnewhorizons.org/governments.html?tab=edicts&select=extended_shifts)
 
 ## Properties
@@ -63,12 +63,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Workplace Motivators](../traditions/tr_domination_workplace_motivators.md) (`tr_domination_workplace_motivators`) - in: potential
+- [Workplace Motivators](https://www.stnewhorizons.org/ai/traditions/tr_domination_workplace_motivators.md) (`tr_domination_workplace_motivators`) - in: potential
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

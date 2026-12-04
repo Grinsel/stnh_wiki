@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_selected_470`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_selected_470](https://www.stnewhorizons.org/tech.html?focus=tech_society_selected_470)
 
 ## Properties
@@ -26,13 +26,13 @@ Careful reproductive planning should be incentivised, lest we waste valuable gen
 
 All of these must be researched first:
 
-- [Mass-Scale Cloning](tech_society_12518.md) (`tech_society_12518`)
+- [Mass-Scale Cloning](https://www.stnewhorizons.org/ai/tech/tech_society_12518.md) (`tech_society_12518`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Capacity Boosters](tech_society_capacity_472.md) (`tech_society_capacity_472`)
+- [Capacity Boosters](https://www.stnewhorizons.org/ai/tech/tech_society_capacity_472.md) (`tech_society_capacity_472`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

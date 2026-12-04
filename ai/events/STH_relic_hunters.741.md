@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.741`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.741](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.741)
 
 ## Properties
@@ -79,11 +79,11 @@ The option is only shown if:
 - Relic Hunters Cleanup: **yes**
 - **Target "STH relic hunters mark country":**
   - Apply opinion modifier *"opinion_relic_steal_attempt"* towards Target "STH relic hunters hiring country"
-  - Trigger event [STH_relic_hunters.7000](STH_relic_hunters.7000.md)
+  - Trigger event [STH_relic_hunters.7000](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md)
 
 ### Triggers events
 
-- [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
 
 ## Option 2 of 2: They may have recovered some of our technologies from the ship...
 
@@ -111,39 +111,39 @@ The option is only shown if:
   - **Gain monthly resources (scaled):**
     - Resource: Engineering Research
     - `value = 24`
-  - Trigger event [STH_relic_hunters.7000](STH_relic_hunters.7000.md)
+  - Trigger event [STH_relic_hunters.7000](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md)
 
 ### Triggers events
 
-- [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The night before...](STH_relic_hunters.735.md) (`STH_relic_hunters.735`) - via option 1 "This is it!"
+- [The night before...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.735.md) (`STH_relic_hunters.735`) - via option 1 "This is it!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`) - from option 1, option 2
+- [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 7.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
-- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
-- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
-- depth 5: [Failure!](STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
-- depth 6: [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
-- depth 7: [Failure!](STH_relic_hunters.741.md) (`STH_relic_hunters.741`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
+- depth 5: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
+- depth 6: [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- depth 7: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.741.md) (`STH_relic_hunters.741`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

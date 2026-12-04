@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `STH_great_link_0`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_great_link_0](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_great_link_0)
 
 ## Description
@@ -73,4 +73,4 @@ custom_tooltip_fail = {
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

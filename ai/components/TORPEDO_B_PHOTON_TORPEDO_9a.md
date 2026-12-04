@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_PHOTON_TORPEDO_9a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_PHOTON_TORPEDO_9a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_PHOTON_TORPEDO_9a)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Rapid Mk. XIV Photon Torpedo: 110 Isotons
 
 Technologies required to use this component:
 
-- [Multi-Phased Class-14 Photon Warhead](../tech/tech_engineering_14027.md) (`tech_engineering_14027`)
+- [Multi-Phased Class-14 Photon Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_14027.md) (`tech_engineering_14027`)
 
 ## Resources
 
@@ -48,4 +48,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

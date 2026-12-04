@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_great_house`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_great_house](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_great_house)
 
 ## Properties
@@ -33,12 +33,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Great House](../civics/civic_great_house.md) (`civic_great_house`) - in: requirements
+- [Great House](https://www.stnewhorizons.org/ai/civics/civic_great_house.md) (`civic_great_house`) - in: requirements
 
 ### Authorities (1)
 
-- [Great House Family](../authorities/auth_great_house.md) (`auth_great_house`) - in: requirements
+- [Great House Family](https://www.stnewhorizons.org/ai/authorities/auth_great_house.md) (`auth_great_house`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

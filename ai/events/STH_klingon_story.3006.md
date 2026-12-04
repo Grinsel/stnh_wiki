@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.3006`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3006](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3006)
 
 ## Properties
@@ -118,7 +118,7 @@ The option is only shown if:
 - Set country flag *"narendra_3_ufp_entC"*
 - **Target "narendra enterprise":**
   - Set ship flag *"narendra_rescue_ship"*
-  - Trigger event [STH_klingon_story.3008](STH_klingon_story.3008.md)
+  - Trigger event [STH_klingon_story.3008](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.md)
 
 ### AI weight
 
@@ -129,7 +129,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[This.GetName\] ready to aid the Klingons](STH_klingon_story.3008.md) (`STH_klingon_story.3008`)
+- [\[This.GetName\] ready to aid the Klingons](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.md) (`STH_klingon_story.3008`)
 
 ### Flags set
 
@@ -150,11 +150,11 @@ The option is only shown if:
 - Set country flag *"narendra_3_ufp_random_ship"*
 - **Target "narendra ship 1":**
   - Set ship flag *"narendra_rescue_ship"*
-  - Trigger event [STH_klingon_story.3008](STH_klingon_story.3008.md)
+  - Trigger event [STH_klingon_story.3008](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.md)
 
 ### Triggers events
 
-- [\[This.GetName\] ready to aid the Klingons](STH_klingon_story.3008.md) (`STH_klingon_story.3008`)
+- [\[This.GetName\] ready to aid the Klingons](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.md) (`STH_klingon_story.3008`)
 
 ### Flags set
 
@@ -175,11 +175,11 @@ The option is only shown if:
 - Set country flag *"narendra_3_ufp_random_ship"*
 - **Target "narendra ship 2":**
   - Set ship flag *"narendra_rescue_ship"*
-  - Trigger event [STH_klingon_story.3008](STH_klingon_story.3008.md)
+  - Trigger event [STH_klingon_story.3008](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.md)
 
 ### Triggers events
 
-- [\[This.GetName\] ready to aid the Klingons](STH_klingon_story.3008.md) (`STH_klingon_story.3008`)
+- [\[This.GetName\] ready to aid the Klingons](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.md) (`STH_klingon_story.3008`)
 
 ### Flags set
 
@@ -194,11 +194,11 @@ Button text key: `STH_klingon_story.3006.d`
 - Set country flag *"narendra_3_ufp_rejected"*
 - Apply opinion modifier *"opinion_abandoned"* towards Target "klingon empire"
 - **Target "klingon empire":**
-  - Trigger event [STH_klingon_story.3007](STH_klingon_story.3007.md) after 3 days
+  - Trigger event [STH_klingon_story.3007](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3007.md) after 3 days
 
 ### Triggers events
 
-- [No help coming](STH_klingon_story.3007.md) (`STH_klingon_story.3007`)
+- [No help coming](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3007.md) (`STH_klingon_story.3007`)
 
 ### Flags set
 
@@ -208,31 +208,31 @@ Button text key: `STH_klingon_story.3006.d`
 
 Events that fire this event:
 
-- [\[narendra_planet.GetName\] is under attack!](STH_klingon_story.3005.md) (`STH_klingon_story.3005`) - via option 1 "Call for aid."
+- [\[narendra_planet.GetName\] is under attack!](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3005.md) (`STH_klingon_story.3005`) - via option 1 "Call for aid."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [No help coming](STH_klingon_story.3007.md) (`STH_klingon_story.3007`) - from option 4
-- [\[This.GetName\] ready to aid the Klingons](STH_klingon_story.3008.md) (`STH_klingon_story.3008`) - from option 1, option 2, option 3
+- [No help coming](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3007.md) (`STH_klingon_story.3007`) - from option 4
+- [\[This.GetName\] ready to aid the Klingons](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3008.md) (`STH_klingon_story.3008`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [`STH_klingon_story.3000`](STH_klingon_story.3000.md)
-- depth 5: [Celebration of a Local Hero](STH_klingon_story.3001.md) (`STH_klingon_story.3001`)
-- depth 6: [Disrespect from the Klingons](STH_klingon_story.3002.md) (`STH_klingon_story.3002`)
-- depth 7: [\[narendra_planet.GetName\] is under attack!](STH_klingon_story.3004.md) (`STH_klingon_story.3004`)
-- depth 8: [\[narendra_planet.GetName\] is under attack!](STH_klingon_story.3005.md) (`STH_klingon_story.3005`)
-- depth 9: [Klingons Call for Help](STH_klingon_story.3006.md) (`STH_klingon_story.3006`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [`STH_klingon_story.3000`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3000.md)
+- depth 5: [Celebration of a Local Hero](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3001.md) (`STH_klingon_story.3001`)
+- depth 6: [Disrespect from the Klingons](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3002.md) (`STH_klingon_story.3002`)
+- depth 7: [\[narendra_planet.GetName\] is under attack!](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3004.md) (`STH_klingon_story.3004`)
+- depth 8: [\[narendra_planet.GetName\] is under attack!](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3005.md) (`STH_klingon_story.3005`)
+- depth 9: [Klingons Call for Help](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3006.md) (`STH_klingon_story.3006`) <- **this event**
 
 ## Flags set by this event
 
@@ -240,4 +240,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

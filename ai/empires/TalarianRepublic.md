@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TalarianRepublic`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TalarianRepublic](https://www.stnewhorizons.org/empires.html?tab=empires&select=TalarianRepublic)
 
 ## Overview
@@ -26,8 +26,8 @@ Their society is rigidly patriarchal, in which a woman could never outrank a man
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Patriarchal Republic](../governments/gov_tal_patriarchy.md) (`gov_tal_patriarchy`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Patriarchal Republic](https://www.stnewhorizons.org/ai/governments/gov_tal_patriarchy.md) (`gov_tal_patriarchy`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Culture:** `generic_02`
 - **Homeworld:** Talar
@@ -42,8 +42,8 @@ Their society is rigidly patriarchal, in which a woman could never outrank a man
 
 ## Civics
 
-- [Age of Decision](../civics/civic_talarian_1.md) (`civic_talarian_1`)
-- [Citizen Service](../civics/civic_citizen_service.md) (`civic_citizen_service`)
+- [Age of Decision](https://www.stnewhorizons.org/ai/civics/civic_talarian_1.md) (`civic_talarian_1`)
+- [Citizen Service](https://www.stnewhorizons.org/ai/civics/civic_citizen_service.md) (`civic_citizen_service`)
 
 ## Species
 
@@ -69,12 +69,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Resilient](../traits/trait_resilient.md) (`trait_resilient`)
-- [Stubborn](../traits/trait_stubborn.md) (`trait_stubborn`)
-- [Rigid](../traits/trait_rigid.md) (`trait_rigid`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Resilient](https://www.stnewhorizons.org/ai/traits/trait_resilient.md) (`trait_resilient`)
+- [Stubborn](https://www.stnewhorizons.org/ai/traits/trait_stubborn.md) (`trait_stubborn`)
+- [Rigid](https://www.stnewhorizons.org/ai/traits/trait_rigid.md) (`trait_rigid`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Enzel
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** Commander-in-Chief (`PRESCRIPTED_ruler_title_male_TalarianRepublic`)
 
 ## Galaxy maps
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

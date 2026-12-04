@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_changelingObelisk_category`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_changelingObelisk_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_changelingObelisk_category)
 
 ## Description
@@ -20,7 +20,7 @@ Sensors have detected evidence of alien ruins on the surface of \[From.GetName\]
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Alien Ruins](../events/STH_minor_anomaly.100.md) (`STH_minor_anomaly.100`) (weight: 20 = 100% of the total weight 20) - leads to: [Alien Ruins](../events/STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`), [Alien Ruins](../events/STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`), [Alien Ruins](../events/STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`)
+- [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.100.md) (`STH_minor_anomaly.100`) (weight: 20 = 100% of the total weight 20) - leads to: [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.101.md) (`STH_minor_anomaly.101`), [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.102.md) (`STH_minor_anomaly.102`), [Alien Ruins](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.103.md) (`STH_minor_anomaly.103`)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -50,4 +50,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.154`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.154](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.154)
 
 ## Properties
@@ -34,7 +34,7 @@ Button text key: `theFederation.154.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.162](theFederation.162.md)
+  - Trigger event [theFederation.162](https://www.stnewhorizons.org/ai/events/theFederation.162.md)
 
 ### AI weight
 
@@ -46,7 +46,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`theFederation.162`](theFederation.162.md)
+- [`theFederation.162`](https://www.stnewhorizons.org/ai/events/theFederation.162.md)
 
 ## Option 2 of 2: Reject the proposal.
 
@@ -62,7 +62,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [theFederation.156](theFederation.156.md)
+    - Trigger event [theFederation.156](https://www.stnewhorizons.org/ai/events/theFederation.156.md)
 
 ### AI weight
 
@@ -72,41 +72,41 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](theFederation.156.md) (`theFederation.156`)
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/theFederation.156.md) (`theFederation.156`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.151.md) (`theFederation.151`) - via option 3 "100 years.", option 6 "100 years."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.151.md) (`theFederation.151`) - via option 3 "100 years.", option 6 "100 years."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](theFederation.156.md) (`theFederation.156`) - from option 2
-- [`theFederation.162`](theFederation.162.md) - from option 1
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/theFederation.156.md) (`theFederation.156`) - from option 2
+- [`theFederation.162`](https://www.stnewhorizons.org/ai/events/theFederation.162.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`)
-- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.151.md) (`theFederation.151`)
-- depth 12: [Proposed Neutral Zone](theFederation.154.md) (`theFederation.154`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`)
+- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.151.md) (`theFederation.151`)
+- depth 12: [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.154.md) (`theFederation.154`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_high_bandwidth`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_high_bandwidth](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_high_bandwidth)
 
 ## Description
@@ -26,8 +26,8 @@ Each individual unit sends and receives a large amount of largely duplicate data
 
 Cannot be combined with:
 
-- [Streamlined Protocols](trait_robot_streamlined_protocols.md) (`trait_robot_streamlined_protocols`)
+- [Streamlined Protocols](https://www.stnewhorizons.org/ai/traits/trait_robot_streamlined_protocols.md) (`trait_robot_streamlined_protocols`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

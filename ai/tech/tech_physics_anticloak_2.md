@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anticloak_2`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anticloak_2](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anticloak_2)
 
 ## Properties
@@ -26,14 +26,14 @@ A targetted sweep can pickup energy 'distortions', manifesting themselves most o
 
 All of these must be researched first:
 
-- [Graviton Field Emitting Pylons](tech_physics_anticloak_1.md) (`tech_physics_anticloak_1`)
+- [Graviton Field Emitting Pylons](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_1.md) (`tech_physics_anticloak_1`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Quantum Beacons](tech_physics_anticloak_4.md) (`tech_physics_anticloak_4`)
-- [Tachyon Detection Grid](tech_physics_anticloak_3.md) (`tech_physics_anticloak_3`)
+- [Quantum Beacons](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_4.md) (`tech_physics_anticloak_4`)
+- [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_3.md) (`tech_physics_anticloak_3`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Metaphasic Sensor Sweep](../components/required_science_anti_cloak_2.md) (`required_science_anti_cloak_2`)
-- [Metaphasic Sensor Sweep](../components/required_tactical_anti_cloak_2_2.md) (`required_tactical_anti_cloak_2_2`)
+- [Metaphasic Sensor Sweep](https://www.stnewhorizons.org/ai/components/required_science_anti_cloak_2.md) (`required_science_anti_cloak_2`)
+- [Metaphasic Sensor Sweep](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_2_2.md) (`required_tactical_anti_cloak_2_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

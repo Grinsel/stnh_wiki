@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_SINGULARITY_1_I`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](groups/utility.small.component-set-required-warp.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 3 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_SINGULARITY_1_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_SINGULARITY_1_I)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Artificial Quantum Singularity](../tech/tech_physics_artificial_70.md) (`tech_physics_artificial_70`)
+- [Artificial Quantum Singularity](https://www.stnewhorizons.org/ai/tech/tech_physics_artificial_70.md) (`tech_physics_artificial_70`)
 
 ## Resources
 
@@ -62,8 +62,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-9 Artificial Micro-Singularity Core II](REQUIRED_WARP_SINGULARITY_2_I.md) (`REQUIRED_WARP_SINGULARITY_2_I`)
-- **Upgrade path from here:** Type-9 Artificial Singularity Core -> [Type-9 Artificial Micro-Singularity Core II](REQUIRED_WARP_SINGULARITY_2_I.md) (`REQUIRED_WARP_SINGULARITY_2_I`) -> [Type-9 Artificial Macro-Singularity Core III](REQUIRED_WARP_SINGULARITY_3_I.md) (`REQUIRED_WARP_SINGULARITY_3_I`) -> [Type-9 Artificial Thoron-Enriched Singularity Core IV](REQUIRED_WARP_SINGULARITY_4_I.md) (`REQUIRED_WARP_SINGULARITY_4_I`) -> [Type-9 Artificial Quantum Singularity Core V](REQUIRED_WARP_SINGULARITY_5_I.md) (`REQUIRED_WARP_SINGULARITY_5_I`) -> [Type-9 Artificial Quantum Singularity Core VI](REQUIRED_WARP_SINGULARITY_6_I.md) (`REQUIRED_WARP_SINGULARITY_6_I`) -> [Type-9 Artificial Quantum Singularity Core VII](REQUIRED_WARP_SINGULARITY_7_I.md) (`REQUIRED_WARP_SINGULARITY_7_I`) -> [Type-9 Artificial Lower-Space Singularity Core VIII](REQUIRED_WARP_SINGULARITY_8_I.md) (`REQUIRED_WARP_SINGULARITY_8_I`) -> [Type-9 Artificial Lower-Space Singularity Core IX](REQUIRED_WARP_SINGULARITY_9_I.md) (`REQUIRED_WARP_SINGULARITY_9_I`)
+- **Upgrades to:** [Type-9 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_I.md) (`REQUIRED_WARP_SINGULARITY_2_I`)
+- **Upgrade path from here:** Type-9 Artificial Singularity Core -> [Type-9 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_I.md) (`REQUIRED_WARP_SINGULARITY_2_I`) -> [Type-9 Artificial Macro-Singularity Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_3_I.md) (`REQUIRED_WARP_SINGULARITY_3_I`) -> [Type-9 Artificial Thoron-Enriched Singularity Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_4_I.md) (`REQUIRED_WARP_SINGULARITY_4_I`) -> [Type-9 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_I.md) (`REQUIRED_WARP_SINGULARITY_5_I`) -> [Type-9 Artificial Quantum Singularity Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_6_I.md) (`REQUIRED_WARP_SINGULARITY_6_I`) -> [Type-9 Artificial Quantum Singularity Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_7_I.md) (`REQUIRED_WARP_SINGULARITY_7_I`) -> [Type-9 Artificial Lower-Space Singularity Core VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_8_I.md) (`REQUIRED_WARP_SINGULARITY_8_I`) -> [Type-9 Artificial Lower-Space Singularity Core IX](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_9_I.md) (`REQUIRED_WARP_SINGULARITY_9_I`)
 
 ## Same component set
 
@@ -71,4 +71,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_site_bajoran_orbs.0`
-- **Listed in:** [Events > STH_site_iconia_probe](groups/sth-site-iconia-probe.md)
+- **Listed in:** [Events > STH_site_iconia_probe](https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_bajoran_orbs.0](https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_bajoran_orbs.0)
 
 ## Properties
@@ -48,7 +48,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Create Archaeological Site: Mysterious Orb
   - **The planet:**
     - Set Carrier Flag: Mysterious Orb
-- Trigger event [STH_site_bajoran_orbs.1](STH_site_bajoran_orbs.1.md) after 5 days
+- Trigger event [STH_site_bajoran_orbs.1](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.1.md) after 5 days
 
 ## Triggered by On-Actions
 
@@ -60,17 +60,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Mysterious Visions](STH_site_bajoran_orbs.1.md) (`STH_site_bajoran_orbs.1`) - from the event's own effects (not a specific option)
+- [Mysterious Visions](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.1.md) (`STH_site_bajoran_orbs.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_site_bajoran_orbs.0`](STH_site_bajoran_orbs.0.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_site_bajoran_orbs.0`](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.0.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_site_bajoran_orbs.0`](STH_site_bajoran_orbs.0.md) <- **this event**
-- depth 1: [Mysterious Visions](STH_site_bajoran_orbs.1.md) (`STH_site_bajoran_orbs.1`)
+- depth 0: [`STH_site_bajoran_orbs.0`](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.0.md) <- **this event**
+- depth 1: [Mysterious Visions](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.1.md) (`STH_site_bajoran_orbs.1`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

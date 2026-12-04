@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3091`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3091](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3091)
 
 ## Properties
@@ -43,11 +43,11 @@ Button text key: `anomaly.3091.a`
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [anomaly.3092](anomaly.3092.md)
+    - Trigger event [anomaly.3092](https://www.stnewhorizons.org/ai/events/anomaly.3092.md)
 
 ### Triggers events
 
-- [\[Root.GetSpeciesAdj\] Captives](anomaly.3092.md) (`anomaly.3092`)
+- [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3092.md) (`anomaly.3092`)
 
 ## Option 2 of 2: Shut it down. No one is to speak of this.
 
@@ -71,19 +71,19 @@ The option is only shown if:
 
 Events this event fires:
 
-- [\[Root.GetSpeciesAdj\] Captives](anomaly.3092.md) (`anomaly.3092`) - from option 1
+- [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3092.md) (`anomaly.3092`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The Ransomeers: SOS](anomaly.3091.md) (`anomaly.3091`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [The Ransomeers: SOS](https://www.stnewhorizons.org/ai/events/anomaly.3091.md) (`anomaly.3091`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Ransomeers: SOS](anomaly.3091.md) (`anomaly.3091`) <- **this event**
-- depth 1: [\[Root.GetSpeciesAdj\] Captives](anomaly.3092.md) (`anomaly.3092`)
-- depth 2: [\[Root.GetSpeciesAdj\] Captives](anomaly.3093.md) (`anomaly.3093`)
-- depth 2: [\[Root.GetSpeciesAdj\] Captives](anomaly.3094.md) (`anomaly.3094`)
+- depth 0: [The Ransomeers: SOS](https://www.stnewhorizons.org/ai/events/anomaly.3091.md) (`anomaly.3091`) <- **this event**
+- depth 1: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3092.md) (`anomaly.3092`)
+- depth 2: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3093.md) (`anomaly.3093`)
+- depth 2: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3094.md) (`anomaly.3094`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

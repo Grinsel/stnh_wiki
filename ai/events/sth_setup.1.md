@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_setup.1`
-- **Listed in:** [Events > sth_setup](groups/sth-setup.md)
+- **Listed in:** [Events > sth_setup](https://www.stnewhorizons.org/ai/events/groups/sth-setup.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_setup&selectedEvent=sth_setup.1](https://www.stnewhorizons.org/events.html?namespace=sth_setup&selectedEvent=sth_setup.1)
 
 ## Properties
@@ -74,11 +74,11 @@ Button text key: `sth_setup.1.b`
 
 ### Effects
 
-- Trigger event [sth_setup.2](sth_setup.2.md)
+- Trigger event [sth_setup.2](https://www.stnewhorizons.org/ai/events/sth_setup.2.md)
 
 ### Triggers events
 
-- [Manually add Minors](sth_setup.2.md) (`sth_setup.2`)
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.2.md) (`sth_setup.2`)
 
 ## Option 3 of 4: Select from the obscure minors.
 
@@ -86,11 +86,11 @@ Button text key: `sth_setup.1.c`
 
 ### Effects
 
-- Trigger event [sth_setup.3](sth_setup.3.md)
+- Trigger event [sth_setup.3](https://www.stnewhorizons.org/ai/events/sth_setup.3.md)
 
 ### Triggers events
 
-- [Manually add Minors](sth_setup.3.md) (`sth_setup.3`)
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.3.md) (`sth_setup.3`)
 
 ## Option 4 of 4: Return to previous screen.
 
@@ -104,11 +104,11 @@ The option can only be picked if:
 
 ### Effects
 
-- Trigger event [sth_start.1005](sth_start.1005.md)
+- Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
 
 ### Triggers events
 
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
 
 ## After Effects
 
@@ -128,28 +128,28 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Manually add Minors](sth_setup.2.md) (`sth_setup.2`) - via option 1 "Return to previous screen."
-- [Manually add Minors](sth_setup.3.md) (`sth_setup.3`) - via option 1 "Return to previous screen."
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - via option 9 "Manually add major Empires and Factions."
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.2.md) (`sth_setup.2`) - via option 1 "Return to previous screen."
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.3.md) (`sth_setup.3`) - via option 1 "Return to previous screen."
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - via option 9 "Manually add major Empires and Factions."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Manually add Minors](sth_setup.2.md) (`sth_setup.2`) - from option 2
-- [Manually add Minors](sth_setup.3.md) (`sth_setup.3`) - from option 3
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - from option 4
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.2.md) (`sth_setup.2`) - from option 2
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.3.md) (`sth_setup.3`) - from option 3
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 3.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [Manually add Minors](sth_setup.1.md) (`sth_setup.1`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.1.md) (`sth_setup.1`) <- **this event**
 
 ## Flags set by this event
 
@@ -157,4 +157,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

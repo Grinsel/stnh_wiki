@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.14`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.14](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.14)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **The source:**
     - **Owner Species:**
       - Remember this as target *"conquered_primitive_species"*
-  - Trigger event [action.140](action.140.md)
+  - Trigger event [action.140](https://www.stnewhorizons.org/ai/events/action.140.md)
 - Reset Years Of Peace: **yes**
 
 ## Triggered by On-Actions
@@ -58,17 +58,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Subjugating \[GetPreFTLUpperPlural\]](action.140.md) (`action.140`) - from the event's own effects (not a specific option)
+- [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.140.md) (`action.140`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Subjugating \[GetPreFTLUpperPlural\]](action.14.md) (`action.14`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.14.md) (`action.14`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Subjugating \[GetPreFTLUpperPlural\]](action.14.md) (`action.14`) <- **this event**
-- depth 1: [Subjugating \[GetPreFTLUpperPlural\]](action.140.md) (`action.140`)
+- depth 0: [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.14.md) (`action.14`) <- **this event**
+- depth 1: [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.140.md) (`action.140`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

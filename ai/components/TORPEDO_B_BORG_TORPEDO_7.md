@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_BORG_TORPEDO_7`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_BORG_TORPEDO_7](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_BORG_TORPEDO_7)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Interspatial Charge VII: 980 Isotons
 
 Technologies required to use this component:
 
-- [Decalithium-Modified Guided Charge](../tech/tech_engineering_14030.md) (`tech_engineering_14030`)
+- [Decalithium-Modified Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_14030.md) (`tech_engineering_14030`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Interspatial Charge VI](TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`)
+- **Upgraded from:** [Light Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

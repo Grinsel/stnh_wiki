@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.11`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.11](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.11)
 
 ## Properties
@@ -40,17 +40,17 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Reman forces destroyed](STH_nemesis.10.md) (`STH_nemesis.10`) - via option 1 "Peace returned to the Empire."
+- [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.10.md) (`STH_nemesis.10`) - via option 1 "Peace returned to the Empire."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Reman forces destroyed](STH_nemesis.10.md) (`STH_nemesis.10`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.10.md) (`STH_nemesis.10`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Reman forces destroyed](STH_nemesis.10.md) (`STH_nemesis.10`)
-- depth 1: [Reman forces destroyed](STH_nemesis.11.md) (`STH_nemesis.11`) <- **this event**
+- depth 0: [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.10.md) (`STH_nemesis.10`)
+- depth 1: [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.11.md) (`STH_nemesis.11`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

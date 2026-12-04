@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13666`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13666](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13666)
 
 ## Properties
@@ -26,13 +26,13 @@ A viscious and powerful new streamlined warbird has been placed onto the drawing
 
 All of these must be researched first:
 
-- [Ultimate Interceptor Design](tech_engineering_03665.md) (`tech_engineering_03665`)
+- [Ultimate Interceptor Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03665.md) (`tech_engineering_03665`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Romulan D'Kazanak Class Warbird](tech_engineering_industry_1329.md) (`tech_engineering_industry_1329`)
+- [Romulan D'Kazanak Class Warbird](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1329.md) (`tech_engineering_industry_1329`)
 
 ## Effects
 
@@ -55,9 +55,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Battleship IV](../ships/rom_battleship_dkazanak.md) (`rom_battleship_dkazanak`)
-- [Warbird VI](../ships/rom_warbird_vreedex.md) (`rom_warbird_vreedex`)
+- [Battleship IV](https://www.stnewhorizons.org/ai/ships/rom_battleship_dkazanak.md) (`rom_battleship_dkazanak`)
+- [Warbird VI](https://www.stnewhorizons.org/ai/ships/rom_warbird_vreedex.md) (`rom_warbird_vreedex`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

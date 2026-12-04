@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.15`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.15](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.15)
 
 ## Properties
@@ -50,16 +50,16 @@ Button text key: `STH_federation_story.15.a`
 
 Events that fire this event:
 
-- [Augmented Realities](STH_federation_story.5.md) (`STH_federation_story.5`) - via its own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.5.md) (`STH_federation_story.5`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Augmented Realities](STH_federation_story.5.md) (`STH_federation_story.5`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.5.md) (`STH_federation_story.5`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Augmented Realities](STH_federation_story.5.md) (`STH_federation_story.5`)
-- depth 1: [Augmented Realities](STH_federation_story.15.md) (`STH_federation_story.15`) <- **this event**
+- depth 0: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.5.md) (`STH_federation_story.5`)
+- depth 1: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.15.md) (`STH_federation_story.15`) <- **this event**
 
 ## Flags set by this event
 
@@ -67,4 +67,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

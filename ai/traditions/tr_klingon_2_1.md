@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_klingon_2_1`
-- **Listed in:** [Traditions > Tr Klingon 2 Adopt](index.md)
+- **Listed in:** [Traditions > Tr Klingon 2 Adopt](https://www.stnewhorizons.org/ai/traditions/groups/tr-klingon-2-adopt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_klingon_2_1](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_klingon_2_1)
 
 ## Properties
@@ -31,17 +31,17 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Warriors Sight](tr_klingon_2_2.md) (`tr_klingon_2_2`)
+- [Warriors Sight](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_2.md) (`tr_klingon_2_2`)
 
 The whole tree:
 
-- Adoption bonus: [Tr Klingon 2 Adopt](tr_klingon_2_adopt.md) (`tr_klingon_2_adopt`)
-- Level 1: [Spoils of War](tr_klingon_2_1.md) (`tr_klingon_2_1`)
-- Level 1: [Battle Lust](tr_klingon_2_3.md) (`tr_klingon_2_3`)
-- Level 2: [Warriors Sight](tr_klingon_2_2.md) (`tr_klingon_2_2`) - after Spoils of War
-- Level 2: [Kahless' Armada](tr_klingon_2_4.md) (`tr_klingon_2_4`) - after Battle Lust
-- Level 2: [Ever Victorious](tr_klingon_2_5.md) (`tr_klingon_2_5`) - after Battle Lust
-- Completion bonus: [Spirit of Kahless Traditions Finished](tr_klingon_2_finish.md) (`tr_klingon_2_finish`)
+- Adoption bonus: [Tr Klingon 2 Adopt](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_adopt.md) (`tr_klingon_2_adopt`)
+- Level 1: [Spoils of War](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_1.md) (`tr_klingon_2_1`)
+- Level 1: [Battle Lust](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_3.md) (`tr_klingon_2_3`)
+- Level 2: [Warriors Sight](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_2.md) (`tr_klingon_2_2`) - after Spoils of War
+- Level 2: [Kahless' Armada](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_4.md) (`tr_klingon_2_4`) - after Battle Lust
+- Level 2: [Ever Victorious](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_5.md) (`tr_klingon_2_5`) - after Battle Lust
+- Completion bonus: [Spirit of Kahless Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_finish.md) (`tr_klingon_2_finish`)
 
 ## AI weight
 
@@ -55,8 +55,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (1)
 
-- [Warriors Sight](tr_klingon_2_2.md) (`tr_klingon_2_2`) - in: requirements
+- [Warriors Sight](https://www.stnewhorizons.org/ai/traditions/tr_klingon_2_2.md) (`tr_klingon_2_2`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

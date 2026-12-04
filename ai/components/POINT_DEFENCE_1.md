@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_1`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_1)
 
 ## Properties
@@ -29,9 +29,9 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Barrier Point-Defense](POINT_DEFENCE_2.md) (`POINT_DEFENCE_2`)
-- **Upgrade path from here:** Sentinel Point-Defense -> [Barrier Point-Defense](POINT_DEFENCE_2.md) (`POINT_DEFENCE_2`) -> [Guardian Point-Defense](POINT_DEFENCE_3.md) (`POINT_DEFENCE_3`)
+- **Upgrades to:** [Barrier Point-Defense](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_2.md) (`POINT_DEFENCE_2`)
+- **Upgrade path from here:** Sentinel Point-Defense -> [Barrier Point-Defense](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_2.md) (`POINT_DEFENCE_2`) -> [Guardian Point-Defense](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_3.md) (`POINT_DEFENCE_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2019`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2019](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2019)
 
 ## Properties
@@ -41,7 +41,7 @@ Button text key: `STH_klingon_story.2019.a`
 ### Effects
 
 - **Target "rescueCountry":**
-  - Trigger event [STH_klingon_story.2041](STH_klingon_story.2041.md) after 2 days
+  - Trigger event [STH_klingon_story.2041](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.md) after 2 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
@@ -53,7 +53,7 @@ Button text key: `STH_klingon_story.2019.a`
 
 ### Triggers events
 
-- [Potential new recruit](STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
+- [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
 
 ## Option 2 of 2: The orphan's place is with his own kind.
 
@@ -62,7 +62,7 @@ Button text key: `STH_klingon_story.2019.b`
 ### Effects
 
 - **Target "rescueCountry":**
-  - Trigger event [STH_klingon_story.2042](STH_klingon_story.2042.md) after 2 days
+  - Trigger event [STH_klingon_story.2042](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.md) after 2 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
@@ -70,27 +70,27 @@ Button text key: `STH_klingon_story.2019.b`
 
 ### Triggers events
 
-- [Potential new recruit](STH_klingon_story.2042.md) (`STH_klingon_story.2042`)
+- [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.md) (`STH_klingon_story.2042`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Potential new recruit](STH_klingon_story.2041.md) (`STH_klingon_story.2041`) - from option 1
-- [Potential new recruit](STH_klingon_story.2042.md) (`STH_klingon_story.2042`) - from option 2
+- [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.md) (`STH_klingon_story.2041`) - from option 1
+- [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.md) (`STH_klingon_story.2042`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Khitomer: Aid delivered successfully](STH_klingon_story.2019.md) (`STH_klingon_story.2019`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [Khitomer: Aid delivered successfully](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.md) (`STH_klingon_story.2019`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer: Aid delivered successfully](STH_klingon_story.2019.md) (`STH_klingon_story.2019`) <- **this event**
-- depth 1: [Potential new recruit](STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
-- depth 1: [Potential new recruit](STH_klingon_story.2042.md) (`STH_klingon_story.2042`)
-- depth 2: [Worf, New Hero graduates](STH_klingon_story.2043.md) (`STH_klingon_story.2043`)
-- depth 2: [Worf, New Hero graduates](STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
+- depth 0: [Khitomer: Aid delivered successfully](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.md) (`STH_klingon_story.2019`) <- **this event**
+- depth 1: [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
+- depth 1: [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.md) (`STH_klingon_story.2042`)
+- depth 2: [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2043.md) (`STH_klingon_story.2043`)
+- depth 2: [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.1506`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1506](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1506)
 
 ## Properties
@@ -164,34 +164,34 @@ Button text key: `STH_klingon_mechanics.1504.z`
   - Country flag *"promote_targesh"* is set
 - **Then do:**
   - Remove country flag *"promote_targesh"*
-- Trigger event [STH_klingon_mechanics.1010](STH_klingon_mechanics.1010.md)
+- Trigger event [STH_klingon_mechanics.1010](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Klingon High Council](STH_klingon_mechanics.1505.md) (`STH_klingon_mechanics.1505`) - via option 1 "Promote House D'Ghor.", option 2 "Promote House Mowga.", option 3 "Promote House T'Kuvma.", option 4 "Promote House Gorkon.", option 5 "Promote House K'Mpec.", option 6 "Promote House Vrag.", option 7 "Promote House Targesh.", option 8 "Promote House K'Toh-maag.", option 9 "Promote House Palkar.", option 10 "Promote House Noggra.", option 11 "Promote House Kruge."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.md) (`STH_klingon_mechanics.1505`) - via option 1 "Promote House D'Ghor.", option 2 "Promote House Mowga.", option 3 "Promote House T'Kuvma.", option 4 "Promote House Gorkon.", option 5 "Promote House K'Mpec.", option 6 "Promote House Vrag.", option 7 "Promote House Targesh.", option 8 "Promote House K'Toh-maag.", option 9 "Promote House Palkar.", option 10 "Promote House Noggra.", option 11 "Promote House Kruge."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 2
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
-- depth 1: [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
-- depth 2: [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
-- depth 3: [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`) <- **this event**
+- depth 0: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
+- depth 1: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- depth 2: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- depth 3: [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`) <- **this event**
 
 ## Flags set by this event
 
@@ -199,4 +199,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

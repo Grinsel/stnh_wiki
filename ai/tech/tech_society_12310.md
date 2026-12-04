@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12310`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12310](https://www.stnewhorizons.org/tech.html?focus=tech_society_12310)
 
 ## Properties
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Military Contractors](../buildings/building_military_contractors.md) (`building_military_contractors`)
-- [Off-World Tsunkatse Arena](../buildings/building_offworld_tsunkate.md) (`building_offworld_tsunkate`)
-- [Private Shipyards](../buildings/building_private_shipyards.md) (`building_private_shipyards`)
+- [Military Contractors](https://www.stnewhorizons.org/ai/buildings/building_military_contractors.md) (`building_military_contractors`)
+- [Off-World Tsunkatse Arena](https://www.stnewhorizons.org/ai/buildings/building_offworld_tsunkate.md) (`building_offworld_tsunkate`)
+- [Private Shipyards](https://www.stnewhorizons.org/ai/buildings/building_private_shipyards.md) (`building_private_shipyards`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

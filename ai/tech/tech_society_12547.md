@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12547`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12547](https://www.stnewhorizons.org/tech.html?focus=tech_society_12547)
 
 ## Properties
@@ -26,7 +26,7 @@ The creation of an energy-intensive cloning facility for cloned protein could fe
 
 All of these must be researched first:
 
-- [Eco Simulation](tech_society_12545.md) (`tech_society_12545`)
+- [Eco Simulation](https://www.stnewhorizons.org/ai/tech/tech_society_12545.md) (`tech_society_12545`)
 
 ## Leads to
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_ktarian_game`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_ktarian_game](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_ktarian_game)
 
 ## Description
@@ -44,7 +44,7 @@ Description: An addictive single player game from the planet Ktaria.
 - *Activating this relic grants a number of perks to your population, but be careful it's highly addictive.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 3600 days
-- Trigger event [STH_warpcapable.13](../events/STH_warpcapable.13.md)
+- Trigger event [STH_warpcapable.13](https://www.stnewhorizons.org/ai/events/STH_warpcapable.13.md)
 
 ## Possible (conditions to activate)
 
@@ -56,4 +56,4 @@ Description: An addictive single player game from the planet Ktaria.
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

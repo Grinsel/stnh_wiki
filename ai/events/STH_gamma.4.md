@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.4`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.4](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.4)
 
 ## Properties
@@ -116,11 +116,11 @@ The option is only shown if:
     - Set country flag *"gamma_2_ongoing"*
     - **Start Situation:**
       - Type: Expedition to the Obatta Cluster.
-- Trigger event [STH_gamma.102](STH_gamma.102.md) after 102 days (random delay up to 30 days)
+- Trigger event [STH_gamma.102](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md) after 102 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [`STH_gamma.102`](STH_gamma.102.md)
+- [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
 
 ### Flags set
 
@@ -158,11 +158,11 @@ The option is only shown if:
     - Set country flag *"gamma_3_ongoing"*
     - **Start Situation:**
       - Type: Expedition to the Chamra Vortex.
-- Trigger event [STH_gamma.103](STH_gamma.103.md) after 102 days (random delay up to 30 days)
+- Trigger event [STH_gamma.103](https://www.stnewhorizons.org/ai/events/STH_gamma.103.md) after 102 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [`STH_gamma.103`](STH_gamma.103.md)
+- [`STH_gamma.103`](https://www.stnewhorizons.org/ai/events/STH_gamma.103.md)
 
 ### Flags set
 
@@ -176,81 +176,81 @@ Button text key: `STH_gamma.4.d`
 
 Events this event fires:
 
-- [`STH_gamma.102`](STH_gamma.102.md) - from option 2
-- [`STH_gamma.103`](STH_gamma.103.md) - from option 3
+- [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md) - from option 2
+- [`STH_gamma.103`](https://www.stnewhorizons.org/ai/events/STH_gamma.103.md) - from option 3
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`) (this event); this event is at depth 0.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`) <- **this event**
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 1: [`STH_gamma.103`](STH_gamma.103.md)
-- depth 2: [Gamma Quadrant... Intresting Planet on sensors](STH_gamma.110.md) (`STH_gamma.110`)
-- depth 2: [The Quickening](STH_gamma.120.md) (`STH_gamma.120`)
-- depth 2: [Unusual Asteroid Detected](STH_gamma.130.md) (`STH_gamma.130`)
-- depth 2: [`STH_gamma.140`](STH_gamma.140.md)
-- depth 2: [Fleet Under Attack](STH_gamma.150.md) (`STH_gamma.150`)
-- depth 3: [Primitive Culture Found](STH_gamma.111.md) (`STH_gamma.111`)
-- depth 3: [New Culture Discovered](STH_gamma.116.md) (`STH_gamma.116`)
-- depth 3: [A lifeless planet found](STH_gamma.117.md) (`STH_gamma.117`)
-- depth 3: [MIneral rich planet found](STH_gamma.118.md) (`STH_gamma.118`)
-- depth 3: [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
-- depth 3: [The Quickening](STH_gamma.121.md) (`STH_gamma.121`)
-- depth 3: [Asteroid Facility](STH_gamma.131.md) (`STH_gamma.131`)
-- depth 3: [Asteroid Facility](STH_gamma.132.md) (`STH_gamma.132`)
-- depth 3: [Asteroid Colony](STH_gamma.133.md) (`STH_gamma.133`)
-- depth 3: [Asteroid Colony](STH_gamma.134.md) (`STH_gamma.134`)
-- depth 3: [Asteroid Colony](STH_gamma.135.md) (`STH_gamma.135`)
-- depth 3: [Fleet Under Attack](STH_gamma.136.md) (`STH_gamma.136`)
-- depth 3: [Fleet Under Attack](STH_gamma.137.md) (`STH_gamma.137`)
-- depth 3: [A new nebula discovered](STH_gamma.141.md) (`STH_gamma.141`)
-- depth 3: [A new nebula discovered](STH_gamma.142.md) (`STH_gamma.142`)
-- depth 3: [Ambush at the Nebula](STH_gamma.143.md) (`STH_gamma.143`)
-- depth 3: [Fleet Victory](STH_gamma.151.md) (`STH_gamma.151`)
-- depth 3: [Fleet Defeated](STH_gamma.152.md) (`STH_gamma.152`)
-- depth 4: [Mission Successful](STH_gamma.112.md) (`STH_gamma.112`)
-- depth 4: [Away team captured!](STH_gamma.113.md) (`STH_gamma.113`)
-- depth 3: [`STH_gamma.201`](STH_gamma.201.md)
-- depth 3: [`STH_gamma.203`](STH_gamma.203.md)
-- depth 4: [Fleet has returned home](STH_gamma.401.md) (`STH_gamma.401`)
-- depth 4: [The Quickening](STH_gamma.122.md) (`STH_gamma.122`)
-- depth 4: [Away team rescued](STH_gamma.114.md) (`STH_gamma.114`)
-- depth 4: [Mission a disaster](STH_gamma.115.md) (`STH_gamma.115`)
-- depth 4: [Karemma Traders](STH_gamma.210.md) (`STH_gamma.210`)
-- depth 4: [SOS Call Recieved](STH_gamma.220.md) (`STH_gamma.220`)
-- depth 4: [Communications from the Tosk](STH_gamma.230.md) (`STH_gamma.230`)
-- depth 5: [`STH_gamma.123`](STH_gamma.123.md)
-- depth 5: [`STH_gamma.221`](STH_gamma.221.md)
-- depth 4: [Inbound Communications](STH_gamma.231.md) (`STH_gamma.231`)
-- depth 4: [Unable to find a cure for the Quickening](STH_gamma.124.md) (`STH_gamma.124`)
-- depth 4: [The Quickening, a cure found](STH_gamma.129.md) (`STH_gamma.129`)
-- depth 4: [SOS Call Recieved](STH_gamma.222.md) (`STH_gamma.222`)
-- depth 4: [SOS Call Recieved](STH_gamma.223.md) (`STH_gamma.223`)
-- depth 4: [SOS Call Recieved](STH_gamma.224.md) (`STH_gamma.224`)
-- depth 5: [Fleet under Attack](STH_gamma.232.md) (`STH_gamma.232`)
-- depth 5: [Interference detected on Teplan](STH_gamma.125.md) (`STH_gamma.125`)
-- depth 4: [Fleet Victorious](STH_gamma.225.md) (`STH_gamma.225`)
-- depth 5: [Fleet Defeated](STH_gamma.226.md) (`STH_gamma.226`)
-- depth 5: [Ship defence complete](STH_gamma.233.md) (`STH_gamma.233`)
-- depth 6: [Ship's defences breached](STH_gamma.234.md) (`STH_gamma.234`)
-- depth 6: [Incoming Transmission from the Dominion](STH_gamma.126.md) (`STH_gamma.126`)
-- depth 4: [Freedom for the Tosk](STH_gamma.235.md) (`STH_gamma.235`)
-- depth 7: [Response to our message](STH_gamma.127.md) (`STH_gamma.127`)
-- depth 3: [`STH_gamma.101`](STH_gamma.101.md)
-- depth 3: [`STH_gamma.202`](STH_gamma.202.md)
-- depth 3: [`STH_gamma.301`](STH_gamma.301.md)
-- depth 3: [`STH_gamma.302`](STH_gamma.302.md)
-- depth 3: [`STH_gamma.303`](STH_gamma.303.md)
-- depth 4: [Fleet Victory](STH_gamma.144.md) (`STH_gamma.144`)
-- depth 4: [Children of Time](STH_gamma.314.md) (`STH_gamma.314`)
-- depth 4: [Children of Time](STH_gamma.310.md) (`STH_gamma.310`)
-- depth 5: [Children of Time](STH_gamma.313.md) (`STH_gamma.313`)
-- depth 5: [Children of Time](STH_gamma.311.md) (`STH_gamma.311`)
-- depth 6: [Children of Time](STH_gamma.312.md) (`STH_gamma.312`)
-- depth 6: [Children of Time](STH_gamma.315.md) (`STH_gamma.315`)
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`) <- **this event**
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 1: [`STH_gamma.103`](https://www.stnewhorizons.org/ai/events/STH_gamma.103.md)
+- depth 2: [Gamma Quadrant... Intresting Planet on sensors](https://www.stnewhorizons.org/ai/events/STH_gamma.110.md) (`STH_gamma.110`)
+- depth 2: [The Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.120.md) (`STH_gamma.120`)
+- depth 2: [Unusual Asteroid Detected](https://www.stnewhorizons.org/ai/events/STH_gamma.130.md) (`STH_gamma.130`)
+- depth 2: [`STH_gamma.140`](https://www.stnewhorizons.org/ai/events/STH_gamma.140.md)
+- depth 2: [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.150.md) (`STH_gamma.150`)
+- depth 3: [Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_gamma.111.md) (`STH_gamma.111`)
+- depth 3: [New Culture Discovered](https://www.stnewhorizons.org/ai/events/STH_gamma.116.md) (`STH_gamma.116`)
+- depth 3: [A lifeless planet found](https://www.stnewhorizons.org/ai/events/STH_gamma.117.md) (`STH_gamma.117`)
+- depth 3: [MIneral rich planet found](https://www.stnewhorizons.org/ai/events/STH_gamma.118.md) (`STH_gamma.118`)
+- depth 3: [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
+- depth 3: [The Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.121.md) (`STH_gamma.121`)
+- depth 3: [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.131.md) (`STH_gamma.131`)
+- depth 3: [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) (`STH_gamma.132`)
+- depth 3: [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.133.md) (`STH_gamma.133`)
+- depth 3: [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.134.md) (`STH_gamma.134`)
+- depth 3: [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.135.md) (`STH_gamma.135`)
+- depth 3: [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.136.md) (`STH_gamma.136`)
+- depth 3: [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.137.md) (`STH_gamma.137`)
+- depth 3: [A new nebula discovered](https://www.stnewhorizons.org/ai/events/STH_gamma.141.md) (`STH_gamma.141`)
+- depth 3: [A new nebula discovered](https://www.stnewhorizons.org/ai/events/STH_gamma.142.md) (`STH_gamma.142`)
+- depth 3: [Ambush at the Nebula](https://www.stnewhorizons.org/ai/events/STH_gamma.143.md) (`STH_gamma.143`)
+- depth 3: [Fleet Victory](https://www.stnewhorizons.org/ai/events/STH_gamma.151.md) (`STH_gamma.151`)
+- depth 3: [Fleet Defeated](https://www.stnewhorizons.org/ai/events/STH_gamma.152.md) (`STH_gamma.152`)
+- depth 4: [Mission Successful](https://www.stnewhorizons.org/ai/events/STH_gamma.112.md) (`STH_gamma.112`)
+- depth 4: [Away team captured!](https://www.stnewhorizons.org/ai/events/STH_gamma.113.md) (`STH_gamma.113`)
+- depth 3: [`STH_gamma.201`](https://www.stnewhorizons.org/ai/events/STH_gamma.201.md)
+- depth 3: [`STH_gamma.203`](https://www.stnewhorizons.org/ai/events/STH_gamma.203.md)
+- depth 4: [Fleet has returned home](https://www.stnewhorizons.org/ai/events/STH_gamma.401.md) (`STH_gamma.401`)
+- depth 4: [The Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.122.md) (`STH_gamma.122`)
+- depth 4: [Away team rescued](https://www.stnewhorizons.org/ai/events/STH_gamma.114.md) (`STH_gamma.114`)
+- depth 4: [Mission a disaster](https://www.stnewhorizons.org/ai/events/STH_gamma.115.md) (`STH_gamma.115`)
+- depth 4: [Karemma Traders](https://www.stnewhorizons.org/ai/events/STH_gamma.210.md) (`STH_gamma.210`)
+- depth 4: [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.220.md) (`STH_gamma.220`)
+- depth 4: [Communications from the Tosk](https://www.stnewhorizons.org/ai/events/STH_gamma.230.md) (`STH_gamma.230`)
+- depth 5: [`STH_gamma.123`](https://www.stnewhorizons.org/ai/events/STH_gamma.123.md)
+- depth 5: [`STH_gamma.221`](https://www.stnewhorizons.org/ai/events/STH_gamma.221.md)
+- depth 4: [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_gamma.231.md) (`STH_gamma.231`)
+- depth 4: [Unable to find a cure for the Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.124.md) (`STH_gamma.124`)
+- depth 4: [The Quickening, a cure found](https://www.stnewhorizons.org/ai/events/STH_gamma.129.md) (`STH_gamma.129`)
+- depth 4: [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.222.md) (`STH_gamma.222`)
+- depth 4: [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.223.md) (`STH_gamma.223`)
+- depth 4: [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.224.md) (`STH_gamma.224`)
+- depth 5: [Fleet under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.232.md) (`STH_gamma.232`)
+- depth 5: [Interference detected on Teplan](https://www.stnewhorizons.org/ai/events/STH_gamma.125.md) (`STH_gamma.125`)
+- depth 4: [Fleet Victorious](https://www.stnewhorizons.org/ai/events/STH_gamma.225.md) (`STH_gamma.225`)
+- depth 5: [Fleet Defeated](https://www.stnewhorizons.org/ai/events/STH_gamma.226.md) (`STH_gamma.226`)
+- depth 5: [Ship defence complete](https://www.stnewhorizons.org/ai/events/STH_gamma.233.md) (`STH_gamma.233`)
+- depth 6: [Ship's defences breached](https://www.stnewhorizons.org/ai/events/STH_gamma.234.md) (`STH_gamma.234`)
+- depth 6: [Incoming Transmission from the Dominion](https://www.stnewhorizons.org/ai/events/STH_gamma.126.md) (`STH_gamma.126`)
+- depth 4: [Freedom for the Tosk](https://www.stnewhorizons.org/ai/events/STH_gamma.235.md) (`STH_gamma.235`)
+- depth 7: [Response to our message](https://www.stnewhorizons.org/ai/events/STH_gamma.127.md) (`STH_gamma.127`)
+- depth 3: [`STH_gamma.101`](https://www.stnewhorizons.org/ai/events/STH_gamma.101.md)
+- depth 3: [`STH_gamma.202`](https://www.stnewhorizons.org/ai/events/STH_gamma.202.md)
+- depth 3: [`STH_gamma.301`](https://www.stnewhorizons.org/ai/events/STH_gamma.301.md)
+- depth 3: [`STH_gamma.302`](https://www.stnewhorizons.org/ai/events/STH_gamma.302.md)
+- depth 3: [`STH_gamma.303`](https://www.stnewhorizons.org/ai/events/STH_gamma.303.md)
+- depth 4: [Fleet Victory](https://www.stnewhorizons.org/ai/events/STH_gamma.144.md) (`STH_gamma.144`)
+- depth 4: [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.314.md) (`STH_gamma.314`)
+- depth 4: [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.310.md) (`STH_gamma.310`)
+- depth 5: [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.313.md) (`STH_gamma.313`)
+- depth 5: [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.311.md) (`STH_gamma.311`)
+- depth 6: [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.312.md) (`STH_gamma.312`)
+- depth 6: [Children of Time](https://www.stnewhorizons.org/ai/events/STH_gamma.315.md) (`STH_gamma.315`)
 
 ## Flags set by this event
 
@@ -258,4 +258,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

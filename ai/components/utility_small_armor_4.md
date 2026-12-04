@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_small_armor_4`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_armor_4](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_armor_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Trellium Shielding](../tech/tech_engineering_22658.md) (`tech_engineering_22658`)
+- [Trellium Shielding](https://www.stnewhorizons.org/ai/tech/tech_engineering_22658.md) (`tech_engineering_22658`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Ablative Armour](utility_small_armor_5.md) (`utility_small_armor_5`)
-- **Upgraded from:** [Trellium Plating](utility_small_armor_3.md) (`utility_small_armor_3`)
-- **Upgrade path from here:** Heavy Trellium Plating -> [Ablative Armour](utility_small_armor_5.md) (`utility_small_armor_5`) -> [Reactive Armour](utility_small_armor_6.md) (`utility_small_armor_6`)
+- **Upgrades to:** [Ablative Armour](https://www.stnewhorizons.org/ai/components/utility_small_armor_5.md) (`utility_small_armor_5`)
+- **Upgraded from:** [Trellium Plating](https://www.stnewhorizons.org/ai/components/utility_small_armor_3.md) (`utility_small_armor_3`)
+- **Upgrade path from here:** Heavy Trellium Plating -> [Ablative Armour](https://www.stnewhorizons.org/ai/components/utility_small_armor_5.md) (`utility_small_armor_5`) -> [Reactive Armour](https://www.stnewhorizons.org/ai/components/utility_small_armor_6.md) (`utility_small_armor_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

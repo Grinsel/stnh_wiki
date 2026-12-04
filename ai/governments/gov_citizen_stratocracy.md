@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_citizen_stratocracy`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_citizen_stratocracy](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_citizen_stratocracy)
 
 ## Properties
@@ -34,19 +34,19 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Citizen Service](../civics/civic_citizen_service.md) (`civic_citizen_service`) - in: requirements
+- [Citizen Service](https://www.stnewhorizons.org/ai/civics/civic_citizen_service.md) (`civic_citizen_service`) - in: requirements
 
 ### Authorities (1)
 
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Dosi Confederacy](../empires/DosiConfederacy.md) (`DosiConfederacy`) - as government
-- [Tzenkethi Coalition](../empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - as government
+- [Dosi Confederacy](https://www.stnewhorizons.org/ai/empires/DosiConfederacy.md) (`DosiConfederacy`) - as government
+- [Tzenkethi Coalition](https://www.stnewhorizons.org/ai/empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `slave_camp`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_camp](https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_camp)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +5, [Food](../resources/food.md) (`food`) +5, [Minerals](../resources/minerals.md) (`minerals`) +5
-- **Upkeep:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) -2
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +5, [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +5, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +5
+- **Upkeep:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) -2
 
 ## Possible (pre-triggers)
 
@@ -54,8 +54,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_slave_camp_
 
 ### Buildings (1)
 
-- [Labour Camp](../buildings/building_labor_camp_1.md) (`building_labor_camp_1`): +100 (planet modifier)
+- [Labour Camp](https://www.stnewhorizons.org/ai/buildings/building_labor_camp_1.md) (`building_labor_camp_1`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

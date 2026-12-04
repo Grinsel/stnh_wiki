@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2008`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2008](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2008)
 
 ## Properties
@@ -143,7 +143,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Name: Tokath
       - Skill:
   - Assign leader: last_created_leader
-  - Trigger event [STH_klingon_story.2009](STH_klingon_story.2009.md)
+  - Trigger event [STH_klingon_story.2009](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2009.md)
 
 ## Options (2)
 
@@ -184,16 +184,16 @@ Button text key: `STH_klingon_story.2008.b`
 
 Events this event fires:
 
-- [`STH_klingon_story.2009`](STH_klingon_story.2009.md) - from the event's own effects (not a specific option)
+- [`STH_klingon_story.2009`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2009.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Attack in progress](STH_klingon_story.2008.md) (`STH_klingon_story.2008`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Attack in progress](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2008.md) (`STH_klingon_story.2008`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer: Attack in progress](STH_klingon_story.2008.md) (`STH_klingon_story.2008`) <- **this event**
-- depth 1: [`STH_klingon_story.2009`](STH_klingon_story.2009.md)
+- depth 0: [Khitomer: Attack in progress](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2008.md) (`STH_klingon_story.2008`) <- **this event**
+- depth 1: [`STH_klingon_story.2009`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2009.md)
 
 ## Flags set by this event
 
@@ -201,4 +201,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

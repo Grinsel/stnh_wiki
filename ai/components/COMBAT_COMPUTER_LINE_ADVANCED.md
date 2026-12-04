@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `COMBAT_COMPUTER_LINE_ADVANCED`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=COMBAT_COMPUTER_LINE_ADVANCED](https://www.stnewhorizons.org/ships.html?tab=components&select=COMBAT_COMPUTER_LINE_ADVANCED)
 
 ## Properties
@@ -47,8 +47,8 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Sapient Combat Computer (Line)](COMBAT_COMPUTER_LINE_SAPIENT.md) (`COMBAT_COMPUTER_LINE_SAPIENT`)
-- **Upgraded from:** [Combat Computer (Line)](COMBAT_COMPUTER_LINE_BASIC.md) (`COMBAT_COMPUTER_LINE_BASIC`)
+- **Upgrades to:** [Sapient Combat Computer (Line)](https://www.stnewhorizons.org/ai/components/COMBAT_COMPUTER_LINE_SAPIENT.md) (`COMBAT_COMPUTER_LINE_SAPIENT`)
+- **Upgraded from:** [Combat Computer (Line)](https://www.stnewhorizons.org/ai/components/COMBAT_COMPUTER_LINE_BASIC.md) (`COMBAT_COMPUTER_LINE_BASIC`)
 
 ## Same component set
 
@@ -56,4 +56,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

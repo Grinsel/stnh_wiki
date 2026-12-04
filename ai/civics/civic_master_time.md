@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_master_time`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_master_time](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_master_time)
 
 ## Properties
@@ -29,18 +29,18 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Technochronatic Empire](../governments/gov_krenim_imperium.md) (`gov_krenim_imperium`) - in: requirements
+- [Technochronatic Empire](https://www.stnewhorizons.org/ai/governments/gov_krenim_imperium.md) (`gov_krenim_imperium`) - in: requirements
 
 ### Councilors (1)
 
-- [Master of Time](../councilors/councilor_temporal_scientist.md) (`councilor_temporal_scientist`) - in: civic
+- [Master of Time](https://www.stnewhorizons.org/ai/councilors/councilor_temporal_scientist.md) (`councilor_temporal_scientist`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Krenim Imperium](../empires/KrenimImperium.md) (`KrenimImperium`) - as civic
+- [Krenim Imperium](https://www.stnewhorizons.org/ai/empires/KrenimImperium.md) (`KrenimImperium`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

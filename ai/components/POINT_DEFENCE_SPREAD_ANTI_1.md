@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_SPREAD_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_SPREAD_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_SPREAD_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Anti-Proton Beam Turret: 8 Megawatts
 
 Technologies required to use this component:
 
-- [Anti-Proton Beam](../tech/tech_antiproton_cannon_1.md) (`tech_antiproton_cannon_1`)
+- [Anti-Proton Beam](https://www.stnewhorizons.org/ai/tech/tech_antiproton_cannon_1.md) (`tech_antiproton_cannon_1`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Antimatter Pylon Turret II](POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
-- **Upgrade path from here:** Anti-Proton Beam Turret -> [Dedicated Antimatter Pylon Turret II](POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`) -> [Dedicated Antimatter Pylon Turret III](POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
+- **Upgrades to:** [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
+- **Upgrade path from here:** Anti-Proton Beam Turret -> [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`) -> [Dedicated Antimatter Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
 
 ## Same component set (3)
 
 Other components in set `SPREAD_ANTI_1`:
 
-- [Heavy Anti-Proton Beam](LARGE_SPREAD_ANTI_1.md) (`LARGE_SPREAD_ANTI_1`) - Large
-- [Light Anti-Proton Beam](SMALL_SPREAD_ANTI_1.md) (`SMALL_SPREAD_ANTI_1`) - Small
-- [Medium Anti-Proton Beam](MEDIUM_SPREAD_ANTI_1.md) (`MEDIUM_SPREAD_ANTI_1`) - Medium
+- [Heavy Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_1.md) (`LARGE_SPREAD_ANTI_1`) - Large
+- [Light Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/SMALL_SPREAD_ANTI_1.md) (`SMALL_SPREAD_ANTI_1`) - Small
+- [Medium Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_1.md) (`MEDIUM_SPREAD_ANTI_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

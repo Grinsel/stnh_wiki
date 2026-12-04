@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_717`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_717](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_717)
 
 ## Properties
@@ -26,14 +26,14 @@ A blaster is a type of ranged weapon that fires bolts of intense energy, often m
 
 All of these must be researched first:
 
-- [Muon Blaster Cannon](tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
+- [Muon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Antimatter Blast](tech_physics_doomsday_273.md) (`tech_physics_doomsday_273`)
-- [Red Field](tech_physics_01909.md) (`tech_physics_01909`)
+- [Antimatter Blast](https://www.stnewhorizons.org/ai/tech/tech_physics_doomsday_273.md) (`tech_physics_doomsday_273`)
+- [Red Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01909.md) (`tech_physics_01909`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Heavy Gluon Cannon](../components/LARGE_POSITRON_CANNON_ANTI_3.md) (`LARGE_POSITRON_CANNON_ANTI_3`)
-- [Medium Gluon Cannon](../components/MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`)
+- [Heavy Gluon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_3.md) (`LARGE_POSITRON_CANNON_ANTI_3`)
+- [Medium Gluon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.46`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.46](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.46)
 
 ## Properties
@@ -87,16 +87,16 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Ship Fails to escape](STH_nemesis.45.md) (`STH_nemesis.45`) - via option 1 "Terrible news."
+- [Ship Fails to escape](https://www.stnewhorizons.org/ai/events/STH_nemesis.45.md) (`STH_nemesis.45`) - via option 1 "Terrible news."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Ship Fails to escape](STH_nemesis.45.md) (`STH_nemesis.45`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Ship Fails to escape](https://www.stnewhorizons.org/ai/events/STH_nemesis.45.md) (`STH_nemesis.45`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ship Fails to escape](STH_nemesis.45.md) (`STH_nemesis.45`)
-- depth 1: [Reman Scimitar Victorious](STH_nemesis.46.md) (`STH_nemesis.46`) <- **this event**
+- depth 0: [Ship Fails to escape](https://www.stnewhorizons.org/ai/events/STH_nemesis.45.md) (`STH_nemesis.45`)
+- depth 1: [Reman Scimitar Victorious](https://www.stnewhorizons.org/ai/events/STH_nemesis.46.md) (`STH_nemesis.46`) <- **this event**
 
 ## Situation log event chains
 
@@ -107,8 +107,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_romulanCapital`
 - **Source file:** `STH_romulan_event_chains.txt`
-- **Other events referring to it (4):** [Urgent Message from Romulus](STH_nemesis.35.md) (`STH_nemesis.35`), [Shinzon defeated](STH_nemesis.50.md) (`STH_nemesis.50`), [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`), [\[nemesis_leader.GetName\] killed in action](STH_nemesis.56.md) (`STH_nemesis.56`)
+- **Other events referring to it (4):** [Urgent Message from Romulus](https://www.stnewhorizons.org/ai/events/STH_nemesis.35.md) (`STH_nemesis.35`), [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.50.md) (`STH_nemesis.50`), [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`), [\[nemesis_leader.GetName\] killed in action](https://www.stnewhorizons.org/ai/events/STH_nemesis.56.md) (`STH_nemesis.56`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

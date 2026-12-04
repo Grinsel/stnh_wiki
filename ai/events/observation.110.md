@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.110`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.110](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.110)
 
 ## Properties
@@ -83,35 +83,35 @@ Button text key: `observation.110.c`
 
 - **Response text:** May the Holy Savior forgive your crimes, demon. Perhaps there is hope for you yet.
 - ***Behind the scenes:***
-  - Trigger event [observation.111](observation.111.md) after 20 days (random delay up to 10 days)
+  - Trigger event [observation.111](https://www.stnewhorizons.org/ai/events/observation.111.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Incoming Transmission](observation.111.md) (`observation.111`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.111.md) (`observation.111`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Missile Strikes Observation Post!](observation.109.md) (`observation.109`) - via option 1 "This is why we have a directive of noninterference."
+- [Missile Strikes Observation Post!](https://www.stnewhorizons.org/ai/events/observation.109.md) (`observation.109`) - via option 1 "This is why we have a directive of noninterference."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Transmission](observation.111.md) (`observation.111`) - from option 4
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.111.md) (`observation.111`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](preftl.0.md); this event is at depth 3.
+Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl.0`](preftl.0.md)
-- depth 1: [`preftl.1099`](preftl.1099.md)
-- depth 2: [Incoming Transmission](observation.111.md) (`observation.111`)
-- depth 3: [Incoming Transmission](observation.110.md) (`observation.110`) <- **this event**
+- depth 0: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md)
+- depth 1: [`preftl.1099`](https://www.stnewhorizons.org/ai/events/preftl.1099.md)
+- depth 2: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.111.md) (`observation.111`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.110.md) (`observation.110`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

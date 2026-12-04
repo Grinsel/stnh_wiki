@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `administrator_vorta`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=administrator_vorta](https://www.stnewhorizons.org/economy.html?tab=jobs&select=administrator_vorta)
 
 ## Info
@@ -31,7 +31,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +1.5, [Physics Research](../resources/physics_research.md) (`physics_research`) +1.5, [Society Research](../resources/society_research.md) (`society_research`) +3, [Unity](../resources/unity.md) (`unity`) +4
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +1.5, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +1.5, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +3, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +4
 
 ## Modifiers
 
@@ -77,12 +77,12 @@ Buildings, districts and deposits whose modifiers add this job (`job_administrat
 
 ### Buildings (5)
 
-- [Cloning Centre](../buildings/building_cloning_capital_2.md) (`building_cloning_capital_2`): +100 (planet modifier)
-- [Cloning Complex](../buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`): +100 (planet modifier)
-- [Cloning Capital](../buildings/building_cloning_capital_4.md) (`building_cloning_capital_4`): +100 (planet modifier)
-- [Main Cloning Capital](../buildings/building_cloning_capital_5.md) (`building_cloning_capital_5`): +100 (planet modifier)
-- [The Great Link](../buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
+- [Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_2.md) (`building_cloning_capital_2`): +100 (planet modifier)
+- [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`): +100 (planet modifier)
+- [Cloning Capital](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_4.md) (`building_cloning_capital_4`): +100 (planet modifier)
+- [Main Cloning Capital](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_5.md) (`building_cloning_capital_5`): +100 (planet modifier)
+- [The Great Link](https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_memory_vault`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_memory_vault](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_memory_vault)
 
 ## Properties
@@ -55,12 +55,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Knowledge Mentorship](civic_memory_vault_corporate.md) (`civic_memory_vault_corporate`) - in: requirements
+- [Knowledge Mentorship](https://www.stnewhorizons.org/ai/civics/civic_memory_vault_corporate.md) (`civic_memory_vault_corporate`) - in: requirements
 
 ### Councilors (1)
 
-- [Keeper of the Vaults](../councilors/councilor_memory_vaults.md) (`councilor_memory_vaults`) - in: civic
+- [Keeper of the Vaults](https://www.stnewhorizons.org/ai/councilors/councilor_memory_vaults.md) (`councilor_memory_vaults`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

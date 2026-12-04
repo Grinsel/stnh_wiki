@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.12`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.12](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.12)
 
 ## Properties
@@ -52,7 +52,7 @@ The option is only shown if:
 ### Effects
 
 - Gain Unity -10, Energy Credits -100
-- Trigger event [STH_galactic_war.13](STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.13](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
 - ***Behind the scenes:***
   - Set country flag *"cardassian_federation_border_war_bombing_small"*
   - **Pick a random country:**
@@ -62,7 +62,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_galactic_war.13`](STH_galactic_war.13.md)
+- [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
 
 ### Flags set
 
@@ -87,7 +87,7 @@ The option is only shown if:
 ### Effects
 
 - Gain Unity -20, Energy Credits -120
-- Trigger event [STH_galactic_war.13](STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.13](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
 - ***Behind the scenes:***
   - Set country flag *"cardassian_federation_border_war_bombing_medium"*
   - **Pick a random country:**
@@ -97,7 +97,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_galactic_war.13`](STH_galactic_war.13.md)
+- [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
 
 ### Flags set
 
@@ -122,7 +122,7 @@ The option is only shown if:
 ### Effects
 
 - Gain Unity -25, Energy Credits -150
-- Trigger event [STH_galactic_war.13](STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.13](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
 - ***Behind the scenes:***
   - Set country flag *"cardassian_federation_border_war_bombing_large"*
   - **Pick a random country:**
@@ -132,7 +132,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_galactic_war.13`](STH_galactic_war.13.md)
+- [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
 
 ### Flags set
 
@@ -150,7 +150,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_galactic_war.13](STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.13](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) after 10 days (random delay up to 5 days)
 - ***Behind the scenes:***
   - Set country flag *"cardassian_federation_border_war_bombing_medium"*
   - **Pick a random country:**
@@ -160,7 +160,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_galactic_war.13`](STH_galactic_war.13.md)
+- [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
 
 ### Flags set
 
@@ -170,23 +170,23 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`) - via option 1 "It is time we acted."
+- [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`) - via option 1 "It is time we acted."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_galactic_war.13`](STH_galactic_war.13.md) - from option 1, option 2, option 3, option 4
+- [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](STH_galactic_war.10.md); this event is at depth 2.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_galactic_war.10`](STH_galactic_war.10.md)
-- depth 1: [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`)
-- depth 2: [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`) <- **this event**
+- depth 0: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md)
+- depth 1: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`)
+- depth 2: [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`) <- **this event**
 
 ## Flags set by this event
 
@@ -194,4 +194,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

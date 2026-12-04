@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_hydrocentric`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_hydrocentric](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_hydrocentric)
 
 ## Properties
@@ -65,12 +65,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Ascension perks (1)
 
-- [Colossus Project](ap_colossus.md) (`ap_colossus`) - in: on enabled
+- [Colossus Project](https://www.stnewhorizons.org/ai/ascension_perks/ap_colossus.md) (`ap_colossus`) - in: on enabled
 
 ### Traits (1)
 
-- [Pelagic Preference](../traits/trait_pc_ocean_preference.md) (`trait_pc_ocean_preference`) - in: potential
+- [Pelagic Preference](https://www.stnewhorizons.org/ai/traits/trait_pc_ocean_preference.md) (`trait_pc_ocean_preference`) - in: potential
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

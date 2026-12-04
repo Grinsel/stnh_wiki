@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01038`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01038](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01038)
 
 ## Properties
@@ -26,15 +26,15 @@ Utilising quantum entanglement, where two particles are connected over an infini
 
 All of these must be researched first:
 
-- [Commercial Lateral Vector Transporter](tech_physics_11006.md) (`tech_physics_11006`)
+- [Commercial Lateral Vector Transporter](https://www.stnewhorizons.org/ai/tech/tech_physics_11006.md) (`tech_physics_11006`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Enhanced Pattern Buffers](tech_physics_computing_31.md) (`tech_physics_computing_31`)
-- [High Security Black Site](tech_society_daystrom.md) (`tech_society_daystrom`)
-- [Micro Wormhole Time Travel Suit](tech_physics_20221.md) (`tech_physics_20221`)
+- [Enhanced Pattern Buffers](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_31.md) (`tech_physics_computing_31`)
+- [High Security Black Site](https://www.stnewhorizons.org/ai/tech/tech_society_daystrom.md) (`tech_society_daystrom`)
+- [Micro Wormhole Time Travel Suit](https://www.stnewhorizons.org/ai/tech/tech_physics_20221.md) (`tech_physics_20221`)
 
 ## Effects
 
@@ -57,4 +57,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

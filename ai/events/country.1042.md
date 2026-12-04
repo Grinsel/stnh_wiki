@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1042`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1042](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1042)
 
 ## Properties
@@ -42,20 +42,20 @@ Button text key: `country.1042.a`
 
 Events that fire this event:
 
-- [country.1040.name](country.1040.md) (`country.1040`) - via option 3 "country.1040.c"
+- [country.1040.name](https://www.stnewhorizons.org/ai/events/country.1040.md) (`country.1040`) - via option 3 "country.1040.c"
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Wanderlust: In Trouble](country.1030.md) (`country.1030`); this event is at depth 4.
+Part of a chain of 13 events linked by triggering. Chain start: [Wanderlust: In Trouble](https://www.stnewhorizons.org/ai/events/country.1030.md) (`country.1030`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Wanderlust: In Trouble](country.1030.md) (`country.1030`)
-- depth 1: [`country.1031`](country.1031.md)
-- depth 2: [country.1035.name](country.1035.md) (`country.1035`)
-- depth 3: [country.1040.name](country.1040.md) (`country.1040`)
-- depth 4: [Sunblaster Pirates](country.1042.md) (`country.1042`) <- **this event**
+- depth 0: [Wanderlust: In Trouble](https://www.stnewhorizons.org/ai/events/country.1030.md) (`country.1030`)
+- depth 1: [`country.1031`](https://www.stnewhorizons.org/ai/events/country.1031.md)
+- depth 2: [country.1035.name](https://www.stnewhorizons.org/ai/events/country.1035.md) (`country.1035`)
+- depth 3: [country.1040.name](https://www.stnewhorizons.org/ai/events/country.1040.md) (`country.1040`)
+- depth 4: [Sunblaster Pirates](https://www.stnewhorizons.org/ai/events/country.1042.md) (`country.1042`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

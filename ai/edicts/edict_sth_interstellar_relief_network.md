@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_sth_interstellar_relief_network`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_sth_interstellar_relief_network](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_sth_interstellar_relief_network)
 
 ## Properties
@@ -58,8 +58,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Trade](../resources/trade.md) (`trade`) - in: resources
+- [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

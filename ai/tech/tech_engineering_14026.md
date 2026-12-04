@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_14026`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14026](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14026)
 
 ## Properties
@@ -26,7 +26,7 @@ Refinements in the launching mechanisms of the Mk.XXV allow for a faster reload 
 
 All of these must be researched first:
 
-- [Rapid Fire Photon Mk. XXV Torpedo](tech_engineering_improved_678.md) (`tech_engineering_improved_678`)
+- [Rapid Fire Photon Mk. XXV Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_improved_678.md) (`tech_engineering_improved_678`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

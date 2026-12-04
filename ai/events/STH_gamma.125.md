@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.125`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.125](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.125)
 
 ## Properties
@@ -64,7 +64,7 @@ Button text key: `STH_gamma.125.b`
   - **Where:**
     - Country flag *"gamma_mission_teplan"* is set
   - Remember this as target *"gamma_mission_teplan"*
-  - Trigger event [STH_gamma.126](STH_gamma.126.md) after 3 days
+  - Trigger event [STH_gamma.126](https://www.stnewhorizons.org/ai/events/STH_gamma.126.md) after 3 days
 
 ### AI weight
 
@@ -74,34 +74,34 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Transmission from the Dominion](STH_gamma.126.md) (`STH_gamma.126`)
+- [Incoming Transmission from the Dominion](https://www.stnewhorizons.org/ai/events/STH_gamma.126.md) (`STH_gamma.126`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Unable to find a cure for the Quickening](STH_gamma.124.md) (`STH_gamma.124`) - via option 1 "Resume the journey."
-- [The Quickening, a cure found](STH_gamma.129.md) (`STH_gamma.129`) - via option 1 "The Teplans are cured."
+- [Unable to find a cure for the Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.124.md) (`STH_gamma.124`) - via option 1 "Resume the journey."
+- [The Quickening, a cure found](https://www.stnewhorizons.org/ai/events/STH_gamma.129.md) (`STH_gamma.129`) - via option 1 "The Teplans are cured."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Transmission from the Dominion](STH_gamma.126.md) (`STH_gamma.126`) - from option 2
+- [Incoming Transmission from the Dominion](https://www.stnewhorizons.org/ai/events/STH_gamma.126.md) (`STH_gamma.126`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 5.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`)
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 2: [Gamma Quadrant... Intresting Planet on sensors](STH_gamma.110.md) (`STH_gamma.110`)
-- depth 3: [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
-- depth 4: [Unable to find a cure for the Quickening](STH_gamma.124.md) (`STH_gamma.124`)
-- depth 5: [Interference detected on Teplan](STH_gamma.125.md) (`STH_gamma.125`) <- **this event**
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`)
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 2: [Gamma Quadrant... Intresting Planet on sensors](https://www.stnewhorizons.org/ai/events/STH_gamma.110.md) (`STH_gamma.110`)
+- depth 3: [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
+- depth 4: [Unable to find a cure for the Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.124.md) (`STH_gamma.124`)
+- depth 5: [Interference detected on Teplan](https://www.stnewhorizons.org/ai/events/STH_gamma.125.md) (`STH_gamma.125`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.6`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.6](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.6)
 
 ## Properties
@@ -138,7 +138,7 @@ The option is only shown if:
 ### Effects
 
 - Medium Fixed Crew Reward: **yes**
-- Trigger event [STH_hero_age.41](STH_hero_age.41.md) after 3600 days (random delay up to 200 days)
+- Trigger event [STH_hero_age.41](https://www.stnewhorizons.org/ai/events/STH_hero_age.41.md) after 3600 days (random delay up to 200 days)
 
 ### AI weight
 
@@ -148,7 +148,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [La'an Noonien-Singh](STH_hero_age.41.md) (`STH_hero_age.41`)
+- [La'an Noonien-Singh](https://www.stnewhorizons.org/ai/events/STH_hero_age.41.md) (`STH_hero_age.41`)
 
 ## Triggered by On-Actions
 
@@ -160,16 +160,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [La'an Noonien-Singh](STH_hero_age.41.md) (`STH_hero_age.41`) - from option 3
+- [La'an Noonien-Singh](https://www.stnewhorizons.org/ai/events/STH_hero_age.41.md) (`STH_hero_age.41`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Pirate raiders defeated in battle](STH_pirate.6.md) (`STH_pirate.6`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Pirate raiders defeated in battle](https://www.stnewhorizons.org/ai/events/STH_pirate.6.md) (`STH_pirate.6`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Pirate raiders defeated in battle](STH_pirate.6.md) (`STH_pirate.6`) <- **this event**
-- depth 1: [La'an Noonien-Singh](STH_hero_age.41.md) (`STH_hero_age.41`)
+- depth 0: [Pirate raiders defeated in battle](https://www.stnewhorizons.org/ai/events/STH_pirate.6.md) (`STH_pirate.6`) <- **this event**
+- depth 1: [La'an Noonien-Singh](https://www.stnewhorizons.org/ai/events/STH_hero_age.41.md) (`STH_hero_age.41`)
 
 ## Flags set by this event
 
@@ -177,4 +177,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

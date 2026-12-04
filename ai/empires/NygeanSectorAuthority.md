@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `NygeanSectorAuthority`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=NygeanSectorAuthority](https://www.stnewhorizons.org/empires.html?tab=empires&select=NygeanSectorAuthority)
 
 ## Overview
@@ -26,8 +26,8 @@ By the 24th century their sector authority had become known for its severe court
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Military Junta](../governments/gov_military_junta.md) (`gov_military_junta`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Military Junta](https://www.stnewhorizons.org/ai/governments/gov_military_junta.md) (`gov_military_junta`)
 - **Origin:** Order (`origin_authoritarian`)
 - **Ship Prefix:** PRESCRIPTED_ship_prefix_NygeanSectorAuthority
 - **Culture:** `nygean_01`
@@ -43,8 +43,8 @@ By the 24th century their sector authority had become known for its severe court
 
 ## Civics
 
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
 
 ## Species
 
@@ -68,10 +68,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Garon
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** Chief Arbiter (`PRESCRIPTED_ruler_title_female_NygeanSectorAuthority`)
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

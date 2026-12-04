@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22636`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22636](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22636)
 
 ## Properties
@@ -26,13 +26,13 @@ Also known as arcologies, these enormous structures are self-contained in that e
 
 All of these must be researched first:
 
-- [Planetary Industrial Complex](tech_engineering_13041.md) (`tech_engineering_13041`)
+- [Planetary Industrial Complex](https://www.stnewhorizons.org/ai/tech/tech_engineering_13041.md) (`tech_engineering_13041`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Arcology Construction](tech_engineering_materials_1440.md) (`tech_engineering_materials_1440`)
+- [Arcology Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1440.md) (`tech_engineering_materials_1440`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

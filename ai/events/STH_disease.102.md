@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_disease.102`
-- **Listed in:** [Events > STH_disease](groups/sth-disease.md)
+- **Listed in:** [Events > STH_disease](https://www.stnewhorizons.org/ai/events/groups/sth-disease.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.102](https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.102)
 
 ## Properties
@@ -59,19 +59,19 @@ Button text key: `STH_disease.102.z`
 
 Events that fire this event:
 
-- [\[From.GetName\] Complications](STH_disease.101.md) (`STH_disease.101`) - via option 1 "Unfortunate."
+- [\[From.GetName\] Complications](https://www.stnewhorizons.org/ai/events/STH_disease.101.md) (`STH_disease.101`) - via option 1 "Unfortunate."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_disease.1`](STH_disease.1.md); this event is at depth 3.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_disease.1`](https://www.stnewhorizons.org/ai/events/STH_disease.1.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_disease.1`](STH_disease.1.md)
-- depth 1: [\[From.GetName\] Diagnosed](STH_disease.100.md) (`STH_disease.100`)
-- depth 2: [\[From.GetName\] Complications](STH_disease.101.md) (`STH_disease.101`)
-- depth 3: [\[From.GetName\] Retires](STH_disease.102.md) (`STH_disease.102`) <- **this event**
+- depth 0: [`STH_disease.1`](https://www.stnewhorizons.org/ai/events/STH_disease.1.md)
+- depth 1: [\[From.GetName\] Diagnosed](https://www.stnewhorizons.org/ai/events/STH_disease.100.md) (`STH_disease.100`)
+- depth 2: [\[From.GetName\] Complications](https://www.stnewhorizons.org/ai/events/STH_disease.101.md) (`STH_disease.101`)
+- depth 3: [\[From.GetName\] Retires](https://www.stnewhorizons.org/ai/events/STH_disease.102.md) (`STH_disease.102`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

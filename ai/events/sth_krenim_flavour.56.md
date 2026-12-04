@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_krenim_flavour.56`
-- **Listed in:** [Events > sth_krenim_flavour](groups/sth-krenim-flavour.md)
+- **Listed in:** [Events > sth_krenim_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.56](https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.56)
 
 ## Properties
@@ -49,4 +49,4 @@ Button text key: `sth_krenim_flavour.56.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

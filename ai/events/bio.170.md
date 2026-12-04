@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `bio.170`
-- **Listed in:** [Events > bio](groups/bio.md)
+- **Listed in:** [Events > bio](https://www.stnewhorizons.org/ai/events/groups/bio.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=bio&selectedEvent=bio.170](https://www.stnewhorizons.org/events.html?namespace=bio&selectedEvent=bio.170)
 
 ## Properties
@@ -84,4 +84,4 @@ Button text key: `bio.170.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

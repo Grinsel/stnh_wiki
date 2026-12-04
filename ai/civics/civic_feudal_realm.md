@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_feudal_realm`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_feudal_realm](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_feudal_realm)
 
 ## Properties
@@ -54,9 +54,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (3)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ## Referenced by (2)
 
@@ -64,22 +64,22 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Feudal Empire](../governments/gov_feudal_empire.md) (`gov_feudal_empire`) - in: requirements
+- [Feudal Empire](https://www.stnewhorizons.org/ai/governments/gov_feudal_empire.md) (`gov_feudal_empire`) - in: requirements
 
 ### Councilors (1)
 
-- [Chief Herald of Arms](../councilors/councilor_feudal_realm.md) (`councilor_feudal_realm`) - in: civic
+- [Chief Herald of Arms](https://www.stnewhorizons.org/ai/councilors/councilor_feudal_realm.md) (`councilor_feudal_realm`) - in: civic
 
 ## Empires starting with this (5)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Husnock Ascendency](../empires/HusnockAscendency.md) (`HusnockAscendency`) - as civic
-- [Hydran Kingdom](../empires/HydranKingdom.md) (`HydranKingdom`) - as civic
-- [Kzinti Patriarchy](../empires/KzintiEmpire.md) (`KzintiEmpire`) - as civic
-- [Lurian Principality](../empires/LurianPrincipality.md) (`LurianPrincipality`) - as civic
-- [Lyran Star Empire](../empires/LyranStarEmpire.md) (`LyranStarEmpire`) - as civic
+- [Husnock Ascendency](https://www.stnewhorizons.org/ai/empires/HusnockAscendency.md) (`HusnockAscendency`) - as civic
+- [Hydran Kingdom](https://www.stnewhorizons.org/ai/empires/HydranKingdom.md) (`HydranKingdom`) - as civic
+- [Kzinti Patriarchy](https://www.stnewhorizons.org/ai/empires/KzintiEmpire.md) (`KzintiEmpire`) - as civic
+- [Lurian Principality](https://www.stnewhorizons.org/ai/empires/LurianPrincipality.md) (`LurianPrincipality`) - as civic
+- [Lyran Star Empire](https://www.stnewhorizons.org/ai/empires/LyranStarEmpire.md) (`LyranStarEmpire`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

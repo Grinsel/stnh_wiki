@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.3`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.3](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.3)
 
 ## Properties
@@ -39,17 +39,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_gamma.1`](STH_gamma.1.md) - via its own effects (not a specific option)
+- [`STH_gamma.1`](https://www.stnewhorizons.org/ai/events/STH_gamma.1.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_gamma.1`](STH_gamma.1.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_gamma.1`](https://www.stnewhorizons.org/ai/events/STH_gamma.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_gamma.1`](STH_gamma.1.md)
-- depth 1: [Expedition to the Gamma Quadrant](STH_gamma.2.md) (`STH_gamma.2`)
-- depth 1: [`STH_gamma.3`](STH_gamma.3.md) <- **this event**
+- depth 0: [`STH_gamma.1`](https://www.stnewhorizons.org/ai/events/STH_gamma.1.md)
+- depth 1: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.2.md) (`STH_gamma.2`)
+- depth 1: [`STH_gamma.3`](https://www.stnewhorizons.org/ai/events/STH_gamma.3.md) <- **this event**
 
 ## Flags set by this event
 
@@ -57,4 +57,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

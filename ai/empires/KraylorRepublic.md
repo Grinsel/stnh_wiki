@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KraylorRepublic`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KraylorRepublic](https://www.stnewhorizons.org/empires.html?tab=empires&select=KraylorRepublic)
 
 ## Overview
@@ -24,8 +24,8 @@ The Kraylor are a humanoid species who are physically noted for their nose ridge
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `delta_01`
 - **Homeworld:** Kraylora
@@ -39,8 +39,8 @@ The Kraylor are a humanoid species who are physically noted for their nose ridge
 
 ## Civics
 
-- [Technological Revolution](../civics/civic_technological_revolution.md) (`civic_technological_revolution`)
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Technological Revolution](https://www.stnewhorizons.org/ai/civics/civic_technological_revolution.md) (`civic_technological_revolution`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
 
 ## Species
 
@@ -64,10 +64,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Weak](../traits/trait_weak.md) (`trait_weak`)
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -84,7 +84,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Brell
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `First Minister`
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

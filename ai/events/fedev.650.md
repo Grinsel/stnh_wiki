@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fedev.650`
-- **Listed in:** [Events > fedev](groups/fedev.md)
+- **Listed in:** [Events > fedev](https://www.stnewhorizons.org/ai/events/groups/fedev.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fedev&selectedEvent=fedev.650](https://www.stnewhorizons.org/events.html?namespace=fedev&selectedEvent=fedev.650)
 
 ## Properties
@@ -31,4 +31,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

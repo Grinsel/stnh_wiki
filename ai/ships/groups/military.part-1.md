@@ -1,0 +1,324 @@
+# Ship types > Military (part 1 of 2)
+
+316 entries.
+
+Grouped by ship class; within a class sorted by name. Each line: name, ID, class, 3D model badge (number of factions with a model), number of tech prerequisites.
+
+Up: [Ship types > Military](https://www.stnewhorizons.org/ai/ships/groups/military.md) | [Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
+
+- [%N/C%](https://www.stnewhorizons.org/ai/ships/large_ship_ed.md) - `large_ship_ed` - Military
+- [%N/C%](https://www.stnewhorizons.org/ai/ships/medium_ship_ed.md) - `medium_ship_ed` - Military
+- [%N/C%](https://www.stnewhorizons.org/ai/ships/small_ship_ed.md) - `small_ship_ed` - Military
+- [Abandoned Ship](https://www.stnewhorizons.org/ai/ships/abandoned_ship.md) - `abandoned_ship` - Military, 3D | 1 Factions
+- [Advanced Battlecruiser](https://www.stnewhorizons.org/ai/ships/cardassian_01_adv_cruiser_obsidian.md) - `cardassian_01_adv_cruiser_obsidian` - Military, 3D | 1 Factions, Tech: 1
+- [Advanced Cruiser](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_crossfield.md) - `fed_advanced_cruiser_crossfield` - Military, 3D | 3 Factions, Tech: 1
+- [Advanced Cruiser IIa](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_excelsior.md) - `fed_advanced_cruiser_excelsior` - Military, 3D | 3 Factions, Tech: 1
+- [Advanced Cruiser IIb](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_obena.md) - `fed_advanced_cruiser_obena` - Military, 3D | 3 Factions, Tech: 1
+- [Advanced Cruiser IIIa](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_vesta.md) - `fed_advanced_cruiser_vesta` - Military, 3D | 3 Factions, Tech: 1
+- [Advanced Cruiser IIIb](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_duderstadt.md) - `fed_advanced_cruiser_duderstadt` - Military, 3D | 3 Factions, Tech: 1
+- [Advanced Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_adv_heavy_cruiser_inquiry.md) - `fed_adv_heavy_cruiser_inquiry` - Military, 3D | 3 Factions, Tech: 1
+- [Alien Probe](https://www.stnewhorizons.org/ai/ships/whale_probe.md) - `whale_probe` - Military, 3D | 1 Factions
+- [Altamidian Swarmship](https://www.stnewhorizons.org/ai/ships/swarmship.md) - `swarmship` - Military, 3D | 1 Factions
+- [Amarie Cruiser](https://www.stnewhorizons.org/ai/ships/amarie_cruiser.md) - `amarie_cruiser` - Military, 3D | 1 Factions, Tech: 1
+- [Ancient Battleship](https://www.stnewhorizons.org/ai/ships/battleship.md) - `battleship` - Military, 3D | 7 Factions, Tech: 1
+- [Ancient Combat Drone](https://www.stnewhorizons.org/ai/ships/ancient_corvette.md) - `ancient_corvette` - Military, 3D | 1 Factions
+- [Ancient Cruiser](https://www.stnewhorizons.org/ai/ships/cruiser.md) - `cruiser` - Military, 3D | 7 Factions, Tech: 1
+- [Ancient Destroyer](https://www.stnewhorizons.org/ai/ships/ancient_destroyer.md) - `ancient_destroyer` - Military, 3D | 1 Factions
+- [Ancient Destroyer](https://www.stnewhorizons.org/ai/ships/destroyer.md) - `destroyer` - Military, 3D | 7 Factions, Tech: 1
+- [Ancient Mining Drone](https://www.stnewhorizons.org/ai/ships/ancient_mining_drone.md) - `ancient_mining_drone` - Military, 3D | 1 Factions
+- [Ancient Titan](https://www.stnewhorizons.org/ai/ships/titan.md) - `titan` - Military, Tech: 1
+- [Andorian Cruiser](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_talas.md) - `fed_light_cruiser_talas` - Military, 3D | 3 Factions, Tech: 1
+- [Ark Ship](https://www.stnewhorizons.org/ai/ships/ark_ship.md) - `ark_ship` - Military, 3D | 1 Factions
+- [Assault Cruiser](https://www.stnewhorizons.org/ai/ships/assault_cruiser.md) - `assault_cruiser` - Military, 3D | 68 Factions, Tech: 1
+- [Assault Vessel](https://www.stnewhorizons.org/ai/ships/fallen_assault.md) - `fallen_assault` - Military, 3D | 8 Factions, Tech: 1
+- [Asteroid](https://www.stnewhorizons.org/ai/ships/asteroid.md) - `asteroid` - Military
+- [Attack Fighter](https://www.stnewhorizons.org/ai/ships/attack_ship.md) - `attack_ship` - Military, 3D | 31 Factions, Tech: 1
+- [Attack Fighter](https://www.stnewhorizons.org/ai/ships/kdf_attack_wing_daqtagh.md) - `kdf_attack_wing_daqtagh` - Military, 3D | 2 Factions, Tech: 1
+- [Attack Fighter II](https://www.stnewhorizons.org/ai/ships/kdf_attack_wing_bop_wing.md) - `kdf_attack_wing_bop_wing` - Military, 3D | 2 Factions, Tech: 1
+- [Attack Wing](https://www.stnewhorizons.org/ai/ships/rom_attack_wing_shalimar.md) - `rom_attack_wing_shalimar` - Military, 3D | 1 Factions, Tech: 1
+- [Attack Wing II](https://www.stnewhorizons.org/ai/ships/rom_attack_wing_scorpion.md) - `rom_attack_wing_scorpion` - Military, 3D | 1 Factions, Tech: 1
+- [Automated Heavy Escort](https://www.stnewhorizons.org/ai/ships/fed_heavy_escort_texas.md) - `fed_heavy_escort_texas` - Military, 3D | 3 Factions, Tech: 1
+- [Bajoran Lightship](https://www.stnewhorizons.org/ai/ships/bajoran_lightship.md) - `bajoran_lightship` - Military, 3D | 1 Factions, Tech: 1
+- [Battlecruiser](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_d7.md) - `kdf_battlecruiser_d7` - Military, 3D | 1 Factions, Tech: 1
+- [Battlecruiser](https://www.stnewhorizons.org/ai/ships/large_ship_fallen_empire.md) - `large_ship_fallen_empire` - Military
+- [Battlecruiser](https://www.stnewhorizons.org/ai/ships/steamrunner.md) - `steamrunner` - Military, 3D | 74 Factions, Tech: 1
+- [Battlecruiser II](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_ktinga.md) - `kdf_battlecruiser_ktinga` - Military, 3D | 1 Factions, Tech: 1
+- [Battlecruiser III](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_norgh.md) - `kdf_battlecruiser_norgh` - Military, 3D | 1 Factions, Tech: 1
+- [Battlecruiser IV](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_vorcha.md) - `kdf_battlecruiser_vorcha` - Military, 3D | 1 Factions, Tech: 1
+- [Battleship](https://www.stnewhorizons.org/ai/ships/adv_cruiser.md) - `adv_cruiser` - Military, 3D | 69 Factions, Tech: 1
+- [Battleship Ia](https://www.stnewhorizons.org/ai/ships/rom_battleship_praetor.md) - `rom_battleship_praetor` - Military, 3D | 1 Factions, Tech: 1
+- [Battleship Ib](https://www.stnewhorizons.org/ai/ships/rom_battleship_gallant.md) - `rom_battleship_gallant` - Military, 3D | 1 Factions, Tech: 1
+- [Battleship II](https://www.stnewhorizons.org/ai/ships/rom_battleship_pontilus.md) - `rom_battleship_pontilus` - Military, 3D | 1 Factions, Tech: 1
+- [Battleship III](https://www.stnewhorizons.org/ai/ships/rom_battleship_dderidex.md) - `rom_battleship_dderidex` - Military, 3D | 1 Factions, Tech: 1
+- [Battleship IV](https://www.stnewhorizons.org/ai/ships/rom_battleship_dkazanak.md) - `rom_battleship_dkazanak` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Battleship](https://www.stnewhorizons.org/ai/ships/undine_01_bio_battleship.md) - `undine_01_bio_battleship` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Behemoth](https://www.stnewhorizons.org/ai/ships/undine_01_bio_behemoth.md) - `undine_01_bio_behemoth` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Cruiser](https://www.stnewhorizons.org/ai/ships/undine_01_bio_cruiser.md) - `undine_01_bio_cruiser` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Destroyer](https://www.stnewhorizons.org/ai/ships/undine_01_bio_destroyer.md) - `undine_01_bio_destroyer` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Exterminator](https://www.stnewhorizons.org/ai/ships/undine_01_bio_warship.md) - `undine_01_bio_warship` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Frigate](https://www.stnewhorizons.org/ai/ships/undine_01_bio_frigate.md) - `undine_01_bio_frigate` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Infester](https://www.stnewhorizons.org/ai/ships/undine_01_bio_infester.md) - `undine_01_bio_infester` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Raider](https://www.stnewhorizons.org/ai/ships/undine_01_bio_raider.md) - `undine_01_bio_raider` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Scout](https://www.stnewhorizons.org/ai/ships/undine_01_bio_scout.md) - `undine_01_bio_scout` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Ship](https://www.stnewhorizons.org/ai/ships/undine_01_bio_ship.md) - `undine_01_bio_ship` - Military, 3D | 1 Factions, Tech: 1
+- [Bio-Vanquisher](https://www.stnewhorizons.org/ai/ships/undine_01_bio_vanquisher.md) - `undine_01_bio_vanquisher` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey](https://www.stnewhorizons.org/ai/ships/kdf_bop_borghel.md) - `kdf_bop_borghel` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey](https://www.stnewhorizons.org/ai/ships/rom_bop_rea.md) - `rom_bop_rea` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey II](https://www.stnewhorizons.org/ai/ships/kdf_bop_blasrika.md) - `kdf_bop_blasrika` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey II](https://www.stnewhorizons.org/ai/ships/rom_bop_stanet.md) - `rom_bop_stanet` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey III](https://www.stnewhorizons.org/ai/ships/kdf_bop_homcha.md) - `kdf_bop_homcha` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey III](https://www.stnewhorizons.org/ai/ships/rom_bop_jorek.md) - `rom_bop_jorek` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey IV](https://www.stnewhorizons.org/ai/ships/kdf_bop_brel.md) - `kdf_bop_brel` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey IV](https://www.stnewhorizons.org/ai/ships/rom_bop_arhael.md) - `rom_bop_arhael` - Military, 3D | 1 Factions, Tech: 1
+- [Bird-of-Prey V](https://www.stnewhorizons.org/ai/ships/kdf_bop_pagh.md) - `kdf_bop_pagh` - Military, 3D | 1 Factions, Tech: 1
+- [Blue Wraith](https://www.stnewhorizons.org/ai/ships/wraith_01_blue.md) - `wraith_01_blue` - Military, 3D | 1 Factions
+- [Border Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_akyazi.md) - `fed_scout_akyazi` - Military, 3D | 2 Factions, Tech: 1
+- [Colossus](https://www.stnewhorizons.org/ai/ships/colossus.md) - `colossus` - Military, Tech: 1
+- [Command Cruiser](https://www.stnewhorizons.org/ai/ships/fed_command_cruiser_odyssey.md) - `fed_command_cruiser_odyssey` - Military, 3D | 3 Factions, Tech: 1
+- [Command Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_command_cruiser_excalibur.md) - `fed_command_cruiser_excalibur` - Military, 3D | 1 Factions, Tech: 1
+- [Command Exploration Cruiser](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_ross.md) - `fed_exploration_cruiser_ross` - Military, 3D | 3 Factions, Tech: 1
+- [Cone](https://www.stnewhorizons.org/ai/ships/borg_scout.md) - `borg_scout` - Military, 3D | 7 Factions, Tech: 1
+- [Construct](https://www.stnewhorizons.org/ai/ships/edo_god.md) - `edo_god` - Military, 3D | 1 Factions
+- [Cruiser](https://www.stnewhorizons.org/ai/ships/sovereign.md) - `sovereign` - Military, 3D | 69 Factions, Tech: 1
+- [Cube](https://www.stnewhorizons.org/ai/ships/borg_cube.md) - `borg_cube` - Military, 3D | 7 Factions, Tech: 1
+- [Deep Space Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_nova.md) - `fed_scout_nova` - Military, 3D | 3 Factions, Tech: 1
+- [Destroyer](https://www.stnewhorizons.org/ai/ships/fallen_attack.md) - `fallen_attack` - Military, 3D | 3 Factions, Tech: 1
+- [Destroyer](https://www.stnewhorizons.org/ai/ships/saber.md) - `saber` - Military, 3D | 68 Factions, Tech: 1
+- [Diamond](https://www.stnewhorizons.org/ai/ships/borg_diamond.md) - `borg_diamond` - Military, 3D | 7 Factions, Tech: 1
+- [Dimensional Horror](https://www.stnewhorizons.org/ai/ships/dimensional_horror.md) - `dimensional_horror` - Military, 3D | 1 Factions
+- [Doomsday Machine](https://www.stnewhorizons.org/ai/ships/doomsday.md) - `doomsday` - Military, 3D | 1 Factions
+- [Dreadnought](https://www.stnewhorizons.org/ai/ships/fed_dreadnought_vengeance.md) - `fed_dreadnought_vengeance` - Military, 3D | 1 Factions, Tech: 1
+- [Dreadnought](https://www.stnewhorizons.org/ai/ships/npc_warship_01.md) - `npc_warship_01` - Military, 3D | 2 Factions
+- [Dreadnought](https://www.stnewhorizons.org/ai/ships/super_battleship.md) - `super_battleship` - Military, 3D | 6 Factions, Tech: 1
+- [DY Class](https://www.stnewhorizons.org/ai/ships/dy100.md) - `dy100` - Military, 3D | 1 Factions, Tech: 1
+- [Elite Emerald Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_green_elite.md) - `crystal_ship_large_green_elite` - Military, 3D | 1 Factions
+- [Elite Emerald Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_green_elite.md) - `crystal_ship_medium_green_elite` - Military, 3D | 1 Factions
+- [Elite Emerald Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_green_elite.md) - `crystal_ship_small_green_elite` - Military, 3D | 1 Factions
+- [Elite Ruby Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_red_elite.md) - `crystal_ship_large_red_elite` - Military, 3D | 1 Factions
+- [Elite Ruby Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_red_elite.md) - `crystal_ship_medium_red_elite` - Military, 3D | 1 Factions
+- [Elite Ruby Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_red_elite.md) - `crystal_ship_small_red_elite` - Military, 3D | 1 Factions
+- [Elite Sapphire Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_blue_elite.md) - `crystal_ship_large_blue_elite` - Military, 3D | 1 Factions
+- [Elite Sapphire Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_blue_elite.md) - `crystal_ship_medium_blue_elite` - Military, 3D | 1 Factions
+- [Elite Sapphire Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_blue_elite.md) - `crystal_ship_small_blue_elite` - Military, 3D | 1 Factions
+- [Elite Topaz Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_yellow_elite.md) - `crystal_ship_large_yellow_elite` - Military, 3D | 1 Factions
+- [Elite Topaz Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_yellow_elite.md) - `crystal_ship_medium_yellow_elite` - Military, 3D | 1 Factions
+- [Elite Topaz Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_yellow_elite.md) - `crystal_ship_small_yellow_elite` - Military, 3D | 1 Factions
+- [Emerald Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_green.md) - `crystal_ship_large_green` - Military, 3D | 1 Factions
+- [Emerald Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_green.md) - `crystal_ship_medium_green` - Military, 3D | 1 Factions
+- [Emerald Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_green.md) - `crystal_ship_small_green` - Military, 3D | 1 Factions
+- [Escort](https://www.stnewhorizons.org/ai/ships/small_ship_fallen_empire.md) - `small_ship_fallen_empire` - Military
+- [Ether Drake](https://www.stnewhorizons.org/ai/ships/space_dragon_red.md) - `space_dragon_red` - Military, 3D | 1 Factions
+- [Event Ship](https://www.stnewhorizons.org/ai/ships/eventship_01.md) - `eventship_01` - Military, 3D | 1 Factions
+- [Event Ship](https://www.stnewhorizons.org/ai/ships/eventship_02.md) - `eventship_02` - Military, 3D | 1 Factions
+- [Event Ship](https://www.stnewhorizons.org/ai/ships/eventship_03.md) - `eventship_03` - Military, 3D | 1 Factions
+- [Event Ship](https://www.stnewhorizons.org/ai/ships/eventship_04.md) - `eventship_04` - Military, 3D | 1 Factions
+- [Event Ship](https://www.stnewhorizons.org/ai/ships/eventship_05.md) - `eventship_05` - Military, 3D | 1 Factions
+- [Event Ship](https://www.stnewhorizons.org/ai/ships/eventship_06.md) - `eventship_06` - Military, 3D | 1 Factions
+- [Event Ship](https://www.stnewhorizons.org/ai/ships/eventship_07.md) - `eventship_07` - Military, 3D | 1 Factions
+- [Experimental Battleship](https://www.stnewhorizons.org/ai/ships/dom_sword_shrike.md) - `dom_sword_shrike` - Military, 3D | 1 Factions, Tech: 1
+- [Experimental Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_polaris.md) - `fed_heavy_cruiser_polaris` - Military, 3D | 1 Factions, Tech: 1
+- [Experimental Multi-Mission-Ship](https://www.stnewhorizons.org/ai/ships/fed_mmv_loknar.md) - `fed_mmv_loknar` - Military, 3D | 1 Factions, Tech: 1
+- [Experimental Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_protostar.md) - `fed_scout_protostar` - Military, 3D | 1 Factions, Tech: 1
+- [Exploration Cruiser](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_federation.md) - `fed_exploration_cruiser_federation` - Military, 3D | 3 Factions, Tech: 1
+- [Exploration Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_ambassador.md) - `fed_exploration_cruiser_ambassador` - Military, 3D | 3 Factions, Tech: 1
+- [Exploration Cruiser III](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_galaxy.md) - `fed_exploration_cruiser_galaxy` - Military, 3D | 3 Factions, Tech: 1
+- [Exploration Cruiser IV](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_luna.md) - `fed_exploration_cruiser_luna` - Military, 3D | 3 Factions, Tech: 1
+- [Exploration Cruiser V](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_neo_constitution.md) - `fed_exploration_cruiser_neo_constitution` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer](https://www.stnewhorizons.org/ai/ships/fed_explorer_nx.md) - `fed_explorer_nx` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer IIa](https://www.stnewhorizons.org/ai/ships/fed_explorer_hoover.md) - `fed_explorer_hoover` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer IIb](https://www.stnewhorizons.org/ai/ships/fed_explorer_cardenas.md) - `fed_explorer_cardenas` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer III](https://www.stnewhorizons.org/ai/ships/fed_explorer_miranda.md) - `fed_explorer_miranda` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer IVa](https://www.stnewhorizons.org/ai/ships/fed_explorer_new_orleans.md) - `fed_explorer_new_orleans` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer IVb](https://www.stnewhorizons.org/ai/ships/fed_explorer_cheyenne.md) - `fed_explorer_cheyenne` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer V](https://www.stnewhorizons.org/ai/ships/fed_explorer_intrepid_class.md) - `fed_explorer_intrepid_class` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer VI](https://www.stnewhorizons.org/ai/ships/fed_explorer_century.md) - `fed_explorer_century` - Military, 3D | 3 Factions, Tech: 1
+- [Explorer VII](https://www.stnewhorizons.org/ai/ships/fed_explorer_pathfinder.md) - `fed_explorer_pathfinder` - Military, 3D | 1 Factions, Tech: 1
+- [Fast Response Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_shangri_la.md) - `fed_heavy_cruiser_shangri_la` - Military, 3D | 2 Factions, Tech: 1
+- [Fighter Wing](https://www.stnewhorizons.org/ai/ships/fed_attack_wing_galileo.md) - `fed_attack_wing_galileo` - Military, 3D | 3 Factions, Tech: 1
+- [Fighter Wing II](https://www.stnewhorizons.org/ai/ships/fed_attack_wing_peregrine.md) - `fed_attack_wing_peregrine` - Military, 3D | 3 Factions, Tech: 1
+- [Fighter Wing III](https://www.stnewhorizons.org/ai/ships/fed_attack_wing_gryphon.md) - `fed_attack_wing_gryphon` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship](https://www.stnewhorizons.org/ai/ships/fallen_flagship.md) - `fallen_flagship` - Military, 3D | 8 Factions, Tech: 1
+- [Flagship](https://www.stnewhorizons.org/ai/ships/kdf_flagship_jehjhong.md) - `kdf_flagship_jehjhong` - Military, 3D | 1 Factions, Tech: 1
+- [Flagship I](https://www.stnewhorizons.org/ai/ships/fed_flagship_constitution.md) - `fed_flagship_constitution` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship II](https://www.stnewhorizons.org/ai/ships/fed_flagship_excelsior.md) - `fed_flagship_excelsior` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship III](https://www.stnewhorizons.org/ai/ships/fed_flagship_ambassador.md) - `fed_flagship_ambassador` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship IV](https://www.stnewhorizons.org/ai/ships/fed_flagship_galaxy.md) - `fed_flagship_galaxy` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship VI](https://www.stnewhorizons.org/ai/ships/fed_flagship_sovereign.md) - `fed_flagship_sovereign` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship VII](https://www.stnewhorizons.org/ai/ships/fed_flagship_odyssey.md) - `fed_flagship_odyssey` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship VIII](https://www.stnewhorizons.org/ai/ships/fed_flagship_neo_constitution.md) - `fed_flagship_neo_constitution` - Military, 3D | 3 Factions, Tech: 1
+- [Flagship VIIIa](https://www.stnewhorizons.org/ai/ships/fed_flagship_excalibur.md) - `fed_flagship_excalibur` - Military, 3D | 1 Factions, Tech: 1
+- [Flagship VIIIb](https://www.stnewhorizons.org/ai/ships/fed_flagship_polaris.md) - `fed_flagship_polaris` - Military, 3D | 1 Factions, Tech: 1
+- [Freighter](https://www.stnewhorizons.org/ai/ships/civilian_freighter.md) - `civilian_freighter` - Military, 3D | 1 Factions
+- [Frigate](https://www.stnewhorizons.org/ai/ships/fed_frigate_emette.md) - `fed_frigate_emette` - Military, 3D | 3 Factions, Tech: 1
+- [Frigate](https://www.stnewhorizons.org/ai/ships/pirate_destroyer.md) - `pirate_destroyer` - Military, 3D | 1 Factions
+- [Frigate II](https://www.stnewhorizons.org/ai/ships/fed_frigate_magee.md) - `fed_frigate_magee` - Military, 3D | 3 Factions, Tech: 1
+- [Frigate III](https://www.stnewhorizons.org/ai/ships/fed_frigate_saladin.md) - `fed_frigate_saladin` - Military, 3D | 3 Factions, Tech: 1
+- [Frigate IV](https://www.stnewhorizons.org/ai/ships/fed_frigate_akula.md) - `fed_frigate_akula` - Military, 3D | 3 Factions, Tech: 1
+- [Frigate Va](https://www.stnewhorizons.org/ai/ships/fed_frigate_challenger.md) - `fed_frigate_challenger` - Military, 3D | 3 Factions, Tech: 1
+- [Frigate Vb](https://www.stnewhorizons.org/ai/ships/fed_frigate_california.md) - `fed_frigate_california` - Military, 3D | 3 Factions, Tech: 1
+- [Frigate VI](https://www.stnewhorizons.org/ai/ships/fed_frigate_galen.md) - `fed_frigate_galen` - Military, 3D | 1 Factions, Tech: 1
+- [Galleon](https://www.stnewhorizons.org/ai/ships/galleon.md) - `galleon` - Military, 3D | 1 Factions
+- [Grand Dragon](https://www.stnewhorizons.org/ai/ships/space_dragon_blue.md) - `space_dragon_blue` - Military, 3D | 1 Factions
+- [Great House Battlecruiser](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_jach.md) - `kdf_battlecruiser_jach` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Battlecruiser](https://www.stnewhorizons.org/ai/ships/klingon_houses_battlecruiser_d7.md) - `klingon_houses_battlecruiser_d7` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Battlecruiser II](https://www.stnewhorizons.org/ai/ships/klingon_houses_battlecruiser_jach.md) - `klingon_houses_battlecruiser_jach` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Battlecruiser III](https://www.stnewhorizons.org/ai/ships/klingon_houses_battlecruiser_vorcha.md) - `klingon_houses_battlecruiser_vorcha` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Raider](https://www.stnewhorizons.org/ai/ships/kdf_raider_sech.md) - `kdf_raider_sech` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Raider](https://www.stnewhorizons.org/ai/ships/klingon_houses_raider_sech.md) - `klingon_houses_raider_sech` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Raider II](https://www.stnewhorizons.org/ai/ships/klingon_houses_raider_klalath.md) - `klingon_houses_raider_klalath` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Raptor](https://www.stnewhorizons.org/ai/ships/kdf_raptor_qoj.md) - `kdf_raptor_qoj` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Raptor](https://www.stnewhorizons.org/ai/ships/klingon_houses_raptor_somraw.md) - `klingon_houses_raptor_somraw` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Raptor II](https://www.stnewhorizons.org/ai/ships/klingon_houses_raptor_qoj.md) - `klingon_houses_raptor_qoj` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Warship](https://www.stnewhorizons.org/ai/ships/kdf_warship_jejha.md) - `kdf_warship_jejha` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Warship](https://www.stnewhorizons.org/ai/ships/klingon_houses_warship_jejha.md) - `klingon_houses_warship_jejha` - Military, 3D | 1 Factions, Tech: 1
+- [Great House Warship II](https://www.stnewhorizons.org/ai/ships/klingon_houses_warship_neghvar.md) - `klingon_houses_warship_neghvar` - Military, 3D | 1 Factions, Tech: 1
+- [Gunboat](https://www.stnewhorizons.org/ai/ships/kdf_gunboat_borghel_a.md) - `kdf_gunboat_borghel_a` - Military, 3D | 1 Factions, Tech: 1
+- [Gunboat II](https://www.stnewhorizons.org/ai/ships/kdf_gunboat_brel_a.md) - `kdf_gunboat_brel_a` - Military, 3D | 1 Factions, Tech: 1
+- [Heavy Artillery Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_achilles.md) - `fed_heavy_cruiser_achilles` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_yorktown.md) - `fed_heavy_cruiser_yorktown` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_nimitz.md) - `fed_heavy_cruiser_nimitz` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Cruiser III](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_ares.md) - `fed_heavy_cruiser_ares` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Cruiser IV](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_constitution.md) - `fed_heavy_cruiser_constitution` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Cruiser V](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_nebula.md) - `fed_heavy_cruiser_nebula` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Cruiser VI](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_sovereign.md) - `fed_heavy_cruiser_sovereign` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Escort](https://www.stnewhorizons.org/ai/ships/fed_heavy_escort_defiant.md) - `fed_heavy_escort_defiant` - Military, 3D | 3 Factions, Tech: 1
+- [Heavy Escort](https://www.stnewhorizons.org/ai/ships/strike.md) - `strike` - Military, 3D | 62 Factions, Tech: 1
+- [Heavy Escort II](https://www.stnewhorizons.org/ai/ships/fed_heavy_escort_prometheus.md) - `fed_heavy_escort_prometheus` - Military, 3D | 3 Factions, Tech: 1
+- [Immature Ether Drake](https://www.stnewhorizons.org/ai/ships/space_dragon_baby.md) - `space_dragon_baby` - Military, 3D | 1 Factions
+- [Interceptor](https://www.stnewhorizons.org/ai/ships/rom_interceptor_tvaro.md) - `rom_interceptor_tvaro` - Military, 3D | 1 Factions, Tech: 1
+- [Interceptor II](https://www.stnewhorizons.org/ai/ships/rom_interceptor_tliss.md) - `rom_interceptor_tliss` - Military, 3D | 1 Factions, Tech: 1
+- [Interceptor III](https://www.stnewhorizons.org/ai/ships/rom_interceptor_tmara.md) - `rom_interceptor_tmara` - Military, 3D | 1 Factions, Tech: 1
+- [Interceptor IV](https://www.stnewhorizons.org/ai/ships/rom_interceptor_tdair.md) - `rom_interceptor_tdair` - Military, 3D | 1 Factions, Tech: 1
+- [Interdictor](https://www.stnewhorizons.org/ai/ships/fallen_interdictor.md) - `fallen_interdictor` - Military, 3D | 8 Factions, Tech: 1
+- [Kaplan F17 Speed Freighter](https://www.stnewhorizons.org/ai/ships/la_sirena.md) - `la_sirena` - Military, 3D | 1 Factions, Tech: 1
+- [Kelvin-Timeline Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_kelvin_constitution.md) - `fed_heavy_cruiser_kelvin_constitution` - Military, 3D | 1 Factions, Tech: 1
+- [Kumari-Type](https://www.stnewhorizons.org/ai/ships/ENT_kumari.md) - `ENT_kumari` - Military, 3D | 1 Factions, Tech: 1
+- [Light Cruiser](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_intrepid_type.md) - `fed_light_cruiser_intrepid_type` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_bonaventure.md) - `fed_light_cruiser_bonaventure` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser III](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_shepard.md) - `fed_light_cruiser_shepard` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser IV](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_kelvin.md) - `fed_light_cruiser_kelvin` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser IX](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_saber.md) - `fed_light_cruiser_saber` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser V](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_centaur.md) - `fed_light_cruiser_centaur` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser VI](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_curry_type.md) - `fed_light_cruiser_curry_type` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser VII](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_niagara.md) - `fed_light_cruiser_niagara` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser VIII](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_steamrunner.md) - `fed_light_cruiser_steamrunner` - Military, 3D | 3 Factions, Tech: 1
+- [Light Cruiser X](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_parliament.md) - `fed_light_cruiser_parliament` - Military, 3D | 3 Factions, Tech: 1
+- [Light Escort](https://www.stnewhorizons.org/ai/ships/fed_shuttle_aquarius.md) - `fed_shuttle_aquarius` - Military, 3D | 3 Factions, Tech: 1
+- [Liner](https://www.stnewhorizons.org/ai/ships/passenger_liner.md) - `passenger_liner` - Military
+- [Long-Range Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_olympic.md) - `fed_scout_olympic` - Military, 3D | 1 Factions, Tech: 1
+- [Man-O-War](https://www.stnewhorizons.org/ai/ships/man_war.md) - `man_war` - Military, 3D | 1 Factions, Tech: 1
+- [Miradorn Raider](https://www.stnewhorizons.org/ai/ships/miradorn_raider.md) - `miradorn_raider` - Military, 3D | 1 Factions, Tech: 1
+- [Mobile Fighter Carrier](https://www.stnewhorizons.org/ai/ships/fed_mobile_carrier_typhon.md) - `fed_mobile_carrier_typhon` - Military, 3D | 3 Factions, Tech: 1
+- [Mothership](https://www.stnewhorizons.org/ai/ships/fed_mobile_throne_charon.md) - `fed_mobile_throne_charon` - Military, 3D | 1 Factions, Tech: 1
+- [Multi-Mission-Ship](https://www.stnewhorizons.org/ai/ships/fed_mmv_poseidon.md) - `fed_mmv_poseidon` - Military, 3D | 3 Factions, Tech: 1
+- [Multi-Mission-Ship II](https://www.stnewhorizons.org/ai/ships/fed_mmv_walker.md) - `fed_mmv_walker` - Military, 3D | 3 Factions, Tech: 1
+- [Multi-Mission-Ship III](https://www.stnewhorizons.org/ai/ships/fed_mmv_radiant.md) - `fed_mmv_radiant` - Military, 3D | 3 Factions, Tech: 1
+- [Multi-Mission-Ship IV](https://www.stnewhorizons.org/ai/ships/fed_mmv_constellation.md) - `fed_mmv_constellation` - Military, 3D | 3 Factions, Tech: 1
+- [Multi-Mission-Ship V](https://www.stnewhorizons.org/ai/ships/fed_mmv_springfield.md) - `fed_mmv_springfield` - Military, 3D | 3 Factions, Tech: 1
+- [Multi-Mission-Ship VI](https://www.stnewhorizons.org/ai/ships/fed_mmv_akira.md) - `fed_mmv_akira` - Military, 3D | 3 Factions, Tech: 1
+- [Multi-Mission-Ship VII](https://www.stnewhorizons.org/ai/ships/fed_mmv_norway.md) - `fed_mmv_norway` - Military, 3D | 3 Factions, Tech: 1
+- [Multi-Mission-Ship VIII](https://www.stnewhorizons.org/ai/ships/fed_mmv_sagan.md) - `fed_mmv_sagan` - Military, 3D | 1 Factions, Tech: 1
+- [Mysterious Ship](https://www.stnewhorizons.org/ai/ships/vger_probe.md) - `vger_probe` - Military, 3D | 1 Factions
+- [Nomad Destroyer](https://www.stnewhorizons.org/ai/ships/nomad_destroyer.md) - `nomad_destroyer` - Military, 3D | 1 Factions
+- [Omega-Cube](https://www.stnewhorizons.org/ai/ships/super_cube.md) - `super_cube` - Military, 3D | 7 Factions, Tech: 1
+- [Orbital Cannon](https://www.stnewhorizons.org/ai/ships/orbital_cannon.md) - `orbital_cannon` - Military, 3D | 33 Factions, Tech: 1
+- [Patrol Frigate](https://www.stnewhorizons.org/ai/ships/corvette.md) - `corvette` - Military, 3D | 69 Factions, Tech: 1
+- [Pirate Cruiser](https://www.stnewhorizons.org/ai/ships/pirate_cruiser.md) - `pirate_cruiser` - Military, 3D | 1 Factions
+- [Planet Destroyer](https://www.stnewhorizons.org/ai/ships/xindi_planet_killer_degra.md) - `xindi_planet_killer_degra` - Military, 3D | 1 Factions, Tech: 1
+- [Probe](https://www.stnewhorizons.org/ai/ships/borg_probe.md) - `borg_probe` - Military, 3D | 7 Factions, Tech: 1
+- [Probe](https://www.stnewhorizons.org/ai/ships/probe.md) - `probe` - Military, 3D | 1 Factions
+- [Promellian Battlecruiser](https://www.stnewhorizons.org/ai/ships/promellian_battlecruiser.md) - `promellian_battlecruiser` - Military, 3D | 1 Factions, Tech: 1
+- [Prototype Escort](https://www.stnewhorizons.org/ai/ships/fed_escort_ship_defiant.md) - `fed_escort_ship_defiant` - Military, 3D | 1 Factions, Tech: 1
+- [Prototype Fighter Wing](https://www.stnewhorizons.org/ai/ships/fed_attack_wing_nx_beta.md) - `fed_attack_wing_nx_beta` - Military, 3D | 3 Factions, Tech: 1
+- [Pyramid](https://www.stnewhorizons.org/ai/ships/borg_pyramid.md) - `borg_pyramid` - Military, 3D | 7 Factions, Tech: 1
+- [Quantum slipstream Explorer](https://www.stnewhorizons.org/ai/ships/fed_explorer_dauntless.md) - `fed_explorer_dauntless` - Military, 3D | 1 Factions, Tech: 1
+- [Raider](https://www.stnewhorizons.org/ai/ships/kdf_raider_d6.md) - `kdf_raider_d6` - Military, 3D | 1 Factions, Tech: 1
+- [Raider](https://www.stnewhorizons.org/ai/ships/pirate_corvette.md) - `pirate_corvette` - Military, 3D | 1 Factions
+- [Raider II](https://www.stnewhorizons.org/ai/ships/kdf_raider_kvort.md) - `kdf_raider_kvort` - Military, 3D | 1 Factions, Tech: 1
+- [Raider III](https://www.stnewhorizons.org/ai/ships/kdf_raider_klalath.md) - `kdf_raider_klalath` - Military, 3D | 1 Factions, Tech: 1
+- [Raptor](https://www.stnewhorizons.org/ai/ships/kdf_raptor_somraw.md) - `kdf_raptor_somraw` - Military, 3D | 1 Factions, Tech: 1
+- [Raptor II](https://www.stnewhorizons.org/ai/ships/kdf_raptor_d5.md) - `kdf_raptor_d5` - Military, 3D | 1 Factions, Tech: 1
+- [Raptor III](https://www.stnewhorizons.org/ai/ships/kdf_raptor_jev.md) - `kdf_raptor_jev` - Military, 3D | 1 Factions, Tech: 1
+- [Raptor IV](https://www.stnewhorizons.org/ai/ships/kdf_raptor_hegh.md) - `kdf_raptor_hegh` - Military, 3D | 1 Factions, Tech: 1
+- [Raptor V](https://www.stnewhorizons.org/ai/ships/kdf_raptor_mehadraw.md) - `kdf_raptor_mehadraw` - Military, 3D | 1 Factions, Tech: 1
+- [Remote Interceptor](https://www.stnewhorizons.org/ai/ships/rom_interceptor_arrenhe.md) - `rom_interceptor_arrenhe` - Military, 3D | 1 Factions, Tech: 1
+- [Ruby Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_red.md) - `crystal_ship_large_red` - Military, 3D | 1 Factions
+- [Ruby Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_red.md) - `crystal_ship_medium_red` - Military, 3D | 1 Factions
+- [Ruby Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_red.md) - `crystal_ship_small_red` - Military, 3D | 1 Factions
+- [Runabout](https://www.stnewhorizons.org/ai/ships/fed_runabout_danube.md) - `fed_runabout_danube` - Military, 3D | 3 Factions, Tech: 1
+- [Runabout II](https://www.stnewhorizons.org/ai/ships/fed_runabout_venture.md) - `fed_runabout_venture` - Military, 3D | 3 Factions, Tech: 1
+- [Sapphire Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_blue.md) - `crystal_ship_large_blue` - Military, 3D | 1 Factions
+- [Sapphire Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_blue.md) - `crystal_ship_medium_blue` - Military, 3D | 1 Factions
+- [Sapphire Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_blue.md) - `crystal_ship_small_blue` - Military, 3D | 1 Factions
+- [Sarcophagus Ship](https://www.stnewhorizons.org/ai/ships/kdf_ship_of_the_dead_duj_heg.md) - `kdf_ship_of_the_dead_duj_heg` - Military, 3D | 2 Factions, Tech: 1
+- [Science Explorer](https://www.stnewhorizons.org/ai/ships/fed_explorer_lamarr.md) - `fed_explorer_lamarr` - Military, 3D | 3 Factions, Tech: 1
+- [Science Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_sutherland.md) - `fed_heavy_cruiser_sutherland` - Military, 3D | 3 Factions, Tech: 1
+- [Scimitar](https://www.stnewhorizons.org/ai/ships/rom_sword_scimitar.md) - `rom_sword_scimitar` - Military, 3D | 1 Factions, Tech: 1
+- [Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_freedom.md) - `fed_scout_freedom` - Military, 3D | 3 Factions, Tech: 1
+- [Scout II](https://www.stnewhorizons.org/ai/ships/fed_scout_malachowski.md) - `fed_scout_malachowski` - Military, 3D | 1 Factions, Tech: 1
+- [Scout III](https://www.stnewhorizons.org/ai/ships/fed_scout_daedalus.md) - `fed_scout_daedalus` - Military, 3D | 3 Factions, Tech: 1
+- [Scout IV](https://www.stnewhorizons.org/ai/ships/fed_scout_oberth.md) - `fed_scout_oberth` - Military, 3D | 3 Factions, Tech: 1
+- [Scout V](https://www.stnewhorizons.org/ai/ships/fed_scout_freedom_tng.md) - `fed_scout_freedom_tng` - Military, 3D | 3 Factions, Tech: 1
+- [Seleya-Type](https://www.stnewhorizons.org/ai/ships/ENT_seleya.md) - `ENT_seleya` - Military, 3D | 1 Factions, Tech: 1
+- [Short Range Specialist-Ship](https://www.stnewhorizons.org/ai/ships/fed_mmv_farragut.md) - `fed_mmv_farragut` - Military, 3D | 1 Factions, Tech: 1
+- [Short-Range Frigate](https://www.stnewhorizons.org/ai/ships/fed_frigate_discovery.md) - `fed_frigate_discovery` - Military, 3D | 1 Factions, Tech: 1
+- [Shrike Cruiser](https://www.stnewhorizons.org/ai/ships/rom_shrike_cruiser_decius.md) - `rom_shrike_cruiser_decius` - Military, 3D | 1 Factions, Tech: 1
+- [Shrike Cruiser II](https://www.stnewhorizons.org/ai/ships/rom_shrike_cruiser_vasteme.md) - `rom_shrike_cruiser_vasteme` - Military, 3D | 1 Factions, Tech: 1
+- [Shrike Cruiser III](https://www.stnewhorizons.org/ai/ships/rom_shrike_cruiser_khanakh.md) - `rom_shrike_cruiser_khanakh` - Military, 3D | 1 Factions, Tech: 1
+- [Shuttle](https://www.stnewhorizons.org/ai/ships/fed_shuttle_shuttlepod.md) - `fed_shuttle_shuttlepod` - Military, 3D | 3 Factions, Tech: 1
+- [Shuttle](https://www.stnewhorizons.org/ai/ships/rom_shuttle_tajen.md) - `rom_shuttle_tajen` - Military, 3D | 1 Factions, Tech: 1
+- [Shuttle](https://www.stnewhorizons.org/ai/ships/shuttle.md) - `shuttle` - Military, 3D | 31 Factions, Tech: 1
+- [Shuttle II](https://www.stnewhorizons.org/ai/ships/fed_shuttle_class_c_shuttle.md) - `fed_shuttle_class_c_shuttle` - Military, 3D | 3 Factions, Tech: 1
+- [Shuttle II](https://www.stnewhorizons.org/ai/ships/fed_shuttle_class_f_shuttle.md) - `fed_shuttle_class_f_shuttle` - Military, 3D | 3 Factions, Tech: 1
+- [Shuttle II](https://www.stnewhorizons.org/ai/ships/rom_shuttle_snakehead.md) - `rom_shuttle_snakehead` - Military, 3D | 1 Factions, Tech: 1
+- [Shuttle III](https://www.stnewhorizons.org/ai/ships/fed_shuttle_type_7_shuttle.md) - `fed_shuttle_type_7_shuttle` - Military, 3D | 3 Factions, Tech: 1
+- [Sky Dragon](https://www.stnewhorizons.org/ai/ships/space_dragon_origin.md) - `space_dragon_origin` - Military
+- [Son'a Collector](https://www.stnewhorizons.org/ai/ships/sona_collector_ahdar.md) - `sona_collector_ahdar` - Military, 3D | 1 Factions, Tech: 1
+- [Space Amoeba](https://www.stnewhorizons.org/ai/ships/space_amoeba.md) - `space_amoeba` - Military, 3D | 1 Factions
+- [Space Amoeba Mother](https://www.stnewhorizons.org/ai/ships/space_amoeba_mother.md) - `space_amoeba_mother` - Military, 3D | 1 Factions
+- [Space Ark](https://www.stnewhorizons.org/ai/ships/space_ark.md) - `space_ark` - Military, 3D | 1 Factions
+- [Space Dragon Origin Baby](https://www.stnewhorizons.org/ai/ships/space_dragon_origin_baby.md) - `space_dragon_origin_baby` - Military
+- [Space Whale Bull](https://www.stnewhorizons.org/ai/ships/space_whale_2.md) - `space_whale_2` - Military, 3D | 1 Factions
+- [Space Whale Calf](https://www.stnewhorizons.org/ai/ships/space_whale_4.md) - `space_whale_4` - Military, 3D | 1 Factions
+- [Space Whale Cow](https://www.stnewhorizons.org/ai/ships/space_whale_1.md) - `space_whale_1` - Military, 3D | 1 Factions
+- [Space Whale Hatchling](https://www.stnewhorizons.org/ai/ships/space_whale_3.md) - `space_whale_3` - Military, 3D | 1 Factions
+- [Spectral](https://www.stnewhorizons.org/ai/ships/wraith_01_red.md) - `wraith_01_red` - Military, 3D | 1 Factions
+- [Spectral](https://www.stnewhorizons.org/ai/ships/wraith_01_yellow.md) - `wraith_01_yellow` - Military, 3D | 1 Factions
+- [Sphere](https://www.stnewhorizons.org/ai/ships/borg_sphere.md) - `borg_sphere` - Military, 3D | 7 Factions, Tech: 1
+- [Starbird](https://www.stnewhorizons.org/ai/ships/rom_starbird_tshen.md) - `rom_starbird_tshen` - Military, 3D | 1 Factions, Tech: 1
+- [Starbird II](https://www.stnewhorizons.org/ai/ships/rom_starbird_debrune.md) - `rom_starbird_debrune` - Military, 3D | 1 Factions, Tech: 1
+- [Starbird III](https://www.stnewhorizons.org/ai/ships/rom_starbird_valkis.md) - `rom_starbird_valkis` - Military, 3D | 1 Factions, Tech: 1
+- [Starbird IV](https://www.stnewhorizons.org/ai/ships/rom_starbird_kaskara.md) - `rom_starbird_kaskara` - Military, 3D | 1 Factions, Tech: 1
+- [Stealth Escort](https://www.stnewhorizons.org/ai/ships/fed_stealth_escort_modin.md) - `fed_stealth_escort_modin` - Military, 3D | 2 Factions, Tech: 1
+- [Stealth Escort II](https://www.stnewhorizons.org/ai/ships/fed_stealth_escort_nimrod.md) - `fed_stealth_escort_nimrod` - Military, 3D | 3 Factions, Tech: 1
+- [Stealth Escort III](https://www.stnewhorizons.org/ai/ships/fed_stealth_escort_deimos.md) - `fed_stealth_escort_deimos` - Military, 3D | 3 Factions, Tech: 1
+- [Stellar Devourer](https://www.stnewhorizons.org/ai/ships/stellarite.md) - `stellarite` - Military, 3D | 1 Factions
+- [Strike Cruiser](https://www.stnewhorizons.org/ai/ships/cardassian_01_cruiser_kimal.md) - `cardassian_01_cruiser_kimal` - Military, 3D | 1 Factions, Tech: 1
+- [Strike Ship](https://www.stnewhorizons.org/ai/ships/kdf_strike_ship_grethor.md) - `kdf_strike_ship_grethor` - Military, 3D | 2 Factions, Tech: 1
+- [Strike Ship II](https://www.stnewhorizons.org/ai/ships/kdf_strike_ship_feklhr.md) - `kdf_strike_ship_feklhr` - Military, 3D | 2 Factions, Tech: 1
+- [Superweapon](https://www.stnewhorizons.org/ai/ships/xindi_weapon.md) - `xindi_weapon` - Military, 3D | 1 Factions
+- [Tactical Cube](https://www.stnewhorizons.org/ai/ships/borg_tactical.md) - `borg_tactical` - Military, 3D | 7 Factions, Tech: 1
+- [Tactical Explorer](https://www.stnewhorizons.org/ai/ships/fed_explorer_gagarin.md) - `fed_explorer_gagarin` - Military, 3D | 1 Factions, Tech: 1
+- [Tactical Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_proxima.md) - `fed_heavy_cruiser_proxima` - Military, 3D | 1 Factions, Tech: 1
+- [Tactical Light Cruiser](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_reliant.md) - `fed_light_cruiser_reliant` - Military, 3D | 3 Factions, Tech: 1
+- [Tanker](https://www.stnewhorizons.org/ai/ships/civilian_tanker.md) - `civilian_tanker` - Military, 3D | 1 Factions
+- [Tellarite Cruiser](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_gral.md) - `fed_light_cruiser_gral` - Military, 3D | 3 Factions, Tech: 1
+- [The Infinity Machine](https://www.stnewhorizons.org/ai/ships/sphere.md) - `sphere` - Military
+- [Time Ship](https://www.stnewhorizons.org/ai/ships/time_ship_annorax.md) - `time_ship_annorax` - Military, 3D | 1 Factions, Tech: 1
+- [Tin-man](https://www.stnewhorizons.org/ai/ships/gomtuu.md) - `gomtuu` - Military, 3D | 1 Factions
+- [Titan](https://www.stnewhorizons.org/ai/ships/massive_ship_fallen_empire.md) - `massive_ship_fallen_empire` - Military
+- [Topaz Crystal Quintessence](https://www.stnewhorizons.org/ai/ships/crystal_ship_large_yellow.md) - `crystal_ship_large_yellow` - Military, 3D | 1 Factions
+- [Topaz Crystal Shard](https://www.stnewhorizons.org/ai/ships/crystal_ship_medium_yellow.md) - `crystal_ship_medium_yellow` - Military, 3D | 1 Factions
+- [Topaz Crystal Shardling](https://www.stnewhorizons.org/ai/ships/crystal_ship_small_yellow.md) - `crystal_ship_small_yellow` - Military, 3D | 1 Factions
+- [Transport Cruiser](https://www.stnewhorizons.org/ai/ships/fed_carrier_sarajevo.md) - `fed_carrier_sarajevo` - Military, 3D | 1 Factions, Tech: 1
+- [Transport Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_carrier_minuteman.md) - `fed_carrier_minuteman` - Military, 3D | 3 Factions, Tech: 1
+- [Transport Cruiser III](https://www.stnewhorizons.org/ai/ships/fed_carrier_engle.md) - `fed_carrier_engle` - Military, 3D | 3 Factions, Tech: 1
+- [Transport Cruiser IV](https://www.stnewhorizons.org/ai/ships/fed_carrier_ptolomy.md) - `fed_carrier_ptolomy` - Military, 3D | 3 Factions, Tech: 1
+- [Transport Cruiser V](https://www.stnewhorizons.org/ai/ships/fed_carrier_sydney.md) - `fed_carrier_sydney` - Military, 3D | 1 Factions, Tech: 1
+- [Transport Cruiser VI](https://www.stnewhorizons.org/ai/ships/fed_carrier_iwo_jima.md) - `fed_carrier_iwo_jima` - Military, 3D | 3 Factions, Tech: 1
+- [Transport Cruiser VII](https://www.stnewhorizons.org/ai/ships/fed_carrier_samson.md) - `fed_carrier_samson` - Military, 3D | 3 Factions, Tech: 1
+- [Unknown Probe](https://www.stnewhorizons.org/ai/ships/xindi_probe.md) - `xindi_probe` - Military, 3D | 1 Factions
+- [Void Cloud](https://www.stnewhorizons.org/ai/ships/lesser_space_cloud.md) - `lesser_space_cloud` - Military, 3D | 1 Factions
+- [Void Cloud](https://www.stnewhorizons.org/ai/ships/space_cloud.md) - `space_cloud` - Military, 3D | 1 Factions
+- [Vulcan Cruiser](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_t_pol.md) - `fed_light_cruiser_t_pol` - Military, 3D | 3 Factions, Tech: 1
+- [Vulcan Explorer](https://www.stnewhorizons.org/ai/ships/fed_explorer_kiri_kin_tha.md) - `fed_explorer_kiri_kin_tha` - Military, 3D | 3 Factions, Tech: 1

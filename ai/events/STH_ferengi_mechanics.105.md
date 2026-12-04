@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_mechanics.105`
-- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Listed in:** [Events > STH_ferengi_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.105](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.105)
 
 ## Properties
@@ -40,21 +40,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`) - via option 1 "Accept the loan."
+- [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`) - via option 1 "Accept the loan."
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 5.
+Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
-- depth 1: [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
-- depth 2: [Ferengi Commerce Authority](STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
-- depth 3: [Ferengi Commerce Authority](STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`)
-- depth 4: [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
-- depth 5: [Ferengi Commerce Authority](STH_ferengi_mechanics.105.md) (`STH_ferengi_mechanics.105`) <- **this event**
+- depth 0: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
+- depth 1: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
+- depth 2: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
+- depth 3: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`)
+- depth 4: [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
+- depth 5: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md) (`STH_ferengi_mechanics.105`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

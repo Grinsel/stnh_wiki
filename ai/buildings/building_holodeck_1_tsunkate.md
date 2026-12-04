@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_holodeck_1_tsunkate`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_1_tsunkate](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_1_tsunkate)
 
 ## Properties
@@ -24,18 +24,18 @@ Amenity Building Tsunkatse is a popular spectator sport invented by the Norcadia
 
 All of these technologies must be researched before the building becomes available:
 
-- [Digital Entertainment](../tech/tech_physics_11017.md) (`tech_physics_11017`)
+- [Digital Entertainment](https://www.stnewhorizons.org/ai/tech/tech_physics_11017.md) (`tech_physics_11017`)
 
 ## Upgrades To
 
-- [Tsunkatse Colosseum](building_holodeck_2_tsunkate.md) (`building_holodeck_2_tsunkate`)
+- [Tsunkatse Colosseum](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_tsunkate.md) (`building_holodeck_2_tsunkate`)
 
 ## Upgrade chain (4 levels)
 
-1. [Tsunkatse Arena](building_holodeck_1_tsunkate.md) (`building_holodeck_1_tsunkate`) (this building)
-2. [Tsunkatse Colosseum](building_holodeck_2_tsunkate.md) (`building_holodeck_2_tsunkate`)
-3. [Tsunkatse Primus](building_holodeck_3_tsunkate.md) (`building_holodeck_3_tsunkate`)
-4. [Grand Games Complex](building_holodeck_4_tsunkate.md) (`building_holodeck_4_tsunkate`)
+1. [Tsunkatse Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_tsunkate.md) (`building_holodeck_1_tsunkate`) (this building)
+2. [Tsunkatse Colosseum](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_tsunkate.md) (`building_holodeck_2_tsunkate`)
+3. [Tsunkatse Primus](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_tsunkate.md) (`building_holodeck_3_tsunkate`)
+4. [Grand Games Complex](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_tsunkate.md) (`building_holodeck_4_tsunkate`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Entertainer](../jobs/entertainer.md) (`entertainer`): +200 (planet modifier)
+- [Entertainer](https://www.stnewhorizons.org/ai/jobs/entertainer.md) (`entertainer`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.8`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.8](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.8)
 
 ## Properties
@@ -151,8 +151,8 @@ Button text key: `STH_andromeda.8.c`
     - **Target "32 united federation of planets":**
       - Set Custom Capital Location: Event Target:32 Starfleet Hq
 - ***Behind the scenes:***
-  - Trigger event [STH_andromeda.10](STH_andromeda.10.md) after 2 days
-  - Trigger event [STH_andromeda.11](STH_andromeda.11.md) after 60 days (random delay up to 20 days)
+  - Trigger event [STH_andromeda.10](https://www.stnewhorizons.org/ai/events/STH_andromeda.10.md) after 2 days
+  - Trigger event [STH_andromeda.11](https://www.stnewhorizons.org/ai/events/STH_andromeda.11.md) after 60 days (random delay up to 20 days)
 - **Create a new fleet:**
   - Name: 32nd Century Starfleet Outpost
   - **Settings:**
@@ -209,8 +209,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Future Starfleet base set up](STH_andromeda.10.md) (`STH_andromeda.10`)
-- [The Invasion Begins](STH_andromeda.11.md) (`STH_andromeda.11`)
+- [Future Starfleet base set up](https://www.stnewhorizons.org/ai/events/STH_andromeda.10.md) (`STH_andromeda.10`)
+- [The Invasion Begins](https://www.stnewhorizons.org/ai/events/STH_andromeda.11.md) (`STH_andromeda.11`)
 
 ## Option 4 of 4: There must be no further impacts to the timeline.
 
@@ -223,7 +223,7 @@ Button text key: `STH_andromeda.8.d`
 - `_starfleet_agreement_reject = true`
 - Gain Unity +1000, Influence +5000
 - ***Behind the scenes:***
-  - Trigger event [STH_andromeda.11](STH_andromeda.11.md) after 60 days (random delay up to 20 days)
+  - Trigger event [STH_andromeda.11](https://www.stnewhorizons.org/ai/events/STH_andromeda.11.md) after 60 days (random delay up to 20 days)
 
 ### AI weight
 
@@ -233,31 +233,31 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Invasion Begins](STH_andromeda.11.md) (`STH_andromeda.11`)
+- [The Invasion Begins](https://www.stnewhorizons.org/ai/events/STH_andromeda.11.md) (`STH_andromeda.11`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](STH_andromeda.4.md) (`STH_andromeda.4`) - via option 1 "Devastating loss."
-- [Invaders Ship Destroyed](STH_andromeda.7.md) (`STH_andromeda.7`) - via option 1 "Time for answers."
+- [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](https://www.stnewhorizons.org/ai/events/STH_andromeda.4.md) (`STH_andromeda.4`) - via option 1 "Devastating loss."
+- [Invaders Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_andromeda.7.md) (`STH_andromeda.7`) - via option 1 "Time for answers."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Future Starfleet base set up](STH_andromeda.10.md) (`STH_andromeda.10`) - from option 3
-- [The Invasion Begins](STH_andromeda.11.md) (`STH_andromeda.11`) - from option 3, option 4
+- [Future Starfleet base set up](https://www.stnewhorizons.org/ai/events/STH_andromeda.10.md) (`STH_andromeda.10`) - from option 3
+- [The Invasion Begins](https://www.stnewhorizons.org/ai/events/STH_andromeda.11.md) (`STH_andromeda.11`) - from option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 2.
+Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`)
-- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](STH_andromeda.4.md) (`STH_andromeda.4`)
-- depth 2: [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`) <- **this event**
+- depth 0: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`)
+- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](https://www.stnewhorizons.org/ai/events/STH_andromeda.4.md) (`STH_andromeda.4`)
+- depth 2: [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -265,4 +265,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

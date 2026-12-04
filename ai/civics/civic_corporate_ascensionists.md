@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_ascensionists`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_ascensionists](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_ascensionists)
 
 ## Properties
@@ -57,12 +57,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Ascensionists](civic_ascensionists.md) (`civic_ascensionists`) - in: requirements
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Ascensionists](https://www.stnewhorizons.org/ai/civics/civic_ascensionists.md) (`civic_ascensionists`) - in: requirements
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -70,12 +70,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Ascensionists](civic_ascensionists.md) (`civic_ascensionists`) - in: requirements
+- [Ascensionists](https://www.stnewhorizons.org/ai/civics/civic_ascensionists.md) (`civic_ascensionists`) - in: requirements
 
 ### Councilors (1)
 
-- [Chief Ascension Officer](../councilors/councilor_corporate_ascensionists.md) (`councilor_corporate_ascensionists`) - in: civic
+- [Chief Ascension Officer](https://www.stnewhorizons.org/ai/councilors/councilor_corporate_ascensionists.md) (`councilor_corporate_ascensionists`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

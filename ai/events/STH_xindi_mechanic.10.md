@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_xindi_mechanic.10`
-- **Listed in:** [Events > STH_xindi_mechanic](groups/sth-xindi-mechanic.md)
+- **Listed in:** [Events > STH_xindi_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-xindi-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_xindi_mechanic&selectedEvent=STH_xindi_mechanic.10](https://www.stnewhorizons.org/events.html?namespace=STH_xindi_mechanic&selectedEvent=STH_xindi_mechanic.10)
 
 ## Properties
@@ -95,11 +95,11 @@ The option can only be picked if:
   - **Otherwise:**
     - Medium Fixed Unity Reward: **yes**
     - *Rotating power among the Xindi races ensures stability. Unity: +50*
-  - Trigger event [STH_xindi_mechanic.11](STH_xindi_mechanic.11.md)
+  - Trigger event [STH_xindi_mechanic.11](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.11.md)
 
 ### Triggers events
 
-- [Xindi Council](STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`)
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`)
 
 ## Option 2 of 6: Elect Xindi-Aquatic.
 
@@ -136,11 +136,11 @@ The option can only be picked if:
   - **Otherwise:**
     - Medium Fixed Unity Reward: **yes**
     - *Rotating power among the Xindi races ensures stability. Unity: +50*
-  - Trigger event [STH_xindi_mechanic.12](STH_xindi_mechanic.12.md)
+  - Trigger event [STH_xindi_mechanic.12](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.12.md)
 
 ### Triggers events
 
-- [Xindi Council](STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`)
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`)
 
 ## Option 3 of 6: Elect Xindi-Insectoid.
 
@@ -177,11 +177,11 @@ The option can only be picked if:
   - **Otherwise:**
     - Medium Fixed Unity Reward: **yes**
     - *Rotating power among the Xindi races ensures stability. Unity: +50*
-  - Trigger event [STH_xindi_mechanic.13](STH_xindi_mechanic.13.md)
+  - Trigger event [STH_xindi_mechanic.13](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.13.md)
 
 ### Triggers events
 
-- [Xindi Council](STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`)
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`)
 
 ## Option 4 of 6: Elect Xindi-Primate.
 
@@ -218,11 +218,11 @@ The option can only be picked if:
   - **Otherwise:**
     - Medium Fixed Unity Reward: **yes**
     - *Rotating power among the Xindi races ensures stability. Unity: +50*
-  - Trigger event [STH_xindi_mechanic.14](STH_xindi_mechanic.14.md)
+  - Trigger event [STH_xindi_mechanic.14](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.14.md)
 
 ### Triggers events
 
-- [Xindi Council](STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`)
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`)
 
 ## Option 5 of 6: Elect Xindi-Reptilian.
 
@@ -259,11 +259,11 @@ The option can only be picked if:
   - **Otherwise:**
     - Medium Fixed Unity Reward: **yes**
     - *Rotating power among the Xindi races ensures stability. Unity: +50*
-  - Trigger event [STH_xindi_mechanic.15](STH_xindi_mechanic.15.md)
+  - Trigger event [STH_xindi_mechanic.15](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.15.md)
 
 ### Triggers events
 
-- [Xindi Council](STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`)
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`)
 
 ## Option 6 of 6: Elect Xindi-Avian.
 
@@ -310,36 +310,36 @@ The option is only shown if:
   - **Otherwise:**
     - Medium Fixed Unity Reward: **yes**
     - *Rotating power among the Xindi races ensures stability. Unity: +50*
-  - Trigger event [STH_xindi_mechanic.16](STH_xindi_mechanic.16.md)
+  - Trigger event [STH_xindi_mechanic.16](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.16.md)
 
 ### Triggers events
 
-- [Xindi Council](STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`)
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`)
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [Xindi Council](STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`) - from option 1
-- [Xindi Council](STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`) - from option 2
-- [Xindi Council](STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`) - from option 3
-- [Xindi Council](STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`) - from option 4
-- [Xindi Council](STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`) - from option 5
-- [Xindi Council](STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`) - from option 6
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`) - from option 1
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`) - from option 2
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`) - from option 3
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`) - from option 4
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`) - from option 5
+- [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Xindi Council](STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Xindi Council](STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`) <- **this event**
-- depth 1: [Xindi Council](STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`)
-- depth 1: [Xindi Council](STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`)
+- depth 0: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.10.md) (`STH_xindi_mechanic.10`) <- **this event**
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.11.md) (`STH_xindi_mechanic.11`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.12.md) (`STH_xindi_mechanic.12`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.13.md) (`STH_xindi_mechanic.13`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.14.md) (`STH_xindi_mechanic.14`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.15.md) (`STH_xindi_mechanic.15`)
+- depth 1: [Xindi Council](https://www.stnewhorizons.org/ai/events/STH_xindi_mechanic.16.md) (`STH_xindi_mechanic.16`)
 
 ## Flags set by this event
 
@@ -347,4 +347,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

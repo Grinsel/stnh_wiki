@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_clone_soldier_infertile`
-- **Listed in:** [Traits > Species traits > Species traits basic characteristics](index.md)
+- **Listed in:** [Traits > Species traits > Species traits basic characteristics](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-basic-characteristics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_clone_soldier_infertile](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_clone_soldier_infertile)
 
 ## Description
@@ -28,10 +28,10 @@ Engineered for compliance and war: short-lived, unable to reproduce naturally, a
 
 Cannot be combined with:
 
-- [Slow Breeders](trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Rapid Breeders](trait_rapid_breeders.md) (`trait_rapid_breeders`)
-- [Budding](trait_plantoid_budding.md) (`trait_plantoid_budding`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Rapid Breeders](https://www.stnewhorizons.org/ai/traits/trait_rapid_breeders.md) (`trait_rapid_breeders`)
+- [Budding](https://www.stnewhorizons.org/ai/traits/trait_plantoid_budding.md) (`trait_plantoid_budding`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

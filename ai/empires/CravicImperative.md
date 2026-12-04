@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `CravicImperative`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=CravicImperative](https://www.stnewhorizons.org/empires.html?tab=empires&select=CravicImperative)
 
 ## Overview
@@ -24,8 +24,8 @@ The Cravic are a crazed species of artificially intelligent androids, also calle
 
 ## Info
 
-- **Authority:** [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`)
-- **Government:** [Industrial Production Core](../governments/gov_machine_industrial.md) (`gov_machine_industrial`)
+- **Authority:** [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`)
+- **Government:** [Industrial Production Core](https://www.stnewhorizons.org/ai/governments/gov_machine_industrial.md) (`gov_machine_industrial`)
 - **Origin:** Machine (`origin_machine_race`)
 - **Culture:** `cravic_01`
 - **Homeworld:** Cravica
@@ -38,8 +38,8 @@ The Cravic are a crazed species of artificially intelligent androids, also calle
 
 ## Civics
 
-- [Factory Overclocking](../civics/civic_machine_factory_overclock.md) (`civic_machine_factory_overclock`)
-- [OTA Updates](../civics/civic_machine_ota_updates.md) (`civic_machine_ota_updates`)
+- [Factory Overclocking](https://www.stnewhorizons.org/ai/civics/civic_machine_factory_overclock.md) (`civic_machine_factory_overclock`)
+- [OTA Updates](https://www.stnewhorizons.org/ai/civics/civic_machine_ota_updates.md) (`civic_machine_ota_updates`)
 
 ## Species
 
@@ -65,10 +65,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Machine](../traits/trait_machine_unit.md) (`trait_machine_unit`)
-- [Mass-Produced](../traits/trait_robot_mass_produced.md) (`trait_robot_mass_produced`)
-- [Logic Engines](../traits/trait_robot_logic_engines.md) (`trait_robot_logic_engines`)
-- [Chromodynamic Reactor](../traits/trait_chromodynamic_power_module.md) (`trait_chromodynamic_power_module`)
+- [Machine](https://www.stnewhorizons.org/ai/traits/trait_machine_unit.md) (`trait_machine_unit`)
+- [Mass-Produced](https://www.stnewhorizons.org/ai/traits/trait_robot_mass_produced.md) (`trait_robot_mass_produced`)
+- [Logic Engines](https://www.stnewhorizons.org/ai/traits/trait_robot_logic_engines.md) (`trait_robot_logic_engines`)
+- [Chromodynamic Reactor](https://www.stnewhorizons.org/ai/traits/trait_chromodynamic_power_module.md) (`trait_chromodynamic_power_module`)
 
 ## Ruler
 
@@ -85,7 +85,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Automated Commander 001
-- **Ruler trait:** [Feedback Loop](../traits/trait_ruler_feedback_loop.md) (`trait_ruler_feedback_loop`)
+- **Ruler trait:** [Feedback Loop](https://www.stnewhorizons.org/ai/traits/trait_ruler_feedback_loop.md) (`trait_ruler_feedback_loop`)
 - **Ruler title:** `Prime Command Unit`
 
 ## Galaxy maps
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

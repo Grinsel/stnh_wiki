@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `soldier_UND`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=soldier_UND](https://www.stnewhorizons.org/economy.html?tab=jobs&select=soldier_UND)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +1
 
 ## Modifiers
 
@@ -84,20 +84,20 @@ Buildings, districts and deposits whose modifiers add this job (`job_soldier_UND
 
 ### Buildings (9)
 
-- [Undine Invasion Pod](../buildings/building_naval_HQ_1_undine.md) (`building_naval_HQ_1_undine`): +200 (triggered planet modifier, only while its condition is met)
-- [Local Spawn](../buildings/building_undine_academy_1.md) (`building_undine_academy_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Division Holdings](../buildings/building_undine_academy_2.md) (`building_undine_academy_2`): +300 (triggered planet modifier, only while its condition is met)
-- [Bio Stronghold](../buildings/building_undine_academy_3.md) (`building_undine_academy_3`): +400 (triggered planet modifier, only while its condition is met)
-- [Bio Fortress](../buildings/building_undine_academy_4.md) (`building_undine_academy_4`): +500 (triggered planet modifier, only while its condition is met)
-- [Planetary Hive Centre](../buildings/building_undine_capital_2.md) (`building_undine_capital_2`): +100 (planet modifier)
-- [Planetary Hive Complex](../buildings/building_undine_capital_3.md) (`building_undine_capital_3`): +100 (planet modifier)
-- [Planetary Hive Node](../buildings/building_undine_capital_4.md) (`building_undine_capital_4`): +100 (planet modifier)
-- [Planetary Hive Nexus](../buildings/building_undine_capital_5.md) (`building_undine_capital_5`): +100 (planet modifier)
+- [Undine Invasion Pod](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_undine.md) (`building_naval_HQ_1_undine`): +200 (triggered planet modifier, only while its condition is met)
+- [Local Spawn](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_1.md) (`building_undine_academy_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Division Holdings](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_2.md) (`building_undine_academy_2`): +300 (triggered planet modifier, only while its condition is met)
+- [Bio Stronghold](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_3.md) (`building_undine_academy_3`): +400 (triggered planet modifier, only while its condition is met)
+- [Bio Fortress](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_4.md) (`building_undine_academy_4`): +500 (triggered planet modifier, only while its condition is met)
+- [Planetary Hive Centre](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_2.md) (`building_undine_capital_2`): +100 (planet modifier)
+- [Planetary Hive Complex](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_3.md) (`building_undine_capital_3`): +100 (planet modifier)
+- [Planetary Hive Node](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_4.md) (`building_undine_capital_4`): +100 (planet modifier)
+- [Planetary Hive Nexus](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_5.md) (`building_undine_capital_5`): +100 (planet modifier)
 
 ### Districts (1)
 
-- [Hive Bio Dwelling](../districts/district_hive_habitat.md) (`district_hive_habitat`): +100 (triggered planet modifier, only while its condition is met)
+- [Hive Bio Dwelling](https://www.stnewhorizons.org/ai/districts/district_hive_habitat.md) (`district_hive_habitat`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

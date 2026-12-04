@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_1715`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1715](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1715)
 
 ## Properties
@@ -26,13 +26,13 @@ A Queen allows for situational improvements in the allocation of drones. Improve
 
 All of these must be researched first:
 
-- [Third-Generation Nanites](tech_society_12730.md) (`tech_society_12730`)
+- [Third-Generation Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_12730.md) (`tech_society_12730`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fourth-Generation Nanites](tech_society_12732.md) (`tech_society_12732`)
+- [Fourth-Generation Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_12732.md) (`tech_society_12732`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Drone Repurposing Centre IV](../buildings/building_borg_mustering_4.md) (`building_borg_mustering_4`)
-- [Nanite Foundry IV](../buildings/building_nanite_factory_4.md) (`building_nanite_factory_4`)
+- [Drone Repurposing Centre IV](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_4.md) (`building_borg_mustering_4`)
+- [Nanite Foundry IV](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_4.md) (`building_nanite_factory_4`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

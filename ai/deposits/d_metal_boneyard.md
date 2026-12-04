@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_metal_boneyard`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_metal_boneyard](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_metal_boneyard)
 
 ## Info
@@ -30,9 +30,9 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +1, [Minerals](../resources/minerals.md) (`minerals`) +1
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +1, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +1
 - **Modifies resources (1):**
-  - +10% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
+  - +10% Output of [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -47,4 +47,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

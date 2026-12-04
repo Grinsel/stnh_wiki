@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02338`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02338](https://www.stnewhorizons.org/tech.html?focus=tech_society_02338)
 
 ## Properties
@@ -51,12 +51,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Undine Hive Arena](../buildings/building_undine_arena.md) (`building_undine_arena`)
+- [Undine Hive Arena](https://www.stnewhorizons.org/ai/buildings/building_undine_arena.md) (`building_undine_arena`)
 
 ### Edicts (2)
 
-- [Energy Gathering Protocol Optimisation](../edicts/edict_capacity_overload_machine.md) (`edict_capacity_overload_machine`)
-- [Mineral Processing Optimisation](../edicts/edict_production_targets_machine.md) (`edict_production_targets_machine`)
+- [Energy Gathering Protocol Optimisation](https://www.stnewhorizons.org/ai/edicts/edict_capacity_overload_machine.md) (`edict_capacity_overload_machine`)
+- [Mineral Processing Optimisation](https://www.stnewhorizons.org/ai/edicts/edict_production_targets_machine.md) (`edict_production_targets_machine`)
 
 ## Faction availability
 
@@ -66,4 +66,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

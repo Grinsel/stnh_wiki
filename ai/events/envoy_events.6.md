@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.6`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.6](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.6)
 
 ## Properties
@@ -48,17 +48,17 @@ Button text key: `envoy_events.6.A`
 
 Events that fire this event:
 
-- [A Most Irritating Envoy](envoy_events.5.md) (`envoy_events.5`) - via option 2 "Let us be rid of this troublesome envoy."
+- [A Most Irritating Envoy](https://www.stnewhorizons.org/ai/events/envoy_events.5.md) (`envoy_events.5`) - via option 2 "Let us be rid of this troublesome envoy."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [A Most Irritating Envoy](envoy_events.5.md) (`envoy_events.5`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [A Most Irritating Envoy](https://www.stnewhorizons.org/ai/events/envoy_events.5.md) (`envoy_events.5`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A Most Irritating Envoy](envoy_events.5.md) (`envoy_events.5`)
-- depth 1: [Murder on \[From.Capital.GetName\]!](envoy_events.6.md) (`envoy_events.6`) <- **this event**
+- depth 0: [A Most Irritating Envoy](https://www.stnewhorizons.org/ai/events/envoy_events.5.md) (`envoy_events.5`)
+- depth 1: [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/envoy_events.6.md) (`envoy_events.6`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

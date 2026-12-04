@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_holodeck_4`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Amenity Building The Holosuite Entertainment Centre economises the technology us
 
 All of these technologies must be researched before the building becomes available:
 
-- [Omicron Radiation Manipulation](../tech/tech_physics_omicron_28.md) (`tech_physics_omicron_28`)
+- [Omicron Radiation Manipulation](https://www.stnewhorizons.org/ai/tech/tech_physics_omicron_28.md) (`tech_physics_omicron_28`)
 
 ## Upgraded from
 
-- [Holographic Centre](building_holodeck_3.md) (`building_holodeck_3`)
+- [Holographic Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3.md) (`building_holodeck_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Entertainment Centre](building_holodeck_1.md) (`building_holodeck_1`)
-2. [Holo-Theatre](building_holodeck_2.md) (`building_holodeck_2`)
-3. [Holographic Centre](building_holodeck_3.md) (`building_holodeck_3`)
-4. [Holosuite Entertainment Centre](building_holodeck_4.md) (`building_holodeck_4`) (this building)
+1. [Entertainment Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1.md) (`building_holodeck_1`)
+2. [Holo-Theatre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2.md) (`building_holodeck_2`)
+3. [Holographic Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3.md) (`building_holodeck_3`)
+4. [Holosuite Entertainment Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4.md) (`building_holodeck_4`) (this building)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Entertainer](../jobs/entertainer.md) (`entertainer`): +400 (planet modifier)
+- [Entertainer](https://www.stnewhorizons.org/ai/jobs/entertainer.md) (`entertainer`): +400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `ION_CANNON_DARK_MATTER_REACTOR`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=ION_CANNON_DARK_MATTER_REACTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=ION_CANNON_DARK_MATTER_REACTOR)
 
 ## Properties
@@ -45,7 +45,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Zero Point Reactor](ION_CANNON_ZERO_POINT_REACTOR.md) (`ION_CANNON_ZERO_POINT_REACTOR`)
+- **Upgraded from:** [Zero Point Reactor](https://www.stnewhorizons.org/ai/components/ION_CANNON_ZERO_POINT_REACTOR.md) (`ION_CANNON_ZERO_POINT_REACTOR`)
 
 ## Same component set
 
@@ -53,4 +53,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

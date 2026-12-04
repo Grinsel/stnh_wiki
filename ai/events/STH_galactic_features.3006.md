@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3006`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3006](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3006)
 
 ## Properties
@@ -49,14 +49,14 @@ Button text key: `STH_galactic_features.3006.a`
       - **Modifier:**
         - `factor = 1000`
         - Global flag *"STH_canon_mode_on"* is set
-      - Trigger event [STH_galactic_features.3012](STH_galactic_features.3012.md)
+      - Trigger event [STH_galactic_features.3012](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3012.md)
     - **5:**
-      - Trigger event [STH_galactic_features.3007](STH_galactic_features.3007.md)
+      - Trigger event [STH_galactic_features.3007](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.md)
 
 ### Triggers events
 
-- [Ship destroyed by the Nexus](STH_galactic_features.3007.md) (`STH_galactic_features.3007`)
-- [Into the Nexus](STH_galactic_features.3012.md) (`STH_galactic_features.3012`)
+- [Ship destroyed by the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.md) (`STH_galactic_features.3007`)
+- [Into the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3012.md) (`STH_galactic_features.3012`)
 
 ### Flags set
 
@@ -75,17 +75,17 @@ Button text key: `STH_galactic_features.3006.b`
       - **Modifier:**
         - `factor = 1000`
         - Global flag *"STH_canon_mode_on"* is set
-      - Trigger event [STH_galactic_features.3013](STH_galactic_features.3013.md)
+      - Trigger event [STH_galactic_features.3013](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3013.md)
     - **5:**
-      - Trigger event [STH_galactic_features.3008](STH_galactic_features.3008.md)
+      - Trigger event [STH_galactic_features.3008](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3008.md)
     - **1:**
-      - Trigger event [STH_galactic_features.3007](STH_galactic_features.3007.md)
+      - Trigger event [STH_galactic_features.3007](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.md)
 
 ### Triggers events
 
-- [Ship destroyed by the Nexus](STH_galactic_features.3007.md) (`STH_galactic_features.3007`)
-- [El-Aurians Rescued](STH_galactic_features.3008.md) (`STH_galactic_features.3008`)
-- [Rescue attempt failed](STH_galactic_features.3013.md) (`STH_galactic_features.3013`)
+- [Ship destroyed by the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.md) (`STH_galactic_features.3007`)
+- [El-Aurians Rescued](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3008.md) (`STH_galactic_features.3008`)
+- [Rescue attempt failed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3013.md) (`STH_galactic_features.3013`)
 
 ### Flags set
 
@@ -95,35 +95,35 @@ Button text key: `STH_galactic_features.3006.b`
 
 Events that fire this event:
 
-- [Energy ribbon in space](STH_galactic_features.3015.md) (`STH_galactic_features.3015`) - via option 1 "Attempt a rescue."
+- [Energy ribbon in space](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3015.md) (`STH_galactic_features.3015`) - via option 1 "Attempt a rescue."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Ship destroyed by the Nexus](STH_galactic_features.3007.md) (`STH_galactic_features.3007`) - from option 1, option 2
-- [El-Aurians Rescued](STH_galactic_features.3008.md) (`STH_galactic_features.3008`) - from option 2
-- [Into the Nexus](STH_galactic_features.3012.md) (`STH_galactic_features.3012`) - from option 1
-- [Rescue attempt failed](STH_galactic_features.3013.md) (`STH_galactic_features.3013`) - from option 2
+- [Ship destroyed by the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.md) (`STH_galactic_features.3007`) - from option 1, option 2
+- [El-Aurians Rescued](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3008.md) (`STH_galactic_features.3008`) - from option 2
+- [Into the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3012.md) (`STH_galactic_features.3012`) - from option 1
+- [Rescue attempt failed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3013.md) (`STH_galactic_features.3013`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [Energy ribbon in space](STH_galactic_features.3015.md) (`STH_galactic_features.3015`); this event is at depth 1.
+Part of a chain of 12 events linked by triggering. Chain start: [Energy ribbon in space](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3015.md) (`STH_galactic_features.3015`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Energy ribbon in space](STH_galactic_features.3015.md) (`STH_galactic_features.3015`)
-- depth 1: [Transports destroyed](STH_galactic_features.3002.md) (`STH_galactic_features.3002`)
-- depth 1: [Ship destroyed by the Nexus](STH_galactic_features.3004.md) (`STH_galactic_features.3004`)
-- depth 1: [Research gained](STH_galactic_features.3005.md) (`STH_galactic_features.3005`)
-- depth 1: [Entering the Nexus](STH_galactic_features.3006.md) (`STH_galactic_features.3006`) <- **this event**
-- depth 2: [Ship destroyed by the Nexus](STH_galactic_features.3007.md) (`STH_galactic_features.3007`)
-- depth 2: [El-Aurians Rescued](STH_galactic_features.3008.md) (`STH_galactic_features.3008`)
-- depth 2: [Into the Nexus](STH_galactic_features.3012.md) (`STH_galactic_features.3012`)
-- depth 2: [Rescue attempt failed](STH_galactic_features.3013.md) (`STH_galactic_features.3013`)
-- depth 3: [Leaving the Nexus](STH_galactic_features.3009.md) (`STH_galactic_features.3009`)
-- depth 3: [\[lost_leader.GetName\] lost to the Nexus](STH_galactic_features.3010.md) (`STH_galactic_features.3010`)
-- depth 3: [Ship damaged within the Nexus](STH_galactic_features.3011.md) (`STH_galactic_features.3011`)
+- depth 0: [Energy ribbon in space](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3015.md) (`STH_galactic_features.3015`)
+- depth 1: [Transports destroyed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3002.md) (`STH_galactic_features.3002`)
+- depth 1: [Ship destroyed by the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3004.md) (`STH_galactic_features.3004`)
+- depth 1: [Research gained](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3005.md) (`STH_galactic_features.3005`)
+- depth 1: [Entering the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3006.md) (`STH_galactic_features.3006`) <- **this event**
+- depth 2: [Ship destroyed by the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.md) (`STH_galactic_features.3007`)
+- depth 2: [El-Aurians Rescued](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3008.md) (`STH_galactic_features.3008`)
+- depth 2: [Into the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3012.md) (`STH_galactic_features.3012`)
+- depth 2: [Rescue attempt failed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3013.md) (`STH_galactic_features.3013`)
+- depth 3: [Leaving the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3009.md) (`STH_galactic_features.3009`)
+- depth 3: [\[lost_leader.GetName\] lost to the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3010.md) (`STH_galactic_features.3010`)
+- depth 3: [Ship damaged within the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3011.md) (`STH_galactic_features.3011`)
 
 ## Flags set by this event
 
@@ -131,4 +131,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

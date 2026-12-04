@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.21`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.21](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.21)
 
 ## Properties
@@ -80,12 +80,12 @@ The option is only shown if:
   - Location: Event Target:War Country Target Planet 4
   - Owner: Root
 - ***Behind the scenes:***
-  - Trigger event [STH_war.22](STH_war.22.md)
+  - Trigger event [STH_war.22](https://www.stnewhorizons.org/ai/events/STH_war.22.md)
 - Destroy Ambient Object: Event Target:Sth War Crashed Starship 2
 
 ### Triggers events
 
-- [Federation Flagship Ready to Respond](STH_war.22.md) (`STH_war.22`)
+- [Federation Flagship Ready to Respond](https://www.stnewhorizons.org/ai/events/STH_war.22.md) (`STH_war.22`)
 
 ## Option 2 of 3: Send Rescue.
 
@@ -105,11 +105,11 @@ The option is only shown if:
   - Location: Event Target:War Country Target Planet 5
   - Owner: Root
 - ***Behind the scenes:***
-  - Trigger event [STH_war.22](STH_war.22.md)
+  - Trigger event [STH_war.22](https://www.stnewhorizons.org/ai/events/STH_war.22.md)
 
 ### Triggers events
 
-- [Federation Flagship Ready to Respond](STH_war.22.md) (`STH_war.22`)
+- [Federation Flagship Ready to Respond](https://www.stnewhorizons.org/ai/events/STH_war.22.md) (`STH_war.22`)
 
 ## Option 3 of 3: It is too risky.
 
@@ -128,24 +128,24 @@ Button text key: `STH_expedition.50.b`
 
 Events that fire this event:
 
-- [Incoming Distress Call](STH_war.10.md) (`STH_war.10`) - via option 1 "Send the Flagship."
+- [Incoming Distress Call](https://www.stnewhorizons.org/ai/events/STH_war.10.md) (`STH_war.10`) - via option 1 "Send the Flagship."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Federation Flagship Ready to Respond](STH_war.22.md) (`STH_war.22`) - from option 1, option 2
+- [Federation Flagship Ready to Respond](https://www.stnewhorizons.org/ai/events/STH_war.22.md) (`STH_war.22`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`); this event is at depth 3.
+Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`)
-- depth 1: [`STH_war.0`](STH_war.0.md)
-- depth 2: [Incoming Distress Call](STH_war.10.md) (`STH_war.10`)
-- depth 3: [War Mission: Missing Ship Found](STH_war.21.md) (`STH_war.21`) <- **this event**
+- depth 0: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`)
+- depth 1: [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md)
+- depth 2: [Incoming Distress Call](https://www.stnewhorizons.org/ai/events/STH_war.10.md) (`STH_war.10`)
+- depth 3: [War Mission: Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.21.md) (`STH_war.21`) <- **this event**
 
 ## Flags set by this event
 
@@ -153,4 +153,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

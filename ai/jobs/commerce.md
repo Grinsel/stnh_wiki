@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `commerce`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=commerce](https://www.stnewhorizons.org/economy.html?tab=jobs&select=commerce)
 
 ## Info
@@ -30,10 +30,10 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +3
-- **Upkeep:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) -0.5
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +3
+- **Upkeep:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) -0.5
 - **Modifies resources (1):**
-  - +2% Output of [Supplies](../resources/consumer_goods.md) (`consumer_goods`) (`planet_buildings_consumer_goods_produces_mult`, planet modifier)
+  - +2% Output of [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) (`planet_buildings_consumer_goods_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -92,20 +92,20 @@ Buildings, districts and deposits whose modifiers add this job (`job_commerce_ad
 
 ### Buildings (13)
 
-- [Commercial Complex](../buildings/building_commercial_capital_3.md) (`building_commercial_capital_3`): +600 (planet modifier)
-- [Commercial Capital](../buildings/building_commercial_capital_4.md) (`building_commercial_capital_4`): +600 (planet modifier)
-- [Main Commercial Capital](../buildings/building_commercial_capital_5.md) (`building_commercial_capital_5`): +600 (planet modifier)
-- [Ketracel-White Refinery](../buildings/building_ketracel_white_refinery_1.md) (`building_ketracel_white_refinery_1`): +200 (triggered planet modifier, only while its condition is met)
-- [The Great Link](../buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
-- [Resort Centre](../buildings/building_resort_capital_2.md) (`building_resort_capital_2`): +100 (planet modifier)
-- [Resort Nexus](../buildings/building_resort_capital_3.md) (`building_resort_capital_3`): +100 (planet modifier)
-- [Galactic Leisure Hub](../buildings/building_resort_capital_4.md) (`building_resort_capital_4`): +100 (planet modifier)
-- [The Omni-Resort](../buildings/building_resort_capital_5.md) (`building_resort_capital_5`): +300 (planet modifier)
-- [Starport](../buildings/building_starport_2.md) (`building_starport_2`): +300 (triggered planet modifier, only while its condition is met)
-- [Commercial Hub](../buildings/building_starport_3.md) (`building_starport_3`): +400 (triggered planet modifier, only while its condition is met)
-- [Commercial Nexus](../buildings/building_starport_4.md) (`building_starport_4`): +400 (triggered planet modifier, only while its condition is met)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
+- [Commercial Complex](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_3.md) (`building_commercial_capital_3`): +600 (planet modifier)
+- [Commercial Capital](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_4.md) (`building_commercial_capital_4`): +600 (planet modifier)
+- [Main Commercial Capital](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_5.md) (`building_commercial_capital_5`): +600 (planet modifier)
+- [Ketracel-White Refinery](https://www.stnewhorizons.org/ai/buildings/building_ketracel_white_refinery_1.md) (`building_ketracel_white_refinery_1`): +200 (triggered planet modifier, only while its condition is met)
+- [The Great Link](https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
+- [Resort Centre](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_2.md) (`building_resort_capital_2`): +100 (planet modifier)
+- [Resort Nexus](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_3.md) (`building_resort_capital_3`): +100 (planet modifier)
+- [Galactic Leisure Hub](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_4.md) (`building_resort_capital_4`): +100 (planet modifier)
+- [The Omni-Resort](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_5.md) (`building_resort_capital_5`): +300 (planet modifier)
+- [Starport](https://www.stnewhorizons.org/ai/buildings/building_starport_2.md) (`building_starport_2`): +300 (triggered planet modifier, only while its condition is met)
+- [Commercial Hub](https://www.stnewhorizons.org/ai/buildings/building_starport_3.md) (`building_starport_3`): +400 (triggered planet modifier, only while its condition is met)
+- [Commercial Nexus](https://www.stnewhorizons.org/ai/buildings/building_starport_4.md) (`building_starport_4`): +400 (triggered planet modifier, only while its condition is met)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

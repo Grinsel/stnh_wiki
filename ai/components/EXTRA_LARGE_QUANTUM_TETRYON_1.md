@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_QUANTUM_TETRYON_1`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_QUANTUM_TETRYON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_QUANTUM_TETRYON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Quantum Resonance Charge: 60 Gigawatts
 
 Technologies required to use this component:
 
-- [Quantum Resonance Charge](../tech/tech_physics_particles_747.md) (`tech_physics_particles_747`)
+- [Quantum Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_747.md) (`tech_physics_particles_747`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Quantum Resonance Charge II](EXTRA_LARGE_QUANTUM_TETRYON_2.md) (`EXTRA_LARGE_QUANTUM_TETRYON_2`)
-- **Upgrade path from here:** Very Heavy Quantum Resonance Charge -> [Very Heavy Quantum Resonance Charge II](EXTRA_LARGE_QUANTUM_TETRYON_2.md) (`EXTRA_LARGE_QUANTUM_TETRYON_2`) -> [Very Heavy Quantum Resonance Charge III](EXTRA_LARGE_QUANTUM_TETRYON_3.md) (`EXTRA_LARGE_QUANTUM_TETRYON_3`) -> [Very Heavy Quantum Resonance Charge IV](EXTRA_LARGE_QUANTUM_TETRYON_4.md) (`EXTRA_LARGE_QUANTUM_TETRYON_4`) -> [Very Heavy Quantum Resonance Charge V](EXTRA_LARGE_QUANTUM_TETRYON_5.md) (`EXTRA_LARGE_QUANTUM_TETRYON_5`) -> [Very Heavy Quantum Resonance Charge VI](EXTRA_LARGE_QUANTUM_TETRYON_6.md) (`EXTRA_LARGE_QUANTUM_TETRYON_6`)
+- **Upgrades to:** [Very Heavy Quantum Resonance Charge II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_2.md) (`EXTRA_LARGE_QUANTUM_TETRYON_2`)
+- **Upgrade path from here:** Very Heavy Quantum Resonance Charge -> [Very Heavy Quantum Resonance Charge II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_2.md) (`EXTRA_LARGE_QUANTUM_TETRYON_2`) -> [Very Heavy Quantum Resonance Charge III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_3.md) (`EXTRA_LARGE_QUANTUM_TETRYON_3`) -> [Very Heavy Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_4.md) (`EXTRA_LARGE_QUANTUM_TETRYON_4`) -> [Very Heavy Quantum Resonance Charge V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_5.md) (`EXTRA_LARGE_QUANTUM_TETRYON_5`) -> [Very Heavy Quantum Resonance Charge VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_6.md) (`EXTRA_LARGE_QUANTUM_TETRYON_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

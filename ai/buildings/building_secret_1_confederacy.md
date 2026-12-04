@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_1_confederacy`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_confederacy](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_confederacy)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility The Confederacy Intelligence agency or CIA are responsible f
 
 All of these technologies must be researched before the building becomes available:
 
-- [Confederacy Intelligence Agency](../tech/tech_society_confed_intelligence.md) (`tech_society_confed_intelligence`)
+- [Confederacy Intelligence Agency](https://www.stnewhorizons.org/ai/tech/tech_society_confed_intelligence.md) (`tech_society_confed_intelligence`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Section 31 Operative](../jobs/enforcer_starfleet31.md) (`enforcer_starfleet31`): +100 (planet modifier)
+- [Section 31 Operative](https://www.stnewhorizons.org/ai/jobs/enforcer_starfleet31.md) (`enforcer_starfleet31`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -77,4 +77,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

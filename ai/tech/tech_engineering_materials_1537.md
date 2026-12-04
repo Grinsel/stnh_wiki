@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1537`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1537](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1537)
 
 ## Properties
@@ -26,14 +26,14 @@ Energy usage throughout the warp core is constantly utilised with a high through
 
 All of these must be researched first:
 
-- [Cortical Implants](tech_engineering_materials_1482.md) (`tech_engineering_materials_1482`)
-- [Paricium Memory Foam Alloy](tech_engineering_materials_1514.md) (`tech_engineering_materials_1514`)
+- [Cortical Implants](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1482.md) (`tech_engineering_materials_1482`)
+- [Paricium Memory Foam Alloy](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1514.md) (`tech_engineering_materials_1514`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Transwarp-Enabled Interlink](tech_engineering_materials_1483.md) (`tech_engineering_materials_1483`)
+- [Transwarp-Enabled Interlink](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1483.md) (`tech_engineering_materials_1483`)
 
 ## Effects
 
@@ -51,4 +51,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

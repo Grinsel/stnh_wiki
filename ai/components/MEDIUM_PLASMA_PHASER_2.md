@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PLASMA_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Hull-Breacher Phaser II: 270 Gigawatts
 
 Technologies required to use this component:
 
-- [Auto-Phaser Interlock](../tech/tech_physics_01665.md) (`tech_physics_01665`)
+- [Auto-Phaser Interlock](https://www.stnewhorizons.org/ai/tech/tech_physics_01665.md) (`tech_physics_01665`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Co-Variant Hull-Breacher Phasers III](MEDIUM_PLASMA_PHASER_3.md) (`MEDIUM_PLASMA_PHASER_3`)
-- **Upgraded from:** [Medium Hull-Breacher Phaser](MEDIUM_PLASMA_PHASER_1.md) (`MEDIUM_PLASMA_PHASER_1`)
-- **Upgrade path from here:** Medium Hull-Breacher Phaser II -> [Medium Co-Variant Hull-Breacher Phasers III](MEDIUM_PLASMA_PHASER_3.md) (`MEDIUM_PLASMA_PHASER_3`) -> [Medium Co-Variant Hull-Breacher Phasers IV](MEDIUM_PLASMA_PHASER_4.md) (`MEDIUM_PLASMA_PHASER_4`)
+- **Upgrades to:** [Medium Co-Variant Hull-Breacher Phasers III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_3.md) (`MEDIUM_PLASMA_PHASER_3`)
+- **Upgraded from:** [Medium Hull-Breacher Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_1.md) (`MEDIUM_PLASMA_PHASER_1`)
+- **Upgrade path from here:** Medium Hull-Breacher Phaser II -> [Medium Co-Variant Hull-Breacher Phasers III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_3.md) (`MEDIUM_PLASMA_PHASER_3`) -> [Medium Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_4.md) (`MEDIUM_PLASMA_PHASER_4`)
 
 ## Same component set (1)
 
 Other components in set `PLASMA_PHASER_2`:
 
-- [Heavy Hull-Breacher Phaser II](LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`) - Large
+- [Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

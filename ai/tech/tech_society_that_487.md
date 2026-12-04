@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_that_487`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_that_487](https://www.stnewhorizons.org/tech.html?focus=tech_society_that_487)
 
 ## Properties
@@ -26,15 +26,15 @@ Assorted societies have no qualms about enslaving members of their own race or o
 
 All of these must be researched first:
 
-- [The Divergent Path](tech_specialization_diplomacy.md) (`tech_specialization_diplomacy`)
+- [The Divergent Path](https://www.stnewhorizons.org/ai/tech/tech_specialization_diplomacy.md) (`tech_specialization_diplomacy`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Agony Booth](tech_society_02488.md) (`tech_society_02488`)
-- [Population Management](tech_living_state.md) (`tech_living_state`)
-- [Sapient Resource Management](tech_society_21518.md) (`tech_society_21518`)
+- [Agony Booth](https://www.stnewhorizons.org/ai/tech/tech_society_02488.md) (`tech_society_02488`)
+- [Population Management](https://www.stnewhorizons.org/ai/tech/tech_living_state.md) (`tech_living_state`)
+- [Sapient Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_21518.md) (`tech_society_21518`)
 
 ## Effects
 
@@ -63,8 +63,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Share the Burden](../edicts/edict_share_burden_campaign.md) (`edict_share_burden_campaign`)
+- [Share the Burden](https://www.stnewhorizons.org/ai/edicts/edict_share_burden_campaign.md) (`edict_share_burden_campaign`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_hive_strength_of_legions`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_strength_of_legions](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_strength_of_legions)
 
 ## Properties
@@ -45,7 +45,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
+- [Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
 
 ## Referenced by (1)
 
@@ -53,8 +53,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Policies (1)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

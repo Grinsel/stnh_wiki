@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `MedusanCorporium`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=MedusanCorporium](https://www.stnewhorizons.org/empires.html?tab=empires&select=MedusanCorporium)
 
 ## Overview
@@ -24,8 +24,8 @@ The Medusans are a species of intelligent non-humanoids native to the planet Vis
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Rational Consensus](../governments/gov_rational_consensus.md) (`gov_rational_consensus`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Rational Consensus](https://www.stnewhorizons.org/ai/governments/gov_rational_consensus.md) (`gov_rational_consensus`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** MCS
 - **Culture:** `generic_07`
@@ -41,8 +41,8 @@ The Medusans are a species of intelligent non-humanoids native to the planet Vis
 
 ## Civics
 
-- [Attention to Detail](../civics/civic_attention_detail.md) (`civic_attention_detail`)
-- [Technocracy](../civics/civic_technocracy.md) (`civic_technocracy`)
+- [Attention to Detail](https://www.stnewhorizons.org/ai/civics/civic_attention_detail.md) (`civic_attention_detail`)
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`)
 
 ## Species
 
@@ -65,9 +65,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Non Corporeal](../traits/trait_non_corporeal.md) (`trait_non_corporeal`)
-- [Telepaths](../traits/trait_telepathy.md) (`trait_telepathy`)
-- [Natural Engineers](../traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Non Corporeal](https://www.stnewhorizons.org/ai/traits/trait_non_corporeal.md) (`trait_non_corporeal`)
+- [Telepaths](https://www.stnewhorizons.org/ai/traits/trait_telepathy.md) (`trait_telepathy`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
 
 ## Ruler
 
@@ -84,7 +84,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Kollos
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Ruler`
 
 ## Galaxy maps
@@ -107,4 +107,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

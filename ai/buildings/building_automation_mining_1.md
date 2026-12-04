@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_automation_mining_1`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_automation_mining_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_automation_mining_1)
 
 ## Properties
@@ -24,16 +24,16 @@ Automation Building Survey processors, tunnelling controls and ore-routing syste
 
 All of these technologies must be researched before the building becomes available:
 
-- [Large Scale Infrastructure Construction](../tech/tech_engineering_12836.md) (`tech_engineering_12836`)
+- [Large Scale Infrastructure Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12836.md) (`tech_engineering_12836`)
 
 ## Upgrades To
 
-- [Subsurface Extraction Automation Matrix](building_automation_mining_2.md) (`building_automation_mining_2`)
+- [Subsurface Extraction Automation Matrix](https://www.stnewhorizons.org/ai/buildings/building_automation_mining_2.md) (`building_automation_mining_2`)
 
 ## Upgrade chain (2 levels)
 
-1. [Subsurface Extraction Automation Node](building_automation_mining_1.md) (`building_automation_mining_1`) (this building)
-2. [Subsurface Extraction Automation Matrix](building_automation_mining_2.md) (`building_automation_mining_2`)
+1. [Subsurface Extraction Automation Node](https://www.stnewhorizons.org/ai/buildings/building_automation_mining_1.md) (`building_automation_mining_1`) (this building)
+2. [Subsurface Extraction Automation Matrix](https://www.stnewhorizons.org/ai/buildings/building_automation_mining_2.md) (`building_automation_mining_2`)
 
 ## Resources
 
@@ -49,7 +49,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -8
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -8
 
 ## Modifiers
 
@@ -71,4 +71,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fircon.1257`
-- **Listed in:** [Events > fircon](groups/fircon.md)
+- **Listed in:** [Events > fircon](https://www.stnewhorizons.org/ai/events/groups/fircon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1257](https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1257)
 
 ## Properties
@@ -52,17 +52,17 @@ Button text key: `FASCINATING`
 
 Events that fire this event:
 
-- [Tractable and Fertile](fircon.1256.md) (`fircon.1256`) - via option 2 "Send a team to obtain a sample."
+- [Tractable and Fertile](https://www.stnewhorizons.org/ai/events/fircon.1256.md) (`fircon.1256`) - via option 2 "Send a team to obtain a sample."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`fircon.1255`](fircon.1255.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`fircon.1255`](https://www.stnewhorizons.org/ai/events/fircon.1255.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`fircon.1255`](fircon.1255.md)
-- depth 1: [Tractable and Fertile](fircon.1256.md) (`fircon.1256`)
-- depth 2: [Tractable and Fertile: Samples Studied](fircon.1257.md) (`fircon.1257`) <- **this event**
+- depth 0: [`fircon.1255`](https://www.stnewhorizons.org/ai/events/fircon.1255.md)
+- depth 1: [Tractable and Fertile](https://www.stnewhorizons.org/ai/events/fircon.1256.md) (`fircon.1256`)
+- depth 2: [Tractable and Fertile: Samples Studied](https://www.stnewhorizons.org/ai/events/fircon.1257.md) (`fircon.1257`) <- **this event**
 
 ## Flags set by this event
 
@@ -70,4 +70,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

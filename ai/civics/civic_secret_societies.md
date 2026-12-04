@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_secret_societies`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_secret_societies](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_secret_societies)
 
 ## Properties
@@ -66,13 +66,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (3)
 
-- [Crowdsourcing](civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Parliamentary System](civic_parliamentary_system.md) (`civic_parliamentary_system`) - in: requirements
+- [Crowdsourcing](https://www.stnewhorizons.org/ai/civics/civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) (`civic_parliamentary_system`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -80,8 +80,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Conspirator Liaison](../councilors/councilor_secret_societies.md) (`councilor_secret_societies`) - in: civic
+- [Conspirator Liaison](https://www.stnewhorizons.org/ai/councilors/councilor_secret_societies.md) (`councilor_secret_societies`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_operation.1154`
-- **Listed in:** [Events > STH_borg_operation](groups/sth-borg-operation.md)
+- **Listed in:** [Events > STH_borg_operation](https://www.stnewhorizons.org/ai/events/groups/sth-borg-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1154](https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1154)
 
 ## Properties
@@ -103,17 +103,17 @@ Button text key: `STH_borg_operation.1154.a`
 
 Events that fire this event:
 
-- [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`) - via option 2 "\[FromFrom.GetSpeciesName\] aggression will not be tolerated!"
+- [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`) - via option 2 "\[FromFrom.GetSpeciesName\] aggression will not be tolerated!"
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`)
-- depth 1: [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
-- depth 2: [Colony Rescue](STH_borg_operation.1154.md) (`STH_borg_operation.1154`) <- **this event**
+- depth 0: [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`)
+- depth 1: [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`)
+- depth 2: [Colony Rescue](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1154.md) (`STH_borg_operation.1154`) <- **this event**
 
 ## Flags set by this event
 
@@ -121,4 +121,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

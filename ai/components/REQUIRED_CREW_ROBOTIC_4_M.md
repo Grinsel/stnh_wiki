@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_ROBOTIC_4_M`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 3)](groups/utility.small.component-set-required-crew.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROBOTIC_4_M](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROBOTIC_4_M)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Full Entanglement Crew AI Network](../tech/tech_physics_11048.md) (`tech_physics_11048`)
+- [Full Entanglement Crew AI Network](https://www.stnewhorizons.org/ai/tech/tech_physics_11048.md) (`tech_physics_11048`)
 
 ## Resources
 
@@ -53,7 +53,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Type-16 Advanced APU Crew](REQUIRED_CREW_ROBOTIC_3_M.md) (`REQUIRED_CREW_ROBOTIC_3_M`)
+- **Upgraded from:** [Type-16 Advanced APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_3_M.md) (`REQUIRED_CREW_ROBOTIC_3_M`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

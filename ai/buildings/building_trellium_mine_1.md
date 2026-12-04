@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_trellium_mine_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_trellium_mine_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_trellium_mine_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Resource Building Whilst some forms of Trellium can be produced synthetically, t
 
 All of these technologies must be researched before the building becomes available:
 
-- [Trellium-D Distillation](../tech/tech_engineering_materials_1420.md) (`tech_engineering_materials_1420`)
+- [Trellium-D Distillation](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1420.md) (`tech_engineering_materials_1420`)
 
 ## Resources
 
@@ -42,16 +42,16 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Mining Drone](../jobs/mining_drone.md) (`mining_drone`): +100 (triggered planet modifier, only while its condition is met)
+- [Mining Drone](https://www.stnewhorizons.org/ai/jobs/mining_drone.md) (`mining_drone`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trellium-D](../resources/sr_trellium.md) (`sr_trellium`) +1
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Trellium-D](https://www.stnewhorizons.org/ai/resources/sr_trellium.md) (`sr_trellium`) +1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 - **Modifies resources (1):**
-  - -10% Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
+  - -10% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -78,4 +78,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

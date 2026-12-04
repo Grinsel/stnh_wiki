@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_mineral_588`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_mineral_588](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_mineral_588)
 
 ## Properties
@@ -26,26 +26,26 @@ Kemocite is a mineral that is a multiphasic isotope of a radiolytic compound. It
 
 All of these must be researched first:
 
-- [Offworld Construction](tech_engineering_12200.md) (`tech_engineering_12200`)
+- [Offworld Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12200.md) (`tech_engineering_12200`)
 
 ## Leads to (14)
 
 Technologies that list this one as a prerequisite:
 
-- [Anti-Matter Weaponry](tech_engineering_anti-matter_652.md) (`tech_engineering_anti-matter_652`)
-- [Compact Spatial Charge](tech_engineering_03224.md) (`tech_engineering_03224`)
-- [Dicobalt Charge](tech_engineering_tricobalt_695.md) (`tech_engineering_tricobalt_695`)
-- [Fusion Missile Battery](tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
-- [High Yield Fusion Explosives](tech_engineering_nuclear_702.md) (`tech_engineering_nuclear_702`)
-- [Kemocite Torpedo](tech_engineering_03211.md) (`tech_engineering_03211`)
-- [Magnetometric Guided Charge](tech_physics_particles_702.md) (`tech_physics_particles_702`)
-- [Metal Extraction Technology](tech_engineering_decision_1354.md) (`tech_engineering_decision_1354`)
-- [Perfected Spatial Torpedo](tech_engineering_rocketry_1688.md) (`tech_engineering_rocketry_1688`)
-- [Plasma Torpedo](tech_engineering_plasma_682.md) (`tech_engineering_plasma_682`)
-- [Polaron Torpedo](tech_engineering_rocketry_1664.md) (`tech_engineering_rocketry_1664`)
-- [Pulse Wave Torpedo](tech_engineering_rocketry_1602.md) (`tech_engineering_rocketry_1602`)
-- [Starbase Torpedo Pylon](tech_engineering_photon_654.md) (`tech_engineering_photon_654`)
-- [Temporal Weaponry](tech_engineering_rocketry_1674.md) (`tech_engineering_rocketry_1674`)
+- [Anti-Matter Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_anti-matter_652.md) (`tech_engineering_anti-matter_652`)
+- [Compact Spatial Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03224.md) (`tech_engineering_03224`)
+- [Dicobalt Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricobalt_695.md) (`tech_engineering_tricobalt_695`)
+- [Fusion Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
+- [High Yield Fusion Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_nuclear_702.md) (`tech_engineering_nuclear_702`)
+- [Kemocite Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03211.md) (`tech_engineering_03211`)
+- [Magnetometric Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_702.md) (`tech_physics_particles_702`)
+- [Metal Extraction Technology](https://www.stnewhorizons.org/ai/tech/tech_engineering_decision_1354.md) (`tech_engineering_decision_1354`)
+- [Perfected Spatial Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1688.md) (`tech_engineering_rocketry_1688`)
+- [Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_plasma_682.md) (`tech_engineering_plasma_682`)
+- [Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1664.md) (`tech_engineering_rocketry_1664`)
+- [Pulse Wave Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1602.md) (`tech_engineering_rocketry_1602`)
+- [Starbase Torpedo Pylon](https://www.stnewhorizons.org/ai/tech/tech_engineering_photon_654.md) (`tech_engineering_photon_654`)
+- [Temporal Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1674.md) (`tech_engineering_rocketry_1674`)
 
 ## Effects
 
@@ -70,12 +70,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Kemocite Mine](../buildings/building_kemocite_mine_1.md) (`building_kemocite_mine_1`)
+- [Kemocite Mine](https://www.stnewhorizons.org/ai/buildings/building_kemocite_mine_1.md) (`building_kemocite_mine_1`)
 
 ### Resources (1)
 
-- [Kemocite](../resources/sr_kemocite.md) (`sr_kemocite`)
+- [Kemocite](https://www.stnewhorizons.org/ai/resources/sr_kemocite.md) (`sr_kemocite`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_tribble_2`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_tribble_2](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_tribble_2)
 
 ## Description
@@ -42,7 +42,7 @@ Description: The soft cooing of these small fluffy creatures brings a sense of c
 - *Feed Tribbles.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 1440 days
-  - Trigger event [STH_relics_flavour.802](../events/STH_relics_flavour.802.md)
+  - Trigger event [STH_relics_flavour.802](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.802.md)
 
 ## Possible (conditions to activate)
 
@@ -54,4 +54,4 @@ Description: The soft cooing of these small fluffy creatures brings a sense of c
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

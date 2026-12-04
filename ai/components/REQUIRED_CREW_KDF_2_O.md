@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_KDF_2_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 3)](groups/utility.small.component-set-required-crew.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_KDF_2_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_KDF_2_O)
 
 ## Properties
@@ -53,7 +53,7 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Type-20 Klingon Crew](REQUIRED_CREW_KDF_1_O.md) (`REQUIRED_CREW_KDF_1_O`)
+- **Upgraded from:** [Type-20 Klingon Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_1_O.md) (`REQUIRED_CREW_KDF_1_O`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

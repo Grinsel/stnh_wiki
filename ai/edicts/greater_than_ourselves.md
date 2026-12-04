@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `greater_than_ourselves`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=greater_than_ourselves](https://www.stnewhorizons.org/governments.html?tab=edicts&select=greater_than_ourselves)
 
 ## Properties
@@ -59,12 +59,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Ascension perks (1)
 
-- [One Vision](../ascension_perks/ap_one_vision.md) (`ap_one_vision`) - in: potential
+- [One Vision](https://www.stnewhorizons.org/ai/ascension_perks/ap_one_vision.md) (`ap_one_vision`) - in: potential
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

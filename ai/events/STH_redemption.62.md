@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.62`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.62](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.62)
 
 ## Properties
@@ -51,24 +51,24 @@ Button text key: `STH_redemption.62.a`
 
 Events that fire this event:
 
-- [Incoming Message](STH_redemption.61.md) (`STH_redemption.61`) - via option 1 "Agree to set up a Tachyon Grid."
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_redemption.61.md) (`STH_redemption.61`) - via option 1 "Agree to set up a Tachyon Grid."
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [Klingon Civil War](STH_redemption.53.md) (`STH_redemption.53`); this event is at depth 4.
+Part of a chain of 9 events linked by triggering. Chain start: [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.53.md) (`STH_redemption.53`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Klingon Civil War](STH_redemption.53.md) (`STH_redemption.53`)
-- depth 1: [Klingon Civil War](STH_redemption.54.md) (`STH_redemption.54`)
-- depth 1: [`STH_redemption.55`](STH_redemption.55.md)
-- depth 2: [Klingon Civil War](STH_redemption.60.md) (`STH_redemption.60`)
-- depth 2: [Fleet Breaches the Blockade](STH_redemption.66.md) (`STH_redemption.66`)
-- depth 3: [Incoming Message](STH_redemption.61.md) (`STH_redemption.61`)
-- depth 3: [No sign of any ships](STH_redemption.65.md) (`STH_redemption.65`)
-- depth 4: [Federation agrees to help](STH_redemption.62.md) (`STH_redemption.62`) <- **this event**
-- depth 4: [Federation refuses to help](STH_redemption.63.md) (`STH_redemption.63`)
+- depth 0: [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.53.md) (`STH_redemption.53`)
+- depth 1: [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.54.md) (`STH_redemption.54`)
+- depth 1: [`STH_redemption.55`](https://www.stnewhorizons.org/ai/events/STH_redemption.55.md)
+- depth 2: [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.60.md) (`STH_redemption.60`)
+- depth 2: [Fleet Breaches the Blockade](https://www.stnewhorizons.org/ai/events/STH_redemption.66.md) (`STH_redemption.66`)
+- depth 3: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_redemption.61.md) (`STH_redemption.61`)
+- depth 3: [No sign of any ships](https://www.stnewhorizons.org/ai/events/STH_redemption.65.md) (`STH_redemption.65`)
+- depth 4: [Federation agrees to help](https://www.stnewhorizons.org/ai/events/STH_redemption.62.md) (`STH_redemption.62`) <- **this event**
+- depth 4: [Federation refuses to help](https://www.stnewhorizons.org/ai/events/STH_redemption.63.md) (`STH_redemption.63`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

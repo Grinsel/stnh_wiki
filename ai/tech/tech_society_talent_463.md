@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_talent_463`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_talent_463](https://www.stnewhorizons.org/tech.html?focus=tech_society_talent_463)
 
 ## Properties
@@ -26,14 +26,14 @@ Propaganda programs and subtle manipulation of economic records ensure talent ri
 
 All of these must be researched first:
 
-- [Open-standard Translation Matrix](tech_society_open-standard_430.md) (`tech_society_open-standard_430`)
+- [Open-standard Translation Matrix](https://www.stnewhorizons.org/ai/tech/tech_society_open-standard_430.md) (`tech_society_open-standard_430`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Bureau of Cultural Exchange](tech_society_biology_1005.md) (`tech_society_biology_1005`)
-- [Diplomatic Corps](tech_society_diplomatic_432.md) (`tech_society_diplomatic_432`)
+- [Bureau of Cultural Exchange](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1005.md) (`tech_society_biology_1005`)
+- [Diplomatic Corps](https://www.stnewhorizons.org/ai/tech/tech_society_diplomatic_432.md) (`tech_society_diplomatic_432`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

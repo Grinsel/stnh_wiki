@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12458`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12458](https://www.stnewhorizons.org/tech.html?focus=tech_society_12458)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Evolutionary Algorithms](tech_society_12459.md) (`tech_society_12459`)
+- [Evolutionary Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_12459.md) (`tech_society_12459`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Data Node](../buildings/building_research_lab_1.md) (`building_research_lab_1`)
-- [Undine Research Pool](../buildings/building_undine_research_lab_1.md) (`building_undine_research_lab_1`)
+- [Data Node](https://www.stnewhorizons.org/ai/buildings/building_research_lab_1.md) (`building_research_lab_1`)
+- [Undine Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_1.md) (`building_undine_research_lab_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

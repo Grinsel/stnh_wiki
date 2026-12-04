@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_ancient_machine_intelligence`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_ancient_machine_intelligence](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_ancient_machine_intelligence)
 
 ## Properties
@@ -32,8 +32,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Machine Intelligence](../governments/gov_ancient_machine_intelligence.md) (`gov_ancient_machine_intelligence`) - in: requirements
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/governments/gov_ancient_machine_intelligence.md) (`gov_ancient_machine_intelligence`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.1005`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.1005](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.1005)
 
 ## Properties
@@ -174,11 +174,11 @@ The option is only shown if:
 - Custom Gui: STH Green Option
 - ***Behind the scenes:***
   - Create Tng Minor Countries: **yes**
-  - Trigger event [sth_tng_tech.3](sth_tng_tech.3.md)
-- Trigger event [STH_tng.1](STH_tng.1.md)
-- Trigger event [STH_tng.9](STH_tng.9.md) after 31 days
-- Trigger event [STH_tng.10](STH_tng.10.md) after 15 days
-- Trigger event [STH_tng.11](STH_tng.11.md) after 3 days
+  - Trigger event [sth_tng_tech.3](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md)
+- Trigger event [STH_tng.1](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- Trigger event [STH_tng.9](https://www.stnewhorizons.org/ai/events/STH_tng.9.md) after 31 days
+- Trigger event [STH_tng.10](https://www.stnewhorizons.org/ai/events/STH_tng.10.md) after 15 days
+- Trigger event [STH_tng.11](https://www.stnewhorizons.org/ai/events/STH_tng.11.md) after 3 days
 - **If the following is true:**
   - **For any country where:**
     - Country flag *"united_federation_of_planets"* is set
@@ -187,16 +187,16 @@ The option is only shown if:
   - **Pick a random country:**
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set
-    - Trigger event [STH_tng.27](STH_tng.27.md) after 1 days
+    - Trigger event [STH_tng.27](https://www.stnewhorizons.org/ai/events/STH_tng.27.md) after 1 days
 
 ### Triggers events
 
-- [`STH_tng.1`](STH_tng.1.md)
-- [`STH_tng.9`](STH_tng.9.md)
-- [`STH_tng.10`](STH_tng.10.md)
-- [`STH_tng.11`](STH_tng.11.md)
-- [`STH_tng.27`](STH_tng.27.md)
-- [`sth_tng_tech.3`](sth_tng_tech.3.md)
+- [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- [`STH_tng.9`](https://www.stnewhorizons.org/ai/events/STH_tng.9.md)
+- [`STH_tng.10`](https://www.stnewhorizons.org/ai/events/STH_tng.10.md)
+- [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- [`STH_tng.27`](https://www.stnewhorizons.org/ai/events/STH_tng.27.md)
+- [`sth_tng_tech.3`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md)
 
 ## Option 4 of 12: Create all Minors and Warp-Capables.
 
@@ -215,11 +215,11 @@ The option is only shown if:
 - Custom Gui: STH Green Option
 - ***Behind the scenes:***
   - Create All Minor Countries: **yes**
-  - Trigger event [sth_tng_tech.3](sth_tng_tech.3.md)
-- Trigger event [STH_tng.1](STH_tng.1.md)
-- Trigger event [STH_tng.9](STH_tng.9.md) after 31 days
-- Trigger event [STH_tng.10](STH_tng.10.md) after 15 days
-- Trigger event [STH_tng.11](STH_tng.11.md) after 3 days
+  - Trigger event [sth_tng_tech.3](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md)
+- Trigger event [STH_tng.1](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- Trigger event [STH_tng.9](https://www.stnewhorizons.org/ai/events/STH_tng.9.md) after 31 days
+- Trigger event [STH_tng.10](https://www.stnewhorizons.org/ai/events/STH_tng.10.md) after 15 days
+- Trigger event [STH_tng.11](https://www.stnewhorizons.org/ai/events/STH_tng.11.md) after 3 days
 - **If the following is true:**
   - **For any country where:**
     - Country flag *"united_federation_of_planets"* is set
@@ -228,16 +228,16 @@ The option is only shown if:
   - **Pick a random country:**
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set
-    - Trigger event [STH_tng.27](STH_tng.27.md) after 1 days
+    - Trigger event [STH_tng.27](https://www.stnewhorizons.org/ai/events/STH_tng.27.md) after 1 days
 
 ### Triggers events
 
-- [`STH_tng.1`](STH_tng.1.md)
-- [`STH_tng.9`](STH_tng.9.md)
-- [`STH_tng.10`](STH_tng.10.md)
-- [`STH_tng.11`](STH_tng.11.md)
-- [`STH_tng.27`](STH_tng.27.md)
-- [`sth_tng_tech.3`](sth_tng_tech.3.md)
+- [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- [`STH_tng.9`](https://www.stnewhorizons.org/ai/events/STH_tng.9.md)
+- [`STH_tng.10`](https://www.stnewhorizons.org/ai/events/STH_tng.10.md)
+- [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- [`STH_tng.27`](https://www.stnewhorizons.org/ai/events/STH_tng.27.md)
+- [`sth_tng_tech.3`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md)
 
 ## Option 5 of 12: Create all Minors and Warp-Capables.
 
@@ -256,18 +256,18 @@ The option is only shown if:
 - Custom Gui: STH Green Option
 - ***Behind the scenes:***
   - Create All Minor Tng Countries: **yes**
-  - Trigger event [sth_tng_tech.3](sth_tng_tech.3.md)
-- Trigger event [STH_tng_mu.12](STH_tng_mu.12.md)
-- Trigger event [STH_tng_mu.13](STH_tng_mu.13.md) after 15 days
-- Trigger event [STH_tng_mu.11](STH_tng_mu.11.md) after 3 days
+  - Trigger event [sth_tng_tech.3](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md)
+- Trigger event [STH_tng_mu.12](https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.md)
+- Trigger event [STH_tng_mu.13](https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.md) after 15 days
+- Trigger event [STH_tng_mu.11](https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.md) after 3 days
 - Set Tng Mu Era Contacts: **yes**
 
 ### Triggers events
 
-- [`STH_tng_mu.11`](STH_tng_mu.11.md)
-- [`STH_tng_mu.12`](STH_tng_mu.12.md)
-- [`STH_tng_mu.13`](STH_tng_mu.13.md)
-- [`sth_tng_tech.3`](sth_tng_tech.3.md)
+- [`STH_tng_mu.11`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.md)
+- [`STH_tng_mu.12`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.md)
+- [`STH_tng_mu.13`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.md)
+- [`sth_tng_tech.3`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md)
 
 ## Option 6 of 12: Randomise Minors and Warp-Capables.
 
@@ -361,11 +361,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [sth_setup.1](sth_setup.1.md)
+- Trigger event [sth_setup.1](https://www.stnewhorizons.org/ai/events/sth_setup.1.md)
 
 ### Triggers events
 
-- [Manually add Minors](sth_setup.1.md) (`sth_setup.1`)
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.1.md) (`sth_setup.1`)
 
 ## Option 10 of 12: Continue without adding Empires.
 
@@ -399,11 +399,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [sth_start.10017](sth_start.10017.md)
+- Trigger event [sth_start.10017](https://www.stnewhorizons.org/ai/events/sth_start.10017.md)
 
 ### Triggers events
 
-- [`sth_start.10017`](sth_start.10017.md)
+- [`sth_start.10017`](https://www.stnewhorizons.org/ai/events/sth_start.10017.md)
 
 ## Option 12 of 12: Continue without adding Empires.
 
@@ -429,19 +429,19 @@ The option is only shown if:
 - Set global flag *"create_deltaq_main_countries_done"*
 - Set global flag *"sth_normal_survey_slowdown_on"*
 - **For every country:**
-  - Trigger event [sth_start.9](sth_start.9.md) after 2 days
+  - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md) after 2 days
   - Apply modifier **"Realistic Expansion Random Maps"** for -1 days
   - Remove country flag *"sth_medium_country"*
   - Remove country flag *"sth_minor_country"*
   - Remove country flag *"significant_power"*
   - Set country flag *"major_faction"*
   - Force Remove Civic: Domestic Focus
-- Trigger event [sth_pulse.400](sth_pulse.400.md)
+- Trigger event [sth_pulse.400](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md)
 
 ### Triggers events
 
-- [`sth_pulse.400`](sth_pulse.400.md)
-- [`sth_start.9`](sth_start.9.md)
+- [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Flags set
 
@@ -460,45 +460,45 @@ Executed after the player has picked an option (whichever it is):
     - **Kill leader:**
       - Show Notification: **no**
   - Remove country flag *"q_start_dummy"*
-- Trigger event [STH_fix.229](STH_fix.229.md) after 3 days
+- Trigger event [STH_fix.229](https://www.stnewhorizons.org/ai/events/STH_fix.229.md) after 3 days
 
 ## Triggered By (4)
 
 Events that fire this event:
 
-- [Manually add Minors](sth_setup.1.md) (`sth_setup.1`) - via option 4 "Return to previous screen."
-- [Manually add Majors](sth_setup.5.md) (`sth_setup.5`) - via option 1 "Continue Setup."
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`) - via option 1 "Create all major countries.", option 4 "Create all major countries.", option 10 "Progress to Minor Countries.", option 11 "Randomise Empires.", option 12 "I'm playing Multiplayer."
-- [`sth_tng_tech.2`](sth_tng_tech.2.md) - via its own effects (not a specific option)
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.1.md) (`sth_setup.1`) - via option 4 "Return to previous screen."
+- [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`) - via option 1 "Continue Setup."
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`) - via option 1 "Create all major countries.", option 4 "Create all major countries.", option 10 "Progress to Minor Countries.", option 11 "Randomise Empires.", option 12 "I'm playing Multiplayer."
+- [`sth_tng_tech.2`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.2.md) - via its own effects (not a specific option)
 
 ## Triggers (14)
 
 Events this event fires:
 
-- [`STH_fix.229`](STH_fix.229.md) - from the event's own effects (not a specific option)
-- [`sth_pulse.400`](sth_pulse.400.md) - from option 12
-- [Manually add Minors](sth_setup.1.md) (`sth_setup.1`) - from option 9
-- [`sth_start.9`](sth_start.9.md) - from option 12
-- [`sth_start.10017`](sth_start.10017.md) - from option 11
-- [`STH_tng.1`](STH_tng.1.md) - from option 3, option 4
-- [`STH_tng.9`](STH_tng.9.md) - from option 3, option 4
-- [`STH_tng.10`](STH_tng.10.md) - from option 3, option 4
-- [`STH_tng.11`](STH_tng.11.md) - from option 3, option 4
-- [`STH_tng.27`](STH_tng.27.md) - from option 3, option 4
-- [`STH_tng_mu.11`](STH_tng_mu.11.md) - from option 5
-- [`STH_tng_mu.12`](STH_tng_mu.12.md) - from option 5
-- [`STH_tng_mu.13`](STH_tng_mu.13.md) - from option 5
-- [`sth_tng_tech.3`](sth_tng_tech.3.md) - from option 3, option 4, option 5
+- [`STH_fix.229`](https://www.stnewhorizons.org/ai/events/STH_fix.229.md) - from the event's own effects (not a specific option)
+- [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md) - from option 12
+- [Manually add Minors](https://www.stnewhorizons.org/ai/events/sth_setup.1.md) (`sth_setup.1`) - from option 9
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md) - from option 12
+- [`sth_start.10017`](https://www.stnewhorizons.org/ai/events/sth_start.10017.md) - from option 11
+- [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md) - from option 3, option 4
+- [`STH_tng.9`](https://www.stnewhorizons.org/ai/events/STH_tng.9.md) - from option 3, option 4
+- [`STH_tng.10`](https://www.stnewhorizons.org/ai/events/STH_tng.10.md) - from option 3, option 4
+- [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md) - from option 3, option 4
+- [`STH_tng.27`](https://www.stnewhorizons.org/ai/events/STH_tng.27.md) - from option 3, option 4
+- [`STH_tng_mu.11`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.md) - from option 5
+- [`STH_tng_mu.12`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.md) - from option 5
+- [`STH_tng_mu.13`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.13.md) - from option 5
+- [`sth_tng_tech.3`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md) - from option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 2.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) <- **this event**
 
 ## Flags set by this event
 
@@ -506,4 +506,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.10`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.10](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.10)
 
 ## Properties
@@ -37,7 +37,7 @@ Executed as soon as the event fires, before the player picks an option:
 - Remove country flag *"borg_research_conversion_physics"*
 - Remove country flag *"borg_research_conversion_society"*
 - Remove country flag *"borg_research_conversion_engineering"*
-- Trigger event [STH_borg.8](STH_borg.8.md)
+- Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ## Triggered by On-Actions
 
@@ -49,18 +49,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`) - from the event's own effects (not a specific option)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.10`](STH_borg.10.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.10`](https://www.stnewhorizons.org/ai/events/STH_borg.10.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.10`](STH_borg.10.md) <- **this event**
-- depth 1: [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
-- depth 2: [Data Assimilation](STH_borg.9.md) (`STH_borg.9`)
+- depth 0: [`STH_borg.10`](https://www.stnewhorizons.org/ai/events/STH_borg.10.md) <- **this event**
+- depth 1: [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
+- depth 2: [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_meritocracy`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_meritocracy](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_meritocracy)
 
 ## Properties
@@ -52,11 +52,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (5)
 
-- [Agency](../authorities/auth_agency.md) (`auth_agency`) - in: requirements
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
-- [Federation Sector](../authorities/auth_federation_sector.md) (`auth_federation_sector`) - in: requirements
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Agency](https://www.stnewhorizons.org/ai/authorities/auth_agency.md) (`auth_agency`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Federation Sector](https://www.stnewhorizons.org/ai/authorities/auth_federation_sector.md) (`auth_federation_sector`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Referenced by (3)
 
@@ -64,25 +64,25 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Ruthless Competition](civic_ruthless_competition.md) (`civic_ruthless_competition`) - in: requirements
+- [Ruthless Competition](https://www.stnewhorizons.org/ai/civics/civic_ruthless_competition.md) (`civic_ruthless_competition`) - in: requirements
 
 ### Policies (1)
 
-- [Slavery](../policies/slavery.md) (`slavery`) - in: policy options
+- [Slavery](https://www.stnewhorizons.org/ai/policies/slavery.md) (`slavery`) - in: policy options
 
 ### Councilors (1)
 
-- [Principal Instructor](../councilors/councilor_meritocracy.md) (`councilor_meritocracy`) - in: civic
+- [Principal Instructor](https://www.stnewhorizons.org/ai/councilors/councilor_meritocracy.md) (`councilor_meritocracy`) - in: civic
 
 ## Empires starting with this (4)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Dosi Confederacy](../empires/DosiConfederacy.md) (`DosiConfederacy`) - as civic
-- [El-Aurian Auditorium](../empires/ElaurianAuditorium.md) (`ElaurianAuditorium`) - as civic
-- [Garidian Republic](../empires/GaridianRepublic.md) (`GaridianRepublic`) - as civic
-- [Trill Administration](../empires/TrillRepublic.md) (`TrillRepublic`) - as civic
+- [Dosi Confederacy](https://www.stnewhorizons.org/ai/empires/DosiConfederacy.md) (`DosiConfederacy`) - as civic
+- [El-Aurian Auditorium](https://www.stnewhorizons.org/ai/empires/ElaurianAuditorium.md) (`ElaurianAuditorium`) - as civic
+- [Garidian Republic](https://www.stnewhorizons.org/ai/empires/GaridianRepublic.md) (`GaridianRepublic`) - as civic
+- [Trill Administration](https://www.stnewhorizons.org/ai/empires/TrillRepublic.md) (`TrillRepublic`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

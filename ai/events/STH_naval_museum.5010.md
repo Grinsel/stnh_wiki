@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.5010`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5010](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5010)
 
 ## Properties
@@ -84,11 +84,11 @@ The option is only shown if:
 - Set country flag *"fleet_convert_cooldown"* (360 days)
 - **Target "starfleet convert fleet potential 1":**
   - Set fleet flag *"fleet_museum_convert"*
-- Trigger event [STH_naval_museum.5011](STH_naval_museum.5011.md) after 2 days
+- Trigger event [STH_naval_museum.5011](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) after 2 days
 
 ### Triggers events
 
-- [Museum Fleet](STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
 
 ### Flags set
 
@@ -109,11 +109,11 @@ The option is only shown if:
 - Set country flag *"fleet_convert_cooldown"* (360 days)
 - **Target "starfleet convert fleet potential 2":**
   - Set fleet flag *"fleet_museum_convert"*
-- Trigger event [STH_naval_museum.5011](STH_naval_museum.5011.md) after 2 days
+- Trigger event [STH_naval_museum.5011](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) after 2 days
 
 ### Triggers events
 
-- [Museum Fleet](STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
 
 ### Flags set
 
@@ -134,11 +134,11 @@ The option is only shown if:
 - Set country flag *"fleet_convert_cooldown"* (360 days)
 - **Target "starfleet convert fleet potential 3":**
   - Set fleet flag *"fleet_museum_convert"*
-- Trigger event [STH_naval_museum.5011](STH_naval_museum.5011.md) after 2 days
+- Trigger event [STH_naval_museum.5011](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) after 2 days
 
 ### Triggers events
 
-- [Museum Fleet](STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
 
 ### Flags set
 
@@ -159,11 +159,11 @@ The option is only shown if:
 - Set country flag *"fleet_convert_cooldown"* (360 days)
 - **Target "starfleet convert fleet potential 4":**
   - Set fleet flag *"fleet_museum_convert"*
-- Trigger event [STH_naval_museum.5011](STH_naval_museum.5011.md) after 2 days
+- Trigger event [STH_naval_museum.5011](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) after 2 days
 
 ### Triggers events
 
-- [Museum Fleet](STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) (`STH_naval_museum.5011`)
 
 ### Flags set
 
@@ -176,11 +176,11 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5010](STH_naval_museum.5010.md)
+  - Trigger event [STH_naval_museum.5010](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md)
 
 ### Triggers events
 
-- [Convert to a Museum](STH_naval_museum.5010.md) (`STH_naval_museum.5010`)
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) (`STH_naval_museum.5010`)
 
 ## Option 6 of 6: Back.
 
@@ -190,45 +190,45 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1000](STH_naval_museum.1000.md)
+  - Trigger event [STH_naval_museum.1000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md)
   - Remove country flag *"naval_museum_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - via option 17 "Convert Fleet to Historical Museum."
-- [Convert to a Museum](STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - via option 5 "Revise list."
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - via option 17 "Convert Fleet to Historical Museum."
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - via option 5 "Revise list."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 6
-- [Convert to a Museum](STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - from option 5
-- [Museum Fleet](STH_naval_museum.5011.md) (`STH_naval_museum.5011`) - from option 1, option 2, option 3, option 4
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 6
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - from option 5
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) (`STH_naval_museum.5011`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
-- depth 10: [Convert to a Museum](STH_naval_museum.5010.md) (`STH_naval_museum.5010`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- depth 10: [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) (`STH_naval_museum.5010`) <- **this event**
 
 ## Flags set by this event
 
@@ -236,4 +236,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

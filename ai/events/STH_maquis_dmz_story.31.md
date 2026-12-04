@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_dmz_story.31`
-- **Listed in:** [Events > STH_maquis_dmz_story](groups/sth-maquis-dmz-story.md)
+- **Listed in:** [Events > STH_maquis_dmz_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.31](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.31)
 
 ## Properties
@@ -95,7 +95,7 @@ Button text key: `STH_maquis_story.31.b`
             - Apply opinion modifier *"opinion_proxy_state"* towards The root scope -> The source
             - Set Starting Resources: **yes**
             - **The root scope -> The source:**
-              - Trigger event [STH_maquis_dmz_story.32](STH_maquis_dmz_story.32.md) after 4 days
+              - Trigger event [STH_maquis_dmz_story.32](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.md) after 4 days
             - Apply modifier **"Rebellion Advantage Naval Capacity Bonus"** for -1 days
     - **Every System Within Border:**
       - **Where:**
@@ -128,7 +128,7 @@ Button text key: `STH_maquis_story.31.b`
 
 ### Triggers events
 
-- [The \[FromFrom.GetName\]](STH_maquis_dmz_story.32.md) (`STH_maquis_dmz_story.32`)
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.md) (`STH_maquis_dmz_story.32`)
 
 ### Flags set
 
@@ -164,34 +164,34 @@ Button text key: `STH_maquis_story.31.c`
     - Attacker War Goal: Wg Total Conquest
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_maquis_dmz_story.33](STH_maquis_dmz_story.33.md) after 4 days
+    - Trigger event [STH_maquis_dmz_story.33](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.md) after 4 days
 
 ### Triggers events
 
-- [The \[FromFrom.GetName\]](STH_maquis_dmz_story.33.md) (`STH_maquis_dmz_story.33`)
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.md) (`STH_maquis_dmz_story.33`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_maquis_dmz_story.4`](STH_maquis_dmz_story.4.md) - via its own effects (not a specific option)
+- [`STH_maquis_dmz_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The \[FromFrom.GetName\]](STH_maquis_dmz_story.32.md) (`STH_maquis_dmz_story.32`) - from option 2
-- [The \[FromFrom.GetName\]](STH_maquis_dmz_story.33.md) (`STH_maquis_dmz_story.33`) - from option 3
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.md) (`STH_maquis_dmz_story.32`) - from option 2
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.md) (`STH_maquis_dmz_story.33`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md)
-- depth 1: [`STH_maquis_dmz_story.4`](STH_maquis_dmz_story.4.md)
-- depth 2: [The \[FromFrom.GetName\]](STH_maquis_dmz_story.31.md) (`STH_maquis_dmz_story.31`) <- **this event**
+- depth 0: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md)
+- depth 1: [`STH_maquis_dmz_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md)
+- depth 2: [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.md) (`STH_maquis_dmz_story.31`) <- **this event**
 
 ## Flags set by this event
 
@@ -199,4 +199,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

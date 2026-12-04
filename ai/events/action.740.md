@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.740`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.740](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.740)
 
 ## Properties
@@ -47,4 +47,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

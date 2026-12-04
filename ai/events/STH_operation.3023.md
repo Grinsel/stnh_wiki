@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.3023`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.3023](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.3023)
 
 ## Properties
@@ -103,7 +103,7 @@ The option is only shown if:
     - Set planet flag *"criminal_branch_closed_cooldown_planet"* (3600 days)
 - ***Behind the scenes:***
   - **The source's source -> Target:**
-    - Trigger event [STH_operation.3024](STH_operation.3024.md)
+    - Trigger event [STH_operation.3024](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md)
 - **If the following is true:**
   - Has ascension perk **The Weak will Perish**
 - **Then do:**
@@ -111,7 +111,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`)
+- [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`)
 
 ### Flags set
 
@@ -165,7 +165,7 @@ The option is only shown if:
     - -30 VALUE
 - ***Behind the scenes:***
   - **The source's source -> Target:**
-    - Trigger event [STH_operation.3024](STH_operation.3024.md)
+    - Trigger event [STH_operation.3024](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md)
 - **If the following is true:**
   - Has ascension perk **The Weak will Perish**
 - **Then do:**
@@ -173,7 +173,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`)
+- [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`)
 
 ### Flags set
 
@@ -211,7 +211,7 @@ The option is only shown if:
     - -30 VALUE
 - ***Behind the scenes:***
   - **The source's source -> Target:**
-    - Trigger event [STH_operation.3024](STH_operation.3024.md)
+    - Trigger event [STH_operation.3024](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md)
 - **If the following is true:**
   - Has ascension perk **The Weak will Perish**
 - **Then do:**
@@ -219,7 +219,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`)
+- [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`)
 
 ### Flags set
 
@@ -257,7 +257,7 @@ The option is only shown if:
     - -30 VALUE
 - ***Behind the scenes:***
   - **The source's source -> Target:**
-    - Trigger event [STH_operation.3024](STH_operation.3024.md)
+    - Trigger event [STH_operation.3024](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md)
 - **If the following is true:**
   - Has ascension perk **The Weak will Perish**
 - **Then do:**
@@ -265,7 +265,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`)
+- [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`)
 
 ### Flags set
 
@@ -297,25 +297,25 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`STH_operation.3022`](STH_operation.3022.md) - via its own effects (not a specific option)
+- [`STH_operation.3022`](https://www.stnewhorizons.org/ai/events/STH_operation.3022.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`) - from option 1, option 2, option 3, option 4
+- [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 4.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- depth 3: [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`)
-- depth 4: [Remove Criminal Organsation](STH_operation.3023.md) (`STH_operation.3023`) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- depth 3: [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`)
+- depth 4: [Remove Criminal Organsation](https://www.stnewhorizons.org/ai/events/STH_operation.3023.md) (`STH_operation.3023`) <- **this event**
 
 ## Flags set by this event
 
@@ -323,4 +323,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

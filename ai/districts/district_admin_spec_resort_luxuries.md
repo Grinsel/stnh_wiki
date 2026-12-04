@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_admin_spec_resort_luxuries`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_admin_spec_resort_luxuries](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_admin_spec_resort_luxuries)
 
 ## Properties
@@ -34,9 +34,9 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 - **Modifies resources (1):**
-  - +15% Output of [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) (`planet_jobs_sr_luxuries_produces_mult`, planet modifier)
+  - +15% Output of [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) (`planet_jobs_sr_luxuries_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -54,4 +54,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

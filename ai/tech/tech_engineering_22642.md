@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22642`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22642](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22642)
 
 ## Properties
@@ -26,7 +26,7 @@ Stretching across a continent, these space age metropolises are vast cities or c
 
 All of these must be researched first:
 
-- [Anti-Gravity Engineering](tech_engineering_22641.md) (`tech_engineering_22641`)
+- [Anti-Gravity Engineering](https://www.stnewhorizons.org/ai/tech/tech_engineering_22641.md) (`tech_engineering_22641`)
 
 ## Leads to
 
@@ -57,10 +57,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Supply Acquisition Site IV](../buildings/building_acquisition_plant_4.md) (`building_acquisition_plant_4`)
-- [Main Civilian-Grade Replicator](../buildings/building_factory_4.md) (`building_factory_4`)
-- [Distillery IV](../buildings/building_factory_distillery_4.md) (`building_factory_distillery_4`)
+- [Supply Acquisition Site IV](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_4.md) (`building_acquisition_plant_4`)
+- [Main Civilian-Grade Replicator](https://www.stnewhorizons.org/ai/buildings/building_factory_4.md) (`building_factory_4`)
+- [Distillery IV](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_4.md) (`building_factory_distillery_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

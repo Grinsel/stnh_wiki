@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.108`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.108](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.108)
 
 ## Properties
@@ -41,16 +41,16 @@ Button text key: `STH_galactic_features.108.a`
 
 Events that fire this event:
 
-- [`STH_galactic_features.107`](STH_galactic_features.107.md) - via its own effects (not a specific option)
+- [`STH_galactic_features.107`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.107.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_galactic_features.107`](STH_galactic_features.107.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_galactic_features.107`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.107.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.107`](STH_galactic_features.107.md)
-- depth 1: [The Swarm](STH_galactic_features.108.md) (`STH_galactic_features.108`) <- **this event**
+- depth 0: [`STH_galactic_features.107`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.107.md)
+- depth 1: [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.108.md) (`STH_galactic_features.108`) <- **this event**
 
 ## Situation log event chains
 
@@ -64,4 +64,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

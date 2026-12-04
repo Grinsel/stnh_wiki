@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_HYPER_TETRYON_6`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_HYPER_TETRYON_6](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_HYPER_TETRYON_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Hyper-Thermic Charge VI: 34 Gigawatts
 
 Technologies required to use this component:
 
-- [Planck Temperature Thermic Charge](../tech/tech_physics_particles_762.md) (`tech_physics_particles_762`)
+- [Planck Temperature Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_762.md) (`tech_physics_particles_762`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Hyper-Thermic Charge V](MEDIUM_HYPER_TETRYON_5.md) (`MEDIUM_HYPER_TETRYON_5`)
+- **Upgraded from:** [Medium Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_5.md) (`MEDIUM_HYPER_TETRYON_5`)
 
 ## Same component set (2)
 
 Other components in set `HYPER_TETRYON_6`:
 
-- [`LARGE_HYPER_TETRYON_6`](LARGE_HYPER_TETRYON_6.md) - Large
-- [Light Hyper-Thermic Charge VI](SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`) - Small
+- [`LARGE_HYPER_TETRYON_6`](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_6.md) - Large
+- [Light Hyper-Thermic Charge VI](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.702`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.702](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.702)
 
 ## Properties
@@ -41,11 +41,11 @@ Button text key: `STH_relic_hunters.702.minimal`
 - **Then do:**
   - Set country flag *"STH_relic_hunters_team_will_take_bribes"*
 - Set country flag *"STH_relic_hunters_team_in_progress"*
-- Trigger event [STH_relic_hunters.703](STH_relic_hunters.703.md) after 3 days
+- Trigger event [STH_relic_hunters.703](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) after 3 days
 
 ### Triggers events
 
-- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
 
 ### Flags set
 
@@ -71,11 +71,11 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - Set variable *"STH_relic_hunters_team_appraisal"* = 5
 - Set country flag *"STH_relic_hunters_team_in_progress"*
-- Trigger event [STH_relic_hunters.703](STH_relic_hunters.703.md) after 7 days
+- Trigger event [STH_relic_hunters.703](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) after 7 days
 
 ### Triggers events
 
-- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
 
 ### Flags set
 
@@ -102,11 +102,11 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - Set variable *"STH_relic_hunters_team_appraisal"* = 10
 - Set country flag *"STH_relic_hunters_team_in_progress"*
-- Trigger event [STH_relic_hunters.703](STH_relic_hunters.703.md) after 7 days
+- Trigger event [STH_relic_hunters.703](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) after 7 days
 
 ### Triggers events
 
-- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
 
 ### Flags set
 
@@ -144,11 +144,11 @@ The option can only be picked if:
   - Set variable *"STH_relic_hunters_team_appraisal"* = 25
   - Set variable *"STH_relic_hunters_team_detection"* = 15
 - Set country flag *"STH_relic_hunters_team_in_progress"*
-- Trigger event [STH_relic_hunters.703](STH_relic_hunters.703.md) after 21 days
+- Trigger event [STH_relic_hunters.703](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) after 21 days
 
 ### Triggers events
 
-- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
 
 ### Flags set
 
@@ -166,23 +166,23 @@ Button text key: `STH_relic_hunters.700.nope`
 
 Events that fire this event:
 
-- [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`) - via option 1 "Mercenaries.", option 2 "Infiltrators.", option 3 "Nausicaan Pirates.", option 4 "Orion Raiders.", option 5 "Klingon Warriors.", option 6 "Breen Operatives.", option 7 "Ferengi Negotiators.", option 8 "Yridian Hackers.", option 9 "Human Adventurers."
+- [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`) - via option 1 "Mercenaries.", option 2 "Infiltrators.", option 3 "Nausicaan Pirates.", option 4 "Orion Raiders.", option 5 "Klingon Warriors.", option 6 "Breen Operatives.", option 7 "Ferengi Negotiators.", option 8 "Yridian Hackers.", option 9 "Human Adventurers."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`) - from option 1, option 2, option 3, option 4
+- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 2.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`) <- **this event**
 
 ## Flags set by this event
 
@@ -190,4 +190,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

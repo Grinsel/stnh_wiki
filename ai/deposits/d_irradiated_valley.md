@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_irradiated_valley`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_irradiated_valley](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_irradiated_valley)
 
 ## Info
@@ -22,9 +22,9 @@ A solar flare has washed this isolated valley with heavy radiation.
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (3):**
-  - -10% Output of [Energy Credits](../resources/energy.md) (`energy`) (`planet_jobs_energy_produces_mult`, planet modifier)
-  - -10% Output of [Food](../resources/food.md) (`food`) (`planet_jobs_food_produces_mult`, planet modifier)
-  - -10% Output of [Minerals](../resources/minerals.md) (`minerals`) (`planet_jobs_minerals_produces_mult`, planet modifier)
+  - -10% Output of [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) (`planet_jobs_energy_produces_mult`, planet modifier)
+  - -10% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_jobs_food_produces_mult`, planet modifier)
+  - -10% Output of [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) (`planet_jobs_minerals_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -41,4 +41,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

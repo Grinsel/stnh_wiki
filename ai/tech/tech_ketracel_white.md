@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_ketracel_white`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_ketracel_white](https://www.stnewhorizons.org/tech.html?focus=tech_ketracel_white)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Artificial Ketracel White Synthesis](tech_society_12425.md) (`tech_society_12425`)
+- [Artificial Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_12425.md) (`tech_society_12425`)
 
 ## Effects
 
@@ -55,14 +55,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Ketracel-White Refinery](../buildings/building_ketracel_white_refinery_1.md) (`building_ketracel_white_refinery_1`)
-- [The Great Link](../buildings/building_link_capital_2.md) (`building_link_capital_2`)
-- [Ketracel White Distribution Facility](../buildings/holding_ketracel_mining_facility.md) (`holding_ketracel_mining_facility`)
+- [Ketracel-White Refinery](https://www.stnewhorizons.org/ai/buildings/building_ketracel_white_refinery_1.md) (`building_ketracel_white_refinery_1`)
+- [The Great Link](https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.md) (`building_link_capital_2`)
+- [Ketracel White Distribution Facility](https://www.stnewhorizons.org/ai/buildings/holding_ketracel_mining_facility.md) (`holding_ketracel_mining_facility`)
 
 ### Resources (1)
 
-- [Ketracel White](../resources/sr_ketracel_white.md) (`sr_ketracel_white`)
+- [Ketracel White](https://www.stnewhorizons.org/ai/resources/sr_ketracel_white.md) (`sr_ketracel_white`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

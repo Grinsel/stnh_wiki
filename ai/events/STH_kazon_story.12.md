@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_kazon_story.12`
-- **Listed in:** [Events > STH_kazon_story](groups/sth-kazon-story.md)
+- **Listed in:** [Events > STH_kazon_story](https://www.stnewhorizons.org/ai/events/groups/sth-kazon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.12](https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.12)
 
 ## Properties
@@ -34,17 +34,17 @@ Button text key: `STH_kazon_story.12.a`
 
 Events that fire this event:
 
-- [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`) - via option 1 "Time for war."
+- [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`) - via option 1 "Time for war."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`)
-- depth 1: [Kazon Freedom](STH_kazon_story.12.md) (`STH_kazon_story.12`) <- **this event**
+- depth 0: [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`)
+- depth 1: [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.md) (`STH_kazon_story.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

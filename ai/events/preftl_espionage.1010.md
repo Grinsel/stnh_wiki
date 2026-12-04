@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl_espionage.1010`
-- **Listed in:** [Events > preftl_espionage](groups/preftl-espionage.md)
+- **Listed in:** [Events > preftl_espionage](https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1010](https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1010)
 
 ## Properties
@@ -55,14 +55,14 @@ Button text key: `observation.3112.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **1:**
-      - Trigger event [preftl_espionage.1021](preftl_espionage.1021.md) after 5 days
+      - Trigger event [preftl_espionage.1021](https://www.stnewhorizons.org/ai/events/preftl_espionage.1021.md) after 5 days
     - **1:**
-      - Trigger event [preftl_espionage.1023](preftl_espionage.1023.md) after 5 days
+      - Trigger event [preftl_espionage.1023](https://www.stnewhorizons.org/ai/events/preftl_espionage.1023.md) after 5 days
 
 ### Triggers events
 
-- [\[rogue_agent_planet.GetName\]: Agent Lost](preftl_espionage.1021.md) (`preftl_espionage.1021`)
-- [\[rogue_agent_planet.GetName\]: Rogue Agent Eliminated](preftl_espionage.1023.md) (`preftl_espionage.1023`)
+- [\[rogue_agent_planet.GetName\]: Agent Lost](https://www.stnewhorizons.org/ai/events/preftl_espionage.1021.md) (`preftl_espionage.1021`)
+- [\[rogue_agent_planet.GetName\]: Rogue Agent Eliminated](https://www.stnewhorizons.org/ai/events/preftl_espionage.1023.md) (`preftl_espionage.1023`)
 
 ## Option 2 of 3: Bombard the city block.
 
@@ -100,27 +100,27 @@ Button text key: `observation.3112.c`
 
 Events that fire this event:
 
-- [Incoming Transmission](preftl_espionage.1003.md) (`preftl_espionage.1003`) - via option 3 "We will hunt you down."
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/preftl_espionage.1003.md) (`preftl_espionage.1003`) - via option 3 "We will hunt you down."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[rogue_agent_planet.GetName\]: Agent Lost](preftl_espionage.1021.md) (`preftl_espionage.1021`) - from option 1
-- [\[rogue_agent_planet.GetName\]: Rogue Agent Eliminated](preftl_espionage.1023.md) (`preftl_espionage.1023`) - from option 1
+- [\[rogue_agent_planet.GetName\]: Agent Lost](https://www.stnewhorizons.org/ai/events/preftl_espionage.1021.md) (`preftl_espionage.1021`) - from option 1
+- [\[rogue_agent_planet.GetName\]: Rogue Agent Eliminated](https://www.stnewhorizons.org/ai/events/preftl_espionage.1023.md) (`preftl_espionage.1023`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](preftl_espionage.2.md); this event is at depth 5.
+Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl_espionage.2`](preftl_espionage.2.md)
-- depth 1: [`preftl_espionage.1000`](preftl_espionage.1000.md)
-- depth 2: [\[rogue_agent_planet.GetName\]: Rogue Agent](preftl_espionage.1001.md) (`preftl_espionage.1001`)
-- depth 3: [\[rogue_agent_planet.GetName\]: Incoming Transmission](preftl_espionage.1002.md) (`preftl_espionage.1002`)
-- depth 4: [Incoming Transmission](preftl_espionage.1003.md) (`preftl_espionage.1003`)
-- depth 5: [\[rogue_agent_planet.GetName\]: Rogue Agent Sighted](preftl_espionage.1010.md) (`preftl_espionage.1010`) <- **this event**
+- depth 0: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md)
+- depth 1: [`preftl_espionage.1000`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.md)
+- depth 2: [\[rogue_agent_planet.GetName\]: Rogue Agent](https://www.stnewhorizons.org/ai/events/preftl_espionage.1001.md) (`preftl_espionage.1001`)
+- depth 3: [\[rogue_agent_planet.GetName\]: Incoming Transmission](https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.md) (`preftl_espionage.1002`)
+- depth 4: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/preftl_espionage.1003.md) (`preftl_espionage.1003`)
+- depth 5: [\[rogue_agent_planet.GetName\]: Rogue Agent Sighted](https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.md) (`preftl_espionage.1010`) <- **this event**
 
 ## Flags set by this event
 
@@ -128,4 +128,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

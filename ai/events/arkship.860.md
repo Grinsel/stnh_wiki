@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.860`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.860](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.860)
 
 ## Properties
@@ -67,7 +67,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Set country flag *"arkship_crossing_closed_borders"*
       - *@event_target = true*
       - `breaching_nomad = true`
-      - Trigger event [arkship.865](arkship.865.md)
+      - Trigger event [arkship.865](https://www.stnewhorizons.org/ai/events/arkship.865.md)
     - **Otherwise:**
       - **The owner:**
         - **Create Message:**
@@ -94,16 +94,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Nomadic Empire Sighted](arkship.865.md) (`arkship.865`) - from the event's own effects (not a specific option)
+- [Nomadic Empire Sighted](https://www.stnewhorizons.org/ai/events/arkship.865.md) (`arkship.865`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`arkship.860`](arkship.860.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`arkship.860`](https://www.stnewhorizons.org/ai/events/arkship.860.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`arkship.860`](arkship.860.md) <- **this event**
-- depth 1: [Nomadic Empire Sighted](arkship.865.md) (`arkship.865`)
+- depth 0: [`arkship.860`](https://www.stnewhorizons.org/ai/events/arkship.860.md) <- **this event**
+- depth 1: [Nomadic Empire Sighted](https://www.stnewhorizons.org/ai/events/arkship.865.md) (`arkship.865`)
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

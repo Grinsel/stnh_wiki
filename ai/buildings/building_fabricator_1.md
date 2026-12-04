@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_fabricator_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_fabricator_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_fabricator_1)
 
 ## Properties
@@ -24,16 +24,16 @@ Resource Building This multipurpose factory can be quickly set up to manufacture
 
 All of these technologies must be researched before the building becomes available:
 
-- [Mass Scale Fabrication](../tech/tech_engineering_mass_585.md) (`tech_engineering_mass_585`)
+- [Mass Scale Fabrication](https://www.stnewhorizons.org/ai/tech/tech_engineering_mass_585.md) (`tech_engineering_mass_585`)
 
 ## Upgrades To
 
-- [Matter Synthesiser](building_fabricator_2.md) (`building_fabricator_2`)
+- [Matter Synthesiser](https://www.stnewhorizons.org/ai/buildings/building_fabricator_2.md) (`building_fabricator_2`)
 
 ## Upgrade chain (2 levels)
 
-1. [Matter Fabricator](building_fabricator_1.md) (`building_fabricator_1`) (this building)
-2. [Matter Synthesiser](building_fabricator_2.md) (`building_fabricator_2`)
+1. [Matter Fabricator](https://www.stnewhorizons.org/ai/buildings/building_fabricator_1.md) (`building_fabricator_1`) (this building)
+2. [Matter Synthesiser](https://www.stnewhorizons.org/ai/buildings/building_fabricator_2.md) (`building_fabricator_2`)
 
 ## Resources
 
@@ -52,14 +52,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +6, [Minerals](../resources/minerals.md) (`minerals`) +6
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -10
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +6, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +6
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -10
 
 ## Modifiers
 
@@ -75,4 +75,4 @@ How this building appears in the wiki's resource index (each resource page lists
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

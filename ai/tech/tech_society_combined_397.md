@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_combined_397`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_combined_397](https://www.stnewhorizons.org/tech.html?focus=tech_society_combined_397)
 
 ## Properties
@@ -26,25 +26,25 @@ Having a centralized command structure has worked wonders for our armies. So muc
 
 All of these must be researched first:
 
-- [Galactic Defensive War Theory](tech_society_galactic_408.md) (`tech_society_galactic_408`)
-- [Streamlined Planetary Bureaucracy](tech_society_21201.md) (`tech_society_21201`)
+- [Galactic Defensive War Theory](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_408.md) (`tech_society_galactic_408`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Leads to (12)
 
 Technologies that list this one as a prerequisite:
 
-- [Anti-Coagulant Enriched Polaron Bolt](tech_physics_anti-coagulant_307.md) (`tech_physics_anti-coagulant_307`)
-- [Atalskes Phase Handheld Weaponry](tech_physics_atalskes_180.md) (`tech_physics_atalskes_180`)
-- [Centralised Army Command](tech_society_centralized_403.md) (`tech_society_centralized_403`)
-- [CRM 114 Cryonic Rifle](tech_physics_crm_221.md) (`tech_physics_crm_221`)
-- [Neural Disruptor](tech_physics_tetryon_334.md) (`tech_physics_tetryon_334`)
-- [Paralithium-Powered Disruptor Pistol](tech_physics_11822.md) (`tech_physics_11822`)
-- [Phaser-Disruptor Handheld Weaponry](tech_physics_phaser-disruptor_182.md) (`tech_physics_phaser-disruptor_182`)
-- [Plasma Whip](tech_physics_plasma_332.md) (`tech_physics_plasma_332`)
-- [Powered Exo-Skeleton](tech_engineering_powered_626.md) (`tech_engineering_powered_626`)
-- [Psionics](tech_telepathy.md) (`tech_telepathy`)
-- [Varon-T Disruptor](tech_physics_varon-t_220.md) (`tech_physics_varon-t_220`)
-- [Weaponised Medical Scanner](tech_physics_particles_884.md) (`tech_physics_particles_884`)
+- [Anti-Coagulant Enriched Polaron Bolt](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-coagulant_307.md) (`tech_physics_anti-coagulant_307`)
+- [Atalskes Phase Handheld Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_atalskes_180.md) (`tech_physics_atalskes_180`)
+- [Centralised Army Command](https://www.stnewhorizons.org/ai/tech/tech_society_centralized_403.md) (`tech_society_centralized_403`)
+- [CRM 114 Cryonic Rifle](https://www.stnewhorizons.org/ai/tech/tech_physics_crm_221.md) (`tech_physics_crm_221`)
+- [Neural Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_334.md) (`tech_physics_tetryon_334`)
+- [Paralithium-Powered Disruptor Pistol](https://www.stnewhorizons.org/ai/tech/tech_physics_11822.md) (`tech_physics_11822`)
+- [Phaser-Disruptor Handheld Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser-disruptor_182.md) (`tech_physics_phaser-disruptor_182`)
+- [Plasma Whip](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_332.md) (`tech_physics_plasma_332`)
+- [Powered Exo-Skeleton](https://www.stnewhorizons.org/ai/tech/tech_engineering_powered_626.md) (`tech_engineering_powered_626`)
+- [Psionics](https://www.stnewhorizons.org/ai/tech/tech_telepathy.md) (`tech_telepathy`)
+- [Varon-T Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_varon-t_220.md) (`tech_physics_varon-t_220`)
+- [Weaponised Medical Scanner](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_884.md) (`tech_physics_particles_884`)
 
 ## Effects
 
@@ -68,9 +68,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (2)
 
-- [Fleet Focus](../edicts/edict_fleet_focus.md) (`edict_fleet_focus`)
-- [Army Training](../edicts/edict_war_drone_campaign.md) (`edict_war_drone_campaign`)
+- [Fleet Focus](https://www.stnewhorizons.org/ai/edicts/edict_fleet_focus.md) (`edict_fleet_focus`)
+- [Army Training](https://www.stnewhorizons.org/ai/edicts/edict_war_drone_campaign.md) (`edict_war_drone_campaign`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

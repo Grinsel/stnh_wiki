@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_multiphasic_86`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_multiphasic_86](https://www.stnewhorizons.org/tech.html?focus=tech_physics_multiphasic_86)
 
 ## Properties
@@ -26,13 +26,13 @@ Refinements in the implementation of multi-spectrum shielding have led to the mo
 
 All of these must be researched first:
 
-- [Multi-Adaptive Shielding](tech_physics_multi-adaptive_92.md) (`tech_physics_multi-adaptive_92`)
+- [Multi-Adaptive Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_multi-adaptive_92.md) (`tech_physics_multi-adaptive_92`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Shield Harmonics](tech_physics_shield_94.md) (`tech_physics_shield_94`)
+- [Shield Harmonics](https://www.stnewhorizons.org/ai/tech/tech_physics_shield_94.md) (`tech_physics_shield_94`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +1500 Shield Hit Points (`ship_shield_add` = `1500`; via component [Starbase Rotating Shield Generator](../components/utility_small_starbase_generator_2.md) (`utility_small_starbase_generator_2`))
+- +1500 Shield Hit Points (`ship_shield_add` = `1500`; via component [Starbase Rotating Shield Generator](https://www.stnewhorizons.org/ai/components/utility_small_starbase_generator_2.md) (`utility_small_starbase_generator_2`))
 
 ## Unlocks
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Starbase Rotating Shield Generator](../components/utility_small_starbase_generator_2.md) (`utility_small_starbase_generator_2`)
+- [Starbase Rotating Shield Generator](https://www.stnewhorizons.org/ai/components/utility_small_starbase_generator_2.md) (`utility_small_starbase_generator_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

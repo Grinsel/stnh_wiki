@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_crisis.5`
-- **Listed in:** [Events > STH_undine_crisis](groups/sth-undine-crisis.md)
+- **Listed in:** [Events > STH_undine_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.5](https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.5)
 
 ## Properties
@@ -119,15 +119,15 @@ The option can only be picked if:
   - Set country flag *"exploredFluidicSpace"*
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_undine_crisis.5](STH_undine_crisis.5.md) after 720 days (random delay up to 90 days)
+      - Trigger event [STH_undine_crisis.5](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) after 720 days (random delay up to 90 days)
     - **20:**
       - Create Undine Crisis: **yes**
-      - Trigger event [STH_undine_crisis.7](STH_undine_crisis.7.md) after 1 days
+      - Trigger event [STH_undine_crisis.7](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.md) after 1 days
       - **For every country:**
         - **Where:**
           - Has communications with The root scope
           - **Not:** Is Country: Root
-        - Trigger event [STH_undine_crisis.6](STH_undine_crisis.6.md) after 28 days (random delay up to 7 days)
+        - Trigger event [STH_undine_crisis.6](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.md) after 28 days (random delay up to 7 days)
 
 ### AI weight
 
@@ -137,9 +137,9 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Fluidic Space](STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
-- [Fluidic Invasion](STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
-- [Fluidic Invasion](STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
+- [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
+- [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
 
 ### Flags set
 
@@ -167,21 +167,21 @@ The option can only be picked if:
   - Set country flag *"exploredFluidicSpace"*
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_undine_crisis.5](STH_undine_crisis.5.md) after 720 days (random delay up to 90 days)
+      - Trigger event [STH_undine_crisis.5](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) after 720 days (random delay up to 90 days)
     - **40:**
       - Create Undine Crisis: **yes**
-      - Trigger event [STH_undine_crisis.7](STH_undine_crisis.7.md) after 1 days
+      - Trigger event [STH_undine_crisis.7](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.md) after 1 days
       - **For every country:**
         - **Where:**
           - Has communications with The root scope
           - **Not:** Is Country: Root
-        - Trigger event [STH_undine_crisis.6](STH_undine_crisis.6.md) after 28 days (random delay up to 7 days)
+        - Trigger event [STH_undine_crisis.6](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.md) after 28 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Fluidic Space](STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
-- [Fluidic Invasion](STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
-- [Fluidic Invasion](STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
+- [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
+- [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
 
 ### Flags set
 
@@ -195,11 +195,11 @@ Button text key: `STH_undine_crisis.5.c`
 
 - ***Behind the scenes:***
   - Set country flag *"fluidicSpaceExplorationDelayed"*
-  - Trigger event [STH_undine_crisis.5](STH_undine_crisis.5.md) after 720 days (random delay up to 90 days)
+  - Trigger event [STH_undine_crisis.5](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) after 720 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Fluidic Space](STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
 
 ### Flags set
 
@@ -219,30 +219,30 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Fluidic Space](STH_undine_crisis.3.md) (`STH_undine_crisis.3`) - via option 1 "Proceed."
-- [Fluidic Space](STH_undine_crisis.5.md) (`STH_undine_crisis.5`) - via option 1 "Send a small probe fleet.", option 2 "Send a large probe fleet.", option 3 "Review in 720 cycles."
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.md) (`STH_undine_crisis.3`) - via option 1 "Proceed."
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) (`STH_undine_crisis.5`) - via option 1 "Send a small probe fleet.", option 2 "Send a large probe fleet.", option 3 "Review in 720 cycles."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Fluidic Space](STH_undine_crisis.5.md) (`STH_undine_crisis.5`) - from option 1, option 2, option 3
-- [Fluidic Invasion](STH_undine_crisis.6.md) (`STH_undine_crisis.6`) - from option 1, option 2
-- [Fluidic Invasion](STH_undine_crisis.7.md) (`STH_undine_crisis.7`) - from option 1, option 2
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) (`STH_undine_crisis.5`) - from option 1, option 2, option 3
+- [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.md) (`STH_undine_crisis.6`) - from option 1, option 2
+- [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.md) (`STH_undine_crisis.7`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Fluidic Space](STH_undine_crisis.1.md) (`STH_undine_crisis.1`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.1.md) (`STH_undine_crisis.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Fluidic Space](STH_undine_crisis.1.md) (`STH_undine_crisis.1`)
-- depth 1: [Strange Readings](STH_undine_crisis.2.md) (`STH_undine_crisis.2`)
-- depth 1: [Fluidic Space](STH_undine_crisis.3.md) (`STH_undine_crisis.3`)
-- depth 2: [Strange Readings](STH_undine_crisis.4.md) (`STH_undine_crisis.4`)
-- depth 2: [Fluidic Space](STH_undine_crisis.5.md) (`STH_undine_crisis.5`) <- **this event**
-- depth 3: [Fluidic Invasion](STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
-- depth 3: [Fluidic Invasion](STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
+- depth 0: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.1.md) (`STH_undine_crisis.1`)
+- depth 1: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.2.md) (`STH_undine_crisis.2`)
+- depth 1: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.md) (`STH_undine_crisis.3`)
+- depth 2: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.4.md) (`STH_undine_crisis.4`)
+- depth 2: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) (`STH_undine_crisis.5`) <- **this event**
+- depth 3: [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
+- depth 3: [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
 
 ## Flags set by this event
 
@@ -250,4 +250,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

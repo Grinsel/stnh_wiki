@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mechanics.300`
-- **Listed in:** [Events > STH_hero_mechanics](groups/sth-hero-mechanics.md)
+- **Listed in:** [Events > STH_hero_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.300](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.300)
 
 ## Properties
@@ -46,7 +46,7 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0`
         - Country flag *"eddington_spawned_rejected"* is set
       - Set country flag *"sth_hero_leader_eddington_battle"* (30 days)
-      - Trigger event [STH_hero_mechanics.302](STH_hero_mechanics.302.md) after 3 days
+      - Trigger event [STH_hero_mechanics.302](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.302.md) after 3 days
     - **25:**
       - **Modifier:**
         - `factor = 0`
@@ -59,7 +59,7 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0`
         - Country flag *"kassidyyates_spawned_rejected"* is set
       - Set country flag *"sth_hero_leader_yates_battle"* (30 days)
-      - Trigger event [STH_hero_mechanics.303](STH_hero_mechanics.303.md) after 3 days
+      - Trigger event [STH_hero_mechanics.303](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.303.md) after 3 days
 - **If the following is true:**
   - **FromFrom:**
     - Fleet flag *"legend_cerritos"* is set
@@ -77,7 +77,7 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0`
         - Country flag *"jackransom_spawned_rejected"* is set
       - Set country flag *"sth_hero_leader_ransom_battle"* (30 days)
-      - Trigger event [STH_hero_mechanics.304](STH_hero_mechanics.304.md) after 3 days
+      - Trigger event [STH_hero_mechanics.304](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.304.md) after 3 days
     - **25:**
       - **Modifier:**
         - `factor = 0`
@@ -90,7 +90,7 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0`
         - Country flag *"shax_spawned_rejected"* is set
       - Set country flag *"sth_hero_leader_shax_battle"* (30 days)
-      - Trigger event [STH_hero_mechanics.305](STH_hero_mechanics.305.md) after 3 days
+      - Trigger event [STH_hero_mechanics.305](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.305.md) after 3 days
     - **25:**
       - **Modifier:**
         - `factor = 0`
@@ -103,7 +103,7 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0`
         - Country flag *"drtana_spawned_rejected"* is set
       - Set country flag *"sth_hero_leader_tana_battle"* (30 days)
-      - Trigger event [STH_hero_mechanics.306](STH_hero_mechanics.306.md) after 3 days
+      - Trigger event [STH_hero_mechanics.306](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.306.md) after 3 days
     - **25:**
       - **Modifier:**
         - `factor = 0`
@@ -116,33 +116,33 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0`
         - Country flag *"tlyn_spawned_rejected"* is set
       - Set country flag *"sth_hero_leader_tlyn_battle"* (30 days)
-      - Trigger event [STH_hero_mechanics.307](STH_hero_mechanics.307.md) after 3 days
+      - Trigger event [STH_hero_mechanics.307](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.307.md) after 3 days
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [Michael Eddington](STH_hero_mechanics.302.md) (`STH_hero_mechanics.302`) - from the event's own effects (not a specific option)
-- [Hey, batter, batter, batter, batter, batter](STH_hero_mechanics.303.md) (`STH_hero_mechanics.303`) - from the event's own effects (not a specific option)
-- [From now on, I'll make sure to give you special attention](STH_hero_mechanics.304.md) (`STH_hero_mechanics.304`) - from the event's own effects (not a specific option)
-- [I've dreamed of this for so long. Eject.](STH_hero_mechanics.305.md) (`STH_hero_mechanics.305`) - from the event's own effects (not a specific option)
-- [Congratulations, you look like a scratching post](STH_hero_mechanics.306.md) (`STH_hero_mechanics.306`) - from the event's own effects (not a specific option)
-- [Vulcan as a...](STH_hero_mechanics.307.md) (`STH_hero_mechanics.307`) - from the event's own effects (not a specific option)
+- [Michael Eddington](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.302.md) (`STH_hero_mechanics.302`) - from the event's own effects (not a specific option)
+- [Hey, batter, batter, batter, batter, batter](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.303.md) (`STH_hero_mechanics.303`) - from the event's own effects (not a specific option)
+- [From now on, I'll make sure to give you special attention](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.304.md) (`STH_hero_mechanics.304`) - from the event's own effects (not a specific option)
+- [I've dreamed of this for so long. Eject.](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.305.md) (`STH_hero_mechanics.305`) - from the event's own effects (not a specific option)
+- [Congratulations, you look like a scratching post](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.306.md) (`STH_hero_mechanics.306`) - from the event's own effects (not a specific option)
+- [Vulcan as a...](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.307.md) (`STH_hero_mechanics.307`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_hero_mechanics.300`](STH_hero_mechanics.300.md) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_hero_mechanics.300`](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.300.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_mechanics.300`](STH_hero_mechanics.300.md) <- **this event**
-- depth 1: [Michael Eddington](STH_hero_mechanics.302.md) (`STH_hero_mechanics.302`)
-- depth 1: [Hey, batter, batter, batter, batter, batter](STH_hero_mechanics.303.md) (`STH_hero_mechanics.303`)
-- depth 1: [From now on, I'll make sure to give you special attention](STH_hero_mechanics.304.md) (`STH_hero_mechanics.304`)
-- depth 1: [I've dreamed of this for so long. Eject.](STH_hero_mechanics.305.md) (`STH_hero_mechanics.305`)
-- depth 1: [Congratulations, you look like a scratching post](STH_hero_mechanics.306.md) (`STH_hero_mechanics.306`)
-- depth 1: [Vulcan as a...](STH_hero_mechanics.307.md) (`STH_hero_mechanics.307`)
-- depth 2: [`STH_hero_mechanics.301`](STH_hero_mechanics.301.md)
+- depth 0: [`STH_hero_mechanics.300`](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.300.md) <- **this event**
+- depth 1: [Michael Eddington](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.302.md) (`STH_hero_mechanics.302`)
+- depth 1: [Hey, batter, batter, batter, batter, batter](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.303.md) (`STH_hero_mechanics.303`)
+- depth 1: [From now on, I'll make sure to give you special attention](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.304.md) (`STH_hero_mechanics.304`)
+- depth 1: [I've dreamed of this for so long. Eject.](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.305.md) (`STH_hero_mechanics.305`)
+- depth 1: [Congratulations, you look like a scratching post](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.306.md) (`STH_hero_mechanics.306`)
+- depth 1: [Vulcan as a...](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.307.md) (`STH_hero_mechanics.307`)
+- depth 2: [`STH_hero_mechanics.301`](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.301.md)
 
 ## Flags set by this event
 
@@ -150,4 +150,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

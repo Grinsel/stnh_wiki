@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.50`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.50](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.50)
 
 ## Properties
@@ -73,11 +73,11 @@ Button text key: `STH_undine_story.50.a`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_borg_collective"* is set
-    - Trigger event [STH_undine_story.80](STH_undine_story.80.md) after 250 days (random delay up to 30 days)
+    - Trigger event [STH_undine_story.80](https://www.stnewhorizons.org/ai/events/STH_undine_story.80.md) after 250 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [`STH_undine_story.80`](STH_undine_story.80.md)
+- [`STH_undine_story.80`](https://www.stnewhorizons.org/ai/events/STH_undine_story.80.md)
 
 ### Flags set
 
@@ -87,28 +87,28 @@ Button text key: `STH_undine_story.50.a`
 
 Events that fire this event:
 
-- [Strange readings detected](STH_undine_story.999.md) (`STH_undine_story.999`) - via option 1 "This could be a concern."
+- [Strange readings detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.999.md) (`STH_undine_story.999`) - via option 1 "This could be a concern."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_undine_story.80`](STH_undine_story.80.md) - from option 1
+- [`STH_undine_story.80`](https://www.stnewhorizons.org/ai/events/STH_undine_story.80.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Strange readings detected](STH_undine_story.999.md) (`STH_undine_story.999`); this event is at depth 1.
+Part of a chain of 8 events linked by triggering. Chain start: [Strange readings detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.999.md) (`STH_undine_story.999`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Strange readings detected](STH_undine_story.999.md) (`STH_undine_story.999`)
-- depth 1: [Fluidic Rift Detected](STH_undine_story.50.md) (`STH_undine_story.50`) <- **this event**
-- depth 2: [`STH_undine_story.80`](STH_undine_story.80.md)
-- depth 3: [New Assimilation Target](STH_undine_story.81.md) (`STH_undine_story.81`)
-- depth 4: [Invasion Fleet Detected](STH_undine_story.82.md) (`STH_undine_story.82`)
-- depth 4: [`STH_undine_story.83`](STH_undine_story.83.md)
-- depth 3: [Fluidic Rift Detected](STH_undine_story.3001.md) (`STH_undine_story.3001`)
-- depth 5: [`STH_undine_story.84`](STH_undine_story.84.md)
+- depth 0: [Strange readings detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.999.md) (`STH_undine_story.999`)
+- depth 1: [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.50.md) (`STH_undine_story.50`) <- **this event**
+- depth 2: [`STH_undine_story.80`](https://www.stnewhorizons.org/ai/events/STH_undine_story.80.md)
+- depth 3: [New Assimilation Target](https://www.stnewhorizons.org/ai/events/STH_undine_story.81.md) (`STH_undine_story.81`)
+- depth 4: [Invasion Fleet Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.82.md) (`STH_undine_story.82`)
+- depth 4: [`STH_undine_story.83`](https://www.stnewhorizons.org/ai/events/STH_undine_story.83.md)
+- depth 3: [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.md) (`STH_undine_story.3001`)
+- depth 5: [`STH_undine_story.84`](https://www.stnewhorizons.org/ai/events/STH_undine_story.84.md)
 
 ## Situation log event chains
 
@@ -120,14 +120,14 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `mastery_objects_gained` (goal 4)
 - **Picture:** `sth_GFX_evt_undineThreat`
 - **Source file:** `STH_undine_event_chains.txt`
-- **Other events referring to it (10):** [Parasitic Lifeforms detected](STH_undine_story.2.md) (`STH_undine_story.2`), [`STH_undine_story.3`](STH_undine_story.3.md), [Lifeforms eradicated](STH_undine_story.4.md) (`STH_undine_story.4`), [Victory](STH_undine_story.24.md) (`STH_undine_story.24`), [No information found](STH_undine_story.30.md) (`STH_undine_story.30`), [Under Attack!](STH_undine_story.31.md) (`STH_undine_story.31`), [No trace of the Andine found](STH_undine_story.33.md) (`STH_undine_story.33`), [Ancient Relic Found](STH_undine_story.34.md) (`STH_undine_story.34`), [Victory](STH_undine_story.87.md) (`STH_undine_story.87`), [Fluidic Rift Detected](STH_undine_story.3001.md) (`STH_undine_story.3001`)
+- **Other events referring to it (10):** [Parasitic Lifeforms detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2.md) (`STH_undine_story.2`), [`STH_undine_story.3`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3.md), [Lifeforms eradicated](https://www.stnewhorizons.org/ai/events/STH_undine_story.4.md) (`STH_undine_story.4`), [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.24.md) (`STH_undine_story.24`), [No information found](https://www.stnewhorizons.org/ai/events/STH_undine_story.30.md) (`STH_undine_story.30`), [Under Attack!](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) (`STH_undine_story.31`), [No trace of the Andine found](https://www.stnewhorizons.org/ai/events/STH_undine_story.33.md) (`STH_undine_story.33`), [Ancient Relic Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.34.md) (`STH_undine_story.34`), [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.87.md) (`STH_undine_story.87`), [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.md) (`STH_undine_story.3001`)
 
 ### `the_weak_shall_perish_chain`
 
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_undineThreat`
 - **Source file:** `STH_undine_event_chains.txt`
-- **Other events referring to it (5):** [System Captured](STH_undine_story.73.md) (`STH_undine_story.73`), [System Captured](STH_undine_story.74.md) (`STH_undine_story.74`), [System Captured](STH_undine_story.75.md) (`STH_undine_story.75`), [System Captured](STH_undine_story.76.md) (`STH_undine_story.76`), [Fluidic Rift Detected](STH_undine_story.3001.md) (`STH_undine_story.3001`)
+- **Other events referring to it (5):** [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.73.md) (`STH_undine_story.73`), [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.74.md) (`STH_undine_story.74`), [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.75.md) (`STH_undine_story.75`), [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.76.md) (`STH_undine_story.76`), [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.md) (`STH_undine_story.3001`)
 
 ## Flags set by this event
 
@@ -135,4 +135,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

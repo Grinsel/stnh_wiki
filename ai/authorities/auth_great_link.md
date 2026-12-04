@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_great_link`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_great_link](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_great_link)
 
 ## Properties
@@ -40,19 +40,19 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [The Great Link](../governments/gov_great_link.md) (`gov_great_link`) - in: requirements
+- [The Great Link](https://www.stnewhorizons.org/ai/governments/gov_great_link.md) (`gov_great_link`) - in: requirements
 
 ### Civics (2)
 
-- [The Drop becomes the Ocean](../civics/civic_river_2.md) (`civic_river_2`) - in: potential
-- [The Ocean becomes the Drop](../civics/civic_river_1.md) (`civic_river_1`) - in: potential
+- [The Drop becomes the Ocean](https://www.stnewhorizons.org/ai/civics/civic_river_2.md) (`civic_river_2`) - in: potential
+- [The Ocean becomes the Drop](https://www.stnewhorizons.org/ai/civics/civic_river_1.md) (`civic_river_1`) - in: potential
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Dominion](../empires/TheDominion.md) (`TheDominion`) - as authority
+- [Dominion](https://www.stnewhorizons.org/ai/empires/TheDominion.md) (`TheDominion`) - as authority
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

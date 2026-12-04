@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_NULL_0_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_NULL_0_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_NULL_0_L)
 
 ## Properties
@@ -49,4 +49,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

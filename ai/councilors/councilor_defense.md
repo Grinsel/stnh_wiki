@@ -2,7 +2,7 @@
 
 - **Type:** Council position
 - **ID:** `councilor_defense`
-- **Listed in:** [Council positions > General council positions](index.md)
+- **Listed in:** [Council positions > General council positions](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_defense](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_defense)
 
 ## Properties
@@ -52,8 +52,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traits (1)
 
-- [Assimilated](../traits/trait_pc_assimilated_preference.md) (`trait_pc_assimilated_preference`) - in: requirements
+- [Assimilated](https://www.stnewhorizons.org/ai/traits/trait_pc_assimilated_preference.md) (`trait_pc_assimilated_preference`) - in: requirements
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

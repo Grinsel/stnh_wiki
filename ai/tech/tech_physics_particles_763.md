@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_763`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_763](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_763)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Chronometric Chroniton Cannon](tech_physics_particles_764.md) (`tech_physics_particles_764`)
+- [Chronometric Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_764.md) (`tech_physics_particles_764`)
 
 ## Effects
 
@@ -46,13 +46,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Chroniton Cannon](../components/EXTRA_LARGE_CHRONITON_TETRYON_1.md) (`EXTRA_LARGE_CHRONITON_TETRYON_1`)
-- [Heavy Chroniton Cannon](../components/LARGE_CHRONITON_TETRYON_1.md) (`LARGE_CHRONITON_TETRYON_1`)
-- [Medium Chroniton Cannon](../components/MEDIUM_CHRONITON_TETRYON_1.md) (`MEDIUM_CHRONITON_TETRYON_1`)
-- [Chroniton Cannon Turret](../components/POINT_DEFENCE_CHRONITON_TETRYON_1.md) (`POINT_DEFENCE_CHRONITON_TETRYON_1`)
-- [Light Chroniton Cannon](../components/SMALL_CHRONITON_TETRYON_1.md) (`SMALL_CHRONITON_TETRYON_1`)
-- [Mounted Chroniton Cannon](../components/STARBASE_CHRONITON_TETRYON_1.md) (`STARBASE_CHRONITON_TETRYON_1`)
+- [Very Heavy Chroniton Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_1.md) (`EXTRA_LARGE_CHRONITON_TETRYON_1`)
+- [Heavy Chroniton Cannon](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_1.md) (`LARGE_CHRONITON_TETRYON_1`)
+- [Medium Chroniton Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_1.md) (`MEDIUM_CHRONITON_TETRYON_1`)
+- [Chroniton Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_CHRONITON_TETRYON_1.md) (`POINT_DEFENCE_CHRONITON_TETRYON_1`)
+- [Light Chroniton Cannon](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_1.md) (`SMALL_CHRONITON_TETRYON_1`)
+- [Mounted Chroniton Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_CHRONITON_TETRYON_1.md) (`STARBASE_CHRONITON_TETRYON_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

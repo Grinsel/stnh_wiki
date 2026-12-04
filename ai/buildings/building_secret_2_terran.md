@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_2_terran`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_2_terran](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_2_terran)
 
 ## Properties
@@ -24,21 +24,21 @@ Government Facility Time takes a toll on everything, being in the shadows doesnt
 
 All of these technologies must be researched before the building becomes available:
 
-- [Will to Power](../tech/tech_society_biology_1020.md) (`tech_society_biology_1020`)
+- [Will to Power](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1020.md) (`tech_society_biology_1020`)
 
 ## Upgrades To
 
-- [Enhanced Imperial Intelligence HQ](building_secret_3_terran.md) (`building_secret_3_terran`)
+- [Enhanced Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_terran.md) (`building_secret_3_terran`)
 
 ## Upgraded from
 
-- [Imperial Intelligence HQ](building_secret_1_terran.md) (`building_secret_1_terran`)
+- [Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_terran.md) (`building_secret_1_terran`)
 
 ## Upgrade chain (3 levels)
 
-1. [Imperial Intelligence HQ](building_secret_1_terran.md) (`building_secret_1_terran`)
-2. [Renovated Imperial Intelligence HQ](building_secret_2_terran.md) (`building_secret_2_terran`) (this building)
-3. [Enhanced Imperial Intelligence HQ](building_secret_3_terran.md) (`building_secret_3_terran`)
+1. [Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_terran.md) (`building_secret_1_terran`)
+2. [Renovated Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_terran.md) (`building_secret_2_terran`) (this building)
+3. [Enhanced Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_terran.md) (`building_secret_3_terran`)
 
 ## Resources
 
@@ -54,13 +54,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Admiral](../jobs/admiral.md) (`admiral`): +200 (planet modifier)
+- [Admiral](https://www.stnewhorizons.org/ai/jobs/admiral.md) (`admiral`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +5
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +5
 
 ## Modifiers
 
@@ -92,4 +92,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_disease.1565`
-- **Listed in:** [Events > STH_disease](groups/sth-disease.md)
+- **Listed in:** [Events > STH_disease](https://www.stnewhorizons.org/ai/events/groups/sth-disease.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.1565](https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.1565)
 
 ## Properties
@@ -28,4 +28,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

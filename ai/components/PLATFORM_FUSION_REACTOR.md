@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLATFORM_FUSION_REACTOR`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLATFORM_FUSION_REACTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=PLATFORM_FUSION_REACTOR)
 
 ## Properties
@@ -34,7 +34,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Cold Fusion Reactor](PLATFORM_COLD_FUSION_REACTOR.md) (`PLATFORM_COLD_FUSION_REACTOR`)
-- **Upgraded from:** [Fission Reactor](PLATFORM_FISSION_REACTOR.md) (`PLATFORM_FISSION_REACTOR`)
-- **Upgrade path from here:** Fusion Reactor -> [Cold Fusion Reactor](PLATFORM_COLD_FUSION_REACTOR.md) (`PLATFORM_COLD_FUSION_REACTOR`) -> [Antimatter Reactor](PLATFORM_ANTIMATTER_REACTOR.md) (`PLATFORM_ANTIMATTER_REACTOR`) -> [Zero Point Reactor](PLATFORM_ZERO_POINT_REACTOR.md) (`PLATFORM_ZERO_POINT_REACTOR`) -> [Dark Matter Reactor](PLATFORM_DARK_MATTER_REACTOR.md) (`PLATFORM_DARK_MATTER_REACTOR`)
+- **Upgrades to:** [Cold Fusion Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_COLD_FUSION_REACTOR.md) (`PLATFORM_COLD_FUSION_REACTOR`)
+- **Upgraded from:** [Fission Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_FISSION_REACTOR.md) (`PLATFORM_FISSION_REACTOR`)
+- **Upgrade path from here:** Fusion Reactor -> [Cold Fusion Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_COLD_FUSION_REACTOR.md) (`PLATFORM_COLD_FUSION_REACTOR`) -> [Antimatter Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_ANTIMATTER_REACTOR.md) (`PLATFORM_ANTIMATTER_REACTOR`) -> [Zero Point Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_ZERO_POINT_REACTOR.md) (`PLATFORM_ZERO_POINT_REACTOR`) -> [Dark Matter Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_DARK_MATTER_REACTOR.md) (`PLATFORM_DARK_MATTER_REACTOR`)
 
 ## Same component set
 
@@ -57,4 +57,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

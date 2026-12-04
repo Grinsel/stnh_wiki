@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.81`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.81](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.81)
 
 ## Properties
@@ -45,35 +45,35 @@ Button text key: `STH_occupation_situation.81.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_occupation_situation.82](STH_occupation_situation.82.md) after 60 days (random delay up to 30 days)
+  - Trigger event [STH_occupation_situation.82](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) after 60 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Subspace Interferences](STH_occupation_situation.80.md) (`STH_occupation_situation.80`) - via option 1 "Dispatch a counter-insurgency team."
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.md) (`STH_occupation_situation.80`) - via option 1 "Dispatch a counter-insurgency team."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`) - from option 1
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran population pacified](STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
-- depth 2: [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
-- depth 3: [Bajoran Resistance](STH_occupation_situation.81.md) (`STH_occupation_situation.81`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran population pacified](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
+- depth 2: [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
+- depth 3: [Bajoran Resistance](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.md) (`STH_occupation_situation.81`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_PLASMA_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PLASMA_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PLASMA_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Plasma Torpedo: 42 Isotons
 
 Technologies required to use this component:
 
-- [Principles of Plasma Warhead Weaponry](../tech/tech_engineering_12202.md) (`tech_engineering_12202`)
+- [Principles of Plasma Warhead Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_12202.md) (`tech_engineering_12202`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Plasma Torpedo II](TORPEDO_C_PLASMA_TORPEDO_2.md) (`TORPEDO_C_PLASMA_TORPEDO_2`)
-- **Upgrade path from here:** Medium Plasma Torpedo -> [Medium Plasma Torpedo II](TORPEDO_C_PLASMA_TORPEDO_2.md) (`TORPEDO_C_PLASMA_TORPEDO_2`) -> [Medium Plasma Torpedo III](TORPEDO_C_PLASMA_TORPEDO_3.md) (`TORPEDO_C_PLASMA_TORPEDO_3`)
+- **Upgrades to:** [Medium Plasma Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_2.md) (`TORPEDO_C_PLASMA_TORPEDO_2`)
+- **Upgrade path from here:** Medium Plasma Torpedo -> [Medium Plasma Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_2.md) (`TORPEDO_C_PLASMA_TORPEDO_2`) -> [Medium Plasma Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_3.md) (`TORPEDO_C_PLASMA_TORPEDO_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

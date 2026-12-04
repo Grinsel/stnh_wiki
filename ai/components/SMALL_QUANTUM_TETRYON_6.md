@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_QUANTUM_TETRYON_6`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_QUANTUM_TETRYON_6](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_QUANTUM_TETRYON_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Quantum Resonance Charge VI: 70 Gigawatts
 
 Technologies required to use this component:
 
-- [Quantum D-Brane Resonance Charge](../tech/tech_physics_particles_754.md) (`tech_physics_particles_754`)
+- [Quantum D-Brane Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_754.md) (`tech_physics_particles_754`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Quantum Resonance Charge V](SMALL_QUANTUM_TETRYON_5.md) (`SMALL_QUANTUM_TETRYON_5`)
+- **Upgraded from:** [Light Quantum Resonance Charge V](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_5.md) (`SMALL_QUANTUM_TETRYON_5`)
 
 ## Same component set (2)
 
 Other components in set `QUANTUM_TETRYON_6`:
 
-- [`LARGE_QUANTUM_TETRYON_6`](LARGE_QUANTUM_TETRYON_6.md) - Large
-- [Medium Quantum Resonance Charge VI](MEDIUM_QUANTUM_TETRYON_6.md) (`MEDIUM_QUANTUM_TETRYON_6`) - Medium
+- [`LARGE_QUANTUM_TETRYON_6`](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_6.md) - Large
+- [Medium Quantum Resonance Charge VI](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_6.md) (`MEDIUM_QUANTUM_TETRYON_6`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

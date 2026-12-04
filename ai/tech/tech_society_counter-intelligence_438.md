@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_counter-intelligence_438`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_counter-intelligence_438](https://www.stnewhorizons.org/tech.html?focus=tech_society_counter-intelligence_438)
 
 ## Properties
@@ -26,14 +26,14 @@ Outsourcing key areas of starbases to the private sector can result in substanti
 
 All of these must be researched first:
 
-- [Interplanetary Commerce](tech_society_12418.md) (`tech_society_12418`)
-- [Streamlined Planetary Bureaucracy](tech_society_21201.md) (`tech_society_21201`)
+- [Interplanetary Commerce](https://www.stnewhorizons.org/ai/tech/tech_society_12418.md) (`tech_society_12418`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Long-Range Cargo Freighters](tech_society_21528.md) (`tech_society_21528`)
+- [Long-Range Cargo Freighters](https://www.stnewhorizons.org/ai/tech/tech_society_21528.md) (`tech_society_21528`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

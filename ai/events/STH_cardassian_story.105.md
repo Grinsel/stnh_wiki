@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_story.105`
-- **Listed in:** [Events > STH_cardassian_story](groups/sth-cardassian-story.md)
+- **Listed in:** [Events > STH_cardassian_story](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.105](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.105)
 
 ## Properties
@@ -43,17 +43,17 @@ Button text key: `STH_cardassian_story.105.a`
 
 Events that fire this event:
 
-- [Ancient Contact](STH_cardassian_story.102.md) (`STH_cardassian_story.102`) - via option 1 "Notify Bajor."
+- [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.102.md) (`STH_cardassian_story.102`) - via option 1 "Notify Bajor."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Ancient Contact](STH_cardassian_story.102.md) (`STH_cardassian_story.102`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.102.md) (`STH_cardassian_story.102`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ancient Contact](STH_cardassian_story.102.md) (`STH_cardassian_story.102`)
-- depth 1: [Ancient Contact](STH_cardassian_story.105.md) (`STH_cardassian_story.105`) <- **this event**
+- depth 0: [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.102.md) (`STH_cardassian_story.102`)
+- depth 1: [Ancient Contact](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.105.md) (`STH_cardassian_story.105`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

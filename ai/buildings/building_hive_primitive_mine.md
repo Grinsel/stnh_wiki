@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hive_primitive_mine`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_primitive_mine](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_primitive_mine)
 
 ## Properties
@@ -27,8 +27,8 @@ No technology required.
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Mining Drone](../jobs/primitive_hive_miner.md) (`primitive_hive_miner`): +200 (planet modifier)
-- [Mining Drone](../jobs/primitive_hive_miner.md) (`primitive_hive_miner`): +800 (triggered planet modifier, only while its condition is met)
+- [Mining Drone](https://www.stnewhorizons.org/ai/jobs/primitive_hive_miner.md) (`primitive_hive_miner`): +200 (planet modifier)
+- [Mining Drone](https://www.stnewhorizons.org/ai/jobs/primitive_hive_miner.md) (`primitive_hive_miner`): +800 (triggered planet modifier, only while its condition is met)
 
 ## Modifiers
 
@@ -53,4 +53,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

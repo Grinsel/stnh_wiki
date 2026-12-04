@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02217`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02217](https://www.stnewhorizons.org/tech.html?focus=tech_society_02217)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Planetary Administration](tech_society_planetary_355.md) (`tech_society_planetary_355`)
+- [Planetary Administration](https://www.stnewhorizons.org/ai/tech/tech_society_planetary_355.md) (`tech_society_planetary_355`)
 
 ## Effects
 
@@ -58,18 +58,18 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (11)
 
-- [First Contact Day](../edicts/edict_local_festival_1.md) (`edict_local_festival_1`)
-- [Kot'baval Festival](../edicts/edict_local_festival_2.md) (`edict_local_festival_2`)
-- [Kal Rekk Observation](../edicts/edict_local_festival_3.md) (`edict_local_festival_3`)
-- [Peldor Gratitude Festival](../edicts/edict_local_festival_4.md) (`edict_local_festival_4`)
-- [Prixin Celebration](../edicts/edict_local_festival_5.md) (`edict_local_festival_5`)
-- [Eitreih'hveinn Farmer Festival](../edicts/edict_local_festival_6.md) (`edict_local_festival_6`)
-- [Bread and Circuses](../edicts/edict_local_festival_7.md) (`edict_local_festival_7`)
-- [Mother's Day](../edicts/edict_local_festival_8.md) (`edict_local_festival_8`)
-- [Eradication Day](../edicts/edict_local_festival_9.md) (`edict_local_festival_9`)
-- [Peace Festivals](../edicts/edict_peace_festivals.md) (`edict_peace_festivals`)
-- [Research Grants](../edicts/edict_research_focus.md) (`edict_research_focus`)
+- [First Contact Day](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_1.md) (`edict_local_festival_1`)
+- [Kot'baval Festival](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_2.md) (`edict_local_festival_2`)
+- [Kal Rekk Observation](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_3.md) (`edict_local_festival_3`)
+- [Peldor Gratitude Festival](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_4.md) (`edict_local_festival_4`)
+- [Prixin Celebration](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_5.md) (`edict_local_festival_5`)
+- [Eitreih'hveinn Farmer Festival](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_6.md) (`edict_local_festival_6`)
+- [Bread and Circuses](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_7.md) (`edict_local_festival_7`)
+- [Mother's Day](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_8.md) (`edict_local_festival_8`)
+- [Eradication Day](https://www.stnewhorizons.org/ai/edicts/edict_local_festival_9.md) (`edict_local_festival_9`)
+- [Peace Festivals](https://www.stnewhorizons.org/ai/edicts/edict_peace_festivals.md) (`edict_peace_festivals`)
+- [Research Grants](https://www.stnewhorizons.org/ai/edicts/edict_research_focus.md) (`edict_research_focus`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PULSE_PHASER_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PULSE_PHASER_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PULSE_PHASER_5)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Optronically Targeted Phaser](../tech/tech_physics_optronically_165.md) (`tech_physics_optronically_165`)
+- [Optronically Targeted Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_optronically_165.md) (`tech_physics_optronically_165`)
 
 ## Resources
 
@@ -67,15 +67,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Pulse Phaser IV](SMALL_PULSE_PHASER_4.md) (`SMALL_PULSE_PHASER_4`)
+- **Upgraded from:** [Light Pulse Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_PHASER_4.md) (`SMALL_PULSE_PHASER_4`)
 
 ## Same component set (2)
 
 Other components in set `PULSE_PHASER_5`:
 
-- [`LARGE_PULSE_PHASER_5`](LARGE_PULSE_PHASER_5.md) - Large
-- [`MEDIUM_PULSE_PHASER_5`](MEDIUM_PULSE_PHASER_5.md) - Medium
+- [`LARGE_PULSE_PHASER_5`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_5.md) - Large
+- [`MEDIUM_PULSE_PHASER_5`](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_5.md) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

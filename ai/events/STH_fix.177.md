@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_fix.177`
-- **Listed in:** [Events > STH_fix](groups/sth-fix.md)
+- **Listed in:** [Events > STH_fix](https://www.stnewhorizons.org/ai/events/groups/sth-fix.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.177](https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.177)
 
 ## Properties
@@ -23,24 +23,24 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Fleet flag *"deep_space_nine_fleet"* is set
   - **Pick a random owned ship:**
-    - Trigger event [STH_components.4004](STH_components.4004.md) after 10 days
+    - Trigger event [STH_components.4004](https://www.stnewhorizons.org/ai/events/STH_components.4004.md) after 10 days
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_components.4004`](STH_components.4004.md) - from the event's own effects (not a specific option)
+- [`STH_components.4004`](https://www.stnewhorizons.org/ai/events/STH_components.4004.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.4003`](STH_components.4003.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.4003`](https://www.stnewhorizons.org/ai/events/STH_components.4003.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_components.4003`](STH_components.4003.md)
-- depth 1: [`STH_components.4004`](STH_components.4004.md)
-- depth 2: [`STH_fix.177`](STH_fix.177.md) <- **this event**
+- depth 0: [`STH_components.4003`](https://www.stnewhorizons.org/ai/events/STH_components.4003.md)
+- depth 1: [`STH_components.4004`](https://www.stnewhorizons.org/ai/events/STH_components.4004.md)
+- depth 2: [`STH_fix.177`](https://www.stnewhorizons.org/ai/events/STH_fix.177.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

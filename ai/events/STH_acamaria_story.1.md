@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_acamaria_story.1`
-- **Listed in:** [Events > STH_acamaria_story](groups/sth-acamaria-story.md)
+- **Listed in:** [Events > STH_acamaria_story](https://www.stnewhorizons.org/ai/events/groups/sth-acamaria-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_acamaria_story&selectedEvent=STH_acamaria_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_acamaria_story&selectedEvent=STH_acamaria_story.1)
 
 ## Properties
@@ -41,11 +41,11 @@ Button text key: `STH_acamaria_story.1.a`
 
 - ***Behind the scenes:***
   - Set country flag *"sth_acamaria_story_diplomacy_attempted"*
-  - Trigger event [STH_acamaria_story.2](STH_acamaria_story.2.md) after 5 days (random delay up to 3 days)
+  - Trigger event [STH_acamaria_story.2](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.2.md) after 5 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [Acamarian Blood](STH_acamaria_story.2.md) (`STH_acamaria_story.2`)
+- [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.2.md) (`STH_acamaria_story.2`)
 
 ### Flags set
 
@@ -60,14 +60,14 @@ Button text key: `STH_acamaria_story.1.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **70:**
-      - Trigger event [STH_acamaria_story.100](STH_acamaria_story.100.md) after 5 days
+      - Trigger event [STH_acamaria_story.100](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.100.md) after 5 days
     - **30:**
-      - Trigger event [STH_acamaria_story.101](STH_acamaria_story.101.md) after 5 days
+      - Trigger event [STH_acamaria_story.101](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.101.md) after 5 days
 
 ### Triggers events
 
-- [Acamarian Blood](STH_acamaria_story.100.md) (`STH_acamaria_story.100`)
-- [Acamarian Blood](STH_acamaria_story.101.md) (`STH_acamaria_story.101`)
+- [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.100.md) (`STH_acamaria_story.100`)
+- [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.101.md) (`STH_acamaria_story.101`)
 
 ## Triggered by On-Actions
 
@@ -79,24 +79,24 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Acamarian Blood](STH_acamaria_story.2.md) (`STH_acamaria_story.2`) - from option 1
-- [Acamarian Blood](STH_acamaria_story.100.md) (`STH_acamaria_story.100`) - from option 2
-- [Acamarian Blood](STH_acamaria_story.101.md) (`STH_acamaria_story.101`) - from option 2
+- [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.2.md) (`STH_acamaria_story.2`) - from option 1
+- [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.100.md) (`STH_acamaria_story.100`) - from option 2
+- [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.101.md) (`STH_acamaria_story.101`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Acamarian Blood](STH_acamaria_story.1.md) (`STH_acamaria_story.1`) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.1.md) (`STH_acamaria_story.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Acamarian Blood](STH_acamaria_story.1.md) (`STH_acamaria_story.1`) <- **this event**
-- depth 1: [Acamarian Blood](STH_acamaria_story.100.md) (`STH_acamaria_story.100`)
-- depth 1: [Acamarian Blood](STH_acamaria_story.101.md) (`STH_acamaria_story.101`)
-- depth 1: [Acamarian Blood](STH_acamaria_story.2.md) (`STH_acamaria_story.2`)
-- depth 2: [Acamarian Blood](STH_acamaria_story.3.md) (`STH_acamaria_story.3`)
-- depth 2: [Acamarian Blood](STH_acamaria_story.4.md) (`STH_acamaria_story.4`)
-- depth 2: [Acamarian Blood](STH_acamaria_story.5.md) (`STH_acamaria_story.5`)
-- depth 3: [Acamarian Blood](STH_acamaria_story.6.md) (`STH_acamaria_story.6`)
+- depth 0: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.1.md) (`STH_acamaria_story.1`) <- **this event**
+- depth 1: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.100.md) (`STH_acamaria_story.100`)
+- depth 1: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.101.md) (`STH_acamaria_story.101`)
+- depth 1: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.2.md) (`STH_acamaria_story.2`)
+- depth 2: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.3.md) (`STH_acamaria_story.3`)
+- depth 2: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.4.md) (`STH_acamaria_story.4`)
+- depth 2: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.5.md) (`STH_acamaria_story.5`)
+- depth 3: [Acamarian Blood](https://www.stnewhorizons.org/ai/events/STH_acamaria_story.6.md) (`STH_acamaria_story.6`)
 
 ## Flags set by this event
 
@@ -104,4 +104,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

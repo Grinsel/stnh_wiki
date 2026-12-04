@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1100`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1100](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1100)
 
 ## Properties
@@ -40,7 +40,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **The capital planet:**
     - Remember this as target *"pre_ftl_planet"*
     - **Observation Outpost Owner:**
-      - Trigger event [observation.1101](observation.1101.md)
+      - Trigger event [observation.1101](https://www.stnewhorizons.org/ai/events/observation.1101.md)
       - **Set Relation Flag:**
         - Who: Event Target:Pre Ftl Country
         - Flag: Defense Force
@@ -50,20 +50,20 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](observation.1101.md) (`observation.1101`) - from the event's own effects (not a specific option)
+- [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](https://www.stnewhorizons.org/ai/events/observation.1101.md) (`observation.1101`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`observation.1100`](observation.1100.md) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [`observation.1100`](https://www.stnewhorizons.org/ai/events/observation.1100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.1100`](observation.1100.md) <- **this event**
-- depth 1: [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](observation.1101.md) (`observation.1101`)
-- depth 2: [\[pre_ftl_planet.GetName\]: Task Force Activities](observation.1102.md) (`observation.1102`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Observation Post Lost](observation.1103.md) (`observation.1103`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Task Force Disbanded](observation.1104.md) (`observation.1104`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Surgical Strike](observation.1105.md) (`observation.1105`)
+- depth 0: [`observation.1100`](https://www.stnewhorizons.org/ai/events/observation.1100.md) <- **this event**
+- depth 1: [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](https://www.stnewhorizons.org/ai/events/observation.1101.md) (`observation.1101`)
+- depth 2: [\[pre_ftl_planet.GetName\]: Task Force Activities](https://www.stnewhorizons.org/ai/events/observation.1102.md) (`observation.1102`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Observation Post Lost](https://www.stnewhorizons.org/ai/events/observation.1103.md) (`observation.1103`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Task Force Disbanded](https://www.stnewhorizons.org/ai/events/observation.1104.md) (`observation.1104`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Surgical Strike](https://www.stnewhorizons.org/ai/events/observation.1105.md) (`observation.1105`)
 
 ## Flags set by this event
 
@@ -71,4 +71,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

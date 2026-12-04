@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_world_shaper`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_world_shaper](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_world_shaper)
 
 ## Properties
@@ -42,12 +42,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (5)
 
-- [Advanced Magma Sculpting](../tech/tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`) - in: potential
-- [Bio-World Creation](../tech/tech_society_14048.md) (`tech_society_14048`) - in: potential
-- [Desert Sculpting](../tech/tech_society_sheliak_517.md) (`tech_society_sheliak_517`) - in: potential
-- [Robotic Paradise](../tech/tech_society_12746.md) (`tech_society_12746`) - in: potential
-- [Terraforming](../tech/tech_terraforming_base_1.md) (`tech_terraforming_base_1`) - in: potential
+- [Advanced Magma Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`) - in: potential
+- [Bio-World Creation](https://www.stnewhorizons.org/ai/tech/tech_society_14048.md) (`tech_society_14048`) - in: potential
+- [Desert Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_sheliak_517.md) (`tech_society_sheliak_517`) - in: potential
+- [Robotic Paradise](https://www.stnewhorizons.org/ai/tech/tech_society_12746.md) (`tech_society_12746`) - in: potential
+- [Terraforming](https://www.stnewhorizons.org/ai/tech/tech_terraforming_base_1.md) (`tech_terraforming_base_1`) - in: potential
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

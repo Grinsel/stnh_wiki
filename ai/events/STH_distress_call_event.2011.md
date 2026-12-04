@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.2011`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2011](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2011)
 
 ## Properties
@@ -174,7 +174,7 @@ Button text key: `STH_distress_call_event.2011.a`
 ### Effects
 
 - **The owner:**
-  - Trigger event [STH_distress_call_event.2030](STH_distress_call_event.2030.md) after 18000 days (random delay up to 2000 days)
+  - Trigger event [STH_distress_call_event.2030](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2030.md) after 18000 days (random delay up to 2000 days)
 - **The owner:**
   - **Very Small Scaling Research Reward:**
     - Research Type: Physics Research
@@ -186,7 +186,7 @@ Button text key: `STH_distress_call_event.2011.a`
 
 ### Triggers events
 
-- [Eye of the Needle](STH_distress_call_event.2030.md) (`STH_distress_call_event.2030`)
+- [Eye of the Needle](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2030.md) (`STH_distress_call_event.2030`)
 
 ## Option 2 of 3: Attempt to hijack the ship.
 
@@ -203,9 +203,9 @@ Button text key: `STH_distress_call_event.2011.b`
       - Research Type: Society Research
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_distress_call_event.2015](STH_distress_call_event.2015.md) after 3 days
+      - Trigger event [STH_distress_call_event.2015](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2015.md) after 3 days
     - **25:**
-      - Trigger event [STH_distress_call_event.2020](STH_distress_call_event.2020.md) after 3 days
+      - Trigger event [STH_distress_call_event.2020](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2020.md) after 3 days
     - **25:**
       - **Modifier:**
         - `add = 25`
@@ -227,13 +227,13 @@ Button text key: `STH_distress_call_event.2011.b`
         - The leader exists
         - **The leader:**
           - Has Base Skill: at least 5
-      - Trigger event [STH_distress_call_event.2025](STH_distress_call_event.2025.md) after 3 days
+      - Trigger event [STH_distress_call_event.2025](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2025.md) after 3 days
 
 ### Triggers events
 
-- [Distress Call](STH_distress_call_event.2015.md) (`STH_distress_call_event.2015`)
-- [Distress Call](STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`)
-- [Distress Call](STH_distress_call_event.2025.md) (`STH_distress_call_event.2025`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2015.md) (`STH_distress_call_event.2015`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2025.md) (`STH_distress_call_event.2025`)
 
 ## Option 3 of 3: This is of no concern to the \[Root.Owner.GetName\].
 
@@ -254,27 +254,27 @@ Button text key: `STH_distress_call_event.2011.c`
 
 Events that fire this event:
 
-- [Distress Call](STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`) - via option 1 "Attempt the transport."
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`) - via option 1 "Attempt the transport."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Distress Call](STH_distress_call_event.2015.md) (`STH_distress_call_event.2015`) - from option 2
-- [Distress Call](STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`) - from option 2
-- [Distress Call](STH_distress_call_event.2025.md) (`STH_distress_call_event.2025`) - from option 2
-- [Eye of the Needle](STH_distress_call_event.2030.md) (`STH_distress_call_event.2030`) - from option 1
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2015.md) (`STH_distress_call_event.2015`) - from option 2
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`) - from option 2
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2025.md) (`STH_distress_call_event.2025`) - from option 2
+- [Eye of the Needle](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2030.md) (`STH_distress_call_event.2030`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Distress Call](STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`)
-- depth 1: [Distress Call](STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`)
-- depth 2: [Distress Call](STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`) <- **this event**
+- depth 0: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`)
+- depth 2: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

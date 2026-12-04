@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KaremmanFoundation_B`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KaremmanFoundation_B](https://www.stnewhorizons.org/empires.html?tab=empires&select=KaremmanFoundation_B)
 
 ## Overview
@@ -26,8 +26,8 @@ Despite all of that, they have developed a vibrant economic empire built on long
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Mercantile Foundation](../governments/gov_karemman_foundation.md) (`gov_karemman_foundation`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Mercantile Foundation](https://www.stnewhorizons.org/ai/governments/gov_karemman_foundation.md) (`gov_karemman_foundation`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Ship Prefix:** KFV
 - **Culture:** `karemma_01`
@@ -43,8 +43,8 @@ Despite all of that, they have developed a vibrant economic empire built on long
 
 ## Civics
 
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
-- [Mining Guilds](../civics/civic_mining_guilds.md) (`civic_mining_guilds`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Mining Guilds](https://www.stnewhorizons.org/ai/civics/civic_mining_guilds.md) (`civic_mining_guilds`)
 
 ## Species
 
@@ -66,8 +66,8 @@ Resolved:
 
 ### Species traits (2)
 
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -84,7 +84,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Ornithar
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `First Minister`
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

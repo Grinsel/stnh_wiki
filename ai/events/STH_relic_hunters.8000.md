@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.8000`
-- **Listed in:** [Events > (no namespace)](groups/no-namespace.md)
+- **Listed in:** [Events > (no namespace)](https://www.stnewhorizons.org/ai/events/groups/no-namespace.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?selectedEvent=STH_relic_hunters.8000](https://www.stnewhorizons.org/events.html?selectedEvent=STH_relic_hunters.8000)
 
 ## Properties
@@ -34,7 +34,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Steal Relic:**
     - **Target:** event_target:STH_relic_hunters_destroyed_country
     - Relic: All
-  - Trigger event [STH_relic_hunters.8001](STH_relic_hunters.8001.md)
+  - Trigger event [STH_relic_hunters.8001](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8001.md)
 
 ## Triggered by On-Actions
 
@@ -46,17 +46,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [We have gained their cultural relics](STH_relic_hunters.8001.md) (`STH_relic_hunters.8001`) - from the event's own effects (not a specific option)
+- [We have gained their cultural relics](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8001.md) (`STH_relic_hunters.8001`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_relic_hunters.8000`](STH_relic_hunters.8000.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_relic_hunters.8000`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8000.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relic_hunters.8000`](STH_relic_hunters.8000.md) <- **this event**
-- depth 1: [We have gained their cultural relics](STH_relic_hunters.8001.md) (`STH_relic_hunters.8001`)
+- depth 0: [`STH_relic_hunters.8000`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8000.md) <- **this event**
+- depth 1: [We have gained their cultural relics](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8001.md) (`STH_relic_hunters.8001`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

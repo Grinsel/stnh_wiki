@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12704`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12704](https://www.stnewhorizons.org/tech.html?focus=tech_society_12704)
 
 ## Properties
@@ -26,13 +26,13 @@ To execute multiple processes or threads concurrently, new algorithms should be 
 
 All of these must be researched first:
 
-- [Mass-scale Exotic Matter Synthesisation](tech_society_12703.md) (`tech_society_12703`)
+- [Mass-scale Exotic Matter Synthesisation](https://www.stnewhorizons.org/ai/tech/tech_society_12703.md) (`tech_society_12703`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hive Confluence](tech_society_12740.md) (`tech_society_12740`)
+- [Hive Confluence](https://www.stnewhorizons.org/ai/tech/tech_society_12740.md) (`tech_society_12740`)
 
 ## Effects
 
@@ -56,10 +56,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Hive Equilibrium Node](../buildings/building_police_hive_2.md) (`building_police_hive_2`)
-- [Hive Order Node](../buildings/building_undine_police_hive_2.md) (`building_undine_police_hive_2`)
-- [Bioform Farm II](../buildings/undine_building_hydroponics_farm_2.md) (`undine_building_hydroponics_farm_2`)
+- [Hive Equilibrium Node](https://www.stnewhorizons.org/ai/buildings/building_police_hive_2.md) (`building_police_hive_2`)
+- [Hive Order Node](https://www.stnewhorizons.org/ai/buildings/building_undine_police_hive_2.md) (`building_undine_police_hive_2`)
+- [Bioform Farm II](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_2.md) (`undine_building_hydroponics_farm_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

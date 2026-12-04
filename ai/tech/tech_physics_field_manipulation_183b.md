@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_183b`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_183b](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_183b)
 
 ## Properties
@@ -26,8 +26,8 @@ By shifting our ships slightly out of phase with the normal universe, we can shi
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Early Masking Technology](tech_physics_early_96.md) (`tech_physics_early_96`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Early Masking Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_early_96.md) (`tech_physics_early_96`)
 
 ## Leads to
 
@@ -39,11 +39,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +15 Evasion Chance (`ship_evasion_add` = `15`; via component [`required_tactical_basic_generic_cloak_2`](../components/required_tactical_basic_generic_cloak_2.md))
+- +15 Evasion Chance (`ship_evasion_add` = `15`; via component [`required_tactical_basic_generic_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_2.md))
 
 ### Ships
 
-- +15% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.15`; via component [`required_tactical_basic_generic_cloak_2`](../components/required_tactical_basic_generic_cloak_2.md))
+- +15% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.15`; via component [`required_tactical_basic_generic_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_2.md))
 
 ## Unlocks
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_tactical_basic_generic_cloak_2`](../components/required_tactical_basic_generic_cloak_2.md)
+- [`required_tactical_basic_generic_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_2.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

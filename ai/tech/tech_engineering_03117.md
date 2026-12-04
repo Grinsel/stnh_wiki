@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03117`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03117](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03117)
 
 ## Properties
@@ -26,7 +26,7 @@ Dedicated matter-antimatter reactors power the omni-directional impulse field. T
 
 All of these must be researched first:
 
-- [Omni-Directional Compound Impulse Array](tech_engineering_03116.md) (`tech_engineering_03116`)
+- [Omni-Directional Compound Impulse Array](https://www.stnewhorizons.org/ai/tech/tech_engineering_03116.md) (`tech_engineering_03116`)
 
 ## Leads to
 
@@ -39,15 +39,15 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 9 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 9 times this value):
-  - [Type-1 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_A.md) (`REQUIRED_THRUSTER_BORG_8_A`)
-  - [Type-3 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_C.md) (`REQUIRED_THRUSTER_BORG_8_C`)
-  - [Type-4 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_D.md) (`REQUIRED_THRUSTER_BORG_8_D`)
-  - [Type-10 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_J.md) (`REQUIRED_THRUSTER_BORG_8_J`)
-  - [Type-12 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_K.md) (`REQUIRED_THRUSTER_BORG_8_K`)
-  - [Type-14 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_L.md) (`REQUIRED_THRUSTER_BORG_8_L`)
-  - [Type-16 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_M.md) (`REQUIRED_THRUSTER_BORG_8_M`)
-  - [Type-18 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_N.md) (`REQUIRED_THRUSTER_BORG_8_N`)
-  - [Type-20 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_O.md) (`REQUIRED_THRUSTER_BORG_8_O`)
+  - [Type-1 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_A.md) (`REQUIRED_THRUSTER_BORG_8_A`)
+  - [Type-3 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_C.md) (`REQUIRED_THRUSTER_BORG_8_C`)
+  - [Type-4 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_D.md) (`REQUIRED_THRUSTER_BORG_8_D`)
+  - [Type-10 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_J.md) (`REQUIRED_THRUSTER_BORG_8_J`)
+  - [Type-12 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_K.md) (`REQUIRED_THRUSTER_BORG_8_K`)
+  - [Type-14 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_L.md) (`REQUIRED_THRUSTER_BORG_8_L`)
+  - [Type-16 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_M.md) (`REQUIRED_THRUSTER_BORG_8_M`)
+  - [Type-18 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_N.md) (`REQUIRED_THRUSTER_BORG_8_N`)
+  - [Type-20 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_O.md) (`REQUIRED_THRUSTER_BORG_8_O`)
 
 ## Unlocks
 
@@ -61,15 +61,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (9)
 
-- [Type-1 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_A.md) (`REQUIRED_THRUSTER_BORG_8_A`)
-- [Type-3 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_C.md) (`REQUIRED_THRUSTER_BORG_8_C`)
-- [Type-4 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_D.md) (`REQUIRED_THRUSTER_BORG_8_D`)
-- [Type-10 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_J.md) (`REQUIRED_THRUSTER_BORG_8_J`)
-- [Type-12 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_K.md) (`REQUIRED_THRUSTER_BORG_8_K`)
-- [Type-14 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_L.md) (`REQUIRED_THRUSTER_BORG_8_L`)
-- [Type-16 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_M.md) (`REQUIRED_THRUSTER_BORG_8_M`)
-- [Type-18 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_N.md) (`REQUIRED_THRUSTER_BORG_8_N`)
-- [Type-20 Omni-Directional Paragravitic Impulse Array](../components/REQUIRED_THRUSTER_BORG_8_O.md) (`REQUIRED_THRUSTER_BORG_8_O`)
+- [Type-1 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_A.md) (`REQUIRED_THRUSTER_BORG_8_A`)
+- [Type-3 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_C.md) (`REQUIRED_THRUSTER_BORG_8_C`)
+- [Type-4 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_D.md) (`REQUIRED_THRUSTER_BORG_8_D`)
+- [Type-10 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_J.md) (`REQUIRED_THRUSTER_BORG_8_J`)
+- [Type-12 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_K.md) (`REQUIRED_THRUSTER_BORG_8_K`)
+- [Type-14 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_L.md) (`REQUIRED_THRUSTER_BORG_8_L`)
+- [Type-16 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_M.md) (`REQUIRED_THRUSTER_BORG_8_M`)
+- [Type-18 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_N.md) (`REQUIRED_THRUSTER_BORG_8_N`)
+- [Type-20 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_O.md) (`REQUIRED_THRUSTER_BORG_8_O`)
 
 ## Faction availability
 
@@ -79,4 +79,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

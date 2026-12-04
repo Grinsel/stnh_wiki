@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.118`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.118](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.118)
 
 ## Properties
@@ -53,18 +53,18 @@ Button text key: `STH_occupation_situation.118.b`
 
 Events that fire this event:
 
-- [Peace reached on Bajor](STH_occupation_situation.116.md) (`STH_occupation_situation.116`) - via option 2 "Betray the Bajorans."
+- [Peace reached on Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.116.md) (`STH_occupation_situation.116`) - via option 2 "Betray the Bajorans."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Peace reached on Bajor](STH_occupation_situation.116.md) (`STH_occupation_situation.116`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Peace reached on Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.116.md) (`STH_occupation_situation.116`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Peace reached on Bajor](STH_occupation_situation.116.md) (`STH_occupation_situation.116`)
-- depth 1: [Bajor and Cardassia unite](STH_occupation_situation.117.md) (`STH_occupation_situation.117`)
-- depth 1: [Cardassians enslave the Bajorans](STH_occupation_situation.118.md) (`STH_occupation_situation.118`) <- **this event**
+- depth 0: [Peace reached on Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.116.md) (`STH_occupation_situation.116`)
+- depth 1: [Bajor and Cardassia unite](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.117.md) (`STH_occupation_situation.117`)
+- depth 1: [Cardassians enslave the Bajorans](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.118.md) (`STH_occupation_situation.118`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

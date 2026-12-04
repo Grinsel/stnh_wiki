@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_LONG_RANGE_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_LONG_RANGE_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_LONG_RANGE_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Sub-Atomic Disruptor: 160 Gigawatts
 
 Technologies required to use this component:
 
-- [Subatomic Disruptor](../tech/tech_physics_particles_527.md) (`tech_physics_particles_527`)
+- [Subatomic Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_527.md) (`tech_physics_particles_527`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Sub-Atomic System-6 Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`)
-- **Upgraded from:** [Medium Focused Assault Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_2.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_2`)
+- **Upgrades to:** [Medium Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`)
+- **Upgraded from:** [Medium Focused Assault Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_2.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_2`)
 
 ## Same component set (1)
 
 Other components in set `LONG_RANGE_DISRUPTOR_3`:
 
-- [Heavy Sub-Atomic Disruptor](LARGE_LONG_RANGE_DISRUPTOR_3.md) (`LARGE_LONG_RANGE_DISRUPTOR_3`) - Large
+- [Heavy Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_3.md) (`LARGE_LONG_RANGE_DISRUPTOR_3`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

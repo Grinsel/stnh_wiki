@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21934`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21934](https://www.stnewhorizons.org/tech.html?focus=tech_society_21934)
 
 ## Properties
@@ -26,13 +26,13 @@ The anchored burning balls of gas that these gravity dwellers survive upon provi
 
 All of these must be researched first:
 
-- [Planetary Reef](tech_society_21933.md) (`tech_society_21933`)
+- [Planetary Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21933.md) (`tech_society_21933`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Stellar Reef](tech_society_21935.md) (`tech_society_21935`)
+- [Stellar Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21935.md) (`tech_society_21935`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

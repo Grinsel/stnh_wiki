@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.923`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.923](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.923)
 
 ## Properties
@@ -78,12 +78,12 @@ The option is only shown if:
       - **Pick a random owned ship:**
         - **Where:**
           - Ship flag *"wrath_of_khan_fed_ship"* is set
-        - Trigger event [STH_federation_story.928](STH_federation_story.928.md) after 2 days
+        - Trigger event [STH_federation_story.928](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) after 2 days
     - **5:**
       - **Pick a random owned ship:**
         - **Where:**
           - Ship flag *"wrath_of_khan_fed_ship"* is set
-        - Trigger event [STH_federation_story.925](STH_federation_story.925.md) after 2 days
+        - Trigger event [STH_federation_story.925](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) after 2 days
 
 ### AI weight
 
@@ -93,8 +93,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](STH_federation_story.925.md) (`STH_federation_story.925`)
-- [Or the one](STH_federation_story.928.md) (`STH_federation_story.928`)
+- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) (`STH_federation_story.925`)
+- [Or the one](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) (`STH_federation_story.928`)
 
 ## Option 2 of 4: The secondary access port may save us all.
 
@@ -125,12 +125,12 @@ The option is only shown if:
       - **Pick a random owned ship:**
         - **Where:**
           - Ship flag *"wrath_of_khan_fed_ship"* is set
-        - Trigger event [STH_federation_story.928](STH_federation_story.928.md) after 2 days
+        - Trigger event [STH_federation_story.928](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) after 2 days
     - **40:**
       - **Pick a random owned ship:**
         - **Where:**
           - Ship flag *"wrath_of_khan_fed_ship"* is set
-        - Trigger event [STH_federation_story.925](STH_federation_story.925.md) after 2 days
+        - Trigger event [STH_federation_story.925](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) after 2 days
 
 ### AI weight
 
@@ -140,8 +140,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](STH_federation_story.925.md) (`STH_federation_story.925`)
-- [Or the one](STH_federation_story.928.md) (`STH_federation_story.928`)
+- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) (`STH_federation_story.925`)
+- [Or the one](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) (`STH_federation_story.928`)
 
 ## Option 3 of 4: Send the Captain into the Radiation.
 
@@ -162,12 +162,12 @@ The option can only be picked if:
     - **Pick a random owned ship:**
       - **Where:**
         - Ship flag *"wrath_of_khan_fed_ship"* is set
-      - Trigger event [STH_federation_story.928](STH_federation_story.928.md) after 2 days
+      - Trigger event [STH_federation_story.928](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) after 2 days
   - **30:**
     - **Pick a random owned ship:**
       - **Where:**
         - Ship flag *"wrath_of_khan_fed_ship"* is set
-      - Trigger event [STH_federation_story.925](STH_federation_story.925.md) after 2 days
+      - Trigger event [STH_federation_story.925](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) after 2 days
 
 ### AI weight
 
@@ -177,8 +177,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](STH_federation_story.925.md) (`STH_federation_story.925`)
-- [Or the one](STH_federation_story.928.md) (`STH_federation_story.928`)
+- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) (`STH_federation_story.925`)
+- [Or the one](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) (`STH_federation_story.928`)
 
 ## Option 4 of 4: Abandon Ship.
 
@@ -189,11 +189,11 @@ Button text key: `STH_federation_story.923.c`
 - **Pick a random owned ship:**
   - **Where:**
     - Ship flag *"wrath_of_khan_fed_ship"* is set
-  - Trigger event [STH_federation_story.924](STH_federation_story.924.md) after 2 days
+  - Trigger event [STH_federation_story.924](https://www.stnewhorizons.org/ai/events/STH_federation_story.924.md) after 2 days
 
 ### Triggers events
 
-- [Abandon Ship](STH_federation_story.924.md) (`STH_federation_story.924`)
+- [Abandon Ship](https://www.stnewhorizons.org/ai/events/STH_federation_story.924.md) (`STH_federation_story.924`)
 
 ## Triggered by On-Actions
 
@@ -205,23 +205,23 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Abandon Ship](STH_federation_story.924.md) (`STH_federation_story.924`) - from option 4
-- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](STH_federation_story.925.md) (`STH_federation_story.925`) - from option 1, option 2, option 3
-- [Or the one](STH_federation_story.928.md) (`STH_federation_story.928`) - from option 1, option 2, option 3
+- [Abandon Ship](https://www.stnewhorizons.org/ai/events/STH_federation_story.924.md) (`STH_federation_story.924`) - from option 4
+- [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) (`STH_federation_story.925`) - from option 1, option 2, option 3
+- [Or the one](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) (`STH_federation_story.928`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [I Have Been...And Always Shall Be... Your Friend.](STH_federation_story.923.md) (`STH_federation_story.923`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [I Have Been...And Always Shall Be... Your Friend.](https://www.stnewhorizons.org/ai/events/STH_federation_story.923.md) (`STH_federation_story.923`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [I Have Been...And Always Shall Be... Your Friend.](STH_federation_story.923.md) (`STH_federation_story.923`) <- **this event**
-- depth 1: [Abandon Ship](STH_federation_story.924.md) (`STH_federation_story.924`)
-- depth 1: [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](STH_federation_story.925.md) (`STH_federation_story.925`)
-- depth 1: [Or the one](STH_federation_story.928.md) (`STH_federation_story.928`)
-- depth 2: [The Genesis Planet](STH_federation_story.926.md) (`STH_federation_story.926`)
-- depth 3: [The Genesis Planet](STH_federation_story.927.md) (`STH_federation_story.927`)
-- depth 3: [Reliant Salvageable](STH_federation_story.929.md) (`STH_federation_story.929`)
+- depth 0: [I Have Been...And Always Shall Be... Your Friend.](https://www.stnewhorizons.org/ai/events/STH_federation_story.923.md) (`STH_federation_story.923`) <- **this event**
+- depth 1: [Abandon Ship](https://www.stnewhorizons.org/ai/events/STH_federation_story.924.md) (`STH_federation_story.924`)
+- depth 1: [Of all the souls \[wrath_of_khan_2.GetName\] was the most human](https://www.stnewhorizons.org/ai/events/STH_federation_story.925.md) (`STH_federation_story.925`)
+- depth 1: [Or the one](https://www.stnewhorizons.org/ai/events/STH_federation_story.928.md) (`STH_federation_story.928`)
+- depth 2: [The Genesis Planet](https://www.stnewhorizons.org/ai/events/STH_federation_story.926.md) (`STH_federation_story.926`)
+- depth 3: [The Genesis Planet](https://www.stnewhorizons.org/ai/events/STH_federation_story.927.md) (`STH_federation_story.927`)
+- depth 3: [Reliant Salvageable](https://www.stnewhorizons.org/ai/events/STH_federation_story.929.md) (`STH_federation_story.929`)
 
 ## Flags set by this event
 
@@ -229,4 +229,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

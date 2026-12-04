@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hirogen_worthy_prey_reserve`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hirogen_worthy_prey_reserve](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hirogen_worthy_prey_reserve)
 
 ## Properties
@@ -24,7 +24,7 @@ Unity Building A vast contained ecosystem where worthy prey can roam free and pr
 
 All of these technologies must be researched before the building becomes available:
 
-- [Spirit of the Hunt](../tech/tech_society_21816.md) (`tech_society_21816`)
+- [Spirit of the Hunt](https://www.stnewhorizons.org/ai/tech/tech_society_21816.md) (`tech_society_21816`)
 
 ## Resources
 
@@ -42,14 +42,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Prey Warden](../jobs/enforcer_hirogen.md) (`enforcer_hirogen`): +100 (planet modifier)
-- [Worthy Prey](../jobs/hirogen_worthy_prey.md) (`hirogen_worthy_prey`): +1100 (planet modifier)
+- [Prey Warden](https://www.stnewhorizons.org/ai/jobs/enforcer_hirogen.md) (`enforcer_hirogen`): +100 (planet modifier)
+- [Worthy Prey](https://www.stnewhorizons.org/ai/jobs/hirogen_worthy_prey.md) (`hirogen_worthy_prey`): +1100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -10, [Water-Ice](../resources/sr_water.md) (`sr_water`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -10, [Water-Ice](https://www.stnewhorizons.org/ai/resources/sr_water.md) (`sr_water`) -5
 
 ## Modifiers
 
@@ -73,4 +73,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

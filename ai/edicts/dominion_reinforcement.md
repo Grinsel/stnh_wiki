@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `dominion_reinforcement`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=dominion_reinforcement](https://www.stnewhorizons.org/governments.html?tab=edicts&select=dominion_reinforcement)
 
 ## Properties
@@ -38,11 +38,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (4)
 
-- [Alloys](../resources/alloys.md) (`alloys`) - in: resources
-- [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`) - in: resources
-- [Food](../resources/food.md) (`food`) - in: resources
-- [Trained Officers](../resources/sr_crew.md) (`sr_crew`) - in: resources
+- [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) - in: resources
+- [Dilithium](https://www.stnewhorizons.org/ai/resources/sr_dilithium.md) (`sr_dilithium`) - in: resources
+- [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) - in: resources
+- [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

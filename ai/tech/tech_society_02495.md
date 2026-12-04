@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02495`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02495](https://www.stnewhorizons.org/tech.html?focus=tech_society_02495)
 
 ## Properties
@@ -26,13 +26,13 @@ As the bioships live longer, the hull becomes more aware, and more susceptible t
 
 All of these must be researched first:
 
-- [Organic Learning Material](tech_society_02494.md) (`tech_society_02494`)
+- [Organic Learning Material](https://www.stnewhorizons.org/ai/tech/tech_society_02494.md) (`tech_society_02494`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Vacuum-Grade Tissue](tech_society_21646.md) (`tech_society_21646`)
+- [Vacuum-Grade Tissue](https://www.stnewhorizons.org/ai/tech/tech_society_21646.md) (`tech_society_21646`)
 
 ## Effects
 
@@ -50,21 +50,21 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (14)
 
-- [Type-1 Aware Hull](../components/REQUIRED_HULL_BIO_5_A.md) (`REQUIRED_HULL_BIO_5_A`)
-- [Type-2 Aware Hull](../components/REQUIRED_HULL_BIO_5_B.md) (`REQUIRED_HULL_BIO_5_B`)
-- [Type-3 Aware Hull](../components/REQUIRED_HULL_BIO_5_C.md) (`REQUIRED_HULL_BIO_5_C`)
-- [Type-4 Aware Hull](../components/REQUIRED_HULL_BIO_5_D.md) (`REQUIRED_HULL_BIO_5_D`)
-- [Type-5 Aware Hull](../components/REQUIRED_HULL_BIO_5_E.md) (`REQUIRED_HULL_BIO_5_E`)
-- [Type-6 Aware Hull](../components/REQUIRED_HULL_BIO_5_F.md) (`REQUIRED_HULL_BIO_5_F`)
-- [Type-9 Aware Hull](../components/REQUIRED_HULL_BIO_5_I.md) (`REQUIRED_HULL_BIO_5_I`)
-- [Type-10 Aware Hull](../components/REQUIRED_HULL_BIO_5_J.md) (`REQUIRED_HULL_BIO_5_J`)
-- [Type-12 Aware Hull](../components/REQUIRED_HULL_BIO_5_K.md) (`REQUIRED_HULL_BIO_5_K`)
-- [Type-14 Aware Hull](../components/REQUIRED_HULL_BIO_5_L.md) (`REQUIRED_HULL_BIO_5_L`)
-- [Type-16 Aware Hull](../components/REQUIRED_HULL_BIO_5_M.md) (`REQUIRED_HULL_BIO_5_M`)
-- [Type-18 Aware Hull](../components/REQUIRED_HULL_BIO_5_N.md) (`REQUIRED_HULL_BIO_5_N`)
-- [Type-20 Aware Hull](../components/REQUIRED_HULL_BIO_5_O.md) (`REQUIRED_HULL_BIO_5_O`)
-- [Aware Armor](../components/utility_small_undine_armor_5.md) (`utility_small_undine_armor_5`)
+- [Type-1 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_A.md) (`REQUIRED_HULL_BIO_5_A`)
+- [Type-2 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_B.md) (`REQUIRED_HULL_BIO_5_B`)
+- [Type-3 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_C.md) (`REQUIRED_HULL_BIO_5_C`)
+- [Type-4 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_D.md) (`REQUIRED_HULL_BIO_5_D`)
+- [Type-5 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_E.md) (`REQUIRED_HULL_BIO_5_E`)
+- [Type-6 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_F.md) (`REQUIRED_HULL_BIO_5_F`)
+- [Type-9 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_I.md) (`REQUIRED_HULL_BIO_5_I`)
+- [Type-10 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_J.md) (`REQUIRED_HULL_BIO_5_J`)
+- [Type-12 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_K.md) (`REQUIRED_HULL_BIO_5_K`)
+- [Type-14 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_L.md) (`REQUIRED_HULL_BIO_5_L`)
+- [Type-16 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_M.md) (`REQUIRED_HULL_BIO_5_M`)
+- [Type-18 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_N.md) (`REQUIRED_HULL_BIO_5_N`)
+- [Type-20 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_O.md) (`REQUIRED_HULL_BIO_5_O`)
+- [Aware Armor](https://www.stnewhorizons.org/ai/components/utility_small_undine_armor_5.md) (`utility_small_undine_armor_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

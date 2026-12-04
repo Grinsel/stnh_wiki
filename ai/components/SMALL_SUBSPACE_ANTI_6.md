@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_SUBSPACE_ANTI_6`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SUBSPACE_ANTI_6](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SUBSPACE_ANTI_6)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Subspace Radiation Weapon: 1100 Megawatts
 
 Technologies required to use this component:
 
-- [Isolytic Energy Beam](../tech/tech_physics_01962.md) (`tech_physics_01962`)
+- [Isolytic Energy Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01962.md) (`tech_physics_01962`)
 
 ## Resources
 
@@ -51,15 +51,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Subspace Surge Projector](SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`)
+- **Upgraded from:** [Light Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`)
 
 ## Same component set (2)
 
 Other components in set `SUBSPACE_ANTI_6`:
 
-- [Heavy Subspace Fracture Projector](LARGE_SUBSPACE_ANTI_6.md) (`LARGE_SUBSPACE_ANTI_6`) - Large
-- [Medium Subspace Fracture Projector](MEDIUM_SUBSPACE_ANTI_6.md) (`MEDIUM_SUBSPACE_ANTI_6`) - Medium
+- [Heavy Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_6.md) (`LARGE_SUBSPACE_ANTI_6`) - Large
+- [Medium Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_6.md) (`MEDIUM_SUBSPACE_ANTI_6`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

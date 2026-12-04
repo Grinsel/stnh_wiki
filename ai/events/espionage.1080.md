@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `espionage.1080`
-- **Listed in:** [Events > espionage](groups/espionage.md)
+- **Listed in:** [Events > espionage](https://www.stnewhorizons.org/ai/events/groups/espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1080](https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1080)
 
 ## Properties
@@ -135,7 +135,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"espionage_operation_targeted_by"* is set
       - *@event_target = true*
       - `insidious_plot_country = true`
-    - Trigger event [espionage.1081](espionage.1081.md)
+    - Trigger event [espionage.1081](https://www.stnewhorizons.org/ai/events/espionage.1081.md)
   - **1:**
     - **Modifier:**
       - `factor = 9`
@@ -162,30 +162,30 @@ Executed as soon as the event fires, before the player picks an option:
               - Is the same as Target "insidious plot spynetwork"
             - Is Spynetwork Level: more than 0
             - The leader exists
-    - Trigger event [espionage.1082](espionage.1082.md)
+    - Trigger event [espionage.1082](https://www.stnewhorizons.org/ai/events/espionage.1082.md)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`) - via option 1 "Excellent."
-- [Operative Defects](operation.5045.md) (`operation.5045`) - via option 1 "So be it.", option 2 "Get your house in order, \[from.spynetwork.leader.GetName\]!"
+- [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`) - via option 1 "Excellent."
+- [Operative Defects](https://www.stnewhorizons.org/ai/events/operation.5045.md) (`operation.5045`) - via option 1 "So be it.", option 2 "Get your house in order, \[from.spynetwork.leader.GetName\]!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Insidious Plot Uncovered](espionage.1081.md) (`espionage.1081`) - from the event's own effects (not a specific option)
-- [Suspect Plot Uncovered](espionage.1082.md) (`espionage.1082`) - from the event's own effects (not a specific option)
+- [Insidious Plot Uncovered](https://www.stnewhorizons.org/ai/events/espionage.1081.md) (`espionage.1081`) - from the event's own effects (not a specific option)
+- [Suspect Plot Uncovered](https://www.stnewhorizons.org/ai/events/espionage.1082.md) (`espionage.1082`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 1.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [`espionage.1080`](espionage.1080.md) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md) <- **this event**
 
 ## Flags set by this event
 
@@ -193,4 +193,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

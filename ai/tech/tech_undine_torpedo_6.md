@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_torpedo_6`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_torpedo_6](https://www.stnewhorizons.org/tech.html?focus=tech_undine_torpedo_6)
 
 ## Properties
@@ -26,7 +26,7 @@ Enriched Chroniton particles infused with raw Bio Matter cause extreme devastati
 
 All of these must be researched first:
 
-- [Multi-Phased Bio Torpedo](tech_undine_torpedo_5.md) (`tech_undine_torpedo_5`)
+- [Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_5.md) (`tech_undine_torpedo_5`)
 
 ## Leads to
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Enriched Chroniton Bio Torpedo](../components/TORPEDO_A_UNDINE_TORPEDO_6.md) (`TORPEDO_A_UNDINE_TORPEDO_6`)
-- [Light Enriched Chroniton Bio Torpedo](../components/TORPEDO_B_UNDINE_TORPEDO_6.md) (`TORPEDO_B_UNDINE_TORPEDO_6`)
-- [Medium Enriched Chroniton Bio Torpedo](../components/TORPEDO_C_UNDINE_TORPEDO_6.md) (`TORPEDO_C_UNDINE_TORPEDO_6`)
-- [Heavy Enriched Chroniton Bio Torpedo](../components/TORPEDO_D_UNDINE_TORPEDO_6.md) (`TORPEDO_D_UNDINE_TORPEDO_6`)
-- [Very Heavy Enriched Chroniton Bio Torpedo](../components/TORPEDO_E_UNDINE_TORPEDO_6.md) (`TORPEDO_E_UNDINE_TORPEDO_6`)
+- [Miniaturised Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_UNDINE_TORPEDO_6.md) (`TORPEDO_A_UNDINE_TORPEDO_6`)
+- [Light Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_6.md) (`TORPEDO_B_UNDINE_TORPEDO_6`)
+- [Medium Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_UNDINE_TORPEDO_6.md) (`TORPEDO_C_UNDINE_TORPEDO_6`)
+- [Heavy Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_UNDINE_TORPEDO_6.md) (`TORPEDO_D_UNDINE_TORPEDO_6`)
+- [Very Heavy Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_UNDINE_TORPEDO_6.md) (`TORPEDO_E_UNDINE_TORPEDO_6`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

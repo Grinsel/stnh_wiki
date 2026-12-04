@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01909`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01909](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01909)
 
 ## Properties
@@ -26,8 +26,8 @@ Containing the antimatter pellets within regular matter sheaths, courtesy of con
 
 All of these must be researched first:
 
-- [Gluon Blaster Cannon](tech_physics_particles_717.md) (`tech_physics_particles_717`)
-- [Rapid Antimatter Breeder Chamber](tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
+- [Gluon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_717.md) (`tech_physics_particles_717`)
+- [Rapid Antimatter Breeder Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Heavy Red Field](../components/LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`)
+- [Heavy Red Field](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

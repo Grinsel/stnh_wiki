@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_multi-adaptive_92`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_multi-adaptive_92](https://www.stnewhorizons.org/tech.html?focus=tech_physics_multi-adaptive_92)
 
 ## Properties
@@ -26,16 +26,16 @@ We have discovered a way of phasing a shield matrix that totally absorbs all com
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Fast Modulating Force Fields](tech_physics_field_manipulation_192.md) (`tech_physics_field_manipulation_192`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Fast Modulating Force Fields](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_192.md) (`tech_physics_field_manipulation_192`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Chromodynamic Shielding](tech_physics_field_manipulation_208.md) (`tech_physics_field_manipulation_208`)
-- [Multiphasic Shielding](tech_physics_multiphasic_86.md) (`tech_physics_multiphasic_86`)
-- [Paratrinic Shielding](tech_physics_paratrinic_95.md) (`tech_physics_paratrinic_95`)
+- [Chromodynamic Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_208.md) (`tech_physics_field_manipulation_208`)
+- [Multiphasic Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_multiphasic_86.md) (`tech_physics_multiphasic_86`)
+- [Paratrinic Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_paratrinic_95.md) (`tech_physics_paratrinic_95`)
 
 ## Effects
 
@@ -53,9 +53,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Fast-Rotating Extended Shields](../components/required_aura_battleship_shield_3.md) (`required_aura_battleship_shield_3`)
-- [Spatial Shield Refractor](../components/utility_small_hard_5.md) (`utility_small_hard_5`)
+- [Fast-Rotating Extended Shields](https://www.stnewhorizons.org/ai/components/required_aura_battleship_shield_3.md) (`required_aura_battleship_shield_3`)
+- [Spatial Shield Refractor](https://www.stnewhorizons.org/ai/components/utility_small_hard_5.md) (`utility_small_hard_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

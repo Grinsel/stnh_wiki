@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `shroud.5030`
-- **Listed in:** [Events > shroud](groups/shroud.md)
+- **Listed in:** [Events > shroud](https://www.stnewhorizons.org/ai/events/groups/shroud.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.5030](https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.5030)
 
 ## Properties
@@ -38,4 +38,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

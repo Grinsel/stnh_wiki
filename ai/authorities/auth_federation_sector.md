@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_federation_sector`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_federation_sector](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_federation_sector)
 
 ## Properties
@@ -26,15 +26,15 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (2)
 
-- [Federation Sector](../governments/gov_ufp_sector.md) (`gov_ufp_sector`) - in: requirements
-- [Interstellar Union Sector](../governments/gov_isu_sector.md) (`gov_isu_sector`) - in: requirements
+- [Federation Sector](https://www.stnewhorizons.org/ai/governments/gov_ufp_sector.md) (`gov_ufp_sector`) - in: requirements
+- [Interstellar Union Sector](https://www.stnewhorizons.org/ai/governments/gov_isu_sector.md) (`gov_isu_sector`) - in: requirements
 
 ### Civics (3)
 
-- [Beacon of Liberty](../civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`) - in: requirements
-- [Corporate Dominion](../civics/civic_corporate_dominion_stnh.md) (`civic_corporate_dominion_stnh`) - in: requirements
-- [Meritocracy](../civics/civic_meritocracy.md) (`civic_meritocracy`) - in: requirements
+- [Beacon of Liberty](https://www.stnewhorizons.org/ai/civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`) - in: requirements
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion_stnh.md) (`civic_corporate_dominion_stnh`) - in: requirements
+- [Meritocracy](https://www.stnewhorizons.org/ai/civics/civic_meritocracy.md) (`civic_meritocracy`) - in: requirements
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

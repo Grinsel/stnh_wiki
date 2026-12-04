@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_borg_adaption`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_borg_adaption](https://www.stnewhorizons.org/tech.html?focus=tech_physics_borg_adaption)
 
 ## Properties
@@ -36,10 +36,10 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -999% Damage Vs Type Borg Collective (`damage_vs_country_type_borg_collective_mult` = `-9.99`; via component [Borg Central Plexus](../components/required_adaptation_borg_collective.md) (`required_adaptation_borg_collective`))
-- -999% Damage Vs Type Assimilation Cube (`damage_vs_country_type_assimilation_cube_mult` = `-9.99`; via component [Borg Central Plexus](../components/required_adaptation_borg_collective.md) (`required_adaptation_borg_collective`))
-- -999% Damage Vs Type Borg Cooperative (`damage_vs_country_type_borg_cooperative_mult` = `-9.99`; via component [Borg Central Plexus](../components/required_adaptation_borg_cooperative.md) (`required_adaptation_borg_cooperative`))
-- -999% Damage Vs Type Unimatrix Zero (`damage_vs_country_type_unimatrix_zero_mult` = `-9.99`; via component [Borg Central Plexus](../components/required_adaptation_unimatrix_zero.md) (`required_adaptation_unimatrix_zero`))
+- -999% Damage Vs Type Borg Collective (`damage_vs_country_type_borg_collective_mult` = `-9.99`; via component [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_collective.md) (`required_adaptation_borg_collective`))
+- -999% Damage Vs Type Assimilation Cube (`damage_vs_country_type_assimilation_cube_mult` = `-9.99`; via component [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_collective.md) (`required_adaptation_borg_collective`))
+- -999% Damage Vs Type Borg Cooperative (`damage_vs_country_type_borg_cooperative_mult` = `-9.99`; via component [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_cooperative.md) (`required_adaptation_borg_cooperative`))
+- -999% Damage Vs Type Unimatrix Zero (`damage_vs_country_type_unimatrix_zero_mult` = `-9.99`; via component [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_unimatrix_zero.md) (`required_adaptation_unimatrix_zero`))
 
 ## Unlocks
 
@@ -51,10 +51,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Borg Central Plexus](../components/required_adaptation_borg_collective.md) (`required_adaptation_borg_collective`)
-- [Borg Central Plexus](../components/required_adaptation_borg_cooperative.md) (`required_adaptation_borg_cooperative`)
-- [Borg Central Plexus](../components/required_adaptation_unimatrix_zero.md) (`required_adaptation_unimatrix_zero`)
+- [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_collective.md) (`required_adaptation_borg_collective`)
+- [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_cooperative.md) (`required_adaptation_borg_cooperative`)
+- [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_unimatrix_zero.md) (`required_adaptation_unimatrix_zero`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

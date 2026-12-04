@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_great_khans_legacy`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_great_khans_legacy](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_great_khans_legacy)
 
 ## Properties
@@ -31,12 +31,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Successor Khanate](../governments/gov_successor_khanate.md) (`gov_successor_khanate`) - in: requirements
+- [Successor Khanate](https://www.stnewhorizons.org/ai/governments/gov_successor_khanate.md) (`gov_successor_khanate`) - in: requirements
 
 ### Councilors (1)
 
-- [`councilor_great_khans_legacy`](../councilors/councilor_great_khans_legacy.md) - in: civic
+- [`councilor_great_khans_legacy`](https://www.stnewhorizons.org/ai/councilors/councilor_great_khans_legacy.md) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

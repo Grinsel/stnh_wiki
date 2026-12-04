@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.59`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.59](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.59)
 
 ## Properties
@@ -40,17 +40,17 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`) - via option 1 "A vital victory."
+- [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`) - via option 1 "A vital victory."
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 1.
+Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`)
-- depth 1: [Assimilation Cube Destroyed](STH_borg_story.59.md) (`STH_borg_story.59`) <- **this event**
+- depth 0: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`)
+- depth 1: [Assimilation Cube Destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.59.md) (`STH_borg_story.59`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

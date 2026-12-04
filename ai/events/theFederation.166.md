@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.166`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.166](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.166)
 
 ## Properties
@@ -53,4 +53,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.2030`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.2030](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.2030)
 
 ## Properties
@@ -58,16 +58,16 @@ Button text key: `INTERESTING`
 
 Events that fire this event:
 
-- [`observation.2029`](observation.2029.md) - via its own effects (not a specific option)
+- [`observation.2029`](https://www.stnewhorizons.org/ai/events/observation.2029.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [`observation.2029`](observation.2029.md); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [`observation.2029`](https://www.stnewhorizons.org/ai/events/observation.2029.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`observation.2029`](observation.2029.md)
-- depth 1: [Ethical changes on \[pre_ftl_planet.GetName\]](observation.2030.md) (`observation.2030`) <- **this event**
+- depth 0: [`observation.2029`](https://www.stnewhorizons.org/ai/events/observation.2029.md)
+- depth 1: [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2030.md) (`observation.2030`) <- **this event**
 
 ## Flags set by this event
 
@@ -75,4 +75,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

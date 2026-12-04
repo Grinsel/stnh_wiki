@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_nutrient_replicator`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_nutrient_replicator](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_nutrient_replicator)
 
 ## Properties
@@ -24,7 +24,7 @@ Manufacturing Building A vast replication device capable of producing nutrients 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Hostile Planet Colonisation](../tech/tech_colonize_y_class.md) (`tech_colonize_y_class`)
+- [Hostile Planet Colonisation](https://www.stnewhorizons.org/ai/tech/tech_colonize_y_class.md) (`tech_colonize_y_class`)
 
 ## Resources
 
@@ -42,14 +42,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Maintenance Engineer](../jobs/engineer.md) (`engineer`): +100 (planet modifier)
+- [Maintenance Engineer](https://www.stnewhorizons.org/ai/jobs/engineer.md) (`engineer`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +15
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +15
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -68,4 +68,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

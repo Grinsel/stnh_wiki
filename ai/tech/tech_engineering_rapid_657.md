@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rapid_657`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rapid_657](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rapid_657)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Rapid Fire Photon Mk. XXV Torpedo](tech_engineering_improved_678.md) (`tech_engineering_improved_678`)
+- [Rapid Fire Photon Mk. XXV Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_improved_678.md) (`tech_engineering_improved_678`)
 
 ## Effects
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Miniaturised Rapid Mk. X Photon Torpedo](../components/TORPEDO_A_PHOTON_TORPEDO_7a.md) (`TORPEDO_A_PHOTON_TORPEDO_7a`)
-- [Light Rapid Mk. X Photon Torpedo](../components/TORPEDO_B_PHOTON_TORPEDO_7a.md) (`TORPEDO_B_PHOTON_TORPEDO_7a`)
+- [Miniaturised Rapid Mk. X Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_7a.md) (`TORPEDO_A_PHOTON_TORPEDO_7a`)
+- [Light Rapid Mk. X Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_7a.md) (`TORPEDO_B_PHOTON_TORPEDO_7a`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

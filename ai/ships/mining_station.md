@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `mining_station`
-- **Listed in:** [Ship types > Mining Station](groups/mining-station.md)
+- **Listed in:** [Ship types > Mining Station](https://www.stnewhorizons.org/ai/ships/groups/mining-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=mining_station](https://www.stnewhorizons.org/ships.html?tab=ships&select=mining_station)
 
 ## Properties
@@ -28,7 +28,7 @@
 
 Technologies required to build this ship type:
 
-- [Industrial Mining](../tech/tech_basic_industry.md) (`tech_basic_industry`)
+- [Industrial Mining](https://www.stnewhorizons.org/ai/tech/tech_basic_industry.md) (`tech_basic_industry`)
 
 ## Resources
 
@@ -56,4 +56,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

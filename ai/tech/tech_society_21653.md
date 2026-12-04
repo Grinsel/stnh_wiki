@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21653`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21653](https://www.stnewhorizons.org/tech.html?focus=tech_society_21653)
 
 ## Properties
@@ -26,7 +26,7 @@ Utilising the latent psionic powers of certain races and species, telepathic rem
 
 All of these must be researched first:
 
-- [Reman Indoctrination](tech_society_21652.md) (`tech_society_21652`)
+- [Reman Indoctrination](https://www.stnewhorizons.org/ai/tech/tech_society_21652.md) (`tech_society_21652`)
 
 ## Leads to
 
@@ -39,41 +39,41 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +10% Shield Hit Points (`ship_shield_mult` = `0.1`) - carried by each of these 10 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 10 times this value):
-  - [Type-2 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
-  - [Type-3 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
-  - [Type-4 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
-  - [Type-5 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
-  - [Type-6 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
-  - [Type-7 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
-  - [Type-8 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
-  - [Type-9 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
-  - [Type-10 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
-  - [Type-12 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
+  - [Type-2 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
+  - [Type-3 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
+  - [Type-4 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
+  - [Type-5 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
+  - [Type-6 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
+  - [Type-7 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
+  - [Type-8 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
+  - [Type-9 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
+  - [Type-10 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
+  - [Type-12 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
 - +10% Evasion Chance (`ship_evasion_mult` = `0.1`) - carried by each of these 10 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 10 times this value):
-  - [Type-2 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
-  - [Type-3 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
-  - [Type-4 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
-  - [Type-5 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
-  - [Type-6 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
-  - [Type-7 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
-  - [Type-8 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
-  - [Type-9 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
-  - [Type-10 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
-  - [Type-12 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
+  - [Type-2 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
+  - [Type-3 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
+  - [Type-4 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
+  - [Type-5 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
+  - [Type-6 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
+  - [Type-7 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
+  - [Type-8 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
+  - [Type-9 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
+  - [Type-10 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
+  - [Type-12 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
 
 ### Ships
 
 - -10% Warp Speed (`ship_interstellar_speed_mult` = `-0.1`) - carried by each of these 10 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 10 times this value):
-  - [Type-2 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
-  - [Type-3 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
-  - [Type-4 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
-  - [Type-5 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
-  - [Type-6 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
-  - [Type-7 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
-  - [Type-8 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
-  - [Type-9 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
-  - [Type-10 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
-  - [Type-12 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
+  - [Type-2 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
+  - [Type-3 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
+  - [Type-4 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
+  - [Type-5 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
+  - [Type-6 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
+  - [Type-7 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
+  - [Type-8 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
+  - [Type-9 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
+  - [Type-10 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
+  - [Type-12 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
 
 ## Unlocks
 
@@ -87,17 +87,17 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (10)
 
-- [Type-2 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
-- [Type-3 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
-- [Type-4 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
-- [Type-5 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
-- [Type-6 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
-- [Type-7 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
-- [Type-8 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
-- [Type-9 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
-- [Type-10 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
-- [Type-12 Remote Controlled Drone Ship](../components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
+- [Type-2 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_B.md) (`REQUIRED_CREW_ROM_REMOTE_1_B`)
+- [Type-3 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_C.md) (`REQUIRED_CREW_ROM_REMOTE_1_C`)
+- [Type-4 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_D.md) (`REQUIRED_CREW_ROM_REMOTE_1_D`)
+- [Type-5 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_E.md) (`REQUIRED_CREW_ROM_REMOTE_1_E`)
+- [Type-6 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_F.md) (`REQUIRED_CREW_ROM_REMOTE_1_F`)
+- [Type-7 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_G.md) (`REQUIRED_CREW_ROM_REMOTE_1_G`)
+- [Type-8 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_H.md) (`REQUIRED_CREW_ROM_REMOTE_1_H`)
+- [Type-9 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_I.md) (`REQUIRED_CREW_ROM_REMOTE_1_I`)
+- [Type-10 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_J.md) (`REQUIRED_CREW_ROM_REMOTE_1_J`)
+- [Type-12 Remote Controlled Drone Ship](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_REMOTE_1_K.md) (`REQUIRED_CREW_ROM_REMOTE_1_K`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

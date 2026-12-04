@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01953`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01953](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01953)
 
 ## Properties
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Planet Killer](../components/PLANET_KILLER_SUPER_BIO_ANTI_0.md) (`PLANET_KILLER_SUPER_BIO_ANTI_0`)
+- [Planet Killer](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_SUPER_BIO_ANTI_0.md) (`PLANET_KILLER_SUPER_BIO_ANTI_0`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

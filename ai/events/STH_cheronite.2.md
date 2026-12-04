@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cheronite.2`
-- **Listed in:** [Events > STH_cheronite](groups/sth-cheronite.md)
+- **Listed in:** [Events > STH_cheronite](https://www.stnewhorizons.org/ai/events/groups/sth-cheronite.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cheronite&selectedEvent=STH_cheronite.2](https://www.stnewhorizons.org/events.html?namespace=STH_cheronite&selectedEvent=STH_cheronite.2)
 
 ## Properties
@@ -27,24 +27,24 @@ Executed as soon as the event fires, before the player picks an option:
 - **For every country:**
   - **Where:**
     - Has communications with The root scope
-  - Trigger event [STH_cheronite.3](STH_cheronite.3.md)
+  - Trigger event [STH_cheronite.3](https://www.stnewhorizons.org/ai/events/STH_cheronite.3.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Last Battlefield](STH_cheronite.3.md) (`STH_cheronite.3`) - from the event's own effects (not a specific option)
+- [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.3.md) (`STH_cheronite.3`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_cheronite.2`](STH_cheronite.2.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_cheronite.2`](https://www.stnewhorizons.org/ai/events/STH_cheronite.2.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_cheronite.2`](STH_cheronite.2.md) <- **this event**
-- depth 1: [The Last Battlefield](STH_cheronite.3.md) (`STH_cheronite.3`)
-- depth 2: [`STH_cheronite.4`](STH_cheronite.4.md)
+- depth 0: [`STH_cheronite.2`](https://www.stnewhorizons.org/ai/events/STH_cheronite.2.md) <- **this event**
+- depth 1: [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.3.md) (`STH_cheronite.3`)
+- depth 2: [`STH_cheronite.4`](https://www.stnewhorizons.org/ai/events/STH_cheronite.4.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

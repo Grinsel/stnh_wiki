@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.9`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.9](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.9)
 
 ## Properties
@@ -40,19 +40,19 @@ Button text key: `observation.9.a`
 
 Events that fire this event:
 
-- [`observation.6`](observation.6.md) - via its own effects (not a specific option)
+- [`observation.6`](https://www.stnewhorizons.org/ai/events/observation.6.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`observation.6`](observation.6.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`observation.6`](https://www.stnewhorizons.org/ai/events/observation.6.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.6`](observation.6.md)
-- depth 1: [Asteroid Destroyed](observation.7.md) (`observation.7`)
-- depth 1: [Asteroid Destroyed](observation.8.md) (`observation.8`)
-- depth 1: [Asteroid Destroyed](observation.9.md) (`observation.9`) <- **this event**
+- depth 0: [`observation.6`](https://www.stnewhorizons.org/ai/events/observation.6.md)
+- depth 1: [Asteroid Destroyed](https://www.stnewhorizons.org/ai/events/observation.7.md) (`observation.7`)
+- depth 1: [Asteroid Destroyed](https://www.stnewhorizons.org/ai/events/observation.8.md) (`observation.8`)
+- depth 1: [Asteroid Destroyed](https://www.stnewhorizons.org/ai/events/observation.9.md) (`observation.9`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

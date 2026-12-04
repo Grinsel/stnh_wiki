@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.51`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.51](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.51)
 
 ## Properties
@@ -67,7 +67,7 @@ The option is only shown if:
 ### Effects
 
 - Gain Influence +500, Energy Credits +5000, Unity +200
-- Trigger event [STH_nemesis.52](STH_nemesis.52.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_nemesis.52](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) after 10 days (random delay up to 5 days)
 - **Pick a random owned leader:**
   - **Where:**
     - Has trait **Leading a diplomatic mission**
@@ -75,7 +75,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`)
+- [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`)
 
 ## Option 2 of 4: Good News.
 
@@ -91,7 +91,7 @@ The option is only shown if:
 ### Effects
 
 - Gain Influence +250, Energy Credits +2500, Unity +100
-- Trigger event [STH_nemesis.52](STH_nemesis.52.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_nemesis.52](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) after 10 days (random delay up to 5 days)
 - **Pick a random owned leader:**
   - **Where:**
     - Has trait **Leading a diplomatic mission**
@@ -99,7 +99,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`)
+- [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`)
 
 ## Option 3 of 4: OK.
 
@@ -115,11 +115,11 @@ The option is only shown if:
 ### Effects
 
 - Gain Influence +150, Energy Credits +1500, Unity +50
-- Trigger event [STH_nemesis.52](STH_nemesis.52.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_nemesis.52](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) after 10 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`)
+- [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`)
 
 ## Option 4 of 4: A tragic event.
 
@@ -136,40 +136,40 @@ The option is only shown if:
 ### Effects
 
 - Gain Influence +50, Unity +10
-- Trigger event [STH_nemesis.52](STH_nemesis.52.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_nemesis.52](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) after 10 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`)
+- [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Shinzon defeated](STH_nemesis.50.md) (`STH_nemesis.50`) - via option 1 "Good News."
-- [\[nemesis_leader.GetName\] killed in action](STH_nemesis.56.md) (`STH_nemesis.56`) - via option 1 "Understood."
+- [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.50.md) (`STH_nemesis.50`) - via option 1 "Good News."
+- [\[nemesis_leader.GetName\] killed in action](https://www.stnewhorizons.org/ai/events/STH_nemesis.56.md) (`STH_nemesis.56`) - via option 1 "Understood."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`) - from option 1, option 2, option 3, option 4
+- [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`)
-- depth 6: [The Reman Free State](STH_nemesis.53.md) (`STH_nemesis.53`)
-- depth 7: [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`)
-- depth 8: [Shinzon defeated](STH_nemesis.51.md) (`STH_nemesis.51`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`)
+- depth 6: [The Reman Free State](https://www.stnewhorizons.org/ai/events/STH_nemesis.53.md) (`STH_nemesis.53`)
+- depth 7: [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`)
+- depth 8: [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.51.md) (`STH_nemesis.51`) <- **this event**
 
 ## Flags set by this event
 
@@ -177,4 +177,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

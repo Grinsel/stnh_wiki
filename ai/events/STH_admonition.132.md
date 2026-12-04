@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.132`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.132](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.132)
 
 ## Properties
@@ -39,7 +39,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Has Carrier Flag: Planet Romulus OR Has Carrier Flag: Planet Remus
           - +5 Add Planet Devastation
           - **The owner:**
-            - Trigger event [STH_admonition.133](STH_admonition.133.md) after 1 days
+            - Trigger event [STH_admonition.133](https://www.stnewhorizons.org/ai/events/STH_admonition.133.md) after 1 days
         - **Random Fleet In System:**
           - **Where:**
             - **For any owned ship where:**
@@ -59,7 +59,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Has Carrier Flag: Planet Romulus OR Has Carrier Flag: Planet Remus
           - +10 Add Planet Devastation
           - **The owner:**
-            - Trigger event [STH_admonition.133](STH_admonition.133.md) after 1 days
+            - Trigger event [STH_admonition.133](https://www.stnewhorizons.org/ai/events/STH_admonition.133.md) after 1 days
         - **Random Fleet In System:**
           - **Where:**
             - **For any owned ship where:**
@@ -78,7 +78,7 @@ Executed as soon as the event fires, before the player picks an option:
           - **Where:**
             - Has Carrier Flag: Planet Romulus OR Has Carrier Flag: Planet Remus
           - **The owner:**
-            - Trigger event [STH_admonition.133](STH_admonition.133.md) after 1 days
+            - Trigger event [STH_admonition.133](https://www.stnewhorizons.org/ai/events/STH_admonition.133.md) after 1 days
           - +15 Add Planet Devastation
         - **Random Fleet In System:**
           - **Where:**
@@ -95,17 +95,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [Solar eruption from the Romulan Star](STH_admonition.133.md) (`STH_admonition.133`) - from the event's own effects (not a specific option)
+- [Solar eruption from the Romulan Star](https://www.stnewhorizons.org/ai/events/STH_admonition.133.md) (`STH_admonition.133`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_admonition.132`](STH_admonition.132.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_admonition.132`](https://www.stnewhorizons.org/ai/events/STH_admonition.132.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_admonition.132`](STH_admonition.132.md) <- **this event**
-- depth 1: [Solar eruption from the Romulan Star](STH_admonition.133.md) (`STH_admonition.133`)
+- depth 0: [`STH_admonition.132`](https://www.stnewhorizons.org/ai/events/STH_admonition.132.md) <- **this event**
+- depth 1: [Solar eruption from the Romulan Star](https://www.stnewhorizons.org/ai/events/STH_admonition.133.md) (`STH_admonition.133`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_867`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_867](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_867)
 
 ## Properties
@@ -26,13 +26,13 @@ The fixed barrels of previous cannons can be replaced with a set of rotating bar
 
 All of these must be researched first:
 
-- [Tetryon Gatling](tech_physics_tetryon_343.md) (`tech_physics_tetryon_343`)
+- [Tetryon Gatling](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_343.md) (`tech_physics_tetryon_343`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tachyon Lance](tech_physics_tachyon_329.md) (`tech_physics_tachyon_329`)
+- [Tachyon Lance](https://www.stnewhorizons.org/ai/tech/tech_physics_tachyon_329.md) (`tech_physics_tachyon_329`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Tetryonic Burst Barbette IV](../components/MEDIUM_BURST_TETRYON_4.md) (`MEDIUM_BURST_TETRYON_4`)
-- [Light Tetryonic Burst Barbette IV](../components/SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`)
+- [Medium Tetryonic Burst Barbette IV](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_4.md) (`MEDIUM_BURST_TETRYON_4`)
+- [Light Tetryonic Burst Barbette IV](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

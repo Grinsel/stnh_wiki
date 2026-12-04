@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_bio-molecular_457`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_bio-molecular_457](https://www.stnewhorizons.org/tech.html?focus=tech_society_bio-molecular_457)
 
 ## Properties
@@ -26,14 +26,14 @@ Bio-molecular engineering is the application of engineering principles and pract
 
 All of these must be researched first:
 
-- [Memory Engram Interface](tech_society_biology_1061.md) (`tech_society_biology_1061`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Memory Engram Interface](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1061.md) (`tech_society_biology_1061`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Radical Longevity Treatments](tech_society_radical_453.md) (`tech_society_radical_453`)
+- [Radical Longevity Treatments](https://www.stnewhorizons.org/ai/tech/tech_society_radical_453.md) (`tech_society_radical_453`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

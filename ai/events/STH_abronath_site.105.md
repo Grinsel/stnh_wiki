@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath_site.105`
-- **Listed in:** [Events > STH_abronath_site](groups/sth-abronath-site.md)
+- **Listed in:** [Events > STH_abronath_site](https://www.stnewhorizons.org/ai/events/groups/sth-abronath-site.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.105](https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.105)
 
 ## Properties
@@ -41,17 +41,17 @@ Button text key: `STH_abronath_site.105.a`
   - **The owner:**
     - **Randomly choose one of:**
       - **1:**
-        - Trigger event [STH_abronath_site.106](STH_abronath_site.106.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_abronath_site.106](https://www.stnewhorizons.org/ai/events/STH_abronath_site.106.md) after 360 days (random delay up to 90 days)
       - **1:**
-        - Trigger event [STH_abronath_site.107](STH_abronath_site.107.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_abronath_site.107](https://www.stnewhorizons.org/ai/events/STH_abronath_site.107.md) after 360 days (random delay up to 90 days)
       - **1:**
-        - Trigger event [STH_abronath_site.108](STH_abronath_site.108.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_abronath_site.108](https://www.stnewhorizons.org/ai/events/STH_abronath_site.108.md) after 360 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Social Butterfly](STH_abronath_site.106.md) (`STH_abronath_site.106`)
-- [Social Butterfly](STH_abronath_site.107.md) (`STH_abronath_site.107`)
-- [Social Butterfly](STH_abronath_site.108.md) (`STH_abronath_site.108`)
+- [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.106.md) (`STH_abronath_site.106`)
+- [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.107.md) (`STH_abronath_site.107`)
+- [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.108.md) (`STH_abronath_site.108`)
 
 ## After Effects
 
@@ -64,21 +64,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Social Butterfly](STH_abronath_site.106.md) (`STH_abronath_site.106`) - from option 1
-- [Social Butterfly](STH_abronath_site.107.md) (`STH_abronath_site.107`) - from option 1
-- [Social Butterfly](STH_abronath_site.108.md) (`STH_abronath_site.108`) - from option 1
+- [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.106.md) (`STH_abronath_site.106`) - from option 1
+- [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.107.md) (`STH_abronath_site.107`) - from option 1
+- [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.108.md) (`STH_abronath_site.108`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Subterranean Nullzone](STH_abronath_site.105.md) (`STH_abronath_site.105`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Subterranean Nullzone](https://www.stnewhorizons.org/ai/events/STH_abronath_site.105.md) (`STH_abronath_site.105`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Subterranean Nullzone](STH_abronath_site.105.md) (`STH_abronath_site.105`) <- **this event**
-- depth 1: [Social Butterfly](STH_abronath_site.106.md) (`STH_abronath_site.106`)
-- depth 1: [Social Butterfly](STH_abronath_site.107.md) (`STH_abronath_site.107`)
-- depth 1: [Social Butterfly](STH_abronath_site.108.md) (`STH_abronath_site.108`)
+- depth 0: [Subterranean Nullzone](https://www.stnewhorizons.org/ai/events/STH_abronath_site.105.md) (`STH_abronath_site.105`) <- **this event**
+- depth 1: [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.106.md) (`STH_abronath_site.106`)
+- depth 1: [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.107.md) (`STH_abronath_site.107`)
+- depth 1: [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.108.md) (`STH_abronath_site.108`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

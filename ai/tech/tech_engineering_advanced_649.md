@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_advanced_649`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_advanced_649](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_advanced_649)
 
 ## Properties
@@ -26,13 +26,13 @@ There are a range of improvements that can be made to make the existing spatial 
 
 All of these must be researched first:
 
-- [Nuclear Torpedo](tech_nuclear_torpedo.md) (`tech_nuclear_torpedo`)
+- [Nuclear Torpedo](https://www.stnewhorizons.org/ai/tech/tech_nuclear_torpedo.md) (`tech_nuclear_torpedo`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Perfected Spatial Torpedo](tech_engineering_rocketry_1688.md) (`tech_engineering_rocketry_1688`)
+- [Perfected Spatial Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1688.md) (`tech_engineering_rocketry_1688`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Miniaturised Spatial Torpedo](../components/TORPEDO_A_SPATIAL_TORPEDO_2.md) (`TORPEDO_A_SPATIAL_TORPEDO_2`)
-- [Light Spatial Torpedo](../components/TORPEDO_B_SPATIAL_TORPEDO_2.md) (`TORPEDO_B_SPATIAL_TORPEDO_2`)
+- [Miniaturised Spatial Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_SPATIAL_TORPEDO_2.md) (`TORPEDO_A_SPATIAL_TORPEDO_2`)
+- [Light Spatial Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_SPATIAL_TORPEDO_2.md) (`TORPEDO_B_SPATIAL_TORPEDO_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

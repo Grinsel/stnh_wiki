@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `low_tech_farmer`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=low_tech_farmer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=low_tech_farmer)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +4
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +4
 
 ## Possible (pre-triggers)
 
@@ -57,4 +57,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

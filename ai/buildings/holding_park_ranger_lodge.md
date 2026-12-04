@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_park_ranger_lodge`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_park_ranger_lodge](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_park_ranger_lodge)
 
 ## Properties
@@ -37,13 +37,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Overlord Ranger](../jobs/overlord_ranger.md) (`overlord_ranger`): +100 (triggered planet modifier, only while its condition is met)
+- [Overlord Ranger](https://www.stnewhorizons.org/ai/jobs/overlord_ranger.md) (`overlord_ranger`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Tooltip texts attached to the conditions above (shown in game when a condition a
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

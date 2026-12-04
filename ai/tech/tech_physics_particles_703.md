@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_703`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_703](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_703)
 
 ## Properties
@@ -26,13 +26,13 @@ Initial attempts at creating a laser-based cutting weapon have been moderately s
 
 All of these must be researched first:
 
-- [Weaponised Cutting Beam](tech_cutting_beam_1.md) (`tech_cutting_beam_1`)
+- [Weaponised Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_cutting_beam_1.md) (`tech_cutting_beam_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Main Tactical Node](tech_physics_20902.md) (`tech_physics_20902`)
+- [Main Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_20902.md) (`tech_physics_20902`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Very Heavy Sustained Cutting Beam II](../components/EXTRA_LARGE_BORG_ANTI_2.md) (`EXTRA_LARGE_BORG_ANTI_2`)
-- [Heavy Sustained Cutting Beam II](../components/LARGE_BORG_ANTI_2.md) (`LARGE_BORG_ANTI_2`)
-- [Medium Sustained Cutting Beam II](../components/MEDIUM_BORG_ANTI_2.md) (`MEDIUM_BORG_ANTI_2`)
-- [Light Sustained Cutting Beam II](../components/SMALL_BORG_ANTI_2.md) (`SMALL_BORG_ANTI_2`)
-- [Mounted Sustained Cutting Beam II](../components/STARBASE_BORG_ANTI_2.md) (`STARBASE_BORG_ANTI_2`)
+- [Very Heavy Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_2.md) (`EXTRA_LARGE_BORG_ANTI_2`)
+- [Heavy Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_2.md) (`LARGE_BORG_ANTI_2`)
+- [Medium Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_2.md) (`MEDIUM_BORG_ANTI_2`)
+- [Light Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_2.md) (`SMALL_BORG_ANTI_2`)
+- [Mounted Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_2.md) (`STARBASE_BORG_ANTI_2`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

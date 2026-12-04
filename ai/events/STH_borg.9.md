@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.9`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.9](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.9)
 
 ## Properties
@@ -13,7 +13,7 @@
 - **Triggered only:** No (can fire on its own when its trigger conditions are met)
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
-- **Based on event:** [Data Assimilation](STH_borg.8.md) (`STH_borg.8`) (inherits its definition)
+- **Based on event:** [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`) (inherits its definition)
 - **Picture:** `sth_GFX_evt_borgDataNode` ([image](https://www.stnewhorizons.org/pictures/borgDataNode.webp))
 - **Source file:** `STH_borg_mechanics_events.txt`
 
@@ -119,11 +119,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 1`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 2 of 12: Tier 2.
 
@@ -160,11 +160,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 2`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 3 of 12: Tier 3.
 
@@ -201,11 +201,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 3`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 4 of 12: Tier 4.
 
@@ -242,11 +242,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 4`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 5 of 12: Tier 5.
 
@@ -283,11 +283,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 5`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 6 of 12: Tier 6.
 
@@ -324,11 +324,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 6`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 7 of 12: Tier 7.
 
@@ -365,11 +365,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 7`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 8 of 12: Tier 8.
 
@@ -406,11 +406,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 8`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 9 of 12: Tier 9.
 
@@ -447,11 +447,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 9`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 10 of 12: Tier 10.
 
@@ -488,11 +488,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 10`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 11 of 12: Tier 11.
 
@@ -526,11 +526,11 @@ The option is only shown if:
       - Type: Engineering
       - `tier = 11`
 - ***Behind the scenes:***
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Option 12 of 12: Return to Access Menu.
 
@@ -542,34 +542,34 @@ Button text key: `STH_borg.9.back`
   - Remove country flag *"borg_research_conversion_physics"*
   - Remove country flag *"borg_research_conversion_society"*
   - Remove country flag *"borg_research_conversion_engineering"*
-  - Trigger event [STH_borg.8](STH_borg.8.md)
+  - Trigger event [STH_borg.8](https://www.stnewhorizons.org/ai/events/STH_borg.8.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`) - via option 1 "Access Physics Nodes.", option 2 "Access Society Nodes.", option 3 "Access Engineering Nodes."
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`) - via option 1 "Access Physics Nodes.", option 2 "Access Society Nodes.", option 3 "Access Engineering Nodes."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Data Assimilation](STH_borg.8.md) (`STH_borg.8`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.10`](STH_borg.10.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.10`](https://www.stnewhorizons.org/ai/events/STH_borg.10.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.10`](STH_borg.10.md)
-- depth 1: [Data Assimilation](STH_borg.8.md) (`STH_borg.8`)
-- depth 2: [Data Assimilation](STH_borg.9.md) (`STH_borg.9`) <- **this event**
+- depth 0: [`STH_borg.10`](https://www.stnewhorizons.org/ai/events/STH_borg.10.md)
+- depth 1: [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`)
+- depth 2: [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

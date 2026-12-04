@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21941`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21941](https://www.stnewhorizons.org/tech.html?focus=tech_society_21941)
 
 ## Properties
@@ -26,13 +26,13 @@ Expanding these planetary reefs around the burning balls is possible if we have 
 
 All of these must be researched first:
 
-- [Mass-Scale Biomass Production](tech_society_21940.md) (`tech_society_21940`)
+- [Mass-Scale Biomass Production](https://www.stnewhorizons.org/ai/tech/tech_society_21940.md) (`tech_society_21940`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Rapid Regeneration Biomass](tech_society_21942.md) (`tech_society_21942`)
+- [Rapid Regeneration Biomass](https://www.stnewhorizons.org/ai/tech/tech_society_21942.md) (`tech_society_21942`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Fluidic Geo-Fabrication Hub](../buildings/building_factory_undine_3.md) (`building_factory_undine_3`)
+- [Fluidic Geo-Fabrication Hub](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_3.md) (`building_factory_undine_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

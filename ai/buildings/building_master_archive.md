@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_master_archive`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_master_archive](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_master_archive)
 
 ## Properties
@@ -40,16 +40,16 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +500 (triggered planet modifier, only while its condition is met)
-- [Biologist](../jobs/researcher_society.md) (`researcher_society`): +500 (triggered planet modifier, only while its condition is met)
-- [Chemist](../jobs/researcher_engineering.md) (`researcher_engineering`): +500 (triggered planet modifier, only while its condition is met)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +500 (triggered planet modifier, only while its condition is met)
+- [Biologist](https://www.stnewhorizons.org/ai/jobs/researcher_society.md) (`researcher_society`): +500 (triggered planet modifier, only while its condition is met)
+- [Chemist](https://www.stnewhorizons.org/ai/jobs/researcher_engineering.md) (`researcher_engineering`): +500 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +100, [Physics Research](../resources/physics_research.md) (`physics_research`) +100, [Society Research](../resources/society_research.md) (`society_research`) +100
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -20
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +100, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +100, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +100
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -20
 
 ## Modifiers
 
@@ -70,4 +70,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

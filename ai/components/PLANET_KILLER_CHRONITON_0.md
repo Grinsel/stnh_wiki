@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLANET_KILLER_CHRONITON_0`
-- **Listed in:** [Ship components > Weapon > Planet Killer](groups/weapon.planet-killer.md)
+- **Listed in:** [Ship components > Weapon > Planet Killer](https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_CHRONITON_0](https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_CHRONITON_0)
 
 ## Properties
@@ -36,7 +36,7 @@ Unleash the effects of the devastating Temporal incursion beam to alter the hist
 
 Technologies required to use this component:
 
-- [High density chroniton manipulation](../tech/tech_krenim_bombardment.md) (`tech_krenim_bombardment`)
+- [High density chroniton manipulation](https://www.stnewhorizons.org/ai/tech/tech_krenim_bombardment.md) (`tech_krenim_bombardment`)
 
 ## Tags
 
@@ -44,4 +44,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

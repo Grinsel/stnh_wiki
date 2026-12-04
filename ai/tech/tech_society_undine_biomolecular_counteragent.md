@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_undine_biomolecular_counteragent`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_undine_biomolecular_counteragent](https://www.stnewhorizons.org/tech.html?focus=tech_society_undine_biomolecular_counteragent)
 
 ## Properties
@@ -26,13 +26,13 @@ By mapping the signalling structure of Undine cells, we can deploy counteragents
 
 All of these must be researched first:
 
-- [Cellular Quarantine Protocols](tech_society_undine_cell_containment.md) (`tech_society_undine_cell_containment`)
+- [Cellular Quarantine Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_undine_cell_containment.md) (`tech_society_undine_cell_containment`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fluidic Immunisation Matrix](tech_society_undine_fluidic_immunisation.md) (`tech_society_undine_fluidic_immunisation`)
+- [Fluidic Immunisation Matrix](https://www.stnewhorizons.org/ai/tech/tech_society_undine_fluidic_immunisation.md) (`tech_society_undine_fluidic_immunisation`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

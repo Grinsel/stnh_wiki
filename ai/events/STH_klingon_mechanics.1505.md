@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.1505`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1505](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1505)
 
 ## Properties
@@ -106,11 +106,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_dgor"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -129,11 +129,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_mowga"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -152,11 +152,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_tkuvma"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -175,11 +175,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_gorkon"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -198,11 +198,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_kmpec"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -221,11 +221,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_vrag"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -244,11 +244,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_targesh"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -267,11 +267,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_ktohmaag"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -290,11 +290,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_palkar"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -313,11 +313,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_noggra"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -336,11 +336,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"promote_kruge"* (2 days)
-- Trigger event [STH_klingon_mechanics.1506](STH_klingon_mechanics.1506.md)
+- Trigger event [STH_klingon_mechanics.1506](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md)
 
 ### Triggers events
 
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`)
 
 ### Flags set
 
@@ -352,35 +352,35 @@ Button text key: `STH_klingon_mechanics.1504.z`
 
 ### Effects
 
-- Trigger event [STH_klingon_mechanics.1010](STH_klingon_mechanics.1010.md)
+- Trigger event [STH_klingon_mechanics.1010](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - via option 6 "Promote a Noble House."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - via option 6 "Promote a Noble House."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 12
-- [Promote to Great House](STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 12
+- [Promote to Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1506.md) (`STH_klingon_mechanics.1506`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
-- depth 1: [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
-- depth 2: [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1505.md) (`STH_klingon_mechanics.1505`) <- **this event**
+- depth 0: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
+- depth 1: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- depth 2: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1505.md) (`STH_klingon_mechanics.1505`) <- **this event**
 
 ## Flags set by this event
 
@@ -388,4 +388,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

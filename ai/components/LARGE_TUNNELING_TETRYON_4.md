@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_TUNNELING_TETRYON_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_TUNNELING_TETRYON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_TUNNELING_TETRYON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Breaching Tetryonic Cannon IV: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Breaching Tetryonic Autocannon Grid](../tech/tech_physics_particles_883.md) (`tech_physics_particles_883`)
+- [Breaching Tetryonic Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_883.md) (`tech_physics_particles_883`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Breaching Tetryonic Cannon III](LARGE_TUNNELING_TETRYON_3.md) (`LARGE_TUNNELING_TETRYON_3`)
+- **Upgraded from:** [Heavy Breaching Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_TETRYON_3.md) (`LARGE_TUNNELING_TETRYON_3`)
 
 ## Same component set (2)
 
 Other components in set `TUNNELING_TETRYON_4`:
 
-- [Light Breaching Tetryonic Cannon IV](SMALL_TUNNELING_TETRYON_4.md) (`SMALL_TUNNELING_TETRYON_4`) - Small
-- [Medium Breaching Tetryonic Cannon IV](MEDIUM_TUNNELING_TETRYON_4.md) (`MEDIUM_TUNNELING_TETRYON_4`) - Medium
+- [Light Breaching Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_TUNNELING_TETRYON_4.md) (`SMALL_TUNNELING_TETRYON_4`) - Small
+- [Medium Breaching Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_TETRYON_4.md) (`MEDIUM_TUNNELING_TETRYON_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

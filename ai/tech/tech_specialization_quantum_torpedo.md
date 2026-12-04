@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_quantum_torpedo`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_quantum_torpedo](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_quantum_torpedo)
 
 ## Properties
@@ -26,7 +26,7 @@ The quantum torpedo utilises a zero-point energy reaction to create a large isot
 
 All of these must be researched first:
 
-- [Anti-Matter Bombardment](tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
+- [Anti-Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2043`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2043](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2043)
 
 ## Properties
@@ -132,19 +132,19 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Potential new recruit](STH_klingon_story.2041.md) (`STH_klingon_story.2041`) - via option 1 "Sponsor the application."
+- [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.md) (`STH_klingon_story.2041`) - via option 1 "Sponsor the application."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Khitomer: Aid delivered successfully](STH_klingon_story.2019.md) (`STH_klingon_story.2019`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [Khitomer: Aid delivered successfully](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.md) (`STH_klingon_story.2019`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer: Aid delivered successfully](STH_klingon_story.2019.md) (`STH_klingon_story.2019`)
-- depth 1: [Potential new recruit](STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
-- depth 1: [Potential new recruit](STH_klingon_story.2042.md) (`STH_klingon_story.2042`)
-- depth 2: [Worf, New Hero graduates](STH_klingon_story.2043.md) (`STH_klingon_story.2043`) <- **this event**
-- depth 2: [Worf, New Hero graduates](STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
+- depth 0: [Khitomer: Aid delivered successfully](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.md) (`STH_klingon_story.2019`)
+- depth 1: [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
+- depth 1: [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.md) (`STH_klingon_story.2042`)
+- depth 2: [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2043.md) (`STH_klingon_story.2043`) <- **this event**
+- depth 2: [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
 
 ## Flags set by this event
 
@@ -152,4 +152,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

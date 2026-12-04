@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.5`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.5](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.5)
 
 ## Properties
@@ -106,7 +106,7 @@ Button text key: `envoy_events.5.B`
   - **Tooltip info:**
     - Apply opinion modifier *"opinion_kills_envoys"* towards The root scope
   - ***Behind the scenes:***
-    - Trigger event [envoy_events.6](envoy_events.6.md) after 5 days
+    - Trigger event [envoy_events.6](https://www.stnewhorizons.org/ai/events/envoy_events.6.md) after 5 days
     - Set country flag *"recent_envoy_event"* (5400 days)
 
 ### AI weight
@@ -120,7 +120,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Murder on \[From.Capital.GetName\]!](envoy_events.6.md) (`envoy_events.6`)
+- [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/envoy_events.6.md) (`envoy_events.6`)
 
 ### Flags set
 
@@ -130,16 +130,16 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Murder on \[From.Capital.GetName\]!](envoy_events.6.md) (`envoy_events.6`) - from option 2
+- [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/envoy_events.6.md) (`envoy_events.6`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [A Most Irritating Envoy](envoy_events.5.md) (`envoy_events.5`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [A Most Irritating Envoy](https://www.stnewhorizons.org/ai/events/envoy_events.5.md) (`envoy_events.5`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A Most Irritating Envoy](envoy_events.5.md) (`envoy_events.5`) <- **this event**
-- depth 1: [Murder on \[From.Capital.GetName\]!](envoy_events.6.md) (`envoy_events.6`)
+- depth 0: [A Most Irritating Envoy](https://www.stnewhorizons.org/ai/events/envoy_events.5.md) (`envoy_events.5`) <- **this event**
+- depth 1: [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/envoy_events.6.md) (`envoy_events.6`)
 
 ## Flags set by this event
 
@@ -147,4 +147,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

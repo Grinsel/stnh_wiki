@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12423`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12423](https://www.stnewhorizons.org/tech.html?focus=tech_society_12423)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Orbital Hydroponics](tech_society_12542.md) (`tech_society_12542`)
+- [Orbital Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_12542.md) (`tech_society_12542`)
 
 ## Effects
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Fertiliser Collector](../buildings/building_collector_soil_1.md) (`building_collector_soil_1`)
+- [Fertiliser Collector](https://www.stnewhorizons.org/ai/buildings/building_collector_soil_1.md) (`building_collector_soil_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.2000`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.2000](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.2000)
 
 ## Properties
@@ -69,9 +69,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2031](STH_naval_museum.2031.md)
+    - Trigger event [STH_naval_museum.2031](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2031.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2031](STH_naval_museum.2031.md) after 1 days
+    - Trigger event [STH_naval_museum.2031](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2031.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Heavy Cruiser Blueprints
 - **Then do:**
@@ -81,9 +81,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2001](STH_naval_museum.2001.md)
+    - Trigger event [STH_naval_museum.2001](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2001.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2001](STH_naval_museum.2001.md) after 1 days
+    - Trigger event [STH_naval_museum.2001](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2001.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Light Cruiser Advanced Prototype
 - **Then do:**
@@ -91,9 +91,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2002](STH_naval_museum.2002.md)
+    - Trigger event [STH_naval_museum.2002](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2002.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2002](STH_naval_museum.2002.md) after 1 days
+    - Trigger event [STH_naval_museum.2002](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2002.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Multi-Mission Cruiser Advanced Prototype
 - **Then do:**
@@ -101,9 +101,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2003](STH_naval_museum.2003.md)
+    - Trigger event [STH_naval_museum.2003](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2003.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2003](STH_naval_museum.2003.md) after 1 days
+    - Trigger event [STH_naval_museum.2003](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2003.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Heavy Cruiser Blueprints
 - **Then do:**
@@ -112,9 +112,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2001](STH_naval_museum.2001.md)
+    - Trigger event [STH_naval_museum.2001](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2001.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2001](STH_naval_museum.2001.md) after 1 days
+    - Trigger event [STH_naval_museum.2001](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2001.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Advanced Cruiser Blueprints
 - **Then do:**
@@ -122,9 +122,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2004](STH_naval_museum.2004.md)
+    - Trigger event [STH_naval_museum.2004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2004.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2004](STH_naval_museum.2004.md) after 1 days
+    - Trigger event [STH_naval_museum.2004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2004.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Ares Project
 - **Then do:**
@@ -135,9 +135,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2005](STH_naval_museum.2005.md)
+    - Trigger event [STH_naval_museum.2005](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2005.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2005](STH_naval_museum.2005.md) after 1 days
+    - Trigger event [STH_naval_museum.2005](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2005.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Next Generation Starship Technologies
 - **Then do:**
@@ -145,9 +145,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2006](STH_naval_museum.2006.md)
+    - Trigger event [STH_naval_museum.2006](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2006.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2006](STH_naval_museum.2006.md) after 1 days
+    - Trigger event [STH_naval_museum.2006](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2006.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Constitution & Federation Class Heavy Cruisers
 - **Then do:**
@@ -155,9 +155,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2007](STH_naval_museum.2007.md)
+    - Trigger event [STH_naval_museum.2007](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2007.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2007](STH_naval_museum.2007.md) after 1 days
+    - Trigger event [STH_naval_museum.2007](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2007.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Second Generation Starship Technologies
 - **Then do:**
@@ -166,9 +166,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2008](STH_naval_museum.2008.md)
+    - Trigger event [STH_naval_museum.2008](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2008.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2008](STH_naval_museum.2008.md) after 1 days
+    - Trigger event [STH_naval_museum.2008](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2008.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: The Grand Experiment
 - **Then do:**
@@ -176,9 +176,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2009](STH_naval_museum.2009.md)
+    - Trigger event [STH_naval_museum.2009](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2009.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2009](STH_naval_museum.2009.md) after 1 days
+    - Trigger event [STH_naval_museum.2009](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2009.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Third Generation Starship Technologies
 - **Then do:**
@@ -188,9 +188,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2010](STH_naval_museum.2010.md)
+    - Trigger event [STH_naval_museum.2010](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2010.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2010](STH_naval_museum.2010.md) after 1 days
+    - Trigger event [STH_naval_museum.2010](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2010.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Exploration Cruiser Blueprints
 - **Then do:**
@@ -201,9 +201,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2011](STH_naval_museum.2011.md)
+    - Trigger event [STH_naval_museum.2011](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2011.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2011](STH_naval_museum.2011.md) after 1 days
+    - Trigger event [STH_naval_museum.2011](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2011.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: The Galaxy Project
 - **Then do:**
@@ -213,9 +213,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2012](STH_naval_museum.2012.md)
+    - Trigger event [STH_naval_museum.2012](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2012.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2012](STH_naval_museum.2012.md) after 1 days
+    - Trigger event [STH_naval_museum.2012](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2012.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Galaxy Project Design Principles
 - **Then do:**
@@ -228,9 +228,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2013](STH_naval_museum.2013.md)
+    - Trigger event [STH_naval_museum.2013](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2013.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2013](STH_naval_museum.2013.md) after 1 days
+    - Trigger event [STH_naval_museum.2013](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2013.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Fourth Generation Starship Technologies
 - **Then do:**
@@ -238,9 +238,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2014](STH_naval_museum.2014.md)
+    - Trigger event [STH_naval_museum.2014](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2014.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2014](STH_naval_museum.2014.md) after 1 days
+    - Trigger event [STH_naval_museum.2014](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2014.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Streamlined Hull Design
 - **Then do:**
@@ -250,9 +250,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2016](STH_naval_museum.2016.md)
+    - Trigger event [STH_naval_museum.2016](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2016.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2016](STH_naval_museum.2016.md) after 1 days
+    - Trigger event [STH_naval_museum.2016](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2016.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Streamlined Hull Design
 - **Then do:**
@@ -261,9 +261,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2015](STH_naval_museum.2015.md)
+    - Trigger event [STH_naval_museum.2015](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2015.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2015](STH_naval_museum.2015.md) after 1 days
+    - Trigger event [STH_naval_museum.2015](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2015.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Small Starship Retooling Phase
 - **Then do:**
@@ -271,9 +271,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2016](STH_naval_museum.2016.md)
+    - Trigger event [STH_naval_museum.2016](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2016.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2016](STH_naval_museum.2016.md) after 1 days
+    - Trigger event [STH_naval_museum.2016](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2016.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Future-Tech Overhaul
 - **Then do:**
@@ -281,9 +281,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2017](STH_naval_museum.2017.md)
+    - Trigger event [STH_naval_museum.2017](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2017.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2017](STH_naval_museum.2017.md) after 1 days
+    - Trigger event [STH_naval_museum.2017](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2017.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Advanced Heavy Escort Prototype
 - **Then do:**
@@ -293,9 +293,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2030](STH_naval_museum.2030.md)
+    - Trigger event [STH_naval_museum.2030](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2030.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2030](STH_naval_museum.2030.md) after 1 days
+    - Trigger event [STH_naval_museum.2030](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2030.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Heavy Escort Blueprints
 - **Then do:**
@@ -304,9 +304,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2032](STH_naval_museum.2032.md)
+    - Trigger event [STH_naval_museum.2032](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2032.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2032](STH_naval_museum.2032.md) after 1 days
+    - Trigger event [STH_naval_museum.2032](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2032.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Future-Tech Starship Design
 - **Then do:**
@@ -314,9 +314,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2033](STH_naval_museum.2033.md)
+    - Trigger event [STH_naval_museum.2033](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2033.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2033](STH_naval_museum.2033.md) after 1 days
+    - Trigger event [STH_naval_museum.2033](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2033.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Multi-Mission Cruiser Advanced Prototype
 - **Then do:**
@@ -324,9 +324,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2018](STH_naval_museum.2018.md)
+    - Trigger event [STH_naval_museum.2018](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2018.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2018](STH_naval_museum.2018.md) after 1 days
+    - Trigger event [STH_naval_museum.2018](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2018.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Age of Discovery
 - **Then do:**
@@ -334,9 +334,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2019](STH_naval_museum.2019.md)
+    - Trigger event [STH_naval_museum.2019](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2019.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2019](STH_naval_museum.2019.md) after 1 days
+    - Trigger event [STH_naval_museum.2019](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2019.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Civilian Ships Retooling
 - **Then do:**
@@ -344,9 +344,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2020](STH_naval_museum.2020.md)
+    - Trigger event [STH_naval_museum.2020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2020.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2020](STH_naval_museum.2020.md) after 1 days
+    - Trigger event [STH_naval_museum.2020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2020.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Civilian Industries
 - **Then do:**
@@ -354,9 +354,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2021](STH_naval_museum.2021.md)
+    - Trigger event [STH_naval_museum.2021](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2021.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2021](STH_naval_museum.2021.md) after 1 days
+    - Trigger event [STH_naval_museum.2021](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2021.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Streamlined Hull Design
 - **Then do:**
@@ -364,9 +364,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2022](STH_naval_museum.2022.md)
+    - Trigger event [STH_naval_museum.2022](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2022.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2022](STH_naval_museum.2022.md) after 1 days
+    - Trigger event [STH_naval_museum.2022](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2022.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Streamlined Hull Design
 - **Then do:**
@@ -374,9 +374,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2022](STH_naval_museum.2022.md)
+    - Trigger event [STH_naval_museum.2022](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2022.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2022](STH_naval_museum.2022.md) after 1 days
+    - Trigger event [STH_naval_museum.2022](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2022.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Advanced Cruiser Blueprints
 - **Then do:**
@@ -384,9 +384,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2023](STH_naval_museum.2023.md)
+    - Trigger event [STH_naval_museum.2023](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2023.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2023](STH_naval_museum.2023.md) after 1 days
+    - Trigger event [STH_naval_museum.2023](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2023.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Class F Shuttlecraft
 - **Then do:**
@@ -394,9 +394,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2024](STH_naval_museum.2024.md)
+    - Trigger event [STH_naval_museum.2024](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2024.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2024](STH_naval_museum.2024.md) after 1 days
+    - Trigger event [STH_naval_museum.2024](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2024.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Type 7 Shuttlecraft
 - **Then do:**
@@ -404,9 +404,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2025](STH_naval_museum.2025.md)
+    - Trigger event [STH_naval_museum.2025](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2025.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2025](STH_naval_museum.2025.md) after 1 days
+    - Trigger event [STH_naval_museum.2025](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2025.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Aquarius-Class Auxiliary Craft
 - **Then do:**
@@ -414,9 +414,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2026](STH_naval_museum.2026.md)
+    - Trigger event [STH_naval_museum.2026](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2026.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2026](STH_naval_museum.2026.md) after 1 days
+    - Trigger event [STH_naval_museum.2026](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2026.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Advanced Cruiser Blueprints
 - **Then do:**
@@ -424,9 +424,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2026](STH_naval_museum.2026.md)
+    - Trigger event [STH_naval_museum.2026](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2026.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2026](STH_naval_museum.2026.md) after 1 days
+    - Trigger event [STH_naval_museum.2026](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2026.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Yellowstone Runabout
 - **Then do:**
@@ -434,9 +434,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2027](STH_naval_museum.2027.md)
+    - Trigger event [STH_naval_museum.2027](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2027.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2027](STH_naval_museum.2027.md) after 1 days
+    - Trigger event [STH_naval_museum.2027](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2027.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: Peregrine Assault Fighter
 - **Then do:**
@@ -444,9 +444,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2028](STH_naval_museum.2028.md)
+    - Trigger event [STH_naval_museum.2028](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2028.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2028](STH_naval_museum.2028.md) after 1 days
+    - Trigger event [STH_naval_museum.2028](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2028.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: SC-Type Fighter
 - **Then do:**
@@ -454,9 +454,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2029](STH_naval_museum.2029.md)
+    - Trigger event [STH_naval_museum.2029](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2029.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2029](STH_naval_museum.2029.md) after 1 days
+    - Trigger event [STH_naval_museum.2029](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2029.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: The Light in the Darkness
 - **Then do:**
@@ -464,9 +464,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2034](STH_naval_museum.2034.md)
+    - Trigger event [STH_naval_museum.2034](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2034.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2034](STH_naval_museum.2034.md) after 1 days
+    - Trigger event [STH_naval_museum.2034](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2034.md) after 1 days
 - **If the following is true:**
   - Last Increased Tech: XCV Tech
 - **Then do:**
@@ -474,9 +474,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Country flag *"switched_to_fed_gfx_culture"* is set
   - **Then do:**
-    - Trigger event [STH_naval_museum.2036](STH_naval_museum.2036.md)
+    - Trigger event [STH_naval_museum.2036](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2036.md)
   - **Otherwise:**
-    - Trigger event [STH_naval_museum.2036](STH_naval_museum.2036.md) after 1 days
+    - Trigger event [STH_naval_museum.2036](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2036.md) after 1 days
 
 ## Triggered by On-Actions
 
@@ -488,72 +488,72 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_naval_museum.2001`](STH_naval_museum.2001.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2002`](STH_naval_museum.2002.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2003`](STH_naval_museum.2003.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2004`](STH_naval_museum.2004.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2005`](STH_naval_museum.2005.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2006`](STH_naval_museum.2006.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2007`](STH_naval_museum.2007.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2008`](STH_naval_museum.2008.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2009`](STH_naval_museum.2009.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2010`](STH_naval_museum.2010.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2011`](STH_naval_museum.2011.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2012`](STH_naval_museum.2012.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2013`](STH_naval_museum.2013.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2014`](STH_naval_museum.2014.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2015`](STH_naval_museum.2015.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2016`](STH_naval_museum.2016.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2017`](STH_naval_museum.2017.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2018`](STH_naval_museum.2018.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2019`](STH_naval_museum.2019.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2020`](STH_naval_museum.2020.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2021`](STH_naval_museum.2021.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2022`](STH_naval_museum.2022.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2023`](STH_naval_museum.2023.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2024`](STH_naval_museum.2024.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2025`](STH_naval_museum.2025.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2026`](STH_naval_museum.2026.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2027`](STH_naval_museum.2027.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2028`](STH_naval_museum.2028.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2029`](STH_naval_museum.2029.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2030`](STH_naval_museum.2030.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2031`](STH_naval_museum.2031.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2032`](STH_naval_museum.2032.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2033`](STH_naval_museum.2033.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2034`](STH_naval_museum.2034.md) - from the event's own effects (not a specific option)
-- [`STH_naval_museum.2036`](STH_naval_museum.2036.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2001`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2001.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2002`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2002.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2003`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2003.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2004`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2004.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2005`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2005.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2006`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2006.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2007`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2007.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2008`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2008.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2009`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2009.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2010`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2010.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2011`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2011.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2012`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2012.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2013`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2013.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2014`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2014.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2015`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2015.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2016`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2016.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2017`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2017.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2018`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2018.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2019`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2019.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2020`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2020.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2021`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2021.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2022`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2022.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2023`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2023.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2024`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2024.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2025`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2025.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2026`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2026.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2027`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2027.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2028`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2028.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2029`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2029.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2030`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2030.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2031`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2031.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2032`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2032.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2033`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2033.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2034`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2034.md) - from the event's own effects (not a specific option)
+- [`STH_naval_museum.2036`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2036.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 23.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 23.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- depth 10: [An invitation to join the peace summit at Babel One](STH_babel.11.md) (`STH_babel.11`)
-- depth 11: [`STH_babel.30`](STH_babel.30.md)
-- depth 12: [`STH_babel.31`](STH_babel.31.md)
-- depth 13: [`STH_babel.32`](STH_babel.32.md)
-- depth 14: [The Coalition of Planets Formed](STH_babel.13.md) (`STH_babel.13`)
-- depth 15: [The United Federation of Planets](theFederation.1.md) (`theFederation.1`)
-- depth 16: [`theFederation.1004`](theFederation.1004.md)
-- depth 17: [The United Federation of Planets](theFederation.10.md) (`theFederation.10`)
-- depth 18: [The United Federation of Planets](theFederation.6.md) (`theFederation.6`)
-- depth 19: [Federation? Whoop-ti-doo!](sth_q_events.6000.md) (`sth_q_events.6000`)
-- depth 20: [Oh, come now...](sth_q_events.11.md) (`sth_q_events.11`)
-- depth 21: [Retiring ships](sth_q_events.6020.md) (`sth_q_events.6020`)
-- depth 22: [`STH_naval_museum.2001`](STH_naval_museum.2001.md)
-- depth 23: [`STH_naval_museum.2000`](STH_naval_museum.2000.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [An invitation to join the peace summit at Babel One](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) (`STH_babel.11`)
+- depth 11: [`STH_babel.30`](https://www.stnewhorizons.org/ai/events/STH_babel.30.md)
+- depth 12: [`STH_babel.31`](https://www.stnewhorizons.org/ai/events/STH_babel.31.md)
+- depth 13: [`STH_babel.32`](https://www.stnewhorizons.org/ai/events/STH_babel.32.md)
+- depth 14: [The Coalition of Planets Formed](https://www.stnewhorizons.org/ai/events/STH_babel.13.md) (`STH_babel.13`)
+- depth 15: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1.md) (`theFederation.1`)
+- depth 16: [`theFederation.1004`](https://www.stnewhorizons.org/ai/events/theFederation.1004.md)
+- depth 17: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.10.md) (`theFederation.10`)
+- depth 18: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.6.md) (`theFederation.6`)
+- depth 19: [Federation? Whoop-ti-doo!](https://www.stnewhorizons.org/ai/events/sth_q_events.6000.md) (`sth_q_events.6000`)
+- depth 20: [Oh, come now...](https://www.stnewhorizons.org/ai/events/sth_q_events.11.md) (`sth_q_events.11`)
+- depth 21: [Retiring ships](https://www.stnewhorizons.org/ai/events/sth_q_events.6020.md) (`sth_q_events.6020`)
+- depth 22: [`STH_naval_museum.2001`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2001.md)
+- depth 23: [`STH_naval_museum.2000`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2000.md) <- **this event**
 
 ## Flags set by this event
 
@@ -561,4 +561,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

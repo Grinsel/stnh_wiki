@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BrunaliEmpire`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BrunaliEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=BrunaliEmpire)
 
 ## Overview
@@ -28,8 +28,8 @@ They are known for their agricultural prowess and genetic engineering.
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Spiritual Origins (`origin_spiritualist`)
 - **Culture:** `generic_02`
 - **Homeworld:** Brunal Prime
@@ -43,8 +43,8 @@ They are known for their agricultural prowess and genetic engineering.
 
 ## Civics
 
-- [Agrarian Idyll](../civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`)
-- [Environmentalist](../civics/civic_environmentalist.md) (`civic_environmentalist`)
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`)
+- [Environmentalist](https://www.stnewhorizons.org/ai/civics/civic_environmentalist.md) (`civic_environmentalist`)
 
 ## Species
 
@@ -69,11 +69,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Weak](../traits/trait_weak.md) (`trait_weak`)
-- [Master Geneticists](../traits/trait_master_geneticist.md) (`trait_master_geneticist`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Master Geneticists](https://www.stnewhorizons.org/ai/traits/trait_master_geneticist.md) (`trait_master_geneticist`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -90,7 +90,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Remi
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Administrator`
 
 ## Galaxy maps
@@ -115,4 +115,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

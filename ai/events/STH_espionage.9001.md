@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage.9001`
-- **Listed in:** [Events > STH_espionage](groups/sth-espionage.md)
+- **Listed in:** [Events > STH_espionage](https://www.stnewhorizons.org/ai/events/groups/sth-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.9001](https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.9001)
 
 ## Properties
@@ -248,7 +248,7 @@ Button text key: `STH_espionage.9001.f`
         - Has communications with The root scope
         - Has communications with Target "sth detected spy country"
       - Apply opinion modifier *"sth_opinion_public_interference"* towards Target "sth detected spy country"
-    - Trigger event [STH_espionage.9004](STH_espionage.9004.md) after 1 days
+    - Trigger event [STH_espionage.9004](https://www.stnewhorizons.org/ai/events/STH_espionage.9004.md) after 1 days
   - Set country flag *"sth_pattern_of_interference"* (3600 days)
   - **If the following is true:**
     - Has Federation: **yes**
@@ -259,9 +259,9 @@ Button text key: `STH_espionage.9001.f`
   - **Then do:**
     - **The federation:**
       - -25 Add Cohesion
-    - Trigger event [STH_espionage.9003](STH_espionage.9003.md) after 1 days
+    - Trigger event [STH_espionage.9003](https://www.stnewhorizons.org/ai/events/STH_espionage.9003.md) after 1 days
   - **Target "sth detected spy country":**
-    - Trigger event [STH_espionage.9002](STH_espionage.9002.md) after 1 days
+    - Trigger event [STH_espionage.9002](https://www.stnewhorizons.org/ai/events/STH_espionage.9002.md) after 1 days
 
 ### AI weight
 
@@ -271,9 +271,9 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Interference Exposed](STH_espionage.9002.md) (`STH_espionage.9002`)
-- [Federation Council Hearing](STH_espionage.9003.md) (`STH_espionage.9003`)
-- [Pattern of Interference](STH_espionage.9004.md) (`STH_espionage.9004`)
+- [Interference Exposed](https://www.stnewhorizons.org/ai/events/STH_espionage.9002.md) (`STH_espionage.9002`)
+- [Federation Council Hearing](https://www.stnewhorizons.org/ai/events/STH_espionage.9003.md) (`STH_espionage.9003`)
+- [Pattern of Interference](https://www.stnewhorizons.org/ai/events/STH_espionage.9004.md) (`STH_espionage.9004`)
 
 ### Flags set
 
@@ -283,20 +283,20 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Interference Exposed](STH_espionage.9002.md) (`STH_espionage.9002`) - from option 6
-- [Federation Council Hearing](STH_espionage.9003.md) (`STH_espionage.9003`) - from option 6
-- [Pattern of Interference](STH_espionage.9004.md) (`STH_espionage.9004`) - from option 6
+- [Interference Exposed](https://www.stnewhorizons.org/ai/events/STH_espionage.9002.md) (`STH_espionage.9002`) - from option 6
+- [Federation Council Hearing](https://www.stnewhorizons.org/ai/events/STH_espionage.9003.md) (`STH_espionage.9003`) - from option 6
+- [Pattern of Interference](https://www.stnewhorizons.org/ai/events/STH_espionage.9004.md) (`STH_espionage.9004`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Counter-Intelligence Alert](STH_espionage.9001.md) (`STH_espionage.9001`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Counter-Intelligence Alert](https://www.stnewhorizons.org/ai/events/STH_espionage.9001.md) (`STH_espionage.9001`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Counter-Intelligence Alert](STH_espionage.9001.md) (`STH_espionage.9001`) <- **this event**
-- depth 1: [Interference Exposed](STH_espionage.9002.md) (`STH_espionage.9002`)
-- depth 1: [Federation Council Hearing](STH_espionage.9003.md) (`STH_espionage.9003`)
-- depth 1: [Pattern of Interference](STH_espionage.9004.md) (`STH_espionage.9004`)
+- depth 0: [Counter-Intelligence Alert](https://www.stnewhorizons.org/ai/events/STH_espionage.9001.md) (`STH_espionage.9001`) <- **this event**
+- depth 1: [Interference Exposed](https://www.stnewhorizons.org/ai/events/STH_espionage.9002.md) (`STH_espionage.9002`)
+- depth 1: [Federation Council Hearing](https://www.stnewhorizons.org/ai/events/STH_espionage.9003.md) (`STH_espionage.9003`)
+- depth 1: [Pattern of Interference](https://www.stnewhorizons.org/ai/events/STH_espionage.9004.md) (`STH_espionage.9004`)
 
 ## Flags set by this event
 
@@ -304,4 +304,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

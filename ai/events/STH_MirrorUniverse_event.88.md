@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.88`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.88](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.88)
 
 ## Properties
@@ -110,18 +110,18 @@ Button text key: `STH_MirrorUniverse_event.88.a`
 
 Events that fire this event:
 
-- [The Interregnum](STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`) - via its own effects (not a specific option)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md); this event is at depth 3.
+Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md)
-- depth 1: [The Interregnum](STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`)
-- depth 2: [The Interregnum](STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`)
-- depth 3: [Civil War!](STH_MirrorUniverse_event.88.md) (`STH_MirrorUniverse_event.88`) <- **this event**
+- depth 0: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md)
+- depth 1: [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`)
+- depth 2: [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`)
+- depth 3: [Civil War!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.88.md) (`STH_MirrorUniverse_event.88`) <- **this event**
 
 ## Flags set by this event
 
@@ -129,4 +129,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

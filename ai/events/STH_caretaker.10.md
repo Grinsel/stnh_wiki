@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.10`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.10](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.10)
 
 ## Properties
@@ -55,11 +55,11 @@ Button text key: `STH_caretaker.10.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_caretaker.11](STH_caretaker.11.md) after 2 days
+  - Trigger event [STH_caretaker.11](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) after 2 days
 
 ### Triggers events
 
-- [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`)
+- [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`)
 
 ## Option 2 of 2: Red Alert, we will force answers from the station.
 
@@ -68,12 +68,12 @@ Button text key: `STH_caretaker.10.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_caretaker.12](STH_caretaker.12.md) after 1 days
+  - Trigger event [STH_caretaker.12](https://www.stnewhorizons.org/ai/events/STH_caretaker.12.md) after 1 days
   - Set country flag *"VOY_health_destroyed"*
 
 ### Triggers events
 
-- [Open Fire on the Caretaker Array](STH_caretaker.12.md) (`STH_caretaker.12`)
+- [Open Fire on the Caretaker Array](https://www.stnewhorizons.org/ai/events/STH_caretaker.12.md) (`STH_caretaker.12`)
 
 ### Flags set
 
@@ -83,24 +83,24 @@ Button text key: `STH_caretaker.10.b`
 
 Events that fire this event:
 
-- [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`) - via option 1 "Brace for impact!", option 2 "Brace for impact!", option 3 "Brace for impact!"
-- [... Far as the human eye could see](STH_caretaker.4.md) (`STH_caretaker.4`) - via option 1 "Prepare for impact!", option 2 "Prepare for impact!", option 3 "Prepare for impact!"
+- [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`) - via option 1 "Brace for impact!", option 2 "Brace for impact!", option 3 "Brace for impact!"
+- [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.4.md) (`STH_caretaker.4`) - via option 1 "Prepare for impact!", option 2 "Prepare for impact!", option 3 "Prepare for impact!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`) - from option 1
-- [Open Fire on the Caretaker Array](STH_caretaker.12.md) (`STH_caretaker.12`) - from option 2
+- [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`) - from option 1
+- [Open Fire on the Caretaker Array](https://www.stnewhorizons.org/ai/events/STH_caretaker.12.md) (`STH_caretaker.12`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 1.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`) <- **this event**
 
 ## Flags set by this event
 
@@ -108,4 +108,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

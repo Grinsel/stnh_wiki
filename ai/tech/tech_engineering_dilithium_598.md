@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_dilithium_598`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_dilithium_598](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_dilithium_598)
 
 ## Properties
@@ -26,7 +26,7 @@ Dilithium hydroxyl is a gaseous dilithium compound. It has been noted to form a 
 
 All of these must be researched first:
 
-- [Matter Recombinations](tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
+- [Matter Recombinations](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

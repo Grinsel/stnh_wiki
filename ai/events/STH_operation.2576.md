@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.2576`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.2576](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.2576)
 
 ## Properties
@@ -91,20 +91,20 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[target_country.GetAdj\] Operations Disrupted](STH_operation.2575.md) (`STH_operation.2575`) - via its own effects (not a specific option)
+- [\[target_country.GetAdj\] Operations Disrupted](https://www.stnewhorizons.org/ai/events/STH_operation.2575.md) (`STH_operation.2575`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 4.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- depth 3: [\[target_country.GetAdj\] Operations Disrupted](STH_operation.2575.md) (`STH_operation.2575`)
-- depth 4: [Operations Disrupted](STH_operation.2576.md) (`STH_operation.2576`) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- depth 3: [\[target_country.GetAdj\] Operations Disrupted](https://www.stnewhorizons.org/ai/events/STH_operation.2575.md) (`STH_operation.2575`)
+- depth 4: [Operations Disrupted](https://www.stnewhorizons.org/ai/events/STH_operation.2576.md) (`STH_operation.2576`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

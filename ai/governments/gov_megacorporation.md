@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_megacorporation`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_megacorporation](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_megacorporation)
 
 ## Properties
@@ -45,13 +45,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Corporate Dominion](../civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: requirements
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: requirements
 
 ### Authorities (2)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

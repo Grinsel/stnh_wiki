@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_time_crystal_bracelet`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_time_crystal_bracelet](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_time_crystal_bracelet)
 
 ## Description
@@ -42,7 +42,7 @@ Description: This mysterious wrist worn device allows the wielder to cause a tem
 - *Activate Time Crystal Device.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 3600 days
-- Trigger event [STH_relics_flavour.1301](../events/STH_relics_flavour.1301.md)
+- Trigger event [STH_relics_flavour.1301](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md)
 
 ## Possible (conditions to activate)
 
@@ -54,4 +54,4 @@ Description: This mysterious wrist worn device allows the wielder to cause a tem
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.5020`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5020](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5020)
 
 ## Properties
@@ -33,27 +33,27 @@ Button text key: `anomaly.5020.a`
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [anomaly.5021](anomaly.5021.md) after 35 days (random delay up to 40 days)
+    - Trigger event [anomaly.5021](https://www.stnewhorizons.org/ai/events/anomaly.5021.md) after 35 days (random delay up to 40 days)
 
 ### Triggers events
 
-- [Expeditionary Force Seizes Control](anomaly.5021.md) (`anomaly.5021`)
+- [Expeditionary Force Seizes Control](https://www.stnewhorizons.org/ai/events/anomaly.5021.md) (`anomaly.5021`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Expeditionary Force Seizes Control](anomaly.5021.md) (`anomaly.5021`) - from option 1
+- [Expeditionary Force Seizes Control](https://www.stnewhorizons.org/ai/events/anomaly.5021.md) (`anomaly.5021`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Special Project Completed](anomaly.5020.md) (`anomaly.5020`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5020.md) (`anomaly.5020`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](anomaly.5020.md) (`anomaly.5020`) <- **this event**
-- depth 1: [Expeditionary Force Seizes Control](anomaly.5021.md) (`anomaly.5021`)
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5020.md) (`anomaly.5020`) <- **this event**
+- depth 1: [Expeditionary Force Seizes Control](https://www.stnewhorizons.org/ai/events/anomaly.5021.md) (`anomaly.5021`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

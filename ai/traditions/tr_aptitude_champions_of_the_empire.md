@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_aptitude_champions_of_the_empire`
-- **Listed in:** [Traditions > Aptitude Traditions](index.md)
+- **Listed in:** [Traditions > Aptitude Traditions](https://www.stnewhorizons.org/ai/traditions/groups/aptitude-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_aptitude_champions_of_the_empire](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_aptitude_champions_of_the_empire)
 
 ## Properties
@@ -34,17 +34,17 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [Specialist Training](tr_aptitude_specialist_training.md) (`tr_aptitude_specialist_training`)
+- [Specialist Training](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_specialist_training.md) (`tr_aptitude_specialist_training`)
 
 The whole tree:
 
-- Adoption bonus: [Aptitude Traditions](tr_aptitude_adopt.md) (`tr_aptitude_adopt`)
-- Level 1: [The Empire Needs You!](tr_aptitude_the_empire_needs_you.md) (`tr_aptitude_the_empire_needs_you`)
-- Level 1: [Specialist Training](tr_aptitude_specialist_training.md) (`tr_aptitude_specialist_training`)
-- Level 2: [Psychological Profiling](tr_aptitude_psychological_profiling.md) (`tr_aptitude_psychological_profiling`) - after The Empire Needs You!
-- Level 2: [Healthcare Program](tr_aptitude_healthcare_program.md) (`tr_aptitude_healthcare_program`) - after The Empire Needs You!
-- Level 2: [Champions of the Empire](tr_aptitude_champions_of_the_empire.md) (`tr_aptitude_champions_of_the_empire`) - after Specialist Training
-- Completion bonus: [Aptitude Traditions Finished](tr_aptitude_finish.md) (`tr_aptitude_finish`)
+- Adoption bonus: [Aptitude Traditions](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_adopt.md) (`tr_aptitude_adopt`)
+- Level 1: [The Empire Needs You!](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_the_empire_needs_you.md) (`tr_aptitude_the_empire_needs_you`)
+- Level 1: [Specialist Training](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_specialist_training.md) (`tr_aptitude_specialist_training`)
+- Level 2: [Psychological Profiling](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_psychological_profiling.md) (`tr_aptitude_psychological_profiling`) - after The Empire Needs You!
+- Level 2: [Healthcare Program](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_healthcare_program.md) (`tr_aptitude_healthcare_program`) - after The Empire Needs You!
+- Level 2: [Champions of the Empire](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_champions_of_the_empire.md) (`tr_aptitude_champions_of_the_empire`) - after Specialist Training
+- Completion bonus: [Aptitude Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_finish.md) (`tr_aptitude_finish`)
 
 ## AI weight
 
@@ -58,8 +58,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Specialist Training](tr_aptitude_specialist_training.md) (`tr_aptitude_specialist_training`) - in: requirements
+- [Specialist Training](https://www.stnewhorizons.org/ai/traditions/tr_aptitude_specialist_training.md) (`tr_aptitude_specialist_training`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

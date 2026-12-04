@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_underground_vault_2`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_underground_vault_2](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_underground_vault_2)
 
 ## Info
@@ -22,7 +22,7 @@ A massive underground vault, intended as a bomb shelter by this world's original
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +10% Output of [Engineering Research](../resources/engineering_research.md) (`engineering_research`) (`planet_jobs_engineering_research_produces_mult`, planet modifier)
+  - +10% Output of [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) (`planet_jobs_engineering_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -37,4 +37,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

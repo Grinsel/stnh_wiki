@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_UNDINE_TORPEDO_6`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_UNDINE_TORPEDO_6](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_UNDINE_TORPEDO_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Enriched Chroniton Bio Torpedo: 100 IsotonsMedium Excited Dark Matter Bea
 
 Technologies required to use this component:
 
-- [Enriched Chroniton Bio Torpedo](../tech/tech_undine_torpedo_6.md) (`tech_undine_torpedo_6`)
+- [Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_6.md) (`tech_undine_torpedo_6`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Multi-Phased Bio Torpedo](TORPEDO_C_UNDINE_TORPEDO_5.md) (`TORPEDO_C_UNDINE_TORPEDO_5`)
+- **Upgraded from:** [Medium Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_UNDINE_TORPEDO_5.md) (`TORPEDO_C_UNDINE_TORPEDO_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

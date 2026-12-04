@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `culture_worker`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=culture_worker](https://www.stnewhorizons.org/economy.html?tab=jobs&select=culture_worker)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +1.5, [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1.5, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Possible (pre-triggers)
 
@@ -64,21 +64,21 @@ Buildings, districts and deposits whose modifiers add this job (`job_culture_wor
 
 ### Buildings (14)
 
-- [Heroic Landmark](../buildings/building_central_plaza_1.md) (`building_central_plaza_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Cultural Plaza](../buildings/building_central_plaza_2.md) (`building_central_plaza_2`): +300 (triggered planet modifier, only while its condition is met)
-- [Cultural Forum](../buildings/building_central_plaza_3.md) (`building_central_plaza_3`): +400 (triggered planet modifier, only while its condition is met)
-- [Cultural Nexus](../buildings/building_central_plaza_4.md) (`building_central_plaza_4`): +500 (triggered planet modifier, only while its condition is met)
-- [Monument to Humanity](../buildings/building_central_plaza_confederacy_1.md) (`building_central_plaza_confederacy_1`): +200 (planet modifier)
-- [Dedication to Humanity](../buildings/building_central_plaza_confederacy_2.md) (`building_central_plaza_confederacy_2`): +300 (planet modifier)
-- [Humanity First](../buildings/building_central_plaza_confederacy_3.md) (`building_central_plaza_confederacy_3`): +400 (planet modifier)
-- [The Nexus of Humanity](../buildings/building_central_plaza_confederacy_4.md) (`building_central_plaza_confederacy_4`): +500 (planet modifier)
-- [Monument of Triumph](../buildings/building_central_plaza_terran_1.md) (`building_central_plaza_terran_1`): +200 (planet modifier)
-- [Site of Triumph](../buildings/building_central_plaza_terran_2.md) (`building_central_plaza_terran_2`): +300 (planet modifier)
-- [Plaza of Triumph](../buildings/building_central_plaza_terran_3.md) (`building_central_plaza_terran_3`): +400 (planet modifier)
-- [Nexus of Triumph](../buildings/building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`): +500 (planet modifier)
-- [Xeno Preserve](../buildings/building_fe_xeno_zoo.md) (`building_fe_xeno_zoo`): +200 (planet modifier)
-- [Tribute to Humankind](../buildings/building_tribute_humanity.md) (`building_tribute_humanity`): +200 (planet modifier)
+- [Heroic Landmark](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_1.md) (`building_central_plaza_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Cultural Plaza](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_2.md) (`building_central_plaza_2`): +300 (triggered planet modifier, only while its condition is met)
+- [Cultural Forum](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_3.md) (`building_central_plaza_3`): +400 (triggered planet modifier, only while its condition is met)
+- [Cultural Nexus](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_4.md) (`building_central_plaza_4`): +500 (triggered planet modifier, only while its condition is met)
+- [Monument to Humanity](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_confederacy_1.md) (`building_central_plaza_confederacy_1`): +200 (planet modifier)
+- [Dedication to Humanity](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_confederacy_2.md) (`building_central_plaza_confederacy_2`): +300 (planet modifier)
+- [Humanity First](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_confederacy_3.md) (`building_central_plaza_confederacy_3`): +400 (planet modifier)
+- [The Nexus of Humanity](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_confederacy_4.md) (`building_central_plaza_confederacy_4`): +500 (planet modifier)
+- [Monument of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_1.md) (`building_central_plaza_terran_1`): +200 (planet modifier)
+- [Site of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_2.md) (`building_central_plaza_terran_2`): +300 (planet modifier)
+- [Plaza of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_3.md) (`building_central_plaza_terran_3`): +400 (planet modifier)
+- [Nexus of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`): +500 (planet modifier)
+- [Xeno Preserve](https://www.stnewhorizons.org/ai/buildings/building_fe_xeno_zoo.md) (`building_fe_xeno_zoo`): +200 (planet modifier)
+- [Tribute to Humankind](https://www.stnewhorizons.org/ai/buildings/building_tribute_humanity.md) (`building_tribute_humanity`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

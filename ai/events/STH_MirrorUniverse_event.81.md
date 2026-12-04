@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.81`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.81](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.81)
 
 ## Properties
@@ -81,7 +81,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_empire_fleet`
 - **Source file:** `STH_MirrorUniverse_event_chains.txt`
-- **Other events referring to it (2):** [Aggressive Negotiations](STH_MirrorUniverse_event.67.md) (`STH_MirrorUniverse_event.67`), [Enslaved Diplomacy](STH_MirrorUniverse_event.82.md) (`STH_MirrorUniverse_event.82`)
+- **Other events referring to it (2):** [Aggressive Negotiations](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.67.md) (`STH_MirrorUniverse_event.67`), [Enslaved Diplomacy](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.82.md) (`STH_MirrorUniverse_event.82`)
 
 ## Flags set by this event
 
@@ -89,4 +89,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

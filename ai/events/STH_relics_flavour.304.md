@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.304`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.304](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.304)
 
 ## Properties
@@ -42,21 +42,21 @@ Button text key: `STH_relics_flavour.304.a`
 
 Events that fire this event:
 
-- [`STH_relics_flavour.300`](STH_relics_flavour.300.md) - via its own effects (not a specific option)
+- [`STH_relics_flavour.300`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.300.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_relics_flavour.300`](STH_relics_flavour.300.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_relics_flavour.300`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.300.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.300`](STH_relics_flavour.300.md)
-- depth 1: [Teachings of Surak](STH_relics_flavour.301.md) (`STH_relics_flavour.301`)
-- depth 1: [Teachings of Surak](STH_relics_flavour.302.md) (`STH_relics_flavour.302`)
-- depth 1: [Teachings of Surak](STH_relics_flavour.303.md) (`STH_relics_flavour.303`)
-- depth 1: [Teachings of Surak](STH_relics_flavour.304.md) (`STH_relics_flavour.304`) <- **this event**
-- depth 1: [Teachings of Surak](STH_relics_flavour.305.md) (`STH_relics_flavour.305`)
+- depth 0: [`STH_relics_flavour.300`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.300.md)
+- depth 1: [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.301.md) (`STH_relics_flavour.301`)
+- depth 1: [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.302.md) (`STH_relics_flavour.302`)
+- depth 1: [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.303.md) (`STH_relics_flavour.303`)
+- depth 1: [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.304.md) (`STH_relics_flavour.304`) <- **this event**
+- depth 1: [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.305.md) (`STH_relics_flavour.305`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

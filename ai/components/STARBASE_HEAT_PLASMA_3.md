@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_HEAT_PLASMA_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_HEAT_PLASMA_3](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_HEAT_PLASMA_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Forced Plasma Cannon: 6660 Gigawatts
 
 Technologies required to use this component:
 
-- [Mounted Forced Plasma Cannon](../tech/tech_physics_01833.md) (`tech_physics_01833`)
+- [Mounted Forced Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01833.md) (`tech_physics_01833`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Warp Plasma Cannon](STARBASE_HEAT_PLASMA_4.md) (`STARBASE_HEAT_PLASMA_4`)
-- **Upgraded from:** [Mounted Plasma Cannon](STARBASE_HEAT_PLASMA_2.md) (`STARBASE_HEAT_PLASMA_2`)
+- **Upgrades to:** [Mounted Warp Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_4.md) (`STARBASE_HEAT_PLASMA_4`)
+- **Upgraded from:** [Mounted Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_2.md) (`STARBASE_HEAT_PLASMA_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

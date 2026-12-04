@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_1721`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1721](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1721)
 
 ## Properties
@@ -26,14 +26,14 @@ As perfection grows near, our Queen can invoke her will upon the armadas of ship
 
 All of these must be researched first:
 
-- [A Perfect Unity: The Eyes of the Queen](tech_society_12723.md) (`tech_society_12723`)
-- [Fourth-Generation Nanites](tech_society_12732.md) (`tech_society_12732`)
+- [A Perfect Unity: The Eyes of the Queen](https://www.stnewhorizons.org/ai/tech/tech_society_12723.md) (`tech_society_12723`)
+- [Fourth-Generation Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_12732.md) (`tech_society_12732`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [A Perfect Unity: Body of the Queen](tech_society_new_worlds_1735.md) (`tech_society_new_worlds_1735`)
+- [A Perfect Unity: Body of the Queen](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1735.md) (`tech_society_new_worlds_1735`)
 
 ## Effects
 
@@ -51,4 +51,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

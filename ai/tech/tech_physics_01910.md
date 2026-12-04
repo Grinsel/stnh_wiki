@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01910`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01910](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01910)
 
 ## Properties
@@ -26,8 +26,8 @@ Initially a theoretical fallacy, the deadly crimson field has become a potential
 
 All of these must be researched first:
 
-- [Sheathed AM Penetrators](tech_physics_sheathed_275.md) (`tech_physics_sheathed_275`)
-- [Antimatter Relay](tech_physics_particles_727.md) (`tech_physics_particles_727`)
+- [Sheathed AM Penetrators](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_275.md) (`tech_physics_sheathed_275`)
+- [Antimatter Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_727.md) (`tech_physics_particles_727`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Very Heavy Deadly Crimson Field](../components/EXTRA_LARGE_SPREAD_ANTI_5.md) (`EXTRA_LARGE_SPREAD_ANTI_5`)
+- [Very Heavy Deadly Crimson Field](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_SPREAD_ANTI_5.md) (`EXTRA_LARGE_SPREAD_ANTI_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

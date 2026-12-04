@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.2015`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2015](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2015)
 
 ## Properties
@@ -49,15 +49,15 @@ Button text key: `STH_expedition.15.a`
 - **Randomly choose one of:**
   - **60:**
     - *Log: "STH_expedition_4.2015 - OK"*
-    - Trigger event [STH_expedition_4.2016](STH_expedition_4.2016.md) after 5 days (random delay up to 1 days)
+    - Trigger event [STH_expedition_4.2016](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2016.md) after 5 days (random delay up to 1 days)
   - **40:**
     - *Log: "STH_expedition_4.2015 - Disastor"*
-    - Trigger event [STH_expedition_4.2017](STH_expedition_4.2017.md) after 5 days (random delay up to 1 days)
+    - Trigger event [STH_expedition_4.2017](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2017.md) after 5 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Three Year Mission 1: Primitive Culture Found](STH_expedition_4.2016.md) (`STH_expedition_4.2016`)
-- [Three Year Mission 1: Primitive Culture - Disaster!](STH_expedition_4.2017.md) (`STH_expedition_4.2017`)
+- [Three Year Mission 1: Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2016.md) (`STH_expedition_4.2016`)
+- [Three Year Mission 1: Primitive Culture - Disaster!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2017.md) (`STH_expedition_4.2017`)
 
 ## Option 2 of 2: Ignore.
 
@@ -67,22 +67,22 @@ Button text key: `STH_expedition.15.b`
 
 Events this event fires:
 
-- [Three Year Mission 1: Primitive Culture Found](STH_expedition_4.2016.md) (`STH_expedition_4.2016`) - from option 1
-- [Three Year Mission 1: Primitive Culture - Disaster!](STH_expedition_4.2017.md) (`STH_expedition_4.2017`) - from option 1
+- [Three Year Mission 1: Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2016.md) (`STH_expedition_4.2016`) - from option 1
+- [Three Year Mission 1: Primitive Culture - Disaster!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2017.md) (`STH_expedition_4.2017`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Three Year Mission 1: Primitive Culture Found](STH_expedition_4.2015.md) (`STH_expedition_4.2015`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Three Year Mission 1: Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2015.md) (`STH_expedition_4.2015`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Three Year Mission 1: Primitive Culture Found](STH_expedition_4.2015.md) (`STH_expedition_4.2015`) <- **this event**
-- depth 1: [Three Year Mission 1: Primitive Culture Found](STH_expedition_4.2016.md) (`STH_expedition_4.2016`)
-- depth 1: [Three Year Mission 1: Primitive Culture - Disaster!](STH_expedition_4.2017.md) (`STH_expedition_4.2017`)
-- depth 2: [Three Year Mission 1: Primitive Culture Saved](STH_expedition_4.2018.md) (`STH_expedition_4.2018`)
-- depth 2: [Three Year Mission 1: Unable to save primitive culture](STH_expedition_4.2019.md) (`STH_expedition_4.2019`)
-- depth 2: [Three Year Mission 1: Crew lost](STH_expedition_4.2020.md) (`STH_expedition_4.2020`)
+- depth 0: [Three Year Mission 1: Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2015.md) (`STH_expedition_4.2015`) <- **this event**
+- depth 1: [Three Year Mission 1: Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2016.md) (`STH_expedition_4.2016`)
+- depth 1: [Three Year Mission 1: Primitive Culture - Disaster!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2017.md) (`STH_expedition_4.2017`)
+- depth 2: [Three Year Mission 1: Primitive Culture Saved](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2018.md) (`STH_expedition_4.2018`)
+- depth 2: [Three Year Mission 1: Unable to save primitive culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2019.md) (`STH_expedition_4.2019`)
+- depth 2: [Three Year Mission 1: Crew lost](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2020.md) (`STH_expedition_4.2020`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

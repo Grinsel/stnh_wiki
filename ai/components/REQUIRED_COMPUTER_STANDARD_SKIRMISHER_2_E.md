@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_E`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 3 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_E)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Optical Computers](../tech/tech_physics_optical_2.md) (`tech_physics_optical_2`)
+- [Optical Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_optical_2.md) (`tech_physics_optical_2`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-5 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E`)
-- **Upgraded from:** [Type-5 Spintronic Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_E`)
-- **Upgrade path from here:** Type-5 Optical Computer -> [Type-5 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E`) -> [Type-5 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E`)
+- **Upgrades to:** [Type-5 Duotronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E`)
+- **Upgraded from:** [Type-5 Spintronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_E`)
+- **Upgrade path from here:** Type-5 Optical Computer -> [Type-5 Duotronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_E`) -> [Type-5 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_E`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

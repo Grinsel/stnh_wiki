@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_logic_4`
-- **Listed in:** [Traditions > Logic Traditions](index.md)
+- **Listed in:** [Traditions > Logic Traditions](https://www.stnewhorizons.org/ai/traditions/groups/logic-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_logic_4](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_logic_4)
 
 ## Properties
@@ -34,17 +34,17 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [Vulcan Science Academy](tr_logic_3.md) (`tr_logic_3`)
+- [Vulcan Science Academy](https://www.stnewhorizons.org/ai/traditions/tr_logic_3.md) (`tr_logic_3`)
 
 The whole tree:
 
-- Adoption bonus: [Logic Traditions](tr_logic_adopt.md) (`tr_logic_adopt`)
-- Level 1: [Kolinahr](tr_logic_1.md) (`tr_logic_1`)
-- Level 1: [Vulcan Science Academy](tr_logic_3.md) (`tr_logic_3`)
-- Level 2: [Vulcan Expeditionary Group](tr_logic_2.md) (`tr_logic_2`) - after Kolinahr
-- Level 2: [Live Long and Prosper](tr_logic_4.md) (`tr_logic_4`) - after Vulcan Science Academy
-- Level 2: [Kahs-wan](tr_logic_5.md) (`tr_logic_5`) - after Vulcan Science Academy
-- Completion bonus: [Logic Traditions Finished](tr_logic_finish.md) (`tr_logic_finish`)
+- Adoption bonus: [Logic Traditions](https://www.stnewhorizons.org/ai/traditions/tr_logic_adopt.md) (`tr_logic_adopt`)
+- Level 1: [Kolinahr](https://www.stnewhorizons.org/ai/traditions/tr_logic_1.md) (`tr_logic_1`)
+- Level 1: [Vulcan Science Academy](https://www.stnewhorizons.org/ai/traditions/tr_logic_3.md) (`tr_logic_3`)
+- Level 2: [Vulcan Expeditionary Group](https://www.stnewhorizons.org/ai/traditions/tr_logic_2.md) (`tr_logic_2`) - after Kolinahr
+- Level 2: [Live Long and Prosper](https://www.stnewhorizons.org/ai/traditions/tr_logic_4.md) (`tr_logic_4`) - after Vulcan Science Academy
+- Level 2: [Kahs-wan](https://www.stnewhorizons.org/ai/traditions/tr_logic_5.md) (`tr_logic_5`) - after Vulcan Science Academy
+- Completion bonus: [Logic Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_logic_finish.md) (`tr_logic_finish`)
 
 ## AI weight
 
@@ -58,8 +58,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Vulcan Science Academy](tr_logic_3.md) (`tr_logic_3`) - in: requirements
+- [Vulcan Science Academy](https://www.stnewhorizons.org/ai/traditions/tr_logic_3.md) (`tr_logic_3`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

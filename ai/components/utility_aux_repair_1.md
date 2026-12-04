@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_repair_1`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_repair_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_repair_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Optimal Bridge Design](../tech/tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
+- [Optimal Bridge Design](https://www.stnewhorizons.org/ai/tech/tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
 
 ## Resources
 
@@ -51,9 +51,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Repair Station II](utility_aux_repair_2.md) (`utility_aux_repair_2`)
-- **Upgrade path from here:** Repair Station I -> [Repair Station II](utility_aux_repair_2.md) (`utility_aux_repair_2`) -> [Holographic Repair Station](utility_aux_repair_3.md) (`utility_aux_repair_3`)
+- **Upgrades to:** [Repair Station II](https://www.stnewhorizons.org/ai/components/utility_aux_repair_2.md) (`utility_aux_repair_2`)
+- **Upgrade path from here:** Repair Station I -> [Repair Station II](https://www.stnewhorizons.org/ai/components/utility_aux_repair_2.md) (`utility_aux_repair_2`) -> [Holographic Repair Station](https://www.stnewhorizons.org/ai/components/utility_aux_repair_3.md) (`utility_aux_repair_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

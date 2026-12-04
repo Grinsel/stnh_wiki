@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_recruitment_office`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_recruitment_office](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_recruitment_office)
 
 ## Properties
@@ -37,13 +37,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Overlord Recruiter](../jobs/overlord_recruiter.md) (`overlord_recruiter`): +200 (triggered planet modifier, only while its condition is met)
+- [Overlord Recruiter](https://www.stnewhorizons.org/ai/jobs/overlord_recruiter.md) (`overlord_recruiter`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -63,4 +63,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

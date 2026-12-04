@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_suliban_expansion`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_suliban_expansion](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_suliban_expansion)
 
 ## Properties
@@ -57,4 +57,4 @@ How strongly the AI prefers this perk (not shown on the interactive page):
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

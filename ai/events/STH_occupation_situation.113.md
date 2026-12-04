@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.113`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.113](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.113)
 
 ## Properties
@@ -32,19 +32,19 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Cardassia Denies us Liberation](STH_occupation_situation.107.md) (`STH_occupation_situation.107`) - via option 1 "Then it is war."
+- [Cardassia Denies us Liberation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.107.md) (`STH_occupation_situation.107`) - via option 1 "Then it is war."
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran Freedom](STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
-- depth 2: [Cardassia Denies us Liberation](STH_occupation_situation.107.md) (`STH_occupation_situation.107`)
-- depth 3: [Bajor Breaks from Cardassia](STH_occupation_situation.113.md) (`STH_occupation_situation.113`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
+- depth 2: [Cardassia Denies us Liberation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.107.md) (`STH_occupation_situation.107`)
+- depth 3: [Bajor Breaks from Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.113.md) (`STH_occupation_situation.113`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1258`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1258](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1258)
 
 ## Properties
@@ -26,13 +26,13 @@ By miniaturising the warp core, we can install cores on our fighter craft. These
 
 All of these must be researched first:
 
-- [Transorbital Fighter Craft](tech_strike_craft_1.md) (`tech_strike_craft_1`)
+- [Transorbital Fighter Craft](https://www.stnewhorizons.org/ai/tech/tech_strike_craft_1.md) (`tech_strike_craft_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Deep-Space Ready Fighter Craft](tech_engineering_industry_1259.md) (`tech_engineering_industry_1259`)
+- [Deep-Space Ready Fighter Craft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1259.md) (`tech_engineering_industry_1259`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Deep-Space Fighters Wing](../components/HANGAR_STANDARD_2_LARGE.md) (`HANGAR_STANDARD_2_LARGE`)
-- [Deep-Space Fighters Wing](../components/HANGAR_STANDARD_2_MEDIUM.md) (`HANGAR_STANDARD_2_MEDIUM`)
-- [Deep-Space Fighters Wing](../components/HANGAR_STANDARD_2_SMALL.md) (`HANGAR_STANDARD_2_SMALL`)
+- [Deep-Space Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_2_LARGE.md) (`HANGAR_STANDARD_2_LARGE`)
+- [Deep-Space Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_2_MEDIUM.md) (`HANGAR_STANDARD_2_MEDIUM`)
+- [Deep-Space Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_2_SMALL.md) (`HANGAR_STANDARD_2_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

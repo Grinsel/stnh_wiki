@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_yan_isleth`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_yan_isleth](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_yan_isleth)
 
 ## Description
@@ -56,4 +56,4 @@ Description: The Yan-Isleth, also known as the Brotherhood of the Sword, are eli
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

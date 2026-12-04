@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_holodeck_26`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_holodeck_26](https://www.stnewhorizons.org/tech.html?focus=tech_physics_holodeck_26)
 
 ## Properties
@@ -26,22 +26,22 @@ A Holographic Environment Simulator, or holodeck for short, is a form of holo te
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Nutrient Replicators](tech_physics_computing_36.md) (`tech_physics_computing_36`)
-- [Holographic Training Simulator](tech_physics_01045.md) (`tech_physics_01045`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Nutrient Replicators](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_36.md) (`tech_physics_computing_36`)
+- [Holographic Training Simulator](https://www.stnewhorizons.org/ai/tech/tech_physics_01045.md) (`tech_physics_01045`)
 
 ## Leads to (8)
 
 Technologies that list this one as a prerequisite:
 
-- [Command School](tech_society_02247.md) (`tech_society_02247`)
-- [Gorn Mk. V Holographic Spoofing Jammer](tech_physics_20103.md) (`tech_physics_20103`)
-- [Holographic Astrometrics Lab](tech_physics_astrometrics_40.md) (`tech_physics_astrometrics_40`)
-- [Holographic Education](tech_society_holographic_461.md) (`tech_society_holographic_461`)
-- [Holographic Sales Person](tech_physics_holographic_29.md) (`tech_physics_holographic_29`)
-- [Holographic Ship Projector](tech_physics_holographic_27.md) (`tech_physics_holographic_27`)
-- [Independent Integrated Holomatrix](tech_physics_01048.md) (`tech_physics_01048`)
-- [Omicron Radiation Manipulation](tech_physics_omicron_28.md) (`tech_physics_omicron_28`)
+- [Command School](https://www.stnewhorizons.org/ai/tech/tech_society_02247.md) (`tech_society_02247`)
+- [Gorn Mk. V Holographic Spoofing Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20103.md) (`tech_physics_20103`)
+- [Holographic Astrometrics Lab](https://www.stnewhorizons.org/ai/tech/tech_physics_astrometrics_40.md) (`tech_physics_astrometrics_40`)
+- [Holographic Education](https://www.stnewhorizons.org/ai/tech/tech_society_holographic_461.md) (`tech_society_holographic_461`)
+- [Holographic Sales Person](https://www.stnewhorizons.org/ai/tech/tech_physics_holographic_29.md) (`tech_physics_holographic_29`)
+- [Holographic Ship Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_holographic_27.md) (`tech_physics_holographic_27`)
+- [Independent Integrated Holomatrix](https://www.stnewhorizons.org/ai/tech/tech_physics_01048.md) (`tech_physics_01048`)
+- [Omicron Radiation Manipulation](https://www.stnewhorizons.org/ai/tech/tech_physics_omicron_28.md) (`tech_physics_omicron_28`)
 
 ## Effects
 
@@ -70,11 +70,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (4)
 
-- [Holographic Centre](../buildings/building_holodeck_3.md) (`building_holodeck_3`)
-- [The Colosseum](../buildings/building_holodeck_3_combat.md) (`building_holodeck_3_combat`)
-- [Dominion Proving Grounds](../buildings/building_holodeck_3_jemhadar.md) (`building_holodeck_3_jemhadar`)
-- [Tsunkatse Primus](../buildings/building_holodeck_3_tsunkate.md) (`building_holodeck_3_tsunkate`)
+- [Holographic Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3.md) (`building_holodeck_3`)
+- [The Colosseum](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_combat.md) (`building_holodeck_3_combat`)
+- [Dominion Proving Grounds](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_jemhadar.md) (`building_holodeck_3_jemhadar`)
+- [Tsunkatse Primus](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_tsunkate.md) (`building_holodeck_3_tsunkate`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

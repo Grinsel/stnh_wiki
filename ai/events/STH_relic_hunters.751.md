@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.751`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.751](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.751)
 
 ## Properties
@@ -50,19 +50,19 @@ Button text key: `STH_relic_hunters.751.trackers`
         - Country flag *"STH_relic_hunters_team_specialists_ferengi"* is set
         - Country flag *"STH_relic_hunters_team_specialists_yridian"* is set
         - Country flag *"STH_relic_hunters_team_specialists_human"* is set
-    - Trigger event [STH_relic_hunters.755](STH_relic_hunters.755.md) after 7 days
+    - Trigger event [STH_relic_hunters.755](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.755.md) after 7 days
   - **25:**
     - **Modifier:**
       - `factor = 1.25`
       - Country flag *"STH_relic_hunters_team_ship"* is set
       - Relative power: \[{"who":"event_target:STH_relic_hunters_mark_country"},{"category":"technology"},{"value":{"\<=":"inferior"}}\]
     - Set country flag *"STH_relic_hunters_team_fail"*
-    - Trigger event [STH_relic_hunters.756](STH_relic_hunters.756.md)
+    - Trigger event [STH_relic_hunters.756](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.md)
 
 ### Triggers events
 
-- [Escape!](STH_relic_hunters.755.md) (`STH_relic_hunters.755`)
-- [Failure!](STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.755.md) (`STH_relic_hunters.755`)
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
 
 ### Flags set
 
@@ -72,30 +72,30 @@ Button text key: `STH_relic_hunters.751.trackers`
 
 Events that fire this event:
 
-- [Execution Phase Successful!](STH_relic_hunters.750.md) (`STH_relic_hunters.750`) - via option 1 "Let's take a look!"
+- [Execution Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.750.md) (`STH_relic_hunters.750`) - via option 1 "Let's take a look!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Escape!](STH_relic_hunters.755.md) (`STH_relic_hunters.755`) - from option 1
-- [Failure!](STH_relic_hunters.756.md) (`STH_relic_hunters.756`) - from option 1
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.755.md) (`STH_relic_hunters.755`) - from option 1
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.md) (`STH_relic_hunters.756`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 8.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
-- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
-- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
-- depth 5: [Failure!](STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
-- depth 6: [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
-- depth 7: [Failure!](STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
-- depth 8: [It's a fake!](STH_relic_hunters.751.md) (`STH_relic_hunters.751`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
+- depth 5: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
+- depth 6: [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- depth 7: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
+- depth 8: [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.md) (`STH_relic_hunters.751`) <- **this event**
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

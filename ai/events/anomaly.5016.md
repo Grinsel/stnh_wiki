@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.5016`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5016](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5016)
 
 ## Properties
@@ -43,16 +43,16 @@ Button text key: `anomaly.5016.a`
 
 Events that fire this event:
 
-- [Special Project Completed](anomaly.5015.md) (`anomaly.5015`) - via option 1 "We shall see what happens next."
+- [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5015.md) (`anomaly.5015`) - via option 1 "We shall see what happens next."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Special Project Completed](anomaly.5015.md) (`anomaly.5015`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5015.md) (`anomaly.5015`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](anomaly.5015.md) (`anomaly.5015`)
-- depth 1: [The Revolutionary Council](anomaly.5016.md) (`anomaly.5016`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5015.md) (`anomaly.5015`)
+- depth 1: [The Revolutionary Council](https://www.stnewhorizons.org/ai/events/anomaly.5016.md) (`anomaly.5016`) <- **this event**
 
 ## Flags set by this event
 
@@ -60,4 +60,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

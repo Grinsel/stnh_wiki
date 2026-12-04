@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.90`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.90](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.90)
 
 ## Properties
@@ -31,7 +31,7 @@ Button text key: `STH_prodigy.90.a`
 
 ### Effects
 
-- Trigger event [STH_prodigy.91](STH_prodigy.91.md) after 1 days
+- Trigger event [STH_prodigy.91](https://www.stnewhorizons.org/ai/events/STH_prodigy.91.md) after 1 days
 
 ## Option 2 of 2: We can't help them.
 
@@ -39,4 +39,4 @@ Button text key: `STH_prodigy.90.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_scientific_method`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_scientific_method](https://www.stnewhorizons.org/tech.html?focus=tech_scientific_method)
 
 ## Properties
@@ -26,13 +26,13 @@ The advanced scientific method is a body of techniques for investigating phenome
 
 All of these must be researched first:
 
-- [Mind-Training Leadership Programs](tech_society_biology_1040.md) (`tech_society_biology_1040`)
+- [Mind-Training Leadership Programs](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1040.md) (`tech_society_biology_1040`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Centre of Anomaly Studies](tech_society_biology_1048.md) (`tech_society_biology_1048`)
+- [Centre of Anomaly Studies](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1048.md) (`tech_society_biology_1048`)
 
 ## Effects
 
@@ -74,18 +74,18 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (11)
 
-- [Planetary College](../buildings/building_school_2.md) (`building_school_2`)
-- [Andorian Art Academy II](../buildings/building_school_2_andor.md) (`building_school_2_andor`)
-- [University of Bajor II](../buildings/building_school_2_bajor.md) (`building_school_2_bajor`)
-- [Banean Engineering Institute II](../buildings/building_school_2_banea.md) (`building_school_2_banea`)
-- [University of Betazed II](../buildings/building_school_2_betazed.md) (`building_school_2_betazed`)
-- [University of Culat II](../buildings/building_school_2_cardassia.md) (`building_school_2_cardassia`)
-- [Denobulan Science Academy II](../buildings/building_school_2_denobulan.md) (`building_school_2_denobulan`)
-- [University of Cambridge II](../buildings/building_school_2_earth.md) (`building_school_2_earth`)
-- [Orion Institute of Cosmology II](../buildings/building_school_2_orion.md) (`building_school_2_orion`)
-- [Romulan Astrophysical Academy II](../buildings/building_school_2_rom.md) (`building_school_2_rom`)
-- [Vulcan Science Academy II](../buildings/building_school_2_vulcan.md) (`building_school_2_vulcan`)
+- [Planetary College](https://www.stnewhorizons.org/ai/buildings/building_school_2.md) (`building_school_2`)
+- [Andorian Art Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_andor.md) (`building_school_2_andor`)
+- [University of Bajor II](https://www.stnewhorizons.org/ai/buildings/building_school_2_bajor.md) (`building_school_2_bajor`)
+- [Banean Engineering Institute II](https://www.stnewhorizons.org/ai/buildings/building_school_2_banea.md) (`building_school_2_banea`)
+- [University of Betazed II](https://www.stnewhorizons.org/ai/buildings/building_school_2_betazed.md) (`building_school_2_betazed`)
+- [University of Culat II](https://www.stnewhorizons.org/ai/buildings/building_school_2_cardassia.md) (`building_school_2_cardassia`)
+- [Denobulan Science Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_denobulan.md) (`building_school_2_denobulan`)
+- [University of Cambridge II](https://www.stnewhorizons.org/ai/buildings/building_school_2_earth.md) (`building_school_2_earth`)
+- [Orion Institute of Cosmology II](https://www.stnewhorizons.org/ai/buildings/building_school_2_orion.md) (`building_school_2_orion`)
+- [Romulan Astrophysical Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_rom.md) (`building_school_2_rom`)
+- [Vulcan Science Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_vulcan.md) (`building_school_2_vulcan`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

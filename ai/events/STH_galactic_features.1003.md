@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.1003`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.1003](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.1003)
 
 ## Properties
@@ -42,14 +42,14 @@ Button text key: `STH_galactic_features.1003.a`
         - `factor = 10`
         - **The owner:**
           - Country flag *"darsay_array_restoration_fail_once"* is set
-      - Trigger event [STH_galactic_features.1005](STH_galactic_features.1005.md)
+      - Trigger event [STH_galactic_features.1005](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1005.md)
     - **50:**
-      - Trigger event [STH_galactic_features.1006](STH_galactic_features.1006.md)
+      - Trigger event [STH_galactic_features.1006](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1006.md)
 
 ### Triggers events
 
-- [D'Arsay Array](STH_galactic_features.1005.md) (`STH_galactic_features.1005`)
-- [D'Arsay Array](STH_galactic_features.1006.md) (`STH_galactic_features.1006`)
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1005.md) (`STH_galactic_features.1005`)
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1006.md) (`STH_galactic_features.1006`)
 
 ## Option 2 of 2: Destroy the array.
 
@@ -57,11 +57,11 @@ Button text key: `STH_galactic_features.1003.b`
 
 ### Effects
 
-- Trigger event [STH_galactic_features.1004](STH_galactic_features.1004.md)
+- Trigger event [STH_galactic_features.1004](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1004.md)
 
 ### Triggers events
 
-- [D'Arsay Array](STH_galactic_features.1004.md) (`STH_galactic_features.1004`)
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1004.md) (`STH_galactic_features.1004`)
 
 ## After Effects
 
@@ -75,20 +75,20 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [D'Arsay Array](STH_galactic_features.1004.md) (`STH_galactic_features.1004`) - from option 2
-- [D'Arsay Array](STH_galactic_features.1005.md) (`STH_galactic_features.1005`) - from option 1
-- [D'Arsay Array](STH_galactic_features.1006.md) (`STH_galactic_features.1006`) - from option 1
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1004.md) (`STH_galactic_features.1004`) - from option 2
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1005.md) (`STH_galactic_features.1005`) - from option 1
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1006.md) (`STH_galactic_features.1006`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [D'Arsay Array](STH_galactic_features.1003.md) (`STH_galactic_features.1003`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1003.md) (`STH_galactic_features.1003`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [D'Arsay Array](STH_galactic_features.1003.md) (`STH_galactic_features.1003`) <- **this event**
-- depth 1: [D'Arsay Array](STH_galactic_features.1004.md) (`STH_galactic_features.1004`)
-- depth 1: [D'Arsay Array](STH_galactic_features.1005.md) (`STH_galactic_features.1005`)
-- depth 1: [D'Arsay Array](STH_galactic_features.1006.md) (`STH_galactic_features.1006`)
+- depth 0: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1003.md) (`STH_galactic_features.1003`) <- **this event**
+- depth 1: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1004.md) (`STH_galactic_features.1004`)
+- depth 1: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1005.md) (`STH_galactic_features.1005`)
+- depth 1: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1006.md) (`STH_galactic_features.1006`)
 
 ## Flags set by this event
 
@@ -96,4 +96,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

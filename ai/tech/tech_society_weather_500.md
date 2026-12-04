@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_weather_500`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_weather_500](https://www.stnewhorizons.org/tech.html?focus=tech_society_weather_500)
 
 ## Properties
@@ -26,14 +26,14 @@ Orbital systems of mirrors and shades can affect dramatic changes in planetary c
 
 All of these must be researched first:
 
-- [Atmospheric Reclamation](tech_terraforming_base_2.md) (`tech_terraforming_base_2`)
+- [Atmospheric Reclamation](https://www.stnewhorizons.org/ai/tech/tech_terraforming_base_2.md) (`tech_terraforming_base_2`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Demon World Sculpting](tech_society_new_worlds_1141.md) (`tech_society_new_worlds_1141`)
-- [Harmonious Ecological Adaptation](tech_ecological_adaptation.md) (`tech_ecological_adaptation`)
+- [Demon World Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1141.md) (`tech_society_new_worlds_1141`)
+- [Harmonious Ecological Adaptation](https://www.stnewhorizons.org/ai/tech/tech_ecological_adaptation.md) (`tech_ecological_adaptation`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

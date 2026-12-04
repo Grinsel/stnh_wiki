@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22322`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22322](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22322)
 
 ## Properties
@@ -26,13 +26,13 @@ As technology progresses and new hull materials become available, our vessels ne
 
 All of these must be researched first:
 
-- [Advanced Cruiser Prototype](tech_engineering_22321.md) (`tech_engineering_22321`)
+- [Advanced Cruiser Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_22321.md) (`tech_engineering_22321`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Galaxy Project Design Principles](tech_engineering_13519.md) (`tech_engineering_13519`)
+- [Galaxy Project Design Principles](https://www.stnewhorizons.org/ai/tech/tech_engineering_13519.md) (`tech_engineering_13519`)
 
 ## Effects
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Long-Range Scout](../ships/fed_scout_olympic.md) (`fed_scout_olympic`)
+- [Long-Range Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_olympic.md) (`fed_scout_olympic`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

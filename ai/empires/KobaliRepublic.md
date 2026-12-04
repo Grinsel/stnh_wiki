@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KobaliRepublic`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KobaliRepublic](https://www.stnewhorizons.org/empires.html?tab=empires&select=KobaliRepublic)
 
 ## Overview
@@ -28,8 +28,8 @@ Peaceful and cooperative, the Kobali are frustrated by the revulsion most other 
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Quorum of the Dead](../governments/gov_kobali_democracy.md) (`gov_kobali_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Quorum of the Dead](https://www.stnewhorizons.org/ai/governments/gov_kobali_democracy.md) (`gov_kobali_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** PRESCRIPTED_ship_prefix_KobaliRepublic
 - **Culture:** `kobali_01`
@@ -45,8 +45,8 @@ Peaceful and cooperative, the Kobali are frustrated by the revulsion most other 
 
 ## Civics
 
-- [Xeno Vultures](../civics/civic_xeno_vultures.md) (`civic_xeno_vultures`)
-- [Technological Revolution](../civics/civic_technological_revolution.md) (`civic_technological_revolution`)
+- [Xeno Vultures](https://www.stnewhorizons.org/ai/civics/civic_xeno_vultures.md) (`civic_xeno_vultures`)
+- [Technological Revolution](https://www.stnewhorizons.org/ai/civics/civic_technological_revolution.md) (`civic_technological_revolution`)
 
 ## Species
 
@@ -69,9 +69,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Necrogenesis](../traits/trait_necrogenesis.md) (`trait_necrogenesis`)
-- [Extremely Adaptive](../traits/trait_extremely_adaptive.md) (`trait_extremely_adaptive`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Necrogenesis](https://www.stnewhorizons.org/ai/traits/trait_necrogenesis.md) (`trait_necrogenesis`)
+- [Extremely Adaptive](https://www.stnewhorizons.org/ai/traits/trait_extremely_adaptive.md) (`trait_extremely_adaptive`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Jeht'Nel
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 
 ## Galaxy maps
 
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

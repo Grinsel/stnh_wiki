@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath_site.305`
-- **Listed in:** [Events > STH_abronath_site](groups/sth-abronath-site.md)
+- **Listed in:** [Events > STH_abronath_site](https://www.stnewhorizons.org/ai/events/groups/sth-abronath-site.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.305](https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.305)
 
 ## Properties
@@ -43,17 +43,17 @@ Button text key: `STH_abronath_site.305.a`
   - **The owner:**
     - **Randomly choose one of:**
       - **1:**
-        - Trigger event [STH_abronath_site.306](STH_abronath_site.306.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_abronath_site.306](https://www.stnewhorizons.org/ai/events/STH_abronath_site.306.md) after 360 days (random delay up to 90 days)
       - **1:**
-        - Trigger event [STH_abronath_site.307](STH_abronath_site.307.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_abronath_site.307](https://www.stnewhorizons.org/ai/events/STH_abronath_site.307.md) after 360 days (random delay up to 90 days)
       - **1:**
-        - Trigger event [STH_abronath_site.308](STH_abronath_site.308.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_abronath_site.308](https://www.stnewhorizons.org/ai/events/STH_abronath_site.308.md) after 360 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Re-engineering the Engineering](STH_abronath_site.306.md) (`STH_abronath_site.306`)
-- [Re-engineering the Engineering](STH_abronath_site.307.md) (`STH_abronath_site.307`)
-- [Re-engineering the Engineering](STH_abronath_site.308.md) (`STH_abronath_site.308`)
+- [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.306.md) (`STH_abronath_site.306`)
+- [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.307.md) (`STH_abronath_site.307`)
+- [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.308.md) (`STH_abronath_site.308`)
 
 ## After Effects
 
@@ -66,21 +66,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Re-engineering the Engineering](STH_abronath_site.306.md) (`STH_abronath_site.306`) - from option 1
-- [Re-engineering the Engineering](STH_abronath_site.307.md) (`STH_abronath_site.307`) - from option 1
-- [Re-engineering the Engineering](STH_abronath_site.308.md) (`STH_abronath_site.308`) - from option 1
+- [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.306.md) (`STH_abronath_site.306`) - from option 1
+- [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.307.md) (`STH_abronath_site.307`) - from option 1
+- [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.308.md) (`STH_abronath_site.308`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Broken Spire](STH_abronath_site.305.md) (`STH_abronath_site.305`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.305.md) (`STH_abronath_site.305`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Broken Spire](STH_abronath_site.305.md) (`STH_abronath_site.305`) <- **this event**
-- depth 1: [Re-engineering the Engineering](STH_abronath_site.306.md) (`STH_abronath_site.306`)
-- depth 1: [Re-engineering the Engineering](STH_abronath_site.307.md) (`STH_abronath_site.307`)
-- depth 1: [Re-engineering the Engineering](STH_abronath_site.308.md) (`STH_abronath_site.308`)
+- depth 0: [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.305.md) (`STH_abronath_site.305`) <- **this event**
+- depth 1: [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.306.md) (`STH_abronath_site.306`)
+- depth 1: [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.307.md) (`STH_abronath_site.307`)
+- depth 1: [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.308.md) (`STH_abronath_site.308`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

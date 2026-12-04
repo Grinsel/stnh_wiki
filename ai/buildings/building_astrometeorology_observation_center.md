@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_astrometeorology_observation_center`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_astrometeorology_observation_center](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_astrometeorology_observation_center)
 
 ## Properties
@@ -38,4 +38,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

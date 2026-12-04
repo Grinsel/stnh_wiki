@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_romulan_cloak_dagger`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_romulan_cloak_dagger](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_romulan_cloak_dagger)
 
 ## Properties
@@ -49,7 +49,7 @@ Happens when this perk is picked:
 
 - *All Romulan Starbases are fitted with a special system wide jamming field to block out all sensors of all other species.*
 - ***Behind the scenes:***
-  - Trigger event [STH_romulan_flavour.1005](../events/STH_romulan_flavour.1005.md)
+  - Trigger event [STH_romulan_flavour.1005](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1005.md)
 
 ## AI weight
 
@@ -63,8 +63,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Events (1)
 
-- [Cloak and Dagger](../events/STH_romulan_flavour.1005.md) (`STH_romulan_flavour.1005`) - in: on enabled
+- [Cloak and Dagger](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1005.md) (`STH_romulan_flavour.1005`) - in: on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

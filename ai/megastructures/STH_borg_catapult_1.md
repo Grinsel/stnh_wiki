@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `STH_borg_catapult_1`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_borg_catapult_1](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_borg_catapult_1)
 
 ## Description
@@ -23,7 +23,7 @@ Increased power modulation has created a more stable Transwarp Aperture for more
 
 Technologies required:
 
-- [Transwarp Aperture Enhancer](../tech/tech_physics_borg_aperture.md) (`tech_physics_borg_aperture`)
+- [Transwarp Aperture Enhancer](https://www.stnewhorizons.org/ai/tech/tech_physics_borg_aperture.md) (`tech_physics_borg_aperture`)
 
 ## Resources (cost, upkeep, production)
 
@@ -52,7 +52,7 @@ Technologies required:
 ## On Build Complete (what happens when finished)
 
 - **The source:**
-  - Trigger event [over.1](../events/over.1.md)
+  - Trigger event [over.1](https://www.stnewhorizons.org/ai/events/over.1.md)
   - Set country flag *"built_quantum_catapult_site"*
   - Add Seen Bypass Type: Quantum Catapult
 - **The source's source:**
@@ -62,7 +62,7 @@ Technologies required:
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`STH_borg_catapult_N`, usually the construction stages in order): [Borg Transwarp Aperture Mainframe](STH_borg_catapult_0.md) (`STH_borg_catapult_0`) -> **this entry** (`STH_borg_catapult_1`) -> [Borg Transwarp Aperture II](STH_borg_catapult_2.md) (`STH_borg_catapult_2`) -> [Borg Transwarp Aperture Hub](STH_borg_catapult_3.md) (`STH_borg_catapult_3`)
+- Same series (`STH_borg_catapult_N`, usually the construction stages in order): [Borg Transwarp Aperture Mainframe](https://www.stnewhorizons.org/ai/megastructures/STH_borg_catapult_0.md) (`STH_borg_catapult_0`) -> **this entry** (`STH_borg_catapult_1`) -> [Borg Transwarp Aperture II](https://www.stnewhorizons.org/ai/megastructures/STH_borg_catapult_2.md) (`STH_borg_catapult_2`) -> [Borg Transwarp Aperture Hub](https://www.stnewhorizons.org/ai/megastructures/STH_borg_catapult_3.md) (`STH_borg_catapult_3`)
 
 ## 3D Model
 
@@ -78,4 +78,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

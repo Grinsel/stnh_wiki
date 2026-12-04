@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `dyson_sphere_0`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=dyson_sphere_0](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=dyson_sphere_0)
 
 ## Description
@@ -56,7 +56,7 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`dyson_sphere_N`, usually the construction stages in order): **this entry** (`dyson_sphere_0`) -> [`dyson_sphere_1`](dyson_sphere_1.md) -> [`dyson_sphere_2`](dyson_sphere_2.md) -> [`dyson_sphere_3`](dyson_sphere_3.md) -> [`dyson_sphere_4`](dyson_sphere_4.md) -> [`dyson_sphere_5`](dyson_sphere_5.md)
+- Same series (`dyson_sphere_N`, usually the construction stages in order): **this entry** (`dyson_sphere_0`) -> [`dyson_sphere_1`](https://www.stnewhorizons.org/ai/megastructures/dyson_sphere_1.md) -> [`dyson_sphere_2`](https://www.stnewhorizons.org/ai/megastructures/dyson_sphere_2.md) -> [`dyson_sphere_3`](https://www.stnewhorizons.org/ai/megastructures/dyson_sphere_3.md) -> [`dyson_sphere_4`](https://www.stnewhorizons.org/ai/megastructures/dyson_sphere_4.md) -> [`dyson_sphere_5`](https://www.stnewhorizons.org/ai/megastructures/dyson_sphere_5.md)
 
 ## Flags set
 
@@ -67,4 +67,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

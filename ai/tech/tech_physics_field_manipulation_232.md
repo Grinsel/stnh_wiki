@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_232`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_232](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_232)
 
 ## Properties
@@ -26,13 +26,13 @@ The ancient Tkon Empire used modified crystals to sap the energy from starships 
 
 All of these must be researched first:
 
-- [Advanced Gravity Plating](tech_physics_gravity_121.md) (`tech_physics_gravity_121`)
+- [Advanced Gravity Plating](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_121.md) (`tech_physics_gravity_121`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Isolytic Burst](tech_physics_field_manipulation_238.md) (`tech_physics_field_manipulation_238`)
+- [Isolytic Burst](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_238.md) (`tech_physics_field_manipulation_238`)
 
 ## Effects (2)
 
@@ -40,8 +40,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +200% Emergency FTL Jump Cooldown (`ship_emergency_ftl_min_days_mult` = `2`; via component [Warp Inhibitor](../components/required_aura_destroyer_inhibitor_1.md) (`required_aura_destroyer_inhibitor_1`))
-- -5% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.05`; via component [Warp Inhibitor](../components/required_aura_destroyer_inhibitor_1.md) (`required_aura_destroyer_inhibitor_1`))
+- +200% Emergency FTL Jump Cooldown (`ship_emergency_ftl_min_days_mult` = `2`; via component [Warp Inhibitor](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_1.md) (`required_aura_destroyer_inhibitor_1`))
+- -5% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.05`; via component [Warp Inhibitor](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_1.md) (`required_aura_destroyer_inhibitor_1`))
 
 ## Unlocks
 
@@ -65,12 +65,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Planetary Warp Field Nullifier](../buildings/building_planetary_inhibitor_1.md) (`building_planetary_inhibitor_1`)
+- [Planetary Warp Field Nullifier](https://www.stnewhorizons.org/ai/buildings/building_planetary_inhibitor_1.md) (`building_planetary_inhibitor_1`)
 
 ### Ship components (1)
 
-- [Warp Inhibitor](../components/required_aura_destroyer_inhibitor_1.md) (`required_aura_destroyer_inhibitor_1`)
+- [Warp Inhibitor](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_1.md) (`required_aura_destroyer_inhibitor_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

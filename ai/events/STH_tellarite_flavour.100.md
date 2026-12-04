@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_flavour.100`
-- **Listed in:** [Events > STH_tellarite_flavour](groups/sth-tellarite-flavour.md)
+- **Listed in:** [Events > STH_tellarite_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.100](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.100)
 
 ## Properties
@@ -36,7 +36,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **For any subject where:**
       - Is Ufp Member World: **yes**
       - Species class is **Humanoid**
-  - Trigger event [STH_tellarite_flavour.101](STH_tellarite_flavour.101.md)
+  - Trigger event [STH_tellarite_flavour.101](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.101.md)
 
 ## Triggered by On-Actions
 
@@ -48,17 +48,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Remembering The Voice Wars](STH_tellarite_flavour.101.md) (`STH_tellarite_flavour.101`) - from the event's own effects (not a specific option)
+- [Remembering The Voice Wars](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.101.md) (`STH_tellarite_flavour.101`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_tellarite_flavour.100`](STH_tellarite_flavour.100.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_tellarite_flavour.100`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tellarite_flavour.100`](STH_tellarite_flavour.100.md) <- **this event**
-- depth 1: [Remembering The Voice Wars](STH_tellarite_flavour.101.md) (`STH_tellarite_flavour.101`)
+- depth 0: [`STH_tellarite_flavour.100`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.100.md) <- **this event**
+- depth 1: [Remembering The Voice Wars](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.101.md) (`STH_tellarite_flavour.101`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

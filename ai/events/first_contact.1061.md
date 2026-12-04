@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `first_contact.1061`
-- **Listed in:** [Events > first_contact](groups/first-contact.md)
+- **Listed in:** [Events > first_contact](https://www.stnewhorizons.org/ai/events/groups/first-contact.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.1061](https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.1061)
 
 ## Properties
@@ -147,17 +147,17 @@ The option can only be picked if:
 
 Events that fire this event:
 
-- [First Contact Protocols](first_contact.1060.md) (`first_contact.1060`) - via its own effects (not a specific option)
+- [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1060.md) (`first_contact.1060`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [First Contact Protocols](first_contact.1060.md) (`first_contact.1060`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1060.md) (`first_contact.1060`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [First Contact Protocols](first_contact.1060.md) (`first_contact.1060`)
-- depth 1: [First Contact Protocols](first_contact.1061.md) (`first_contact.1061`) <- **this event**
+- depth 0: [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1060.md) (`first_contact.1060`)
+- depth 1: [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1061.md) (`first_contact.1061`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

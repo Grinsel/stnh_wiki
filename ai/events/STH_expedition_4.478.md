@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.478`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.478](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.478)
 
 ## Properties
@@ -49,14 +49,14 @@ Button text key: `STH_expedition.478.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_expedition_4.479](STH_expedition_4.479.md) after 5 days
+      - Trigger event [STH_expedition_4.479](https://www.stnewhorizons.org/ai/events/STH_expedition_4.479.md) after 5 days
     - **40:**
-      - Trigger event [STH_expedition_4.480](STH_expedition_4.480.md) after 5 days
+      - Trigger event [STH_expedition_4.480](https://www.stnewhorizons.org/ai/events/STH_expedition_4.480.md) after 5 days
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.479.md) (`STH_expedition_4.479`)
-- [Flagship 3-Year Mission Year 3: Knowledge](STH_expedition_4.480.md) (`STH_expedition_4.480`)
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.479.md) (`STH_expedition_4.479`)
+- [Flagship 3-Year Mission Year 3: Knowledge](https://www.stnewhorizons.org/ai/events/STH_expedition_4.480.md) (`STH_expedition_4.480`)
 
 ## Option 2 of 2: Destroy the holodeck.
 
@@ -70,29 +70,29 @@ Button text key: `STH_expedition.478.b`
 
 Events that fire this event:
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.477.md) (`STH_expedition_4.477`) - via option 1 "Let the crew enjoy themselves."
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.477.md) (`STH_expedition_4.477`) - via option 1 "Let the crew enjoy themselves."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.479.md) (`STH_expedition_4.479`) - from option 1
-- [Flagship 3-Year Mission Year 3: Knowledge](STH_expedition_4.480.md) (`STH_expedition_4.480`) - from option 1
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.479.md) (`STH_expedition_4.479`) - from option 1
+- [Flagship 3-Year Mission Year 3: Knowledge](https://www.stnewhorizons.org/ai/events/STH_expedition_4.480.md) (`STH_expedition_4.480`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 6.
+Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`)
-- depth 1: [Flagship 3-Year Mission Year 3: Home](STH_expedition.600.md) (`STH_expedition.600`)
-- depth 2: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.482.md) (`STH_expedition_4.482`)
-- depth 3: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.481.md) (`STH_expedition_4.481`)
-- depth 4: [`STH_expedition_4.420`](STH_expedition_4.420.md)
-- depth 5: [Flagship 3-Year Mission Year 3: Knowledge](STH_expedition_4.480.md) (`STH_expedition_4.480`)
-- depth 6: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.478.md) (`STH_expedition_4.478`) <- **this event**
+- depth 0: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`)
+- depth 1: [Flagship 3-Year Mission Year 3: Home](https://www.stnewhorizons.org/ai/events/STH_expedition.600.md) (`STH_expedition.600`)
+- depth 2: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.md) (`STH_expedition_4.482`)
+- depth 3: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.md) (`STH_expedition_4.481`)
+- depth 4: [`STH_expedition_4.420`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.md)
+- depth 5: [Flagship 3-Year Mission Year 3: Knowledge](https://www.stnewhorizons.org/ai/events/STH_expedition_4.480.md) (`STH_expedition_4.480`)
+- depth 6: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.478.md) (`STH_expedition_4.478`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `manager`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=manager](https://www.stnewhorizons.org/economy.html?tab=jobs&select=manager)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Modifiers
 
@@ -77,23 +77,23 @@ Buildings, districts and deposits whose modifiers add this job (`job_manager_add
 
 ### Buildings (16)
 
-- [Corporate Monument](../buildings/building_corporate_monument_1.md) (`building_corporate_monument_1`): +200 (planet modifier)
-- [Corporate Site](../buildings/building_corporate_monument_2.md) (`building_corporate_monument_2`): +300 (planet modifier)
-- [Corporate Forum](../buildings/building_corporate_monument_3.md) (`building_corporate_monument_3`): +400 (planet modifier)
-- [Corporate Nexus](../buildings/building_corporate_monument_4.md) (`building_corporate_monument_4`): +500 (planet modifier)
-- [Chamber of Heroes](../buildings/building_hall_heroes_1.md) (`building_hall_heroes_1`): +200 (planet modifier)
-- [House of Heroes](../buildings/building_hall_heroes_2.md) (`building_hall_heroes_2`): +300 (planet modifier)
-- [Forum of Heroes](../buildings/building_hall_heroes_3.md) (`building_hall_heroes_3`): +400 (planet modifier)
-- [Hall of Heroes](../buildings/building_hall_heroes_4.md) (`building_hall_heroes_4`): +500 (planet modifier)
-- [Chamber of Justice](../buildings/building_hall_justice_1.md) (`building_hall_justice_1`): +200 (planet modifier)
-- [House of Justice](../buildings/building_hall_justice_2.md) (`building_hall_justice_2`): +300 (planet modifier)
-- [Forum of Justice](../buildings/building_hall_justice_3.md) (`building_hall_justice_3`): +400 (planet modifier)
-- [Hall of Justice](../buildings/building_hall_justice_4.md) (`building_hall_justice_4`): +500 (planet modifier)
-- [Lattice Node](../buildings/building_tholian_hub_1.md) (`building_tholian_hub_1`): +200 (planet modifier)
-- [Lattice Junction](../buildings/building_tholian_hub_2.md) (`building_tholian_hub_2`): +300 (planet modifier)
-- [Lattice Conflux](../buildings/building_tholian_hub_3.md) (`building_tholian_hub_3`): +400 (planet modifier)
-- [Lattice Hub](../buildings/building_tholian_hub_4.md) (`building_tholian_hub_4`): +500 (planet modifier)
+- [Corporate Monument](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_1.md) (`building_corporate_monument_1`): +200 (planet modifier)
+- [Corporate Site](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_2.md) (`building_corporate_monument_2`): +300 (planet modifier)
+- [Corporate Forum](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_3.md) (`building_corporate_monument_3`): +400 (planet modifier)
+- [Corporate Nexus](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_4.md) (`building_corporate_monument_4`): +500 (planet modifier)
+- [Chamber of Heroes](https://www.stnewhorizons.org/ai/buildings/building_hall_heroes_1.md) (`building_hall_heroes_1`): +200 (planet modifier)
+- [House of Heroes](https://www.stnewhorizons.org/ai/buildings/building_hall_heroes_2.md) (`building_hall_heroes_2`): +300 (planet modifier)
+- [Forum of Heroes](https://www.stnewhorizons.org/ai/buildings/building_hall_heroes_3.md) (`building_hall_heroes_3`): +400 (planet modifier)
+- [Hall of Heroes](https://www.stnewhorizons.org/ai/buildings/building_hall_heroes_4.md) (`building_hall_heroes_4`): +500 (planet modifier)
+- [Chamber of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_1.md) (`building_hall_justice_1`): +200 (planet modifier)
+- [House of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_2.md) (`building_hall_justice_2`): +300 (planet modifier)
+- [Forum of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_3.md) (`building_hall_justice_3`): +400 (planet modifier)
+- [Hall of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_4.md) (`building_hall_justice_4`): +500 (planet modifier)
+- [Lattice Node](https://www.stnewhorizons.org/ai/buildings/building_tholian_hub_1.md) (`building_tholian_hub_1`): +200 (planet modifier)
+- [Lattice Junction](https://www.stnewhorizons.org/ai/buildings/building_tholian_hub_2.md) (`building_tholian_hub_2`): +300 (planet modifier)
+- [Lattice Conflux](https://www.stnewhorizons.org/ai/buildings/building_tholian_hub_3.md) (`building_tholian_hub_3`): +400 (planet modifier)
+- [Lattice Hub](https://www.stnewhorizons.org/ai/buildings/building_tholian_hub_4.md) (`building_tholian_hub_4`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `agri_drone`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=agri_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=agri_drone)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +6
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +6
 
 ## Possible (pre-triggers)
 
@@ -63,12 +63,12 @@ Buildings, districts and deposits whose modifiers add this job (`job_agri_drone_
 
 ### Buildings (5)
 
-- [Fertiliser Collector](../buildings/building_collector_soil_1.md) (`building_collector_soil_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Planetary Hive Centre](../buildings/building_undine_capital_2.md) (`building_undine_capital_2`): +100 (planet modifier)
-- [Planetary Hive Complex](../buildings/building_undine_capital_3.md) (`building_undine_capital_3`): +100 (planet modifier)
-- [Planetary Hive Node](../buildings/building_undine_capital_4.md) (`building_undine_capital_4`): +100 (planet modifier)
-- [Planetary Hive Nexus](../buildings/building_undine_capital_5.md) (`building_undine_capital_5`): +100 (planet modifier)
+- [Fertiliser Collector](https://www.stnewhorizons.org/ai/buildings/building_collector_soil_1.md) (`building_collector_soil_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Planetary Hive Centre](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_2.md) (`building_undine_capital_2`): +100 (planet modifier)
+- [Planetary Hive Complex](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_3.md) (`building_undine_capital_3`): +100 (planet modifier)
+- [Planetary Hive Node](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_4.md) (`building_undine_capital_4`): +100 (planet modifier)
+- [Planetary Hive Nexus](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_5.md) (`building_undine_capital_5`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

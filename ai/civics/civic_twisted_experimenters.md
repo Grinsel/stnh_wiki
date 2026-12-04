@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_twisted_experimenters`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_twisted_experimenters](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_twisted_experimenters)
 
 ## Properties
@@ -50,8 +50,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Experimentation Overseer](../councilors/councilor_experimentation_overseer.md) (`councilor_experimentation_overseer`) - in: civic
+- [Experimentation Overseer](https://www.stnewhorizons.org/ai/councilors/councilor_experimentation_overseer.md) (`councilor_experimentation_overseer`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

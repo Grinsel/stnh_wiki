@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_711`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_711](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_711)
 
 ## Properties
@@ -26,16 +26,16 @@ Species 13538 temporarily resisted assimilation by using a multi-density shield 
 
 All of these must be researched first:
 
-- [High-Focusing Time-Crystal Array](tech_physics_20908.md) (`tech_physics_20908`)
+- [High-Focusing Time-Crystal Array](https://www.stnewhorizons.org/ai/tech/tech_physics_20908.md) (`tech_physics_20908`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Flash coolant](tech_physics_20911.md) (`tech_physics_20911`)
-- [Miniaturized Pre-Igniters](tech_physics_20912.md) (`tech_physics_20912`)
-- [Nanite-Infused Focusing Arrays](tech_physics_20910.md) (`tech_physics_20910`)
-- [Thermodynamic Yield Control](tech_physics_11560.md) (`tech_physics_11560`)
+- [Flash coolant](https://www.stnewhorizons.org/ai/tech/tech_physics_20911.md) (`tech_physics_20911`)
+- [Miniaturized Pre-Igniters](https://www.stnewhorizons.org/ai/tech/tech_physics_20912.md) (`tech_physics_20912`)
+- [Nanite-Infused Focusing Arrays](https://www.stnewhorizons.org/ai/tech/tech_physics_20910.md) (`tech_physics_20910`)
+- [Thermodynamic Yield Control](https://www.stnewhorizons.org/ai/tech/tech_physics_11560.md) (`tech_physics_11560`)
 
 ## Effects
 
@@ -51,11 +51,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Very Heavy Resonance Cutting Beam VI](../components/EXTRA_LARGE_BORG_ANTI_6.md) (`EXTRA_LARGE_BORG_ANTI_6`)
-- [Heavy Resonance Cutting Beam VI](../components/LARGE_BORG_ANTI_6.md) (`LARGE_BORG_ANTI_6`)
-- [Medium Resonance Cutting Beam VI](../components/MEDIUM_BORG_ANTI_6.md) (`MEDIUM_BORG_ANTI_6`)
-- [Light Resonance Cutting Beam VI](../components/SMALL_BORG_ANTI_6.md) (`SMALL_BORG_ANTI_6`)
-- [Mounted Resonance Cutting Beam VI](../components/STARBASE_BORG_ANTI_6.md) (`STARBASE_BORG_ANTI_6`)
+- [Very Heavy Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_6.md) (`EXTRA_LARGE_BORG_ANTI_6`)
+- [Heavy Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_6.md) (`LARGE_BORG_ANTI_6`)
+- [Medium Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_6.md) (`MEDIUM_BORG_ANTI_6`)
+- [Light Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_6.md) (`SMALL_BORG_ANTI_6`)
+- [Mounted Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_6.md) (`STARBASE_BORG_ANTI_6`)
 
 ## Faction availability
 
@@ -65,4 +65,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

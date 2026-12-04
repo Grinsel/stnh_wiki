@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12902`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12902](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12902)
 
 ## Properties
@@ -26,19 +26,19 @@ Omega is perfection. The sheer power of this particle means that a single stable
 
 All of these must be researched first:
 
-- [A Resilient Cube](tech_engineering_industry_1254.md) (`tech_engineering_industry_1254`)
-- [Deuterium/Tritium Reaction Reactor](tech_physics_pure_57.md) (`tech_physics_pure_57`)
+- [A Resilient Cube](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1254.md) (`tech_engineering_industry_1254`)
+- [Deuterium/Tritium Reaction Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_pure_57.md) (`tech_physics_pure_57`)
 
 ## Leads to (6)
 
 Technologies that list this one as a prerequisite:
 
-- [Omega Diamond Design](tech_engineering_12905.md) (`tech_engineering_12905`)
-- [Omega Probe Design](tech_engineering_12904.md) (`tech_engineering_12904`)
-- [Omega Pyramid Design](tech_engineering_12910.md) (`tech_engineering_12910`)
-- [Omega Scout Design](tech_engineering_12903.md) (`tech_engineering_12903`)
-- [Omega Sphere Design](tech_engineering_12912.md) (`tech_engineering_12912`)
-- [Unity of the Hive](tech_engineering_industry_1255.md) (`tech_engineering_industry_1255`)
+- [Omega Diamond Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_12905.md) (`tech_engineering_12905`)
+- [Omega Probe Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_12904.md) (`tech_engineering_12904`)
+- [Omega Pyramid Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_12910.md) (`tech_engineering_12910`)
+- [Omega Scout Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_12903.md) (`tech_engineering_12903`)
+- [Omega Sphere Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_12912.md) (`tech_engineering_12912`)
+- [Unity of the Hive](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1255.md) (`tech_engineering_industry_1255`)
 
 ## Effects
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Omega Reactor](../buildings/building_omega_reactor.md) (`building_omega_reactor`)
+- [Omega Reactor](https://www.stnewhorizons.org/ai/buildings/building_omega_reactor.md) (`building_omega_reactor`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

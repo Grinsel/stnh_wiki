@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1639`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1639](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1639)
 
 ## Properties
@@ -26,13 +26,13 @@ Large space missiles that utilise the same type of hydrogen reactions that occur
 
 All of these must be researched first:
 
-- [Fusion Missile Battery](tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
+- [Fusion Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Pion Torpedo](tech_engineering_pion_684.md) (`tech_engineering_pion_684`)
+- [Pion Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_pion_684.md) (`tech_engineering_pion_684`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Miniaturised Fusion Torpedo III](../components/TORPEDO_A_FUSION_TORPEDO_4.md) (`TORPEDO_A_FUSION_TORPEDO_4`)
-- [Light Fusion Torpedo III](../components/TORPEDO_B_FUSION_TORPEDO_4.md) (`TORPEDO_B_FUSION_TORPEDO_4`)
-- [Medium Fusion Torpedo III](../components/TORPEDO_C_FUSION_TORPEDO_4.md) (`TORPEDO_C_FUSION_TORPEDO_4`)
+- [Miniaturised Fusion Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_4.md) (`TORPEDO_A_FUSION_TORPEDO_4`)
+- [Light Fusion Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_4.md) (`TORPEDO_B_FUSION_TORPEDO_4`)
+- [Medium Fusion Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_4.md) (`TORPEDO_C_FUSION_TORPEDO_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

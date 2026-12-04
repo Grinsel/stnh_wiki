@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_14520`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_14520](https://www.stnewhorizons.org/tech.html?focus=tech_society_14520)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Cetacean Operation Centres](tech_physics_cetacean.md) (`tech_physics_cetacean`)
+- [Cetacean Operation Centres](https://www.stnewhorizons.org/ai/tech/tech_physics_cetacean.md) (`tech_physics_cetacean`)
 
 ## Effects
 
@@ -50,7 +50,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Cetacean Research Centre](../buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`)
+- [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03225`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03225](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03225)
 
 ## Properties
@@ -26,13 +26,13 @@ The rapid transferal of kinetic energy into thermal energy is quite well underst
 
 All of these must be researched first:
 
-- [Compact Spatial Charge](tech_engineering_03224.md) (`tech_engineering_03224`)
+- [Compact Spatial Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03224.md) (`tech_engineering_03224`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Directed Concussive Charge](tech_engineering_03226.md) (`tech_engineering_03226`)
+- [Directed Concussive Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03226.md) (`tech_engineering_03226`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Thermokinetic Warhead](../components/TORPEDO_A_CHARGE_TORPEDO_2.md) (`TORPEDO_A_CHARGE_TORPEDO_2`)
-- [Light Thermokinetic Warhead](../components/TORPEDO_B_CHARGE_TORPEDO_2.md) (`TORPEDO_B_CHARGE_TORPEDO_2`)
-- [Medium Thermokinetic Warhead](../components/TORPEDO_C_CHARGE_TORPEDO_2.md) (`TORPEDO_C_CHARGE_TORPEDO_2`)
-- [Heavy Thermokinetic Warhead](../components/TORPEDO_D_CHARGE_TORPEDO_2.md) (`TORPEDO_D_CHARGE_TORPEDO_2`)
-- [Very Heavy Thermokinetic Warhead](../components/TORPEDO_E_CHARGE_TORPEDO_2.md) (`TORPEDO_E_CHARGE_TORPEDO_2`)
+- [Miniaturised Thermokinetic Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_A_CHARGE_TORPEDO_2.md) (`TORPEDO_A_CHARGE_TORPEDO_2`)
+- [Light Thermokinetic Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_B_CHARGE_TORPEDO_2.md) (`TORPEDO_B_CHARGE_TORPEDO_2`)
+- [Medium Thermokinetic Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_C_CHARGE_TORPEDO_2.md) (`TORPEDO_C_CHARGE_TORPEDO_2`)
+- [Heavy Thermokinetic Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_CHARGE_TORPEDO_2.md) (`TORPEDO_D_CHARGE_TORPEDO_2`)
+- [Very Heavy Thermokinetic Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_E_CHARGE_TORPEDO_2.md) (`TORPEDO_E_CHARGE_TORPEDO_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_lab_physics_1`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_lab_physics_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_lab_physics_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Research Facility The Supercollider facility is the technological pinnacle of ph
 
 All of these technologies must be researched before the building becomes available:
 
-- [Astrometrics Studies](../tech/tech_society_21562.md) (`tech_society_21562`)
+- [Astrometrics Studies](https://www.stnewhorizons.org/ai/tech/tech_society_21562.md) (`tech_society_21562`)
 
 ## Resources
 
@@ -40,14 +40,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +100 (triggered planet modifier, only while its condition is met)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -72,4 +72,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

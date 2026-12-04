@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `minor_artifacts`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=minor_artifacts](https://www.stnewhorizons.org/economy.html?tab=resources&select=minor_artifacts)
 
 ## Info
@@ -33,19 +33,19 @@ Entries whose output (`produces`) includes this resource, with the flat amount:
 
 ### Districts (1)
 
-- [Dig Site](../districts/district_admin_spec_retreat_dig.md) (`district_admin_spec_retreat_dig`) +0.1
+- [Dig Site](https://www.stnewhorizons.org/ai/districts/district_admin_spec_retreat_dig.md) (`district_admin_spec_retreat_dig`) +0.1
 
 ### Jobs (1)
 
-- [Curator](../jobs/curator.md) (`curator`) +0.25
+- [Curator](https://www.stnewhorizons.org/ai/jobs/curator.md) (`curator`) +0.25
 
 ## Modifiers Affecting This Resource (2)
 
 Boosts and penalties to output, upkeep or cost of this resource, and where they come from. Each line is a separate source with its own value; the lines are not one combined bonus:
 
-- +10% Output from [Artifice District](../districts/district_mining_spec_retreat_artificie.md) (`district_mining_spec_retreat_artificie`) (`planet_jobs_minor_artifacts_produces_mult`)
-- -10% Cost from [Archaeo-Engineers](../ascension_perks/ap_archaeoengineers.md) (`ap_archaeoengineers`) (`starbase_shipyard_build_minor_artifacts_cost_mult`)
+- +10% Output from [Artifice District](https://www.stnewhorizons.org/ai/districts/district_mining_spec_retreat_artificie.md) (`district_mining_spec_retreat_artificie`) (`planet_jobs_minor_artifacts_produces_mult`)
+- -10% Cost from [Archaeo-Engineers](https://www.stnewhorizons.org/ai/ascension_perks/ap_archaeoengineers.md) (`ap_archaeoengineers`) (`starbase_shipyard_build_minor_artifacts_cost_mult`)
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

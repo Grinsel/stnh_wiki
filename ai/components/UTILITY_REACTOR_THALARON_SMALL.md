@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_THALARON_SMALL`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_THALARON_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_THALARON_SMALL)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Scimitar Dual Cloaking Generator](../tech/tech_physics_11287.md) (`tech_physics_11287`)
+- [Scimitar Dual Cloaking Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_11287.md) (`tech_physics_11287`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 Other components in set `utility_reactor_thalaron`:
 
-- [Scimitar Thalaron Reactor](UTILITY_REACTOR_THALARON_LARGE.md) (`UTILITY_REACTOR_THALARON_LARGE`) - Large
-- [Scimitar Thalaron Reactor](UTILITY_REACTOR_THALARON_MEDIUM.md) (`UTILITY_REACTOR_THALARON_MEDIUM`) - Medium
+- [Scimitar Thalaron Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_THALARON_LARGE.md) (`UTILITY_REACTOR_THALARON_LARGE`) - Large
+- [Scimitar Thalaron Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_THALARON_MEDIUM.md) (`UTILITY_REACTOR_THALARON_MEDIUM`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

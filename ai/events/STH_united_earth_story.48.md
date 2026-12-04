@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.48`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.48](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.48)
 
 ## Properties
@@ -46,51 +46,51 @@ Button text key: `STH_united_earth_story.48.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_united_earth_story.50](STH_united_earth_story.50.md) after 90 days (random delay up to 20 days)
+      - Trigger event [STH_united_earth_story.50](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.md) after 90 days (random delay up to 20 days)
     - **10:**
       - **Modifier:**
         - `factor = 100`
         - Canon Mode Activated: **yes**
-      - Trigger event [STH_united_earth_story.70](STH_united_earth_story.70.md) after 45 days (random delay up to 10 days)
+      - Trigger event [STH_united_earth_story.70](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.70.md) after 45 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.50.md) (`STH_united_earth_story.50`)
-- [The Expanse](STH_united_earth_story.70.md) (`STH_united_earth_story.70`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.md) (`STH_united_earth_story.50`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.70.md) (`STH_united_earth_story.70`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Expanse](STH_united_earth_story.43.md) (`STH_united_earth_story.43`) - via option 3 "Free Degra as a symbol of goodwill."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.43.md) (`STH_united_earth_story.43`) - via option 3 "Free Degra as a symbol of goodwill."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Expanse](STH_united_earth_story.50.md) (`STH_united_earth_story.50`) - from option 1
-- [The Expanse](STH_united_earth_story.70.md) (`STH_united_earth_story.70`) - from option 1
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.md) (`STH_united_earth_story.50`) - from option 1
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.70.md) (`STH_united_earth_story.70`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](STH_united_earth_story.10.md); this event is at depth 13.
+Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md); this event is at depth 13.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_united_earth_story.10`](STH_united_earth_story.10.md)
-- depth 1: [Alien Probe](STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
-- depth 2: [The Expanse](STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
-- depth 3: [The Expanse](STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
-- depth 4: [The Expanse](STH_united_earth_story.17.md) (`STH_united_earth_story.17`)
-- depth 5: [The Expanse](STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
-- depth 6: [The Expanse](STH_united_earth_story.31.md) (`STH_united_earth_story.31`)
-- depth 7: [The Expanse](STH_united_earth_story.32.md) (`STH_united_earth_story.32`)
-- depth 8: [The Expanse](STH_united_earth_story.35.md) (`STH_united_earth_story.35`)
-- depth 9: [The Expanse](STH_united_earth_story.36.md) (`STH_united_earth_story.36`)
-- depth 10: [The Expanse](STH_united_earth_story.39.md) (`STH_united_earth_story.39`)
-- depth 11: [The Expanse](STH_united_earth_story.40.md) (`STH_united_earth_story.40`)
-- depth 12: [The Expanse](STH_united_earth_story.43.md) (`STH_united_earth_story.43`)
-- depth 13: [The Expanse](STH_united_earth_story.48.md) (`STH_united_earth_story.48`) <- **this event**
+- depth 0: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md)
+- depth 1: [Alien Probe](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
+- depth 2: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
+- depth 3: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
+- depth 4: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.17.md) (`STH_united_earth_story.17`)
+- depth 5: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
+- depth 6: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.31.md) (`STH_united_earth_story.31`)
+- depth 7: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.32.md) (`STH_united_earth_story.32`)
+- depth 8: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.35.md) (`STH_united_earth_story.35`)
+- depth 9: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.36.md) (`STH_united_earth_story.36`)
+- depth 10: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.39.md) (`STH_united_earth_story.39`)
+- depth 11: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.40.md) (`STH_united_earth_story.40`)
+- depth 12: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.43.md) (`STH_united_earth_story.43`)
+- depth 13: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.48.md) (`STH_united_earth_story.48`) <- **this event**
 
 ## Flags set by this event
 
@@ -98,4 +98,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_COHERENT_PHASER_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_COHERENT_PHASER_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_COHERENT_PHASER_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Multiphased Phaser IV: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Multiphase Phaser Rotating-Freq Matrix](../tech/tech_physics_particles_462.md) (`tech_physics_particles_462`)
+- [Multiphase Phaser Rotating-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_462.md) (`tech_physics_particles_462`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Multiphased Phaser III](MEDIUM_COHERENT_PHASER_3.md) (`MEDIUM_COHERENT_PHASER_3`)
+- **Upgraded from:** [Medium Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_3.md) (`MEDIUM_COHERENT_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `COHERENT_PHASER_4`:
 
-- [Heavy Multiphased Phaser IV](LARGE_COHERENT_PHASER_4.md) (`LARGE_COHERENT_PHASER_4`) - Large
-- [Light Multiphased Phaser IV](SMALL_COHERENT_PHASER_4.md) (`SMALL_COHERENT_PHASER_4`) - Small
+- [Heavy Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_4.md) (`LARGE_COHERENT_PHASER_4`) - Large
+- [Light Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_4.md) (`SMALL_COHERENT_PHASER_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

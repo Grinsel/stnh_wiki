@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.7052`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.7052](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.7052)
 
 ## Properties
@@ -42,25 +42,25 @@ Button text key: `STH_borg.7052.a`
 
 Events that fire this event:
 
-- [\[This.GetName\] Under Assimilation](STH_borg.7051.md) (`STH_borg.7051`) - via option 1 "Engage Assimilation Directive."
+- [\[This.GetName\] Under Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.7051.md) (`STH_borg.7051`) - via option 1 "Engage Assimilation Directive."
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`sth_borg_situation.20`](sth_borg_situation.20.md); this event is at depth 3.
+Part of a chain of 10 events linked by triggering. Chain start: [`sth_borg_situation.20`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_borg_situation.20`](sth_borg_situation.20.md)
-- depth 1: [Hostile vessel captured](STH_borg.6001.md) (`STH_borg.6001`)
-- depth 2: [Vessel has been assimilated](STH_borg.6002.md) (`STH_borg.6002`)
-- depth 2: [Vessel has been assimilated](STH_borg.60020.md) (`STH_borg.60020`)
-- depth 2: [Vessel has been assimilated](STH_borg.60021.md) (`STH_borg.60021`)
-- depth 2: [`STH_borg.6009`](STH_borg.6009.md)
-- depth 3: [Cube ready for deployment](STH_borg.6004.md) (`STH_borg.6004`)
-- depth 2: [\[This.GetName\] Under Assimilation](STH_borg.7051.md) (`STH_borg.7051`)
-- depth 3: [`STH_borg.7050`](STH_borg.7050.md)
-- depth 3: [\[This.GetName\] Destroyed](STH_borg.7052.md) (`STH_borg.7052`) <- **this event**
+- depth 0: [`sth_borg_situation.20`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.md)
+- depth 1: [Hostile vessel captured](https://www.stnewhorizons.org/ai/events/STH_borg.6001.md) (`STH_borg.6001`)
+- depth 2: [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.6002.md) (`STH_borg.6002`)
+- depth 2: [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60020.md) (`STH_borg.60020`)
+- depth 2: [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60021.md) (`STH_borg.60021`)
+- depth 2: [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
+- depth 3: [Cube ready for deployment](https://www.stnewhorizons.org/ai/events/STH_borg.6004.md) (`STH_borg.6004`)
+- depth 2: [\[This.GetName\] Under Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.7051.md) (`STH_borg.7051`)
+- depth 3: [`STH_borg.7050`](https://www.stnewhorizons.org/ai/events/STH_borg.7050.md)
+- depth 3: [\[This.GetName\] Destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.7052.md) (`STH_borg.7052`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_museums`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_museums](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_museums)
 
 ## Properties
@@ -36,18 +36,18 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Curator Council](../governments/gov_curator_council.md) (`gov_curator_council`) - in: requirements
+- [Curator Council](https://www.stnewhorizons.org/ai/governments/gov_curator_council.md) (`gov_curator_council`) - in: requirements
 
 ### Councilors (1)
 
-- [Supreme Curator](../councilors/councilor_galactic_curators.md) (`councilor_galactic_curators`) - in: civic
+- [Supreme Curator](https://www.stnewhorizons.org/ai/councilors/councilor_galactic_curators.md) (`councilor_galactic_curators`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Hur'Q Stagnancy](../empires/HurQStagnancy.md) (`HurQStagnancy`) - as civic
+- [Hur'Q Stagnancy](https://www.stnewhorizons.org/ai/empires/HurQStagnancy.md) (`HurQStagnancy`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

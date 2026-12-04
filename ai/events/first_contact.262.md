@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `first_contact.262`
-- **Listed in:** [Events > first_contact](groups/first-contact.md)
+- **Listed in:** [Events > first_contact](https://www.stnewhorizons.org/ai/events/groups/first-contact.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.262](https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.262)
 
 ## Properties
@@ -169,4 +169,4 @@ This button text is used if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `STH_mega_shipyard`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_mega_shipyard](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_mega_shipyard)
 
 ## Description
@@ -23,7 +23,7 @@ A shipyard is a type of facility where starships can be built, repaired, or refi
 
 Technologies required:
 
-- [Large Scale Space Manufacturing](../tech/tech_starbase_3.md) (`tech_starbase_3`)
+- [Large Scale Space Manufacturing](https://www.stnewhorizons.org/ai/tech/tech_starbase_3.md) (`tech_starbase_3`)
 
 ## Resources (cost, upkeep, production)
 
@@ -172,4 +172,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

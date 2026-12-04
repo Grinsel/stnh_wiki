@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_khanate_1`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_khanate_1](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_khanate_1)
 
 ## Properties
@@ -38,8 +38,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Khanate](../governments/gov_khanate.md) (`gov_khanate`) - in: requirements
+- [Khanate](https://www.stnewhorizons.org/ai/governments/gov_khanate.md) (`gov_khanate`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

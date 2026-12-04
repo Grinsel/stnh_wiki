@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_species.1000`
-- **Listed in:** [Events > sth_species](groups/sth-species.md)
+- **Listed in:** [Events > sth_species](https://www.stnewhorizons.org/ai/events/groups/sth-species.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.1000](https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.1000)
 
 ## Properties
@@ -632,4 +632,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

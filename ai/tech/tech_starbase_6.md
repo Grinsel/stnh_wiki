@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_starbase_6`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_starbase_6](https://www.stnewhorizons.org/tech.html?focus=tech_starbase_6)
 
 ## Properties
@@ -26,8 +26,8 @@ Designed as the ultimate in Starbase design, this new base will become a castle 
 
 All of these must be researched first:
 
-- [Advanced Starbase Construction Methods](tech_starbase_5.md) (`tech_starbase_5`)
-- [Galactic-Scale Construction](tech_engineering_22109.md) (`tech_engineering_22109`)
+- [Advanced Starbase Construction Methods](https://www.stnewhorizons.org/ai/tech/tech_starbase_5.md) (`tech_starbase_5`)
+- [Galactic-Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22109.md) (`tech_engineering_22109`)
 
 ## Leads to
 
@@ -63,8 +63,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Starbase (Level V)](../ships/starbase_castle.md) (`starbase_castle`)
+- [Starbase (Level V)](https://www.stnewhorizons.org/ai/ships/starbase_castle.md) (`starbase_castle`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

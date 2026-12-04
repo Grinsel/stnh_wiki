@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `starbase_starhold`
-- **Listed in:** [Ship types > Starbase](groups/starbase.md)
+- **Listed in:** [Ship types > Starbase](https://www.stnewhorizons.org/ai/ships/groups/starbase.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_starhold](https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_starhold)
 
 ## Properties
@@ -31,7 +31,7 @@
 
 Technologies required to build this ship type:
 
-- [Large Scale Space Manufacturing](../tech/tech_starbase_3.md) (`tech_starbase_3`)
+- [Large Scale Space Manufacturing](https://www.stnewhorizons.org/ai/tech/tech_starbase_3.md) (`tech_starbase_3`)
 
 ## Resources
 
@@ -68,4 +68,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `fed_hero_ship_protostar`
-- **Listed in:** [Ship types > Science](groups/science.md)
+- **Listed in:** [Ship types > Science](https://www.stnewhorizons.org/ai/ships/groups/science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_hero_ship_protostar](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_hero_ship_protostar)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Future-Tech Overhaul](../tech/tech_engineering_03524.md) (`tech_engineering_03524`)
+- [Future-Tech Overhaul](https://www.stnewhorizons.org/ai/tech/tech_engineering_03524.md) (`tech_engineering_03524`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

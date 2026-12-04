@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_genetic_memory`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_genetic_memory](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_genetic_memory)
 
 ## Description
@@ -25,9 +25,9 @@ No modifiers in the data.
 
 Cannot be combined with:
 
-- [Nonadaptive](trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Arkship Preference](trait_pc_ark_preference.md) (`trait_pc_ark_preference`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Arkship Preference](https://www.stnewhorizons.org/ai/traits/trait_pc_ark_preference.md) (`trait_pc_ark_preference`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

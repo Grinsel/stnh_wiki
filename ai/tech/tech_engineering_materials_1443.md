@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1443`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1443](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1443)
 
 ## Properties
@@ -26,7 +26,7 @@ A metallic metropolis propels urban innovation to new frontiers, reshaping citie
 
 All of these must be researched first:
 
-- [Anti-Gravity Construction](tech_engineering_22651.md) (`tech_engineering_22651`)
+- [Anti-Gravity Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22651.md) (`tech_engineering_22651`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_griffin_incident.11`
-- **Listed in:** [Events > STH_griffin_incident](groups/sth-griffin-incident.md)
+- **Listed in:** [Events > STH_griffin_incident](https://www.stnewhorizons.org/ai/events/groups/sth-griffin-incident.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&selectedEvent=STH_griffin_incident.11](https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&selectedEvent=STH_griffin_incident.11)
 
 ## Properties
@@ -47,21 +47,21 @@ Button text key: `STH_griffin_incident.11.a`
 
 Events that fire this event:
 
-- [No Logical Exit](STH_griffin_incident.6.md) (`STH_griffin_incident.6`) - via option 1 "Apply cold logic. Fear is not evidence.", option 2 "Anchor the team to voices, touch and verified readings.", option 3 "Follow the Griffin's nightmare to its source."
+- [No Logical Exit](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.6.md) (`STH_griffin_incident.6`) - via option 1 "Apply cold logic. Fear is not evidence.", option 2 "Anchor the team to voices, touch and verified readings.", option 3 "Follow the Griffin's nightmare to its source."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [The Griffin Incident](STH_griffin_incident.1.md) (`STH_griffin_incident.1`); this event is at depth 3.
+Part of a chain of 7 events linked by triggering. Chain start: [The Griffin Incident](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.1.md) (`STH_griffin_incident.1`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Griffin Incident](STH_griffin_incident.1.md) (`STH_griffin_incident.1`)
-- depth 1: [The Casefile Secured](STH_griffin_incident.10.md) (`STH_griffin_incident.10`)
-- depth 1: [Quarantine Marker Deployed](STH_griffin_incident.13.md) (`STH_griffin_incident.13`)
-- depth 1: [The Mind Reflected](STH_griffin_incident.5.md) (`STH_griffin_incident.5`)
-- depth 2: [No Logical Exit](STH_griffin_incident.6.md) (`STH_griffin_incident.6`)
-- depth 3: [An Officer Lost](STH_griffin_incident.11.md) (`STH_griffin_incident.11`) <- **this event**
-- depth 3: [A Partial Recovery](STH_griffin_incident.12.md) (`STH_griffin_incident.12`)
+- depth 0: [The Griffin Incident](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.1.md) (`STH_griffin_incident.1`)
+- depth 1: [The Casefile Secured](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.md) (`STH_griffin_incident.10`)
+- depth 1: [Quarantine Marker Deployed](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.13.md) (`STH_griffin_incident.13`)
+- depth 1: [The Mind Reflected](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.5.md) (`STH_griffin_incident.5`)
+- depth 2: [No Logical Exit](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.6.md) (`STH_griffin_incident.6`)
+- depth 3: [An Officer Lost](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.md) (`STH_griffin_incident.11`) <- **this event**
+- depth 3: [A Partial Recovery](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.md) (`STH_griffin_incident.12`)
 
 ## Flags set by this event
 
@@ -69,4 +69,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

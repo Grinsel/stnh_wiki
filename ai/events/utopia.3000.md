@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `utopia.3000`
-- **Listed in:** [Events > utopia](groups/utopia.md)
+- **Listed in:** [Events > utopia](https://www.stnewhorizons.org/ai/events/groups/utopia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.3000](https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.3000)
 
 ## Properties
@@ -19,17 +19,17 @@
 
 Events that fire this event:
 
-- [The Séance](utopia.2656.md) (`utopia.2656`) - via option 1 "Time to reach in and see what we find."
+- [The Séance](https://www.stnewhorizons.org/ai/events/utopia.2656.md) (`utopia.2656`) - via option 1 "Time to reach in and see what we find."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Séance](utopia.2656.md) (`utopia.2656`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Séance](https://www.stnewhorizons.org/ai/events/utopia.2656.md) (`utopia.2656`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Séance](utopia.2656.md) (`utopia.2656`)
-- depth 1: [The Shroud](utopia.3000.md) (`utopia.3000`) <- **this event**
+- depth 0: [The Séance](https://www.stnewhorizons.org/ai/events/utopia.2656.md) (`utopia.2656`)
+- depth 1: [The Shroud](https://www.stnewhorizons.org/ai/events/utopia.3000.md) (`utopia.3000`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

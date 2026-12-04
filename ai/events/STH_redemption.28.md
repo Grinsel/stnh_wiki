@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.28`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.28](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.28)
 
 ## Properties
@@ -103,11 +103,11 @@ The option is only shown if:
       - Set country flag *"redemption_kehleyr_wounded"*
     - **10:**
       - Set country flag *"redemption_kehleyr_ok"*
-- Trigger event [STH_redemption.29](STH_redemption.29.md) after 2 days
+- Trigger event [STH_redemption.29](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) after 2 days
 
 ### Triggers events
 
-- [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`)
+- [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`)
 
 ### Flags set
 
@@ -135,11 +135,11 @@ The option is only shown if:
       - Set country flag *"redemption_kehleyr_wounded"*
     - **5:**
       - Set country flag *"redemption_kehleyr_ok"*
-- Trigger event [STH_redemption.29](STH_redemption.29.md) after 2 days
+- Trigger event [STH_redemption.29](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) after 2 days
 
 ### Triggers events
 
-- [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`)
+- [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`)
 
 ### Flags set
 
@@ -157,11 +157,11 @@ Button text key: `STH_redemption.28.e`
       - Set country flag *"redemption_kehleyr_dies"*
     - **5:**
       - Set country flag *"redemption_kehleyr_wounded"*
-- Trigger event [STH_redemption.29](STH_redemption.29.md) after 2 days
+- Trigger event [STH_redemption.29](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) after 2 days
 
 ### Triggers events
 
-- [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`)
+- [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`)
 
 ### Flags set
 
@@ -171,24 +171,24 @@ Button text key: `STH_redemption.28.e`
 
 Events that fire this event:
 
-- [Evidence Found](STH_redemption.27.md) (`STH_redemption.27`) - via option 2 "Present the evidence."
+- [Evidence Found](https://www.stnewhorizons.org/ai/events/STH_redemption.27.md) (`STH_redemption.27`) - via option 2 "Present the evidence."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`) - from option 3, option 4, option 5
+- [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`) - from option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 3.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`)
-- depth 3: [Evidence against Duras](STH_redemption.28.md) (`STH_redemption.28`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`)
+- depth 3: [Evidence against Duras](https://www.stnewhorizons.org/ai/events/STH_redemption.28.md) (`STH_redemption.28`) <- **this event**
 
 ## Flags set by this event
 
@@ -196,4 +196,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

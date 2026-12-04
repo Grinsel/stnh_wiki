@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_131`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_131](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_131)
 
 ## Properties
@@ -26,8 +26,8 @@ A Temporal Shockwave is a powerful buildup of temporal energy which travels thro
 
 All of these must be researched first:
 
-- [Manheim Gravity/Time interactions](tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
-- [Isolytic Burst](tech_physics_field_manipulation_238.md) (`tech_physics_field_manipulation_238`)
+- [Manheim Gravity/Time interactions](https://www.stnewhorizons.org/ai/tech/tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
+- [Isolytic Burst](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_238.md) (`tech_physics_field_manipulation_238`)
 
 ## Leads to
 
@@ -39,9 +39,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- -30% Sublight Speed (`ship_speed_mult` = `-0.3`; via component [Temporal Tractor Beam](../components/required_aura_destroyer_tractor_4.md) (`required_aura_destroyer_tractor_4`))
-- +400% Emergency FTL Jump Cooldown (`ship_emergency_ftl_min_days_mult` = `4`; via component [Temporal Shockwave Snare](../components/required_aura_destroyer_inhibitor_3.md) (`required_aura_destroyer_inhibitor_3`))
-- -20% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.2`; via component [Temporal Shockwave Snare](../components/required_aura_destroyer_inhibitor_3.md) (`required_aura_destroyer_inhibitor_3`))
+- -30% Sublight Speed (`ship_speed_mult` = `-0.3`; via component [Temporal Tractor Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_tractor_4.md) (`required_aura_destroyer_tractor_4`))
+- +400% Emergency FTL Jump Cooldown (`ship_emergency_ftl_min_days_mult` = `4`; via component [Temporal Shockwave Snare](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_3.md) (`required_aura_destroyer_inhibitor_3`))
+- -20% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.2`; via component [Temporal Shockwave Snare](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_3.md) (`required_aura_destroyer_inhibitor_3`))
 
 ## Unlocks
 
@@ -55,9 +55,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Temporal Shockwave Snare](../components/required_aura_destroyer_inhibitor_3.md) (`required_aura_destroyer_inhibitor_3`)
-- [Temporal Tractor Beam](../components/required_aura_destroyer_tractor_4.md) (`required_aura_destroyer_tractor_4`)
+- [Temporal Shockwave Snare](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_3.md) (`required_aura_destroyer_inhibitor_3`)
+- [Temporal Tractor Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_tractor_4.md) (`required_aura_destroyer_tractor_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

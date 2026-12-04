@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PULSE_PHASER_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSE_PHASER_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSE_PHASER_4)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Phaser Lance](../tech/tech_physics_01661.md) (`tech_physics_01661`)
+- [Phaser Lance](https://www.stnewhorizons.org/ai/tech/tech_physics_01661.md) (`tech_physics_01661`)
 
 ## Resources
 
@@ -65,16 +65,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`MEDIUM_PULSE_PHASER_5`](MEDIUM_PULSE_PHASER_5.md)
-- **Upgraded from:** [Medium Pulse Phase Cannon](MEDIUM_PULSE_PHASER_3.md) (`MEDIUM_PULSE_PHASER_3`)
+- **Upgrades to:** [`MEDIUM_PULSE_PHASER_5`](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_5.md)
+- **Upgraded from:** [Medium Pulse Phase Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_3.md) (`MEDIUM_PULSE_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `PULSE_PHASER_4`:
 
-- [`LARGE_PULSE_PHASER_4`](LARGE_PULSE_PHASER_4.md) - Large
-- [Light Pulse Phaser IV](SMALL_PULSE_PHASER_4.md) (`SMALL_PULSE_PHASER_4`) - Small
+- [`LARGE_PULSE_PHASER_4`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_4.md) - Large
+- [Light Pulse Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_PHASER_4.md) (`SMALL_PULSE_PHASER_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

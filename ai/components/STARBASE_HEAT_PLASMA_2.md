@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_HEAT_PLASMA_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_HEAT_PLASMA_2](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_HEAT_PLASMA_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Plasma Cannon: 2120 Gigawatts
 
 Technologies required to use this component:
 
-- [Platform-Mounted Heavy Plasma Cannon](../tech/tech_physics_01832.md) (`tech_physics_01832`)
+- [Platform-Mounted Heavy Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01832.md) (`tech_physics_01832`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Forced Plasma Cannon](STARBASE_HEAT_PLASMA_3.md) (`STARBASE_HEAT_PLASMA_3`)
-- **Upgraded from:** [Mounted Plasma Arc](STARBASE_ARC_PLASMA_1.md) (`STARBASE_ARC_PLASMA_1`)
-- **Upgrade path from here:** Mounted Plasma Cannon -> [Mounted Forced Plasma Cannon](STARBASE_HEAT_PLASMA_3.md) (`STARBASE_HEAT_PLASMA_3`) -> [Mounted Warp Plasma Cannon](STARBASE_HEAT_PLASMA_4.md) (`STARBASE_HEAT_PLASMA_4`)
+- **Upgrades to:** [Mounted Forced Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_3.md) (`STARBASE_HEAT_PLASMA_3`)
+- **Upgraded from:** [Mounted Plasma Arc](https://www.stnewhorizons.org/ai/components/STARBASE_ARC_PLASMA_1.md) (`STARBASE_ARC_PLASMA_1`)
+- **Upgrade path from here:** Mounted Plasma Cannon -> [Mounted Forced Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_3.md) (`STARBASE_HEAT_PLASMA_3`) -> [Mounted Warp Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_4.md) (`STARBASE_HEAT_PLASMA_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

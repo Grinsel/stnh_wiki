@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_undine_conscription_campaign`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_undine_conscription_campaign](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_undine_conscription_campaign)
 
 ## Properties
@@ -23,7 +23,7 @@ Puts into place a national draft where personnel with the skills to become crew 
 
 Technologies that must be researched before this edict is available:
 
-- [Undine Biological Infestation](../tech/tech_society_biology_14040.md) (`tech_society_biology_14040`)
+- [Undine Biological Infestation](https://www.stnewhorizons.org/ai/tech/tech_society_biology_14040.md) (`tech_society_biology_14040`)
 
 ## Resources
 
@@ -60,8 +60,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
+- [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

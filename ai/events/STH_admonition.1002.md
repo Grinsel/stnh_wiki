@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.1002`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.1002](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.1002)
 
 ## Properties
@@ -49,11 +49,11 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_admonition.1003](STH_admonition.1003.md)
+  - Trigger event [STH_admonition.1003](https://www.stnewhorizons.org/ai/events/STH_admonition.1003.md)
 
 ### Triggers events
 
-- [Tal Shiar Recruitment Candidate](STH_admonition.1003.md) (`STH_admonition.1003`)
+- [Tal Shiar Recruitment Candidate](https://www.stnewhorizons.org/ai/events/STH_admonition.1003.md) (`STH_admonition.1003`)
 
 ## Option 2 of 3: Recruit for the Zhat Vash.
 
@@ -77,11 +77,11 @@ The option can only be picked if:
 
 - Medium Fixed Influence Cost: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_admonition.1006](STH_admonition.1006.md)
+  - Trigger event [STH_admonition.1006](https://www.stnewhorizons.org/ai/events/STH_admonition.1006.md)
 
 ### Triggers events
 
-- [Zhat Vash recruitment candidate](STH_admonition.1006.md) (`STH_admonition.1006`)
+- [Zhat Vash recruitment candidate](https://www.stnewhorizons.org/ai/events/STH_admonition.1006.md) (`STH_admonition.1006`)
 
 ## Option 3 of 3: Back.
 
@@ -90,38 +90,38 @@ Button text key: `STH_espionage_mechanic.3.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.2](STH_espionage_mechanic.2.md)
+  - Trigger event [STH_espionage_mechanic.2](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md)
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`) - via option 4 "Secret Agency recruitment."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`) - via option 4 "Secret Agency recruitment."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Tal Shiar Recruitment Candidate](STH_admonition.1003.md) (`STH_admonition.1003`) - from option 1
-- [Zhat Vash recruitment candidate](STH_admonition.1006.md) (`STH_admonition.1006`) - from option 2
-- [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`) - from option 3
+- [Tal Shiar Recruitment Candidate](https://www.stnewhorizons.org/ai/events/STH_admonition.1003.md) (`STH_admonition.1003`) - from option 1
+- [Zhat Vash recruitment candidate](https://www.stnewhorizons.org/ai/events/STH_admonition.1006.md) (`STH_admonition.1006`) - from option 2
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 4.
+Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
-- depth 2: [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
-- depth 3: [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
-- depth 4: [Intelligence Oversight Committee](STH_admonition.1002.md) (`STH_admonition.1002`) <- **this event**
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
+- depth 2: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- depth 3: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
+- depth 4: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_admonition.1002.md) (`STH_admonition.1002`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

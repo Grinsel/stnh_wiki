@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.6204`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.6204](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.6204)
 
 ## Properties
@@ -46,9 +46,9 @@ Executed as soon as the event fires, before the player picks an option:
         - Remember this as target *"privateer_system"*
         - Create Pirate Country: **yes**
         - Create Pirate Fleet: **yes**
-  - Trigger event [operation.6205](operation.6205.md)
+  - Trigger event [operation.6205](https://www.stnewhorizons.org/ai/events/operation.6205.md)
   - **Target "target country":**
-    - Trigger event [operation.6206](operation.6206.md)
+    - Trigger event [operation.6206](https://www.stnewhorizons.org/ai/events/operation.6206.md)
     - Set country flag *"target_of_operation_arm_privateers"* (1080 days)
 - **Otherwise:**
   - **The source:**
@@ -59,18 +59,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [Privateers Active](operation.6205.md) (`operation.6205`) - from the event's own effects (not a specific option)
-- [Hostiles in \[privateer_system.GetName\]!](operation.6206.md) (`operation.6206`) - from the event's own effects (not a specific option)
+- [Privateers Active](https://www.stnewhorizons.org/ai/events/operation.6205.md) (`operation.6205`) - from the event's own effects (not a specific option)
+- [Hostiles in \[privateer_system.GetName\]!](https://www.stnewhorizons.org/ai/events/operation.6206.md) (`operation.6206`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`operation.6204`](operation.6204.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`operation.6204`](https://www.stnewhorizons.org/ai/events/operation.6204.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`operation.6204`](operation.6204.md) <- **this event**
-- depth 1: [Privateers Active](operation.6205.md) (`operation.6205`)
-- depth 1: [Hostiles in \[privateer_system.GetName\]!](operation.6206.md) (`operation.6206`)
+- depth 0: [`operation.6204`](https://www.stnewhorizons.org/ai/events/operation.6204.md) <- **this event**
+- depth 1: [Privateers Active](https://www.stnewhorizons.org/ai/events/operation.6205.md) (`operation.6205`)
+- depth 1: [Hostiles in \[privateer_system.GetName\]!](https://www.stnewhorizons.org/ai/events/operation.6206.md) (`operation.6206`)
 
 ## Flags set by this event
 
@@ -78,4 +78,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

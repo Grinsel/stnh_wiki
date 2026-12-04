@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_predictive_454`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_predictive_454](https://www.stnewhorizons.org/tech.html?focus=tech_society_predictive_454)
 
 ## Properties
@@ -26,13 +26,13 @@ Sometimes through the hard rigors of education, our young need a little guidance
 
 All of these must be researched first:
 
-- [Embodied Dynamism](tech_society_12461.md) (`tech_society_12461`)
+- [Embodied Dynamism](https://www.stnewhorizons.org/ai/tech/tech_society_12461.md) (`tech_society_12461`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Sentient Human Resource Management](tech_society_sentient_464.md) (`tech_society_sentient_464`)
+- [Sentient Human Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_sentient_464.md) (`tech_society_sentient_464`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

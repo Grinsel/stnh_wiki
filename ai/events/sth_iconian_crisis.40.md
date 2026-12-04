@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_iconian_crisis.40`
-- **Listed in:** [Events > sth_iconian_crisis](groups/sth-iconian-crisis.md)
+- **Listed in:** [Events > sth_iconian_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.40](https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.40)
 
 ## Properties
@@ -90,7 +90,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `iconian_num_invaded_planets` (goal )
 - **Picture:** `sth_GFX_evt_iconianProbe`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (2):** [\[Root.GetName\] has been reclaimed](sth_iconian_crisis.41.md) (`sth_iconian_crisis.41`), [Iconian Empire Defeated](sth_iconian_crisis.43.md) (`sth_iconian_crisis.43`)
+- **Other events referring to it (2):** [\[Root.GetName\] has been reclaimed](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.md) (`sth_iconian_crisis.41`), [Iconian Empire Defeated](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.43.md) (`sth_iconian_crisis.43`)
 
 ## Flags set by this event
 
@@ -98,4 +98,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.17`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.17](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.17)
 
 ## Properties
@@ -35,7 +35,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Where:**
       - Leader flag *"la_sirena_crew_leader"* is set
     - **The owner:**
-      - Trigger event [STH_synthetics.18](STH_synthetics.18.md) after 3 days
+      - Trigger event [STH_synthetics.18](https://www.stnewhorizons.org/ai/events/STH_synthetics.18.md) after 3 days
   - **Pick a random owned fleet:**
     - **Where:**
       - **The leader:**
@@ -47,7 +47,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Leader flag *"la_sirena_crew_leader"* is set
     - Set ship flag *"the_la_sirena"*
 - **Otherwise:**
-  - Trigger event [STH_synthetics.19](STH_synthetics.19.md) after 3 days
+  - Trigger event [STH_synthetics.19](https://www.stnewhorizons.org/ai/events/STH_synthetics.19.md) after 3 days
 
 ## Triggered by On-Actions
 
@@ -59,18 +59,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [La Sirena Destroyed](STH_synthetics.18.md) (`STH_synthetics.18`) - from the event's own effects (not a specific option)
-- [A new leader takes on the mantel](STH_synthetics.19.md) (`STH_synthetics.19`) - from the event's own effects (not a specific option)
+- [La Sirena Destroyed](https://www.stnewhorizons.org/ai/events/STH_synthetics.18.md) (`STH_synthetics.18`) - from the event's own effects (not a specific option)
+- [A new leader takes on the mantel](https://www.stnewhorizons.org/ai/events/STH_synthetics.19.md) (`STH_synthetics.19`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_synthetics.17`](STH_synthetics.17.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_synthetics.17`](https://www.stnewhorizons.org/ai/events/STH_synthetics.17.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_synthetics.17`](STH_synthetics.17.md) <- **this event**
-- depth 1: [La Sirena Destroyed](STH_synthetics.18.md) (`STH_synthetics.18`)
-- depth 1: [A new leader takes on the mantel](STH_synthetics.19.md) (`STH_synthetics.19`)
+- depth 0: [`STH_synthetics.17`](https://www.stnewhorizons.org/ai/events/STH_synthetics.17.md) <- **this event**
+- depth 1: [La Sirena Destroyed](https://www.stnewhorizons.org/ai/events/STH_synthetics.18.md) (`STH_synthetics.18`)
+- depth 1: [A new leader takes on the mantel](https://www.stnewhorizons.org/ai/events/STH_synthetics.19.md) (`STH_synthetics.19`)
 
 ## Flags set by this event
 
@@ -78,4 +78,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

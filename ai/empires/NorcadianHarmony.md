@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `NorcadianHarmony`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=NorcadianHarmony](https://www.stnewhorizons.org/empires.html?tab=empires&select=NorcadianHarmony)
 
 ## Overview
@@ -26,8 +26,8 @@ Their species has an enlarged hardened cranium. The Norcadians invented the very
 
 ## Info
 
-- **Authority:** [Corporate](../authorities/auth_corporate.md) (`auth_corporate`)
-- **Government:** [Direct Democracy](../governments/gov_direct_democracy.md) (`gov_direct_democracy`)
+- **Authority:** [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`)
+- **Government:** [Direct Democracy](https://www.stnewhorizons.org/ai/governments/gov_direct_democracy.md) (`gov_direct_democracy`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Culture:** `generic_01`
 - **Homeworld:** Norcadia Prime
@@ -42,8 +42,8 @@ Their species has an enlarged hardened cranium. The Norcadians invented the very
 
 ## Civics
 
-- [Trading Posts](../civics/civic_trading_posts.md) (`civic_trading_posts`)
-- [Tsunkatse Franchising](../civics/civic_megacorp_tsunkatse_franchising.md) (`civic_megacorp_tsunkatse_franchising`)
+- [Trading Posts](https://www.stnewhorizons.org/ai/civics/civic_trading_posts.md) (`civic_trading_posts`)
+- [Tsunkatse Franchising](https://www.stnewhorizons.org/ai/civics/civic_megacorp_tsunkatse_franchising.md) (`civic_megacorp_tsunkatse_franchising`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Deviants](../traits/trait_deviants.md) (`trait_deviants`)
-- [Rapid Breeders](../traits/trait_rapid_breeders.md) (`trait_rapid_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Deviants](https://www.stnewhorizons.org/ai/traits/trait_deviants.md) (`trait_deviants`)
+- [Rapid Breeders](https://www.stnewhorizons.org/ai/traits/trait_rapid_breeders.md) (`trait_rapid_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Denk
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Prime Minister`
 
 ## Galaxy maps
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

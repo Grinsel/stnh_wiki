@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_frontier_clinic_1_vulcan`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_1_vulcan](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_1_vulcan)
 
 ## Properties
@@ -24,18 +24,18 @@ Amenity Building The Vulcan Medical Institute is the foremost medical institutio
 
 All of these technologies must be researched before the building becomes available:
 
-- [Frontier Health](../tech/tech_frontier_health.md) (`tech_frontier_health`)
+- [Frontier Health](https://www.stnewhorizons.org/ai/tech/tech_frontier_health.md) (`tech_frontier_health`)
 
 ## Upgrades To
 
-- [Vulcan Advanced Healing Centre](building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`)
+- [Vulcan Advanced Healing Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`)
 
 ## Upgrade chain (4 levels)
 
-1. [Vulcan Medical Institute](building_frontier_clinic_1_vulcan.md) (`building_frontier_clinic_1_vulcan`) (this building)
-2. [Vulcan Advanced Healing Centre](building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`)
-3. [Vulcan Inter-Species Medical Academy](building_frontier_clinic_3_vulcan.md) (`building_frontier_clinic_3_vulcan`)
-4. [Vulcan Bio-Harmonics Centre](building_frontier_clinic_4_vulcan.md) (`building_frontier_clinic_4_vulcan`)
+1. [Vulcan Medical Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_vulcan.md) (`building_frontier_clinic_1_vulcan`) (this building)
+2. [Vulcan Advanced Healing Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`)
+3. [Vulcan Inter-Species Medical Academy](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_vulcan.md) (`building_frontier_clinic_3_vulcan`)
+4. [Vulcan Bio-Harmonics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_vulcan.md) (`building_frontier_clinic_4_vulcan`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Doctor](../jobs/healthcare.md) (`healthcare`): +100 (triggered planet modifier, only while its condition is met)
+- [Doctor](https://www.stnewhorizons.org/ai/jobs/healthcare.md) (`healthcare`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -88,4 +88,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

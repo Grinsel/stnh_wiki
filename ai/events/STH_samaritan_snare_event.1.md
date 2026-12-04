@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_samaritan_snare_event.1`
-- **Listed in:** [Events > STH_samaritan_snare_event](groups/sth-samaritan-snare-event.md)
+- **Listed in:** [Events > STH_samaritan_snare_event](https://www.stnewhorizons.org/ai/events/groups/sth-samaritan-snare-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_samaritan_snare_event&selectedEvent=STH_samaritan_snare_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_samaritan_snare_event&selectedEvent=STH_samaritan_snare_event.1)
 
 ## Properties
@@ -62,11 +62,11 @@ Button text key: `STH_samaritan_snare_event.1.a`
 
 ### Effects
 
-- Trigger event [STH_samaritan_snare_event.2](STH_samaritan_snare_event.2.md) after 35 days
+- Trigger event [STH_samaritan_snare_event.2](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.2.md) after 35 days
 
 ### Triggers events
 
-- [Samaritan Snare](STH_samaritan_snare_event.2.md) (`STH_samaritan_snare_event.2`)
+- [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.2.md) (`STH_samaritan_snare_event.2`)
 
 ## Option 2 of 2: We have no time for this.
 
@@ -84,26 +84,26 @@ Button text key: `STH_samaritan_snare_event.1.b`
 
 Events this event fires:
 
-- [Samaritan Snare](STH_samaritan_snare_event.2.md) (`STH_samaritan_snare_event.2`) - from option 1
+- [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.2.md) (`STH_samaritan_snare_event.2`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [Samaritan Snare](STH_samaritan_snare_event.1.md) (`STH_samaritan_snare_event.1`) (this event); this event is at depth 0.
+Part of a chain of 11 events linked by triggering. Chain start: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.1.md) (`STH_samaritan_snare_event.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Samaritan Snare](STH_samaritan_snare_event.1.md) (`STH_samaritan_snare_event.1`) <- **this event**
-- depth 1: [Samaritan Snare](STH_samaritan_snare_event.2.md) (`STH_samaritan_snare_event.2`)
-- depth 2: [Samaritan Snare](STH_samaritan_snare_event.3.md) (`STH_samaritan_snare_event.3`)
-- depth 2: [Samaritan Snare](STH_samaritan_snare_event.4.md) (`STH_samaritan_snare_event.4`)
-- depth 2: [Samaritan Snare](STH_samaritan_snare_event.5.md) (`STH_samaritan_snare_event.5`)
-- depth 3: [Samaritan Snare](STH_samaritan_snare_event.6.md) (`STH_samaritan_snare_event.6`)
-- depth 4: [Samaritan Snare](STH_samaritan_snare_event.10.md) (`STH_samaritan_snare_event.10`)
-- depth 4: [Samaritan Snare](STH_samaritan_snare_event.7.md) (`STH_samaritan_snare_event.7`)
-- depth 4: [Samaritan Snare](STH_samaritan_snare_event.8.md) (`STH_samaritan_snare_event.8`)
-- depth 4: [Samaritan Snare](STH_samaritan_snare_event.9.md) (`STH_samaritan_snare_event.9`)
-- depth 5: [Samaritan Snare](STH_samaritan_snare_event.11.md) (`STH_samaritan_snare_event.11`)
+- depth 0: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.1.md) (`STH_samaritan_snare_event.1`) <- **this event**
+- depth 1: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.2.md) (`STH_samaritan_snare_event.2`)
+- depth 2: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.3.md) (`STH_samaritan_snare_event.3`)
+- depth 2: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.4.md) (`STH_samaritan_snare_event.4`)
+- depth 2: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.5.md) (`STH_samaritan_snare_event.5`)
+- depth 3: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.6.md) (`STH_samaritan_snare_event.6`)
+- depth 4: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.10.md) (`STH_samaritan_snare_event.10`)
+- depth 4: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.7.md) (`STH_samaritan_snare_event.7`)
+- depth 4: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.8.md) (`STH_samaritan_snare_event.8`)
+- depth 4: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.9.md) (`STH_samaritan_snare_event.9`)
+- depth 5: [Samaritan Snare](https://www.stnewhorizons.org/ai/events/STH_samaritan_snare_event.11.md) (`STH_samaritan_snare_event.11`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

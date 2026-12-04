@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_drone_storage`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_drone_storage](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_drone_storage)
 
 ## Properties
@@ -24,16 +24,16 @@ Amenity Building A storage area for Drones to undergo maintenance. This building
 
 All of these technologies must be researched before the building becomes available:
 
-- [Planetary Government](../tech/tech_planetary_government.md) (`tech_planetary_government`)
+- [Planetary Government](https://www.stnewhorizons.org/ai/tech/tech_planetary_government.md) (`tech_planetary_government`)
 
 ## Upgrades To
 
-- [Large Drone Storage](building_drone_megastorage.md) (`building_drone_megastorage`)
+- [Large Drone Storage](https://www.stnewhorizons.org/ai/buildings/building_drone_megastorage.md) (`building_drone_megastorage`)
 
 ## Upgrade chain (2 levels)
 
-1. [Drone Storage](building_drone_storage.md) (`building_drone_storage`) (this building)
-2. [Large Drone Storage](building_drone_megastorage.md) (`building_drone_megastorage`)
+1. [Drone Storage](https://www.stnewhorizons.org/ai/buildings/building_drone_storage.md) (`building_drone_storage`) (this building)
+2. [Large Drone Storage](https://www.stnewhorizons.org/ai/buildings/building_drone_megastorage.md) (`building_drone_megastorage`)
 
 ## Resources
 
@@ -49,7 +49,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -67,4 +67,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

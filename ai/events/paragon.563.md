@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `paragon.563`
-- **Listed in:** [Events > paragon](groups/paragon.md)
+- **Listed in:** [Events > paragon](https://www.stnewhorizons.org/ai/events/groups/paragon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.563](https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.563)
 
 ## Properties
@@ -56,18 +56,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Death of a Great Leader](paragon.550.md) (`paragon.550`) - via option 13 "\[From.GetHisHerCap\] story does not have to end here..."
+- [Death of a Great Leader](https://www.stnewhorizons.org/ai/events/paragon.550.md) (`paragon.550`) - via option 13 "\[From.GetHisHerCap\] story does not have to end here..."
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [`paragon.549`](paragon.549.md); this event is at depth 2.
+Part of a chain of 17 events linked by triggering. Chain start: [`paragon.549`](https://www.stnewhorizons.org/ai/events/paragon.549.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`paragon.549`](paragon.549.md)
-- depth 1: [Death of a Great Leader](paragon.550.md) (`paragon.550`)
-- depth 2: [New Life](paragon.563.md) (`paragon.563`) <- **this event**
+- depth 0: [`paragon.549`](https://www.stnewhorizons.org/ai/events/paragon.549.md)
+- depth 1: [Death of a Great Leader](https://www.stnewhorizons.org/ai/events/paragon.550.md) (`paragon.550`)
+- depth 2: [New Life](https://www.stnewhorizons.org/ai/events/paragon.563.md) (`paragon.563`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_disease.101`
-- **Listed in:** [Events > STH_disease](groups/sth-disease.md)
+- **Listed in:** [Events > STH_disease](https://www.stnewhorizons.org/ai/events/groups/sth-disease.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.101](https://www.stnewhorizons.org/events.html?namespace=STH_disease&selectedEvent=STH_disease.101)
 
 ## Properties
@@ -52,11 +52,11 @@ Button text key: `STH_disease.101.irumodic`
 - **The source:**
   - Gain trait: **Irumodic Syndrome**
 - ***Behind the scenes:***
-  - Trigger event [STH_disease.102](STH_disease.102.md) after 1440 days (random delay up to 720 days)
+  - Trigger event [STH_disease.102](https://www.stnewhorizons.org/ai/events/STH_disease.102.md) after 1440 days (random delay up to 720 days)
 
 ### Triggers events
 
-- [\[From.GetName\] Retires](STH_disease.102.md) (`STH_disease.102`)
+- [\[From.GetName\] Retires](https://www.stnewhorizons.org/ai/events/STH_disease.102.md) (`STH_disease.102`)
 
 ## Option 2 of 2: Unfortunate.
 
@@ -66,25 +66,25 @@ Button text key: `STH_disease.101.z`
 
 Events that fire this event:
 
-- [\[From.GetName\] Diagnosed](STH_disease.100.md) (`STH_disease.100`) - via option 6 "Unfortunate."
+- [\[From.GetName\] Diagnosed](https://www.stnewhorizons.org/ai/events/STH_disease.100.md) (`STH_disease.100`) - via option 6 "Unfortunate."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[From.GetName\] Retires](STH_disease.102.md) (`STH_disease.102`) - from option 1
+- [\[From.GetName\] Retires](https://www.stnewhorizons.org/ai/events/STH_disease.102.md) (`STH_disease.102`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_disease.1`](STH_disease.1.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_disease.1`](https://www.stnewhorizons.org/ai/events/STH_disease.1.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_disease.1`](STH_disease.1.md)
-- depth 1: [\[From.GetName\] Diagnosed](STH_disease.100.md) (`STH_disease.100`)
-- depth 2: [\[From.GetName\] Complications](STH_disease.101.md) (`STH_disease.101`) <- **this event**
-- depth 3: [\[From.GetName\] Retires](STH_disease.102.md) (`STH_disease.102`)
+- depth 0: [`STH_disease.1`](https://www.stnewhorizons.org/ai/events/STH_disease.1.md)
+- depth 1: [\[From.GetName\] Diagnosed](https://www.stnewhorizons.org/ai/events/STH_disease.100.md) (`STH_disease.100`)
+- depth 2: [\[From.GetName\] Complications](https://www.stnewhorizons.org/ai/events/STH_disease.101.md) (`STH_disease.101`) <- **this event**
+- depth 3: [\[From.GetName\] Retires](https://www.stnewhorizons.org/ai/events/STH_disease.102.md) (`STH_disease.102`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

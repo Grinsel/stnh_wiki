@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theSilentEnemy_event.1`
-- **Listed in:** [Events > STH_theSilentEnemy_event](groups/sth-thesilentenemy-event.md)
+- **Listed in:** [Events > STH_theSilentEnemy_event](https://www.stnewhorizons.org/ai/events/groups/sth-thesilentenemy-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.1)
 
 ## Properties
@@ -40,14 +40,14 @@ Button text key: `STH_theSilentEnemy_event.1.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **20:**
-      - Trigger event [STH_theSilentEnemy_event.2](STH_theSilentEnemy_event.2.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.2](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.2.md) after 2 days
     - **80:**
-      - Trigger event [STH_theSilentEnemy_event.3](STH_theSilentEnemy_event.3.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.3](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.3.md) after 2 days
 
 ### Triggers events
 
-- [The Silent Enemy](STH_theSilentEnemy_event.2.md) (`STH_theSilentEnemy_event.2`)
-- [The Silent Enemy](STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.2.md) (`STH_theSilentEnemy_event.2`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`)
 
 ## Option 2 of 3: Wait for the ship to return.
 
@@ -58,14 +58,14 @@ Button text key: `STH_theSilentEnemy_event.1.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_theSilentEnemy_event.4](STH_theSilentEnemy_event.4.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.4](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.4.md) after 2 days
     - **50:**
-      - Trigger event [STH_theSilentEnemy_event.5](STH_theSilentEnemy_event.5.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.5](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.5.md) after 2 days
 
 ### Triggers events
 
-- [The Silent Enemy](STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`)
-- [The Silent Enemy](STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`)
 
 ## Option 3 of 3: Leave orbit, we don't want a confrontation.
 
@@ -76,48 +76,48 @@ Button text key: `STH_theSilentEnemy_event.1.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **90:**
-      - Trigger event [STH_theSilentEnemy_event.6](STH_theSilentEnemy_event.6.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.6](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.6.md) after 2 days
     - **10:**
-      - Trigger event [STH_theSilentEnemy_event.7](STH_theSilentEnemy_event.7.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.7](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.7.md) after 2 days
 
 ### Triggers events
 
-- [The Silent Enemy](STH_theSilentEnemy_event.6.md) (`STH_theSilentEnemy_event.6`)
-- [The Silent Enemy](STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.6.md) (`STH_theSilentEnemy_event.6`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`)
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [The Silent Enemy](STH_theSilentEnemy_event.2.md) (`STH_theSilentEnemy_event.2`) - from option 1
-- [The Silent Enemy](STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`) - from option 1
-- [The Silent Enemy](STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`) - from option 2
-- [The Silent Enemy](STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`) - from option 2
-- [The Silent Enemy](STH_theSilentEnemy_event.6.md) (`STH_theSilentEnemy_event.6`) - from option 3
-- [The Silent Enemy](STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`) - from option 3
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.2.md) (`STH_theSilentEnemy_event.2`) - from option 1
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`) - from option 1
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`) - from option 2
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`) - from option 2
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.6.md) (`STH_theSilentEnemy_event.6`) - from option 3
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) (this event); this event is at depth 0.
+Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) <- **this event**
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.2.md) (`STH_theSilentEnemy_event.2`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.6.md) (`STH_theSilentEnemy_event.6`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`)
-- depth 2: [The Silent Enemy](STH_theSilentEnemy_event.10.md) (`STH_theSilentEnemy_event.10`)
-- depth 2: [The Silent Enemy](STH_theSilentEnemy_event.11.md) (`STH_theSilentEnemy_event.11`)
-- depth 2: [The Silent Enemy](STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`)
-- depth 2: [The Silent Enemy](STH_theSilentEnemy_event.8.md) (`STH_theSilentEnemy_event.8`)
-- depth 2: [The Silent Enemy](STH_theSilentEnemy_event.9.md) (`STH_theSilentEnemy_event.9`)
-- depth 3: [The Silent Enemy](STH_theSilentEnemy_event.13.md) (`STH_theSilentEnemy_event.13`)
-- depth 3: [The Silent Enemy](STH_theSilentEnemy_event.14.md) (`STH_theSilentEnemy_event.14`)
-- depth 3: [The Silent Enemy](STH_theSilentEnemy_event.15.md) (`STH_theSilentEnemy_event.15`)
+- depth 0: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) <- **this event**
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.2.md) (`STH_theSilentEnemy_event.2`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.3.md) (`STH_theSilentEnemy_event.3`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.6.md) (`STH_theSilentEnemy_event.6`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.7.md) (`STH_theSilentEnemy_event.7`)
+- depth 2: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.10.md) (`STH_theSilentEnemy_event.10`)
+- depth 2: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.11.md) (`STH_theSilentEnemy_event.11`)
+- depth 2: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`)
+- depth 2: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.8.md) (`STH_theSilentEnemy_event.8`)
+- depth 2: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.9.md) (`STH_theSilentEnemy_event.9`)
+- depth 3: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.13.md) (`STH_theSilentEnemy_event.13`)
+- depth 3: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.14.md) (`STH_theSilentEnemy_event.14`)
+- depth 3: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.15.md) (`STH_theSilentEnemy_event.15`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1078`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1078](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1078)
 
 ## Properties
@@ -26,13 +26,13 @@ By accelerating the growth cycle of our genetically engineered soldiers in our b
 
 All of these must be researched first:
 
-- [Improved Ketracel White Synthesis](tech_society_improved_477.md) (`tech_society_improved_477`)
+- [Improved Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_improved_477.md) (`tech_society_improved_477`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Stimulant Diet](tech_society_stimulant_491.md) (`tech_society_stimulant_491`)
+- [Stimulant Diet](https://www.stnewhorizons.org/ai/tech/tech_society_stimulant_491.md) (`tech_society_stimulant_491`)
 
 ## Effects
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Automated Cloning Centre](../buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`)
+- [Automated Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

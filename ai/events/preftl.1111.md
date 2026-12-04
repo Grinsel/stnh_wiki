@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.1111`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1111](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1111)
 
 ## Properties
@@ -47,24 +47,24 @@ Button text key: `ACKNOWLEDGED`
 Executed after the player has picked an option (whichever it is):
 
 - ***Behind the scenes:***
-  - Trigger event [action.1](action.1.md)
+  - Trigger event [action.1](https://www.stnewhorizons.org/ai/events/action.1.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [First Contact](action.1.md) (`action.1`) - from the event's own effects (not a specific option)
+- [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 2.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [Communications Established](preftl.1111.md) (`preftl.1111`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [Communications Established](https://www.stnewhorizons.org/ai/events/preftl.1111.md) (`preftl.1111`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_hive_stargazers`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_stargazers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_stargazers)
 
 ## Properties
@@ -50,10 +50,10 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (3)
 
-- [Genesis Guides](civic_guided_sapience.md) (`civic_guided_sapience`) - in: requirements
-- [Hyperspace Synchronicity](civic_hive_hyperspace_specialty.md) (`civic_hive_hyperspace_specialty`) - in: requirements
-- [Sovereign Guardianship](civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
+- [Genesis Guides](https://www.stnewhorizons.org/ai/civics/civic_guided_sapience.md) (`civic_guided_sapience`) - in: requirements
+- [Hyperspace Synchronicity](https://www.stnewhorizons.org/ai/civics/civic_hive_hyperspace_specialty.md) (`civic_hive_hyperspace_specialty`) - in: requirements
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

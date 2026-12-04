@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3027`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3027](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3027)
 
 ## Properties
@@ -22,29 +22,29 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - Country flag *"generations_pick_again"* is set
 - **Then do:**
-  - Trigger event [STH_galactic_features.3028](STH_galactic_features.3028.md)
+  - Trigger event [STH_galactic_features.3028](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3028.md)
 - **If the following is true:**
   - **Not:** Country flag *"generations_pick_again"* is set
 - **Then do:**
   - Set country flag *"generations_pick_again"*
-  - Trigger event [STH_galactic_features.3029](STH_galactic_features.3029.md)
+  - Trigger event [STH_galactic_features.3029](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3029.md)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Failed to Reach Soran in Time](STH_galactic_features.3028.md) (`STH_galactic_features.3028`) - from the event's own effects (not a specific option)
-- [Wrong Choice of Planet](STH_galactic_features.3029.md) (`STH_galactic_features.3029`) - from the event's own effects (not a specific option)
+- [Failed to Reach Soran in Time](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3028.md) (`STH_galactic_features.3028`) - from the event's own effects (not a specific option)
+- [Wrong Choice of Planet](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3029.md) (`STH_galactic_features.3029`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.3027`](STH_galactic_features.3027.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.3027`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.3027`](STH_galactic_features.3027.md) <- **this event**
-- depth 1: [Failed to Reach Soran in Time](STH_galactic_features.3028.md) (`STH_galactic_features.3028`)
-- depth 1: [Wrong Choice of Planet](STH_galactic_features.3029.md) (`STH_galactic_features.3029`)
+- depth 0: [`STH_galactic_features.3027`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.md) <- **this event**
+- depth 1: [Failed to Reach Soran in Time](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3028.md) (`STH_galactic_features.3028`)
+- depth 1: [Wrong Choice of Planet](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3029.md) (`STH_galactic_features.3029`)
 
 ## Flags set by this event
 
@@ -52,4 +52,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

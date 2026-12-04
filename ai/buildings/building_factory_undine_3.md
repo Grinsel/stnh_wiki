@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_factory_undine_3`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_factory_undine_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_factory_undine_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Manufacturing Building This sprawling geo-fabrication hub integrates the planet'
 
 All of these technologies must be researched before the building becomes available:
 
-- [Reef Extension](../tech/tech_society_21941.md) (`tech_society_21941`)
+- [Reef Extension](https://www.stnewhorizons.org/ai/tech/tech_society_21941.md) (`tech_society_21941`)
 
 ## Upgrades To
 
-- [Fluidic Gestalt Nexus](building_factory_undine_4.md) (`building_factory_undine_4`)
+- [Fluidic Gestalt Nexus](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_4.md) (`building_factory_undine_4`)
 
 ## Upgraded from
 
-- [Fluidic Fabricator Complex](building_factory_undine_2.md) (`building_factory_undine_2`)
+- [Fluidic Fabricator Complex](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_2.md) (`building_factory_undine_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Fluidic Industrial Centre](building_factory_undine_1.md) (`building_factory_undine_1`)
-2. [Fluidic Fabricator Complex](building_factory_undine_2.md) (`building_factory_undine_2`)
-3. [Fluidic Geo-Fabrication Hub](building_factory_undine_3.md) (`building_factory_undine_3`) (this building)
-4. [Fluidic Gestalt Nexus](building_factory_undine_4.md) (`building_factory_undine_4`)
+1. [Fluidic Industrial Centre](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_1.md) (`building_factory_undine_1`)
+2. [Fluidic Fabricator Complex](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_2.md) (`building_factory_undine_2`)
+3. [Fluidic Geo-Fabrication Hub](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_3.md) (`building_factory_undine_3`) (this building)
+4. [Fluidic Gestalt Nexus](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_4.md) (`building_factory_undine_4`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Bio-Former](../jobs/undine_artisan.md) (`undine_artisan`): +600 (triggered planet modifier, only while its condition is met)
+- [Bio-Former](https://www.stnewhorizons.org/ai/jobs/undine_artisan.md) (`undine_artisan`): +600 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

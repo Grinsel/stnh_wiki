@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_quasi-interacting_680`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_quasi-interacting_680](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_quasi-interacting_680)
 
 ## Properties
@@ -26,7 +26,7 @@ Simulations have been made to test exotic matter as a transfer medium. Using cer
 
 All of these must be researched first:
 
-- [Heavy Polaron Torpedo](tech_engineering_heavy_674.md) (`tech_engineering_heavy_674`)
+- [Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_heavy_674.md) (`tech_engineering_heavy_674`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Medium Quasi-Interlacing Polaron Torpedo](../components/TORPEDO_C_POLARON_TORPEDO_6b.md) (`TORPEDO_C_POLARON_TORPEDO_6b`)
-- [Heavy Quasi-Interlacing Polaron Torpedo](../components/TORPEDO_D_POLARON_TORPEDO_6b.md) (`TORPEDO_D_POLARON_TORPEDO_6b`)
-- [Very Heavy Quasi-Interlacing Polaron Torpedo](../components/TORPEDO_E_POLARON_TORPEDO_6b.md) (`TORPEDO_E_POLARON_TORPEDO_6b`)
+- [Medium Quasi-Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARON_TORPEDO_6b.md) (`TORPEDO_C_POLARON_TORPEDO_6b`)
+- [Heavy Quasi-Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_6b.md) (`TORPEDO_D_POLARON_TORPEDO_6b`)
+- [Very Heavy Quasi-Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARON_TORPEDO_6b.md) (`TORPEDO_E_POLARON_TORPEDO_6b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

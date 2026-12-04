@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5042`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5042](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5042)
 
 ## Properties
@@ -54,18 +54,18 @@ Button text key: `CURSES`
 
 Events that fire this event:
 
-- [Drain on Resources](operation.5040.md) (`operation.5040`) - via option 1 "This cannot be tolerated. Issue reprimands."
+- [Drain on Resources](https://www.stnewhorizons.org/ai/events/operation.5040.md) (`operation.5040`) - via option 1 "This cannot be tolerated. Issue reprimands."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Drain on Resources](operation.5040.md) (`operation.5040`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Drain on Resources](https://www.stnewhorizons.org/ai/events/operation.5040.md) (`operation.5040`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Drain on Resources](operation.5040.md) (`operation.5040`)
-- depth 1: [Operatives Toe the Line](operation.5041.md) (`operation.5041`)
-- depth 1: [Operatives Cut Ties](operation.5042.md) (`operation.5042`) <- **this event**
+- depth 0: [Drain on Resources](https://www.stnewhorizons.org/ai/events/operation.5040.md) (`operation.5040`)
+- depth 1: [Operatives Toe the Line](https://www.stnewhorizons.org/ai/events/operation.5041.md) (`operation.5041`)
+- depth 1: [Operatives Cut Ties](https://www.stnewhorizons.org/ai/events/operation.5042.md) (`operation.5042`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.18`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.18](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.18)
 
 ## Properties
@@ -39,40 +39,40 @@ Button text key: `STH_MirrorUniverse_event.18.a`
   - **Randomly choose one of:**
     - **30:**
       - **The owner:**
-        - Trigger event [STH_MirrorUniverse_event.20](STH_MirrorUniverse_event.20.md) after 20 days (random delay up to 10 days)
+        - Trigger event [STH_MirrorUniverse_event.20](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.20.md) after 20 days (random delay up to 10 days)
     - **30:**
       - **The owner:**
-        - Trigger event [STH_MirrorUniverse_event.30](STH_MirrorUniverse_event.30.md) after 20 days (random delay up to 10 days)
+        - Trigger event [STH_MirrorUniverse_event.30](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.md) after 20 days (random delay up to 10 days)
     - **40:**
 
 ### Triggers events
 
-- [Renegade Mutiny](STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`)
-- [Alien Hijack](STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`)
+- [Renegade Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`)
+- [Alien Hijack](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`) - via option 1 "Set a course for \[Root.Owner.Capital.GetName\]."
+- [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`) - via option 1 "Set a course for \[Root.Owner.Capital.GetName\]."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Renegade Mutiny](STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`) - from option 1
-- [Alien Hijack](STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`) - from option 1
+- [Renegade Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`) - from option 1
+- [Alien Hijack](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 2.
+Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
-- depth 1: [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
-- depth 2: [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) <- **this event**
+- depth 0: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
+- depth 1: [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
+- depth 2: [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

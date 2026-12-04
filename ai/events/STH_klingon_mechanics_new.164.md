@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.164`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.164](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.164)
 
 ## Properties
@@ -121,11 +121,11 @@ Button text key: `STH_klingon_mechanics.164.a`
     - **The source's source:**
       - Set country flag *"klingon_forced_peace"* (600 days)
   - **20:**
-    - Trigger event [STH_klingon_mechanics_new.171](STH_klingon_mechanics_new.171.md) after 20 days (random delay up to 5 days)
+    - Trigger event [STH_klingon_mechanics_new.171](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.171.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [House feud heats up again](STH_klingon_mechanics_new.171.md) (`STH_klingon_mechanics_new.171`)
+- [House feud heats up again](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.171.md) (`STH_klingon_mechanics_new.171`)
 
 ### Flags set
 
@@ -164,23 +164,23 @@ Button text key: `STH_klingon_mechanics.164.b`
 
 Events that fire this event:
 
-- [`STH_klingon_mechanics_new.163`](STH_klingon_mechanics_new.163.md) - via its own effects (not a specific option)
+- [`STH_klingon_mechanics_new.163`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.163.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [House feud heats up again](STH_klingon_mechanics_new.171.md) (`STH_klingon_mechanics_new.171`) - from option 1
+- [House feud heats up again](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.171.md) (`STH_klingon_mechanics_new.171`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.163`](STH_klingon_mechanics_new.163.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.163`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.163.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics_new.163`](STH_klingon_mechanics_new.163.md)
-- depth 1: [Feuding Houses](STH_klingon_mechanics_new.164.md) (`STH_klingon_mechanics_new.164`) <- **this event**
-- depth 2: [House feud heats up again](STH_klingon_mechanics_new.171.md) (`STH_klingon_mechanics_new.171`)
+- depth 0: [`STH_klingon_mechanics_new.163`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.163.md)
+- depth 1: [Feuding Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.164.md) (`STH_klingon_mechanics_new.164`) <- **this event**
+- depth 2: [House feud heats up again](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.171.md) (`STH_klingon_mechanics_new.171`)
 
 ## Flags set by this event
 
@@ -188,4 +188,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_tax_collectors`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_tax_collectors](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_tax_collectors)
 
 ## Properties
@@ -37,13 +37,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Tax Collector](../jobs/overlord_tax_collector.md) (`overlord_tax_collector`): +200 (planet modifier)
+- [Tax Collector](https://www.stnewhorizons.org/ai/jobs/overlord_tax_collector.md) (`overlord_tax_collector`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -78,4 +78,4 @@ Tooltip texts attached to the conditions above (shown in game when a condition a
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

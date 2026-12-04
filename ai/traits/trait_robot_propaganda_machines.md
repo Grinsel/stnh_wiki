@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_propaganda_machines`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_propaganda_machines](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_propaganda_machines)
 
 ## Description
@@ -27,8 +27,8 @@ Units are constantly uplinked to a central stream of public service announcement
 
 Cannot be combined with:
 
-- [Quarrelsome](trait_robot_quarrelsome.md) (`trait_robot_quarrelsome`)
+- [Quarrelsome](https://www.stnewhorizons.org/ai/traits/trait_robot_quarrelsome.md) (`trait_robot_quarrelsome`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

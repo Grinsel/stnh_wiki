@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_subspace_34`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_subspace_34](https://www.stnewhorizons.org/tech.html?focus=tech_physics_subspace_34)
 
 ## Properties
@@ -26,14 +26,14 @@ Sensors which detect the subspace fluctuations left in the wake of traveling sta
 
 All of these must be researched first:
 
-- [Optical Sensors](tech_optical_sensor.md) (`tech_optical_sensor`)
+- [Optical Sensors](https://www.stnewhorizons.org/ai/tech/tech_optical_sensor.md) (`tech_optical_sensor`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Mobile Archaeological Lab](tech_society_21961.md) (`tech_society_21961`)
-- [Stellar Cartography Lab](tech_physics_stellar_35.md) (`tech_physics_stellar_35`)
+- [Mobile Archaeological Lab](https://www.stnewhorizons.org/ai/tech/tech_society_21961.md) (`tech_society_21961`)
+- [Stellar Cartography Lab](https://www.stnewhorizons.org/ai/tech/tech_physics_stellar_35.md) (`tech_physics_stellar_35`)
 
 ## Effects (2)
 
@@ -41,8 +41,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Nuclear Electronic Lab](../components/utility_large_labs_2.md) (`utility_large_labs_2`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Nuclear Electronic Lab](../components/utility_large_labs_2.md) (`utility_large_labs_2`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Nuclear Electronic Lab](https://www.stnewhorizons.org/ai/components/utility_large_labs_2.md) (`utility_large_labs_2`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Nuclear Electronic Lab](https://www.stnewhorizons.org/ai/components/utility_large_labs_2.md) (`utility_large_labs_2`))
 
 ## Unlocks
 
@@ -59,10 +59,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Escape Pods](../components/required_science_escape_1.md) (`required_science_escape_1`)
-- [Escape Pods](../components/required_tactical_escape_1.md) (`required_tactical_escape_1`)
-- [Nuclear Electronic Lab](../components/utility_large_labs_2.md) (`utility_large_labs_2`)
+- [Escape Pods](https://www.stnewhorizons.org/ai/components/required_science_escape_1.md) (`required_science_escape_1`)
+- [Escape Pods](https://www.stnewhorizons.org/ai/components/required_tactical_escape_1.md) (`required_tactical_escape_1`)
+- [Nuclear Electronic Lab](https://www.stnewhorizons.org/ai/components/utility_large_labs_2.md) (`utility_large_labs_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

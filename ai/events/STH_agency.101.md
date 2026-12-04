@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_agency.101`
-- **Listed in:** [Events > STH_agency](groups/sth-agency.md)
+- **Listed in:** [Events > STH_agency](https://www.stnewhorizons.org/ai/events/groups/sth-agency.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.101](https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.101)
 
 ## Properties
@@ -46,11 +46,11 @@ Button text key: `STH_agency.101.a`
 
 - Apply modifier **"Borg Reclamation Project"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.110](STH_agency.110.md)
+  - Trigger event [STH_agency.110](https://www.stnewhorizons.org/ai/events/STH_agency.110.md)
 
 ### Triggers events
 
-- [`STH_agency.110`](STH_agency.110.md)
+- [`STH_agency.110`](https://www.stnewhorizons.org/ai/events/STH_agency.110.md)
 
 ## After Effects
 
@@ -62,25 +62,25 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [The Borg Reclamation Project](STH_admonition.53.md) (`STH_admonition.53`) - via option 1 "As it should be."
+- [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_admonition.53.md) (`STH_admonition.53`) - via option 1 "As it should be."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_agency.110`](STH_agency.110.md) - from option 1
+- [`STH_agency.110`](https://www.stnewhorizons.org/ai/events/STH_agency.110.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 4.
+Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`)
-- depth 1: [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`)
-- depth 2: [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`)
-- depth 3: [The Borg Reclamation Project](STH_admonition.53.md) (`STH_admonition.53`)
-- depth 4: [The Borg Reclamation Project](STH_agency.101.md) (`STH_agency.101`) <- **this event**
+- depth 0: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`)
+- depth 1: [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`)
+- depth 2: [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`)
+- depth 3: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_admonition.53.md) (`STH_admonition.53`)
+- depth 4: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.101.md) (`STH_agency.101`) <- **this event**
 
 ## Flags set by this event
 
@@ -88,4 +88,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

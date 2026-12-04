@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_doopler`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_doopler](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_doopler)
 
 ## Description
@@ -32,9 +32,9 @@ This species has the unusual habit of duplicating if they become stressed, which
 
 Cannot be combined with:
 
-- [Charismatic](trait_charismatic.md) (`trait_charismatic`)
-- [Repugnant](trait_repugnant.md) (`trait_repugnant`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

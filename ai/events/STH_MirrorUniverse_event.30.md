@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.30`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.30](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.30)
 
 ## Properties
@@ -44,14 +44,14 @@ Button text key: `STH_MirrorUniverse_event.30.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **40:**
-      - Trigger event [STH_MirrorUniverse_event.31](STH_MirrorUniverse_event.31.md)
+      - Trigger event [STH_MirrorUniverse_event.31](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.md)
     - **60:**
-      - Trigger event [STH_MirrorUniverse_event.32](STH_MirrorUniverse_event.32.md)
+      - Trigger event [STH_MirrorUniverse_event.32](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.32.md)
 
 ### Triggers events
 
-- [Alien Victory](STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`)
-- [Alien Defeat](STH_MirrorUniverse_event.32.md) (`STH_MirrorUniverse_event.32`)
+- [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`)
+- [Alien Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.32.md) (`STH_MirrorUniverse_event.32`)
 
 ## Option 2 of 2: Capture Engineering!
 
@@ -62,42 +62,42 @@ Button text key: `STH_MirrorUniverse_event.30.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **20:**
-      - Trigger event [STH_MirrorUniverse_event.33](STH_MirrorUniverse_event.33.md)
+      - Trigger event [STH_MirrorUniverse_event.33](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.md)
     - **80:**
-      - Trigger event [STH_MirrorUniverse_event.34](STH_MirrorUniverse_event.34.md)
+      - Trigger event [STH_MirrorUniverse_event.34](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.34.md)
 
 ### Triggers events
 
-- [Alien Victory](STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`)
-- [Alien Defeat](STH_MirrorUniverse_event.34.md) (`STH_MirrorUniverse_event.34`)
+- [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`)
+- [Alien Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.34.md) (`STH_MirrorUniverse_event.34`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) - via option 1 "We need this technology!"
-- [Disobeyed Orders](STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`) - via option 1 "The Rebellion will be crushed!"
+- [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) - via option 1 "We need this technology!"
+- [Disobeyed Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`) - via option 1 "The Rebellion will be crushed!"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Alien Victory](STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`) - from option 1
-- [Alien Defeat](STH_MirrorUniverse_event.32.md) (`STH_MirrorUniverse_event.32`) - from option 1
-- [Alien Victory](STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`) - from option 2
-- [Alien Defeat](STH_MirrorUniverse_event.34.md) (`STH_MirrorUniverse_event.34`) - from option 2
+- [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`) - from option 1
+- [Alien Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.32.md) (`STH_MirrorUniverse_event.32`) - from option 1
+- [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`) - from option 2
+- [Alien Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.34.md) (`STH_MirrorUniverse_event.34`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 3.
+Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
-- depth 1: [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
-- depth 2: [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
-- depth 3: [Alien Hijack](STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`) <- **this event**
+- depth 0: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
+- depth 1: [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
+- depth 2: [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
+- depth 3: [Alien Hijack](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `SkrreeanRepublic`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=SkrreeanRepublic](https://www.stnewhorizons.org/empires.html?tab=empires&select=SkrreeanRepublic)
 
 ## Overview
@@ -26,8 +26,8 @@ The Skrreea have a legend of their destined homeworld, Kentanna. It is said to b
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Circle of Matrons](../governments/gov_circle_matrons.md) (`gov_circle_matrons`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Circle of Matrons](https://www.stnewhorizons.org/ai/governments/gov_circle_matrons.md) (`gov_circle_matrons`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** SKR
 - **Culture:** `generic_02`
@@ -42,8 +42,8 @@ The Skrreea have a legend of their destined homeworld, Kentanna. It is said to b
 
 ## Civics
 
-- [Agrarian Idyll](../civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`)
-- [Matriarchy](../civics/civic_matriarchy.md) (`civic_matriarchy`)
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`)
+- [Matriarchy](https://www.stnewhorizons.org/ai/civics/civic_matriarchy.md) (`civic_matriarchy`)
 
 ## Species
 
@@ -67,10 +67,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Agrarian](../traits/trait_agrarian.md) (`trait_agrarian`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Agrarian](https://www.stnewhorizons.org/ai/traits/trait_agrarian.md) (`trait_agrarian`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Haneev
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `First Mother`
 
 ## Galaxy maps
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

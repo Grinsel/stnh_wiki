@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sol_feature_repair.1`
-- **Listed in:** [Events > STH_sol_feature_repair](groups/sth-sol-feature-repair.md)
+- **Listed in:** [Events > STH_sol_feature_repair](https://www.stnewhorizons.org/ai/events/groups/sth-sol-feature-repair.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sol_feature_repair&selectedEvent=STH_sol_feature_repair.1](https://www.stnewhorizons.org/events.html?namespace=STH_sol_feature_repair&selectedEvent=STH_sol_feature_repair.1)
 
 ## Properties
@@ -107,4 +107,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

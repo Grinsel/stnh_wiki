@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.3`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.3](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.3)
 
 ## Properties
@@ -142,4 +142,4 @@ This button text is used if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

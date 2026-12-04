@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `tngUnitedFederationofPlanets`
-- **Listed in:** [Empires > Alternate Timeline](index.md)
+- **Listed in:** [Empires > Alternate Timeline](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=tngUnitedFederationofPlanets](https://www.stnewhorizons.org/empires.html?tab=empires&select=tngUnitedFederationofPlanets)
 
 ## Overview
@@ -28,8 +28,8 @@ The wars and tensions of the late 22nd century have now largely passed, and the 
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Federal Republic](../governments/gov_federal_republic.md) (`gov_federal_republic`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Federal Republic](https://www.stnewhorizons.org/ai/governments/gov_federal_republic.md) (`gov_federal_republic`)
 - **Origin:** Space the Final Frontier (`origin_ufp_2300`)
 - **Ship Prefix:** USS
 - **Culture:** `federation`
@@ -45,8 +45,8 @@ The wars and tensions of the late 22nd century have now largely passed, and the 
 
 ## Civics
 
-- [Prime Directive](../civics/civic_prime_directive.md) (`civic_prime_directive`)
-- [Spirit of Exploration](../civics/civic_spirit_exploration.md) (`civic_spirit_exploration`)
+- [Prime Directive](https://www.stnewhorizons.org/ai/civics/civic_prime_directive.md) (`civic_prime_directive`)
+- [Spirit of Exploration](https://www.stnewhorizons.org/ai/civics/civic_spirit_exploration.md) (`civic_spirit_exploration`)
 
 ## Species
 
@@ -71,9 +71,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -100,4 +100,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

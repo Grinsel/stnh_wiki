@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_wilderness_capital_2`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_wilderness_capital_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_wilderness_capital_2)
 
 ## Properties
@@ -23,23 +23,23 @@ Capitol Building The Hunter's Cabin is the centralised location on a hunting pla
 
 All of these technologies must be researched before the building becomes available:
 
-- [Spirit of the Hunt](../tech/tech_society_21816.md) (`tech_society_21816`)
+- [Spirit of the Hunt](https://www.stnewhorizons.org/ai/tech/tech_society_21816.md) (`tech_society_21816`)
 
 ## Jobs provided (11)
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Administrator](../jobs/administrator.md) (`administrator`): +100 (planet modifier)
-- [Factory Worker](../jobs/foundry.md) (`foundry`): +100 (planet modifier)
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
-- [Biologist](../jobs/researcher_society.md) (`researcher_society`): +100 (planet modifier)
-- [Chemist](../jobs/researcher_engineering.md) (`researcher_engineering`): +100 (planet modifier)
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
-- [Biologist](../jobs/researcher_society.md) (`researcher_society`): +100 (planet modifier)
-- [Chemist](../jobs/researcher_engineering.md) (`researcher_engineering`): +100 (planet modifier)
-- [Trader](../jobs/commerce.md) (`commerce`): +100 (planet modifier)
-- [Soldier](../jobs/soldier.md) (`soldier`): +100 (planet modifier)
-- [Miner](../jobs/miner.md) (`miner`): +100 (planet modifier)
+- [Administrator](https://www.stnewhorizons.org/ai/jobs/administrator.md) (`administrator`): +100 (planet modifier)
+- [Factory Worker](https://www.stnewhorizons.org/ai/jobs/foundry.md) (`foundry`): +100 (planet modifier)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
+- [Biologist](https://www.stnewhorizons.org/ai/jobs/researcher_society.md) (`researcher_society`): +100 (planet modifier)
+- [Chemist](https://www.stnewhorizons.org/ai/jobs/researcher_engineering.md) (`researcher_engineering`): +100 (planet modifier)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
+- [Biologist](https://www.stnewhorizons.org/ai/jobs/researcher_society.md) (`researcher_society`): +100 (planet modifier)
+- [Chemist](https://www.stnewhorizons.org/ai/jobs/researcher_engineering.md) (`researcher_engineering`): +100 (planet modifier)
+- [Trader](https://www.stnewhorizons.org/ai/jobs/commerce.md) (`commerce`): +100 (planet modifier)
+- [Soldier](https://www.stnewhorizons.org/ai/jobs/soldier.md) (`soldier`): +100 (planet modifier)
+- [Miner](https://www.stnewhorizons.org/ai/jobs/miner.md) (`miner`): +100 (planet modifier)
 
 ## Modifiers
 
@@ -79,4 +79,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

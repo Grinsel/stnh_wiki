@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_BURST_TETRYON_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BURST_TETRYON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BURST_TETRYON_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tetryonic Burst Barbette III: 7.2 Gigawatts
 
 Technologies required to use this component:
 
-- [Tetryon Gatling](../tech/tech_physics_tetryon_343.md) (`tech_physics_tetryon_343`)
+- [Tetryon Gatling](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_343.md) (`tech_physics_tetryon_343`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Tetryonic Burst Barbette IV](SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`)
-- **Upgraded from:** [Light Tetryonic Burst Barbette II](SMALL_BURST_TETRYON_2.md) (`SMALL_BURST_TETRYON_2`)
+- **Upgrades to:** [Light Tetryonic Burst Barbette IV](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`)
+- **Upgraded from:** [Light Tetryonic Burst Barbette II](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_2.md) (`SMALL_BURST_TETRYON_2`)
 
 ## Same component set (1)
 
 Other components in set `BURST_TETRYON_3`:
 
-- [Medium Tetryonic Burst Barbette III](MEDIUM_BURST_TETRYON_3.md) (`MEDIUM_BURST_TETRYON_3`) - Medium
+- [Medium Tetryonic Burst Barbette III](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_3.md) (`MEDIUM_BURST_TETRYON_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

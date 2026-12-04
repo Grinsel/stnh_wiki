@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_crisis.102`
-- **Listed in:** [Events > STH_undine_crisis](groups/sth-undine-crisis.md)
+- **Listed in:** [Events > STH_undine_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.102](https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.102)
 
 ## Properties
@@ -40,18 +40,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Incoming Transmission](STH_undine_crisis.101.md) (`STH_undine_crisis.101`) - via option 3 "End transmission."
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.md) (`STH_undine_crisis.101`) - via option 3 "End transmission."
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 2.
+Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`)
-- depth 1: [Incoming Transmission](STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
-- depth 2: [`STH_undine_crisis.102`](STH_undine_crisis.102.md) <- **this event**
+- depth 0: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
+- depth 2: [`STH_undine_crisis.102`](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

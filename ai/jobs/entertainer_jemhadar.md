@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `entertainer_jemhadar`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=entertainer_jemhadar](https://www.stnewhorizons.org/economy.html?tab=jobs&select=entertainer_jemhadar)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -3
 
 ## Modifiers
 
@@ -76,11 +76,11 @@ Buildings, districts and deposits whose modifiers add this job (`job_entertainer
 
 ### Buildings (4)
 
-- [Jem'Hadar Training Arena](../buildings/building_holodeck_1_jemhadar.md) (`building_holodeck_1_jemhadar`): +200 (planet modifier)
-- [Jem'Hadar Gladiatorium](../buildings/building_holodeck_2_jemhadar.md) (`building_holodeck_2_jemhadar`): +300 (planet modifier)
-- [Dominion Proving Grounds](../buildings/building_holodeck_3_jemhadar.md) (`building_holodeck_3_jemhadar`): +400 (planet modifier)
-- [The Final Crucible](../buildings/building_holodeck_4_jemhadar.md) (`building_holodeck_4_jemhadar`): +500 (planet modifier)
+- [Jem'Hadar Training Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_jemhadar.md) (`building_holodeck_1_jemhadar`): +200 (planet modifier)
+- [Jem'Hadar Gladiatorium](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_jemhadar.md) (`building_holodeck_2_jemhadar`): +300 (planet modifier)
+- [Dominion Proving Grounds](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_jemhadar.md) (`building_holodeck_3_jemhadar`): +400 (planet modifier)
+- [The Final Crucible](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_jemhadar.md) (`building_holodeck_4_jemhadar`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

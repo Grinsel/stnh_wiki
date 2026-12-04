@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.917`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.917](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.917)
 
 ## Properties
@@ -77,12 +77,12 @@ Button text key: `STH_federation_story.917.c`
 ### Effects
 
 - **Response text:** Do You Know The Klingon Proverb Which Tells Us Revenge Is A Dish That Is Best Served Cold? It Is Very Cold... In Space!
-- Trigger event [STH_federation_story.918](STH_federation_story.918.md) after 4 days
+- Trigger event [STH_federation_story.918](https://www.stnewhorizons.org/ai/events/STH_federation_story.918.md) after 4 days
 - Set global flag *"khans_war_wok"*
 
 ### Triggers events
 
-- [Round Perdition's Flames](STH_federation_story.918.md) (`STH_federation_story.918`)
+- [Round Perdition's Flames](https://www.stnewhorizons.org/ai/events/STH_federation_story.918.md) (`STH_federation_story.918`)
 
 ### Flags set
 
@@ -102,16 +102,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Round Perdition's Flames](STH_federation_story.918.md) (`STH_federation_story.918`) - from option 3
+- [Round Perdition's Flames](https://www.stnewhorizons.org/ai/events/STH_federation_story.918.md) (`STH_federation_story.918`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Khaaaannnn](STH_federation_story.917.md) (`STH_federation_story.917`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Khaaaannnn](https://www.stnewhorizons.org/ai/events/STH_federation_story.917.md) (`STH_federation_story.917`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khaaaannnn](STH_federation_story.917.md) (`STH_federation_story.917`) <- **this event**
-- depth 1: [Round Perdition's Flames](STH_federation_story.918.md) (`STH_federation_story.918`)
+- depth 0: [Khaaaannnn](https://www.stnewhorizons.org/ai/events/STH_federation_story.917.md) (`STH_federation_story.917`) <- **this event**
+- depth 1: [Round Perdition's Flames](https://www.stnewhorizons.org/ai/events/STH_federation_story.918.md) (`STH_federation_story.918`)
 
 ## Flags set by this event
 
@@ -119,4 +119,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

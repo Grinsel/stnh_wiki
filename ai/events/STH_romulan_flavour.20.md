@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.20`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.20](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.20)
 
 ## Properties
@@ -60,48 +60,48 @@ Button text key: `STH_romulan_flavour.20.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_romulan_flavour.21](STH_romulan_flavour.21.md) after 1 days
+      - Trigger event [STH_romulan_flavour.21](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.21.md) after 1 days
     - **40:**
-      - Trigger event [STH_romulan_flavour.22](STH_romulan_flavour.22.md) after 1 days
+      - Trigger event [STH_romulan_flavour.22](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.22.md) after 1 days
     - **40:**
-      - Trigger event [STH_romulan_flavour.23](STH_romulan_flavour.23.md) after 1 days
+      - Trigger event [STH_romulan_flavour.23](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.23.md) after 1 days
     - **10:**
-      - Trigger event [STH_romulan_flavour.24](STH_romulan_flavour.24.md) after 1 days
+      - Trigger event [STH_romulan_flavour.24](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.24.md) after 1 days
 
 ### Triggers events
 
-- [Authorisation accepted](STH_romulan_flavour.21.md) (`STH_romulan_flavour.21`)
-- [Authorisation Accepted](STH_romulan_flavour.22.md) (`STH_romulan_flavour.22`)
-- [Authorisation Denied](STH_romulan_flavour.23.md) (`STH_romulan_flavour.23`)
-- [Authorisation Denied](STH_romulan_flavour.24.md) (`STH_romulan_flavour.24`)
+- [Authorisation accepted](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.21.md) (`STH_romulan_flavour.21`)
+- [Authorisation Accepted](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.22.md) (`STH_romulan_flavour.22`)
+- [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.23.md) (`STH_romulan_flavour.23`)
+- [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.24.md) (`STH_romulan_flavour.24`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_romulan_flavour.25`](STH_romulan_flavour.25.md) - via its own effects (not a specific option)
+- [`STH_romulan_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.25.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Authorisation accepted](STH_romulan_flavour.21.md) (`STH_romulan_flavour.21`) - from option 1
-- [Authorisation Accepted](STH_romulan_flavour.22.md) (`STH_romulan_flavour.22`) - from option 1
-- [Authorisation Denied](STH_romulan_flavour.23.md) (`STH_romulan_flavour.23`) - from option 1
-- [Authorisation Denied](STH_romulan_flavour.24.md) (`STH_romulan_flavour.24`) - from option 1
+- [Authorisation accepted](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.21.md) (`STH_romulan_flavour.21`) - from option 1
+- [Authorisation Accepted](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.22.md) (`STH_romulan_flavour.22`) - from option 1
+- [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.23.md) (`STH_romulan_flavour.23`) - from option 1
+- [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.24.md) (`STH_romulan_flavour.24`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_romulan_flavour.25`](STH_romulan_flavour.25.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_romulan_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.25.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_romulan_flavour.25`](STH_romulan_flavour.25.md)
-- depth 1: [An odd report](STH_romulan_flavour.20.md) (`STH_romulan_flavour.20`) <- **this event**
-- depth 2: [Authorisation accepted](STH_romulan_flavour.21.md) (`STH_romulan_flavour.21`)
-- depth 2: [Authorisation Accepted](STH_romulan_flavour.22.md) (`STH_romulan_flavour.22`)
-- depth 2: [Authorisation Denied](STH_romulan_flavour.23.md) (`STH_romulan_flavour.23`)
-- depth 2: [Authorisation Denied](STH_romulan_flavour.24.md) (`STH_romulan_flavour.24`)
+- depth 0: [`STH_romulan_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.25.md)
+- depth 1: [An odd report](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.20.md) (`STH_romulan_flavour.20`) <- **this event**
+- depth 2: [Authorisation accepted](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.21.md) (`STH_romulan_flavour.21`)
+- depth 2: [Authorisation Accepted](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.22.md) (`STH_romulan_flavour.22`)
+- depth 2: [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.23.md) (`STH_romulan_flavour.23`)
+- depth 2: [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.24.md) (`STH_romulan_flavour.24`)
 
 ## Flags set by this event
 
@@ -109,4 +109,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

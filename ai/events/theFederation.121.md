@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.121`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.121](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.121)
 
 ## Properties
@@ -115,11 +115,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [theFederation.122](theFederation.122.md)
+- Trigger event [theFederation.122](https://www.stnewhorizons.org/ai/events/theFederation.122.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.122.md) (`theFederation.122`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.122.md) (`theFederation.122`)
 
 ## Option 2 of 6: \[mediated2.GetName\]
 
@@ -139,11 +139,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [theFederation.122](theFederation.122.md)
+- Trigger event [theFederation.122](https://www.stnewhorizons.org/ai/events/theFederation.122.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.122.md) (`theFederation.122`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.122.md) (`theFederation.122`)
 
 ## Option 3 of 6: \[mediated3.GetName\]
 
@@ -163,11 +163,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [theFederation.122](theFederation.122.md)
+- Trigger event [theFederation.122](https://www.stnewhorizons.org/ai/events/theFederation.122.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.122.md) (`theFederation.122`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.122.md) (`theFederation.122`)
 
 ## Option 4 of 6: \[mediated4.GetName\]
 
@@ -187,11 +187,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [theFederation.122](theFederation.122.md)
+- Trigger event [theFederation.122](https://www.stnewhorizons.org/ai/events/theFederation.122.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.122.md) (`theFederation.122`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.122.md) (`theFederation.122`)
 
 ## Option 5 of 6: Request a new dossier.
 
@@ -200,7 +200,7 @@ Button text key: `theFederation.121.e`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.121](theFederation.121.md)
+  - Trigger event [theFederation.121](https://www.stnewhorizons.org/ai/events/theFederation.121.md)
 
 ### AI weight
 
@@ -210,7 +210,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.121.md) (`theFederation.121`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.121.md) (`theFederation.121`)
 
 ## Option 6 of 6: Back.
 
@@ -219,48 +219,48 @@ Button text key: `theFederation.121.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.120](theFederation.120.md)
+  - Trigger event [theFederation.120](https://www.stnewhorizons.org/ai/events/theFederation.120.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.120.md) (`theFederation.120`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.120.md) (`theFederation.120`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.120.md) (`theFederation.120`) - via option 1 "\[mediate1.GetName\]", option 2 "\[mediate2.GetName\]", option 3 "\[mediate3.GetName\]", option 4 "\[mediate4.GetName\]"
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.121.md) (`theFederation.121`) - via option 5 "Request a new dossier."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.122.md) (`theFederation.122`) - via option 2 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.120.md) (`theFederation.120`) - via option 1 "\[mediate1.GetName\]", option 2 "\[mediate2.GetName\]", option 3 "\[mediate3.GetName\]", option 4 "\[mediate4.GetName\]"
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.121.md) (`theFederation.121`) - via option 5 "Request a new dossier."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.122.md) (`theFederation.122`) - via option 2 "Back."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.120.md) (`theFederation.120`) - from option 6
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.121.md) (`theFederation.121`) - from option 5
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.122.md) (`theFederation.122`) - from option 1, option 2, option 3, option 4
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.120.md) (`theFederation.120`) - from option 6
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.121.md) (`theFederation.121`) - from option 5
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.122.md) (`theFederation.122`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`)
-- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.120.md) (`theFederation.120`)
-- depth 12: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.121.md) (`theFederation.121`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`)
+- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.120.md) (`theFederation.120`)
+- depth 12: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.121.md) (`theFederation.121`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

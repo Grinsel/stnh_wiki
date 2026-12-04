@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_tb_deep_sinkhole`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_tb_deep_sinkhole](https://www.stnewhorizons.org/tech.html?focus=tech_tb_deep_sinkhole)
 
 ## Properties
@@ -26,7 +26,7 @@ Specialised aerosol construction stabilisers can be used to quickly and cleanly 
 
 All of these must be researched first:
 
-- [New World Horizons](tech_colonization_1.md) (`tech_colonization_1`)
+- [New World Horizons](https://www.stnewhorizons.org/ai/tech/tech_colonization_1.md) (`tech_colonization_1`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

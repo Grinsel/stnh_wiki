@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_long-term_401`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_long-term_401](https://www.stnewhorizons.org/tech.html?focus=tech_society_long-term_401)
 
 ## Properties
@@ -26,14 +26,14 @@ Space is infinite, to that end we need to make sure our crew and supplies is wel
 
 All of these must be researched first:
 
-- [Optimal Bridge Design](tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Optimal Bridge Design](https://www.stnewhorizons.org/ai/tech/tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Interstellar Fleet Traditions](tech_interstellar_fleet_traditions.md) (`tech_interstellar_fleet_traditions`)
+- [Interstellar Fleet Traditions](https://www.stnewhorizons.org/ai/tech/tech_interstellar_fleet_traditions.md) (`tech_interstellar_fleet_traditions`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Fleet Battle Bridge](../components/required_aura_battleship_bridge_2.md) (`required_aura_battleship_bridge_2`)
-- [Secondary Command Station](../components/utility_aux_command_2.md) (`utility_aux_command_2`)
+- [Fleet Battle Bridge](https://www.stnewhorizons.org/ai/components/required_aura_battleship_bridge_2.md) (`required_aura_battleship_bridge_2`)
+- [Secondary Command Station](https://www.stnewhorizons.org/ai/components/utility_aux_command_2.md) (`utility_aux_command_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

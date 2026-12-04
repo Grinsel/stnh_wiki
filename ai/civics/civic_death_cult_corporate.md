@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_death_cult_corporate`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_death_cult_corporate](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_death_cult_corporate)
 
 ## Properties
@@ -59,14 +59,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (4)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
-- [Death Cult](civic_death_cult.md) (`civic_death_cult`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Inward Perfection](civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (4)
 
@@ -74,17 +74,17 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Sacrificial Megachurch](../governments/gov_sacrificial_megachurch.md) (`gov_sacrificial_megachurch`) - in: requirements, weight
+- [Sacrificial Megachurch](https://www.stnewhorizons.org/ai/governments/gov_sacrificial_megachurch.md) (`gov_sacrificial_megachurch`) - in: requirements, weight
 
 ### Civics (2)
 
-- [Dimensional Worship](civic_dimensional_worship.md) (`civic_dimensional_worship`) - in: requirements
-- [Superstitious Beliefs](civic_superstitious_beliefs.md) (`civic_superstitious_beliefs`) - in: requirements
+- [Dimensional Worship](https://www.stnewhorizons.org/ai/civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) - in: requirements
+- [Superstitious Beliefs](https://www.stnewhorizons.org/ai/civics/civic_superstitious_beliefs.md) (`civic_superstitious_beliefs`) - in: requirements
 
 ### Councilors (1)
 
-- [Chief Executive Executioner](../councilors/councilor_death_cult_corporate.md) (`councilor_death_cult_corporate`) - in: civic
+- [Chief Executive Executioner](https://www.stnewhorizons.org/ai/councilors/councilor_death_cult_corporate.md) (`councilor_death_cult_corporate`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

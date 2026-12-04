@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_bandits_hirogen`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_bandits_hirogen](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_bandits_hirogen)
 
 ## Properties
@@ -39,14 +39,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Master of the Hunt](../councilors/councilor_hirogen_hunter.md) (`councilor_hirogen_hunter`) - in: civic
+- [Master of the Hunt](https://www.stnewhorizons.org/ai/councilors/councilor_hirogen_hunter.md) (`councilor_hirogen_hunter`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Hirogen Hunters](../empires/HirogenHunters.md) (`HirogenHunters`) - as civic
+- [Hirogen Hunters](https://www.stnewhorizons.org/ai/empires/HirogenHunters.md) (`HirogenHunters`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

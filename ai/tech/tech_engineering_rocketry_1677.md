@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1677`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1677](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1677)
 
 ## Properties
@@ -26,7 +26,7 @@ Experiments with controlling flux variations at random intervals have resulted i
 
 All of these must be researched first:
 
-- [Variance Temporal Warhead](tech_engineering_rocketry_1676.md) (`tech_engineering_rocketry_1676`)
+- [Variance Temporal Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1676.md) (`tech_engineering_rocketry_1676`)
 
 ## Leads to
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Temporal Torpedo V](../components/TORPEDO_A_TEMPORAL_TORPEDO_5.md) (`TORPEDO_A_TEMPORAL_TORPEDO_5`)
-- [Light Temporal Torpedo V](../components/TORPEDO_B_TEMPORAL_TORPEDO_5.md) (`TORPEDO_B_TEMPORAL_TORPEDO_5`)
-- [Medium Temporal Torpedo V](../components/TORPEDO_C_TEMPORAL_TORPEDO_5.md) (`TORPEDO_C_TEMPORAL_TORPEDO_5`)
-- [Heavy Temporal Torpedo V](../components/TORPEDO_D_TEMPORAL_TORPEDO_5.md) (`TORPEDO_D_TEMPORAL_TORPEDO_5`)
-- [Very Heavy Temporal Torpedo V](../components/TORPEDO_E_TEMPORAL_TORPEDO_5.md) (`TORPEDO_E_TEMPORAL_TORPEDO_5`)
+- [Miniaturised Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TEMPORAL_TORPEDO_5.md) (`TORPEDO_A_TEMPORAL_TORPEDO_5`)
+- [Light Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_TEMPORAL_TORPEDO_5.md) (`TORPEDO_B_TEMPORAL_TORPEDO_5`)
+- [Medium Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_C_TEMPORAL_TORPEDO_5.md) (`TORPEDO_C_TEMPORAL_TORPEDO_5`)
+- [Heavy Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TEMPORAL_TORPEDO_5.md) (`TORPEDO_D_TEMPORAL_TORPEDO_5`)
+- [Very Heavy Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_E_TEMPORAL_TORPEDO_5.md) (`TORPEDO_E_TEMPORAL_TORPEDO_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

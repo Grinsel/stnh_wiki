@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.1006`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.1006](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.1006)
 
 ## Properties
@@ -100,7 +100,7 @@ No text of its own (the text is chosen inside the condition below).
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [sth_q_events.7010](sth_q_events.7010.md)
+- Trigger event [sth_q_events.7010](https://www.stnewhorizons.org/ai/events/sth_q_events.7010.md)
 
 ## Options (1)
 
@@ -134,16 +134,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Tutorial: Assigning Assets](sth_q_events.7010.md) (`sth_q_events.7010`) - from the event's own effects (not a specific option)
+- [Tutorial: Assigning Assets](https://www.stnewhorizons.org/ai/events/sth_q_events.7010.md) (`sth_q_events.7010`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Asset Acquired](operation.1006.md) (`operation.1006`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Asset Acquired](https://www.stnewhorizons.org/ai/events/operation.1006.md) (`operation.1006`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Asset Acquired](operation.1006.md) (`operation.1006`) <- **this event**
-- depth 1: [Tutorial: Assigning Assets](sth_q_events.7010.md) (`sth_q_events.7010`)
+- depth 0: [Asset Acquired](https://www.stnewhorizons.org/ai/events/operation.1006.md) (`operation.1006`) <- **this event**
+- depth 1: [Tutorial: Assigning Assets](https://www.stnewhorizons.org/ai/events/sth_q_events.7010.md) (`sth_q_events.7010`)
 
 ## Flags set by this event
 
@@ -151,4 +151,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22312`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22312](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22312)
 
 ## Properties
@@ -26,14 +26,14 @@ The initial forays into space have provided us a wealth of information. New vess
 
 All of these must be researched first:
 
-- [Next Generation Starship Technologies](tech_engineering_03512.md) (`tech_engineering_03512`)
+- [Next Generation Starship Technologies](https://www.stnewhorizons.org/ai/tech/tech_engineering_03512.md) (`tech_engineering_03512`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Constitution & Federation Class Heavy Cruisers](tech_engineering_03513.md) (`tech_engineering_03513`)
-- [Starfleet Historical Society](tech_starfleet_society.md) (`tech_starfleet_society`)
+- [Constitution & Federation Class Heavy Cruisers](https://www.stnewhorizons.org/ai/tech/tech_engineering_03513.md) (`tech_engineering_03513`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/tech/tech_starfleet_society.md) (`tech_starfleet_society`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Scout III](../ships/fed_scout_daedalus.md) (`fed_scout_daedalus`)
+- [Scout III](https://www.stnewhorizons.org/ai/ships/fed_scout_daedalus.md) (`fed_scout_daedalus`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

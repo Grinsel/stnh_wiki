@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_ship_program`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_ship_program](https://www.stnewhorizons.org/tech.html?focus=tech_ship_program)
 
 ## Properties
@@ -26,7 +26,7 @@ During the early days of space exploration, we could get away with using a limit
 
 All of these must be researched first:
 
-- [Next-Level Destroyer Prototype](tech_engineering_advanced_547.md) (`tech_engineering_advanced_547`)
+- [Next-Level Destroyer Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_advanced_547.md) (`tech_engineering_advanced_547`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

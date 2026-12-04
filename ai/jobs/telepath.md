@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `telepath`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=telepath](https://www.stnewhorizons.org/economy.html?tab=jobs&select=telepath)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -80,9 +80,9 @@ Buildings, districts and deposits whose modifiers add this job (`job_telepath_ad
 
 ### Buildings (2)
 
-- [Psionic Crime Detection Centre](../buildings/building_police_4.md) (`building_police_4`): +100 (planet modifier)
-- [Enhanced Imperial Intelligence HQ](../buildings/building_secret_3_terran.md) (`building_secret_3_terran`): +100 (planet modifier)
+- [Psionic Crime Detection Centre](https://www.stnewhorizons.org/ai/buildings/building_police_4.md) (`building_police_4`): +100 (planet modifier)
+- [Enhanced Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_terran.md) (`building_secret_3_terran`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

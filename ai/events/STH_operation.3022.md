@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.3022`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.3022](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.3022)
 
 ## Properties
@@ -32,7 +32,7 @@ Executed as soon as the event fires, before the player picks an option:
             - **Branch Office Owner:**
               - Is the same as The source -> Target
 - **Then do:**
-  - Trigger event [STH_operation.3025](STH_operation.3025.md)
+  - Trigger event [STH_operation.3025](https://www.stnewhorizons.org/ai/events/STH_operation.3025.md)
 - **Otherwise:**
   - **Randomly choose one of:**
     - **3:**
@@ -82,28 +82,28 @@ Executed as soon as the event fires, before the player picks an option:
     - Remember this as target *"corp_planet_target"*
     - **Branch Office Owner:**
       - Remember this as target *"office_owner"*
-  - Trigger event [STH_operation.3023](STH_operation.3023.md)
+  - Trigger event [STH_operation.3023](https://www.stnewhorizons.org/ai/events/STH_operation.3023.md)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Remove Criminal Organsation](STH_operation.3023.md) (`STH_operation.3023`) - from the event's own effects (not a specific option)
-- [Operation Canceled](STH_operation.3025.md) (`STH_operation.3025`) - from the event's own effects (not a specific option)
+- [Remove Criminal Organsation](https://www.stnewhorizons.org/ai/events/STH_operation.3023.md) (`STH_operation.3023`) - from the event's own effects (not a specific option)
+- [Operation Canceled](https://www.stnewhorizons.org/ai/events/STH_operation.3025.md) (`STH_operation.3025`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 5.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- depth 3: [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`)
-- depth 4: [Remove Criminal Organsation](STH_operation.3023.md) (`STH_operation.3023`)
-- depth 5: [`STH_operation.3022`](STH_operation.3022.md) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- depth 3: [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`)
+- depth 4: [Remove Criminal Organsation](https://www.stnewhorizons.org/ai/events/STH_operation.3023.md) (`STH_operation.3023`)
+- depth 5: [`STH_operation.3022`](https://www.stnewhorizons.org/ai/events/STH_operation.3022.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

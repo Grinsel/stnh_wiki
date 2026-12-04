@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_flavour.6`
-- **Listed in:** [Events > STH_klingon_flavour](groups/sth-klingon-flavour.md)
+- **Listed in:** [Events > STH_klingon_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.6](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.6)
 
 ## Properties
@@ -76,9 +76,9 @@ Button text key: `STH_klingon_flavour.6.a`
       - **Modifier:**
         - `add = 10000`
         - Global flag *"galactic_war_YES"* is set
-      - Trigger event [STH_klingon_flavour.7](STH_klingon_flavour.7.md) after 10000 days (random delay up to 500 days)
+      - Trigger event [STH_klingon_flavour.7](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.md) after 10000 days (random delay up to 500 days)
     - **50:**
-      - Trigger event [STH_klingon_flavour.6](STH_klingon_flavour.6.md) after 10000 days (random delay up to 500 days)
+      - Trigger event [STH_klingon_flavour.6](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.md) after 10000 days (random delay up to 500 days)
 
 ### AI weight
 
@@ -89,8 +89,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Praxis Mining Operations](STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`)
-- [Praxis Mining Operations](STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`)
+- [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`)
+- [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`)
 
 ### Flags set
 
@@ -122,24 +122,24 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Praxis Mining Operations](STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`) - via option 1 "Intensify mining operations."
+- [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`) - via option 1 "Intensify mining operations."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Praxis Mining Operations](STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`) - from option 1
-- [Praxis Mining Operations](STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`) - from option 1
+- [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`) - from option 1
+- [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_flavour.13`](STH_klingon_flavour.13.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_flavour.13`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.13.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_flavour.13`](STH_klingon_flavour.13.md)
-- depth 1: [Praxis Mining Operations](STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`)
-- depth 2: [Praxis Mining Operations](STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`) <- **this event**
+- depth 0: [`STH_klingon_flavour.13`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.13.md)
+- depth 1: [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`)
+- depth 2: [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`) <- **this event**
 
 ## Flags set by this event
 
@@ -147,4 +147,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_tetryon_321`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryon_321](https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryon_321)
 
 ## Properties
@@ -26,13 +26,13 @@ In order to increase the damage of the cannons, it is possible that firing small
 
 All of these must be researched first:
 
-- [Tetryonic Cannon](tech_tetryon_cannon_1.md) (`tech_tetryon_cannon_1`)
+- [Tetryonic Cannon](https://www.stnewhorizons.org/ai/tech/tech_tetryon_cannon_1.md) (`tech_tetryon_cannon_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tetryonic Gatling Cannon](tech_physics_tetryonic_322.md) (`tech_physics_tetryonic_322`)
+- [Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_322.md) (`tech_physics_tetryonic_322`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Tetryonic Cannon II](../components/MEDIUM_BASIC_TETRYON_2.md) (`MEDIUM_BASIC_TETRYON_2`)
-- [Light Tetryonic Cannon II](../components/SMALL_BASIC_TETRYON_2.md) (`SMALL_BASIC_TETRYON_2`)
+- [Medium Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_TETRYON_2.md) (`MEDIUM_BASIC_TETRYON_2`)
+- [Light Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_TETRYON_2.md) (`SMALL_BASIC_TETRYON_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

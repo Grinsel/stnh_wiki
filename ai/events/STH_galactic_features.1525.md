@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.1525`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.1525](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.1525)
 
 ## Properties
@@ -64,18 +64,18 @@ Button text key: `STH_galactic_features.1525.b`
 
 Events that fire this event:
 
-- [`STH_galactic_features.1520`](STH_galactic_features.1520.md) - via its own effects (not a specific option)
+- [`STH_galactic_features.1520`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1520.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.1520`](STH_galactic_features.1520.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.1520`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1520.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.1520`](STH_galactic_features.1520.md)
-- depth 1: [Rubicun Guardian](STH_galactic_features.1521.md) (`STH_galactic_features.1521`)
-- depth 1: [Rubicun Guardian](STH_galactic_features.1525.md) (`STH_galactic_features.1525`) <- **this event**
+- depth 0: [`STH_galactic_features.1520`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1520.md)
+- depth 1: [Rubicun Guardian](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1521.md) (`STH_galactic_features.1521`)
+- depth 1: [Rubicun Guardian](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1525.md) (`STH_galactic_features.1525`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

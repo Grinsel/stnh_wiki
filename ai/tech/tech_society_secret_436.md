@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_secret_436`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_secret_436](https://www.stnewhorizons.org/tech.html?focus=tech_society_secret_436)
 
 ## Properties
@@ -26,14 +26,14 @@ Sometimes to get the job done, we need a special branch that is outside the norm
 
 All of these must be researched first:
 
-- [Ministry of Public Enlightenment](tech_society_biology_1013.md) (`tech_society_biology_1013`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Ministry of Public Enlightenment](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1013.md) (`tech_society_biology_1013`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Counter-Espionage](tech_society_21517.md) (`tech_society_21517`)
+- [Counter-Espionage](https://www.stnewhorizons.org/ai/tech/tech_society_21517.md) (`tech_society_21517`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

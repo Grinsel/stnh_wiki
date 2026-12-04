@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.7`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.7](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.7)
 
 ## Properties
@@ -258,7 +258,7 @@ Button text key: `envoy_events.7.B`
 
 - ***Behind the scenes:***
   - **Target "third party":**
-    - Trigger event [envoy_events.8](envoy_events.8.md) after 15 days
+    - Trigger event [envoy_events.8](https://www.stnewhorizons.org/ai/events/envoy_events.8.md) after 15 days
 
 ### AI weight
 
@@ -278,7 +278,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Transmission](envoy_events.8.md) (`envoy_events.8`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/envoy_events.8.md) (`envoy_events.8`)
 
 ## Option 3 of 3: Let it be; the affair will be forgotten soon enough.
 
@@ -298,22 +298,22 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Incoming Transmission](envoy_events.8.md) (`envoy_events.8`) - from option 2
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/envoy_events.8.md) (`envoy_events.8`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Star-Crossed Lovers](envoy_events.7.md) (`envoy_events.7`) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [Star-Crossed Lovers](https://www.stnewhorizons.org/ai/events/envoy_events.7.md) (`envoy_events.7`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Star-Crossed Lovers](envoy_events.7.md) (`envoy_events.7`) <- **this event**
-- depth 1: [Incoming Transmission](envoy_events.8.md) (`envoy_events.8`)
-- depth 2: [The \[From.GetAdj\] Response](envoy_events.10.md) (`envoy_events.10`)
-- depth 2: [The \[From.GetAdj\] Response](envoy_events.9.md) (`envoy_events.9`)
-- depth 3: [\[From.GetAdj\] Special Ops Mission](envoy_events.11.md) (`envoy_events.11`)
-- depth 3: [\[From.GetAdj\] Special Ops Mission Thwarted](envoy_events.13.md) (`envoy_events.13`)
-- depth 4: [Special Ops Mission Successful](envoy_events.12.md) (`envoy_events.12`)
-- depth 4: [Special Ops Mission Unsuccessful](envoy_events.14.md) (`envoy_events.14`)
+- depth 0: [Star-Crossed Lovers](https://www.stnewhorizons.org/ai/events/envoy_events.7.md) (`envoy_events.7`) <- **this event**
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/envoy_events.8.md) (`envoy_events.8`)
+- depth 2: [The \[From.GetAdj\] Response](https://www.stnewhorizons.org/ai/events/envoy_events.10.md) (`envoy_events.10`)
+- depth 2: [The \[From.GetAdj\] Response](https://www.stnewhorizons.org/ai/events/envoy_events.9.md) (`envoy_events.9`)
+- depth 3: [\[From.GetAdj\] Special Ops Mission](https://www.stnewhorizons.org/ai/events/envoy_events.11.md) (`envoy_events.11`)
+- depth 3: [\[From.GetAdj\] Special Ops Mission Thwarted](https://www.stnewhorizons.org/ai/events/envoy_events.13.md) (`envoy_events.13`)
+- depth 4: [Special Ops Mission Successful](https://www.stnewhorizons.org/ai/events/envoy_events.12.md) (`envoy_events.12`)
+- depth 4: [Special Ops Mission Unsuccessful](https://www.stnewhorizons.org/ai/events/envoy_events.14.md) (`envoy_events.14`)
 
 ## Flags set by this event
 
@@ -321,4 +321,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

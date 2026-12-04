@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_COMBAT_5_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_COMBAT_5_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_COMBAT_5_L)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Graf S-2 Matrix Restoration Coil](../tech/tech_physics_field_manipulation_151.md) (`tech_physics_field_manipulation_151`)
+- [Graf S-2 Matrix Restoration Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_151.md) (`tech_physics_field_manipulation_151`)
 
 ## Resources
 
@@ -64,9 +64,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Theta-Class Combat Warp Engine](REQUIRED_WARP_COMBAT_6_L.md) (`REQUIRED_WARP_COMBAT_6_L`)
-- **Upgraded from:** [Type-14 Battle-Ready Combat Warp Engine](REQUIRED_WARP_COMBAT_4_L.md) (`REQUIRED_WARP_COMBAT_4_L`)
-- **Upgrade path from here:** Type-14 Polarised Combat Warp Engine -> [Type-14 Theta-Class Combat Warp Engine](REQUIRED_WARP_COMBAT_6_L.md) (`REQUIRED_WARP_COMBAT_6_L`) -> [Type-14 Bi-Polar Combat Warp Engine](REQUIRED_WARP_COMBAT_7_L.md) (`REQUIRED_WARP_COMBAT_7_L`) -> [Type-14 Hyper-Injection Combat Warp Engine](REQUIRED_WARP_COMBAT_8_L.md) (`REQUIRED_WARP_COMBAT_8_L`) -> [Type-14 Coaxial Combat Warp Engine](REQUIRED_WARP_COMBAT_9_L.md) (`REQUIRED_WARP_COMBAT_9_L`)
+- **Upgrades to:** [Type-14 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_L.md) (`REQUIRED_WARP_COMBAT_6_L`)
+- **Upgraded from:** [Type-14 Battle-Ready Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_4_L.md) (`REQUIRED_WARP_COMBAT_4_L`)
+- **Upgrade path from here:** Type-14 Polarised Combat Warp Engine -> [Type-14 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_L.md) (`REQUIRED_WARP_COMBAT_6_L`) -> [Type-14 Bi-Polar Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_7_L.md) (`REQUIRED_WARP_COMBAT_7_L`) -> [Type-14 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_L.md) (`REQUIRED_WARP_COMBAT_8_L`) -> [Type-14 Coaxial Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_9_L.md) (`REQUIRED_WARP_COMBAT_9_L`)
 
 ## Same component set
 
@@ -74,4 +74,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12698`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12698](https://www.stnewhorizons.org/tech.html?focus=tech_society_12698)
 
 ## Properties
@@ -26,14 +26,14 @@ Bio-mimetic gel is a liquid substance used in the study of genetics that is ofte
 
 All of these must be researched first:
 
-- [Improvoline](tech_society_21807.md) (`tech_society_21807`)
+- [Improvoline](https://www.stnewhorizons.org/ai/tech/tech_society_21807.md) (`tech_society_21807`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Long-Term Medical Holographic Program](tech_society_new_worlds_1105.md) (`tech_society_new_worlds_1105`)
-- [Therapeutic Regime Algorithm](tech_society_21813.md) (`tech_society_21813`)
+- [Long-Term Medical Holographic Program](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1105.md) (`tech_society_new_worlds_1105`)
+- [Therapeutic Regime Algorithm](https://www.stnewhorizons.org/ai/tech/tech_society_21813.md) (`tech_society_21813`)
 
 ## Effects
 
@@ -55,4 +55,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

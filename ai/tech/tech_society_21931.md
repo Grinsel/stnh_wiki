@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21931`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21931](https://www.stnewhorizons.org/tech.html?focus=tech_society_21931)
 
 ## Properties
@@ -26,13 +26,13 @@ Long gone is the reef from which we depend upon, instead there is only small gra
 
 All of these must be researched first:
 
-- [The Breach](tech_society_21930.md) (`tech_society_21930`)
+- [The Breach](https://www.stnewhorizons.org/ai/tech/tech_society_21930.md) (`tech_society_21930`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hatchery Pods](tech_society_21932.md) (`tech_society_21932`)
+- [Hatchery Pods](https://www.stnewhorizons.org/ai/tech/tech_society_21932.md) (`tech_society_21932`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Undine Hatchery](../buildings/undine_building_nursery_1.md) (`undine_building_nursery_1`)
+- [Undine Hatchery](https://www.stnewhorizons.org/ai/buildings/undine_building_nursery_1.md) (`undine_building_nursery_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

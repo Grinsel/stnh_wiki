@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.3000`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3000](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3000)
 
 ## Properties
@@ -59,7 +59,7 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0`
         - **The owner:**
           - Has researched **Experimental Quantum Slipstream Drive**
-      - Trigger event [STH_technology.3001](STH_technology.3001.md)
+      - Trigger event [STH_technology.3001](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
     - **5:**
       - **Modifier:**
         - `factor = 0`
@@ -68,7 +68,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Has researched **Experimental Transwarp Drive**
           - **The owner:**
             - Has researched **Experimental Quantum Slipstream Drive**
-      - Trigger event [STH_technology.3001](STH_technology.3001.md)
+      - Trigger event [STH_technology.3001](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
     - **5:**
       - **Modifier:**
         - `factor = 0`
@@ -79,7 +79,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Has researched **Experimental Transwarp Drive**
           - **The owner:**
             - Has researched **Experimental Quantum Slipstream Drive**
-      - Trigger event [STH_technology.3001](STH_technology.3001.md)
+      - Trigger event [STH_technology.3001](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
     - **5:**
       - **Modifier:**
         - `factor = 0`
@@ -88,7 +88,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Has researched **Advanced Containment System**
           - **The owner:**
             - Has researched **Experimental Quantum Slipstream Drive**
-      - Trigger event [STH_technology.3001](STH_technology.3001.md)
+      - Trigger event [STH_technology.3001](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
     - **5:**
       - **Modifier:**
         - `factor = 0`
@@ -97,13 +97,13 @@ Executed as soon as the event fires, before the player picks an option:
             - Has researched **Advanced Containment System**
           - **The owner:**
             - Has researched **Experimental Quantum Slipstream Drive**
-      - Trigger event [STH_technology.3001](STH_technology.3001.md)
+      - Trigger event [STH_technology.3001](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
     - **10:**
       - **Modifier:**
         - `factor = 0`
         - **The owner:**
           - Has researched **Experimental Quantum Slipstream Drive**
-      - Trigger event [STH_technology.3001](STH_technology.3001.md)
+      - Trigger event [STH_technology.3001](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
 
 ## Triggered by On-Actions
 
@@ -115,22 +115,22 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_technology.3001`](STH_technology.3001.md) - from the event's own effects (not a specific option)
+- [`STH_technology.3001`](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_technology.3000`](STH_technology.3000.md) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_technology.3000`](https://www.stnewhorizons.org/ai/events/STH_technology.3000.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.3000`](STH_technology.3000.md) <- **this event**
-- depth 1: [`STH_technology.3001`](STH_technology.3001.md)
-- depth 2: [Navigation Failure](STH_technology.3010.md) (`STH_technology.3010`)
-- depth 2: [Hull Damage](STH_technology.3011.md) (`STH_technology.3011`)
-- depth 2: [Drive Failure](STH_technology.3012.md) (`STH_technology.3012`)
-- depth 2: [Systems Failure](STH_technology.3013.md) (`STH_technology.3013`)
-- depth 2: [Thrusters Failure](STH_technology.3014.md) (`STH_technology.3014`)
-- depth 2: [Ship Failure](STH_technology.3015.md) (`STH_technology.3015`)
+- depth 0: [`STH_technology.3000`](https://www.stnewhorizons.org/ai/events/STH_technology.3000.md) <- **this event**
+- depth 1: [`STH_technology.3001`](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
+- depth 2: [Navigation Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3010.md) (`STH_technology.3010`)
+- depth 2: [Hull Damage](https://www.stnewhorizons.org/ai/events/STH_technology.3011.md) (`STH_technology.3011`)
+- depth 2: [Drive Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3012.md) (`STH_technology.3012`)
+- depth 2: [Systems Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3013.md) (`STH_technology.3013`)
+- depth 2: [Thrusters Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3014.md) (`STH_technology.3014`)
+- depth 2: [Ship Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3015.md) (`STH_technology.3015`)
 
 ## Flags set by this event
 
@@ -138,4 +138,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

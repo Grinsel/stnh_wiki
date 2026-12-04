@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_one_vision`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_one_vision](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_one_vision)
 
 ## Properties
@@ -54,8 +54,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Edicts (1)
 
-- [Greater Than Ourselves](../edicts/greater_than_ourselves.md) (`greater_than_ourselves`) - in: potential
+- [Greater Than Ourselves](https://www.stnewhorizons.org/ai/edicts/greater_than_ourselves.md) (`greater_than_ourselves`) - in: potential
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

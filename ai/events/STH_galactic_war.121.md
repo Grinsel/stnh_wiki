@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.121`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.121](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.121)
 
 ## Properties
@@ -93,7 +93,7 @@ Button text key: `STH_galactic_war.121.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_galactic_war.122](STH_galactic_war.122.md) after 3 days
+  - Trigger event [STH_galactic_war.122](https://www.stnewhorizons.org/ai/events/STH_galactic_war.122.md) after 3 days
   - **Pick a random owned leader:**
     - **Where:**
       - Has trait **Committed**
@@ -103,12 +103,12 @@ Button text key: `STH_galactic_war.121.a`
     - **For any country where:**
       - Country flag *"klingon_house_tkuvma"* is set
 - **Then do:**
-  - Trigger event [STH_galactic_war.136](STH_galactic_war.136.md) after 3 days
+  - Trigger event [STH_galactic_war.136](https://www.stnewhorizons.org/ai/events/STH_galactic_war.136.md) after 3 days
 
 ### Triggers events
 
-- [Klingons Declare War](STH_galactic_war.122.md) (`STH_galactic_war.122`)
-- [`STH_galactic_war.136`](STH_galactic_war.136.md)
+- [Klingons Declare War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.122.md) (`STH_galactic_war.122`)
+- [`STH_galactic_war.136`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.136.md)
 
 ## Option 2 of 2: Now is not the time for war.
 
@@ -121,7 +121,7 @@ Button text key: `STH_galactic_war.121.b`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_galactic_war.123](STH_galactic_war.123.md) after 3 days
+  - Trigger event [STH_galactic_war.123](https://www.stnewhorizons.org/ai/events/STH_galactic_war.123.md) after 3 days
   - **Pick a random owned leader:**
     - **Where:**
       - Has trait **Committed**
@@ -135,40 +135,40 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Klingons Back Down](STH_galactic_war.123.md) (`STH_galactic_war.123`)
+- [Klingons Back Down](https://www.stnewhorizons.org/ai/events/STH_galactic_war.123.md) (`STH_galactic_war.123`)
 
 ## Triggered By (4)
 
 Events that fire this event:
 
-- [Fleets flock to T'Kuvma](STH_galactic_war.115.md) (`STH_galactic_war.115`) - via option 1 "Remain Klingon."
-- [`STH_galactic_war.116`](STH_galactic_war.116.md) - via its own effects (not a specific option)
-- [`STH_galactic_war.117`](STH_galactic_war.117.md) - via its own effects (not a specific option)
-- [`STH_galactic_war.119`](STH_galactic_war.119.md) - via its own effects (not a specific option)
+- [Fleets flock to T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.115.md) (`STH_galactic_war.115`) - via option 1 "Remain Klingon."
+- [`STH_galactic_war.116`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.116.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.117`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.117.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.119`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.119.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Klingons Declare War](STH_galactic_war.122.md) (`STH_galactic_war.122`) - from option 1
-- [Klingons Back Down](STH_galactic_war.123.md) (`STH_galactic_war.123`) - from option 2
-- [`STH_galactic_war.136`](STH_galactic_war.136.md) - from option 1
+- [Klingons Declare War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.122.md) (`STH_galactic_war.122`) - from option 1
+- [Klingons Back Down](https://www.stnewhorizons.org/ai/events/STH_galactic_war.123.md) (`STH_galactic_war.123`) - from option 2
+- [`STH_galactic_war.136`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.136.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 8.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [The Beacon of Kahless](STH_galactic_war.126.md) (`STH_galactic_war.126`)
-- depth 4: [The Beacon of Kahless](STH_galactic_war.127.md) (`STH_galactic_war.127`)
-- depth 5: [Contact lost with remote relay station](STH_galactic_war.128.md) (`STH_galactic_war.128`)
-- depth 6: [Battle of the Binary Stars](STH_galactic_war.129.md) (`STH_galactic_war.129`)
-- depth 7: [Fleets flock to T'Kuvma](STH_galactic_war.115.md) (`STH_galactic_war.115`)
-- depth 8: [Remain Klingon](STH_galactic_war.121.md) (`STH_galactic_war.121`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.md) (`STH_galactic_war.126`)
+- depth 4: [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) (`STH_galactic_war.127`)
+- depth 5: [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.128.md) (`STH_galactic_war.128`)
+- depth 6: [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.129.md) (`STH_galactic_war.129`)
+- depth 7: [Fleets flock to T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.115.md) (`STH_galactic_war.115`)
+- depth 8: [Remain Klingon](https://www.stnewhorizons.org/ai/events/STH_galactic_war.121.md) (`STH_galactic_war.121`) <- **this event**
 
 ## Flags set by this event
 
@@ -176,4 +176,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

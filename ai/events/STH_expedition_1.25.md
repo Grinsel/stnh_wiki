@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_1.25`
-- **Listed in:** [Events > STH_expedition_1](groups/sth-expedition-1.md)
+- **Listed in:** [Events > STH_expedition_1](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.25](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.25)
 
 ## Properties
@@ -52,11 +52,11 @@ Button text key: `STH_expedition.25.a`
 
 ### Effects
 
-- Trigger event [STH_expedition_1.26](STH_expedition_1.26.md) after 3 days
+- Trigger event [STH_expedition_1.26](https://www.stnewhorizons.org/ai/events/STH_expedition_1.26.md) after 3 days
 
 ### Triggers events
 
-- [Three Year Mission 1: Distress Call](STH_expedition_1.26.md) (`STH_expedition_1.26`)
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.26.md) (`STH_expedition_1.26`)
 
 ## Option 2 of 3: We cannot spare the ships.
 
@@ -71,11 +71,11 @@ The option is only shown if:
 ### Effects
 
 - Small Fixed Unity Cost: **yes**
-- Trigger event [STH_expedition_1.27](STH_expedition_1.27.md) after 2 days
+- Trigger event [STH_expedition_1.27](https://www.stnewhorizons.org/ai/events/STH_expedition_1.27.md) after 2 days
 
 ### Triggers events
 
-- [Three Year Mission 1: Distress Call](STH_expedition_1.27.md) (`STH_expedition_1.27`)
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.27.md) (`STH_expedition_1.27`)
 
 ## Option 3 of 3: This does not concern us.
 
@@ -89,36 +89,36 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_expedition_1.27](STH_expedition_1.27.md) after 2 days
+- Trigger event [STH_expedition_1.27](https://www.stnewhorizons.org/ai/events/STH_expedition_1.27.md) after 2 days
 
 ### Triggers events
 
-- [Three Year Mission 1: Distress Call](STH_expedition_1.27.md) (`STH_expedition_1.27`)
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.27.md) (`STH_expedition_1.27`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [`STH_expedition_1.1`](STH_expedition_1.1.md) - via its own effects (not a specific option)
-- [`STH_expedition_1.6`](STH_expedition_1.6.md) - via its own effects (not a specific option)
-- [`STH_expedition_1.7`](STH_expedition_1.7.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.6`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.6.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.7`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.7.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Three Year Mission 1: Distress Call](STH_expedition_1.26.md) (`STH_expedition_1.26`) - from option 1
-- [Three Year Mission 1: Distress Call](STH_expedition_1.27.md) (`STH_expedition_1.27`) - from option 2, option 3
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.26.md) (`STH_expedition_1.26`) - from option 1
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.27.md) (`STH_expedition_1.27`) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](STH_expedition_1.1.md); this event is at depth 1.
+Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_1.1`](STH_expedition_1.1.md)
-- depth 1: [Three Year Mission 1: Distress Call](STH_expedition_1.25.md) (`STH_expedition_1.25`) <- **this event**
+- depth 0: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md)
+- depth 1: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.25.md) (`STH_expedition_1.25`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

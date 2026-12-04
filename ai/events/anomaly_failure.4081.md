@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly_failure.4081`
-- **Listed in:** [Events > anomaly_failure](groups/anomaly-failure.md)
+- **Listed in:** [Events > anomaly_failure](https://www.stnewhorizons.org/ai/events/groups/anomaly-failure.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.4081](https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.4081)
 
 ## Properties
@@ -31,4 +31,4 @@ Button text key: `UNFORTUNATE`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

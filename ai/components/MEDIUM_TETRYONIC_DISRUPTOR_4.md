@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_TETRYONIC_DISRUPTOR_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_TETRYONIC_DISRUPTOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_TETRYONIC_DISRUPTOR_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tetryonic Disruptor Cannon IV: 24 Gigawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Type-4 Disruptor Cannon](../tech/tech_physics_particles_557.md) (`tech_physics_particles_557`)
+- [Tetryonic Type-4 Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_557.md) (`tech_physics_particles_557`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Tetryonic Disruptor Cannon III](MEDIUM_TETRYONIC_DISRUPTOR_3.md) (`MEDIUM_TETRYONIC_DISRUPTOR_3`)
+- **Upgraded from:** [Medium Tetryonic Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_3.md) (`MEDIUM_TETRYONIC_DISRUPTOR_3`)
 
 ## Same component set (2)
 
 Other components in set `TETRYONIC_DISRUPTOR_4`:
 
-- [Heavy Tetryonic Disruptor Cannon IV](LARGE_TETRYONIC_DISRUPTOR_4.md) (`LARGE_TETRYONIC_DISRUPTOR_4`) - Large
-- [Light Tetryonic Disruptor Cannon IV](SMALL_TETRYONIC_DISRUPTOR_4.md) (`SMALL_TETRYONIC_DISRUPTOR_4`) - Small
+- [Heavy Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_4.md) (`LARGE_TETRYONIC_DISRUPTOR_4`) - Large
+- [Light Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_TETRYONIC_DISRUPTOR_4.md) (`SMALL_TETRYONIC_DISRUPTOR_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

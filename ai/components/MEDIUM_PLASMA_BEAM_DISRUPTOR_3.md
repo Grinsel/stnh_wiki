@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PLASMA_BEAM_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_BEAM_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_BEAM_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Disruptor Beam III: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Disruptor Beam Array](../tech/tech_physics_plasma_235.md) (`tech_physics_plasma_235`)
+- [Plasma Disruptor Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_235.md) (`tech_physics_plasma_235`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Plasma Disruptor Beam IV](MEDIUM_PLASMA_BEAM_DISRUPTOR_4.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_4`)
-- **Upgraded from:** [Medium Plasma Disruptor Beam II](MEDIUM_PLASMA_BEAM_DISRUPTOR_2.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_2`)
+- **Upgrades to:** [Medium Plasma Disruptor Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_4.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_4`)
+- **Upgraded from:** [Medium Plasma Disruptor Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_2.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_2`)
 
 ## Same component set (2)
 
 Other components in set `PLASMA_BEAM_DISRUPTOR_3`:
 
-- [Heavy Plasma Disruptor Beam III](LARGE_PLASMA_BEAM_DISRUPTOR_3.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_3`) - Large
-- [Light Plasma Disruptor Beam III](SMALL_PLASMA_BEAM_DISRUPTOR_3.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_3`) - Small
+- [Heavy Plasma Disruptor Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_3.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_3`) - Large
+- [Light Plasma Disruptor Beam III](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_BEAM_DISRUPTOR_3.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

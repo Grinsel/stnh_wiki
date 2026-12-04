@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01755`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01755](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01755)
 
 ## Properties
@@ -26,14 +26,14 @@ Plasma disruptors are good weapons, but creating a specialised mounted version o
 
 All of these must be researched first:
 
-- [Hadron Collimator](tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
+- [Hadron Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Mounted Resonance Disruptor](tech_physics_01756.md) (`tech_physics_01756`)
+- [Mounted Resonance Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_01756.md) (`tech_physics_01756`)
 
 ## Effects
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mounted Heavy Disruptor](../components/STARBASE_BASIC_DISRUPTOR_2.md) (`STARBASE_BASIC_DISRUPTOR_2`)
+- [Mounted Heavy Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_2.md) (`STARBASE_BASIC_DISRUPTOR_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

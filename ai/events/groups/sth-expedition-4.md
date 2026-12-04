@@ -4,101 +4,101 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [STH_expedition_4.410](../STH_expedition_4.410.md) - `STH_expedition_4.410` - Country event, 0 options, hidden, triggered only
-- [STH_expedition_4.415](../STH_expedition_4.415.md) - `STH_expedition_4.415` - Country event, 0 options, hidden, triggered only
-- [STH_expedition_4.420](../STH_expedition_4.420.md) - `STH_expedition_4.420` - Country event, 0 options, hidden, triggered only
-- [STH_expedition_4.425](../STH_expedition_4.425.md) - `STH_expedition_4.425` - Situation event, 0 options, hidden, triggered only
-- [STH_expedition_4.426](../STH_expedition_4.426.md) - `STH_expedition_4.426` - Situation event, 0 options, hidden, triggered only
-- [Flagship 3-Year Mission Year 1: Planet Survey](../STH_expedition_4.430.md) - `STH_expedition_4.430` - Country event, 3 options, triggered only
-- [Flagship 3-Year Mission Year 1: Planet Survey](../STH_expedition_4.431.md) - `STH_expedition_4.431` - Country event, 3 options, triggered only
-- [Flagship 3-Year Mission: Planet Survey](../STH_expedition_4.432.md) - `STH_expedition_4.432` - Country event, 3 options, triggered only
-- [Flagship 3-Year Mission Year 1: First Contact](../STH_expedition_4.433.md) - `STH_expedition_4.433` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 1: First Contact](../STH_expedition_4.434.md) - `STH_expedition_4.434` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: First Contact](../STH_expedition_4.435.md) - `STH_expedition_4.435` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: First Contact](../STH_expedition_4.436.md) - `STH_expedition_4.436` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.440.md) - `STH_expedition_4.440` - Country event, 3 options, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.441.md) - `STH_expedition_4.441` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.442.md) - `STH_expedition_4.442` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.443.md) - `STH_expedition_4.443` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.444.md) - `STH_expedition_4.444` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.445.md) - `STH_expedition_4.445` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.446.md) - `STH_expedition_4.446` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.447.md) - `STH_expedition_4.447` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](../STH_expedition_4.448.md) - `STH_expedition_4.448` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: SOS](../STH_expedition_4.450.md) - `STH_expedition_4.450` - Country event, 3 options, triggered only
-- [Flagship 3-Year Mission Year 1: SOS](../STH_expedition_4.451.md) - `STH_expedition_4.451` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 1: SOS](../STH_expedition_4.452.md) - `STH_expedition_4.452` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.455.md) - `STH_expedition_4.455` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.456.md) - `STH_expedition_4.456` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.457.md) - `STH_expedition_4.457` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.458.md) - `STH_expedition_4.458` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.459.md) - `STH_expedition_4.459` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.460.md) - `STH_expedition_4.460` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.461.md) - `STH_expedition_4.461` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.462.md) - `STH_expedition_4.462` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: Strange Events](../STH_expedition_4.463.md) - `STH_expedition_4.463` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Primitive Culture](../STH_expedition_4.465.md) - `STH_expedition_4.465` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: Primitive Culture](../STH_expedition_4.466.md) - `STH_expedition_4.466` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Primitive Culture](../STH_expedition_4.467.md) - `STH_expedition_4.467` - Country event, 3 options, triggered only
-- [Flagship 3-Year Mission Year 2: Primitive Culture](../STH_expedition_4.468.md) - `STH_expedition_4.468` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Primitive Culture](../STH_expedition_4.469.md) - `STH_expedition_4.469` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Primitive Culture](../STH_expedition_4.470.md) - `STH_expedition_4.470` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: The Hunted](../STH_expedition_4.471.md) - `STH_expedition_4.471` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: The Hunted](../STH_expedition_4.472.md) - `STH_expedition_4.472` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: The Hunted](../STH_expedition_4.473.md) - `STH_expedition_4.473` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: The Hunted](../STH_expedition_4.474.md) - `STH_expedition_4.474` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: The Hunted](../STH_expedition_4.475.md) - `STH_expedition_4.475` - Country event, 1 option, triggered only
-- [STH_expedition_4.476](../STH_expedition_4.476.md) - `STH_expedition_4.476` - Country event, 0 options, hidden, triggered only
-- [Flagship 3-Year Mission Year 2: Elementary](../STH_expedition_4.477.md) - `STH_expedition_4.477` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: Elementary](../STH_expedition_4.478.md) - `STH_expedition_4.478` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: Elementary](../STH_expedition_4.479.md) - `STH_expedition_4.479` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 3: Knowledge](../STH_expedition_4.480.md) - `STH_expedition_4.480` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 3: Attacked](../STH_expedition_4.481.md) - `STH_expedition_4.481` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 3: Attacked](../STH_expedition_4.482.md) - `STH_expedition_4.482` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 3: Attacked](../STH_expedition_4.483.md) - `STH_expedition_4.483` - Country event, 1 option, triggered only
-- [Three Year Mission 3: Trader Found](../STH_expedition_4.486.md) - `STH_expedition_4.486` - Country event, 4 options, triggered only
-- [Three Year Mission 2: Mission from Lead Scientists](../STH_expedition_4.487.md) - `STH_expedition_4.487` - Country event, 1 option, triggered only
-- [New Empire Discovered!](../STH_expedition_4.500.md) - `STH_expedition_4.500` - Country event, 4 options, triggered only
-- [Ship Approaching](../STH_expedition_4.510.md) - `STH_expedition_4.510` - Country event, 1 option, triggered only
-- [Inbound Communications](../STH_expedition_4.511.md) - `STH_expedition_4.511` - Country event, 3 options, triggered only
-- [Inbound Communications](../STH_expedition_4.512.md) - `STH_expedition_4.512` - Country event, 3 options, triggered only
-- [Inbound Communications](../STH_expedition_4.513.md) - `STH_expedition_4.513` - Country event, 1 option, triggered only
-- [Inbound Communications](../STH_expedition_4.514.md) - `STH_expedition_4.514` - Country event, 3 options, triggered only
-- [Diplomatic Conference](../STH_expedition_4.520.md) - `STH_expedition_4.520` - Country event, 2 options, triggered only
-- [Diplomatic Conference](../STH_expedition_4.521.md) - `STH_expedition_4.521` - Country event, 2 options, triggered only
-- [Diplomatic Conference.](../STH_expedition_4.522.md) - `STH_expedition_4.522` - Country event, 2 options, triggered only
-- [Diplomatic Conference Rejected](../STH_expedition_4.523.md) - `STH_expedition_4.523` - Country event, 1 option, triggered only
-- [Diplomatic Conference Rejected](../STH_expedition_4.524.md) - `STH_expedition_4.524` - Country event, 1 option, triggered only
-- [Diplomatic Conference Rejected](../STH_expedition_4.525.md) - `STH_expedition_4.525` - Country event, 1 option, triggered only
-- [Diplomatic Conference Accepted](../STH_expedition_4.526.md) - `STH_expedition_4.526` - Country event, 3 options, triggered only
-- [Diplomatic Conference Accepted](../STH_expedition_4.527.md) - `STH_expedition_4.527` - Country event, 1 option, triggered only
-- [Diplomatic Success](../STH_expedition_4.528.md) - `STH_expedition_4.528` - Country event, 1 option, triggered only
-- [Diplomatic Failure](../STH_expedition_4.529.md) - `STH_expedition_4.529` - Country event, 1 option, triggered only
-- [Intelligence Report Received](../STH_expedition_4.530.md) - `STH_expedition_4.530` - Country event, 4 options, triggered only
-- [STH_expedition_4.1000](../STH_expedition_4.1000.md) - `STH_expedition_4.1000` - Situation event, 0 options, hidden, triggered only
-- [Ship Destroyed, escape pods found!](../STH_expedition_4.1002.md) - `STH_expedition_4.1002` - Country event, 1 option, triggered only
-- [Where no man has gone before](../STH_expedition_4.2000.md) - `STH_expedition_4.2000` - Ship event, 6 options, triggered only
-- [Three Year Mission 1: Planet Survey](../STH_expedition_4.2008.md) - `STH_expedition_4.2008` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Planet Survey](../STH_expedition_4.2009.md) - `STH_expedition_4.2009` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Planet Survey](../STH_expedition_4.2010.md) - `STH_expedition_4.2010` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Ancient Civilisation](../STH_expedition_4.2011.md) - `STH_expedition_4.2011` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Ancient Civilisation - Research found](../STH_expedition_4.2012.md) - `STH_expedition_4.2012` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Ancient Civilisation - Weapons!](../STH_expedition_4.2013.md) - `STH_expedition_4.2013` - Country event, 3 options, triggered only
-- [Three Year Mission 1: Ancient Civilisation - Nothing](../STH_expedition_4.2014.md) - `STH_expedition_4.2014` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Primitive Culture Found](../STH_expedition_4.2015.md) - `STH_expedition_4.2015` - Country event, 2 options, triggered only
-- [Three Year Mission 1: Primitive Culture Found](../STH_expedition_4.2016.md) - `STH_expedition_4.2016` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Primitive Culture - Disaster!](../STH_expedition_4.2017.md) - `STH_expedition_4.2017` - Country event, 3 options, triggered only
-- [Three Year Mission 1: Primitive Culture Saved](../STH_expedition_4.2018.md) - `STH_expedition_4.2018` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Unable to save primitive culture](../STH_expedition_4.2019.md) - `STH_expedition_4.2019` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Crew lost](../STH_expedition_4.2020.md) - `STH_expedition_4.2020` - Country event, 1 option, triggered only
-- [Three Year Mission 1: A Mission from Home](../STH_expedition_4.2024.md) - `STH_expedition_4.2024` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Distress Call](../STH_expedition_4.2025.md) - `STH_expedition_4.2025` - Country event, 3 options, triggered only
-- [Three Year Mission 1: Distress Call](../STH_expedition_4.2026.md) - `STH_expedition_4.2026` - Country event, 3 options, triggered only
-- [Three Year Mission 1: Distress Call](../STH_expedition_4.2027.md) - `STH_expedition_4.2027` - Country event, 1 option, triggered only
-- [Flagship 3-Year Mission Year 2: Elementary](../STH_expedition_4.2030.md) - `STH_expedition_4.2030` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: Elementary](../STH_expedition_4.2031.md) - `STH_expedition_4.2031` - Country event, 2 options, triggered only
-- [Flagship 3-Year Mission Year 2: Elementary](../STH_expedition_4.2032.md) - `STH_expedition_4.2032` - Country event, 2 options, triggered only
-- [World in a Bottle](../STH_expedition_4.2033.md) - `STH_expedition_4.2033` - Country event, 1 option, triggered only
-- [Three Year Mission 1: Mission Complete](../STH_expedition_4.2100.md) - `STH_expedition_4.2100` - Country event, 1 option, triggered only
+- [STH_expedition_4.410](https://www.stnewhorizons.org/ai/events/STH_expedition_4.410.md) - `STH_expedition_4.410` - Country event, 0 options, hidden, triggered only
+- [STH_expedition_4.415](https://www.stnewhorizons.org/ai/events/STH_expedition_4.415.md) - `STH_expedition_4.415` - Country event, 0 options, hidden, triggered only
+- [STH_expedition_4.420](https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.md) - `STH_expedition_4.420` - Country event, 0 options, hidden, triggered only
+- [STH_expedition_4.425](https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.md) - `STH_expedition_4.425` - Situation event, 0 options, hidden, triggered only
+- [STH_expedition_4.426](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md) - `STH_expedition_4.426` - Situation event, 0 options, hidden, triggered only
+- [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.430.md) - `STH_expedition_4.430` - Country event, 3 options, triggered only
+- [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) - `STH_expedition_4.431` - Country event, 3 options, triggered only
+- [Flagship 3-Year Mission: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) - `STH_expedition_4.432` - Country event, 3 options, triggered only
+- [Flagship 3-Year Mission Year 1: First Contact](https://www.stnewhorizons.org/ai/events/STH_expedition_4.433.md) - `STH_expedition_4.433` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 1: First Contact](https://www.stnewhorizons.org/ai/events/STH_expedition_4.434.md) - `STH_expedition_4.434` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: First Contact](https://www.stnewhorizons.org/ai/events/STH_expedition_4.435.md) - `STH_expedition_4.435` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: First Contact](https://www.stnewhorizons.org/ai/events/STH_expedition_4.436.md) - `STH_expedition_4.436` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.440.md) - `STH_expedition_4.440` - Country event, 3 options, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.441.md) - `STH_expedition_4.441` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.442.md) - `STH_expedition_4.442` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.443.md) - `STH_expedition_4.443` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.444.md) - `STH_expedition_4.444` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.445.md) - `STH_expedition_4.445` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.446.md) - `STH_expedition_4.446` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.447.md) - `STH_expedition_4.447` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: Diplomatic Envoy](https://www.stnewhorizons.org/ai/events/STH_expedition_4.448.md) - `STH_expedition_4.448` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: SOS](https://www.stnewhorizons.org/ai/events/STH_expedition_4.450.md) - `STH_expedition_4.450` - Country event, 3 options, triggered only
+- [Flagship 3-Year Mission Year 1: SOS](https://www.stnewhorizons.org/ai/events/STH_expedition_4.451.md) - `STH_expedition_4.451` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 1: SOS](https://www.stnewhorizons.org/ai/events/STH_expedition_4.452.md) - `STH_expedition_4.452` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.455.md) - `STH_expedition_4.455` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.456.md) - `STH_expedition_4.456` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.457.md) - `STH_expedition_4.457` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.458.md) - `STH_expedition_4.458` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.459.md) - `STH_expedition_4.459` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.460.md) - `STH_expedition_4.460` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.461.md) - `STH_expedition_4.461` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.462.md) - `STH_expedition_4.462` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.463.md) - `STH_expedition_4.463` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.465.md) - `STH_expedition_4.465` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.466.md) - `STH_expedition_4.466` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.467.md) - `STH_expedition_4.467` - Country event, 3 options, triggered only
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.468.md) - `STH_expedition_4.468` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.469.md) - `STH_expedition_4.469` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.470.md) - `STH_expedition_4.470` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: The Hunted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.471.md) - `STH_expedition_4.471` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: The Hunted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.472.md) - `STH_expedition_4.472` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: The Hunted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.473.md) - `STH_expedition_4.473` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: The Hunted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.474.md) - `STH_expedition_4.474` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: The Hunted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.475.md) - `STH_expedition_4.475` - Country event, 1 option, triggered only
+- [STH_expedition_4.476](https://www.stnewhorizons.org/ai/events/STH_expedition_4.476.md) - `STH_expedition_4.476` - Country event, 0 options, hidden, triggered only
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.477.md) - `STH_expedition_4.477` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.478.md) - `STH_expedition_4.478` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.479.md) - `STH_expedition_4.479` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 3: Knowledge](https://www.stnewhorizons.org/ai/events/STH_expedition_4.480.md) - `STH_expedition_4.480` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.md) - `STH_expedition_4.481` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.md) - `STH_expedition_4.482` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.483.md) - `STH_expedition_4.483` - Country event, 1 option, triggered only
+- [Three Year Mission 3: Trader Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.486.md) - `STH_expedition_4.486` - Country event, 4 options, triggered only
+- [Three Year Mission 2: Mission from Lead Scientists](https://www.stnewhorizons.org/ai/events/STH_expedition_4.487.md) - `STH_expedition_4.487` - Country event, 1 option, triggered only
+- [New Empire Discovered!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.500.md) - `STH_expedition_4.500` - Country event, 4 options, triggered only
+- [Ship Approaching](https://www.stnewhorizons.org/ai/events/STH_expedition_4.510.md) - `STH_expedition_4.510` - Country event, 1 option, triggered only
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.511.md) - `STH_expedition_4.511` - Country event, 3 options, triggered only
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.512.md) - `STH_expedition_4.512` - Country event, 3 options, triggered only
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.513.md) - `STH_expedition_4.513` - Country event, 1 option, triggered only
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.514.md) - `STH_expedition_4.514` - Country event, 3 options, triggered only
+- [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.md) - `STH_expedition_4.520` - Country event, 2 options, triggered only
+- [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) - `STH_expedition_4.521` - Country event, 2 options, triggered only
+- [Diplomatic Conference.](https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.md) - `STH_expedition_4.522` - Country event, 2 options, triggered only
+- [Diplomatic Conference Rejected](https://www.stnewhorizons.org/ai/events/STH_expedition_4.523.md) - `STH_expedition_4.523` - Country event, 1 option, triggered only
+- [Diplomatic Conference Rejected](https://www.stnewhorizons.org/ai/events/STH_expedition_4.524.md) - `STH_expedition_4.524` - Country event, 1 option, triggered only
+- [Diplomatic Conference Rejected](https://www.stnewhorizons.org/ai/events/STH_expedition_4.525.md) - `STH_expedition_4.525` - Country event, 1 option, triggered only
+- [Diplomatic Conference Accepted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.526.md) - `STH_expedition_4.526` - Country event, 3 options, triggered only
+- [Diplomatic Conference Accepted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.527.md) - `STH_expedition_4.527` - Country event, 1 option, triggered only
+- [Diplomatic Success](https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.md) - `STH_expedition_4.528` - Country event, 1 option, triggered only
+- [Diplomatic Failure](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) - `STH_expedition_4.529` - Country event, 1 option, triggered only
+- [Intelligence Report Received](https://www.stnewhorizons.org/ai/events/STH_expedition_4.530.md) - `STH_expedition_4.530` - Country event, 4 options, triggered only
+- [STH_expedition_4.1000](https://www.stnewhorizons.org/ai/events/STH_expedition_4.1000.md) - `STH_expedition_4.1000` - Situation event, 0 options, hidden, triggered only
+- [Ship Destroyed, escape pods found!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.1002.md) - `STH_expedition_4.1002` - Country event, 1 option, triggered only
+- [Where no man has gone before](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2000.md) - `STH_expedition_4.2000` - Ship event, 6 options, triggered only
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2008.md) - `STH_expedition_4.2008` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2009.md) - `STH_expedition_4.2009` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2010.md) - `STH_expedition_4.2010` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Ancient Civilisation](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2011.md) - `STH_expedition_4.2011` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Ancient Civilisation - Research found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2012.md) - `STH_expedition_4.2012` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Ancient Civilisation - Weapons!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2013.md) - `STH_expedition_4.2013` - Country event, 3 options, triggered only
+- [Three Year Mission 1: Ancient Civilisation - Nothing](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2014.md) - `STH_expedition_4.2014` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2015.md) - `STH_expedition_4.2015` - Country event, 2 options, triggered only
+- [Three Year Mission 1: Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2016.md) - `STH_expedition_4.2016` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Primitive Culture - Disaster!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2017.md) - `STH_expedition_4.2017` - Country event, 3 options, triggered only
+- [Three Year Mission 1: Primitive Culture Saved](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2018.md) - `STH_expedition_4.2018` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Unable to save primitive culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2019.md) - `STH_expedition_4.2019` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Crew lost](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2020.md) - `STH_expedition_4.2020` - Country event, 1 option, triggered only
+- [Three Year Mission 1: A Mission from Home](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2024.md) - `STH_expedition_4.2024` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2025.md) - `STH_expedition_4.2025` - Country event, 3 options, triggered only
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2026.md) - `STH_expedition_4.2026` - Country event, 3 options, triggered only
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) - `STH_expedition_4.2027` - Country event, 1 option, triggered only
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.md) - `STH_expedition_4.2030` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.md) - `STH_expedition_4.2031` - Country event, 2 options, triggered only
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.md) - `STH_expedition_4.2032` - Country event, 2 options, triggered only
+- [World in a Bottle](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.md) - `STH_expedition_4.2033` - Country event, 1 option, triggered only
+- [Three Year Mission 1: Mission Complete](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2100.md) - `STH_expedition_4.2100` - Country event, 1 option, triggered only

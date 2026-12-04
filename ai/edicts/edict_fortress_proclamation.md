@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_fortress_proclamation`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_fortress_proclamation](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_fortress_proclamation)
 
 ## Properties
@@ -21,7 +21,7 @@ Our frontiers shall be an unassailable line, and they will convey a clear messag
 
 Technologies that must be researched before this edict is available:
 
-- [Sovereignty](../tech/tech_society_02337.md) (`tech_society_02337`)
+- [Sovereignty](https://www.stnewhorizons.org/ai/tech/tech_society_02337.md) (`tech_society_02337`)
 
 ## Resources
 
@@ -60,8 +60,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

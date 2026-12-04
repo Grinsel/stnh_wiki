@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_emette_frigate`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_emette_frigate](https://www.stnewhorizons.org/tech.html?focus=tech_emette_frigate)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Light Cruiser Blueprints](tech_engineering_03503.md) (`tech_engineering_03503`)
+- [Light Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03503.md) (`tech_engineering_03503`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Frigate](../ships/fed_frigate_emette.md) (`fed_frigate_emette`)
-- [Scout](../ships/fed_scout_freedom.md) (`fed_scout_freedom`)
+- [Frigate](https://www.stnewhorizons.org/ai/ships/fed_frigate_emette.md) (`fed_frigate_emette`)
+- [Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_freedom.md) (`fed_scout_freedom`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

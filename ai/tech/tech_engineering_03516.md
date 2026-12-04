@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03516`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03516](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03516)
 
 ## Properties
@@ -26,13 +26,13 @@ After the recent conflicts across the galaxy, we are in an arms race to ensure w
 
 All of these must be researched first:
 
-- [The Grand Experiment](tech_engineering_03515.md) (`tech_engineering_03515`)
+- [The Grand Experiment](https://www.stnewhorizons.org/ai/tech/tech_engineering_03515.md) (`tech_engineering_03515`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Field Prototypes](tech_engineering_22319.md) (`tech_engineering_22319`)
+- [Advanced Field Prototypes](https://www.stnewhorizons.org/ai/tech/tech_engineering_22319.md) (`tech_engineering_22319`)
 
 ## Effects (3)
 
@@ -40,9 +40,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Lakota-Type Refit](../components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`))
-- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Lakota-Type Refit](../components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`))
-- +20% Ship Fire Rate (`ship_fire_rate_mult` = `0.2`; via component [Lakota-Type Refit](../components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`))
+- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Lakota-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`))
+- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Lakota-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`))
+- +20% Ship Fire Rate (`ship_fire_rate_mult` = `0.2`; via component [Lakota-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`))
 
 ## Unlocks
 
@@ -70,15 +70,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Lakota-Type Refit](../components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`)
+- [Lakota-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`)
 
 ### Ship types (4)
 
-- [Transport Cruiser V](../ships/fed_carrier_sydney.md) (`fed_carrier_sydney`)
-- [Frigate IV](../ships/fed_frigate_akula.md) (`fed_frigate_akula`)
-- [Exploratory Starship III](../ships/fed_hero_ship_excelsior.md) (`fed_hero_ship_excelsior`)
-- [Light Cruiser V](../ships/fed_light_cruiser_centaur.md) (`fed_light_cruiser_centaur`)
+- [Transport Cruiser V](https://www.stnewhorizons.org/ai/ships/fed_carrier_sydney.md) (`fed_carrier_sydney`)
+- [Frigate IV](https://www.stnewhorizons.org/ai/ships/fed_frigate_akula.md) (`fed_frigate_akula`)
+- [Exploratory Starship III](https://www.stnewhorizons.org/ai/ships/fed_hero_ship_excelsior.md) (`fed_hero_ship_excelsior`)
+- [Light Cruiser V](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_centaur.md) (`fed_light_cruiser_centaur`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

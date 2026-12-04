@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_agency.205`
-- **Listed in:** [Events > STH_agency](groups/sth-agency.md)
+- **Listed in:** [Events > STH_agency](https://www.stnewhorizons.org/ai/events/groups/sth-agency.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.205](https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.205)
 
 ## Properties
@@ -63,11 +63,11 @@ The option can only be picked if:
   - Set country flag *"32"*
   - `C_Adira_Tal = true`
   - Set country flag *"import_32C_fleet"* (30 days)
-  - Trigger event [STH_agency.206](STH_agency.206.md) after 5 days
+  - Trigger event [STH_agency.206](https://www.stnewhorizons.org/ai/events/STH_agency.206.md) after 5 days
 
 ### Triggers events
 
-- [Heroes arrive to aid the fight](STH_agency.206.md) (`STH_agency.206`)
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.206.md) (`STH_agency.206`)
 
 ### Flags set
 
@@ -95,11 +95,11 @@ The option can only be picked if:
   - Set country flag *"32"*
   - `C_sukal = true`
   - Set country flag *"import_32C_fleet"* (30 days)
-  - Trigger event [STH_agency.207](STH_agency.207.md) after 5 days
+  - Trigger event [STH_agency.207](https://www.stnewhorizons.org/ai/events/STH_agency.207.md) after 5 days
 
 ### Triggers events
 
-- [Heroes arrive to aid the fight](STH_agency.207.md) (`STH_agency.207`)
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.207.md) (`STH_agency.207`)
 
 ### Flags set
 
@@ -127,11 +127,11 @@ The option can only be picked if:
   - Set country flag *"32"*
   - `C_booker = true`
   - Set country flag *"import_32C_fleet"* (30 days)
-  - Trigger event [STH_agency.208](STH_agency.208.md) after 5 days
+  - Trigger event [STH_agency.208](https://www.stnewhorizons.org/ai/events/STH_agency.208.md) after 5 days
 
 ### Triggers events
 
-- [Heroes arrive to aid the fight](STH_agency.208.md) (`STH_agency.208`)
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.208.md) (`STH_agency.208`)
 
 ### Flags set
 
@@ -159,11 +159,11 @@ The option can only be picked if:
   - Set country flag *"32"*
   - `C_Osyraa = true`
   - Set country flag *"import_32C_fleet"* (30 days)
-  - Trigger event [STH_agency.209](STH_agency.209.md) after 5 days
+  - Trigger event [STH_agency.209](https://www.stnewhorizons.org/ai/events/STH_agency.209.md) after 5 days
 
 ### Triggers events
 
-- [Heroes arrive to aid the fight](STH_agency.209.md) (`STH_agency.209`)
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.209.md) (`STH_agency.209`)
 
 ### Flags set
 
@@ -191,11 +191,11 @@ The option can only be picked if:
   - Set country flag *"32"*
   - `C_Ryn = true`
   - Set country flag *"import_32C_fleet"* (30 days)
-  - Trigger event [STH_agency.210](STH_agency.210.md) after 5 days
+  - Trigger event [STH_agency.210](https://www.stnewhorizons.org/ai/events/STH_agency.210.md) after 5 days
 
 ### Triggers events
 
-- [Heroes arrive to aid the fight](STH_agency.210.md) (`STH_agency.210`)
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.210.md) (`STH_agency.210`)
 
 ### Flags set
 
@@ -222,11 +222,11 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - Set country flag *"32"*
   - `C_Kardashev = true`
-  - Trigger event [STH_agency.211](STH_agency.211.md) after 5 days
+  - Trigger event [STH_agency.211](https://www.stnewhorizons.org/ai/events/STH_agency.211.md) after 5 days
 
 ### Triggers events
 
-- [Heroes arrive to aid the fight](STH_agency.211.md) (`STH_agency.211`)
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.211.md) (`STH_agency.211`)
 
 ## Option 7 of 8: Recruit Sahil.
 
@@ -250,11 +250,11 @@ The option can only be picked if:
   - Set country flag *"32"*
   - `C_Sahil = true`
   - Set country flag *"import_32C_fleet"* (30 days)
-  - Trigger event [STH_agency.212](STH_agency.212.md) after 5 days
+  - Trigger event [STH_agency.212](https://www.stnewhorizons.org/ai/events/STH_agency.212.md) after 5 days
 
 ### Triggers events
 
-- [Heroes arrive to aid the fight](STH_agency.212.md) (`STH_agency.212`)
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.212.md) (`STH_agency.212`)
 
 ### Flags set
 
@@ -268,11 +268,11 @@ Button text key: `sth_back`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.201](STH_agency.201.md)
+  - Trigger event [STH_agency.201](https://www.stnewhorizons.org/ai/events/STH_agency.201.md)
 
 ### Triggers events
 
-- [32nd Century Starfleet Outpost](STH_agency.201.md) (`STH_agency.201`)
+- [32nd Century Starfleet Outpost](https://www.stnewhorizons.org/ai/events/STH_agency.201.md) (`STH_agency.201`)
 
 ## After Effects
 
@@ -286,38 +286,38 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [32nd Century Starfleet Outpost](STH_agency.201.md) (`STH_agency.201`) - via option 6 "Recruit 32nd Century Heroes."
+- [32nd Century Starfleet Outpost](https://www.stnewhorizons.org/ai/events/STH_agency.201.md) (`STH_agency.201`) - via option 6 "Recruit 32nd Century Heroes."
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [32nd Century Starfleet Outpost](STH_agency.201.md) (`STH_agency.201`) - from option 8
-- [Heroes arrive to aid the fight](STH_agency.206.md) (`STH_agency.206`) - from option 1
-- [Heroes arrive to aid the fight](STH_agency.207.md) (`STH_agency.207`) - from option 2
-- [Heroes arrive to aid the fight](STH_agency.208.md) (`STH_agency.208`) - from option 3
-- [Heroes arrive to aid the fight](STH_agency.209.md) (`STH_agency.209`) - from option 4
-- [Heroes arrive to aid the fight](STH_agency.210.md) (`STH_agency.210`) - from option 5
-- [Heroes arrive to aid the fight](STH_agency.211.md) (`STH_agency.211`) - from option 6
-- [Heroes arrive to aid the fight](STH_agency.212.md) (`STH_agency.212`) - from option 7
+- [32nd Century Starfleet Outpost](https://www.stnewhorizons.org/ai/events/STH_agency.201.md) (`STH_agency.201`) - from option 8
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.206.md) (`STH_agency.206`) - from option 1
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.207.md) (`STH_agency.207`) - from option 2
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.208.md) (`STH_agency.208`) - from option 3
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.209.md) (`STH_agency.209`) - from option 4
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.210.md) (`STH_agency.210`) - from option 5
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.211.md) (`STH_agency.211`) - from option 6
+- [Heroes arrive to aid the fight](https://www.stnewhorizons.org/ai/events/STH_agency.212.md) (`STH_agency.212`) - from option 7
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [32nd Century Starfleet Outpost](STH_agency.201.md) (`STH_agency.201`)
-- depth 10: [Heroes from the Future](STH_agency.205.md) (`STH_agency.205`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [32nd Century Starfleet Outpost](https://www.stnewhorizons.org/ai/events/STH_agency.201.md) (`STH_agency.201`)
+- depth 10: [Heroes from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.205.md) (`STH_agency.205`) <- **this event**
 
 ## Flags set by this event
 
@@ -325,4 +325,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

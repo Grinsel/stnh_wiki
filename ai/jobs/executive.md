@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `executive`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=executive](https://www.stnewhorizons.org/economy.html?tab=jobs&select=executive)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +6
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +6
 
 ## Modifiers
 
@@ -68,10 +68,10 @@ Buildings, districts and deposits whose modifiers add this job (`job_executive_a
 
 ### Buildings (3)
 
-- [Industrial Complex](../buildings/building_forge_capital_3.md) (`building_forge_capital_3`): +100 (planet modifier)
-- [Industrial Capital](../buildings/building_forge_capital_4.md) (`building_forge_capital_4`): +200 (planet modifier)
-- [The Forge](../buildings/building_forge_capital_5.md) (`building_forge_capital_5`): +300 (planet modifier)
+- [Industrial Complex](https://www.stnewhorizons.org/ai/buildings/building_forge_capital_3.md) (`building_forge_capital_3`): +100 (planet modifier)
+- [Industrial Capital](https://www.stnewhorizons.org/ai/buildings/building_forge_capital_4.md) (`building_forge_capital_4`): +200 (planet modifier)
+- [The Forge](https://www.stnewhorizons.org/ai/buildings/building_forge_capital_5.md) (`building_forge_capital_5`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

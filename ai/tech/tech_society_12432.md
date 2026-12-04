@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12432`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12432](https://www.stnewhorizons.org/tech.html?focus=tech_society_12432)
 
 ## Properties
@@ -26,7 +26,7 @@ The Ferengi Gaming Commission is a Ferengi government body that oversees gamblin
 
 All of these must be researched first:
 
-- [Corner the Market](tech_society_02499.md) (`tech_society_02499`)
+- [Corner the Market](https://www.stnewhorizons.org/ai/tech/tech_society_02499.md) (`tech_society_02499`)
 
 ## Leads to
 
@@ -38,8 +38,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Mobile Casino](../components/utility_large_casino_1.md) (`utility_large_casino_1`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Mobile Casino](../components/utility_large_casino_1.md) (`utility_large_casino_1`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Mobile Casino](https://www.stnewhorizons.org/ai/components/utility_large_casino_1.md) (`utility_large_casino_1`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Mobile Casino](https://www.stnewhorizons.org/ai/components/utility_large_casino_1.md) (`utility_large_casino_1`))
 
 ## Unlocks
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mobile Casino](../components/utility_large_casino_1.md) (`utility_large_casino_1`)
+- [Mobile Casino](https://www.stnewhorizons.org/ai/components/utility_large_casino_1.md) (`utility_large_casino_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.50`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.50](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.50)
 
 ## Properties
@@ -30,34 +30,34 @@ Executed as soon as the event fires, before the player picks an option:
     - Is an Assimilator empire
     - **Any Owned Pop Group:**
       - **Not:** Has trait **Assimilated**
-  - Trigger event [STH_borg.51](STH_borg.51.md)
+  - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md)
   - **If the following is true:**
     - Has Edict: Edict Borg Mass Assimilation
   - **Then do:**
     - **Randomly choose one of:**
       - **25:**
-        - Trigger event [STH_borg.51](STH_borg.51.md) after 15 days (random delay up to 5 days)
+        - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 15 days (random delay up to 5 days)
       - **50:**
-        - Trigger event [STH_borg.51](STH_borg.51.md) after 10 days (random delay up to 5 days)
-        - Trigger event [STH_borg.51](STH_borg.51.md) after 15 days (random delay up to 5 days)
+        - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 10 days (random delay up to 5 days)
+        - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 15 days (random delay up to 5 days)
       - **25:**
-        - Trigger event [STH_borg.51](STH_borg.51.md) after 10 days (random delay up to 5 days)
-        - Trigger event [STH_borg.51](STH_borg.51.md) after 15 days (random delay up to 5 days)
-        - Trigger event [STH_borg.51](STH_borg.51.md) after 20 days (random delay up to 5 days)
+        - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 10 days (random delay up to 5 days)
+        - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 15 days (random delay up to 5 days)
+        - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 20 days (random delay up to 5 days)
   - **If the following is true:**
     - Has ascension perk **Advanced Assimilation Protocol**
   - **Then do:**
-    - Trigger event [STH_borg.51](STH_borg.51.md) after 10 days (random delay up to 5 days)
-    - Trigger event [STH_borg.51](STH_borg.51.md) after 15 days (random delay up to 5 days)
-    - Trigger event [STH_borg.51](STH_borg.51.md) after 20 days (random delay up to 5 days)
-    - Trigger event [STH_borg.51](STH_borg.51.md) after 25 days (random delay up to 5 days)
-    - Trigger event [STH_borg.51](STH_borg.51.md) after 30 days (random delay up to 5 days)
+    - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 10 days (random delay up to 5 days)
+    - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 15 days (random delay up to 5 days)
+    - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 20 days (random delay up to 5 days)
+    - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 25 days (random delay up to 5 days)
+    - Trigger event [STH_borg.51](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) after 30 days (random delay up to 5 days)
 - **Pick a random country:**
   - **Where:**
     - Is Former Drone Country: **yes**
     - **Any Owned Pop Group:**
       - Has trait **Assimilated**
-  - Trigger event [STH_borg.52](STH_borg.52.md)
+  - Trigger event [STH_borg.52](https://www.stnewhorizons.org/ai/events/STH_borg.52.md)
 - **Pick a random country:**
   - **Where:**
     - Is an Assimilator empire
@@ -66,27 +66,27 @@ Executed as soon as the event fires, before the player picks an option:
       - **Any one of:**
         - **Not:** Is Controlled By: Owner
         - Is Artificial Planet: **no**
-  - Trigger event [STH_borg.61](STH_borg.61.md)
+  - Trigger event [STH_borg.61](https://www.stnewhorizons.org/ai/events/STH_borg.61.md)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_borg.51`](STH_borg.51.md) - from the event's own effects (not a specific option)
-- [`STH_borg.52`](STH_borg.52.md) - from the event's own effects (not a specific option)
-- [`STH_borg.61`](STH_borg.61.md) - from the event's own effects (not a specific option)
+- [`STH_borg.51`](https://www.stnewhorizons.org/ai/events/STH_borg.51.md) - from the event's own effects (not a specific option)
+- [`STH_borg.52`](https://www.stnewhorizons.org/ai/events/STH_borg.52.md) - from the event's own effects (not a specific option)
+- [`STH_borg.61`](https://www.stnewhorizons.org/ai/events/STH_borg.61.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_borg.50`](STH_borg.50.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_borg.50`](https://www.stnewhorizons.org/ai/events/STH_borg.50.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.50`](STH_borg.50.md) <- **this event**
-- depth 1: [`STH_borg.51`](STH_borg.51.md)
-- depth 1: [`STH_borg.52`](STH_borg.52.md)
-- depth 1: [`STH_borg.61`](STH_borg.61.md)
+- depth 0: [`STH_borg.50`](https://www.stnewhorizons.org/ai/events/STH_borg.50.md) <- **this event**
+- depth 1: [`STH_borg.51`](https://www.stnewhorizons.org/ai/events/STH_borg.51.md)
+- depth 1: [`STH_borg.52`](https://www.stnewhorizons.org/ai/events/STH_borg.52.md)
+- depth 1: [`STH_borg.61`](https://www.stnewhorizons.org/ai/events/STH_borg.61.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

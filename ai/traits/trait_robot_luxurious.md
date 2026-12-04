@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_luxurious`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_luxurious](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_luxurious)
 
 ## Description
@@ -25,8 +25,8 @@ No modifiers in the data.
 
 Cannot be combined with:
 
-- [Recycled](trait_robot_recycled.md) (`trait_robot_recycled`)
+- [Recycled](https://www.stnewhorizons.org/ai/traits/trait_robot_recycled.md) (`trait_robot_recycled`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

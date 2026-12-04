@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rotating_606`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rotating_606](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rotating_606)
 
 ## Properties
@@ -26,13 +26,13 @@ The structural integrity field was developed to supplement the natural structura
 
 All of these must be researched first:
 
-- [Structural Integrity Field](tech_engineering_structural_605.md) (`tech_engineering_structural_605`)
+- [Structural Integrity Field](https://www.stnewhorizons.org/ai/tech/tech_engineering_structural_605.md) (`tech_engineering_structural_605`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Ablative Armor](tech_engineering_22662.md) (`tech_engineering_22662`)
+- [Ablative Armor](https://www.stnewhorizons.org/ai/tech/tech_engineering_22662.md) (`tech_engineering_22662`)
 
 ## Effects (3)
 
@@ -40,12 +40,12 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +660 Ship Hull Points (`ship_hull_add` = `660`; via component [Structural Integrity Field](../components/utility_small_forcefield_4.md) (`utility_small_forcefield_4`))
-- -10 Accuracy (`ship_accuracy_add` = `-10`; via component [Masked Stealth Hull](../components/utility_large_stealth_hull_3.md) (`utility_large_stealth_hull_3`))
+- +660 Ship Hull Points (`ship_hull_add` = `660`; via component [Structural Integrity Field](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_4.md) (`utility_small_forcefield_4`))
+- -10 Accuracy (`ship_accuracy_add` = `-10`; via component [Masked Stealth Hull](https://www.stnewhorizons.org/ai/components/utility_large_stealth_hull_3.md) (`utility_large_stealth_hull_3`))
 
 ### Ships
 
-- -10 Tracking (`ship_tracking_add` = `-10`; via component [Masked Stealth Hull](../components/utility_large_stealth_hull_3.md) (`utility_large_stealth_hull_3`))
+- -10 Tracking (`ship_tracking_add` = `-10`; via component [Masked Stealth Hull](https://www.stnewhorizons.org/ai/components/utility_large_stealth_hull_3.md) (`utility_large_stealth_hull_3`))
 
 ## Unlocks
 
@@ -57,9 +57,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Masked Stealth Hull](../components/utility_large_stealth_hull_3.md) (`utility_large_stealth_hull_3`)
-- [Structural Integrity Field](../components/utility_small_forcefield_4.md) (`utility_small_forcefield_4`)
+- [Masked Stealth Hull](https://www.stnewhorizons.org/ai/components/utility_large_stealth_hull_3.md) (`utility_large_stealth_hull_3`)
+- [Structural Integrity Field](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_4.md) (`utility_small_forcefield_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

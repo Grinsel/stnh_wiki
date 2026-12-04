@@ -6,190 +6,190 @@ Government forms (the named regime an empire gets from its authority, ethics and
 
 Sorted by name. Each line: name, ID, ruler title.
 
-Up: [All areas](../index.md)
+Up: [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Agency](gov_agency.md) - `gov_agency` - ruler: Administrator
-- [Anarcho-Syndicalist Communities](gov_borg_unimatrix.md) - `gov_borg_unimatrix` - ruler: Prime Minister
-- [Ancient Democracy](gov_stagnant_democracy.md) - `gov_stagnant_democracy` - ruler: President
-- [Artificial Intelligence Network](gov_machine_empire.md) - `gov_machine_empire` - ruler: Central Processing Unit
-- [Artist Enclave](gov_artist_enclave.md) - `gov_artist_enclave` - ruler: Headmaster
-- [Assembly of Clans](gov_assembly_of_clans.md) - `gov_assembly_of_clans` - ruler: Clan Speaker
-- [Augmented MegaChurch](gov_cyber_creed_megachurch.md) - `gov_cyber_creed_megachurch` - ruler: Hallowed Comptroller
-- [Autonomous Service Grid](gov_machine_servitor.md) - `gov_machine_servitor` - ruler: Supervisory Node
-- [Awakened Ascendancy](gov_awakened_ascendancy.md) - `gov_awakened_ascendancy` - ruler: Emperor
-- [Band of Blood](gov_band_blood.md) - `gov_band_blood` - ruler: Bloodlord
-- [Bandit Commune](gov_bandit_commune.md) - `gov_bandit_commune` - ruler: Warlord
-- [Bandit Kingdom](gov_bandit_kingdom.md) - `gov_bandit_kingdom` - ruler: Warlord
-- [Barzan Planetary Republic](gov_barzan_republic.md) - `gov_barzan_republic` - ruler: Premier
-- [Blood Court](gov_blood_court.md) - `gov_blood_court` - ruler: High Executioner
-- [Blood Forest](gov_blood_forest.md) - `gov_blood_forest` - ruler: Wilderness
-- [Borg Collective](gov_borg_collective.md) - `gov_borg_collective` - ruler: King
-- [Catalog Index](gov_machine_assimilator.md) - `gov_machine_assimilator` - ruler: Main Conduit
-- [Celestial Empire](gov_celestial_empire.md) - `gov_celestial_empire` - ruler: Celestial Emperor
-- [Circle of Matrons](gov_circle_matrons.md) - `gov_circle_matrons` - ruler: Father
-- [Citizen Republic](gov_citizen_republic.md) - `gov_citizen_republic` - ruler: Consul
-- [Citizen Stratocracy](gov_citizen_stratocracy.md) - `gov_citizen_stratocracy` - ruler: Strategos
-- [Civilian Council](gov_detapa_council.md) - `gov_detapa_council` - ruler: Legate
-- [Collective Consciousness](gov_hive_mind.md) - `gov_hive_mind` - ruler: Hive Mind
-- [Collective Consciousness](gov_wilderness.md) - `gov_wilderness` - ruler: Wilderness
-- [Communal Parity](gov_communal_parity.md) - `gov_communal_parity` - ruler: Presiding Speaker
-- [Constitutional Dictatorship](gov_constitutional_dictatorship.md) - `gov_constitutional_dictatorship` - ruler: Executor
-- [Constitutional Empire](gov_constitutional_empire.md) - `gov_constitutional_empire` - ruler: Chancellor
-- [Control Splinter](gov_control_splinter.md) - `gov_control_splinter` - ruler: Incomplete Overmind
-- [Corporate Kaizen](gov_cyber_corporate_collectivist.md) - `gov_cyber_corporate_collectivist` - ruler: Executor
-- [Corporate Neurocommerce](gov_cyber_corporate_individualist.md) - `gov_cyber_corporate_individualist` - ruler: Executor
-- [Corporate Oligarchy](gov_ferengi_board.md) - `gov_ferengi_board` - ruler: Grand Nagus
-- [Corporate Recollection](gov_synth_corporate_virtual.md) - `gov_synth_corporate_virtual` - ruler: Executor
-- [Corporate Sapience](gov_synth_corporate_physical.md) - `gov_synth_corporate_physical` - ruler: Executor
-- [Corporatocracy](gov_sheliak_corporate.md) - `gov_sheliak_corporate` - ruler: Director
-- [Council of Ministers](gov_vedek_assembly.md) - `gov_vedek_assembly` - ruler: First Minister
-- [Council of Technophants](gov_cyber_creed_oligarchy.md) - `gov_cyber_creed_oligarchy` - ruler: Chief Precentor
-- [Criminal Syndicate](gov_criminal_syndicate.md) - `gov_criminal_syndicate` - ruler: Oligarch
-- [Curator Council](gov_curator_council.md) - `gov_curator_council` - ruler: Chief Curator
-- [Curator Enclave](gov_curator_enclave.md) - `gov_curator_enclave` - ruler: High Curator
-- [Custodian Matrix](gov_custodian_matrix.md) - `gov_custodian_matrix` - ruler: Custodian
-- [Cybernetic Sovereignty](gov_cyber_creed_monarchy.md) - `gov_cyber_creed_monarchy` - ruler: Archprophet
-- [D'Arsay Restored Hegemony](gov_darsay_converts.md) - `gov_darsay_converts` - ruler: God-Emperor
-- [Defensive Union](gov_defensive_union.md) - `gov_defensive_union` - ruler: High Shield
-- [Deliberative Democracy](gov_deliberative_democracy.md) - `gov_deliberative_democracy` - ruler: First Speaker
-- [Democratic Concurrency](gov_cyber_democracy_individualist.md) - `gov_cyber_democracy_individualist` - ruler: President
-- [Democratic Interlink](gov_cyber_democracy_collectivist.md) - `gov_cyber_democracy_collectivist` - ruler: President
-- [Democratic Surrogacy](gov_synth_democracy_virtual.md) - `gov_synth_democracy_virtual` - ruler: President
-- [Democratic Transference](gov_synth_democracy_physical.md) - `gov_synth_democracy_physical` - ruler: President
-- [Despotic Empire](gov_despotic_empire.md) - `gov_despotic_empire` - ruler: Emperor
-- [Despotic Hegemony](gov_despotic_hegemony.md) - `gov_despotic_hegemony` - ruler: Overlord
-- [Dictatorial Alignment](gov_cyber_dictatorial_collectivist.md) - `gov_cyber_dictatorial_collectivist` - ruler: Executor
-- [Dictatorial Cybervision](gov_cyber_dictatorial_individualist.md) - `gov_cyber_dictatorial_individualist` - ruler: Executor
-- [Dictatorial Indoctrination](gov_synth_dictatorship_virtual.md) - `gov_synth_dictatorship_virtual` - ruler: Executor
-- [Dictatorial Manifold](gov_synth_dictatorship_physical.md) - `gov_synth_dictatorship_physical` - ruler: Executor
-- [Dimensional Covenant](gov_dimensional_covenant.md) - `gov_dimensional_covenant` - ruler: First Ascendant
-- [Direct Democracy](gov_direct_democracy.md) - `gov_direct_democracy` - ruler: Chancellor
-- [Divine Augmented Empire](gov_cyber_creed_divine_empire.md) - `gov_cyber_creed_divine_empire` - ruler: God-Emperor
-- [Divine Empire](gov_divine_empire.md) - `gov_divine_empire` - ruler: God-Emperor
-- [Divine Technocracy](gov_cyber_creed_dictatorship.md) - `gov_cyber_creed_dictatorship` - ruler: Patriarch
-- [Elder Council](gov_elder_council.md) - `gov_elder_council` - ruler: High Elder
-- [Elected Sovereign](gov_aca_sovereignty.md) - `gov_aca_sovereignty` - ruler: Sovereign
-- [Elective Monarchy](gov_elective_monarchy.md) - `gov_elective_monarchy` - ruler: High King
-- [Enlightened Monarchy](gov_enlightened_monarchy.md) - `gov_enlightened_monarchy` - ruler: High King
-- [Ex-Drone Cooperative](gov_borg_cooperative.md) - `gov_borg_cooperative` - ruler: First Speaker
-- [Executive Committee](gov_executive_committee.md) - `gov_executive_committee` - ruler: Chairman
-- [Federal Republic](gov_federal_republic.md) - `gov_federal_republic` - ruler: Prime Minister
-- [Federation Sector](gov_ufp_sector.md) - `gov_ufp_sector` - ruler: Governor
-- [Feudal Empire](gov_feudal_empire.md) - `gov_feudal_empire` - ruler: Emperor
-- [Feudal Realms](gov_feudal_realms.md) - `gov_feudal_realms` - ruler: King
-- [Final Defense Unit](gov_galactic_defense_unit.md) - `gov_galactic_defense_unit` - ruler: \<ERROR\>
-- [Fragmented Nation States](gov_fragmented_nation_states.md) - `gov_fragmented_nation_states` - ruler: Secretary
-- [Fused Ascendancy](gov_fused_ascendancy.md) - `gov_fused_ascendancy` - ruler: Hive Mind
-- [Gaming Clans](gov_wadi_surchid.md) - `gov_wadi_surchid` - ruler: Grandmaster Surchid
-- [Generic Empire](gov_fallback.md) - `gov_fallback` - ruler: King
-- [Great House](gov_great_house.md) - `gov_great_house` - ruler: Epetai
-- [Grim Council](gov_grim_council.md) - `gov_grim_council` - ruler: Dread Cardinal
-- [Growth Splinter](gov_growth_splinter.md) - `gov_growth_splinter` - ruler: Incomplete Overmind
-- [Hazari Mercenary Order](gov_hazari_mercs.md) - `gov_hazari_mercs` - ruler: Bounty Lord
-- [Hegemony](gov_gorn_hegemony.md) - `gov_gorn_hegemony` - ruler: Imperator
-- [High Command](gov_high_command.md) - `gov_high_command` - ruler: Administrator
-- [High Council](gov_high_council.md) - `gov_high_council` - ruler: Chancellor
-- [Holy Machine Empire](gov_borg_cyborg.md) - `gov_borg_cyborg` - ruler: God-Emperor
-- [Holy Order](gov_holy_order.md) - `gov_holy_order` - ruler: Pontifex Maxima of the Holy Order
-- [Holy Tribunal](gov_holy_tribunal.md) - `gov_holy_tribunal` - ruler: High Inquisitor
-- [Horde Successor State](gov_diadochi.md) - `gov_diadochi` - ruler: Great Khan
-- [Illuminated Autocracy](gov_illuminated_autocracy.md) - `gov_illuminated_autocracy` - ruler: Primus
-- [Imperial Chipset](gov_cyber_imperial_individualist.md) - `gov_cyber_imperial_individualist` - ruler: Emperor
-- [Imperial Domain](gov_imperial_domain.md) - `gov_imperial_domain` - ruler: Galactic Emperor
-- [Imperial Domain](gov_imperial_domain_hives.md) - `gov_imperial_domain_hives` - ruler: Galactic Overmind
-- [Imperial Domain](gov_imperial_domain_machines.md) - `gov_imperial_domain_machines` - ruler: Galactic Intelligence
-- [Imperial Domain](gov_imperial_domain_megacorp.md) - `gov_imperial_domain_megacorp` - ruler: Imperial Executive
-- [Imperial Feedback](gov_synth_imperial_physical.md) - `gov_synth_imperial_physical` - ruler: Emperor
-- [Imperial Network](gov_cyber_imperial_collectivist.md) - `gov_cyber_imperial_collectivist` - ruler: Emperor
-- [Imperial Transmission](gov_synth_imperial_virtual.md) - `gov_synth_imperial_virtual` - ruler: Emperor
-- [Industrial Production Core](gov_machine_industrial.md) - `gov_machine_industrial` - ruler: Control Hub
-- [Integrated Hive](gov_cyber_hive_integrated.md) - `gov_cyber_hive_integrated` - ruler: Hive Mind
-- [Intelligent Research Link](gov_machine_research.md) - `gov_machine_research` - ruler: Primary Link
-- [Interstellar Union Sector](gov_isu_sector.md) - `gov_isu_sector` - ruler: Governor
-- [Irenic Bureaucracy](gov_irenic_bureaucracy.md) - `gov_irenic_bureaucracy` - ruler: Coordinator
-- [Irenic Dictatorship](gov_irenic_dictatorship.md) - `gov_irenic_dictatorship` - ruler: Serene Protector
-- [Irenic Monarchy](gov_irenic_monarchy.md) - `gov_irenic_monarchy` - ruler: King
-- [Kazon Sects](gov_kazon_sects.md) - `gov_kazon_sects` - ruler: First Maje
-- [Khanate](gov_khanate.md) - `gov_khanate` - ruler: Great Khan
-- [Machine Cult](gov_cyber_creed_subversive_cult.md) - `gov_cyber_creed_subversive_cult` - ruler: Oracle
-- [Machine Intelligence](gov_ancient_machine_intelligence.md) - `gov_ancient_machine_intelligence` - ruler: Core Directive
-- [Malfunctioning Custodian](gov_berserker_machine.md) - `gov_berserker_machine` - ruler: Custodian
-- [Marauder Clans](gov_marauder_clans.md) - `gov_marauder_clans` - ruler: Reluctant Emissary
-- [Marauder Khanate](gov_marauder_khanate.md) - `gov_marauder_khanate` - ruler: Great Khan
-- [Maritime Sovereignty](gov_maritime_sovereignty.md) - `gov_maritime_sovereignty` - ruler: King
-- [Martial Dictatorship](gov_martial_dictatorship.md) - `gov_martial_dictatorship` - ruler: Imperator
-- [Martial Empire](gov_martial_empire.md) - `gov_martial_empire` - ruler: Emperor
-- [Medical Directorate](gov_medical_directorate.md) - `gov_medical_directorate` - ruler: Chief Surgeon
-- [MegaChurch](gov_megachurch.md) - `gov_megachurch` - ruler: Hallowed Comptroller
-- [Megacorporation](gov_megacorporation.md) - `gov_megacorporation` - ruler: Chief Executive Officer
-- [Memory Aggregator](gov_memory_aggregator.md) - `gov_memory_aggregator` - ruler: Central Aggregator
-- [Mercantile Foundation](gov_karemman_foundation.md) - `gov_karemman_foundation` - ruler: First Minister
-- [Mercenary Enclave](gov_mercenary_enclave.md) - `gov_mercenary_enclave` - ruler: High Admiral
-- [Military Commissariat](gov_military_commissariat.md) - `gov_military_commissariat` - ruler: Commissary-General
-- [Military Dictatorship](gov_military_dictatorship.md) - `gov_military_dictatorship` - ruler: Grand Marshal
-- [Military Junta](gov_military_junta.md) - `gov_military_junta` - ruler: Archon
-- [Military Order](gov_military_order.md) - `gov_military_order` - ruler: Grand Master
-- [Mindwarden Enclave](gov_mindwarden_enclave.md) - `gov_mindwarden_enclave` - ruler: Elder
-- [Ministry of Elders](gov_ministry_elder.md) - `gov_ministry_elder` - ruler: Revered Elder
-- [Moral Democracy](gov_moral_democracy.md) - `gov_moral_democracy` - ruler: Prime Minister
-- [Mortal Empire](gov_mortal_empire.md) - `gov_mortal_empire` - ruler: Death-King
-- [Multiplanetary Union](gov_isu.md) - `gov_isu` - ruler: Prefect
-- [Multiplanetary Union](gov_ufp.md) - `gov_ufp` - ruler: President
-- [Neural Chorus](gov_neural_chorus.md) - `gov_neural_chorus` - ruler: Voice of the Chorus
-- [Oligarchic Overclocking](gov_cyber_oligarchy_individualist.md) - `gov_cyber_oligarchy_individualist` - ruler: Chief Precentor
-- [Oligarchic Override](gov_synth_oligarchy_physical.md) - `gov_synth_oligarchy_physical` - ruler: Chief Precentor
-- [Oligarchic Sleepwork](gov_cyber_oligarchy_collectivist.md) - `gov_cyber_oligarchy_collectivist` - ruler: Chief Precentor
-- [Oligarchic Supervision](gov_synth_oligarchy_virtual.md) - `gov_synth_oligarchy_virtual` - ruler: Chief Precentor
-- [Parasitic Overmind](gov_parasitic_overmind.md) - `gov_parasitic_overmind` - ruler: Parasitic Mind
-- [Patriarchal Republic](gov_tal_patriarchy.md) - `gov_tal_patriarchy` - ruler: Commander-in-Chief
-- [Pirate Haven](gov_pirate_haven.md) - `gov_pirate_haven` - ruler: Oligarch
-- [Plutocratic Oligarchy](gov_plutocratic_oligarchy.md) - `gov_plutocratic_oligarchy` - ruler: High Commissioner
-- [Psionic Consensus](gov_psionic_consensus.md) - `gov_psionic_consensus` - ruler: Speaker
-- [Purification Committee](gov_purification_committee.md) - `gov_purification_committee` - ruler: Grand Arbiter
-- [Purity Assembly](gov_purity_assembly.md) - `gov_purity_assembly` - ruler: Prime Justiciar
-- [Purity Commission](gov_commission.md) - `gov_commission` - ruler: Chief Executive Officer
-- [Purity Order](gov_purity_order.md) - `gov_purity_order` - ruler: Lord Purifier
-- [Qomarian Dignitatum](gov_qomar_dignitatum.md) - `gov_qomar_dignitatum` - ruler: Prelate
-- [Quorum of the Dead](gov_kobali_democracy.md) - `gov_kobali_democracy` - ruler: Chancellor
-- [Rational Consensus](gov_rational_consensus.md) - `gov_rational_consensus` - ruler: First Speaker
-- [Ravenous Hive](gov_devouring_swarm.md) - `gov_devouring_swarm` - ruler: Hive Mind
-- [Representative Democracy](gov_representative_democracy.md) - `gov_representative_democracy` - ruler: President
-- [Rogue Defense System](gov_machine_terminator.md) - `gov_machine_terminator` - ruler: Command Core
-- [Romulan Senate](gov_romulan_senate.md) - `gov_romulan_senate` - ruler: Praetor
-- [Ruling Conclave](gov_ruling_conclave.md) - `gov_ruling_conclave` - ruler: Administrator
-- [Sacrificial Megachurch](gov_sacrificial_megachurch.md) - `gov_sacrificial_megachurch` - ruler: Grave Administrator
-- [Salvager Enclave](gov_salvager_enclave.md) - `gov_salvager_enclave` - ruler: Principal Engineer
-- [Saurian League](gov_saurian_league.md) - `gov_saurian_league` - ruler: Presider
-- [Science Directorate](gov_science_directorate.md) - `gov_science_directorate` - ruler: Director-General
-- [Senate of Akadar](gov_val_senate.md) - `gov_val_senate` - ruler: Chancellor
-- [Shoal Assembly](gov_ate_shoalassembly.md) - `gov_ate_shoalassembly` - ruler: Pathfinder
-- [Shroudwalker Enclave](gov_shroudwalker_enclave.md) - `gov_shroudwalker_enclave` - ruler: Elder
-- [Son'a Command](gov_sona_command.md) - `gov_sona_command` - ruler: Adhar
-- [Sovereign Dynasty](gov_sov_dynasty.md) - `gov_sov_dynasty` - ruler: First Monarch
-- [Stagnant Ascendancy](gov_stagnant_ascendancy.md) - `gov_stagnant_ascendancy` - ruler: Emperor
-- [Star Empire](gov_star_empire.md) - `gov_star_empire` - ruler: Emperor
-- [Subversive Cult](gov_subversive_cult.md) - `gov_subversive_cult` - ruler: Oracle
-- [Successor Khanate](gov_successor_khanate.md) - `gov_successor_khanate` - ruler: Great Khan
-- [Surakian Administration](gov_surakian_administration.md) - `gov_surakian_administration` - ruler: Administrator
-- [Talosian Remnant](gov_psionic_democracy.md) - `gov_psionic_democracy` - ruler: Prime Observer
-- [Technochronatic Empire](gov_krenim_imperium.md) - `gov_krenim_imperium` - ruler: Emperor
-- [Technocratic Dictatorship](gov_technocratic_dictatorship.md) - `gov_technocratic_dictatorship` - ruler: Overseer
-- [The Great Link](gov_great_link.md) - `gov_great_link` - ruler: Changeling
-- [The High Courts of Lur](gov_lurian_court.md) - `gov_lurian_court` - ruler: King
-- [The Order](gov_the_order.md) - `gov_the_order` - ruler: Diviner
-- [Theocratic Dictatorship](gov_theocratic_dictatorship.md) - `gov_theocratic_dictatorship` - ruler: Patriarch
-- [Theocratic Monarchy](gov_theocratic_monarchy.md) - `gov_theocratic_monarchy` - ruler: Archprophet
-- [Theocratic Oligarchy](gov_theocratic_oligarchy.md) - `gov_theocratic_oligarchy` - ruler: Chief Precentor
-- [Theocratic Republic](gov_theocratic_republic.md) - `gov_theocratic_republic` - ruler: Revered Elder
-- [Totalitarian Regime](gov_totalitarian_regime.md) - `gov_totalitarian_regime` - ruler: Primarch
-- [Trade League](gov_trade_league.md) - `gov_trade_league` - ruler: Chairman
-- [Trade Union](gov_orion_freestates.md) - `gov_orion_freestates` - ruler: Archon
-- [Trader Enclave](gov_trader_enclave.md) - `gov_trader_enclave` - ruler: Administrator
-- [Transcended Republic](gov_cyber_creed_democracy.md) - `gov_cyber_creed_democracy` - ruler: Revered Elder
-- [Tribal Society](gov_tribal_society.md) - `gov_tribal_society` - ruler: King
-- [Tribunal of Technophants](gov_cyber_creed_holy_tribunal.md) - `gov_cyber_creed_holy_tribunal` - ruler: High Inquisitor
-- [Virtual Democracy](gov_virtual_democracy.md) - `gov_virtual_democracy` - ruler: Administrative Node
-- [Volitional Hive](gov_cyber_hive_volitional.md) - `gov_cyber_hive_volitional` - ruler: Hive Mind
-- [War Council](gov_war_council.md) - `gov_war_council` - ruler: Warlord
-- [War Splinter](gov_war_splinter.md) - `gov_war_splinter` - ruler: Incomplete Overmind
-- [Worker Cooperative](gov_worker_coop.md) - `gov_worker_coop` - ruler: Presiding Speaker
+- [Agency](https://www.stnewhorizons.org/ai/governments/gov_agency.md) - `gov_agency` - ruler: Administrator
+- [Anarcho-Syndicalist Communities](https://www.stnewhorizons.org/ai/governments/gov_borg_unimatrix.md) - `gov_borg_unimatrix` - ruler: Prime Minister
+- [Ancient Democracy](https://www.stnewhorizons.org/ai/governments/gov_stagnant_democracy.md) - `gov_stagnant_democracy` - ruler: President
+- [Artificial Intelligence Network](https://www.stnewhorizons.org/ai/governments/gov_machine_empire.md) - `gov_machine_empire` - ruler: Central Processing Unit
+- [Artist Enclave](https://www.stnewhorizons.org/ai/governments/gov_artist_enclave.md) - `gov_artist_enclave` - ruler: Headmaster
+- [Assembly of Clans](https://www.stnewhorizons.org/ai/governments/gov_assembly_of_clans.md) - `gov_assembly_of_clans` - ruler: Clan Speaker
+- [Augmented MegaChurch](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_megachurch.md) - `gov_cyber_creed_megachurch` - ruler: Hallowed Comptroller
+- [Autonomous Service Grid](https://www.stnewhorizons.org/ai/governments/gov_machine_servitor.md) - `gov_machine_servitor` - ruler: Supervisory Node
+- [Awakened Ascendancy](https://www.stnewhorizons.org/ai/governments/gov_awakened_ascendancy.md) - `gov_awakened_ascendancy` - ruler: Emperor
+- [Band of Blood](https://www.stnewhorizons.org/ai/governments/gov_band_blood.md) - `gov_band_blood` - ruler: Bloodlord
+- [Bandit Commune](https://www.stnewhorizons.org/ai/governments/gov_bandit_commune.md) - `gov_bandit_commune` - ruler: Warlord
+- [Bandit Kingdom](https://www.stnewhorizons.org/ai/governments/gov_bandit_kingdom.md) - `gov_bandit_kingdom` - ruler: Warlord
+- [Barzan Planetary Republic](https://www.stnewhorizons.org/ai/governments/gov_barzan_republic.md) - `gov_barzan_republic` - ruler: Premier
+- [Blood Court](https://www.stnewhorizons.org/ai/governments/gov_blood_court.md) - `gov_blood_court` - ruler: High Executioner
+- [Blood Forest](https://www.stnewhorizons.org/ai/governments/gov_blood_forest.md) - `gov_blood_forest` - ruler: Wilderness
+- [Borg Collective](https://www.stnewhorizons.org/ai/governments/gov_borg_collective.md) - `gov_borg_collective` - ruler: King
+- [Catalog Index](https://www.stnewhorizons.org/ai/governments/gov_machine_assimilator.md) - `gov_machine_assimilator` - ruler: Main Conduit
+- [Celestial Empire](https://www.stnewhorizons.org/ai/governments/gov_celestial_empire.md) - `gov_celestial_empire` - ruler: Celestial Emperor
+- [Circle of Matrons](https://www.stnewhorizons.org/ai/governments/gov_circle_matrons.md) - `gov_circle_matrons` - ruler: Father
+- [Citizen Republic](https://www.stnewhorizons.org/ai/governments/gov_citizen_republic.md) - `gov_citizen_republic` - ruler: Consul
+- [Citizen Stratocracy](https://www.stnewhorizons.org/ai/governments/gov_citizen_stratocracy.md) - `gov_citizen_stratocracy` - ruler: Strategos
+- [Civilian Council](https://www.stnewhorizons.org/ai/governments/gov_detapa_council.md) - `gov_detapa_council` - ruler: Legate
+- [Collective Consciousness](https://www.stnewhorizons.org/ai/governments/gov_hive_mind.md) - `gov_hive_mind` - ruler: Hive Mind
+- [Collective Consciousness](https://www.stnewhorizons.org/ai/governments/gov_wilderness.md) - `gov_wilderness` - ruler: Wilderness
+- [Communal Parity](https://www.stnewhorizons.org/ai/governments/gov_communal_parity.md) - `gov_communal_parity` - ruler: Presiding Speaker
+- [Constitutional Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_constitutional_dictatorship.md) - `gov_constitutional_dictatorship` - ruler: Executor
+- [Constitutional Empire](https://www.stnewhorizons.org/ai/governments/gov_constitutional_empire.md) - `gov_constitutional_empire` - ruler: Chancellor
+- [Control Splinter](https://www.stnewhorizons.org/ai/governments/gov_control_splinter.md) - `gov_control_splinter` - ruler: Incomplete Overmind
+- [Corporate Kaizen](https://www.stnewhorizons.org/ai/governments/gov_cyber_corporate_collectivist.md) - `gov_cyber_corporate_collectivist` - ruler: Executor
+- [Corporate Neurocommerce](https://www.stnewhorizons.org/ai/governments/gov_cyber_corporate_individualist.md) - `gov_cyber_corporate_individualist` - ruler: Executor
+- [Corporate Oligarchy](https://www.stnewhorizons.org/ai/governments/gov_ferengi_board.md) - `gov_ferengi_board` - ruler: Grand Nagus
+- [Corporate Recollection](https://www.stnewhorizons.org/ai/governments/gov_synth_corporate_virtual.md) - `gov_synth_corporate_virtual` - ruler: Executor
+- [Corporate Sapience](https://www.stnewhorizons.org/ai/governments/gov_synth_corporate_physical.md) - `gov_synth_corporate_physical` - ruler: Executor
+- [Corporatocracy](https://www.stnewhorizons.org/ai/governments/gov_sheliak_corporate.md) - `gov_sheliak_corporate` - ruler: Director
+- [Council of Ministers](https://www.stnewhorizons.org/ai/governments/gov_vedek_assembly.md) - `gov_vedek_assembly` - ruler: First Minister
+- [Council of Technophants](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_oligarchy.md) - `gov_cyber_creed_oligarchy` - ruler: Chief Precentor
+- [Criminal Syndicate](https://www.stnewhorizons.org/ai/governments/gov_criminal_syndicate.md) - `gov_criminal_syndicate` - ruler: Oligarch
+- [Curator Council](https://www.stnewhorizons.org/ai/governments/gov_curator_council.md) - `gov_curator_council` - ruler: Chief Curator
+- [Curator Enclave](https://www.stnewhorizons.org/ai/governments/gov_curator_enclave.md) - `gov_curator_enclave` - ruler: High Curator
+- [Custodian Matrix](https://www.stnewhorizons.org/ai/governments/gov_custodian_matrix.md) - `gov_custodian_matrix` - ruler: Custodian
+- [Cybernetic Sovereignty](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_monarchy.md) - `gov_cyber_creed_monarchy` - ruler: Archprophet
+- [D'Arsay Restored Hegemony](https://www.stnewhorizons.org/ai/governments/gov_darsay_converts.md) - `gov_darsay_converts` - ruler: God-Emperor
+- [Defensive Union](https://www.stnewhorizons.org/ai/governments/gov_defensive_union.md) - `gov_defensive_union` - ruler: High Shield
+- [Deliberative Democracy](https://www.stnewhorizons.org/ai/governments/gov_deliberative_democracy.md) - `gov_deliberative_democracy` - ruler: First Speaker
+- [Democratic Concurrency](https://www.stnewhorizons.org/ai/governments/gov_cyber_democracy_individualist.md) - `gov_cyber_democracy_individualist` - ruler: President
+- [Democratic Interlink](https://www.stnewhorizons.org/ai/governments/gov_cyber_democracy_collectivist.md) - `gov_cyber_democracy_collectivist` - ruler: President
+- [Democratic Surrogacy](https://www.stnewhorizons.org/ai/governments/gov_synth_democracy_virtual.md) - `gov_synth_democracy_virtual` - ruler: President
+- [Democratic Transference](https://www.stnewhorizons.org/ai/governments/gov_synth_democracy_physical.md) - `gov_synth_democracy_physical` - ruler: President
+- [Despotic Empire](https://www.stnewhorizons.org/ai/governments/gov_despotic_empire.md) - `gov_despotic_empire` - ruler: Emperor
+- [Despotic Hegemony](https://www.stnewhorizons.org/ai/governments/gov_despotic_hegemony.md) - `gov_despotic_hegemony` - ruler: Overlord
+- [Dictatorial Alignment](https://www.stnewhorizons.org/ai/governments/gov_cyber_dictatorial_collectivist.md) - `gov_cyber_dictatorial_collectivist` - ruler: Executor
+- [Dictatorial Cybervision](https://www.stnewhorizons.org/ai/governments/gov_cyber_dictatorial_individualist.md) - `gov_cyber_dictatorial_individualist` - ruler: Executor
+- [Dictatorial Indoctrination](https://www.stnewhorizons.org/ai/governments/gov_synth_dictatorship_virtual.md) - `gov_synth_dictatorship_virtual` - ruler: Executor
+- [Dictatorial Manifold](https://www.stnewhorizons.org/ai/governments/gov_synth_dictatorship_physical.md) - `gov_synth_dictatorship_physical` - ruler: Executor
+- [Dimensional Covenant](https://www.stnewhorizons.org/ai/governments/gov_dimensional_covenant.md) - `gov_dimensional_covenant` - ruler: First Ascendant
+- [Direct Democracy](https://www.stnewhorizons.org/ai/governments/gov_direct_democracy.md) - `gov_direct_democracy` - ruler: Chancellor
+- [Divine Augmented Empire](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_divine_empire.md) - `gov_cyber_creed_divine_empire` - ruler: God-Emperor
+- [Divine Empire](https://www.stnewhorizons.org/ai/governments/gov_divine_empire.md) - `gov_divine_empire` - ruler: God-Emperor
+- [Divine Technocracy](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_dictatorship.md) - `gov_cyber_creed_dictatorship` - ruler: Patriarch
+- [Elder Council](https://www.stnewhorizons.org/ai/governments/gov_elder_council.md) - `gov_elder_council` - ruler: High Elder
+- [Elected Sovereign](https://www.stnewhorizons.org/ai/governments/gov_aca_sovereignty.md) - `gov_aca_sovereignty` - ruler: Sovereign
+- [Elective Monarchy](https://www.stnewhorizons.org/ai/governments/gov_elective_monarchy.md) - `gov_elective_monarchy` - ruler: High King
+- [Enlightened Monarchy](https://www.stnewhorizons.org/ai/governments/gov_enlightened_monarchy.md) - `gov_enlightened_monarchy` - ruler: High King
+- [Ex-Drone Cooperative](https://www.stnewhorizons.org/ai/governments/gov_borg_cooperative.md) - `gov_borg_cooperative` - ruler: First Speaker
+- [Executive Committee](https://www.stnewhorizons.org/ai/governments/gov_executive_committee.md) - `gov_executive_committee` - ruler: Chairman
+- [Federal Republic](https://www.stnewhorizons.org/ai/governments/gov_federal_republic.md) - `gov_federal_republic` - ruler: Prime Minister
+- [Federation Sector](https://www.stnewhorizons.org/ai/governments/gov_ufp_sector.md) - `gov_ufp_sector` - ruler: Governor
+- [Feudal Empire](https://www.stnewhorizons.org/ai/governments/gov_feudal_empire.md) - `gov_feudal_empire` - ruler: Emperor
+- [Feudal Realms](https://www.stnewhorizons.org/ai/governments/gov_feudal_realms.md) - `gov_feudal_realms` - ruler: King
+- [Final Defense Unit](https://www.stnewhorizons.org/ai/governments/gov_galactic_defense_unit.md) - `gov_galactic_defense_unit` - ruler: \<ERROR\>
+- [Fragmented Nation States](https://www.stnewhorizons.org/ai/governments/gov_fragmented_nation_states.md) - `gov_fragmented_nation_states` - ruler: Secretary
+- [Fused Ascendancy](https://www.stnewhorizons.org/ai/governments/gov_fused_ascendancy.md) - `gov_fused_ascendancy` - ruler: Hive Mind
+- [Gaming Clans](https://www.stnewhorizons.org/ai/governments/gov_wadi_surchid.md) - `gov_wadi_surchid` - ruler: Grandmaster Surchid
+- [Generic Empire](https://www.stnewhorizons.org/ai/governments/gov_fallback.md) - `gov_fallback` - ruler: King
+- [Great House](https://www.stnewhorizons.org/ai/governments/gov_great_house.md) - `gov_great_house` - ruler: Epetai
+- [Grim Council](https://www.stnewhorizons.org/ai/governments/gov_grim_council.md) - `gov_grim_council` - ruler: Dread Cardinal
+- [Growth Splinter](https://www.stnewhorizons.org/ai/governments/gov_growth_splinter.md) - `gov_growth_splinter` - ruler: Incomplete Overmind
+- [Hazari Mercenary Order](https://www.stnewhorizons.org/ai/governments/gov_hazari_mercs.md) - `gov_hazari_mercs` - ruler: Bounty Lord
+- [Hegemony](https://www.stnewhorizons.org/ai/governments/gov_gorn_hegemony.md) - `gov_gorn_hegemony` - ruler: Imperator
+- [High Command](https://www.stnewhorizons.org/ai/governments/gov_high_command.md) - `gov_high_command` - ruler: Administrator
+- [High Council](https://www.stnewhorizons.org/ai/governments/gov_high_council.md) - `gov_high_council` - ruler: Chancellor
+- [Holy Machine Empire](https://www.stnewhorizons.org/ai/governments/gov_borg_cyborg.md) - `gov_borg_cyborg` - ruler: God-Emperor
+- [Holy Order](https://www.stnewhorizons.org/ai/governments/gov_holy_order.md) - `gov_holy_order` - ruler: Pontifex Maxima of the Holy Order
+- [Holy Tribunal](https://www.stnewhorizons.org/ai/governments/gov_holy_tribunal.md) - `gov_holy_tribunal` - ruler: High Inquisitor
+- [Horde Successor State](https://www.stnewhorizons.org/ai/governments/gov_diadochi.md) - `gov_diadochi` - ruler: Great Khan
+- [Illuminated Autocracy](https://www.stnewhorizons.org/ai/governments/gov_illuminated_autocracy.md) - `gov_illuminated_autocracy` - ruler: Primus
+- [Imperial Chipset](https://www.stnewhorizons.org/ai/governments/gov_cyber_imperial_individualist.md) - `gov_cyber_imperial_individualist` - ruler: Emperor
+- [Imperial Domain](https://www.stnewhorizons.org/ai/governments/gov_imperial_domain.md) - `gov_imperial_domain` - ruler: Galactic Emperor
+- [Imperial Domain](https://www.stnewhorizons.org/ai/governments/gov_imperial_domain_hives.md) - `gov_imperial_domain_hives` - ruler: Galactic Overmind
+- [Imperial Domain](https://www.stnewhorizons.org/ai/governments/gov_imperial_domain_machines.md) - `gov_imperial_domain_machines` - ruler: Galactic Intelligence
+- [Imperial Domain](https://www.stnewhorizons.org/ai/governments/gov_imperial_domain_megacorp.md) - `gov_imperial_domain_megacorp` - ruler: Imperial Executive
+- [Imperial Feedback](https://www.stnewhorizons.org/ai/governments/gov_synth_imperial_physical.md) - `gov_synth_imperial_physical` - ruler: Emperor
+- [Imperial Network](https://www.stnewhorizons.org/ai/governments/gov_cyber_imperial_collectivist.md) - `gov_cyber_imperial_collectivist` - ruler: Emperor
+- [Imperial Transmission](https://www.stnewhorizons.org/ai/governments/gov_synth_imperial_virtual.md) - `gov_synth_imperial_virtual` - ruler: Emperor
+- [Industrial Production Core](https://www.stnewhorizons.org/ai/governments/gov_machine_industrial.md) - `gov_machine_industrial` - ruler: Control Hub
+- [Integrated Hive](https://www.stnewhorizons.org/ai/governments/gov_cyber_hive_integrated.md) - `gov_cyber_hive_integrated` - ruler: Hive Mind
+- [Intelligent Research Link](https://www.stnewhorizons.org/ai/governments/gov_machine_research.md) - `gov_machine_research` - ruler: Primary Link
+- [Interstellar Union Sector](https://www.stnewhorizons.org/ai/governments/gov_isu_sector.md) - `gov_isu_sector` - ruler: Governor
+- [Irenic Bureaucracy](https://www.stnewhorizons.org/ai/governments/gov_irenic_bureaucracy.md) - `gov_irenic_bureaucracy` - ruler: Coordinator
+- [Irenic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_irenic_dictatorship.md) - `gov_irenic_dictatorship` - ruler: Serene Protector
+- [Irenic Monarchy](https://www.stnewhorizons.org/ai/governments/gov_irenic_monarchy.md) - `gov_irenic_monarchy` - ruler: King
+- [Kazon Sects](https://www.stnewhorizons.org/ai/governments/gov_kazon_sects.md) - `gov_kazon_sects` - ruler: First Maje
+- [Khanate](https://www.stnewhorizons.org/ai/governments/gov_khanate.md) - `gov_khanate` - ruler: Great Khan
+- [Machine Cult](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_subversive_cult.md) - `gov_cyber_creed_subversive_cult` - ruler: Oracle
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/governments/gov_ancient_machine_intelligence.md) - `gov_ancient_machine_intelligence` - ruler: Core Directive
+- [Malfunctioning Custodian](https://www.stnewhorizons.org/ai/governments/gov_berserker_machine.md) - `gov_berserker_machine` - ruler: Custodian
+- [Marauder Clans](https://www.stnewhorizons.org/ai/governments/gov_marauder_clans.md) - `gov_marauder_clans` - ruler: Reluctant Emissary
+- [Marauder Khanate](https://www.stnewhorizons.org/ai/governments/gov_marauder_khanate.md) - `gov_marauder_khanate` - ruler: Great Khan
+- [Maritime Sovereignty](https://www.stnewhorizons.org/ai/governments/gov_maritime_sovereignty.md) - `gov_maritime_sovereignty` - ruler: King
+- [Martial Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_martial_dictatorship.md) - `gov_martial_dictatorship` - ruler: Imperator
+- [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) - `gov_martial_empire` - ruler: Emperor
+- [Medical Directorate](https://www.stnewhorizons.org/ai/governments/gov_medical_directorate.md) - `gov_medical_directorate` - ruler: Chief Surgeon
+- [MegaChurch](https://www.stnewhorizons.org/ai/governments/gov_megachurch.md) - `gov_megachurch` - ruler: Hallowed Comptroller
+- [Megacorporation](https://www.stnewhorizons.org/ai/governments/gov_megacorporation.md) - `gov_megacorporation` - ruler: Chief Executive Officer
+- [Memory Aggregator](https://www.stnewhorizons.org/ai/governments/gov_memory_aggregator.md) - `gov_memory_aggregator` - ruler: Central Aggregator
+- [Mercantile Foundation](https://www.stnewhorizons.org/ai/governments/gov_karemman_foundation.md) - `gov_karemman_foundation` - ruler: First Minister
+- [Mercenary Enclave](https://www.stnewhorizons.org/ai/governments/gov_mercenary_enclave.md) - `gov_mercenary_enclave` - ruler: High Admiral
+- [Military Commissariat](https://www.stnewhorizons.org/ai/governments/gov_military_commissariat.md) - `gov_military_commissariat` - ruler: Commissary-General
+- [Military Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_military_dictatorship.md) - `gov_military_dictatorship` - ruler: Grand Marshal
+- [Military Junta](https://www.stnewhorizons.org/ai/governments/gov_military_junta.md) - `gov_military_junta` - ruler: Archon
+- [Military Order](https://www.stnewhorizons.org/ai/governments/gov_military_order.md) - `gov_military_order` - ruler: Grand Master
+- [Mindwarden Enclave](https://www.stnewhorizons.org/ai/governments/gov_mindwarden_enclave.md) - `gov_mindwarden_enclave` - ruler: Elder
+- [Ministry of Elders](https://www.stnewhorizons.org/ai/governments/gov_ministry_elder.md) - `gov_ministry_elder` - ruler: Revered Elder
+- [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) - `gov_moral_democracy` - ruler: Prime Minister
+- [Mortal Empire](https://www.stnewhorizons.org/ai/governments/gov_mortal_empire.md) - `gov_mortal_empire` - ruler: Death-King
+- [Multiplanetary Union](https://www.stnewhorizons.org/ai/governments/gov_isu.md) - `gov_isu` - ruler: Prefect
+- [Multiplanetary Union](https://www.stnewhorizons.org/ai/governments/gov_ufp.md) - `gov_ufp` - ruler: President
+- [Neural Chorus](https://www.stnewhorizons.org/ai/governments/gov_neural_chorus.md) - `gov_neural_chorus` - ruler: Voice of the Chorus
+- [Oligarchic Overclocking](https://www.stnewhorizons.org/ai/governments/gov_cyber_oligarchy_individualist.md) - `gov_cyber_oligarchy_individualist` - ruler: Chief Precentor
+- [Oligarchic Override](https://www.stnewhorizons.org/ai/governments/gov_synth_oligarchy_physical.md) - `gov_synth_oligarchy_physical` - ruler: Chief Precentor
+- [Oligarchic Sleepwork](https://www.stnewhorizons.org/ai/governments/gov_cyber_oligarchy_collectivist.md) - `gov_cyber_oligarchy_collectivist` - ruler: Chief Precentor
+- [Oligarchic Supervision](https://www.stnewhorizons.org/ai/governments/gov_synth_oligarchy_virtual.md) - `gov_synth_oligarchy_virtual` - ruler: Chief Precentor
+- [Parasitic Overmind](https://www.stnewhorizons.org/ai/governments/gov_parasitic_overmind.md) - `gov_parasitic_overmind` - ruler: Parasitic Mind
+- [Patriarchal Republic](https://www.stnewhorizons.org/ai/governments/gov_tal_patriarchy.md) - `gov_tal_patriarchy` - ruler: Commander-in-Chief
+- [Pirate Haven](https://www.stnewhorizons.org/ai/governments/gov_pirate_haven.md) - `gov_pirate_haven` - ruler: Oligarch
+- [Plutocratic Oligarchy](https://www.stnewhorizons.org/ai/governments/gov_plutocratic_oligarchy.md) - `gov_plutocratic_oligarchy` - ruler: High Commissioner
+- [Psionic Consensus](https://www.stnewhorizons.org/ai/governments/gov_psionic_consensus.md) - `gov_psionic_consensus` - ruler: Speaker
+- [Purification Committee](https://www.stnewhorizons.org/ai/governments/gov_purification_committee.md) - `gov_purification_committee` - ruler: Grand Arbiter
+- [Purity Assembly](https://www.stnewhorizons.org/ai/governments/gov_purity_assembly.md) - `gov_purity_assembly` - ruler: Prime Justiciar
+- [Purity Commission](https://www.stnewhorizons.org/ai/governments/gov_commission.md) - `gov_commission` - ruler: Chief Executive Officer
+- [Purity Order](https://www.stnewhorizons.org/ai/governments/gov_purity_order.md) - `gov_purity_order` - ruler: Lord Purifier
+- [Qomarian Dignitatum](https://www.stnewhorizons.org/ai/governments/gov_qomar_dignitatum.md) - `gov_qomar_dignitatum` - ruler: Prelate
+- [Quorum of the Dead](https://www.stnewhorizons.org/ai/governments/gov_kobali_democracy.md) - `gov_kobali_democracy` - ruler: Chancellor
+- [Rational Consensus](https://www.stnewhorizons.org/ai/governments/gov_rational_consensus.md) - `gov_rational_consensus` - ruler: First Speaker
+- [Ravenous Hive](https://www.stnewhorizons.org/ai/governments/gov_devouring_swarm.md) - `gov_devouring_swarm` - ruler: Hive Mind
+- [Representative Democracy](https://www.stnewhorizons.org/ai/governments/gov_representative_democracy.md) - `gov_representative_democracy` - ruler: President
+- [Rogue Defense System](https://www.stnewhorizons.org/ai/governments/gov_machine_terminator.md) - `gov_machine_terminator` - ruler: Command Core
+- [Romulan Senate](https://www.stnewhorizons.org/ai/governments/gov_romulan_senate.md) - `gov_romulan_senate` - ruler: Praetor
+- [Ruling Conclave](https://www.stnewhorizons.org/ai/governments/gov_ruling_conclave.md) - `gov_ruling_conclave` - ruler: Administrator
+- [Sacrificial Megachurch](https://www.stnewhorizons.org/ai/governments/gov_sacrificial_megachurch.md) - `gov_sacrificial_megachurch` - ruler: Grave Administrator
+- [Salvager Enclave](https://www.stnewhorizons.org/ai/governments/gov_salvager_enclave.md) - `gov_salvager_enclave` - ruler: Principal Engineer
+- [Saurian League](https://www.stnewhorizons.org/ai/governments/gov_saurian_league.md) - `gov_saurian_league` - ruler: Presider
+- [Science Directorate](https://www.stnewhorizons.org/ai/governments/gov_science_directorate.md) - `gov_science_directorate` - ruler: Director-General
+- [Senate of Akadar](https://www.stnewhorizons.org/ai/governments/gov_val_senate.md) - `gov_val_senate` - ruler: Chancellor
+- [Shoal Assembly](https://www.stnewhorizons.org/ai/governments/gov_ate_shoalassembly.md) - `gov_ate_shoalassembly` - ruler: Pathfinder
+- [Shroudwalker Enclave](https://www.stnewhorizons.org/ai/governments/gov_shroudwalker_enclave.md) - `gov_shroudwalker_enclave` - ruler: Elder
+- [Son'a Command](https://www.stnewhorizons.org/ai/governments/gov_sona_command.md) - `gov_sona_command` - ruler: Adhar
+- [Sovereign Dynasty](https://www.stnewhorizons.org/ai/governments/gov_sov_dynasty.md) - `gov_sov_dynasty` - ruler: First Monarch
+- [Stagnant Ascendancy](https://www.stnewhorizons.org/ai/governments/gov_stagnant_ascendancy.md) - `gov_stagnant_ascendancy` - ruler: Emperor
+- [Star Empire](https://www.stnewhorizons.org/ai/governments/gov_star_empire.md) - `gov_star_empire` - ruler: Emperor
+- [Subversive Cult](https://www.stnewhorizons.org/ai/governments/gov_subversive_cult.md) - `gov_subversive_cult` - ruler: Oracle
+- [Successor Khanate](https://www.stnewhorizons.org/ai/governments/gov_successor_khanate.md) - `gov_successor_khanate` - ruler: Great Khan
+- [Surakian Administration](https://www.stnewhorizons.org/ai/governments/gov_surakian_administration.md) - `gov_surakian_administration` - ruler: Administrator
+- [Talosian Remnant](https://www.stnewhorizons.org/ai/governments/gov_psionic_democracy.md) - `gov_psionic_democracy` - ruler: Prime Observer
+- [Technochronatic Empire](https://www.stnewhorizons.org/ai/governments/gov_krenim_imperium.md) - `gov_krenim_imperium` - ruler: Emperor
+- [Technocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_technocratic_dictatorship.md) - `gov_technocratic_dictatorship` - ruler: Overseer
+- [The Great Link](https://www.stnewhorizons.org/ai/governments/gov_great_link.md) - `gov_great_link` - ruler: Changeling
+- [The High Courts of Lur](https://www.stnewhorizons.org/ai/governments/gov_lurian_court.md) - `gov_lurian_court` - ruler: King
+- [The Order](https://www.stnewhorizons.org/ai/governments/gov_the_order.md) - `gov_the_order` - ruler: Diviner
+- [Theocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_theocratic_dictatorship.md) - `gov_theocratic_dictatorship` - ruler: Patriarch
+- [Theocratic Monarchy](https://www.stnewhorizons.org/ai/governments/gov_theocratic_monarchy.md) - `gov_theocratic_monarchy` - ruler: Archprophet
+- [Theocratic Oligarchy](https://www.stnewhorizons.org/ai/governments/gov_theocratic_oligarchy.md) - `gov_theocratic_oligarchy` - ruler: Chief Precentor
+- [Theocratic Republic](https://www.stnewhorizons.org/ai/governments/gov_theocratic_republic.md) - `gov_theocratic_republic` - ruler: Revered Elder
+- [Totalitarian Regime](https://www.stnewhorizons.org/ai/governments/gov_totalitarian_regime.md) - `gov_totalitarian_regime` - ruler: Primarch
+- [Trade League](https://www.stnewhorizons.org/ai/governments/gov_trade_league.md) - `gov_trade_league` - ruler: Chairman
+- [Trade Union](https://www.stnewhorizons.org/ai/governments/gov_orion_freestates.md) - `gov_orion_freestates` - ruler: Archon
+- [Trader Enclave](https://www.stnewhorizons.org/ai/governments/gov_trader_enclave.md) - `gov_trader_enclave` - ruler: Administrator
+- [Transcended Republic](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_democracy.md) - `gov_cyber_creed_democracy` - ruler: Revered Elder
+- [Tribal Society](https://www.stnewhorizons.org/ai/governments/gov_tribal_society.md) - `gov_tribal_society` - ruler: King
+- [Tribunal of Technophants](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_holy_tribunal.md) - `gov_cyber_creed_holy_tribunal` - ruler: High Inquisitor
+- [Virtual Democracy](https://www.stnewhorizons.org/ai/governments/gov_virtual_democracy.md) - `gov_virtual_democracy` - ruler: Administrative Node
+- [Volitional Hive](https://www.stnewhorizons.org/ai/governments/gov_cyber_hive_volitional.md) - `gov_cyber_hive_volitional` - ruler: Hive Mind
+- [War Council](https://www.stnewhorizons.org/ai/governments/gov_war_council.md) - `gov_war_council` - ruler: Warlord
+- [War Splinter](https://www.stnewhorizons.org/ai/governments/gov_war_splinter.md) - `gov_war_splinter` - ruler: Incomplete Overmind
+- [Worker Cooperative](https://www.stnewhorizons.org/ai/governments/gov_worker_coop.md) - `gov_worker_coop` - ruler: Presiding Speaker

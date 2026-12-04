@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_industrial_farming`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_industrial_farming](https://www.stnewhorizons.org/tech.html?focus=tech_industrial_farming)
 
 ## Properties
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Districts (1)
 
-- [Arkship Deck](../districts/district_ark_basic.md) (`district_ark_basic`)
+- [Arkship Deck](https://www.stnewhorizons.org/ai/districts/district_ark_basic.md) (`district_ark_basic`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1013`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1013](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1013)
 
 ## Properties
@@ -26,14 +26,14 @@ By educating our citizens in the cultures of our empire's other inhabitants, the
 
 All of these must be researched first:
 
-- [Orbital Panopticon](tech_society_02669.md) (`tech_society_02669`)
+- [Orbital Panopticon](https://www.stnewhorizons.org/ai/tech/tech_society_02669.md) (`tech_society_02669`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Secret Military Police](tech_society_secret_436.md) (`tech_society_secret_436`)
-- [Will to Power](tech_society_biology_1020.md) (`tech_society_biology_1020`)
+- [Secret Military Police](https://www.stnewhorizons.org/ai/tech/tech_society_secret_436.md) (`tech_society_secret_436`)
+- [Will to Power](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1020.md) (`tech_society_biology_1020`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

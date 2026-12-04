@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl_espionage.1160`
-- **Listed in:** [Events > preftl_espionage](groups/preftl-espionage.md)
+- **Listed in:** [Events > preftl_espionage](https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1160](https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1160)
 
 ## Properties
@@ -104,19 +104,19 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [The Great Pyramid](preftl_espionage.1155.md) (`preftl_espionage.1155`) - via option 1 "That's certainly one way to make history!", option 3 "Let us hope they forget all about it?"
+- [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.md) (`preftl_espionage.1155`) - via option 1 "That's certainly one way to make history!", option 3 "Let us hope they forget all about it?"
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`preftl_espionage.1150`](preftl_espionage.1150.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`preftl_espionage.1150`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl_espionage.1150`](preftl_espionage.1150.md)
-- depth 1: [The Great Pyramid](preftl_espionage.1155.md) (`preftl_espionage.1155`)
-- depth 2: [The Great Pyramid](preftl_espionage.1160.md) (`preftl_espionage.1160`) <- **this event**
-- depth 2: [The Great Pyramid](preftl_espionage.1165.md) (`preftl_espionage.1165`)
+- depth 0: [`preftl_espionage.1150`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.md)
+- depth 1: [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.md) (`preftl_espionage.1155`)
+- depth 2: [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.md) (`preftl_espionage.1160`) <- **this event**
+- depth 2: [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.md) (`preftl_espionage.1165`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

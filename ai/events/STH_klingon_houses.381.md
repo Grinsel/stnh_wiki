@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.381`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.381](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.381)
 
 ## Properties
@@ -57,17 +57,17 @@ Button text key: `STH_klingon_houses.381.a`
 
 Events that fire this event:
 
-- [`STH_klingon_houses.380`](STH_klingon_houses.380.md) - via its own effects (not a specific option)
+- [`STH_klingon_houses.380`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.380.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_houses.380`](STH_klingon_houses.380.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_houses.380`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.380.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_houses.380`](STH_klingon_houses.380.md)
-- depth 1: [\[rogue_klingon_house.GetName\] has betrayed the Empire](STH_klingon_houses.381.md) (`STH_klingon_houses.381`) <- **this event**
+- depth 0: [`STH_klingon_houses.380`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.380.md)
+- depth 1: [\[rogue_klingon_house.GetName\] has betrayed the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.381.md) (`STH_klingon_houses.381`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

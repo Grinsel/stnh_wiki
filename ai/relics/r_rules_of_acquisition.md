@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_rules_of_acquisition`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_rules_of_acquisition](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_rules_of_acquisition)
 
 ## Description
@@ -47,9 +47,9 @@ Description: The Ferengi Rules of Acquisition are a collection of two hundred an
   - **If the following is true:**
     - Species class is **Humanoid**
   - **Then do:**
-    - Trigger event [STH_relics_flavour.100](../events/STH_relics_flavour.100.md)
+    - Trigger event [STH_relics_flavour.100](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.100.md)
   - **Otherwise:**
-    - Trigger event [STH_relic_hunters.200](../events/STH_relic_hunters.200.md)
+    - Trigger event [STH_relic_hunters.200](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.200.md)
 
 ## Possible (conditions to activate)
 
@@ -61,4 +61,4 @@ Description: The Ferengi Rules of Acquisition are a collection of two hundred an
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

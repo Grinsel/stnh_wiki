@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `roboticist_dred`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=roboticist_dred](https://www.stnewhorizons.org/economy.html?tab=jobs&select=roboticist_dred)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -3
 
 ## Modifiers
 
@@ -68,8 +68,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_roboticist_
 
 ### Buildings (1)
 
-- [Drednok Assembly Plant](../buildings/building_dred_assembly_plant_1.md) (`building_dred_assembly_plant_1`): +200 (planet modifier)
+- [Drednok Assembly Plant](https://www.stnewhorizons.org/ai/buildings/building_dred_assembly_plant_1.md) (`building_dred_assembly_plant_1`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

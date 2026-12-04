@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.118`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.118](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.118)
 
 ## Properties
@@ -55,17 +55,17 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [The Great Houses](STH_federation_flavour.117.md) (`STH_federation_flavour.117`) - via option 1 "Agree to the transfer."
+- [The Great Houses](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.117.md) (`STH_federation_flavour.117`) - via option 1 "Agree to the transfer."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Great Houses](STH_federation_flavour.117.md) (`STH_federation_flavour.117`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Great Houses](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.117.md) (`STH_federation_flavour.117`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Great Houses](STH_federation_flavour.117.md) (`STH_federation_flavour.117`)
-- depth 1: [The Great House Fleets](STH_federation_flavour.118.md) (`STH_federation_flavour.118`) <- **this event**
+- depth 0: [The Great Houses](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.117.md) (`STH_federation_flavour.117`)
+- depth 1: [The Great House Fleets](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.118.md) (`STH_federation_flavour.118`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

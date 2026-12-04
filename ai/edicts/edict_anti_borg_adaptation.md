@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_anti_borg_adaptation`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_anti_borg_adaptation](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_anti_borg_adaptation)
 
 ## Properties
@@ -84,13 +84,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Edicts (2)
 
-- [Anti-Borg Drone Countermeasures](edict_anti_borg_assimilation.md) (`edict_anti_borg_assimilation`) - in: allow
-- [Anti-Borg Tactical Innovations](edict_anti_borg_analysis.md) (`edict_anti_borg_analysis`) - in: allow
+- [Anti-Borg Drone Countermeasures](https://www.stnewhorizons.org/ai/edicts/edict_anti_borg_assimilation.md) (`edict_anti_borg_assimilation`) - in: allow
+- [Anti-Borg Tactical Innovations](https://www.stnewhorizons.org/ai/edicts/edict_anti_borg_analysis.md) (`edict_anti_borg_analysis`) - in: allow
 
 ### Resources (2)
 
-- [Influence](../resources/influence.md) (`influence`) - in: resources
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Influence](https://www.stnewhorizons.org/ai/resources/influence.md) (`influence`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ## Referenced by (2)
 
@@ -98,9 +98,9 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Edicts (2)
 
-- [Anti-Borg Drone Countermeasures](edict_anti_borg_assimilation.md) (`edict_anti_borg_assimilation`) - in: allow
-- [Anti-Borg Tactical Innovations](edict_anti_borg_analysis.md) (`edict_anti_borg_analysis`) - in: allow
+- [Anti-Borg Drone Countermeasures](https://www.stnewhorizons.org/ai/edicts/edict_anti_borg_assimilation.md) (`edict_anti_borg_assimilation`) - in: allow
+- [Anti-Borg Tactical Innovations](https://www.stnewhorizons.org/ai/edicts/edict_anti_borg_analysis.md) (`edict_anti_borg_analysis`) - in: allow
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

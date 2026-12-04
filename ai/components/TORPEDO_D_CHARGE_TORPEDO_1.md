@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_CHARGE_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_CHARGE_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_CHARGE_TORPEDO_1)
 
 ## Properties
@@ -32,7 +32,7 @@ Heavy Spatial Charge: 520 IsotonsHeavy Stabilized Polaron Emitter II: 150 Isoton
 
 Technologies required to use this component:
 
-- [Compact Spatial Charge](../tech/tech_engineering_03224.md) (`tech_engineering_03224`)
+- [Compact Spatial Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03224.md) (`tech_engineering_03224`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Thermokinetic Warhead](TORPEDO_D_CHARGE_TORPEDO_2.md) (`TORPEDO_D_CHARGE_TORPEDO_2`)
-- **Upgrade path from here:** Heavy Spatial Charge -> [Heavy Thermokinetic Warhead](TORPEDO_D_CHARGE_TORPEDO_2.md) (`TORPEDO_D_CHARGE_TORPEDO_2`) -> [Heavy Concussive Charge](TORPEDO_D_CHARGE_TORPEDO_3.md) (`TORPEDO_D_CHARGE_TORPEDO_3`) -> [Heavy Nucleonic Charge](TORPEDO_D_CHARGE_TORPEDO_4.md) (`TORPEDO_D_CHARGE_TORPEDO_4`)
+- **Upgrades to:** [Heavy Thermokinetic Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_CHARGE_TORPEDO_2.md) (`TORPEDO_D_CHARGE_TORPEDO_2`)
+- **Upgrade path from here:** Heavy Spatial Charge -> [Heavy Thermokinetic Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_CHARGE_TORPEDO_2.md) (`TORPEDO_D_CHARGE_TORPEDO_2`) -> [Heavy Concussive Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_D_CHARGE_TORPEDO_3.md) (`TORPEDO_D_CHARGE_TORPEDO_3`) -> [Heavy Nucleonic Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_D_CHARGE_TORPEDO_4.md) (`TORPEDO_D_CHARGE_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

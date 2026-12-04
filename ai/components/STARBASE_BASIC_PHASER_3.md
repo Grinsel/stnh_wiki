@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BASIC_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Dedicated Phaser III: 4470 Gigawatts
 
 Technologies required to use this component:
 
-- [Mounted Oscillating Phaser](../tech/tech_physics_01668.md) (`tech_physics_01668`)
+- [Mounted Oscillating Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01668.md) (`tech_physics_01668`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Dedicated Phaser IV](STARBASE_BASIC_PHASER_4.md) (`STARBASE_BASIC_PHASER_4`)
-- **Upgraded from:** [Mounted Dedicated Phaser II](STARBASE_BASIC_PHASER_2.md) (`STARBASE_BASIC_PHASER_2`)
+- **Upgrades to:** [Mounted Dedicated Phaser IV](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_4.md) (`STARBASE_BASIC_PHASER_4`)
+- **Upgraded from:** [Mounted Dedicated Phaser II](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_2.md) (`STARBASE_BASIC_PHASER_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `diplomat`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=diplomat](https://www.stnewhorizons.org/economy.html?tab=jobs&select=diplomat)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +1.5, [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) +3, [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1.5, [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) +3, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1
 
 ## Modifiers
 
@@ -73,15 +73,15 @@ Buildings, districts and deposits whose modifiers add this job (`job_diplomat_ad
 
 ### Buildings (4)
 
-- [Embassy Centre](../buildings/building_embassy_capital_2.md) (`building_embassy_capital_2`): +600 (planet modifier)
-- [Diplomatic Enclave](../buildings/building_embassy_capital_3.md) (`building_embassy_capital_3`): +600 (planet modifier)
-- [Galactic Conclave](../buildings/building_embassy_capital_4.md) (`building_embassy_capital_4`): +600 (planet modifier)
-- [The Grand Embassy Spire](../buildings/building_embassy_capital_5.md) (`building_embassy_capital_5`): +600 (planet modifier)
+- [Embassy Centre](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_2.md) (`building_embassy_capital_2`): +600 (planet modifier)
+- [Diplomatic Enclave](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_3.md) (`building_embassy_capital_3`): +600 (planet modifier)
+- [Galactic Conclave](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_4.md) (`building_embassy_capital_4`): +600 (planet modifier)
+- [The Grand Embassy Spire](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_5.md) (`building_embassy_capital_5`): +600 (planet modifier)
 
 ### Districts (1)
 
-- [Diplomatic Quarters](../districts/district_research_spec_embassy_diplo.md) (`district_research_spec_embassy_diplo`): +200 (planet modifier)
+- [Diplomatic Quarters](https://www.stnewhorizons.org/ai/districts/district_research_spec_embassy_diplo.md) (`district_research_spec_embassy_diplo`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

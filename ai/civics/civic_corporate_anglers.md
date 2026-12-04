@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_anglers`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_anglers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_anglers)
 
 ## Properties
@@ -52,12 +52,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -65,8 +65,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Chief Marine Officer](../councilors/councilor_corporate_anglers.md) (`councilor_corporate_anglers`) - in: civic
+- [Chief Marine Officer](https://www.stnewhorizons.org/ai/councilors/councilor_corporate_anglers.md) (`councilor_corporate_anglers`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.40`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.40](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.40)
 
 ## Properties
@@ -32,19 +32,19 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`) - via option 1 "Gowron should be the new leader."
+- [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`) - via option 1 "Gowron should be the new leader."
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 3.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`)
-- depth 3: [Gowron the Heir to the Empire](STH_redemption.40.md) (`STH_redemption.40`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`)
+- depth 3: [Gowron the Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.40.md) (`STH_redemption.40`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

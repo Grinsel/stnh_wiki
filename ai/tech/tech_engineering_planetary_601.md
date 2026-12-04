@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_planetary_601`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_planetary_601](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_planetary_601)
 
 ## Properties
@@ -26,14 +26,14 @@ Shielding a planet is not simply a matter of building the vast infrastructure to
 
 All of these must be researched first:
 
-- [Trellium Shielding](tech_engineering_22658.md) (`tech_engineering_22658`)
-- [Planetary Defenses Consolidation](tech_society_12382.md) (`tech_society_12382`)
+- [Trellium Shielding](https://www.stnewhorizons.org/ai/tech/tech_engineering_22658.md) (`tech_engineering_22658`)
+- [Planetary Defenses Consolidation](https://www.stnewhorizons.org/ai/tech/tech_society_12382.md) (`tech_society_12382`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Structural Integrity Field](tech_engineering_structural_605.md) (`tech_engineering_structural_605`)
+- [Structural Integrity Field](https://www.stnewhorizons.org/ai/tech/tech_engineering_structural_605.md) (`tech_engineering_structural_605`)
 
 ## Effects (3)
 
@@ -41,12 +41,12 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +540 Ship Hull Points (`ship_hull_add` = `540`; via component [Advanced Forcefields](../components/utility_small_forcefield_3.md) (`utility_small_forcefield_3`))
-- -7 Accuracy (`ship_accuracy_add` = `-7`; via component [Refractive Stealth Hull](../components/utility_large_stealth_hull_2.md) (`utility_large_stealth_hull_2`))
+- +540 Ship Hull Points (`ship_hull_add` = `540`; via component [Advanced Forcefields](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_3.md) (`utility_small_forcefield_3`))
+- -7 Accuracy (`ship_accuracy_add` = `-7`; via component [Refractive Stealth Hull](https://www.stnewhorizons.org/ai/components/utility_large_stealth_hull_2.md) (`utility_large_stealth_hull_2`))
 
 ### Ships
 
-- -7 Tracking (`ship_tracking_add` = `-7`; via component [Refractive Stealth Hull](../components/utility_large_stealth_hull_2.md) (`utility_large_stealth_hull_2`))
+- -7 Tracking (`ship_tracking_add` = `-7`; via component [Refractive Stealth Hull](https://www.stnewhorizons.org/ai/components/utility_large_stealth_hull_2.md) (`utility_large_stealth_hull_2`))
 
 ## Unlocks
 
@@ -64,13 +64,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Planetary Shield Generator](../buildings/building_planetary_shield_3.md) (`building_planetary_shield_3`)
+- [Planetary Shield Generator](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_3.md) (`building_planetary_shield_3`)
 
 ### Ship components (2)
 
-- [Refractive Stealth Hull](../components/utility_large_stealth_hull_2.md) (`utility_large_stealth_hull_2`)
-- [Advanced Forcefields](../components/utility_small_forcefield_3.md) (`utility_small_forcefield_3`)
+- [Refractive Stealth Hull](https://www.stnewhorizons.org/ai/components/utility_large_stealth_hull_2.md) (`utility_large_stealth_hull_2`)
+- [Advanced Forcefields](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_3.md) (`utility_small_forcefield_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

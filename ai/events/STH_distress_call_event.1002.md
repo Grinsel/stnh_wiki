@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.1002`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.1002](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.1002)
 
 ## Properties
@@ -39,11 +39,11 @@ Button text key: `STH_distress_call_event.1002.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_distress_call_event.1003](STH_distress_call_event.1003.md) after 7 days
+  - Trigger event [STH_distress_call_event.1003](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1003.md) after 7 days
 
 ### Triggers events
 
-- [Subspace Anomaly](STH_distress_call_event.1003.md) (`STH_distress_call_event.1003`)
+- [Subspace Anomaly](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1003.md) (`STH_distress_call_event.1003`)
 
 ## Option 2 of 2: Fire nadion pulse at the singularity.
 
@@ -54,39 +54,39 @@ Button text key: `STH_distress_call_event.1002.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **15:**
-      - Trigger event [STH_distress_call_event.1008](STH_distress_call_event.1008.md) after 2 days
+      - Trigger event [STH_distress_call_event.1008](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1008.md) after 2 days
     - **20:**
-      - Trigger event [STH_distress_call_event.1009](STH_distress_call_event.1009.md) after 2 days
+      - Trigger event [STH_distress_call_event.1009](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1009.md) after 2 days
 
 ### Triggers events
 
-- [Distress Call](STH_distress_call_event.1008.md) (`STH_distress_call_event.1008`)
-- [Distress Call](STH_distress_call_event.1009.md) (`STH_distress_call_event.1009`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1008.md) (`STH_distress_call_event.1008`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1009.md) (`STH_distress_call_event.1009`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Distress Call](STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`) - via option 1 "Full reverse."
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`) - via option 1 "Full reverse."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Subspace Anomaly](STH_distress_call_event.1003.md) (`STH_distress_call_event.1003`) - from option 1
-- [Distress Call](STH_distress_call_event.1008.md) (`STH_distress_call_event.1008`) - from option 2
-- [Distress Call](STH_distress_call_event.1009.md) (`STH_distress_call_event.1009`) - from option 2
+- [Subspace Anomaly](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1003.md) (`STH_distress_call_event.1003`) - from option 1
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1008.md) (`STH_distress_call_event.1008`) - from option 2
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1009.md) (`STH_distress_call_event.1009`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Distress Call](STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`)
-- depth 1: [Distress Call](STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`)
-- depth 2: [Distress Call](STH_distress_call_event.1002.md) (`STH_distress_call_event.1002`) <- **this event**
+- depth 0: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`)
+- depth 2: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1002.md) (`STH_distress_call_event.1002`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

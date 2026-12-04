@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MISSILE_3`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MISSILE_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MISSILE_3)
 
 ## Properties
@@ -39,10 +39,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Quantum Missiles](MISSILE_4.md) (`MISSILE_4`)
-- **Upgraded from:** [Fusion Missiles](MISSILE_2.md) (`MISSILE_2`)
-- **Upgrade path from here:** Antimatter Missiles -> [Quantum Missiles](MISSILE_4.md) (`MISSILE_4`) -> [Marauder Missiles](MISSILE_5.md) (`MISSILE_5`)
+- **Upgrades to:** [Quantum Missiles](https://www.stnewhorizons.org/ai/components/MISSILE_4.md) (`MISSILE_4`)
+- **Upgraded from:** [Fusion Missiles](https://www.stnewhorizons.org/ai/components/MISSILE_2.md) (`MISSILE_2`)
+- **Upgrade path from here:** Antimatter Missiles -> [Quantum Missiles](https://www.stnewhorizons.org/ai/components/MISSILE_4.md) (`MISSILE_4`) -> [Marauder Missiles](https://www.stnewhorizons.org/ai/components/MISSILE_5.md) (`MISSILE_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

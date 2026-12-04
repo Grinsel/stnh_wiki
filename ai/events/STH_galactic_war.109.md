@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.109`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.109](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.109)
 
 ## Properties
@@ -49,36 +49,36 @@ Button text key: `STH_galactic_war.109.a`
 
 ### Effects
 
-- Trigger event [STH_galactic_war.110](STH_galactic_war.110.md) after 1 days (random delay up to 2 days)
+- Trigger event [STH_galactic_war.110](https://www.stnewhorizons.org/ai/events/STH_galactic_war.110.md) after 1 days (random delay up to 2 days)
 
 ### Triggers events
 
-- [The Vulcan Hello](STH_galactic_war.110.md) (`STH_galactic_war.110`)
+- [The Vulcan Hello](https://www.stnewhorizons.org/ai/events/STH_galactic_war.110.md) (`STH_galactic_war.110`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Contact lost with remote relay station](STH_galactic_war.108.md) (`STH_galactic_war.108`) - via option 6 "Dispatch \[battle_binary_leader_1.GetName\].", option 7 "Dispatch \[battle_binary_leader_2.GetName\].", option 8 "Dispatch \[battle_binary_leader_3.GetName\].", option 9 "Dispatch \[battle_binary_leader_4.GetName\].", option 10 "Dispatch \[battle_binary_leader_5.GetName\].", option 11 "Dispatch Leader."
+- [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.md) (`STH_galactic_war.108`) - via option 6 "Dispatch \[battle_binary_leader_1.GetName\].", option 7 "Dispatch \[battle_binary_leader_2.GetName\].", option 8 "Dispatch \[battle_binary_leader_3.GetName\].", option 9 "Dispatch \[battle_binary_leader_4.GetName\].", option 10 "Dispatch \[battle_binary_leader_5.GetName\].", option 11 "Dispatch Leader."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Vulcan Hello](STH_galactic_war.110.md) (`STH_galactic_war.110`) - from option 1
+- [The Vulcan Hello](https://www.stnewhorizons.org/ai/events/STH_galactic_war.110.md) (`STH_galactic_war.110`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 4.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [Contact lost with remote relay station](STH_galactic_war.108.md) (`STH_galactic_war.108`)
-- depth 4: [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.md) (`STH_galactic_war.108`)
+- depth 4: [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

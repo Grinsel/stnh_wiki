@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.51`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.51](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.51)
 
 ## Properties
@@ -59,33 +59,33 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_admonition.52](STH_admonition.52.md) after 5 days
+- Trigger event [STH_admonition.52](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) after 5 days
 
 ### Triggers events
 
-- [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`)
+- [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`) - via option 1 "Prepare our defences."
+- [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`) - via option 1 "Prepare our defences."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`) - from option 2
+- [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 1.
+Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`)
-- depth 1: [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`) <- **this event**
+- depth 0: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`)
+- depth 1: [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

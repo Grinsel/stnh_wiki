@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_crew_fed_scout_olympic_fed_1`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 1 of 3)](groups/utility.small.component-set-required-crew.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_crew_fed_scout_olympic_fed_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_crew_fed_scout_olympic_fed_1)
 
 ## Properties
@@ -56,4 +56,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

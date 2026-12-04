@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.20`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.20](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.20)
 
 ## Properties
@@ -52,7 +52,7 @@ Button text key: `STH_sona_story.20.a`
 - **The fleet:**
   - **The leader:**
     - +230 Add Experience
-- Trigger event [STH_sona_story.21](STH_sona_story.21.md)
+- Trigger event [STH_sona_story.21](https://www.stnewhorizons.org/ai/events/STH_sona_story.21.md)
 
 ### AI weight
 
@@ -62,7 +62,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [To satisfy the demands of a large one...](STH_sona_story.21.md) (`STH_sona_story.21`)
+- [To satisfy the demands of a large one...](https://www.stnewhorizons.org/ai/events/STH_sona_story.21.md) (`STH_sona_story.21`)
 
 ## Option 2 of 2: The Ba'ku must go.
 
@@ -81,32 +81,32 @@ Button text key: `STH_sona_story.20.b`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"sona_command"* is set
-    - Trigger event [STH_sona_story.16](STH_sona_story.16.md) after 4 days
+    - Trigger event [STH_sona_story.16](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) after 4 days
 
 ### Triggers events
 
-- [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`)
+- [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`) - from option 2
-- [To satisfy the demands of a large one...](STH_sona_story.21.md) (`STH_sona_story.21`) - from option 1
+- [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`) - from option 2
+- [To satisfy the demands of a large one...](https://www.stnewhorizons.org/ai/events/STH_sona_story.21.md) (`STH_sona_story.21`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](STH_sona_story.1.md); this event is at depth 6.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_sona_story.1`](STH_sona_story.1.md)
-- depth 1: [Fountain of Youth](STH_sona_story.2.md) (`STH_sona_story.2`)
-- depth 2: [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`)
-- depth 3: [The Ba'ku mission has been approved](STH_sona_story.4.md) (`STH_sona_story.4`)
-- depth 4: [`STH_sona_story.19`](STH_sona_story.19.md)
-- depth 5: [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`)
-- depth 6: [It doesn't have to take centuries to learn](STH_sona_story.20.md) (`STH_sona_story.20`) <- **this event**
+- depth 0: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md)
+- depth 1: [Fountain of Youth](https://www.stnewhorizons.org/ai/events/STH_sona_story.2.md) (`STH_sona_story.2`)
+- depth 2: [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`)
+- depth 3: [The Ba'ku mission has been approved](https://www.stnewhorizons.org/ai/events/STH_sona_story.4.md) (`STH_sona_story.4`)
+- depth 4: [`STH_sona_story.19`](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md)
+- depth 5: [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`)
+- depth 6: [It doesn't have to take centuries to learn](https://www.stnewhorizons.org/ai/events/STH_sona_story.20.md) (`STH_sona_story.20`) <- **this event**
 
 ## Flags set by this event
 
@@ -114,4 +114,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

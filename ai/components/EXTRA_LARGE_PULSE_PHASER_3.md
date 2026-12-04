@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_PULSE_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_PULSE_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_PULSE_PHASER_3)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Phase-Modulated Particle Weaponry](../tech/tech_physics_phase-modulated_157.md) (`tech_physics_phase-modulated_157`)
+- [Phase-Modulated Particle Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-modulated_157.md) (`tech_physics_phase-modulated_157`)
 
 ## Resources
 
@@ -65,10 +65,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Spinal Phase Cannon](EXTRA_LARGE_PULSE_PHASER_4.md) (`EXTRA_LARGE_PULSE_PHASER_4`)
-- **Upgraded from:** [Very Heavy Phaser Cannon](EXTRA_LARGE_PULSE_PHASER_2.md) (`EXTRA_LARGE_PULSE_PHASER_2`)
-- **Upgrade path from here:** Very Heavy Pulse Phaser Cannon -> [Very Heavy Spinal Phase Cannon](EXTRA_LARGE_PULSE_PHASER_4.md) (`EXTRA_LARGE_PULSE_PHASER_4`) -> [Very Heavy Phaser Lance](EXTRA_LARGE_PULSE_PHASER_5.md) (`EXTRA_LARGE_PULSE_PHASER_5`)
+- **Upgrades to:** [Very Heavy Spinal Phase Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_4.md) (`EXTRA_LARGE_PULSE_PHASER_4`)
+- **Upgraded from:** [Very Heavy Phaser Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_2.md) (`EXTRA_LARGE_PULSE_PHASER_2`)
+- **Upgrade path from here:** Very Heavy Pulse Phaser Cannon -> [Very Heavy Spinal Phase Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_4.md) (`EXTRA_LARGE_PULSE_PHASER_4`) -> [Very Heavy Phaser Lance](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_5.md) (`EXTRA_LARGE_PULSE_PHASER_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

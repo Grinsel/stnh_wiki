@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.260`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.260](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.260)
 
 ## Properties
@@ -66,21 +66,21 @@ Button text key: `BORG_UNDERSTOOD`
 
 Events that fire this event:
 
-- [Target Boarded Our Vessel](STH_borg_story.258.md) (`STH_borg_story.258`) - via option 1 "Inform target: \\"You will be assimilated. Resistance is futile.\\""
-- [Advanced Drone Attacking](STH_borg_story.259.md) (`STH_borg_story.259`) - via option 1 "Transport additional drones to target location. Subdue target.", option 2 "Triaxilate internal forcefields. Contain target.", option 3 "Isolate target cortical interlink frequency. Override behavior.", option 4 "Increase tetryon particle density. Overload target shield capacity.", option 5 "Shift operational focus to new parameter: Terminate target."
+- [Target Boarded Our Vessel](https://www.stnewhorizons.org/ai/events/STH_borg_story.258.md) (`STH_borg_story.258`) - via option 1 "Inform target: \\"You will be assimilated. Resistance is futile.\\""
+- [Advanced Drone Attacking](https://www.stnewhorizons.org/ai/events/STH_borg_story.259.md) (`STH_borg_story.259`) - via option 1 "Transport additional drones to target location. Subdue target.", option 2 "Triaxilate internal forcefields. Contain target.", option 3 "Isolate target cortical interlink frequency. Override behavior.", option 4 "Increase tetryon particle density. Overload target shield capacity.", option 5 "Shift operational focus to new parameter: Terminate target."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Vessel Intercepted](STH_borg_story.255.md) (`STH_borg_story.255`); this event is at depth 3.
+Part of a chain of 6 events linked by triggering. Chain start: [Vessel Intercepted](https://www.stnewhorizons.org/ai/events/STH_borg_story.255.md) (`STH_borg_story.255`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Vessel Intercepted](STH_borg_story.255.md) (`STH_borg_story.255`)
-- depth 1: [Vessel Resisting](STH_borg_story.256.md) (`STH_borg_story.256`)
-- depth 2: [Operation Failed](STH_borg_story.257.md) (`STH_borg_story.257`)
-- depth 2: [Target Boarded Our Vessel](STH_borg_story.258.md) (`STH_borg_story.258`)
-- depth 3: [Advanced Drone Attacking](STH_borg_story.259.md) (`STH_borg_story.259`)
-- depth 3: [Operation Concluded](STH_borg_story.260.md) (`STH_borg_story.260`) <- **this event**
+- depth 0: [Vessel Intercepted](https://www.stnewhorizons.org/ai/events/STH_borg_story.255.md) (`STH_borg_story.255`)
+- depth 1: [Vessel Resisting](https://www.stnewhorizons.org/ai/events/STH_borg_story.256.md) (`STH_borg_story.256`)
+- depth 2: [Operation Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.257.md) (`STH_borg_story.257`)
+- depth 2: [Target Boarded Our Vessel](https://www.stnewhorizons.org/ai/events/STH_borg_story.258.md) (`STH_borg_story.258`)
+- depth 3: [Advanced Drone Attacking](https://www.stnewhorizons.org/ai/events/STH_borg_story.259.md) (`STH_borg_story.259`)
+- depth 3: [Operation Concluded](https://www.stnewhorizons.org/ai/events/STH_borg_story.260.md) (`STH_borg_story.260`) <- **this event**
 
 ## Flags set by this event
 
@@ -88,4 +88,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

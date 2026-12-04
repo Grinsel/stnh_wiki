@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_omicron_28`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_omicron_28](https://www.stnewhorizons.org/tech.html?focus=tech_physics_omicron_28)
 
 ## Properties
@@ -26,7 +26,7 @@ Omicron radiation is an energy form which can only be created by certain forms o
 
 All of these must be researched first:
 
-- [Holodeck](tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
 
 ## Leads to
 
@@ -51,11 +51,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (4)
 
-- [Holosuite Entertainment Centre](../buildings/building_holodeck_4.md) (`building_holodeck_4`)
-- [The Blood Dome](../buildings/building_holodeck_4_combat.md) (`building_holodeck_4_combat`)
-- [The Final Crucible](../buildings/building_holodeck_4_jemhadar.md) (`building_holodeck_4_jemhadar`)
-- [Grand Games Complex](../buildings/building_holodeck_4_tsunkate.md) (`building_holodeck_4_tsunkate`)
+- [Holosuite Entertainment Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4.md) (`building_holodeck_4`)
+- [The Blood Dome](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_combat.md) (`building_holodeck_4_combat`)
+- [The Final Crucible](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_jemhadar.md) (`building_holodeck_4_jemhadar`)
+- [Grand Games Complex](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_tsunkate.md) (`building_holodeck_4_tsunkate`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

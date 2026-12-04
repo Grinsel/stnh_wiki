@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_leader.60`
-- **Listed in:** [Events > STH_hero_leader](groups/sth-hero-leader.md)
+- **Listed in:** [Events > STH_hero_leader](https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&selectedEvent=STH_hero_leader.60](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&selectedEvent=STH_hero_leader.60)
 
 ## Properties
@@ -74,11 +74,11 @@ The option is only shown if:
     - **Effect:**
       - Set Pop Group Flag: Init Spawn
 - ***Behind the scenes:***
-  - Trigger event [STH_hero_leader.61](STH_hero_leader.61.md) after 60 days (random delay up to 10 days)
+  - Trigger event [STH_hero_leader.61](https://www.stnewhorizons.org/ai/events/STH_hero_leader.61.md) after 60 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [I'm a Lanthanite. I've lived for thousands of years](STH_hero_leader.61.md) (`STH_hero_leader.61`)
+- [I'm a Lanthanite. I've lived for thousands of years](https://www.stnewhorizons.org/ai/events/STH_hero_leader.61.md) (`STH_hero_leader.61`)
 
 ## Option 2 of 3: How dare they, but we need new slaves!
 
@@ -127,17 +127,17 @@ Button text key: `STH_hero_leader.60.c`
 
 Events this event fires:
 
-- [I'm a Lanthanite. I've lived for thousands of years](STH_hero_leader.61.md) (`STH_hero_leader.61`) - from option 1
+- [I'm a Lanthanite. I've lived for thousands of years](https://www.stnewhorizons.org/ai/events/STH_hero_leader.61.md) (`STH_hero_leader.61`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Lanthanites Revealed](STH_hero_leader.60.md) (`STH_hero_leader.60`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Lanthanites Revealed](https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.md) (`STH_hero_leader.60`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Lanthanites Revealed](STH_hero_leader.60.md) (`STH_hero_leader.60`) <- **this event**
-- depth 1: [I'm a Lanthanite. I've lived for thousands of years](STH_hero_leader.61.md) (`STH_hero_leader.61`)
+- depth 0: [Lanthanites Revealed](https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.md) (`STH_hero_leader.60`) <- **this event**
+- depth 1: [I'm a Lanthanite. I've lived for thousands of years](https://www.stnewhorizons.org/ai/events/STH_hero_leader.61.md) (`STH_hero_leader.61`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

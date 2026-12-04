@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13522`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13522](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13522)
 
 ## Properties
@@ -26,13 +26,13 @@ The advances with warp technologies now provide new opportunities to streamline 
 
 All of these must be researched first:
 
-- [Fourth Generation Starship Technologies](tech_engineering_13521.md) (`tech_engineering_13521`)
+- [Fourth Generation Starship Technologies](https://www.stnewhorizons.org/ai/tech/tech_engineering_13521.md) (`tech_engineering_13521`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Small Starship Retooling Phase](tech_engineering_13523.md) (`tech_engineering_13523`)
+- [Small Starship Retooling Phase](https://www.stnewhorizons.org/ai/tech/tech_engineering_13523.md) (`tech_engineering_13523`)
 
 ## Effects
 
@@ -67,14 +67,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (7)
 
-- [Transport Cruiser VI](../ships/fed_carrier_iwo_jima.md) (`fed_carrier_iwo_jima`)
-- [Exploration Cruiser IV](../ships/fed_exploration_cruiser_luna.md) (`fed_exploration_cruiser_luna`)
-- [Explorer V](../ships/fed_explorer_intrepid_class.md) (`fed_explorer_intrepid_class`)
-- [Flagship VI](../ships/fed_flagship_sovereign.md) (`fed_flagship_sovereign`)
-- [Heavy Cruiser VI](../ships/fed_heavy_cruiser_sovereign.md) (`fed_heavy_cruiser_sovereign`)
-- [Exploratory Starship VI](../ships/fed_hero_ship_sovereign.md) (`fed_hero_ship_sovereign`)
-- [Deep Space Scout](../ships/fed_scout_nova.md) (`fed_scout_nova`)
+- [Transport Cruiser VI](https://www.stnewhorizons.org/ai/ships/fed_carrier_iwo_jima.md) (`fed_carrier_iwo_jima`)
+- [Exploration Cruiser IV](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_luna.md) (`fed_exploration_cruiser_luna`)
+- [Explorer V](https://www.stnewhorizons.org/ai/ships/fed_explorer_intrepid_class.md) (`fed_explorer_intrepid_class`)
+- [Flagship VI](https://www.stnewhorizons.org/ai/ships/fed_flagship_sovereign.md) (`fed_flagship_sovereign`)
+- [Heavy Cruiser VI](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_sovereign.md) (`fed_heavy_cruiser_sovereign`)
+- [Exploratory Starship VI](https://www.stnewhorizons.org/ai/ships/fed_hero_ship_sovereign.md) (`fed_hero_ship_sovereign`)
+- [Deep Space Scout](https://www.stnewhorizons.org/ai/ships/fed_scout_nova.md) (`fed_scout_nova`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

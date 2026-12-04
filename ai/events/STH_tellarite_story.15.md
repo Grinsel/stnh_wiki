@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_story.15`
-- **Listed in:** [Events > STH_tellarite_story](groups/sth-tellarite-story.md)
+- **Listed in:** [Events > STH_tellarite_story](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.15](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.15)
 
 ## Properties
@@ -97,9 +97,9 @@ Executed as soon as the event fires, before the player picks an option:
           - **Effect:**
             - Id: STH Tellarite Story.15.Effect.1
             - **ROOT:**
-              - Trigger event [STH_tellarite_story.17](STH_tellarite_story.17.md)
+              - Trigger event [STH_tellarite_story.17](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.17.md)
             - **ROOT -> FROM:**
-              - Trigger event [STH_tellarite_story.19](STH_tellarite_story.19.md)
+              - Trigger event [STH_tellarite_story.19](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.19.md)
             - **For every country:**
               - **Where:**
                 - Has communications with The root scope
@@ -107,7 +107,7 @@ Executed as soon as the event fires, before the player picks an option:
                 - **None of these:**
                   - Is the same as The root scope
                   - Is the same as The root scope -> The source
-              - Trigger event [STH_tellarite_story.23](STH_tellarite_story.23.md)
+              - Trigger event [STH_tellarite_story.23](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.23.md)
           - **Effect:**
             - Id: STH Tellarite Story.15.Effect.2
             - Delete Fleet: This
@@ -121,7 +121,7 @@ Executed as soon as the event fires, before the player picks an option:
           - Ship class is **Starbase**
       - Apply modifier **"Disabled Starbase"** for 480 days
 - **The source:**
-  - Trigger event [STH_tellarite_story.16](STH_tellarite_story.16.md)
+  - Trigger event [STH_tellarite_story.16](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.16.md)
   - Apply opinion modifier *"triggered_colAndor_attack"* towards Target "triggered colAndor attack"
 - **For every country:**
   - **Where:**
@@ -130,7 +130,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **None of these:**
       - Is the same as The root scope
       - Is the same as The root scope -> The source
-  - Trigger event [STH_tellarite_story.7](STH_tellarite_story.7.md)
+  - Trigger event [STH_tellarite_story.7](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.7.md)
 
 ## Options (1)
 
@@ -144,31 +144,31 @@ Button text key: `STH_tellarite_story.15.a`
 
 Events that fire this event:
 
-- [The colAndor Scrolls](STH_tellarite_story.10.md) (`STH_tellarite_story.10`) - via option 4 "Worrying."
-- [The colAndor Scrolls](STH_tellarite_story.13.md) (`STH_tellarite_story.13`) - via option 1 "Unfortunate."
-- [The colAndor Scrolls](STH_tellarite_story.14.md) (`STH_tellarite_story.14`) - via option 1 "This is intolerable!"
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.10.md) (`STH_tellarite_story.10`) - via option 4 "Worrying."
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.13.md) (`STH_tellarite_story.13`) - via option 1 "Unfortunate."
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.md) (`STH_tellarite_story.14`) - via option 1 "This is intolerable!"
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [The colAndor Scrolls](STH_tellarite_story.7.md) (`STH_tellarite_story.7`) - from the event's own effects (not a specific option)
-- [The colAndor Scrolls](STH_tellarite_story.16.md) (`STH_tellarite_story.16`) - from the event's own effects (not a specific option)
-- [The colAndor Scrolls](STH_tellarite_story.17.md) (`STH_tellarite_story.17`) - from the event's own effects (not a specific option)
-- [The colAndor Scrolls](STH_tellarite_story.19.md) (`STH_tellarite_story.19`) - from the event's own effects (not a specific option)
-- [The colAndor Scrolls](STH_tellarite_story.23.md) (`STH_tellarite_story.23`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.7.md) (`STH_tellarite_story.7`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.16.md) (`STH_tellarite_story.16`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.17.md) (`STH_tellarite_story.17`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.19.md) (`STH_tellarite_story.19`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.23.md) (`STH_tellarite_story.23`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [The colAndor Scrolls](STH_tellarite_story.1.md) (`STH_tellarite_story.1`); this event is at depth 4.
+Part of a chain of 22 events linked by triggering. Chain start: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.md) (`STH_tellarite_story.1`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The colAndor Scrolls](STH_tellarite_story.1.md) (`STH_tellarite_story.1`)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.4.md) (`STH_tellarite_story.4`)
-- depth 3: [The colAndor Scrolls](STH_tellarite_story.10.md) (`STH_tellarite_story.10`)
-- depth 4: [The colAndor Scrolls](STH_tellarite_story.15.md) (`STH_tellarite_story.15`) <- **this event**
+- depth 0: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.md) (`STH_tellarite_story.1`)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.4.md) (`STH_tellarite_story.4`)
+- depth 3: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.10.md) (`STH_tellarite_story.10`)
+- depth 4: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.15.md) (`STH_tellarite_story.15`) <- **this event**
 
 ## Flags set by this event
 
@@ -176,4 +176,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

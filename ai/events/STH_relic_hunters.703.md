@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.703`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.703](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.703)
 
 ## Properties
@@ -54,7 +54,7 @@ Button text key: `STH_relic_hunters.703.sendoff`
   - **Target "STH relic hunters mark country":**
     - **Not:** Has Closed Borders: Event Target:STH Relic Hunters Hiring Country
 - **Then do:**
-  - Trigger event [STH_relic_hunters.704](STH_relic_hunters.704.md) after 31 days
+  - Trigger event [STH_relic_hunters.704](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.md) after 31 days
 - **Otherwise, if:**
   - Set variable *"STH_relic_hunters_team"* = 1
   - **Any one of:**
@@ -63,7 +63,7 @@ Button text key: `STH_relic_hunters.703.sendoff`
     - **Target "STH relic hunters mark country":**
       - Has **Authoritarian** ethic OR Has **Fanatic Authoritarian** ethic OR Has **Xenophobe** ethic OR Has **Fanatic Xenophobe** ethic OR Has **Gestalt Consciousness** ethic
 - **Then do:**
-  - Trigger event [STH_relic_hunters.705](STH_relic_hunters.705.md) after 31 days
+  - Trigger event [STH_relic_hunters.705](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) after 31 days
 - **Otherwise, if:**
   - Set variable *"STH_relic_hunters_team"* = 1
   - Country flag *"STH_relic_hunters_team_bribes"* is set
@@ -75,7 +75,7 @@ Button text key: `STH_relic_hunters.703.sendoff`
       - Has **Fanatic Xenophobe** ethic
       - Has **Gestalt Consciousness** ethic
 - **Then do:**
-  - Trigger event [STH_relic_hunters.706](STH_relic_hunters.706.md) after 31 days
+  - Trigger event [STH_relic_hunters.706](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.706.md) after 31 days
 - **Otherwise, if:**
   - Set variable *"STH_relic_hunters_team"* = 2
   - **Any one of:**
@@ -83,7 +83,7 @@ Button text key: `STH_relic_hunters.703.sendoff`
     - **Target "STH relic hunters mark country":**
       - Has **Authoritarian** ethic OR Has **Fanatic Authoritarian** ethic OR Has **Xenophobe** ethic OR Has **Fanatic Xenophobe** ethic OR Has **Gestalt Consciousness** ethic
 - **Then do:**
-  - Trigger event [STH_relic_hunters.707](STH_relic_hunters.707.md) after 31 days
+  - Trigger event [STH_relic_hunters.707](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.707.md) after 31 days
 - **Otherwise, if:**
   - Set variable *"STH_relic_hunters_team"* = 2
   - Country flag *"STH_relic_hunters_team_bribes"* is set
@@ -95,43 +95,43 @@ Button text key: `STH_relic_hunters.703.sendoff`
       - Has **Fanatic Xenophobe** ethic
       - Has **Gestalt Consciousness** ethic
 - **Then do:**
-  - Trigger event [STH_relic_hunters.708](STH_relic_hunters.708.md) after 31 days
+  - Trigger event [STH_relic_hunters.708](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.708.md) after 31 days
 
 ### Triggers events
 
-- [Success!](STH_relic_hunters.704.md) (`STH_relic_hunters.704`)
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.706.md) (`STH_relic_hunters.706`)
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.707.md) (`STH_relic_hunters.707`)
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.708.md) (`STH_relic_hunters.708`)
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.md) (`STH_relic_hunters.704`)
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.706.md) (`STH_relic_hunters.706`)
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.707.md) (`STH_relic_hunters.707`)
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.708.md) (`STH_relic_hunters.708`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`) - via option 1 "Minimal Payout.", option 2 "Moderate Incentive.", option 3 "Backing", option 4 "Refit Their Ship"
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`) - via option 1 "Minimal Payout.", option 2 "Moderate Incentive.", option 3 "Backing", option 4 "Refit Their Ship"
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Success!](STH_relic_hunters.704.md) (`STH_relic_hunters.704`) - from option 1
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.705.md) (`STH_relic_hunters.705`) - from option 1
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.706.md) (`STH_relic_hunters.706`) - from option 1
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.707.md) (`STH_relic_hunters.707`) - from option 1
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.708.md) (`STH_relic_hunters.708`) - from option 1
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.md) (`STH_relic_hunters.704`) - from option 1
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) (`STH_relic_hunters.705`) - from option 1
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.706.md) (`STH_relic_hunters.706`) - from option 1
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.707.md) (`STH_relic_hunters.707`) - from option 1
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.708.md) (`STH_relic_hunters.708`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 3.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
-- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

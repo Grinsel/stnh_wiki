@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_listener`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_listener](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_listener)
 
 ## Description
@@ -31,8 +31,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [El-Aurian Auditorium](../empires/ElaurianAuditorium.md) (`ElaurianAuditorium`) - species trait
+- [El-Aurian Auditorium](https://www.stnewhorizons.org/ai/empires/ElaurianAuditorium.md) (`ElaurianAuditorium`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

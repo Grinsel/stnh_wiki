@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PULSAR_PLASMA_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSAR_PLASMA_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSAR_PLASMA_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Pulse Cannon III: 4.1 Gigawatts
 
 Technologies required to use this component:
 
-- [Charged Pulsar Cannon](../tech/tech_physics_plasma_255.md) (`tech_physics_plasma_255`)
+- [Charged Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_255.md) (`tech_physics_plasma_255`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Plasma Pulse Cannon IV](MEDIUM_PULSAR_PLASMA_4.md) (`MEDIUM_PULSAR_PLASMA_4`)
-- **Upgraded from:** [Medium Plasma Pulse Cannon II](MEDIUM_PULSAR_PLASMA_2.md) (`MEDIUM_PULSAR_PLASMA_2`)
+- **Upgrades to:** [Medium Plasma Pulse Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_4.md) (`MEDIUM_PULSAR_PLASMA_4`)
+- **Upgraded from:** [Medium Plasma Pulse Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_2.md) (`MEDIUM_PULSAR_PLASMA_2`)
 
 ## Same component set (1)
 
 Other components in set `PULSAR_PLASMA_3`:
 
-- [Light Plasma Pulse Cannon III](SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`) - Small
+- [Light Plasma Pulse Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

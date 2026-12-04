@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BARRAGE_DISRUPTOR_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BARRAGE_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BARRAGE_DISRUPTOR_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Disruptor Barbette: 1800 Megawatts
 
 Technologies required to use this component:
 
-- [Disruptor Barbette](../tech/tech_physics_disruptor_212.md) (`tech_physics_disruptor_212`)
+- [Disruptor Barbette](https://www.stnewhorizons.org/ai/tech/tech_physics_disruptor_212.md) (`tech_physics_disruptor_212`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Disruptor Gatling](MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`)
-- **Upgraded from:** [Medium Disruptor Barrage](MEDIUM_BARRAGE_DISRUPTOR_1.md) (`MEDIUM_BARRAGE_DISRUPTOR_1`), [Medium Phased Disruptor Cannon III](MEDIUM_BASIC_DISRUPTOR_3.md) (`MEDIUM_BASIC_DISRUPTOR_3`)
-- **Upgrade path from here:** Medium Disruptor Barbette -> [Medium Disruptor Gatling](MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`) -> [Medium Disruptor Autocannon Grid](MEDIUM_BARRAGE_DISRUPTOR_4.md) (`MEDIUM_BARRAGE_DISRUPTOR_4`)
+- **Upgrades to:** [Medium Disruptor Gatling](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`)
+- **Upgraded from:** [Medium Disruptor Barrage](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_1.md) (`MEDIUM_BARRAGE_DISRUPTOR_1`), [Medium Phased Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_DISRUPTOR_3.md) (`MEDIUM_BASIC_DISRUPTOR_3`)
+- **Upgrade path from here:** Medium Disruptor Barbette -> [Medium Disruptor Gatling](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`) -> [Medium Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_4.md) (`MEDIUM_BARRAGE_DISRUPTOR_4`)
 
 ## Same component set (1)
 
 Other components in set `BARRAGE_DISRUPTOR_2`:
 
-- [Light Disruptor Barbette](SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`) - Small
+- [Light Disruptor Barbette](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

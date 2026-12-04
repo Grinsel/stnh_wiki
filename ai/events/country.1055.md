@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1055`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1055](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1055)
 
 ## Properties
@@ -52,19 +52,19 @@ Button text key: `country.1055.a`
 
 Events that fire this event:
 
-- [Head of Research](country.1053.md) (`country.1053`) - via option 1 "Head Researcher?"
+- [Head of Research](https://www.stnewhorizons.org/ai/events/country.1053.md) (`country.1053`) - via option 1 "Head Researcher?"
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [country.1050.name](country.1050.md) (`country.1050`); this event is at depth 4.
+Part of a chain of 5 events linked by triggering. Chain start: [country.1050.name](https://www.stnewhorizons.org/ai/events/country.1050.md) (`country.1050`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [country.1050.name](country.1050.md) (`country.1050`)
-- depth 1: [country.1051.name](country.1051.md) (`country.1051`)
-- depth 2: [country.1052.name](country.1052.md) (`country.1052`)
-- depth 3: [Head of Research](country.1053.md) (`country.1053`)
-- depth 4: [Wanderlust: The Window Closes](country.1055.md) (`country.1055`) <- **this event**
+- depth 0: [country.1050.name](https://www.stnewhorizons.org/ai/events/country.1050.md) (`country.1050`)
+- depth 1: [country.1051.name](https://www.stnewhorizons.org/ai/events/country.1051.md) (`country.1051`)
+- depth 2: [country.1052.name](https://www.stnewhorizons.org/ai/events/country.1052.md) (`country.1052`)
+- depth 3: [Head of Research](https://www.stnewhorizons.org/ai/events/country.1053.md) (`country.1053`)
+- depth 4: [Wanderlust: The Window Closes](https://www.stnewhorizons.org/ai/events/country.1055.md) (`country.1055`) <- **this event**
 
 ## Flags set by this event
 
@@ -72,4 +72,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

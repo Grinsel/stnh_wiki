@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_306`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_306](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_306)
 
 ## Properties
@@ -26,13 +26,13 @@ The exographic targeting sensor can target objects that are hidden behind opaque
 
 All of these must be researched first:
 
-- [Secondary Tactical Node](tech_physics_01541.md) (`tech_physics_01541`)
+- [Secondary Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_01541.md) (`tech_physics_01541`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [High-Focusing Time-Crystal Array](tech_physics_particles_310.md) (`tech_physics_particles_310`)
+- [High-Focusing Time-Crystal Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_310.md) (`tech_physics_particles_310`)
 
 ## Effects (3)
 
@@ -40,9 +40,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.05 Ship Weapons Damage (`ship_weapon_damage` = `0.05`; via component [EPS Matrix](../components/utility_medium_eps_4.md) (`utility_medium_eps_4`))
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [EPS Matrix](../components/utility_medium_eps_4.md) (`utility_medium_eps_4`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [EPS Matrix](../components/utility_medium_eps_4.md) (`utility_medium_eps_4`))
+- +0.05 Ship Weapons Damage (`ship_weapon_damage` = `0.05`; via component [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_eps_4.md) (`utility_medium_eps_4`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_eps_4.md) (`utility_medium_eps_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_eps_4.md) (`utility_medium_eps_4`))
 
 ## Unlocks
 
@@ -56,9 +56,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Exographic Targeting Sensor](../components/required_tactical_tracking.md) (`required_tactical_tracking`)
-- [EPS Matrix](../components/utility_medium_eps_4.md) (`utility_medium_eps_4`)
+- [Exographic Targeting Sensor](https://www.stnewhorizons.org/ai/components/required_tactical_tracking.md) (`required_tactical_tracking`)
+- [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_eps_4.md) (`utility_medium_eps_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12353`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12353](https://www.stnewhorizons.org/tech.html?focus=tech_society_12353)
 
 ## Properties
@@ -26,14 +26,14 @@ The activiation of emergency reserves will allow all drones in hibernation statu
 
 All of these must be researched first:
 
-- [Strength in Numbers](tech_society_statecraft_986.md) (`tech_society_statecraft_986`)
+- [Strength in Numbers](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_986.md) (`tech_society_statecraft_986`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Adaptive Combat Software](tech_society_02294.md) (`tech_society_02294`)
-- [Hive Defense Perimeter](tech_society_12354.md) (`tech_society_12354`)
+- [Adaptive Combat Software](https://www.stnewhorizons.org/ai/tech/tech_society_02294.md) (`tech_society_02294`)
+- [Hive Defense Perimeter](https://www.stnewhorizons.org/ai/tech/tech_society_12354.md) (`tech_society_12354`)
 
 ## Effects
 
@@ -51,4 +51,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

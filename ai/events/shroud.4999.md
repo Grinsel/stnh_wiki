@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `shroud.4999`
-- **Listed in:** [Events > shroud](groups/shroud.md)
+- **Listed in:** [Events > shroud](https://www.stnewhorizons.org/ai/events/groups/shroud.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.4999](https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.4999)
 
 ## Properties
@@ -37,4 +37,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

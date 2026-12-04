@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_planetary_shield_2`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_planetary_shield_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_planetary_shield_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Military Facility Using a combination of low-orbit military satellites, surface 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Planetary Defenses Consolidation](../tech/tech_society_12382.md) (`tech_society_12382`)
+- [Planetary Defenses Consolidation](https://www.stnewhorizons.org/ai/tech/tech_society_12382.md) (`tech_society_12382`)
 
 ## Upgrades To
 
-- [Planetary Shield Generator](building_planetary_shield_3.md) (`building_planetary_shield_3`)
+- [Planetary Shield Generator](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_3.md) (`building_planetary_shield_3`)
 
 ## Upgraded from
 
-- [Bunker Network](building_planetary_shield_1.md) (`building_planetary_shield_1`)
+- [Bunker Network](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_1.md) (`building_planetary_shield_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Bunker Network](building_planetary_shield_1.md) (`building_planetary_shield_1`)
-2. [Active Planetary Defense System](building_planetary_shield_2.md) (`building_planetary_shield_2`) (this building)
-3. [Planetary Shield Generator](building_planetary_shield_3.md) (`building_planetary_shield_3`)
-4. [Aldea Planetary Cloak](building_planetary_shield_4.md) (`building_planetary_shield_4`)
+1. [Bunker Network](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_1.md) (`building_planetary_shield_1`)
+2. [Active Planetary Defense System](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_2.md) (`building_planetary_shield_2`) (this building)
+3. [Planetary Shield Generator](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_3.md) (`building_planetary_shield_3`)
+4. [Aldea Planetary Cloak](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_4.md) (`building_planetary_shield_4`)
 
 ## Resources
 
@@ -66,14 +66,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Technician Drone](../jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
+- [Technician Drone](https://www.stnewhorizons.org/ai/jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5, [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) -2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5, [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) -2
 
 ## Modifiers
 
@@ -100,4 +100,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

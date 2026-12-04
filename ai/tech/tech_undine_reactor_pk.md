@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_reactor_pk`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_pk](https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_pk)
 
 ## Properties
@@ -26,7 +26,7 @@ Mass detonation of biomass is harnest by the powerful minds of Undine engineers 
 
 All of these must be researched first:
 
-- [Fluidic Bio Reactor](tech_undine_reactor_3.md) (`tech_undine_reactor_3`)
+- [Fluidic Bio Reactor](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_3.md) (`tech_undine_reactor_3`)
 
 ## Leads to
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Psi Projection Generator](../components/UTILITY_REACTOR_UNDINE_FLUIDIC_LARGE.md) (`UTILITY_REACTOR_UNDINE_FLUIDIC_LARGE`)
-- [Psi Projection Generator](../components/UTILITY_REACTOR_UNDINE_FLUIDIC_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_FLUIDIC_MEDIUM`)
-- [Psi Projection Generator](../components/UTILITY_REACTOR_UNDINE_FLUIDIC_SMALL.md) (`UTILITY_REACTOR_UNDINE_FLUIDIC_SMALL`)
+- [Psi Projection Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_FLUIDIC_LARGE.md) (`UTILITY_REACTOR_UNDINE_FLUIDIC_LARGE`)
+- [Psi Projection Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_FLUIDIC_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_FLUIDIC_MEDIUM`)
+- [Psi Projection Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_FLUIDIC_SMALL.md) (`UTILITY_REACTOR_UNDINE_FLUIDIC_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

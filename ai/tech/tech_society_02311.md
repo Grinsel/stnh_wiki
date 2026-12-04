@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02311`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02311](https://www.stnewhorizons.org/tech.html?focus=tech_society_02311)
 
 ## Properties
@@ -37,19 +37,19 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +0.03 Ship Weapons Damage (`ship_weapon_damage` = `0.03`) - carried by each of these 13 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 13 times this value):
-  - [Type-2 Twinned Crew](../components/REQUIRED_CREW_BYN_B.md) (`REQUIRED_CREW_BYN_B`)
-  - [Type-3 Twinned Crew](../components/REQUIRED_CREW_BYN_C.md) (`REQUIRED_CREW_BYN_C`)
-  - [Type-4 Twinned Crew](../components/REQUIRED_CREW_BYN_D.md) (`REQUIRED_CREW_BYN_D`)
-  - [Type-5 Twinned Crew](../components/REQUIRED_CREW_BYN_E.md) (`REQUIRED_CREW_BYN_E`)
-  - [Type-6 Twinned Crew](../components/REQUIRED_CREW_BYN_F.md) (`REQUIRED_CREW_BYN_F`)
-  - [Type-7 Twinned Crew](../components/REQUIRED_CREW_BYN_G.md) (`REQUIRED_CREW_BYN_G`)
-  - [Type-8 Twinned Crew](../components/REQUIRED_CREW_BYN_H.md) (`REQUIRED_CREW_BYN_H`)
-  - [Type-9 Twinned Crew](../components/REQUIRED_CREW_BYN_I.md) (`REQUIRED_CREW_BYN_I`)
-  - [Type-10 Twinned Crew](../components/REQUIRED_CREW_BYN_J.md) (`REQUIRED_CREW_BYN_J`)
-  - [Type-12 Twinned Crew](../components/REQUIRED_CREW_BYN_K.md) (`REQUIRED_CREW_BYN_K`)
-  - [Type-14 Twinned Crew](../components/REQUIRED_CREW_BYN_L.md) (`REQUIRED_CREW_BYN_L`)
-  - [Type-16 Twinned Crew](../components/REQUIRED_CREW_BYN_M.md) (`REQUIRED_CREW_BYN_M`)
-  - [Type-20 Twinned Crew](../components/REQUIRED_CREW_BYN_O.md) (`REQUIRED_CREW_BYN_O`)
+  - [Type-2 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_B.md) (`REQUIRED_CREW_BYN_B`)
+  - [Type-3 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_C.md) (`REQUIRED_CREW_BYN_C`)
+  - [Type-4 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_D.md) (`REQUIRED_CREW_BYN_D`)
+  - [Type-5 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_E.md) (`REQUIRED_CREW_BYN_E`)
+  - [Type-6 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_F.md) (`REQUIRED_CREW_BYN_F`)
+  - [Type-7 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_G.md) (`REQUIRED_CREW_BYN_G`)
+  - [Type-8 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_H.md) (`REQUIRED_CREW_BYN_H`)
+  - [Type-9 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_I.md) (`REQUIRED_CREW_BYN_I`)
+  - [Type-10 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_J.md) (`REQUIRED_CREW_BYN_J`)
+  - [Type-12 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_K.md) (`REQUIRED_CREW_BYN_K`)
+  - [Type-14 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_L.md) (`REQUIRED_CREW_BYN_L`)
+  - [Type-16 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_M.md) (`REQUIRED_CREW_BYN_M`)
+  - [Type-20 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_O.md) (`REQUIRED_CREW_BYN_O`)
 
 ## Unlocks
 
@@ -63,24 +63,24 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Planetary Supercomputer](../buildings/building_supercomputer_1.md) (`building_supercomputer_1`)
+- [Planetary Supercomputer](https://www.stnewhorizons.org/ai/buildings/building_supercomputer_1.md) (`building_supercomputer_1`)
 
 ### Ship components (13)
 
-- [Type-2 Twinned Crew](../components/REQUIRED_CREW_BYN_B.md) (`REQUIRED_CREW_BYN_B`)
-- [Type-3 Twinned Crew](../components/REQUIRED_CREW_BYN_C.md) (`REQUIRED_CREW_BYN_C`)
-- [Type-4 Twinned Crew](../components/REQUIRED_CREW_BYN_D.md) (`REQUIRED_CREW_BYN_D`)
-- [Type-5 Twinned Crew](../components/REQUIRED_CREW_BYN_E.md) (`REQUIRED_CREW_BYN_E`)
-- [Type-6 Twinned Crew](../components/REQUIRED_CREW_BYN_F.md) (`REQUIRED_CREW_BYN_F`)
-- [Type-7 Twinned Crew](../components/REQUIRED_CREW_BYN_G.md) (`REQUIRED_CREW_BYN_G`)
-- [Type-8 Twinned Crew](../components/REQUIRED_CREW_BYN_H.md) (`REQUIRED_CREW_BYN_H`)
-- [Type-9 Twinned Crew](../components/REQUIRED_CREW_BYN_I.md) (`REQUIRED_CREW_BYN_I`)
-- [Type-10 Twinned Crew](../components/REQUIRED_CREW_BYN_J.md) (`REQUIRED_CREW_BYN_J`)
-- [Type-12 Twinned Crew](../components/REQUIRED_CREW_BYN_K.md) (`REQUIRED_CREW_BYN_K`)
-- [Type-14 Twinned Crew](../components/REQUIRED_CREW_BYN_L.md) (`REQUIRED_CREW_BYN_L`)
-- [Type-16 Twinned Crew](../components/REQUIRED_CREW_BYN_M.md) (`REQUIRED_CREW_BYN_M`)
-- [Type-20 Twinned Crew](../components/REQUIRED_CREW_BYN_O.md) (`REQUIRED_CREW_BYN_O`)
+- [Type-2 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_B.md) (`REQUIRED_CREW_BYN_B`)
+- [Type-3 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_C.md) (`REQUIRED_CREW_BYN_C`)
+- [Type-4 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_D.md) (`REQUIRED_CREW_BYN_D`)
+- [Type-5 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_E.md) (`REQUIRED_CREW_BYN_E`)
+- [Type-6 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_F.md) (`REQUIRED_CREW_BYN_F`)
+- [Type-7 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_G.md) (`REQUIRED_CREW_BYN_G`)
+- [Type-8 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_H.md) (`REQUIRED_CREW_BYN_H`)
+- [Type-9 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_I.md) (`REQUIRED_CREW_BYN_I`)
+- [Type-10 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_J.md) (`REQUIRED_CREW_BYN_J`)
+- [Type-12 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_K.md) (`REQUIRED_CREW_BYN_K`)
+- [Type-14 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_L.md) (`REQUIRED_CREW_BYN_L`)
+- [Type-16 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_M.md) (`REQUIRED_CREW_BYN_M`)
+- [Type-20 Twinned Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BYN_O.md) (`REQUIRED_CREW_BYN_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

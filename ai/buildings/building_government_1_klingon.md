@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_government_1_klingon`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_government_1_klingon](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_government_1_klingon)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility The Klingon High Council meets within these chambers, with t
 
 All of these technologies must be researched before the building becomes available:
 
-- [High Council](../tech/tech_society_12296.md) (`tech_society_12296`)
+- [High Council](https://www.stnewhorizons.org/ai/tech/tech_society_12296.md) (`tech_society_12296`)
 
 ## Resources
 
@@ -38,8 +38,8 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Councilor](../jobs/noble_klingon.md) (`noble_klingon`): +100 (planet modifier)
-- [Councilor](../jobs/noble_klingon.md) (`noble_klingon`): +100 (triggered planet modifier, only while its condition is met)
+- [Councilor](https://www.stnewhorizons.org/ai/jobs/noble_klingon.md) (`noble_klingon`): +100 (planet modifier)
+- [Councilor](https://www.stnewhorizons.org/ai/jobs/noble_klingon.md) (`noble_klingon`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Modifiers
 
@@ -74,4 +74,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

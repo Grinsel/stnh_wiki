@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_mechanics.9`
-- **Listed in:** [Events > STH_bajoran_mechanics](groups/sth-bajoran-mechanics.md)
+- **Listed in:** [Events > STH_bajoran_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.9](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.9)
 
 ## Properties
@@ -155,20 +155,20 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Death of Vedek \[deadBajoranKai.GetName\]](STH_bajoran_mechanics.6.md) (`STH_bajoran_mechanics.6`) - via option 1 "Allow Vedeks to choose among themselves."
-- [Nominations to the Vedek Assembly](STH_bajoran_mechanics.10.md) (`STH_bajoran_mechanics.10`) - via option 4 "Allow Vedeks to choose among their own."
+- [Death of Vedek \[deadBajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.6.md) (`STH_bajoran_mechanics.6`) - via option 1 "Allow Vedeks to choose among themselves."
+- [Nominations to the Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.10.md) (`STH_bajoran_mechanics.10`) - via option 4 "Allow Vedeks to choose among their own."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_bajoran_mechanics.4`](STH_bajoran_mechanics.4.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_bajoran_mechanics.4`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.4.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_bajoran_mechanics.4`](STH_bajoran_mechanics.4.md)
-- depth 1: [Death of Vedek \[deadBajoranKai.GetName\]](STH_bajoran_mechanics.6.md) (`STH_bajoran_mechanics.6`)
-- depth 2: [Time to appoint a new Vedek to the Assembly](STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`) <- **this event**
-- depth 3: [Nominations to the Vedek Assembly](STH_bajoran_mechanics.10.md) (`STH_bajoran_mechanics.10`)
+- depth 0: [`STH_bajoran_mechanics.4`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.4.md)
+- depth 1: [Death of Vedek \[deadBajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.6.md) (`STH_bajoran_mechanics.6`)
+- depth 2: [Time to appoint a new Vedek to the Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`) <- **this event**
+- depth 3: [Nominations to the Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.10.md) (`STH_bajoran_mechanics.10`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

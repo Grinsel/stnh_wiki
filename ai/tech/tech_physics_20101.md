@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_20101`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_20101](https://www.stnewhorizons.org/tech.html?focus=tech_physics_20101)
 
 ## Properties
@@ -26,13 +26,13 @@ Gravimetric particles are used to surround a vessel, making it extremely difficu
 
 All of these must be researched first:
 
-- [Gorn Mk. II Optical Jammer](tech_physics_20100.md) (`tech_physics_20100`)
+- [Gorn Mk. II Optical Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20100.md) (`tech_physics_20100`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Gorn Mk. IV Subspace Jammer](tech_physics_20102.md) (`tech_physics_20102`)
+- [Gorn Mk. IV Subspace Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20102.md) (`tech_physics_20102`)
 
 ## Effects (1)
 
@@ -41,9 +41,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - -15 Accuracy (`ship_accuracy_add` = `-15`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Gorn Mk. III Gravimetric Jammer](../components/required_aura_destroyer_gorn_jammer_2.md) (`required_aura_destroyer_gorn_jammer_2`)
-  - [Gorn Mk. III Gravimetric Jammer](../components/required_aura_cruiser_gorn_jammer_2.md) (`required_aura_cruiser_gorn_jammer_2`)
-  - [Gorn Mk. III Gravimetric Jammer](../components/required_aura_battleship_gorn_jammer_2.md) (`required_aura_battleship_gorn_jammer_2`)
+  - [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_gorn_jammer_2.md) (`required_aura_destroyer_gorn_jammer_2`)
+  - [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_gorn_jammer_2.md) (`required_aura_cruiser_gorn_jammer_2`)
+  - [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/components/required_aura_battleship_gorn_jammer_2.md) (`required_aura_battleship_gorn_jammer_2`)
 
 ## Unlocks
 
@@ -57,10 +57,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Gorn Mk. III Gravimetric Jammer](../components/required_aura_battleship_gorn_jammer_2.md) (`required_aura_battleship_gorn_jammer_2`)
-- [Gorn Mk. III Gravimetric Jammer](../components/required_aura_cruiser_gorn_jammer_2.md) (`required_aura_cruiser_gorn_jammer_2`)
-- [Gorn Mk. III Gravimetric Jammer](../components/required_aura_destroyer_gorn_jammer_2.md) (`required_aura_destroyer_gorn_jammer_2`)
+- [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/components/required_aura_battleship_gorn_jammer_2.md) (`required_aura_battleship_gorn_jammer_2`)
+- [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_gorn_jammer_2.md) (`required_aura_cruiser_gorn_jammer_2`)
+- [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_gorn_jammer_2.md) (`required_aura_destroyer_gorn_jammer_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_criminal_syndicate`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_criminal_syndicate](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_criminal_syndicate)
 
 ## Properties
@@ -33,12 +33,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Criminal Heritage](../civics/civic_criminal_heritage.md) (`civic_criminal_heritage`) - in: requirements
+- [Criminal Heritage](https://www.stnewhorizons.org/ai/civics/civic_criminal_heritage.md) (`civic_criminal_heritage`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

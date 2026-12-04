@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_14055`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_14055](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_14055)
 
 ## Properties
@@ -26,7 +26,7 @@ Taking the Thalaron weapons one step further to use them against a Planet would 
 
 All of these must be researched first:
 
-- [Thalaron Launcher](tech_physics_particles_14013.md) (`tech_physics_particles_14013`)
+- [Thalaron Launcher](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14013.md) (`tech_physics_particles_14013`)
 
 ## Leads to
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Thalaron Array IV](../components/PLANET_KILLER_SUPER_THALARON_0.md) (`PLANET_KILLER_SUPER_THALARON_0`)
+- [Thalaron Array IV](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_SUPER_THALARON_0.md) (`PLANET_KILLER_SUPER_THALARON_0`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

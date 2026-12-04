@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21244`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21244](https://www.stnewhorizons.org/tech.html?focus=tech_society_21244)
 
 ## Properties
@@ -26,14 +26,14 @@ Bristling with turrets, mines, weapons facilities and forges, the Fortress World
 
 All of these must be researched first:
 
-- [Planetary Defense Perimeter](tech_society_21243.md) (`tech_society_21243`)
-- [Galactic Ambitions](tech_society_galactic_364.md) (`tech_society_galactic_364`)
+- [Planetary Defense Perimeter](https://www.stnewhorizons.org/ai/tech/tech_society_21243.md) (`tech_society_21243`)
+- [Galactic Ambitions](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_364.md) (`tech_society_galactic_364`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Special Forces Training](tech_society_special_395.md) (`tech_society_special_395`)
+- [Special Forces Training](https://www.stnewhorizons.org/ai/tech/tech_society_special_395.md) (`tech_society_special_395`)
 
 ## Effects
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Military Complex](../buildings/building_military_capital_3.md) (`building_military_capital_3`)
+- [Military Complex](https://www.stnewhorizons.org/ai/buildings/building_military_capital_3.md) (`building_military_capital_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

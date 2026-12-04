@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_BEAM_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BEAM_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BEAM_ANTI_4)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Anti-Proton Beam: 240 Megawatts
 
 Technologies required to use this component:
 
-- [Antiphoton Higher-Freq Matrix](../tech/tech_physics_particles_743.md) (`tech_physics_particles_743`)
+- [Antiphoton Higher-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_743.md) (`tech_physics_particles_743`)
 
 ## Resources
 
@@ -51,15 +51,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Anti-Photon Beam III](LARGE_BEAM_ANTI_3.md) (`LARGE_BEAM_ANTI_3`)
+- **Upgraded from:** [Heavy Anti-Photon Beam III](https://www.stnewhorizons.org/ai/components/LARGE_BEAM_ANTI_3.md) (`LARGE_BEAM_ANTI_3`)
 
 ## Same component set (2)
 
 Other components in set `BEAM_ANTI_4`:
 
-- [Light Anti-Photon Beam IV](SMALL_BEAM_ANTI_4.md) (`SMALL_BEAM_ANTI_4`) - Small
-- [Medium Anti-Photon Beam IV](MEDIUM_BEAM_ANTI_4.md) (`MEDIUM_BEAM_ANTI_4`) - Medium
+- [Light Anti-Photon Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_BEAM_ANTI_4.md) (`SMALL_BEAM_ANTI_4`) - Small
+- [Medium Anti-Photon Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_4.md) (`MEDIUM_BEAM_ANTI_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

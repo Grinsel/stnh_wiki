@@ -1,6 +1,6 @@
 # STH_hero_leader.10 (part 2 of 5)
 
-Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+Continuation of [STH_hero_leader.10](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.md)
 
 ## Immediate Effects
 
@@ -130,7 +130,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Country flag *"sth_hero_has_fed_pops"* is set
   - **Not:** Country flag *"balthazar_edison_spawned"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader.43](STH_hero_leader.43.md) after 5 days
+  - Trigger event [STH_hero_leader.43](https://www.stnewhorizons.org/ai/events/STH_hero_leader.43.md) after 5 days
   - Set country flag *"balthazar_edison_spawned"*
   - *Log: "Balthazar Spawned"*
 - **If the following is true:**
@@ -407,7 +407,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **For any owned leader where:**
       - Leader flag *"philippaGeorgiou"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader.20](STH_hero_leader.20.md) after 5 days
+  - Trigger event [STH_hero_leader.20](https://www.stnewhorizons.org/ai/events/STH_hero_leader.20.md) after 5 days
   - Set country flag *"georgiou_spawned"*
   - *Log: "Georgiou Spawned"*
 - **If the following is true:**
@@ -419,7 +419,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **For any owned leader where:**
       - Leader flag *"christopherPike"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader.21](STH_hero_leader.21.md) after 5 days
+  - Trigger event [STH_hero_leader.21](https://www.stnewhorizons.org/ai/events/STH_hero_leader.21.md) after 5 days
   - Set country flag *"pike_spawned"*
   - *Log: "Pike Spawned"*
 - **If the following is true:**
@@ -431,7 +431,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **For any owned leader where:**
       - Leader flag *"jamesKirk"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader.22](STH_hero_leader.22.md) after 5 days
+  - Trigger event [STH_hero_leader.22](https://www.stnewhorizons.org/ai/events/STH_hero_leader.22.md) after 5 days
   - Set country flag *"kirk_spawned"*
   - *Log: "Kirk Spawned"*
 - **If the following is true:**
@@ -443,7 +443,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **For any owned leader where:**
       - Leader flag *"jeanlucPicard"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader.23](STH_hero_leader.23.md) after 5 days
+  - Trigger event [STH_hero_leader.23](https://www.stnewhorizons.org/ai/events/STH_hero_leader.23.md) after 5 days
   - Set country flag *"picard_spawned"*
   - *Log: "Picard Spawned"*
 - **If the following is true:**
@@ -1354,8 +1354,8 @@ Executed as soon as the event fires, before the player picks an option:
   - Set country flag *"rom_spawned"*
   - *Log: "Rom Spawned"*
 
-Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.3051`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3051](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3051)
 
 ## Properties
@@ -79,7 +79,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - Is player-controlled
 - **Then do:**
-  - Trigger event [STH_klingon_houses.3053](STH_klingon_houses.3053.md) after 3 days
+  - Trigger event [STH_klingon_houses.3053](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3053.md) after 3 days
 - **If the following is true:**
   - Is player-controlled
   - **For any subject where:**
@@ -91,7 +91,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country type is **Great House**
       - Country flag *"great_house_spoils_claimant"* is set
     - Remember this as target *"great_house_spoils_claimant"*
-  - Trigger event [STH_klingon_houses.3054](STH_klingon_houses.3054.md) after 10 days
+  - Trigger event [STH_klingon_houses.3054](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3054.md) after 10 days
 
 Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):
 
@@ -193,30 +193,30 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_klingon_houses.3055`](STH_klingon_houses.3055.md) - via its own effects (not a specific option)
-- [`STH_klingon_houses.3056`](STH_klingon_houses.3056.md) - via its own effects (not a specific option)
-- [`STH_war.9951`](STH_war.9951.md) - via its own effects (not a specific option)
-- [`STH_war.9961`](STH_war.9961.md) - via its own effects (not a specific option)
-- [`STH_war.9971`](STH_war.9971.md) - via its own effects (not a specific option)
+- [`STH_klingon_houses.3055`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3055.md) - via its own effects (not a specific option)
+- [`STH_klingon_houses.3056`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3056.md) - via its own effects (not a specific option)
+- [`STH_war.9951`](https://www.stnewhorizons.org/ai/events/STH_war.9951.md) - via its own effects (not a specific option)
+- [`STH_war.9961`](https://www.stnewhorizons.org/ai/events/STH_war.9961.md) - via its own effects (not a specific option)
+- [`STH_war.9971`](https://www.stnewhorizons.org/ai/events/STH_war.9971.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Honours of the War](STH_klingon_houses.3053.md) (`STH_klingon_houses.3053`) - from the event's own effects (not a specific option)
-- [A House Claims War Spoils](STH_klingon_houses.3054.md) (`STH_klingon_houses.3054`) - from the event's own effects (not a specific option)
+- [Honours of the War](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3053.md) (`STH_klingon_houses.3053`) - from the event's own effects (not a specific option)
+- [A House Claims War Spoils](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3054.md) (`STH_klingon_houses.3054`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 4.
+Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
-- depth 1: [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
-- depth 2: [Bajor belongs to us](STH_occupation_situation.7.md) (`STH_occupation_situation.7`)
-- depth 3: [`STH_war.9971`](STH_war.9971.md)
-- depth 4: [`STH_klingon_houses.3051`](STH_klingon_houses.3051.md) <- **this event**
+- depth 0: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
+- depth 1: [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- depth 2: [Bajor belongs to us](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.md) (`STH_occupation_situation.7`)
+- depth 3: [`STH_war.9971`](https://www.stnewhorizons.org/ai/events/STH_war.9971.md)
+- depth 4: [`STH_klingon_houses.3051`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3051.md) <- **this event**
 
 ## Flags set by this event
 
@@ -224,4 +224,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

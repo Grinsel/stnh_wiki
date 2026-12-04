@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_weak_shall_perish`
-- **Listed in:** [Traditions > Undine Supremacy Traditions](index.md)
+- **Listed in:** [Traditions > Undine Supremacy Traditions](https://www.stnewhorizons.org/ai/traditions/groups/undine-supremacy-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_weak_shall_perish](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_weak_shall_perish)
 
 ## Properties
@@ -30,17 +30,17 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [The Undine almighty](tr_supremacy_undine_3.md) (`tr_supremacy_undine_3`)
+- [The Undine almighty](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_undine_3.md) (`tr_supremacy_undine_3`)
 
 The whole tree:
 
-- Adoption bonus: [Undine Supremacy Traditions](tr_supremacy_undine_adopt.md) (`tr_supremacy_undine_adopt`)
-- Level 1: [Supremacy Traditions Finished](tr_supremacy_finish_undine.md) (`tr_supremacy_finish_undine`)
-- Level 1: [The Speed of the Strong](tr_supremacy_undine_1.md) (`tr_supremacy_undine_1`)
-- Level 1: [The Undine almighty](tr_supremacy_undine_3.md) (`tr_supremacy_undine_3`)
-- Level 2: [Supreme Leaders](tr_supremacy_undine_2.md) (`tr_supremacy_undine_2`) - after The Speed of the Strong
-- Level 2: [Bio Processing](tr_supremacy_undine_4.md) (`tr_supremacy_undine_4`) - after The Undine almighty
-- Level 2: [The Weak Shall Perish](tr_weak_shall_perish.md) (`tr_weak_shall_perish`) - after The Undine almighty
+- Adoption bonus: [Undine Supremacy Traditions](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_undine_adopt.md) (`tr_supremacy_undine_adopt`)
+- Level 1: [Supremacy Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_finish_undine.md) (`tr_supremacy_finish_undine`)
+- Level 1: [The Speed of the Strong](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_undine_1.md) (`tr_supremacy_undine_1`)
+- Level 1: [The Undine almighty](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_undine_3.md) (`tr_supremacy_undine_3`)
+- Level 2: [Supreme Leaders](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_undine_2.md) (`tr_supremacy_undine_2`) - after The Speed of the Strong
+- Level 2: [Bio Processing](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_undine_4.md) (`tr_supremacy_undine_4`) - after The Undine almighty
+- Level 2: [The Weak Shall Perish](https://www.stnewhorizons.org/ai/traditions/tr_weak_shall_perish.md) (`tr_weak_shall_perish`) - after The Undine almighty
 
 ## AI weight
 
@@ -54,8 +54,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [The Undine almighty](tr_supremacy_undine_3.md) (`tr_supremacy_undine_3`) - in: requirements
+- [The Undine almighty](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_undine_3.md) (`tr_supremacy_undine_3`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

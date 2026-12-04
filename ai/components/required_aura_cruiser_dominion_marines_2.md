@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_cruiser_dominion_marines_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_dominion_marines_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_dominion_marines_2)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Jem'Hadar Alpha Troopers](../tech/tech_society_dom_marines_2.md) (`tech_society_dom_marines_2`)
+- [Jem'Hadar Alpha Troopers](https://www.stnewhorizons.org/ai/tech/tech_society_dom_marines_2.md) (`tech_society_dom_marines_2`)
 
 ## Resources
 
@@ -56,7 +56,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Jem'Hadar Boarding Force](required_aura_cruiser_dominion_marines_1.md) (`required_aura_cruiser_dominion_marines_1`)
+- **Upgraded from:** [Jem'Hadar Boarding Force](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_dominion_marines_1.md) (`required_aura_cruiser_dominion_marines_1`)
 
 ## Same component set
 
@@ -64,4 +64,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

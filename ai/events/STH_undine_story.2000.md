@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.2000`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2000](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2000)
 
 ## Properties
@@ -53,11 +53,11 @@ Button text key: `STH_undine_story.2000.a`
 
 ### Effects
 
-- Trigger event [STH_undine_story.2001](STH_undine_story.2001.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_undine_story.2001](https://www.stnewhorizons.org/ai/events/STH_undine_story.2001.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Strange Ship sighted](STH_undine_story.2001.md) (`STH_undine_story.2001`)
+- [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2001.md) (`STH_undine_story.2001`)
 
 ## Option 2 of 2: We have better things to do.
 
@@ -76,23 +76,23 @@ Button text key: `STH_undine_story.2000.b`
 
 Events that fire this event:
 
-- [Victory](STH_undine_story.87.md) (`STH_undine_story.87`) - via option 1 "Send in the investigating units."
+- [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.87.md) (`STH_undine_story.87`) - via option 1 "Send in the investigating units."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Strange Ship sighted](STH_undine_story.2001.md) (`STH_undine_story.2001`) - from option 1
+- [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2001.md) (`STH_undine_story.2001`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Victory](STH_undine_story.87.md) (`STH_undine_story.87`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.87.md) (`STH_undine_story.87`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Victory](STH_undine_story.87.md) (`STH_undine_story.87`)
-- depth 1: [Strange Ship sighted](STH_undine_story.2000.md) (`STH_undine_story.2000`) <- **this event**
-- depth 2: [Strange Ship sighted](STH_undine_story.2001.md) (`STH_undine_story.2001`)
+- depth 0: [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.87.md) (`STH_undine_story.87`)
+- depth 1: [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2000.md) (`STH_undine_story.2000`) <- **this event**
+- depth 2: [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2001.md) (`STH_undine_story.2001`)
 
 ## Flags set by this event
 
@@ -100,4 +100,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

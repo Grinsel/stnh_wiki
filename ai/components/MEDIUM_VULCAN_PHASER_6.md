@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_VULCAN_PHASER_6`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_VULCAN_PHASER_6](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_VULCAN_PHASER_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Particle Phaser VI: 100 Gigawatts
 
 Technologies required to use this component:
 
-- [Multiphased Plasma Beam](../tech/tech_physics_particles_418.md) (`tech_physics_particles_418`)
+- [Multiphased Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_418.md) (`tech_physics_particles_418`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Particle Phaser V](MEDIUM_VULCAN_PHASER_5.md) (`MEDIUM_VULCAN_PHASER_5`)
+- **Upgraded from:** [Medium Particle Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_5.md) (`MEDIUM_VULCAN_PHASER_5`)
 
 ## Same component set (2)
 
 Other components in set `VULCAN_PHASER_6`:
 
-- [`LARGE_VULCAN_PHASER_6`](LARGE_VULCAN_PHASER_6.md) - Large
-- [Light Particle Phaser VI](SMALL_VULCAN_PHASER_6.md) (`SMALL_VULCAN_PHASER_6`) - Small
+- [`LARGE_VULCAN_PHASER_6`](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_6.md) - Large
+- [Light Particle Phaser VI](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_6.md) (`SMALL_VULCAN_PHASER_6`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_xeno_tourism_agency`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_xeno_tourism_agency](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_xeno_tourism_agency)
 
 ## Properties
@@ -23,7 +23,7 @@ This corporate agency promotes a wide variety of interstellar tourist attraction
 
 All of these technologies must be researched before the building becomes available:
 
-- [Pioneering Spirit](../tech/tech_society_new_worlds_1116.md) (`tech_society_new_worlds_1116`)
+- [Pioneering Spirit](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1116.md) (`tech_society_new_worlds_1116`)
 
 ## Resources
 
@@ -41,9 +41,9 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5, [Latinum](../resources/sr_latinum.md) (`sr_latinum`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5, [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) -1
 - **Modifies resources (1):**
-  - +5% Output of [Trade](../resources/trade.md) (`trade`) (`planet_jobs_trade_produces_mult`, planet modifier)
+  - +5% Output of [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) (`planet_jobs_trade_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -73,4 +73,4 @@ How strongly the AI prefers to build it:
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

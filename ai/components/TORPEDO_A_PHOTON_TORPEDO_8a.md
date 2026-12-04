@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_PHOTON_TORPEDO_8a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_PHOTON_TORPEDO_8a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_PHOTON_TORPEDO_8a)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Rapid Mk. XII Photon Torpedo: 26 Isotons
 
 Technologies required to use this component:
 
-- [Rapid Fire Photon Mk. XXV Torpedo](../tech/tech_engineering_improved_678.md) (`tech_engineering_improved_678`)
+- [Rapid Fire Photon Mk. XXV Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_improved_678.md) (`tech_engineering_improved_678`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Miniaturised Rapid Mk. X Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_7a.md) (`TORPEDO_A_PHOTON_TORPEDO_7a`)
+- **Upgraded from:** [Miniaturised Rapid Mk. X Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_7a.md) (`TORPEDO_A_PHOTON_TORPEDO_7a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

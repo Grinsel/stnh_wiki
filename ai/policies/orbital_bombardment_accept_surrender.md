@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `orbital_bombardment_accept_surrender`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=orbital_bombardment_accept_surrender](https://www.stnewhorizons.org/governments.html?tab=policies&select=orbital_bombardment_accept_surrender)
 
 ## Properties
@@ -63,4 +63,4 @@ Conditions for this option to be available (potential; not shown on the interact
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

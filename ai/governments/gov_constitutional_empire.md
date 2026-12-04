@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_constitutional_empire`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_constitutional_empire](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_constitutional_empire)
 
 ## Properties
@@ -34,18 +34,18 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Imperial Guard](../civics/civic_imperial_guard.md) (`civic_imperial_guard`) - in: requirements
+- [Imperial Guard](https://www.stnewhorizons.org/ai/civics/civic_imperial_guard.md) (`civic_imperial_guard`) - in: requirements
 
 ### Authorities (1)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Andorian Empire](../empires/AndorianEmpire.md) (`AndorianEmpire`) - as government
+- [Andorian Empire](https://www.stnewhorizons.org/ai/empires/AndorianEmpire.md) (`AndorianEmpire`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

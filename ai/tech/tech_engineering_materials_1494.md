@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1494`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1494](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1494)
 
 ## Properties
@@ -26,13 +26,13 @@ Engineers widely agree that modern warp cores can supply enough high energy plas
 
 All of these must be researched first:
 
-- [Improved Impulse Manifold](tech_engineering_improved_635.md) (`tech_engineering_improved_635`)
+- [Improved Impulse Manifold](https://www.stnewhorizons.org/ai/tech/tech_engineering_improved_635.md) (`tech_engineering_improved_635`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Compound Impulse Assembly](tech_engineering_materials_1495.md) (`tech_engineering_materials_1495`)
+- [Compound Impulse Assembly](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1495.md) (`tech_engineering_materials_1495`)
 
 ## Effects (1)
 
@@ -41,21 +41,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 15 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 15 times this value):
-  - [Type-1 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_A.md) (`REQUIRED_THRUSTER_A_6_A`)
-  - [Type-2 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_B.md) (`REQUIRED_THRUSTER_A_6_B`)
-  - [Type-3 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_C.md) (`REQUIRED_THRUSTER_A_6_C`)
-  - [Type-4 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_D.md) (`REQUIRED_THRUSTER_A_6_D`)
-  - [Type-5 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_E.md) (`REQUIRED_THRUSTER_A_6_E`)
-  - [Type-6 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_F.md) (`REQUIRED_THRUSTER_A_6_F`)
-  - [Type-7 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_G.md) (`REQUIRED_THRUSTER_A_6_G`)
-  - [Type-8 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`)
-  - [Type-9 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_I.md) (`REQUIRED_THRUSTER_A_6_I`)
-  - [Type-10 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_J.md) (`REQUIRED_THRUSTER_A_6_J`)
-  - [Type-12 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_K.md) (`REQUIRED_THRUSTER_A_6_K`)
-  - [Type-14 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_L.md) (`REQUIRED_THRUSTER_A_6_L`)
-  - [Type-16 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_M.md) (`REQUIRED_THRUSTER_A_6_M`)
-  - [Type-18 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_N.md) (`REQUIRED_THRUSTER_A_6_N`)
-  - [Type-20 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_O.md) (`REQUIRED_THRUSTER_A_6_O`)
+  - [Type-1 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_A.md) (`REQUIRED_THRUSTER_A_6_A`)
+  - [Type-2 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_B.md) (`REQUIRED_THRUSTER_A_6_B`)
+  - [Type-3 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_C.md) (`REQUIRED_THRUSTER_A_6_C`)
+  - [Type-4 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_D.md) (`REQUIRED_THRUSTER_A_6_D`)
+  - [Type-5 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_E.md) (`REQUIRED_THRUSTER_A_6_E`)
+  - [Type-6 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_F.md) (`REQUIRED_THRUSTER_A_6_F`)
+  - [Type-7 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_G.md) (`REQUIRED_THRUSTER_A_6_G`)
+  - [Type-8 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`)
+  - [Type-9 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_I.md) (`REQUIRED_THRUSTER_A_6_I`)
+  - [Type-10 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_J.md) (`REQUIRED_THRUSTER_A_6_J`)
+  - [Type-12 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_K.md) (`REQUIRED_THRUSTER_A_6_K`)
+  - [Type-14 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_L.md) (`REQUIRED_THRUSTER_A_6_L`)
+  - [Type-16 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_M.md) (`REQUIRED_THRUSTER_A_6_M`)
+  - [Type-18 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_N.md) (`REQUIRED_THRUSTER_A_6_N`)
+  - [Type-20 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_O.md) (`REQUIRED_THRUSTER_A_6_O`)
 
 ## Unlocks
 
@@ -69,22 +69,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_A.md) (`REQUIRED_THRUSTER_A_6_A`)
-- [Type-2 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_B.md) (`REQUIRED_THRUSTER_A_6_B`)
-- [Type-3 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_C.md) (`REQUIRED_THRUSTER_A_6_C`)
-- [Type-4 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_D.md) (`REQUIRED_THRUSTER_A_6_D`)
-- [Type-5 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_E.md) (`REQUIRED_THRUSTER_A_6_E`)
-- [Type-6 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_F.md) (`REQUIRED_THRUSTER_A_6_F`)
-- [Type-7 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_G.md) (`REQUIRED_THRUSTER_A_6_G`)
-- [Type-8 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`)
-- [Type-9 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_I.md) (`REQUIRED_THRUSTER_A_6_I`)
-- [Type-10 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_J.md) (`REQUIRED_THRUSTER_A_6_J`)
-- [Type-12 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_K.md) (`REQUIRED_THRUSTER_A_6_K`)
-- [Type-14 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_L.md) (`REQUIRED_THRUSTER_A_6_L`)
-- [Type-16 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_M.md) (`REQUIRED_THRUSTER_A_6_M`)
-- [Type-18 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_N.md) (`REQUIRED_THRUSTER_A_6_N`)
-- [Type-20 Impulse Manifold Mk. VI](../components/REQUIRED_THRUSTER_A_6_O.md) (`REQUIRED_THRUSTER_A_6_O`)
+- [Type-1 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_A.md) (`REQUIRED_THRUSTER_A_6_A`)
+- [Type-2 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_B.md) (`REQUIRED_THRUSTER_A_6_B`)
+- [Type-3 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_C.md) (`REQUIRED_THRUSTER_A_6_C`)
+- [Type-4 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_D.md) (`REQUIRED_THRUSTER_A_6_D`)
+- [Type-5 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_E.md) (`REQUIRED_THRUSTER_A_6_E`)
+- [Type-6 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_F.md) (`REQUIRED_THRUSTER_A_6_F`)
+- [Type-7 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_G.md) (`REQUIRED_THRUSTER_A_6_G`)
+- [Type-8 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`)
+- [Type-9 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_I.md) (`REQUIRED_THRUSTER_A_6_I`)
+- [Type-10 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_J.md) (`REQUIRED_THRUSTER_A_6_J`)
+- [Type-12 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_K.md) (`REQUIRED_THRUSTER_A_6_K`)
+- [Type-14 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_L.md) (`REQUIRED_THRUSTER_A_6_L`)
+- [Type-16 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_M.md) (`REQUIRED_THRUSTER_A_6_M`)
+- [Type-18 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_N.md) (`REQUIRED_THRUSTER_A_6_N`)
+- [Type-20 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_O.md) (`REQUIRED_THRUSTER_A_6_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

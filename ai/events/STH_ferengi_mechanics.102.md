@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_mechanics.102`
-- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Listed in:** [Events > STH_ferengi_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.102](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.102)
 
 ## Properties
@@ -61,11 +61,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "ferengiLoanOfferCandidate":**
     - Set variable *"ferengiProposedLoanAmount"* = 100
-    - Trigger event [STH_ferengi_mechanics.103](STH_ferengi_mechanics.103.md)
+    - Trigger event [STH_ferengi_mechanics.103](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md)
 
 ### Triggers events
 
-- [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
+- [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
 
 ## Option 2 of 6: 250
 
@@ -90,11 +90,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "ferengiLoanOfferCandidate":**
     - Set variable *"ferengiProposedLoanAmount"* = 250
-    - Trigger event [STH_ferengi_mechanics.103](STH_ferengi_mechanics.103.md)
+    - Trigger event [STH_ferengi_mechanics.103](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md)
 
 ### Triggers events
 
-- [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
+- [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
 
 ## Option 3 of 6: 500
 
@@ -119,11 +119,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "ferengiLoanOfferCandidate":**
     - Set variable *"ferengiProposedLoanAmount"* = 500
-    - Trigger event [STH_ferengi_mechanics.103](STH_ferengi_mechanics.103.md)
+    - Trigger event [STH_ferengi_mechanics.103](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md)
 
 ### Triggers events
 
-- [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
+- [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
 
 ## Option 4 of 6: 1000
 
@@ -148,11 +148,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "ferengiLoanOfferCandidate":**
     - Set variable *"ferengiProposedLoanAmount"* = 1000
-    - Trigger event [STH_ferengi_mechanics.103](STH_ferengi_mechanics.103.md)
+    - Trigger event [STH_ferengi_mechanics.103](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md)
 
 ### Triggers events
 
-- [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
+- [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`)
 
 ## Option 5 of 6: Not enough resources to offer loan.
 
@@ -169,14 +169,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_mechanics.101](STH_ferengi_mechanics.101.md)
+  - Trigger event [STH_ferengi_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md)
   - **Target "ferengiLoanOfferCandidate":**
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
 
 ## Option 6 of 6: Back.
 
@@ -185,40 +185,40 @@ Button text key: `STH_ferengi_mechanics.102.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_mechanics.101](STH_ferengi_mechanics.101.md)
+  - Trigger event [STH_ferengi_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md)
   - **Target "ferengiLoanOfferCandidate":**
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - via option 1 "Energy Credits.", option 2 "Minerals."
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - via option 1 "Energy Credits.", option 2 "Minerals."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - from option 5, option 6
-- [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`) - from option 1, option 2, option 3, option 4
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - from option 5, option 6
+- [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 4.
+Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
-- depth 1: [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
-- depth 2: [Ferengi Commerce Authority](STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
-- depth 3: [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
-- depth 4: [Ferengi Commerce Authority](STH_ferengi_mechanics.102.md) (`STH_ferengi_mechanics.102`) <- **this event**
+- depth 0: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
+- depth 1: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
+- depth 2: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
+- depth 3: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
+- depth 4: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.102.md) (`STH_ferengi_mechanics.102`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

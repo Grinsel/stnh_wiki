@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.17`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.17](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.17)
 
 ## Properties
@@ -32,7 +32,7 @@ Button text key: `STH_admonition.17.a`
 ### Effects
 
 - **Target "zhat vash sci target country":**
-  - Trigger event [STH_admonition.18](STH_admonition.18.md) after 3 days
+  - Trigger event [STH_admonition.18](https://www.stnewhorizons.org/ai/events/STH_admonition.18.md) after 3 days
   - Remove country flag *"zhat_vash_sci_target_country"*
   - **Pick a random owned leader:**
     - **Where:**
@@ -47,7 +47,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Scientist approached by mysterious figure](STH_admonition.18.md) (`STH_admonition.18`)
+- [Scientist approached by mysterious figure](https://www.stnewhorizons.org/ai/events/STH_admonition.18.md) (`STH_admonition.18`)
 
 ## Option 2 of 2: Dispose of the Scientist.
 
@@ -57,7 +57,7 @@ Button text key: `STH_admonition.17.b`
 
 - Large Plus Fixed Minerals Reward: **yes**
 - **Target "zhat vash sci target country":**
-  - Trigger event [STH_admonition.16](STH_admonition.16.md) after 3 days
+  - Trigger event [STH_admonition.16](https://www.stnewhorizons.org/ai/events/STH_admonition.16.md) after 3 days
   - **Pick a random owned leader:**
     - **Where:**
       - Leader flag *"zhat_vash_sci_target_leader2"* is set
@@ -66,37 +66,37 @@ Button text key: `STH_admonition.17.b`
 
 ### Triggers events
 
-- [Scientist found dead](STH_admonition.16.md) (`STH_admonition.16`)
+- [Scientist found dead](https://www.stnewhorizons.org/ai/events/STH_admonition.16.md) (`STH_admonition.16`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Zhat Vash - Intelligence Report](STH_admonition.13.md) (`STH_admonition.13`) - via option 1 "Send an operative.", option 2 "Send an operative.", option 3 "Send an operative."
+- [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.13.md) (`STH_admonition.13`) - via option 1 "Send an operative.", option 2 "Send an operative.", option 3 "Send an operative."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Scientist found dead](STH_admonition.16.md) (`STH_admonition.16`) - from option 2
-- [Scientist approached by mysterious figure](STH_admonition.18.md) (`STH_admonition.18`) - from option 1
+- [Scientist found dead](https://www.stnewhorizons.org/ai/events/STH_admonition.16.md) (`STH_admonition.16`) - from option 2
+- [Scientist approached by mysterious figure](https://www.stnewhorizons.org/ai/events/STH_admonition.18.md) (`STH_admonition.18`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](STH_admonition.1.md); this event is at depth 8.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_admonition.1`](STH_admonition.1.md)
-- depth 1: [The Admonition](STH_admonition.2.md) (`STH_admonition.2`)
-- depth 2: [The Admonition](STH_admonition.3.md) (`STH_admonition.3`)
-- depth 3: [The Admonition](STH_admonition.4.md) (`STH_admonition.4`)
-- depth 4: [Zhat Vash - Intelligence Report](STH_admonition.20.md) (`STH_admonition.20`)
-- depth 5: [`STH_admonition.10`](STH_admonition.10.md)
-- depth 6: [Zhat Vash - Intelligence Report](STH_admonition.11.md) (`STH_admonition.11`)
-- depth 7: [Zhat Vash - Intelligence Report](STH_admonition.13.md) (`STH_admonition.13`)
-- depth 8: [Zhat Vash - Mission Failure](STH_admonition.17.md) (`STH_admonition.17`) <- **this event**
+- depth 0: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md)
+- depth 1: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.2.md) (`STH_admonition.2`)
+- depth 2: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) (`STH_admonition.3`)
+- depth 3: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`)
+- depth 4: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.20.md) (`STH_admonition.20`)
+- depth 5: [`STH_admonition.10`](https://www.stnewhorizons.org/ai/events/STH_admonition.10.md)
+- depth 6: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.11.md) (`STH_admonition.11`)
+- depth 7: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.13.md) (`STH_admonition.13`)
+- depth 8: [Zhat Vash - Mission Failure](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) (`STH_admonition.17`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `unrest.4000`
-- **Listed in:** [Events > unrest](groups/unrest.md)
+- **Listed in:** [Events > unrest](https://www.stnewhorizons.org/ai/events/groups/unrest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4000](https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4000)
 
 ## Properties
@@ -175,4 +175,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

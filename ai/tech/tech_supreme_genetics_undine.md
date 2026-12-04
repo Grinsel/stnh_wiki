@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_supreme_genetics_undine`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_supreme_genetics_undine](https://www.stnewhorizons.org/tech.html?focus=tech_supreme_genetics_undine)
 
 ## Properties
@@ -42,4 +42,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

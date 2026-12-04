@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_automated_exploring`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_automated_exploring](https://www.stnewhorizons.org/tech.html?focus=tech_automated_exploring)
 
 ## Properties
@@ -30,8 +30,8 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Science Centre Complex](tech_society_science_455.md) (`tech_society_science_455`)
-- [Virtual Intelligence](tech_physics_administrative_3.md) (`tech_physics_administrative_3`)
+- [Science Centre Complex](https://www.stnewhorizons.org/ai/tech/tech_society_science_455.md) (`tech_society_science_455`)
+- [Virtual Intelligence](https://www.stnewhorizons.org/ai/tech/tech_physics_administrative_3.md) (`tech_physics_administrative_3`)
 
 ## Effects
 
@@ -43,4 +43,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_6_MEDIUM`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_6_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_6_MEDIUM)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Thermionic Reactions](../tech/tech_physics_thermionic_60.md) (`tech_physics_thermionic_60`)
+- [Thermionic Reactions](https://www.stnewhorizons.org/ai/tech/tech_physics_thermionic_60.md) (`tech_physics_thermionic_60`)
 
 ## Resources
 
@@ -45,16 +45,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Chroniton Reactor](UTILITY_REACTOR_7_MEDIUM.md) (`UTILITY_REACTOR_7_MEDIUM`)
-- **Upgraded from:** [Fusion Reactor Array](UTILITY_REACTOR_5_MEDIUM.md) (`UTILITY_REACTOR_5_MEDIUM`)
+- **Upgrades to:** [Chroniton Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_7_MEDIUM.md) (`UTILITY_REACTOR_7_MEDIUM`)
+- **Upgraded from:** [Fusion Reactor Array](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_5_MEDIUM.md) (`UTILITY_REACTOR_5_MEDIUM`)
 
 ## Same component set (2)
 
 Other components in set `utility_reactor_6`:
 
-- [Thermionic Reactor](UTILITY_REACTOR_6_LARGE.md) (`UTILITY_REACTOR_6_LARGE`) - Large
-- [Thermionic Reactor](UTILITY_REACTOR_6_SMALL.md) (`UTILITY_REACTOR_6_SMALL`) - Small
+- [Thermionic Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_6_LARGE.md) (`UTILITY_REACTOR_6_LARGE`) - Large
+- [Thermionic Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_6_SMALL.md) (`UTILITY_REACTOR_6_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

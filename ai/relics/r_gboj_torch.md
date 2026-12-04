@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_gboj_torch`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_gboj_torch](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_gboj_torch)
 
 ## Description
@@ -56,4 +56,4 @@ Description: The Torch of G'boj was lit in the fires of Mount Do'om and used to 
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

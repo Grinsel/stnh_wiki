@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng_mu.12`
-- **Listed in:** [Events > STH_tng_mu](groups/sth-tng-mu.md)
+- **Listed in:** [Events > STH_tng_mu](https://www.stnewhorizons.org/ai/events/groups/sth-tng-mu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.12](https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.12)
 
 ## Properties
@@ -130,7 +130,7 @@ Executed as soon as the event fires, before the player picks an option:
     - Class: Scientist
     - Skill:
   - *Log: "countries updated to MU TNG"*
-  - Trigger event [sth_start.9](sth_start.9.md)
+  - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
   - **If the following is true:**
     - Is Significant Country: **yes**
   - **Then do:**
@@ -147,32 +147,32 @@ Executed as soon as the event fires, before the player picks an option:
     - Is Minor Country: **yes**
   - **Then do:**
     - Apply modifier **"TNG Era Minor Empire"** for -1 days
-  - Trigger event [STH_fix.138](STH_fix.138.md) after 5 days
+  - Trigger event [STH_fix.138](https://www.stnewhorizons.org/ai/events/STH_fix.138.md) after 5 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - via option 5 "Create all Minors and Warp-Capables."
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - via option 5 "Create all Minors and Warp-Capables."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_fix.138`](STH_fix.138.md) - from the event's own effects (not a specific option)
-- [`sth_start.9`](sth_start.9.md) - from the event's own effects (not a specific option)
+- [`STH_fix.138`](https://www.stnewhorizons.org/ai/events/STH_fix.138.md) - from the event's own effects (not a specific option)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 3.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [`STH_fix.138`](STH_fix.138.md)
-- depth 3: [`STH_tng_mu.12`](STH_tng_mu.12.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [`STH_fix.138`](https://www.stnewhorizons.org/ai/events/STH_fix.138.md)
+- depth 3: [`STH_tng_mu.12`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

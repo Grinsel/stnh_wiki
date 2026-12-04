@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_augmentation_center`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_augmentation_center](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_augmentation_center)
 
 ## Properties
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -8
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -8
 
 ## Potential
 
@@ -48,4 +48,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

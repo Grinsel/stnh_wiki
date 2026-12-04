@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_twisted_event.1`
-- **Listed in:** [Events > STH_twisted_event](groups/sth-twisted-event.md)
+- **Listed in:** [Events > STH_twisted_event](https://www.stnewhorizons.org/ai/events/groups/sth-twisted-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_twisted_event&selectedEvent=STH_twisted_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_twisted_event&selectedEvent=STH_twisted_event.1)
 
 ## Properties
@@ -39,11 +39,11 @@ Button text key: `STH_twisted_event.1.a`
 
 ### Effects
 
-- Trigger event [STH_twisted_event.2](STH_twisted_event.2.md) after 5 days (random delay up to 3 days)
+- Trigger event [STH_twisted_event.2](https://www.stnewhorizons.org/ai/events/STH_twisted_event.2.md) after 5 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [We are stuck!](STH_twisted_event.2.md) (`STH_twisted_event.2`)
+- [We are stuck!](https://www.stnewhorizons.org/ai/events/STH_twisted_event.2.md) (`STH_twisted_event.2`)
 
 ## Option 2 of 2: Study the phenomenon.
 
@@ -51,32 +51,32 @@ Button text key: `STH_twisted_event.1.b`
 
 ### Effects
 
-- Trigger event [STH_twisted_event.3](STH_twisted_event.3.md) after 5 days (random delay up to 3 days)
+- Trigger event [STH_twisted_event.3](https://www.stnewhorizons.org/ai/events/STH_twisted_event.3.md) after 5 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [We are stuck!](STH_twisted_event.3.md) (`STH_twisted_event.3`)
+- [We are stuck!](https://www.stnewhorizons.org/ai/events/STH_twisted_event.3.md) (`STH_twisted_event.3`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [We are stuck!](STH_twisted_event.2.md) (`STH_twisted_event.2`) - from option 1
-- [We are stuck!](STH_twisted_event.3.md) (`STH_twisted_event.3`) - from option 2
+- [We are stuck!](https://www.stnewhorizons.org/ai/events/STH_twisted_event.2.md) (`STH_twisted_event.2`) - from option 1
+- [We are stuck!](https://www.stnewhorizons.org/ai/events/STH_twisted_event.3.md) (`STH_twisted_event.3`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [A mysterious phenomenon appears](STH_twisted_event.1.md) (`STH_twisted_event.1`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [A mysterious phenomenon appears](https://www.stnewhorizons.org/ai/events/STH_twisted_event.1.md) (`STH_twisted_event.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A mysterious phenomenon appears](STH_twisted_event.1.md) (`STH_twisted_event.1`) <- **this event**
-- depth 1: [We are stuck!](STH_twisted_event.2.md) (`STH_twisted_event.2`)
-- depth 1: [We are stuck!](STH_twisted_event.3.md) (`STH_twisted_event.3`)
-- depth 2: [Ship lost](STH_twisted_event.4.md) (`STH_twisted_event.4`)
-- depth 2: [Ship breaks free](STH_twisted_event.5.md) (`STH_twisted_event.5`)
-- depth 2: [The phenomenon is gone](STH_twisted_event.6.md) (`STH_twisted_event.6`)
+- depth 0: [A mysterious phenomenon appears](https://www.stnewhorizons.org/ai/events/STH_twisted_event.1.md) (`STH_twisted_event.1`) <- **this event**
+- depth 1: [We are stuck!](https://www.stnewhorizons.org/ai/events/STH_twisted_event.2.md) (`STH_twisted_event.2`)
+- depth 1: [We are stuck!](https://www.stnewhorizons.org/ai/events/STH_twisted_event.3.md) (`STH_twisted_event.3`)
+- depth 2: [Ship lost](https://www.stnewhorizons.org/ai/events/STH_twisted_event.4.md) (`STH_twisted_event.4`)
+- depth 2: [Ship breaks free](https://www.stnewhorizons.org/ai/events/STH_twisted_event.5.md) (`STH_twisted_event.5`)
+- depth 2: [The phenomenon is gone](https://www.stnewhorizons.org/ai/events/STH_twisted_event.6.md) (`STH_twisted_event.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

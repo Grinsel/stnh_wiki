@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21959`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21959](https://www.stnewhorizons.org/tech.html?focus=tech_society_21959)
 
 ## Properties
@@ -26,14 +26,14 @@ Psychotectic treatments ae medical procedures in the course of psychotectic ther
 
 All of these must be researched first:
 
-- [Colonial Bureau of Penology](tech_society_new_worlds_1161.md) (`tech_society_new_worlds_1161`)
-- [Psychotectic Therapy](tech_society_new_worlds_1168.md) (`tech_society_new_worlds_1168`)
+- [Colonial Bureau of Penology](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1161.md) (`tech_society_new_worlds_1161`)
+- [Psychotectic Therapy](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1168.md) (`tech_society_new_worlds_1168`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Precognition Crime Prevention](tech_society_biology_1066.md) (`tech_society_biology_1066`)
+- [Precognition Crime Prevention](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1066.md) (`tech_society_biology_1066`)
 
 ## Effects
 
@@ -56,4 +56,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

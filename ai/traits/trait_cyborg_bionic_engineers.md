@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_bionic_engineers`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_bionic_engineers](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_bionic_engineers)
 
 ## Description
@@ -26,9 +26,9 @@ Precision-crafted tools and implant modifications have been created specifically
 
 Cannot be combined with:
 
-- [Bionic Physicists](trait_cyborg_bionic_physicists.md) (`trait_cyborg_bionic_physicists`)
-- [Bionic Sociologists](trait_cyborg_bionic_sociologists.md) (`trait_cyborg_bionic_sociologists`)
+- [Bionic Physicists](https://www.stnewhorizons.org/ai/traits/trait_cyborg_bionic_physicists.md) (`trait_cyborg_bionic_physicists`)
+- [Bionic Sociologists](https://www.stnewhorizons.org/ai/traits/trait_cyborg_bionic_sociologists.md) (`trait_cyborg_bionic_sociologists`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

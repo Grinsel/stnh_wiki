@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.52`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.52](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.52)
 
 ## Properties
@@ -62,16 +62,16 @@ Button text key: `STH_united_earth_story.52.a`
 
 Events that fire this event:
 
-- [The Seleya](STH_united_earth_story.90.md) (`STH_united_earth_story.90`) - via option 1 "Allow the Seleya to depart."
+- [The Seleya](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.90.md) (`STH_united_earth_story.90`) - via option 1 "Allow the Seleya to depart."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Seleya](STH_united_earth_story.90.md) (`STH_united_earth_story.90`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Seleya](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.90.md) (`STH_united_earth_story.90`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Seleya](STH_united_earth_story.90.md) (`STH_united_earth_story.90`)
-- depth 1: [The Expanse](STH_united_earth_story.52.md) (`STH_united_earth_story.52`) <- **this event**
+- depth 0: [The Seleya](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.90.md) (`STH_united_earth_story.90`)
+- depth 1: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.52.md) (`STH_united_earth_story.52`) <- **this event**
 
 ## Flags set by this event
 
@@ -79,4 +79,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_jemhadar_mustering_3`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_jemhadar_mustering_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_jemhadar_mustering_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Military Facility Holographic training facilities allow the Jem'Hadar mustering 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Stimulant Diet](../tech/tech_society_stimulant_491.md) (`tech_society_stimulant_491`)
+- [Stimulant Diet](https://www.stnewhorizons.org/ai/tech/tech_society_stimulant_491.md) (`tech_society_stimulant_491`)
 
 ## Upgrades To
 
-- [Jem'Hadar Armaments Depot](building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`)
+- [Jem'Hadar Armaments Depot](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`)
 
 ## Upgraded from
 
-- [Jem'Hadar Elimination Grounds](building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`)
+- [Jem'Hadar Elimination Grounds](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Jem'Hadar Mustering Square](building_jemhadar_mustering_1.md) (`building_jemhadar_mustering_1`)
-2. [Jem'Hadar Elimination Grounds](building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`)
-3. [Jem'Hadar Simulation Matrix](building_jemhadar_mustering_3.md) (`building_jemhadar_mustering_3`) (this building)
-4. [Jem'Hadar Armaments Depot](building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`)
+1. [Jem'Hadar Mustering Square](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_1.md) (`building_jemhadar_mustering_1`)
+2. [Jem'Hadar Elimination Grounds](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`)
+3. [Jem'Hadar Simulation Matrix](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_3.md) (`building_jemhadar_mustering_3`) (this building)
+4. [Jem'Hadar Armaments Depot](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Commodore](../jobs/commodore.md) (`commodore`): +300 (planet modifier)
+- [Commodore](https://www.stnewhorizons.org/ai/jobs/commodore.md) (`commodore`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -86,4 +86,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

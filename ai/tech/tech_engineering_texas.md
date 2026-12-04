@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_texas`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_texas](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_texas)
 
 ## Properties
@@ -36,10 +36,10 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.25 Ship Weapons Damage (`ship_weapon_damage` = `0.25`; via component [AI M5 Automation](../components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
-- +5% Ship Fire Rate (`ship_fire_rate_mult` = `0.05`; via component [AI M5 Automation](../components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
-- +15 Accuracy (`ship_accuracy_add` = `15`; via component [AI M5 Automation](../components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
-- +5 Evasion Chance (`ship_evasion_add` = `5`; via component [AI M5 Automation](../components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
+- +0.25 Ship Weapons Damage (`ship_weapon_damage` = `0.25`; via component [AI M5 Automation](https://www.stnewhorizons.org/ai/components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
+- +5% Ship Fire Rate (`ship_fire_rate_mult` = `0.05`; via component [AI M5 Automation](https://www.stnewhorizons.org/ai/components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
+- +15 Accuracy (`ship_accuracy_add` = `15`; via component [AI M5 Automation](https://www.stnewhorizons.org/ai/components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
+- +5 Evasion Chance (`ship_evasion_add` = `5`; via component [AI M5 Automation](https://www.stnewhorizons.org/ai/components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`))
 
 ## Unlocks
 
@@ -63,13 +63,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [AI M5 Automation](../components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`)
+- [AI M5 Automation](https://www.stnewhorizons.org/ai/components/required_crew_fed_heavy_escort_texas_fed_4.md) (`required_crew_fed_heavy_escort_texas_fed_4`)
 
 ### Ship types (2)
 
-- [Automated Heavy Escort](../ships/fed_heavy_escort_texas.md) (`fed_heavy_escort_texas`)
-- [Automated Starship](../ships/fed_hero_ship_texas.md) (`fed_hero_ship_texas`)
+- [Automated Heavy Escort](https://www.stnewhorizons.org/ai/ships/fed_heavy_escort_texas.md) (`fed_heavy_escort_texas`)
+- [Automated Starship](https://www.stnewhorizons.org/ai/ships/fed_hero_ship_texas.md) (`fed_hero_ship_texas`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

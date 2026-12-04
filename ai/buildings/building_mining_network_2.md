@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_mining_network_2`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mining_network_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mining_network_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Mining Network Advances in shielding and harmonic suppressors allow the construc
 
 All of these technologies must be researched before the building becomes available:
 
-- [Automated Asteroid Mining](../tech/tech_engineering_13001.md) (`tech_engineering_13001`)
+- [Automated Asteroid Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_13001.md) (`tech_engineering_13001`)
 
 ## Upgrades To
 
-- [Stratified Mining Complex](building_mining_network_3.md) (`building_mining_network_3`)
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/buildings/building_mining_network_3.md) (`building_mining_network_3`)
 
 ## Upgraded from
 
-- [Mining Network](building_mining_network_1.md) (`building_mining_network_1`)
+- [Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_1.md) (`building_mining_network_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Mining Network](building_mining_network_1.md) (`building_mining_network_1`)
-2. [Deep Mining Network](building_mining_network_2.md) (`building_mining_network_2`) (this building)
-3. [Stratified Mining Complex](building_mining_network_3.md) (`building_mining_network_3`)
-4. [Particle Impeller Mining Network](building_mining_network_4.md) (`building_mining_network_4`)
+1. [Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_1.md) (`building_mining_network_1`)
+2. [Deep Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_2.md) (`building_mining_network_2`) (this building)
+3. [Stratified Mining Complex](https://www.stnewhorizons.org/ai/buildings/building_mining_network_3.md) (`building_mining_network_3`)
+4. [Particle Impeller Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_4.md) (`building_mining_network_4`)
 
 ## Resources
 
@@ -60,8 +60,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -90,4 +90,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

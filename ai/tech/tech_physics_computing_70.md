@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_70`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_70](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_70)
 
 ## Properties
@@ -26,13 +26,13 @@ Utilising powerful verteron particles in a high powered configuration allows us 
 
 All of these must be researched first:
 
-- [Gravimetric Signal Jammer](tech_physics_computing_60.md) (`tech_physics_computing_60`)
+- [Gravimetric Signal Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_60.md) (`tech_physics_computing_60`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Subspace Radio Telescope Array](tech_physics_computing_33.md) (`tech_physics_computing_33`)
+- [Subspace Radio Telescope Array](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_33.md) (`tech_physics_computing_33`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -16 Accuracy (`ship_accuracy_add` = `-16`; via component [Verteron Countermeasures](../components/required_aura_cruiser_jammer_3.md) (`required_aura_cruiser_jammer_3`))
+- -16 Accuracy (`ship_accuracy_add` = `-16`; via component [Verteron Countermeasures](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_jammer_3.md) (`required_aura_cruiser_jammer_3`))
 
 ## Unlocks
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Verteron Countermeasures](../components/required_aura_cruiser_jammer_3.md) (`required_aura_cruiser_jammer_3`)
+- [Verteron Countermeasures](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_jammer_3.md) (`required_aura_cruiser_jammer_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

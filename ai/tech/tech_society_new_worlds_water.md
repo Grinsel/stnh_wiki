@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_water`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_water](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_water)
 
 ## Properties
@@ -26,7 +26,7 @@ The sulfuric skies of these wet worlds are hostile to all species that require o
 
 All of these must be researched first:
 
-- [New World Horizons](tech_colonization_1.md) (`tech_colonization_1`)
+- [New World Horizons](https://www.stnewhorizons.org/ai/tech/tech_colonization_1.md) (`tech_colonization_1`)
 
 ## Leads to
 
@@ -47,4 +47,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

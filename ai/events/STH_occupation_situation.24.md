@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.24`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.24](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.24)
 
 ## Properties
@@ -39,7 +39,7 @@ Button text key: `STH_occupation_situation.24.a`
 ### Effects
 
 - **Target "bajoran republic":**
-  - Trigger event [STH_occupation_situation.25](STH_occupation_situation.25.md) after 10 days (random delay up to 5 days)
+  - Trigger event [STH_occupation_situation.25](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.25.md) after 10 days (random delay up to 5 days)
   - **Pick a random owned leader:**
     - **Where:**
       - Is the ruler
@@ -48,24 +48,24 @@ Button text key: `STH_occupation_situation.24.a`
 
 ### Triggers events
 
-- [A new Regime](STH_occupation_situation.25.md) (`STH_occupation_situation.25`)
+- [A new Regime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.25.md) (`STH_occupation_situation.25`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A new Regime](STH_occupation_situation.25.md) (`STH_occupation_situation.25`) - from option 1
+- [A new Regime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.25.md) (`STH_occupation_situation.25`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [A puppet state](STH_occupation_situation.24.md) (`STH_occupation_situation.24`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [A puppet state](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.24.md) (`STH_occupation_situation.24`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A puppet state](STH_occupation_situation.24.md) (`STH_occupation_situation.24`) <- **this event**
-- depth 1: [A new Regime](STH_occupation_situation.25.md) (`STH_occupation_situation.25`)
-- depth 2: [Greetings from Bajor](STH_occupation_situation.26.md) (`STH_occupation_situation.26`)
+- depth 0: [A puppet state](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.24.md) (`STH_occupation_situation.24`) <- **this event**
+- depth 1: [A new Regime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.25.md) (`STH_occupation_situation.25`)
+- depth 2: [Greetings from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.26.md) (`STH_occupation_situation.26`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

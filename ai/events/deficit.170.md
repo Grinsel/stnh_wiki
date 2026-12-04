@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `deficit.170`
-- **Listed in:** [Events > deficit](groups/deficit.md)
+- **Listed in:** [Events > deficit](https://www.stnewhorizons.org/ai/events/groups/deficit.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.170](https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.170)
 
 ## Properties
@@ -132,4 +132,4 @@ Button text key: `deficit.100.C`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

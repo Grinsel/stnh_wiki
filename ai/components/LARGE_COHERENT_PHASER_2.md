@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_COHERENT_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_COHERENT_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_COHERENT_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Multiphased Phaser II: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Multiphased Phaser Bank](../tech/tech_physics_modular_190.md) (`tech_physics_modular_190`)
+- [Multiphased Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_modular_190.md) (`tech_physics_modular_190`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Multiphased Phaser III](LARGE_COHERENT_PHASER_3.md) (`LARGE_COHERENT_PHASER_3`)
-- **Upgraded from:** [Heavy Multiphased Phaser](LARGE_COHERENT_PHASER_1.md) (`LARGE_COHERENT_PHASER_1`)
-- **Upgrade path from here:** Heavy Multiphased Phaser II -> [Heavy Multiphased Phaser III](LARGE_COHERENT_PHASER_3.md) (`LARGE_COHERENT_PHASER_3`) -> [Heavy Multiphased Phaser IV](LARGE_COHERENT_PHASER_4.md) (`LARGE_COHERENT_PHASER_4`)
+- **Upgrades to:** [Heavy Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_3.md) (`LARGE_COHERENT_PHASER_3`)
+- **Upgraded from:** [Heavy Multiphased Phaser](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_1.md) (`LARGE_COHERENT_PHASER_1`)
+- **Upgrade path from here:** Heavy Multiphased Phaser II -> [Heavy Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_3.md) (`LARGE_COHERENT_PHASER_3`) -> [Heavy Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_4.md) (`LARGE_COHERENT_PHASER_4`)
 
 ## Same component set (2)
 
 Other components in set `COHERENT_PHASER_2`:
 
-- [Light Multiphased Phaser II](SMALL_COHERENT_PHASER_2.md) (`SMALL_COHERENT_PHASER_2`) - Small
-- [Medium Multiphased Phaser II](MEDIUM_COHERENT_PHASER_2.md) (`MEDIUM_COHERENT_PHASER_2`) - Medium
+- [Light Multiphased Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_2.md) (`SMALL_COHERENT_PHASER_2`) - Small
+- [Medium Multiphased Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_2.md) (`MEDIUM_COHERENT_PHASER_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

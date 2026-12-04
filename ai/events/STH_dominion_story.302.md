@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.302`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.302](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.302)
 
 ## Properties
@@ -97,7 +97,7 @@ Button text key: `STH_dominion_story.302.d`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_story.303](STH_dominion_story.303.md) after 4 days
+  - Trigger event [STH_dominion_story.303](https://www.stnewhorizons.org/ai/events/STH_dominion_story.303.md) after 4 days
 
 ### AI weight
 
@@ -113,7 +113,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[quadrant_invasion_gatekeeper.GetName\] joins the Dominion](STH_dominion_story.303.md) (`STH_dominion_story.303`)
+- [\[quadrant_invasion_gatekeeper.GetName\] joins the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.303.md) (`STH_dominion_story.303`)
 
 ### Flags set
 
@@ -130,7 +130,7 @@ Button text key: `STH_dominion_story.302.e`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_story.305](STH_dominion_story.305.md) after 4 days
+  - Trigger event [STH_dominion_story.305](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) after 4 days
 - **Set Closed Borders:**
   - Who: Event Target:The Dominion
   - Status: **no**
@@ -157,7 +157,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
 
 ### Flags set
 
@@ -174,7 +174,7 @@ Button text key: `STH_dominion_story.302.f`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_story.308](STH_dominion_story.308.md) after 4 days
+  - Trigger event [STH_dominion_story.308](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) after 4 days
   - Apply opinion modifier *"opinion_threat_order"* towards Target "quadrant invasion gatekeeper"
   - Apply opinion modifier *"opinion_threat_order"* towards Target "cardassian dom enemy"
 - **Set Closed Borders:**
@@ -203,7 +203,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`)
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`)
 
 ### Flags set
 
@@ -213,34 +213,34 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Apocalypse Rising](STH_dominion_story.301.md) (`STH_dominion_story.301`) - via option 1 "Approach \[bajor_independant.GetName\].", option 2 "Approach \[bajor_overlord_owned.GetName\].", option 3 "Approach the Federation.", option 4 "Approach the Federation.", option 5 "Prepare the assault.", option 6 "Approach the Federation."
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.301.md) (`STH_dominion_story.301`) - via option 1 "Approach \[bajor_independant.GetName\].", option 2 "Approach \[bajor_overlord_owned.GetName\].", option 3 "Approach the Federation.", option 4 "Approach the Federation.", option 5 "Prepare the assault.", option 6 "Approach the Federation."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[quadrant_invasion_gatekeeper.GetName\] joins the Dominion](STH_dominion_story.303.md) (`STH_dominion_story.303`) - from option 4
-- [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`) - from option 5
-- [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`) - from option 6
+- [\[quadrant_invasion_gatekeeper.GetName\] joins the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.303.md) (`STH_dominion_story.303`) - from option 4
+- [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`) - from option 5
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`) <- **this event**
 
 ## Flags set by this event
 
@@ -248,4 +248,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

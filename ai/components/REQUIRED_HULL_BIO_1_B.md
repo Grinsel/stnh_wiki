@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_BIO_1_B`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BIO_1_B](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BIO_1_B)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Living Hull](../tech/tech_undine_hull.md) (`tech_undine_hull`)
+- [Living Hull](https://www.stnewhorizons.org/ai/tech/tech_undine_hull.md) (`tech_undine_hull`)
 
 ## Resources
 
@@ -58,8 +58,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-2 Adaptive Hull](REQUIRED_HULL_BIO_2_B.md) (`REQUIRED_HULL_BIO_2_B`)
-- **Upgrade path from here:** Type-2 Living Hull -> [Type-2 Adaptive Hull](REQUIRED_HULL_BIO_2_B.md) (`REQUIRED_HULL_BIO_2_B`) -> [Type-2 Memory Hull](REQUIRED_HULL_BIO_3_B.md) (`REQUIRED_HULL_BIO_3_B`) -> [Type-2 Learning Hull](REQUIRED_HULL_BIO_4_B.md) (`REQUIRED_HULL_BIO_4_B`) -> [Type-2 Aware Hull](REQUIRED_HULL_BIO_5_B.md) (`REQUIRED_HULL_BIO_5_B`) -> [Type-2 Hardened Hull](REQUIRED_HULL_BIO_6_B.md) (`REQUIRED_HULL_BIO_6_B`) -> [Type-2 Self-Polarising Hull](REQUIRED_HULL_BIO_7_B.md) (`REQUIRED_HULL_BIO_7_B`) -> [Type-2 Organic Diamond Hull](REQUIRED_HULL_BIO_8_B.md) (`REQUIRED_HULL_BIO_8_B`)
+- **Upgrades to:** [Type-2 Adaptive Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_2_B.md) (`REQUIRED_HULL_BIO_2_B`)
+- **Upgrade path from here:** Type-2 Living Hull -> [Type-2 Adaptive Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_2_B.md) (`REQUIRED_HULL_BIO_2_B`) -> [Type-2 Memory Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_3_B.md) (`REQUIRED_HULL_BIO_3_B`) -> [Type-2 Learning Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_4_B.md) (`REQUIRED_HULL_BIO_4_B`) -> [Type-2 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_B.md) (`REQUIRED_HULL_BIO_5_B`) -> [Type-2 Hardened Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_6_B.md) (`REQUIRED_HULL_BIO_6_B`) -> [Type-2 Self-Polarising Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_7_B.md) (`REQUIRED_HULL_BIO_7_B`) -> [Type-2 Organic Diamond Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_8_B.md) (`REQUIRED_HULL_BIO_8_B`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

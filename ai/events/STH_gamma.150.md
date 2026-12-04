@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.150`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.150](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.150)
 
 ## Properties
@@ -104,7 +104,7 @@ Button text key: `STH_gamma.150.a`
     - **Modifier:**
       - `factor = 2`
       - Ship flag *"legend_ship"* is set
-    - Trigger event [STH_gamma.151](STH_gamma.151.md) after 3 days
+    - Trigger event [STH_gamma.151](https://www.stnewhorizons.org/ai/events/STH_gamma.151.md) after 3 days
   - **25:**
     - **Modifier:**
       - `factor = 2`
@@ -113,12 +113,12 @@ Button text key: `STH_gamma.150.a`
     - **Modifier:**
       - `factor = 2`
       - Ship size is **Science Ship**
-    - Trigger event [STH_gamma.152](STH_gamma.152.md) after 3 days
+    - Trigger event [STH_gamma.152](https://www.stnewhorizons.org/ai/events/STH_gamma.152.md) after 3 days
 
 ### Triggers events
 
-- [Fleet Victory](STH_gamma.151.md) (`STH_gamma.151`)
-- [Fleet Defeated](STH_gamma.152.md) (`STH_gamma.152`)
+- [Fleet Victory](https://www.stnewhorizons.org/ai/events/STH_gamma.151.md) (`STH_gamma.151`)
+- [Fleet Defeated](https://www.stnewhorizons.org/ai/events/STH_gamma.152.md) (`STH_gamma.152`)
 
 ## Option 2 of 2: Retreat.
 
@@ -142,43 +142,43 @@ Button text key: `STH_gamma.150.b`
   - **The fleet:**
     - Fleet flag *"gamma_mission_3"* is set
 - **Then do:**
-  - Trigger event [STH_gamma.400](STH_gamma.400.md) after 360 days (random delay up to 30 days)
+  - Trigger event [STH_gamma.400](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) after 360 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
 
 ## Triggered By (9)
 
 Events that fire this event:
 
-- [`STH_gamma.101`](STH_gamma.101.md) - via its own effects (not a specific option)
-- [`STH_gamma.102`](STH_gamma.102.md) - via its own effects (not a specific option)
-- [`STH_gamma.103`](STH_gamma.103.md) - via its own effects (not a specific option)
-- [`STH_gamma.201`](STH_gamma.201.md) - via its own effects (not a specific option)
-- [`STH_gamma.202`](STH_gamma.202.md) - via its own effects (not a specific option)
-- [`STH_gamma.203`](STH_gamma.203.md) - via its own effects (not a specific option)
-- [`STH_gamma.301`](STH_gamma.301.md) - via its own effects (not a specific option)
-- [`STH_gamma.302`](STH_gamma.302.md) - via its own effects (not a specific option)
-- [`STH_gamma.303`](STH_gamma.303.md) - via its own effects (not a specific option)
+- [`STH_gamma.101`](https://www.stnewhorizons.org/ai/events/STH_gamma.101.md) - via its own effects (not a specific option)
+- [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md) - via its own effects (not a specific option)
+- [`STH_gamma.103`](https://www.stnewhorizons.org/ai/events/STH_gamma.103.md) - via its own effects (not a specific option)
+- [`STH_gamma.201`](https://www.stnewhorizons.org/ai/events/STH_gamma.201.md) - via its own effects (not a specific option)
+- [`STH_gamma.202`](https://www.stnewhorizons.org/ai/events/STH_gamma.202.md) - via its own effects (not a specific option)
+- [`STH_gamma.203`](https://www.stnewhorizons.org/ai/events/STH_gamma.203.md) - via its own effects (not a specific option)
+- [`STH_gamma.301`](https://www.stnewhorizons.org/ai/events/STH_gamma.301.md) - via its own effects (not a specific option)
+- [`STH_gamma.302`](https://www.stnewhorizons.org/ai/events/STH_gamma.302.md) - via its own effects (not a specific option)
+- [`STH_gamma.303`](https://www.stnewhorizons.org/ai/events/STH_gamma.303.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Fleet Victory](STH_gamma.151.md) (`STH_gamma.151`) - from option 1
-- [Fleet Defeated](STH_gamma.152.md) (`STH_gamma.152`) - from option 1
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`) - from option 2
+- [Fleet Victory](https://www.stnewhorizons.org/ai/events/STH_gamma.151.md) (`STH_gamma.151`) - from option 1
+- [Fleet Defeated](https://www.stnewhorizons.org/ai/events/STH_gamma.152.md) (`STH_gamma.152`) - from option 1
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 2.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`)
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 2: [Fleet Under Attack](STH_gamma.150.md) (`STH_gamma.150`) <- **this event**
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`)
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 2: [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.150.md) (`STH_gamma.150`) <- **this event**
 
 ## Flags set by this event
 
@@ -186,4 +186,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

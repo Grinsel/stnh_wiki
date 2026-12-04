@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1202`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1202](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1202)
 
 ## Properties
@@ -57,4 +57,4 @@ Button text key: `observation.1202.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

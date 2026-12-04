@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.1007`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1007](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1007)
 
 ## Properties
@@ -50,17 +50,17 @@ Button text key: `STH_borg.1007.a`
 
 Events that fire this event:
 
-- [`STH_borg.1006`](STH_borg.1006.md) - via its own effects (not a specific option)
+- [`STH_borg.1006`](https://www.stnewhorizons.org/ai/events/STH_borg.1006.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_borg.1006`](STH_borg.1006.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_borg.1006`](https://www.stnewhorizons.org/ai/events/STH_borg.1006.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.1006`](STH_borg.1006.md)
-- depth 1: [The End of the Collective](STH_borg.1007.md) (`STH_borg.1007`) <- **this event**
+- depth 0: [`STH_borg.1006`](https://www.stnewhorizons.org/ai/events/STH_borg.1006.md)
+- depth 1: [The End of the Collective](https://www.stnewhorizons.org/ai/events/STH_borg.1007.md) (`STH_borg.1007`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

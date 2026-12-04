@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_minor_anomaly.501`
-- **Listed in:** [Events > STH_minor_anomaly](groups/sth-minor-anomaly.md)
+- **Listed in:** [Events > STH_minor_anomaly](https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.501](https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.501)
 
 ## Properties
@@ -56,7 +56,7 @@ Button text key: `STH_minor_anomaly.501.a`
     - **The leader:**
       - Is Medical Leader: **yes**
   - **Then do:**
-    - Trigger event [STH_minor_anomaly.503](STH_minor_anomaly.503.md) after 10 days
+    - Trigger event [STH_minor_anomaly.503](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) after 10 days
   - **If the following is true:**
     - **None of the following:**
       - **The leader:**
@@ -64,17 +64,17 @@ Button text key: `STH_minor_anomaly.501.a`
   - **Then do:**
     - **Randomly choose one of:**
       - **50:**
-        - Trigger event [STH_minor_anomaly.503](STH_minor_anomaly.503.md) after 5 days
+        - Trigger event [STH_minor_anomaly.503](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) after 5 days
       - **30:**
-        - Trigger event [STH_minor_anomaly.505](STH_minor_anomaly.505.md) after 7 days
+        - Trigger event [STH_minor_anomaly.505](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.md) after 7 days
       - **20:**
-        - Trigger event [STH_minor_anomaly.506](STH_minor_anomaly.506.md) after 9 days
+        - Trigger event [STH_minor_anomaly.506](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.md) after 9 days
 
 ### Triggers events
 
-- [Chaos Clothed](STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
-- [Scarred by Chaos](STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`)
-- [Consumed by Chaos](STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`)
+- [Chaos Clothed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
+- [Scarred by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`)
+- [Consumed by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`)
 
 ## Option 2 of 4: Send Doctor \[derelictship_doctor.GetName\].
 
@@ -107,7 +107,7 @@ The option is only shown if:
   - **Give Specimen:**
     - Key: Decayed Megathrusters
 - ***Behind the scenes:***
-  - Trigger event [STH_minor_anomaly.503](STH_minor_anomaly.503.md) after 5 days
+  - Trigger event [STH_minor_anomaly.503](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) after 5 days
 - ***Behind the scenes:***
   - **If the following is true:**
     - **None of the following:**
@@ -130,7 +130,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Chaos Clothed](STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
+- [Chaos Clothed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
 
 ### Flags set
 
@@ -168,7 +168,7 @@ The option is only shown if:
   - **Give Specimen:**
     - Key: Decayed Megathrusters
 - ***Behind the scenes:***
-  - Trigger event [STH_minor_anomaly.503](STH_minor_anomaly.503.md) after 5 days
+  - Trigger event [STH_minor_anomaly.503](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) after 5 days
 - ***Behind the scenes:***
   - **If the following is true:**
     - **None of the following:**
@@ -191,7 +191,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Chaos Clothed](STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
+- [Chaos Clothed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
 
 ### Flags set
 
@@ -204,35 +204,35 @@ Button text key: `STH_minor_anomaly.501.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_minor_anomaly.504](STH_minor_anomaly.504.md) after 5 days
+  - Trigger event [STH_minor_anomaly.504](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.md) after 5 days
 - **The owner:**
   - **Give Specimen:**
     - Key: Decayed Megathrusters
 
 ### Triggers events
 
-- [Severed Chaos](STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`)
+- [Severed Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Chaos Clothed](STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`) - from option 1, option 2, option 3
-- [Severed Chaos](STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`) - from option 4
-- [Scarred by Chaos](STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`) - from option 1
-- [Consumed by Chaos](STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`) - from option 1
+- [Chaos Clothed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`) - from option 1, option 2, option 3
+- [Severed Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`) - from option 4
+- [Scarred by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`) - from option 1
+- [Consumed by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`) <- **this event**
-- depth 1: [Chaos Clothed](STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
-- depth 1: [Severed Chaos](STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`)
-- depth 1: [Scarred by Chaos](STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`)
-- depth 1: [Consumed by Chaos](STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`)
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`) <- **this event**
+- depth 1: [Chaos Clothed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
+- depth 1: [Severed Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`)
+- depth 1: [Scarred by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`)
+- depth 1: [Consumed by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`)
 
 ## Flags set by this event
 
@@ -240,4 +240,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

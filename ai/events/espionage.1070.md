@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `espionage.1070`
-- **Listed in:** [Events > espionage](groups/espionage.md)
+- **Listed in:** [Events > espionage](https://www.stnewhorizons.org/ai/events/groups/espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1070](https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1070)
 
 ## Properties
@@ -222,7 +222,7 @@ The option is only shown if:
   - Who: Event Target:Hostile Infiltration Country
 - ***Behind the scenes:***
   - **Target "hostile infiltration country":**
-    - Trigger event [espionage.1072](espionage.1072.md) after 1 days
+    - Trigger event [espionage.1072](https://www.stnewhorizons.org/ai/events/espionage.1072.md) after 1 days
 
 ### AI weight
 
@@ -237,7 +237,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Allegations of Espionage](espionage.1072.md) (`espionage.1072`)
+- [Allegations of Espionage](https://www.stnewhorizons.org/ai/events/espionage.1072.md) (`espionage.1072`)
 
 ## Option 3 of 5: Let them buy our silence in this matter.
 
@@ -279,7 +279,7 @@ The option is only shown if:
   - `value = 2`
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [espionage.1073](espionage.1073.md) after 1 days
+    - Trigger event [espionage.1073](https://www.stnewhorizons.org/ai/events/espionage.1073.md) after 1 days
 
 ### AI weight
 
@@ -289,7 +289,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Extorted for Espionage](espionage.1073.md) (`espionage.1073`)
+- [Extorted for Espionage](https://www.stnewhorizons.org/ai/events/espionage.1073.md) (`espionage.1073`)
 
 ## Option 4 of 5: We shall bide our time.
 
@@ -360,10 +360,10 @@ The option is only shown if:
       - Is the same as The source
   - **Then do:**
     - **The source:**
-      - Trigger event [espionage.1071](espionage.1071.md) after 1 days
+      - Trigger event [espionage.1071](https://www.stnewhorizons.org/ai/events/espionage.1071.md) after 1 days
   - **Otherwise:**
     - **Target "hostile infiltration country":**
-      - Trigger event [espionage.1072](espionage.1072.md) after 1 days
+      - Trigger event [espionage.1072](https://www.stnewhorizons.org/ai/events/espionage.1072.md) after 1 days
 
 ### AI weight
 
@@ -378,8 +378,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [No Longer Covert](espionage.1071.md) (`espionage.1071`)
-- [Allegations of Espionage](espionage.1072.md) (`espionage.1072`)
+- [No Longer Covert](https://www.stnewhorizons.org/ai/events/espionage.1071.md) (`espionage.1071`)
+- [Allegations of Espionage](https://www.stnewhorizons.org/ai/events/espionage.1072.md) (`espionage.1072`)
 
 ## After Effects
 
@@ -392,27 +392,27 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`) - via option 1 "Excellent."
-- [Snuffed Out](operation.5035.md) (`operation.5035`) - via option 1 "Make it so.", option 2 "Disavow."
-- [Operative Defects](operation.5045.md) (`operation.5045`) - via option 1 "So be it.", option 2 "Get your house in order, \[from.spynetwork.leader.GetName\]!"
-- [Grisly Countermeasures](operation.5050.md) (`operation.5050`) - via option 3 "Disavow."
+- [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`) - via option 1 "Excellent."
+- [Snuffed Out](https://www.stnewhorizons.org/ai/events/operation.5035.md) (`operation.5035`) - via option 1 "Make it so.", option 2 "Disavow."
+- [Operative Defects](https://www.stnewhorizons.org/ai/events/operation.5045.md) (`operation.5045`) - via option 1 "So be it.", option 2 "Get your house in order, \[from.spynetwork.leader.GetName\]!"
+- [Grisly Countermeasures](https://www.stnewhorizons.org/ai/events/operation.5050.md) (`operation.5050`) - via option 3 "Disavow."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [No Longer Covert](espionage.1071.md) (`espionage.1071`) - from option 5
-- [Allegations of Espionage](espionage.1072.md) (`espionage.1072`) - from option 2, option 5
-- [Extorted for Espionage](espionage.1073.md) (`espionage.1073`) - from option 3
+- [No Longer Covert](https://www.stnewhorizons.org/ai/events/espionage.1071.md) (`espionage.1071`) - from option 5
+- [Allegations of Espionage](https://www.stnewhorizons.org/ai/events/espionage.1072.md) (`espionage.1072`) - from option 2, option 5
+- [Extorted for Espionage](https://www.stnewhorizons.org/ai/events/espionage.1073.md) (`espionage.1073`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 1.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`) <- **this event**
 
 ## Flags set by this event
 
@@ -420,4 +420,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

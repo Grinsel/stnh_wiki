@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_climate_adjustment_dry`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_climate_adjustment_dry](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_climate_adjustment_dry)
 
 ## Description
@@ -34,9 +34,9 @@ Bespoke modifications like fluid recycling and radiation shielding are perfect f
 
 Cannot be combined with:
 
-- [Wet Climate Mods](trait_cyborg_climate_adjustment_wet.md) (`trait_cyborg_climate_adjustment_wet`)
-- [Cyborg Climate Adjustment Frozen](trait_cyborg_climate_adjustment_frozen.md) (`trait_cyborg_climate_adjustment_frozen`)
+- [Wet Climate Mods](https://www.stnewhorizons.org/ai/traits/trait_cyborg_climate_adjustment_wet.md) (`trait_cyborg_climate_adjustment_wet`)
+- [Cyborg Climate Adjustment Frozen](https://www.stnewhorizons.org/ai/traits/trait_cyborg_climate_adjustment_frozen.md) (`trait_cyborg_climate_adjustment_frozen`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

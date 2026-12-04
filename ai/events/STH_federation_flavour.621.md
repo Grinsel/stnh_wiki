@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.621`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.621](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.621)
 
 ## Properties
@@ -53,11 +53,11 @@ The option can only be picked if:
 - **The leader:**
   - +100 Add Experience
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_flavour.621](STH_federation_flavour.621.md) after 360 days
+  - Trigger event [STH_federation_flavour.621](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) after 360 days
 
 ### Triggers events
 
-- [Shipboard Activities](STH_federation_flavour.621.md) (`STH_federation_flavour.621`)
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) (`STH_federation_flavour.621`)
 
 ## Option 2 of 2: It is time for this tradition to come to an end.
 
@@ -67,25 +67,25 @@ Button text key: `STH_federation_flavour.621.b`
 
 Events that fire this event:
 
-- [Shipboard Activities](STH_federation_flavour.620.md) (`STH_federation_flavour.620`) - via option 1 "A role model."
-- [Shipboard Activities](STH_federation_flavour.621.md) (`STH_federation_flavour.621`) - via option 1 "Proceed."
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.620.md) (`STH_federation_flavour.620`) - via option 1 "A role model."
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) (`STH_federation_flavour.621`) - via option 1 "Proceed."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Shipboard Activities](STH_federation_flavour.621.md) (`STH_federation_flavour.621`) - from option 1
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) (`STH_federation_flavour.621`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`STH_federation_flavour.603`](STH_federation_flavour.603.md); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [`STH_federation_flavour.603`](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_flavour.603`](STH_federation_flavour.603.md)
-- depth 1: [Shipboard Activities](STH_federation_flavour.620.md) (`STH_federation_flavour.620`)
-- depth 2: [Shipboard Activities](STH_federation_flavour.621.md) (`STH_federation_flavour.621`) <- **this event**
+- depth 0: [`STH_federation_flavour.603`](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.md)
+- depth 1: [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.620.md) (`STH_federation_flavour.620`)
+- depth 2: [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) (`STH_federation_flavour.621`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

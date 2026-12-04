@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1259`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1259](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1259)
 
 ## Properties
@@ -26,13 +26,13 @@ To counter the threat of enemy fighters and to ensure a deep strike capability, 
 
 All of these must be researched first:
 
-- [Miniaturised Warp Core](tech_engineering_industry_1258.md) (`tech_engineering_industry_1258`)
+- [Miniaturised Warp Core](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1258.md) (`tech_engineering_industry_1258`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Dedicated Fighter Wing](tech_engineering_industry_1260.md) (`tech_engineering_industry_1260`)
+- [Dedicated Fighter Wing](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1260.md) (`tech_engineering_industry_1260`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Space Superiority Fighters Wing](../components/HANGAR_STANDARD_3_LARGE.md) (`HANGAR_STANDARD_3_LARGE`)
-- [Space Superiority Fighters Wing](../components/HANGAR_STANDARD_3_MEDIUM.md) (`HANGAR_STANDARD_3_MEDIUM`)
-- [Space Superiority Fighters Wing](../components/HANGAR_STANDARD_3_SMALL.md) (`HANGAR_STANDARD_3_SMALL`)
+- [Space Superiority Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_3_LARGE.md) (`HANGAR_STANDARD_3_LARGE`)
+- [Space Superiority Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_3_MEDIUM.md) (`HANGAR_STANDARD_3_MEDIUM`)
+- [Space Superiority Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_3_SMALL.md) (`HANGAR_STANDARD_3_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

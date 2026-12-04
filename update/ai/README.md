@@ -18,6 +18,7 @@ node update/ai/generate_ai_pages.mjs --only tech     # only ai/tech/ (+ ai/index
 node update/ai/generate_ai_pages.mjs --strict        # additionally fail on search_index types without an area module
 node update/ai/generate_ai_pages.mjs --areas tech,ships   # load ONLY these area modules
 node update/ai/generate_ai_pages.mjs --out <dir>     # write to <dir> (absolute or repo-relative) instead of <repo>/ai/
+node update/ai/generate_ai_pages.mjs --base-url http://127.0.0.1:8765/ --out <dir>   # local test build (see below)
 ```
 
 Parallel development: `node update/ai/generate_ai_pages.mjs --areas tech,<yours> --out <your scratch dir>`
@@ -31,6 +32,13 @@ Parallel development: `node update/ai/generate_ai_pages.mjs --areas tech,<yours>
   Accepted only if it is not the repo root or a parent of it, and is missing, empty, or a
   previous output of this generator (its `index.md` starts with the root title); otherwise
   exit 2. Combinable with all other flags.
+- `--base-url <url>`: base of every absolute URL in the output (links between mirror pages,
+  interactive wiki and picture links, `llms.txt`, `robots.txt`, `sitemap.xml`); `http://` or
+  `https://`, a missing trailing `/` is added. Default: `DEFAULT_SITE_URL` in `lib/config.mjs`
+  (`https://www.stnewhorizons.org/`). The default output is what is committed; a run with another
+  base prints a "do not commit" note. For a locally navigable copy:
+  `--base-url http://127.0.0.1:8765/ --out <scratch dir>` and serve that dir, or build into `ai/`
+  without `--out` and use `serve_local.py` (then regenerate without `--base-url` before committing).
 
 Node 24, no npm packages. Exit code: 0 = all checks passed, 1 = a check failed (pages are still
 written so they can be inspected), 2 = crash / invalid area module / a root file of the same
@@ -44,7 +52,7 @@ of JSON).
 ```
 update/ai/
   generate_ai_pages.mjs   entry point: discover areas, load, plan, render, check, write
-  lib/config.mjs          paths, SITE_URL, size limits
+  lib/config.mjs          paths, SITE_URL (+ setSiteUrl for --base-url, mirrorUrl), size limits
   lib/runtime.mjs         runs js/ui-strings.js, js/data.js, js/i18n.js, js/humanize.js unmodified in node:vm
   lib/html2md.mjs         humanize HTML -> Markdown (nested bullet lists)
   lib/objectfallback.mjs  raw script view for blocks humanize shows as "[object Object]" (used by page.humanize)
@@ -133,9 +141,9 @@ export default {
 
 **`page`** (in `render`, bound to the item's page path):
 
-- `page.ref(m, t, id, text?)` — ``[Name](rel.md) (`id`)`` if that item has a page (any implemented
+- `page.ref(m, t, id, text?)` — ``[Name](https://www.stnewhorizons.org/ai/<area>/<stem>.md) (`id`)`` if that item has a page (any implemented
   area), else ``Name (`id`)``. Use this for every cross reference; links appear automatically once
-  the target area is implemented. `page.href(m, t, id)` gives the bare relative href or `null`;
+  the target area is implemented. `page.href(m, t, id)` gives the bare absolute URL or `null`;
   `page.nameOf(m, t, id)` the best name: the item's page name, else (area not loaded in this run)
   the text of its `search_index` name key, else the text of the id as a localisation key, else
   the id. It never returns a raw localisation key, so modules need no own name fallbacks.
@@ -238,12 +246,22 @@ Reason: a host that sends Markdown without `charset=utf-8` makes clients show `�
   `<...>.part-N.md`; ungrouped items that do not fit go to `groups/_all.part-N.md`.
 - The run fails if two written paths differ only in case.
 
+## Links between pages are absolute URLs
+
+Every link from one mirror page to another (index items, group pages, "Up:", "Listed in", footer,
+part navigation of split pages, cross references via `page.ref`/`page.href`, the root index) is the
+full URL `<base>ai/<path>.md` (`mirrorUrl()` in `lib/config.mjs`, used by `pageHref()` in
+`lib/site.mjs` and by `lib/rootfiles.mjs`). Reason (test 04.12.): ChatGPT's web tool fetched
+`/ai/index.md` but could not open `ships/index.md` from it; it only opens URLs that appear verbatim
+in fetched text, and a relative link target in a `text/markdown` response is not one. Absolute URLs
+make pages about 15 % larger, so a few more index pages are split into group/part pages.
+
 ## Index layout (lib/site.mjs `buildAreaIndex`)
 
 The whole area is listed on `ai/<area>/index.md` if it fits in 45 KB (with `##`/`###` headings
 per group level). Otherwise the index lists its direct items (if they fit) and links one page
 per child group, recursively; a leaf group that is still too big is split into parts of ≤ 45 KB.
-Every item line: ``- [Name](path.md) - `id` - summary``. Group headings and "Listed in" use the
+Every item line: ``- [Name](https://www.stnewhorizons.org/ai/<area>/<stem>.md) - `id` - summary``. Group headings and "Listed in" use the
 breadcrumb ``Area > Group > Subgroup``.
 
 ## Checks (lib/checks.mjs) — any error gives exit code 1
@@ -253,8 +271,10 @@ breadcrumb ``Area > Group > Subgroup``.
   an index page of its area. Uncovered (m, t) pairs are printed as *pending* (error only with
   `--strict`). Items not in `search_index` are allowed (warning).
 - **(b) size:** every page ≤ 50 KiB (51,200 bytes, UTF-8).
-- **(c) links:** every relative Markdown link resolves to a written page or (with `--only`) a
-  planned page of an implemented area; nothing may leave `ai/`.
+- **(c) links:** every Markdown link to a URL below `<base>ai/` is mapped back to its file and must
+  hit a written page or (with `--only`) a planned page of an implemented area; nothing may leave
+  `ai/`. A relative link target is an error. Links to the interactive wiki (`tech.html?...`) and to
+  pictures are not mirror links and are not checked.
 - **(d) no HTML:** no raw tag (`<div>`, `</span>`, ...) or entity (`&amp;`, `&#215;`) outside
   code spans.
 - **(e) ASCII typography:** no em/en dash, curly quote, `´`, guillemet, `…`, `›`/`‹`, `·`, `•`,

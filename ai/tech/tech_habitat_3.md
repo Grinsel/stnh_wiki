@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_habitat_3`
-- **Listed in:** [Technologies > Engineering > Voidcraft](groups/engineering.voidcraft.md)
+- **Listed in:** [Technologies > Engineering > Voidcraft](https://www.stnewhorizons.org/ai/tech/groups/engineering.voidcraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_habitat_3](https://www.stnewhorizons.org/tech.html?focus=tech_habitat_3)
 
 ## Properties
@@ -26,8 +26,8 @@ Years of improvements to our Orbital Habitats have led us to create newer more e
 
 All of these must be researched first:
 
-- [Habitat Expansion](tech_habitat_2.md) (`tech_habitat_2`)
-- [Advanced Starbase Construction Methods](tech_starbase_5.md) (`tech_starbase_5`)
+- [Habitat Expansion](https://www.stnewhorizons.org/ai/tech/tech_habitat_2.md) (`tech_habitat_2`)
+- [Advanced Starbase Construction Methods](https://www.stnewhorizons.org/ai/tech/tech_starbase_5.md) (`tech_starbase_5`)
 
 ## Leads to
 
@@ -45,4 +45,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

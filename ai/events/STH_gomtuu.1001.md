@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.1001`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.1001](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.1001)
 
 ## Properties
@@ -36,31 +36,31 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [STH_gomtuu.1](STH_gomtuu.1.md) after 100 days (random delay up to 50 days)
+- Trigger event [STH_gomtuu.1](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1.md) after 100 days (random delay up to 50 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_gomtuu.1000`](STH_gomtuu.1000.md) - via its own effects (not a specific option)
+- [`STH_gomtuu.1000`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1000.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Tin Man Found](STH_gomtuu.1.md) (`STH_gomtuu.1`) - from the event's own effects (not a specific option)
+- [The Tin Man Found](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1.md) (`STH_gomtuu.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_gomtuu.1000`](STH_gomtuu.1000.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_gomtuu.1000`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_gomtuu.1000`](STH_gomtuu.1000.md)
-- depth 1: [`STH_gomtuu.1001`](STH_gomtuu.1001.md) <- **this event**
-- depth 2: [The Tin Man Found](STH_gomtuu.1.md) (`STH_gomtuu.1`)
-- depth 3: [Race to find the Tin Man](STH_gomtuu.2.md) (`STH_gomtuu.2`)
+- depth 0: [`STH_gomtuu.1000`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1000.md)
+- depth 1: [`STH_gomtuu.1001`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1001.md) <- **this event**
+- depth 2: [The Tin Man Found](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1.md) (`STH_gomtuu.1`)
+- depth 3: [Race to find the Tin Man](https://www.stnewhorizons.org/ai/events/STH_gomtuu.2.md) (`STH_gomtuu.2`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

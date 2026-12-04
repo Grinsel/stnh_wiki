@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_borg_situation.50`
-- **Listed in:** [Events > sth_borg_situation](groups/sth-borg-situation.md)
+- **Listed in:** [Events > sth_borg_situation](https://www.stnewhorizons.org/ai/events/groups/sth-borg-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&selectedEvent=sth_borg_situation.50](https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&selectedEvent=sth_borg_situation.50)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `sth_borg_situation.50.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

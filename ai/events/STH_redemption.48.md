@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.48`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.48](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.48)
 
 ## Properties
@@ -73,35 +73,35 @@ Button text key: `STH_redemption.48.b`
 
 - ***Behind the scenes:***
   - **Target "klingon empire":**
-    - Trigger event [STH_redemption.50](STH_redemption.50.md) after 5 days
+    - Trigger event [STH_redemption.50](https://www.stnewhorizons.org/ai/events/STH_redemption.50.md) after 5 days
 
 ### Triggers events
 
-- [Rebel Attack](STH_redemption.50.md) (`STH_redemption.50`)
+- [Rebel Attack](https://www.stnewhorizons.org/ai/events/STH_redemption.50.md) (`STH_redemption.50`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The New Chancellor](STH_redemption.47.md) (`STH_redemption.47`) - via option 1 "Send the invites."
+- [The New Chancellor](https://www.stnewhorizons.org/ai/events/STH_redemption.47.md) (`STH_redemption.47`) - via option 1 "Send the invites."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Rebel Attack](STH_redemption.50.md) (`STH_redemption.50`) - from option 2
+- [Rebel Attack](https://www.stnewhorizons.org/ai/events/STH_redemption.50.md) (`STH_redemption.50`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The New Chancellor](STH_redemption.47.md) (`STH_redemption.47`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [The New Chancellor](https://www.stnewhorizons.org/ai/events/STH_redemption.47.md) (`STH_redemption.47`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The New Chancellor](STH_redemption.47.md) (`STH_redemption.47`)
-- depth 1: [Message from the Klingon Empire](STH_redemption.48.md) (`STH_redemption.48`) <- **this event**
-- depth 1: [Rebel Attack](STH_redemption.50.md) (`STH_redemption.50`)
-- depth 2: [`STH_redemption.49`](STH_redemption.49.md)
+- depth 0: [The New Chancellor](https://www.stnewhorizons.org/ai/events/STH_redemption.47.md) (`STH_redemption.47`)
+- depth 1: [Message from the Klingon Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.48.md) (`STH_redemption.48`) <- **this event**
+- depth 1: [Rebel Attack](https://www.stnewhorizons.org/ai/events/STH_redemption.50.md) (`STH_redemption.50`)
+- depth 2: [`STH_redemption.49`](https://www.stnewhorizons.org/ai/events/STH_redemption.49.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

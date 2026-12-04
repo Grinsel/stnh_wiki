@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `maintenance_drone_borg`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=maintenance_drone_borg](https://www.stnewhorizons.org/economy.html?tab=jobs&select=maintenance_drone_borg)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +1, [Trade](../resources/trade.md) (`trade`) +1
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +1, [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) +1
 
 ## Modifiers
 
@@ -74,8 +74,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_maintenance
 
 ### Buildings (1)
 
-- [Hydrolytic Neutron Enricher](../buildings/building_borg_neutron_enricher.md) (`building_borg_neutron_enricher`): +100 (triggered planet modifier, only while its condition is met)
+- [Hydrolytic Neutron Enricher](https://www.stnewhorizons.org/ai/buildings/building_borg_neutron_enricher.md) (`building_borg_neutron_enricher`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

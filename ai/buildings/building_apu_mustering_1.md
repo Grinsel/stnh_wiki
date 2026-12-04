@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_apu_mustering_1`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_apu_mustering_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_apu_mustering_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Military Facility Newly created personnel units can be mustered within these nod
 
 All of these technologies must be researched before the building becomes available:
 
-- [Chromodynamic Power Battery](../tech/tech_society_12735.md) (`tech_society_12735`)
+- [Chromodynamic Power Battery](https://www.stnewhorizons.org/ai/tech/tech_society_12735.md) (`tech_society_12735`)
 
 ## Upgrades To
 
-- [APU Refitting Centre II](building_apu_mustering_2.md) (`building_apu_mustering_2`)
+- [APU Refitting Centre II](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_2.md) (`building_apu_mustering_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [APU Refitting Centre I](building_apu_mustering_1.md) (`building_apu_mustering_1`) (this building)
-2. [APU Refitting Centre II](building_apu_mustering_2.md) (`building_apu_mustering_2`)
-3. [APU Refitting Centre III](building_apu_mustering_3.md) (`building_apu_mustering_3`)
-4. [APU Refitting Centre IV](building_apu_mustering_4.md) (`building_apu_mustering_4`)
+1. [APU Refitting Centre I](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_1.md) (`building_apu_mustering_1`) (this building)
+2. [APU Refitting Centre II](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_2.md) (`building_apu_mustering_2`)
+3. [APU Refitting Centre III](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_3.md) (`building_apu_mustering_3`)
+4. [APU Refitting Centre IV](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_4.md) (`building_apu_mustering_4`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [APU Assembler](../jobs/assembly_crew_drone.md) (`assembly_crew_drone`): +200 (planet modifier)
+- [APU Assembler](https://www.stnewhorizons.org/ai/jobs/assembly_crew_drone.md) (`assembly_crew_drone`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -76,4 +76,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

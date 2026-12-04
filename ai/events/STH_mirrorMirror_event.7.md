@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mirrorMirror_event.7`
-- **Listed in:** [Events > STH_mirrorMirror_event](groups/sth-mirrormirror-event.md)
+- **Listed in:** [Events > STH_mirrorMirror_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirrormirror-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirrorMirror_event&selectedEvent=STH_mirrorMirror_event.7](https://www.stnewhorizons.org/events.html?namespace=STH_mirrorMirror_event&selectedEvent=STH_mirrorMirror_event.7)
 
 ## Properties
@@ -44,19 +44,19 @@ Button text key: `STH_mirrorMirror_event.7.a`
 
 Events that fire this event:
 
-- [Mirror, Mirror](STH_mirrorMirror_event.2.md) (`STH_mirrorMirror_event.2`) - via option 2 "The risks are too great..."
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.2.md) (`STH_mirrorMirror_event.2`) - via option 2 "The risks are too great..."
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [`STH_mirrorMirror_event.1000`](STH_mirrorMirror_event.1000.md); this event is at depth 3.
+Part of a chain of 17 events linked by triggering. Chain start: [`STH_mirrorMirror_event.1000`](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1000.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_mirrorMirror_event.1000`](STH_mirrorMirror_event.1000.md)
-- depth 1: [Mirror, Mirror](STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`)
-- depth 2: [Mirror, Mirror](STH_mirrorMirror_event.2.md) (`STH_mirrorMirror_event.2`)
-- depth 3: [Mirror, Mirror](STH_mirrorMirror_event.7.md) (`STH_mirrorMirror_event.7`) <- **this event**
+- depth 0: [`STH_mirrorMirror_event.1000`](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1000.md)
+- depth 1: [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`)
+- depth 2: [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.2.md) (`STH_mirrorMirror_event.2`)
+- depth 3: [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.7.md) (`STH_mirrorMirror_event.7`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

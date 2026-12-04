@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.467`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.467](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.467)
 
 ## Properties
@@ -98,50 +98,50 @@ The option can only be picked if:
 - Gain Unity -100, Influence +100
 - **Randomly choose one of:**
   - **60:**
-    - Trigger event [STH_expedition_4.468](STH_expedition_4.468.md) after 5 days
+    - Trigger event [STH_expedition_4.468](https://www.stnewhorizons.org/ai/events/STH_expedition_4.468.md) after 5 days
   - **35:**
-    - Trigger event [STH_expedition_4.469](STH_expedition_4.469.md) after 5 days
+    - Trigger event [STH_expedition_4.469](https://www.stnewhorizons.org/ai/events/STH_expedition_4.469.md) after 5 days
   - **5:**
-    - Trigger event [STH_expedition_4.470](STH_expedition_4.470.md) after 5 days
+    - Trigger event [STH_expedition_4.470](https://www.stnewhorizons.org/ai/events/STH_expedition_4.470.md) after 5 days
 - **Target "sth expedition hero Leader 1":**
   - Gain trait: **Carefree**
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.468.md) (`STH_expedition_4.468`)
-- [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.469.md) (`STH_expedition_4.469`)
-- [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.470.md) (`STH_expedition_4.470`)
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.468.md) (`STH_expedition_4.468`)
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.469.md) (`STH_expedition_4.469`)
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.470.md) (`STH_expedition_4.470`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.465.md) (`STH_expedition_4.465`) - via option 1 "Let's investigate."
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.465.md) (`STH_expedition_4.465`) - via option 1 "Let's investigate."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.468.md) (`STH_expedition_4.468`) - from option 3
-- [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.469.md) (`STH_expedition_4.469`) - from option 3
-- [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.470.md) (`STH_expedition_4.470`) - from option 3
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.468.md) (`STH_expedition_4.468`) - from option 3
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.469.md) (`STH_expedition_4.469`) - from option 3
+- [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.470.md) (`STH_expedition_4.470`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 8.
+Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`)
-- depth 1: [Flagship 3-Year Mission Year 3: Home](STH_expedition.600.md) (`STH_expedition.600`)
-- depth 2: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.482.md) (`STH_expedition_4.482`)
-- depth 3: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.481.md) (`STH_expedition_4.481`)
-- depth 4: [`STH_expedition_4.420`](STH_expedition_4.420.md)
-- depth 5: [Flagship 3-Year Mission Year 1: Planet Survey](STH_expedition_4.430.md) (`STH_expedition_4.430`)
-- depth 6: [`STH_expedition_4.415`](STH_expedition_4.415.md)
-- depth 7: [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.465.md) (`STH_expedition_4.465`)
-- depth 8: [Flagship 3-Year Mission Year 2: Primitive Culture](STH_expedition_4.467.md) (`STH_expedition_4.467`) <- **this event**
+- depth 0: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`)
+- depth 1: [Flagship 3-Year Mission Year 3: Home](https://www.stnewhorizons.org/ai/events/STH_expedition.600.md) (`STH_expedition.600`)
+- depth 2: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.md) (`STH_expedition_4.482`)
+- depth 3: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.md) (`STH_expedition_4.481`)
+- depth 4: [`STH_expedition_4.420`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.md)
+- depth 5: [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.430.md) (`STH_expedition_4.430`)
+- depth 6: [`STH_expedition_4.415`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.415.md)
+- depth 7: [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.465.md) (`STH_expedition_4.465`)
+- depth 8: [Flagship 3-Year Mission Year 2: Primitive Culture](https://www.stnewhorizons.org/ai/events/STH_expedition_4.467.md) (`STH_expedition_4.467`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

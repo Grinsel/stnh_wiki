@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.430`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.430](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.430)
 
 ## Properties
@@ -59,14 +59,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **90:**
-      - Trigger event [STH_expedition_4.431](STH_expedition_4.431.md) after 3 days
+      - Trigger event [STH_expedition_4.431](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) after 3 days
     - **10:**
-      - Trigger event [STH_expedition_4.432](STH_expedition_4.432.md) after 3 days
+      - Trigger event [STH_expedition_4.432](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) after 3 days
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 1: Planet Survey](STH_expedition_4.431.md) (`STH_expedition_4.431`)
-- [Flagship 3-Year Mission: Planet Survey](STH_expedition_4.432.md) (`STH_expedition_4.432`)
+- [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) (`STH_expedition_4.431`)
+- [Flagship 3-Year Mission: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) (`STH_expedition_4.432`)
 
 ## Option 2 of 3: Let's investigate.
 
@@ -83,14 +83,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **40:**
-      - Trigger event [STH_expedition_4.431](STH_expedition_4.431.md) after 3 days
+      - Trigger event [STH_expedition_4.431](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) after 3 days
     - **60:**
-      - Trigger event [STH_expedition_4.432](STH_expedition_4.432.md) after 3 days
+      - Trigger event [STH_expedition_4.432](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) after 3 days
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 1: Planet Survey](STH_expedition_4.431.md) (`STH_expedition_4.431`)
-- [Flagship 3-Year Mission: Planet Survey](STH_expedition_4.432.md) (`STH_expedition_4.432`)
+- [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) (`STH_expedition_4.431`)
+- [Flagship 3-Year Mission: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) (`STH_expedition_4.432`)
 
 ## Option 3 of 3: We shall investigate.
 
@@ -107,43 +107,43 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_expedition_4.431](STH_expedition_4.431.md) after 3 days
+      - Trigger event [STH_expedition_4.431](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) after 3 days
     - **50:**
-      - Trigger event [STH_expedition_4.432](STH_expedition_4.432.md) after 3 days
+      - Trigger event [STH_expedition_4.432](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) after 3 days
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 1: Planet Survey](STH_expedition_4.431.md) (`STH_expedition_4.431`)
-- [Flagship 3-Year Mission: Planet Survey](STH_expedition_4.432.md) (`STH_expedition_4.432`)
+- [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) (`STH_expedition_4.431`)
+- [Flagship 3-Year Mission: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) (`STH_expedition_4.432`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [`STH_expedition_4.410`](STH_expedition_4.410.md) - via its own effects (not a specific option)
-- [`STH_expedition_4.415`](STH_expedition_4.415.md) - via its own effects (not a specific option)
-- [`STH_expedition_4.420`](STH_expedition_4.420.md) - via its own effects (not a specific option)
+- [`STH_expedition_4.410`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.410.md) - via its own effects (not a specific option)
+- [`STH_expedition_4.415`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.415.md) - via its own effects (not a specific option)
+- [`STH_expedition_4.420`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Flagship 3-Year Mission Year 1: Planet Survey](STH_expedition_4.431.md) (`STH_expedition_4.431`) - from option 1, option 2, option 3
-- [Flagship 3-Year Mission: Planet Survey](STH_expedition_4.432.md) (`STH_expedition_4.432`) - from option 1, option 2, option 3
+- [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.431.md) (`STH_expedition_4.431`) - from option 1, option 2, option 3
+- [Flagship 3-Year Mission: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.432.md) (`STH_expedition_4.432`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 5.
+Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`)
-- depth 1: [Flagship 3-Year Mission Year 3: Home](STH_expedition.600.md) (`STH_expedition.600`)
-- depth 2: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.482.md) (`STH_expedition_4.482`)
-- depth 3: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.481.md) (`STH_expedition_4.481`)
-- depth 4: [`STH_expedition_4.420`](STH_expedition_4.420.md)
-- depth 5: [Flagship 3-Year Mission Year 1: Planet Survey](STH_expedition_4.430.md) (`STH_expedition_4.430`) <- **this event**
+- depth 0: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`)
+- depth 1: [Flagship 3-Year Mission Year 3: Home](https://www.stnewhorizons.org/ai/events/STH_expedition.600.md) (`STH_expedition.600`)
+- depth 2: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.md) (`STH_expedition_4.482`)
+- depth 3: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.md) (`STH_expedition_4.481`)
+- depth 4: [`STH_expedition_4.420`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.420.md)
+- depth 5: [Flagship 3-Year Mission Year 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.430.md) (`STH_expedition_4.430`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.211`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.211](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.211)
 
 ## Properties
@@ -54,7 +54,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Otherwise:**
   - Establish Communications: Event Target:The Dominion
 - **Target "the dominion":**
-  - Trigger event [STH_dominion_story.213](STH_dominion_story.213.md) after 1 days
+  - Trigger event [STH_dominion_story.213](https://www.stnewhorizons.org/ai/events/STH_dominion_story.213.md) after 1 days
 
 ## Options (3)
 
@@ -74,14 +74,14 @@ Button text key: `STH_dominion_story.211.a`
   - Who: Event Target:The Dominion
   - `days = 600`
 - **Target "the dominion":**
-  - Trigger event [STH_dominion_story.214](STH_dominion_story.214.md) after 3 days
+  - Trigger event [STH_dominion_story.214](https://www.stnewhorizons.org/ai/events/STH_dominion_story.214.md) after 3 days
 - **Target "romulan star empire":**
-  - Trigger event [STH_dominion_story.230](STH_dominion_story.230.md) after 3 days
+  - Trigger event [STH_dominion_story.230](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) after 3 days
 
 ### Triggers events
 
-- [Angry response from Alpha Quadrant](STH_dominion_story.214.md) (`STH_dominion_story.214`)
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- [Angry response from Alpha Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.214.md) (`STH_dominion_story.214`)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
 
 ## Option 2 of 3: Make no further gestures towards the Dominion.
 
@@ -91,14 +91,14 @@ Button text key: `STH_dominion_story.211.b`
 
 - Apply opinion modifier *"opinion_insult"* towards Target "the dominion"
 - **Target "the dominion":**
-  - Trigger event [STH_dominion_story.215](STH_dominion_story.215.md) after 3 days
+  - Trigger event [STH_dominion_story.215](https://www.stnewhorizons.org/ai/events/STH_dominion_story.215.md) after 3 days
 - **Target "romulan star empire":**
-  - Trigger event [STH_dominion_story.230](STH_dominion_story.230.md) after 3 days
+  - Trigger event [STH_dominion_story.230](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) after 3 days
 
 ### Triggers events
 
-- [Cautious response from Alpha Quadrant Race](STH_dominion_story.215.md) (`STH_dominion_story.215`)
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- [Cautious response from Alpha Quadrant Race](https://www.stnewhorizons.org/ai/events/STH_dominion_story.215.md) (`STH_dominion_story.215`)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
 
 ## Option 3 of 3: Promise to stay out of the Gamma Quadrant.
 
@@ -108,9 +108,9 @@ Button text key: `STH_dominion_story.211.c`
 
 - Set country flag *"wormhole_truce_1"* (1800 days)
 - **Target "the dominion":**
-  - Trigger event [STH_dominion_story.216](STH_dominion_story.216.md) after 3 days
+  - Trigger event [STH_dominion_story.216](https://www.stnewhorizons.org/ai/events/STH_dominion_story.216.md) after 3 days
 - **Target "romulan star empire":**
-  - Trigger event [STH_dominion_story.230](STH_dominion_story.230.md) after 3 days
+  - Trigger event [STH_dominion_story.230](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) after 3 days
 
 ### AI weight
 
@@ -120,8 +120,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Offer for a truce received](STH_dominion_story.216.md) (`STH_dominion_story.216`)
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- [Offer for a truce received](https://www.stnewhorizons.org/ai/events/STH_dominion_story.216.md) (`STH_dominion_story.216`)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
 
 ### Flags set
 
@@ -131,32 +131,32 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Our attacks discovered](STH_dominion_story.213.md) (`STH_dominion_story.213`) - from the event's own effects (not a specific option)
-- [Angry response from Alpha Quadrant](STH_dominion_story.214.md) (`STH_dominion_story.214`) - from option 1
-- [Cautious response from Alpha Quadrant Race](STH_dominion_story.215.md) (`STH_dominion_story.215`) - from option 2
-- [Offer for a truce received](STH_dominion_story.216.md) (`STH_dominion_story.216`) - from option 3
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`) - from option 1, option 2, option 3
+- [Our attacks discovered](https://www.stnewhorizons.org/ai/events/STH_dominion_story.213.md) (`STH_dominion_story.213`) - from the event's own effects (not a specific option)
+- [Angry response from Alpha Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.214.md) (`STH_dominion_story.214`) - from option 1
+- [Cautious response from Alpha Quadrant Race](https://www.stnewhorizons.org/ai/events/STH_dominion_story.215.md) (`STH_dominion_story.215`) - from option 2
+- [Offer for a truce received](https://www.stnewhorizons.org/ai/events/STH_dominion_story.216.md) (`STH_dominion_story.216`) - from option 3
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 13.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 13.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [A Time to Stand](STH_dominion_story.306.md) (`STH_dominion_story.306`)
-- depth 12: [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
-- depth 13: [The Dominion behind the attacks](STH_dominion_story.211.md) (`STH_dominion_story.211`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.md) (`STH_dominion_story.306`)
+- depth 12: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- depth 13: [The Dominion behind the attacks](https://www.stnewhorizons.org/ai/events/STH_dominion_story.211.md) (`STH_dominion_story.211`) <- **this event**
 
 ## Flags set by this event
 
@@ -164,4 +164,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

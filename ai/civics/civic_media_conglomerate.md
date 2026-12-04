@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_media_conglomerate`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_media_conglomerate](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_media_conglomerate)
 
 ## Properties
@@ -54,12 +54,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
-- [Idealistic Foundation](civic_idealistic_foundation.md) (`civic_idealistic_foundation`) - in: requirements
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Idealistic Foundation](https://www.stnewhorizons.org/ai/civics/civic_idealistic_foundation.md) (`civic_idealistic_foundation`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -67,8 +67,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Chief Marketing Officer](../councilors/councilor_media_conglomerate.md) (`councilor_media_conglomerate`) - in: civic
+- [Chief Marketing Officer](https://www.stnewhorizons.org/ai/councilors/councilor_media_conglomerate.md) (`councilor_media_conglomerate`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

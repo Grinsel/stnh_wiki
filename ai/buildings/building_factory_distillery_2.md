@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_factory_distillery_2`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_factory_distillery_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_factory_distillery_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Manufacturing Building New technologies allow for the distillation process to be
 
 All of these technologies must be researched before the building becomes available:
 
-- [Planetary Industrial Complex](../tech/tech_engineering_13041.md) (`tech_engineering_13041`)
+- [Planetary Industrial Complex](https://www.stnewhorizons.org/ai/tech/tech_engineering_13041.md) (`tech_engineering_13041`)
 
 ## Upgrades To
 
-- [Distillery III](building_factory_distillery_3.md) (`building_factory_distillery_3`)
+- [Distillery III](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_3.md) (`building_factory_distillery_3`)
 
 ## Upgraded from
 
-- [Distillery I](building_factory_distillery_1.md) (`building_factory_distillery_1`)
+- [Distillery I](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_1.md) (`building_factory_distillery_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Distillery I](building_factory_distillery_1.md) (`building_factory_distillery_1`)
-2. [Distillery II](building_factory_distillery_2.md) (`building_factory_distillery_2`) (this building)
-3. [Distillery III](building_factory_distillery_3.md) (`building_factory_distillery_3`)
-4. [Distillery IV](building_factory_distillery_4.md) (`building_factory_distillery_4`)
+1. [Distillery I](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_1.md) (`building_factory_distillery_1`)
+2. [Distillery II](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_2.md) (`building_factory_distillery_2`) (this building)
+3. [Distillery III](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_3.md) (`building_factory_distillery_3`)
+4. [Distillery IV](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_4.md) (`building_factory_distillery_4`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Artisan](../jobs/artisan.md) (`artisan`): +200 (triggered planet modifier, only while its condition is met)
+- [Artisan](https://www.stnewhorizons.org/ai/jobs/artisan.md) (`artisan`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 
 ## Modifiers
 
@@ -90,4 +90,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

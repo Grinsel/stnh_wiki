@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.7001`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.7001](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.7001)
 
 ## Properties
@@ -47,49 +47,49 @@ Button text key: `STH_borg.7001.b`
 ### Effects
 
 - **The source:**
-  - Trigger event [STH_borg.7006](STH_borg.7006.md) after 1 days
+  - Trigger event [STH_borg.7006](https://www.stnewhorizons.org/ai/events/STH_borg.7006.md) after 1 days
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_borg.7002](STH_borg.7002.md) after 10 days
+      - Trigger event [STH_borg.7002](https://www.stnewhorizons.org/ai/events/STH_borg.7002.md) after 10 days
     - **50:**
-      - Trigger event [STH_borg.7004](STH_borg.7004.md) after 10 days
+      - Trigger event [STH_borg.7004](https://www.stnewhorizons.org/ai/events/STH_borg.7004.md) after 10 days
     - **25:**
-      - Trigger event [STH_borg.7005](STH_borg.7005.md) after 10 days
+      - Trigger event [STH_borg.7005](https://www.stnewhorizons.org/ai/events/STH_borg.7005.md) after 10 days
 
 ### Triggers events
 
-- [\[borg_invaded_fleet.GetName\] has been lost to the Borg](STH_borg.7002.md) (`STH_borg.7002`)
-- [Fleet repelled Borg invasion](STH_borg.7004.md) (`STH_borg.7004`)
-- [\[borg_invaded_fleet.GetName\] ship destroyed](STH_borg.7005.md) (`STH_borg.7005`)
-- [Assimilation Protocol Engaged](STH_borg.7006.md) (`STH_borg.7006`)
+- [\[borg_invaded_fleet.GetName\] has been lost to the Borg](https://www.stnewhorizons.org/ai/events/STH_borg.7002.md) (`STH_borg.7002`)
+- [Fleet repelled Borg invasion](https://www.stnewhorizons.org/ai/events/STH_borg.7004.md) (`STH_borg.7004`)
+- [\[borg_invaded_fleet.GetName\] ship destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.7005.md) (`STH_borg.7005`)
+- [Assimilation Protocol Engaged](https://www.stnewhorizons.org/ai/events/STH_borg.7006.md) (`STH_borg.7006`)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [\[borg_invaded_fleet.GetName\] has been lost to the Borg](STH_borg.7002.md) (`STH_borg.7002`) - from option 1
-- [Fleet repelled Borg invasion](STH_borg.7004.md) (`STH_borg.7004`) - from option 1
-- [\[borg_invaded_fleet.GetName\] ship destroyed](STH_borg.7005.md) (`STH_borg.7005`) - from option 1
-- [Assimilation Protocol Engaged](STH_borg.7006.md) (`STH_borg.7006`) - from option 1
+- [\[borg_invaded_fleet.GetName\] has been lost to the Borg](https://www.stnewhorizons.org/ai/events/STH_borg.7002.md) (`STH_borg.7002`) - from option 1
+- [Fleet repelled Borg invasion](https://www.stnewhorizons.org/ai/events/STH_borg.7004.md) (`STH_borg.7004`) - from option 1
+- [\[borg_invaded_fleet.GetName\] ship destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.7005.md) (`STH_borg.7005`) - from option 1
+- [Assimilation Protocol Engaged](https://www.stnewhorizons.org/ai/events/STH_borg.7006.md) (`STH_borg.7006`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Fleet compromised by Borg drones](STH_borg.7001.md) (`STH_borg.7001`) (this event); this event is at depth 0.
+Part of a chain of 10 events linked by triggering. Chain start: [Fleet compromised by Borg drones](https://www.stnewhorizons.org/ai/events/STH_borg.7001.md) (`STH_borg.7001`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Fleet compromised by Borg drones](STH_borg.7001.md) (`STH_borg.7001`) <- **this event**
-- depth 1: [\[borg_invaded_fleet.GetName\] has been lost to the Borg](STH_borg.7002.md) (`STH_borg.7002`)
-- depth 1: [Fleet repelled Borg invasion](STH_borg.7004.md) (`STH_borg.7004`)
-- depth 1: [\[borg_invaded_fleet.GetName\] ship destroyed](STH_borg.7005.md) (`STH_borg.7005`)
-- depth 1: [Assimilation Protocol Engaged](STH_borg.7006.md) (`STH_borg.7006`)
-- depth 2: [`STH_borg.7003`](STH_borg.7003.md)
-- depth 2: [Fleet Secured](STH_borg.7009.md) (`STH_borg.7009`)
-- depth 2: [`STH_borg.6155`](STH_borg.6155.md)
-- depth 2: [Assimilation Attempt Failed](STH_borg.7008.md) (`STH_borg.7008`)
-- depth 3: [Captured Vessels Repurposed](STH_borg.7010.md) (`STH_borg.7010`)
+- depth 0: [Fleet compromised by Borg drones](https://www.stnewhorizons.org/ai/events/STH_borg.7001.md) (`STH_borg.7001`) <- **this event**
+- depth 1: [\[borg_invaded_fleet.GetName\] has been lost to the Borg](https://www.stnewhorizons.org/ai/events/STH_borg.7002.md) (`STH_borg.7002`)
+- depth 1: [Fleet repelled Borg invasion](https://www.stnewhorizons.org/ai/events/STH_borg.7004.md) (`STH_borg.7004`)
+- depth 1: [\[borg_invaded_fleet.GetName\] ship destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.7005.md) (`STH_borg.7005`)
+- depth 1: [Assimilation Protocol Engaged](https://www.stnewhorizons.org/ai/events/STH_borg.7006.md) (`STH_borg.7006`)
+- depth 2: [`STH_borg.7003`](https://www.stnewhorizons.org/ai/events/STH_borg.7003.md)
+- depth 2: [Fleet Secured](https://www.stnewhorizons.org/ai/events/STH_borg.7009.md) (`STH_borg.7009`)
+- depth 2: [`STH_borg.6155`](https://www.stnewhorizons.org/ai/events/STH_borg.6155.md)
+- depth 2: [Assimilation Attempt Failed](https://www.stnewhorizons.org/ai/events/STH_borg.7008.md) (`STH_borg.7008`)
+- depth 3: [Captured Vessels Repurposed](https://www.stnewhorizons.org/ai/events/STH_borg.7010.md) (`STH_borg.7010`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

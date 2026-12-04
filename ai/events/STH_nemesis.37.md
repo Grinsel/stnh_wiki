@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.37`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.37](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.37)
 
 ## Properties
@@ -32,38 +32,38 @@ Button text key: `STH_nemesis.37.a`
 
 ### Effects
 
-- Trigger event [STH_nemesis.38](STH_nemesis.38.md)
+- Trigger event [STH_nemesis.38](https://www.stnewhorizons.org/ai/events/STH_nemesis.38.md)
 
 ### Triggers events
 
-- [Nemesis](STH_nemesis.38.md) (`STH_nemesis.38`)
+- [Nemesis](https://www.stnewhorizons.org/ai/events/STH_nemesis.38.md) (`STH_nemesis.38`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Waiting in the Raptors Nest](STH_nemesis.36.md) (`STH_nemesis.36`) - via option 1 "Continue to wait for a sign..."
+- [Waiting in the Raptors Nest](https://www.stnewhorizons.org/ai/events/STH_nemesis.36.md) (`STH_nemesis.36`) - via option 1 "Continue to wait for a sign..."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Nemesis](STH_nemesis.38.md) (`STH_nemesis.38`) - from option 1
+- [Nemesis](https://www.stnewhorizons.org/ai/events/STH_nemesis.38.md) (`STH_nemesis.38`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Waiting in the Raptors Nest](STH_nemesis.36.md) (`STH_nemesis.36`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Waiting in the Raptors Nest](https://www.stnewhorizons.org/ai/events/STH_nemesis.36.md) (`STH_nemesis.36`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Waiting in the Raptors Nest](STH_nemesis.36.md) (`STH_nemesis.36`)
-- depth 1: [Out of the Shadows](STH_nemesis.37.md) (`STH_nemesis.37`) <- **this event**
-- depth 2: [Nemesis](STH_nemesis.38.md) (`STH_nemesis.38`)
-- depth 3: [Nemesis](STH_nemesis.39.md) (`STH_nemesis.39`)
-- depth 4: [Nemesis](STH_nemesis.40.md) (`STH_nemesis.40`)
-- depth 5: [Nemesis - Leader rescued!](STH_nemesis.41.md) (`STH_nemesis.41`)
-- depth 5: [Nemesis - Rescue Failed](STH_nemesis.42.md) (`STH_nemesis.42`)
+- depth 0: [Waiting in the Raptors Nest](https://www.stnewhorizons.org/ai/events/STH_nemesis.36.md) (`STH_nemesis.36`)
+- depth 1: [Out of the Shadows](https://www.stnewhorizons.org/ai/events/STH_nemesis.37.md) (`STH_nemesis.37`) <- **this event**
+- depth 2: [Nemesis](https://www.stnewhorizons.org/ai/events/STH_nemesis.38.md) (`STH_nemesis.38`)
+- depth 3: [Nemesis](https://www.stnewhorizons.org/ai/events/STH_nemesis.39.md) (`STH_nemesis.39`)
+- depth 4: [Nemesis](https://www.stnewhorizons.org/ai/events/STH_nemesis.40.md) (`STH_nemesis.40`)
+- depth 5: [Nemesis - Leader rescued!](https://www.stnewhorizons.org/ai/events/STH_nemesis.41.md) (`STH_nemesis.41`)
+- depth 5: [Nemesis - Rescue Failed](https://www.stnewhorizons.org/ai/events/STH_nemesis.42.md) (`STH_nemesis.42`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

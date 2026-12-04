@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_griffin_incident.20`
-- **Listed in:** [Events > STH_griffin_incident](groups/sth-griffin-incident.md)
+- **Listed in:** [Events > STH_griffin_incident](https://www.stnewhorizons.org/ai/events/groups/sth-griffin-incident.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&selectedEvent=STH_griffin_incident.20](https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&selectedEvent=STH_griffin_incident.20)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `STH_griffin_incident.20.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

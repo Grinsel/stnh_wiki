@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.2`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2)
 
 ## Properties
@@ -49,32 +49,32 @@ Executed after the player has picked an option (whichever it is):
 - **Then do:**
   - **Randomly choose one of:**
     - **70:**
-      - Trigger event [STH_federation_story.4](STH_federation_story.4.md) after 30 days (random delay up to 5 days)
+      - Trigger event [STH_federation_story.4](https://www.stnewhorizons.org/ai/events/STH_federation_story.4.md) after 30 days (random delay up to 5 days)
     - **30:**
-      - Trigger event [STH_federation_story.3](STH_federation_story.3.md) after 30 days (random delay up to 5 days)
+      - Trigger event [STH_federation_story.3](https://www.stnewhorizons.org/ai/events/STH_federation_story.3.md) after 30 days (random delay up to 5 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`) - via option 1 "Worrying."
+- [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`) - via option 1 "Worrying."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Augmented Realities](STH_federation_story.3.md) (`STH_federation_story.3`) - from the event's own effects (not a specific option)
-- [Augmented Realities](STH_federation_story.4.md) (`STH_federation_story.4`) - from the event's own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.3.md) (`STH_federation_story.3`) - from the event's own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.4.md) (`STH_federation_story.4`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`)
-- depth 1: [Augmented Realities](STH_federation_story.2.md) (`STH_federation_story.2`) <- **this event**
+- depth 0: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`)
+- depth 1: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.2.md) (`STH_federation_story.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

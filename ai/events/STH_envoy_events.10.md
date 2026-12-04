@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_envoy_events.10`
-- **Listed in:** [Events > STH_envoy_events](groups/sth-envoy-events.md)
+- **Listed in:** [Events > STH_envoy_events](https://www.stnewhorizons.org/ai/events/groups/sth-envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.10](https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.10)
 
 ## Properties
@@ -36,21 +36,21 @@ Button text key: `STH_envoy_events.10.a`
 
 Events that fire this event:
 
-- [`STH_envoy_events.6`](STH_envoy_events.6.md) - via its own effects (not a specific option)
+- [`STH_envoy_events.6`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.6.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Envoy Assassination](STH_envoy_events.5.md) (`STH_envoy_events.5`); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [Envoy Assassination](https://www.stnewhorizons.org/ai/events/STH_envoy_events.5.md) (`STH_envoy_events.5`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Envoy Assassination](STH_envoy_events.5.md) (`STH_envoy_events.5`)
-- depth 1: [`STH_envoy_events.6`](STH_envoy_events.6.md)
-- depth 2: [Envoy Escaped Death](STH_envoy_events.10.md) (`STH_envoy_events.10`) <- **this event**
-- depth 2: [Envoy Assassination](STH_envoy_events.7.md) (`STH_envoy_events.7`)
-- depth 2: [Envoy Assassination Complete](STH_envoy_events.8.md) (`STH_envoy_events.8`)
-- depth 2: [Envoy Escaped Death](STH_envoy_events.9.md) (`STH_envoy_events.9`)
+- depth 0: [Envoy Assassination](https://www.stnewhorizons.org/ai/events/STH_envoy_events.5.md) (`STH_envoy_events.5`)
+- depth 1: [`STH_envoy_events.6`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.6.md)
+- depth 2: [Envoy Escaped Death](https://www.stnewhorizons.org/ai/events/STH_envoy_events.10.md) (`STH_envoy_events.10`) <- **this event**
+- depth 2: [Envoy Assassination](https://www.stnewhorizons.org/ai/events/STH_envoy_events.7.md) (`STH_envoy_events.7`)
+- depth 2: [Envoy Assassination Complete](https://www.stnewhorizons.org/ai/events/STH_envoy_events.8.md) (`STH_envoy_events.8`)
+- depth 2: [Envoy Escaped Death](https://www.stnewhorizons.org/ai/events/STH_envoy_events.9.md) (`STH_envoy_events.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

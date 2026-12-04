@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.104`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.104](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.104)
 
 ## Properties
@@ -46,27 +46,27 @@ Button text key: `STH_admonition.104.a`
         - Is a normal country
         - Has communications with Target "romulan star empire"
         - **Not:** Is the same as Target "romulan star empire"
-      - Trigger event [STH_admonition.147](STH_admonition.147.md)
+      - Trigger event [STH_admonition.147](https://www.stnewhorizons.org/ai/events/STH_admonition.147.md)
   - Apply modifier **"Pending Apocalypse"**
 
 ### Triggers events
 
-- [Romulan Star in trouble](STH_admonition.147.md) (`STH_admonition.147`)
+- [Romulan Star in trouble](https://www.stnewhorizons.org/ai/events/STH_admonition.147.md) (`STH_admonition.147`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Romulan Star in trouble](STH_admonition.147.md) (`STH_admonition.147`) - from option 1
+- [Romulan Star in trouble](https://www.stnewhorizons.org/ai/events/STH_admonition.147.md) (`STH_admonition.147`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Sun is in great danger](STH_admonition.104.md) (`STH_admonition.104`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Sun is in great danger](https://www.stnewhorizons.org/ai/events/STH_admonition.104.md) (`STH_admonition.104`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Sun is in great danger](STH_admonition.104.md) (`STH_admonition.104`) <- **this event**
-- depth 1: [Romulan Star in trouble](STH_admonition.147.md) (`STH_admonition.147`)
+- depth 0: [The Sun is in great danger](https://www.stnewhorizons.org/ai/events/STH_admonition.104.md) (`STH_admonition.104`) <- **this event**
+- depth 1: [Romulan Star in trouble](https://www.stnewhorizons.org/ai/events/STH_admonition.147.md) (`STH_admonition.147`)
 
 ## Flags set by this event
 
@@ -74,4 +74,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

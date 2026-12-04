@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_machine_capital_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_capital_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_capital_4)
 
 ## Properties
@@ -24,23 +24,23 @@ Capitol Building The planet wide processing unit is a large powerful unit capabl
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgrades To
 
-- [Primary Nexus](building_machine_capital_5.md) (`building_machine_capital_5`)
+- [Primary Nexus](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_5.md) (`building_machine_capital_5`)
 
 ## Upgraded from
 
-- [Regional Node](building_machine_capital_3.md) (`building_machine_capital_3`)
+- [Regional Node](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_3.md) (`building_machine_capital_3`)
 
 ## Upgrade chain (5 levels)
 
-1. [Deployment Post](building_deployment_post.md) (`building_deployment_post`)
-2. [Administrative Array](building_machine_capital_2.md) (`building_machine_capital_2`)
-3. [Regional Node](building_machine_capital_3.md) (`building_machine_capital_3`)
-4. [Central Processor](building_machine_capital_4.md) (`building_machine_capital_4`) (this building)
-5. [Primary Nexus](building_machine_capital_5.md) (`building_machine_capital_5`)
+1. [Deployment Post](https://www.stnewhorizons.org/ai/buildings/building_deployment_post.md) (`building_deployment_post`)
+2. [Administrative Array](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_2.md) (`building_machine_capital_2`)
+3. [Regional Node](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_3.md) (`building_machine_capital_3`)
+4. [Central Processor](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_4.md) (`building_machine_capital_4`) (this building)
+5. [Primary Nexus](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_5.md) (`building_machine_capital_5`)
 
 ## Resources
 
@@ -56,16 +56,16 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Coordinator](../jobs/coordinator.md) (`coordinator`): +200 (planet modifier)
-- [Replicator](../jobs/replicator.md) (`replicator`): +100 (planet modifier)
-- [Patrol Drone](../jobs/patrol_drone.md) (`patrol_drone`): +100 (planet modifier)
-- [Warrior Drone](../jobs/warrior_drone.md) (`warrior_drone`): +200 (planet modifier)
+- [Coordinator](https://www.stnewhorizons.org/ai/jobs/coordinator.md) (`coordinator`): +200 (planet modifier)
+- [Replicator](https://www.stnewhorizons.org/ai/jobs/replicator.md) (`replicator`): +100 (planet modifier)
+- [Patrol Drone](https://www.stnewhorizons.org/ai/jobs/patrol_drone.md) (`patrol_drone`): +100 (planet modifier)
+- [Warrior Drone](https://www.stnewhorizons.org/ai/jobs/warrior_drone.md) (`warrior_drone`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -104,4 +104,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

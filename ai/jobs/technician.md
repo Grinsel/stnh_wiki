@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `technician`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=technician](https://www.stnewhorizons.org/economy.html?tab=jobs&select=technician)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +10
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +10
 
 ## Possible (pre-triggers)
 
@@ -87,8 +87,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_technician_
 
 ### Deposits (1)
 
-- [Energy Collection Wing](../deposits/d_helix_energy.md) (`d_helix_energy`): +3 (planet modifier)
+- [Energy Collection Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_energy.md) (`d_helix_energy`): +3 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

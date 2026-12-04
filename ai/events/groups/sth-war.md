@@ -4,84 +4,84 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [STH_war.0](../STH_war.0.md) - `STH_war.0` - Country event, 0 options, hidden, triggered only
-- [Incoming Tactical Information](../STH_war.1.md) - `STH_war.1` - Country event, 3 options, triggered only
-- [Planet Invasion Successful](../STH_war.2.md) - `STH_war.2` - Country event, 1 option, triggered only
-- [Strategic Target Identified](../STH_war.3.md) - `STH_war.3` - Country event, 1 option, triggered only
-- [Enemy Codes Changed](../STH_war.4.md) - `STH_war.4` - Country event, 1 option, triggered only
-- [Incoming Distress Call](../STH_war.10.md) - `STH_war.10` - Country event, 2 options, triggered only
-- [Missing Ship Found](../STH_war.11.md) - `STH_war.11` - Country event, 2 options, triggered only
-- [Crew Rescued from Planet](../STH_war.12.md) - `STH_war.12` - Ship event, 1 option, triggered only
-- [Unable to Save the Missing Crew](../STH_war.13.md) - `STH_war.13` - Country event, 1 option, triggered only
-- [STH_war.14](../STH_war.14.md) - `STH_war.14` - Fleet event, 0 options, hidden, triggered only
-- [Safe Return of Our Missing Crew](../STH_war.15.md) - `STH_war.15` - Country event, 1 option, triggered only
-- [War Mission: Missing Ship Found](../STH_war.21.md) - `STH_war.21` - Country event, 3 options, triggered only
-- [Federation Flagship Ready to Respond](../STH_war.22.md) - `STH_war.22` - Country event, 1 option, triggered only
-- [STH_war.23](../STH_war.23.md) - `STH_war.23` - Fleet event, 0 options, hidden, triggered only
-- [Crew Rescued from Planet](../STH_war.24.md) - `STH_war.24` - Country event, 1 option, triggered only
-- [Unable to Save the Missing Crew](../STH_war.25.md) - `STH_war.25` - Country event, 1 option, triggered only
-- [Safe Return of Our Missing Crew](../STH_war.26.md) - `STH_war.26` - Country event, 1 option, triggered only
-- [Ship Salvage Operation](../STH_war.27.md) - `STH_war.27` - Ship event, 2 options, triggered only
-- [Ship Repaired Successfully](../STH_war.28.md) - `STH_war.28` - Ship event, 1 option, triggered only
-- [Unable to Repair Ship](../STH_war.29.md) - `STH_war.29` - Ship event, 1 option, triggered only
-- [Ship Explodes with Repair Crew Onboard](../STH_war.30.md) - `STH_war.30` - Ship event, 1 option, triggered only
-- [Inbound Transmission from Enemy station](../STH_war.40.md) - `STH_war.40` - Country event, 3 options, triggered only
-- [Inbound Transmission from Enemy station](../STH_war.41.md) - `STH_war.41` - Country event, 1 option, triggered only
-- [Defector located, send the fleet](../STH_war.42.md) - `STH_war.42` - Country event, 1 option, triggered only
-- [Defector located, send the fleet](../STH_war.43.md) - `STH_war.43` - Country event, 1 option, triggered only
-- [Defector successfully retrieved](../STH_war.44.md) - `STH_war.44` - Fleet event, 1 option, triggered only
-- [Defector successfully retrieved](../STH_war.45.md) - `STH_war.45` - Fleet event, 1 option, triggered only
-- [Defector wishes to talk to us](../STH_war.46.md) - `STH_war.46` - Country event, 4 options, triggered only
-- [Defector wishes to talk to us](../STH_war.47.md) - `STH_war.47` - Country event, 5 options, triggered only
-- [Defector operation successfully completed](../STH_war.48.md) - `STH_war.48` - Country event, 1 option, triggered only
-- [Defector operation successfully completed](../STH_war.49.md) - `STH_war.49` - Country event, 1 option, triggered only
-- [We have been betrayed!](../STH_war.50.md) - `STH_war.50` - Country event, 1 option, triggered only
-- [The ship has been sabotaged](../STH_war.51.md) - `STH_war.51` - Country event, 1 option, triggered only
-- [We have been betrayed!](../STH_war.52.md) - `STH_war.52` - Country event, 1 option, triggered only
-- [We have been betrayed!](../STH_war.53.md) - `STH_war.53` - Country event, 1 option, triggered only
-- [Mission Complete](../STH_war.54.md) - `STH_war.54` - Country event, 1 option, triggered only
-- [System targeted for hostile takeover](../STH_war.99.md) - `STH_war.99` - Country event, 3 options, triggered only
-- [System targeted for hostile takeover](../STH_war.100.md) - `STH_war.100` - Country event, 1 option, triggered only
-- [STH_war.101](../STH_war.101.md) - `STH_war.101` - Ship event, 0 options, hidden, triggered only
-- [System Successfully Captured](../STH_war.102.md) - `STH_war.102` - Country event, 1 option, triggered only
-- [System Successfully Captured](../STH_war.103.md) - `STH_war.103` - Country event, 1 option, triggered only
-- [System Successfully Captured](../STH_war.104.md) - `STH_war.104` - Country event, 1 option, triggered only
-- [System Successfully Captured](../STH_war.105.md) - `STH_war.105` - Country event, 1 option, triggered only
-- [System Successfully Invaded](../STH_war.106.md) - `STH_war.106` - Country event, 1 option, triggered only
-- [STH_war.300](../STH_war.300.md) - `STH_war.300` - Country event, 0 options, hidden, triggered only
-- [STH_war.301](../STH_war.301.md) - `STH_war.301` - Country event, 0 options, hidden, triggered only
-- [STH_war.302](../STH_war.302.md) - `STH_war.302` - Country event, 0 options, hidden, triggered only
-- [STH_war.303](../STH_war.303.md) - `STH_war.303` - Country event, 0 options, hidden, triggered only
-- [STH_war.304](../STH_war.304.md) - `STH_war.304` - Country event, 0 options, hidden, triggered only
-- [STH_war.305](../STH_war.305.md) - `STH_war.305` - Country event, 0 options, hidden, triggered only
-- [STH_war.306](../STH_war.306.md) - `STH_war.306` - Country event, 0 options, hidden, triggered only
-- [STH_war.307](../STH_war.307.md) - `STH_war.307` - Country event, 0 options, hidden, triggered only
-- [STH_war.308](../STH_war.308.md) - `STH_war.308` - Country event, 0 options, hidden, triggered only
-- [STH_war.500](../STH_war.500.md) - `STH_war.500` - Country event, 0 options, hidden, triggered only
-- [A call for help](../STH_war.501.md) - `STH_war.501` - Country event, 5 options, triggered only
-- [A call for help](../STH_war.502.md) - `STH_war.502` - Country event, 2 options, triggered only
-- [Aid in our darkest hour](../STH_war.503.md) - `STH_war.503` - Country event, 1 option, triggered only
-- [Abandoned by our neighbours](../STH_war.504.md) - `STH_war.504` - Country event, 1 option, triggered only
-- [\[war_sos_help_country.GetName\] joins the war against us](../STH_war.505.md) - `STH_war.505` - Country event, 1 option, triggered only
-- [STH_war.550](../STH_war.550.md) - `STH_war.550` - Country event, 0 options, hidden, triggered only
-- [STH_war.994](../STH_war.994.md) - `STH_war.994` - Country event, 0 options, hidden, triggered only
-- [STH_war.995](../STH_war.995.md) - `STH_war.995` - Country event, 0 options, hidden, triggered only
-- [STH_war.996](../STH_war.996.md) - `STH_war.996` - Country event, 0 options, hidden, triggered only
-- [STH_war.997](../STH_war.997.md) - `STH_war.997` - Country event, 0 options, hidden, triggered only
-- [STH_war.998](../STH_war.998.md) - `STH_war.998` - Country event, 0 options, hidden, triggered only
-- [STH_war.999](../STH_war.999.md) - `STH_war.999` - Country event, 0 options, hidden, triggered only
-- [Target Successfully Retrieved](../STH_war.1000.md) - `STH_war.1000` - Fleet event, 1 option, triggered only
-- [STH_war.1001](../STH_war.1001.md) - `STH_war.1001` - Country event, 0 options, hidden, triggered only
-- [War Intel Received](../STH_war.2000.md) - `STH_war.2000` - Country event, 2 options, triggered only
-- [STH_war.2001](../STH_war.2001.md) - `STH_war.2001` - Country event, 0 options, hidden, triggered only
-- [STH_war.2002](../STH_war.2002.md) - `STH_war.2002` - Country event, 0 options, hidden, triggered only
-- [STH_war.2050](../STH_war.2050.md) - `STH_war.2050` - Country event, 0 options, hidden, triggered only
-- [STH_war.2065](../STH_war.2065.md) - `STH_war.2065` - Country event, 0 options, hidden, triggered only
-- [STH_war.2066](../STH_war.2066.md) - `STH_war.2066` - Country event, 0 options, hidden, triggered only
-- [STH_war.2070](../STH_war.2070.md) - `STH_war.2070` - Country event, 0 options, hidden, triggered only
-- [STH_war.2071](../STH_war.2071.md) - `STH_war.2071` - Country event, 0 options, hidden, triggered only
-- [STH_war.9951](../STH_war.9951.md) - `STH_war.9951` - Country event, 0 options, hidden, triggered only
-- [STH_war.9961](../STH_war.9961.md) - `STH_war.9961` - Country event, 0 options, hidden, triggered only
-- [STH_war.9971](../STH_war.9971.md) - `STH_war.9971` - Country event, 0 options, hidden, triggered only
+- [STH_war.0](https://www.stnewhorizons.org/ai/events/STH_war.0.md) - `STH_war.0` - Country event, 0 options, hidden, triggered only
+- [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) - `STH_war.1` - Country event, 3 options, triggered only
+- [Planet Invasion Successful](https://www.stnewhorizons.org/ai/events/STH_war.2.md) - `STH_war.2` - Country event, 1 option, triggered only
+- [Strategic Target Identified](https://www.stnewhorizons.org/ai/events/STH_war.3.md) - `STH_war.3` - Country event, 1 option, triggered only
+- [Enemy Codes Changed](https://www.stnewhorizons.org/ai/events/STH_war.4.md) - `STH_war.4` - Country event, 1 option, triggered only
+- [Incoming Distress Call](https://www.stnewhorizons.org/ai/events/STH_war.10.md) - `STH_war.10` - Country event, 2 options, triggered only
+- [Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.11.md) - `STH_war.11` - Country event, 2 options, triggered only
+- [Crew Rescued from Planet](https://www.stnewhorizons.org/ai/events/STH_war.12.md) - `STH_war.12` - Ship event, 1 option, triggered only
+- [Unable to Save the Missing Crew](https://www.stnewhorizons.org/ai/events/STH_war.13.md) - `STH_war.13` - Country event, 1 option, triggered only
+- [STH_war.14](https://www.stnewhorizons.org/ai/events/STH_war.14.md) - `STH_war.14` - Fleet event, 0 options, hidden, triggered only
+- [Safe Return of Our Missing Crew](https://www.stnewhorizons.org/ai/events/STH_war.15.md) - `STH_war.15` - Country event, 1 option, triggered only
+- [War Mission: Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.21.md) - `STH_war.21` - Country event, 3 options, triggered only
+- [Federation Flagship Ready to Respond](https://www.stnewhorizons.org/ai/events/STH_war.22.md) - `STH_war.22` - Country event, 1 option, triggered only
+- [STH_war.23](https://www.stnewhorizons.org/ai/events/STH_war.23.md) - `STH_war.23` - Fleet event, 0 options, hidden, triggered only
+- [Crew Rescued from Planet](https://www.stnewhorizons.org/ai/events/STH_war.24.md) - `STH_war.24` - Country event, 1 option, triggered only
+- [Unable to Save the Missing Crew](https://www.stnewhorizons.org/ai/events/STH_war.25.md) - `STH_war.25` - Country event, 1 option, triggered only
+- [Safe Return of Our Missing Crew](https://www.stnewhorizons.org/ai/events/STH_war.26.md) - `STH_war.26` - Country event, 1 option, triggered only
+- [Ship Salvage Operation](https://www.stnewhorizons.org/ai/events/STH_war.27.md) - `STH_war.27` - Ship event, 2 options, triggered only
+- [Ship Repaired Successfully](https://www.stnewhorizons.org/ai/events/STH_war.28.md) - `STH_war.28` - Ship event, 1 option, triggered only
+- [Unable to Repair Ship](https://www.stnewhorizons.org/ai/events/STH_war.29.md) - `STH_war.29` - Ship event, 1 option, triggered only
+- [Ship Explodes with Repair Crew Onboard](https://www.stnewhorizons.org/ai/events/STH_war.30.md) - `STH_war.30` - Ship event, 1 option, triggered only
+- [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.40.md) - `STH_war.40` - Country event, 3 options, triggered only
+- [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.41.md) - `STH_war.41` - Country event, 1 option, triggered only
+- [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.42.md) - `STH_war.42` - Country event, 1 option, triggered only
+- [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.43.md) - `STH_war.43` - Country event, 1 option, triggered only
+- [Defector successfully retrieved](https://www.stnewhorizons.org/ai/events/STH_war.44.md) - `STH_war.44` - Fleet event, 1 option, triggered only
+- [Defector successfully retrieved](https://www.stnewhorizons.org/ai/events/STH_war.45.md) - `STH_war.45` - Fleet event, 1 option, triggered only
+- [Defector wishes to talk to us](https://www.stnewhorizons.org/ai/events/STH_war.46.md) - `STH_war.46` - Country event, 4 options, triggered only
+- [Defector wishes to talk to us](https://www.stnewhorizons.org/ai/events/STH_war.47.md) - `STH_war.47` - Country event, 5 options, triggered only
+- [Defector operation successfully completed](https://www.stnewhorizons.org/ai/events/STH_war.48.md) - `STH_war.48` - Country event, 1 option, triggered only
+- [Defector operation successfully completed](https://www.stnewhorizons.org/ai/events/STH_war.49.md) - `STH_war.49` - Country event, 1 option, triggered only
+- [We have been betrayed!](https://www.stnewhorizons.org/ai/events/STH_war.50.md) - `STH_war.50` - Country event, 1 option, triggered only
+- [The ship has been sabotaged](https://www.stnewhorizons.org/ai/events/STH_war.51.md) - `STH_war.51` - Country event, 1 option, triggered only
+- [We have been betrayed!](https://www.stnewhorizons.org/ai/events/STH_war.52.md) - `STH_war.52` - Country event, 1 option, triggered only
+- [We have been betrayed!](https://www.stnewhorizons.org/ai/events/STH_war.53.md) - `STH_war.53` - Country event, 1 option, triggered only
+- [Mission Complete](https://www.stnewhorizons.org/ai/events/STH_war.54.md) - `STH_war.54` - Country event, 1 option, triggered only
+- [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.99.md) - `STH_war.99` - Country event, 3 options, triggered only
+- [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.100.md) - `STH_war.100` - Country event, 1 option, triggered only
+- [STH_war.101](https://www.stnewhorizons.org/ai/events/STH_war.101.md) - `STH_war.101` - Ship event, 0 options, hidden, triggered only
+- [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.102.md) - `STH_war.102` - Country event, 1 option, triggered only
+- [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.103.md) - `STH_war.103` - Country event, 1 option, triggered only
+- [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.104.md) - `STH_war.104` - Country event, 1 option, triggered only
+- [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.105.md) - `STH_war.105` - Country event, 1 option, triggered only
+- [System Successfully Invaded](https://www.stnewhorizons.org/ai/events/STH_war.106.md) - `STH_war.106` - Country event, 1 option, triggered only
+- [STH_war.300](https://www.stnewhorizons.org/ai/events/STH_war.300.md) - `STH_war.300` - Country event, 0 options, hidden, triggered only
+- [STH_war.301](https://www.stnewhorizons.org/ai/events/STH_war.301.md) - `STH_war.301` - Country event, 0 options, hidden, triggered only
+- [STH_war.302](https://www.stnewhorizons.org/ai/events/STH_war.302.md) - `STH_war.302` - Country event, 0 options, hidden, triggered only
+- [STH_war.303](https://www.stnewhorizons.org/ai/events/STH_war.303.md) - `STH_war.303` - Country event, 0 options, hidden, triggered only
+- [STH_war.304](https://www.stnewhorizons.org/ai/events/STH_war.304.md) - `STH_war.304` - Country event, 0 options, hidden, triggered only
+- [STH_war.305](https://www.stnewhorizons.org/ai/events/STH_war.305.md) - `STH_war.305` - Country event, 0 options, hidden, triggered only
+- [STH_war.306](https://www.stnewhorizons.org/ai/events/STH_war.306.md) - `STH_war.306` - Country event, 0 options, hidden, triggered only
+- [STH_war.307](https://www.stnewhorizons.org/ai/events/STH_war.307.md) - `STH_war.307` - Country event, 0 options, hidden, triggered only
+- [STH_war.308](https://www.stnewhorizons.org/ai/events/STH_war.308.md) - `STH_war.308` - Country event, 0 options, hidden, triggered only
+- [STH_war.500](https://www.stnewhorizons.org/ai/events/STH_war.500.md) - `STH_war.500` - Country event, 0 options, hidden, triggered only
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.501.md) - `STH_war.501` - Country event, 5 options, triggered only
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) - `STH_war.502` - Country event, 2 options, triggered only
+- [Aid in our darkest hour](https://www.stnewhorizons.org/ai/events/STH_war.503.md) - `STH_war.503` - Country event, 1 option, triggered only
+- [Abandoned by our neighbours](https://www.stnewhorizons.org/ai/events/STH_war.504.md) - `STH_war.504` - Country event, 1 option, triggered only
+- [\[war_sos_help_country.GetName\] joins the war against us](https://www.stnewhorizons.org/ai/events/STH_war.505.md) - `STH_war.505` - Country event, 1 option, triggered only
+- [STH_war.550](https://www.stnewhorizons.org/ai/events/STH_war.550.md) - `STH_war.550` - Country event, 0 options, hidden, triggered only
+- [STH_war.994](https://www.stnewhorizons.org/ai/events/STH_war.994.md) - `STH_war.994` - Country event, 0 options, hidden, triggered only
+- [STH_war.995](https://www.stnewhorizons.org/ai/events/STH_war.995.md) - `STH_war.995` - Country event, 0 options, hidden, triggered only
+- [STH_war.996](https://www.stnewhorizons.org/ai/events/STH_war.996.md) - `STH_war.996` - Country event, 0 options, hidden, triggered only
+- [STH_war.997](https://www.stnewhorizons.org/ai/events/STH_war.997.md) - `STH_war.997` - Country event, 0 options, hidden, triggered only
+- [STH_war.998](https://www.stnewhorizons.org/ai/events/STH_war.998.md) - `STH_war.998` - Country event, 0 options, hidden, triggered only
+- [STH_war.999](https://www.stnewhorizons.org/ai/events/STH_war.999.md) - `STH_war.999` - Country event, 0 options, hidden, triggered only
+- [Target Successfully Retrieved](https://www.stnewhorizons.org/ai/events/STH_war.1000.md) - `STH_war.1000` - Fleet event, 1 option, triggered only
+- [STH_war.1001](https://www.stnewhorizons.org/ai/events/STH_war.1001.md) - `STH_war.1001` - Country event, 0 options, hidden, triggered only
+- [War Intel Received](https://www.stnewhorizons.org/ai/events/STH_war.2000.md) - `STH_war.2000` - Country event, 2 options, triggered only
+- [STH_war.2001](https://www.stnewhorizons.org/ai/events/STH_war.2001.md) - `STH_war.2001` - Country event, 0 options, hidden, triggered only
+- [STH_war.2002](https://www.stnewhorizons.org/ai/events/STH_war.2002.md) - `STH_war.2002` - Country event, 0 options, hidden, triggered only
+- [STH_war.2050](https://www.stnewhorizons.org/ai/events/STH_war.2050.md) - `STH_war.2050` - Country event, 0 options, hidden, triggered only
+- [STH_war.2065](https://www.stnewhorizons.org/ai/events/STH_war.2065.md) - `STH_war.2065` - Country event, 0 options, hidden, triggered only
+- [STH_war.2066](https://www.stnewhorizons.org/ai/events/STH_war.2066.md) - `STH_war.2066` - Country event, 0 options, hidden, triggered only
+- [STH_war.2070](https://www.stnewhorizons.org/ai/events/STH_war.2070.md) - `STH_war.2070` - Country event, 0 options, hidden, triggered only
+- [STH_war.2071](https://www.stnewhorizons.org/ai/events/STH_war.2071.md) - `STH_war.2071` - Country event, 0 options, hidden, triggered only
+- [STH_war.9951](https://www.stnewhorizons.org/ai/events/STH_war.9951.md) - `STH_war.9951` - Country event, 0 options, hidden, triggered only
+- [STH_war.9961](https://www.stnewhorizons.org/ai/events/STH_war.9961.md) - `STH_war.9961` - Country event, 0 options, hidden, triggered only
+- [STH_war.9971](https://www.stnewhorizons.org/ai/events/STH_war.9971.md) - `STH_war.9971` - Country event, 0 options, hidden, triggered only

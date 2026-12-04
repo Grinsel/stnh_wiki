@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_nuclear_torpedo`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_nuclear_torpedo](https://www.stnewhorizons.org/tech.html?focus=tech_nuclear_torpedo)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Space Ballistics](tech_engineering_advanced_649.md) (`tech_engineering_advanced_649`)
+- [Advanced Space Ballistics](https://www.stnewhorizons.org/ai/tech/tech_engineering_advanced_649.md) (`tech_engineering_advanced_649`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Nuclear Torpedo](../components/TORPEDO_A_SPATIAL_TORPEDO_1.md) (`TORPEDO_A_SPATIAL_TORPEDO_1`)
-- [Light Nuclear Torpedo](../components/TORPEDO_B_SPATIAL_TORPEDO_1.md) (`TORPEDO_B_SPATIAL_TORPEDO_1`)
-- [Medium Nuclear Torpedo](../components/TORPEDO_C_SPATIAL_TORPEDO_1.md) (`TORPEDO_C_SPATIAL_TORPEDO_1`)
-- [Heavy Nuclear Torpedo](../components/TORPEDO_D_SPATIAL_TORPEDO_1.md) (`TORPEDO_D_SPATIAL_TORPEDO_1`)
-- [Very Heavy Nuclear Torpedo](../components/TORPEDO_E_SPATIAL_TORPEDO_1.md) (`TORPEDO_E_SPATIAL_TORPEDO_1`)
+- [Miniaturised Nuclear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_SPATIAL_TORPEDO_1.md) (`TORPEDO_A_SPATIAL_TORPEDO_1`)
+- [Light Nuclear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_SPATIAL_TORPEDO_1.md) (`TORPEDO_B_SPATIAL_TORPEDO_1`)
+- [Medium Nuclear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_SPATIAL_TORPEDO_1.md) (`TORPEDO_C_SPATIAL_TORPEDO_1`)
+- [Heavy Nuclear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_SPATIAL_TORPEDO_1.md) (`TORPEDO_D_SPATIAL_TORPEDO_1`)
+- [Very Heavy Nuclear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_SPATIAL_TORPEDO_1.md) (`TORPEDO_E_SPATIAL_TORPEDO_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_fluid_413`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_fluid_413](https://www.stnewhorizons.org/tech.html?focus=tech_society_fluid_413)
 
 ## Properties
@@ -26,20 +26,20 @@ By standardising our designs even more, we can now mass produce our starships at
 
 All of these must be researched first:
 
-- [Naval Command Buoy Network](tech_society_naval_404.md) (`tech_society_naval_404`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Naval Command Buoy Network](https://www.stnewhorizons.org/ai/tech/tech_society_naval_404.md) (`tech_society_naval_404`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (7)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Ship Marine Training](tech_society_marines_2.md) (`tech_society_marines_2`)
-- [Alpha Hunting Party](tech_society_hir_marines_3.md) (`tech_society_hir_marines_3`)
-- [Fleet Liaison](tech_society_02238.md) (`tech_society_02238`)
-- [Interstellar Warfare](tech_society_interstellar_410.md) (`tech_society_interstellar_410`)
-- [Jem'Hadar Alpha Troopers](tech_society_dom_marines_2.md) (`tech_society_dom_marines_2`)
-- [Klingon Invasion Mastery](tech_society_kdf_marines_3.md) (`tech_society_kdf_marines_3`)
-- [Starfleet Marine Detachment](tech_society_fed_marines.md) (`tech_society_fed_marines`)
+- [Advanced Ship Marine Training](https://www.stnewhorizons.org/ai/tech/tech_society_marines_2.md) (`tech_society_marines_2`)
+- [Alpha Hunting Party](https://www.stnewhorizons.org/ai/tech/tech_society_hir_marines_3.md) (`tech_society_hir_marines_3`)
+- [Fleet Liaison](https://www.stnewhorizons.org/ai/tech/tech_society_02238.md) (`tech_society_02238`)
+- [Interstellar Warfare](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_410.md) (`tech_society_interstellar_410`)
+- [Jem'Hadar Alpha Troopers](https://www.stnewhorizons.org/ai/tech/tech_society_dom_marines_2.md) (`tech_society_dom_marines_2`)
+- [Klingon Invasion Mastery](https://www.stnewhorizons.org/ai/tech/tech_society_kdf_marines_3.md) (`tech_society_kdf_marines_3`)
+- [Starfleet Marine Detachment](https://www.stnewhorizons.org/ai/tech/tech_society_fed_marines.md) (`tech_society_fed_marines`)
 
 ## Effects
 
@@ -51,4 +51,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

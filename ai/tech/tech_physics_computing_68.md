@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_68`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_68](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_68)
 
 ## Properties
@@ -26,7 +26,7 @@ This dedicated and independent computer module would monitor our ships hardware 
 
 All of these must be researched first:
 
-- [Listening Post](tech_physics_computing_29.md) (`tech_physics_computing_29`)
+- [Listening Post](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_29.md) (`tech_physics_computing_29`)
 
 ## Leads to
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Anti-Viral Defences](../components/required_aura_cruiser_defense.md) (`required_aura_cruiser_defense`)
+- [Anti-Viral Defences](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_defense.md) (`required_aura_cruiser_defense`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

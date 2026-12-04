@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.2`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.2](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.2)
 
 ## Properties
@@ -54,7 +54,7 @@ Button text key: `STH_sona_story.2.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"baku_planet_country"* is set
-  - Trigger event [STH_sona_story.3](STH_sona_story.3.md) after 5 days
+  - Trigger event [STH_sona_story.3](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) after 5 days
 
 ### AI weight
 
@@ -64,7 +64,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`)
+- [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`)
 
 ## Option 2 of 2: No, we should be done with the Ba'ku.
 
@@ -74,22 +74,22 @@ Button text key: `STH_sona_story.2.b`
 
 Events that fire this event:
 
-- [`STH_sona_story.1`](STH_sona_story.1.md) - via its own effects (not a specific option)
+- [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`) - from option 1
+- [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](STH_sona_story.1.md); this event is at depth 1.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_sona_story.1`](STH_sona_story.1.md)
-- depth 1: [Fountain of Youth](STH_sona_story.2.md) (`STH_sona_story.2`) <- **this event**
+- depth 0: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md)
+- depth 1: [Fountain of Youth](https://www.stnewhorizons.org/ai/events/STH_sona_story.2.md) (`STH_sona_story.2`) <- **this event**
 
 ## Flags set by this event
 
@@ -97,4 +97,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

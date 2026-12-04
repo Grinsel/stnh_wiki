@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.35`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.35](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.35)
 
 ## Properties
@@ -112,7 +112,7 @@ Button text key: `STH_synthetics.35.a`
   - **Where:**
     - Fleet flag *"the_la_sirena"* is set
   - Set Location: Event Target:Coppelius Planet
-- Trigger event [STH_synthetics.36](STH_synthetics.36.md) after 1 days
+- Trigger event [STH_synthetics.36](https://www.stnewhorizons.org/ai/events/STH_synthetics.36.md) after 1 days
 - Set country flag *"la_sirena_crew_backup"*
 - Set country flag *"la_sirena_outcome_backup"*
 
@@ -124,7 +124,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Broken Pieces](STH_synthetics.36.md) (`STH_synthetics.36`)
+- [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.36.md) (`STH_synthetics.36`)
 
 ### Flags set
 
@@ -140,13 +140,13 @@ Button text key: `STH_synthetics.35.b`
   - **Where:**
     - Fleet flag *"the_la_sirena"* is set
   - Set Location: Event Target:Coppelius Planet
-- Trigger event [STH_synthetics.36](STH_synthetics.36.md) after 1 days
+- Trigger event [STH_synthetics.36](https://www.stnewhorizons.org/ai/events/STH_synthetics.36.md) after 1 days
 - Set country flag *"la_sirena_crew_no_backup"*
 - Set country flag *"la_sirena_outcome_no_backup"*
 
 ### Triggers events
 
-- [Broken Pieces](STH_synthetics.36.md) (`STH_synthetics.36`)
+- [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.36.md) (`STH_synthetics.36`)
 
 ### Flags set
 
@@ -156,30 +156,30 @@ Button text key: `STH_synthetics.35.b`
 
 Events that fire this event:
 
-- [Broken Pieces](STH_synthetics.34.md) (`STH_synthetics.34`) - via option 1 "Stay on course."
+- [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.34.md) (`STH_synthetics.34`) - via option 1 "Stay on course."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Broken Pieces](STH_synthetics.36.md) (`STH_synthetics.36`) - from option 1, option 2
+- [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.36.md) (`STH_synthetics.36`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 9.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`)
-- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`)
-- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.125.md) (`STH_admonition.125`)
-- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.126.md) (`STH_admonition.126`)
-- depth 6: [`STH_synthetics.1`](STH_synthetics.1.md)
-- depth 7: [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`)
-- depth 8: [Broken Pieces](STH_synthetics.34.md) (`STH_synthetics.34`)
-- depth 9: [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`)
+- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`)
+- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.125.md) (`STH_admonition.125`)
+- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.126.md) (`STH_admonition.126`)
+- depth 6: [`STH_synthetics.1`](https://www.stnewhorizons.org/ai/events/STH_synthetics.1.md)
+- depth 7: [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`)
+- depth 8: [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.34.md) (`STH_synthetics.34`)
+- depth 9: [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`) <- **this event**
 
 ## Situation log event chains
 
@@ -191,7 +191,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `crew_recruited` (goal 5)
 - **Picture:** `sth_GFX_evt_LaSirena`
 - **Source file:** `STH_picard_1_event_chains.txt`
-- **Other events referring to it (8):** [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`), [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`), [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](STH_synthetics.32.md) (`STH_synthetics.32`), [Zhat Vash: Day of Annihilation](STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- **Other events referring to it (8):** [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`), [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`), [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.32.md) (`STH_synthetics.32`), [Zhat Vash: Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ## Flags set by this event
 
@@ -199,4 +199,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

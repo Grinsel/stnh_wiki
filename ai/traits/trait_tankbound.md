@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_tankbound`
-- **Listed in:** [Traits > Species traits > Shroud species traits](index.md)
+- **Listed in:** [Traits > Species traits > Shroud species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.shroud-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_tankbound](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_tankbound)
 
 ## Description
@@ -28,8 +28,8 @@ This species lives out its existence suspended in a vat of specialized bio-fluid
 
 Cannot be combined with:
 
-- [Weak](trait_weak.md) (`trait_weak`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

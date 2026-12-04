@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_agency.50`
-- **Listed in:** [Events > STH_agency](groups/sth-agency.md)
+- **Listed in:** [Events > STH_agency](https://www.stnewhorizons.org/ai/events/groups/sth-agency.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.50](https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.50)
 
 ## Properties
@@ -118,7 +118,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.80](STH_agency.80.md)
+  - Trigger event [STH_agency.80](https://www.stnewhorizons.org/ai/events/STH_agency.80.md)
 
 ### AI weight
 
@@ -128,7 +128,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Interspecies Medical Exchange](STH_agency.80.md) (`STH_agency.80`)
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.80.md) (`STH_agency.80`)
 
 ## Option 4 of 6: Request an I.M.E. doctor.
 
@@ -148,7 +148,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.60](STH_agency.60.md)
+  - Trigger event [STH_agency.60](https://www.stnewhorizons.org/ai/events/STH_agency.60.md)
 
 ### AI weight
 
@@ -162,7 +162,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Interspecies Medical Exchange](STH_agency.60.md) (`STH_agency.60`)
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.60.md) (`STH_agency.60`)
 
 ## Option 5 of 6: Loan a doctor to the I.M.E.
 
@@ -180,7 +180,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.70](STH_agency.70.md)
+  - Trigger event [STH_agency.70](https://www.stnewhorizons.org/ai/events/STH_agency.70.md)
 
 ### AI weight
 
@@ -194,7 +194,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Interspecies Medical Exchange](STH_agency.70.md) (`STH_agency.70`)
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.70.md) (`STH_agency.70`)
 
 ## Option 6 of 6: Exit.
 
@@ -217,37 +217,37 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Interspecies Medical Exchange](STH_agency.5.md) (`STH_agency.5`) - via option 1 "Join the Interspecies Medical Exchange."
-- [`STH_agency.10`](STH_agency.10.md) - via its own effects (not a specific option)
-- [Interspecies Medical Exchange](STH_agency.60.md) (`STH_agency.60`) - via option 3 "Back."
-- [Interspecies Medical Exchange](STH_agency.70.md) (`STH_agency.70`) - via option 3 "Back."
-- [Interspecies Medical Exchange](STH_agency.80.md) (`STH_agency.80`) - via option 2 "Back."
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 17 "Interspecies Medical Exchange Menu."
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.5.md) (`STH_agency.5`) - via option 1 "Join the Interspecies Medical Exchange."
+- [`STH_agency.10`](https://www.stnewhorizons.org/ai/events/STH_agency.10.md) - via its own effects (not a specific option)
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.60.md) (`STH_agency.60`) - via option 3 "Back."
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.70.md) (`STH_agency.70`) - via option 3 "Back."
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.80.md) (`STH_agency.80`) - via option 2 "Back."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 17 "Interspecies Medical Exchange Menu."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Interspecies Medical Exchange](STH_agency.60.md) (`STH_agency.60`) - from option 4
-- [Interspecies Medical Exchange](STH_agency.70.md) (`STH_agency.70`) - from option 5
-- [Interspecies Medical Exchange](STH_agency.80.md) (`STH_agency.80`) - from option 3
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.60.md) (`STH_agency.60`) - from option 4
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.70.md) (`STH_agency.70`) - from option 5
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.80.md) (`STH_agency.80`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Interspecies Medical Exchange](STH_agency.50.md) (`STH_agency.50`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.50.md) (`STH_agency.50`) <- **this event**
 
 ## Flags set by this event
 
@@ -255,4 +255,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

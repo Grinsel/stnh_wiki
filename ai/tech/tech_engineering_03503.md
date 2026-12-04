@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03503`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03503](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03503)
 
 ## Properties
@@ -26,14 +26,14 @@ Lessons learnt over the past few years of space flight have allowed designers to
 
 All of these must be researched first:
 
-- [Emmette-Type Frigate](tech_emette_frigate.md) (`tech_emette_frigate`)
-- [Starfleet Design Principles](tech_starfleet_design.md) (`tech_starfleet_design`)
+- [Emmette-Type Frigate](https://www.stnewhorizons.org/ai/tech/tech_emette_frigate.md) (`tech_emette_frigate`)
+- [Starfleet Design Principles](https://www.stnewhorizons.org/ai/tech/tech_starfleet_design.md) (`tech_starfleet_design`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The NX Project](tech_engineering_03504.md) (`tech_engineering_03504`)
+- [The NX Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03504.md) (`tech_engineering_03504`)
 
 ## Effects (1)
 
@@ -41,7 +41,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +10% Armor Hit Points (`ship_armor_mult` = `0.1`; via component [Neptune-Class](../components/required_data_fed_frigate_emette_2.md) (`required_data_fed_frigate_emette_2`))
+- +10% Armor Hit Points (`ship_armor_mult` = `0.1`; via component [Neptune-Class](https://www.stnewhorizons.org/ai/components/required_data_fed_frigate_emette_2.md) (`required_data_fed_frigate_emette_2`))
 
 ## Unlocks
 
@@ -59,12 +59,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Neptune-Class](../components/required_data_fed_frigate_emette_2.md) (`required_data_fed_frigate_emette_2`)
+- [Neptune-Class](https://www.stnewhorizons.org/ai/components/required_data_fed_frigate_emette_2.md) (`required_data_fed_frigate_emette_2`)
 
 ### Ship types (1)
 
-- [Light Cruiser](../ships/fed_light_cruiser_intrepid_type.md) (`fed_light_cruiser_intrepid_type`)
+- [Light Cruiser](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_intrepid_type.md) (`fed_light_cruiser_intrepid_type`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.140`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.140](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.140)
 
 ## Properties
@@ -42,21 +42,21 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [The Quarantine Horizon](STH_lembatta.50.md) (`STH_lembatta.50`) - via its own effects (not a specific option)
-- [The Veil Relay](STH_lembatta.104.md) (`STH_lembatta.104`) - via its own effects (not a specific option)
+- [The Quarantine Horizon](https://www.stnewhorizons.org/ai/events/STH_lembatta.50.md) (`STH_lembatta.50`) - via its own effects (not a specific option)
+- [The Veil Relay](https://www.stnewhorizons.org/ai/events/STH_lembatta.104.md) (`STH_lembatta.104`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`); this event is at depth 5.
+Part of a chain of 14 events linked by triggering. Chain start: [The Beacon Speaks](https://www.stnewhorizons.org/ai/events/STH_lembatta.101.md) (`STH_lembatta.101`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`)
-- depth 1: [Opportunity: Acheron Relay Observatory](STH_lembatta.161.md) (`STH_lembatta.161`)
-- depth 2: [Lembatta Expedition Log](STH_lembatta.160.md) (`STH_lembatta.160`)
-- depth 3: [Opportunity: Stabilize the Veil Relay](STH_lembatta.162.md) (`STH_lembatta.162`)
-- depth 4: [The Veil Relay](STH_lembatta.104.md) (`STH_lembatta.104`)
-- depth 5: [`STH_lembatta.140`](STH_lembatta.140.md) <- **this event**
+- depth 0: [The Beacon Speaks](https://www.stnewhorizons.org/ai/events/STH_lembatta.101.md) (`STH_lembatta.101`)
+- depth 1: [Opportunity: Acheron Relay Observatory](https://www.stnewhorizons.org/ai/events/STH_lembatta.161.md) (`STH_lembatta.161`)
+- depth 2: [Lembatta Expedition Log](https://www.stnewhorizons.org/ai/events/STH_lembatta.160.md) (`STH_lembatta.160`)
+- depth 3: [Opportunity: Stabilize the Veil Relay](https://www.stnewhorizons.org/ai/events/STH_lembatta.162.md) (`STH_lembatta.162`)
+- depth 4: [The Veil Relay](https://www.stnewhorizons.org/ai/events/STH_lembatta.104.md) (`STH_lembatta.104`)
+- depth 5: [`STH_lembatta.140`](https://www.stnewhorizons.org/ai/events/STH_lembatta.140.md) <- **this event**
 
 ## Flags set by this event
 
@@ -64,4 +64,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_TEMPORAL_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_TEMPORAL_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_TEMPORAL_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Temporal Warhead: 12 Isotons
 
 Technologies required to use this component:
 
-- [Early Temporal Warhead](../tech/tech_engineering_rocketry_1673.md) (`tech_engineering_rocketry_1673`)
+- [Early Temporal Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1673.md) (`tech_engineering_rocketry_1673`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Temporal Torpedo](TORPEDO_D_TEMPORAL_TORPEDO_2.md) (`TORPEDO_D_TEMPORAL_TORPEDO_2`)
-- **Upgrade path from here:** Heavy Temporal Warhead -> [Heavy Temporal Torpedo](TORPEDO_D_TEMPORAL_TORPEDO_2.md) (`TORPEDO_D_TEMPORAL_TORPEDO_2`) -> [Heavy Temporal Torpedo III](TORPEDO_D_TEMPORAL_TORPEDO_3.md) (`TORPEDO_D_TEMPORAL_TORPEDO_3`) -> [Heavy Temporal Torpedo IV](TORPEDO_D_TEMPORAL_TORPEDO_4.md) (`TORPEDO_D_TEMPORAL_TORPEDO_4`) -> [Heavy Temporal Torpedo V](TORPEDO_D_TEMPORAL_TORPEDO_5.md) (`TORPEDO_D_TEMPORAL_TORPEDO_5`)
+- **Upgrades to:** [Heavy Temporal Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TEMPORAL_TORPEDO_2.md) (`TORPEDO_D_TEMPORAL_TORPEDO_2`)
+- **Upgrade path from here:** Heavy Temporal Warhead -> [Heavy Temporal Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TEMPORAL_TORPEDO_2.md) (`TORPEDO_D_TEMPORAL_TORPEDO_2`) -> [Heavy Temporal Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TEMPORAL_TORPEDO_3.md) (`TORPEDO_D_TEMPORAL_TORPEDO_3`) -> [Heavy Temporal Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TEMPORAL_TORPEDO_4.md) (`TORPEDO_D_TEMPORAL_TORPEDO_4`) -> [Heavy Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TEMPORAL_TORPEDO_5.md) (`TORPEDO_D_TEMPORAL_TORPEDO_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

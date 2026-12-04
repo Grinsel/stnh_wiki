@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `chemist`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=chemist](https://www.stnewhorizons.org/economy.html?tab=jobs&select=chemist)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Ketracel White](../resources/sr_ketracel_white.md) (`sr_ketracel_white`) +5
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2, [Food](../resources/food.md) (`food`) -2, [Minerals](../resources/minerals.md) (`minerals`) -2
+- **Produces:** [Ketracel White](https://www.stnewhorizons.org/ai/resources/sr_ketracel_white.md) (`sr_ketracel_white`) +5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2, [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) -2, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -2
 
 ## Possible (pre-triggers)
 
@@ -69,10 +69,10 @@ Buildings, districts and deposits whose modifiers add this job (`job_chemist_add
 
 ### Buildings (3)
 
-- [Supply Acquisition Site III](../buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`): +400 (triggered planet modifier, only while its condition is met)
-- [Synthetic Ketracel White Refinery I](../buildings/building_chemical_plant_1.md) (`building_chemical_plant_1`): +200 (planet modifier)
-- [Ketracel-White Refinery](../buildings/building_ketracel_white_refinery_1.md) (`building_ketracel_white_refinery_1`): +200 (planet modifier)
+- [Supply Acquisition Site III](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`): +400 (triggered planet modifier, only while its condition is met)
+- [Synthetic Ketracel White Refinery I](https://www.stnewhorizons.org/ai/buildings/building_chemical_plant_1.md) (`building_chemical_plant_1`): +200 (planet modifier)
+- [Ketracel-White Refinery](https://www.stnewhorizons.org/ai/buildings/building_ketracel_white_refinery_1.md) (`building_ketracel_white_refinery_1`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

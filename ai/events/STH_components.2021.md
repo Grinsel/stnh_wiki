@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.2021`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2021](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2021)
 
 ## Properties
@@ -56,7 +56,7 @@ The option can only be picked if:
   - **Randomly choose one of:**
     - **70:**
       - **The source:**
-        - Trigger event [STH_components.2022](STH_components.2022.md) after 2 days
+        - Trigger event [STH_components.2022](https://www.stnewhorizons.org/ai/events/STH_components.2022.md) after 2 days
     - **30:**
       - **Modifier:**
         - `factor = 4`
@@ -72,12 +72,12 @@ The option can only be picked if:
       - **The source's source:**
         - **Kill leader:**
           - Show Notification: **no**
-      - Trigger event [STH_components.2023](STH_components.2023.md) after 1 days
+      - Trigger event [STH_components.2023](https://www.stnewhorizons.org/ai/events/STH_components.2023.md) after 1 days
 
 ### Triggers events
 
-- [\[fromfrom.GetName\] Assimilated](STH_components.2022.md) (`STH_components.2022`)
-- [Attempt Failed](STH_components.2023.md) (`STH_components.2023`)
+- [\[fromfrom.GetName\] Assimilated](https://www.stnewhorizons.org/ai/events/STH_components.2022.md) (`STH_components.2022`)
+- [Attempt Failed](https://www.stnewhorizons.org/ai/events/STH_components.2023.md) (`STH_components.2023`)
 
 ### Flags set
 
@@ -92,28 +92,28 @@ Button text key: `STH_components.2021.b`
 - Tag: Dismiss Leader
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_components.2022](STH_components.2022.md) after 2 days
+    - Trigger event [STH_components.2022](https://www.stnewhorizons.org/ai/events/STH_components.2022.md) after 2 days
 
 ### Triggers events
 
-- [\[fromfrom.GetName\] Assimilated](STH_components.2022.md) (`STH_components.2022`)
+- [\[fromfrom.GetName\] Assimilated](https://www.stnewhorizons.org/ai/events/STH_components.2022.md) (`STH_components.2022`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[fromfrom.GetName\] Assimilated](STH_components.2022.md) (`STH_components.2022`) - from option 1, option 2
-- [Attempt Failed](STH_components.2023.md) (`STH_components.2023`) - from option 1
+- [\[fromfrom.GetName\] Assimilated](https://www.stnewhorizons.org/ai/events/STH_components.2022.md) (`STH_components.2022`) - from option 1, option 2
+- [Attempt Failed](https://www.stnewhorizons.org/ai/events/STH_components.2023.md) (`STH_components.2023`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [\[fromfrom.GetName\] Assimilated](STH_components.2021.md) (`STH_components.2021`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [\[fromfrom.GetName\] Assimilated](https://www.stnewhorizons.org/ai/events/STH_components.2021.md) (`STH_components.2021`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[fromfrom.GetName\] Assimilated](STH_components.2021.md) (`STH_components.2021`) <- **this event**
-- depth 1: [\[fromfrom.GetName\] Assimilated](STH_components.2022.md) (`STH_components.2022`)
-- depth 1: [Attempt Failed](STH_components.2023.md) (`STH_components.2023`)
+- depth 0: [\[fromfrom.GetName\] Assimilated](https://www.stnewhorizons.org/ai/events/STH_components.2021.md) (`STH_components.2021`) <- **this event**
+- depth 1: [\[fromfrom.GetName\] Assimilated](https://www.stnewhorizons.org/ai/events/STH_components.2022.md) (`STH_components.2022`)
+- depth 1: [Attempt Failed](https://www.stnewhorizons.org/ai/events/STH_components.2023.md) (`STH_components.2023`)
 
 ## Flags set by this event
 
@@ -121,4 +121,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

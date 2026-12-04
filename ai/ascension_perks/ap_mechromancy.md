@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_mechromancy`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_mechromancy](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_mechromancy)
 
 ## Properties
@@ -44,9 +44,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Driven Assimilator](../civics/civic_machine_assimilator.md) (`civic_machine_assimilator`) - in: AI weight
-- [Rogue Servitor](../civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: AI weight
+- [Driven Assimilator](https://www.stnewhorizons.org/ai/civics/civic_machine_assimilator.md) (`civic_machine_assimilator`) - in: AI weight
+- [Rogue Servitor](https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: AI weight
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

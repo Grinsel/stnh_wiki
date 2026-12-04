@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_FLEET_CRUISER_HOLD_THE_LINE_MID_RANGE`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_CRUISER_HOLD_THE_LINE_MID_RANGE](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_CRUISER_HOLD_THE_LINE_MID_RANGE)
 
 ## Properties
@@ -39,10 +39,10 @@ None (no technology required).
 
 Other components in set `required_fleet_cruisers`:
 
-- [Carrier Tactics](REQUIRED_FLEET_CRUISER_CARRIER_LONG_RANGE.md) (`REQUIRED_FLEET_CRUISER_CARRIER_LONG_RANGE`) - Small
-- [Flanking Tactics](REQUIRED_FLEET_CRUISER_FLANK_MID_RANGE.md) (`REQUIRED_FLEET_CRUISER_FLANK_MID_RANGE`) - Small
-- [Mixed Tactics](REQUIRED_FLEET_CRUISER_MIXED_MID_RANGE.md) (`REQUIRED_FLEET_CRUISER_MIXED_MID_RANGE`) - Small
+- [Carrier Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_CRUISER_CARRIER_LONG_RANGE.md) (`REQUIRED_FLEET_CRUISER_CARRIER_LONG_RANGE`) - Small
+- [Flanking Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_CRUISER_FLANK_MID_RANGE.md) (`REQUIRED_FLEET_CRUISER_FLANK_MID_RANGE`) - Small
+- [Mixed Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_CRUISER_MIXED_MID_RANGE.md) (`REQUIRED_FLEET_CRUISER_MIXED_MID_RANGE`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

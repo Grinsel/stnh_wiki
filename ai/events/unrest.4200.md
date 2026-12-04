@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `unrest.4200`
-- **Listed in:** [Events > unrest](groups/unrest.md)
+- **Listed in:** [Events > unrest](https://www.stnewhorizons.org/ai/events/groups/unrest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4200](https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4200)
 
 ## Properties
@@ -431,7 +431,7 @@ Executed as soon as the event fires, before the player picks an option:
               - Has Situation Flag: Slave Revolt
           - **Then do:**
             - Apply modifier **"Free at Last"** for clear_on_owner_change: yes, 7200 days
-        - Trigger event [unrest.4220](unrest.4220.md)
+        - Trigger event [unrest.4220](https://www.stnewhorizons.org/ai/events/unrest.4220.md)
       - **Otherwise:**
         - Gain Minerals +15000, Energy Credits +15000, Food +15000, Supplies +10000, Alloys +10000, Rare Crystals +1000, Volatile Motes +1000, Exotic Gases +1000, Influence +1000, Unity +10000
         - +0.8 Create Fleet From Naval Cap
@@ -632,16 +632,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [The Annexation of \[rebel_planet.GetName\]](unrest.4220.md) (`unrest.4220`) - from the event's own effects (not a specific option)
+- [The Annexation of \[rebel_planet.GetName\]](https://www.stnewhorizons.org/ai/events/unrest.4220.md) (`unrest.4220`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Unrest: Revolt on \[Root.Target.GetName\]!](unrest.4200.md) (`unrest.4200`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Unrest: Revolt on \[Root.Target.GetName\]!](https://www.stnewhorizons.org/ai/events/unrest.4200.md) (`unrest.4200`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Unrest: Revolt on \[Root.Target.GetName\]!](unrest.4200.md) (`unrest.4200`) <- **this event**
-- depth 1: [The Annexation of \[rebel_planet.GetName\]](unrest.4220.md) (`unrest.4220`)
+- depth 0: [Unrest: Revolt on \[Root.Target.GetName\]!](https://www.stnewhorizons.org/ai/events/unrest.4200.md) (`unrest.4200`) <- **this event**
+- depth 1: [The Annexation of \[rebel_planet.GetName\]](https://www.stnewhorizons.org/ai/events/unrest.4220.md) (`unrest.4220`)
 
 ## Flags set by this event
 
@@ -649,4 +649,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

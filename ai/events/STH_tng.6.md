@@ -2,10 +2,10 @@
 
 - **Type:** Event
 - **ID:** `STH_tng.6`
-- **Listed in:** [Events > STH_tng](groups/sth-tng.md)
+- **Listed in:** [Events > STH_tng](https://www.stnewhorizons.org/ai/events/groups/sth-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.6](https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.6)
 
-This entry is split into 3 parts. Parts: [1](STH_tng.6.md) | [2](STH_tng.6.part-2.md) | [3](STH_tng.6.part-3.md)
+This entry is split into 4 parts. Parts: [1](https://www.stnewhorizons.org/ai/events/STH_tng.6.md) | [2](https://www.stnewhorizons.org/ai/events/STH_tng.6.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_tng.6.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_tng.6.part-4.md)
 
 ## Properties
 
@@ -21,16 +21,16 @@ This entry is split into 3 parts. Parts: [1](STH_tng.6.md) | [2](STH_tng.6.part-
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [STH_tng.1](STH_tng.1.md)
+- Trigger event [STH_tng.1](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_tng.1`](STH_tng.1.md) - from the event's own effects (not a specific option)
+- [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md) - from the event's own effects (not a specific option)
 
-Parts: [1](STH_tng.6.md) | [2](STH_tng.6.part-2.md) | [3](STH_tng.6.part-3.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_tng.6.md) | [2](https://www.stnewhorizons.org/ai/events/STH_tng.6.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_tng.6.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_tng.6.part-4.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

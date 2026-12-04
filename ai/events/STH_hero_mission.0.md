@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mission.0`
-- **Listed in:** [Events > STH_hero_mission](groups/sth-hero-mission.md)
+- **Listed in:** [Events > STH_hero_mission](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.0](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.0)
 
 ## Properties
@@ -55,7 +55,7 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [STH_hero_mission.1](STH_hero_mission.1.md) after 90 days (random delay up to 35 days)
+- Trigger event [STH_hero_mission.1](https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.md) after 90 days (random delay up to 35 days)
 
 ## Triggered by On-Actions
 
@@ -67,18 +67,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Diplomatic Outreach](STH_hero_mission.1.md) (`STH_hero_mission.1`) - from the event's own effects (not a specific option)
+- [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.md) (`STH_hero_mission.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_mission.0`](STH_hero_mission.0.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_mission.0`](https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_mission.0`](STH_hero_mission.0.md) <- **this event**
-- depth 1: [Diplomatic Outreach](STH_hero_mission.1.md) (`STH_hero_mission.1`)
-- depth 2: [Organize a diplomatic conference to Typhon Pact partner capital](STH_hero_mission.100.md) (`STH_hero_mission.100`)
+- depth 0: [`STH_hero_mission.0`](https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.md) <- **this event**
+- depth 1: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.md) (`STH_hero_mission.1`)
+- depth 2: [Organize a diplomatic conference to Typhon Pact partner capital](https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.md) (`STH_hero_mission.100`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

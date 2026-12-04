@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KriosDynasty`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KriosDynasty](https://www.stnewhorizons.org/empires.html?tab=empires&select=KriosDynasty)
 
 ## Overview
@@ -24,8 +24,8 @@ Centuries ago the Kriosian Empire was a rich two planet empire that was known ac
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Sovereign Dynasty](../governments/gov_sov_dynasty.md) (`gov_sov_dynasty`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Sovereign Dynasty](https://www.stnewhorizons.org/ai/governments/gov_sov_dynasty.md) (`gov_sov_dynasty`)
 - **Origin:** Order (`origin_authoritarian`)
 - **Culture:** `generic_01`
 - **Homeworld:** Krios Prime
@@ -40,8 +40,8 @@ Centuries ago the Kriosian Empire was a rich two planet empire that was known ac
 
 ## Civics
 
-- [True Home of Krios](../civics/civic_krios_1.md) (`civic_krios_1`)
-- [Aristocratic Elite](../civics/civic_aristocratic_elite.md) (`civic_aristocratic_elite`)
+- [True Home of Krios](https://www.stnewhorizons.org/ai/civics/civic_krios_1.md) (`civic_krios_1`)
+- [Aristocratic Elite](https://www.stnewhorizons.org/ai/civics/civic_aristocratic_elite.md) (`civic_aristocratic_elite`)
 
 ## Species
 
@@ -66,11 +66,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Natural Pheromones](../traits/trait_natural_pheromones.md) (`trait_natural_pheromones`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Natural Pheromones](https://www.stnewhorizons.org/ai/traits/trait_natural_pheromones.md) (`trait_natural_pheromones`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Kaitaama
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `First Monarch`
 
 ## Galaxy maps
@@ -107,4 +107,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

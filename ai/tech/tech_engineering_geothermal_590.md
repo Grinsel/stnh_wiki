@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_geothermal_590`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_geothermal_590](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_geothermal_590)
 
 ## Properties
@@ -26,15 +26,15 @@ New fracking techniques will allow us to tap into previously unattainable pocket
 
 All of these must be researched first:
 
-- [Gouge Mining](tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
-- [Galactic Ambitions](tech_society_galactic_364.md) (`tech_society_galactic_364`)
-- [Matter Synthesis](tech_physics_11014.md) (`tech_physics_11014`)
+- [Gouge Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
+- [Galactic Ambitions](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_364.md) (`tech_society_galactic_364`)
+- [Matter Synthesis](https://www.stnewhorizons.org/ai/tech/tech_physics_11014.md) (`tech_physics_11014`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Power Drilling](tech_engineering_power_594.md) (`tech_engineering_power_594`)
+- [Power Drilling](https://www.stnewhorizons.org/ai/tech/tech_engineering_power_594.md) (`tech_engineering_power_594`)
 
 ## Effects
 
@@ -58,7 +58,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Industrial Complex](../buildings/building_forge_capital_3.md) (`building_forge_capital_3`)
+- [Industrial Complex](https://www.stnewhorizons.org/ai/buildings/building_forge_capital_3.md) (`building_forge_capital_3`)
 
 ## Faction availability
 
@@ -68,4 +68,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

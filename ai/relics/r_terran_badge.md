@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_terran_badge`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_terran_badge](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_terran_badge)
 
 ## Description
@@ -42,7 +42,7 @@ Description: This combadge is all that remains of the Terran invasion from a bre
 - *Study 'Mirror' Artifact.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 3600 days
-  - Trigger event [STH_relics_flavour.600](../events/STH_relics_flavour.600.md)
+  - Trigger event [STH_relics_flavour.600](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.600.md)
 
 ## Possible (conditions to activate)
 
@@ -54,4 +54,4 @@ Description: This combadge is all that remains of the Terran invasion from a bre
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

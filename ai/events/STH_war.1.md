@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.1`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.1](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.1)
 
 ## Properties
@@ -93,27 +93,27 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_war.0`](STH_war.0.md) - via its own effects (not a specific option)
+- [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`) (this event); this event is at depth 0.
+Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`) <- **this event**
-- depth 1: [`STH_war.0`](STH_war.0.md)
-- depth 2: [Incoming Distress Call](STH_war.10.md) (`STH_war.10`)
-- depth 2: [`STH_war.1001`](STH_war.1001.md)
-- depth 2: [Inbound Transmission from Enemy station](STH_war.40.md) (`STH_war.40`)
-- depth 2: [System targeted for hostile takeover](STH_war.99.md) (`STH_war.99`)
-- depth 3: [Missing Ship Found](STH_war.11.md) (`STH_war.11`)
-- depth 3: [War Mission: Missing Ship Found](STH_war.21.md) (`STH_war.21`)
-- depth 3: [Inbound Transmission from Enemy station](STH_war.41.md) (`STH_war.41`)
-- depth 3: [Defector located, send the fleet](STH_war.42.md) (`STH_war.42`)
-- depth 3: [Defector located, send the fleet](STH_war.43.md) (`STH_war.43`)
-- depth 3: [System targeted for hostile takeover](STH_war.100.md) (`STH_war.100`)
-- depth 4: [Federation Flagship Ready to Respond](STH_war.22.md) (`STH_war.22`)
+- depth 0: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`) <- **this event**
+- depth 1: [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md)
+- depth 2: [Incoming Distress Call](https://www.stnewhorizons.org/ai/events/STH_war.10.md) (`STH_war.10`)
+- depth 2: [`STH_war.1001`](https://www.stnewhorizons.org/ai/events/STH_war.1001.md)
+- depth 2: [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.40.md) (`STH_war.40`)
+- depth 2: [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.99.md) (`STH_war.99`)
+- depth 3: [Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.11.md) (`STH_war.11`)
+- depth 3: [War Mission: Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.21.md) (`STH_war.21`)
+- depth 3: [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.41.md) (`STH_war.41`)
+- depth 3: [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.42.md) (`STH_war.42`)
+- depth 3: [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.43.md) (`STH_war.43`)
+- depth 3: [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.100.md) (`STH_war.100`)
+- depth 4: [Federation Flagship Ready to Respond](https://www.stnewhorizons.org/ai/events/STH_war.22.md) (`STH_war.22`)
 
 ## Situation log event chains
 
@@ -124,7 +124,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_groundBattle1`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (3):** [Strategic Target Identified](STH_war.3.md) (`STH_war.3`), [Enemy Codes Changed](STH_war.4.md) (`STH_war.4`), [`STH_war.998`](STH_war.998.md)
+- **Other events referring to it (3):** [Strategic Target Identified](https://www.stnewhorizons.org/ai/events/STH_war.3.md) (`STH_war.3`), [Enemy Codes Changed](https://www.stnewhorizons.org/ai/events/STH_war.4.md) (`STH_war.4`), [`STH_war.998`](https://www.stnewhorizons.org/ai/events/STH_war.998.md)
 
 ## Flags set by this event
 
@@ -132,4 +132,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

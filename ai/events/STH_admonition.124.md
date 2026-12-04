@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.124`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.124](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.124)
 
 ## Properties
@@ -119,37 +119,37 @@ Button text key: `STH_admonition.124.a`
 
 ### Effects
 
-- Trigger event [STH_admonition.125](STH_admonition.125.md) after 2 days
+- Trigger event [STH_admonition.125](https://www.stnewhorizons.org/ai/events/STH_admonition.125.md) after 2 days
 - **Abort Special Project:**
   - Type: Rescue Fleet ready for inspection
   - Location: Event Target:Romulan Nova Rescue Planet
 
 ### Triggers events
 
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.125.md) (`STH_admonition.125`)
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.125.md) (`STH_admonition.125`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`) - via option 1 "Launch the attack.", option 2 "Launch the attack.", option 7 "Launch the attack."
+- [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`) - via option 1 "Launch the attack.", option 2 "Launch the attack.", option 7 "Launch the attack."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.125.md) (`STH_admonition.125`) - from option 1
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.125.md) (`STH_admonition.125`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`)
-- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`)
+- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`) <- **this event**
 
 ## Flags set by this event
 
@@ -157,4 +157,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

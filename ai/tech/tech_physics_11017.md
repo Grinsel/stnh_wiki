@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11017`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11017](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11017)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Early Holographic Communication](tech_physics_11018.md) (`tech_physics_11018`)
+- [Early Holographic Communication](https://www.stnewhorizons.org/ai/tech/tech_physics_11018.md) (`tech_physics_11018`)
 
 ## Effects
 
@@ -51,11 +51,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (4)
 
-- [Entertainment Centre](../buildings/building_holodeck_1.md) (`building_holodeck_1`)
-- [Combat Arena](../buildings/building_holodeck_1_combat.md) (`building_holodeck_1_combat`)
-- [Jem'Hadar Training Arena](../buildings/building_holodeck_1_jemhadar.md) (`building_holodeck_1_jemhadar`)
-- [Tsunkatse Arena](../buildings/building_holodeck_1_tsunkate.md) (`building_holodeck_1_tsunkate`)
+- [Entertainment Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1.md) (`building_holodeck_1`)
+- [Combat Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_combat.md) (`building_holodeck_1_combat`)
+- [Jem'Hadar Training Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_jemhadar.md) (`building_holodeck_1_jemhadar`)
+- [Tsunkatse Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_tsunkate.md) (`building_holodeck_1_tsunkate`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

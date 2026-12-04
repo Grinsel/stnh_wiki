@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `grand_archive.7010`
-- **Listed in:** [Events > grand_archive](groups/grand-archive.md)
+- **Listed in:** [Events > grand_archive](https://www.stnewhorizons.org/ai/events/groups/grand-archive.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.7010](https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.7010)
 
 ## Properties
@@ -54,4 +54,4 @@ Button text key: `FASCINATING`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

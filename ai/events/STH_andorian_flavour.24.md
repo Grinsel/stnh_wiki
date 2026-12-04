@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andorian_flavour.24`
-- **Listed in:** [Events > STH_andorian_flavour](groups/sth-andorian-flavour.md)
+- **Listed in:** [Events > STH_andorian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.24](https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.24)
 
 ## Properties
@@ -117,7 +117,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_andorian_flavour.25](STH_andorian_flavour.25.md) after 30 days
+- Trigger event [STH_andorian_flavour.25](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.25.md) after 30 days
 - Apply opinion modifier *"opinion_small_boost"* towards Target "andorian empire"
 - **Pick a random country:**
   - **Where:**
@@ -126,33 +126,33 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_andorian_flavour.25`](STH_andorian_flavour.25.md)
+- [`STH_andorian_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.25.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Andorian troops on Paan Mokar](STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`) - via option 1 "Request Starfleet's help."
+- [Andorian troops on Paan Mokar](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`) - via option 1 "Request Starfleet's help."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_andorian_flavour.25`](STH_andorian_flavour.25.md) - from option 3
+- [`STH_andorian_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.25.md) - from option 3
 
 ## Event Chain
 
-Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md); this event is at depth 5.
+Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md)
-- depth 1: [Weytahn](STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
-- depth 2: [Incoming Message from Andorian Empire](STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
-- depth 3: [Weytahn request rejected](STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
-- depth 4: [Andorian troops on Paan Mokar](STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`)
-- depth 5: [Incoming communication from Vulcan](STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`) <- **this event**
+- depth 0: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md)
+- depth 1: [Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
+- depth 2: [Incoming Message from Andorian Empire](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
+- depth 3: [Weytahn request rejected](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
+- depth 4: [Andorian troops on Paan Mokar](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`)
+- depth 5: [Incoming communication from Vulcan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

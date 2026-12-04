@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `tngCoalitionHope`
-- **Listed in:** [Empires > Alternate Timeline](index.md)
+- **Listed in:** [Empires > Alternate Timeline](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=tngCoalitionHope](https://www.stnewhorizons.org/empires.html?tab=empires&select=tngCoalitionHope)
 
 ## Overview
@@ -26,8 +26,8 @@ When the Terran Republic was defeated by the Alliance, the worlds that made up t
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [High Command](../governments/gov_high_command.md) (`gov_high_command`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [High Command](https://www.stnewhorizons.org/ai/governments/gov_high_command.md) (`gov_high_command`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** VAS
 - **Culture:** `coalition_of_hope_01`
@@ -43,8 +43,8 @@ When the Terran Republic was defeated by the Alliance, the worlds that made up t
 
 ## Civics
 
-- [High Command](../civics/civic_high_command.md) (`civic_high_command`)
-- [Imperial Guard](../civics/civic_imperial_guard.md) (`civic_imperial_guard`)
+- [High Command](https://www.stnewhorizons.org/ai/civics/civic_high_command.md) (`civic_high_command`)
+- [Imperial Guard](https://www.stnewhorizons.org/ai/civics/civic_imperial_guard.md) (`civic_imperial_guard`)
 
 ## Species
 
@@ -72,12 +72,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Nonadaptive](../traits/trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Telepaths](../traits/trait_telepathy.md) (`trait_telepathy`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Telepaths](https://www.stnewhorizons.org/ai/traits/trait_telepathy.md) (`trait_telepathy`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

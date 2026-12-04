@@ -4,246 +4,246 @@
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [Ship components > Weapon](weapon.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+Up: [Ship components > Weapon](https://www.stnewhorizons.org/ai/components/groups/weapon.md) | [Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [450THz Emitter](../WRAITH_RED_LASER.md) - `WRAITH_RED_LASER` - Weapon, Large
-- [520THz Emitter](../WRAITH_YELLOW_LASER.md) - `WRAITH_YELLOW_LASER` - Weapon, Large
-- [650THz Emitter](../WRAITH_BLUE_LASER.md) - `WRAITH_BLUE_LASER` - Weapon, Large
-- [Dimensional Render](../DIMENSIONAL_HORROR_MEDIUM_WEAPON.md) - `DIMENSIONAL_HORROR_MEDIUM_WEAPON` - Weapon, Large
-- [Dimensional Ripper](../DIMENSIONAL_HORROR_LARGE_WEAPON.md) - `DIMENSIONAL_HORROR_LARGE_WEAPON` - Weapon, Large
-- [Dragon's Breath](../DRAGON_WEAPON.md) - `DRAGON_WEAPON` - Weapon, Large
-- [Heavy Andorian Phaser](../LARGE_ANDORIAN_PHASER_1.md) - `LARGE_ANDORIAN_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Anti-Photon Beam](../LARGE_BEAM_ANTI_1.md) - `LARGE_BEAM_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Anti-Photon Beam II](../LARGE_BEAM_ANTI_2.md) - `LARGE_BEAM_ANTI_2` - Weapon, Large, Tech: 1
-- [Heavy Anti-Photon Beam III](../LARGE_BEAM_ANTI_3.md) - `LARGE_BEAM_ANTI_3` - Weapon, Large, Tech: 1
-- [Heavy Anti-Photon Beam IV](../LARGE_BEAM_ANTI_4.md) - `LARGE_BEAM_ANTI_4` - Weapon, Large, Tech: 1
-- [Heavy Anti-Proton Beam](../LARGE_SPREAD_ANTI_1.md) - `LARGE_SPREAD_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Antimatter Spread](../LARGE_SPREAD_ANTI_2.md) - `LARGE_SPREAD_ANTI_2` - Weapon, Large, Tech: 1
-- [Heavy Antimatter Spread II](../LARGE_SPREAD_ANTI_3.md) - `LARGE_SPREAD_ANTI_3` - Weapon, Large, Tech: 1
-- [Heavy Assault Disruptor](../LARGE_LONG_RANGE_DISRUPTOR_1.md) - `LARGE_LONG_RANGE_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Bio-Antiproton Beam](../LARGE_BIO_ANTI_4.md) - `LARGE_BIO_ANTI_4` - Weapon, Large, Tech: 1
-- [Heavy Bio-Proton Beam](../LARGE_BIO_ANTI_3.md) - `LARGE_BIO_ANTI_3` - Weapon, Large, Tech: 1
-- [Heavy Bio-Pulse Weapon](../LARGE_BIO_ANTI_1.md) - `LARGE_BIO_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Breaching Tetryonic Cannon](../LARGE_TUNNELING_TETRYON_1.md) - `LARGE_TUNNELING_TETRYON_1` - Weapon, Large, Tech: 1
-- [Heavy Breaching Tetryonic Cannon II](../LARGE_TUNNELING_TETRYON_2.md) - `LARGE_TUNNELING_TETRYON_2` - Weapon, Large, Tech: 1
-- [Heavy Breaching Tetryonic Cannon III](../LARGE_TUNNELING_TETRYON_3.md) - `LARGE_TUNNELING_TETRYON_3` - Weapon, Large, Tech: 1
-- [Heavy Breaching Tetryonic Cannon IV](../LARGE_TUNNELING_TETRYON_4.md) - `LARGE_TUNNELING_TETRYON_4` - Weapon, Large, Tech: 1
-- [Heavy Charged Polaron Beam](../LARGE_PHASED_POLARON_1.md) - `LARGE_PHASED_POLARON_1` - Weapon, Large, Tech: 1
-- [Heavy Charged Polaron Beam II](../LARGE_PHASED_POLARON_2.md) - `LARGE_PHASED_POLARON_2` - Weapon, Large, Tech: 1
-- [Heavy Charged Polaron Beam III](../LARGE_PHASED_POLARON_3.md) - `LARGE_PHASED_POLARON_3` - Weapon, Large, Tech: 1
-- [Heavy Charged Polaron Beam IV](../LARGE_PHASED_POLARON_4.md) - `LARGE_PHASED_POLARON_4` - Weapon, Large, Tech: 1
-- [Heavy Charged Polaron Beam V](../LARGE_PHASED_POLARON_5.md) - `LARGE_PHASED_POLARON_5` - Weapon, Large, Tech: 1
-- [Heavy Chroniton Cannon](../LARGE_CHRONITON_TETRYON_1.md) - `LARGE_CHRONITON_TETRYON_1` - Weapon, Large, Tech: 1
-- [Heavy Co-Variant Hull-Breacher Phasers III](../LARGE_PLASMA_PHASER_3.md) - `LARGE_PLASMA_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Co-Variant Hull-Breacher Phasers IV](../LARGE_PLASMA_PHASER_4.md) - `LARGE_PLASMA_PHASER_4` - Weapon, Large, Tech: 1
-- [Heavy Coherent Phaser](../LARGE_SHUTTLECRAFT_PHASER_1.md) - `LARGE_SHUTTLECRAFT_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Coherent Phaser II](../LARGE_SHUTTLECRAFT_PHASER_2.md) - `LARGE_SHUTTLECRAFT_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Coherent Phaser III](../LARGE_SHUTTLECRAFT_PHASER_3.md) - `LARGE_SHUTTLECRAFT_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Compressed Plasma Cannon](../LARGE_COMPRESSED_PLASMA_1.md) - `LARGE_COMPRESSED_PLASMA_1` - Weapon, Large, Tech: 1
-- [Heavy Compressed Plasma Cannon II](../LARGE_COMPRESSED_PLASMA_2.md) - `LARGE_COMPRESSED_PLASMA_2` - Weapon, Large, Tech: 1
-- [Heavy Compressed Plasma Cannon III](../LARGE_COMPRESSED_PLASMA_3.md) - `LARGE_COMPRESSED_PLASMA_3` - Weapon, Large, Tech: 1
-- [Heavy Compressed Plasma Cannon IV](../LARGE_COMPRESSED_PLASMA_4.md) - `LARGE_COMPRESSED_PLASMA_4` - Weapon, Large, Tech: 1
-- [Heavy Cutting Beam](../LARGE_BORG_ANTI_1.md) - `LARGE_BORG_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Disruptor Cannon](../LARGE_BASIC_DISRUPTOR_1.md) - `LARGE_BASIC_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Dual Phaser Bank Type-1](../LARGE_DUAL_PHASER_1.md) - `LARGE_DUAL_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Dual Phaser Bank Type-2](../LARGE_DUAL_PHASER_2.md) - `LARGE_DUAL_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Dual Phaser Bank Type-3](../LARGE_DUAL_PHASER_3.md) - `LARGE_DUAL_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Extradimensional Antiproton Weapon](../LARGE_BIO_ANTI_6.md) - `LARGE_BIO_ANTI_6` - Weapon, Large, Tech: 1
-- [Heavy Fluidic Antiproton Weapon](../LARGE_BIO_ANTI_5.md) - `LARGE_BIO_ANTI_5` - Weapon, Large, Tech: 1
-- [Heavy Focused Assault Disruptor](../LARGE_LONG_RANGE_DISRUPTOR_2.md) - `LARGE_LONG_RANGE_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [Heavy Focused Bio-Pulse Weapon](../LARGE_BIO_ANTI_2.md) - `LARGE_BIO_ANTI_2` - Weapon, Large, Tech: 1
-- [Heavy Gluon Cannon](../LARGE_POSITRON_CANNON_ANTI_3.md) - `LARGE_POSITRON_CANNON_ANTI_3` - Weapon, Large, Tech: 1
-- [Heavy Graviton Beam](../LARGE_GRAVITON_TETRYON_1.md) - `LARGE_GRAVITON_TETRYON_1` - Weapon, Large, Tech: 1
-- [Heavy Graviton-Phaser](../LARGE_MODULAR_PHASER_1.md) - `LARGE_MODULAR_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Graviton-Phaser II](../LARGE_MODULAR_PHASER_2.md) - `LARGE_MODULAR_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Graviton-Phaser III](../LARGE_MODULAR_PHASER_3.md) - `LARGE_MODULAR_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Graviton-Phaser V](../LARGE_MODULAR_PHASER_4.md) - `LARGE_MODULAR_PHASER_4` - Weapon, Large, Tech: 1
-- [Heavy Harmonics Disruptor](../LARGE_PHASE_DISRUPTOR_2.md) - `LARGE_PHASE_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [Heavy Heat Beam](../LARGE_HEAT_PLASMA_1.md) - `LARGE_HEAT_PLASMA_1` - Weapon, Large, Tech: 1
-- [Heavy Heat Beam II](../LARGE_HEAT_PLASMA_2.md) - `LARGE_HEAT_PLASMA_2` - Weapon, Large, Tech: 1
-- [Heavy Higher-Subspace Radiation Weapon](../LARGE_SUBSPACE_ANTI_3.md) - `LARGE_SUBSPACE_ANTI_3` - Weapon, Large, Tech: 1
-- [Heavy Hull-Breacher Phaser](../LARGE_PLASMA_PHASER_1.md) - `LARGE_PLASMA_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Hull-Breacher Phaser II](../LARGE_PLASMA_PHASER_2.md) - `LARGE_PLASMA_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Hyper-Thermic Charge](../LARGE_HYPER_TETRYON_1.md) - `LARGE_HYPER_TETRYON_1` - Weapon, Large, Tech: 1
-- [Heavy Lower-Subspace Radiation Weapon](../LARGE_SUBSPACE_ANTI_2.md) - `LARGE_SUBSPACE_ANTI_2` - Weapon, Large, Tech: 1
-- [Heavy Metreon Energy Weapon](../LARGE_METREON_ANTI_1.md) - `LARGE_METREON_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Modulated Graviton Beam](../LARGE_GRAVITON_TETRYON_2.md) - `LARGE_GRAVITON_TETRYON_2` - Weapon, Large, Tech: 1
-- [Heavy Modulated Phaser](../LARGE_MODULATED_PHASER_1.md) - `LARGE_MODULATED_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Modulated Phaser II](../LARGE_MODULATED_PHASER_2.md) - `LARGE_MODULATED_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Modulated Phaser III](../LARGE_MODULATED_PHASER_3.md) - `LARGE_MODULATED_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Modulated Phaser IV](../LARGE_MODULATED_PHASER_4.md) - `LARGE_MODULATED_PHASER_4` - Weapon, Large, Tech: 1
-- [Heavy Modulated Tetryonic Cannon](../LARGE_MODULATED_TETRYON_1.md) - `LARGE_MODULATED_TETRYON_1` - Weapon, Large, Tech: 1
-- [Heavy Modulated Tetryonic Cannon II](../LARGE_MODULATED_TETRYON_2.md) - `LARGE_MODULATED_TETRYON_2` - Weapon, Large, Tech: 1
-- [Heavy Modulated Tetryonic Cannon III](../LARGE_MODULATED_TETRYON_3.md) - `LARGE_MODULATED_TETRYON_3` - Weapon, Large, Tech: 1
-- [Heavy Modulated Tetryonic Cannon IV](../LARGE_MODULATED_TETRYON_4.md) - `LARGE_MODULATED_TETRYON_4` - Weapon, Large, Tech: 1
-- [Heavy Multiphased Phaser](../LARGE_COHERENT_PHASER_1.md) - `LARGE_COHERENT_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Multiphased Phaser II](../LARGE_COHERENT_PHASER_2.md) - `LARGE_COHERENT_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Multiphased Phaser III](../LARGE_COHERENT_PHASER_3.md) - `LARGE_COHERENT_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Multiphased Phaser IV](../LARGE_COHERENT_PHASER_4.md) - `LARGE_COHERENT_PHASER_4` - Weapon, Large, Tech: 1
-- [Heavy Multiphased Phaser V](../LARGE_COHERENT_PHASER_5.md) - `LARGE_COHERENT_PHASER_5` - Weapon, Large, Tech: 1
-- [Heavy Muon Cannon](../LARGE_POSITRON_CANNON_ANTI_2.md) - `LARGE_POSITRON_CANNON_ANTI_2` - Weapon, Large, Tech: 1
-- [Heavy Neutral Particle Beam](../LARGE_NEUTRAL_POLARON_1.md) - `LARGE_NEUTRAL_POLARON_1` - Weapon, Large, Tech: 1
-- [Heavy Neutral Particle Beam II](../LARGE_NEUTRAL_POLARON_2.md) - `LARGE_NEUTRAL_POLARON_2` - Weapon, Large, Tech: 1
-- [Heavy Neutral Particle Beam III](../LARGE_NEUTRAL_POLARON_3.md) - `LARGE_NEUTRAL_POLARON_3` - Weapon, Large, Tech: 1
-- [Heavy Neutral Particle Beam IV](../LARGE_NEUTRAL_POLARON_4.md) - `LARGE_NEUTRAL_POLARON_4` - Weapon, Large, Tech: 1
-- [Heavy Neutral Particle Beam V](../LARGE_NEUTRAL_POLARON_5.md) - `LARGE_NEUTRAL_POLARON_5` - Weapon, Large, Tech: 1
-- [Heavy Particle Phaser](../LARGE_VULCAN_PHASER_1.md) - `LARGE_VULCAN_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Phase-Resonance Disruptor](../LARGE_PHASE_DISRUPTOR_1.md) - `LARGE_PHASE_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Phaser](../LARGE_BASIC_PHASER_1.md) - `LARGE_BASIC_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Phaser Cannon](../LARGE_CANNON_PHASER_1.md) - `LARGE_CANNON_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Phaser Cannon II](../LARGE_CANNON_PHASER_2.md) - `LARGE_CANNON_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Phaser Cannon III](../LARGE_CANNON_PHASER_3.md) - `LARGE_CANNON_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Phaser II](../LARGE_BASIC_PHASER_2.md) - `LARGE_BASIC_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Phaser III](../LARGE_BASIC_PHASER_3.md) - `LARGE_BASIC_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Photonic Disruptor](../LARGE_PHASE_DISRUPTOR_3.md) - `LARGE_PHASE_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [Heavy Plank Temperature Heat Beam](../LARGE_HEAT_PLASMA_3.md) - `LARGE_HEAT_PLASMA_3` - Weapon, Large, Tech: 1
-- [Heavy Plasma Arc](../LARGE_ARC_PLASMA_1.md) - `LARGE_ARC_PLASMA_1` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor](../LARGE_ANTIPROTON_DISRUPTOR_1.md) - `LARGE_ANTIPROTON_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Beam](../LARGE_PLASMA_BEAM_DISRUPTOR_1.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Beam II](../LARGE_PLASMA_BEAM_DISRUPTOR_2.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Beam III](../LARGE_PLASMA_BEAM_DISRUPTOR_3.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Beam IV](../LARGE_PLASMA_BEAM_DISRUPTOR_4.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_4` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Cannon](../LARGE_PLASMA_CANNON_DISRUPTOR_1.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Cannon II](../LARGE_PLASMA_CANNON_DISRUPTOR_2.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Cannon III](../LARGE_PLASMA_CANNON_DISRUPTOR_3.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Cannon IV](../LARGE_PLASMA_CANNON_DISRUPTOR_4.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_4` - Weapon, Large, Tech: 1
-- [Heavy Plasma Disruptor Cannon V](../LARGE_PLASMA_CANNON_DISRUPTOR_5.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_5` - Weapon, Large, Tech: 1
-- [Heavy Polaron Beam](../LARGE_REVERSE_POLARON_1.md) - `LARGE_REVERSE_POLARON_1` - Weapon, Large, Tech: 1
-- [Heavy Positron Cannon](../LARGE_POSITRON_CANNON_ANTI_1.md) - `LARGE_POSITRON_CANNON_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Pulse Cannon](../LARGE_PULSE_PHASER_1.md) - `LARGE_PULSE_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Pulse Disruptor Cannon](../LARGE_PULSE_DISRUPTOR_1.md) - `LARGE_PULSE_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Pulse Disruptor Cannon II](../LARGE_PULSE_DISRUPTOR_2.md) - `LARGE_PULSE_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [Heavy Pulse Disruptor Cannon III](../LARGE_PULSE_DISRUPTOR_3.md) - `LARGE_PULSE_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [Heavy Pulse Disruptor Cannon IV](../LARGE_PULSE_DISRUPTOR_4.md) - `LARGE_PULSE_DISRUPTOR_4` - Weapon, Large, Tech: 1
-- [Heavy Pulse Disruptor Cannon V](../LARGE_PULSE_DISRUPTOR_5.md) - `LARGE_PULSE_DISRUPTOR_5` - Weapon, Large, Tech: 1
-- [Heavy Quantum Resonance Charge](../LARGE_QUANTUM_TETRYON_1.md) - `LARGE_QUANTUM_TETRYON_1` - Weapon, Large, Tech: 1
-- [Heavy Red Field](../LARGE_SPREAD_ANTI_4.md) - `LARGE_SPREAD_ANTI_4` - Weapon, Large, Tech: 1
-- [Heavy Reinforced Cutting Beam III](../LARGE_BORG_ANTI_3.md) - `LARGE_BORG_ANTI_3` - Weapon, Large, Tech: 1
-- [Heavy Reinforced Cutting Beam IV](../LARGE_BORG_ANTI_4.md) - `LARGE_BORG_ANTI_4` - Weapon, Large, Tech: 1
-- [Heavy Resonance Cutting Beam V](../LARGE_BORG_ANTI_5.md) - `LARGE_BORG_ANTI_5` - Weapon, Large, Tech: 1
-- [Heavy Resonance Cutting Beam VI](../LARGE_BORG_ANTI_6.md) - `LARGE_BORG_ANTI_6` - Weapon, Large, Tech: 1
-- [Heavy Resonance Cutting Beam VII](../LARGE_BORG_ANTI_7.md) - `LARGE_BORG_ANTI_7` - Weapon, Large, Tech: 1
-- [Heavy Shearing Graviton Beam](../LARGE_GRAVITON_TETRYON_3.md) - `LARGE_GRAVITON_TETRYON_3` - Weapon, Large, Tech: 1
-- [Heavy Stabilized Polaron Emitter II](../LARGE_PYLON_POLARON_2.md) - `LARGE_PYLON_POLARON_2` - Weapon, Large, Tech: 1
-- [Heavy Stabilized Polaron Emitter III](../LARGE_PYLON_POLARON_3.md) - `LARGE_PYLON_POLARON_3` - Weapon, Large, Tech: 1
-- [Heavy Stabilized Polaron Emitter IV](../LARGE_PYLON_POLARON_4.md) - `LARGE_PYLON_POLARON_4` - Weapon, Large, Tech: 1
-- [Heavy Sub-Atomic Disruptor](../LARGE_LONG_RANGE_DISRUPTOR_3.md) - `LARGE_LONG_RANGE_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [Heavy Sub-Atomic System-6 Disruptor](../LARGE_LONG_RANGE_DISRUPTOR_4.md) - `LARGE_LONG_RANGE_DISRUPTOR_4` - Weapon, Large, Tech: 1
-- [Heavy Subspace Disruption Field Projector](../LARGE_SUBSPACE_ANTI_4.md) - `LARGE_SUBSPACE_ANTI_4` - Weapon, Large, Tech: 1
-- [Heavy Subspace Fracture Projector](../LARGE_SUBSPACE_ANTI_6.md) - `LARGE_SUBSPACE_ANTI_6` - Weapon, Large, Tech: 1
-- [Heavy Subspace Radiation Weapon](../LARGE_SUBSPACE_ANTI_1.md) - `LARGE_SUBSPACE_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Subspace Surge Projector](../LARGE_SUBSPACE_ANTI_5.md) - `LARGE_SUBSPACE_ANTI_5` - Weapon, Large, Tech: 1
-- [Heavy Sustained Cutting Beam II](../LARGE_BORG_ANTI_2.md) - `LARGE_BORG_ANTI_2` - Weapon, Large, Tech: 1
-- [Heavy Tetryonic Cannon](../LARGE_BASIC_TETRYON_1.md) - `LARGE_BASIC_TETRYON_1` - Weapon, Large, Tech: 1
-- [Heavy Tetryonic Disruptor](../LARGE_KANG_DISRUPTOR_1.md) - `LARGE_KANG_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Tetryonic Disruptor Cannon](../LARGE_TETRYONIC_DISRUPTOR_1.md) - `LARGE_TETRYONIC_DISRUPTOR_1` - Weapon, Large, Tech: 1
-- [Heavy Tetryonic Disruptor Cannon II](../LARGE_TETRYONIC_DISRUPTOR_2.md) - `LARGE_TETRYONIC_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [Heavy Tetryonic Disruptor Cannon III](../LARGE_TETRYONIC_DISRUPTOR_3.md) - `LARGE_TETRYONIC_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [Heavy Tetryonic Disruptor Cannon IV](../LARGE_TETRYONIC_DISRUPTOR_4.md) - `LARGE_TETRYONIC_DISRUPTOR_4` - Weapon, Large, Tech: 1
-- [Heavy Tetryonic Disruptor Cannon V](../LARGE_TETRYONIC_DISRUPTOR_5.md) - `LARGE_TETRYONIC_DISRUPTOR_5` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Phaser](../LARGE_TUNNELING_PHASER_1.md) - `LARGE_TUNNELING_PHASER_1` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Phaser II](../LARGE_TUNNELING_PHASER_2.md) - `LARGE_TUNNELING_PHASER_2` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Phaser III](../LARGE_TUNNELING_PHASER_3.md) - `LARGE_TUNNELING_PHASER_3` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Phaser IV](../LARGE_TUNNELING_PHASER_4.md) - `LARGE_TUNNELING_PHASER_4` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Plasma Cannon](../LARGE_PHASED_PLASMA_1.md) - `LARGE_PHASED_PLASMA_1` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Plasma Cannon II](../LARGE_PHASED_PLASMA_2.md) - `LARGE_PHASED_PLASMA_2` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Plasma Cannon III](../LARGE_PHASED_PLASMA_3.md) - `LARGE_PHASED_PLASMA_3` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Plasma Cannon IV](../LARGE_PHASED_PLASMA_4.md) - `LARGE_PHASED_PLASMA_4` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Proton Beam](../LARGE_PROTON_ANTI_1.md) - `LARGE_PROTON_ANTI_1` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Proton Beam II](../LARGE_PROTON_ANTI_2.md) - `LARGE_PROTON_ANTI_2` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Proton Beam III](../LARGE_PROTON_ANTI_3.md) - `LARGE_PROTON_ANTI_3` - Weapon, Large, Tech: 1
-- [Heavy Tunneling Proton Beam IV](../LARGE_PROTON_ANTI_4.md) - `LARGE_PROTON_ANTI_4` - Weapon, Large, Tech: 1
-- [Heavy Wave Disruptor](../LARGE_WAVE_DISRUPTOR_PHASER_1.md) - `LARGE_WAVE_DISRUPTOR_PHASER_1` - Weapon, Large, Tech: 1
-- [Infinite Gun](../TECHNO_WEAPON.md) - `TECHNO_WEAPON` - Weapon, Large
-- [Kinetic Artillery](../KINETIC_ARTILLERY_2.md) - `KINETIC_ARTILLERY_2` - Weapon, Large
-- [Kinetic Battery](../KINETIC_ARTILLERY_1.md) - `KINETIC_ARTILLERY_1` - Weapon, Large
-- [Large Advanced Railgun](../LARGE_MASS_DRIVER_4.md) - `LARGE_MASS_DRIVER_4` - Weapon, Large
-- [Large Amoeba Weapon](../LARGE_SPACE_AMOEBA_WEAPON.md) - `LARGE_SPACE_AMOEBA_WEAPON` - Weapon, Large
-- [Large Blue Laser](../LARGE_BLUE_LASER.md) - `LARGE_BLUE_LASER` - Weapon, Large
-- [Large Coilgun](../LARGE_MASS_DRIVER_2.md) - `LARGE_MASS_DRIVER_2` - Weapon, Large
-- [Large Cresting-Wave Disruptor VI](../LARGE_WAVE_DISRUPTOR_PHASER_6.md) - `LARGE_WAVE_DISRUPTOR_PHASER_6` - Weapon, Large, Tech: 1
-- [Large Gamma Laser](../LARGE_GAMMA_LASER.md) - `LARGE_GAMMA_LASER` - Weapon, Large
-- [Large Gauss Cannon](../LARGE_MASS_DRIVER_5.md) - `LARGE_MASS_DRIVER_5` - Weapon, Large
-- [Large Mass Driver](../LARGE_MASS_DRIVER_1.md) - `LARGE_MASS_DRIVER_1` - Weapon, Large
-- [Large Matter Disintegrator](../LARGE_ED_WEAPON.md) - `LARGE_ED_WEAPON` - Weapon, Large
-- [Large Modular Phaser 5](../LARGE_MODULAR_PHASER_5.md) - `LARGE_MODULAR_PHASER_5` - Weapon, Large, Tech: 1
-- [Large Plasma Accelerator](../LARGE_PLASMA_2.md) - `LARGE_PLASMA_2` - Weapon, Large
-- [Large Plasma Beam Disruptor 5](../LARGE_PLASMA_BEAM_DISRUPTOR_5.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_5` - Weapon, Large, Tech: 1
-- [Large Plasma Cannon](../LARGE_PLASMA_3.md) - `LARGE_PLASMA_3` - Weapon, Large
-- [Large Plasma Thrower](../LARGE_PLASMA_1.md) - `LARGE_PLASMA_1` - Weapon, Large
-- [Large Railgun](../LARGE_MASS_DRIVER_3.md) - `LARGE_MASS_DRIVER_3` - Weapon, Large
-- [Large Red Laser](../LARGE_RED_LASER.md) - `LARGE_RED_LASER` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_BLUE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_BLUE_LIGHTNING` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_GREEN_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_GREEN_LIGHTNING` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_RED_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_RED_ELITE_LIGHTNING` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_RED_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_RED_LIGHTNING` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING` - Weapon, Large
-- [Large Shard Thrower](../LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING` - Weapon, Large
-- [Large Tunneling Special 1](../LARGE_TUNNELING_SPECIAL_1.md) - `LARGE_TUNNELING_SPECIAL_1` - Weapon, Large, Tech: 1
-- [Large UV Laser](../LARGE_UV_LASER.md) - `LARGE_UV_LASER` - Weapon, Large
-- [Large Wave Disruptor III](../LARGE_WAVE_DISRUPTOR_PHASER_4.md) - `LARGE_WAVE_DISRUPTOR_PHASER_4` - Weapon, Large, Tech: 1
-- [Large Wave Disruptor Phaser 3](../LARGE_WAVE_DISRUPTOR_PHASER_3.md) - `LARGE_WAVE_DISRUPTOR_PHASER_3` - Weapon, Large, Tech: 1
-- [Large Wave Disruptor Phaser 5](../LARGE_WAVE_DISRUPTOR_PHASER_5.md) - `LARGE_WAVE_DISRUPTOR_PHASER_5` - Weapon, Large, Tech: 1
-- [Large X-Ray Laser](../LARGE_XRAY_LASER.md) - `LARGE_XRAY_LASER` - Weapon, Large
-- [LARGE_ANDORIAN_PHASER_2](../LARGE_ANDORIAN_PHASER_2.md) - `LARGE_ANDORIAN_PHASER_2` - Weapon, Large, Tech: 1
-- [LARGE_ANDORIAN_PHASER_3](../LARGE_ANDORIAN_PHASER_3.md) - `LARGE_ANDORIAN_PHASER_3` - Weapon, Large, Tech: 1
-- [LARGE_ANDORIAN_PHASER_4](../LARGE_ANDORIAN_PHASER_4.md) - `LARGE_ANDORIAN_PHASER_4` - Weapon, Large, Tech: 1
-- [LARGE_ANDORIAN_PHASER_5](../LARGE_ANDORIAN_PHASER_5.md) - `LARGE_ANDORIAN_PHASER_5` - Weapon, Large, Tech: 1
-- [LARGE_ANDORIAN_PHASER_6](../LARGE_ANDORIAN_PHASER_6.md) - `LARGE_ANDORIAN_PHASER_6` - Weapon, Large, Tech: 1
-- [LARGE_ANTIPROTON_DISRUPTOR_2](../LARGE_ANTIPROTON_DISRUPTOR_2.md) - `LARGE_ANTIPROTON_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [LARGE_ANTIPROTON_DISRUPTOR_3](../LARGE_ANTIPROTON_DISRUPTOR_3.md) - `LARGE_ANTIPROTON_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [LARGE_ANTIPROTON_DISRUPTOR_4](../LARGE_ANTIPROTON_DISRUPTOR_4.md) - `LARGE_ANTIPROTON_DISRUPTOR_4` - Weapon, Large, Tech: 1
-- [LARGE_ANTIPROTON_DISRUPTOR_5](../LARGE_ANTIPROTON_DISRUPTOR_5.md) - `LARGE_ANTIPROTON_DISRUPTOR_5` - Weapon, Large, Tech: 1
-- [LARGE_ANTIPROTON_DISRUPTOR_6](../LARGE_ANTIPROTON_DISRUPTOR_6.md) - `LARGE_ANTIPROTON_DISRUPTOR_6` - Weapon, Large, Tech: 1
-- [LARGE_ARC_PLASMA_2](../LARGE_ARC_PLASMA_2.md) - `LARGE_ARC_PLASMA_2` - Weapon, Large, Tech: 1
-- [LARGE_ARC_PLASMA_3](../LARGE_ARC_PLASMA_3.md) - `LARGE_ARC_PLASMA_3` - Weapon, Large, Tech: 1
-- [LARGE_ARC_PLASMA_4](../LARGE_ARC_PLASMA_4.md) - `LARGE_ARC_PLASMA_4` - Weapon, Large, Tech: 1
-- [LARGE_ARC_PLASMA_5](../LARGE_ARC_PLASMA_5.md) - `LARGE_ARC_PLASMA_5` - Weapon, Large, Tech: 1
-- [LARGE_ARC_PLASMA_6](../LARGE_ARC_PLASMA_6.md) - `LARGE_ARC_PLASMA_6` - Weapon, Large, Tech: 1
-- [LARGE_CHRONITON_TETRYON_2](../LARGE_CHRONITON_TETRYON_2.md) - `LARGE_CHRONITON_TETRYON_2` - Weapon, Large, Tech: 1
-- [LARGE_CHRONITON_TETRYON_3](../LARGE_CHRONITON_TETRYON_3.md) - `LARGE_CHRONITON_TETRYON_3` - Weapon, Large, Tech: 1
-- [LARGE_CHRONITON_TETRYON_4](../LARGE_CHRONITON_TETRYON_4.md) - `LARGE_CHRONITON_TETRYON_4` - Weapon, Large, Tech: 1
-- [LARGE_CHRONITON_TETRYON_5](../LARGE_CHRONITON_TETRYON_5.md) - `LARGE_CHRONITON_TETRYON_5` - Weapon, Large, Tech: 1
-- [LARGE_CHRONITON_TETRYON_6](../LARGE_CHRONITON_TETRYON_6.md) - `LARGE_CHRONITON_TETRYON_6` - Weapon, Large, Tech: 1
-- [LARGE_HYPER_TETRYON_2](../LARGE_HYPER_TETRYON_2.md) - `LARGE_HYPER_TETRYON_2` - Weapon, Large, Tech: 1
-- [LARGE_HYPER_TETRYON_3](../LARGE_HYPER_TETRYON_3.md) - `LARGE_HYPER_TETRYON_3` - Weapon, Large, Tech: 1
-- [LARGE_HYPER_TETRYON_4](../LARGE_HYPER_TETRYON_4.md) - `LARGE_HYPER_TETRYON_4` - Weapon, Large, Tech: 1
-- [LARGE_HYPER_TETRYON_5](../LARGE_HYPER_TETRYON_5.md) - `LARGE_HYPER_TETRYON_5` - Weapon, Large, Tech: 1
-- [LARGE_HYPER_TETRYON_6](../LARGE_HYPER_TETRYON_6.md) - `LARGE_HYPER_TETRYON_6` - Weapon, Large, Tech: 1
-- [LARGE_KANG_DISRUPTOR_2](../LARGE_KANG_DISRUPTOR_2.md) - `LARGE_KANG_DISRUPTOR_2` - Weapon, Large, Tech: 1
-- [LARGE_KANG_DISRUPTOR_3](../LARGE_KANG_DISRUPTOR_3.md) - `LARGE_KANG_DISRUPTOR_3` - Weapon, Large, Tech: 1
-- [LARGE_KANG_DISRUPTOR_4](../LARGE_KANG_DISRUPTOR_4.md) - `LARGE_KANG_DISRUPTOR_4` - Weapon, Large, Tech: 1
-- [LARGE_KANG_DISRUPTOR_5](../LARGE_KANG_DISRUPTOR_5.md) - `LARGE_KANG_DISRUPTOR_5` - Weapon, Large, Tech: 1
-- [LARGE_KANG_DISRUPTOR_6](../LARGE_KANG_DISRUPTOR_6.md) - `LARGE_KANG_DISRUPTOR_6` - Weapon, Large, Tech: 1
-- [LARGE_METREON_ANTI_2](../LARGE_METREON_ANTI_2.md) - `LARGE_METREON_ANTI_2` - Weapon, Large, Tech: 1
-- [LARGE_METREON_ANTI_3](../LARGE_METREON_ANTI_3.md) - `LARGE_METREON_ANTI_3` - Weapon, Large, Tech: 1
-- [LARGE_METREON_ANTI_4](../LARGE_METREON_ANTI_4.md) - `LARGE_METREON_ANTI_4` - Weapon, Large, Tech: 1
-- [LARGE_METREON_ANTI_5](../LARGE_METREON_ANTI_5.md) - `LARGE_METREON_ANTI_5` - Weapon, Large, Tech: 1
-- [LARGE_METREON_ANTI_6](../LARGE_METREON_ANTI_6.md) - `LARGE_METREON_ANTI_6` - Weapon, Large, Tech: 1
-- [LARGE_PULSE_PHASER_2](../LARGE_PULSE_PHASER_2.md) - `LARGE_PULSE_PHASER_2` - Weapon, Large, Tech: 1
-- [LARGE_PULSE_PHASER_3](../LARGE_PULSE_PHASER_3.md) - `LARGE_PULSE_PHASER_3` - Weapon, Large, Tech: 1
-- [LARGE_PULSE_PHASER_4](../LARGE_PULSE_PHASER_4.md) - `LARGE_PULSE_PHASER_4` - Weapon, Large, Tech: 1
-- [LARGE_PULSE_PHASER_5](../LARGE_PULSE_PHASER_5.md) - `LARGE_PULSE_PHASER_5` - Weapon, Large, Tech: 1
-- [LARGE_QUANTUM_TETRYON_2](../LARGE_QUANTUM_TETRYON_2.md) - `LARGE_QUANTUM_TETRYON_2` - Weapon, Large, Tech: 1
-- [LARGE_QUANTUM_TETRYON_3](../LARGE_QUANTUM_TETRYON_3.md) - `LARGE_QUANTUM_TETRYON_3` - Weapon, Large, Tech: 1
-- [LARGE_QUANTUM_TETRYON_4](../LARGE_QUANTUM_TETRYON_4.md) - `LARGE_QUANTUM_TETRYON_4` - Weapon, Large, Tech: 1
-- [LARGE_QUANTUM_TETRYON_5](../LARGE_QUANTUM_TETRYON_5.md) - `LARGE_QUANTUM_TETRYON_5` - Weapon, Large, Tech: 1
-- [LARGE_QUANTUM_TETRYON_6](../LARGE_QUANTUM_TETRYON_6.md) - `LARGE_QUANTUM_TETRYON_6` - Weapon, Large, Tech: 1
-- [LARGE_REVERSE_POLARON_2](../LARGE_REVERSE_POLARON_2.md) - `LARGE_REVERSE_POLARON_2` - Weapon, Large, Tech: 1
-- [LARGE_REVERSE_POLARON_3](../LARGE_REVERSE_POLARON_3.md) - `LARGE_REVERSE_POLARON_3` - Weapon, Large, Tech: 1
-- [LARGE_REVERSE_POLARON_4](../LARGE_REVERSE_POLARON_4.md) - `LARGE_REVERSE_POLARON_4` - Weapon, Large, Tech: 1
-- [LARGE_REVERSE_POLARON_5](../LARGE_REVERSE_POLARON_5.md) - `LARGE_REVERSE_POLARON_5` - Weapon, Large, Tech: 1
-- [LARGE_REVERSE_POLARON_6](../LARGE_REVERSE_POLARON_6.md) - `LARGE_REVERSE_POLARON_6` - Weapon, Large, Tech: 1
-- [LARGE_VULCAN_PHASER_2](../LARGE_VULCAN_PHASER_2.md) - `LARGE_VULCAN_PHASER_2` - Weapon, Large, Tech: 1
-- [LARGE_VULCAN_PHASER_3](../LARGE_VULCAN_PHASER_3.md) - `LARGE_VULCAN_PHASER_3` - Weapon, Large, Tech: 1
-- [LARGE_VULCAN_PHASER_4](../LARGE_VULCAN_PHASER_4.md) - `LARGE_VULCAN_PHASER_4` - Weapon, Large, Tech: 1
-- [LARGE_VULCAN_PHASER_5](../LARGE_VULCAN_PHASER_5.md) - `LARGE_VULCAN_PHASER_5` - Weapon, Large, Tech: 1
-- [LARGE_VULCAN_PHASER_6](../LARGE_VULCAN_PHASER_6.md) - `LARGE_VULCAN_PHASER_6` - Weapon, Large, Tech: 1
-- [LARGE_WAVE_DISRUPTOR_PHASER_2](../LARGE_WAVE_DISRUPTOR_PHASER_2.md) - `LARGE_WAVE_DISRUPTOR_PHASER_2` - Weapon, Large, Tech: 1
-- [Neutron Launchers](../ENERGY_TORPEDO_2.md) - `ENERGY_TORPEDO_2` - Weapon, Large
-- [Proton Launchers](../ENERGY_TORPEDO_1.md) - `ENERGY_TORPEDO_1` - Weapon, Large
-- [Psionic Pulsewave](../LARGE_PSIONIC_GOMTUU_SPECIAL_0.md) - `LARGE_PSIONIC_GOMTUU_SPECIAL_0` - Weapon, Large
-- [Stellar Plasma](../STELLARITE_PLASMA.md) - `STELLARITE_PLASMA` - Weapon, Large
-- [Stellar Torpedo](../STELLARITE_MISSILE.md) - `STELLARITE_MISSILE` - Weapon, Large
+- [450THz Emitter](https://www.stnewhorizons.org/ai/components/WRAITH_RED_LASER.md) - `WRAITH_RED_LASER` - Weapon, Large
+- [520THz Emitter](https://www.stnewhorizons.org/ai/components/WRAITH_YELLOW_LASER.md) - `WRAITH_YELLOW_LASER` - Weapon, Large
+- [650THz Emitter](https://www.stnewhorizons.org/ai/components/WRAITH_BLUE_LASER.md) - `WRAITH_BLUE_LASER` - Weapon, Large
+- [Dimensional Render](https://www.stnewhorizons.org/ai/components/DIMENSIONAL_HORROR_MEDIUM_WEAPON.md) - `DIMENSIONAL_HORROR_MEDIUM_WEAPON` - Weapon, Large
+- [Dimensional Ripper](https://www.stnewhorizons.org/ai/components/DIMENSIONAL_HORROR_LARGE_WEAPON.md) - `DIMENSIONAL_HORROR_LARGE_WEAPON` - Weapon, Large
+- [Dragon's Breath](https://www.stnewhorizons.org/ai/components/DRAGON_WEAPON.md) - `DRAGON_WEAPON` - Weapon, Large
+- [Heavy Andorian Phaser](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_1.md) - `LARGE_ANDORIAN_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Anti-Photon Beam](https://www.stnewhorizons.org/ai/components/LARGE_BEAM_ANTI_1.md) - `LARGE_BEAM_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Anti-Photon Beam II](https://www.stnewhorizons.org/ai/components/LARGE_BEAM_ANTI_2.md) - `LARGE_BEAM_ANTI_2` - Weapon, Large, Tech: 1
+- [Heavy Anti-Photon Beam III](https://www.stnewhorizons.org/ai/components/LARGE_BEAM_ANTI_3.md) - `LARGE_BEAM_ANTI_3` - Weapon, Large, Tech: 1
+- [Heavy Anti-Photon Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_BEAM_ANTI_4.md) - `LARGE_BEAM_ANTI_4` - Weapon, Large, Tech: 1
+- [Heavy Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_1.md) - `LARGE_SPREAD_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Antimatter Spread](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_2.md) - `LARGE_SPREAD_ANTI_2` - Weapon, Large, Tech: 1
+- [Heavy Antimatter Spread II](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_3.md) - `LARGE_SPREAD_ANTI_3` - Weapon, Large, Tech: 1
+- [Heavy Assault Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_1.md) - `LARGE_LONG_RANGE_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_4.md) - `LARGE_BIO_ANTI_4` - Weapon, Large, Tech: 1
+- [Heavy Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_3.md) - `LARGE_BIO_ANTI_3` - Weapon, Large, Tech: 1
+- [Heavy Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_1.md) - `LARGE_BIO_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Breaching Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_TETRYON_1.md) - `LARGE_TUNNELING_TETRYON_1` - Weapon, Large, Tech: 1
+- [Heavy Breaching Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_TETRYON_2.md) - `LARGE_TUNNELING_TETRYON_2` - Weapon, Large, Tech: 1
+- [Heavy Breaching Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_TETRYON_3.md) - `LARGE_TUNNELING_TETRYON_3` - Weapon, Large, Tech: 1
+- [Heavy Breaching Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_TETRYON_4.md) - `LARGE_TUNNELING_TETRYON_4` - Weapon, Large, Tech: 1
+- [Heavy Charged Polaron Beam](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_1.md) - `LARGE_PHASED_POLARON_1` - Weapon, Large, Tech: 1
+- [Heavy Charged Polaron Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_2.md) - `LARGE_PHASED_POLARON_2` - Weapon, Large, Tech: 1
+- [Heavy Charged Polaron Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_3.md) - `LARGE_PHASED_POLARON_3` - Weapon, Large, Tech: 1
+- [Heavy Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_4.md) - `LARGE_PHASED_POLARON_4` - Weapon, Large, Tech: 1
+- [Heavy Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_5.md) - `LARGE_PHASED_POLARON_5` - Weapon, Large, Tech: 1
+- [Heavy Chroniton Cannon](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_1.md) - `LARGE_CHRONITON_TETRYON_1` - Weapon, Large, Tech: 1
+- [Heavy Co-Variant Hull-Breacher Phasers III](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_3.md) - `LARGE_PLASMA_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_4.md) - `LARGE_PLASMA_PHASER_4` - Weapon, Large, Tech: 1
+- [Heavy Coherent Phaser](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_1.md) - `LARGE_SHUTTLECRAFT_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Coherent Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_2.md) - `LARGE_SHUTTLECRAFT_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Coherent Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_3.md) - `LARGE_SHUTTLECRAFT_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Compressed Plasma Cannon](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_1.md) - `LARGE_COMPRESSED_PLASMA_1` - Weapon, Large, Tech: 1
+- [Heavy Compressed Plasma Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_2.md) - `LARGE_COMPRESSED_PLASMA_2` - Weapon, Large, Tech: 1
+- [Heavy Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_3.md) - `LARGE_COMPRESSED_PLASMA_3` - Weapon, Large, Tech: 1
+- [Heavy Compressed Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_4.md) - `LARGE_COMPRESSED_PLASMA_4` - Weapon, Large, Tech: 1
+- [Heavy Cutting Beam](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_1.md) - `LARGE_BORG_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Disruptor Cannon](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_DISRUPTOR_1.md) - `LARGE_BASIC_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Dual Phaser Bank Type-1](https://www.stnewhorizons.org/ai/components/LARGE_DUAL_PHASER_1.md) - `LARGE_DUAL_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Dual Phaser Bank Type-2](https://www.stnewhorizons.org/ai/components/LARGE_DUAL_PHASER_2.md) - `LARGE_DUAL_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Dual Phaser Bank Type-3](https://www.stnewhorizons.org/ai/components/LARGE_DUAL_PHASER_3.md) - `LARGE_DUAL_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_6.md) - `LARGE_BIO_ANTI_6` - Weapon, Large, Tech: 1
+- [Heavy Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_5.md) - `LARGE_BIO_ANTI_5` - Weapon, Large, Tech: 1
+- [Heavy Focused Assault Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_2.md) - `LARGE_LONG_RANGE_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [Heavy Focused Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_2.md) - `LARGE_BIO_ANTI_2` - Weapon, Large, Tech: 1
+- [Heavy Gluon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_3.md) - `LARGE_POSITRON_CANNON_ANTI_3` - Weapon, Large, Tech: 1
+- [Heavy Graviton Beam](https://www.stnewhorizons.org/ai/components/LARGE_GRAVITON_TETRYON_1.md) - `LARGE_GRAVITON_TETRYON_1` - Weapon, Large, Tech: 1
+- [Heavy Graviton-Phaser](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_1.md) - `LARGE_MODULAR_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Graviton-Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_2.md) - `LARGE_MODULAR_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Graviton-Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_3.md) - `LARGE_MODULAR_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_4.md) - `LARGE_MODULAR_PHASER_4` - Weapon, Large, Tech: 1
+- [Heavy Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_2.md) - `LARGE_PHASE_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [Heavy Heat Beam](https://www.stnewhorizons.org/ai/components/LARGE_HEAT_PLASMA_1.md) - `LARGE_HEAT_PLASMA_1` - Weapon, Large, Tech: 1
+- [Heavy Heat Beam II](https://www.stnewhorizons.org/ai/components/LARGE_HEAT_PLASMA_2.md) - `LARGE_HEAT_PLASMA_2` - Weapon, Large, Tech: 1
+- [Heavy Higher-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_3.md) - `LARGE_SUBSPACE_ANTI_3` - Weapon, Large, Tech: 1
+- [Heavy Hull-Breacher Phaser](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_1.md) - `LARGE_PLASMA_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_2.md) - `LARGE_PLASMA_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Hyper-Thermic Charge](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_1.md) - `LARGE_HYPER_TETRYON_1` - Weapon, Large, Tech: 1
+- [Heavy Lower-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_2.md) - `LARGE_SUBSPACE_ANTI_2` - Weapon, Large, Tech: 1
+- [Heavy Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_1.md) - `LARGE_METREON_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Modulated Graviton Beam](https://www.stnewhorizons.org/ai/components/LARGE_GRAVITON_TETRYON_2.md) - `LARGE_GRAVITON_TETRYON_2` - Weapon, Large, Tech: 1
+- [Heavy Modulated Phaser](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_1.md) - `LARGE_MODULATED_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Modulated Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_2.md) - `LARGE_MODULATED_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Modulated Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_3.md) - `LARGE_MODULATED_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Modulated Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_4.md) - `LARGE_MODULATED_PHASER_4` - Weapon, Large, Tech: 1
+- [Heavy Modulated Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_1.md) - `LARGE_MODULATED_TETRYON_1` - Weapon, Large, Tech: 1
+- [Heavy Modulated Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_2.md) - `LARGE_MODULATED_TETRYON_2` - Weapon, Large, Tech: 1
+- [Heavy Modulated Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_3.md) - `LARGE_MODULATED_TETRYON_3` - Weapon, Large, Tech: 1
+- [Heavy Modulated Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_4.md) - `LARGE_MODULATED_TETRYON_4` - Weapon, Large, Tech: 1
+- [Heavy Multiphased Phaser](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_1.md) - `LARGE_COHERENT_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Multiphased Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_2.md) - `LARGE_COHERENT_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_3.md) - `LARGE_COHERENT_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_4.md) - `LARGE_COHERENT_PHASER_4` - Weapon, Large, Tech: 1
+- [Heavy Multiphased Phaser V](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_5.md) - `LARGE_COHERENT_PHASER_5` - Weapon, Large, Tech: 1
+- [Heavy Muon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_2.md) - `LARGE_POSITRON_CANNON_ANTI_2` - Weapon, Large, Tech: 1
+- [Heavy Neutral Particle Beam](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_1.md) - `LARGE_NEUTRAL_POLARON_1` - Weapon, Large, Tech: 1
+- [Heavy Neutral Particle Beam II](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_2.md) - `LARGE_NEUTRAL_POLARON_2` - Weapon, Large, Tech: 1
+- [Heavy Neutral Particle Beam III](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_3.md) - `LARGE_NEUTRAL_POLARON_3` - Weapon, Large, Tech: 1
+- [Heavy Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_4.md) - `LARGE_NEUTRAL_POLARON_4` - Weapon, Large, Tech: 1
+- [Heavy Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_5.md) - `LARGE_NEUTRAL_POLARON_5` - Weapon, Large, Tech: 1
+- [Heavy Particle Phaser](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_1.md) - `LARGE_VULCAN_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Phase-Resonance Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_1.md) - `LARGE_PHASE_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Phaser](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_1.md) - `LARGE_BASIC_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Phaser Cannon](https://www.stnewhorizons.org/ai/components/LARGE_CANNON_PHASER_1.md) - `LARGE_CANNON_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Phaser Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_CANNON_PHASER_2.md) - `LARGE_CANNON_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Phaser Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_CANNON_PHASER_3.md) - `LARGE_CANNON_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_2.md) - `LARGE_BASIC_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_3.md) - `LARGE_BASIC_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Photonic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_3.md) - `LARGE_PHASE_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [Heavy Plank Temperature Heat Beam](https://www.stnewhorizons.org/ai/components/LARGE_HEAT_PLASMA_3.md) - `LARGE_HEAT_PLASMA_3` - Weapon, Large, Tech: 1
+- [Heavy Plasma Arc](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_1.md) - `LARGE_ARC_PLASMA_1` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_1.md) - `LARGE_ANTIPROTON_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Beam](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_1.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_2.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_3.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_4.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_4` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Cannon](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_1.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_2.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_3.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_4.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_4` - Weapon, Large, Tech: 1
+- [Heavy Plasma Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_5.md) - `LARGE_PLASMA_CANNON_DISRUPTOR_5` - Weapon, Large, Tech: 1
+- [Heavy Polaron Beam](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_1.md) - `LARGE_REVERSE_POLARON_1` - Weapon, Large, Tech: 1
+- [Heavy Positron Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_1.md) - `LARGE_POSITRON_CANNON_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Pulse Cannon](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_1.md) - `LARGE_PULSE_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Pulse Disruptor Cannon](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_1.md) - `LARGE_PULSE_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_2.md) - `LARGE_PULSE_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [Heavy Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_3.md) - `LARGE_PULSE_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [Heavy Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_4.md) - `LARGE_PULSE_DISRUPTOR_4` - Weapon, Large, Tech: 1
+- [Heavy Pulse Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_5.md) - `LARGE_PULSE_DISRUPTOR_5` - Weapon, Large, Tech: 1
+- [Heavy Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_1.md) - `LARGE_QUANTUM_TETRYON_1` - Weapon, Large, Tech: 1
+- [Heavy Red Field](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_4.md) - `LARGE_SPREAD_ANTI_4` - Weapon, Large, Tech: 1
+- [Heavy Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_3.md) - `LARGE_BORG_ANTI_3` - Weapon, Large, Tech: 1
+- [Heavy Reinforced Cutting Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_4.md) - `LARGE_BORG_ANTI_4` - Weapon, Large, Tech: 1
+- [Heavy Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_5.md) - `LARGE_BORG_ANTI_5` - Weapon, Large, Tech: 1
+- [Heavy Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_6.md) - `LARGE_BORG_ANTI_6` - Weapon, Large, Tech: 1
+- [Heavy Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_7.md) - `LARGE_BORG_ANTI_7` - Weapon, Large, Tech: 1
+- [Heavy Shearing Graviton Beam](https://www.stnewhorizons.org/ai/components/LARGE_GRAVITON_TETRYON_3.md) - `LARGE_GRAVITON_TETRYON_3` - Weapon, Large, Tech: 1
+- [Heavy Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/LARGE_PYLON_POLARON_2.md) - `LARGE_PYLON_POLARON_2` - Weapon, Large, Tech: 1
+- [Heavy Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/LARGE_PYLON_POLARON_3.md) - `LARGE_PYLON_POLARON_3` - Weapon, Large, Tech: 1
+- [Heavy Stabilized Polaron Emitter IV](https://www.stnewhorizons.org/ai/components/LARGE_PYLON_POLARON_4.md) - `LARGE_PYLON_POLARON_4` - Weapon, Large, Tech: 1
+- [Heavy Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_3.md) - `LARGE_LONG_RANGE_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [Heavy Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_4.md) - `LARGE_LONG_RANGE_DISRUPTOR_4` - Weapon, Large, Tech: 1
+- [Heavy Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_4.md) - `LARGE_SUBSPACE_ANTI_4` - Weapon, Large, Tech: 1
+- [Heavy Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_6.md) - `LARGE_SUBSPACE_ANTI_6` - Weapon, Large, Tech: 1
+- [Heavy Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_1.md) - `LARGE_SUBSPACE_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_5.md) - `LARGE_SUBSPACE_ANTI_5` - Weapon, Large, Tech: 1
+- [Heavy Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_2.md) - `LARGE_BORG_ANTI_2` - Weapon, Large, Tech: 1
+- [Heavy Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_TETRYON_1.md) - `LARGE_BASIC_TETRYON_1` - Weapon, Large, Tech: 1
+- [Heavy Tetryonic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_1.md) - `LARGE_KANG_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Tetryonic Disruptor Cannon](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_1.md) - `LARGE_TETRYONIC_DISRUPTOR_1` - Weapon, Large, Tech: 1
+- [Heavy Tetryonic Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_2.md) - `LARGE_TETRYONIC_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [Heavy Tetryonic Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_3.md) - `LARGE_TETRYONIC_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [Heavy Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_4.md) - `LARGE_TETRYONIC_DISRUPTOR_4` - Weapon, Large, Tech: 1
+- [Heavy Tetryonic Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_5.md) - `LARGE_TETRYONIC_DISRUPTOR_5` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Phaser](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_1.md) - `LARGE_TUNNELING_PHASER_1` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_2.md) - `LARGE_TUNNELING_PHASER_2` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_3.md) - `LARGE_TUNNELING_PHASER_3` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_4.md) - `LARGE_TUNNELING_PHASER_4` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Plasma Cannon](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_PLASMA_1.md) - `LARGE_PHASED_PLASMA_1` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Plasma Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_PLASMA_2.md) - `LARGE_PHASED_PLASMA_2` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Plasma Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_PLASMA_3.md) - `LARGE_PHASED_PLASMA_3` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_PLASMA_4.md) - `LARGE_PHASED_PLASMA_4` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_1.md) - `LARGE_PROTON_ANTI_1` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_2.md) - `LARGE_PROTON_ANTI_2` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Proton Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_3.md) - `LARGE_PROTON_ANTI_3` - Weapon, Large, Tech: 1
+- [Heavy Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_4.md) - `LARGE_PROTON_ANTI_4` - Weapon, Large, Tech: 1
+- [Heavy Wave Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_1.md) - `LARGE_WAVE_DISRUPTOR_PHASER_1` - Weapon, Large, Tech: 1
+- [Infinite Gun](https://www.stnewhorizons.org/ai/components/TECHNO_WEAPON.md) - `TECHNO_WEAPON` - Weapon, Large
+- [Kinetic Artillery](https://www.stnewhorizons.org/ai/components/KINETIC_ARTILLERY_2.md) - `KINETIC_ARTILLERY_2` - Weapon, Large
+- [Kinetic Battery](https://www.stnewhorizons.org/ai/components/KINETIC_ARTILLERY_1.md) - `KINETIC_ARTILLERY_1` - Weapon, Large
+- [Large Advanced Railgun](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_4.md) - `LARGE_MASS_DRIVER_4` - Weapon, Large
+- [Large Amoeba Weapon](https://www.stnewhorizons.org/ai/components/LARGE_SPACE_AMOEBA_WEAPON.md) - `LARGE_SPACE_AMOEBA_WEAPON` - Weapon, Large
+- [Large Blue Laser](https://www.stnewhorizons.org/ai/components/LARGE_BLUE_LASER.md) - `LARGE_BLUE_LASER` - Weapon, Large
+- [Large Coilgun](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_2.md) - `LARGE_MASS_DRIVER_2` - Weapon, Large
+- [Large Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_6.md) - `LARGE_WAVE_DISRUPTOR_PHASER_6` - Weapon, Large, Tech: 1
+- [Large Gamma Laser](https://www.stnewhorizons.org/ai/components/LARGE_GAMMA_LASER.md) - `LARGE_GAMMA_LASER` - Weapon, Large
+- [Large Gauss Cannon](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_5.md) - `LARGE_MASS_DRIVER_5` - Weapon, Large
+- [Large Mass Driver](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_1.md) - `LARGE_MASS_DRIVER_1` - Weapon, Large
+- [Large Matter Disintegrator](https://www.stnewhorizons.org/ai/components/LARGE_ED_WEAPON.md) - `LARGE_ED_WEAPON` - Weapon, Large
+- [Large Modular Phaser 5](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_5.md) - `LARGE_MODULAR_PHASER_5` - Weapon, Large, Tech: 1
+- [Large Plasma Accelerator](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_2.md) - `LARGE_PLASMA_2` - Weapon, Large
+- [Large Plasma Beam Disruptor 5](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_5.md) - `LARGE_PLASMA_BEAM_DISRUPTOR_5` - Weapon, Large, Tech: 1
+- [Large Plasma Cannon](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_3.md) - `LARGE_PLASMA_3` - Weapon, Large
+- [Large Plasma Thrower](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_1.md) - `LARGE_PLASMA_1` - Weapon, Large
+- [Large Railgun](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_3.md) - `LARGE_MASS_DRIVER_3` - Weapon, Large
+- [Large Red Laser](https://www.stnewhorizons.org/ai/components/LARGE_RED_LASER.md) - `LARGE_RED_LASER` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_BLUE_ELITE_LIGHTNING` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_BLUE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_BLUE_LIGHTNING` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_GREEN_ELITE_LIGHTNING` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_GREEN_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_GREEN_LIGHTNING` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_RED_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_RED_ELITE_LIGHTNING` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_RED_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_RED_LIGHTNING` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_YELLOW_ELITE_LIGHTNING` - Weapon, Large
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) - `LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING` - Weapon, Large
+- [Large Tunneling Special 1](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_SPECIAL_1.md) - `LARGE_TUNNELING_SPECIAL_1` - Weapon, Large, Tech: 1
+- [Large UV Laser](https://www.stnewhorizons.org/ai/components/LARGE_UV_LASER.md) - `LARGE_UV_LASER` - Weapon, Large
+- [Large Wave Disruptor III](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_4.md) - `LARGE_WAVE_DISRUPTOR_PHASER_4` - Weapon, Large, Tech: 1
+- [Large Wave Disruptor Phaser 3](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_3.md) - `LARGE_WAVE_DISRUPTOR_PHASER_3` - Weapon, Large, Tech: 1
+- [Large Wave Disruptor Phaser 5](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_5.md) - `LARGE_WAVE_DISRUPTOR_PHASER_5` - Weapon, Large, Tech: 1
+- [Large X-Ray Laser](https://www.stnewhorizons.org/ai/components/LARGE_XRAY_LASER.md) - `LARGE_XRAY_LASER` - Weapon, Large
+- [LARGE_ANDORIAN_PHASER_2](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_2.md) - `LARGE_ANDORIAN_PHASER_2` - Weapon, Large, Tech: 1
+- [LARGE_ANDORIAN_PHASER_3](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_3.md) - `LARGE_ANDORIAN_PHASER_3` - Weapon, Large, Tech: 1
+- [LARGE_ANDORIAN_PHASER_4](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_4.md) - `LARGE_ANDORIAN_PHASER_4` - Weapon, Large, Tech: 1
+- [LARGE_ANDORIAN_PHASER_5](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_5.md) - `LARGE_ANDORIAN_PHASER_5` - Weapon, Large, Tech: 1
+- [LARGE_ANDORIAN_PHASER_6](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_6.md) - `LARGE_ANDORIAN_PHASER_6` - Weapon, Large, Tech: 1
+- [LARGE_ANTIPROTON_DISRUPTOR_2](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_2.md) - `LARGE_ANTIPROTON_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [LARGE_ANTIPROTON_DISRUPTOR_3](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_3.md) - `LARGE_ANTIPROTON_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [LARGE_ANTIPROTON_DISRUPTOR_4](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_4.md) - `LARGE_ANTIPROTON_DISRUPTOR_4` - Weapon, Large, Tech: 1
+- [LARGE_ANTIPROTON_DISRUPTOR_5](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_5.md) - `LARGE_ANTIPROTON_DISRUPTOR_5` - Weapon, Large, Tech: 1
+- [LARGE_ANTIPROTON_DISRUPTOR_6](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_6.md) - `LARGE_ANTIPROTON_DISRUPTOR_6` - Weapon, Large, Tech: 1
+- [LARGE_ARC_PLASMA_2](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_2.md) - `LARGE_ARC_PLASMA_2` - Weapon, Large, Tech: 1
+- [LARGE_ARC_PLASMA_3](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_3.md) - `LARGE_ARC_PLASMA_3` - Weapon, Large, Tech: 1
+- [LARGE_ARC_PLASMA_4](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_4.md) - `LARGE_ARC_PLASMA_4` - Weapon, Large, Tech: 1
+- [LARGE_ARC_PLASMA_5](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_5.md) - `LARGE_ARC_PLASMA_5` - Weapon, Large, Tech: 1
+- [LARGE_ARC_PLASMA_6](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_6.md) - `LARGE_ARC_PLASMA_6` - Weapon, Large, Tech: 1
+- [LARGE_CHRONITON_TETRYON_2](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_2.md) - `LARGE_CHRONITON_TETRYON_2` - Weapon, Large, Tech: 1
+- [LARGE_CHRONITON_TETRYON_3](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_3.md) - `LARGE_CHRONITON_TETRYON_3` - Weapon, Large, Tech: 1
+- [LARGE_CHRONITON_TETRYON_4](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_4.md) - `LARGE_CHRONITON_TETRYON_4` - Weapon, Large, Tech: 1
+- [LARGE_CHRONITON_TETRYON_5](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_5.md) - `LARGE_CHRONITON_TETRYON_5` - Weapon, Large, Tech: 1
+- [LARGE_CHRONITON_TETRYON_6](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_6.md) - `LARGE_CHRONITON_TETRYON_6` - Weapon, Large, Tech: 1
+- [LARGE_HYPER_TETRYON_2](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_2.md) - `LARGE_HYPER_TETRYON_2` - Weapon, Large, Tech: 1
+- [LARGE_HYPER_TETRYON_3](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_3.md) - `LARGE_HYPER_TETRYON_3` - Weapon, Large, Tech: 1
+- [LARGE_HYPER_TETRYON_4](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_4.md) - `LARGE_HYPER_TETRYON_4` - Weapon, Large, Tech: 1
+- [LARGE_HYPER_TETRYON_5](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_5.md) - `LARGE_HYPER_TETRYON_5` - Weapon, Large, Tech: 1
+- [LARGE_HYPER_TETRYON_6](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_6.md) - `LARGE_HYPER_TETRYON_6` - Weapon, Large, Tech: 1
+- [LARGE_KANG_DISRUPTOR_2](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_2.md) - `LARGE_KANG_DISRUPTOR_2` - Weapon, Large, Tech: 1
+- [LARGE_KANG_DISRUPTOR_3](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_3.md) - `LARGE_KANG_DISRUPTOR_3` - Weapon, Large, Tech: 1
+- [LARGE_KANG_DISRUPTOR_4](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_4.md) - `LARGE_KANG_DISRUPTOR_4` - Weapon, Large, Tech: 1
+- [LARGE_KANG_DISRUPTOR_5](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_5.md) - `LARGE_KANG_DISRUPTOR_5` - Weapon, Large, Tech: 1
+- [LARGE_KANG_DISRUPTOR_6](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_6.md) - `LARGE_KANG_DISRUPTOR_6` - Weapon, Large, Tech: 1
+- [LARGE_METREON_ANTI_2](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_2.md) - `LARGE_METREON_ANTI_2` - Weapon, Large, Tech: 1
+- [LARGE_METREON_ANTI_3](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_3.md) - `LARGE_METREON_ANTI_3` - Weapon, Large, Tech: 1
+- [LARGE_METREON_ANTI_4](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_4.md) - `LARGE_METREON_ANTI_4` - Weapon, Large, Tech: 1
+- [LARGE_METREON_ANTI_5](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_5.md) - `LARGE_METREON_ANTI_5` - Weapon, Large, Tech: 1
+- [LARGE_METREON_ANTI_6](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_6.md) - `LARGE_METREON_ANTI_6` - Weapon, Large, Tech: 1
+- [LARGE_PULSE_PHASER_2](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_2.md) - `LARGE_PULSE_PHASER_2` - Weapon, Large, Tech: 1
+- [LARGE_PULSE_PHASER_3](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_3.md) - `LARGE_PULSE_PHASER_3` - Weapon, Large, Tech: 1
+- [LARGE_PULSE_PHASER_4](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_4.md) - `LARGE_PULSE_PHASER_4` - Weapon, Large, Tech: 1
+- [LARGE_PULSE_PHASER_5](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_5.md) - `LARGE_PULSE_PHASER_5` - Weapon, Large, Tech: 1
+- [LARGE_QUANTUM_TETRYON_2](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_2.md) - `LARGE_QUANTUM_TETRYON_2` - Weapon, Large, Tech: 1
+- [LARGE_QUANTUM_TETRYON_3](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_3.md) - `LARGE_QUANTUM_TETRYON_3` - Weapon, Large, Tech: 1
+- [LARGE_QUANTUM_TETRYON_4](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_4.md) - `LARGE_QUANTUM_TETRYON_4` - Weapon, Large, Tech: 1
+- [LARGE_QUANTUM_TETRYON_5](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_5.md) - `LARGE_QUANTUM_TETRYON_5` - Weapon, Large, Tech: 1
+- [LARGE_QUANTUM_TETRYON_6](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_6.md) - `LARGE_QUANTUM_TETRYON_6` - Weapon, Large, Tech: 1
+- [LARGE_REVERSE_POLARON_2](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_2.md) - `LARGE_REVERSE_POLARON_2` - Weapon, Large, Tech: 1
+- [LARGE_REVERSE_POLARON_3](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_3.md) - `LARGE_REVERSE_POLARON_3` - Weapon, Large, Tech: 1
+- [LARGE_REVERSE_POLARON_4](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_4.md) - `LARGE_REVERSE_POLARON_4` - Weapon, Large, Tech: 1
+- [LARGE_REVERSE_POLARON_5](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_5.md) - `LARGE_REVERSE_POLARON_5` - Weapon, Large, Tech: 1
+- [LARGE_REVERSE_POLARON_6](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_6.md) - `LARGE_REVERSE_POLARON_6` - Weapon, Large, Tech: 1
+- [LARGE_VULCAN_PHASER_2](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_2.md) - `LARGE_VULCAN_PHASER_2` - Weapon, Large, Tech: 1
+- [LARGE_VULCAN_PHASER_3](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_3.md) - `LARGE_VULCAN_PHASER_3` - Weapon, Large, Tech: 1
+- [LARGE_VULCAN_PHASER_4](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_4.md) - `LARGE_VULCAN_PHASER_4` - Weapon, Large, Tech: 1
+- [LARGE_VULCAN_PHASER_5](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_5.md) - `LARGE_VULCAN_PHASER_5` - Weapon, Large, Tech: 1
+- [LARGE_VULCAN_PHASER_6](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_6.md) - `LARGE_VULCAN_PHASER_6` - Weapon, Large, Tech: 1
+- [LARGE_WAVE_DISRUPTOR_PHASER_2](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_2.md) - `LARGE_WAVE_DISRUPTOR_PHASER_2` - Weapon, Large, Tech: 1
+- [Neutron Launchers](https://www.stnewhorizons.org/ai/components/ENERGY_TORPEDO_2.md) - `ENERGY_TORPEDO_2` - Weapon, Large
+- [Proton Launchers](https://www.stnewhorizons.org/ai/components/ENERGY_TORPEDO_1.md) - `ENERGY_TORPEDO_1` - Weapon, Large
+- [Psionic Pulsewave](https://www.stnewhorizons.org/ai/components/LARGE_PSIONIC_GOMTUU_SPECIAL_0.md) - `LARGE_PSIONIC_GOMTUU_SPECIAL_0` - Weapon, Large
+- [Stellar Plasma](https://www.stnewhorizons.org/ai/components/STELLARITE_PLASMA.md) - `STELLARITE_PLASMA` - Weapon, Large
+- [Stellar Torpedo](https://www.stnewhorizons.org/ai/components/STELLARITE_MISSILE.md) - `STELLARITE_MISSILE` - Weapon, Large

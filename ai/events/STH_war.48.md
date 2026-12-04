@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.48`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.48](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.48)
 
 ## Properties
@@ -31,7 +31,7 @@ Button text key: `STH_war.48.a`
 
 ### Effects
 
-- Trigger event [STH_war.54](STH_war.54.md) after 5 days
+- Trigger event [STH_war.54](https://www.stnewhorizons.org/ai/events/STH_war.54.md) after 5 days
 - Set country flag *"sth_war_defector_complete"* (1080 days)
 - **The owner:**
   - Gain Influence +100, Engineering Research +5000
@@ -39,7 +39,7 @@ Button text key: `STH_war.48.a`
 
 ### Triggers events
 
-- [Mission Complete](STH_war.54.md) (`STH_war.54`)
+- [Mission Complete](https://www.stnewhorizons.org/ai/events/STH_war.54.md) (`STH_war.54`)
 
 ### Flags set
 
@@ -49,32 +49,32 @@ Button text key: `STH_war.48.a`
 
 Events that fire this event:
 
-- [Defector wishes to talk to us](STH_war.46.md) (`STH_war.46`) - via option 3 "Please join our science team."
-- [Defector wishes to talk to us](STH_war.47.md) (`STH_war.47`) - via option 3 "We saved you, now you will join us!", option 4 "Fine, we will pay your demands."
+- [Defector wishes to talk to us](https://www.stnewhorizons.org/ai/events/STH_war.46.md) (`STH_war.46`) - via option 3 "Please join our science team."
+- [Defector wishes to talk to us](https://www.stnewhorizons.org/ai/events/STH_war.47.md) (`STH_war.47`) - via option 3 "We saved you, now you will join us!", option 4 "Fine, we will pay your demands."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Mission Complete](STH_war.54.md) (`STH_war.54`) - from option 1
+- [Mission Complete](https://www.stnewhorizons.org/ai/events/STH_war.54.md) (`STH_war.54`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [Defector successfully retrieved](STH_war.44.md) (`STH_war.44`); this event is at depth 2.
+Part of a chain of 11 events linked by triggering. Chain start: [Defector successfully retrieved](https://www.stnewhorizons.org/ai/events/STH_war.44.md) (`STH_war.44`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Defector successfully retrieved](STH_war.44.md) (`STH_war.44`)
-- depth 1: [Defector wishes to talk to us](STH_war.46.md) (`STH_war.46`)
-- depth 2: [Defector operation successfully completed](STH_war.48.md) (`STH_war.48`) <- **this event**
-- depth 2: [Defector operation successfully completed](STH_war.49.md) (`STH_war.49`)
-- depth 3: [Mission Complete](STH_war.54.md) (`STH_war.54`)
-- depth 3: [Defector wishes to talk to us](STH_war.47.md) (`STH_war.47`)
-- depth 4: [Defector successfully retrieved](STH_war.45.md) (`STH_war.45`)
-- depth 4: [We have been betrayed!](STH_war.50.md) (`STH_war.50`)
-- depth 5: [The ship has been sabotaged](STH_war.51.md) (`STH_war.51`)
-- depth 5: [We have been betrayed!](STH_war.52.md) (`STH_war.52`)
-- depth 5: [We have been betrayed!](STH_war.53.md) (`STH_war.53`)
+- depth 0: [Defector successfully retrieved](https://www.stnewhorizons.org/ai/events/STH_war.44.md) (`STH_war.44`)
+- depth 1: [Defector wishes to talk to us](https://www.stnewhorizons.org/ai/events/STH_war.46.md) (`STH_war.46`)
+- depth 2: [Defector operation successfully completed](https://www.stnewhorizons.org/ai/events/STH_war.48.md) (`STH_war.48`) <- **this event**
+- depth 2: [Defector operation successfully completed](https://www.stnewhorizons.org/ai/events/STH_war.49.md) (`STH_war.49`)
+- depth 3: [Mission Complete](https://www.stnewhorizons.org/ai/events/STH_war.54.md) (`STH_war.54`)
+- depth 3: [Defector wishes to talk to us](https://www.stnewhorizons.org/ai/events/STH_war.47.md) (`STH_war.47`)
+- depth 4: [Defector successfully retrieved](https://www.stnewhorizons.org/ai/events/STH_war.45.md) (`STH_war.45`)
+- depth 4: [We have been betrayed!](https://www.stnewhorizons.org/ai/events/STH_war.50.md) (`STH_war.50`)
+- depth 5: [The ship has been sabotaged](https://www.stnewhorizons.org/ai/events/STH_war.51.md) (`STH_war.51`)
+- depth 5: [We have been betrayed!](https://www.stnewhorizons.org/ai/events/STH_war.52.md) (`STH_war.52`)
+- depth 5: [We have been betrayed!](https://www.stnewhorizons.org/ai/events/STH_war.53.md) (`STH_war.53`)
 
 ## Flags set by this event
 
@@ -82,4 +82,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

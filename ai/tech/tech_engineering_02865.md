@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_02865`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02865](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02865)
 
 ## Properties
@@ -26,14 +26,14 @@ Once at home amongst fluidic space, we now have a new home amongst the solid and
 
 All of these must be researched first:
 
-- [The Extermination of the Impure](tech_engineering_undine_exterminator.md) (`tech_engineering_undine_exterminator`)
-- [Large Scale Shipyards](tech_engineering_12805.md) (`tech_engineering_12805`)
+- [The Extermination of the Impure](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_exterminator.md) (`tech_engineering_undine_exterminator`)
+- [Large Scale Shipyards](https://www.stnewhorizons.org/ai/tech/tech_engineering_12805.md) (`tech_engineering_12805`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Revenge of the Vanquisher](tech_engineering_undine_vanquish.md) (`tech_engineering_undine_vanquish`)
+- [The Revenge of the Vanquisher](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_vanquish.md) (`tech_engineering_undine_vanquish`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Bio-Behemoth](../ships/undine_01_bio_behemoth.md) (`undine_01_bio_behemoth`)
+- [Bio-Behemoth](https://www.stnewhorizons.org/ai/ships/undine_01_bio_behemoth.md) (`undine_01_bio_behemoth`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

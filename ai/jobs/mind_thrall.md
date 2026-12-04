@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `mind_thrall`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=mind_thrall](https://www.stnewhorizons.org/economy.html?tab=jobs&select=mind_thrall)
 
 ## Info
@@ -37,8 +37,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_mind_thrall
 
 ### Buildings (1)
 
-- [Distributed Processing](../buildings/holding_distributed_processing.md) (`holding_distributed_processing`): +400 (triggered planet modifier, only while its condition is met)
+- [Distributed Processing](https://www.stnewhorizons.org/ai/buildings/holding_distributed_processing.md) (`holding_distributed_processing`): +400 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

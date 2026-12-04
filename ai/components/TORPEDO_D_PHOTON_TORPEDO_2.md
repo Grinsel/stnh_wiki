@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_PHOTON_TORPEDO_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PHOTON_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PHOTON_TORPEDO_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Photonic Torpedo: 230 IsotonsHeavy Plank Temperature Heat Beam: 850 Isoton
 
 Technologies required to use this component:
 
-- [Anti-Matter Weaponry](../tech/tech_engineering_anti-matter_652.md) (`tech_engineering_anti-matter_652`)
+- [Anti-Matter Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_anti-matter_652.md) (`tech_engineering_anti-matter_652`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Photon Torpedo](TORPEDO_D_PHOTON_TORPEDO_3.md) (`TORPEDO_D_PHOTON_TORPEDO_3`)
-- **Upgraded from:** [Heavy Basic Photonic Torpedo](TORPEDO_D_PHOTON_TORPEDO_1.md) (`TORPEDO_D_PHOTON_TORPEDO_1`), [Heavy Nuclear Torpedo](TORPEDO_D_SPATIAL_TORPEDO_1.md) (`TORPEDO_D_SPATIAL_TORPEDO_1`)
-- **Upgrade path from here:** Heavy Photonic Torpedo -> [Heavy Photon Torpedo](TORPEDO_D_PHOTON_TORPEDO_3.md) (`TORPEDO_D_PHOTON_TORPEDO_3`) -> [Heavy Type-4 Photon Torpedo](TORPEDO_D_PHOTON_TORPEDO_4.md) (`TORPEDO_D_PHOTON_TORPEDO_4`) -> [Heavy Type-6 Photon Torpedo](TORPEDO_D_PHOTON_TORPEDO_5.md) (`TORPEDO_D_PHOTON_TORPEDO_5`) -> [Heavy Type-8 Photon Torpedo](TORPEDO_D_PHOTON_TORPEDO_6.md) (`TORPEDO_D_PHOTON_TORPEDO_6`) -> [Heavy Type-10 Photon Torpedo](TORPEDO_D_PHOTON_TORPEDO_7b.md) (`TORPEDO_D_PHOTON_TORPEDO_7b`) -> [Heavy Type-12 Photon Torpedo](TORPEDO_D_PHOTON_TORPEDO_8b.md) (`TORPEDO_D_PHOTON_TORPEDO_8b`)
+- **Upgrades to:** [Heavy Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_3.md) (`TORPEDO_D_PHOTON_TORPEDO_3`)
+- **Upgraded from:** [Heavy Basic Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_1.md) (`TORPEDO_D_PHOTON_TORPEDO_1`), [Heavy Nuclear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_SPATIAL_TORPEDO_1.md) (`TORPEDO_D_SPATIAL_TORPEDO_1`)
+- **Upgrade path from here:** Heavy Photonic Torpedo -> [Heavy Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_3.md) (`TORPEDO_D_PHOTON_TORPEDO_3`) -> [Heavy Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_4.md) (`TORPEDO_D_PHOTON_TORPEDO_4`) -> [Heavy Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_5.md) (`TORPEDO_D_PHOTON_TORPEDO_5`) -> [Heavy Type-8 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_6.md) (`TORPEDO_D_PHOTON_TORPEDO_6`) -> [Heavy Type-10 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_7b.md) (`TORPEDO_D_PHOTON_TORPEDO_7b`) -> [Heavy Type-12 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_8b.md) (`TORPEDO_D_PHOTON_TORPEDO_8b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_thalaron_211`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_thalaron_211](https://www.stnewhorizons.org/tech.html?focus=tech_physics_thalaron_211)
 
 ## Properties
@@ -26,15 +26,15 @@ Thalaron Weapons employ Thalaron radiation, a type of radiation in the tertiary 
 
 All of these must be researched first:
 
-- [Biogenic Radiation Disruptors](tech_physics_particles_515.md) (`tech_physics_particles_515`)
-- [The Sword and the Scimitar](tech_engineering_03664.md) (`tech_engineering_03664`)
-- [Artificial Krieger Waves](tech_physics_artificial_116.md) (`tech_physics_artificial_116`)
+- [Biogenic Radiation Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_515.md) (`tech_physics_particles_515`)
+- [The Sword and the Scimitar](https://www.stnewhorizons.org/ai/tech/tech_engineering_03664.md) (`tech_engineering_03664`)
+- [Artificial Krieger Waves](https://www.stnewhorizons.org/ai/tech/tech_physics_artificial_116.md) (`tech_physics_artificial_116`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Thalaron Blaster](tech_physics_01754.md) (`tech_physics_01754`)
+- [Thalaron Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_01754.md) (`tech_physics_01754`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Very Heavy Thalaron Array](../components/EXTRA_LARGE_THALARON_DISRUPTOR_1.md) (`EXTRA_LARGE_THALARON_DISRUPTOR_1`)
+- [Very Heavy Thalaron Array](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_THALARON_DISRUPTOR_1.md) (`EXTRA_LARGE_THALARON_DISRUPTOR_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

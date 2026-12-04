@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.2004`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2004](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2004)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `STH_components.2004.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_mechanics.8`
-- **Listed in:** [Events > STH_bajoran_mechanics](groups/sth-bajoran-mechanics.md)
+- **Listed in:** [Events > STH_bajoran_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.8](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.8)
 
 ## Properties
@@ -219,18 +219,18 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Death of Kai \[deadBajoranKai.GetName\]](STH_bajoran_mechanics.5.md) (`STH_bajoran_mechanics.5`) - via its own effects (not a specific option)
+- [Death of Kai \[deadBajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.5.md) (`STH_bajoran_mechanics.5`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_bajoran_mechanics.3`](STH_bajoran_mechanics.3.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_bajoran_mechanics.3`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.3.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_bajoran_mechanics.3`](STH_bajoran_mechanics.3.md)
-- depth 1: [Death of Kai \[deadBajoranKai.GetName\]](STH_bajoran_mechanics.5.md) (`STH_bajoran_mechanics.5`)
-- depth 2: [Time for the Vedeks to Elect a new Kai](STH_bajoran_mechanics.8.md) (`STH_bajoran_mechanics.8`) <- **this event**
+- depth 0: [`STH_bajoran_mechanics.3`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.3.md)
+- depth 1: [Death of Kai \[deadBajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.5.md) (`STH_bajoran_mechanics.5`)
+- depth 2: [Time for the Vedeks to Elect a new Kai](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.8.md) (`STH_bajoran_mechanics.8`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

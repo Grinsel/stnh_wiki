@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_991`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_991](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_991)
 
 ## Properties
@@ -26,14 +26,14 @@ Unifying the nation states on a planet's surface is an important task in bringin
 
 All of these must be researched first:
 
-- [Planetary Unification](tech_society_planetary_367.md) (`tech_society_planetary_367`)
+- [Planetary Unification](https://www.stnewhorizons.org/ai/tech/tech_society_planetary_367.md) (`tech_society_planetary_367`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Crowd Behavior Pattern Analysis](tech_society_statecraft_912.md) (`tech_society_statecraft_912`)
-- [Interstellar Unification](tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
+- [Crowd Behavior Pattern Analysis](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_912.md) (`tech_society_statecraft_912`)
+- [Interstellar Unification](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
 
 ## Effects
 
@@ -53,10 +53,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (3)
 
-- [Encourage Free Thought](../edicts/edict_encourage_free_thought.md) (`edict_encourage_free_thought`)
-- [Information Quarantine](../edicts/edict_information_quarantine.md) (`edict_information_quarantine`)
-- [Map the Stars](../edicts/edict_map_the_stars.md) (`edict_map_the_stars`)
+- [Encourage Free Thought](https://www.stnewhorizons.org/ai/edicts/edict_encourage_free_thought.md) (`edict_encourage_free_thought`)
+- [Information Quarantine](https://www.stnewhorizons.org/ai/edicts/edict_information_quarantine.md) (`edict_information_quarantine`)
+- [Map the Stars](https://www.stnewhorizons.org/ai/edicts/edict_map_the_stars.md) (`edict_map_the_stars`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

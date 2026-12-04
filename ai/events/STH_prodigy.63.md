@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.63`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.63](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.63)
 
 ## Properties
@@ -33,7 +33,7 @@ Button text key: `STH_prodigy.63.a`
 
 ### Effects
 
-- Trigger event [STH_prodigy.65](STH_prodigy.65.md) after 1 days
+- Trigger event [STH_prodigy.65](https://www.stnewhorizons.org/ai/events/STH_prodigy.65.md) after 1 days
 
 ## Option 2 of 2: Abandon hope.
 
@@ -41,8 +41,8 @@ Button text key: `STH_prodigy.63.b`
 
 ### Effects
 
-- Trigger event [STH_prodigy.64](STH_prodigy.64.md) after 1 days
+- Trigger event [STH_prodigy.64](https://www.stnewhorizons.org/ai/events/STH_prodigy.64.md) after 1 days
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

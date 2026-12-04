@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLANET_KILLER_GODRAY`
-- **Listed in:** [Ship components > Weapon > Planet Killer](groups/weapon.planet-killer.md)
+- **Listed in:** [Ship components > Weapon > Planet Killer](https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_GODRAY](https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_GODRAY)
 
 ## Properties
@@ -26,4 +26,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

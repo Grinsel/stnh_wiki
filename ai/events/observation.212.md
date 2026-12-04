@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.212`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.212](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.212)
 
 ## Properties
@@ -62,17 +62,17 @@ Button text key: `observation.212.a`
 
 Events that fire this event:
 
-- [Hostage Deal](observation.211.md) (`observation.211`) - via option 3 "They are clearly not ready."
+- [Hostage Deal](https://www.stnewhorizons.org/ai/events/observation.211.md) (`observation.211`) - via option 3 "They are clearly not ready."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Hostage Deal](observation.211.md) (`observation.211`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Hostage Deal](https://www.stnewhorizons.org/ai/events/observation.211.md) (`observation.211`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Hostage Deal](observation.211.md) (`observation.211`)
-- depth 1: [Hostages Executed](observation.212.md) (`observation.212`) <- **this event**
+- depth 0: [Hostage Deal](https://www.stnewhorizons.org/ai/events/observation.211.md) (`observation.211`)
+- depth 1: [Hostages Executed](https://www.stnewhorizons.org/ai/events/observation.212.md) (`observation.212`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

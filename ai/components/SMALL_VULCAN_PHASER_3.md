@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_VULCAN_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_VULCAN_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_VULCAN_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Particle Phaser III: 11 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma-Phaser Technology](../tech/tech_physics_plasma-phaser_171.md) (`tech_physics_plasma-phaser_171`)
+- [Plasma-Phaser Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma-phaser_171.md) (`tech_physics_plasma-phaser_171`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Particle Phaser IV](SMALL_VULCAN_PHASER_4.md) (`SMALL_VULCAN_PHASER_4`)
-- **Upgraded from:** [Light Particle Phaser II](SMALL_VULCAN_PHASER_2.md) (`SMALL_VULCAN_PHASER_2`)
-- **Upgrade path from here:** Light Particle Phaser III -> [Light Particle Phaser IV](SMALL_VULCAN_PHASER_4.md) (`SMALL_VULCAN_PHASER_4`) -> [Light Particle Phaser V](SMALL_VULCAN_PHASER_5.md) (`SMALL_VULCAN_PHASER_5`) -> [Light Particle Phaser VI](SMALL_VULCAN_PHASER_6.md) (`SMALL_VULCAN_PHASER_6`)
+- **Upgrades to:** [Light Particle Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_4.md) (`SMALL_VULCAN_PHASER_4`)
+- **Upgraded from:** [Light Particle Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_2.md) (`SMALL_VULCAN_PHASER_2`)
+- **Upgrade path from here:** Light Particle Phaser III -> [Light Particle Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_4.md) (`SMALL_VULCAN_PHASER_4`) -> [Light Particle Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_5.md) (`SMALL_VULCAN_PHASER_5`) -> [Light Particle Phaser VI](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_6.md) (`SMALL_VULCAN_PHASER_6`)
 
 ## Same component set (2)
 
 Other components in set `VULCAN_PHASER_3`:
 
-- [`LARGE_VULCAN_PHASER_3`](LARGE_VULCAN_PHASER_3.md) - Large
-- [Medium Particle Phaser III](MEDIUM_VULCAN_PHASER_3.md) (`MEDIUM_VULCAN_PHASER_3`) - Medium
+- [`LARGE_VULCAN_PHASER_3`](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_3.md) - Large
+- [Medium Particle Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_3.md) (`MEDIUM_VULCAN_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

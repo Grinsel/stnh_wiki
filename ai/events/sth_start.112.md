@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.112`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.112](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.112)
 
 ## Properties
@@ -26,4 +26,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

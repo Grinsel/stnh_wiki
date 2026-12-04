@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_optical_sensor`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_optical_sensor](https://www.stnewhorizons.org/tech.html?focus=tech_optical_sensor)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Subspace Differential Sensors](tech_physics_subspace_34.md) (`tech_physics_subspace_34`)
+- [Subspace Differential Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_subspace_34.md) (`tech_physics_subspace_34`)
 
 ## Effects (2)
 
@@ -38,8 +38,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Additional Multi-Purpose Labs](../components/utility_large_labs_1.md) (`utility_large_labs_1`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Additional Multi-Purpose Labs](../components/utility_large_labs_1.md) (`utility_large_labs_1`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Additional Multi-Purpose Labs](https://www.stnewhorizons.org/ai/components/utility_large_labs_1.md) (`utility_large_labs_1`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Additional Multi-Purpose Labs](https://www.stnewhorizons.org/ai/components/utility_large_labs_1.md) (`utility_large_labs_1`))
 
 ## Unlocks
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Additional Multi-Purpose Labs](../components/utility_large_labs_1.md) (`utility_large_labs_1`)
+- [Additional Multi-Purpose Labs](https://www.stnewhorizons.org/ai/components/utility_large_labs_1.md) (`utility_large_labs_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

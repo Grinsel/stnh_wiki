@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_great_pyramid`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_great_pyramid](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_great_pyramid)
 
 ## Properties
@@ -37,7 +37,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +2, [Society Research](../resources/society_research.md) (`society_research`) +2
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +2, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +2
 
 ## Modifiers
 
@@ -51,4 +51,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

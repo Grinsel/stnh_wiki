@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `CheroniteNation`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=CheroniteNation](https://www.stnewhorizons.org/empires.html?tab=empires&select=CheroniteNation)
 
 ## Overview
@@ -24,8 +24,8 @@ The Cheronites are a humanoid species, possessing an incredibly long lifespan. M
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Purity Commission](../governments/gov_commission.md) (`gov_commission`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Purity Commission](https://www.stnewhorizons.org/ai/governments/gov_commission.md) (`gov_commission`)
 - **Origin:** Order (`origin_authoritarian`)
 - **Culture:** `generic_01`
 - **Homeworld:** Cheron Prime
@@ -40,8 +40,8 @@ The Cheronites are a humanoid species, possessing an incredibly long lifespan. M
 
 ## Civics
 
-- [Black and White](../civics/civic_black_right_side.md) (`civic_black_right_side`)
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
+- [Black and White](https://www.stnewhorizons.org/ai/civics/civic_black_right_side.md) (`civic_black_right_side`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
 
 ## Species
 
@@ -65,10 +65,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Venerable](../traits/trait_venerable.md) (`trait_venerable`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Solitary](../traits/trait_solitary.md) (`trait_solitary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Venerable](https://www.stnewhorizons.org/ai/traits/trait_venerable.md) (`trait_venerable`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Solitary](https://www.stnewhorizons.org/ai/traits/trait_solitary.md) (`trait_solitary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

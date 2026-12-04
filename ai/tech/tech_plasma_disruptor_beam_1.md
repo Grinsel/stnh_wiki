@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_plasma_disruptor_beam_1`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_plasma_disruptor_beam_1](https://www.stnewhorizons.org/tech.html?focus=tech_plasma_disruptor_beam_1)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Modulated Plasma Beam](tech_physics_modulated_203.md) (`tech_physics_modulated_203`)
+- [Modulated Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_203.md) (`tech_physics_modulated_203`)
 
 ## Effects
 
@@ -46,13 +46,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Plasma Disruptor](../components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_1.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_1`)
-- [Heavy Plasma Disruptor](../components/LARGE_ANTIPROTON_DISRUPTOR_1.md) (`LARGE_ANTIPROTON_DISRUPTOR_1`)
-- [Medium Plasma Disruptor](../components/MEDIUM_ANTIPROTON_DISRUPTOR_1.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_1`)
-- [Plasma Disruptor Turret](../components/POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1.md) (`POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1`)
-- [Light Plasma Disruptor](../components/SMALL_ANTIPROTON_DISRUPTOR_1.md) (`SMALL_ANTIPROTON_DISRUPTOR_1`)
-- [Mounted Plasma Disruptor](../components/STARBASE_ANTIPROTON_DISRUPTOR_1.md) (`STARBASE_ANTIPROTON_DISRUPTOR_1`)
+- [Very Heavy Plasma Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_1.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_1`)
+- [Heavy Plasma Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_1.md) (`LARGE_ANTIPROTON_DISRUPTOR_1`)
+- [Medium Plasma Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_1.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_1`)
+- [Plasma Disruptor Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1.md) (`POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1`)
+- [Light Plasma Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_ANTIPROTON_DISRUPTOR_1.md) (`SMALL_ANTIPROTON_DISRUPTOR_1`)
+- [Mounted Plasma Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_ANTIPROTON_DISRUPTOR_1.md) (`STARBASE_ANTIPROTON_DISRUPTOR_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

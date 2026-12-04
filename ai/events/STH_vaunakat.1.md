@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vaunakat.1`
-- **Listed in:** [Events > STH_vaunakat](groups/sth-vaunakat.md)
+- **Listed in:** [Events > STH_vaunakat](https://www.stnewhorizons.org/ai/events/groups/sth-vaunakat.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vaunakat&selectedEvent=STH_vaunakat.1](https://www.stnewhorizons.org/events.html?namespace=STH_vaunakat&selectedEvent=STH_vaunakat.1)
 
 ## Properties
@@ -98,4 +98,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

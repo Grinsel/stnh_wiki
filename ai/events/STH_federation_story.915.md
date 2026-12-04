@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.915`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.915](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.915)
 
 ## Properties
@@ -91,17 +91,17 @@ Button text key: `STH_federation_story.915.c`
 
 Events that fire this event:
 
-- [Contact lost with \[wok_ship.GetName\]](STH_federation_story.903.md) (`STH_federation_story.903`) - via option 1 "Request an update shortly."
+- [Contact lost with \[wok_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_story.903.md) (`STH_federation_story.903`) - via option 1 "Request an update shortly."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Contact lost with \[wok_ship.GetName\]](STH_federation_story.903.md) (`STH_federation_story.903`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Contact lost with \[wok_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_story.903.md) (`STH_federation_story.903`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Contact lost with \[wok_ship.GetName\]](STH_federation_story.903.md) (`STH_federation_story.903`)
-- depth 1: [Incoming Hail](STH_federation_story.915.md) (`STH_federation_story.915`) <- **this event**
+- depth 0: [Contact lost with \[wok_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_story.903.md) (`STH_federation_story.903`)
+- depth 1: [Incoming Hail](https://www.stnewhorizons.org/ai/events/STH_federation_story.915.md) (`STH_federation_story.915`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

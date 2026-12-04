@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PSI_SHIELD`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PSI_SHIELD](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PSI_SHIELD)
 
 ## Properties
@@ -44,9 +44,9 @@ None (no technology required).
 
 Other components in set `PSI_SHIELD`:
 
-- [Medium Psionic Shield](MEDIUM_PSI_SHIELD.md) (`MEDIUM_PSI_SHIELD`) - Medium
-- [Small Psionic Shield](SMALL_PSI_SHIELD.md) (`SMALL_PSI_SHIELD`) - Small
+- [Medium Psionic Shield](https://www.stnewhorizons.org/ai/components/MEDIUM_PSI_SHIELD.md) (`MEDIUM_PSI_SHIELD`) - Medium
+- [Small Psionic Shield](https://www.stnewhorizons.org/ai/components/SMALL_PSI_SHIELD.md) (`SMALL_PSI_SHIELD`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

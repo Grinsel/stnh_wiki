@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_ROMULAN_2_SMALL`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_ROMULAN_2_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_ROMULAN_2_SMALL)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Gladius Space Superiority Fighter](../tech/tech_engineering_industry_1315.md) (`tech_engineering_industry_1315`)
+- [Gladius Space Superiority Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1315.md) (`tech_engineering_industry_1315`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Kahleh Light Fighter](HANGAR_ROMULAN_3_SMALL.md) (`HANGAR_ROMULAN_3_SMALL`)
-- **Upgraded from:** [Jian Short-Range Defender](HANGAR_ROMULAN_1_SMALL.md) (`HANGAR_ROMULAN_1_SMALL`)
-- **Upgrade path from here:** Gladius Space Superiority Fighter -> [Kahleh Light Fighter](HANGAR_ROMULAN_3_SMALL.md) (`HANGAR_ROMULAN_3_SMALL`) -> [Scorpion Attack Fighter](HANGAR_ROMULAN_4_SMALL.md) (`HANGAR_ROMULAN_4_SMALL`)
+- **Upgrades to:** [Kahleh Light Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_ROMULAN_3_SMALL.md) (`HANGAR_ROMULAN_3_SMALL`)
+- **Upgraded from:** [Jian Short-Range Defender](https://www.stnewhorizons.org/ai/components/HANGAR_ROMULAN_1_SMALL.md) (`HANGAR_ROMULAN_1_SMALL`)
+- **Upgrade path from here:** Gladius Space Superiority Fighter -> [Kahleh Light Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_ROMULAN_3_SMALL.md) (`HANGAR_ROMULAN_3_SMALL`) -> [Scorpion Attack Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_ROMULAN_4_SMALL.md) (`HANGAR_ROMULAN_4_SMALL`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

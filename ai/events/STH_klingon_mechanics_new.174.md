@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.174`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.174](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.174)
 
 ## Properties
@@ -67,7 +67,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Target "factionCountryTemp" exists
   - Target "housePeaceTargetCountry" exists
 - **Then do:**
-  - Trigger event [STH_klingon_mechanics_new.175](STH_klingon_mechanics_new.175.md)
+  - Trigger event [STH_klingon_mechanics_new.175](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.175.md)
 
 ## Triggered by On-Actions
 
@@ -79,17 +79,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [House Feuds](STH_klingon_mechanics_new.175.md) (`STH_klingon_mechanics_new.175`) - from the event's own effects (not a specific option)
+- [House Feuds](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.175.md) (`STH_klingon_mechanics_new.175`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.174`](STH_klingon_mechanics_new.174.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.174`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.174.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics_new.174`](STH_klingon_mechanics_new.174.md) <- **this event**
-- depth 1: [House Feuds](STH_klingon_mechanics_new.175.md) (`STH_klingon_mechanics_new.175`)
+- depth 0: [`STH_klingon_mechanics_new.174`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.174.md) <- **this event**
+- depth 1: [House Feuds](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.175.md) (`STH_klingon_mechanics_new.175`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

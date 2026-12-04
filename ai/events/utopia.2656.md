@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `utopia.2656`
-- **Listed in:** [Events > utopia](groups/utopia.md)
+- **Listed in:** [Events > utopia](https://www.stnewhorizons.org/ai/events/groups/utopia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2656](https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2656)
 
 ## Properties
@@ -44,11 +44,11 @@ Button text key: `utopia.2656.a`
 - Establish Communications No Message: Event Target:The Shroud
 - ***Behind the scenes:***
   - Set country flag *"shroud_intro"*
-  - Trigger event [utopia.3000](utopia.3000.md)
+  - Trigger event [utopia.3000](https://www.stnewhorizons.org/ai/events/utopia.3000.md)
 
 ### Triggers events
 
-- [The Shroud](utopia.3000.md) (`utopia.3000`)
+- [The Shroud](https://www.stnewhorizons.org/ai/events/utopia.3000.md) (`utopia.3000`)
 
 ### Flags set
 
@@ -58,16 +58,16 @@ Button text key: `utopia.2656.a`
 
 Events this event fires:
 
-- [The Shroud](utopia.3000.md) (`utopia.3000`) - from option 1
+- [The Shroud](https://www.stnewhorizons.org/ai/events/utopia.3000.md) (`utopia.3000`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Séance](utopia.2656.md) (`utopia.2656`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Séance](https://www.stnewhorizons.org/ai/events/utopia.2656.md) (`utopia.2656`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Séance](utopia.2656.md) (`utopia.2656`) <- **this event**
-- depth 1: [The Shroud](utopia.3000.md) (`utopia.3000`)
+- depth 0: [The Séance](https://www.stnewhorizons.org/ai/events/utopia.2656.md) (`utopia.2656`) <- **this event**
+- depth 1: [The Shroud](https://www.stnewhorizons.org/ai/events/utopia.3000.md) (`utopia.3000`)
 
 ## Flags set by this event
 
@@ -75,4 +75,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

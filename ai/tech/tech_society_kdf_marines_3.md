@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_kdf_marines_3`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_kdf_marines_3](https://www.stnewhorizons.org/tech.html?focus=tech_society_kdf_marines_3)
 
 ## Properties
@@ -26,8 +26,8 @@ A Klingon warrior is prepared to give their lives in service of the empire and t
 
 All of these must be researched first:
 
-- [Fluid Fleet Templates](tech_society_fluid_413.md) (`tech_society_fluid_413`)
-- [Klingon Boarding Squadrons](tech_society_kdf_marines_2.md) (`tech_society_kdf_marines_2`)
+- [Fluid Fleet Templates](https://www.stnewhorizons.org/ai/tech/tech_society_fluid_413.md) (`tech_society_fluid_413`)
+- [Klingon Boarding Squadrons](https://www.stnewhorizons.org/ai/tech/tech_society_kdf_marines_2.md) (`tech_society_kdf_marines_2`)
 
 ## Leads to
 
@@ -47,7 +47,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Klingon Boarding Party III](../components/required_tactical_kdf_marines_3.md) (`required_tactical_kdf_marines_3`)
+- [Klingon Boarding Party III](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_marines_3.md) (`required_tactical_kdf_marines_3`)
 
 ## Alternate names
 
@@ -58,4 +58,4 @@ Faction-specific names of this technology:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

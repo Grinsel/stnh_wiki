@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.20`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.20](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.20)
 
 ## Properties
@@ -63,12 +63,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2001](STH_shipyards.2001.md) after 1 days
+- Trigger event [STH_shipyards.2001](https://www.stnewhorizons.org/ai/events/STH_shipyards.2001.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2001.md) (`STH_shipyards.2001`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2001.md) (`STH_shipyards.2001`)
 
 ## Option 2 of 10: Retire the Enterprise.
 
@@ -89,12 +89,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2002](STH_shipyards.2002.md) after 1 days
+- Trigger event [STH_shipyards.2002](https://www.stnewhorizons.org/ai/events/STH_shipyards.2002.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2002.md) (`STH_shipyards.2002`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2002.md) (`STH_shipyards.2002`)
 
 ## Option 3 of 10: Retire the Enterprise-A
 
@@ -116,12 +116,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2008](STH_shipyards.2008.md) after 1 days
+- Trigger event [STH_shipyards.2008](https://www.stnewhorizons.org/ai/events/STH_shipyards.2008.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2008.md) (`STH_shipyards.2008`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2008.md) (`STH_shipyards.2008`)
 
 ## Option 4 of 10: Retire the Enterprise-B.
 
@@ -142,12 +142,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2003](STH_shipyards.2003.md) after 1 days
+- Trigger event [STH_shipyards.2003](https://www.stnewhorizons.org/ai/events/STH_shipyards.2003.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2003.md) (`STH_shipyards.2003`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2003.md) (`STH_shipyards.2003`)
 
 ## Option 5 of 10: Retire the Enterprise-C.
 
@@ -168,12 +168,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2004](STH_shipyards.2004.md) after 1 days
+- Trigger event [STH_shipyards.2004](https://www.stnewhorizons.org/ai/events/STH_shipyards.2004.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2004.md) (`STH_shipyards.2004`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2004.md) (`STH_shipyards.2004`)
 
 ## Option 6 of 10: Retire the Enterprise-D.
 
@@ -194,12 +194,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2005](STH_shipyards.2005.md) after 1 days
+- Trigger event [STH_shipyards.2005](https://www.stnewhorizons.org/ai/events/STH_shipyards.2005.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2005.md) (`STH_shipyards.2005`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2005.md) (`STH_shipyards.2005`)
 
 ## Option 7 of 10: Retire the Enterprise-E.
 
@@ -220,12 +220,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2006](STH_shipyards.2006.md) after 1 days
+- Trigger event [STH_shipyards.2006](https://www.stnewhorizons.org/ai/events/STH_shipyards.2006.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2006.md) (`STH_shipyards.2006`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2006.md) (`STH_shipyards.2006`)
 
 ## Option 8 of 10: Retire the Enterprise-F.
 
@@ -246,12 +246,12 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.2007](STH_shipyards.2007.md) after 1 days
+- Trigger event [STH_shipyards.2007](https://www.stnewhorizons.org/ai/events/STH_shipyards.2007.md) after 1 days
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Flagship disbanded](STH_shipyards.2007.md) (`STH_shipyards.2007`)
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2007.md) (`STH_shipyards.2007`)
 
 ## Option 9 of 10: Back.
 
@@ -261,12 +261,12 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_shipyards.10](STH_shipyards.10.md)
+  - Trigger event [STH_shipyards.10](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md)
   - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
 
 ## Option 10 of 10: Goodbye.
 
@@ -287,37 +287,37 @@ Button text key: `STH_naval_museum.1001.z`
 
 Events that fire this event:
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`) - via option 7 "Decommission Flagships."
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`) - via option 7 "Decommission Flagships."
 
 ## Triggers (9)
 
 Events this event fires:
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`) - from option 9
-- [Flagship disbanded](STH_shipyards.2001.md) (`STH_shipyards.2001`) - from option 1
-- [Flagship disbanded](STH_shipyards.2002.md) (`STH_shipyards.2002`) - from option 2
-- [Flagship disbanded](STH_shipyards.2003.md) (`STH_shipyards.2003`) - from option 4
-- [Flagship disbanded](STH_shipyards.2004.md) (`STH_shipyards.2004`) - from option 5
-- [Flagship disbanded](STH_shipyards.2005.md) (`STH_shipyards.2005`) - from option 6
-- [Flagship disbanded](STH_shipyards.2006.md) (`STH_shipyards.2006`) - from option 7
-- [Flagship disbanded](STH_shipyards.2007.md) (`STH_shipyards.2007`) - from option 8
-- [Flagship disbanded](STH_shipyards.2008.md) (`STH_shipyards.2008`) - from option 3
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`) - from option 9
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2001.md) (`STH_shipyards.2001`) - from option 1
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2002.md) (`STH_shipyards.2002`) - from option 2
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2003.md) (`STH_shipyards.2003`) - from option 4
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2004.md) (`STH_shipyards.2004`) - from option 5
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2005.md) (`STH_shipyards.2005`) - from option 6
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2006.md) (`STH_shipyards.2006`) - from option 7
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2007.md) (`STH_shipyards.2007`) - from option 8
+- [Flagship disbanded](https://www.stnewhorizons.org/ai/events/STH_shipyards.2008.md) (`STH_shipyards.2008`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Flagship Retirement](STH_shipyards.20.md) (`STH_shipyards.20`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Flagship Retirement](https://www.stnewhorizons.org/ai/events/STH_shipyards.20.md) (`STH_shipyards.20`) <- **this event**
 
 ## Flags set by this event
 
@@ -325,4 +325,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

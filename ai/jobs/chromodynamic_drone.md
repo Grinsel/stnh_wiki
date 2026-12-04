@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `chromodynamic_drone`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=chromodynamic_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=chromodynamic_drone)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +7
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5, [Minerals](../resources/minerals.md) (`minerals`) -5
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +7
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -5
 
 ## Possible (pre-triggers)
 
@@ -62,11 +62,11 @@ Buildings, districts and deposits whose modifiers add this job (`job_chromodynam
 
 ### Buildings (4)
 
-- [CPM Manufactury I](../buildings/building_cpm_factory_1.md) (`building_cpm_factory_1`): +100 (planet modifier)
-- [CPM Manufactury II](../buildings/building_cpm_factory_2.md) (`building_cpm_factory_2`): +150 (planet modifier)
-- [CPM Manufactury III](../buildings/building_cpm_factory_3.md) (`building_cpm_factory_3`): +200 (planet modifier)
-- [CPM Manufactury IV](../buildings/building_cpm_factory_4.md) (`building_cpm_factory_4`): +250 (planet modifier)
+- [CPM Manufactury I](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_1.md) (`building_cpm_factory_1`): +100 (planet modifier)
+- [CPM Manufactury II](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_2.md) (`building_cpm_factory_2`): +150 (planet modifier)
+- [CPM Manufactury III](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_3.md) (`building_cpm_factory_3`): +200 (planet modifier)
+- [CPM Manufactury IV](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_4.md) (`building_cpm_factory_4`): +250 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.2005`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2005](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2005)
 
 ## Properties
@@ -69,20 +69,20 @@ Button text key: `STH_undine_story.2005.a`
 
 Events that fire this event:
 
-- [Gomtuu Found](STH_undine_story.2004.md) (`STH_undine_story.2004`) - via option 2 "It is not worth our interest."
+- [Gomtuu Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.2004.md) (`STH_undine_story.2004`) - via option 2 "It is not worth our interest."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Gomtuu Found](STH_undine_story.2002.md) (`STH_undine_story.2002`); this event is at depth 3.
+Part of a chain of 5 events linked by triggering. Chain start: [Gomtuu Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.md) (`STH_undine_story.2002`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Gomtuu Found](STH_undine_story.2002.md) (`STH_undine_story.2002`)
-- depth 1: [Communication from Gomtuu](STH_undine_story.2003.md) (`STH_undine_story.2003`)
-- depth 2: [Gomtuu Found](STH_undine_story.2004.md) (`STH_undine_story.2004`)
-- depth 3: [Gomtuu Departs](STH_undine_story.2005.md) (`STH_undine_story.2005`) <- **this event**
-- depth 3: [`STH_undine_story.2007`](STH_undine_story.2007.md)
+- depth 0: [Gomtuu Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.md) (`STH_undine_story.2002`)
+- depth 1: [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.md) (`STH_undine_story.2003`)
+- depth 2: [Gomtuu Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.2004.md) (`STH_undine_story.2004`)
+- depth 3: [Gomtuu Departs](https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.md) (`STH_undine_story.2005`) <- **this event**
+- depth 3: [`STH_undine_story.2007`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

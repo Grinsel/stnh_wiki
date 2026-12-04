@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_defense_army`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_defense_army](https://www.stnewhorizons.org/tech.html?focus=tech_defense_army)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Global Defense Initiative](tech_society_global_394.md) (`tech_society_global_394`)
+- [Global Defense Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_global_394.md) (`tech_society_global_394`)
 
 ## Effects
 
@@ -54,12 +54,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (5)
 
-- [Recruit Academy](../buildings/building_military_academy_1.md) (`building_military_academy_1`)
-- [Laikan Military Centre](../buildings/building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`)
-- [Hunter Training Centre](../buildings/building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`)
-- [Zakdornian Military College](../buildings/building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`)
-- [Local Garrison](../buildings/building_military_camp_1.md) (`building_military_camp_1`)
+- [Recruit Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_1.md) (`building_military_academy_1`)
+- [Laikan Military Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`)
+- [Hunter Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`)
+- [Zakdornian Military College](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`)
+- [Local Garrison](https://www.stnewhorizons.org/ai/buildings/building_military_camp_1.md) (`building_military_camp_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

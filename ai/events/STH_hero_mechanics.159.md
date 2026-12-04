@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mechanics.159`
-- **Listed in:** [Events > STH_hero_mechanics](groups/sth-hero-mechanics.md)
+- **Listed in:** [Events > STH_hero_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.159](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.159)
 
 ## Properties
@@ -45,4 +45,4 @@ Button text key: `STH_hero_mechanics.159.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_barbaric_despoilers`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_barbaric_despoilers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_barbaric_despoilers)
 
 ## Properties
@@ -62,11 +62,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (7)
 
@@ -74,23 +74,23 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (3)
 
-- [Band of Blood](../governments/gov_band_blood.md) (`gov_band_blood`) - in: requirements, weight
-- [Bandit Commune](../governments/gov_bandit_commune.md) (`gov_bandit_commune`) - in: requirements
-- [Bandit Kingdom](../governments/gov_bandit_kingdom.md) (`gov_bandit_kingdom`) - in: requirements
+- [Band of Blood](https://www.stnewhorizons.org/ai/governments/gov_band_blood.md) (`gov_band_blood`) - in: requirements, weight
+- [Bandit Commune](https://www.stnewhorizons.org/ai/governments/gov_bandit_commune.md) (`gov_bandit_commune`) - in: requirements
+- [Bandit Kingdom](https://www.stnewhorizons.org/ai/governments/gov_bandit_kingdom.md) (`gov_bandit_kingdom`) - in: requirements
 
 ### Civics (2)
 
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Void Reavers](civic_void_reavers.md) (`civic_void_reavers`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Void Reavers](https://www.stnewhorizons.org/ai/civics/civic_void_reavers.md) (`civic_void_reavers`) - in: requirements
 
 ### Edicts (1)
 
-- [Interstellar Cultural Exchange](../edicts/edict_diplomatic_grants.md) (`edict_diplomatic_grants`) - in: potential
+- [Interstellar Cultural Exchange](https://www.stnewhorizons.org/ai/edicts/edict_diplomatic_grants.md) (`edict_diplomatic_grants`) - in: potential
 
 ### Councilors (1)
 
-- [Raid Planner](../councilors/councilor_barbaric_despoilers.md) (`councilor_barbaric_despoilers`) - in: civic
+- [Raid Planner](https://www.stnewhorizons.org/ai/councilors/councilor_barbaric_despoilers.md) (`councilor_barbaric_despoilers`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

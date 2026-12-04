@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `distar.110`
-- **Listed in:** [Events > distar](groups/distar.md)
+- **Listed in:** [Events > distar](https://www.stnewhorizons.org/ai/events/groups/distar.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=distar&selectedEvent=distar.110](https://www.stnewhorizons.org/events.html?namespace=distar&selectedEvent=distar.110)
 
 ## Properties
@@ -46,4 +46,4 @@ Button text key: `CURIOUS`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

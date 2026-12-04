@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.150`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.150](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.150)
 
 ## Properties
@@ -31,8 +31,8 @@ Executed as soon as the event fires, before the player picks an option:
   - **Random Subject:**
     - **Where:**
       - Is Great House Country: **yes**
-    - Trigger event [STH_klingon_mechanics.153](STH_klingon_mechanics.153.md) after 180 days (random delay up to 170 days)
-    - Trigger event [STH_klingon_mechanics.154](STH_klingon_mechanics.154.md) after 30 days
+    - Trigger event [STH_klingon_mechanics.153](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.153.md) after 180 days (random delay up to 170 days)
+    - Trigger event [STH_klingon_mechanics.154](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.154.md) after 30 days
     - **If the following is true:**
       - Set variable *"houseDisloyalty"* = \[object Object\]
     - **Then do:**
@@ -165,19 +165,19 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_klingon_mechanics.153`](STH_klingon_mechanics.153.md) - from the event's own effects (not a specific option)
-- [`STH_klingon_mechanics.154`](STH_klingon_mechanics.154.md) - from the event's own effects (not a specific option)
+- [`STH_klingon_mechanics.153`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.153.md) - from the event's own effects (not a specific option)
+- [`STH_klingon_mechanics.154`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.154.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics.150`](STH_klingon_mechanics.150.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics.150`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics.150`](STH_klingon_mechanics.150.md) <- **this event**
-- depth 1: [`STH_klingon_mechanics.153`](STH_klingon_mechanics.153.md)
-- depth 1: [`STH_klingon_mechanics.154`](STH_klingon_mechanics.154.md)
+- depth 0: [`STH_klingon_mechanics.150`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.md) <- **this event**
+- depth 1: [`STH_klingon_mechanics.153`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.153.md)
+- depth 1: [`STH_klingon_mechanics.154`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.154.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

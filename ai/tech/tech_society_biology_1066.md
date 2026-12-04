@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1066`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1066](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1066)
 
 ## Properties
@@ -26,8 +26,8 @@ Combining the minds of those rare individuals with precognition abilities allows
 
 All of these must be researched first:
 
-- [Transcendence](tech_society_biology_1065.md) (`tech_society_biology_1065`)
-- [Psychotectic Treatments](tech_society_21959.md) (`tech_society_21959`)
+- [Transcendence](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1065.md) (`tech_society_biology_1065`)
+- [Psychotectic Treatments](https://www.stnewhorizons.org/ai/tech/tech_society_21959.md) (`tech_society_21959`)
 
 ## Leads to
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Psionic Crime Detection Centre](../buildings/building_police_4.md) (`building_police_4`)
+- [Psionic Crime Detection Centre](https://www.stnewhorizons.org/ai/buildings/building_police_4.md) (`building_police_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_tactical_anti_cloak_4_4`
-- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](groups/utility.small.component-set-required-tactical.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_anti_cloak_4_4](https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_anti_cloak_4_4)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Quantum Beacons](../tech/tech_physics_anticloak_4.md) (`tech_physics_anticloak_4`)
+- [Quantum Beacons](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_4.md) (`tech_physics_anticloak_4`)
 
 ## Resources
 
@@ -54,7 +54,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Tachyon Detection Grid](required_tactical_anti_cloak_3_3.md) (`required_tactical_anti_cloak_3_3`)
+- **Upgraded from:** [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_3_3.md) (`required_tactical_anti_cloak_3_3`)
 
 ## Same component set
 
@@ -62,4 +62,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

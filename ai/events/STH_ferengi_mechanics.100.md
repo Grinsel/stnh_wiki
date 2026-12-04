@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_mechanics.100`
-- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Listed in:** [Events > STH_ferengi_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.100](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.100)
 
 ## Properties
@@ -77,11 +77,11 @@ Button text key: `STH_ferengi_mechanics.100.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_mechanics.100](STH_ferengi_mechanics.100.md)
+  - Trigger event [STH_ferengi_mechanics.100](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md)
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
 
 ## Option 2 of 6: \[ferengiLoanOfferCandidate1.GetName\].
 
@@ -101,7 +101,7 @@ The option is only shown if:
   - **Then do:**
     - **Target "ferengiLoanOfferCandidate1":**
       - Set country flag *"ferengiLoanOfferCandidate"*
-    - Trigger event [STH_ferengi_mechanics.101](STH_ferengi_mechanics.101.md)
+    - Trigger event [STH_ferengi_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md)
 
 ### AI weight
 
@@ -112,7 +112,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
 
 ### Flags set
 
@@ -136,7 +136,7 @@ The option is only shown if:
   - **Then do:**
     - **Target "ferengiLoanOfferCandidate2":**
       - Set country flag *"ferengiLoanOfferCandidate"*
-    - Trigger event [STH_ferengi_mechanics.101](STH_ferengi_mechanics.101.md)
+    - Trigger event [STH_ferengi_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md)
 
 ### AI weight
 
@@ -147,7 +147,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
 
 ### Flags set
 
@@ -171,7 +171,7 @@ The option is only shown if:
   - **Then do:**
     - **Target "ferengiLoanOfferCandidate3":**
       - Set country flag *"ferengiLoanOfferCandidate"*
-    - Trigger event [STH_ferengi_mechanics.101](STH_ferengi_mechanics.101.md)
+    - Trigger event [STH_ferengi_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md)
 
 ### AI weight
 
@@ -182,7 +182,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
 
 ### Flags set
 
@@ -206,7 +206,7 @@ The option is only shown if:
   - **Then do:**
     - **Target "ferengiLoanOfferCandidate4":**
       - Set country flag *"ferengiLoanOfferCandidate"*
-    - Trigger event [STH_ferengi_mechanics.101](STH_ferengi_mechanics.101.md)
+    - Trigger event [STH_ferengi_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md)
 
 ### AI weight
 
@@ -217,7 +217,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`)
 
 ### Flags set
 
@@ -230,38 +230,38 @@ Button text key: `STH_ferengi_mechanics.100.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_mechanics.2](STH_ferengi_mechanics.2.md)
+  - Trigger event [STH_ferengi_mechanics.2](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md)
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
 
 ## Triggered By (4)
 
 Events that fire this event:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`) - via option 1 "Request a new list of candidates."
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - via option 3 "Back."
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`) - via option 1 "Unfortunate."
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.107.md) (`STH_ferengi_mechanics.107`) - via option 1 "Unfortunate."
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`) - via option 1 "Request a new list of candidates."
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - via option 3 "Back."
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`) - via option 1 "Unfortunate."
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.107.md) (`STH_ferengi_mechanics.107`) - via option 1 "Unfortunate."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`) - from option 6
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`) - from option 1
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - from option 2, option 3, option 4, option 5
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`) - from option 6
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`) - from option 1
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.101.md) (`STH_ferengi_mechanics.101`) - from option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 2.
+Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
-- depth 1: [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
-- depth 2: [Ferengi Commerce Authority](STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`) <- **this event**
+- depth 0: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
+- depth 1: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
+- depth 2: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`) <- **this event**
 
 ## Flags set by this event
 
@@ -269,4 +269,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21935`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21935](https://www.stnewhorizons.org/tech.html?focus=tech_society_21935)
 
 ## Properties
@@ -26,13 +26,13 @@ Gathered together, we can see the vast reef that makes up this area, that the in
 
 All of these must be researched first:
 
-- [Solar Reef](tech_society_21934.md) (`tech_society_21934`)
+- [Solar Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21934.md) (`tech_society_21934`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hatching Chamber](tech_society_21936.md) (`tech_society_21936`)
+- [Hatching Chamber](https://www.stnewhorizons.org/ai/tech/tech_society_21936.md) (`tech_society_21936`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Improved Undine Hatchery](../buildings/undine_building_nursery_2.md) (`undine_building_nursery_2`)
+- [Improved Undine Hatchery](https://www.stnewhorizons.org/ai/buildings/undine_building_nursery_2.md) (`undine_building_nursery_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

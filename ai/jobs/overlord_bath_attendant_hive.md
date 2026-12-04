@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_bath_attendant_hive`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_bath_attendant_hive](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_bath_attendant_hive)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Food](../resources/food.md) (`food`) -2
+- **Upkeep:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) -2
 
 ## Modifiers
 
@@ -61,4 +61,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

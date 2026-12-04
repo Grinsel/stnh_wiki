@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.3015`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3015](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.3015)
 
 ## Properties
@@ -44,23 +44,23 @@ Button text key: `STH_technology.3010.a`
 
 Events that fire this event:
 
-- [`STH_technology.3001`](STH_technology.3001.md) - via its own effects (not a specific option)
+- [`STH_technology.3001`](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_technology.3000`](STH_technology.3000.md); this event is at depth 2.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_technology.3000`](https://www.stnewhorizons.org/ai/events/STH_technology.3000.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.3000`](STH_technology.3000.md)
-- depth 1: [`STH_technology.3001`](STH_technology.3001.md)
-- depth 2: [Navigation Failure](STH_technology.3010.md) (`STH_technology.3010`)
-- depth 2: [Hull Damage](STH_technology.3011.md) (`STH_technology.3011`)
-- depth 2: [Drive Failure](STH_technology.3012.md) (`STH_technology.3012`)
-- depth 2: [Systems Failure](STH_technology.3013.md) (`STH_technology.3013`)
-- depth 2: [Thrusters Failure](STH_technology.3014.md) (`STH_technology.3014`)
-- depth 2: [Ship Failure](STH_technology.3015.md) (`STH_technology.3015`) <- **this event**
+- depth 0: [`STH_technology.3000`](https://www.stnewhorizons.org/ai/events/STH_technology.3000.md)
+- depth 1: [`STH_technology.3001`](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md)
+- depth 2: [Navigation Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3010.md) (`STH_technology.3010`)
+- depth 2: [Hull Damage](https://www.stnewhorizons.org/ai/events/STH_technology.3011.md) (`STH_technology.3011`)
+- depth 2: [Drive Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3012.md) (`STH_technology.3012`)
+- depth 2: [Systems Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3013.md) (`STH_technology.3013`)
+- depth 2: [Thrusters Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3014.md) (`STH_technology.3014`)
+- depth 2: [Ship Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3015.md) (`STH_technology.3015`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

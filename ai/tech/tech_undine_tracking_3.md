@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_tracking_3`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_tracking_3](https://www.stnewhorizons.org/tech.html?focus=tech_undine_tracking_3)
 
 ## Properties
@@ -26,7 +26,7 @@ Maximising the the inherent bio-ship connection to the surrounding space, the Un
 
 All of these must be researched first:
 
-- [Improved Telepathic Tracing Node](tech_undine_tracking_2.md) (`tech_undine_tracking_2`)
+- [Improved Telepathic Tracing Node](https://www.stnewhorizons.org/ai/tech/tech_undine_tracking_2.md) (`tech_undine_tracking_2`)
 
 ## Leads to
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Advanced Telepathic Tracing Node](../components/utility_large_undine_tracking_3.md) (`utility_large_undine_tracking_3`)
-- [Superior Suppression Node](../components/utility_undine_tactical_3.md) (`utility_undine_tactical_3`)
+- [Advanced Telepathic Tracing Node](https://www.stnewhorizons.org/ai/components/utility_large_undine_tracking_3.md) (`utility_large_undine_tracking_3`)
+- [Superior Suppression Node](https://www.stnewhorizons.org/ai/components/utility_undine_tactical_3.md) (`utility_undine_tactical_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

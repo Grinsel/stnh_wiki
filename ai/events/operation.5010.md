@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5010`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5010](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5010)
 
 ## Properties
@@ -63,7 +63,7 @@ Button text key: `operation.5010.a`
     - Is Improving Relations With: From.Target
 - **Locked Random List:**
   - **8:**
-    - Trigger event [operation.5011](operation.5011.md) after 4 days
+    - Trigger event [operation.5011](https://www.stnewhorizons.org/ai/events/operation.5011.md) after 4 days
   - **2:**
     - **The source:**
       - Operation Random Events Coverblown: **yes**
@@ -76,7 +76,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Diplomatic Solution](operation.5011.md) (`operation.5011`)
+- [A Diplomatic Solution](https://www.stnewhorizons.org/ai/events/operation.5011.md) (`operation.5011`)
 
 ## Option 2 of 4: We must trust in diplomacy.
 
@@ -90,7 +90,7 @@ Button text key: `operation.5010.a`
     - Level: at least neutral
 - **Locked Random List:**
   - **6:**
-    - Trigger event [operation.5011](operation.5011.md) after 4 days
+    - Trigger event [operation.5011](https://www.stnewhorizons.org/ai/events/operation.5011.md) after 4 days
   - **4:**
     - **The source:**
       - Operation Random Events Coverblown: **yes**
@@ -103,7 +103,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Diplomatic Solution](operation.5011.md) (`operation.5011`)
+- [A Diplomatic Solution](https://www.stnewhorizons.org/ai/events/operation.5011.md) (`operation.5011`)
 
 ## Option 3 of 4: We must trust in diplomacy.
 
@@ -121,7 +121,7 @@ Button text key: `operation.5010.a`
       - *@root = true*
 - **Locked Random List:**
   - **4:**
-    - Trigger event [operation.5011](operation.5011.md) after 4 days
+    - Trigger event [operation.5011](https://www.stnewhorizons.org/ai/events/operation.5011.md) after 4 days
   - **6:**
     - **The source:**
       - Operation Random Events Coverblown: **yes**
@@ -134,7 +134,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Diplomatic Solution](operation.5011.md) (`operation.5011`)
+- [A Diplomatic Solution](https://www.stnewhorizons.org/ai/events/operation.5011.md) (`operation.5011`)
 
 ## Option 4 of 4: Deploy our Asset.
 
@@ -174,7 +174,7 @@ The option is only shown if:
     - **Spynetwork:**
       - Destroy Espionage Asset Subterfuge: **yes**
 - ***Behind the scenes:***
-  - Trigger event [operation.5011](operation.5011.md) after 4 days
+  - Trigger event [operation.5011](https://www.stnewhorizons.org/ai/events/operation.5011.md) after 4 days
 
 ### AI weight
 
@@ -184,7 +184,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Diplomatic Solution](operation.5011.md) (`operation.5011`)
+- [A Diplomatic Solution](https://www.stnewhorizons.org/ai/events/operation.5011.md) (`operation.5011`)
 
 ## After Effects
 
@@ -197,16 +197,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [A Diplomatic Solution](operation.5011.md) (`operation.5011`) - from option 1, option 2, option 3, option 4
+- [A Diplomatic Solution](https://www.stnewhorizons.org/ai/events/operation.5011.md) (`operation.5011`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Apprehended by \[patrol_drone.GetNamePlural\]](operation.5010.md) (`operation.5010`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Apprehended by \[patrol_drone.GetNamePlural\]](https://www.stnewhorizons.org/ai/events/operation.5010.md) (`operation.5010`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Apprehended by \[patrol_drone.GetNamePlural\]](operation.5010.md) (`operation.5010`) <- **this event**
-- depth 1: [A Diplomatic Solution](operation.5011.md) (`operation.5011`)
+- depth 0: [Apprehended by \[patrol_drone.GetNamePlural\]](https://www.stnewhorizons.org/ai/events/operation.5010.md) (`operation.5010`) <- **this event**
+- depth 1: [A Diplomatic Solution](https://www.stnewhorizons.org/ai/events/operation.5011.md) (`operation.5011`)
 
 ## Flags set by this event
 
@@ -214,4 +214,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

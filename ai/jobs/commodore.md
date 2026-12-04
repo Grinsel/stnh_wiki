@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `commodore`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=commodore](https://www.stnewhorizons.org/economy.html?tab=jobs&select=commodore)
 
 ## Info
@@ -33,8 +33,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +4, [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1
+- **Produces:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +4, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1
 
 ## Modifiers
 
@@ -90,26 +90,26 @@ Buildings, districts and deposits whose modifiers add this job (`job_commodore_a
 
 ### Buildings (19)
 
-- [Jem'Hadar Mustering Square](../buildings/building_jemhadar_mustering_1.md) (`building_jemhadar_mustering_1`): +100 (planet modifier)
-- [Jem'Hadar Elimination Grounds](../buildings/building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`): +200 (planet modifier)
-- [Jem'Hadar Simulation Matrix](../buildings/building_jemhadar_mustering_3.md) (`building_jemhadar_mustering_3`): +300 (planet modifier)
-- [Jem'Hadar Armaments Depot](../buildings/building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`): +400 (planet modifier)
-- [Recruit Academy](../buildings/building_military_academy_1.md) (`building_military_academy_1`): +150 (triggered planet modifier, only while its condition is met)
-- [Laikan Military Centre](../buildings/building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`): +100 (planet modifier)
-- [Laikan Military Academy](../buildings/building_military_academy_andoria_2.md) (`building_military_academy_andoria_2`): +200 (planet modifier)
-- [Laikan Military Complex](../buildings/building_military_academy_andoria_3.md) (`building_military_academy_andoria_3`): +300 (planet modifier)
-- [Laikan Military Nexus](../buildings/building_military_academy_andoria_4.md) (`building_military_academy_andoria_4`): +400 (planet modifier)
-- [Hunter Training Centre](../buildings/building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`): +100 (planet modifier)
-- [Hunter Training Academy](../buildings/building_military_academy_hirogen_2.md) (`building_military_academy_hirogen_2`): +200 (planet modifier)
-- [Hunter Training Complex](../buildings/building_military_academy_hirogen_3.md) (`building_military_academy_hirogen_3`): +300 (planet modifier)
-- [Holographic Training Centre](../buildings/building_military_academy_hirogen_4.md) (`building_military_academy_hirogen_4`): +400 (planet modifier)
-- [Zakdornian Military College](../buildings/building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`): +100 (planet modifier)
-- [Zakdornian Strategium](../buildings/building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`): +200 (planet modifier)
-- [Zakdornian High Strategos](../buildings/building_military_academy_stragegos_3.md) (`building_military_academy_stragegos_3`): +300 (planet modifier)
-- [Zakdornian Grand Strategos](../buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`): +400 (planet modifier)
-- [Naval Supply Depot](../buildings/building_naval_depot_1.md) (`building_naval_depot_1`): +50 (triggered planet modifier, only while its condition is met)
-- [Off-World Tsunkatse Arena](../buildings/building_offworld_tsunkate.md) (`building_offworld_tsunkate`): +200 (planet modifier)
+- [Jem'Hadar Mustering Square](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_1.md) (`building_jemhadar_mustering_1`): +100 (planet modifier)
+- [Jem'Hadar Elimination Grounds](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`): +200 (planet modifier)
+- [Jem'Hadar Simulation Matrix](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_3.md) (`building_jemhadar_mustering_3`): +300 (planet modifier)
+- [Jem'Hadar Armaments Depot](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_4.md) (`building_jemhadar_mustering_4`): +400 (planet modifier)
+- [Recruit Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_1.md) (`building_military_academy_1`): +150 (triggered planet modifier, only while its condition is met)
+- [Laikan Military Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_1.md) (`building_military_academy_andoria_1`): +100 (planet modifier)
+- [Laikan Military Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_2.md) (`building_military_academy_andoria_2`): +200 (planet modifier)
+- [Laikan Military Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_3.md) (`building_military_academy_andoria_3`): +300 (planet modifier)
+- [Laikan Military Nexus](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_4.md) (`building_military_academy_andoria_4`): +400 (planet modifier)
+- [Hunter Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_1.md) (`building_military_academy_hirogen_1`): +100 (planet modifier)
+- [Hunter Training Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_2.md) (`building_military_academy_hirogen_2`): +200 (planet modifier)
+- [Hunter Training Complex](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_3.md) (`building_military_academy_hirogen_3`): +300 (planet modifier)
+- [Holographic Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_4.md) (`building_military_academy_hirogen_4`): +400 (planet modifier)
+- [Zakdornian Military College](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`): +100 (planet modifier)
+- [Zakdornian Strategium](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`): +200 (planet modifier)
+- [Zakdornian High Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_3.md) (`building_military_academy_stragegos_3`): +300 (planet modifier)
+- [Zakdornian Grand Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`): +400 (planet modifier)
+- [Naval Supply Depot](https://www.stnewhorizons.org/ai/buildings/building_naval_depot_1.md) (`building_naval_depot_1`): +50 (triggered planet modifier, only while its condition is met)
+- [Off-World Tsunkatse Arena](https://www.stnewhorizons.org/ai/buildings/building_offworld_tsunkate.md) (`building_offworld_tsunkate`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

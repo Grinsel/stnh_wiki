@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.646`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.646](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.646)
 
 ## Properties
@@ -250,17 +250,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_relic_hunters.645`](STH_relic_hunters.645.md) - via its own effects (not a specific option)
+- [`STH_relic_hunters.645`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 54 events linked by triggering. Chain start: [Auctioning A Relic](STH_relic_hunters.600.md) (`STH_relic_hunters.600`); this event is at depth 2.
+Part of a chain of 54 events linked by triggering. Chain start: [Auctioning A Relic](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.md) (`STH_relic_hunters.600`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Auctioning A Relic](STH_relic_hunters.600.md) (`STH_relic_hunters.600`)
-- depth 1: [`STH_relic_hunters.645`](STH_relic_hunters.645.md)
-- depth 2: [Auction Concluded](STH_relic_hunters.646.md) (`STH_relic_hunters.646`) <- **this event**
+- depth 0: [Auctioning A Relic](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.md) (`STH_relic_hunters.600`)
+- depth 1: [`STH_relic_hunters.645`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.md)
+- depth 2: [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.646.md) (`STH_relic_hunters.646`) <- **this event**
 
 ## Flags set by this event
 
@@ -268,4 +268,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

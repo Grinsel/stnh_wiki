@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2000`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2000](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2000)
 
 ## Properties
@@ -47,11 +47,11 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Is Tng Era: **no**
   - **Then do:**
-    - Trigger event [STH_relics_flavour.2001](STH_relics_flavour.2001.md) after 3650 days (random delay up to 72000 days)
+    - Trigger event [STH_relics_flavour.2001](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) after 3650 days (random delay up to 72000 days)
   - **If the following is true:**
     - Is Tng Era: **yes**
   - **Then do:**
-    - Trigger event [STH_relics_flavour.2001](STH_relics_flavour.2001.md) after 3650 days (random delay up to 180 days)
+    - Trigger event [STH_relics_flavour.2001](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) after 3650 days (random delay up to 180 days)
 
 ## Triggered by On-Actions
 
@@ -63,18 +63,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Vulcan Archaeologist](STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`) - from the event's own effects (not a specific option)
+- [Vulcan Archaeologist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_relics_flavour.2000`](STH_relics_flavour.2000.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_relics_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2000.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.2000`](STH_relics_flavour.2000.md) <- **this event**
-- depth 1: [Vulcan Archaeologist](STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`)
-- depth 2: [Stone of Gol](STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
+- depth 0: [`STH_relics_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2000.md) <- **this event**
+- depth 1: [Vulcan Archaeologist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`)
+- depth 2: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

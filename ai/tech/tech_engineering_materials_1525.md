@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1525`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1525](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1525)
 
 ## Properties
@@ -26,13 +26,13 @@ Since assimilating species 91 and becoming aware of the substance known as avidy
 
 All of these must be researched first:
 
-- [Omni-Directional High-Gain Impulse Array](tech_engineering_materials_1524.md) (`tech_engineering_materials_1524`)
+- [Omni-Directional High-Gain Impulse Array](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1524.md) (`tech_engineering_materials_1524`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Omni-Directional Impulse Manifold Array](tech_engineering_materials_1526.md) (`tech_engineering_materials_1526`)
+- [Omni-Directional Impulse Manifold Array](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1526.md) (`tech_engineering_materials_1526`)
 
 ## Effects (1)
 
@@ -41,15 +41,15 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 9 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 9 times this value):
-  - [Type-1 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_A.md) (`REQUIRED_THRUSTER_BORG_4_A`)
-  - [Type-3 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_C.md) (`REQUIRED_THRUSTER_BORG_4_C`)
-  - [Type-4 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_D.md) (`REQUIRED_THRUSTER_BORG_4_D`)
-  - [Type-10 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_J.md) (`REQUIRED_THRUSTER_BORG_4_J`)
-  - [Type-12 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_K.md) (`REQUIRED_THRUSTER_BORG_4_K`)
-  - [Type-14 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_L.md) (`REQUIRED_THRUSTER_BORG_4_L`)
-  - [Type-16 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_M.md) (`REQUIRED_THRUSTER_BORG_4_M`)
-  - [Type-18 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_N.md) (`REQUIRED_THRUSTER_BORG_4_N`)
-  - [Type-20 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_O.md) (`REQUIRED_THRUSTER_BORG_4_O`)
+  - [Type-1 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_A.md) (`REQUIRED_THRUSTER_BORG_4_A`)
+  - [Type-3 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_C.md) (`REQUIRED_THRUSTER_BORG_4_C`)
+  - [Type-4 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_D.md) (`REQUIRED_THRUSTER_BORG_4_D`)
+  - [Type-10 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_J.md) (`REQUIRED_THRUSTER_BORG_4_J`)
+  - [Type-12 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_K.md) (`REQUIRED_THRUSTER_BORG_4_K`)
+  - [Type-14 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_L.md) (`REQUIRED_THRUSTER_BORG_4_L`)
+  - [Type-16 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_M.md) (`REQUIRED_THRUSTER_BORG_4_M`)
+  - [Type-18 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_N.md) (`REQUIRED_THRUSTER_BORG_4_N`)
+  - [Type-20 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_O.md) (`REQUIRED_THRUSTER_BORG_4_O`)
 
 ## Unlocks
 
@@ -63,15 +63,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (9)
 
-- [Type-1 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_A.md) (`REQUIRED_THRUSTER_BORG_4_A`)
-- [Type-3 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_C.md) (`REQUIRED_THRUSTER_BORG_4_C`)
-- [Type-4 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_D.md) (`REQUIRED_THRUSTER_BORG_4_D`)
-- [Type-10 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_J.md) (`REQUIRED_THRUSTER_BORG_4_J`)
-- [Type-12 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_K.md) (`REQUIRED_THRUSTER_BORG_4_K`)
-- [Type-14 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_L.md) (`REQUIRED_THRUSTER_BORG_4_L`)
-- [Type-16 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_M.md) (`REQUIRED_THRUSTER_BORG_4_M`)
-- [Type-18 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_N.md) (`REQUIRED_THRUSTER_BORG_4_N`)
-- [Type-20 Omni-Directional Impulse Array IV](../components/REQUIRED_THRUSTER_BORG_4_O.md) (`REQUIRED_THRUSTER_BORG_4_O`)
+- [Type-1 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_A.md) (`REQUIRED_THRUSTER_BORG_4_A`)
+- [Type-3 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_C.md) (`REQUIRED_THRUSTER_BORG_4_C`)
+- [Type-4 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_D.md) (`REQUIRED_THRUSTER_BORG_4_D`)
+- [Type-10 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_J.md) (`REQUIRED_THRUSTER_BORG_4_J`)
+- [Type-12 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_K.md) (`REQUIRED_THRUSTER_BORG_4_K`)
+- [Type-14 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_L.md) (`REQUIRED_THRUSTER_BORG_4_L`)
+- [Type-16 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_M.md) (`REQUIRED_THRUSTER_BORG_4_M`)
+- [Type-18 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_N.md) (`REQUIRED_THRUSTER_BORG_4_N`)
+- [Type-20 Omni-Directional Impulse Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_4_O.md) (`REQUIRED_THRUSTER_BORG_4_O`)
 
 ## Faction availability
 
@@ -81,4 +81,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

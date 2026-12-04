@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.209`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.209](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.209)
 
 ## Properties
@@ -114,11 +114,11 @@ Button text key: `STH_synthetics.209.b`
 ### Effects
 
 - **The owner:**
-  - Trigger event [STH_synthetics.211](STH_synthetics.211.md) after 5 days
+  - Trigger event [STH_synthetics.211](https://www.stnewhorizons.org/ai/events/STH_synthetics.211.md) after 5 days
 
 ### Triggers events
 
-- [Coppelius Colony Destroyed](STH_synthetics.211.md) (`STH_synthetics.211`)
+- [Coppelius Colony Destroyed](https://www.stnewhorizons.org/ai/events/STH_synthetics.211.md) (`STH_synthetics.211`)
 
 ## Triggered by On-Actions
 
@@ -130,16 +130,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Coppelius Colony Destroyed](STH_synthetics.211.md) (`STH_synthetics.211`) - from option 2
+- [Coppelius Colony Destroyed](https://www.stnewhorizons.org/ai/events/STH_synthetics.211.md) (`STH_synthetics.211`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Zhat Vash Fleet Reaches Coppelius](STH_synthetics.209.md) (`STH_synthetics.209`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Zhat Vash Fleet Reaches Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.209.md) (`STH_synthetics.209`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Zhat Vash Fleet Reaches Coppelius](STH_synthetics.209.md) (`STH_synthetics.209`) <- **this event**
-- depth 1: [Coppelius Colony Destroyed](STH_synthetics.211.md) (`STH_synthetics.211`)
+- depth 0: [Zhat Vash Fleet Reaches Coppelius](https://www.stnewhorizons.org/ai/events/STH_synthetics.209.md) (`STH_synthetics.209`) <- **this event**
+- depth 1: [Coppelius Colony Destroyed](https://www.stnewhorizons.org/ai/events/STH_synthetics.211.md) (`STH_synthetics.211`)
 
 ## Flags set by this event
 
@@ -147,4 +147,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

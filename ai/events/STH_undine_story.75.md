@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.75`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.75](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.75)
 
 ## Properties
@@ -115,19 +115,19 @@ Button text key: `STH_undine_story.73.a`
 
 Events that fire this event:
 
-- [The Rifts are open](STH_undine_story.72.md) (`STH_undine_story.72`) - via option 3 "Rfits Opened."
+- [The Rifts are open](https://www.stnewhorizons.org/ai/events/STH_undine_story.72.md) (`STH_undine_story.72`) - via option 3 "Rfits Opened."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Rifts are open](STH_undine_story.72.md) (`STH_undine_story.72`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [The Rifts are open](https://www.stnewhorizons.org/ai/events/STH_undine_story.72.md) (`STH_undine_story.72`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Rifts are open](STH_undine_story.72.md) (`STH_undine_story.72`)
-- depth 1: [System Captured](STH_undine_story.73.md) (`STH_undine_story.73`)
-- depth 1: [System Captured](STH_undine_story.74.md) (`STH_undine_story.74`)
-- depth 1: [System Captured](STH_undine_story.75.md) (`STH_undine_story.75`) <- **this event**
-- depth 1: [System Captured](STH_undine_story.76.md) (`STH_undine_story.76`)
+- depth 0: [The Rifts are open](https://www.stnewhorizons.org/ai/events/STH_undine_story.72.md) (`STH_undine_story.72`)
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.73.md) (`STH_undine_story.73`)
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.74.md) (`STH_undine_story.74`)
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.75.md) (`STH_undine_story.75`) <- **this event**
+- depth 1: [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.76.md) (`STH_undine_story.76`)
 
 ## Situation log event chains
 
@@ -138,7 +138,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_undineThreat`
 - **Source file:** `STH_undine_event_chains.txt`
-- **Other events referring to it (5):** [Fluidic Rift Detected](STH_undine_story.50.md) (`STH_undine_story.50`), [System Captured](STH_undine_story.73.md) (`STH_undine_story.73`), [System Captured](STH_undine_story.74.md) (`STH_undine_story.74`), [System Captured](STH_undine_story.76.md) (`STH_undine_story.76`), [Fluidic Rift Detected](STH_undine_story.3001.md) (`STH_undine_story.3001`)
+- **Other events referring to it (5):** [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.50.md) (`STH_undine_story.50`), [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.73.md) (`STH_undine_story.73`), [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.74.md) (`STH_undine_story.74`), [System Captured](https://www.stnewhorizons.org/ai/events/STH_undine_story.76.md) (`STH_undine_story.76`), [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.md) (`STH_undine_story.3001`)
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

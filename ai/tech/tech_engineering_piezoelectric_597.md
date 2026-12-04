@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_piezoelectric_597`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_piezoelectric_597](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_piezoelectric_597)
 
 ## Properties
@@ -26,7 +26,7 @@ New mining techniques exploiting the piezoelectric properties of dilithium cryst
 
 All of these must be researched first:
 
-- [Mineral Isolation](tech_engineering_mineral_582.md) (`tech_engineering_mineral_582`)
+- [Mineral Isolation](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_582.md) (`tech_engineering_mineral_582`)
 
 ## Leads to
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Piezoelectric Synthetic Dilithium Manufactury](../buildings/building_crystal_plant_3.md) (`building_crystal_plant_3`)
+- [Piezoelectric Synthetic Dilithium Manufactury](https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_3.md) (`building_crystal_plant_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

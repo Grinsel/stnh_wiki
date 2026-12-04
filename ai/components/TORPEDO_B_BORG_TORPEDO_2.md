@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_BORG_TORPEDO_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_BORG_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_BORG_TORPEDO_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Magnetometric Charge II: 170 Isotons
 
 Technologies required to use this component:
 
-- [Magnetometric Guided Charge](../tech/tech_physics_particles_702.md) (`tech_physics_particles_702`)
+- [Magnetometric Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_702.md) (`tech_physics_particles_702`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Magnetometric Charge III](TORPEDO_B_BORG_TORPEDO_3.md) (`TORPEDO_B_BORG_TORPEDO_3`)
-- **Upgraded from:** [Light Magnetometric Charge](TORPEDO_B_BORG_TORPEDO_1.md) (`TORPEDO_B_BORG_TORPEDO_1`)
-- **Upgrade path from here:** Light Magnetometric Charge II -> [Light Magnetometric Charge III](TORPEDO_B_BORG_TORPEDO_3.md) (`TORPEDO_B_BORG_TORPEDO_3`) -> [Light Interspatial Charge IV](TORPEDO_B_BORG_TORPEDO_4.md) (`TORPEDO_B_BORG_TORPEDO_4`) -> [Light Interspatial Charge V](TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`) -> [Light Interspatial Charge VI](TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`) -> [Light Interspatial Charge VII](TORPEDO_B_BORG_TORPEDO_7.md) (`TORPEDO_B_BORG_TORPEDO_7`)
+- **Upgrades to:** [Light Magnetometric Charge III](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_3.md) (`TORPEDO_B_BORG_TORPEDO_3`)
+- **Upgraded from:** [Light Magnetometric Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_1.md) (`TORPEDO_B_BORG_TORPEDO_1`)
+- **Upgrade path from here:** Light Magnetometric Charge II -> [Light Magnetometric Charge III](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_3.md) (`TORPEDO_B_BORG_TORPEDO_3`) -> [Light Interspatial Charge IV](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_4.md) (`TORPEDO_B_BORG_TORPEDO_4`) -> [Light Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`) -> [Light Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`) -> [Light Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_7.md) (`TORPEDO_B_BORG_TORPEDO_7`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

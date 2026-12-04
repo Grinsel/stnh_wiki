@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1016`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1016](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1016)
 
 ## Properties
@@ -57,7 +57,7 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_federation_story.1017](STH_federation_story.1017.md)
+  - Trigger event [STH_federation_story.1017](https://www.stnewhorizons.org/ai/events/STH_federation_story.1017.md)
 
 ### AI weight
 
@@ -68,7 +68,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Federation Doctor arrives](STH_federation_story.1017.md) (`STH_federation_story.1017`)
+- [Federation Doctor arrives](https://www.stnewhorizons.org/ai/events/STH_federation_story.1017.md) (`STH_federation_story.1017`)
 
 ## Option 2 of 2: It is too risky to intervene.
 
@@ -79,43 +79,43 @@ Button text key: `STH_federation_story.1016.b`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_federation_story.1051](STH_federation_story.1051.md)
+  - Trigger event [STH_federation_story.1051](https://www.stnewhorizons.org/ai/events/STH_federation_story.1051.md)
 
 ### Triggers events
 
-- [Federation refuse to help](STH_federation_story.1051.md) (`STH_federation_story.1051`)
+- [Federation refuse to help](https://www.stnewhorizons.org/ai/events/STH_federation_story.1051.md) (`STH_federation_story.1051`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Klingon Ship attacked](STH_federation_story.1015.md) (`STH_federation_story.1015`) - via option 1 "The Klingons call for help."
+- [Klingon Ship attacked](https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.md) (`STH_federation_story.1015`) - via option 1 "The Klingons call for help."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Federation Doctor arrives](STH_federation_story.1017.md) (`STH_federation_story.1017`) - from option 1
-- [Federation refuse to help](STH_federation_story.1051.md) (`STH_federation_story.1051`) - from option 2
+- [Federation Doctor arrives](https://www.stnewhorizons.org/ai/events/STH_federation_story.1017.md) (`STH_federation_story.1017`) - from option 1
+- [Federation refuse to help](https://www.stnewhorizons.org/ai/events/STH_federation_story.1051.md) (`STH_federation_story.1051`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](STH_federation_story.1000.md); this event is at depth 10.
+Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.1000`](STH_federation_story.1000.md)
-- depth 1: [A new beginning for the Empire](STH_federation_story.1001.md) (`STH_federation_story.1001`)
-- depth 2: [General Chang](STH_federation_story.1002.md) (`STH_federation_story.1002`)
-- depth 3: [A Brave New World](STH_federation_story.1003.md) (`STH_federation_story.1003`)
-- depth 4: [The Undiscovered Country](STH_federation_story.1010.md) (`STH_federation_story.1010`)
-- depth 5: [Guess who's coming to dinner?](STH_federation_story.1011.md) (`STH_federation_story.1011`)
-- depth 6: [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
-- depth 7: [The Undiscovered Country](STH_federation_story.1013.md) (`STH_federation_story.1013`)
-- depth 8: [`STH_federation_story.1014`](STH_federation_story.1014.md)
-- depth 9: [Klingon Ship attacked](STH_federation_story.1015.md) (`STH_federation_story.1015`)
-- depth 10: [Klingons call for aid](STH_federation_story.1016.md) (`STH_federation_story.1016`) <- **this event**
+- depth 0: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md)
+- depth 1: [A new beginning for the Empire](https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.md) (`STH_federation_story.1001`)
+- depth 2: [General Chang](https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.md) (`STH_federation_story.1002`)
+- depth 3: [A Brave New World](https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.md) (`STH_federation_story.1003`)
+- depth 4: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.md) (`STH_federation_story.1010`)
+- depth 5: [Guess who's coming to dinner?](https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.md) (`STH_federation_story.1011`)
+- depth 6: [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- depth 7: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.md) (`STH_federation_story.1013`)
+- depth 8: [`STH_federation_story.1014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md)
+- depth 9: [Klingon Ship attacked](https://www.stnewhorizons.org/ai/events/STH_federation_story.1015.md) (`STH_federation_story.1015`)
+- depth 10: [Klingons call for aid](https://www.stnewhorizons.org/ai/events/STH_federation_story.1016.md) (`STH_federation_story.1016`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

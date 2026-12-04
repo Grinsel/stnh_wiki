@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.121`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.121](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.121)
 
 ## Properties
@@ -66,19 +66,19 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Eddic, Monolithic](anomaly.120.md) (`anomaly.120`) - via option 2 "They are... beautiful."
+- [Eddic, Monolithic](https://www.stnewhorizons.org/ai/events/anomaly.120.md) (`anomaly.120`) - via option 2 "They are... beautiful."
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Eddic, Monolithic](anomaly.120.md) (`anomaly.120`)
-- depth 3: [Eddic, Monolithic](anomaly.121.md) (`anomaly.121`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Eddic, Monolithic](https://www.stnewhorizons.org/ai/events/anomaly.120.md) (`anomaly.120`)
+- depth 3: [Eddic, Monolithic](https://www.stnewhorizons.org/ai/events/anomaly.121.md) (`anomaly.121`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

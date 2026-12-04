@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21914`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21914](https://www.stnewhorizons.org/tech.html?focus=tech_society_21914)
 
 ## Properties
@@ -26,13 +26,13 @@ Outfitting maturation chambers with biological substations allows for genetic mo
 
 All of these must be researched first:
 
-- [Atmospheric Nanite Dispersal](tech_assimilation_1.md) (`tech_assimilation_1`)
+- [Atmospheric Nanite Dispersal](https://www.stnewhorizons.org/ai/tech/tech_assimilation_1.md) (`tech_assimilation_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Self-replicating Nanites](tech_society_12728.md) (`tech_society_12728`)
+- [Self-replicating Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_12728.md) (`tech_society_12728`)
 
 ## Effects
 
@@ -50,7 +50,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Maturation Chamber](../buildings/space_building_nursery_2.md) (`space_building_nursery_2`)
+- [Maturation Chamber](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_2.md) (`space_building_nursery_2`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

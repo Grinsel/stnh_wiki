@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `synapse_drone_borg`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=synapse_drone_borg](https://www.stnewhorizons.org/economy.html?tab=jobs&select=synapse_drone_borg)
 
 ## Info
@@ -31,11 +31,11 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +1.5, [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1.5, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 - **Modifies resources (2):**
-  - +1% Output of [Influence](../resources/influence.md) (`influence`) (`country_power_projection_influence_produces_mult`, country modifier)
-  - +1% Output of [Unity](../resources/unity.md) (`unity`) (`country_unity_produces_mult`, country modifier)
+  - +1% Output of [Influence](https://www.stnewhorizons.org/ai/resources/influence.md) (`influence`) (`country_power_projection_influence_produces_mult`, country modifier)
+  - +1% Output of [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) (`country_unity_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -80,16 +80,16 @@ Buildings, districts and deposits whose modifiers add this job (`job_synapse_dro
 
 ### Buildings (9)
 
-- [Planetary Node Adjutant](../buildings/building_borg_capital_1.md) (`building_borg_capital_1`): +100 (planet modifier)
-- [Local Node](../buildings/building_borg_capital_2.md) (`building_borg_capital_2`): +100 (planet modifier)
-- [Prime Node](../buildings/building_borg_capital_3.md) (`building_borg_capital_3`): +100 (planet modifier)
-- [Central Node](../buildings/building_borg_capital_4.md) (`building_borg_capital_4`): +100 (planet modifier)
-- [Nexus Node](../buildings/building_borg_capital_5.md) (`building_borg_capital_5`): +100 (planet modifier)
-- [Hive Node](../buildings/space_building_queen_1.md) (`space_building_queen_1`): +200 (planet modifier)
-- [Hive Junction](../buildings/space_building_queen_2.md) (`space_building_queen_2`): +300 (planet modifier)
-- [Hive Conflux](../buildings/space_building_queen_3.md) (`space_building_queen_3`): +400 (planet modifier)
-- [Hive Hub](../buildings/space_building_queen_4.md) (`space_building_queen_4`): +500 (planet modifier)
+- [Planetary Node Adjutant](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_1.md) (`building_borg_capital_1`): +100 (planet modifier)
+- [Local Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_2.md) (`building_borg_capital_2`): +100 (planet modifier)
+- [Prime Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_3.md) (`building_borg_capital_3`): +100 (planet modifier)
+- [Central Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_4.md) (`building_borg_capital_4`): +100 (planet modifier)
+- [Nexus Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_5.md) (`building_borg_capital_5`): +100 (planet modifier)
+- [Hive Node](https://www.stnewhorizons.org/ai/buildings/space_building_queen_1.md) (`space_building_queen_1`): +200 (planet modifier)
+- [Hive Junction](https://www.stnewhorizons.org/ai/buildings/space_building_queen_2.md) (`space_building_queen_2`): +300 (planet modifier)
+- [Hive Conflux](https://www.stnewhorizons.org/ai/buildings/space_building_queen_3.md) (`space_building_queen_3`): +400 (planet modifier)
+- [Hive Hub](https://www.stnewhorizons.org/ai/buildings/space_building_queen_4.md) (`space_building_queen_4`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

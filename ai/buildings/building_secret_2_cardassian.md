@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_2_cardassian`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_2_cardassian](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_2_cardassian)
 
 ## Properties
@@ -24,21 +24,21 @@ Government Facility With a renovated headquarters, the Obsidian Order has expand
 
 All of these technologies must be researched before the building becomes available:
 
-- [Will to Power](../tech/tech_society_biology_1020.md) (`tech_society_biology_1020`)
+- [Will to Power](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1020.md) (`tech_society_biology_1020`)
 
 ## Upgrades To
 
-- [Enhanced Obsidian Order HQ](building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
+- [Enhanced Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
 
 ## Upgraded from
 
-- [Obsidian Order HQ](building_secret_1_cardassian.md) (`building_secret_1_cardassian`)
+- [Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_cardassian.md) (`building_secret_1_cardassian`)
 
 ## Upgrade chain (3 levels)
 
-1. [Obsidian Order HQ](building_secret_1_cardassian.md) (`building_secret_1_cardassian`)
-2. [Renovated Obsidian Order HQ](building_secret_2_cardassian.md) (`building_secret_2_cardassian`) (this building)
-3. [Enhanced Obsidian Order HQ](building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
+1. [Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_cardassian.md) (`building_secret_1_cardassian`)
+2. [Renovated Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_cardassian.md) (`building_secret_2_cardassian`) (this building)
+3. [Enhanced Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
 
 ## Resources
 
@@ -54,13 +54,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +200 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +5
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +5
 
 ## Modifiers
 
@@ -83,4 +83,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

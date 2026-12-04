@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_medium_plasmadyne_1`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_plasmadyne_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_plasmadyne_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Secondary Plasmadyne Relay](../tech/tech_physics_01503.md) (`tech_physics_01503`)
+- [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_01503.md) (`tech_physics_01503`)
 
 ## Resources
 
@@ -51,9 +51,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Main Plasmadyne Relay](utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`)
-- **Upgrade path from here:** Secondary Plasmadyne Relay -> [Main Plasmadyne Relay](utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`) -> [Quantum Plasmadyne Relay](utility_medium_plasmadyne_3.md) (`utility_medium_plasmadyne_3`) -> [Inverted Plasmadyne Relay](utility_medium_plasmadyne_4.md) (`utility_medium_plasmadyne_4`)
+- **Upgrades to:** [Main Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`)
+- **Upgrade path from here:** Secondary Plasmadyne Relay -> [Main Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`) -> [Quantum Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_3.md) (`utility_medium_plasmadyne_3`) -> [Inverted Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_4.md) (`utility_medium_plasmadyne_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

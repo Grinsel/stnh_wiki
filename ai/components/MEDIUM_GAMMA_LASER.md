@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_GAMMA_LASER`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_GAMMA_LASER](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_GAMMA_LASER)
 
 ## Properties
@@ -28,15 +28,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium X-Ray Laser](MEDIUM_XRAY_LASER.md) (`MEDIUM_XRAY_LASER`)
+- **Upgraded from:** [Medium X-Ray Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_XRAY_LASER.md) (`MEDIUM_XRAY_LASER`)
 
 ## Same component set (2)
 
 Other components in set `GAMMA_LASER`:
 
-- [Large Gamma Laser](LARGE_GAMMA_LASER.md) (`LARGE_GAMMA_LASER`) - Large
-- [Small Gamma Laser](SMALL_GAMMA_LASER.md) (`SMALL_GAMMA_LASER`) - Small
+- [Large Gamma Laser](https://www.stnewhorizons.org/ai/components/LARGE_GAMMA_LASER.md) (`LARGE_GAMMA_LASER`) - Large
+- [Small Gamma Laser](https://www.stnewhorizons.org/ai/components/SMALL_GAMMA_LASER.md) (`SMALL_GAMMA_LASER`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

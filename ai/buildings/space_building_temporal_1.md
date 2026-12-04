@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `space_building_temporal_1`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_temporal_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_temporal_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Research Facility A centre for communications that allows messages to be passed 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Temporal Communication](../tech/tech_physics_field_manipulation_126.md) (`tech_physics_field_manipulation_126`)
+- [Temporal Communication](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_126.md) (`tech_physics_field_manipulation_126`)
 
 ## Resources
 
@@ -38,8 +38,8 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Head Researcher](../jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
-- [Technician Drone](../jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
+- [Head Researcher](https://www.stnewhorizons.org/ai/jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
+- [Technician Drone](https://www.stnewhorizons.org/ai/jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

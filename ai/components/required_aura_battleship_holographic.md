@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_battleship_holographic`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_holographic](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_holographic)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Holographic Ship Projector](../tech/tech_physics_holographic_27.md) (`tech_physics_holographic_27`)
+- [Holographic Ship Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_holographic_27.md) (`tech_physics_holographic_27`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Extended Shield](required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`)
-- **Upgrade path from here:** Holographic Ship Projector -> [Extended Shield](required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`) -> [Rotating Extended Shield](required_aura_battleship_shield_2.md) (`required_aura_battleship_shield_2`) -> [Fast-Rotating Extended Shields](required_aura_battleship_shield_3.md) (`required_aura_battleship_shield_3`)
+- **Upgrades to:** [Extended Shield](https://www.stnewhorizons.org/ai/components/required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`)
+- **Upgrade path from here:** Holographic Ship Projector -> [Extended Shield](https://www.stnewhorizons.org/ai/components/required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`) -> [Rotating Extended Shield](https://www.stnewhorizons.org/ai/components/required_aura_battleship_shield_2.md) (`required_aura_battleship_shield_2`) -> [Fast-Rotating Extended Shields](https://www.stnewhorizons.org/ai/components/required_aura_battleship_shield_3.md) (`required_aura_battleship_shield_3`)
 
 ## Same component set
 
@@ -58,4 +58,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

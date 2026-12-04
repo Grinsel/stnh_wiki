@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.900`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.900](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.900)
 
 ## Properties
@@ -47,19 +47,19 @@ Executed as soon as the event fires, before the player picks an option:
 - **Then do:**
   - **Randomly choose one of:**
     - **75:**
-      - Trigger event [STH_espionage_mechanic.901](STH_espionage_mechanic.901.md)
+      - Trigger event [STH_espionage_mechanic.901](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.901.md)
     - **25:**
-      - Trigger event [STH_espionage_mechanic.902](STH_espionage_mechanic.902.md)
+      - Trigger event [STH_espionage_mechanic.902](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.902.md)
 - **Otherwise, if:**
   - **Not:** Country flag *"sth_intel_covert_prize_cooldown"* is set
 - **Then do:**
   - **Randomly choose one of:**
     - **90:**
-      - Trigger event [STH_espionage_mechanic.901](STH_espionage_mechanic.901.md)
+      - Trigger event [STH_espionage_mechanic.901](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.901.md)
     - **10:**
-      - Trigger event [STH_espionage_mechanic.902](STH_espionage_mechanic.902.md)
+      - Trigger event [STH_espionage_mechanic.902](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.902.md)
 - **Otherwise:**
-  - Trigger event [STH_espionage_mechanic.901](STH_espionage_mechanic.901.md)
+  - Trigger event [STH_espionage_mechanic.901](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.901.md)
 
 ## Triggered by On-Actions
 
@@ -71,18 +71,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_espionage_mechanic.901`](STH_espionage_mechanic.901.md) - from the event's own effects (not a specific option)
-- [Compromised Transponder](STH_espionage_mechanic.902.md) (`STH_espionage_mechanic.902`) - from the event's own effects (not a specific option)
+- [`STH_espionage_mechanic.901`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.901.md) - from the event's own effects (not a specific option)
+- [Compromised Transponder](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.902.md) (`STH_espionage_mechanic.902`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_espionage_mechanic.900`](STH_espionage_mechanic.900.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_espionage_mechanic.900`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.900.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_espionage_mechanic.900`](STH_espionage_mechanic.900.md) <- **this event**
-- depth 1: [`STH_espionage_mechanic.901`](STH_espionage_mechanic.901.md)
-- depth 1: [Compromised Transponder](STH_espionage_mechanic.902.md) (`STH_espionage_mechanic.902`)
+- depth 0: [`STH_espionage_mechanic.900`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.900.md) <- **this event**
+- depth 1: [`STH_espionage_mechanic.901`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.901.md)
+- depth 1: [Compromised Transponder](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.902.md) (`STH_espionage_mechanic.902`)
 
 ## Flags set by this event
 
@@ -90,4 +90,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

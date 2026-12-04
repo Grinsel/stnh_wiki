@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `HurQStagnancy`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=HurQStagnancy](https://www.stnewhorizons.org/empires.html?tab=empires&select=HurQStagnancy)
 
 ## Overview
@@ -24,8 +24,8 @@ Hur'Q is a Klingon word meaning 'outsider'. This also is the name given by the K
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Curator Council](../governments/gov_curator_council.md) (`gov_curator_council`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Curator Council](https://www.stnewhorizons.org/ai/governments/gov_curator_council.md) (`gov_curator_council`)
 - **Origin:** Plunderers (`origin_hurq`)
 - **Culture:** `generic_01`
 - **Homeworld:** Refuge
@@ -39,8 +39,8 @@ Hur'Q is a Klingon word meaning 'outsider'. This also is the name given by the K
 
 ## Civics
 
-- [Past Glories](../civics/civic_museums.md) (`civic_museums`)
-- [The Floating Museums of Hur'Q](../civics/civic_museums_2.md) (`civic_museums_2`)
+- [Past Glories](https://www.stnewhorizons.org/ai/civics/civic_museums.md) (`civic_museums`)
+- [The Floating Museums of Hur'Q](https://www.stnewhorizons.org/ai/civics/civic_museums_2.md) (`civic_museums_2`)
 
 ## Species
 
@@ -66,12 +66,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Venerable](../traits/trait_venerable.md) (`trait_venerable`)
-- [Resilient](../traits/trait_resilient.md) (`trait_resilient`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Venerable](https://www.stnewhorizons.org/ai/traits/trait_venerable.md) (`trait_venerable`)
+- [Resilient](https://www.stnewhorizons.org/ai/traits/trait_resilient.md) (`trait_resilient`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

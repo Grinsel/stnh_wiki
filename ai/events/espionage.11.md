@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `espionage.11`
-- **Listed in:** [Events > espionage](groups/espionage.md)
+- **Listed in:** [Events > espionage](https://www.stnewhorizons.org/ai/events/groups/espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.11](https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.11)
 
 ## Properties
@@ -36,4 +36,4 @@ Button text key: `INTERESTING`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

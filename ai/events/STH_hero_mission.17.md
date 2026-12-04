@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mission.17`
-- **Listed in:** [Events > STH_hero_mission](groups/sth-hero-mission.md)
+- **Listed in:** [Events > STH_hero_mission](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.17](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.17)
 
 ## Properties
@@ -34,20 +34,20 @@ Button text key: `STH_hero_mission.17.a`
 
 Events that fire this event:
 
-- [Diplomatic Outreach](STH_hero_mission.13.md) (`STH_hero_mission.13`) - via option 1 "Authorise the additional agreements."
+- [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.13.md) (`STH_hero_mission.13`) - via option 1 "Authorise the additional agreements."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Diplomatic Outreach](STH_hero_mission.12.md) (`STH_hero_mission.12`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.12.md) (`STH_hero_mission.12`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Diplomatic Outreach](STH_hero_mission.12.md) (`STH_hero_mission.12`)
-- depth 1: [Diplomatic Outreach](STH_hero_mission.13.md) (`STH_hero_mission.13`)
-- depth 2: [Diplomatic Outreach](STH_hero_mission.15.md) (`STH_hero_mission.15`)
-- depth 2: [Diplomatic Outreach](STH_hero_mission.16.md) (`STH_hero_mission.16`)
-- depth 2: [Diplomatic Outreach](STH_hero_mission.17.md) (`STH_hero_mission.17`) <- **this event**
+- depth 0: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.12.md) (`STH_hero_mission.12`)
+- depth 1: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.13.md) (`STH_hero_mission.13`)
+- depth 2: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.15.md) (`STH_hero_mission.15`)
+- depth 2: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.16.md) (`STH_hero_mission.16`)
+- depth 2: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.17.md) (`STH_hero_mission.17`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

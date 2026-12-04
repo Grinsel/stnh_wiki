@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.16`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.16](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.16)
 
 ## Properties
@@ -97,45 +97,45 @@ Button text key: `STH_espionage_mechanic.16.a`
     - Target "destroyed random building planet" exists
   - **Then do:**
     - **The source:**
-      - Trigger event [STH_espionage_mechanic.17](STH_espionage_mechanic.17.md)
+      - Trigger event [STH_espionage_mechanic.17](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.md)
   - **If the following is true:**
     - Target "destroyed random station planet" exists
   - **Then do:**
     - **The source:**
-      - Trigger event [STH_espionage_mechanic.17](STH_espionage_mechanic.17.md)
+      - Trigger event [STH_espionage_mechanic.17](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.md)
   - Sth Register Espionage Detection: **yes**
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.17.md) (`STH_espionage_mechanic.17`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.md) (`STH_espionage_mechanic.17`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.6.md) (`STH_espionage_mechanic.6`) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."
-- [Operations Surveillance Report](STH_operation.1803.md) (`STH_operation.1803`) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.md) (`STH_espionage_mechanic.6`) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."
+- [Operations Surveillance Report](https://www.stnewhorizons.org/ai/events/STH_operation.1803.md) (`STH_operation.1803`) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.17.md) (`STH_espionage_mechanic.17`) - from option 1
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.17.md) (`STH_espionage_mechanic.17`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 6.
+Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
-- depth 2: [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
-- depth 3: [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
-- depth 4: [Intelligence Oversight Committee](STH_espionage_mechanic.5.md) (`STH_espionage_mechanic.5`)
-- depth 5: [Intelligence Oversight Committee](STH_espionage_mechanic.6.md) (`STH_espionage_mechanic.6`)
-- depth 6: [Public Infrastructure Targeted](STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`) <- **this event**
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
+- depth 2: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- depth 3: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
+- depth 4: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.md) (`STH_espionage_mechanic.5`)
+- depth 5: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.md) (`STH_espionage_mechanic.6`)
+- depth 6: [Public Infrastructure Targeted](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

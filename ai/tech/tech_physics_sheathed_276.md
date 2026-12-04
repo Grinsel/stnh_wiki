@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_sheathed_276`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_sheathed_276](https://www.stnewhorizons.org/tech.html?focus=tech_physics_sheathed_276)
 
 ## Properties
@@ -26,13 +26,13 @@ Even with a containment sheath, the antimatter slugs are delicate. Examining the
 
 All of these must be researched first:
 
-- [Sheathed AM Penetrators](tech_physics_sheathed_275.md) (`tech_physics_sheathed_275`)
+- [Sheathed AM Penetrators](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_275.md) (`tech_physics_sheathed_275`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Sheathed AM Hyperluminal Railgun](tech_physics_sheathed_277.md) (`tech_physics_sheathed_277`)
+- [Sheathed AM Hyperluminal Railgun](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_277.md) (`tech_physics_sheathed_277`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Antimatter Gauss Cannon II](../components/MEDIUM_RAILGUN_ANTI_2.md) (`MEDIUM_RAILGUN_ANTI_2`)
-- [Light Antimatter Gauss Cannon II](../components/SMALL_RAILGUN_ANTI_2.md) (`SMALL_RAILGUN_ANTI_2`)
+- [Medium Antimatter Gauss Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_RAILGUN_ANTI_2.md) (`MEDIUM_RAILGUN_ANTI_2`)
+- [Light Antimatter Gauss Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_2.md) (`SMALL_RAILGUN_ANTI_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

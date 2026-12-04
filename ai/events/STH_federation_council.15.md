@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_council.15`
-- **Listed in:** [Events > STH_federation_council](groups/sth-federation-council.md)
+- **Listed in:** [Events > STH_federation_council](https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.15](https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.15)
 
 ## Properties
@@ -63,17 +63,17 @@ Button text key: `STH_federation_council.10.a`
 
 Events that fire this event:
 
-- [`STH_federation_council.13`](STH_federation_council.13.md) - via its own effects (not a specific option)
+- [`STH_federation_council.13`](https://www.stnewhorizons.org/ai/events/STH_federation_council.13.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_council.13`](STH_federation_council.13.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_council.13`](https://www.stnewhorizons.org/ai/events/STH_federation_council.13.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_council.13`](STH_federation_council.13.md)
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.15.md) (`STH_federation_council.15`) <- **this event**
+- depth 0: [`STH_federation_council.13`](https://www.stnewhorizons.org/ai/events/STH_federation_council.13.md)
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.15.md) (`STH_federation_council.15`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `diplomatic_stance`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=diplomatic_stance](https://www.stnewhorizons.org/governments.html?tab=policies&select=diplomatic_stance)
 
 ## Properties
@@ -962,38 +962,38 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (19)
 
-- [Corporate Dominion](../civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: policy options
-- [Determined Exterminator](../civics/civic_machine_terminator.md) (`civic_machine_terminator`) - in: policy options
-- [Devouring Swarm](../civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: policy options
-- [Empath](../civics/civic_hive_empath.md) (`civic_hive_empath`) - in: policy options
-- [Exploration Protocols](../civics/civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: policy options
-- [Fanatic Purifiers](../civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: policy options
-- [Free Traders](../civics/civic_free_traders.md) (`civic_free_traders`) - in: policy options
-- [Inward Perfection](../civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: policy options
-- [Merchant Guilds](../civics/civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: policy options
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: policy options
-- [Pompous Purists](../civics/civic_pompous_purists.md) (`civic_pompous_purists`) - in: policy options
-- [Private Military Companies](../civics/civic_private_military_companies.md) (`civic_private_military_companies`) - in: policy options
-- [Private Prospectors](../civics/civic_private_prospectors.md) (`civic_private_prospectors`) - in: policy options
-- [Pyromanic Instinct](../civics/civic_hive_scorched_earth.md) (`civic_hive_scorched_earth`) - in: policy options
-- [Scorched World Heralds](../civics/civic_scorched_earth.md) (`civic_scorched_earth`) - in: policy options
-- [Strength of Legions](../civics/civic_hive_strength_of_legions.md) (`civic_hive_strength_of_legions`) - in: policy options
-- [The Ocean becomes the Drop](../civics/civic_river_1.md) (`civic_river_1`) - in: policy options, potential
-- [Warbots](../civics/civic_machine_warbots.md) (`civic_machine_warbots`) - in: policy options
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`) - in: policy options
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: policy options
+- [Determined Exterminator](https://www.stnewhorizons.org/ai/civics/civic_machine_terminator.md) (`civic_machine_terminator`) - in: policy options
+- [Devouring Swarm](https://www.stnewhorizons.org/ai/civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: policy options
+- [Empath](https://www.stnewhorizons.org/ai/civics/civic_hive_empath.md) (`civic_hive_empath`) - in: policy options
+- [Exploration Protocols](https://www.stnewhorizons.org/ai/civics/civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: policy options
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: policy options
+- [Free Traders](https://www.stnewhorizons.org/ai/civics/civic_free_traders.md) (`civic_free_traders`) - in: policy options
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: policy options
+- [Merchant Guilds](https://www.stnewhorizons.org/ai/civics/civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: policy options
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: policy options
+- [Pompous Purists](https://www.stnewhorizons.org/ai/civics/civic_pompous_purists.md) (`civic_pompous_purists`) - in: policy options
+- [Private Military Companies](https://www.stnewhorizons.org/ai/civics/civic_private_military_companies.md) (`civic_private_military_companies`) - in: policy options
+- [Private Prospectors](https://www.stnewhorizons.org/ai/civics/civic_private_prospectors.md) (`civic_private_prospectors`) - in: policy options
+- [Pyromanic Instinct](https://www.stnewhorizons.org/ai/civics/civic_hive_scorched_earth.md) (`civic_hive_scorched_earth`) - in: policy options
+- [Scorched World Heralds](https://www.stnewhorizons.org/ai/civics/civic_scorched_earth.md) (`civic_scorched_earth`) - in: policy options
+- [Strength of Legions](https://www.stnewhorizons.org/ai/civics/civic_hive_strength_of_legions.md) (`civic_hive_strength_of_legions`) - in: policy options
+- [The Ocean becomes the Drop](https://www.stnewhorizons.org/ai/civics/civic_river_1.md) (`civic_river_1`) - in: policy options, potential
+- [Warbots](https://www.stnewhorizons.org/ai/civics/civic_machine_warbots.md) (`civic_machine_warbots`) - in: policy options
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`) - in: policy options
 
 ### Traditions (1)
 
-- [Supremacy Traditions Finished](../traditions/tr_supremacy_finish.md) (`tr_supremacy_finish`) - in: policy options
+- [Supremacy Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_finish.md) (`tr_supremacy_finish`) - in: policy options
 
 ### Ascension perks (1)
 
-- [The Weak will Perish](../ascension_perks/ap_become_the_crisis.md) (`ap_become_the_crisis`) - in: policy options
+- [The Weak will Perish](https://www.stnewhorizons.org/ai/ascension_perks/ap_become_the_crisis.md) (`ap_become_the_crisis`) - in: policy options
 
 ### Ship types (1)
 
-- [Construct](../ships/edo_god.md) (`edo_god`) - in: potential
+- [Construct](https://www.stnewhorizons.org/ai/ships/edo_god.md) (`edo_god`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_artificial_gravity`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_artificial_gravity](https://www.stnewhorizons.org/tech.html?focus=tech_artificial_gravity)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

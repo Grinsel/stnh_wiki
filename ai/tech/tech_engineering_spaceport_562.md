@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_spaceport_562`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_spaceport_562](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_spaceport_562)
 
 ## Properties
@@ -26,16 +26,16 @@ Processes for platforms guarding the approaches far away from any planetary orbi
 
 All of these must be researched first:
 
-- [Heavy Weapon Platform](tech_engineering_deep_558.md) (`tech_engineering_deep_558`)
+- [Heavy Weapon Platform](https://www.stnewhorizons.org/ai/tech/tech_engineering_deep_558.md) (`tech_engineering_deep_558`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Heat Recyclers](tech_engineering_industry_1261.md) (`tech_engineering_industry_1261`)
-- [Intergalactic Expansion](tech_engineering_02920.md) (`tech_engineering_02920`)
-- [Synapses Interceptors](tech_engineering_industry_1262.md) (`tech_engineering_industry_1262`)
-- [Synchronised Firing Patterns](tech_engineering_synchronized_560.md) (`tech_engineering_synchronized_560`)
+- [Heat Recyclers](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1261.md) (`tech_engineering_industry_1261`)
+- [Intergalactic Expansion](https://www.stnewhorizons.org/ai/tech/tech_engineering_02920.md) (`tech_engineering_02920`)
+- [Synapses Interceptors](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1262.md) (`tech_engineering_industry_1262`)
+- [Synchronised Firing Patterns](https://www.stnewhorizons.org/ai/tech/tech_engineering_synchronized_560.md) (`tech_engineering_synchronized_560`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

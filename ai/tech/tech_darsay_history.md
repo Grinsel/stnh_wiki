@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_darsay_history`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_darsay_history](https://www.stnewhorizons.org/tech.html?focus=tech_darsay_history)
 
 ## Properties
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [The Hall of Masaka and Korgano](../buildings/building_museam_darsay_1.md) (`building_museam_darsay_1`)
+- [The Hall of Masaka and Korgano](https://www.stnewhorizons.org/ai/buildings/building_museam_darsay_1.md) (`building_museam_darsay_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_afterburner_1`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_afterburner_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_afterburner_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Inertia Manipulation](../tech/tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
+- [Inertia Manipulation](https://www.stnewhorizons.org/ai/tech/tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Ullage Afterburner](utility_large_afterburner_2.md) (`utility_large_afterburner_2`)
-- **Upgrade path from here:** Solid-State Afterburner -> [Ullage Afterburner](utility_large_afterburner_2.md) (`utility_large_afterburner_2`) -> [Impulse Afterburner](utility_large_afterburner_3.md) (`utility_large_afterburner_3`) -> [Temporal Afterburner](utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
+- **Upgrades to:** [Ullage Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_2.md) (`utility_large_afterburner_2`)
+- **Upgrade path from here:** Solid-State Afterburner -> [Ullage Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_2.md) (`utility_large_afterburner_2`) -> [Impulse Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`) -> [Temporal Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

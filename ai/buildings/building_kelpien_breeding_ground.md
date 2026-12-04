@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_kelpien_breeding_ground`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_kelpien_breeding_ground](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_kelpien_breeding_ground)
 
 ## Properties
@@ -24,7 +24,7 @@ Unity Building History has taught that delicious species are often hunted to ext
 
 All of these technologies must be researched before the building becomes available:
 
-- [Kelpien Breeding](../tech/tech_society_02489.md) (`tech_society_02489`)
+- [Kelpien Breeding](https://www.stnewhorizons.org/ai/tech/tech_society_02489.md) (`tech_society_02489`)
 
 ## Resources
 
@@ -45,8 +45,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

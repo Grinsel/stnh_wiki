@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_a_matter_of_time.15`
-- **Listed in:** [Events > STH_a_matter_of_time](groups/sth-a-matter-of-time.md)
+- **Listed in:** [Events > STH_a_matter_of_time](https://www.stnewhorizons.org/ai/events/groups/sth-a-matter-of-time.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_a_matter_of_time&selectedEvent=STH_a_matter_of_time.15](https://www.stnewhorizons.org/events.html?namespace=STH_a_matter_of_time&selectedEvent=STH_a_matter_of_time.15)
 
 ## Properties
@@ -39,17 +39,17 @@ Button text key: `STH_a_matter_of_time.15.a`
 
 Events that fire this event:
 
-- [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`) - via option 2 "Ignore the vessel."
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`) - via option 2 "Ignore the vessel."
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`); this event is at depth 1.
+Part of a chain of 19 events linked by triggering. Chain start: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`)
-- depth 1: [A Matter of Time](STH_a_matter_of_time.15.md) (`STH_a_matter_of_time.15`) <- **this event**
+- depth 0: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`)
+- depth 1: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.15.md) (`STH_a_matter_of_time.15`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

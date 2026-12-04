@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `traffic_control_policy`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=traffic_control_policy](https://www.stnewhorizons.org/governments.html?tab=policies&select=traffic_control_policy)
 
 ## Properties
@@ -60,8 +60,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Large Scale Space Manufacturing](../tech/tech_starbase_3.md) (`tech_starbase_3`) - in: potential
+- [Large Scale Space Manufacturing](https://www.stnewhorizons.org/ai/tech/tech_starbase_3.md) (`tech_starbase_3`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

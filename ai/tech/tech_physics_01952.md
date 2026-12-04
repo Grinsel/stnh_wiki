@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01952`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01952](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01952)
 
 ## Properties
@@ -26,13 +26,13 @@ By combining the bio pulse with highly focused energy, it may be possible to cre
 
 All of these must be researched first:
 
-- [Bio Antiproton Beam](tech_physics_01948.md) (`tech_physics_01948`)
+- [Bio Antiproton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01948.md) (`tech_physics_01948`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fluidic Antiproton Weapon](tech_physics_01949.md) (`tech_physics_01949`)
+- [Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01949.md) (`tech_physics_01949`)
 
 ## Effects (3)
 
@@ -40,9 +40,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.20 Daily Armor Regen (`ship_armor_regen_add_perc` = `0.2`; via component [Bio Module IV](../components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`))
-- +0.20 Daily Hull Regen (`ship_hull_regen_add_perc` = `0.2`; via component [Bio Module IV](../components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`))
-- +0.20 Daily Shield Regen (`ship_shield_regen_add_perc` = `0.2`; via component [Bio Module IV](../components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`))
+- +0.20 Daily Armor Regen (`ship_armor_regen_add_perc` = `0.2`; via component [Bio Module IV](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`))
+- +0.20 Daily Hull Regen (`ship_hull_regen_add_perc` = `0.2`; via component [Bio Module IV](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`))
+- +0.20 Daily Shield Regen (`ship_shield_regen_add_perc` = `0.2`; via component [Bio Module IV](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`))
 
 ## Unlocks
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Bio Module IV](../components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`)
+- [Bio Module IV](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_4.md) (`required_tactical_bio_mod_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_nihilistic_acquisition`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_nihilistic_acquisition](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_nihilistic_acquisition)
 
 ## Properties
@@ -55,8 +55,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Frontier Philosophy](../tech/tech_specialization_frontier.md) (`tech_specialization_frontier`) - in: on enabled
+- [Frontier Philosophy](https://www.stnewhorizons.org/ai/tech/tech_specialization_frontier.md) (`tech_specialization_frontier`) - in: on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

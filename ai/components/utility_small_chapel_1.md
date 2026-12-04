@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_small_chapel_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_chapel_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_chapel_1)
 
 ## Properties
@@ -32,7 +32,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Path of the Righteous](../tech/tech_society_12659.md) (`tech_society_12659`)
+- [Path of the Righteous](https://www.stnewhorizons.org/ai/tech/tech_society_12659.md) (`tech_society_12659`)
 
 ## Resources
 
@@ -46,4 +46,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

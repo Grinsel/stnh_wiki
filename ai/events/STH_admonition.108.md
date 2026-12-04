@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.108`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.108](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.108)
 
 ## Properties
@@ -43,7 +43,7 @@ Button text key: `sth_understood`
 
 ### Effects
 
-- Trigger event [STH_admonition.112](STH_admonition.112.md) after 30 days (random delay up to 5 days)
+- Trigger event [STH_admonition.112](https://www.stnewhorizons.org/ai/events/STH_admonition.112.md) after 30 days (random delay up to 5 days)
 - Apply opinion modifier *"opinion_apocalypse_saviors"* towards Target "romulan star empire"
 - **Add Trust:**
   - `amount = 50`
@@ -51,37 +51,37 @@ Button text key: `sth_understood`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_admonition.110](STH_admonition.110.md) after 2 days
+  - Trigger event [STH_admonition.110](https://www.stnewhorizons.org/ai/events/STH_admonition.110.md) after 2 days
   - **Add Trust:**
     - `amount = 50`
     - Who: Event Target:Romulan Nova Rescue Country
 
 ### Triggers events
 
-- [Romulan Sun Supernova](STH_admonition.110.md) (`STH_admonition.110`)
-- [`STH_admonition.112`](STH_admonition.112.md)
+- [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.110.md) (`STH_admonition.110`)
+- [`STH_admonition.112`](https://www.stnewhorizons.org/ai/events/STH_admonition.112.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`) - via option 3 "We will aid you in your time of need."
+- [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`) - via option 3 "We will aid you in your time of need."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Romulan Sun Supernova](STH_admonition.110.md) (`STH_admonition.110`) - from option 1
-- [`STH_admonition.112`](STH_admonition.112.md) - from option 1
+- [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.110.md) (`STH_admonition.110`) - from option 1
+- [`STH_admonition.112`](https://www.stnewhorizons.org/ai/events/STH_admonition.112.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 1.
+Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`)
-- depth 1: [Romulan Sun Supernova](STH_admonition.108.md) (`STH_admonition.108`) <- **this event**
+- depth 0: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`)
+- depth 1: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.108.md) (`STH_admonition.108`) <- **this event**
 
 ## Flags set by this event
 
@@ -89,4 +89,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

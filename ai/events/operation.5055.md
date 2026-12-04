@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5055`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5055](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5055)
 
 ## Properties
@@ -113,7 +113,7 @@ Button text key: `operation.5055.b`
       - `factor = 2`
       - **The source:**
         - Has Espionage Asset Matching Operation Theme: **yes**
-    - Trigger event [operation.5056](operation.5056.md) after 5 days
+    - Trigger event [operation.5056](https://www.stnewhorizons.org/ai/events/operation.5056.md) after 5 days
   - **1:**
     - **Modifier:**
       - `factor = 2`
@@ -124,12 +124,12 @@ Button text key: `operation.5055.b`
       - `factor = 5`
       - **Target "target country":**
         - Has Hostile Espionage Operation Ethics: **yes**
-    - Trigger event [operation.5057](operation.5057.md) after 5 days
+    - Trigger event [operation.5057](https://www.stnewhorizons.org/ai/events/operation.5057.md) after 5 days
 
 ### Triggers events
 
-- [Unwavering Insight](operation.5056.md) (`operation.5056`)
-- [Panicked Operatives](operation.5057.md) (`operation.5057`)
+- [Unwavering Insight](https://www.stnewhorizons.org/ai/events/operation.5056.md) (`operation.5056`)
+- [Panicked Operatives](https://www.stnewhorizons.org/ai/events/operation.5057.md) (`operation.5057`)
 
 ## After Effects
 
@@ -142,18 +142,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Unwavering Insight](operation.5056.md) (`operation.5056`) - from option 2
-- [Panicked Operatives](operation.5057.md) (`operation.5057`) - from option 2
+- [Unwavering Insight](https://www.stnewhorizons.org/ai/events/operation.5056.md) (`operation.5056`) - from option 2
+- [Panicked Operatives](https://www.stnewhorizons.org/ai/events/operation.5057.md) (`operation.5057`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Confidence Wavers](operation.5055.md) (`operation.5055`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Confidence Wavers](https://www.stnewhorizons.org/ai/events/operation.5055.md) (`operation.5055`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Confidence Wavers](operation.5055.md) (`operation.5055`) <- **this event**
-- depth 1: [Unwavering Insight](operation.5056.md) (`operation.5056`)
-- depth 1: [Panicked Operatives](operation.5057.md) (`operation.5057`)
+- depth 0: [Confidence Wavers](https://www.stnewhorizons.org/ai/events/operation.5055.md) (`operation.5055`) <- **this event**
+- depth 1: [Unwavering Insight](https://www.stnewhorizons.org/ai/events/operation.5056.md) (`operation.5056`)
+- depth 1: [Panicked Operatives](https://www.stnewhorizons.org/ai/events/operation.5057.md) (`operation.5057`)
 
 ## Flags set by this event
 
@@ -161,4 +161,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_cloak_combat`
-- **Listed in:** [Technologies > Society > Military Theory](groups/society.military-theory.md)
+- **Listed in:** [Technologies > Society > Military Theory](https://www.stnewhorizons.org/ai/tech/groups/society.military-theory.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_cloak_combat](https://www.stnewhorizons.org/tech.html?focus=tech_cloak_combat)
 
 ## Properties
@@ -26,7 +26,7 @@ Just like how a predatory creature uses stealth to ambush its prey, our ships ca
 
 All of these must be researched first:
 
-- [Cloaking Combat Tactics](tech_cloak_defensive.md) (`tech_cloak_defensive`)
+- [Cloaking Combat Tactics](https://www.stnewhorizons.org/ai/tech/tech_cloak_defensive.md) (`tech_cloak_defensive`)
 
 ## Leads to
 
@@ -54,4 +54,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

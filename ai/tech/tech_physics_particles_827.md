@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_827`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_827](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_827)
 
 ## Properties
@@ -26,14 +26,14 @@ Experiments with artificial wormholes have only ever produced small, unstable wo
 
 All of these must be researched first:
 
-- [Charged Polaron Array](tech_physics_phased_314.md) (`tech_physics_phased_314`)
+- [Charged Polaron Array](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_314.md) (`tech_physics_phased_314`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Experimental Phased Particle Weapon Matrix](tech_physics_particles_14011.md) (`tech_physics_particles_14011`)
-- [High-Dimension Hyper Phased Polaron Matrix](tech_physics_particles_829.md) (`tech_physics_particles_829`)
+- [Experimental Phased Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14011.md) (`tech_physics_particles_14011`)
+- [High-Dimension Hyper Phased Polaron Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_829.md) (`tech_physics_particles_829`)
 
 ## Effects
 
@@ -49,10 +49,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Charged Polaron Beam IV](../components/LARGE_PHASED_POLARON_4.md) (`LARGE_PHASED_POLARON_4`)
-- [Medium Charged Polaron Beam IV](../components/MEDIUM_PHASED_POLARON_4.md) (`MEDIUM_PHASED_POLARON_4`)
-- [Light Charged Polaron Beam IV](../components/SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`)
+- [Heavy Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_4.md) (`LARGE_PHASED_POLARON_4`)
+- [Medium Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_4.md) (`MEDIUM_PHASED_POLARON_4`)
+- [Light Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

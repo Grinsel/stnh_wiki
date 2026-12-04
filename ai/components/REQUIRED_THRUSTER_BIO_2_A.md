@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_BIO_2_A`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BIO_2_A](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BIO_2_A)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Bio Propulsion Array](../tech/tech_undine_thruster_2.md) (`tech_undine_thruster_2`)
+- [Bio Propulsion Array](https://www.stnewhorizons.org/ai/tech/tech_undine_thruster_2.md) (`tech_undine_thruster_2`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-1 Bio Propulsion Impulse Array](REQUIRED_THRUSTER_BIO_3_A.md) (`REQUIRED_THRUSTER_BIO_3_A`)
-- **Upgraded from:** [Type-1 Bio Propulsion Unit](REQUIRED_THRUSTER_BIO_1_A.md) (`REQUIRED_THRUSTER_BIO_1_A`)
-- **Upgrade path from here:** Type-1 Bio Propulsion Array -> [Type-1 Bio Propulsion Impulse Array](REQUIRED_THRUSTER_BIO_3_A.md) (`REQUIRED_THRUSTER_BIO_3_A`) -> [Type-1 Bio Propulsion Impulse Manifold](REQUIRED_THRUSTER_BIO_4_A.md) (`REQUIRED_THRUSTER_BIO_4_A`) -> [Type-1 Bio Propulsion Directional Array](REQUIRED_THRUSTER_BIO_5_A.md) (`REQUIRED_THRUSTER_BIO_5_A`) -> [Type-1 Bio Propulsion High-Gain Impulse Array](REQUIRED_THRUSTER_BIO_6_A.md) (`REQUIRED_THRUSTER_BIO_6_A`) -> [Type-1 Bio Propulsion Compound Array](REQUIRED_THRUSTER_BIO_7_A.md) (`REQUIRED_THRUSTER_BIO_7_A`) -> [Type-1 Bio Propulsion Hyper-Impulse Array](REQUIRED_THRUSTER_BIO_8_A.md) (`REQUIRED_THRUSTER_BIO_8_A`)
+- **Upgrades to:** [Type-1 Bio Propulsion Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_3_A.md) (`REQUIRED_THRUSTER_BIO_3_A`)
+- **Upgraded from:** [Type-1 Bio Propulsion Unit](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_1_A.md) (`REQUIRED_THRUSTER_BIO_1_A`)
+- **Upgrade path from here:** Type-1 Bio Propulsion Array -> [Type-1 Bio Propulsion Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_3_A.md) (`REQUIRED_THRUSTER_BIO_3_A`) -> [Type-1 Bio Propulsion Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_4_A.md) (`REQUIRED_THRUSTER_BIO_4_A`) -> [Type-1 Bio Propulsion Directional Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_5_A.md) (`REQUIRED_THRUSTER_BIO_5_A`) -> [Type-1 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_A.md) (`REQUIRED_THRUSTER_BIO_6_A`) -> [Type-1 Bio Propulsion Compound Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_7_A.md) (`REQUIRED_THRUSTER_BIO_7_A`) -> [Type-1 Bio Propulsion Hyper-Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_8_A.md) (`REQUIRED_THRUSTER_BIO_8_A`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.170`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.170](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.170)
 
 ## Properties
@@ -57,14 +57,14 @@ Button text key: `anomaly.170.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **20:**
-      - Trigger event [anomaly.172](anomaly.172.md) after 5 days
+      - Trigger event [anomaly.172](https://www.stnewhorizons.org/ai/events/anomaly.172.md) after 5 days
     - **80:**
-      - Trigger event [anomaly.171](anomaly.171.md) after 5 days
+      - Trigger event [anomaly.171](https://www.stnewhorizons.org/ai/events/anomaly.171.md) after 5 days
 
 ### Triggers events
 
-- [Cold and Empty](anomaly.171.md) (`anomaly.171`)
-- [Down Below](anomaly.172.md) (`anomaly.172`)
+- [Cold and Empty](https://www.stnewhorizons.org/ai/events/anomaly.171.md) (`anomaly.171`)
+- [Down Below](https://www.stnewhorizons.org/ai/events/anomaly.172.md) (`anomaly.172`)
 
 ## Option 2 of 2: The \[Root.Owner.GetRulerTitle\] welcomes the exile back into the fold.
 
@@ -92,18 +92,18 @@ Button text key: `anomaly.170.b`
 
 Events this event fires:
 
-- [Cold and Empty](anomaly.171.md) (`anomaly.171`) - from option 1
-- [Down Below](anomaly.172.md) (`anomaly.172`) - from option 1
+- [Cold and Empty](https://www.stnewhorizons.org/ai/events/anomaly.171.md) (`anomaly.171`) - from option 1
+- [Down Below](https://www.stnewhorizons.org/ai/events/anomaly.172.md) (`anomaly.172`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [The Exile](anomaly.170.md) (`anomaly.170`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [The Exile](https://www.stnewhorizons.org/ai/events/anomaly.170.md) (`anomaly.170`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Exile](anomaly.170.md) (`anomaly.170`) <- **this event**
-- depth 1: [Cold and Empty](anomaly.171.md) (`anomaly.171`)
-- depth 1: [Down Below](anomaly.172.md) (`anomaly.172`)
+- depth 0: [The Exile](https://www.stnewhorizons.org/ai/events/anomaly.170.md) (`anomaly.170`) <- **this event**
+- depth 1: [Cold and Empty](https://www.stnewhorizons.org/ai/events/anomaly.171.md) (`anomaly.171`)
+- depth 1: [Down Below](https://www.stnewhorizons.org/ai/events/anomaly.172.md) (`anomaly.172`)
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

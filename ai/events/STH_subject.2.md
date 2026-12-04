@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_subject.2`
-- **Listed in:** [Events > STH_subject](groups/sth-subject.md)
+- **Listed in:** [Events > STH_subject](https://www.stnewhorizons.org/ai/events/groups/sth-subject.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_subject&selectedEvent=STH_subject.2](https://www.stnewhorizons.org/events.html?namespace=STH_subject&selectedEvent=STH_subject.2)
 
 ## Properties
@@ -39,17 +39,17 @@ Button text key: `STH_subject.2.b`
 
 Events that fire this event:
 
-- [`STH_subject.1`](STH_subject.1.md) - via its own effects (not a specific option)
+- [`STH_subject.1`](https://www.stnewhorizons.org/ai/events/STH_subject.1.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_subject.1`](STH_subject.1.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_subject.1`](https://www.stnewhorizons.org/ai/events/STH_subject.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_subject.1`](STH_subject.1.md)
-- depth 1: [A Subject Seeks Our Support](STH_subject.2.md) (`STH_subject.2`) <- **this event**
+- depth 0: [`STH_subject.1`](https://www.stnewhorizons.org/ai/events/STH_subject.1.md)
+- depth 1: [A Subject Seeks Our Support](https://www.stnewhorizons.org/ai/events/STH_subject.2.md) (`STH_subject.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

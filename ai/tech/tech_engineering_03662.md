@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03662`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03662](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03662)
 
 ## Properties
@@ -26,14 +26,14 @@ Utilising a forced quantum singularity and the most advanced cloaking device, th
 
 All of these must be researched first:
 
-- [Heavy Bird-of-Prey Design](tech_engineering_03661.md) (`tech_engineering_03661`)
-- [Advanced Starbase Construction Methods](tech_starbase_5.md) (`tech_starbase_5`)
+- [Heavy Bird-of-Prey Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03661.md) (`tech_engineering_03661`)
+- [Advanced Starbase Construction Methods](https://www.stnewhorizons.org/ai/tech/tech_starbase_5.md) (`tech_starbase_5`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Reman Design Principles Incorporation](tech_engineering_03663.md) (`tech_engineering_03663`)
+- [Reman Design Principles Incorporation](https://www.stnewhorizons.org/ai/tech/tech_engineering_03663.md) (`tech_engineering_03663`)
 
 ## Effects
 
@@ -59,9 +59,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Battleship III](../ships/rom_battleship_dderidex.md) (`rom_battleship_dderidex`)
-- [Shrike Cruiser II](../ships/rom_shrike_cruiser_vasteme.md) (`rom_shrike_cruiser_vasteme`)
+- [Battleship III](https://www.stnewhorizons.org/ai/ships/rom_battleship_dderidex.md) (`rom_battleship_dderidex`)
+- [Shrike Cruiser II](https://www.stnewhorizons.org/ai/ships/rom_shrike_cruiser_vasteme.md) (`rom_shrike_cruiser_vasteme`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

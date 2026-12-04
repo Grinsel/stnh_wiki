@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1201`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1201](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1201)
 
 ## Properties
@@ -26,7 +26,7 @@ Research into improvements for our civilian vessels is just as important as our 
 
 All of these must be researched first:
 
-- [Advanced Starship Construction](tech_engineering_12821.md) (`tech_engineering_12821`)
+- [Advanced Starship Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12821.md) (`tech_engineering_12821`)
 
 ## Leads to
 
@@ -46,4 +46,4 @@ Unlocks Sections: Advanced Civilian Sections
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

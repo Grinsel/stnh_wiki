@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hive_primitive_capital`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_primitive_capital](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_primitive_capital)
 
 ## Properties
@@ -47,4 +47,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

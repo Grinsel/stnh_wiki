@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1013`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1013](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1013)
 
 ## Properties
@@ -50,39 +50,39 @@ Button text key: `STH_federation_story.1013.a`
 
 ### Effects
 
-- Trigger event [STH_federation_story.1014](STH_federation_story.1014.md)
+- Trigger event [STH_federation_story.1014](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md)
 
 ### Triggers events
 
-- [`STH_federation_story.1014`](STH_federation_story.1014.md)
+- [`STH_federation_story.1014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`) - via option 1 "An excellent start to proceedings.", option 2 "A poor way to start."
+- [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`) - via option 1 "An excellent start to proceedings.", option 2 "A poor way to start."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_federation_story.1014`](STH_federation_story.1014.md) - from option 1
+- [`STH_federation_story.1014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](STH_federation_story.1000.md); this event is at depth 7.
+Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.1000`](STH_federation_story.1000.md)
-- depth 1: [A new beginning for the Empire](STH_federation_story.1001.md) (`STH_federation_story.1001`)
-- depth 2: [General Chang](STH_federation_story.1002.md) (`STH_federation_story.1002`)
-- depth 3: [A Brave New World](STH_federation_story.1003.md) (`STH_federation_story.1003`)
-- depth 4: [The Undiscovered Country](STH_federation_story.1010.md) (`STH_federation_story.1010`)
-- depth 5: [Guess who's coming to dinner?](STH_federation_story.1011.md) (`STH_federation_story.1011`)
-- depth 6: [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
-- depth 7: [The Undiscovered Country](STH_federation_story.1013.md) (`STH_federation_story.1013`) <- **this event**
+- depth 0: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md)
+- depth 1: [A new beginning for the Empire](https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.md) (`STH_federation_story.1001`)
+- depth 2: [General Chang](https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.md) (`STH_federation_story.1002`)
+- depth 3: [A Brave New World](https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.md) (`STH_federation_story.1003`)
+- depth 4: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.md) (`STH_federation_story.1010`)
+- depth 5: [Guess who's coming to dinner?](https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.md) (`STH_federation_story.1011`)
+- depth 6: [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- depth 7: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.md) (`STH_federation_story.1013`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

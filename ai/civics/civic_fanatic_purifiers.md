@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_fanatic_purifiers`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_fanatic_purifiers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_fanatic_purifiers)
 
 ## Properties
@@ -62,12 +62,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Barbaric Despoilers](civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Barbaric Despoilers](https://www.stnewhorizons.org/ai/civics/civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (21)
 
@@ -75,40 +75,40 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (4)
 
-- [Blood Court](../governments/gov_blood_court.md) (`gov_blood_court`) - in: requirements
-- [Purification Committee](../governments/gov_purification_committee.md) (`gov_purification_committee`) - in: requirements
-- [Purity Assembly](../governments/gov_purity_assembly.md) (`gov_purity_assembly`) - in: requirements
-- [Purity Order](../governments/gov_purity_order.md) (`gov_purity_order`) - in: requirements
+- [Blood Court](https://www.stnewhorizons.org/ai/governments/gov_blood_court.md) (`gov_blood_court`) - in: requirements
+- [Purification Committee](https://www.stnewhorizons.org/ai/governments/gov_purification_committee.md) (`gov_purification_committee`) - in: requirements
+- [Purity Assembly](https://www.stnewhorizons.org/ai/governments/gov_purity_assembly.md) (`gov_purity_assembly`) - in: requirements
+- [Purity Order](https://www.stnewhorizons.org/ai/governments/gov_purity_order.md) (`gov_purity_order`) - in: requirements
 
 ### Civics (12)
 
-- [Barbaric Despoilers](civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
-- [Corporate Death Cult](civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements
-- [Corporate Protectorate](civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
-- [Crusader Spirit](civic_crusader_spirit.md) (`civic_crusader_spirit`) - in: requirements
-- [Death Cult](civic_death_cult.md) (`civic_death_cult`) - in: requirements
-- [Diplomatic Corps](civic_diplomatic_corps.md) (`civic_diplomatic_corps`) - in: requirements
-- [Pompous Purists](civic_pompous_purists.md) (`civic_pompous_purists`) - in: requirements
-- [Secret Societies](civic_secret_societies.md) (`civic_secret_societies`) - in: requirements
-- [Selective Kinship](civic_selective_kinship.md) (`civic_selective_kinship`) - in: requirements
-- [Sovereign Guardianship](civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
-- [Void Reavers](civic_void_reavers.md) (`civic_void_reavers`) - in: requirements
+- [Barbaric Despoilers](https://www.stnewhorizons.org/ai/civics/civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
+- [Corporate Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements
+- [Corporate Protectorate](https://www.stnewhorizons.org/ai/civics/civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
+- [Crusader Spirit](https://www.stnewhorizons.org/ai/civics/civic_crusader_spirit.md) (`civic_crusader_spirit`) - in: requirements
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements
+- [Diplomatic Corps](https://www.stnewhorizons.org/ai/civics/civic_diplomatic_corps.md) (`civic_diplomatic_corps`) - in: requirements
+- [Pompous Purists](https://www.stnewhorizons.org/ai/civics/civic_pompous_purists.md) (`civic_pompous_purists`) - in: requirements
+- [Secret Societies](https://www.stnewhorizons.org/ai/civics/civic_secret_societies.md) (`civic_secret_societies`) - in: requirements
+- [Selective Kinship](https://www.stnewhorizons.org/ai/civics/civic_selective_kinship.md) (`civic_selective_kinship`) - in: requirements
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Void Reavers](https://www.stnewhorizons.org/ai/civics/civic_void_reavers.md) (`civic_void_reavers`) - in: requirements
 
 ### Policies (2)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
-- [Pre-Sapients](../policies/pre_sapients.md) (`pre_sapients`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Pre-Sapients](https://www.stnewhorizons.org/ai/policies/pre_sapients.md) (`pre_sapients`) - in: policy options
 
 ### Councilors (1)
 
-- [Minister of War Production](../councilors/councilor_fanatic_purifiers.md) (`councilor_fanatic_purifiers`) - in: civic
+- [Minister of War Production](https://www.stnewhorizons.org/ai/councilors/councilor_fanatic_purifiers.md) (`councilor_fanatic_purifiers`) - in: civic
 
 ### Ascension perks (2)
 
-- [Lord of War](../ascension_perks/ap_lord_of_war.md) (`ap_lord_of_war`) - in: potential
-- [Shared Destiny](../ascension_perks/ap_shared_destiny.md) (`ap_shared_destiny`) - in: potential
+- [Lord of War](https://www.stnewhorizons.org/ai/ascension_perks/ap_lord_of_war.md) (`ap_lord_of_war`) - in: potential
+- [Shared Destiny](https://www.stnewhorizons.org/ai/ascension_perks/ap_shared_destiny.md) (`ap_shared_destiny`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

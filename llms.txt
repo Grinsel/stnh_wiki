@@ -8,6 +8,7 @@ How to navigate the mirror:
 
 - Start at https://www.stnewhorizons.org/ai/index.md; it lists every area with a link to the area index.
 - Area indexes list all entries (large ones are split into linked group pages). Each entry has its own page with name, in-game ID, type, properties, requirements, effects and cross-links.
+- Every link between mirror pages is a full absolute URL (for example https://www.stnewhorizons.org/ai/ships/index.md), so it can be opened exactly as written.
 - Entry pages are named after the in-game ID: https://www.stnewhorizons.org/ai/<area>/<id>.md (characters other than A-Z a-z 0-9 . _ - replaced by _). No page is larger than 50 KB; very long entries are split into numbered parts.
 - Data version: data updated 2026-10-07, build 20261007231615.
 

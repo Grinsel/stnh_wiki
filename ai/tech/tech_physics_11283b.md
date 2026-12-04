@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11283b`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11283b](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11283b)
 
 ## Properties
@@ -26,7 +26,7 @@ The dampening of external emissions and storage of all waste heat will be requir
 
 All of these must be researched first:
 
-- [Invisibility Barrier](tech_physics_11282b.md) (`tech_physics_11282b`)
+- [Invisibility Barrier](https://www.stnewhorizons.org/ai/tech/tech_physics_11282b.md) (`tech_physics_11282b`)
 
 ## Leads to
 
@@ -38,7 +38,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +50 Evasion Chance (`ship_evasion_add` = `50`; via component [`required_tactical_basic_kdf_cloak_2`](../components/required_tactical_basic_kdf_cloak_2.md))
+- +50 Evasion Chance (`ship_evasion_add` = `50`; via component [`required_tactical_basic_kdf_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_kdf_cloak_2.md))
 
 ## Unlocks
 
@@ -52,7 +52,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_tactical_basic_kdf_cloak_2`](../components/required_tactical_basic_kdf_cloak_2.md)
+- [`required_tactical_basic_kdf_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_kdf_cloak_2.md)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

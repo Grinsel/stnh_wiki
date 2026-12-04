@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_14056`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_14056](https://www.stnewhorizons.org/tech.html?focus=tech_society_14056)
 
 ## Properties
@@ -30,9 +30,9 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Confederacy Intelligence Agency](tech_society_confed_intelligence.md) (`tech_society_confed_intelligence`)
-- [Dominion Intelligence Agency](tech_society_14058.md) (`tech_society_14058`)
-- [Starfleet Intelligence](tech_society_14057.md) (`tech_society_14057`)
+- [Confederacy Intelligence Agency](https://www.stnewhorizons.org/ai/tech/tech_society_confed_intelligence.md) (`tech_society_confed_intelligence`)
+- [Dominion Intelligence Agency](https://www.stnewhorizons.org/ai/tech/tech_society_14058.md) (`tech_society_14058`)
+- [Starfleet Intelligence](https://www.stnewhorizons.org/ai/tech/tech_society_14057.md) (`tech_society_14057`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Ministry of Public Enlightenment](../buildings/building_secret_1_generic.md) (`building_secret_1_generic`)
+- [Ministry of Public Enlightenment](https://www.stnewhorizons.org/ai/buildings/building_secret_1_generic.md) (`building_secret_1_generic`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.895`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.895](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.895)
 
 ## Properties
@@ -35,17 +35,17 @@ Button text key: `UNDERSTOOD`
 
 Events that fire this event:
 
-- [`arkship.890`](arkship.890.md) - via its own effects (not a specific option)
+- [`arkship.890`](https://www.stnewhorizons.org/ai/events/arkship.890.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`arkship.890`](arkship.890.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`arkship.890`](https://www.stnewhorizons.org/ai/events/arkship.890.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`arkship.890`](arkship.890.md)
-- depth 1: [A Cloaked Endeavor](arkship.895.md) (`arkship.895`) <- **this event**
+- depth 0: [`arkship.890`](https://www.stnewhorizons.org/ai/events/arkship.890.md)
+- depth 1: [A Cloaked Endeavor](https://www.stnewhorizons.org/ai/events/arkship.895.md) (`arkship.895`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

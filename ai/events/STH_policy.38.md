@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.38`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.38](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.38)
 
 ## Properties
@@ -56,4 +56,4 @@ Button text key: `STH_policy.38.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

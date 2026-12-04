@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl_espionage.1003`
-- **Listed in:** [Events > preftl_espionage](groups/preftl-espionage.md)
+- **Listed in:** [Events > preftl_espionage](https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1003](https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1003)
 
 ## Properties
@@ -57,45 +57,45 @@ Button text key: `observation.3104.c`
 
 - **Response text:** I am sure you will try. Know that I am prepared to kill to protect myself and my beloved, and that I was trained by some of the finest martial instructors on \[rogue_agent_planet.GetName\]. Heed my advise instead - leave \[rogue_agent_country.GetName\] alone. Dismantle your Observation Post and forge your evil star empire out of the \[rogue_agent_planet.GetBloodType\] and tears of some other unfortunate species.
 - ***Behind the scenes:***
-  - Trigger event [preftl_espionage.1005](preftl_espionage.1005.md) after 1 days (random delay up to 1800 days)
-  - Trigger event [preftl_espionage.1006](preftl_espionage.1006.md) after 1 days (random delay up to 1800 days)
-  - Trigger event [preftl_espionage.1007](preftl_espionage.1007.md) after 1 days (random delay up to 1800 days)
-  - Trigger event [preftl_espionage.1010](preftl_espionage.1010.md) after 300 days (random delay up to 1500 days)
+  - Trigger event [preftl_espionage.1005](https://www.stnewhorizons.org/ai/events/preftl_espionage.1005.md) after 1 days (random delay up to 1800 days)
+  - Trigger event [preftl_espionage.1006](https://www.stnewhorizons.org/ai/events/preftl_espionage.1006.md) after 1 days (random delay up to 1800 days)
+  - Trigger event [preftl_espionage.1007](https://www.stnewhorizons.org/ai/events/preftl_espionage.1007.md) after 1 days (random delay up to 1800 days)
+  - Trigger event [preftl_espionage.1010](https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.md) after 300 days (random delay up to 1500 days)
 
 ### Triggers events
 
-- [\[rogue_agent_planet.GetName\]: Operatives Hunted](preftl_espionage.1005.md) (`preftl_espionage.1005`)
-- [\[rogue_agent_planet.GetName\]: Media Witch Hunt](preftl_espionage.1006.md) (`preftl_espionage.1006`)
-- [\[rogue_agent_planet.GetName\]: Mass Arrests](preftl_espionage.1007.md) (`preftl_espionage.1007`)
-- [\[rogue_agent_planet.GetName\]: Rogue Agent Sighted](preftl_espionage.1010.md) (`preftl_espionage.1010`)
+- [\[rogue_agent_planet.GetName\]: Operatives Hunted](https://www.stnewhorizons.org/ai/events/preftl_espionage.1005.md) (`preftl_espionage.1005`)
+- [\[rogue_agent_planet.GetName\]: Media Witch Hunt](https://www.stnewhorizons.org/ai/events/preftl_espionage.1006.md) (`preftl_espionage.1006`)
+- [\[rogue_agent_planet.GetName\]: Mass Arrests](https://www.stnewhorizons.org/ai/events/preftl_espionage.1007.md) (`preftl_espionage.1007`)
+- [\[rogue_agent_planet.GetName\]: Rogue Agent Sighted](https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.md) (`preftl_espionage.1010`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[rogue_agent_planet.GetName\]: Incoming Transmission](preftl_espionage.1002.md) (`preftl_espionage.1002`) - via option 1 "On screen."
+- [\[rogue_agent_planet.GetName\]: Incoming Transmission](https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.md) (`preftl_espionage.1002`) - via option 1 "On screen."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [\[rogue_agent_planet.GetName\]: Operatives Hunted](preftl_espionage.1005.md) (`preftl_espionage.1005`) - from option 3
-- [\[rogue_agent_planet.GetName\]: Media Witch Hunt](preftl_espionage.1006.md) (`preftl_espionage.1006`) - from option 3
-- [\[rogue_agent_planet.GetName\]: Mass Arrests](preftl_espionage.1007.md) (`preftl_espionage.1007`) - from option 3
-- [\[rogue_agent_planet.GetName\]: Rogue Agent Sighted](preftl_espionage.1010.md) (`preftl_espionage.1010`) - from option 3
+- [\[rogue_agent_planet.GetName\]: Operatives Hunted](https://www.stnewhorizons.org/ai/events/preftl_espionage.1005.md) (`preftl_espionage.1005`) - from option 3
+- [\[rogue_agent_planet.GetName\]: Media Witch Hunt](https://www.stnewhorizons.org/ai/events/preftl_espionage.1006.md) (`preftl_espionage.1006`) - from option 3
+- [\[rogue_agent_planet.GetName\]: Mass Arrests](https://www.stnewhorizons.org/ai/events/preftl_espionage.1007.md) (`preftl_espionage.1007`) - from option 3
+- [\[rogue_agent_planet.GetName\]: Rogue Agent Sighted](https://www.stnewhorizons.org/ai/events/preftl_espionage.1010.md) (`preftl_espionage.1010`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](preftl_espionage.2.md); this event is at depth 4.
+Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl_espionage.2`](preftl_espionage.2.md)
-- depth 1: [`preftl_espionage.1000`](preftl_espionage.1000.md)
-- depth 2: [\[rogue_agent_planet.GetName\]: Rogue Agent](preftl_espionage.1001.md) (`preftl_espionage.1001`)
-- depth 3: [\[rogue_agent_planet.GetName\]: Incoming Transmission](preftl_espionage.1002.md) (`preftl_espionage.1002`)
-- depth 4: [Incoming Transmission](preftl_espionage.1003.md) (`preftl_espionage.1003`) <- **this event**
+- depth 0: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md)
+- depth 1: [`preftl_espionage.1000`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.md)
+- depth 2: [\[rogue_agent_planet.GetName\]: Rogue Agent](https://www.stnewhorizons.org/ai/events/preftl_espionage.1001.md) (`preftl_espionage.1001`)
+- depth 3: [\[rogue_agent_planet.GetName\]: Incoming Transmission](https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.md) (`preftl_espionage.1002`)
+- depth 4: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/preftl_espionage.1003.md) (`preftl_espionage.1003`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

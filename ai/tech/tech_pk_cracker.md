@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_pk_cracker`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_pk_cracker](https://www.stnewhorizons.org/tech.html?focus=tech_pk_cracker)
 
 ## Properties
@@ -26,8 +26,8 @@ A directed feed of thermic energy superheats the atmosphere and agitates the pla
 
 All of these must be researched first:
 
-- [Exotic Matter Bombardment](tech_engineering_rocketry_1604.md) (`tech_engineering_rocketry_1604`)
-- [Centralised Army Command](tech_society_centralized_403.md) (`tech_society_centralized_403`)
+- [Exotic Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1604.md) (`tech_engineering_rocketry_1604`)
+- [Centralised Army Command](https://www.stnewhorizons.org/ai/tech/tech_society_centralized_403.md) (`tech_society_centralized_403`)
 
 ## Leads to
 
@@ -49,7 +49,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [World Cracker](../components/PLANET_KILLER_CRACKER.md) (`PLANET_KILLER_CRACKER`)
+- [World Cracker](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_CRACKER.md) (`PLANET_KILLER_CRACKER`)
 
 ## Faction availability
 
@@ -59,4 +59,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

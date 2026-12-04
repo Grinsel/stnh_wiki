@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `uplift.6000`
-- **Listed in:** [Events > uplift](groups/uplift.md)
+- **Listed in:** [Events > uplift](https://www.stnewhorizons.org/ai/events/groups/uplift.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=uplift&selectedEvent=uplift.6000](https://www.stnewhorizons.org/events.html?namespace=uplift&selectedEvent=uplift.6000)
 
 ## Properties
@@ -91,7 +91,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **The owner:**
   - Set country flag *"upl_ongoing_generic"*
   - Set country flag *"found_presapients"*
-  - Trigger event [story.4](story.4.md) after 30 days
+  - Trigger event [story.4](https://www.stnewhorizons.org/ai/events/story.4.md) after 30 days
 - **The source:**
   - Set Carrier Flag: Upl Ongoing Planet
   - **Random Owned Pop Group:**
@@ -137,24 +137,24 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Contact Report: Pre-Sapient Beings](story.4.md) (`story.4`) - from the event's own effects (not a specific option)
+- [Contact Report: Pre-Sapient Beings](https://www.stnewhorizons.org/ai/events/story.4.md) (`story.4`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Echoes from the Deep](anomaly.4045.md) (`anomaly.4045`); this event is at depth 3.
+Part of a chain of 10 events linked by triggering. Chain start: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4045.md) (`anomaly.4045`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Echoes from the Deep](anomaly.4045.md) (`anomaly.4045`)
-- depth 1: [Echoes from the Deep](anomaly.4046.md) (`anomaly.4046`)
-- depth 1: [Echoes from the Deep](anomaly.4049.md) (`anomaly.4049`)
-- depth 1: [Echoes from the Deep](anomaly.4051.md) (`anomaly.4051`)
-- depth 1: [Echoes from the Deep](anomaly.4052.md) (`anomaly.4052`)
-- depth 2: [Echoes from the Deep](anomaly.4047.md) (`anomaly.4047`)
-- depth 2: [Echoes from the Deep](anomaly.4048.md) (`anomaly.4048`)
-- depth 2: [Contact Report: Pre-Sapient Beings](story.4.md) (`story.4`)
-- depth 2: [Echoes from the Deep](anomaly.4050.md) (`anomaly.4050`)
-- depth 3: [uplift.6000.name.1](uplift.6000.md) (`uplift.6000`) <- **this event**
+- depth 0: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4045.md) (`anomaly.4045`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4046.md) (`anomaly.4046`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4049.md) (`anomaly.4049`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4051.md) (`anomaly.4051`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4052.md) (`anomaly.4052`)
+- depth 2: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4047.md) (`anomaly.4047`)
+- depth 2: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4048.md) (`anomaly.4048`)
+- depth 2: [Contact Report: Pre-Sapient Beings](https://www.stnewhorizons.org/ai/events/story.4.md) (`story.4`)
+- depth 2: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4050.md) (`anomaly.4050`)
+- depth 3: [uplift.6000.name.1](https://www.stnewhorizons.org/ai/events/uplift.6000.md) (`uplift.6000`) <- **this event**
 
 ## Flags set by this event
 
@@ -162,4 +162,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

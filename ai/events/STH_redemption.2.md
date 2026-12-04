@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.2`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.2](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.2)
 
 ## Properties
@@ -53,7 +53,7 @@ Button text key: `STH_redemption.2.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_redemption.3](STH_redemption.3.md) after 10 days
+  - Trigger event [STH_redemption.3](https://www.stnewhorizons.org/ai/events/STH_redemption.3.md) after 10 days
 
 ### AI weight
 
@@ -64,7 +64,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A meeting with Sela](STH_redemption.3.md) (`STH_redemption.3`)
+- [A meeting with Sela](https://www.stnewhorizons.org/ai/events/STH_redemption.3.md) (`STH_redemption.3`)
 
 ## Option 2 of 2: We have no time for this.
 
@@ -86,26 +86,26 @@ Button text key: `STH_redemption.2.b`
 
 Events that fire this event:
 
-- [`STH_redemption.1`](STH_redemption.1.md) - via its own effects (not a specific option)
+- [`STH_redemption.1`](https://www.stnewhorizons.org/ai/events/STH_redemption.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A meeting with Sela](STH_redemption.3.md) (`STH_redemption.3`) - from option 1
+- [A meeting with Sela](https://www.stnewhorizons.org/ai/events/STH_redemption.3.md) (`STH_redemption.3`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 5.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [`STH_redemption.1`](STH_redemption.1.md)
-- depth 5: [Message from the Tal Shiar](STH_redemption.2.md) (`STH_redemption.2`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [`STH_redemption.1`](https://www.stnewhorizons.org/ai/events/STH_redemption.1.md)
+- depth 5: [Message from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_redemption.2.md) (`STH_redemption.2`) <- **this event**
 
 ## Flags set by this event
 
@@ -113,4 +113,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

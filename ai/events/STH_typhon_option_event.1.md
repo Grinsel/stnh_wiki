@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_typhon_option_event.1`
-- **Listed in:** [Events > STH_typhon_option_event](groups/sth-typhon-option-event.md)
+- **Listed in:** [Events > STH_typhon_option_event](https://www.stnewhorizons.org/ai/events/groups/sth-typhon-option-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_typhon_option_event&selectedEvent=STH_typhon_option_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_typhon_option_event&selectedEvent=STH_typhon_option_event.1)
 
 ## Properties
@@ -58,7 +58,7 @@ Executed as soon as the event fires, before the player picks an option:
   - End Rivalry: Event Target:Tholian Assembly
   - End Rivalry: Event Target:Gorn Empire
   - End Rivalry: Event Target:KinshayaHolyOrder
-  - Trigger event [STH_typhon_option_event.2](STH_typhon_option_event.2.md) after 2 days
+  - Trigger event [STH_typhon_option_event.2](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.2.md) after 2 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"tholian_assembly"* is set
@@ -69,16 +69,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [`STH_typhon_option_event.2`](STH_typhon_option_event.2.md) - from the event's own effects (not a specific option)
+- [`STH_typhon_option_event.2`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.2.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_typhon_option_event.1`](STH_typhon_option_event.1.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_typhon_option_event.1`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_typhon_option_event.1`](STH_typhon_option_event.1.md) <- **this event**
-- depth 1: [`STH_typhon_option_event.2`](STH_typhon_option_event.2.md)
+- depth 0: [`STH_typhon_option_event.1`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.1.md) <- **this event**
+- depth 1: [`STH_typhon_option_event.2`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.2.md)
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

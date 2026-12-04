@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_words_379`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_words_379](https://www.stnewhorizons.org/tech.html?focus=tech_society_words_379)
 
 ## Properties
@@ -37,21 +37,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 15 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 15 times this value):
-  - [Type-1 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_A.md) (`REQUIRED_THRUSTER_SAIL_A`)
-  - [Type-2 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_B.md) (`REQUIRED_THRUSTER_SAIL_B`)
-  - [Type-3 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_C.md) (`REQUIRED_THRUSTER_SAIL_C`)
-  - [Type-4 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_D.md) (`REQUIRED_THRUSTER_SAIL_D`)
-  - [Type-5 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_E.md) (`REQUIRED_THRUSTER_SAIL_E`)
-  - [Type-6 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_F.md) (`REQUIRED_THRUSTER_SAIL_F`)
-  - [Type-7 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_G.md) (`REQUIRED_THRUSTER_SAIL_G`)
-  - [Type-8 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_H.md) (`REQUIRED_THRUSTER_SAIL_H`)
-  - [Type-9 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_I.md) (`REQUIRED_THRUSTER_SAIL_I`)
-  - [Type-10 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_J.md) (`REQUIRED_THRUSTER_SAIL_J`)
-  - [Type-12 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_K.md) (`REQUIRED_THRUSTER_SAIL_K`)
-  - [Type-14 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_L.md) (`REQUIRED_THRUSTER_SAIL_L`)
-  - [Type-16 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_M.md) (`REQUIRED_THRUSTER_SAIL_M`)
-  - [Type-18 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_N.md) (`REQUIRED_THRUSTER_SAIL_N`)
-  - [Type-20 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_O.md) (`REQUIRED_THRUSTER_SAIL_O`)
+  - [Type-1 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_A.md) (`REQUIRED_THRUSTER_SAIL_A`)
+  - [Type-2 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_B.md) (`REQUIRED_THRUSTER_SAIL_B`)
+  - [Type-3 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_C.md) (`REQUIRED_THRUSTER_SAIL_C`)
+  - [Type-4 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_D.md) (`REQUIRED_THRUSTER_SAIL_D`)
+  - [Type-5 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_E.md) (`REQUIRED_THRUSTER_SAIL_E`)
+  - [Type-6 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_F.md) (`REQUIRED_THRUSTER_SAIL_F`)
+  - [Type-7 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_G.md) (`REQUIRED_THRUSTER_SAIL_G`)
+  - [Type-8 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_H.md) (`REQUIRED_THRUSTER_SAIL_H`)
+  - [Type-9 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_I.md) (`REQUIRED_THRUSTER_SAIL_I`)
+  - [Type-10 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_J.md) (`REQUIRED_THRUSTER_SAIL_J`)
+  - [Type-12 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_K.md) (`REQUIRED_THRUSTER_SAIL_K`)
+  - [Type-14 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_L.md) (`REQUIRED_THRUSTER_SAIL_L`)
+  - [Type-16 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_M.md) (`REQUIRED_THRUSTER_SAIL_M`)
+  - [Type-18 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_N.md) (`REQUIRED_THRUSTER_SAIL_N`)
+  - [Type-20 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_O.md) (`REQUIRED_THRUSTER_SAIL_O`)
 
 ## Unlocks
 
@@ -63,22 +63,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_A.md) (`REQUIRED_THRUSTER_SAIL_A`)
-- [Type-2 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_B.md) (`REQUIRED_THRUSTER_SAIL_B`)
-- [Type-3 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_C.md) (`REQUIRED_THRUSTER_SAIL_C`)
-- [Type-4 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_D.md) (`REQUIRED_THRUSTER_SAIL_D`)
-- [Type-5 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_E.md) (`REQUIRED_THRUSTER_SAIL_E`)
-- [Type-6 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_F.md) (`REQUIRED_THRUSTER_SAIL_F`)
-- [Type-7 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_G.md) (`REQUIRED_THRUSTER_SAIL_G`)
-- [Type-8 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_H.md) (`REQUIRED_THRUSTER_SAIL_H`)
-- [Type-9 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_I.md) (`REQUIRED_THRUSTER_SAIL_I`)
-- [Type-10 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_J.md) (`REQUIRED_THRUSTER_SAIL_J`)
-- [Type-12 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_K.md) (`REQUIRED_THRUSTER_SAIL_K`)
-- [Type-14 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_L.md) (`REQUIRED_THRUSTER_SAIL_L`)
-- [Type-16 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_M.md) (`REQUIRED_THRUSTER_SAIL_M`)
-- [Type-18 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_N.md) (`REQUIRED_THRUSTER_SAIL_N`)
-- [Type-20 Solar Sails](../components/REQUIRED_THRUSTER_SAIL_O.md) (`REQUIRED_THRUSTER_SAIL_O`)
+- [Type-1 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_A.md) (`REQUIRED_THRUSTER_SAIL_A`)
+- [Type-2 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_B.md) (`REQUIRED_THRUSTER_SAIL_B`)
+- [Type-3 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_C.md) (`REQUIRED_THRUSTER_SAIL_C`)
+- [Type-4 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_D.md) (`REQUIRED_THRUSTER_SAIL_D`)
+- [Type-5 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_E.md) (`REQUIRED_THRUSTER_SAIL_E`)
+- [Type-6 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_F.md) (`REQUIRED_THRUSTER_SAIL_F`)
+- [Type-7 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_G.md) (`REQUIRED_THRUSTER_SAIL_G`)
+- [Type-8 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_H.md) (`REQUIRED_THRUSTER_SAIL_H`)
+- [Type-9 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_I.md) (`REQUIRED_THRUSTER_SAIL_I`)
+- [Type-10 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_J.md) (`REQUIRED_THRUSTER_SAIL_J`)
+- [Type-12 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_K.md) (`REQUIRED_THRUSTER_SAIL_K`)
+- [Type-14 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_L.md) (`REQUIRED_THRUSTER_SAIL_L`)
+- [Type-16 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_M.md) (`REQUIRED_THRUSTER_SAIL_M`)
+- [Type-18 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_N.md) (`REQUIRED_THRUSTER_SAIL_N`)
+- [Type-20 Solar Sails](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_SAIL_O.md) (`REQUIRED_THRUSTER_SAIL_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

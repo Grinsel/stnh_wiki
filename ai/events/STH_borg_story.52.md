@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.52`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.52](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.52)
 
 ## Properties
@@ -56,7 +56,7 @@ The option can only be picked if:
 ### Effects
 
 - Gain Trained Officers -5000, Alloys -5000, Minerals -10000, Influence -400, Dilithium -300
-- Trigger event [STH_borg_story.56](STH_borg_story.56.md) after 360 days (random delay up to 30 days)
+- Trigger event [STH_borg_story.56](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) after 360 days (random delay up to 30 days)
 
 ### AI weight
 
@@ -66,7 +66,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Assimilation Cube Ready](STH_borg_story.56.md) (`STH_borg_story.56`)
+- [Assimilation Cube Ready](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) (`STH_borg_story.56`)
 
 ## Option 2 of 3: Delay Construction and Re-evaluate Targets.
 
@@ -74,7 +74,7 @@ Button text key: `STH_borg_story.52.b`
 
 ### Effects
 
-- Trigger event [STH_borg_story.52](STH_borg_story.52.md) after 360 days (random delay up to 30 days)
+- Trigger event [STH_borg_story.52](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) after 360 days (random delay up to 30 days)
 
 ### AI weight
 
@@ -84,7 +84,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`)
+- [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`)
 
 ## Option 3 of 3: Abort operation.
 
@@ -104,27 +104,27 @@ Button text key: `STH_borg_story.52.c`
 
 Events that fire this event:
 
-- [`STH_borg_story.51`](STH_borg_story.51.md) - via its own effects (not a specific option)
-- [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`) - via option 2 "Delay Construction and Re-evaluate Targets."
+- [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md) - via its own effects (not a specific option)
+- [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`) - via option 2 "Delay Construction and Re-evaluate Targets."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`) - from option 2
-- [Assimilation Cube Ready](STH_borg_story.56.md) (`STH_borg_story.56`) - from option 1
+- [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`) - from option 2
+- [Assimilation Cube Ready](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) (`STH_borg_story.56`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 4.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
-- depth 3: [`STH_borg_story.51`](STH_borg_story.51.md)
-- depth 4: [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
+- depth 3: [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
+- depth 4: [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`) <- **this event**
 
 ## Flags set by this event
 
@@ -132,4 +132,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

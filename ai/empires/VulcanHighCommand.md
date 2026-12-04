@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `VulcanHighCommand`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=VulcanHighCommand](https://www.stnewhorizons.org/empires.html?tab=empires&select=VulcanHighCommand)
 
 ## Overview
@@ -30,8 +30,8 @@ Whilst mostly peaceful, the Vulcans have a long history of border skirmishes wit
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [High Command](../governments/gov_high_command.md) (`gov_high_command`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [High Command](https://www.stnewhorizons.org/ai/governments/gov_high_command.md) (`gov_high_command`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** VSS
 - **Culture:** `vulcan_01`
@@ -47,8 +47,8 @@ Whilst mostly peaceful, the Vulcans have a long history of border skirmishes wit
 
 ## Civics
 
-- [High Command](../civics/civic_high_command.md) (`civic_high_command`)
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [High Command](https://www.stnewhorizons.org/ai/civics/civic_high_command.md) (`civic_high_command`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
 
 ## Species
 
@@ -74,12 +74,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Nonadaptive](../traits/trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Telepaths](../traits/trait_telepathy.md) (`trait_telepathy`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Telepaths](https://www.stnewhorizons.org/ai/traits/trait_telepathy.md) (`trait_telepathy`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -97,7 +97,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** T'Mei
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title:** Administrator (`PRESCRIPTED_ruler_title_male_VulcanHighCommand`)
 - **Ruler title female:** Administrator (`PRESCRIPTED_ruler_title_female_VulcanHighCommand`)
 
@@ -118,4 +118,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

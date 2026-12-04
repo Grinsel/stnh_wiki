@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_hive_miner`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_hive_miner](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_hive_miner)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Minerals](../resources/minerals.md) (`minerals`) +3
+- **Produces:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +3
 
 ## Possible (pre-triggers)
 
@@ -64,9 +64,9 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_h
 
 ### Buildings (2)
 
-- [Primitive Mine](../buildings/building_hive_primitive_mine.md) (`building_hive_primitive_mine`): +200 (planet modifier)
-- [Primitive Mine](../buildings/building_hive_primitive_mine.md) (`building_hive_primitive_mine`): +800 (triggered planet modifier, only while its condition is met)
+- [Primitive Mine](https://www.stnewhorizons.org/ai/buildings/building_hive_primitive_mine.md) (`building_hive_primitive_mine`): +200 (planet modifier)
+- [Primitive Mine](https://www.stnewhorizons.org/ai/buildings/building_hive_primitive_mine.md) (`building_hive_primitive_mine`): +800 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mirror_invasion.40`
-- **Listed in:** [Events > STH_mirror_invasion](groups/sth-mirror-invasion.md)
+- **Listed in:** [Events > STH_mirror_invasion](https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.40](https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.40)
 
 ## Properties
@@ -140,7 +140,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Target "tholian vanguard":**
   - Create Tholian Vanguard Ruler 1: **yes**
   - Assign leader: Target "tholian vanguard ruler"
-  - Trigger event [STH_mirror_invasion.50](STH_mirror_invasion.50.md) after 2 days
+  - Trigger event [STH_mirror_invasion.50](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.50.md) after 2 days
   - Apply modifier **"Mirror Universe Supply Lines"**
   - **Every Owned Ship:**
     - **Where:**
@@ -168,48 +168,48 @@ Button text key: `STH_mirror_invasion.40.a`
   - **If the following is true:**
     - Target "tholian vanguard leader" exists
   - **Then do:**
-    - Trigger event [STH_mirror_invasion.41](STH_mirror_invasion.41.md) after 2 days
+    - Trigger event [STH_mirror_invasion.41](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.41.md) after 2 days
   - **Otherwise:**
-    - Trigger event [STH_mirror_invasion.41](STH_mirror_invasion.41.md) after 2 days
+    - Trigger event [STH_mirror_invasion.41](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.41.md) after 2 days
   - End event chain: *"mirror_invasion_tho_chain"*
 
 ### Triggers events
 
-- [Broken Mirror](STH_mirror_invasion.41.md) (`STH_mirror_invasion.41`)
+- [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.41.md) (`STH_mirror_invasion.41`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Unusual Radiation Surge](STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`) - via its own effects (not a specific option)
-- [Unusual Radiation Surge](STH_mirror_invasion.1003.md) (`STH_mirror_invasion.1003`) - via its own effects (not a specific option)
+- [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`) - via its own effects (not a specific option)
+- [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1003.md) (`STH_mirror_invasion.1003`) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Broken Mirror](STH_mirror_invasion.41.md) (`STH_mirror_invasion.41`) - from option 1
-- [`STH_mirror_invasion.50`](STH_mirror_invasion.50.md) - from the event's own effects (not a specific option)
+- [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.41.md) (`STH_mirror_invasion.41`) - from option 1
+- [`STH_mirror_invasion.50`](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.50.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [Unusual Radiation Surge](STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
-- depth 10: [Unusual Radiation Surge](STH_mirror_invasion.1.md) (`STH_mirror_invasion.1`)
-- depth 11: [Unusual Radiation Surge](STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`)
-- depth 12: [Broken Mirror](STH_mirror_invasion.40.md) (`STH_mirror_invasion.40`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
+- depth 10: [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1.md) (`STH_mirror_invasion.1`)
+- depth 11: [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`)
+- depth 12: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.40.md) (`STH_mirror_invasion.40`) <- **this event**
 
 ## Situation log event chains
 
@@ -220,7 +220,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_MirrorUniverse1`
 - **Source file:** `STH_MirrorUniverse_event_chains.txt`
-- **Other events referring to it (3):** [Unusual Radiation Surge](STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`), [Unusual Radiation Surge](STH_mirror_invasion.1003.md) (`STH_mirror_invasion.1003`)
+- **Other events referring to it (3):** [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.0.md) (`STH_mirror_invasion.0`), [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`), [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1003.md) (`STH_mirror_invasion.1003`)
 
 ## Flags set by this event
 
@@ -228,4 +228,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

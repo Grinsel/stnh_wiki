@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_school_3_orion`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_orion](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_orion)
 
 ## Properties
@@ -24,22 +24,22 @@ Research Facility The Institute is now the leading source of cosmological knowle
 
 All of these technologies must be researched before the building becomes available:
 
-- [Interstellar Academic Board](../tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
+- [Interstellar Academic Board](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
 
 ## Upgrades To
 
-- [Orion Institute of Cosmology IV](building_school_4_orion.md) (`building_school_4_orion`)
+- [Orion Institute of Cosmology IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_orion.md) (`building_school_4_orion`)
 
 ## Upgraded from
 
-- [Orion Institute of Cosmology II](building_school_2_orion.md) (`building_school_2_orion`)
+- [Orion Institute of Cosmology II](https://www.stnewhorizons.org/ai/buildings/building_school_2_orion.md) (`building_school_2_orion`)
 
 ## Upgrade chain (4 levels)
 
-1. [Orion Institute of Cosmology I](building_school_1_orion.md) (`building_school_1_orion`)
-2. [Orion Institute of Cosmology II](building_school_2_orion.md) (`building_school_2_orion`)
-3. [Orion Institute of Cosmology III](building_school_3_orion.md) (`building_school_3_orion`) (this building)
-4. [Orion Institute of Cosmology IV](building_school_4_orion.md) (`building_school_4_orion`)
+1. [Orion Institute of Cosmology I](https://www.stnewhorizons.org/ai/buildings/building_school_1_orion.md) (`building_school_1_orion`)
+2. [Orion Institute of Cosmology II](https://www.stnewhorizons.org/ai/buildings/building_school_2_orion.md) (`building_school_2_orion`)
+3. [Orion Institute of Cosmology III](https://www.stnewhorizons.org/ai/buildings/building_school_3_orion.md) (`building_school_3_orion`) (this building)
+4. [Orion Institute of Cosmology IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_orion.md) (`building_school_4_orion`)
 
 ## Resources
 
@@ -55,15 +55,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Academic](../jobs/student.md) (`student`): +400 (planet modifier)
+- [Academic](https://www.stnewhorizons.org/ai/jobs/student.md) (`student`): +400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 - **Modifies resources (1):**
-  - +3% Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_researchers_physics_research_produces_mult`, country modifier)
+  - +3% Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_researchers_physics_research_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

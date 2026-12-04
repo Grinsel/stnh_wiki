@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_awakened_machine`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_awakened_machine](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_awakened_machine)
 
 ## Properties
@@ -36,8 +36,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

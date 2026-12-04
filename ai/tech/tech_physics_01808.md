@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01808`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01808](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01808)
 
 ## Properties
@@ -26,14 +26,14 @@ Improvements to the containment fields and plasma generation allow for the conta
 
 All of these must be researched first:
 
-- [Reinforced Plasma Chamber](tech_physics_01807.md) (`tech_physics_01807`)
+- [Reinforced Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_01807.md) (`tech_physics_01807`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Mounted Warp Plasma Cannon](tech_physics_01834.md) (`tech_physics_01834`)
-- [Warp Plasma Solar Arc](tech_physics_01830.md) (`tech_physics_01830`)
+- [Mounted Warp Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01834.md) (`tech_physics_01834`)
+- [Warp Plasma Solar Arc](https://www.stnewhorizons.org/ai/tech/tech_physics_01830.md) (`tech_physics_01830`)
 
 ## Effects
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Dedicated Plasma III Turret](../components/POINT_DEFENCE_TURRET_PLASMA_4.md) (`POINT_DEFENCE_TURRET_PLASMA_4`)
+- [Dedicated Plasma III Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_PLASMA_4.md) (`POINT_DEFENCE_TURRET_PLASMA_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

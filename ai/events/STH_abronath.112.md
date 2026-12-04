@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath.112`
-- **Listed in:** [Events > STH_abronath](groups/sth-abronath.md)
+- **Listed in:** [Events > STH_abronath](https://www.stnewhorizons.org/ai/events/groups/sth-abronath.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.112](https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.112)
 
 ## Properties
@@ -32,11 +32,11 @@ Button text key: `STH_abronath.112.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_abronath.113](STH_abronath.113.md) after 350 days
+  - Trigger event [STH_abronath.113](https://www.stnewhorizons.org/ai/events/STH_abronath.113.md) after 350 days
 
 ### Triggers events
 
-- [The Abronath](STH_abronath.113.md) (`STH_abronath.113`)
+- [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.113.md) (`STH_abronath.113`)
 
 ## Option 2 of 2: Destroy the Abronath and learn what we can.
 
@@ -60,25 +60,25 @@ Button text key: `STH_abronath.112.b`
 
 Events that fire this event:
 
-- [The Abronath](STH_abronath.111.md) (`STH_abronath.111`) - via option 1 "Excellent."
+- [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.111.md) (`STH_abronath.111`) - via option 1 "Excellent."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Abronath](STH_abronath.113.md) (`STH_abronath.113`) - from option 1
+- [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.113.md) (`STH_abronath.113`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Rebuild the Abronath](STH_abronath.101.md) (`STH_abronath.101`); this event is at depth 3.
+Part of a chain of 5 events linked by triggering. Chain start: [Rebuild the Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.101.md) (`STH_abronath.101`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rebuild the Abronath](STH_abronath.101.md) (`STH_abronath.101`)
-- depth 1: [The Abronath](STH_abronath.110.md) (`STH_abronath.110`)
-- depth 2: [The Abronath](STH_abronath.111.md) (`STH_abronath.111`)
-- depth 3: [The Abronath](STH_abronath.112.md) (`STH_abronath.112`) <- **this event**
-- depth 4: [The Abronath](STH_abronath.113.md) (`STH_abronath.113`)
+- depth 0: [Rebuild the Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.101.md) (`STH_abronath.101`)
+- depth 1: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.110.md) (`STH_abronath.110`)
+- depth 2: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.111.md) (`STH_abronath.111`)
+- depth 3: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.112.md) (`STH_abronath.112`) <- **this event**
+- depth 4: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.113.md) (`STH_abronath.113`)
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

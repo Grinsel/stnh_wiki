@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_garidian.1`
-- **Listed in:** [Events > STH_garidian](groups/sth-garidian.md)
+- **Listed in:** [Events > STH_garidian](https://www.stnewhorizons.org/ai/events/groups/sth-garidian.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_garidian&selectedEvent=STH_garidian.1](https://www.stnewhorizons.org/events.html?namespace=STH_garidian&selectedEvent=STH_garidian.1)
 
 ## Properties
@@ -64,4 +64,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

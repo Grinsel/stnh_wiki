@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_weapon_slot_size_spec`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_weapon_slot_size_spec](https://www.stnewhorizons.org/tech.html?focus=tech_weapon_slot_size_spec)
 
 ## Properties
@@ -26,13 +26,13 @@ Specialising in weaponry allows for unique properties on our weapons. This branc
 
 All of these must be researched first:
 
-- [Warp-Age Weaponry Design Breakthrough](tech_specialization_weapon.md) (`tech_specialization_weapon`)
+- [Warp-Age Weaponry Design Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_weapon.md) (`tech_specialization_weapon`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Warp-Age Weapon Research and Design](tech_weapon_mod_spec.md) (`tech_weapon_mod_spec`)
+- [Warp-Age Weapon Research and Design](https://www.stnewhorizons.org/ai/tech/tech_weapon_mod_spec.md) (`tech_weapon_mod_spec`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

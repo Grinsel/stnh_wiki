@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.1219`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1219](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1219)
 
 ## Properties
@@ -28,9 +28,9 @@ Executed as soon as the event fires, before the player picks an option:
     - **The source:**
       - Is at peace
   - **Then do:**
-    - Trigger event [theFederation.118](theFederation.118.md) after 1 days
+    - Trigger event [theFederation.118](https://www.stnewhorizons.org/ai/events/theFederation.118.md) after 1 days
   - **Otherwise:**
-    - Trigger event [theFederation.1219](theFederation.1219.md) after 180 days
+    - Trigger event [theFederation.1219](https://www.stnewhorizons.org/ai/events/theFederation.1219.md) after 180 days
 - **Otherwise, if:**
   - The source's source exists
 - **Then do:**
@@ -41,26 +41,26 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.118.md) (`theFederation.118`) - via option 2 "Postpone accession until hostilities have ceased."
-- [`theFederation.1219`](theFederation.1219.md) - via its own effects (not a specific option)
+- [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.118.md) (`theFederation.118`) - via option 2 "Postpone accession until hostilities have ceased."
+- [`theFederation.1219`](https://www.stnewhorizons.org/ai/events/theFederation.1219.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.118.md) (`theFederation.118`) - from the event's own effects (not a specific option)
-- [`theFederation.1219`](theFederation.1219.md) - from the event's own effects (not a specific option)
+- [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.118.md) (`theFederation.118`) - from the event's own effects (not a specific option)
+- [`theFederation.1219`](https://www.stnewhorizons.org/ai/events/theFederation.1219.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 2.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.118.md) (`theFederation.118`)
-- depth 2: [`theFederation.1219`](theFederation.1219.md) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.118.md) (`theFederation.118`)
+- depth 2: [`theFederation.1219`](https://www.stnewhorizons.org/ai/events/theFederation.1219.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

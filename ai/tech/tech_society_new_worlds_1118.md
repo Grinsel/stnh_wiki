@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1118`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1118](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1118)
 
 ## Properties
@@ -26,16 +26,16 @@ Our mastery of the natural world allows our colonies to work in harmony with nat
 
 All of these must be researched first:
 
-- [Stasis Pods](tech_society_stasis_507.md) (`tech_society_stasis_507`)
+- [Stasis Pods](https://www.stnewhorizons.org/ai/tech/tech_society_stasis_507.md) (`tech_society_stasis_507`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Bio-sculpting Nanites](tech_society_new_worlds_1114.md) (`tech_society_new_worlds_1114`)
-- [New Atlantis Project](tech_society_12614.md) (`tech_society_12614`)
-- [Pioneering Initiative](tech_society_new_worlds_1110.md) (`tech_society_new_worlds_1110`)
-- [Pioneering Spirit](tech_society_new_worlds_1116.md) (`tech_society_new_worlds_1116`)
+- [Bio-sculpting Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1114.md) (`tech_society_new_worlds_1114`)
+- [New Atlantis Project](https://www.stnewhorizons.org/ai/tech/tech_society_12614.md) (`tech_society_12614`)
+- [Pioneering Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1110.md) (`tech_society_new_worlds_1110`)
+- [Pioneering Spirit](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1116.md) (`tech_society_new_worlds_1116`)
 
 ## Effects
 
@@ -53,10 +53,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Traits (3)
 
-- [World Shaper](../traits/trait_ruler_world_shaper.md) (`trait_ruler_world_shaper`)
-- [Ruler World Shaper 2](../traits/trait_ruler_world_shaper_2.md) (`trait_ruler_world_shaper_2`)
-- [Ruler World Shaper 3](../traits/trait_ruler_world_shaper_3.md) (`trait_ruler_world_shaper_3`)
+- [World Shaper](https://www.stnewhorizons.org/ai/traits/trait_ruler_world_shaper.md) (`trait_ruler_world_shaper`)
+- [Ruler World Shaper 2](https://www.stnewhorizons.org/ai/traits/trait_ruler_world_shaper_2.md) (`trait_ruler_world_shaper_2`)
+- [Ruler World Shaper 3](https://www.stnewhorizons.org/ai/traits/trait_ruler_world_shaper_3.md) (`trait_ruler_world_shaper_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_462`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_462](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_462)
 
 ## Properties
@@ -26,13 +26,13 @@ We can now experiment with creating a multiphased beam matrix. Cavities lined wi
 
 All of these must be researched first:
 
-- [Multiphased Phaser Array](tech_physics_modular_194.md) (`tech_physics_modular_194`)
+- [Multiphased Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_modular_194.md) (`tech_physics_modular_194`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multiphase Regenerative Phaser Grid](tech_physics_particles_466.md) (`tech_physics_particles_466`)
+- [Multiphase Regenerative Phaser Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_466.md) (`tech_physics_particles_466`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Multiphased Phaser IV](../components/LARGE_COHERENT_PHASER_4.md) (`LARGE_COHERENT_PHASER_4`)
-- [Medium Multiphased Phaser IV](../components/MEDIUM_COHERENT_PHASER_4.md) (`MEDIUM_COHERENT_PHASER_4`)
-- [Light Multiphased Phaser IV](../components/SMALL_COHERENT_PHASER_4.md) (`SMALL_COHERENT_PHASER_4`)
+- [Heavy Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_4.md) (`LARGE_COHERENT_PHASER_4`)
+- [Medium Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_4.md) (`MEDIUM_COHERENT_PHASER_4`)
+- [Light Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_4.md) (`SMALL_COHERENT_PHASER_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

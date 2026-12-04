@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.127`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.127](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.127)
 
 ## Properties
@@ -52,36 +52,36 @@ Button text key: `STH_galactic_war.127.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_galactic_war.128](STH_galactic_war.128.md) after 3 days
+  - Trigger event [STH_galactic_war.128](https://www.stnewhorizons.org/ai/events/STH_galactic_war.128.md) after 3 days
 
 ### Triggers events
 
-- [Contact lost with remote relay station](STH_galactic_war.128.md) (`STH_galactic_war.128`)
+- [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.128.md) (`STH_galactic_war.128`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Beacon of Kahless](STH_galactic_war.126.md) (`STH_galactic_war.126`) - via option 1 "For the glory of Kahless.", option 2 "For the glory of Kahless."
+- [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.md) (`STH_galactic_war.126`) - via option 1 "For the glory of Kahless.", option 2 "For the glory of Kahless."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Contact lost with remote relay station](STH_galactic_war.128.md) (`STH_galactic_war.128`) - from option 1
+- [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.128.md) (`STH_galactic_war.128`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 4.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [The Beacon of Kahless](STH_galactic_war.126.md) (`STH_galactic_war.126`)
-- depth 4: [The Beacon of Kahless](STH_galactic_war.127.md) (`STH_galactic_war.127`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.md) (`STH_galactic_war.126`)
+- depth 4: [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) (`STH_galactic_war.127`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

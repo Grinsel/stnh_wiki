@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.90`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.90](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.90)
 
 ## Properties
@@ -52,14 +52,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **90:**
-      - Trigger event [STH_borg_story.91](STH_borg_story.91.md) after 1 days
+      - Trigger event [STH_borg_story.91](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) after 1 days
     - **10:**
-      - Trigger event [STH_borg_story.92](STH_borg_story.92.md) after 1 days
+      - Trigger event [STH_borg_story.92](https://www.stnewhorizons.org/ai/events/STH_borg_story.92.md) after 1 days
 
 ### Triggers events
 
-- [Warp speed achieved](STH_borg_story.91.md) (`STH_borg_story.91`)
-- [Failed to achieve warp speed](STH_borg_story.92.md) (`STH_borg_story.92`)
+- [Warp speed achieved](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) (`STH_borg_story.91`)
+- [Failed to achieve warp speed](https://www.stnewhorizons.org/ai/events/STH_borg_story.92.md) (`STH_borg_story.92`)
 
 ## Option 2 of 2: Go to warp.
 
@@ -76,43 +76,43 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **30:**
-      - Trigger event [STH_borg_story.91](STH_borg_story.91.md) after 1 days
+      - Trigger event [STH_borg_story.91](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) after 1 days
     - **70:**
-      - Trigger event [STH_borg_story.92](STH_borg_story.92.md) after 1 days
+      - Trigger event [STH_borg_story.92](https://www.stnewhorizons.org/ai/events/STH_borg_story.92.md) after 1 days
 
 ### Triggers events
 
-- [Warp speed achieved](STH_borg_story.91.md) (`STH_borg_story.91`)
-- [Failed to achieve warp speed](STH_borg_story.92.md) (`STH_borg_story.92`)
+- [Warp speed achieved](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) (`STH_borg_story.91`)
+- [Failed to achieve warp speed](https://www.stnewhorizons.org/ai/events/STH_borg_story.92.md) (`STH_borg_story.92`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The flight of the Phoenix](STH_borg_story.89.md) (`STH_borg_story.89`) - via option 1 "Time to make history.", option 2 "Launch the Phoenix."
+- [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.89.md) (`STH_borg_story.89`) - via option 1 "Time to make history.", option 2 "Launch the Phoenix."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Warp speed achieved](STH_borg_story.91.md) (`STH_borg_story.91`) - from option 1, option 2
-- [Failed to achieve warp speed](STH_borg_story.92.md) (`STH_borg_story.92`) - from option 1, option 2
+- [Warp speed achieved](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) (`STH_borg_story.91`) - from option 1, option 2
+- [Failed to achieve warp speed](https://www.stnewhorizons.org/ai/events/STH_borg_story.92.md) (`STH_borg_story.92`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 7.
+Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`)
-- depth 1: [They went back and assimilated Earth](STH_borg_story.73.md) (`STH_borg_story.73`)
-- depth 2: [Borg Invasion successful](STH_borg_story.112.md) (`STH_borg_story.112`)
-- depth 3: [First Contact Failed](STH_borg_story.107.md) (`STH_borg_story.107`)
-- depth 4: [`STH_borg_story.102`](STH_borg_story.102.md)
-- depth 5: [This far, no further!](STH_borg_story.95.md) (`STH_borg_story.95`)
-- depth 6: [Warp speed achieved](STH_borg_story.91.md) (`STH_borg_story.91`)
-- depth 7: [The flight of the Phoenix](STH_borg_story.90.md) (`STH_borg_story.90`) <- **this event**
+- depth 0: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`)
+- depth 1: [They went back and assimilated Earth](https://www.stnewhorizons.org/ai/events/STH_borg_story.73.md) (`STH_borg_story.73`)
+- depth 2: [Borg Invasion successful](https://www.stnewhorizons.org/ai/events/STH_borg_story.112.md) (`STH_borg_story.112`)
+- depth 3: [First Contact Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.107.md) (`STH_borg_story.107`)
+- depth 4: [`STH_borg_story.102`](https://www.stnewhorizons.org/ai/events/STH_borg_story.102.md)
+- depth 5: [This far, no further!](https://www.stnewhorizons.org/ai/events/STH_borg_story.95.md) (`STH_borg_story.95`)
+- depth 6: [Warp speed achieved](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) (`STH_borg_story.91`)
+- depth 7: [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.90.md) (`STH_borg_story.90`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

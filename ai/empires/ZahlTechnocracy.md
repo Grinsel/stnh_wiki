@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ZahlTechnocracy`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ZahlTechnocracy](https://www.stnewhorizons.org/empires.html?tab=empires&select=ZahlTechnocracy)
 
 ## Overview
@@ -26,8 +26,8 @@ Physiologically they are of average height, with cranial ridges extending from t
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Technocratic Dictatorship](../governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Technocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Culture:** `zahl_01`
 - **Homeworld:** Zahl II
@@ -42,8 +42,8 @@ Physiologically they are of average height, with cranial ridges extending from t
 
 ## Civics
 
-- [Distinguished Admiralty](../civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`)
-- [Technocracy](../civics/civic_technocracy.md) (`civic_technocracy`)
+- [Distinguished Admiralty](https://www.stnewhorizons.org/ai/civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`)
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`)
 
 ## Species
 
@@ -67,10 +67,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Gar
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `High Governor`
 
 ## Galaxy maps
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

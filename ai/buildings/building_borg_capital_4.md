@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_borg_capital_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_borg_capital_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_borg_capital_4)
 
 ## Properties
@@ -24,23 +24,23 @@ Capitol Building The Central Surface Node is a massive node network built kilome
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgrades To
 
-- [Nexus Node](building_borg_capital_5.md) (`building_borg_capital_5`)
+- [Nexus Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_5.md) (`building_borg_capital_5`)
 
 ## Upgraded from
 
-- [Prime Node](building_borg_capital_3.md) (`building_borg_capital_3`)
+- [Prime Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_3.md) (`building_borg_capital_3`)
 
 ## Upgrade chain (5 levels)
 
-1. [Planetary Node Adjutant](building_borg_capital_1.md) (`building_borg_capital_1`)
-2. [Local Node](building_borg_capital_2.md) (`building_borg_capital_2`)
-3. [Prime Node](building_borg_capital_3.md) (`building_borg_capital_3`)
-4. [Central Node](building_borg_capital_4.md) (`building_borg_capital_4`) (this building)
-5. [Nexus Node](building_borg_capital_5.md) (`building_borg_capital_5`)
+1. [Planetary Node Adjutant](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_1.md) (`building_borg_capital_1`)
+2. [Local Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_2.md) (`building_borg_capital_2`)
+3. [Prime Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_3.md) (`building_borg_capital_3`)
+4. [Central Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_4.md) (`building_borg_capital_4`) (this building)
+5. [Nexus Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_5.md) (`building_borg_capital_5`)
 
 ## Resources
 
@@ -56,19 +56,19 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Primary Adjunct](../jobs/synapse_drone_borg.md) (`synapse_drone_borg`): +100 (planet modifier)
-- [Nursery Drone](../jobs/spawning_drone_borg.md) (`spawning_drone_borg`): +100 (planet modifier)
-- [Technician Drone](../jobs/technician_drone.md) (`technician_drone`): +100 (planet modifier)
-- [Secondary Adjunct](../jobs/patrol_drone_borg.md) (`patrol_drone_borg`): +100 (planet modifier)
-- [Nanite Harvester](../jobs/nanite_drone.md) (`nanite_drone`): +100 (planet modifier)
-- [Warrior Drone](../jobs/warrior_drone.md) (`warrior_drone`): +100 (planet modifier)
-- [The Pre-Assimilated](../jobs/borg_pre_assimilated.md) (`borg_pre_assimilated`): +100 (triggered planet modifier, only while its condition is met)
+- [Primary Adjunct](https://www.stnewhorizons.org/ai/jobs/synapse_drone_borg.md) (`synapse_drone_borg`): +100 (planet modifier)
+- [Nursery Drone](https://www.stnewhorizons.org/ai/jobs/spawning_drone_borg.md) (`spawning_drone_borg`): +100 (planet modifier)
+- [Technician Drone](https://www.stnewhorizons.org/ai/jobs/technician_drone.md) (`technician_drone`): +100 (planet modifier)
+- [Secondary Adjunct](https://www.stnewhorizons.org/ai/jobs/patrol_drone_borg.md) (`patrol_drone_borg`): +100 (planet modifier)
+- [Nanite Harvester](https://www.stnewhorizons.org/ai/jobs/nanite_drone.md) (`nanite_drone`): +100 (planet modifier)
+- [Warrior Drone](https://www.stnewhorizons.org/ai/jobs/warrior_drone.md) (`warrior_drone`): +100 (planet modifier)
+- [The Pre-Assimilated](https://www.stnewhorizons.org/ai/jobs/borg_pre_assimilated.md) (`borg_pre_assimilated`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -108,4 +108,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

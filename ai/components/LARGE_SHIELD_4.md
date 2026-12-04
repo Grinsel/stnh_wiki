@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_SHIELD_4`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SHIELD_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SHIELD_4)
 
 ## Properties
@@ -42,17 +42,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Large Hyper Shields](LARGE_SHIELD_5.md) (`LARGE_SHIELD_5`)
-- **Upgraded from:** [Large Shields](LARGE_SHIELD_3.md) (`LARGE_SHIELD_3`)
-- **Upgrade path from here:** Large Advanced Shields -> [Large Hyper Shields](LARGE_SHIELD_5.md) (`LARGE_SHIELD_5`) -> [Large Dark Matter Deflectors](LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`)
+- **Upgrades to:** [Large Hyper Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_5.md) (`LARGE_SHIELD_5`)
+- **Upgraded from:** [Large Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_3.md) (`LARGE_SHIELD_3`)
+- **Upgrade path from here:** Large Advanced Shields -> [Large Hyper Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_5.md) (`LARGE_SHIELD_5`) -> [Large Dark Matter Deflectors](https://www.stnewhorizons.org/ai/components/LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`)
 
 ## Same component set (2)
 
 Other components in set `SHIELD_4`:
 
-- [Medium Advanced Shields](MEDIUM_SHIELD_4.md) (`MEDIUM_SHIELD_4`) - Medium
-- [Small Advanced Shields](SMALL_SHIELD_4.md) (`SMALL_SHIELD_4`) - Small
+- [Medium Advanced Shields](https://www.stnewhorizons.org/ai/components/MEDIUM_SHIELD_4.md) (`MEDIUM_SHIELD_4`) - Medium
+- [Small Advanced Shields](https://www.stnewhorizons.org/ai/components/SMALL_SHIELD_4.md) (`SMALL_SHIELD_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

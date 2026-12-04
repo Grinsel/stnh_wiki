@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `diplomatic.1025`
-- **Listed in:** [Events > diplomatic](groups/diplomatic.md)
+- **Listed in:** [Events > diplomatic](https://www.stnewhorizons.org/ai/events/groups/diplomatic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.1025](https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.1025)
 
 ## Properties
@@ -46,7 +46,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Remember this as target *"exercise_admiral"*
     - Remember this as target *"exercise_fleet"*
 - **Target "exercise neighbor":**
-  - Trigger event [diplomatic.1026](diplomatic.1026.md) after 10 days (random delay up to 5 days)
+  - Trigger event [diplomatic.1026](https://www.stnewhorizons.org/ai/events/diplomatic.1026.md) after 10 days (random delay up to 5 days)
 
 ## Options (1)
 
@@ -65,17 +65,17 @@ Button text key: `diplomatic.1025.a`
 
 Events this event fires:
 
-- [\[From.Owner.GetSpeciesName\] Maneuvers Concluded](diplomatic.1026.md) (`diplomatic.1026`) - from the event's own effects (not a specific option)
+- [\[From.Owner.GetSpeciesName\] Maneuvers Concluded](https://www.stnewhorizons.org/ai/events/diplomatic.1026.md) (`diplomatic.1026`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Maneuvers Concluded](diplomatic.1025.md) (`diplomatic.1025`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Maneuvers Concluded](https://www.stnewhorizons.org/ai/events/diplomatic.1025.md) (`diplomatic.1025`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Maneuvers Concluded](diplomatic.1025.md) (`diplomatic.1025`) <- **this event**
-- depth 1: [\[From.Owner.GetSpeciesName\] Maneuvers Concluded](diplomatic.1026.md) (`diplomatic.1026`)
+- depth 0: [Maneuvers Concluded](https://www.stnewhorizons.org/ai/events/diplomatic.1025.md) (`diplomatic.1025`) <- **this event**
+- depth 1: [\[From.Owner.GetSpeciesName\] Maneuvers Concluded](https://www.stnewhorizons.org/ai/events/diplomatic.1026.md) (`diplomatic.1026`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

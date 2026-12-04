@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3056`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3056](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3056)
 
 ## Properties
@@ -88,18 +88,18 @@ Button text key: `STH_galactic_features.3050.b`
 
 Events that fire this event:
 
-- [`STH_galactic_features.3054`](STH_galactic_features.3054.md) - via its own effects (not a specific option)
+- [`STH_galactic_features.3054`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3054.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_galactic_features.3053`](STH_galactic_features.3053.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_galactic_features.3053`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3053.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.3053`](STH_galactic_features.3053.md)
-- depth 1: [`STH_galactic_features.3054`](STH_galactic_features.3054.md)
-- depth 2: [Shore Leave](STH_galactic_features.3050.md) (`STH_galactic_features.3050`)
-- depth 2: [Shore Leave](STH_galactic_features.3056.md) (`STH_galactic_features.3056`) <- **this event**
+- depth 0: [`STH_galactic_features.3053`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3053.md)
+- depth 1: [`STH_galactic_features.3054`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3054.md)
+- depth 2: [Shore Leave](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3050.md) (`STH_galactic_features.3050`)
+- depth 2: [Shore Leave](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3056.md) (`STH_galactic_features.3056`) <- **this event**
 
 ## Flags set by this event
 
@@ -107,4 +107,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

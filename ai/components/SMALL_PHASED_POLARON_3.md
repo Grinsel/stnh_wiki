@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PHASED_POLARON_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASED_POLARON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASED_POLARON_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Charged Polaron Beam III: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Charged Polaron Array](../tech/tech_physics_phased_314.md) (`tech_physics_phased_314`)
+- [Charged Polaron Array](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_314.md) (`tech_physics_phased_314`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Charged Polaron Beam IV](SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`)
-- **Upgraded from:** [Light Charged Polaron Beam II](SMALL_PHASED_POLARON_2.md) (`SMALL_PHASED_POLARON_2`)
-- **Upgrade path from here:** Light Charged Polaron Beam III -> [Light Charged Polaron Beam IV](SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`) -> [Light Charged Polaron Beam V](SMALL_PHASED_POLARON_5.md) (`SMALL_PHASED_POLARON_5`)
+- **Upgrades to:** [Light Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`)
+- **Upgraded from:** [Light Charged Polaron Beam II](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_2.md) (`SMALL_PHASED_POLARON_2`)
+- **Upgrade path from here:** Light Charged Polaron Beam III -> [Light Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_4.md) (`SMALL_PHASED_POLARON_4`) -> [Light Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_5.md) (`SMALL_PHASED_POLARON_5`)
 
 ## Same component set (2)
 
 Other components in set `PHASED_POLARON_3`:
 
-- [Heavy Charged Polaron Beam III](LARGE_PHASED_POLARON_3.md) (`LARGE_PHASED_POLARON_3`) - Large
-- [Medium Charged Polaron Beam III](MEDIUM_PHASED_POLARON_3.md) (`MEDIUM_PHASED_POLARON_3`) - Medium
+- [Heavy Charged Polaron Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_3.md) (`LARGE_PHASED_POLARON_3`) - Large
+- [Medium Charged Polaron Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_3.md) (`MEDIUM_PHASED_POLARON_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

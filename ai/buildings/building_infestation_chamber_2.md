@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_infestation_chamber_2`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_infestation_chamber_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_infestation_chamber_2)
 
 ## Properties
@@ -24,16 +24,16 @@ Unity Building This advanced facility focuses on the development of new biologic
 
 All of these technologies must be researched before the building becomes available:
 
-- [Undine Biological Infestation](../tech/tech_society_biology_14040.md) (`tech_society_biology_14040`)
+- [Undine Biological Infestation](https://www.stnewhorizons.org/ai/tech/tech_society_biology_14040.md) (`tech_society_biology_14040`)
 
 ## Upgraded from
 
-- [Undine Infestation Chamber I](building_infestation_chamber_1.md) (`building_infestation_chamber_1`)
+- [Undine Infestation Chamber I](https://www.stnewhorizons.org/ai/buildings/building_infestation_chamber_1.md) (`building_infestation_chamber_1`)
 
 ## Upgrade chain (2 levels)
 
-1. [Undine Infestation Chamber I](building_infestation_chamber_1.md) (`building_infestation_chamber_1`)
-2. [Undine Infestation Chamber II](building_infestation_chamber_2.md) (`building_infestation_chamber_2`) (this building)
+1. [Undine Infestation Chamber I](https://www.stnewhorizons.org/ai/buildings/building_infestation_chamber_1.md) (`building_infestation_chamber_1`)
+2. [Undine Infestation Chamber II](https://www.stnewhorizons.org/ai/buildings/building_infestation_chamber_2.md) (`building_infestation_chamber_2`) (this building)
 
 ## Resources
 
@@ -49,13 +49,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Undine Infester](../jobs/undine_infester.md) (`undine_infester`): +1000 (planet modifier)
+- [Undine Infester](https://www.stnewhorizons.org/ai/jobs/undine_infester.md) (`undine_infester`): +1000 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -85,4 +85,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

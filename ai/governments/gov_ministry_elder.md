@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_ministry_elder`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_ministry_elder](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_ministry_elder)
 
 ## Properties
@@ -34,19 +34,19 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Distant Origins](../civics/civic_distant_origins.md) (`civic_distant_origins`) - in: requirements
+- [Distant Origins](https://www.stnewhorizons.org/ai/civics/civic_distant_origins.md) (`civic_distant_origins`) - in: requirements
 
 ### Authorities (1)
 
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Voth Theocracy](../empires/VothTheocracy.md) (`VothTheocracy`) - as government
-- [Voth Theocracy](../empires/VothTheocracyB.md) (`VothTheocracyB`) - as government
+- [Voth Theocracy](https://www.stnewhorizons.org/ai/empires/VothTheocracy.md) (`VothTheocracy`) - as government
+- [Voth Theocracy](https://www.stnewhorizons.org/ai/empires/VothTheocracyB.md) (`VothTheocracyB`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.2`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2)
 
 ## Properties
@@ -70,7 +70,7 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **The owner:**
     - Set country flag *"tutorial_met_mercenary_enclave"*
-  - Trigger event [enclave.21](enclave.21.md)
+  - Trigger event [enclave.21](https://www.stnewhorizons.org/ai/events/enclave.21.md)
 
 ### AI weight
 
@@ -95,7 +95,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`enclave.21`](enclave.21.md)
+- [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
 
 ### Flags set
 
@@ -127,7 +127,7 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **The owner:**
     - Set country flag *"tutorial_met_mercenary_enclave"*
-  - Trigger event [enclave.21](enclave.21.md)
+  - Trigger event [enclave.21](https://www.stnewhorizons.org/ai/events/enclave.21.md)
 
 ### AI weight
 
@@ -152,7 +152,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`enclave.21`](enclave.21.md)
+- [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
 
 ### Flags set
 
@@ -189,7 +189,7 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **The owner:**
     - Set country flag *"tutorial_met_mercenary_enclave"*
-  - Trigger event [enclave.21](enclave.21.md)
+  - Trigger event [enclave.21](https://www.stnewhorizons.org/ai/events/enclave.21.md)
 
 ### AI weight
 
@@ -199,7 +199,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`enclave.21`](enclave.21.md)
+- [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
 
 ### Flags set
 
@@ -222,22 +222,22 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`sth_start.14`](sth_start.14.md) - via its own effects (not a specific option)
+- [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`enclave.21`](enclave.21.md) - from option 1, option 2, option 4
+- [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md) - from option 1, option 2, option 4
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 1.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`) <- **this event**
 
 ## Flags set by this event
 
@@ -245,4 +245,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

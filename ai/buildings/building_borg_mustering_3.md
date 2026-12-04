@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_borg_mustering_3`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_borg_mustering_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_borg_mustering_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Military Facility Predictive algorithms further improve the efficiency at which 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Transwarp Communication](../tech/tech_society_new_worlds_1704.md) (`tech_society_new_worlds_1704`)
+- [Transwarp Communication](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1704.md) (`tech_society_new_worlds_1704`)
 
 ## Upgrades To
 
-- [Drone Repurposing Centre IV](building_borg_mustering_4.md) (`building_borg_mustering_4`)
+- [Drone Repurposing Centre IV](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_4.md) (`building_borg_mustering_4`)
 
 ## Upgraded from
 
-- [Drone Repurposing Centre II](building_borg_mustering_2.md) (`building_borg_mustering_2`)
+- [Drone Repurposing Centre II](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_2.md) (`building_borg_mustering_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Drone Repurposing Centre I](building_borg_mustering_1.md) (`building_borg_mustering_1`)
-2. [Drone Repurposing Centre II](building_borg_mustering_2.md) (`building_borg_mustering_2`)
-3. [Drone Repurposing Centre III](building_borg_mustering_3.md) (`building_borg_mustering_3`) (this building)
-4. [Drone Repurposing Centre IV](building_borg_mustering_4.md) (`building_borg_mustering_4`)
+1. [Drone Repurposing Centre I](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_1.md) (`building_borg_mustering_1`)
+2. [Drone Repurposing Centre II](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_2.md) (`building_borg_mustering_2`)
+3. [Drone Repurposing Centre III](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_3.md) (`building_borg_mustering_3`) (this building)
+4. [Drone Repurposing Centre IV](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_4.md) (`building_borg_mustering_4`)
 
 ## Resources
 
@@ -55,14 +55,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Drone Assembler](../jobs/assembly_crew_drone_borg.md) (`assembly_crew_drone_borg`): +800 (planet modifier)
-- [The Pre-Assimilated](../jobs/borg_pre_assimilated.md) (`borg_pre_assimilated`): +400 (triggered planet modifier, only while its condition is met)
+- [Drone Assembler](https://www.stnewhorizons.org/ai/jobs/assembly_crew_drone_borg.md) (`assembly_crew_drone_borg`): +800 (planet modifier)
+- [The Pre-Assimilated](https://www.stnewhorizons.org/ai/jobs/borg_pre_assimilated.md) (`borg_pre_assimilated`): +400 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -92,4 +92,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

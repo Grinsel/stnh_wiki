@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.10`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.10](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.10)
 
 ## Properties
@@ -32,20 +32,20 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`) - via option 3 "Your help is most welcome."
-- [Incoming hail from Starfleet](STH_andromeda.9.md) (`STH_andromeda.9`) - via option 3 "Your help is most welcome."
+- [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`) - via option 3 "Your help is most welcome."
+- [Incoming hail from Starfleet](https://www.stnewhorizons.org/ai/events/STH_andromeda.9.md) (`STH_andromeda.9`) - via option 3 "Your help is most welcome."
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`)
-- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](STH_andromeda.4.md) (`STH_andromeda.4`)
-- depth 2: [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`)
-- depth 3: [Future Starfleet base set up](STH_andromeda.10.md) (`STH_andromeda.10`) <- **this event**
+- depth 0: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`)
+- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](https://www.stnewhorizons.org/ai/events/STH_andromeda.4.md) (`STH_andromeda.4`)
+- depth 2: [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`)
+- depth 3: [Future Starfleet base set up](https://www.stnewhorizons.org/ai/events/STH_andromeda.10.md) (`STH_andromeda.10`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

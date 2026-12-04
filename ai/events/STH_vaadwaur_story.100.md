@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vaadwaur_story.100`
-- **Listed in:** [Events > STH_vaadwaur_story](groups/sth-vaadwaur-story.md)
+- **Listed in:** [Events > STH_vaadwaur_story](https://www.stnewhorizons.org/ai/events/groups/sth-vaadwaur-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vaadwaur_story&selectedEvent=STH_vaadwaur_story.100](https://www.stnewhorizons.org/events.html?namespace=STH_vaadwaur_story&selectedEvent=STH_vaadwaur_story.100)
 
 ## Properties
@@ -39,4 +39,4 @@ Button text key: `STH_vaadwaur_story.100.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

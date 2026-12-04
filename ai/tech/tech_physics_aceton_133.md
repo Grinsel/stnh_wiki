@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_aceton_133`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_aceton_133](https://www.stnewhorizons.org/tech.html?focus=tech_physics_aceton_133)
 
 ## Properties
@@ -26,15 +26,15 @@ These ancient yet ingenious devices sap energy from ship systems and, during the
 
 All of these must be researched first:
 
-- [EPS Manifold](tech_physics_particles_301.md) (`tech_physics_particles_301`)
+- [EPS Manifold](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_301.md) (`tech_physics_particles_301`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Dual-Intermix Chamber](tech_physics_particles_319.md) (`tech_physics_particles_319`)
-- [High-Energy Collimator](tech_physics_particles_320.md) (`tech_physics_particles_320`)
-- [Miniaturised Aceton Assimilator](tech_physics_01548.md) (`tech_physics_01548`)
+- [Dual-Intermix Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_319.md) (`tech_physics_particles_319`)
+- [High-Energy Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_320.md) (`tech_physics_particles_320`)
+- [Miniaturised Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_01548.md) (`tech_physics_01548`)
 
 ## Effects (1)
 
@@ -42,7 +42,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -20% Shield Hit Points (`ship_shield_mult` = `-0.2`; via component [Aceton Assimilator](../components/required_aura_cruiser_aceton_1.md) (`required_aura_cruiser_aceton_1`))
+- -20% Shield Hit Points (`ship_shield_mult` = `-0.2`; via component [Aceton Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_1.md) (`required_aura_cruiser_aceton_1`))
 
 ## Unlocks
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Aceton Assimilator](../components/required_aura_cruiser_aceton_1.md) (`required_aura_cruiser_aceton_1`)
+- [Aceton Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_1.md) (`required_aura_cruiser_aceton_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_borg_queen_trophy`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_borg_queen_trophy](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_borg_queen_trophy)
 
 ## Description
@@ -50,4 +50,4 @@ Description: Scavenged from the wreckage of a Unicomplex, this skull and spine m
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

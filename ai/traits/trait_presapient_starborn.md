@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_presapient_starborn`
-- **Listed in:** [Traits > Species traits > Species traits presapients](index.md)
+- **Listed in:** [Traits > Species traits > Species traits presapients](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-presapients.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_starborn](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_starborn)
 
 ## Description
@@ -28,9 +28,9 @@ This species has always, consciously or not, longed to traverse the void between
 
 Cannot be combined with:
 
-- [Earthbound](trait_presapient_earthbound.md) (`trait_presapient_earthbound`)
-- [Sedentary](trait_sedentary.md) (`trait_sedentary`)
+- [Earthbound](https://www.stnewhorizons.org/ai/traits/trait_presapient_earthbound.md) (`trait_presapient_earthbound`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

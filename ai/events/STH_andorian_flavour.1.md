@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andorian_flavour.1`
-- **Listed in:** [Events > STH_andorian_flavour](groups/sth-andorian-flavour.md)
+- **Listed in:** [Events > STH_andorian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.1](https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.1)
 
 ## Properties
@@ -71,53 +71,53 @@ Button text key: `STH_andorian_flavour.1.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_andorian_flavour.2](STH_andorian_flavour.2.md) after 5 days
+      - Trigger event [STH_andorian_flavour.2](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.2.md) after 5 days
     - **25:**
-      - Trigger event [STH_andorian_flavour.3](STH_andorian_flavour.3.md) after 5 days
+      - Trigger event [STH_andorian_flavour.3](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.3.md) after 5 days
     - **25:**
-      - Trigger event [STH_andorian_flavour.4](STH_andorian_flavour.4.md) after 5 days
+      - Trigger event [STH_andorian_flavour.4](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.4.md) after 5 days
     - **25:**
-      - Trigger event [STH_andorian_flavour.5](STH_andorian_flavour.5.md) after 5 days
+      - Trigger event [STH_andorian_flavour.5](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.5.md) after 5 days
   - **The owner:**
-    - Trigger event [STH_andorian_flavour.0](STH_andorian_flavour.0.md) after 3600 days (random delay up to 3600 days)
+    - Trigger event [STH_andorian_flavour.0](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.0.md) after 3600 days (random delay up to 3600 days)
 
 ### Triggers events
 
-- [`STH_andorian_flavour.0`](STH_andorian_flavour.0.md)
-- [Ushaan](STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`)
-- [Ushaan](STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`)
-- [Ushaan](STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`)
-- [Ushaan](STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`)
+- [`STH_andorian_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.0.md)
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`)
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`)
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`)
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_andorian_flavour.0`](STH_andorian_flavour.0.md) - via its own effects (not a specific option)
+- [`STH_andorian_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.0.md) - via its own effects (not a specific option)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [`STH_andorian_flavour.0`](STH_andorian_flavour.0.md) - from option 1
-- [Ushaan](STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`) - from option 1
-- [Ushaan](STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`) - from option 1
-- [Ushaan](STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`) - from option 1
-- [Ushaan](STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`) - from option 1
+- [`STH_andorian_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.0.md) - from option 1
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`) - from option 1
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`) - from option 1
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`) - from option 1
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Ushaan](STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ushaan](STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`) <- **this event**
-- depth 1: [`STH_andorian_flavour.0`](STH_andorian_flavour.0.md)
-- depth 1: [Ushaan](STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`)
-- depth 1: [Ushaan](STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`)
-- depth 1: [Ushaan](STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`)
-- depth 1: [Ushaan](STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`)
+- depth 0: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`) <- **this event**
+- depth 1: [`STH_andorian_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.0.md)
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`)
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`)
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`)
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_assimilation_3`
-- **Listed in:** [Traditions > Assimilation Traditions](index.md)
+- **Listed in:** [Traditions > Assimilation Traditions](https://www.stnewhorizons.org/ai/traditions/groups/assimilation-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_assimilation_3](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_assimilation_3)
 
 ## Properties
@@ -31,18 +31,18 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Servo-Armature Weapon Adaptations](tr_assimilation_4.md) (`tr_assimilation_4`)
-- [Multi-Spectral Targeting Lasers](tr_assimilation_5.md) (`tr_assimilation_5`)
+- [Servo-Armature Weapon Adaptations](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_4.md) (`tr_assimilation_4`)
+- [Multi-Spectral Targeting Lasers](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_5.md) (`tr_assimilation_5`)
 
 The whole tree:
 
-- Adoption bonus: [Assimilation Traditions](tr_assimilation_adopt.md) (`tr_assimilation_adopt`)
-- Level 1: [Age of the Collective](tr_assimilation_1.md) (`tr_assimilation_1`)
-- Level 1: [Nanotube Talon Enhancements](tr_assimilation_3.md) (`tr_assimilation_3`)
-- Level 2: [Mass Problem-Solving](tr_assimilation_2.md) (`tr_assimilation_2`) - after Age of the Collective
-- Level 2: [Servo-Armature Weapon Adaptations](tr_assimilation_4.md) (`tr_assimilation_4`) - after Nanotube Talon Enhancements
-- Level 2: [Multi-Spectral Targeting Lasers](tr_assimilation_5.md) (`tr_assimilation_5`) - after Nanotube Talon Enhancements
-- Completion bonus: [Assimilation Traditions Finished](tr_assimilation_finish.md) (`tr_assimilation_finish`)
+- Adoption bonus: [Assimilation Traditions](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_adopt.md) (`tr_assimilation_adopt`)
+- Level 1: [Age of the Collective](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_1.md) (`tr_assimilation_1`)
+- Level 1: [Nanotube Talon Enhancements](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_3.md) (`tr_assimilation_3`)
+- Level 2: [Mass Problem-Solving](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_2.md) (`tr_assimilation_2`) - after Age of the Collective
+- Level 2: [Servo-Armature Weapon Adaptations](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_4.md) (`tr_assimilation_4`) - after Nanotube Talon Enhancements
+- Level 2: [Multi-Spectral Targeting Lasers](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_5.md) (`tr_assimilation_5`) - after Nanotube Talon Enhancements
+- Completion bonus: [Assimilation Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_finish.md) (`tr_assimilation_finish`)
 
 ## AI weight
 
@@ -56,9 +56,9 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (2)
 
-- [Multi-Spectral Targeting Lasers](tr_assimilation_5.md) (`tr_assimilation_5`) - in: requirements
-- [Servo-Armature Weapon Adaptations](tr_assimilation_4.md) (`tr_assimilation_4`) - in: requirements
+- [Multi-Spectral Targeting Lasers](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_5.md) (`tr_assimilation_5`) - in: requirements
+- [Servo-Armature Weapon Adaptations](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_4.md) (`tr_assimilation_4`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_310`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_310](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_310)
 
 ## Properties
@@ -26,20 +26,20 @@ This targeting array utilises time-crystals in order to enable precision targeti
 
 All of these must be researched first:
 
-- [Exographic Targeting Sensor](tech_physics_particles_306.md) (`tech_physics_particles_306`)
+- [Exographic Targeting Sensor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_306.md) (`tech_physics_particles_306`)
 
 ## Leads to (8)
 
 Technologies that list this one as a prerequisite:
 
-- [Boolean Cannon](tech_physics_11517.md) (`tech_physics_11517`)
-- [Guardian Laser](tech_physics_01533.md) (`tech_physics_01533`)
-- [Isokinetic Cannon](tech_physics_isokinetic_146.md) (`tech_physics_isokinetic_146`)
-- [Medevlan Gauss Cannon](tech_physics_medevlan_144.md) (`tech_physics_medevlan_144`)
-- [Muon Cannon](tech_physics_muon_139.md) (`tech_physics_muon_139`)
-- [Optronic Pulse Array](tech_physics_01534.md) (`tech_physics_01534`)
-- [Quantum Resonance Cannon](tech_physics_quantum_140.md) (`tech_physics_quantum_140`)
-- [Subatomic Temporal Disruptor](tech_physics_subatomic_145.md) (`tech_physics_subatomic_145`)
+- [Boolean Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_11517.md) (`tech_physics_11517`)
+- [Guardian Laser](https://www.stnewhorizons.org/ai/tech/tech_physics_01533.md) (`tech_physics_01533`)
+- [Isokinetic Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_isokinetic_146.md) (`tech_physics_isokinetic_146`)
+- [Medevlan Gauss Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_medevlan_144.md) (`tech_physics_medevlan_144`)
+- [Muon Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_muon_139.md) (`tech_physics_muon_139`)
+- [Optronic Pulse Array](https://www.stnewhorizons.org/ai/tech/tech_physics_01534.md) (`tech_physics_01534`)
+- [Quantum Resonance Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_quantum_140.md) (`tech_physics_quantum_140`)
+- [Subatomic Temporal Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_subatomic_145.md) (`tech_physics_subatomic_145`)
 
 ## Effects (4)
 
@@ -47,14 +47,14 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.06 Ship Weapons Damage (`ship_weapon_damage` = `0.06`; via component [Warp Plasma Infused EPS Relay](../components/utility_medium_eps_5.md) (`utility_medium_eps_5`))
+- +0.06 Ship Weapons Damage (`ship_weapon_damage` = `0.06`; via component [Warp Plasma Infused EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_5.md) (`utility_medium_eps_5`))
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Warp Plasma Infused EPS Relay](../components/utility_medium_eps_5.md) (`utility_medium_eps_5`)
-  - [Tactical Station III](../components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
+  - [Warp Plasma Infused EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_5.md) (`utility_medium_eps_5`)
+  - [Tactical Station III](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Warp Plasma Infused EPS Relay](../components/utility_medium_eps_5.md) (`utility_medium_eps_5`)
-  - [Tactical Station III](../components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
-- +0.03 Ship Weapons Damage (`ship_weapon_damage` = `0.03`; via component [Tactical Station III](../components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`))
+  - [Warp Plasma Infused EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_5.md) (`utility_medium_eps_5`)
+  - [Tactical Station III](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
+- +0.03 Ship Weapons Damage (`ship_weapon_damage` = `0.03`; via component [Tactical Station III](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`))
 
 ## Unlocks
 
@@ -68,10 +68,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [High-Energy Focusing Array](../components/required_tactical_focus.md) (`required_tactical_focus`)
-- [Warp Plasma Infused EPS Relay](../components/utility_medium_eps_5.md) (`utility_medium_eps_5`)
-- [Tactical Station III](../components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
+- [High-Energy Focusing Array](https://www.stnewhorizons.org/ai/components/required_tactical_focus.md) (`required_tactical_focus`)
+- [Warp Plasma Infused EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_5.md) (`utility_medium_eps_5`)
+- [Tactical Station III](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

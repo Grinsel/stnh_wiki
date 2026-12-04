@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.5013`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5013](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5013)
 
 ## Properties
@@ -63,34 +63,34 @@ Button text key: `anomaly.5013.c`
 
 - **Response text:** Of course you're not! We wouldn't want the revolution to spread to the oppressed masses in YOUR tyrannical empire. Can't have that!
 - ***Behind the scenes:***
-  - Trigger event [anomaly.5014](anomaly.5014.md) after 35 days (random delay up to 40 days)
+  - Trigger event [anomaly.5014](https://www.stnewhorizons.org/ai/events/anomaly.5014.md) after 35 days (random delay up to 40 days)
 
 ### Triggers events
 
-- [Baldarak Responds](anomaly.5014.md) (`anomaly.5014`)
+- [Baldarak Responds](https://www.stnewhorizons.org/ai/events/anomaly.5014.md) (`anomaly.5014`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Special Project Completed](anomaly.5012.md) (`anomaly.5012`) - via option 1 "Open a channel to the planet."
+- [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5012.md) (`anomaly.5012`) - via option 1 "Open a channel to the planet."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Baldarak Responds](anomaly.5014.md) (`anomaly.5014`) - from option 3
+- [Baldarak Responds](https://www.stnewhorizons.org/ai/events/anomaly.5014.md) (`anomaly.5014`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Special Project Completed](anomaly.5012.md) (`anomaly.5012`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5012.md) (`anomaly.5012`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](anomaly.5012.md) (`anomaly.5012`)
-- depth 1: [Revolutionary Front](anomaly.5013.md) (`anomaly.5013`) <- **this event**
-- depth 2: [Baldarak Responds](anomaly.5014.md) (`anomaly.5014`)
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5012.md) (`anomaly.5012`)
+- depth 1: [Revolutionary Front](https://www.stnewhorizons.org/ai/events/anomaly.5013.md) (`anomaly.5013`) <- **this event**
+- depth 2: [Baldarak Responds](https://www.stnewhorizons.org/ai/events/anomaly.5014.md) (`anomaly.5014`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

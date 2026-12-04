@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12319`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12319](https://www.stnewhorizons.org/tech.html?focus=tech_society_12319)
 
 ## Properties
@@ -26,15 +26,15 @@ Live-fire testing of weaponry is required to get a true understanding of real-wo
 
 All of these must be researched first:
 
-- [Global Defense Initiative](tech_society_global_394.md) (`tech_society_global_394`)
+- [Global Defense Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_global_394.md) (`tech_society_global_394`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Energy Weapons](tech_society_statecraft_1763.md) (`tech_society_statecraft_1763`)
-- [Master Strategists](tech_society_02316.md) (`tech_society_02316`)
-- [Planetary Defenses Consolidation](tech_society_12382.md) (`tech_society_12382`)
+- [Advanced Energy Weapons](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1763.md) (`tech_society_statecraft_1763`)
+- [Master Strategists](https://www.stnewhorizons.org/ai/tech/tech_society_02316.md) (`tech_society_02316`)
+- [Planetary Defenses Consolidation](https://www.stnewhorizons.org/ai/tech/tech_society_12382.md) (`tech_society_12382`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Military Training Centre](../buildings/building_training_centre_1.md) (`building_training_centre_1`)
+- [Military Training Centre](https://www.stnewhorizons.org/ai/buildings/building_training_centre_1.md) (`building_training_centre_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

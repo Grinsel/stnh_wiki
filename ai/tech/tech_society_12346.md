@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12346`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12346](https://www.stnewhorizons.org/tech.html?focus=tech_society_12346)
 
 ## Properties
@@ -26,13 +26,13 @@ Millions of arrays of alcoves combined together can be utilised to act as a seco
 
 All of these must be researched first:
 
-- [Optimisation Protocols](tech_society_12345.md) (`tech_society_12345`)
+- [Optimisation Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_12345.md) (`tech_society_12345`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Alcove Matrix](tech_society_12356.md) (`tech_society_12356`)
+- [Alcove Matrix](https://www.stnewhorizons.org/ai/tech/tech_society_12356.md) (`tech_society_12356`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (2)
 
-- [Key Drone Prioritisation](../edicts/edict_education_campaign_machine.md) (`edict_education_campaign_machine`)
-- [Prevention and Repair Protocol](../edicts/edict_recycling_campaign_machine.md) (`edict_recycling_campaign_machine`)
+- [Key Drone Prioritisation](https://www.stnewhorizons.org/ai/edicts/edict_education_campaign_machine.md) (`edict_education_campaign_machine`)
+- [Prevention and Repair Protocol](https://www.stnewhorizons.org/ai/edicts/edict_recycling_campaign_machine.md) (`edict_recycling_campaign_machine`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

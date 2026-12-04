@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.122`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.122](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.122)
 
 ## Properties
@@ -85,13 +85,13 @@ The option is only shown if:
     - Name: Obtain the Technology to save the Star
     - Location: Event Target:Romulan Borg Artifact Debris Field
   - **Target "romulan nova rescue country":**
-    - Trigger event [STH_admonition.124](STH_admonition.124.md) after 5 days
+    - Trigger event [STH_admonition.124](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) after 5 days
   - ***Behind the scenes:***
     - **Pick a random country:**
       - **Where:**
         - Country flag *"romulan_nova_rescue_country"* is set
       - **The owner:**
-        - Trigger event [STH_admonition.124](STH_admonition.124.md) after 5 days
+        - Trigger event [STH_admonition.124](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) after 5 days
 
 ### AI weight
 
@@ -101,7 +101,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`)
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`)
 
 ### Flags set
 
@@ -133,17 +133,17 @@ The option is only shown if:
     - Name: Obtain the Technology to save the Star
     - Location: Event Target:Romulan Borg Artifact Debris Field
   - **Target "romulan nova rescue country":**
-    - Trigger event [STH_admonition.124](STH_admonition.124.md) after 5 days
+    - Trigger event [STH_admonition.124](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) after 5 days
   - ***Behind the scenes:***
     - **Pick a random country:**
       - **Where:**
         - Country flag *"romulan_nova_rescue_country"* is set
       - **The owner:**
-        - Trigger event [STH_admonition.124](STH_admonition.124.md) after 5 days
+        - Trigger event [STH_admonition.124](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) after 5 days
 
 ### Triggers events
 
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`)
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`)
 
 ### Flags set
 
@@ -195,7 +195,7 @@ The option is only shown if:
 
 - **The owner:**
   - Medium Fixed Influence Cost: **yes**
-  - Trigger event [STH_admonition.123](STH_admonition.123.md) after 5 days
+  - Trigger event [STH_admonition.123](https://www.stnewhorizons.org/ai/events/STH_admonition.123.md) after 5 days
   - **Random Situation:**
     - **Where:**
       - Is Situation Type: Romulan Supernova
@@ -209,7 +209,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Romulan Leader assassinated](STH_admonition.123.md) (`STH_admonition.123`)
+- [Romulan Leader assassinated](https://www.stnewhorizons.org/ai/events/STH_admonition.123.md) (`STH_admonition.123`)
 
 ## Option 5 of 7: Reject the plan.
 
@@ -253,7 +253,7 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Abort Situation: This
   - **The owner:**
-    - Trigger event [STH_admonition.136](STH_admonition.136.md) after 360 days (random delay up to 180 days)
+    - Trigger event [STH_admonition.136](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) after 360 days (random delay up to 180 days)
 
 ### AI weight
 
@@ -263,7 +263,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
 
 ## Option 7 of 7: Launch the attack.
 
@@ -286,17 +286,17 @@ The option is only shown if:
       - **Random Situation:**
         - **Where:**
           - Is Situation Type: Romulan Supernova
-        - Trigger event [STH_admonition.134](STH_admonition.134.md) after 100 days (random delay up to 30 days)
+        - Trigger event [STH_admonition.134](https://www.stnewhorizons.org/ai/events/STH_admonition.134.md) after 100 days (random delay up to 30 days)
     - **50:**
-      - Trigger event [STH_admonition.136](STH_admonition.136.md) after 100 days (random delay up to 30 days)
+      - Trigger event [STH_admonition.136](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) after 100 days (random delay up to 30 days)
   - **Target "romulan nova rescue country":**
-    - Trigger event [STH_admonition.124](STH_admonition.124.md) after 5 days
+    - Trigger event [STH_admonition.124](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) after 5 days
   - ***Behind the scenes:***
     - **Pick a random country:**
       - **Where:**
         - Country flag *"romulan_nova_rescue_country"* is set
       - **The owner:**
-        - Trigger event [STH_admonition.124](STH_admonition.124.md) after 5 days
+        - Trigger event [STH_admonition.124](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) after 5 days
 
 ### AI weight
 
@@ -306,8 +306,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`)
-- [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`)
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
 
 ### Flags set
 
@@ -317,19 +317,19 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Romulan Leader assassinated](STH_admonition.123.md) (`STH_admonition.123`) - from option 4
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`) - from option 1, option 2, option 7
-- [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`) - from option 6, option 7
+- [Romulan Leader assassinated](https://www.stnewhorizons.org/ai/events/STH_admonition.123.md) (`STH_admonition.123`) - from option 4
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`) - from option 1, option 2, option 7
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`) - from option 6, option 7
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 2.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`) <- **this event**
 
 ## Flags set by this event
 
@@ -337,4 +337,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_rapid_breeders`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_rapid_breeders](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_rapid_breeders)
 
 ## Description
@@ -26,15 +26,15 @@ This species reproduces at a very rapid rate, increasing population growth.
 
 Cannot be combined with:
 
-- [Slow Breeders](trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Fertile](trait_fertile.md) (`trait_fertile`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Fertile](https://www.stnewhorizons.org/ai/traits/trait_fertile.md) (`trait_fertile`)
 
 ## Pre-scripted empires with this trait (3)
 
-- [Husnock Ascendency](../empires/HusnockAscendency.md) (`HusnockAscendency`) - species trait
-- [Norcadian Harmony](../empires/NorcadianHarmony.md) (`NorcadianHarmony`) - species trait
-- [Norcadian Harmony](../empires/NorcadianHarmony_B.md) (`NorcadianHarmony_B`) - species trait
+- [Husnock Ascendency](https://www.stnewhorizons.org/ai/empires/HusnockAscendency.md) (`HusnockAscendency`) - species trait
+- [Norcadian Harmony](https://www.stnewhorizons.org/ai/empires/NorcadianHarmony.md) (`NorcadianHarmony`) - species trait
+- [Norcadian Harmony](https://www.stnewhorizons.org/ai/empires/NorcadianHarmony_B.md) (`NorcadianHarmony_B`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

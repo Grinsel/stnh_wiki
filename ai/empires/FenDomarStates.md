@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `FenDomarStates`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=FenDomarStates](https://www.stnewhorizons.org/empires.html?tab=empires&select=FenDomarStates)
 
 ## Overview
@@ -26,8 +26,8 @@ They are distinguished by their grey to green skin colouration and grey hair, of
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [War Council](../governments/gov_war_council.md) (`gov_war_council`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [War Council](https://www.stnewhorizons.org/ai/governments/gov_war_council.md) (`gov_war_council`)
 - **Origin:** Spiritual Origins (`origin_spiritualist`)
 - **Ship Prefix:** FDV
 - **Culture:** `generic_01`
@@ -43,8 +43,8 @@ They are distinguished by their grey to green skin colouration and grey hair, of
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Exalted Priesthood](../civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`)
 
 ## Species
 
@@ -68,10 +68,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

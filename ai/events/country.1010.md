@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1010`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1010](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1010)
 
 ## Properties
@@ -51,11 +51,11 @@ Button text key: `country.1010.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [country.1011](country.1011.md)
+  - Trigger event [country.1011](https://www.stnewhorizons.org/ai/events/country.1011.md)
 
 ### Triggers events
 
-- [country.1010.name](country.1011.md) (`country.1011`)
+- [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1011.md) (`country.1011`)
 
 ## Option 3 of 3: You will return to the capital at once.
 
@@ -64,36 +64,36 @@ Button text key: `country.1010.c`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [country.1012](country.1012.md)
+  - Trigger event [country.1012](https://www.stnewhorizons.org/ai/events/country.1012.md)
 
 ### Triggers events
 
-- [country.1010.name](country.1012.md) (`country.1012`)
+- [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1012.md) (`country.1012`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Wanderlust: A Glimpse](country.1005.md) (`country.1005`) - via option 1 "Open comms."
+- [Wanderlust: A Glimpse](https://www.stnewhorizons.org/ai/events/country.1005.md) (`country.1005`) - via option 1 "Open comms."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [country.1010.name](country.1011.md) (`country.1011`) - from option 2
-- [country.1010.name](country.1012.md) (`country.1012`) - from option 3
+- [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1011.md) (`country.1011`) - from option 2
+- [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1012.md) (`country.1012`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Wanderlust: A Glimpse](country.1005.md) (`country.1005`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Wanderlust: A Glimpse](https://www.stnewhorizons.org/ai/events/country.1005.md) (`country.1005`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Wanderlust: A Glimpse](country.1005.md) (`country.1005`)
-- depth 1: [country.1010.name](country.1010.md) (`country.1010`) <- **this event**
-- depth 2: [country.1010.name](country.1011.md) (`country.1011`)
-- depth 2: [country.1010.name](country.1012.md) (`country.1012`)
-- depth 3: [Wanderlust: The Drones](country.1015.md) (`country.1015`)
+- depth 0: [Wanderlust: A Glimpse](https://www.stnewhorizons.org/ai/events/country.1005.md) (`country.1005`)
+- depth 1: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1010.md) (`country.1010`) <- **this event**
+- depth 2: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1011.md) (`country.1011`)
+- depth 2: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1012.md) (`country.1012`)
+- depth 3: [Wanderlust: The Drones](https://www.stnewhorizons.org/ai/events/country.1015.md) (`country.1015`)
 
 ## Flags set by this event
 
@@ -101,4 +101,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

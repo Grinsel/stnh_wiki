@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_DOMINION_2_SMALL`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_DOMINION_2_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_DOMINION_2_SMALL)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Jem'Hadar Assault Craft](../tech/tech_engineering_industry_1319.md) (`tech_engineering_industry_1319`)
+- [Jem'Hadar Assault Craft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1319.md) (`tech_engineering_industry_1319`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Jem'Hadar Heavy Patrol Boat](HANGAR_DOMINION_3_SMALL.md) (`HANGAR_DOMINION_3_SMALL`)
-- **Upgraded from:** [Short-Range Jem'Hadar Fighter](HANGAR_DOMINION_1_SMALL.md) (`HANGAR_DOMINION_1_SMALL`)
-- **Upgrade path from here:** Jem'Hadar Assault Craft -> [Jem'Hadar Heavy Patrol Boat](HANGAR_DOMINION_3_SMALL.md) (`HANGAR_DOMINION_3_SMALL`) -> [Alpha Jem'Hadar Fighter](HANGAR_DOMINION_4_SMALL.md) (`HANGAR_DOMINION_4_SMALL`)
+- **Upgrades to:** [Jem'Hadar Heavy Patrol Boat](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_3_SMALL.md) (`HANGAR_DOMINION_3_SMALL`)
+- **Upgraded from:** [Short-Range Jem'Hadar Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_1_SMALL.md) (`HANGAR_DOMINION_1_SMALL`)
+- **Upgrade path from here:** Jem'Hadar Assault Craft -> [Jem'Hadar Heavy Patrol Boat](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_3_SMALL.md) (`HANGAR_DOMINION_3_SMALL`) -> [Alpha Jem'Hadar Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_4_SMALL.md) (`HANGAR_DOMINION_4_SMALL`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

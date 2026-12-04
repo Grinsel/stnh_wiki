@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21807`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21807](https://www.stnewhorizons.org/tech.html?focus=tech_society_21807)
 
 ## Properties
@@ -26,13 +26,13 @@ The creation of advanced safe sedatives allows for more dangerous procedures to 
 
 All of these must be researched first:
 
-- [Secrets of Life](tech_society_secrets_442.md) (`tech_society_secrets_442`)
+- [Secrets of Life](https://www.stnewhorizons.org/ai/tech/tech_society_secrets_442.md) (`tech_society_secrets_442`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Bio-Mimetic Gel](tech_society_12698.md) (`tech_society_12698`)
+- [Bio-Mimetic Gel](https://www.stnewhorizons.org/ai/tech/tech_society_12698.md) (`tech_society_12698`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

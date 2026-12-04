@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_02151`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_02151](https://www.stnewhorizons.org/tech.html?focus=tech_physics_02151)
 
 ## Properties
@@ -26,7 +26,7 @@ Utilisation of faster-than-light tachyons within a beam emplacement should allow
 
 All of these must be researched first:
 
-- [Graviton Beam Emplacement](tech_physics_02150.md) (`tech_physics_02150`)
+- [Graviton Beam Emplacement](https://www.stnewhorizons.org/ai/tech/tech_physics_02150.md) (`tech_physics_02150`)
 
 ## Leads to
 
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mounted Tachyon Beam Emplacement](../components/STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
+- [Mounted Tachyon Beam Emplacement](https://www.stnewhorizons.org/ai/components/STARBASE_TURRET_TETRYON_4.md) (`STARBASE_TURRET_TETRYON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

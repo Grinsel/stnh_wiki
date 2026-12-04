@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02420`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02420](https://www.stnewhorizons.org/tech.html?focus=tech_society_02420)
 
 ## Properties
@@ -26,15 +26,15 @@ We may have reached the stars, but the majority of our population still yearns t
 
 All of these must be researched first:
 
-- [Galactic Merchant Association](tech_space_trading.md) (`tech_space_trading`)
-- [Commercial Lateral Vector Transporter](tech_physics_11006.md) (`tech_physics_11006`)
+- [Galactic Merchant Association](https://www.stnewhorizons.org/ai/tech/tech_space_trading.md) (`tech_space_trading`)
+- [Commercial Lateral Vector Transporter](https://www.stnewhorizons.org/ai/tech/tech_physics_11006.md) (`tech_physics_11006`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Risan Hospitality Practices](tech_society_21657.md) (`tech_society_21657`)
-- [Therapeutic Regime Algorithm](tech_society_21813.md) (`tech_society_21813`)
+- [Risan Hospitality Practices](https://www.stnewhorizons.org/ai/tech/tech_society_21657.md) (`tech_society_21657`)
+- [Therapeutic Regime Algorithm](https://www.stnewhorizons.org/ai/tech/tech_society_21813.md) (`tech_society_21813`)
 
 ## Effects
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Resort Centre](../buildings/building_resort_capital_2.md) (`building_resort_capital_2`)
+- [Resort Centre](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_2.md) (`building_resort_capital_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

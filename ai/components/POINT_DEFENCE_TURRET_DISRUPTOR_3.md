@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_TURRET_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Dedicated Disruptor III Turret: 200 Megawatts
 
 Technologies required to use this component:
 
-- [Composite Hadron Collider](../tech/tech_physics_particles_523.md) (`tech_physics_particles_523`)
+- [Composite Hadron Collider](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_523.md) (`tech_physics_particles_523`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Disruptor IV Turret](POINT_DEFENCE_TURRET_DISRUPTOR_4.md) (`POINT_DEFENCE_TURRET_DISRUPTOR_4`)
-- **Upgraded from:** [Dedicated Disruptor II Turret](POINT_DEFENCE_TURRET_DISRUPTOR_2.md) (`POINT_DEFENCE_TURRET_DISRUPTOR_2`)
+- **Upgrades to:** [Dedicated Disruptor IV Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_DISRUPTOR_4.md) (`POINT_DEFENCE_TURRET_DISRUPTOR_4`)
+- **Upgraded from:** [Dedicated Disruptor II Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_DISRUPTOR_2.md) (`POINT_DEFENCE_TURRET_DISRUPTOR_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

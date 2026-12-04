@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.321`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.321](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.321)
 
 ## Properties
@@ -78,4 +78,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

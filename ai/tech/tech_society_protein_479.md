@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_protein_479`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_protein_479](https://www.stnewhorizons.org/tech.html?focus=tech_society_protein_479)
 
 ## Properties
@@ -26,13 +26,13 @@ Space travel can be long and with that comes the need to pack more than we need 
 
 All of these must be researched first:
 
-- [Relativistic Mechanics](tech_physics_11001.md) (`tech_physics_11001`)
+- [Relativistic Mechanics](https://www.stnewhorizons.org/ai/tech/tech_physics_11001.md) (`tech_physics_11001`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Matter Synthesis](tech_physics_11014.md) (`tech_physics_11014`)
+- [Matter Synthesis](https://www.stnewhorizons.org/ai/tech/tech_physics_11014.md) (`tech_physics_11014`)
 
 ## Effects
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Protein Fabricator](../buildings/building_food_fabricator_1.md) (`building_food_fabricator_1`)
+- [Protein Fabricator](https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_1.md) (`building_food_fabricator_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

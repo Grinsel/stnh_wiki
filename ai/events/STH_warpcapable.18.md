@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.18`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.18](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.18)
 
 ## Properties
@@ -49,4 +49,4 @@ Button text key: `STH_warpcapable.18.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

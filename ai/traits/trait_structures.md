@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_structures`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_structures](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_structures)
 
 ## Description
@@ -30,8 +30,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [Tholian Assembly](../empires/TholianAssembly.md) (`TholianAssembly`) - species trait
+- [Tholian Assembly](https://www.stnewhorizons.org/ai/empires/TholianAssembly.md) (`TholianAssembly`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

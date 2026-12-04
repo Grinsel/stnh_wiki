@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.111`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.111](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.111)
 
 ## Properties
@@ -49,22 +49,22 @@ Button text key: `STH_borg_story.111.a`
 
 Events that fire this event:
 
-- [First Contact](STH_borg_story.105.md) (`STH_borg_story.105`) - via option 1 "Time to return to the future."
-- [A new first contact](STH_borg_story.109.md) (`STH_borg_story.109`) - via option 1 "Time to return to the future."
+- [First Contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.105.md) (`STH_borg_story.105`) - via option 1 "Time to return to the future."
+- [A new first contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.109.md) (`STH_borg_story.109`) - via option 1 "Time to return to the future."
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 6.
+Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`)
-- depth 1: [They went back and assimilated Earth](STH_borg_story.73.md) (`STH_borg_story.73`)
-- depth 2: [Borg Invasion successful](STH_borg_story.112.md) (`STH_borg_story.112`)
-- depth 3: [First Contact Failed](STH_borg_story.107.md) (`STH_borg_story.107`)
-- depth 4: [`STH_borg_story.102`](STH_borg_story.102.md)
-- depth 5: [First Contact](STH_borg_story.105.md) (`STH_borg_story.105`)
-- depth 6: [Borg Invasion defeated](STH_borg_story.111.md) (`STH_borg_story.111`) <- **this event**
+- depth 0: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`)
+- depth 1: [They went back and assimilated Earth](https://www.stnewhorizons.org/ai/events/STH_borg_story.73.md) (`STH_borg_story.73`)
+- depth 2: [Borg Invasion successful](https://www.stnewhorizons.org/ai/events/STH_borg_story.112.md) (`STH_borg_story.112`)
+- depth 3: [First Contact Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.107.md) (`STH_borg_story.107`)
+- depth 4: [`STH_borg_story.102`](https://www.stnewhorizons.org/ai/events/STH_borg_story.102.md)
+- depth 5: [First Contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.105.md) (`STH_borg_story.105`)
+- depth 6: [Borg Invasion defeated](https://www.stnewhorizons.org/ai/events/STH_borg_story.111.md) (`STH_borg_story.111`) <- **this event**
 
 ## Situation log event chains
 
@@ -75,7 +75,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_borgTMPEra`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (5):** [\[borg_target_invasion.GetName\] Defense Perimeter Breached](STH_borg_story.53.md) (`STH_borg_story.53`), [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`), [Planetary Assimilation Underway](STH_borg_story.65.md) (`STH_borg_story.65`), [Assimilation of \[borg_planet_target.GetName\] Failed](STH_borg_story.69.md) (`STH_borg_story.69`), [Borg Invasion defeated](STH_borg_story.110.md) (`STH_borg_story.110`)
+- **Other events referring to it (5):** [\[borg_target_invasion.GetName\] Defense Perimeter Breached](https://www.stnewhorizons.org/ai/events/STH_borg_story.53.md) (`STH_borg_story.53`), [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`), [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.65.md) (`STH_borg_story.65`), [Assimilation of \[borg_planet_target.GetName\] Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.69.md) (`STH_borg_story.69`), [Borg Invasion defeated](https://www.stnewhorizons.org/ai/events/STH_borg_story.110.md) (`STH_borg_story.110`)
 
 ## Flags set by this event
 
@@ -83,4 +83,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

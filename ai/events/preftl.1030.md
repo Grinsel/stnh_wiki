@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.1030`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1030](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1030)
 
 ## Properties
@@ -37,7 +37,7 @@ Executed as soon as the event fires, before the player picks an option:
     - observation_outpost_owner exists
   - **Then do:**
     - **Observation Outpost Owner:**
-      - Trigger event [preftl.1035](preftl.1035.md)
+      - Trigger event [preftl.1035](https://www.stnewhorizons.org/ai/events/preftl.1035.md)
 - **The capital planet -> Observation Outpost:**
   - Set Event Locked: **no**
 
@@ -51,17 +51,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Failed Robotic Uprising](preftl.1035.md) (`preftl.1035`) - from the event's own effects (not a specific option)
+- [Failed Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1035.md) (`preftl.1035`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`preftl.1030`](preftl.1030.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`preftl.1030`](https://www.stnewhorizons.org/ai/events/preftl.1030.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.1030`](preftl.1030.md) <- **this event**
-- depth 1: [Failed Robotic Uprising](preftl.1035.md) (`preftl.1035`)
+- depth 0: [`preftl.1030`](https://www.stnewhorizons.org/ai/events/preftl.1030.md) <- **this event**
+- depth 1: [Failed Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1035.md) (`preftl.1035`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

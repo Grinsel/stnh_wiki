@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng.2`
-- **Listed in:** [Events > STH_tng](groups/sth-tng.md)
+- **Listed in:** [Events > STH_tng](https://www.stnewhorizons.org/ai/events/groups/sth-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.2](https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.2)
 
 ## Properties
@@ -32,23 +32,23 @@ Executed as soon as the event fires, before the player picks an option:
     - Is Minor Country: **yes**
   - **Then do:**
     - Apply modifier **"TNG Era Minor Empire"** for -1 days
-  - Trigger event [STH_onaction.7080](STH_onaction.7080.md) after 7 days
+  - Trigger event [STH_onaction.7080](https://www.stnewhorizons.org/ai/events/STH_onaction.7080.md) after 7 days
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_onaction.7080`](STH_onaction.7080.md) - from the event's own effects (not a specific option)
+- [`STH_onaction.7080`](https://www.stnewhorizons.org/ai/events/STH_onaction.7080.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_tng.2`](STH_tng.2.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_tng.2`](https://www.stnewhorizons.org/ai/events/STH_tng.2.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tng.2`](STH_tng.2.md) <- **this event**
-- depth 1: [`STH_onaction.7080`](STH_onaction.7080.md)
+- depth 0: [`STH_tng.2`](https://www.stnewhorizons.org/ai/events/STH_tng.2.md) <- **this event**
+- depth 1: [`STH_onaction.7080`](https://www.stnewhorizons.org/ai/events/STH_onaction.7080.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

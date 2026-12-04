@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01352`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01352](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01352)
 
 ## Properties
@@ -26,8 +26,8 @@ Combined shielding and bulkhead technology allows for improvements to containmen
 
 All of these must be researched first:
 
-- [Displacement Hub Spore Drive](tech_physics_field_manipulation_243.md) (`tech_physics_field_manipulation_243`)
-- [Extendable Shield Emitters](tech_physics_extendable_87.md) (`tech_physics_extendable_87`)
+- [Displacement Hub Spore Drive](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_243.md) (`tech_physics_field_manipulation_243`)
+- [Extendable Shield Emitters](https://www.stnewhorizons.org/ai/tech/tech_physics_extendable_87.md) (`tech_physics_extendable_87`)
 
 ## Leads to
 
@@ -45,4 +45,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

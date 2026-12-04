@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.83`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.83](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.83)
 
 ## Properties
@@ -33,7 +33,7 @@ Button text key: `theFederation.113.a`
 
 - *Log: "\[This.GetName\] Accepts \[From.GetName\]"*
 - **From:**
-  - Trigger event [STH_warpcapable.85](STH_warpcapable.85.md) after 2 days
+  - Trigger event [STH_warpcapable.85](https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.md) after 2 days
 
 ### AI weight
 
@@ -64,7 +64,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Offer Accepted](STH_warpcapable.85.md) (`STH_warpcapable.85`)
+- [Offer Accepted](https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.md) (`STH_warpcapable.85`)
 
 ## Option 2 of 2: Reject Membership.
 
@@ -76,7 +76,7 @@ Button text key: `theFederation.113.b`
 - ***Behind the scenes:***
   - Set country flag *"federation_membership_fail_cooldown"* (10 years)
 - **From:**
-  - Trigger event [STH_warpcapable.84](STH_warpcapable.84.md) after 2 days
+  - Trigger event [STH_warpcapable.84](https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.md) after 2 days
 
 ### AI weight
 
@@ -96,7 +96,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Offer Rejected](STH_warpcapable.84.md) (`STH_warpcapable.84`)
+- [Offer Rejected](https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.md) (`STH_warpcapable.84`)
 
 ### Flags set
 
@@ -106,18 +106,18 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [Offer Rejected](STH_warpcapable.84.md) (`STH_warpcapable.84`) - from option 2
-- [Offer Accepted](STH_warpcapable.85.md) (`STH_warpcapable.85`) - from option 1
+- [Offer Rejected](https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.md) (`STH_warpcapable.84`) - from option 2
+- [Offer Accepted](https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.md) (`STH_warpcapable.85`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Offer to be Integrated](STH_warpcapable.83.md) (`STH_warpcapable.83`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Offer to be Integrated](https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.md) (`STH_warpcapable.83`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Offer to be Integrated](STH_warpcapable.83.md) (`STH_warpcapable.83`) <- **this event**
-- depth 1: [Offer Rejected](STH_warpcapable.84.md) (`STH_warpcapable.84`)
-- depth 1: [Offer Accepted](STH_warpcapable.85.md) (`STH_warpcapable.85`)
+- depth 0: [Offer to be Integrated](https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.md) (`STH_warpcapable.83`) <- **this event**
+- depth 1: [Offer Rejected](https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.md) (`STH_warpcapable.84`)
+- depth 1: [Offer Accepted](https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.md) (`STH_warpcapable.85`)
 
 ## Flags set by this event
 
@@ -125,4 +125,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

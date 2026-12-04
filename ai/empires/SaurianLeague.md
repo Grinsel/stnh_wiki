@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `SaurianLeague`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=SaurianLeague](https://www.stnewhorizons.org/empires.html?tab=empires&select=SaurianLeague)
 
 ## Overview
@@ -24,8 +24,8 @@ The Saurians are a reptilian species native to the Psi Serpentis trinary system 
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Saurian League](../governments/gov_saurian_league.md) (`gov_saurian_league`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Saurian League](https://www.stnewhorizons.org/ai/governments/gov_saurian_league.md) (`gov_saurian_league`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** SLV
 - **Culture:** `generic_02`
@@ -41,8 +41,8 @@ The Saurians are a reptilian species native to the Psi Serpentis trinary system 
 
 ## Civics
 
-- [Connoisseur](../civics/civic_connoisseur.md) (`civic_connoisseur`)
-- [Beacon of Liberty](../civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
+- [Connoisseur](https://www.stnewhorizons.org/ai/civics/civic_connoisseur.md) (`civic_connoisseur`)
+- [Beacon of Liberty](https://www.stnewhorizons.org/ai/civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Reptilian](../traits/trait_reptilian.md) (`trait_reptilian`)
-- [Four Hearts](../traits/trait_four_hearts.md) (`trait_four_hearts`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Reptilian](https://www.stnewhorizons.org/ai/traits/trait_reptilian.md) (`trait_reptilian`)
+- [Four Hearts](https://www.stnewhorizons.org/ai/traits/trait_four_hearts.md) (`trait_four_hearts`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Koass Rotinom
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Presider`
 
 ## Galaxy maps
@@ -107,4 +107,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.82`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.82](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.82)
 
 ## Properties
@@ -96,8 +96,8 @@ Button text key: `STH_occupation_situation.82.a`
     - **Pick a random country:**
       - **Where:**
         - Country flag *"cardassian_union"* is set
-      - Trigger event [STH_occupation_situation.87](STH_occupation_situation.87.md) after 360 days (random delay up to 90 days)
-      - Trigger event [STH_occupation_situation.87](STH_occupation_situation.87.md) after 700 days (random delay up to 90 days)
+      - Trigger event [STH_occupation_situation.87](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) after 360 days (random delay up to 90 days)
+      - Trigger event [STH_occupation_situation.87](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) after 700 days (random delay up to 90 days)
 
 ### AI weight
 
@@ -107,7 +107,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_occupation_situation.87`](STH_occupation_situation.87.md)
+- [`STH_occupation_situation.87`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md)
 
 ## Option 2 of 4: We must crush the resistance.
 
@@ -144,12 +144,12 @@ Button text key: `STH_occupation_situation.82.b`
       - **Where:**
         - Country flag *"cardassian_union"* is set
         - Country flag *"bajoran_overlords"* is set
-      - Trigger event [STH_occupation_situation.87](STH_occupation_situation.87.md) after 360 days (random delay up to 90 days)
-      - Trigger event [STH_occupation_situation.87](STH_occupation_situation.87.md) after 700 days (random delay up to 90 days)
+      - Trigger event [STH_occupation_situation.87](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) after 360 days (random delay up to 90 days)
+      - Trigger event [STH_occupation_situation.87](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) after 700 days (random delay up to 90 days)
       - **Randomly choose one of:**
         - **95:**
         - **5:**
-          - Trigger event [STH_occupation_situation.130](STH_occupation_situation.130.md) after 360 days (random delay up to 100 days)
+          - Trigger event [STH_occupation_situation.130](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) after 360 days (random delay up to 100 days)
 
 ### AI weight
 
@@ -160,8 +160,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_occupation_situation.87`](STH_occupation_situation.87.md)
-- [Bajoran population pacified](STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
+- [`STH_occupation_situation.87`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md)
+- [Bajoran population pacified](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
 
 ## Option 3 of 4: Every Bajoran must suffer for this.
 
@@ -232,26 +232,26 @@ The option can only be picked if:
 
 Events that fire this event:
 
-- [Subspace Interferences](STH_occupation_situation.80.md) (`STH_occupation_situation.80`) - via option 2 "This is not worthy of attention."
-- [Bajoran Resistance](STH_occupation_situation.81.md) (`STH_occupation_situation.81`) - via option 1 "Investigate the station."
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.md) (`STH_occupation_situation.80`) - via option 2 "This is not worthy of attention."
+- [Bajoran Resistance](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.md) (`STH_occupation_situation.81`) - via option 1 "Investigate the station."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_occupation_situation.87`](STH_occupation_situation.87.md) - from option 1, option 2
-- [Bajoran population pacified](STH_occupation_situation.130.md) (`STH_occupation_situation.130`) - from option 2
+- [`STH_occupation_situation.87`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.87.md) - from option 1, option 2
+- [Bajoran population pacified](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) (`STH_occupation_situation.130`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 2.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran population pacified](STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
-- depth 2: [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran population pacified](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
+- depth 2: [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

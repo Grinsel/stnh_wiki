@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_galactic_institute_1`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_galactic_institute_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_galactic_institute_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Research Facility This institution houses the absolute best our interstellar soc
 
 All of these technologies must be researched before the building becomes available:
 
-- [Galactic Research Centre](../tech/tech_society_21654.md) (`tech_society_21654`)
+- [Galactic Research Centre](https://www.stnewhorizons.org/ai/tech/tech_society_21654.md) (`tech_society_21654`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Head Researcher](../jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
+- [Head Researcher](https://www.stnewhorizons.org/ai/jobs/head_researcher.md) (`head_researcher`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -73,4 +73,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

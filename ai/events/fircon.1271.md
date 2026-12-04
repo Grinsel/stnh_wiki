@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fircon.1271`
-- **Listed in:** [Events > fircon](groups/fircon.md)
+- **Listed in:** [Events > fircon](https://www.stnewhorizons.org/ai/events/groups/fircon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1271](https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1271)
 
 ## Properties
@@ -123,16 +123,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`fircon.1270`](fircon.1270.md) - via its own effects (not a specific option)
+- [`fircon.1270`](https://www.stnewhorizons.org/ai/events/fircon.1270.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`fircon.1270`](fircon.1270.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`fircon.1270`](https://www.stnewhorizons.org/ai/events/fircon.1270.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`fircon.1270`](fircon.1270.md)
-- depth 1: [Cave Paintings!](fircon.1271.md) (`fircon.1271`) <- **this event**
+- depth 0: [`fircon.1270`](https://www.stnewhorizons.org/ai/events/fircon.1270.md)
+- depth 1: [Cave Paintings!](https://www.stnewhorizons.org/ai/events/fircon.1271.md) (`fircon.1271`) <- **this event**
 
 ## Flags set by this event
 
@@ -140,4 +140,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

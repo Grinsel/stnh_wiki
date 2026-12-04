@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.1605`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1605](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1605)
 
 ## Properties
@@ -38,21 +38,21 @@ Button text key: `STH_relics_flavour.1605.a`
 
 Events that fire this event:
 
-- [Tox Uthat](STH_relics_flavour.1603.md) (`STH_relics_flavour.1603`) - via option 2 "Pretend to destroy the Tox Uthat."
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.md) (`STH_relics_flavour.1603`) - via option 2 "Pretend to destroy the Tox Uthat."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Tox Uthat](STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Tox Uthat](STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`)
-- depth 1: [Tox Uthat](STH_relics_flavour.1602.md) (`STH_relics_flavour.1602`)
-- depth 1: [Tox Uthat](STH_relics_flavour.1603.md) (`STH_relics_flavour.1603`)
-- depth 2: [Tox Uthat](STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
-- depth 2: [Tox Uthat](STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`) <- **this event**
-- depth 2: [Tox Uthat](STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
+- depth 0: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`)
+- depth 1: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1602.md) (`STH_relics_flavour.1602`)
+- depth 1: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.md) (`STH_relics_flavour.1603`)
+- depth 2: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
+- depth 2: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`) <- **this event**
+- depth 2: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

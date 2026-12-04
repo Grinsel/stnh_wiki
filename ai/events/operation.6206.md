@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.6206`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.6206](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.6206)
 
 ## Properties
@@ -58,18 +58,18 @@ Button text key: `operation.6206.a`
 
 Events that fire this event:
 
-- [`operation.6204`](operation.6204.md) - via its own effects (not a specific option)
+- [`operation.6204`](https://www.stnewhorizons.org/ai/events/operation.6204.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`operation.6204`](operation.6204.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`operation.6204`](https://www.stnewhorizons.org/ai/events/operation.6204.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`operation.6204`](operation.6204.md)
-- depth 1: [Privateers Active](operation.6205.md) (`operation.6205`)
-- depth 1: [Hostiles in \[privateer_system.GetName\]!](operation.6206.md) (`operation.6206`) <- **this event**
+- depth 0: [`operation.6204`](https://www.stnewhorizons.org/ai/events/operation.6204.md)
+- depth 1: [Privateers Active](https://www.stnewhorizons.org/ai/events/operation.6205.md) (`operation.6205`)
+- depth 1: [Hostiles in \[privateer_system.GetName\]!](https://www.stnewhorizons.org/ai/events/operation.6206.md) (`operation.6206`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

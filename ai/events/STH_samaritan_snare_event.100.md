@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_samaritan_snare_event.100`
-- **Listed in:** [Events > STH_samaritan_snare_event](groups/sth-samaritan-snare-event.md)
+- **Listed in:** [Events > STH_samaritan_snare_event](https://www.stnewhorizons.org/ai/events/groups/sth-samaritan-snare-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_samaritan_snare_event&selectedEvent=STH_samaritan_snare_event.100](https://www.stnewhorizons.org/events.html?namespace=STH_samaritan_snare_event&selectedEvent=STH_samaritan_snare_event.100)
 
 ## Properties
@@ -46,4 +46,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

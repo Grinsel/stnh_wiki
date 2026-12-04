@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_type-1_215`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_type-1_215](https://www.stnewhorizons.org/tech.html?focus=tech_physics_type-1_215)
 
 ## Properties
@@ -26,13 +26,13 @@ The assault disruptor is similar to previous disruptors but with one key change.
 
 All of these must be researched first:
 
-- [Hadron Collimator](tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
+- [Hadron Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Focused System-5 Disruptor](tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
+- [Focused System-5 Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Heavy Assault Disruptor](../components/LARGE_LONG_RANGE_DISRUPTOR_1.md) (`LARGE_LONG_RANGE_DISRUPTOR_1`)
-- [Medium Assault Disruptor](../components/MEDIUM_LONG_RANGE_DISRUPTOR_1.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_1`)
+- [Heavy Assault Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_1.md) (`LARGE_LONG_RANGE_DISRUPTOR_1`)
+- [Medium Assault Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_1.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

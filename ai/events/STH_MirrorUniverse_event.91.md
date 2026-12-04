@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.91`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.91](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.91)
 
 ## Properties
@@ -31,35 +31,35 @@ Executed as soon as the event fires, before the player picks an option:
   - **For any owned planet where:**
     - Is not the capital
 - **Then do:**
-  - Trigger event [STH_MirrorUniverse_event.83](STH_MirrorUniverse_event.83.md) after 7 days
+  - Trigger event [STH_MirrorUniverse_event.83](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.83.md) after 7 days
 - **Otherwise:**
-  - Trigger event [STH_MirrorUniverse_event.91](STH_MirrorUniverse_event.91.md) after 360 days
+  - Trigger event [STH_MirrorUniverse_event.91](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.91.md) after 360 days
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_MirrorUniverse_event.90`](STH_MirrorUniverse_event.90.md) - via its own effects (not a specific option)
-- [`STH_MirrorUniverse_event.91`](STH_MirrorUniverse_event.91.md) - via its own effects (not a specific option)
+- [`STH_MirrorUniverse_event.90`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.90.md) - via its own effects (not a specific option)
+- [`STH_MirrorUniverse_event.91`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.91.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_MirrorUniverse_event.83`](STH_MirrorUniverse_event.83.md) - from the event's own effects (not a specific option)
-- [`STH_MirrorUniverse_event.91`](STH_MirrorUniverse_event.91.md) - from the event's own effects (not a specific option)
+- [`STH_MirrorUniverse_event.83`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.83.md) - from the event's own effects (not a specific option)
+- [`STH_MirrorUniverse_event.91`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.91.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_MirrorUniverse_event.90`](STH_MirrorUniverse_event.90.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_MirrorUniverse_event.90`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.90.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_MirrorUniverse_event.90`](STH_MirrorUniverse_event.90.md)
-- depth 1: [`STH_MirrorUniverse_event.91`](STH_MirrorUniverse_event.91.md) <- **this event**
-- depth 2: [`STH_MirrorUniverse_event.83`](STH_MirrorUniverse_event.83.md)
-- depth 3: [Civil War!](STH_MirrorUniverse_event.84.md) (`STH_MirrorUniverse_event.84`)
+- depth 0: [`STH_MirrorUniverse_event.90`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.90.md)
+- depth 1: [`STH_MirrorUniverse_event.91`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.91.md) <- **this event**
+- depth 2: [`STH_MirrorUniverse_event.83`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.83.md)
+- depth 3: [Civil War!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.84.md) (`STH_MirrorUniverse_event.84`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.1211`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.1211](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.1211)
 
 ## Properties
@@ -33,23 +33,23 @@ Button text key: `STH_andromeda.1211.a`
 
 Events that fire this event:
 
-- [Third Portal](STH_andromeda.1210.md) (`STH_andromeda.1210`) - via option 1 "More bad news."
+- [Third Portal](https://www.stnewhorizons.org/ai/events/STH_andromeda.1210.md) (`STH_andromeda.1210`) - via option 1 "More bad news."
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 7.
+Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`)
-- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](STH_andromeda.4.md) (`STH_andromeda.4`)
-- depth 2: [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`)
-- depth 3: [The Invasion Begins](STH_andromeda.11.md) (`STH_andromeda.11`)
-- depth 4: [`STH_andromeda.1260`](STH_andromeda.1260.md)
-- depth 5: [`STH_andromeda.1200`](STH_andromeda.1200.md)
-- depth 6: [Third Portal](STH_andromeda.1210.md) (`STH_andromeda.1210`)
-- depth 7: [Incoming Transmission](STH_andromeda.1211.md) (`STH_andromeda.1211`) <- **this event**
+- depth 0: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`)
+- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](https://www.stnewhorizons.org/ai/events/STH_andromeda.4.md) (`STH_andromeda.4`)
+- depth 2: [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`)
+- depth 3: [The Invasion Begins](https://www.stnewhorizons.org/ai/events/STH_andromeda.11.md) (`STH_andromeda.11`)
+- depth 4: [`STH_andromeda.1260`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1260.md)
+- depth 5: [`STH_andromeda.1200`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1200.md)
+- depth 6: [Third Portal](https://www.stnewhorizons.org/ai/events/STH_andromeda.1210.md) (`STH_andromeda.1210`)
+- depth 7: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_andromeda.1211.md) (`STH_andromeda.1211`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

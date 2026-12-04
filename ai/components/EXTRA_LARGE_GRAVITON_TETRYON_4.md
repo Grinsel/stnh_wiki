@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_GRAVITON_TETRYON_4`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_GRAVITON_TETRYON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_GRAVITON_TETRYON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Phase-Conjugate Graviton Beam: 19470 Gigawatts
 
 Technologies required to use this component:
 
-- [Phase-Conjugate Graviton Beam](../tech/tech_physics_phase-conjugate_328.md) (`tech_physics_phase-conjugate_328`)
+- [Phase-Conjugate Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-conjugate_328.md) (`tech_physics_phase-conjugate_328`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Tetryonic Cannon](EXTRA_LARGE_BASIC_TETRYON_1.md) (`EXTRA_LARGE_BASIC_TETRYON_1`)
+- **Upgraded from:** [Very Heavy Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BASIC_TETRYON_1.md) (`EXTRA_LARGE_BASIC_TETRYON_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

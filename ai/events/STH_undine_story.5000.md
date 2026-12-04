@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.5000`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.5000](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.5000)
 
 ## Properties
@@ -268,11 +268,11 @@ Button text key: `STH_undine_story.5000.f`
 
 ### Effects
 
-- Trigger event [STH_undine_story.5000](STH_undine_story.5000.md)
+- Trigger event [STH_undine_story.5000](https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.md)
 
 ### Triggers events
 
-- [Fluidic Breach Created](STH_undine_story.5000.md) (`STH_undine_story.5000`)
+- [Fluidic Breach Created](https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.md) (`STH_undine_story.5000`)
 
 ## Option 7 of 7: Cancel Rift Creation.
 
@@ -288,13 +288,13 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Fluidic Breach Created](STH_undine_story.5000.md) (`STH_undine_story.5000`) - via option 6 "Revised List."
+- [Fluidic Breach Created](https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.md) (`STH_undine_story.5000`) - via option 6 "Revised List."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Fluidic Breach Created](STH_undine_story.5000.md) (`STH_undine_story.5000`) - from option 6
+- [Fluidic Breach Created](https://www.stnewhorizons.org/ai/events/STH_undine_story.5000.md) (`STH_undine_story.5000`) - from option 6
 
 ## Flags set by this event
 
@@ -302,4 +302,4 @@ Events this event fires:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

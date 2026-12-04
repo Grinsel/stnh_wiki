@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12352`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12352](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12352)
 
 ## Properties
@@ -36,8 +36,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +2 Tracking (`ship_tracking_add` = `2`; via component [Long Range Sensor Array](../components/required_tactical_duderstadt.md) (`required_tactical_duderstadt`))
-- +1 Sensor Range (`ship_sensor_range_add` = `1`; via component [Long Range Sensor Array](../components/required_tactical_duderstadt.md) (`required_tactical_duderstadt`))
+- +2 Tracking (`ship_tracking_add` = `2`; via component [Long Range Sensor Array](https://www.stnewhorizons.org/ai/components/required_tactical_duderstadt.md) (`required_tactical_duderstadt`))
+- +1 Sensor Range (`ship_sensor_range_add` = `1`; via component [Long Range Sensor Array](https://www.stnewhorizons.org/ai/components/required_tactical_duderstadt.md) (`required_tactical_duderstadt`))
 
 ## Unlocks
 
@@ -55,13 +55,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Long Range Sensor Array](../components/required_tactical_duderstadt.md) (`required_tactical_duderstadt`)
+- [Long Range Sensor Array](https://www.stnewhorizons.org/ai/components/required_tactical_duderstadt.md) (`required_tactical_duderstadt`)
 
 ### Ship types (2)
 
-- [Advanced Cruiser IIIb](../ships/fed_advanced_cruiser_duderstadt.md) (`fed_advanced_cruiser_duderstadt`)
-- [Advanced Cruiser IIb](../ships/fed_advanced_cruiser_obena.md) (`fed_advanced_cruiser_obena`)
+- [Advanced Cruiser IIIb](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_duderstadt.md) (`fed_advanced_cruiser_duderstadt`)
+- [Advanced Cruiser IIb](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_obena.md) (`fed_advanced_cruiser_obena`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

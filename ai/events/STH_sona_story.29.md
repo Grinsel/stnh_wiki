@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.29`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.29](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.29)
 
 ## Properties
@@ -54,19 +54,19 @@ Button text key: `STH_sona_story.29.b`
 
 Events that fire this event:
 
-- [Our forces were defeated](STH_sona_story.28.md) (`STH_sona_story.28`) - via option 1 "Issue an apology."
+- [Our forces were defeated](https://www.stnewhorizons.org/ai/events/STH_sona_story.28.md) (`STH_sona_story.28`) - via option 1 "Issue an apology."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [We're getting too old for this!](STH_sona_story.27.md) (`STH_sona_story.27`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [We're getting too old for this!](https://www.stnewhorizons.org/ai/events/STH_sona_story.27.md) (`STH_sona_story.27`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [We're getting too old for this!](STH_sona_story.27.md) (`STH_sona_story.27`)
-- depth 1: [Our forces were defeated](STH_sona_story.28.md) (`STH_sona_story.28`)
-- depth 2: [The Son'a wish to negotiate a cease-fire](STH_sona_story.29.md) (`STH_sona_story.29`) <- **this event**
-- depth 2: [Message from Son'a Prime](STH_sona_story.30.md) (`STH_sona_story.30`)
+- depth 0: [We're getting too old for this!](https://www.stnewhorizons.org/ai/events/STH_sona_story.27.md) (`STH_sona_story.27`)
+- depth 1: [Our forces were defeated](https://www.stnewhorizons.org/ai/events/STH_sona_story.28.md) (`STH_sona_story.28`)
+- depth 2: [The Son'a wish to negotiate a cease-fire](https://www.stnewhorizons.org/ai/events/STH_sona_story.29.md) (`STH_sona_story.29`) <- **this event**
+- depth 2: [Message from Son'a Prime](https://www.stnewhorizons.org/ai/events/STH_sona_story.30.md) (`STH_sona_story.30`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

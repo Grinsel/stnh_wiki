@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mechanics.212`
-- **Listed in:** [Events > STH_hero_mechanics](groups/sth-hero-mechanics.md)
+- **Listed in:** [Events > STH_hero_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.212](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.212)
 
 ## Properties
@@ -99,16 +99,16 @@ Button text key: `STH_hero_mechanics.201.b`
 
 Events that fire this event:
 
-- [`STH_expedition_4.425`](STH_expedition_4.425.md) - via its own effects (not a specific option)
+- [`STH_expedition_4.425`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 25 events linked by triggering. Chain start: [`STH_expedition_4.425`](STH_expedition_4.425.md); this event is at depth 1.
+Part of a chain of 25 events linked by triggering. Chain start: [`STH_expedition_4.425`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_4.425`](STH_expedition_4.425.md)
-- depth 1: [Gen Rhys](STH_hero_mechanics.212.md) (`STH_hero_mechanics.212`) <- **this event**
+- depth 0: [`STH_expedition_4.425`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.425.md)
+- depth 1: [Gen Rhys](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.212.md) (`STH_hero_mechanics.212`) <- **this event**
 
 ## Flags set by this event
 
@@ -116,4 +116,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

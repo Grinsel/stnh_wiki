@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12308`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12308](https://www.stnewhorizons.org/tech.html?focus=tech_society_12308)
 
 ## Properties
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Commercial Forum](../buildings/building_commercial_forum.md) (`building_commercial_forum`)
-- [Food Conglomerate](../buildings/building_food_conglomerate.md) (`building_food_conglomerate`)
-- [Public Relations Office](../buildings/building_public_relations_office.md) (`building_public_relations_office`)
+- [Commercial Forum](https://www.stnewhorizons.org/ai/buildings/building_commercial_forum.md) (`building_commercial_forum`)
+- [Food Conglomerate](https://www.stnewhorizons.org/ai/buildings/building_food_conglomerate.md) (`building_food_conglomerate`)
+- [Public Relations Office](https://www.stnewhorizons.org/ai/buildings/building_public_relations_office.md) (`building_public_relations_office`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.6160`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6160](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6160)
 
 ## Properties
@@ -69,17 +69,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_borg.6150`](STH_borg.6150.md) - via its own effects (not a specific option)
+- [`STH_borg.6150`](https://www.stnewhorizons.org/ai/events/STH_borg.6150.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_borg.6150`](STH_borg.6150.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_borg.6150`](https://www.stnewhorizons.org/ai/events/STH_borg.6150.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.6150`](STH_borg.6150.md)
-- depth 1: [The Borg Adapt](STH_borg.6160.md) (`STH_borg.6160`) <- **this event**
+- depth 0: [`STH_borg.6150`](https://www.stnewhorizons.org/ai/events/STH_borg.6150.md)
+- depth 1: [The Borg Adapt](https://www.stnewhorizons.org/ai/events/STH_borg.6160.md) (`STH_borg.6160`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -4,8 +4,9 @@
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [Ship components > Utility > Small](utility.small.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+Up: [Ship components > Utility > Small](https://www.stnewhorizons.org/ai/components/groups/utility.small.md) | [Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Part 1: AI M5 Automation to Type-12 Holographic Crew](utility.small.component-set-required-crew.part-1.md) (337 entries)
-- [Part 2: Type-12 Hunters to Type-6 Vulcan Expeditionary Team](utility.small.component-set-required-crew.part-2.md) (414 entries)
-- [Part 3: Type-6 Xindi Crew to Xindi Elite](utility.small.component-set-required-crew.part-3.md) (162 entries)
+- [Part 1: AI M5 Automation to Romulan Fighter Pilots](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-1.md) (250 entries)
+- [Part 2: Romulan Fighter Pilots to Type-20 Superior APU Crew](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-2.md) (294 entries)
+- [Part 3: Type-20 Superior Augmented Crew to Type-8 Twinned Crew](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-3.md) (301 entries)
+- [Part 4: Type-8 Vidiian Crew to Xindi Elite](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-4.md) (68 entries)

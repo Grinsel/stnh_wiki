@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01665`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01665](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01665)
 
 ## Properties
@@ -26,14 +26,14 @@ Initially conceived by accident, the auto-phaser interlock is a byproduct of pha
 
 All of these must be researched first:
 
-- [Hull-Breacher Phasers](tech_physics_compressed_176.md) (`tech_physics_compressed_176`)
-- [Dedicated Oscillating Phaser Weaponry](tech_physics_01626.md) (`tech_physics_01626`)
+- [Hull-Breacher Phasers](https://www.stnewhorizons.org/ai/tech/tech_physics_compressed_176.md) (`tech_physics_compressed_176`)
+- [Dedicated Oscillating Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_01626.md) (`tech_physics_01626`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Co-Variant Reinforced Phaser](tech_physics_01637.md) (`tech_physics_01637`)
+- [Co-Variant Reinforced Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01637.md) (`tech_physics_01637`)
 
 ## Effects
 
@@ -49,10 +49,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Very Heavy Hull-Breacher Phaser II](../components/EXTRA_LARGE_PLASMA_PHASER_2.md) (`EXTRA_LARGE_PLASMA_PHASER_2`)
-- [Heavy Hull-Breacher Phaser II](../components/LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`)
-- [Medium Hull-Breacher Phaser II](../components/MEDIUM_PLASMA_PHASER_2.md) (`MEDIUM_PLASMA_PHASER_2`)
+- [Very Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_2.md) (`EXTRA_LARGE_PLASMA_PHASER_2`)
+- [Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`)
+- [Medium Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_2.md) (`MEDIUM_PLASMA_PHASER_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

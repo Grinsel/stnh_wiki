@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_POLARIZED_TORPEDO_6`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_POLARIZED_TORPEDO_6](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_POLARIZED_TORPEDO_6)
 
 ## Properties
@@ -32,7 +32,7 @@ Very Heavy Decalithium Torpedo: 11680 Isotons
 
 Technologies required to use this component:
 
-- [Decalithium Torpedo](../tech/tech_engineering_14031.md) (`tech_engineering_14031`)
+- [Decalithium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14031.md) (`tech_engineering_14031`)
 
 ## Resources
 
@@ -49,4 +49,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

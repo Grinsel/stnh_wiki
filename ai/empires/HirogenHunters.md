@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `HirogenHunters`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=HirogenHunters](https://www.stnewhorizons.org/empires.html?tab=empires&select=HirogenHunters)
 
 ## Overview
@@ -24,8 +24,8 @@ Seen as nothing more than brutal, nomadic savages, the Hirogen actually have a p
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Star Empire](../governments/gov_star_empire.md) (`gov_star_empire`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Star Empire](https://www.stnewhorizons.org/ai/governments/gov_star_empire.md) (`gov_star_empire`)
 - **Origin:** Hirogen Hunters (`origin_hirogen`)
 - **Culture:** `hirogen_01`
 - **Homeworld:** Idrin's Lodge
@@ -39,8 +39,8 @@ Seen as nothing more than brutal, nomadic savages, the Hirogen actually have a p
 
 ## Civics
 
-- [Nomadic Culture](../civics/civic_nomadic.md) (`civic_nomadic`)
-- [Warrior Bandits](../civics/civic_bandits_hirogen.md) (`civic_bandits_hirogen`)
+- [Nomadic Culture](https://www.stnewhorizons.org/ai/civics/civic_nomadic.md) (`civic_nomadic`)
+- [Warrior Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits_hirogen.md) (`civic_bandits_hirogen`)
 
 ## Species
 
@@ -64,10 +64,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Trained Warriors](../traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
-- [Skilled Hunters](../traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
-- [Solitary](../traits/trait_solitary.md) (`trait_solitary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Trained Warriors](https://www.stnewhorizons.org/ai/traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
+- [Skilled Hunters](https://www.stnewhorizons.org/ai/traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
+- [Solitary](https://www.stnewhorizons.org/ai/traits/trait_solitary.md) (`trait_solitary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -84,7 +84,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Idrin
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** High Alpha (`PRESCRIPTED_ruler_title_HirogenHunters`)
 
 ## Galaxy maps
@@ -109,4 +109,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

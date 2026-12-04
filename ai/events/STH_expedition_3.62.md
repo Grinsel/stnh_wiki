@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_3.62`
-- **Listed in:** [Events > STH_expedition_3](groups/sth-expedition-3.md)
+- **Listed in:** [Events > STH_expedition_3](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_3&selectedEvent=STH_expedition_3.62](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_3&selectedEvent=STH_expedition_3.62)
 
 ## Properties
@@ -28,45 +28,45 @@ Executed as soon as the event fires, before the player picks an option:
 - **Randomly choose one of:**
   - **20:**
     - *Log: "STH_expedition3 - planet survey Y3"*
-    - Trigger event [STH_expedition_3.63](STH_expedition_3.63.md)
+    - Trigger event [STH_expedition_3.63](https://www.stnewhorizons.org/ai/events/STH_expedition_3.63.md)
   - **20:**
     - *Log: "STH_expedition3 - attack Y3"*
-    - Trigger event [STH_expedition_3.77](STH_expedition_3.77.md)
+    - Trigger event [STH_expedition_3.77](https://www.stnewhorizons.org/ai/events/STH_expedition_3.77.md)
   - **20:**
     - *Log: "STH_expedition3 - recovery mission Y3"*
-    - Trigger event [STH_expedition_3.80](STH_expedition_3.80.md)
+    - Trigger event [STH_expedition_3.80](https://www.stnewhorizons.org/ai/events/STH_expedition_3.80.md)
   - **20:**
     - *Log: "STH_expedition3 - SOS Y3"*
-    - Trigger event [STH_expedition_3.81](STH_expedition_3.81.md)
+    - Trigger event [STH_expedition_3.81](https://www.stnewhorizons.org/ai/events/STH_expedition_3.81.md)
   - **20:**
     - **Modifier:**
       - `factor = 0`
       - Country flag *"fight_or_flight_event"* is set
     - *Log: "STH_expedition - fight or flight 3"*
-    - Trigger event [STH_expedition.502](STH_expedition.502.md)
+    - Trigger event [STH_expedition.502](https://www.stnewhorizons.org/ai/events/STH_expedition.502.md)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Three Year Mission 3: A derelict ship discovered](STH_expedition.502.md) (`STH_expedition.502`) - from the event's own effects (not a specific option)
-- [Three Year Mission 3: Planet Survey](STH_expedition_3.63.md) (`STH_expedition_3.63`) - from the event's own effects (not a specific option)
-- [Three Year Mission 3: Ship Under Attack](STH_expedition_3.77.md) (`STH_expedition_3.77`) - from the event's own effects (not a specific option)
-- [Three Year Mission 3: Mission from Our Lead Scientists](STH_expedition_3.80.md) (`STH_expedition_3.80`) - from the event's own effects (not a specific option)
-- [Three Year Mission 3: Distress Call](STH_expedition_3.81.md) (`STH_expedition_3.81`) - from the event's own effects (not a specific option)
+- [Three Year Mission 3: A derelict ship discovered](https://www.stnewhorizons.org/ai/events/STH_expedition.502.md) (`STH_expedition.502`) - from the event's own effects (not a specific option)
+- [Three Year Mission 3: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_3.63.md) (`STH_expedition_3.63`) - from the event's own effects (not a specific option)
+- [Three Year Mission 3: Ship Under Attack](https://www.stnewhorizons.org/ai/events/STH_expedition_3.77.md) (`STH_expedition_3.77`) - from the event's own effects (not a specific option)
+- [Three Year Mission 3: Mission from Our Lead Scientists](https://www.stnewhorizons.org/ai/events/STH_expedition_3.80.md) (`STH_expedition_3.80`) - from the event's own effects (not a specific option)
+- [Three Year Mission 3: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_3.81.md) (`STH_expedition_3.81`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](STH_expedition_1.1.md); this event is at depth 4.
+Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_1.1`](STH_expedition_1.1.md)
-- depth 1: [Three Year Mission 1: A derelict ship discovered](STH_expedition.500.md) (`STH_expedition.500`)
-- depth 2: [The faith of the crew](STH_expedition.503.md) (`STH_expedition.503`)
-- depth 3: [Three Year Mission 3: A derelict ship discovered](STH_expedition.502.md) (`STH_expedition.502`)
-- depth 4: [`STH_expedition_3.62`](STH_expedition_3.62.md) <- **this event**
+- depth 0: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md)
+- depth 1: [Three Year Mission 1: A derelict ship discovered](https://www.stnewhorizons.org/ai/events/STH_expedition.500.md) (`STH_expedition.500`)
+- depth 2: [The faith of the crew](https://www.stnewhorizons.org/ai/events/STH_expedition.503.md) (`STH_expedition.503`)
+- depth 3: [Three Year Mission 3: A derelict ship discovered](https://www.stnewhorizons.org/ai/events/STH_expedition.502.md) (`STH_expedition.502`)
+- depth 4: [`STH_expedition_3.62`](https://www.stnewhorizons.org/ai/events/STH_expedition_3.62.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

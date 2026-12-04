@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_kobali_tissue`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_kobali_tissue](https://www.stnewhorizons.org/tech.html?focus=tech_kobali_tissue)
 
 ## Properties
@@ -26,7 +26,7 @@ The process of the revitalisation of necrotic tissue and adjustment to the DNA t
 
 All of these must be researched first:
 
-- [Anesthezine](tech_society_21805.md) (`tech_society_21805`)
+- [Anesthezine](https://www.stnewhorizons.org/ai/tech/tech_society_21805.md) (`tech_society_21805`)
 
 ## Leads to
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

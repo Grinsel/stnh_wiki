@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_q_events.7010`
-- **Listed in:** [Events > sth_q_events](groups/sth-q-events.md)
+- **Listed in:** [Events > sth_q_events](https://www.stnewhorizons.org/ai/events/groups/sth-q-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.7010](https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.7010)
 
 ## Properties
@@ -47,16 +47,16 @@ Button text key: `OK`
 
 Events that fire this event:
 
-- [Asset Acquired](operation.1006.md) (`operation.1006`) - via its own effects (not a specific option)
+- [Asset Acquired](https://www.stnewhorizons.org/ai/events/operation.1006.md) (`operation.1006`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Asset Acquired](operation.1006.md) (`operation.1006`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Asset Acquired](https://www.stnewhorizons.org/ai/events/operation.1006.md) (`operation.1006`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Asset Acquired](operation.1006.md) (`operation.1006`)
-- depth 1: [Tutorial: Assigning Assets](sth_q_events.7010.md) (`sth_q_events.7010`) <- **this event**
+- depth 0: [Asset Acquired](https://www.stnewhorizons.org/ai/events/operation.1006.md) (`operation.1006`)
+- depth 1: [Tutorial: Assigning Assets](https://www.stnewhorizons.org/ai/events/sth_q_events.7010.md) (`sth_q_events.7010`) <- **this event**
 
 ## Flags set by this event
 
@@ -64,4 +64,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

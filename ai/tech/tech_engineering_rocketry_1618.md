@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1618`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1618](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1618)
 
 ## Properties
@@ -26,13 +26,13 @@ Following the certification of the initial design, there was a desire to explore
 
 All of these must be researched first:
 
-- [Photon Torpedo](tech_engineering_photon_653.md) (`tech_engineering_photon_653`)
+- [Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_photon_653.md) (`tech_engineering_photon_653`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Type-4 Photon Torpedo](tech_engineering_rocketry_1619.md) (`tech_engineering_rocketry_1619`)
+- [Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1619.md) (`tech_engineering_rocketry_1619`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Type-4 Photon Torpedo](../components/TORPEDO_A_PHOTON_TORPEDO_4.md) (`TORPEDO_A_PHOTON_TORPEDO_4`)
-- [Light Type-4 Photon Torpedo](../components/TORPEDO_B_PHOTON_TORPEDO_4.md) (`TORPEDO_B_PHOTON_TORPEDO_4`)
-- [Medium Type-4 Photon Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_4.md) (`TORPEDO_C_PHOTON_TORPEDO_4`)
-- [Heavy Type-4 Photon Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_4.md) (`TORPEDO_D_PHOTON_TORPEDO_4`)
-- [Very Heavy Type-4 Photon Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_4.md) (`TORPEDO_E_PHOTON_TORPEDO_4`)
+- [Miniaturised Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_4.md) (`TORPEDO_A_PHOTON_TORPEDO_4`)
+- [Light Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_4.md) (`TORPEDO_B_PHOTON_TORPEDO_4`)
+- [Medium Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_4.md) (`TORPEDO_C_PHOTON_TORPEDO_4`)
+- [Heavy Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_4.md) (`TORPEDO_D_PHOTON_TORPEDO_4`)
+- [Very Heavy Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_4.md) (`TORPEDO_E_PHOTON_TORPEDO_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

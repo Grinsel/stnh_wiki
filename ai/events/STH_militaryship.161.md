@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.161`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.161](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.161)
 
 ## Properties
@@ -36,4 +36,4 @@ Button text key: `sth_good_news`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

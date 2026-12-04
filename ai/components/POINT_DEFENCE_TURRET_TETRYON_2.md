@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_TURRET_TETRYON_2`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_TETRYON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_TETRYON_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Dedicated Tetryonic Turret II: 72 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryon Turret](../tech/tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
+- [Tetryon Turret](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Tetryonic Turret III](POINT_DEFENCE_TURRET_TETRYON_3.md) (`POINT_DEFENCE_TURRET_TETRYON_3`)
-- **Upgraded from:** [Chroniton Cannon Turret](POINT_DEFENCE_CHRONITON_TETRYON_1.md) (`POINT_DEFENCE_CHRONITON_TETRYON_1`), [Hyper-Thermic Charge Turret](POINT_DEFENCE_HYPER_TETRYON_1.md) (`POINT_DEFENCE_HYPER_TETRYON_1`), [Quantum Resonance Charge Turret](POINT_DEFENCE_QUANTUM_TETRYON_1.md) (`POINT_DEFENCE_QUANTUM_TETRYON_1`), [Tetryonic Cannon Turret](POINT_DEFENCE_BASIC_TETRYON_1.md) (`POINT_DEFENCE_BASIC_TETRYON_1`)
-- **Upgrade path from here:** Dedicated Tetryonic Turret II -> [Dedicated Tetryonic Turret III](POINT_DEFENCE_TURRET_TETRYON_3.md) (`POINT_DEFENCE_TURRET_TETRYON_3`) -> [Dedicated Tetryonic Turret VI](POINT_DEFENCE_TURRET_TETRYON_4.md) (`POINT_DEFENCE_TURRET_TETRYON_4`)
+- **Upgrades to:** [Dedicated Tetryonic Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_3.md) (`POINT_DEFENCE_TURRET_TETRYON_3`)
+- **Upgraded from:** [Chroniton Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_CHRONITON_TETRYON_1.md) (`POINT_DEFENCE_CHRONITON_TETRYON_1`), [Hyper-Thermic Charge Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_HYPER_TETRYON_1.md) (`POINT_DEFENCE_HYPER_TETRYON_1`), [Quantum Resonance Charge Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_QUANTUM_TETRYON_1.md) (`POINT_DEFENCE_QUANTUM_TETRYON_1`), [Tetryonic Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BASIC_TETRYON_1.md) (`POINT_DEFENCE_BASIC_TETRYON_1`)
+- **Upgrade path from here:** Dedicated Tetryonic Turret II -> [Dedicated Tetryonic Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_3.md) (`POINT_DEFENCE_TURRET_TETRYON_3`) -> [Dedicated Tetryonic Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_4.md) (`POINT_DEFENCE_TURRET_TETRYON_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

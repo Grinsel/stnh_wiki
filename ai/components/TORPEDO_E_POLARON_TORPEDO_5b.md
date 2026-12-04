@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_POLARON_TORPEDO_5b`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_POLARON_TORPEDO_5b](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_POLARON_TORPEDO_5b)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Interlacing Polaron Torpedo: 3340 Isotons
 
 Technologies required to use this component:
 
-- [Heavy Polaron Torpedo](../tech/tech_engineering_heavy_674.md) (`tech_engineering_heavy_674`)
+- [Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_heavy_674.md) (`tech_engineering_heavy_674`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Quasi-Interlacing Polaron Torpedo](TORPEDO_E_POLARON_TORPEDO_6b.md) (`TORPEDO_E_POLARON_TORPEDO_6b`)
-- **Upgraded from:** [Very Heavy Chronometric-Shifted Polaron Torpedo](TORPEDO_E_POLARON_TORPEDO_4.md) (`TORPEDO_E_POLARON_TORPEDO_4`)
+- **Upgrades to:** [Very Heavy Quasi-Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARON_TORPEDO_6b.md) (`TORPEDO_E_POLARON_TORPEDO_6b`)
+- **Upgraded from:** [Very Heavy Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARON_TORPEDO_4.md) (`TORPEDO_E_POLARON_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

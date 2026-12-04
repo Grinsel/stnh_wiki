@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tomed.5`
-- **Listed in:** [Events > STH_tomed](groups/sth-tomed.md)
+- **Listed in:** [Events > STH_tomed](https://www.stnewhorizons.org/ai/events/groups/sth-tomed.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.5](https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.5)
 
 ## Properties
@@ -89,11 +89,11 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"romulan_tomed_incident_talshiar"*
-- Trigger event [STH_tomed.54](STH_tomed.54.md) after 15 days (random delay up to 5 days)
+- Trigger event [STH_tomed.54](https://www.stnewhorizons.org/ai/events/STH_tomed.54.md) after 15 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [`STH_tomed.54`](STH_tomed.54.md)
+- [`STH_tomed.54`](https://www.stnewhorizons.org/ai/events/STH_tomed.54.md)
 
 ### Flags set
 
@@ -103,27 +103,27 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`) - via option 3 "Speed up our cloaking tech research."
+- [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`) - via option 3 "Speed up our cloaking tech research."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_tomed.54`](STH_tomed.54.md) - from option 3
+- [`STH_tomed.54`](https://www.stnewhorizons.org/ai/events/STH_tomed.54.md) - from option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation Backs Down](STH_tomed.5.md) (`STH_tomed.5`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation Backs Down](https://www.stnewhorizons.org/ai/events/STH_tomed.5.md) (`STH_tomed.5`) <- **this event**
 
 ## Flags set by this event
 
@@ -131,4 +131,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

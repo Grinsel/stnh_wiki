@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.244`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.244](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.244)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country flag *"the_dominion"* is set
     - Global flag *"sth_dominion_cardassian_outreach_ready"* is set
-  - Trigger event [STH_dominion_story.224](STH_dominion_story.224.md) after 45 days (random delay up to 10 days)
+  - Trigger event [STH_dominion_story.224](https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.md) after 45 days (random delay up to 10 days)
 
 ## Options (2)
 
@@ -72,11 +72,11 @@ The option is only shown if:
       - Fleet flag *"dominionTrapRescueFleet"* is set
     - **The owner:**
       - Set country flag *"defeated_jemhadar_ambush"*
-    - Trigger event [STH_dominion_story.246](STH_dominion_story.246.md) after 1 days
+    - Trigger event [STH_dominion_story.246](https://www.stnewhorizons.org/ai/events/STH_dominion_story.246.md) after 1 days
 
 ### Triggers events
 
-- [The Search](STH_dominion_story.246.md) (`STH_dominion_story.246`)
+- [The Search](https://www.stnewhorizons.org/ai/events/STH_dominion_story.246.md) (`STH_dominion_story.246`)
 
 ### Flags set
 
@@ -103,7 +103,7 @@ The option is only shown if:
 Executed after the player has picked an option (whichever it is):
 
 - **Target "romulan star empire":**
-  - Trigger event [STH_dominion_story.230](STH_dominion_story.230.md) after 30 days
+  - Trigger event [STH_dominion_story.230](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) after 30 days
 
 ## Triggered by On-Actions
 
@@ -115,30 +115,30 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Contact from the Cardassian Union](STH_dominion_story.224.md) (`STH_dominion_story.224`) - from the event's own effects (not a specific option)
-- [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`) - from the event's own effects (not a specific option)
-- [The Search](STH_dominion_story.246.md) (`STH_dominion_story.246`) - from option 1
+- [Contact from the Cardassian Union](https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.md) (`STH_dominion_story.224`) - from the event's own effects (not a specific option)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`) - from the event's own effects (not a specific option)
+- [The Search](https://www.stnewhorizons.org/ai/events/STH_dominion_story.246.md) (`STH_dominion_story.246`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 13.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 13.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [A Time to Stand](STH_dominion_story.306.md) (`STH_dominion_story.306`)
-- depth 12: [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
-- depth 13: [Jem'Hadar Ambushed Defeated](STH_dominion_story.244.md) (`STH_dominion_story.244`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.md) (`STH_dominion_story.306`)
+- depth 12: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- depth 13: [Jem'Hadar Ambushed Defeated](https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.md) (`STH_dominion_story.244`) <- **this event**
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

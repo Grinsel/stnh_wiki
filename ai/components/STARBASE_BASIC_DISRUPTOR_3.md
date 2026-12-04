@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BASIC_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Resonance Disruptor: 2740 Gigawatts
 
 Technologies required to use this component:
 
-- [Mounted Resonance Disruptor](../tech/tech_physics_01756.md) (`tech_physics_01756`)
+- [Mounted Resonance Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_01756.md) (`tech_physics_01756`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Sub-Atomic Disruptor](STARBASE_BASIC_DISRUPTOR_4.md) (`STARBASE_BASIC_DISRUPTOR_4`)
-- **Upgraded from:** [Mounted Heavy Disruptor](STARBASE_BASIC_DISRUPTOR_2.md) (`STARBASE_BASIC_DISRUPTOR_2`)
+- **Upgrades to:** [Mounted Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_4.md) (`STARBASE_BASIC_DISRUPTOR_4`)
+- **Upgraded from:** [Mounted Heavy Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_2.md) (`STARBASE_BASIC_DISRUPTOR_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

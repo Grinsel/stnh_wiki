@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_stratified_579`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_stratified_579](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_stratified_579)
 
 ## Properties
@@ -26,15 +26,15 @@ For obtaining coal, and other minerals found in stratified layers; it may be nec
 
 All of these must be researched first:
 
-- [Artificial Hypersonic Elements](tech_engineering_materials_1403.md) (`tech_engineering_materials_1403`)
-- [Planetary Scale Construction](tech_starbase_4.md) (`tech_starbase_4`)
+- [Artificial Hypersonic Elements](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1403.md) (`tech_engineering_materials_1403`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_starbase_4.md) (`tech_starbase_4`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Superfluid Materials](tech_engineering_superfluid_575.md) (`tech_engineering_superfluid_575`)
-- [Zero Compression Techniques](tech_engineering_zero_583.md) (`tech_engineering_zero_583`)
+- [Superfluid Materials](https://www.stnewhorizons.org/ai/tech/tech_engineering_superfluid_575.md) (`tech_engineering_superfluid_575`)
+- [Zero Compression Techniques](https://www.stnewhorizons.org/ai/tech/tech_engineering_zero_583.md) (`tech_engineering_zero_583`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

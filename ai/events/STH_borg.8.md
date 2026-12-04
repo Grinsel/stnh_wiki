@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.8`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.8](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.8)
 
 ## Properties
@@ -92,11 +92,11 @@ The option can only be picked if:
 ### Effects
 
 - Set country flag *"borg_research_conversion_physics"*
-- Trigger event [STH_borg.9](STH_borg.9.md)
+- Trigger event [STH_borg.9](https://www.stnewhorizons.org/ai/events/STH_borg.9.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.9.md) (`STH_borg.9`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`)
 
 ### Flags set
 
@@ -119,11 +119,11 @@ The option can only be picked if:
 ### Effects
 
 - Set country flag *"borg_research_conversion_society"*
-- Trigger event [STH_borg.9](STH_borg.9.md)
+- Trigger event [STH_borg.9](https://www.stnewhorizons.org/ai/events/STH_borg.9.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.9.md) (`STH_borg.9`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`)
 
 ### Flags set
 
@@ -146,11 +146,11 @@ The option can only be picked if:
 ### Effects
 
 - Set country flag *"borg_research_conversion_engineering"*
-- Trigger event [STH_borg.9](STH_borg.9.md)
+- Trigger event [STH_borg.9](https://www.stnewhorizons.org/ai/events/STH_borg.9.md)
 
 ### Triggers events
 
-- [Data Assimilation](STH_borg.9.md) (`STH_borg.9`)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`)
 
 ### Flags set
 
@@ -170,24 +170,24 @@ Button text key: `DONE`
 
 Events that fire this event:
 
-- [Data Assimilation](STH_borg.9.md) (`STH_borg.9`) - via option 1 "Tier 1.", option 2 "Tier 2.", option 3 "Tier 3.", option 4 "Tier 4.", option 5 "Tier 5.", option 6 "Tier 6.", option 7 "Tier 7.", option 8 "Tier 8.", option 9 "Tier 9.", option 10 "Tier 10.", option 11 "Tier 11.", option 12 "Return to Access Menu."
-- [`STH_borg.10`](STH_borg.10.md) - via its own effects (not a specific option)
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`) - via option 1 "Tier 1.", option 2 "Tier 2.", option 3 "Tier 3.", option 4 "Tier 4.", option 5 "Tier 5.", option 6 "Tier 6.", option 7 "Tier 7.", option 8 "Tier 8.", option 9 "Tier 9.", option 10 "Tier 10.", option 11 "Tier 11.", option 12 "Return to Access Menu."
+- [`STH_borg.10`](https://www.stnewhorizons.org/ai/events/STH_borg.10.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Data Assimilation](STH_borg.9.md) (`STH_borg.9`) - from option 1, option 2, option 3
+- [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.10`](STH_borg.10.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.10`](https://www.stnewhorizons.org/ai/events/STH_borg.10.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.10`](STH_borg.10.md)
-- depth 1: [Data Assimilation](STH_borg.8.md) (`STH_borg.8`) <- **this event**
-- depth 2: [Data Assimilation](STH_borg.9.md) (`STH_borg.9`)
+- depth 0: [`STH_borg.10`](https://www.stnewhorizons.org/ai/events/STH_borg.10.md)
+- depth 1: [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.8.md) (`STH_borg.8`) <- **this event**
+- depth 2: [Data Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.9.md) (`STH_borg.9`)
 
 ## Flags set by this event
 
@@ -195,4 +195,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

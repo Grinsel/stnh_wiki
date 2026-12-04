@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_science.3020`
-- **Listed in:** [Events > STH_science](groups/sth-science.md)
+- **Listed in:** [Events > STH_science](https://www.stnewhorizons.org/ai/events/groups/sth-science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.3020](https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.3020)
 
 ## Properties
@@ -81,11 +81,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.3030](STH_science.3030.md)
+  - Trigger event [STH_science.3030](https://www.stnewhorizons.org/ai/events/STH_science.3030.md)
 
 ### Triggers events
 
-- [Dominion Sciences](STH_science.3030.md) (`STH_science.3030`)
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3030.md) (`STH_science.3030`)
 
 ## Option 4 of 5: Research rare or special technologies.
 
@@ -103,11 +103,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.3040](STH_science.3040.md)
+  - Trigger event [STH_science.3040](https://www.stnewhorizons.org/ai/events/STH_science.3040.md)
 
 ### Triggers events
 
-- [Dominion Sciences](STH_science.3040.md) (`STH_science.3040`)
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3040.md) (`STH_science.3040`)
 
 ## Option 5 of 5: End Session.
 
@@ -128,35 +128,35 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 14 "Dominion Science Institute Menu."
-- [`STH_science.1`](STH_science.1.md) - via its own effects (not a specific option)
-- [`STH_science.3000`](STH_science.3000.md) - via its own effects (not a specific option)
-- [Dominion Sciences](STH_science.3030.md) (`STH_science.3030`) - via option 4 "Back."
-- [Dominion Sciences](STH_science.3040.md) (`STH_science.3040`) - via option 7 "Back."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 14 "Dominion Science Institute Menu."
+- [`STH_science.1`](https://www.stnewhorizons.org/ai/events/STH_science.1.md) - via its own effects (not a specific option)
+- [`STH_science.3000`](https://www.stnewhorizons.org/ai/events/STH_science.3000.md) - via its own effects (not a specific option)
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3030.md) (`STH_science.3030`) - via option 4 "Back."
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3040.md) (`STH_science.3040`) - via option 7 "Back."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Dominion Sciences](STH_science.3030.md) (`STH_science.3030`) - from option 3
-- [Dominion Sciences](STH_science.3040.md) (`STH_science.3040`) - from option 4
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3030.md) (`STH_science.3030`) - from option 3
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3040.md) (`STH_science.3040`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Dominion Sciences](STH_science.3020.md) (`STH_science.3020`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3020.md) (`STH_science.3020`) <- **this event**
 
 ## Flags set by this event
 
@@ -164,4 +164,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

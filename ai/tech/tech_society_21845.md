@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21845`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21845](https://www.stnewhorizons.org/tech.html?focus=tech_society_21845)
 
 ## Properties
@@ -26,13 +26,13 @@ Bombarding a world with asteroids allows water to form in the atmosphere of cert
 
 All of these must be researched first:
 
-- [Modular Habitation Dome](tech_society_12544.md) (`tech_society_12544`)
+- [Modular Habitation Dome](https://www.stnewhorizons.org/ai/tech/tech_society_12544.md) (`tech_society_12544`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Magma Sculpting](tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`)
+- [Advanced Magma Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

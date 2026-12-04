@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.57`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.57](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.57)
 
 ## Properties
@@ -77,18 +77,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Earth, Destroyed !](STH_united_earth_story.56.md) (`STH_united_earth_story.56`) - via option 2 "Donate 50 energy."
+- [Earth, Destroyed !](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.md) (`STH_united_earth_story.56`) - via option 2 "Donate 50 energy."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Earth, Destroyed !](STH_united_earth_story.56.md) (`STH_united_earth_story.56`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Earth, Destroyed !](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.md) (`STH_united_earth_story.56`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Earth, Destroyed !](STH_united_earth_story.56.md) (`STH_united_earth_story.56`)
-- depth 1: [Generous Donations](STH_united_earth_story.57.md) (`STH_united_earth_story.57`) <- **this event**
-- depth 1: [Generous Donations](STH_united_earth_story.58.md) (`STH_united_earth_story.58`)
-- depth 1: [Generous Donations](STH_united_earth_story.59.md) (`STH_united_earth_story.59`)
+- depth 0: [Earth, Destroyed !](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.md) (`STH_united_earth_story.56`)
+- depth 1: [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.md) (`STH_united_earth_story.57`) <- **this event**
+- depth 1: [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.md) (`STH_united_earth_story.58`)
+- depth 1: [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.md) (`STH_united_earth_story.59`)
 
 ## Flags set by this event
 
@@ -96,4 +96,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

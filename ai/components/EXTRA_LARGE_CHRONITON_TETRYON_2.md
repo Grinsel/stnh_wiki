@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_CHRONITON_TETRYON_2`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_CHRONITON_TETRYON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_CHRONITON_TETRYON_2)
 
 ## Properties
@@ -37,7 +37,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Chronometric Chroniton Cannon](../tech/tech_physics_particles_764.md) (`tech_physics_particles_764`)
+- [Chronometric Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_764.md) (`tech_physics_particles_764`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`EXTRA_LARGE_CHRONITON_TETRYON_3`](EXTRA_LARGE_CHRONITON_TETRYON_3.md)
-- **Upgraded from:** [Very Heavy Chroniton Cannon](EXTRA_LARGE_CHRONITON_TETRYON_1.md) (`EXTRA_LARGE_CHRONITON_TETRYON_1`)
-- **Upgrade path from here:** EXTRA_LARGE_CHRONITON_TETRYON_2 -> [`EXTRA_LARGE_CHRONITON_TETRYON_3`](EXTRA_LARGE_CHRONITON_TETRYON_3.md) -> [`EXTRA_LARGE_CHRONITON_TETRYON_4`](EXTRA_LARGE_CHRONITON_TETRYON_4.md) -> [Very Heavy Temporal Wake Cannon](EXTRA_LARGE_CHRONITON_TETRYON_5.md) (`EXTRA_LARGE_CHRONITON_TETRYON_5`) -> [Very Heavy Anoraxian Temporal Wake Weapon](EXTRA_LARGE_CHRONITON_TETRYON_6.md) (`EXTRA_LARGE_CHRONITON_TETRYON_6`)
+- **Upgrades to:** [`EXTRA_LARGE_CHRONITON_TETRYON_3`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_3.md)
+- **Upgraded from:** [Very Heavy Chroniton Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_1.md) (`EXTRA_LARGE_CHRONITON_TETRYON_1`)
+- **Upgrade path from here:** EXTRA_LARGE_CHRONITON_TETRYON_2 -> [`EXTRA_LARGE_CHRONITON_TETRYON_3`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_3.md) -> [`EXTRA_LARGE_CHRONITON_TETRYON_4`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_4.md) -> [Very Heavy Temporal Wake Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_5.md) (`EXTRA_LARGE_CHRONITON_TETRYON_5`) -> [Very Heavy Anoraxian Temporal Wake Weapon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_6.md) (`EXTRA_LARGE_CHRONITON_TETRYON_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_D_5_E`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_5_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_5_E)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Parametallic Plating](../tech/tech_engineering_parametallic_622.md) (`tech_engineering_parametallic_622`)
+- [Parametallic Plating](https://www.stnewhorizons.org/ai/tech/tech_engineering_parametallic_622.md) (`tech_engineering_parametallic_622`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-5 Non-Reactive Victurium Hull](REQUIRED_HULL_D_6_E.md) (`REQUIRED_HULL_D_6_E`)
-- **Upgraded from:** [Type-5 Modular Duranium Plating Hull](REQUIRED_HULL_D_4_E.md) (`REQUIRED_HULL_D_4_E`)
-- **Upgrade path from here:** Type-5 Parametallic Magnesite Hull -> [Type-5 Non-Reactive Victurium Hull](REQUIRED_HULL_D_6_E.md) (`REQUIRED_HULL_D_6_E`) -> [Type-5 Duranide Alloy Hull](REQUIRED_HULL_D_7_E.md) (`REQUIRED_HULL_D_7_E`) -> [Type-5 Plasticised Tritanium Mesh](REQUIRED_HULL_D_8_E.md) (`REQUIRED_HULL_D_8_E`)
+- **Upgrades to:** [Type-5 Non-Reactive Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_6_E.md) (`REQUIRED_HULL_D_6_E`)
+- **Upgraded from:** [Type-5 Modular Duranium Plating Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_4_E.md) (`REQUIRED_HULL_D_4_E`)
+- **Upgrade path from here:** Type-5 Parametallic Magnesite Hull -> [Type-5 Non-Reactive Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_6_E.md) (`REQUIRED_HULL_D_6_E`) -> [Type-5 Duranide Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_7_E.md) (`REQUIRED_HULL_D_7_E`) -> [Type-5 Plasticised Tritanium Mesh](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_8_E.md) (`REQUIRED_HULL_D_8_E`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

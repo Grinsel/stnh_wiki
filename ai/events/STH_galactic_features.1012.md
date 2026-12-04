@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.1012`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.1012](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.1012)
 
 ## Properties
@@ -76,21 +76,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [D'Arsay Array](STH_galactic_features.1011.md) (`STH_galactic_features.1011`) - via option 1 "Purge the station and \[Root.Fleet.GetName\]."
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1011.md) (`STH_galactic_features.1011`) - via option 1 "Purge the station and \[Root.Fleet.GetName\]."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [D'Arsay Array](STH_galactic_features.1011.md) (`STH_galactic_features.1011`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1011.md) (`STH_galactic_features.1011`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [D'Arsay Array](STH_galactic_features.1011.md) (`STH_galactic_features.1011`)
-- depth 1: [D'Arsay Array](STH_galactic_features.1012.md) (`STH_galactic_features.1012`) <- **this event**
-- depth 1: [D'Arsay Array](STH_galactic_features.1013.md) (`STH_galactic_features.1013`)
-- depth 1: [D'Arsay Array](STH_galactic_features.1014.md) (`STH_galactic_features.1014`)
-- depth 2: [D'Arsay Array](STH_galactic_features.1015.md) (`STH_galactic_features.1015`)
-- depth 3: [D'Arsay Array](STH_galactic_features.1016.md) (`STH_galactic_features.1016`)
+- depth 0: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1011.md) (`STH_galactic_features.1011`)
+- depth 1: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1012.md) (`STH_galactic_features.1012`) <- **this event**
+- depth 1: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1013.md) (`STH_galactic_features.1013`)
+- depth 1: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1014.md) (`STH_galactic_features.1014`)
+- depth 2: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1015.md) (`STH_galactic_features.1015`)
+- depth 3: [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1016.md) (`STH_galactic_features.1016`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.45`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.45](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.45)
 
 ## Properties
@@ -43,7 +43,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.46](STH_redemption.46.md) after 3 days
+  - Trigger event [STH_redemption.46](https://www.stnewhorizons.org/ai/events/STH_redemption.46.md) after 3 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_ruling_house"* is set
@@ -236,16 +236,16 @@ Button text key: `STH_redemption.45.a`
 
 Events this event fires:
 
-- [Klingon Chancellor Dies](STH_redemption.46.md) (`STH_redemption.46`) - from the event's own effects (not a specific option)
+- [Klingon Chancellor Dies](https://www.stnewhorizons.org/ai/events/STH_redemption.46.md) (`STH_redemption.46`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Chancellor is Dead...](STH_redemption.45.md) (`STH_redemption.45`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Chancellor is Dead...](https://www.stnewhorizons.org/ai/events/STH_redemption.45.md) (`STH_redemption.45`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Chancellor is Dead...](STH_redemption.45.md) (`STH_redemption.45`) <- **this event**
-- depth 1: [Klingon Chancellor Dies](STH_redemption.46.md) (`STH_redemption.46`)
+- depth 0: [The Chancellor is Dead...](https://www.stnewhorizons.org/ai/events/STH_redemption.45.md) (`STH_redemption.45`) <- **this event**
+- depth 1: [Klingon Chancellor Dies](https://www.stnewhorizons.org/ai/events/STH_redemption.46.md) (`STH_redemption.46`)
 
 ## Flags set by this event
 
@@ -253,4 +253,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

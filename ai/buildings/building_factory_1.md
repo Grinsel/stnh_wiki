@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_factory_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_factory_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_factory_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Manufacturing Building Mass-produced consumer goods ranging from furniture to ai
 
 All of these technologies must be researched before the building becomes available:
 
-- [Urban Planning](../tech/tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
+- [Urban Planning](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
 
 ## Upgrades To
 
-- [Civilian Fabricator Complex](building_factory_2.md) (`building_factory_2`)
+- [Civilian Fabricator Complex](https://www.stnewhorizons.org/ai/buildings/building_factory_2.md) (`building_factory_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Civilian Industrial Centre](building_factory_1.md) (`building_factory_1`) (this building)
-2. [Civilian Fabricator Complex](building_factory_2.md) (`building_factory_2`)
-3. [Civilian-Grade Nano-Chambers Replicator](building_factory_3.md) (`building_factory_3`)
-4. [Main Civilian-Grade Replicator](building_factory_4.md) (`building_factory_4`)
+1. [Civilian Industrial Centre](https://www.stnewhorizons.org/ai/buildings/building_factory_1.md) (`building_factory_1`) (this building)
+2. [Civilian Fabricator Complex](https://www.stnewhorizons.org/ai/buildings/building_factory_2.md) (`building_factory_2`)
+3. [Civilian-Grade Nano-Chambers Replicator](https://www.stnewhorizons.org/ai/buildings/building_factory_3.md) (`building_factory_3`)
+4. [Main Civilian-Grade Replicator](https://www.stnewhorizons.org/ai/buildings/building_factory_4.md) (`building_factory_4`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Artisan](../jobs/artisan.md) (`artisan`): +100 (triggered planet modifier, only while its condition is met)
+- [Artisan](https://www.stnewhorizons.org/ai/jobs/artisan.md) (`artisan`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_29`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_29](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_29)
 
 ## Properties
@@ -26,16 +26,16 @@ The idea of a small independently powered sensor station is an old one, but with
 
 All of these must be researched first:
 
-- [Virtual Intelligence](tech_physics_administrative_3.md) (`tech_physics_administrative_3`)
+- [Virtual Intelligence](https://www.stnewhorizons.org/ai/tech/tech_physics_administrative_3.md) (`tech_physics_administrative_3`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Field Research Corp](tech_physics_computing_67.md) (`tech_physics_computing_67`)
-- [Gravimetric Signal Jammer](tech_physics_computing_60.md) (`tech_physics_computing_60`)
-- [Self-Adapting Anti-Viral Software](tech_physics_computing_68.md) (`tech_physics_computing_68`)
-- [Self-Evolving Logic](tech_physics_11095.md) (`tech_physics_11095`)
+- [Field Research Corp](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_67.md) (`tech_physics_computing_67`)
+- [Gravimetric Signal Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_60.md) (`tech_physics_computing_60`)
+- [Self-Adapting Anti-Viral Software](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_68.md) (`tech_physics_computing_68`)
+- [Self-Evolving Logic](https://www.stnewhorizons.org/ai/tech/tech_physics_11095.md) (`tech_physics_11095`)
 
 ## Effects
 
@@ -55,8 +55,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Subspace Differential Sensor Suite](../components/required_tactical_range_sensor.md) (`required_tactical_range_sensor`)
+- [Subspace Differential Sensor Suite](https://www.stnewhorizons.org/ai/components/required_tactical_range_sensor.md) (`required_tactical_range_sensor`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

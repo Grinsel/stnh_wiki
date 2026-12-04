@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_orb_of_emissary`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_orb_of_emissary](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_orb_of_emissary)
 
 ## Description
@@ -57,7 +57,7 @@ Description: The Orb of Emissary is one of the Orbs sent by the Wormhole Entitie
   - **Then do:**
     - **Randomly choose one of:**
       - **60:**
-        - Trigger event [STH_bajoran_mechanics.136](../events/STH_bajoran_mechanics.136.md)
+        - Trigger event [STH_bajoran_mechanics.136](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.136.md)
       - **40:**
         - **Modifier:**
           - `add = -10`
@@ -71,9 +71,9 @@ Description: The Orb of Emissary is one of the Orbs sent by the Wormhole Entitie
         - **Modifier:**
           - `add = -10`
           - Set variable *"bajoranPiety"* = \[object Object\]
-        - Trigger event [STH_bajoran_mechanics.137](../events/STH_bajoran_mechanics.137.md)
+        - Trigger event [STH_bajoran_mechanics.137](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.137.md)
   - **Otherwise:**
-    - Trigger event [STH_relic_hunters.2200](../events/STH_relic_hunters.2200.md)
+    - Trigger event [STH_relic_hunters.2200](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.2200.md)
 - *Examine the Orb*
 - *Relic Activation Cooldown: 600*
 - ***Behind the scenes:***
@@ -154,4 +154,4 @@ hidden_effect = {
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

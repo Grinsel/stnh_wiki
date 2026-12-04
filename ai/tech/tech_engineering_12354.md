@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12354`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12354](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12354)
 
 ## Properties
@@ -36,7 +36,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +25% Warp Speed (`ship_interstellar_speed_mult` = `0.25`; via component [Quantum Slipstream Deflector](../components/required_tactical_pathfinder.md) (`required_tactical_pathfinder`))
+- +25% Warp Speed (`ship_interstellar_speed_mult` = `0.25`; via component [Quantum Slipstream Deflector](https://www.stnewhorizons.org/ai/components/required_tactical_pathfinder.md) (`required_tactical_pathfinder`))
 
 ## Unlocks
 
@@ -59,16 +59,16 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Quantum Slipstream Deflector](../components/required_tactical_pathfinder.md) (`required_tactical_pathfinder`)
+- [Quantum Slipstream Deflector](https://www.stnewhorizons.org/ai/components/required_tactical_pathfinder.md) (`required_tactical_pathfinder`)
 
 ### Ship types (5)
 
-- [Command Cruiser II](../ships/fed_command_cruiser_excalibur.md) (`fed_command_cruiser_excalibur`)
-- [Explorer VII](../ships/fed_explorer_pathfinder.md) (`fed_explorer_pathfinder`)
-- [Flagship VIIIa](../ships/fed_flagship_excalibur.md) (`fed_flagship_excalibur`)
-- [Flagship VIIIb](../ships/fed_flagship_polaris.md) (`fed_flagship_polaris`)
-- [Experimental Heavy Cruiser](../ships/fed_heavy_cruiser_polaris.md) (`fed_heavy_cruiser_polaris`)
+- [Command Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_command_cruiser_excalibur.md) (`fed_command_cruiser_excalibur`)
+- [Explorer VII](https://www.stnewhorizons.org/ai/ships/fed_explorer_pathfinder.md) (`fed_explorer_pathfinder`)
+- [Flagship VIIIa](https://www.stnewhorizons.org/ai/ships/fed_flagship_excalibur.md) (`fed_flagship_excalibur`)
+- [Flagship VIIIb](https://www.stnewhorizons.org/ai/ships/fed_flagship_polaris.md) (`fed_flagship_polaris`)
+- [Experimental Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_polaris.md) (`fed_heavy_cruiser_polaris`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

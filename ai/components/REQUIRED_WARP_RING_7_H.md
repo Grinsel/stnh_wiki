@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_RING_7_H`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](groups/utility.small.component-set-required-warp.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 3 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_RING_7_H](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_RING_7_H)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Pivot-Spin Coleopteric Ring](../tech/tech_physics_field_manipulation_164.md) (`tech_physics_field_manipulation_164`)
+- [Pivot-Spin Coleopteric Ring](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_164.md) (`tech_physics_field_manipulation_164`)
 
 ## Resources
 
@@ -64,8 +64,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-8 Multi-Ring Mk. VIII Coleopteric Warp Engine](REQUIRED_WARP_RING_8_H.md) (`REQUIRED_WARP_RING_8_H`)
-- **Upgraded from:** [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](REQUIRED_WARP_RING_6_H.md) (`REQUIRED_WARP_RING_6_H`)
+- **Upgrades to:** [Type-8 Multi-Ring Mk. VIII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_8_H.md) (`REQUIRED_WARP_RING_8_H`)
+- **Upgraded from:** [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_H.md) (`REQUIRED_WARP_RING_6_H`)
 
 ## Same component set
 
@@ -73,4 +73,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

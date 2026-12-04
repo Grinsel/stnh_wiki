@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_crisis.512`
-- **Listed in:** [Events > STH_undine_crisis](groups/sth-undine-crisis.md)
+- **Listed in:** [Events > STH_undine_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.512](https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.512)
 
 ## Properties
@@ -48,17 +48,17 @@ Button text key: `BORG_UNDERSTOOD`
 
 Events that fire this event:
 
-- [Assimilation Failure](STH_undine_crisis.511.md) (`STH_undine_crisis.511`) - via option 1 "Allocate research nodes."
+- [Assimilation Failure](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.md) (`STH_undine_crisis.511`) - via option 1 "Allocate research nodes."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Assimilation Failure](STH_undine_crisis.511.md) (`STH_undine_crisis.511`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Assimilation Failure](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.md) (`STH_undine_crisis.511`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Assimilation Failure](STH_undine_crisis.511.md) (`STH_undine_crisis.511`)
-- depth 1: [Assimilation Success](STH_undine_crisis.512.md) (`STH_undine_crisis.512`) <- **this event**
+- depth 0: [Assimilation Failure](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.511.md) (`STH_undine_crisis.511`)
+- depth 1: [Assimilation Success](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.512.md) (`STH_undine_crisis.512`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

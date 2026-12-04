@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_espionage_decrypt_2`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_espionage_decrypt_2](https://www.stnewhorizons.org/tech.html?focus=tech_espionage_decrypt_2)
 
 ## Properties
@@ -26,14 +26,14 @@ The war between hacking and cyber defense continues with advancement in processi
 
 All of these must be researched first:
 
-- [Decryption Protocols](tech_espionage_decrypt_1.md) (`tech_espionage_decrypt_1`)
-- [Improved Encryption Protocols](tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`)
+- [Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_1.md) (`tech_espionage_decrypt_1`)
+- [Improved Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Decryption Protocols](tech_espionage_decrypt_3.md) (`tech_espionage_decrypt_3`)
+- [Advanced Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_3.md) (`tech_espionage_decrypt_3`)
 
 ## Effects (1)
 
@@ -47,4 +47,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

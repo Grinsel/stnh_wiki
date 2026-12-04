@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_science.300`
-- **Listed in:** [Events > STH_science](groups/sth-science.md)
+- **Listed in:** [Events > STH_science](https://www.stnewhorizons.org/ai/events/groups/sth-science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.300](https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.300)
 
 ## Properties
@@ -277,11 +277,11 @@ The option is only shown if:
   - Tech: Raven Class Refit
   - +0.85 Progress
 - ***Behind the scenes:***
-  - Trigger event [STH_science.310](STH_science.310.md) after 5 days (random delay up to 10 days)
+  - Trigger event [STH_science.310](https://www.stnewhorizons.org/ai/events/STH_science.310.md) after 5 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Raven Class Science Ship](STH_science.310.md) (`STH_science.310`)
+- [Raven Class Science Ship](https://www.stnewhorizons.org/ai/events/STH_science.310.md) (`STH_science.310`)
 
 ### Flags set
 
@@ -318,11 +318,11 @@ The option is only shown if:
 - Gain Energy Credits -500, Engineering Research -50
 - Set country flag *"xahean_tech_researching"*
 - ***Behind the scenes:***
-  - Trigger event [STH_science.311](STH_science.311.md) after 400 days (random delay up to 10 days)
+  - Trigger event [STH_science.311](https://www.stnewhorizons.org/ai/events/STH_science.311.md) after 400 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Xahean Dilithium Manufacturing](STH_science.311.md) (`STH_science.311`)
+- [Xahean Dilithium Manufacturing](https://www.stnewhorizons.org/ai/events/STH_science.311.md) (`STH_science.311`)
 
 ### Flags set
 
@@ -1158,12 +1158,12 @@ Button text key: `STH_science.10.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_science.10](STH_science.10.md)
+  - Trigger event [STH_science.10](https://www.stnewhorizons.org/ai/events/STH_science.10.md)
   - Remove country flag *"naval_science_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`)
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`)
 
 ## After Effects
 
@@ -1176,33 +1176,33 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`) - via option 4 "Research rare or special technologies."
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`) - via option 4 "Research rare or special technologies."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`) - from option 30
-- [Raven Class Science Ship](STH_science.310.md) (`STH_science.310`) - from option 5
-- [Xahean Dilithium Manufacturing](STH_science.311.md) (`STH_science.311`) - from option 6
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`) - from option 30
+- [Raven Class Science Ship](https://www.stnewhorizons.org/ai/events/STH_science.310.md) (`STH_science.310`) - from option 5
+- [Xahean Dilithium Manufacturing](https://www.stnewhorizons.org/ai/events/STH_science.311.md) (`STH_science.311`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`)
-- depth 10: [Starfleet Science and Engineering](STH_science.300.md) (`STH_science.300`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`)
+- depth 10: [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.300.md) (`STH_science.300`) <- **this event**
 
 ## Flags set by this event
 
@@ -1210,4 +1210,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

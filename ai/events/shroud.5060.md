@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `shroud.5060`
-- **Listed in:** [Events > shroud](groups/shroud.md)
+- **Listed in:** [Events > shroud](https://www.stnewhorizons.org/ai/events/groups/shroud.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.5060](https://www.stnewhorizons.org/events.html?namespace=shroud&selectedEvent=shroud.5060)
 
 ## Properties
@@ -64,20 +64,20 @@ Button text key: `UNFORTUNATE`
 
 Events that fire this event:
 
-- [`shroud.5059`](shroud.5059.md) - via its own effects (not a specific option)
+- [`shroud.5059`](https://www.stnewhorizons.org/ai/events/shroud.5059.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`shroud.5051`](shroud.5051.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`shroud.5051`](https://www.stnewhorizons.org/ai/events/shroud.5051.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`shroud.5051`](shroud.5051.md)
-- depth 1: [`shroud.5054`](shroud.5054.md)
-- depth 1: [`shroud.5059`](shroud.5059.md)
-- depth 2: [Proxy Warmongering Revealed](shroud.5055.md) (`shroud.5055`)
-- depth 2: [Proxy Warmongering Revealed](shroud.5060.md) (`shroud.5060`) <- **this event**
+- depth 0: [`shroud.5051`](https://www.stnewhorizons.org/ai/events/shroud.5051.md)
+- depth 1: [`shroud.5054`](https://www.stnewhorizons.org/ai/events/shroud.5054.md)
+- depth 1: [`shroud.5059`](https://www.stnewhorizons.org/ai/events/shroud.5059.md)
+- depth 2: [Proxy Warmongering Revealed](https://www.stnewhorizons.org/ai/events/shroud.5055.md) (`shroud.5055`)
+- depth 2: [Proxy Warmongering Revealed](https://www.stnewhorizons.org/ai/events/shroud.5060.md) (`shroud.5060`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

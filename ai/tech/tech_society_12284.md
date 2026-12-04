@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12284`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12284](https://www.stnewhorizons.org/tech.html?focus=tech_society_12284)
 
 ## Properties
@@ -48,19 +48,19 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (13)
 
-- [Type-2 Militia](../components/REQUIRED_CREW_BAJ_B.md) (`REQUIRED_CREW_BAJ_B`)
-- [Type-3 Militia](../components/REQUIRED_CREW_BAJ_C.md) (`REQUIRED_CREW_BAJ_C`)
-- [Type-4 Militia](../components/REQUIRED_CREW_BAJ_D.md) (`REQUIRED_CREW_BAJ_D`)
-- [Type-5 Militia](../components/REQUIRED_CREW_BAJ_E.md) (`REQUIRED_CREW_BAJ_E`)
-- [Type-6 Militia](../components/REQUIRED_CREW_BAJ_F.md) (`REQUIRED_CREW_BAJ_F`)
-- [Type-7 Militia](../components/REQUIRED_CREW_BAJ_G.md) (`REQUIRED_CREW_BAJ_G`)
-- [Type-8 Militia](../components/REQUIRED_CREW_BAJ_H.md) (`REQUIRED_CREW_BAJ_H`)
-- [Type-9 Militia](../components/REQUIRED_CREW_BAJ_I.md) (`REQUIRED_CREW_BAJ_I`)
-- [Type-10 Militia](../components/REQUIRED_CREW_BAJ_J.md) (`REQUIRED_CREW_BAJ_J`)
-- [Type-12 Militia](../components/REQUIRED_CREW_BAJ_K.md) (`REQUIRED_CREW_BAJ_K`)
-- [Type-14 Militia](../components/REQUIRED_CREW_BAJ_L.md) (`REQUIRED_CREW_BAJ_L`)
-- [Type-16 Militia](../components/REQUIRED_CREW_BAJ_M.md) (`REQUIRED_CREW_BAJ_M`)
-- [Type-20 Militia](../components/REQUIRED_CREW_BAJ_O.md) (`REQUIRED_CREW_BAJ_O`)
+- [Type-2 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_B.md) (`REQUIRED_CREW_BAJ_B`)
+- [Type-3 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_C.md) (`REQUIRED_CREW_BAJ_C`)
+- [Type-4 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_D.md) (`REQUIRED_CREW_BAJ_D`)
+- [Type-5 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_E.md) (`REQUIRED_CREW_BAJ_E`)
+- [Type-6 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_F.md) (`REQUIRED_CREW_BAJ_F`)
+- [Type-7 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_G.md) (`REQUIRED_CREW_BAJ_G`)
+- [Type-8 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_H.md) (`REQUIRED_CREW_BAJ_H`)
+- [Type-9 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_I.md) (`REQUIRED_CREW_BAJ_I`)
+- [Type-10 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_J.md) (`REQUIRED_CREW_BAJ_J`)
+- [Type-12 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_K.md) (`REQUIRED_CREW_BAJ_K`)
+- [Type-14 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_L.md) (`REQUIRED_CREW_BAJ_L`)
+- [Type-16 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_M.md) (`REQUIRED_CREW_BAJ_M`)
+- [Type-20 Militia](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_BAJ_O.md) (`REQUIRED_CREW_BAJ_O`)
 
 ## Faction availability
 
@@ -70,4 +70,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

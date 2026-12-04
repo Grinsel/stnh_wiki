@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tribbles.21`
-- **Listed in:** [Events > STH_tribbles](groups/sth-tribbles.md)
+- **Listed in:** [Events > STH_tribbles](https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.21](https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.21)
 
 ## Properties
@@ -100,16 +100,16 @@ Button text key: `STH_tribbles.21.b`
 
 Events that fire this event:
 
-- [`STH_tribbles.20`](STH_tribbles.20.md) - via its own effects (not a specific option)
+- [`STH_tribbles.20`](https://www.stnewhorizons.org/ai/events/STH_tribbles.20.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_tribbles.20`](STH_tribbles.20.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_tribbles.20`](https://www.stnewhorizons.org/ai/events/STH_tribbles.20.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tribbles.20`](STH_tribbles.20.md)
-- depth 1: [The Great Tribble Hunt](STH_tribbles.21.md) (`STH_tribbles.21`) <- **this event**
+- depth 0: [`STH_tribbles.20`](https://www.stnewhorizons.org/ai/events/STH_tribbles.20.md)
+- depth 1: [The Great Tribble Hunt](https://www.stnewhorizons.org/ai/events/STH_tribbles.21.md) (`STH_tribbles.21`) <- **this event**
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

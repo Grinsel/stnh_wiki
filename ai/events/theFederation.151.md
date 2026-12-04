@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.151`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.151](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.151)
 
 ## Properties
@@ -56,11 +56,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [theFederation.152](theFederation.152.md) after 14 days (random delay up to 7 days)
+    - Trigger event [theFederation.152](https://www.stnewhorizons.org/ai/events/theFederation.152.md) after 14 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Proposed Neutral Zone](theFederation.152.md) (`theFederation.152`)
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.152.md) (`theFederation.152`)
 
 ## Option 2 of 7: 50 years.
 
@@ -76,11 +76,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [theFederation.153](theFederation.153.md) after 14 days (random delay up to 7 days)
+    - Trigger event [theFederation.153](https://www.stnewhorizons.org/ai/events/theFederation.153.md) after 14 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Proposed Neutral Zone](theFederation.153.md) (`theFederation.153`)
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.153.md) (`theFederation.153`)
 
 ## Option 3 of 7: 100 years.
 
@@ -96,11 +96,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [theFederation.154](theFederation.154.md) after 14 days (random delay up to 7 days)
+    - Trigger event [theFederation.154](https://www.stnewhorizons.org/ai/events/theFederation.154.md) after 14 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Proposed Neutral Zone](theFederation.154.md) (`theFederation.154`)
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.154.md) (`theFederation.154`)
 
 ## Option 4 of 7: 25 years.
 
@@ -116,11 +116,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [theFederation.152](theFederation.152.md) after 14 days (random delay up to 7 days)
+    - Trigger event [theFederation.152](https://www.stnewhorizons.org/ai/events/theFederation.152.md) after 14 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Proposed Neutral Zone](theFederation.152.md) (`theFederation.152`)
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.152.md) (`theFederation.152`)
 
 ## Option 5 of 7: 50 years.
 
@@ -136,11 +136,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [theFederation.153](theFederation.153.md) after 14 days (random delay up to 7 days)
+    - Trigger event [theFederation.153](https://www.stnewhorizons.org/ai/events/theFederation.153.md) after 14 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Proposed Neutral Zone](theFederation.153.md) (`theFederation.153`)
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.153.md) (`theFederation.153`)
 
 ## Option 6 of 7: 100 years.
 
@@ -156,11 +156,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [theFederation.154](theFederation.154.md) after 14 days (random delay up to 7 days)
+    - Trigger event [theFederation.154](https://www.stnewhorizons.org/ai/events/theFederation.154.md) after 14 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Proposed Neutral Zone](theFederation.154.md) (`theFederation.154`)
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.154.md) (`theFederation.154`)
 
 ## Option 7 of 7: Back.
 
@@ -175,47 +175,47 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.150](theFederation.150.md)
+  - Trigger event [theFederation.150](https://www.stnewhorizons.org/ai/events/theFederation.150.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [The Treaty of Algeron](STH_tomed.34.md) (`STH_tomed.34`) - via option 1 "Establish a neutral zone."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`) - via option 1 "Create Neutral Zone along \[borderCountry1.GetSpeciesName\] border.", option 2 "Create Neutral Zone along \[borderCountry2.GetSpeciesName\] border.", option 3 "Create Neutral Zone along \[borderCountry3.GetSpeciesName\] border."
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.34.md) (`STH_tomed.34`) - via option 1 "Establish a neutral zone."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`) - via option 1 "Create Neutral Zone along \[borderCountry1.GetSpeciesName\] border.", option 2 "Create Neutral Zone along \[borderCountry2.GetSpeciesName\] border.", option 3 "Create Neutral Zone along \[borderCountry3.GetSpeciesName\] border."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`) - from option 7
-- [Proposed Neutral Zone](theFederation.152.md) (`theFederation.152`) - from option 1, option 4
-- [Proposed Neutral Zone](theFederation.153.md) (`theFederation.153`) - from option 2, option 5
-- [Proposed Neutral Zone](theFederation.154.md) (`theFederation.154`) - from option 3, option 6
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`) - from option 7
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.152.md) (`theFederation.152`) - from option 1, option 4
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.153.md) (`theFederation.153`) - from option 2, option 5
+- [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.154.md) (`theFederation.154`) - from option 3, option 6
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`)
-- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.151.md) (`theFederation.151`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`)
+- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.151.md) (`theFederation.151`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

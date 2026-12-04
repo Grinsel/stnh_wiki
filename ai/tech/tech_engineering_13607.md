@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13607`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13607](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13607)
 
 ## Properties
@@ -26,13 +26,13 @@ The reunification of the houses of the Klingon Empire allows for new designs to 
 
 All of these must be researched first:
 
-- [Battlecruiser Blueprints](tech_engineering_03605.md) (`tech_engineering_03605`)
+- [Battlecruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03605.md) (`tech_engineering_03605`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Battlecruiser Prototype](tech_engineering_03606.md) (`tech_engineering_03606`)
+- [Advanced Battlecruiser Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03606.md) (`tech_engineering_03606`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

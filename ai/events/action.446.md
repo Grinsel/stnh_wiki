@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.446`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.446](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.446)
 
 ## Properties
@@ -24,4 +24,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

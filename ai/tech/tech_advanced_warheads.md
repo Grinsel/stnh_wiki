@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_advanced_warheads`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_advanced_warheads](https://www.stnewhorizons.org/tech.html?focus=tech_advanced_warheads)
 
 ## Properties
@@ -26,13 +26,13 @@ The initial forays into space weaponry showcase the requirement for new guided w
 
 All of these must be researched first:
 
-- [Anti-Matter Bombardment](tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
+- [Anti-Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Self-Replicating Mines](tech_engineering_self-replicating_706.md) (`tech_engineering_self-replicating_706`)
+- [Self-Replicating Mines](https://www.stnewhorizons.org/ai/tech/tech_engineering_self-replicating_706.md) (`tech_engineering_self-replicating_706`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_story.1005`
-- **Listed in:** [Events > STH_vulcan_story](groups/sth-vulcan-story.md)
+- **Listed in:** [Events > STH_vulcan_story](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1005](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1005)
 
 ## Properties
@@ -39,7 +39,7 @@ Button text key: `STH_vulcan_story.1005.a`
   - **The source's source:**
     - Exile leader as: embassyBombInvestigator
     - Gain trait: **Immortal temp**
-  - Trigger event [STH_vulcan_story.1007](STH_vulcan_story.1007.md) after 28 days (random delay up to 3 days)
+  - Trigger event [STH_vulcan_story.1007](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1007.md) after 28 days (random delay up to 3 days)
 
 ### AI weight
 
@@ -49,7 +49,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Forge](STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`)
+- [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`)
 
 ## Option 2 of 2: Hand over to the Vulcan Authorities.
 
@@ -59,7 +59,7 @@ Button text key: `STH_vulcan_story.1005.b`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_vulcan_story.1006](STH_vulcan_story.1006.md) after 7 days
+    - Trigger event [STH_vulcan_story.1006](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1006.md) after 7 days
 
 ### AI weight
 
@@ -69,28 +69,28 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Embassy Bombing](STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Embassy Bombing](STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`) - from option 2
-- [The Forge](STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`) - from option 1
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`) - from option 2
+- [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 5.
+Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
-- depth 1: [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
-- depth 2: [Embassy Bombing](STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
-- depth 3: [Embassy Bombing](STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
-- depth 4: [Embassy Bombing](STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
-- depth 5: [Embassy Bombing](STH_vulcan_story.1005.md) (`STH_vulcan_story.1005`) <- **this event**
+- depth 0: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
+- depth 1: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
+- depth 2: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
+- depth 3: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
+- depth 4: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
+- depth 5: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1005.md) (`STH_vulcan_story.1005`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

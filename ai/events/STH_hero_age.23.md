@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_age.23`
-- **Listed in:** [Events > STH_hero_age](groups/sth-hero-age.md)
+- **Listed in:** [Events > STH_hero_age](https://www.stnewhorizons.org/ai/events/groups/sth-hero-age.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.23](https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.23)
 
 ## Properties
@@ -42,17 +42,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_fix.46`](STH_fix.46.md) - via its own effects (not a specific option)
+- [`STH_fix.46`](https://www.stnewhorizons.org/ai/events/STH_fix.46.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_fix.46`](STH_fix.46.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_fix.46`](https://www.stnewhorizons.org/ai/events/STH_fix.46.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_fix.46`](STH_fix.46.md)
-- depth 1: [`STH_hero_age.23`](STH_hero_age.23.md) <- **this event**
+- depth 0: [`STH_fix.46`](https://www.stnewhorizons.org/ai/events/STH_fix.46.md)
+- depth 1: [`STH_hero_age.23`](https://www.stnewhorizons.org/ai/events/STH_hero_age.23.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

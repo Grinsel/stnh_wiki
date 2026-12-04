@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_leader.61`
-- **Listed in:** [Events > STH_hero_leader](groups/sth-hero-leader.md)
+- **Listed in:** [Events > STH_hero_leader](https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&selectedEvent=STH_hero_leader.61](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&selectedEvent=STH_hero_leader.61)
 
 ## Properties
@@ -132,16 +132,16 @@ Button text key: `STH_hero_leader.61.c`
 
 Events that fire this event:
 
-- [Lanthanites Revealed](STH_hero_leader.60.md) (`STH_hero_leader.60`) - via option 1 "They are welcome to remain with us."
+- [Lanthanites Revealed](https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.md) (`STH_hero_leader.60`) - via option 1 "They are welcome to remain with us."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Lanthanites Revealed](STH_hero_leader.60.md) (`STH_hero_leader.60`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Lanthanites Revealed](https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.md) (`STH_hero_leader.60`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Lanthanites Revealed](STH_hero_leader.60.md) (`STH_hero_leader.60`)
-- depth 1: [I'm a Lanthanite. I've lived for thousands of years](STH_hero_leader.61.md) (`STH_hero_leader.61`) <- **this event**
+- depth 0: [Lanthanites Revealed](https://www.stnewhorizons.org/ai/events/STH_hero_leader.60.md) (`STH_hero_leader.60`)
+- depth 1: [I'm a Lanthanite. I've lived for thousands of years](https://www.stnewhorizons.org/ai/events/STH_hero_leader.61.md) (`STH_hero_leader.61`) <- **this event**
 
 ## Flags set by this event
 
@@ -149,4 +149,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

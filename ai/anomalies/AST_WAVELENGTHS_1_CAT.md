@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `AST_WAVELENGTHS_1_CAT`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=AST_WAVELENGTHS_1_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=AST_WAVELENGTHS_1_CAT)
 
 ## Description
@@ -22,22 +22,22 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [Rock Brain](../events/anomaly.75.md) (`anomaly.75`) - leads to: [Rock Migraine](../events/anomaly.80.md) (`anomaly.80`)
+- Event: [Rock Brain](https://www.stnewhorizons.org/ai/events/anomaly.75.md) (`anomaly.75`) - leads to: [Rock Migraine](https://www.stnewhorizons.org/ai/events/anomaly.80.md) (`anomaly.80`)
 - Base weight: 1
 
 ### Outcome 2
 
-- Event: [Cell Cells](../events/anomaly.115.md) (`anomaly.115`) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- Event: [Cell Cells](https://www.stnewhorizons.org/ai/events/anomaly.115.md) (`anomaly.115`) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 - Base weight: 1
 
 ### Outcome 3
 
-- Event: [Gravity Crush](../events/anomaly.130.md) (`anomaly.130`)
+- Event: [Gravity Crush](https://www.stnewhorizons.org/ai/events/anomaly.130.md) (`anomaly.130`)
 - Base weight: 1
 
 ### Outcome 4
 
-- Event: [Illicit Communications](../events/anomaly.3065.md) (`anomaly.3065`)
+- Event: [Illicit Communications](https://www.stnewhorizons.org/ai/events/anomaly.3065.md) (`anomaly.3065`)
 - Base weight: 0
 
 #### Weight changes
@@ -76,4 +76,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

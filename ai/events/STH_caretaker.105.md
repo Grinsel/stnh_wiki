@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.105`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.105](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.105)
 
 ## Properties
@@ -41,14 +41,14 @@ The option is only shown if:
 
 - **Randomly choose one of:**
   - **70:**
-    - Trigger event [STH_caretaker.109](STH_caretaker.109.md) after 1 days
+    - Trigger event [STH_caretaker.109](https://www.stnewhorizons.org/ai/events/STH_caretaker.109.md) after 1 days
   - **30:**
-    - Trigger event [STH_caretaker.106](STH_caretaker.106.md) after 1 days
+    - Trigger event [STH_caretaker.106](https://www.stnewhorizons.org/ai/events/STH_caretaker.106.md) after 1 days
 
 ### Triggers events
 
-- [The Pain Continues](STH_caretaker.106.md) (`STH_caretaker.106`)
-- [Cold Fires - Suspiria](STH_caretaker.109.md) (`STH_caretaker.109`)
+- [The Pain Continues](https://www.stnewhorizons.org/ai/events/STH_caretaker.106.md) (`STH_caretaker.106`)
+- [Cold Fires - Suspiria](https://www.stnewhorizons.org/ai/events/STH_caretaker.109.md) (`STH_caretaker.109`)
 
 ## Option 2 of 4: Stop!
 
@@ -64,14 +64,14 @@ The option is only shown if:
 
 - **Randomly choose one of:**
   - **10:**
-    - Trigger event [STH_caretaker.109](STH_caretaker.109.md) after 1 days
+    - Trigger event [STH_caretaker.109](https://www.stnewhorizons.org/ai/events/STH_caretaker.109.md) after 1 days
   - **90:**
-    - Trigger event [STH_caretaker.106](STH_caretaker.106.md) after 1 days
+    - Trigger event [STH_caretaker.106](https://www.stnewhorizons.org/ai/events/STH_caretaker.106.md) after 1 days
 
 ### Triggers events
 
-- [The Pain Continues](STH_caretaker.106.md) (`STH_caretaker.106`)
-- [Cold Fires - Suspiria](STH_caretaker.109.md) (`STH_caretaker.109`)
+- [The Pain Continues](https://www.stnewhorizons.org/ai/events/STH_caretaker.106.md) (`STH_caretaker.106`)
+- [Cold Fires - Suspiria](https://www.stnewhorizons.org/ai/events/STH_caretaker.109.md) (`STH_caretaker.109`)
 
 ## Option 3 of 4: You are killing us!
 
@@ -87,14 +87,14 @@ The option is only shown if:
 
 - **Randomly choose one of:**
   - **40:**
-    - Trigger event [STH_caretaker.109](STH_caretaker.109.md) after 1 days
+    - Trigger event [STH_caretaker.109](https://www.stnewhorizons.org/ai/events/STH_caretaker.109.md) after 1 days
   - **60:**
-    - Trigger event [STH_caretaker.106](STH_caretaker.106.md) after 1 days
+    - Trigger event [STH_caretaker.106](https://www.stnewhorizons.org/ai/events/STH_caretaker.106.md) after 1 days
 
 ### Triggers events
 
-- [The Pain Continues](STH_caretaker.106.md) (`STH_caretaker.106`)
-- [Cold Fires - Suspiria](STH_caretaker.109.md) (`STH_caretaker.109`)
+- [The Pain Continues](https://www.stnewhorizons.org/ai/events/STH_caretaker.106.md) (`STH_caretaker.106`)
+- [Cold Fires - Suspiria](https://www.stnewhorizons.org/ai/events/STH_caretaker.109.md) (`STH_caretaker.109`)
 
 ## Option 4 of 4: Use the toxin now.
 
@@ -108,46 +108,46 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_caretaker.111](STH_caretaker.111.md)
+- Trigger event [STH_caretaker.111](https://www.stnewhorizons.org/ai/events/STH_caretaker.111.md)
 
 ### Triggers events
 
-- [`STH_caretaker.111`](STH_caretaker.111.md)
+- [`STH_caretaker.111`](https://www.stnewhorizons.org/ai/events/STH_caretaker.111.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Cold Fires - The Meeting](STH_caretaker.104.md) (`STH_caretaker.104`) - via option 1 "Suspiria..."
+- [Cold Fires - The Meeting](https://www.stnewhorizons.org/ai/events/STH_caretaker.104.md) (`STH_caretaker.104`) - via option 1 "Suspiria..."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Pain Continues](STH_caretaker.106.md) (`STH_caretaker.106`) - from option 1, option 2, option 3
-- [Cold Fires - Suspiria](STH_caretaker.109.md) (`STH_caretaker.109`) - from option 1, option 2, option 3
-- [`STH_caretaker.111`](STH_caretaker.111.md) - from option 4
+- [The Pain Continues](https://www.stnewhorizons.org/ai/events/STH_caretaker.106.md) (`STH_caretaker.106`) - from option 1, option 2, option 3
+- [Cold Fires - Suspiria](https://www.stnewhorizons.org/ai/events/STH_caretaker.109.md) (`STH_caretaker.109`) - from option 1, option 2, option 3
+- [`STH_caretaker.111`](https://www.stnewhorizons.org/ai/events/STH_caretaker.111.md) - from option 4
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 12.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`)
-- depth 3: [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`)
-- depth 4: [A debt that can never be repaid](STH_caretaker.14.md) (`STH_caretaker.14`)
-- depth 5: [`STH_caretaker.15`](STH_caretaker.15.md)
-- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](STH_caretaker.16.md) (`STH_caretaker.16`)
-- depth 7: [`STH_caretaker.21`](STH_caretaker.21.md)
-- depth 8: [Ship Destroyed](STH_caretaker.1000.md) (`STH_caretaker.1000`)
-- depth 9: [Cold Fires - A New Array](STH_caretaker.102.md) (`STH_caretaker.102`)
-- depth 10: [Cold Fires - The Ocampa](STH_caretaker.103.md) (`STH_caretaker.103`)
-- depth 11: [Cold Fires - The Meeting](STH_caretaker.104.md) (`STH_caretaker.104`)
-- depth 12: [The Second Caretaker](STH_caretaker.105.md) (`STH_caretaker.105`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`)
+- depth 3: [An intervention](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) (`STH_caretaker.13`)
+- depth 4: [A debt that can never be repaid](https://www.stnewhorizons.org/ai/events/STH_caretaker.14.md) (`STH_caretaker.14`)
+- depth 5: [`STH_caretaker.15`](https://www.stnewhorizons.org/ai/events/STH_caretaker.15.md)
+- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](https://www.stnewhorizons.org/ai/events/STH_caretaker.16.md) (`STH_caretaker.16`)
+- depth 7: [`STH_caretaker.21`](https://www.stnewhorizons.org/ai/events/STH_caretaker.21.md)
+- depth 8: [Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_caretaker.1000.md) (`STH_caretaker.1000`)
+- depth 9: [Cold Fires - A New Array](https://www.stnewhorizons.org/ai/events/STH_caretaker.102.md) (`STH_caretaker.102`)
+- depth 10: [Cold Fires - The Ocampa](https://www.stnewhorizons.org/ai/events/STH_caretaker.103.md) (`STH_caretaker.103`)
+- depth 11: [Cold Fires - The Meeting](https://www.stnewhorizons.org/ai/events/STH_caretaker.104.md) (`STH_caretaker.104`)
+- depth 12: [The Second Caretaker](https://www.stnewhorizons.org/ai/events/STH_caretaker.105.md) (`STH_caretaker.105`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

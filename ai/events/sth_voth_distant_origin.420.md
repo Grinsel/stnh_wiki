@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.420`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.420](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.420)
 
 ## Properties
@@ -57,13 +57,13 @@ Button text key: `sth_voth_distant_origin.420.a`
     - **Not:** Is the same as Target "sth voth distant origin earth owner"
   - **Then do:**
     - **Target "sth voth distant origin earth owner":**
-      - Trigger event [sth_voth_distant_origin.421](sth_voth_distant_origin.421.md) after 14 days
-  - Trigger event [sth_voth_distant_origin.430](sth_voth_distant_origin.430.md) after 360 days
+      - Trigger event [sth_voth_distant_origin.421](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.md) after 14 days
+  - Trigger event [sth_voth_distant_origin.430](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) after 360 days
 
 ### Triggers events
 
-- [The Voth Claim Earth](sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`)
-- [The Ultimatum Prepared](sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
+- [The Voth Claim Earth](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`)
+- [The Ultimatum Prepared](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
 
 ### Flags set
 
@@ -85,11 +85,11 @@ Button text key: `sth_voth_distant_origin.420.b`
   - Remove modifier **"Silent Reclamation Preparations"**
   - Apply modifier **"Silent Reclamation Preparations"** for 3600 days
   - Gain Energy Credits +200, Unity +75
-  - Trigger event [sth_voth_distant_origin.430](sth_voth_distant_origin.430.md) after 360 days
+  - Trigger event [sth_voth_distant_origin.430](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) after 360 days
 
 ### Triggers events
 
-- [The Ultimatum Prepared](sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
+- [The Ultimatum Prepared](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
 
 ### Flags set
 
@@ -113,13 +113,13 @@ Button text key: `sth_voth_distant_origin.420.c`
     - **Not:** Is the same as Target "sth voth distant origin earth owner"
   - **Then do:**
     - **Target "sth voth distant origin earth owner":**
-      - Trigger event [sth_voth_distant_origin.422](sth_voth_distant_origin.422.md) after 14 days
-  - Trigger event [sth_voth_distant_origin.430](sth_voth_distant_origin.430.md) after 360 days
+      - Trigger event [sth_voth_distant_origin.422](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.md) after 14 days
+  - Trigger event [sth_voth_distant_origin.430](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) after 360 days
 
 ### Triggers events
 
-- [The Cradle Claim Broadcast](sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`)
-- [The Ultimatum Prepared](sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
+- [The Cradle Claim Broadcast](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`)
+- [The Ultimatum Prepared](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
 
 ### Flags set
 
@@ -129,29 +129,29 @@ Button text key: `sth_voth_distant_origin.420.c`
 
 Events that fire this event:
 
-- [War Councils of the Ministry](sth_voth_distant_origin.410.md) (`sth_voth_distant_origin.410`) - via option 1 "Expand the Sacred Armada.", option 2 "Prepare occupation doctrine.", option 3 "Exploit the uncertainty."
+- [War Councils of the Ministry](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.410.md) (`sth_voth_distant_origin.410`) - via option 1 "Expand the Sacred Armada.", option 2 "Prepare occupation doctrine.", option 3 "Exploit the uncertainty."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Voth Claim Earth](sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`) - from option 1
-- [The Cradle Claim Broadcast](sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`) - from option 3
-- [The Ultimatum Prepared](sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`) - from option 1, option 2, option 3
+- [The Voth Claim Earth](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`) - from option 1
+- [The Cradle Claim Broadcast](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`) - from option 3
+- [The Ultimatum Prepared](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [sth_voth_distant_origin.400.name](sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [sth_voth_distant_origin.400.name](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [sth_voth_distant_origin.400.name](sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`)
-- depth 1: [War Councils of the Ministry](sth_voth_distant_origin.410.md) (`sth_voth_distant_origin.410`)
-- depth 2: [The Claim to the Cradle](sth_voth_distant_origin.420.md) (`sth_voth_distant_origin.420`) <- **this event**
-- depth 3: [The Voth Claim Earth](sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`)
-- depth 3: [The Cradle Claim Broadcast](sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`)
-- depth 3: [The Ultimatum Prepared](sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
-- depth 4: [The Ultimatum to the Cradle](sth_voth_distant_origin.500.md) (`sth_voth_distant_origin.500`)
+- depth 0: [sth_voth_distant_origin.400.name](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.400.md) (`sth_voth_distant_origin.400`)
+- depth 1: [War Councils of the Ministry](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.410.md) (`sth_voth_distant_origin.410`)
+- depth 2: [The Claim to the Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.420.md) (`sth_voth_distant_origin.420`) <- **this event**
+- depth 3: [The Voth Claim Earth](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.421.md) (`sth_voth_distant_origin.421`)
+- depth 3: [The Cradle Claim Broadcast](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.422.md) (`sth_voth_distant_origin.422`)
+- depth 3: [The Ultimatum Prepared](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.430.md) (`sth_voth_distant_origin.430`)
+- depth 4: [The Ultimatum to the Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.500.md) (`sth_voth_distant_origin.500`)
 
 ## Flags set by this event
 
@@ -159,4 +159,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

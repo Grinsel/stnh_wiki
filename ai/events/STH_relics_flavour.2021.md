@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2021`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2021](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2021)
 
 ## Properties
@@ -52,8 +52,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `stone_of_gol_clues` (goal 3)
 - **Picture:** `sth_GFX_evt_stone_of_gol`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (4):** [Vulcan Archaeologist](STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`), [Stone of Gol](STH_relics_flavour.2010.md) (`STH_relics_flavour.2010`), [Stone of Gol](STH_relics_flavour.2031.md) (`STH_relics_flavour.2031`), [Stone of Gol](STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`)
+- **Other events referring to it (4):** [Vulcan Archaeologist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2010.md) (`STH_relics_flavour.2010`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2031.md) (`STH_relics_flavour.2031`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

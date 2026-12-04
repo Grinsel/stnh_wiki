@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.25`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.25](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.25)
 
 ## Properties
@@ -66,33 +66,33 @@ Button text key: `STH_occupation_situation.25.a`
 - Apply modifier **"Puppet State"** for 5000 days
 - Assign leader: Target "kubusoak"
 - **Target "cardassian union":**
-  - Trigger event [STH_occupation_situation.26](STH_occupation_situation.26.md) after 4 days (random delay up to 2 days)
+  - Trigger event [STH_occupation_situation.26](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.26.md) after 4 days (random delay up to 2 days)
 
 ### Triggers events
 
-- [Greetings from Bajor](STH_occupation_situation.26.md) (`STH_occupation_situation.26`)
+- [Greetings from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.26.md) (`STH_occupation_situation.26`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A puppet state](STH_occupation_situation.24.md) (`STH_occupation_situation.24`) - via option 1 "Replace the leadership."
+- [A puppet state](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.24.md) (`STH_occupation_situation.24`) - via option 1 "Replace the leadership."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Greetings from Bajor](STH_occupation_situation.26.md) (`STH_occupation_situation.26`) - from option 1
+- [Greetings from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.26.md) (`STH_occupation_situation.26`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [A puppet state](STH_occupation_situation.24.md) (`STH_occupation_situation.24`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [A puppet state](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.24.md) (`STH_occupation_situation.24`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A puppet state](STH_occupation_situation.24.md) (`STH_occupation_situation.24`)
-- depth 1: [A new Regime](STH_occupation_situation.25.md) (`STH_occupation_situation.25`) <- **this event**
-- depth 2: [Greetings from Bajor](STH_occupation_situation.26.md) (`STH_occupation_situation.26`)
+- depth 0: [A puppet state](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.24.md) (`STH_occupation_situation.24`)
+- depth 1: [A new Regime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.25.md) (`STH_occupation_situation.25`) <- **this event**
+- depth 2: [Greetings from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.26.md) (`STH_occupation_situation.26`)
 
 ## Flags set by this event
 
@@ -100,4 +100,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

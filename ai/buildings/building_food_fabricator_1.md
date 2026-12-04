@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_food_fabricator_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_food_fabricator_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_food_fabricator_1)
 
 ## Properties
@@ -24,16 +24,16 @@ Resource Building Simple organic molecules can be synthesised and replicated int
 
 All of these technologies must be researched before the building becomes available:
 
-- [Protein Resequencer](../tech/tech_society_protein_479.md) (`tech_society_protein_479`)
+- [Protein Resequencer](https://www.stnewhorizons.org/ai/tech/tech_society_protein_479.md) (`tech_society_protein_479`)
 
 ## Upgrades To
 
-- [Food Replicator](building_food_fabricator_2.md) (`building_food_fabricator_2`)
+- [Food Replicator](https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_2.md) (`building_food_fabricator_2`)
 
 ## Upgrade chain (2 levels)
 
-1. [Protein Fabricator](building_food_fabricator_1.md) (`building_food_fabricator_1`) (this building)
-2. [Food Replicator](building_food_fabricator_2.md) (`building_food_fabricator_2`)
+1. [Protein Fabricator](https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_1.md) (`building_food_fabricator_1`) (this building)
+2. [Food Replicator](https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_2.md) (`building_food_fabricator_2`)
 
 ## Resources
 
@@ -51,14 +51,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +10
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -15
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +10
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -15
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

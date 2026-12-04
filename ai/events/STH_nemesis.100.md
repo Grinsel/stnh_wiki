@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.100`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.100](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.100)
 
 ## Properties
@@ -155,7 +155,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Set fleet flag *"shinzon_rebellion_fleet_1"*
       - +500 Set Aggro Range
       - Set Aggro Range Measure From: Self
-      - Trigger event [STH_nemesis.22](STH_nemesis.22.md)
+      - Trigger event [STH_nemesis.22](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md)
     - **Pick a random owned ship:**
       - **Where:**
         - Ship size is **Scimitar**
@@ -306,7 +306,7 @@ Button text key: `STH_nemesis.100.a`
   - **Where:**
     - Has communications with The root scope
     - **Not:** Is the same as The root scope
-  - Trigger event [STH_nemesis.101](STH_nemesis.101.md) after 2 days
+  - Trigger event [STH_nemesis.101](https://www.stnewhorizons.org/ai/events/STH_nemesis.101.md) after 2 days
 - **Create a new fleet:**
   - Name: Reman Attack Fleet
   - **Settings:**
@@ -424,12 +424,12 @@ Button text key: `STH_nemesis.100.a`
   - Set fleet flag *"shinzon_rebellion_fleet_1"*
   - +500 Set Aggro Range
   - Set Aggro Range Measure From: Self
-  - Trigger event [STH_nemesis.22](STH_nemesis.22.md)
+  - Trigger event [STH_nemesis.22](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md)
 
 ### Triggers events
 
-- [`STH_nemesis.22`](STH_nemesis.22.md)
-- [Remans declare war!](STH_nemesis.101.md) (`STH_nemesis.101`)
+- [`STH_nemesis.22`](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md)
+- [Remans declare war!](https://www.stnewhorizons.org/ai/events/STH_nemesis.101.md) (`STH_nemesis.101`)
 
 ### Flags set
 
@@ -439,31 +439,31 @@ Button text key: `STH_nemesis.100.a`
 
 Events that fire this event:
 
-- [`STH_nemesis.33`](STH_nemesis.33.md) - via its own effects (not a specific option)
-- [`STH_nemesis.34`](STH_nemesis.34.md) - via its own effects (not a specific option)
-- [Urgent Message from Romulus](STH_nemesis.35.md) (`STH_nemesis.35`) - via option 5 "Reject the mission."
+- [`STH_nemesis.33`](https://www.stnewhorizons.org/ai/events/STH_nemesis.33.md) - via its own effects (not a specific option)
+- [`STH_nemesis.34`](https://www.stnewhorizons.org/ai/events/STH_nemesis.34.md) - via its own effects (not a specific option)
+- [Urgent Message from Romulus](https://www.stnewhorizons.org/ai/events/STH_nemesis.35.md) (`STH_nemesis.35`) - via option 5 "Reject the mission."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_nemesis.22`](STH_nemesis.22.md) - from option 1
-- [Remans declare war!](STH_nemesis.101.md) (`STH_nemesis.101`) - from option 1
+- [`STH_nemesis.22`](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md) - from option 1
+- [Remans declare war!](https://www.stnewhorizons.org/ai/events/STH_nemesis.101.md) (`STH_nemesis.101`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 7.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [Time to end the Reman threat](STH_nemesis.21.md) (`STH_nemesis.21`)
-- depth 6: [`STH_nemesis.22`](STH_nemesis.22.md)
-- depth 7: [Reman's battle for indepance](STH_nemesis.100.md) (`STH_nemesis.100`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [Time to end the Reman threat](https://www.stnewhorizons.org/ai/events/STH_nemesis.21.md) (`STH_nemesis.21`)
+- depth 6: [`STH_nemesis.22`](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md)
+- depth 7: [Reman's battle for indepance](https://www.stnewhorizons.org/ai/events/STH_nemesis.100.md) (`STH_nemesis.100`) <- **this event**
 
 ## Flags set by this event
 
@@ -471,4 +471,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

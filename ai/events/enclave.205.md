@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.205`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.205](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.205)
 
 ## Properties
@@ -131,11 +131,11 @@ The option is only shown if:
   - Offer Hire Mercenary Fleet: **yes**
   - Offer Prolong Fleet Contract: **yes**
   - ***Behind the scenes:***
-    - Trigger event [enclave.210](enclave.210.md)
+    - Trigger event [enclave.210](https://www.stnewhorizons.org/ai/events/enclave.210.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.210.md) (`enclave.210`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.210.md) (`enclave.210`)
 
 ## Option 2 of 10: We wish to manage our rented fleet.
 
@@ -161,11 +161,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.215](enclave.215.md)
+  - Trigger event [enclave.215](https://www.stnewhorizons.org/ai/events/enclave.215.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.215.md) (`enclave.215`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.215.md) (`enclave.215`)
 
 ## Option 3 of 10: We are interested in setting up Mercenary Garrisons.
 
@@ -198,11 +198,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.220](enclave.220.md)
+  - Trigger event [enclave.220](https://www.stnewhorizons.org/ai/events/enclave.220.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.220.md) (`enclave.220`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.220.md) (`enclave.220`)
 
 ## Option 4 of 10: We are looking for tactical insight into formidable foes.
 
@@ -241,11 +241,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.240](enclave.240.md)
+  - Trigger event [enclave.240](https://www.stnewhorizons.org/ai/events/enclave.240.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.240.md) (`enclave.240`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.240.md) (`enclave.240`)
 
 ## Option 5 of 10: We wish to hire ground troops.
 
@@ -273,11 +273,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.270](enclave.270.md)
+  - Trigger event [enclave.270](https://www.stnewhorizons.org/ai/events/enclave.270.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.270.md) (`enclave.270`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.270.md) (`enclave.270`)
 
 ## Option 6 of 10: What logistical solutions can you offer?
 
@@ -310,11 +310,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.2030](enclave.2030.md)
+  - Trigger event [enclave.2030](https://www.stnewhorizons.org/ai/events/enclave.2030.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`)
 
 ## Option 7 of 10: As your Patron, we want to review our options.
 
@@ -336,11 +336,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.280](enclave.280.md)
+  - Trigger event [enclave.280](https://www.stnewhorizons.org/ai/events/enclave.280.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.280.md) (`enclave.280`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.280.md) (`enclave.280`)
 
 ## Option 8 of 10: Goodbye.
 
@@ -427,43 +427,43 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`enclave.21`](enclave.21.md) - via its own effects (not a specific option)
-- [`enclave.200`](enclave.200.md) - via its own effects (not a specific option)
-- [`enclave.204`](enclave.204.md) - via its own effects (not a specific option)
-- [\[mercenary_enclave_country.GetName\]](enclave.210.md) (`enclave.210`) - via option 1 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.215.md) (`enclave.215`) - via option 1 "We wish to extend our contract.", option 2 "We wish to terminate our contract.", option 3 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.220.md) (`enclave.220`) - via option 2 "We cannot afford that.", option 3 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.235.md) (`enclave.235`) - via option 6 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.240.md) (`enclave.240`) - via option 16 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.270.md) (`enclave.270`) - via option 1 "A small contingent of mercenaries.", option 2 "A small force of elite mechanized mercenaries.", option 3 "A sizeable troop of mercenaries.", option 4 "A strike group of elite mechanized mercenaries.", option 5 "A large platoon of mercenaries.", option 6 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.280.md) (`enclave.280`) - via option 4 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.285.md) (`enclave.285`) - via option 7 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`) - via option 6 "We'd like to discuss another matter."
-- [\[mercenary_enclave_country.GetName\]](enclave.2040.md) (`enclave.2040`) - via option 2 "We'd like to discuss another matter."
-- [Fleet Contract Ended](enclave.2060.md) (`enclave.2060`) - via option 2 "Yes, open communications."
+- [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md) - via its own effects (not a specific option)
+- [`enclave.200`](https://www.stnewhorizons.org/ai/events/enclave.200.md) - via its own effects (not a specific option)
+- [`enclave.204`](https://www.stnewhorizons.org/ai/events/enclave.204.md) - via its own effects (not a specific option)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.210.md) (`enclave.210`) - via option 1 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.215.md) (`enclave.215`) - via option 1 "We wish to extend our contract.", option 2 "We wish to terminate our contract.", option 3 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.220.md) (`enclave.220`) - via option 2 "We cannot afford that.", option 3 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.235.md) (`enclave.235`) - via option 6 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.240.md) (`enclave.240`) - via option 16 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.270.md) (`enclave.270`) - via option 1 "A small contingent of mercenaries.", option 2 "A small force of elite mechanized mercenaries.", option 3 "A sizeable troop of mercenaries.", option 4 "A strike group of elite mechanized mercenaries.", option 5 "A large platoon of mercenaries.", option 6 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.280.md) (`enclave.280`) - via option 4 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.285.md) (`enclave.285`) - via option 7 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`) - via option 6 "We'd like to discuss another matter."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2040.md) (`enclave.2040`) - via option 2 "We'd like to discuss another matter."
+- [Fleet Contract Ended](https://www.stnewhorizons.org/ai/events/enclave.2060.md) (`enclave.2060`) - via option 2 "Yes, open communications."
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.210.md) (`enclave.210`) - from option 1
-- [\[mercenary_enclave_country.GetName\]](enclave.215.md) (`enclave.215`) - from option 2
-- [\[mercenary_enclave_country.GetName\]](enclave.220.md) (`enclave.220`) - from option 3
-- [\[mercenary_enclave_country.GetName\]](enclave.240.md) (`enclave.240`) - from option 4
-- [\[mercenary_enclave_country.GetName\]](enclave.270.md) (`enclave.270`) - from option 5
-- [\[mercenary_enclave_country.GetName\]](enclave.280.md) (`enclave.280`) - from option 7
-- [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`) - from option 6
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.210.md) (`enclave.210`) - from option 1
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.215.md) (`enclave.215`) - from option 2
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.220.md) (`enclave.220`) - from option 3
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.240.md) (`enclave.240`) - from option 4
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.270.md) (`enclave.270`) - from option 5
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.280.md) (`enclave.280`) - from option 7
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 3.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`)
-- depth 2: [`enclave.21`](enclave.21.md)
-- depth 3: [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`)
+- depth 2: [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
+- depth 3: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) <- **this event**
 
 ## Flags set by this event
 
@@ -471,4 +471,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

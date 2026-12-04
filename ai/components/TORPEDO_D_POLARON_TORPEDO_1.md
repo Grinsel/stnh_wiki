@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_POLARON_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_POLARON_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_POLARON_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Early Polaron Torpedo: 17 Isotons
 
 Technologies required to use this component:
 
-- [Early Polaron Torpedo](../tech/tech_polaron_torp_start.md) (`tech_polaron_torp_start`)
+- [Early Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_polaron_torp_start.md) (`tech_polaron_torp_start`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Polaron Torpedo](TORPEDO_D_POLARON_TORPEDO_2.md) (`TORPEDO_D_POLARON_TORPEDO_2`)
-- **Upgrade path from here:** Heavy Early Polaron Torpedo -> [Heavy Polaron Torpedo](TORPEDO_D_POLARON_TORPEDO_2.md) (`TORPEDO_D_POLARON_TORPEDO_2`) -> [Heavy Muon-Enriched Polaron Torpedo](TORPEDO_D_POLARON_TORPEDO_3.md) (`TORPEDO_D_POLARON_TORPEDO_3`) -> [Heavy Chronometric-Shifted Polaron Torpedo](TORPEDO_D_POLARON_TORPEDO_4.md) (`TORPEDO_D_POLARON_TORPEDO_4`) -> [Heavy Interlacing Polaron Torpedo](TORPEDO_D_POLARON_TORPEDO_5b.md) (`TORPEDO_D_POLARON_TORPEDO_5b`) -> [Heavy Quasi-Interlacing Polaron Torpedo](TORPEDO_D_POLARON_TORPEDO_6b.md) (`TORPEDO_D_POLARON_TORPEDO_6b`)
+- **Upgrades to:** [Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_2.md) (`TORPEDO_D_POLARON_TORPEDO_2`)
+- **Upgrade path from here:** Heavy Early Polaron Torpedo -> [Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_2.md) (`TORPEDO_D_POLARON_TORPEDO_2`) -> [Heavy Muon-Enriched Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_3.md) (`TORPEDO_D_POLARON_TORPEDO_3`) -> [Heavy Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_4.md) (`TORPEDO_D_POLARON_TORPEDO_4`) -> [Heavy Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_5b.md) (`TORPEDO_D_POLARON_TORPEDO_5b`) -> [Heavy Quasi-Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_6b.md) (`TORPEDO_D_POLARON_TORPEDO_6b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

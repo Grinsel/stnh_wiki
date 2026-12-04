@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.12`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.12](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.12)
 
 ## Properties
@@ -61,18 +61,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`) - via option 2 "Red Alert, we will force answers from the station."
+- [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`) - via option 2 "Red Alert, we will force answers from the station."
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 2.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [Open Fire on the Caretaker Array](STH_caretaker.12.md) (`STH_caretaker.12`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Open Fire on the Caretaker Array](https://www.stnewhorizons.org/ai/events/STH_caretaker.12.md) (`STH_caretaker.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

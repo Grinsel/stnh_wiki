@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_ranger`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_ranger](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_ranger)
 
 ## Info
@@ -21,7 +21,7 @@ Tasked with ensuring that nature is always present in some form on the planet, t
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - -10% Upkeep of [Supplies](../resources/consumer_goods.md) (`consumer_goods`) (`planet_pops_consumer_goods_upkeep_mult`, planet modifier)
+  - -10% Upkeep of [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) (`planet_pops_consumer_goods_upkeep_mult`, planet modifier)
 
 ## Modifiers
 
@@ -50,8 +50,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_ra
 
 ### Buildings (1)
 
-- [Ranger Lodge](../buildings/holding_park_ranger_lodge.md) (`holding_park_ranger_lodge`): +100 (triggered planet modifier, only while its condition is met)
+- [Ranger Lodge](https://www.stnewhorizons.org/ai/buildings/holding_park_ranger_lodge.md) (`holding_park_ranger_lodge`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_kazon_story.10`
-- **Listed in:** [Events > STH_kazon_story](groups/sth-kazon-story.md)
+- **Listed in:** [Events > STH_kazon_story](https://www.stnewhorizons.org/ai/events/groups/sth-kazon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.10](https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.10)
 
 ## Properties
@@ -67,7 +67,7 @@ Button text key: `STH_kazon_story.10.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"trabe_alliance"* is set
-  - Trigger event [STH_kazon_story.12](STH_kazon_story.12.md) after 1 days
+  - Trigger event [STH_kazon_story.12](https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.md) after 1 days
 
 ### AI weight
 
@@ -83,7 +83,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Kazon Freedom](STH_kazon_story.12.md) (`STH_kazon_story.12`)
+- [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.md) (`STH_kazon_story.12`)
 
 ### Flags set
 
@@ -95,7 +95,7 @@ Button text key: `STH_kazon_story.10.b`
 
 ### Effects
 
-- Trigger event [STH_kazon_story.10](STH_kazon_story.10.md) after 3600 days
+- Trigger event [STH_kazon_story.10](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) after 3600 days
 - Set country flag *"kazon_freedom_cooldown"* (3590 days)
 
 ### AI weight
@@ -106,7 +106,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`)
+- [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`)
 
 ### Flags set
 
@@ -140,23 +140,23 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`) - via option 2 "Now is not the time."
+- [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`) - via option 2 "Now is not the time."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`) - from option 2
-- [Kazon Freedom](STH_kazon_story.12.md) (`STH_kazon_story.12`) - from option 1
+- [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`) - from option 2
+- [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.md) (`STH_kazon_story.12`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Kazon Freedom](STH_kazon_story.10.md) (`STH_kazon_story.10`) <- **this event**
-- depth 1: [Kazon Freedom](STH_kazon_story.12.md) (`STH_kazon_story.12`)
+- depth 0: [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.10.md) (`STH_kazon_story.10`) <- **this event**
+- depth 1: [Kazon Freedom](https://www.stnewhorizons.org/ai/events/STH_kazon_story.12.md) (`STH_kazon_story.12`)
 
 ## Flags set by this event
 
@@ -164,4 +164,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

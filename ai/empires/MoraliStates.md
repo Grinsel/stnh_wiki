@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `MoraliStates`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=MoraliStates](https://www.stnewhorizons.org/empires.html?tab=empires&select=MoraliStates)
 
 ## Overview
@@ -26,8 +26,8 @@ Rumors say they are remotely related to the Orions. Wars are repugnant to them.
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `generic_05`
 - **Homeworld:** Morales
@@ -42,8 +42,8 @@ Rumors say they are remotely related to the Orions. Wars are repugnant to them.
 
 ## Civics
 
-- [Inward Perfection](../civics/civic_inwards_perfection.md) (`civic_inwards_perfection`)
-- [Idealistic Foundation](../civics/civic_idealistic_foundation.md) (`civic_idealistic_foundation`)
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`)
+- [Idealistic Foundation](https://www.stnewhorizons.org/ai/civics/civic_idealistic_foundation.md) (`civic_idealistic_foundation`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Natural Engineers](../traits/trait_natural_engineers.md) (`trait_natural_engineers`)
-- [Nonadaptive](../traits/trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Vade
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Praetor`
 
 ## Galaxy maps
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

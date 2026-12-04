@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ARMOR_1`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARMOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARMOR_1)
 
 ## Properties
@@ -41,16 +41,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Large Ceramo-Metal Armor](LARGE_ARMOR_2.md) (`LARGE_ARMOR_2`)
-- **Upgrade path from here:** Large Nanocomposite Armor -> [Large Ceramo-Metal Armor](LARGE_ARMOR_2.md) (`LARGE_ARMOR_2`) -> [Large Plasteel Armor](LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`) -> [Large Durasteel Armor](LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`) -> [Large Neutronium Armor](LARGE_ARMOR_5.md) (`LARGE_ARMOR_5`)
+- **Upgrades to:** [Large Ceramo-Metal Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_2.md) (`LARGE_ARMOR_2`)
+- **Upgrade path from here:** Large Nanocomposite Armor -> [Large Ceramo-Metal Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_2.md) (`LARGE_ARMOR_2`) -> [Large Plasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`) -> [Large Durasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`) -> [Large Neutronium Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_5.md) (`LARGE_ARMOR_5`)
 
 ## Same component set (2)
 
 Other components in set `ARMOR_1`:
 
-- [Medium Nanocomposite Armor](MEDIUM_ARMOR_1.md) (`MEDIUM_ARMOR_1`) - Medium
-- [Small Nanocomposite Armor](SMALL_ARMOR_1.md) (`SMALL_ARMOR_1`) - Small
+- [Medium Nanocomposite Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_1.md) (`MEDIUM_ARMOR_1`) - Medium
+- [Small Nanocomposite Armor](https://www.stnewhorizons.org/ai/components/SMALL_ARMOR_1.md) (`SMALL_ARMOR_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

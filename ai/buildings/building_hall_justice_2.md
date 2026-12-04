@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hall_justice_2`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hall_justice_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hall_justice_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Unity Building The House of Justice watches over the city with its sharp towers.
 
 All of these technologies must be researched before the building becomes available:
 
-- [Socio-cultural History Preservation](../tech/tech_society_new_worlds_1162.md) (`tech_society_new_worlds_1162`)
+- [Socio-cultural History Preservation](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1162.md) (`tech_society_new_worlds_1162`)
 
 ## Upgrades To
 
-- [Forum of Justice](building_hall_justice_3.md) (`building_hall_justice_3`)
+- [Forum of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_3.md) (`building_hall_justice_3`)
 
 ## Upgraded from
 
-- [Chamber of Justice](building_hall_justice_1.md) (`building_hall_justice_1`)
+- [Chamber of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_1.md) (`building_hall_justice_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Chamber of Justice](building_hall_justice_1.md) (`building_hall_justice_1`)
-2. [House of Justice](building_hall_justice_2.md) (`building_hall_justice_2`) (this building)
-3. [Forum of Justice](building_hall_justice_3.md) (`building_hall_justice_3`)
-4. [Hall of Justice](building_hall_justice_4.md) (`building_hall_justice_4`)
+1. [Chamber of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_1.md) (`building_hall_justice_1`)
+2. [House of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_2.md) (`building_hall_justice_2`) (this building)
+3. [Forum of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_3.md) (`building_hall_justice_3`)
+4. [Hall of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_4.md) (`building_hall_justice_4`)
 
 ## Resources
 
@@ -60,14 +60,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Manager](../jobs/manager.md) (`manager`): +300 (planet modifier)
+- [Manager](https://www.stnewhorizons.org/ai/jobs/manager.md) (`manager`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 
 ## Modifiers
 
@@ -90,4 +90,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

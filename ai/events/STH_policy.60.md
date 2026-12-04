@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.60`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.60](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.60)
 
 ## Properties
@@ -109,11 +109,11 @@ The option is only shown if:
   - **Target "playerTruceCountry rival1":**
     - Set country flag *"playerTruceCountry_rival_selected"* (180 days)
     - Remember this as target *"playerTruceCountry2"*
-    - Trigger event [STH_policy.61](STH_policy.61.md)
+    - Trigger event [STH_policy.61](https://www.stnewhorizons.org/ai/events/STH_policy.61.md)
 
 ### Triggers events
 
-- [Establish a Truce](STH_policy.61.md) (`STH_policy.61`)
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.61.md) (`STH_policy.61`)
 
 ### Flags set
 
@@ -136,11 +136,11 @@ The option is only shown if:
   - **Target "playerTruceCountry rival2":**
     - Set country flag *"playerTruceCountry_rival_selected"* (180 days)
     - Remember this as target *"playerTruceCountry2"*
-    - Trigger event [STH_policy.61](STH_policy.61.md)
+    - Trigger event [STH_policy.61](https://www.stnewhorizons.org/ai/events/STH_policy.61.md)
 
 ### Triggers events
 
-- [Establish a Truce](STH_policy.61.md) (`STH_policy.61`)
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.61.md) (`STH_policy.61`)
 
 ### Flags set
 
@@ -163,11 +163,11 @@ The option is only shown if:
   - **Target "playerTruceCountry rival3":**
     - Set country flag *"playerTruceCountry_rival_selected"* (180 days)
     - Remember this as target *"playerTruceCountry2"*
-    - Trigger event [STH_policy.61](STH_policy.61.md)
+    - Trigger event [STH_policy.61](https://www.stnewhorizons.org/ai/events/STH_policy.61.md)
 
 ### Triggers events
 
-- [Establish a Truce](STH_policy.61.md) (`STH_policy.61`)
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.61.md) (`STH_policy.61`)
 
 ### Flags set
 
@@ -190,11 +190,11 @@ The option is only shown if:
   - **Target "playerTruceCountry rival4":**
     - Set country flag *"playerTruceCountry_rival_selected"* (180 days)
     - Remember this as target *"playerTruceCountry2"*
-    - Trigger event [STH_policy.61](STH_policy.61.md)
+    - Trigger event [STH_policy.61](https://www.stnewhorizons.org/ai/events/STH_policy.61.md)
 
 ### Triggers events
 
-- [Establish a Truce](STH_policy.61.md) (`STH_policy.61`)
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.61.md) (`STH_policy.61`)
 
 ### Flags set
 
@@ -206,11 +206,11 @@ Button text key: `STH_policy.60.e`
 
 ### Effects
 
-- Trigger event [STH_policy.60](STH_policy.60.md)
+- Trigger event [STH_policy.60](https://www.stnewhorizons.org/ai/events/STH_policy.60.md)
 
 ### Triggers events
 
-- [Establish a Truce](STH_policy.60.md) (`STH_policy.60`)
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.60.md) (`STH_policy.60`)
 
 ## Option 6 of 6: Revised List.
 
@@ -226,33 +226,33 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - via option 6 "Establish a Truce."
-- [Establish a Truce](STH_policy.60.md) (`STH_policy.60`) - via option 5 "Refresh List."
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - via option 6 "Establish a Truce."
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.60.md) (`STH_policy.60`) - via option 5 "Refresh List."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Establish a Truce](STH_policy.60.md) (`STH_policy.60`) - from option 5
-- [Establish a Truce](STH_policy.61.md) (`STH_policy.61`) - from option 1, option 2, option 3, option 4
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.60.md) (`STH_policy.60`) - from option 5
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.61.md) (`STH_policy.61`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
-- depth 10: [Establish a Truce](STH_policy.60.md) (`STH_policy.60`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.60.md) (`STH_policy.60`) <- **this event**
 
 ## Flags set by this event
 
@@ -260,4 +260,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

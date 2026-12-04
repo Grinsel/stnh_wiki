@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.71`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.71](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.71)
 
 ## Properties
@@ -40,9 +40,9 @@ Button text key: `STH_prodigy.71.a`
         - `factor = 10000`
         - **The owner:**
           - Global flag *"STH_canon_mode_on"* is set
-      - Trigger event [STH_prodigy.72](STH_prodigy.72.md) after 1 days
+      - Trigger event [STH_prodigy.72](https://www.stnewhorizons.org/ai/events/STH_prodigy.72.md) after 1 days
     - **20:**
-      - Trigger event [STH_prodigy.73](STH_prodigy.73.md) after 1 days
+      - Trigger event [STH_prodigy.73](https://www.stnewhorizons.org/ai/events/STH_prodigy.73.md) after 1 days
 
 ## Option 2 of 2: Attempt the repair.
 
@@ -53,10 +53,10 @@ Button text key: `STH_prodigy.71.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_prodigy.74](STH_prodigy.74.md) after 1 days
+      - Trigger event [STH_prodigy.74](https://www.stnewhorizons.org/ai/events/STH_prodigy.74.md) after 1 days
     - **50:**
-      - Trigger event [STH_prodigy.75](STH_prodigy.75.md) after 1 days
+      - Trigger event [STH_prodigy.75](https://www.stnewhorizons.org/ai/events/STH_prodigy.75.md) after 1 days
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

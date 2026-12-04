@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `first_contact.216`
-- **Listed in:** [Events > first_contact](groups/first-contact.md)
+- **Listed in:** [Events > first_contact](https://www.stnewhorizons.org/ai/events/groups/first-contact.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.216](https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.216)
 
 ## Properties
@@ -57,4 +57,4 @@ Button text key: `first_contact.216.A`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

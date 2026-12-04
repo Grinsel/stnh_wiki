@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.207`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.207](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.207)
 
 ## Properties
@@ -55,4 +55,4 @@ Button text key: `story.207.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_site_bajoran_orbs.1`
-- **Listed in:** [Events > STH_site_iconia_probe](groups/sth-site-iconia-probe.md)
+- **Listed in:** [Events > STH_site_iconia_probe](https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_bajoran_orbs.1](https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_bajoran_orbs.1)
 
 ## Properties
@@ -62,17 +62,17 @@ Button text key: `STH_site_bajoran_orbs.1.a`
 
 Events that fire this event:
 
-- [`STH_site_bajoran_orbs.0`](STH_site_bajoran_orbs.0.md) - via its own effects (not a specific option)
+- [`STH_site_bajoran_orbs.0`](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.0.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_site_bajoran_orbs.0`](STH_site_bajoran_orbs.0.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_site_bajoran_orbs.0`](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.0.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_site_bajoran_orbs.0`](STH_site_bajoran_orbs.0.md)
-- depth 1: [Mysterious Visions](STH_site_bajoran_orbs.1.md) (`STH_site_bajoran_orbs.1`) <- **this event**
+- depth 0: [`STH_site_bajoran_orbs.0`](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.0.md)
+- depth 1: [Mysterious Visions](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.1.md) (`STH_site_bajoran_orbs.1`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_weak`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_weak](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_weak)
 
 ## Description
@@ -27,19 +27,19 @@ Members of this species are physically weaker than average, making them poor fig
 
 Cannot be combined with:
 
-- [Very Strong](trait_very_strong.md) (`trait_very_strong`)
-- [Strong](trait_strong.md) (`trait_strong`)
+- [Very Strong](https://www.stnewhorizons.org/ai/traits/trait_very_strong.md) (`trait_very_strong`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
 
 ## Pre-scripted empires with this trait (7)
 
-- [Brunali Empire](../empires/BrunaliEmpire.md) (`BrunaliEmpire`) - species trait
-- [Bynar Domains](../empires/BynarDomains.md) (`BynarDomains`) - species trait
-- [Kraylor Sanctum](../empires/KraylorRepublic.md) (`KraylorRepublic`) - species trait
-- [Talaxian Commonality](../empires/TalaxianEmpire.md) (`TalaxianEmpire`) - species trait
-- [Turei Commonwealth](../empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
-- [Wadi Emirates](../empires/WadiEmirates.md) (`WadiEmirates`) - species trait
-- [Zakdornian Comity](../empires/ZakdornAlliance.md) (`ZakdornAlliance`) - species trait
+- [Brunali Empire](https://www.stnewhorizons.org/ai/empires/BrunaliEmpire.md) (`BrunaliEmpire`) - species trait
+- [Bynar Domains](https://www.stnewhorizons.org/ai/empires/BynarDomains.md) (`BynarDomains`) - species trait
+- [Kraylor Sanctum](https://www.stnewhorizons.org/ai/empires/KraylorRepublic.md) (`KraylorRepublic`) - species trait
+- [Talaxian Commonality](https://www.stnewhorizons.org/ai/empires/TalaxianEmpire.md) (`TalaxianEmpire`) - species trait
+- [Turei Commonwealth](https://www.stnewhorizons.org/ai/empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
+- [Wadi Emirates](https://www.stnewhorizons.org/ai/empires/WadiEmirates.md) (`WadiEmirates`) - species trait
+- [Zakdornian Comity](https://www.stnewhorizons.org/ai/empires/ZakdornAlliance.md) (`ZakdornAlliance`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

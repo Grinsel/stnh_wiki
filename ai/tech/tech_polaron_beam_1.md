@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_polaron_beam_1`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_polaron_beam_1](https://www.stnewhorizons.org/tech.html?focus=tech_polaron_beam_1)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Neutronic Beam](tech_physics_neutronic_299.md) (`tech_physics_neutronic_299`)
+- [Neutronic Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_neutronic_299.md) (`tech_physics_neutronic_299`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Polaron Beam](../components/EXTRA_LARGE_REVERSE_POLARON_1.md) (`EXTRA_LARGE_REVERSE_POLARON_1`)
-- [Heavy Polaron Beam](../components/LARGE_REVERSE_POLARON_1.md) (`LARGE_REVERSE_POLARON_1`)
-- [Medium Polaron Beam](../components/MEDIUM_REVERSE_POLARON_1.md) (`MEDIUM_REVERSE_POLARON_1`)
-- [Polaron Beam Turret](../components/POINT_DEFENCE_REVERSE_POLARON_1.md) (`POINT_DEFENCE_REVERSE_POLARON_1`)
-- [Light Polaron Beam](../components/SMALL_REVERSE_POLARON_1.md) (`SMALL_REVERSE_POLARON_1`)
-- [Mounted Polaron Beam](../components/STARBASE_REVERSE_POLARON_1.md) (`STARBASE_REVERSE_POLARON_1`)
+- [Very Heavy Polaron Beam](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_1.md) (`EXTRA_LARGE_REVERSE_POLARON_1`)
+- [Heavy Polaron Beam](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_1.md) (`LARGE_REVERSE_POLARON_1`)
+- [Medium Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_1.md) (`MEDIUM_REVERSE_POLARON_1`)
+- [Polaron Beam Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_REVERSE_POLARON_1.md) (`POINT_DEFENCE_REVERSE_POLARON_1`)
+- [Light Polaron Beam](https://www.stnewhorizons.org/ai/components/SMALL_REVERSE_POLARON_1.md) (`SMALL_REVERSE_POLARON_1`)
+- [Mounted Polaron Beam](https://www.stnewhorizons.org/ai/components/STARBASE_REVERSE_POLARON_1.md) (`STARBASE_REVERSE_POLARON_1`)
 
 ## Faction availability
 
@@ -61,4 +61,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

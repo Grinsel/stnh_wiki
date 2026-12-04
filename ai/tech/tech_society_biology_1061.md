@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1061`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1061](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1061)
 
 ## Properties
@@ -26,14 +26,14 @@ A memory engram is an impression made physically in neural tissue of the brain b
 
 All of these must be researched first:
 
-- [Heuristic Evolutionary Models](tech_society_heuristic_450.md) (`tech_society_heuristic_450`)
+- [Heuristic Evolutionary Models](https://www.stnewhorizons.org/ai/tech/tech_society_heuristic_450.md) (`tech_society_heuristic_450`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Bio-Molecular Cybernetics](tech_society_bio-molecular_457.md) (`tech_society_bio-molecular_457`)
-- [Empathic Unity](tech_society_02472.md) (`tech_society_02472`)
+- [Bio-Molecular Cybernetics](https://www.stnewhorizons.org/ai/tech/tech_society_bio-molecular_457.md) (`tech_society_bio-molecular_457`)
+- [Empathic Unity](https://www.stnewhorizons.org/ai/tech/tech_society_02472.md) (`tech_society_02472`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

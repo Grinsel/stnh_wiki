@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.80`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.80](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.80)
 
 ## Properties
@@ -51,17 +51,17 @@ Button text key: `anomaly.80.a`
 
 Events that fire this event:
 
-- [Rock Brain](anomaly.75.md) (`anomaly.75`) - via option 1 "Make it so."
+- [Rock Brain](https://www.stnewhorizons.org/ai/events/anomaly.75.md) (`anomaly.75`) - via option 1 "Make it so."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Rock Brain](anomaly.75.md) (`anomaly.75`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Rock Brain](https://www.stnewhorizons.org/ai/events/anomaly.75.md) (`anomaly.75`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rock Brain](anomaly.75.md) (`anomaly.75`)
-- depth 1: [Rock Migraine](anomaly.80.md) (`anomaly.80`) <- **this event**
+- depth 0: [Rock Brain](https://www.stnewhorizons.org/ai/events/anomaly.75.md) (`anomaly.75`)
+- depth 1: [Rock Migraine](https://www.stnewhorizons.org/ai/events/anomaly.80.md) (`anomaly.80`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

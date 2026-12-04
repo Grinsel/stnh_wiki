@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.87`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.87](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.87)
 
 ## Properties
@@ -55,27 +55,27 @@ Button text key: `STH_undine_story.24.a`
   - Counter: Mastery Items Achieved
   - `amount = 1`
 - ***Behind the scenes:***
-  - Trigger event [STH_undine_story.2000](STH_undine_story.2000.md) after 650 days (random delay up to 100 days)
+  - Trigger event [STH_undine_story.2000](https://www.stnewhorizons.org/ai/events/STH_undine_story.2000.md) after 650 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [Strange Ship sighted](STH_undine_story.2000.md) (`STH_undine_story.2000`)
+- [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2000.md) (`STH_undine_story.2000`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Strange Ship sighted](STH_undine_story.2000.md) (`STH_undine_story.2000`) - from option 1
+- [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2000.md) (`STH_undine_story.2000`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Victory](STH_undine_story.87.md) (`STH_undine_story.87`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.87.md) (`STH_undine_story.87`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Victory](STH_undine_story.87.md) (`STH_undine_story.87`) <- **this event**
-- depth 1: [Strange Ship sighted](STH_undine_story.2000.md) (`STH_undine_story.2000`)
-- depth 2: [Strange Ship sighted](STH_undine_story.2001.md) (`STH_undine_story.2001`)
+- depth 0: [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.87.md) (`STH_undine_story.87`) <- **this event**
+- depth 1: [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2000.md) (`STH_undine_story.2000`)
+- depth 2: [Strange Ship sighted](https://www.stnewhorizons.org/ai/events/STH_undine_story.2001.md) (`STH_undine_story.2001`)
 
 ## Situation log event chains
 
@@ -87,8 +87,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `mastery_objects_gained` (goal 4)
 - **Picture:** `sth_GFX_evt_undineThreat`
 - **Source file:** `STH_undine_event_chains.txt`
-- **Other events referring to it (10):** [Parasitic Lifeforms detected](STH_undine_story.2.md) (`STH_undine_story.2`), [`STH_undine_story.3`](STH_undine_story.3.md), [Lifeforms eradicated](STH_undine_story.4.md) (`STH_undine_story.4`), [Victory](STH_undine_story.24.md) (`STH_undine_story.24`), [No information found](STH_undine_story.30.md) (`STH_undine_story.30`), [Under Attack!](STH_undine_story.31.md) (`STH_undine_story.31`), [No trace of the Andine found](STH_undine_story.33.md) (`STH_undine_story.33`), [Ancient Relic Found](STH_undine_story.34.md) (`STH_undine_story.34`), [Fluidic Rift Detected](STH_undine_story.50.md) (`STH_undine_story.50`), [Fluidic Rift Detected](STH_undine_story.3001.md) (`STH_undine_story.3001`)
+- **Other events referring to it (10):** [Parasitic Lifeforms detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2.md) (`STH_undine_story.2`), [`STH_undine_story.3`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3.md), [Lifeforms eradicated](https://www.stnewhorizons.org/ai/events/STH_undine_story.4.md) (`STH_undine_story.4`), [Victory](https://www.stnewhorizons.org/ai/events/STH_undine_story.24.md) (`STH_undine_story.24`), [No information found](https://www.stnewhorizons.org/ai/events/STH_undine_story.30.md) (`STH_undine_story.30`), [Under Attack!](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) (`STH_undine_story.31`), [No trace of the Andine found](https://www.stnewhorizons.org/ai/events/STH_undine_story.33.md) (`STH_undine_story.33`), [Ancient Relic Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.34.md) (`STH_undine_story.34`), [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.50.md) (`STH_undine_story.50`), [Fluidic Rift Detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.3001.md) (`STH_undine_story.3001`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.58`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.58](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.58)
 
 ## Properties
@@ -67,11 +67,11 @@ Button text key: `STH_weak_shall_perish`
   - **Give Technology:**
     - Tech: Undine Biological Infestation
     - Message: **yes**
-  - Trigger event [STH_undine_story.59](STH_undine_story.59.md) after 5 days
+  - Trigger event [STH_undine_story.59](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) after 5 days
 
 ### Triggers events
 
-- [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`)
+- [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`)
 
 ### Flags set
 
@@ -87,29 +87,29 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Planetary Investigation Complete](STH_undine_story.53.md) (`STH_undine_story.53`) - via option 1 "The Weak Shall Perish"
-- [Planetary Investigation Complete](STH_undine_story.54.md) (`STH_undine_story.54`) - via option 1 "The Weak Shall Perish"
-- [Planetary Investigation Complete](STH_undine_story.55.md) (`STH_undine_story.55`) - via option 1 "The Weak Shall Perish"
-- [Planetary Investigation Complete](STH_undine_story.56.md) (`STH_undine_story.56`) - via option 1 "The Weak Shall Perish"
-- [Planetary Investigation Complete](STH_undine_story.57.md) (`STH_undine_story.57`) - via option 1 "The Weak Shall Perish"
+- [Planetary Investigation Complete](https://www.stnewhorizons.org/ai/events/STH_undine_story.53.md) (`STH_undine_story.53`) - via option 1 "The Weak Shall Perish"
+- [Planetary Investigation Complete](https://www.stnewhorizons.org/ai/events/STH_undine_story.54.md) (`STH_undine_story.54`) - via option 1 "The Weak Shall Perish"
+- [Planetary Investigation Complete](https://www.stnewhorizons.org/ai/events/STH_undine_story.55.md) (`STH_undine_story.55`) - via option 1 "The Weak Shall Perish"
+- [Planetary Investigation Complete](https://www.stnewhorizons.org/ai/events/STH_undine_story.56.md) (`STH_undine_story.56`) - via option 1 "The Weak Shall Perish"
+- [Planetary Investigation Complete](https://www.stnewhorizons.org/ai/events/STH_undine_story.57.md) (`STH_undine_story.57`) - via option 1 "The Weak Shall Perish"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`) - from option 1
+- [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 4.
+Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`)
-- depth 1: [Incoming Transmission](STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
-- depth 2: [`STH_fix.29`](STH_fix.29.md)
-- depth 3: [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`)
-- depth 4: [The Weak Shall Perish](STH_undine_story.58.md) (`STH_undine_story.58`) <- **this event**
+- depth 0: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
+- depth 2: [`STH_fix.29`](https://www.stnewhorizons.org/ai/events/STH_fix.29.md)
+- depth 3: [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`)
+- depth 4: [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.58.md) (`STH_undine_story.58`) <- **this event**
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

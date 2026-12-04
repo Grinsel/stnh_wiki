@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.57`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.57](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.57)
 
 ## Properties
@@ -43,22 +43,22 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Klingon Civil War](STH_redemption.56.md) (`STH_redemption.56`) - via option 1 "Qapla'."
+- [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.56.md) (`STH_redemption.56`) - via option 1 "Qapla'."
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 6.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`)
-- depth 3: [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`)
-- depth 4: [Discommendation](STH_redemption.33.md) (`STH_redemption.33`)
-- depth 5: [Klingon Civil War](STH_redemption.56.md) (`STH_redemption.56`)
-- depth 6: [Klingon Empire Decends into Civil War](STH_redemption.57.md) (`STH_redemption.57`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`)
+- depth 3: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`)
+- depth 4: [Discommendation](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md) (`STH_redemption.33`)
+- depth 5: [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.56.md) (`STH_redemption.56`)
+- depth 6: [Klingon Empire Decends into Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.57.md) (`STH_redemption.57`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

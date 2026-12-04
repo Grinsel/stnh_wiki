@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.1099`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1099](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1099)
 
 ## Properties
@@ -34,24 +34,24 @@ Executed as soon as the event fires, before the player picks an option:
   - Country flag *"ignore_space_age_requirement"* is set
 - **Then do:**
   - **The capital planet -> The star system -> The owner:**
-    - Trigger event [preftl.180](preftl.180.md) after 1 days
+    - Trigger event [preftl.180](https://www.stnewhorizons.org/ai/events/preftl.180.md) after 1 days
 - **Otherwise, if:**
   - Pre Ftl Is Observed By System Owner: **yes**
   - Country flag *"open_technological_enlightenment_pact"* is set
 - **Then do:**
   - **The capital planet -> Observation Outpost Owner:**
-    - Trigger event [preftl.1105](preftl.1105.md)
+    - Trigger event [preftl.1105](https://www.stnewhorizons.org/ai/events/preftl.1105.md)
 - **Otherwise, if:**
   - Pre Ftl Is Observed By System Owner: **yes**
   - **Not:** Country flag *"open_technological_enlightenment_pact"* is set
 - **Then do:**
   - **The capital planet -> Observation Outpost Owner:**
-    - Trigger event [preftl.1100](preftl.1100.md)
+    - Trigger event [preftl.1100](https://www.stnewhorizons.org/ai/events/preftl.1100.md)
 - **Otherwise, if:**
   - Pre Ftl Not Observed By System Owner: **yes**
 - **Then do:**
   - **The capital planet -> The star system -> The owner:**
-    - Trigger event [preftl.180](preftl.180.md) after 1 days
+    - Trigger event [preftl.180](https://www.stnewhorizons.org/ai/events/preftl.180.md) after 1 days
 - **Otherwise:**
   - **The root scope:**
     - Stnh Achieve Ftl Effect: **yes**
@@ -60,26 +60,26 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Incoming Transmission](observation.111.md) (`observation.111`) - via its own effects (not a specific option)
-- [Missile Strikes Observation Post!](observation.112.md) (`observation.112`) - via its own effects (not a specific option)
-- [`preftl.0`](preftl.0.md) - via its own effects (not a specific option)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.111.md) (`observation.111`) - via its own effects (not a specific option)
+- [Missile Strikes Observation Post!](https://www.stnewhorizons.org/ai/events/observation.112.md) (`observation.112`) - via its own effects (not a specific option)
+- [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[From.GetName\]](preftl.180.md) (`preftl.180`) - from the event's own effects (not a specific option)
-- [The Space Age](preftl.1100.md) (`preftl.1100`) - from the event's own effects (not a specific option)
-- [Enlightenment Completed](preftl.1105.md) (`preftl.1105`) - from the event's own effects (not a specific option)
+- [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/preftl.180.md) (`preftl.180`) - from the event's own effects (not a specific option)
+- [The Space Age](https://www.stnewhorizons.org/ai/events/preftl.1100.md) (`preftl.1100`) - from the event's own effects (not a specific option)
+- [Enlightenment Completed](https://www.stnewhorizons.org/ai/events/preftl.1105.md) (`preftl.1105`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](preftl.0.md); this event is at depth 1.
+Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl.0`](preftl.0.md)
-- depth 1: [`preftl.1099`](preftl.1099.md) <- **this event**
+- depth 0: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md)
+- depth 1: [`preftl.1099`](https://www.stnewhorizons.org/ai/events/preftl.1099.md) <- **this event**
 
 ## Flags set by this event
 
@@ -87,4 +87,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

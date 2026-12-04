@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.121`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.121](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.121)
 
 ## Properties
@@ -57,7 +57,7 @@ Button text key: `STH_federation_flavour.121.a`
   - **Then do:**
     - Set country flag *"misogyny_policy_accepted"*
   - **The source:**
-    - Trigger event [STH_federation_flavour.122](STH_federation_flavour.122.md) after 7 days
+    - Trigger event [STH_federation_flavour.122](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.md) after 7 days
   - Set country flag *"federation_integration_gender_agree"*
   - **Set Policy:**
     - Policy: Gender Rights Policy
@@ -73,7 +73,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Gender Policy Reformed](STH_federation_flavour.122.md) (`STH_federation_flavour.122`)
+- [Gender Policy Reformed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.md) (`STH_federation_flavour.122`)
 
 ### Flags set
 
@@ -87,7 +87,7 @@ Button text key: `STH_federation_flavour.121.b`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_federation_flavour.123](STH_federation_flavour.123.md) after 7 days
+    - Trigger event [STH_federation_flavour.123](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.md) after 7 days
   - Set country flag *"federation_integration_gender_exception_2"*
 
 ### AI weight
@@ -98,7 +98,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Gender Policy Rejected](STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
+- [Gender Policy Rejected](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
 
 ### Flags set
 
@@ -108,27 +108,27 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Gender Policy Concerns](STH_federation_flavour.120.md) (`STH_federation_flavour.120`) - via option 1 "Negotiate a change of policy."
+- [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) (`STH_federation_flavour.120`) - via option 1 "Negotiate a change of policy."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Gender Policy Reformed](STH_federation_flavour.122.md) (`STH_federation_flavour.122`) - from option 1
-- [Gender Policy Rejected](STH_federation_flavour.123.md) (`STH_federation_flavour.123`) - from option 2
+- [Gender Policy Reformed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.md) (`STH_federation_flavour.122`) - from option 1
+- [Gender Policy Rejected](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.md) (`STH_federation_flavour.123`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Gender Policy Concerns](STH_federation_flavour.120.md) (`STH_federation_flavour.120`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) (`STH_federation_flavour.120`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Gender Policy Concerns](STH_federation_flavour.120.md) (`STH_federation_flavour.120`)
-- depth 1: [Gender Policy Concerns](STH_federation_flavour.121.md) (`STH_federation_flavour.121`) <- **this event**
-- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
-- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
-- depth 2: [Gender Policy Reformed](STH_federation_flavour.122.md) (`STH_federation_flavour.122`)
-- depth 2: [Gender Policy Rejected](STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
+- depth 0: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) (`STH_federation_flavour.120`)
+- depth 1: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) (`STH_federation_flavour.121`) <- **this event**
+- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
+- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
+- depth 2: [Gender Policy Reformed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.md) (`STH_federation_flavour.122`)
+- depth 2: [Gender Policy Rejected](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
 
 ## Flags set by this event
 
@@ -136,4 +136,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

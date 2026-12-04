@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_PHOTON_TORPEDO_7b`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PHOTON_TORPEDO_7b](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PHOTON_TORPEDO_7b)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Type-10 Photon Torpedo: 5830 Isotons
 
 Technologies required to use this component:
 
-- [High-Yield Photon Torpedo](../tech/tech_engineering_high-yield_656.md) (`tech_engineering_high-yield_656`)
+- [High-Yield Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_high-yield_656.md) (`tech_engineering_high-yield_656`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Type-12 Photon Torpedo](TORPEDO_E_PHOTON_TORPEDO_8b.md) (`TORPEDO_E_PHOTON_TORPEDO_8b`)
-- **Upgraded from:** [Very Heavy Type-8 Photon Torpedo](TORPEDO_E_PHOTON_TORPEDO_6.md) (`TORPEDO_E_PHOTON_TORPEDO_6`)
+- **Upgrades to:** [Very Heavy Type-12 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_8b.md) (`TORPEDO_E_PHOTON_TORPEDO_8b`)
+- **Upgraded from:** [Very Heavy Type-8 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_6.md) (`TORPEDO_E_PHOTON_TORPEDO_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

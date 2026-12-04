@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_interphase_98b`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_interphase_98b](https://www.stnewhorizons.org/tech.html?focus=tech_physics_interphase_98b)
 
 ## Properties
@@ -26,7 +26,7 @@ It may be possible to combine subspace-distortion technology with nominal cloaki
 
 All of these must be researched first:
 
-- [Holographic Projection Grid](tech_physics_20292b.md) (`tech_physics_20292b`)
+- [Holographic Projection Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_20292b.md) (`tech_physics_20292b`)
 
 ## Leads to
 
@@ -38,11 +38,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +15 Evasion Chance (`ship_evasion_add` = `15`; via component [`required_tactical_basic_fed_cloak_2`](../components/required_tactical_basic_fed_cloak_2.md))
+- +15 Evasion Chance (`ship_evasion_add` = `15`; via component [`required_tactical_basic_fed_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_2.md))
 
 ### Ships
 
-- +10% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.1`; via component [`required_tactical_basic_fed_cloak_2`](../components/required_tactical_basic_fed_cloak_2.md))
+- +10% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.1`; via component [`required_tactical_basic_fed_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_2.md))
 
 ## Unlocks
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_tactical_basic_fed_cloak_2`](../components/required_tactical_basic_fed_cloak_2.md)
+- [`required_tactical_basic_fed_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_2.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

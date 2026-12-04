@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ANTIPROTON_DISRUPTOR_5`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ANTIPROTON_DISRUPTOR_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ANTIPROTON_DISRUPTOR_5)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Biogenic Radiation Disruptors](../tech/tech_physics_particles_515.md) (`tech_physics_particles_515`)
+- [Biogenic Radiation Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_515.md) (`tech_physics_particles_515`)
 
 ## Resources
 
@@ -67,16 +67,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_ANTIPROTON_DISRUPTOR_6`](LARGE_ANTIPROTON_DISRUPTOR_6.md)
-- **Upgraded from:** [`LARGE_ANTIPROTON_DISRUPTOR_4`](LARGE_ANTIPROTON_DISRUPTOR_4.md)
+- **Upgrades to:** [`LARGE_ANTIPROTON_DISRUPTOR_6`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_6.md)
+- **Upgraded from:** [`LARGE_ANTIPROTON_DISRUPTOR_4`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_4.md)
 
 ## Same component set (2)
 
 Other components in set `ANTIPROTON_DISRUPTOR_5`:
 
-- [Light Radiation Disruptor V](SMALL_ANTIPROTON_DISRUPTOR_5.md) (`SMALL_ANTIPROTON_DISRUPTOR_5`) - Small
-- [Medium Radiation Disruptor V](MEDIUM_ANTIPROTON_DISRUPTOR_5.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_5`) - Medium
+- [Light Radiation Disruptor V](https://www.stnewhorizons.org/ai/components/SMALL_ANTIPROTON_DISRUPTOR_5.md) (`SMALL_ANTIPROTON_DISRUPTOR_5`) - Small
+- [Medium Radiation Disruptor V](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_5.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terra_nova_event_fail.2`
-- **Listed in:** [Events > STH_terra_nova_event](groups/sth-terra-nova-event.md)
+- **Listed in:** [Events > STH_terra_nova_event](https://www.stnewhorizons.org/ai/events/groups/sth-terra-nova-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&selectedEvent=STH_terra_nova_event_fail.2](https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&selectedEvent=STH_terra_nova_event_fail.2)
 
 ## Properties
@@ -40,4 +40,4 @@ Button text key: `STH_terra_nova_event_fail.2.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_14036`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_14036](https://www.stnewhorizons.org/tech.html?focus=tech_society_14036)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Harvest of the Weak](tech_society_14518.md) (`tech_society_14518`)
+- [Harvest of the Weak](https://www.stnewhorizons.org/ai/tech/tech_society_14518.md) (`tech_society_14518`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

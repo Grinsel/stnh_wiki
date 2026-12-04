@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `orbital_bombardment`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=orbital_bombardment](https://www.stnewhorizons.org/governments.html?tab=policies&select=orbital_bombardment)
 
 ## Properties
@@ -101,13 +101,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Scorched World Heralds](../civics/civic_scorched_earth.md) (`civic_scorched_earth`) - in: policy options
-- [Search for Perfection](../civics/civic_perfect_memory.md) (`civic_perfect_memory`) - in: policy options
+- [Scorched World Heralds](https://www.stnewhorizons.org/ai/civics/civic_scorched_earth.md) (`civic_scorched_earth`) - in: policy options
+- [Search for Perfection](https://www.stnewhorizons.org/ai/civics/civic_perfect_memory.md) (`civic_perfect_memory`) - in: policy options
 
 ### Ascension perks (1)
 
-- [The Weak will Perish](../ascension_perks/ap_become_the_crisis.md) (`ap_become_the_crisis`) - in: policy options
+- [The Weak will Perish](https://www.stnewhorizons.org/ai/ascension_perks/ap_become_the_crisis.md) (`ap_become_the_crisis`) - in: policy options
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

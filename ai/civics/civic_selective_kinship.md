@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_selective_kinship`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_selective_kinship](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_selective_kinship)
 
 ## Properties
@@ -70,11 +70,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -82,8 +82,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Speaker for the Kin](../councilors/councilor_selective_kinship.md) (`councilor_selective_kinship`) - in: civic
+- [Speaker for the Kin](https://www.stnewhorizons.org/ai/councilors/councilor_selective_kinship.md) (`councilor_selective_kinship`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

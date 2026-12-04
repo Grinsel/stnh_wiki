@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01940`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01940](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01940)
 
 ## Properties
@@ -26,15 +26,15 @@ Improvements to the dark matter beam emitters allow the pre-excitement of the da
 
 All of these must be researched first:
 
-- [Focused Dark Matter Beam](tech_physics_01939.md) (`tech_physics_01939`)
-- [Rapid Antimatter Breeder Chamber](tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
+- [Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01939.md) (`tech_physics_01939`)
+- [Rapid Antimatter Breeder Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Metreon Cascade](tech_physics_01943.md) (`tech_physics_01943`)
-- [Metreon Fountain](tech_physics_01941.md) (`tech_physics_01941`)
+- [Metreon Cascade](https://www.stnewhorizons.org/ai/tech/tech_physics_01943.md) (`tech_physics_01943`)
+- [Metreon Fountain](https://www.stnewhorizons.org/ai/tech/tech_physics_01941.md) (`tech_physics_01941`)
 
 ## Effects
 
@@ -50,9 +50,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [`LARGE_METREON_ANTI_5`](../components/LARGE_METREON_ANTI_5.md)
-- [Medium Excited Dark Matter Beam](../components/MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`)
-- [Light Excited Dark Matter Beam](../components/SMALL_METREON_ANTI_5.md) (`SMALL_METREON_ANTI_5`)
+- [`LARGE_METREON_ANTI_5`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_5.md)
+- [Medium Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`)
+- [Light Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_5.md) (`SMALL_METREON_ANTI_5`)
 
 ## Faction availability
 
@@ -63,4 +63,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

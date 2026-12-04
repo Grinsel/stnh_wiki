@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.131`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.131](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.131)
 
 ## Properties
@@ -32,25 +32,25 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Major United Federation of Planet Reforms](STH_admonition.130.md) (`STH_admonition.130`) - via option 1 "Now is the time for change."
+- [Major United Federation of Planet Reforms](https://www.stnewhorizons.org/ai/events/STH_admonition.130.md) (`STH_admonition.130`) - via option 1 "Now is the time for change."
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 9.
+Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`)
-- depth 1: [Romulan Sun Supernova](STH_admonition.108.md) (`STH_admonition.108`)
-- depth 2: [`STH_admonition.112`](STH_admonition.112.md)
-- depth 3: [Romulan Sun Supernova](STH_admonition.113.md) (`STH_admonition.113`)
-- depth 4: [Supernova Refugee Crisis](STH_admonition.155.md) (`STH_admonition.155`)
-- depth 5: [Synthetics Expert Resigns](STH_admonition.152.md) (`STH_admonition.152`)
-- depth 6: [Children of \[romulan_nova_rescue_planet.GetName\] Aftermath](STH_admonition.150.md) (`STH_admonition.150`)
-- depth 7: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.129.md) (`STH_admonition.129`)
-- depth 8: [Major United Federation of Planet Reforms](STH_admonition.130.md) (`STH_admonition.130`)
-- depth 9: [Major policy shift in the United Federation of Planets](STH_admonition.131.md) (`STH_admonition.131`) <- **this event**
+- depth 0: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`)
+- depth 1: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.108.md) (`STH_admonition.108`)
+- depth 2: [`STH_admonition.112`](https://www.stnewhorizons.org/ai/events/STH_admonition.112.md)
+- depth 3: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.113.md) (`STH_admonition.113`)
+- depth 4: [Supernova Refugee Crisis](https://www.stnewhorizons.org/ai/events/STH_admonition.155.md) (`STH_admonition.155`)
+- depth 5: [Synthetics Expert Resigns](https://www.stnewhorizons.org/ai/events/STH_admonition.152.md) (`STH_admonition.152`)
+- depth 6: [Children of \[romulan_nova_rescue_planet.GetName\] Aftermath](https://www.stnewhorizons.org/ai/events/STH_admonition.150.md) (`STH_admonition.150`)
+- depth 7: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.129.md) (`STH_admonition.129`)
+- depth 8: [Major United Federation of Planet Reforms](https://www.stnewhorizons.org/ai/events/STH_admonition.130.md) (`STH_admonition.130`)
+- depth 9: [Major policy shift in the United Federation of Planets](https://www.stnewhorizons.org/ai/events/STH_admonition.131.md) (`STH_admonition.131`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

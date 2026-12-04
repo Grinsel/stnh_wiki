@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theSkinOfEvil_event.10`
-- **Listed in:** [Events > STH_theSkinOfEvil_fail](groups/sth-theskinofevil-fail.md)
+- **Listed in:** [Events > STH_theSkinOfEvil_fail](https://www.stnewhorizons.org/ai/events/groups/sth-theskinofevil-fail.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theSkinOfEvil_fail&selectedEvent=STH_theSkinOfEvil_event.10](https://www.stnewhorizons.org/events.html?namespace=STH_theSkinOfEvil_fail&selectedEvent=STH_theSkinOfEvil_event.10)
 
 ## Properties
@@ -60,42 +60,42 @@ Button text key: `STH_theSkinOfEvil_event.10.a`
 
 ### Effects
 
-- Trigger event [STH_theSkinOfEvil_event.9](STH_theSkinOfEvil_event.9.md)
+- Trigger event [STH_theSkinOfEvil_event.9](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.9.md)
 
 ### Triggers events
 
-- [Skin of Evil](STH_theSkinOfEvil_event.9.md) (`STH_theSkinOfEvil_event.9`)
+- [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.9.md) (`STH_theSkinOfEvil_event.9`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Skin of Evil](STH_theSkinOfEvil_event.1.md) (`STH_theSkinOfEvil_event.1`) - via option 2 "Get out of our way, thing!"
+- [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.1.md) (`STH_theSkinOfEvil_event.1`) - via option 2 "Get out of our way, thing!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Skin of Evil](STH_theSkinOfEvil_event.9.md) (`STH_theSkinOfEvil_event.9`) - from option 1
+- [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.9.md) (`STH_theSkinOfEvil_event.9`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [Skin of Evil](STH_theSkinOfEvil_event.1.md) (`STH_theSkinOfEvil_event.1`); this event is at depth 1.
+Part of a chain of 11 events linked by triggering. Chain start: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.1.md) (`STH_theSkinOfEvil_event.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Skin of Evil](STH_theSkinOfEvil_event.1.md) (`STH_theSkinOfEvil_event.1`)
-- depth 1: [Skin of Evil](STH_theSkinOfEvil_event.10.md) (`STH_theSkinOfEvil_event.10`) <- **this event**
-- depth 1: [Skin of Evil](STH_theSkinOfEvil_event.11.md) (`STH_theSkinOfEvil_event.11`)
-- depth 1: [Skin of Evil](STH_theSkinOfEvil_event.2.md) (`STH_theSkinOfEvil_event.2`)
-- depth 1: [Skin of Evil](STH_theSkinOfEvil_event.3.md) (`STH_theSkinOfEvil_event.3`)
-- depth 2: [Skin of Evil](STH_theSkinOfEvil_event.9.md) (`STH_theSkinOfEvil_event.9`)
-- depth 2: [Skin of Evil](STH_theSkinOfEvil_event.4.md) (`STH_theSkinOfEvil_event.4`)
-- depth 2: [Skin of Evil](STH_theSkinOfEvil_event.5.md) (`STH_theSkinOfEvil_event.5`)
-- depth 2: [Skin of Evil](STH_theSkinOfEvil_event.6.md) (`STH_theSkinOfEvil_event.6`)
-- depth 3: [Skin of Evil](STH_theSkinOfEvil_event.7.md) (`STH_theSkinOfEvil_event.7`)
-- depth 3: [Skin of Evil](STH_theSkinOfEvil_event.8.md) (`STH_theSkinOfEvil_event.8`)
+- depth 0: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.1.md) (`STH_theSkinOfEvil_event.1`)
+- depth 1: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.10.md) (`STH_theSkinOfEvil_event.10`) <- **this event**
+- depth 1: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.11.md) (`STH_theSkinOfEvil_event.11`)
+- depth 1: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.2.md) (`STH_theSkinOfEvil_event.2`)
+- depth 1: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.3.md) (`STH_theSkinOfEvil_event.3`)
+- depth 2: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.9.md) (`STH_theSkinOfEvil_event.9`)
+- depth 2: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.4.md) (`STH_theSkinOfEvil_event.4`)
+- depth 2: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.5.md) (`STH_theSkinOfEvil_event.5`)
+- depth 2: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.6.md) (`STH_theSkinOfEvil_event.6`)
+- depth 3: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.7.md) (`STH_theSkinOfEvil_event.7`)
+- depth 3: [Skin of Evil](https://www.stnewhorizons.org/ai/events/STH_theSkinOfEvil_event.8.md) (`STH_theSkinOfEvil_event.8`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

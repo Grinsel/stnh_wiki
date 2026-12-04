@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.1011`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1011](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1011)
 
 ## Properties
@@ -117,11 +117,11 @@ The option is only shown if:
 - **Response text:** I will make the necessary preparations. The succession ceremony will take place in a month.
 - ***Behind the scenes:***
   - Set country flag *"recent_klingon_council_ruler"* (1800 days)
-  - Trigger event [STH_klingon_mechanics.1012](STH_klingon_mechanics.1012.md) after 30 days
+  - Trigger event [STH_klingon_mechanics.1012](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) after 30 days
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
 
 ### Flags set
 
@@ -151,11 +151,11 @@ The option is only shown if:
 - **Response text:** I will make the necessary preparations. The succession ceremony will take place in a month.
 - ***Behind the scenes:***
   - Set country flag *"recent_klingon_council_ruler"* (1800 days)
-  - Trigger event [STH_klingon_mechanics.1012](STH_klingon_mechanics.1012.md) after 30 days
+  - Trigger event [STH_klingon_mechanics.1012](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) after 30 days
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
 
 ### Flags set
 
@@ -185,11 +185,11 @@ The option is only shown if:
 - **Response text:** I will make the necessary preparations. The succession ceremony will take place in a month.
 - ***Behind the scenes:***
   - Set country flag *"recent_klingon_council_ruler"* (1800 days)
-  - Trigger event [STH_klingon_mechanics.1012](STH_klingon_mechanics.1012.md) after 30 days
+  - Trigger event [STH_klingon_mechanics.1012](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) after 30 days
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`)
 
 ### Flags set
 
@@ -219,11 +219,11 @@ The option is only shown if:
 - **Response text:** I will make the necessary preparations. The succession ceremony will take place in a month.
 - ***Behind the scenes:***
   - Set country flag *"recent_klingon_council_ruler"* (1800 days)
-  - Trigger event [STH_klingon_mechanics.1013](STH_klingon_mechanics.1013.md) after 30 days
+  - Trigger event [STH_klingon_mechanics.1013](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) after 30 days
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
 
 ### Flags set
 
@@ -253,11 +253,11 @@ The option is only shown if:
 - **Response text:** I will make the necessary preparations. The succession ceremony will take place in a month.
 - ***Behind the scenes:***
   - Set country flag *"recent_klingon_council_ruler"* (1800 days)
-  - Trigger event [STH_klingon_mechanics.1013](STH_klingon_mechanics.1013.md) after 30 days
+  - Trigger event [STH_klingon_mechanics.1013](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) after 30 days
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
 
 ### Flags set
 
@@ -287,11 +287,11 @@ The option is only shown if:
 - **Response text:** I will make the necessary preparations. The succession ceremony will take place in a month.
 - ***Behind the scenes:***
   - Set country flag *"recent_klingon_council_ruler"* (1800 days)
-  - Trigger event [STH_klingon_mechanics.1013](STH_klingon_mechanics.1013.md) after 30 days
+  - Trigger event [STH_klingon_mechanics.1013](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) after 30 days
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`)
 
 ### Flags set
 
@@ -305,30 +305,30 @@ Button text key: `STH_klingon_mechanics.1011.z`
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1010](STH_klingon_mechanics.1010.md)
+  - Trigger event [STH_klingon_mechanics.1010](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 7
-- [Klingon High Council](STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`) - from option 1, option 2, option 3
-- [Klingon High Council](STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`) - from option 4, option 5, option 6
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - from option 7
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1012.md) (`STH_klingon_mechanics.1012`) - from option 1, option 2, option 3
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1013.md) (`STH_klingon_mechanics.1013`) - from option 4, option 5, option 6
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
-- depth 1: [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
-- depth 2: [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1011.md) (`STH_klingon_mechanics.1011`) <- **this event**
+- depth 0: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
+- depth 1: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- depth 2: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1011.md) (`STH_klingon_mechanics.1011`) <- **this event**
 
 ## Flags set by this event
 
@@ -336,4 +336,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

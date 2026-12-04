@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_ferengi_2_5`
-- **Listed in:** [Traditions > Tr Ferengi 2 Adopt](index.md)
+- **Listed in:** [Traditions > Tr Ferengi 2 Adopt](https://www.stnewhorizons.org/ai/traditions/groups/tr-ferengi-2-adopt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_ferengi_2_5](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_ferengi_2_5)
 
 ## Properties
@@ -27,17 +27,17 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [Expand Or Die](tr_ferengi_2_3.md) (`tr_ferengi_2_3`)
+- [Expand Or Die](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_3.md) (`tr_ferengi_2_3`)
 
 The whole tree:
 
-- Adoption bonus: [Tr Ferengi 2 Adopt](tr_ferengi_2_adopt.md) (`tr_ferengi_2_adopt`)
-- Level 1: [War is good for business](tr_ferengi_2_1.md) (`tr_ferengi_2_1`)
-- Level 1: [Expand Or Die](tr_ferengi_2_3.md) (`tr_ferengi_2_3`)
-- Level 2: [Peace Is Good For Business](tr_ferengi_2_2.md) (`tr_ferengi_2_2`) - after War is good for business
-- Level 2: [Knowledge Equals Profits](tr_ferengi_2_4.md) (`tr_ferengi_2_4`) - after Expand Or Die
-- Level 2: [Every Man Has His Price](tr_ferengi_2_5.md) (`tr_ferengi_2_5`) - after Expand Or Die
-- Completion bonus: [Rules of Acquisition Traditions Finished](tr_ferengi_2_finish.md) (`tr_ferengi_2_finish`)
+- Adoption bonus: [Tr Ferengi 2 Adopt](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_adopt.md) (`tr_ferengi_2_adopt`)
+- Level 1: [War is good for business](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_1.md) (`tr_ferengi_2_1`)
+- Level 1: [Expand Or Die](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_3.md) (`tr_ferengi_2_3`)
+- Level 2: [Peace Is Good For Business](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_2.md) (`tr_ferengi_2_2`) - after War is good for business
+- Level 2: [Knowledge Equals Profits](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_4.md) (`tr_ferengi_2_4`) - after Expand Or Die
+- Level 2: [Every Man Has His Price](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_5.md) (`tr_ferengi_2_5`) - after Expand Or Die
+- Completion bonus: [Rules of Acquisition Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_finish.md) (`tr_ferengi_2_finish`)
 
 ## AI weight
 
@@ -51,8 +51,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Expand Or Die](tr_ferengi_2_3.md) (`tr_ferengi_2_3`) - in: requirements
+- [Expand Or Die](https://www.stnewhorizons.org/ai/traditions/tr_ferengi_2_3.md) (`tr_ferengi_2_3`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

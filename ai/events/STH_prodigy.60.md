@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.60`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.60](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.60)
 
 ## Properties
@@ -32,8 +32,8 @@ Button text key: `STH_prodigy.60.a`
 
 ### Effects
 
-- Trigger event [STH_prodigy.61](STH_prodigy.61.md) after 1 days
+- Trigger event [STH_prodigy.61](https://www.stnewhorizons.org/ai/events/STH_prodigy.61.md) after 1 days
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

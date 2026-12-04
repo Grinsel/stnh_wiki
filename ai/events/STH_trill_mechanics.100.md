@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_trill_mechanics.100`
-- **Listed in:** [Events > STH_trill_mechanics](groups/sth-trill-mechanics.md)
+- **Listed in:** [Events > STH_trill_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.100](https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.100)
 
 ## Properties
@@ -100,7 +100,7 @@ The option is only shown if:
         - `add = -5`
         - Has researched **Long-Term Medical Holographic Program**
       - ***Behind the scenes:***
-        - Trigger event [STH_trill_mechanics.103](STH_trill_mechanics.103.md)
+        - Trigger event [STH_trill_mechanics.103](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.103.md)
     - **85:**
       - ***Behind the scenes:***
         - **Randomly choose one of:**
@@ -135,7 +135,7 @@ The option is only shown if:
               - **Set Timed Leader Flag:**
                 - Flag: Replacement Host
                 - `days = 1`
-            - Trigger event [STH_trill_mechanics.105](STH_trill_mechanics.105.md)
+            - Trigger event [STH_trill_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.105.md)
           - **75:**
             - **Modifier:**
               - `factor = 0`
@@ -153,13 +153,13 @@ The option is only shown if:
               - **Set Timed Leader Flag:**
                 - Flag: Replacement Host
                 - `days = 1`
-            - Trigger event [STH_trill_mechanics.106](STH_trill_mechanics.106.md)
+            - Trigger event [STH_trill_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.106.md)
 
 ### Triggers events
 
-- [Death of a Host](STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`)
-- [Joining Successful](STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`)
-- [Host found within \[Root.GetName\]](STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`)
+- [Death of a Host](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`)
+- [Joining Successful](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`)
+- [Host found within \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`)
 
 ### Flags set
 
@@ -208,20 +208,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Death of a Host](STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`) - from option 1
-- [Joining Successful](STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`) - from option 1
-- [Host found within \[Root.GetName\]](STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`) - from option 1
+- [Death of a Host](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`) - from option 1
+- [Joining Successful](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`) - from option 1
+- [Host found within \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [A joined Trill has died](STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A joined Trill has died](STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`) <- **this event**
-- depth 1: [Death of a Host](STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`)
-- depth 1: [Joining Successful](STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`)
-- depth 1: [Host found within \[Root.GetName\]](STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`)
+- depth 0: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`) <- **this event**
+- depth 1: [Death of a Host](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`)
+- depth 1: [Joining Successful](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`)
+- depth 1: [Host found within \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`)
 
 ## Flags set by this event
 
@@ -229,4 +229,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `manifesti.30`
-- **Listed in:** [Events > factions](groups/factions.md)
+- **Listed in:** [Events > factions](https://www.stnewhorizons.org/ai/events/groups/factions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=factions&selectedEvent=manifesti.30](https://www.stnewhorizons.org/events.html?namespace=factions&selectedEvent=manifesti.30)
 
 ## Properties
@@ -85,4 +85,4 @@ Button text key: `manifesti.30.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

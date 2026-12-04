@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_story.1013`
-- **Listed in:** [Events > STH_vulcan_story](groups/sth-vulcan-story.md)
+- **Listed in:** [Events > STH_vulcan_story](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1013](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1013)
 
 ## Properties
@@ -51,7 +51,7 @@ Button text key: `STH_vulcan_story.1013.a`
 
 ### Effects
 
-- Trigger event [STH_vulcan_story.1014](STH_vulcan_story.1014.md) after 56 days (random delay up to 3 days)
+- Trigger event [STH_vulcan_story.1014](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1014.md) after 56 days (random delay up to 3 days)
 
 ### AI weight
 
@@ -61,7 +61,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Kir'Shara](STH_vulcan_story.1014.md) (`STH_vulcan_story.1014`)
+- [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1014.md) (`STH_vulcan_story.1014`)
 
 ## Option 2 of 2: Take the Kir'Shara to \[Root.Capital.GetName\].
 
@@ -72,9 +72,9 @@ Button text key: `STH_vulcan_story.1013.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_vulcan_story.1030](STH_vulcan_story.1030.md) after 3 days
+      - Trigger event [STH_vulcan_story.1030](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1030.md) after 3 days
     - **75:**
-      - Trigger event [STH_vulcan_story.1032](STH_vulcan_story.1032.md) after 3 days
+      - Trigger event [STH_vulcan_story.1032](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1032.md) after 3 days
 
 ### AI weight
 
@@ -84,41 +84,41 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Destroyed Shuttle](STH_vulcan_story.1030.md) (`STH_vulcan_story.1030`)
-- [Disabled Shuttle](STH_vulcan_story.1032.md) (`STH_vulcan_story.1032`)
+- [Destroyed Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1030.md) (`STH_vulcan_story.1030`)
+- [Disabled Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1032.md) (`STH_vulcan_story.1032`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Forge](STH_vulcan_story.1012.md) (`STH_vulcan_story.1012`) - via option 1 "Understood."
+- [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1012.md) (`STH_vulcan_story.1012`) - via option 1 "Understood."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Kir'Shara](STH_vulcan_story.1014.md) (`STH_vulcan_story.1014`) - from option 1
-- [Destroyed Shuttle](STH_vulcan_story.1030.md) (`STH_vulcan_story.1030`) - from option 2
-- [Disabled Shuttle](STH_vulcan_story.1032.md) (`STH_vulcan_story.1032`) - from option 2
+- [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1014.md) (`STH_vulcan_story.1014`) - from option 1
+- [Destroyed Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1030.md) (`STH_vulcan_story.1030`) - from option 2
+- [Disabled Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1032.md) (`STH_vulcan_story.1032`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 10.
+Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
-- depth 1: [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
-- depth 2: [Embassy Bombing](STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
-- depth 3: [Embassy Bombing](STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
-- depth 4: [Embassy Bombing](STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
-- depth 5: [Embassy Bombing](STH_vulcan_story.1005.md) (`STH_vulcan_story.1005`)
-- depth 6: [The Forge](STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`)
-- depth 7: [The Forge](STH_vulcan_story.1008.md) (`STH_vulcan_story.1008`)
-- depth 8: [The Forge](STH_vulcan_story.1009.md) (`STH_vulcan_story.1009`)
-- depth 9: [The Forge](STH_vulcan_story.1012.md) (`STH_vulcan_story.1012`)
-- depth 10: [Kir'Shara](STH_vulcan_story.1013.md) (`STH_vulcan_story.1013`) <- **this event**
+- depth 0: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
+- depth 1: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
+- depth 2: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
+- depth 3: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
+- depth 4: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
+- depth 5: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1005.md) (`STH_vulcan_story.1005`)
+- depth 6: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`)
+- depth 7: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1008.md) (`STH_vulcan_story.1008`)
+- depth 8: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1009.md) (`STH_vulcan_story.1009`)
+- depth 9: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1012.md) (`STH_vulcan_story.1012`)
+- depth 10: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1013.md) (`STH_vulcan_story.1013`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fallen_empires.1`
-- **Listed in:** [Events > fallen_empires](groups/fallen-empires.md)
+- **Listed in:** [Events > fallen_empires](https://www.stnewhorizons.org/ai/events/groups/fallen-empires.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fallen_empires&selectedEvent=fallen_empires.1](https://www.stnewhorizons.org/events.html?namespace=fallen_empires&selectedEvent=fallen_empires.1)
 
 ## Properties
@@ -40,4 +40,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

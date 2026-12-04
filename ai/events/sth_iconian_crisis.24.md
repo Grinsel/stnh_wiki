@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_iconian_crisis.24`
-- **Listed in:** [Events > sth_iconian_crisis](groups/sth-iconian-crisis.md)
+- **Listed in:** [Events > sth_iconian_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.24](https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.24)
 
 ## Properties
@@ -53,4 +53,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

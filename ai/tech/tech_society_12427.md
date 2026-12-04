@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12427`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12427](https://www.stnewhorizons.org/tech.html?focus=tech_society_12427)
 
 ## Properties
@@ -26,13 +26,13 @@ Not all administration is required to come through the government. The ability t
 
 All of these must be researched first:
 
-- [Psychotectic Therapy](tech_society_new_worlds_1168.md) (`tech_society_new_worlds_1168`)
+- [Psychotectic Therapy](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1168.md) (`tech_society_new_worlds_1168`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Local Subspace-Radio Forum](tech_society_new_worlds_1166.md) (`tech_society_new_worlds_1166`)
+- [Local Subspace-Radio Forum](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1166.md) (`tech_society_new_worlds_1166`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_penal_slave_colony_5`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_slave_colony_5](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_slave_colony_5)
 
 ## Properties
@@ -24,18 +24,18 @@ Capitol Building A massive administration complex allows for the planetwide proc
 
 All of these technologies must be researched before the building becomes available:
 
-- [Foundations of an Empire](../tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Upgraded from
 
-- [Biometric Sentry](building_penal_slave_colony_4.md) (`building_penal_slave_colony_4`)
+- [Biometric Sentry](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_4.md) (`building_penal_slave_colony_4`)
 
 ## Upgrade chain (4 levels)
 
-1. [Overseer Administration](building_penal_slave_colony_2.md) (`building_penal_slave_colony_2`)
-2. [Panopticon Ward](building_penal_slave_colony_3.md) (`building_penal_slave_colony_3`)
-3. [Biometric Sentry](building_penal_slave_colony_4.md) (`building_penal_slave_colony_4`)
-4. [The Ozymandias Complex](building_penal_slave_colony_5.md) (`building_penal_slave_colony_5`) (this building)
+1. [Overseer Administration](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_2.md) (`building_penal_slave_colony_2`)
+2. [Panopticon Ward](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_3.md) (`building_penal_slave_colony_3`)
+3. [Biometric Sentry](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_4.md) (`building_penal_slave_colony_4`)
+4. [The Ozymandias Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_5.md) (`building_penal_slave_colony_5`) (this building)
 
 ## Resources
 
@@ -51,7 +51,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -10
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -10
 
 ## Modifiers
 
@@ -86,4 +86,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

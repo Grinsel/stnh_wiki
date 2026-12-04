@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2003`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2003](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2003)
 
 ## Properties
@@ -34,7 +34,7 @@ Button text key: `STH_klingon_story.2003.a`
 - *Log: "STH_klingon_story.2003: Khitomer - asked for help"*
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_klingon_story.2004](STH_klingon_story.2004.md) after 3 days
+    - Trigger event [STH_klingon_story.2004](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.md) after 3 days
 - Apply opinion modifier *"opinion_khitomer_aid"* towards Target "rescueCountry"
 - End Rivalry: Event Target:RescueCountry
 - **Set Closed Borders:**
@@ -50,7 +50,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Klingons call for aid](STH_klingon_story.2004.md) (`STH_klingon_story.2004`)
+- [Klingons call for aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.md) (`STH_klingon_story.2004`)
 
 ## Option 2 of 2: Reject the offer.
 
@@ -60,9 +60,9 @@ Button text key: `STH_klingon_story.2003.b`
 
 - *Log: "STH_klingon_story.2003: Khitomer - rejected help"*
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_story.2007](STH_klingon_story.2007.md) after 28 days (random delay up to 3 days)
+  - Trigger event [STH_klingon_story.2007](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.md) after 28 days (random delay up to 3 days)
   - **The source:**
-    - Trigger event [STH_klingon_story.2007](STH_klingon_story.2007.md) after 7 days
+    - Trigger event [STH_klingon_story.2007](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.md) after 7 days
   - **Set Closed Borders:**
     - Who: Event Target:RescueCountry
     - Status: **yes**
@@ -75,36 +75,36 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Khitomer: Arrived too late](STH_klingon_story.2007.md) (`STH_klingon_story.2007`)
+- [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.md) (`STH_klingon_story.2007`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Khitomer System under attack](STH_klingon_story.2001.md) (`STH_klingon_story.2001`) - via option 1 "Prepare to send the klingons aid.", option 2 "Leave the Klingons to deal with the situation."
+- [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.md) (`STH_klingon_story.2001`) - via option 1 "Prepare to send the klingons aid.", option 2 "Leave the Klingons to deal with the situation."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Klingons call for aid](STH_klingon_story.2004.md) (`STH_klingon_story.2004`) - from option 1
-- [Khitomer: Arrived too late](STH_klingon_story.2007.md) (`STH_klingon_story.2007`) - from option 2
+- [Klingons call for aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.md) (`STH_klingon_story.2004`) - from option 1
+- [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.md) (`STH_klingon_story.2007`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Khitomer System under attack](STH_klingon_story.2000.md) (`STH_klingon_story.2000`); this event is at depth 2.
+Part of a chain of 8 events linked by triggering. Chain start: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.md) (`STH_klingon_story.2000`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer System under attack](STH_klingon_story.2000.md) (`STH_klingon_story.2000`)
-- depth 1: [Khitomer System under attack](STH_klingon_story.2001.md) (`STH_klingon_story.2001`)
-- depth 1: [Khitomer System under attack](STH_klingon_story.2002.md) (`STH_klingon_story.2002`)
-- depth 2: [Devastating Attack in Khitomer System](STH_klingon_story.2003.md) (`STH_klingon_story.2003`) <- **this event**
-- depth 3: [Klingons call for aid](STH_klingon_story.2004.md) (`STH_klingon_story.2004`)
-- depth 3: [Khitomer: Arrived too late](STH_klingon_story.2007.md) (`STH_klingon_story.2007`)
-- depth 4: [Khitomer: Arrived too late](STH_klingon_story.2005.md) (`STH_klingon_story.2005`)
-- depth 5: [Khitomer: Arrived too late](STH_klingon_story.2006.md) (`STH_klingon_story.2006`)
+- depth 0: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2000.md) (`STH_klingon_story.2000`)
+- depth 1: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2001.md) (`STH_klingon_story.2001`)
+- depth 1: [Khitomer System under attack](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2002.md) (`STH_klingon_story.2002`)
+- depth 2: [Devastating Attack in Khitomer System](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2003.md) (`STH_klingon_story.2003`) <- **this event**
+- depth 3: [Klingons call for aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2004.md) (`STH_klingon_story.2004`)
+- depth 3: [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2007.md) (`STH_klingon_story.2007`)
+- depth 4: [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2005.md) (`STH_klingon_story.2005`)
+- depth 5: [Khitomer: Arrived too late](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2006.md) (`STH_klingon_story.2006`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

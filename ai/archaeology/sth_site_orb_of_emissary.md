@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `sth_site_orb_of_emissary`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sth_site_orb_of_emissary](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sth_site_orb_of_emissary)
 
 ## Description
@@ -20,11 +20,11 @@ A mysterious vision compells us to visit a remote world in search of answers.
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [Hunt for the Orb](../events/STH_site_bajoran_orbs.2.md) (`STH_site_bajoran_orbs.2`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
-- Stage 2: event [Hunt for the Orb](../events/STH_site_bajoran_orbs.3.md) (`STH_site_bajoran_orbs.3`) (difficulty 1, icon `GFX_archaeology_runes_F2`)
-- Stage 3: event [Hunt for the Orb](../events/STH_site_bajoran_orbs.4.md) (`STH_site_bajoran_orbs.4`) (difficulty 2, icon `GFX_archaeology_runes_F3`)
-- Stage 4: event [Hunt for the Orb](../events/STH_site_bajoran_orbs.5.md) (`STH_site_bajoran_orbs.5`) (difficulty 2, icon `GFX_archaeology_runes_F4`)
-- Stage 5: event [The Orb of the Emissary](../events/STH_site_bajoran_orbs.6.md) (`STH_site_bajoran_orbs.6`) (difficulty 2, icon `GFX_archaeology_runes_F5`) - leads to: [The Orb of the Emissary](../events/STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`)
+- Stage 1: event [Hunt for the Orb](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.2.md) (`STH_site_bajoran_orbs.2`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
+- Stage 2: event [Hunt for the Orb](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.3.md) (`STH_site_bajoran_orbs.3`) (difficulty 1, icon `GFX_archaeology_runes_F2`)
+- Stage 3: event [Hunt for the Orb](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.4.md) (`STH_site_bajoran_orbs.4`) (difficulty 2, icon `GFX_archaeology_runes_F3`)
+- Stage 4: event [Hunt for the Orb](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.5.md) (`STH_site_bajoran_orbs.5`) (difficulty 2, icon `GFX_archaeology_runes_F4`)
+- Stage 5: event [The Orb of the Emissary](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.6.md) (`STH_site_bajoran_orbs.6`) (difficulty 2, icon `GFX_archaeology_runes_F5`) - leads to: [The Orb of the Emissary](https://www.stnewhorizons.org/ai/events/STH_site_bajoran_orbs.7.md) (`STH_site_bajoran_orbs.7`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -48,4 +48,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

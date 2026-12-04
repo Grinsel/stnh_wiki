@@ -2,10 +2,10 @@
 
 - **Type:** Event
 - **ID:** `action.100`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.100](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.100)
 
-This entry is split into 2 parts. Parts: [1](action.100.md) | [2](action.100.part-2.md)
+This entry is split into 2 parts. Parts: [1](https://www.stnewhorizons.org/ai/events/action.100.md) | [2](https://www.stnewhorizons.org/ai/events/action.100.part-2.md)
 
 ## Properties
 
@@ -1012,8 +1012,8 @@ It is our goal to preserve the unique distinctiveness of sapient organic individ
     - Country flag *"special_intro_for"* is set
     - *@root = true*
 
-Parts: [1](action.100.md) | [2](action.100.part-2.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/action.100.md) | [2](https://www.stnewhorizons.org/ai/events/action.100.part-2.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2201`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2201](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2201)
 
 ## Properties
@@ -42,11 +42,11 @@ Button text key: `STH_relics_flavour.2201.a`
 
 ### Effects
 
-- Trigger event [STH_relics_flavour.2202](STH_relics_flavour.2202.md) after 10 days
+- Trigger event [STH_relics_flavour.2202](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.md) after 10 days
 
 ### Triggers events
 
-- [The station is ripped apart](STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`)
+- [The station is ripped apart](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`)
 
 ## Option 2 of 2: Get rid of the jewel.
 
@@ -54,35 +54,35 @@ Button text key: `STH_relics_flavour.2202.b`
 
 ### Effects
 
-- Trigger event [STH_relics_flavour.2203](STH_relics_flavour.2203.md) after 10 days
+- Trigger event [STH_relics_flavour.2203](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.md) after 10 days
 
 ### Triggers events
 
-- [The jewel beamed to space](STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`)
+- [The jewel beamed to space](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_relics_flavour.2200`](STH_relics_flavour.2200.md) - via its own effects (not a specific option)
+- [`STH_relics_flavour.2200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The station is ripped apart](STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`) - from option 1
-- [The jewel beamed to space](STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`) - from option 2
+- [The station is ripped apart](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`) - from option 1
+- [The jewel beamed to space](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_relics_flavour.2200`](STH_relics_flavour.2200.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_relics_flavour.2200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.2200`](STH_relics_flavour.2200.md)
-- depth 1: [Gravimetric disturbances getting severe!](STH_relics_flavour.2201.md) (`STH_relics_flavour.2201`) <- **this event**
-- depth 2: [The station is ripped apart](STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`)
-- depth 2: [The jewel beamed to space](STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`)
+- depth 0: [`STH_relics_flavour.2200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.md)
+- depth 1: [Gravimetric disturbances getting severe!](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.md) (`STH_relics_flavour.2201`) <- **this event**
+- depth 2: [The station is ripped apart](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`)
+- depth 2: [The jewel beamed to space](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`)
 
 ## Flags set by this event
 
@@ -90,4 +90,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

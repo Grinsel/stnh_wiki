@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1768`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1768](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1768)
 
 ## Properties
@@ -26,13 +26,13 @@ The Collective is a hive of beings that require direction. By researching new me
 
 All of these must be researched first:
 
-- [Queen Chamber](tech_borg_queen_chamber.md) (`tech_borg_queen_chamber`)
+- [Queen Chamber](https://www.stnewhorizons.org/ai/tech/tech_borg_queen_chamber.md) (`tech_borg_queen_chamber`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Genome Purification & Optimisation](tech_society_biology_1749.md) (`tech_society_biology_1749`)
+- [Genome Purification & Optimisation](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1749.md) (`tech_society_biology_1749`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

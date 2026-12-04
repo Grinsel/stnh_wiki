@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_erudite`
-- **Listed in:** [Traits > Species traits > Ascension traits](index.md)
+- **Listed in:** [Traits > Species traits > Ascension traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.ascension-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_erudite](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_erudite)
 
 ## Description
@@ -29,9 +29,9 @@ Biological engineering has unlocked previously dormant parts of this species' br
 
 Cannot be combined with:
 
-- [Nerve Stapled](trait_nerve_stapled.md) (`trait_nerve_stapled`)
-- [Intelligent](trait_intelligent.md) (`trait_intelligent`)
+- [Nerve Stapled](https://www.stnewhorizons.org/ai/traits/trait_nerve_stapled.md) (`trait_nerve_stapled`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

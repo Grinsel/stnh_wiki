@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_afterburner_2`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_afterburner_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_afterburner_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Advanced Gravity Plating](../tech/tech_physics_gravity_121.md) (`tech_physics_gravity_121`)
+- [Advanced Gravity Plating](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_121.md) (`tech_physics_gravity_121`)
 
 ## Resources
 
@@ -50,10 +50,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Impulse Afterburner](utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
-- **Upgraded from:** [Solid-State Afterburner](utility_large_afterburner_1.md) (`utility_large_afterburner_1`)
-- **Upgrade path from here:** Ullage Afterburner -> [Impulse Afterburner](utility_large_afterburner_3.md) (`utility_large_afterburner_3`) -> [Temporal Afterburner](utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
+- **Upgrades to:** [Impulse Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`)
+- **Upgraded from:** [Solid-State Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_1.md) (`utility_large_afterburner_1`)
+- **Upgrade path from here:** Ullage Afterburner -> [Impulse Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_3.md) (`utility_large_afterburner_3`) -> [Temporal Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

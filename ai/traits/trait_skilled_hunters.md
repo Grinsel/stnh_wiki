@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_skilled_hunters`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_skilled_hunters](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_skilled_hunters)
 
 ## Description
@@ -30,11 +30,11 @@ None.
 
 ## Pre-scripted empires with this trait (4)
 
-- [Antican Packs](../empires/AnticanPacks.md) (`AnticanPacks`) - species trait
-- [Hazari Tuatara](../empires/HazariTuatara.md) (`HazariTuatara`) - species trait
-- [Hirogen Hunters](../empires/HirogenHunters.md) (`HirogenHunters`) - species trait
-- [Oschean Hunters](../empires/OscheanHunters.md) (`OscheanHunters`) - species trait
+- [Antican Packs](https://www.stnewhorizons.org/ai/empires/AnticanPacks.md) (`AnticanPacks`) - species trait
+- [Hazari Tuatara](https://www.stnewhorizons.org/ai/empires/HazariTuatara.md) (`HazariTuatara`) - species trait
+- [Hirogen Hunters](https://www.stnewhorizons.org/ai/empires/HirogenHunters.md) (`HirogenHunters`) - species trait
+- [Oschean Hunters](https://www.stnewhorizons.org/ai/empires/OscheanHunters.md) (`OscheanHunters`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

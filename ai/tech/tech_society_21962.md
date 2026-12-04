@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21962`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21962](https://www.stnewhorizons.org/tech.html?focus=tech_society_21962)
 
 ## Properties
@@ -26,13 +26,13 @@ The creation of a centralised body to handle archaeological matters would allow 
 
 All of these must be researched first:
 
-- [Iconian Archaeology](tech_society_21969.md) (`tech_society_21969`)
+- [Iconian Archaeology](https://www.stnewhorizons.org/ai/tech/tech_society_21969.md) (`tech_society_21969`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Arcane Deciphering](tech_society_21963.md) (`tech_society_21963`)
+- [Arcane Deciphering](https://www.stnewhorizons.org/ai/tech/tech_society_21963.md) (`tech_society_21963`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

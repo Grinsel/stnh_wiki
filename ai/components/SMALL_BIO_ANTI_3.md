@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_BIO_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BIO_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BIO_ANTI_3)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Bio-Pulse Weapon: 2.7 Gigawatts
 
 Technologies required to use this component:
 
-- [Bio Proton Pulse Beam](../tech/tech_physics_01947.md) (`tech_physics_01947`)
+- [Bio Proton Pulse Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01947.md) (`tech_physics_01947`)
 
 ## Resources
 
@@ -50,17 +50,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Bio-Antiproton Beam](SMALL_BIO_ANTI_4.md) (`SMALL_BIO_ANTI_4`)
-- **Upgraded from:** [Light Focused Bio-Pulse Weapon](SMALL_BIO_ANTI_2.md) (`SMALL_BIO_ANTI_2`)
-- **Upgrade path from here:** Light Bio-Proton Beam -> [Light Bio-Antiproton Beam](SMALL_BIO_ANTI_4.md) (`SMALL_BIO_ANTI_4`) -> [Light Fluidic Antiproton Weapon](SMALL_BIO_ANTI_5.md) (`SMALL_BIO_ANTI_5`) -> [Light Extradimensional Antiproton Weapon](SMALL_BIO_ANTI_6.md) (`SMALL_BIO_ANTI_6`)
+- **Upgrades to:** [Light Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_4.md) (`SMALL_BIO_ANTI_4`)
+- **Upgraded from:** [Light Focused Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_2.md) (`SMALL_BIO_ANTI_2`)
+- **Upgrade path from here:** Light Bio-Proton Beam -> [Light Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_4.md) (`SMALL_BIO_ANTI_4`) -> [Light Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_5.md) (`SMALL_BIO_ANTI_5`) -> [Light Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_6.md) (`SMALL_BIO_ANTI_6`)
 
 ## Same component set (2)
 
 Other components in set `BIO_ANTI_3`:
 
-- [Heavy Bio-Proton Beam](LARGE_BIO_ANTI_3.md) (`LARGE_BIO_ANTI_3`) - Large
-- [Medium Bio-Proton Beam](MEDIUM_BIO_ANTI_3.md) (`MEDIUM_BIO_ANTI_3`) - Medium
+- [Heavy Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_3.md) (`LARGE_BIO_ANTI_3`) - Large
+- [Medium Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_3.md) (`MEDIUM_BIO_ANTI_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

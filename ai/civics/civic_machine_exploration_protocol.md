@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_machine_exploration_protocol`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_exploration_protocol](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_exploration_protocol)
 
 ## Properties
@@ -59,12 +59,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Determined Exterminator](civic_machine_terminator.md) (`civic_machine_terminator`) - in: requirements
-- [Driven Assimilator](civic_machine_assimilator.md) (`civic_machine_assimilator`) - in: requirements
+- [Determined Exterminator](https://www.stnewhorizons.org/ai/civics/civic_machine_terminator.md) (`civic_machine_terminator`) - in: requirements
+- [Driven Assimilator](https://www.stnewhorizons.org/ai/civics/civic_machine_assimilator.md) (`civic_machine_assimilator`) - in: requirements
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
 
 ## Referenced by (5)
 
@@ -72,15 +72,15 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (4)
 
-- [Genesis Architects](civic_machine_guided_sapience.md) (`civic_machine_guided_sapience`) - in: requirements
-- [Genesis Guides](civic_guided_sapience.md) (`civic_guided_sapience`) - in: requirements
-- [Hyperspace Calculations](civic_machine_hyperspace_specialty.md) (`civic_machine_hyperspace_specialty`) - in: requirements
-- [Sovereign Guardianship](civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
+- [Genesis Architects](https://www.stnewhorizons.org/ai/civics/civic_machine_guided_sapience.md) (`civic_machine_guided_sapience`) - in: requirements
+- [Genesis Guides](https://www.stnewhorizons.org/ai/civics/civic_guided_sapience.md) (`civic_guided_sapience`) - in: requirements
+- [Hyperspace Calculations](https://www.stnewhorizons.org/ai/civics/civic_machine_hyperspace_specialty.md) (`civic_machine_hyperspace_specialty`) - in: requirements
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
 
 ### Policies (1)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

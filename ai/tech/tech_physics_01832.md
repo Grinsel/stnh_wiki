@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01832`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01832](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01832)
 
 ## Properties
@@ -26,14 +26,14 @@ Miniaturisation of plasma cannons is now possible, but it remains highly unstabl
 
 All of these must be researched first:
 
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
-- [Magnetic-Constraint Plasma Chamber](tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
+- [Magnetic-Constraint Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Mounted Forced Plasma Cannon](tech_physics_01833.md) (`tech_physics_01833`)
+- [Mounted Forced Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01833.md) (`tech_physics_01833`)
 
 ## Effects
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mounted Plasma Cannon](../components/STARBASE_HEAT_PLASMA_2.md) (`STARBASE_HEAT_PLASMA_2`)
+- [Mounted Plasma Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_HEAT_PLASMA_2.md) (`STARBASE_HEAT_PLASMA_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

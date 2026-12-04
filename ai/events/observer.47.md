@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observer.47`
-- **Listed in:** [Events > observer](groups/observer.md)
+- **Listed in:** [Events > observer](https://www.stnewhorizons.org/ai/events/groups/observer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observer&selectedEvent=observer.47](https://www.stnewhorizons.org/events.html?namespace=observer&selectedEvent=observer.47)
 
 ## Properties
@@ -33,4 +33,4 @@ Button text key: `OK`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.80`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.80](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.80)
 
 ## Properties
@@ -102,11 +102,11 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.81](STH_redemption.81.md) after 1 days
+  - Trigger event [STH_redemption.81](https://www.stnewhorizons.org/ai/events/STH_redemption.81.md) after 1 days
 
 ### Triggers events
 
-- [The Klingon Civil War](STH_redemption.81.md) (`STH_redemption.81`)
+- [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.81.md) (`STH_redemption.81`)
 
 ## Option 2 of 2: Qapla'.
 
@@ -153,27 +153,27 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.81](STH_redemption.81.md) after 1 days
+  - Trigger event [STH_redemption.81](https://www.stnewhorizons.org/ai/events/STH_redemption.81.md) after 1 days
 
 ### Triggers events
 
-- [The Klingon Civil War](STH_redemption.81.md) (`STH_redemption.81`)
+- [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.81.md) (`STH_redemption.81`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Klingon Civil War](STH_redemption.81.md) (`STH_redemption.81`) - from option 1, option 2
+- [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.81.md) (`STH_redemption.81`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Klingon Civil War](STH_redemption.80.md) (`STH_redemption.80`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.80.md) (`STH_redemption.80`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Klingon Civil War](STH_redemption.80.md) (`STH_redemption.80`) <- **this event**
-- depth 1: [The Klingon Civil War](STH_redemption.81.md) (`STH_redemption.81`)
+- depth 0: [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.80.md) (`STH_redemption.80`) <- **this event**
+- depth 1: [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.81.md) (`STH_redemption.81`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

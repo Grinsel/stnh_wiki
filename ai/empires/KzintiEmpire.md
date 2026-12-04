@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KzintiEmpire`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KzintiEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=KzintiEmpire)
 
 ## Overview
@@ -24,8 +24,8 @@ The Kzinti are a species of aggressive, carnivorous, feline humanoids from the p
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Star Empire](../governments/gov_star_empire.md) (`gov_star_empire`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Star Empire](https://www.stnewhorizons.org/ai/governments/gov_star_empire.md) (`gov_star_empire`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Ship Prefix:** KPS
 - **Culture:** `kzinti_01`
@@ -40,8 +40,8 @@ The Kzinti are a species of aggressive, carnivorous, feline humanoids from the p
 
 ## Civics
 
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
-- [Feudal Society](../civics/civic_feudal_realm.md) (`civic_feudal_realm`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) (`civic_feudal_realm`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Feline](../traits/trait_feline.md) (`trait_feline`)
-- [Trained Warriors](../traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
-- [Quarrelsome](../traits/trait_quarrelsome.md) (`trait_quarrelsome`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Feline](https://www.stnewhorizons.org/ai/traits/trait_feline.md) (`trait_feline`)
+- [Trained Warriors](https://www.stnewhorizons.org/ai/traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
+- [Quarrelsome](https://www.stnewhorizons.org/ai/traits/trait_quarrelsome.md) (`trait_quarrelsome`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -90,7 +90,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** K'ress
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** Highest (`PRESCRIPTED_ruler_title_male_KzintiEmpire`)
 - **Ruler title female:** Highest (`PRESCRIPTED_ruler_title_female_KzintiEmpire`)
 
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

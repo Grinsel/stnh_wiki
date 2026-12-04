@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_imperial_cult`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_imperial_cult](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_imperial_cult)
 
 ## Properties
@@ -58,8 +58,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (2)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ## Referenced by (4)
 
@@ -67,17 +67,17 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (2)
 
-- [Divine Augmented Empire](../governments/gov_cyber_creed_divine_empire.md) (`gov_cyber_creed_divine_empire`) - in: requirements, weight
-- [Divine Empire](../governments/gov_divine_empire.md) (`gov_divine_empire`) - in: requirements
+- [Divine Augmented Empire](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_divine_empire.md) (`gov_cyber_creed_divine_empire`) - in: requirements, weight
+- [Divine Empire](https://www.stnewhorizons.org/ai/governments/gov_divine_empire.md) (`gov_divine_empire`) - in: requirements
 
 ### Civics (1)
 
-- [Chosen](civic_chosen.md) (`civic_chosen`) - in: requirements
+- [Chosen](https://www.stnewhorizons.org/ai/civics/civic_chosen.md) (`civic_chosen`) - in: requirements
 
 ### Councilors (1)
 
-- [Prime Herald](../councilors/councilor_imperial_cult.md) (`councilor_imperial_cult`) - in: civic
+- [Prime Herald](https://www.stnewhorizons.org/ai/councilors/councilor_imperial_cult.md) (`councilor_imperial_cult`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

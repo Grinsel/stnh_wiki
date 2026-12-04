@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_great_link`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_great_link](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_great_link)
 
 ## Properties
@@ -36,13 +36,13 @@ Cost to build, upkeep and production:
 
 Job slots this district adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Great Link](../jobs/founder_yeslink.md) (`founder_yeslink`): +200 (planet modifier)
+- [Great Link](https://www.stnewhorizons.org/ai/jobs/founder_yeslink.md) (`founder_yeslink`): +200 (planet modifier)
 
 ## Resource links
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +5, [Energy Credits](../resources/energy.md) (`energy`) +10, [Minerals](../resources/minerals.md) (`minerals`) +10, [Ketracel White](../resources/sr_ketracel_white.md) (`sr_ketracel_white`) +5
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +5, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +10, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +10, [Ketracel White](https://www.stnewhorizons.org/ai/resources/sr_ketracel_white.md) (`sr_ketracel_white`) +5
 
 ## Modifiers
 
@@ -65,4 +65,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

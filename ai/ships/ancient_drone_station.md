@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `ancient_drone_station`
-- **Listed in:** [Ship types > Constructor](groups/constructor.md)
+- **Listed in:** [Ship types > Constructor](https://www.stnewhorizons.org/ai/ships/groups/constructor.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=ancient_drone_station](https://www.stnewhorizons.org/ships.html?tab=ships&select=ancient_drone_station)
 
 ## Properties
@@ -45,4 +45,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

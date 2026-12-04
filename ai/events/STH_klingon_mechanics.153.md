@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.153`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.153](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.153)
 
 ## Properties
@@ -52,18 +52,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_klingon_mechanics.150`](STH_klingon_mechanics.150.md) - via its own effects (not a specific option)
+- [`STH_klingon_mechanics.150`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics.150`](STH_klingon_mechanics.150.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics.150`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics.150`](STH_klingon_mechanics.150.md)
-- depth 1: [`STH_klingon_mechanics.153`](STH_klingon_mechanics.153.md) <- **this event**
-- depth 1: [`STH_klingon_mechanics.154`](STH_klingon_mechanics.154.md)
+- depth 0: [`STH_klingon_mechanics.150`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.150.md)
+- depth 1: [`STH_klingon_mechanics.153`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.153.md) <- **this event**
+- depth 1: [`STH_klingon_mechanics.154`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.154.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

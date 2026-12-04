@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_malon_flavour.15`
-- **Listed in:** [Events > STH_malon_flavour](groups/sth-malon-flavour.md)
+- **Listed in:** [Events > STH_malon_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-malon-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&selectedEvent=STH_malon_flavour.15](https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&selectedEvent=STH_malon_flavour.15)
 
 ## Properties
@@ -54,19 +54,19 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Malon ship caught leaving flytipping](STH_malon_flavour.14.md) (`STH_malon_flavour.14`) - via option 1 "Take no further action."
+- [Malon ship caught leaving flytipping](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.14.md) (`STH_malon_flavour.14`) - via option 1 "Take no further action."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_malon_flavour.9`](STH_malon_flavour.9.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_malon_flavour.9`](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.9.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_malon_flavour.9`](STH_malon_flavour.9.md)
-- depth 1: [Fleet caught dumping waste.](STH_malon_flavour.13.md) (`STH_malon_flavour.13`)
-- depth 1: [Malon ship caught leaving flytipping](STH_malon_flavour.14.md) (`STH_malon_flavour.14`)
-- depth 2: [Foreign response to our actions](STH_malon_flavour.15.md) (`STH_malon_flavour.15`) <- **this event**
+- depth 0: [`STH_malon_flavour.9`](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.9.md)
+- depth 1: [Fleet caught dumping waste.](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.13.md) (`STH_malon_flavour.13`)
+- depth 1: [Malon ship caught leaving flytipping](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.14.md) (`STH_malon_flavour.14`)
+- depth 2: [Foreign response to our actions](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.15.md) (`STH_malon_flavour.15`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

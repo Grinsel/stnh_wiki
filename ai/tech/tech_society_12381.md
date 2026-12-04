@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12381`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12381](https://www.stnewhorizons.org/tech.html?focus=tech_society_12381)
 
 ## Properties
@@ -26,14 +26,14 @@ The occupation and control of an entire population with minimal ground forces re
 
 All of these must be researched first:
 
-- [Fortified Ground Command](tech_society_12292.md) (`tech_society_12292`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Fortified Ground Command](https://www.stnewhorizons.org/ai/tech/tech_society_12292.md) (`tech_society_12292`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Central Naval Command](tech_society_holographic_414.md) (`tech_society_holographic_414`)
+- [Central Naval Command](https://www.stnewhorizons.org/ai/tech/tech_society_holographic_414.md) (`tech_society_holographic_414`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

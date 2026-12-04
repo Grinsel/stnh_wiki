@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_colossus`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_colossus](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_colossus)
 
 ## Properties
@@ -39,8 +39,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Ascension perks (1)
 
-- [Hydrocentric](ap_hydrocentric.md) (`ap_hydrocentric`) - in: on enabled
+- [Hydrocentric](https://www.stnewhorizons.org/ai/ascension_perks/ap_hydrocentric.md) (`ap_hydrocentric`) - in: on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

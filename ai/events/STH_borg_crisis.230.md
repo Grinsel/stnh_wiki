@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_crisis.230`
-- **Listed in:** [Events > STH_borg_crisis](groups/sth-borg-crisis.md)
+- **Listed in:** [Events > STH_borg_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-borg-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.230](https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.230)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
         - **Distance:**
           - Source: Event Target:Borg Assimilation Cube
           - Max Distance: at most 100
-    - Trigger event [STH_borg_crisis.250](STH_borg_crisis.250.md)
+    - Trigger event [STH_borg_crisis.250](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.250.md)
 - **Queue Actions:**
   - **Find Closest System:**
     - **Trigger:**
@@ -107,24 +107,24 @@ if = {
 
 Events that fire this event:
 
-- [`STH_borg_crisis.229`](STH_borg_crisis.229.md) - via its own effects (not a specific option)
+- [`STH_borg_crisis.229`](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.229.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Borg Cube](STH_borg_crisis.250.md) (`STH_borg_crisis.250`) - from the event's own effects (not a specific option)
+- [Borg Cube](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.250.md) (`STH_borg_crisis.250`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg_crisis.229`](STH_borg_crisis.229.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg_crisis.229`](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.229.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg_crisis.229`](STH_borg_crisis.229.md)
-- depth 1: [`STH_borg_crisis.230`](STH_borg_crisis.230.md) <- **this event**
-- depth 2: [Borg Cube](STH_borg_crisis.250.md) (`STH_borg_crisis.250`)
+- depth 0: [`STH_borg_crisis.229`](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.229.md)
+- depth 1: [`STH_borg_crisis.230`](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.230.md) <- **this event**
+- depth 2: [Borg Cube](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.250.md) (`STH_borg_crisis.250`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

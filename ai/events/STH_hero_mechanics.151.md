@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mechanics.151`
-- **Listed in:** [Events > STH_hero_mechanics](groups/sth-hero-mechanics.md)
+- **Listed in:** [Events > STH_hero_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.151](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.151)
 
 ## Properties
@@ -41,22 +41,22 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Terrorist Attack on \[bajoran_rebels_target.GetName\]](STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`) - via its own effects (not a specific option)
+- [Terrorist Attack on \[bajoran_rebels_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`)
-- depth 1: [Cardassian planet attacked](STH_hero_mechanics.151.md) (`STH_hero_mechanics.151`) <- **this event**
-- depth 1: [Incoming Message from Cardassia Prime](STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`)
-- depth 2: [Federation refuse our Request](STH_hero_mechanics.153.md) (`STH_hero_mechanics.153`)
-- depth 2: [Federation condemns the Bajoran Republic](STH_hero_mechanics.154.md) (`STH_hero_mechanics.154`)
-- depth 2: [Federations wishes to investigate](STH_hero_mechanics.155.md) (`STH_hero_mechanics.155`)
-- depth 2: [Ro Laren](STH_hero_mechanics.156.md) (`STH_hero_mechanics.156`)
+- depth 0: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`)
+- depth 1: [Cardassian planet attacked](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.151.md) (`STH_hero_mechanics.151`) <- **this event**
+- depth 1: [Incoming Message from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`)
+- depth 2: [Federation refuse our Request](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.153.md) (`STH_hero_mechanics.153`)
+- depth 2: [Federation condemns the Bajoran Republic](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.154.md) (`STH_hero_mechanics.154`)
+- depth 2: [Federations wishes to investigate](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.155.md) (`STH_hero_mechanics.155`)
+- depth 2: [Ro Laren](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.md) (`STH_hero_mechanics.156`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

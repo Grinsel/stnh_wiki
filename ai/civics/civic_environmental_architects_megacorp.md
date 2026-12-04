@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_environmental_architects_megacorp`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_environmental_architects_megacorp](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_environmental_architects_megacorp)
 
 ## Properties
@@ -57,8 +57,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Chief Geoscaping Officer](../councilors/councilor_environmental_architects_megacorp.md) (`councilor_environmental_architects_megacorp`) - in: civic
+- [Chief Geoscaping Officer](https://www.stnewhorizons.org/ai/councilors/councilor_environmental_architects_megacorp.md) (`councilor_environmental_architects_megacorp`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

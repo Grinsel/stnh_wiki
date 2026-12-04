@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_custodian_matrix`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_custodian_matrix](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_custodian_matrix)
 
 ## Properties
@@ -35,9 +35,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Custodian Matrix](../civics/civic_custodian_directives.md) (`civic_custodian_directives`) - in: requirements
-- [Fallen Machine Intelligence](../civics/civic_machine_remnants.md) (`civic_machine_remnants`) - in: requirements
+- [Custodian Matrix](https://www.stnewhorizons.org/ai/civics/civic_custodian_directives.md) (`civic_custodian_directives`) - in: requirements
+- [Fallen Machine Intelligence](https://www.stnewhorizons.org/ai/civics/civic_machine_remnants.md) (`civic_machine_remnants`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

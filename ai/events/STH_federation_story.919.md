@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.919`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.919](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.919)
 
 ## Properties
@@ -36,7 +36,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - *Log: "STH_federation_story.920 - USS WOK Hero Destroyed"*
 - **The source:**
-  - Trigger event [STH_federation_story.920](STH_federation_story.920.md)
+  - Trigger event [STH_federation_story.920](https://www.stnewhorizons.org/ai/events/STH_federation_story.920.md)
 - **Random Galaxy Planet:**
   - **Where:**
     - Has Carrier Flag: Wok Planet
@@ -75,19 +75,19 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Khhhaaaaaaaaan](STH_federation_story.920.md) (`STH_federation_story.920`) - from the event's own effects (not a specific option)
+- [Khhhaaaaaaaaan](https://www.stnewhorizons.org/ai/events/STH_federation_story.920.md) (`STH_federation_story.920`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [A No-Win Scenario](STH_federation_story.919.md) (`STH_federation_story.919`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [A No-Win Scenario](https://www.stnewhorizons.org/ai/events/STH_federation_story.919.md) (`STH_federation_story.919`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A No-Win Scenario](STH_federation_story.919.md) (`STH_federation_story.919`) <- **this event**
-- depth 1: [Khhhaaaaaaaaan](STH_federation_story.920.md) (`STH_federation_story.920`)
-- depth 2: [The Needs Of The Many](STH_federation_story.921.md) (`STH_federation_story.921`)
-- depth 3: [Human Augments](STH_federation_story.922.md) (`STH_federation_story.922`)
+- depth 0: [A No-Win Scenario](https://www.stnewhorizons.org/ai/events/STH_federation_story.919.md) (`STH_federation_story.919`) <- **this event**
+- depth 1: [Khhhaaaaaaaaan](https://www.stnewhorizons.org/ai/events/STH_federation_story.920.md) (`STH_federation_story.920`)
+- depth 2: [The Needs Of The Many](https://www.stnewhorizons.org/ai/events/STH_federation_story.921.md) (`STH_federation_story.921`)
+- depth 3: [Human Augments](https://www.stnewhorizons.org/ai/events/STH_federation_story.922.md) (`STH_federation_story.922`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `wildlife_sanctuary_3`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_sanctuary_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_sanctuary_3)
 
 ## Properties
@@ -24,17 +24,17 @@ Animals here are monitored and cared for using a carefully engineered infrastruc
 
 All of these technologies must be researched before the building becomes available:
 
-- [Hypercomms Forums](../tech/tech_hypercomms_forum.md) (`tech_hypercomms_forum`)
+- [Hypercomms Forums](https://www.stnewhorizons.org/ai/tech/tech_hypercomms_forum.md) (`tech_hypercomms_forum`)
 
 ## Upgraded from
 
-- [Advanced Sanctuary](wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`)
+- [Advanced Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Wildlife Sanctuary](wildlife_sanctuary.md) (`wildlife_sanctuary`)
-2. [Advanced Sanctuary](wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`)
-3. [Sanctuary Nexus](wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`) (this building)
+1. [Wildlife Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary.md) (`wildlife_sanctuary`)
+2. [Advanced Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`)
+3. [Sanctuary Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`) (this building)
 
 ## Resources
 
@@ -50,7 +50,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -8
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -8
 
 ## Allow
 
@@ -60,4 +60,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

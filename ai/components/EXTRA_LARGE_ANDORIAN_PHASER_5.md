@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_ANDORIAN_PHASER_5`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ANDORIAN_PHASER_5](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ANDORIAN_PHASER_5)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Co-Efficient Phaser Array](../tech/tech_physics_particles_412.md) (`tech_physics_particles_412`)
+- [Co-Efficient Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_412.md) (`tech_physics_particles_412`)
 
 ## Resources
 
@@ -65,9 +65,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Andorian Phaser VI](EXTRA_LARGE_ANDORIAN_PHASER_6.md) (`EXTRA_LARGE_ANDORIAN_PHASER_6`)
-- **Upgraded from:** [Very Heavy Andorian Phaser IV](EXTRA_LARGE_ANDORIAN_PHASER_4.md) (`EXTRA_LARGE_ANDORIAN_PHASER_4`)
+- **Upgrades to:** [Very Heavy Andorian Phaser VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_6.md) (`EXTRA_LARGE_ANDORIAN_PHASER_6`)
+- **Upgraded from:** [Very Heavy Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_4.md) (`EXTRA_LARGE_ANDORIAN_PHASER_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_the_hundred_category`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_hundred_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_hundred_category)
 
 ## Description
@@ -22,7 +22,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [Anomalous Substance](../events/STH_dominion_story.105.md) (`STH_dominion_story.105`)
+- Event: [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.105.md) (`STH_dominion_story.105`)
 - Base weight: 10
 
 #### Weight changes
@@ -33,7 +33,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 2
 
-- Event: [Anomalous Substance](../events/STH_dominion_story.101.md) (`STH_dominion_story.101`)
+- Event: [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.101.md) (`STH_dominion_story.101`)
 - Base weight: 20
 
 #### Weight changes
@@ -44,7 +44,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 3
 
-- Event: [Anomalous Substance](../events/STH_dominion_story.100.md) (`STH_dominion_story.100`)
+- Event: [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.100.md) (`STH_dominion_story.100`)
 - Base weight: 3
 
 #### Weight changes
@@ -71,4 +71,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

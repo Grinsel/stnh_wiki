@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.4002`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.4002](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.4002)
 
 ## Properties
@@ -69,7 +69,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -400, Trained Officers -100, Dilithium -35
-- Trigger event [STH_shipyards.4107](STH_shipyards.4107.md) after 200 days
+- Trigger event [STH_shipyards.4107](https://www.stnewhorizons.org/ai/events/STH_shipyards.4107.md) after 200 days
 - Set country flag *"ktanco_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +201 days
@@ -77,7 +77,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.4107.md) (`STH_shipyards.4107`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4107.md) (`STH_shipyards.4107`)
 
 ### Flags set
 
@@ -114,7 +114,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -400, Trained Officers -100, Dilithium -35
-- Trigger event [STH_shipyards.4108](STH_shipyards.4108.md) after 200 days
+- Trigger event [STH_shipyards.4108](https://www.stnewhorizons.org/ai/events/STH_shipyards.4108.md) after 200 days
 - Set country flag *"kronos_one_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +201 days
@@ -122,7 +122,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.4108.md) (`STH_shipyards.4108`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4108.md) (`STH_shipyards.4108`)
 
 ### Flags set
 
@@ -159,7 +159,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -400, Trained Officers -100, Dilithium -35
-- Trigger event [STH_shipyards.4109](STH_shipyards.4109.md) after 200 days
+- Trigger event [STH_shipyards.4109](https://www.stnewhorizons.org/ai/events/STH_shipyards.4109.md) after 200 days
 - Set country flag *"klaa_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +201 days
@@ -167,7 +167,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.4109.md) (`STH_shipyards.4109`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4109.md) (`STH_shipyards.4109`)
 
 ### Flags set
 
@@ -204,7 +204,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -245, Trained Officers -50, Dilithium -20
-- Trigger event [STH_shipyards.4110](STH_shipyards.4110.md) after 229 days
+- Trigger event [STH_shipyards.4110](https://www.stnewhorizons.org/ai/events/STH_shipyards.4110.md) after 229 days
 - Set country flag *"rotarran_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +230 days
@@ -212,7 +212,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.4110.md) (`STH_shipyards.4110`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4110.md) (`STH_shipyards.4110`)
 
 ### Flags set
 
@@ -249,7 +249,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -400, Trained Officers -100, Dilithium -35
-- Trigger event [STH_shipyards.4111](STH_shipyards.4111.md) after 599 days
+- Trigger event [STH_shipyards.4111](https://www.stnewhorizons.org/ai/events/STH_shipyards.4111.md) after 599 days
 - Set country flag *"bortas_2_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +600 days
@@ -257,7 +257,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.4111.md) (`STH_shipyards.4111`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4111.md) (`STH_shipyards.4111`)
 
 ### Flags set
 
@@ -294,7 +294,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -400, Trained Officers -100, Dilithium -35
-- Trigger event [STH_shipyards.4112](STH_shipyards.4112.md) after 599 days
+- Trigger event [STH_shipyards.4112](https://www.stnewhorizons.org/ai/events/STH_shipyards.4112.md) after 599 days
 - Set country flag *"yavang_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +600 days
@@ -302,7 +302,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.4112.md) (`STH_shipyards.4112`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4112.md) (`STH_shipyards.4112`)
 
 ### Flags set
 
@@ -316,12 +316,12 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_shipyards.4000](STH_shipyards.4000.md)
+  - Trigger event [STH_shipyards.4000](https://www.stnewhorizons.org/ai/events/STH_shipyards.4000.md)
   - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Available Starship designs](STH_shipyards.4000.md) (`STH_shipyards.4000`)
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.4000.md) (`STH_shipyards.4000`)
 
 ## Option 8 of 8: Goodbye.
 
@@ -337,37 +337,37 @@ Button text key: `STH_naval_museum.1001.z`
 
 Events that fire this event:
 
-- [Available Starship designs](STH_shipyards.4000.md) (`STH_shipyards.4000`) - via option 2 "2290-2360 Era Ships."
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.4000.md) (`STH_shipyards.4000`) - via option 2 "2290-2360 Era Ships."
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [Available Starship designs](STH_shipyards.4000.md) (`STH_shipyards.4000`) - from option 7
-- [A new ship has been commissioned](STH_shipyards.4107.md) (`STH_shipyards.4107`) - from option 1
-- [A new ship has been commissioned](STH_shipyards.4108.md) (`STH_shipyards.4108`) - from option 2
-- [A new ship has been commissioned](STH_shipyards.4109.md) (`STH_shipyards.4109`) - from option 3
-- [A new ship has been commissioned](STH_shipyards.4110.md) (`STH_shipyards.4110`) - from option 4
-- [A new ship has been commissioned](STH_shipyards.4111.md) (`STH_shipyards.4111`) - from option 5
-- [A new ship has been commissioned](STH_shipyards.4112.md) (`STH_shipyards.4112`) - from option 6
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.4000.md) (`STH_shipyards.4000`) - from option 7
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4107.md) (`STH_shipyards.4107`) - from option 1
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4108.md) (`STH_shipyards.4108`) - from option 2
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4109.md) (`STH_shipyards.4109`) - from option 3
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4110.md) (`STH_shipyards.4110`) - from option 4
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4111.md) (`STH_shipyards.4111`) - from option 5
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.4112.md) (`STH_shipyards.4112`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [`STH_shipyards.1`](STH_shipyards.1.md)
-- depth 9: [Available Starship designs](STH_shipyards.4000.md) (`STH_shipyards.4000`)
-- depth 10: [Available Starship designs](STH_shipyards.4002.md) (`STH_shipyards.4002`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [`STH_shipyards.1`](https://www.stnewhorizons.org/ai/events/STH_shipyards.1.md)
+- depth 9: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.4000.md) (`STH_shipyards.4000`)
+- depth 10: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.4002.md) (`STH_shipyards.4002`) <- **this event**
 
 ## Flags set by this event
 
@@ -375,4 +375,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

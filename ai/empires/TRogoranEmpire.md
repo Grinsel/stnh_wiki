@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TRogoranEmpire`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TRogoranEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=TRogoranEmpire)
 
 ## Overview
@@ -26,8 +26,8 @@ The majority of the population lives without want, for hard-working slaves tend 
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Military Dictatorship](../governments/gov_military_dictatorship.md) (`gov_military_dictatorship`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Military Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_military_dictatorship.md) (`gov_military_dictatorship`)
 - **Origin:** Order (`origin_authoritarian`)
 - **Culture:** `generic_01`
 - **Homeworld:** T'Rogoran Prime
@@ -42,8 +42,8 @@ The majority of the population lives without want, for hard-working slaves tend 
 
 ## Civics
 
-- [Slaver Guilds](../civics/civic_slaver_guilds.md) (`civic_slaver_guilds`)
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`)
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
 
 ## Species
 
@@ -67,10 +67,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Rigid](../traits/trait_rigid.md) (`trait_rigid`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Rigid](https://www.stnewhorizons.org/ai/traits/trait_rigid.md) (`trait_rigid`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Melari
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Empress`
 
 ## Galaxy maps
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

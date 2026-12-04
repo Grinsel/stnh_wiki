@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1161`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1161](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1161)
 
 ## Properties
@@ -26,14 +26,14 @@ Penal systems can be unruly, but the introduction of a bureaucracy that deals sp
 
 All of these must be researched first:
 
-- [Rehabilitative Therapy](tech_society_new_worlds_1163.md) (`tech_society_new_worlds_1163`)
-- [Galactic Ambitions](tech_society_galactic_364.md) (`tech_society_galactic_364`)
+- [Rehabilitative Therapy](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1163.md) (`tech_society_new_worlds_1163`)
+- [Galactic Ambitions](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_364.md) (`tech_society_galactic_364`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Psychotectic Treatments](tech_society_21959.md) (`tech_society_21959`)
+- [Psychotectic Treatments](https://www.stnewhorizons.org/ai/tech/tech_society_21959.md) (`tech_society_21959`)
 
 ## Effects
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Prison Headquarters I](../buildings/building_penal_capital_2.md) (`building_penal_capital_2`)
+- [Prison Headquarters I](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_2.md) (`building_penal_capital_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

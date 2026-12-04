@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_238`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_238](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_238)
 
 ## Properties
@@ -26,13 +26,13 @@ By creating an isolytic burst in normal space, we can tear a hole in subspace re
 
 All of these must be researched first:
 
-- [Tkonian Warp Inhibitor](tech_physics_field_manipulation_232.md) (`tech_physics_field_manipulation_232`)
+- [Tkonian Warp Inhibitor](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_232.md) (`tech_physics_field_manipulation_232`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Temporal Shockwave](tech_physics_field_manipulation_131.md) (`tech_physics_field_manipulation_131`)
+- [Temporal Shockwave](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_131.md) (`tech_physics_field_manipulation_131`)
 
 ## Effects (3)
 
@@ -40,9 +40,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- -25% Sublight Speed (`ship_speed_mult` = `-0.25`; via component [Multiphase Tractor Beam](../components/required_aura_destroyer_tractor_3.md) (`required_aura_destroyer_tractor_3`))
-- +300% Emergency FTL Jump Cooldown (`ship_emergency_ftl_min_days_mult` = `3`; via component [Isolytic Subspace Weapon](../components/required_aura_destroyer_inhibitor_2.md) (`required_aura_destroyer_inhibitor_2`))
-- -10% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.1`; via component [Isolytic Subspace Weapon](../components/required_aura_destroyer_inhibitor_2.md) (`required_aura_destroyer_inhibitor_2`))
+- -25% Sublight Speed (`ship_speed_mult` = `-0.25`; via component [Multiphase Tractor Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_tractor_3.md) (`required_aura_destroyer_tractor_3`))
+- +300% Emergency FTL Jump Cooldown (`ship_emergency_ftl_min_days_mult` = `3`; via component [Isolytic Subspace Weapon](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_2.md) (`required_aura_destroyer_inhibitor_2`))
+- -10% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.1`; via component [Isolytic Subspace Weapon](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_2.md) (`required_aura_destroyer_inhibitor_2`))
 
 ## Unlocks
 
@@ -56,9 +56,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Isolytic Subspace Weapon](../components/required_aura_destroyer_inhibitor_2.md) (`required_aura_destroyer_inhibitor_2`)
-- [Multiphase Tractor Beam](../components/required_aura_destroyer_tractor_3.md) (`required_aura_destroyer_tractor_3`)
+- [Isolytic Subspace Weapon](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_inhibitor_2.md) (`required_aura_destroyer_inhibitor_2`)
+- [Multiphase Tractor Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_tractor_3.md) (`required_aura_destroyer_tractor_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

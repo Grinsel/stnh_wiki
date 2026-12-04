@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_crisis.1`
-- **Listed in:** [Events > STH_undine_crisis](groups/sth-undine-crisis.md)
+- **Listed in:** [Events > STH_undine_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.1](https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.1)
 
 ## Properties
@@ -77,8 +77,8 @@ Button text key: `STH_undine_crisis.1.b`
     - **Where:**
       - Has communications with The root scope
       - **Not:** Is Country: Root
-    - Trigger event [STH_undine_crisis.2](STH_undine_crisis.2.md) after 28 days (random delay up to 7 days)
-  - Trigger event [STH_undine_crisis.3](STH_undine_crisis.3.md) after 360 days (random delay up to 180 days)
+    - Trigger event [STH_undine_crisis.2](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.2.md) after 28 days (random delay up to 7 days)
+  - Trigger event [STH_undine_crisis.3](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.md) after 360 days (random delay up to 180 days)
 
 ### AI weight
 
@@ -88,8 +88,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Strange Readings](STH_undine_crisis.2.md) (`STH_undine_crisis.2`)
-- [Fluidic Space](STH_undine_crisis.3.md) (`STH_undine_crisis.3`)
+- [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.2.md) (`STH_undine_crisis.2`)
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.md) (`STH_undine_crisis.3`)
 
 ## Triggered by On-Actions
 
@@ -101,22 +101,22 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Strange Readings](STH_undine_crisis.2.md) (`STH_undine_crisis.2`) - from option 2
-- [Fluidic Space](STH_undine_crisis.3.md) (`STH_undine_crisis.3`) - from option 2
+- [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.2.md) (`STH_undine_crisis.2`) - from option 2
+- [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.md) (`STH_undine_crisis.3`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Fluidic Space](STH_undine_crisis.1.md) (`STH_undine_crisis.1`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.1.md) (`STH_undine_crisis.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Fluidic Space](STH_undine_crisis.1.md) (`STH_undine_crisis.1`) <- **this event**
-- depth 1: [Strange Readings](STH_undine_crisis.2.md) (`STH_undine_crisis.2`)
-- depth 1: [Fluidic Space](STH_undine_crisis.3.md) (`STH_undine_crisis.3`)
-- depth 2: [Strange Readings](STH_undine_crisis.4.md) (`STH_undine_crisis.4`)
-- depth 2: [Fluidic Space](STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
-- depth 3: [Fluidic Invasion](STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
-- depth 3: [Fluidic Invasion](STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
+- depth 0: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.1.md) (`STH_undine_crisis.1`) <- **this event**
+- depth 1: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.2.md) (`STH_undine_crisis.2`)
+- depth 1: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.3.md) (`STH_undine_crisis.3`)
+- depth 2: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.4.md) (`STH_undine_crisis.4`)
+- depth 2: [Fluidic Space](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.5.md) (`STH_undine_crisis.5`)
+- depth 3: [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.6.md) (`STH_undine_crisis.6`)
+- depth 3: [Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.7.md) (`STH_undine_crisis.7`)
 
 ## Flags set by this event
 
@@ -124,4 +124,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `alien_overseer`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=alien_overseer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=alien_overseer)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +1, [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +1, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -76,4 +76,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

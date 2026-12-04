@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.103`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.103](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.103)
 
 ## Properties
@@ -57,4 +57,4 @@ Button text key: `STH_cause_effect.103.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

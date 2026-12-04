@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_BIO_6_E`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BIO_6_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BIO_6_E)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Chitin Hull](../tech/tech_society_02496.md) (`tech_society_02496`)
+- [Chitin Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02496.md) (`tech_society_02496`)
 
 ## Resources
 
@@ -58,9 +58,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-5 Self-Polarising Hull](REQUIRED_HULL_BIO_7_E.md) (`REQUIRED_HULL_BIO_7_E`)
-- **Upgraded from:** [Type-5 Aware Hull](REQUIRED_HULL_BIO_5_E.md) (`REQUIRED_HULL_BIO_5_E`)
-- **Upgrade path from here:** Type-5 Hardened Hull -> [Type-5 Self-Polarising Hull](REQUIRED_HULL_BIO_7_E.md) (`REQUIRED_HULL_BIO_7_E`) -> [Type-5 Organic Diamond Hull](REQUIRED_HULL_BIO_8_E.md) (`REQUIRED_HULL_BIO_8_E`)
+- **Upgrades to:** [Type-5 Self-Polarising Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_7_E.md) (`REQUIRED_HULL_BIO_7_E`)
+- **Upgraded from:** [Type-5 Aware Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_5_E.md) (`REQUIRED_HULL_BIO_5_E`)
+- **Upgrade path from here:** Type-5 Hardened Hull -> [Type-5 Self-Polarising Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_7_E.md) (`REQUIRED_HULL_BIO_7_E`) -> [Type-5 Organic Diamond Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_8_E.md) (`REQUIRED_HULL_BIO_8_E`)
 
 ## Same component set
 
@@ -68,4 +68,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

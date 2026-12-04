@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.352`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.352](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.352)
 
 ## Properties
@@ -44,7 +44,7 @@ Button text key: `STH_dominion_story.352.a`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"cardassian_union"* is set
-    - Trigger event [STH_dominion_story.377](STH_dominion_story.377.md) after 30 days
+    - Trigger event [STH_dominion_story.377](https://www.stnewhorizons.org/ai/events/STH_dominion_story.377.md) after 30 days
 
 ### AI weight
 
@@ -54,7 +54,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Cardassian Rebellion!](STH_dominion_story.377.md) (`STH_dominion_story.377`)
+- [Cardassian Rebellion!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.377.md) (`STH_dominion_story.377`)
 
 ## Option 2 of 2: They are just misguided.
 
@@ -64,40 +64,40 @@ Button text key: `STH_dominion_story.352.b`
 
 Events that fire this event:
 
-- [Freedom for Cardassia](STH_dominion_story.350.md) (`STH_dominion_story.350`) - via option 1 "Time for a free Cardassia."
-- [`STH_dominion_story.354`](STH_dominion_story.354.md) - via its own effects (not a specific option)
-- [For Cardassia!](STH_dominion_story.370.md) (`STH_dominion_story.370`) - via option 1 "For Cardassia!", option 2 "Become the Rebellion."
+- [Freedom for Cardassia](https://www.stnewhorizons.org/ai/events/STH_dominion_story.350.md) (`STH_dominion_story.350`) - via option 1 "Time for a free Cardassia."
+- [`STH_dominion_story.354`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.354.md) - via its own effects (not a specific option)
+- [For Cardassia!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.md) (`STH_dominion_story.370`) - via option 1 "For Cardassia!", option 2 "Become the Rebellion."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Cardassian Rebellion!](STH_dominion_story.377.md) (`STH_dominion_story.377`) - from option 1
+- [Cardassian Rebellion!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.377.md) (`STH_dominion_story.377`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 16.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 16.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`)
-- depth 11: [A Sacrifice of Angels](STH_dominion_story.309.md) (`STH_dominion_story.309`)
-- depth 12: [Alpha Quadrant Expansion](STH_dominion_story.360.md) (`STH_dominion_story.360`)
-- depth 13: [The Dogs of War](STH_dominion_story.361.md) (`STH_dominion_story.361`)
-- depth 14: [The Dogs of War](STH_dominion_story.365.md) (`STH_dominion_story.365`)
-- depth 15: [For Cardassia!](STH_dominion_story.370.md) (`STH_dominion_story.370`)
-- depth 16: [Cardassians demand independence](STH_dominion_story.352.md) (`STH_dominion_story.352`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`)
+- depth 11: [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.md) (`STH_dominion_story.309`)
+- depth 12: [Alpha Quadrant Expansion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.md) (`STH_dominion_story.360`)
+- depth 13: [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.361.md) (`STH_dominion_story.361`)
+- depth 14: [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.md) (`STH_dominion_story.365`)
+- depth 15: [For Cardassia!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.md) (`STH_dominion_story.370`)
+- depth 16: [Cardassians demand independence](https://www.stnewhorizons.org/ai/events/STH_dominion_story.352.md) (`STH_dominion_story.352`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

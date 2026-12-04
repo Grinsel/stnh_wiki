@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13029`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13029](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13029)
 
 ## Properties
@@ -26,13 +26,13 @@ Initial tests into utilising gamma radiation to power up the dilithium crystalli
 
 All of these must be researched first:
 
-- [Pseudo Crystal Mining](tech_engineering_13038.md) (`tech_engineering_13038`)
+- [Pseudo Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_13038.md) (`tech_engineering_13038`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Mineral Isolation](tech_engineering_mineral_582.md) (`tech_engineering_mineral_582`)
+- [Mineral Isolation](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_582.md) (`tech_engineering_mineral_582`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

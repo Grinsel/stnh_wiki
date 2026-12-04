@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_relentless_industrialists`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_relentless_industrialists](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_relentless_industrialists)
 
 ## Properties
@@ -55,14 +55,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (4)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
-- [Environmentalist](civic_environmentalist.md) (`civic_environmentalist`) - in: requirements
-- [Idyllic Bloom](civic_idyllic_bloom.md) (`civic_idyllic_bloom`) - in: requirements
-- [Memorialists](civic_memorialist.md) (`civic_memorialist`) - in: requirements
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Environmentalist](https://www.stnewhorizons.org/ai/civics/civic_environmentalist.md) (`civic_environmentalist`) - in: requirements
+- [Idyllic Bloom](https://www.stnewhorizons.org/ai/civics/civic_idyllic_bloom.md) (`civic_idyllic_bloom`) - in: requirements
+- [Memorialists](https://www.stnewhorizons.org/ai/civics/civic_memorialist.md) (`civic_memorialist`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (5)
 
@@ -70,21 +70,21 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (4)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
-- [Environmentalist](civic_environmentalist.md) (`civic_environmentalist`) - in: potential
-- [Planetary Architects](civic_corporate_world_forgers.md) (`civic_corporate_world_forgers`) - in: requirements
-- [Shareholder Values](civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Environmentalist](https://www.stnewhorizons.org/ai/civics/civic_environmentalist.md) (`civic_environmentalist`) - in: potential
+- [Planetary Architects](https://www.stnewhorizons.org/ai/civics/civic_corporate_world_forgers.md) (`civic_corporate_world_forgers`) - in: requirements
+- [Shareholder Values](https://www.stnewhorizons.org/ai/civics/civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
 
 ### Councilors (1)
 
-- [Chief Extraction Officer](../councilors/councilor_relentless_industrialists.md) (`councilor_relentless_industrialists`) - in: civic
+- [Chief Extraction Officer](https://www.stnewhorizons.org/ai/councilors/councilor_relentless_industrialists.md) (`councilor_relentless_industrialists`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Malon Sanctity](../empires/MalonSanctity.md) (`MalonSanctity`) - as civic
+- [Malon Sanctity](https://www.stnewhorizons.org/ai/empires/MalonSanctity.md) (`MalonSanctity`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

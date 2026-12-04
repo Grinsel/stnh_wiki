@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.32`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.32](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.32)
 
 ## Properties
@@ -90,18 +90,18 @@ Button text key: `STH_MirrorUniverse_tng_event.32.a`
 
 Events that fire this event:
 
-- [Message from notorious pirate](STH_MirrorUniverse_tng_event.30.md) (`STH_MirrorUniverse_tng_event.30`) - via option 2 "We will take it by force."
+- [Message from notorious pirate](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.30.md) (`STH_MirrorUniverse_tng_event.30`) - via option 2 "We will take it by force."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Message from notorious pirate](STH_MirrorUniverse_tng_event.30.md) (`STH_MirrorUniverse_tng_event.30`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Message from notorious pirate](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.30.md) (`STH_MirrorUniverse_tng_event.30`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Message from notorious pirate](STH_MirrorUniverse_tng_event.30.md) (`STH_MirrorUniverse_tng_event.30`)
-- depth 1: [Shattered Mirror](STH_MirrorUniverse_tng_event.31.md) (`STH_MirrorUniverse_tng_event.31`)
-- depth 1: [Mudd Attempts to flee!](STH_MirrorUniverse_tng_event.32.md) (`STH_MirrorUniverse_tng_event.32`) <- **this event**
-- depth 1: [Mudd Destroyed](STH_MirrorUniverse_tng_event.33.md) (`STH_MirrorUniverse_tng_event.33`)
+- depth 0: [Message from notorious pirate](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.30.md) (`STH_MirrorUniverse_tng_event.30`)
+- depth 1: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.31.md) (`STH_MirrorUniverse_tng_event.31`)
+- depth 1: [Mudd Attempts to flee!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.32.md) (`STH_MirrorUniverse_tng_event.32`) <- **this event**
+- depth 1: [Mudd Destroyed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.33.md) (`STH_MirrorUniverse_tng_event.33`)
 
 ## Flags set by this event
 
@@ -109,4 +109,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

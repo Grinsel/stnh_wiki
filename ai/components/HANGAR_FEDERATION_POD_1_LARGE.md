@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_FEDERATION_POD_1_LARGE`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_POD_1_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_POD_1_LARGE)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Lander Pod Squadrons](../tech/tech_engineering_22334.md) (`tech_engineering_22334`)
+- [Lander Pod Squadrons](https://www.stnewhorizons.org/ai/tech/tech_engineering_22334.md) (`tech_engineering_22334`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Peregrine Assault Fighters Wing](HANGAR_FEDERATION_POD_4_LARGE.md) (`HANGAR_FEDERATION_POD_4_LARGE`)
-- **Upgrade path from here:** Lander Pod Wing -> [Peregrine Assault Fighters Wing](HANGAR_FEDERATION_POD_4_LARGE.md) (`HANGAR_FEDERATION_POD_4_LARGE`) -> [Delta Flyer Wing](HANGAR_FEDERATION_DELTA_4_LARGE.md) (`HANGAR_FEDERATION_DELTA_4_LARGE`)
+- **Upgrades to:** [Peregrine Assault Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_POD_4_LARGE.md) (`HANGAR_FEDERATION_POD_4_LARGE`)
+- **Upgrade path from here:** Lander Pod Wing -> [Peregrine Assault Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_POD_4_LARGE.md) (`HANGAR_FEDERATION_POD_4_LARGE`) -> [Delta Flyer Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_DELTA_4_LARGE.md) (`HANGAR_FEDERATION_DELTA_4_LARGE`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

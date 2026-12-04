@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.2002`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2002](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2002)
 
 ## Properties
@@ -35,26 +35,26 @@ Executed as soon as the event fires, before the player picks an option:
           - `factor = 2`
           - **Target -> The owner:**
             - Is Spiritualist
-        - Trigger event [preftl.2006](preftl.2006.md)
+        - Trigger event [preftl.2006](https://www.stnewhorizons.org/ai/events/preftl.2006.md)
       - **50:**
         - **Modifier:**
           - `factor = 2`
           - **Target -> The owner:**
             - Is Militarist
-        - Trigger event [preftl.2007](preftl.2007.md)
+        - Trigger event [preftl.2007](https://www.stnewhorizons.org/ai/events/preftl.2007.md)
   - **Provide Aid:**
     - **Randomly choose one of:**
       - **50:**
-        - Trigger event [preftl.2008](preftl.2008.md)
+        - Trigger event [preftl.2008](https://www.stnewhorizons.org/ai/events/preftl.2008.md)
       - **50:**
-        - Trigger event [preftl.2009](preftl.2009.md)
+        - Trigger event [preftl.2009](https://www.stnewhorizons.org/ai/events/preftl.2009.md)
   - **Promote the Disease:**
     - **Randomly choose one of:**
       - **70:**
-        - Trigger event [preftl.2010](preftl.2010.md)
+        - Trigger event [preftl.2010](https://www.stnewhorizons.org/ai/events/preftl.2010.md)
       - **30:**
-        - Trigger event [preftl.2011](preftl.2011.md)
+        - Trigger event [preftl.2011](https://www.stnewhorizons.org/ai/events/preftl.2011.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

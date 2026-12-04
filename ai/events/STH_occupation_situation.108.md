@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.108`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.108](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.108)
 
 ## Properties
@@ -40,7 +40,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country flag *"bajoran_republic"* is set
   - Rename to **"Bajoran Provisional Government"**
-  - Trigger event [STH_occupation_situation.111](STH_occupation_situation.111.md) after 1200 days
+  - Trigger event [STH_occupation_situation.111](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.md) after 1200 days
   - **Create a new leader:**
     - Class: Official
     - Name: Kalem Apren
@@ -74,12 +74,12 @@ Button text key: `STH_occupation_situation.108.a`
     - **None of these:**
       - Is the same as Target "bajoran republic"
       - Country flag *"cardassian_union"* is set
-  - Trigger event [STH_occupation_situation.109](STH_occupation_situation.109.md) after 1 days
+  - Trigger event [STH_occupation_situation.109](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.109.md) after 1 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"cardassian_union"* is set
   - Remove country flag *"world_occupier"*
-  - Trigger event [STH_occupation_situation.110](STH_occupation_situation.110.md) after 3 days
+  - Trigger event [STH_occupation_situation.110](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.110.md) after 3 days
 - **Random Galaxy Planet:**
   - **Where:**
     - Has Carrier Flag: Planet Bajor
@@ -91,32 +91,32 @@ Button text key: `STH_occupation_situation.108.a`
 
 ### Triggers events
 
-- [Cardassia withdraws from Bajor](STH_occupation_situation.109.md) (`STH_occupation_situation.109`)
-- [Cardassia withdraws from Bajor](STH_occupation_situation.110.md) (`STH_occupation_situation.110`)
+- [Cardassia withdraws from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.109.md) (`STH_occupation_situation.109`)
+- [Cardassia withdraws from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.110.md) (`STH_occupation_situation.110`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Bajoran Freedom](STH_occupation_situation.106.md) (`STH_occupation_situation.106`) - via option 2 "Bajor is no longer worth the effort."
+- [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.md) (`STH_occupation_situation.106`) - via option 2 "Bajor is no longer worth the effort."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Cardassia withdraws from Bajor](STH_occupation_situation.109.md) (`STH_occupation_situation.109`) - from option 1
-- [Cardassia withdraws from Bajor](STH_occupation_situation.110.md) (`STH_occupation_situation.110`) - from option 1
-- [`STH_occupation_situation.111`](STH_occupation_situation.111.md) - from the event's own effects (not a specific option)
+- [Cardassia withdraws from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.109.md) (`STH_occupation_situation.109`) - from option 1
+- [Cardassia withdraws from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.110.md) (`STH_occupation_situation.110`) - from option 1
+- [`STH_occupation_situation.111`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 2.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran Freedom](STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
-- depth 2: [Cardassia withdraws from Bajor](STH_occupation_situation.108.md) (`STH_occupation_situation.108`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
+- depth 2: [Cardassia withdraws from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.108.md) (`STH_occupation_situation.108`) <- **this event**
 
 ## Flags set by this event
 
@@ -124,4 +124,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

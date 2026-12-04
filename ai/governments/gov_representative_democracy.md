@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_representative_democracy`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_representative_democracy](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_representative_democracy)
 
 ## Properties
@@ -33,16 +33,16 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ## Empires starting with this (3)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Bolian League](../empires/BolianLeague.md) (`BolianLeague`) - as government
-- [Chelarian Sovereignty](../empires/ChelarianSovereignty.md) (`ChelarianSovereignty`) - as government
-- [Lissepian Parliaments](../empires/LissepianParliaments.md) (`LissepianParliaments`) - as government
+- [Bolian League](https://www.stnewhorizons.org/ai/empires/BolianLeague.md) (`BolianLeague`) - as government
+- [Chelarian Sovereignty](https://www.stnewhorizons.org/ai/empires/ChelarianSovereignty.md) (`ChelarianSovereignty`) - as government
+- [Lissepian Parliaments](https://www.stnewhorizons.org/ai/empires/LissepianParliaments.md) (`LissepianParliaments`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

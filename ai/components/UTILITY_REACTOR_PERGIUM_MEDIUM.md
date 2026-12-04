@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_PERGIUM_MEDIUM`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_PERGIUM_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_PERGIUM_MEDIUM)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Superconducting MetaMaterial](../tech/tech_physics_superconducting_107.md) (`tech_physics_superconducting_107`)
+- [Superconducting MetaMaterial](https://www.stnewhorizons.org/ai/tech/tech_physics_superconducting_107.md) (`tech_physics_superconducting_107`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 Other components in set `utility_reactor_pergium`:
 
-- [PXK Pergium Reactor](UTILITY_REACTOR_PERGIUM_LARGE.md) (`UTILITY_REACTOR_PERGIUM_LARGE`) - Large
-- [PXK Pergium Reactor](UTILITY_REACTOR_PERGIUM_SMALL.md) (`UTILITY_REACTOR_PERGIUM_SMALL`) - Small
+- [PXK Pergium Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_PERGIUM_LARGE.md) (`UTILITY_REACTOR_PERGIUM_LARGE`) - Large
+- [PXK Pergium Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_PERGIUM_SMALL.md) (`UTILITY_REACTOR_PERGIUM_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

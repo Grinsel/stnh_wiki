@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12659`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12659](https://www.stnewhorizons.org/tech.html?focus=tech_society_12659)
 
 ## Properties
@@ -26,13 +26,13 @@ The path which we have been guided towards is open before us. It is up to us to 
 
 All of these must be researched first:
 
-- [Bureau of Colonial Affairs](tech_society_12666.md) (`tech_society_12666`)
+- [Bureau of Colonial Affairs](https://www.stnewhorizons.org/ai/tech/tech_society_12666.md) (`tech_society_12666`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Planetary Consecration](tech_society_12675.md) (`tech_society_12675`)
+- [Planetary Consecration](https://www.stnewhorizons.org/ai/tech/tech_society_12675.md) (`tech_society_12675`)
 
 ## Effects
 
@@ -50,12 +50,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Religious Unity](../edicts/edict_declare_saint.md) (`edict_declare_saint`)
+- [Religious Unity](https://www.stnewhorizons.org/ai/edicts/edict_declare_saint.md) (`edict_declare_saint`)
 
 ### Ship components (1)
 
-- [Chapel](../components/utility_small_chapel_1.md) (`utility_small_chapel_1`)
+- [Chapel](https://www.stnewhorizons.org/ai/components/utility_small_chapel_1.md) (`utility_small_chapel_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

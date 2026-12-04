@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_counter_esp_4`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_counter_esp_4](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_counter_esp_4)
 
 ## Properties
@@ -23,7 +23,7 @@ Operate a security state to prevent information getting into the wrong hands, ci
 
 Technologies that must be researched before this edict is available:
 
-- [Advanced Decryption Protocols](../tech/tech_espionage_decrypt_3.md) (`tech_espionage_decrypt_3`)
+- [Advanced Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_3.md) (`tech_espionage_decrypt_3`)
 
 ## Resources
 
@@ -76,18 +76,18 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`) - in: AI weight
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`) - in: AI weight
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`) - in: AI weight
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`) - in: AI weight
 
 ### Edicts (3)
 
-- [Basic Counter Intelligence](edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
-- [Heightened Internal Security Measures](edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
-- [Maximum Internal Security Measures](edict_counter_esp_3.md) (`edict_counter_esp_3`) - in: potential
+- [Basic Counter Intelligence](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
+- [Heightened Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
+- [Maximum Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_3.md) (`edict_counter_esp_3`) - in: potential
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ## Referenced by (3)
 
@@ -95,10 +95,10 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Edicts (3)
 
-- [Basic Counter Intelligence](edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
-- [Heightened Internal Security Measures](edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
-- [Maximum Internal Security Measures](edict_counter_esp_3.md) (`edict_counter_esp_3`) - in: potential
+- [Basic Counter Intelligence](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
+- [Heightened Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
+- [Maximum Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_3.md) (`edict_counter_esp_3`) - in: potential
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

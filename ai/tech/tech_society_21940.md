@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21940`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21940](https://www.stnewhorizons.org/tech.html?focus=tech_society_21940)
 
 ## Properties
@@ -26,13 +26,13 @@ The creation of biomass can be accomplished within large facilities which have t
 
 All of these must be researched first:
 
-- [Hatchery Pods](tech_society_21932.md) (`tech_society_21932`)
+- [Hatchery Pods](https://www.stnewhorizons.org/ai/tech/tech_society_21932.md) (`tech_society_21932`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Reef Extension](tech_society_21941.md) (`tech_society_21941`)
+- [Reef Extension](https://www.stnewhorizons.org/ai/tech/tech_society_21941.md) (`tech_society_21941`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Fluidic Fabricator Complex](../buildings/building_factory_undine_2.md) (`building_factory_undine_2`)
+- [Fluidic Fabricator Complex](https://www.stnewhorizons.org/ai/buildings/building_factory_undine_2.md) (`building_factory_undine_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

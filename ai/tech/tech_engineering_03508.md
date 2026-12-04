@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03508`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03508](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03508)
 
 ## Properties
@@ -26,13 +26,13 @@ Advancements to the multi-mission cruiser require new hulls to accommodate the n
 
 All of these must be researched first:
 
-- [Light Cruiser Advanced Prototype](tech_engineering_03507.md) (`tech_engineering_03507`)
+- [Light Cruiser Advanced Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03507.md) (`tech_engineering_03507`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Heavy Cruiser Blueprints](tech_engineering_03509.md) (`tech_engineering_03509`)
+- [Heavy Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03509.md) (`tech_engineering_03509`)
 
 ## Effects
 
@@ -59,9 +59,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Multi-Mission-Ship II](../ships/fed_mmv_walker.md) (`fed_mmv_walker`)
-- [Scout II](../ships/fed_scout_malachowski.md) (`fed_scout_malachowski`)
+- [Multi-Mission-Ship II](https://www.stnewhorizons.org/ai/ships/fed_mmv_walker.md) (`fed_mmv_walker`)
+- [Scout II](https://www.stnewhorizons.org/ai/ships/fed_scout_malachowski.md) (`fed_scout_malachowski`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

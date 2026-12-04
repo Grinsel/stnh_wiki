@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ancient_capsule.2`
-- **Listed in:** [Events > STH_ancient_capsule](groups/sth-ancient-capsule.md)
+- **Listed in:** [Events > STH_ancient_capsule](https://www.stnewhorizons.org/ai/events/groups/sth-ancient-capsule.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ancient_capsule&selectedEvent=STH_ancient_capsule.2](https://www.stnewhorizons.org/events.html?namespace=STH_ancient_capsule&selectedEvent=STH_ancient_capsule.2)
 
 ## Properties
@@ -70,20 +70,20 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_ancient_capsule.10](STH_ancient_capsule.10.md)
+      - Trigger event [STH_ancient_capsule.10](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.10.md)
     - **10:**
-      - Trigger event [STH_ancient_capsule.11](STH_ancient_capsule.11.md)
+      - Trigger event [STH_ancient_capsule.11](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.11.md)
     - **10:**
-      - Trigger event [STH_ancient_capsule.12](STH_ancient_capsule.12.md)
+      - Trigger event [STH_ancient_capsule.12](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.12.md)
     - **10:**
-      - Trigger event [STH_ancient_capsule.13](STH_ancient_capsule.13.md)
+      - Trigger event [STH_ancient_capsule.13](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.13.md)
 
 ### Triggers events
 
-- [Ancient Capsule](STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
-- [Ancient Capsule](STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
-- [Ancient Capsule](STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
-- [Ancient Capsule](STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`)
 
 ## Option 2 of 4: Let them rest in peace.
 
@@ -99,11 +99,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ancient_capsule.21](STH_ancient_capsule.21.md)
+  - Trigger event [STH_ancient_capsule.21](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.21.md)
 
 ### Triggers events
 
-- [Ancient Capsule](STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
 
 ## Option 3 of 4: Repair the capsule occupants.
 
@@ -121,20 +121,20 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_ancient_capsule.10](STH_ancient_capsule.10.md)
+      - Trigger event [STH_ancient_capsule.10](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.10.md)
     - **10:**
-      - Trigger event [STH_ancient_capsule.11](STH_ancient_capsule.11.md)
+      - Trigger event [STH_ancient_capsule.11](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.11.md)
     - **10:**
-      - Trigger event [STH_ancient_capsule.12](STH_ancient_capsule.12.md)
+      - Trigger event [STH_ancient_capsule.12](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.12.md)
     - **10:**
-      - Trigger event [STH_ancient_capsule.13](STH_ancient_capsule.13.md)
+      - Trigger event [STH_ancient_capsule.13](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.13.md)
 
 ### Triggers events
 
-- [Ancient Capsule](STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
-- [Ancient Capsule](STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
-- [Ancient Capsule](STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
-- [Ancient Capsule](STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`)
 
 ## Option 4 of 4: Leave them be.
 
@@ -150,42 +150,42 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ancient_capsule.21](STH_ancient_capsule.21.md)
+  - Trigger event [STH_ancient_capsule.21](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.21.md)
 
 ### Triggers events
 
-- [Ancient Capsule](STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Ancient Capsule](STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`) - via option 1 "Prepare the \[Root.Owner.GetTractorBeam\]."
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`) - via option 1 "Prepare the \[Root.Owner.GetTractorBeam\]."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Ancient Capsule](STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`) - from option 1, option 3
-- [Ancient Capsule](STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`) - from option 1, option 3
-- [Ancient Capsule](STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`) - from option 1, option 3
-- [Ancient Capsule](STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`) - from option 1, option 3
-- [Ancient Capsule](STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`) - from option 2, option 4
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`) - from option 1, option 3
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`) - from option 1, option 3
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`) - from option 1, option 3
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`) - from option 1, option 3
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`) - from option 2, option 4
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Ancient Capsule](STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ancient Capsule](STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`)
-- depth 1: [Investigate the Capsule](STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`) <- **this event**
-- depth 2: [Ancient Capsule](STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
+- depth 0: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`)
+- depth 1: [Investigate the Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`) <- **this event**
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

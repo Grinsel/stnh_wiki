@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1004`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1004](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1004)
 
 ## Properties
@@ -137,7 +137,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1004](STH_technology.1004.md) after 180 days
+  - Trigger event [STH_technology.1004](https://www.stnewhorizons.org/ai/events/STH_technology.1004.md) after 180 days
 
 ### AI weight
 
@@ -147,7 +147,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Disruptor Technology Breakthrough](STH_technology.1004.md) (`STH_technology.1004`)
+- [Disruptor Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1004.md) (`STH_technology.1004`)
 
 ## Triggered by On-Actions
 
@@ -159,23 +159,23 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_technology.6`](STH_technology.6.md) - via its own effects (not a specific option)
-- [Disruptor Technology Breakthrough](STH_technology.1004.md) (`STH_technology.1004`) - via option 6 "Ask again in six months."
+- [`STH_technology.6`](https://www.stnewhorizons.org/ai/events/STH_technology.6.md) - via its own effects (not a specific option)
+- [Disruptor Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1004.md) (`STH_technology.1004`) - via option 6 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Disruptor Technology Breakthrough](STH_technology.1004.md) (`STH_technology.1004`) - from option 6
+- [Disruptor Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1004.md) (`STH_technology.1004`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [`STH_technology.6`](STH_technology.6.md); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [`STH_technology.6`](https://www.stnewhorizons.org/ai/events/STH_technology.6.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_technology.6`](STH_technology.6.md)
-- depth 1: [Disruptor Technology Breakthrough](STH_technology.1004.md) (`STH_technology.1004`) <- **this event**
+- depth 0: [`STH_technology.6`](https://www.stnewhorizons.org/ai/events/STH_technology.6.md)
+- depth 1: [Disruptor Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1004.md) (`STH_technology.1004`) <- **this event**
 
 ## Flags set by this event
 
@@ -183,4 +183,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

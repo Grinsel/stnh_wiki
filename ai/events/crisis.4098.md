@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `crisis.4098`
-- **Listed in:** [Events > crisis](groups/crisis.md)
+- **Listed in:** [Events > crisis](https://www.stnewhorizons.org/ai/events/groups/crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4098](https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4098)
 
 ## Properties
@@ -35,29 +35,29 @@ Executed as soon as the event fires, before the player picks an option:
   - **Every War Participant:**
     - **Where:**
       - **Not:** Is the same as Target "former crisis"
-    - Trigger event [crisis.4110](crisis.4110.md)
+    - Trigger event [crisis.4110](https://www.stnewhorizons.org/ai/events/crisis.4110.md)
   - **Every War Participant:**
     - **The previous scope:**
       - Remove War Participant: Prev
-- Trigger event [crisis.4111](crisis.4111.md)
+- Trigger event [crisis.4111](https://www.stnewhorizons.org/ai/events/crisis.4111.md)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Crisis Repealed](crisis.4110.md) (`crisis.4110`) - from the event's own effects (not a specific option)
-- [Crisis Repealed](crisis.4111.md) (`crisis.4111`) - from the event's own effects (not a specific option)
+- [Crisis Repealed](https://www.stnewhorizons.org/ai/events/crisis.4110.md) (`crisis.4110`) - from the event's own effects (not a specific option)
+- [Crisis Repealed](https://www.stnewhorizons.org/ai/events/crisis.4111.md) (`crisis.4111`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`crisis.4098`](crisis.4098.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`crisis.4098`](https://www.stnewhorizons.org/ai/events/crisis.4098.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`crisis.4098`](crisis.4098.md) <- **this event**
-- depth 1: [Crisis Repealed](crisis.4110.md) (`crisis.4110`)
-- depth 1: [Crisis Repealed](crisis.4111.md) (`crisis.4111`)
+- depth 0: [`crisis.4098`](https://www.stnewhorizons.org/ai/events/crisis.4098.md) <- **this event**
+- depth 1: [Crisis Repealed](https://www.stnewhorizons.org/ai/events/crisis.4110.md) (`crisis.4110`)
+- depth 1: [Crisis Repealed](https://www.stnewhorizons.org/ai/events/crisis.4111.md) (`crisis.4111`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

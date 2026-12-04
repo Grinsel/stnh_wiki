@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1116`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1116](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1116)
 
 ## Properties
@@ -26,7 +26,7 @@ Several members of our private sector have decided to commercialize colonisation
 
 All of these must be researched first:
 
-- [Mastery of Nature](tech_society_new_worlds_1118.md) (`tech_society_new_worlds_1118`)
+- [Mastery of Nature](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1118.md) (`tech_society_new_worlds_1118`)
 
 ## Leads to
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Xeno-Outreach Agency](../buildings/building_xeno_tourism_agency.md) (`building_xeno_tourism_agency`)
+- [Xeno-Outreach Agency](https://www.stnewhorizons.org/ai/buildings/building_xeno_tourism_agency.md) (`building_xeno_tourism_agency`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

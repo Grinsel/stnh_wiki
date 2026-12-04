@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.804`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.804](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.804)
 
 ## Properties
@@ -188,35 +188,35 @@ Executed after the player has picked an option (whichever it is):
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_control.1](STH_control.1.md) after 400 days (random delay up to 60 days)
+  - Trigger event [STH_control.1](https://www.stnewhorizons.org/ai/events/STH_control.1.md) after 400 days (random delay up to 60 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Mycelial Network](STH_federation_story.803.md) (`STH_federation_story.803`) - via option 1 "Send the away team."
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.803.md) (`STH_federation_story.803`) - via option 1 "Send the away team."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Breakthrough in AI Tech](STH_control.1.md) (`STH_control.1`) - from the event's own effects (not a specific option)
+- [Breakthrough in AI Tech](https://www.stnewhorizons.org/ai/events/STH_control.1.md) (`STH_control.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [`STH_control.0`](STH_control.0.md); this event is at depth 2.
+Part of a chain of 9 events linked by triggering. Chain start: [`STH_control.0`](https://www.stnewhorizons.org/ai/events/STH_control.0.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_control.0`](STH_control.0.md)
-- depth 1: [Breakthrough in AI Tech](STH_control.1.md) (`STH_control.1`)
-- depth 2: [`STH_control.2`](STH_control.2.md)
-- depth 3: [Control Program](STH_control.20.md) (`STH_control.20`)
-- depth 3: [`STH_control.5`](STH_control.5.md)
-- depth 4: [Trouble at Research Base](STH_control.6.md) (`STH_control.6`)
-- depth 2: [The Mycelial Network](STH_federation_story.804.md) (`STH_federation_story.804`) <- **this event**
-- depth 2: [The Mycelial Network](STH_federation_story.805.md) (`STH_federation_story.805`)
-- depth 3: [The Mycelial Network](STH_federation_story.803.md) (`STH_federation_story.803`)
+- depth 0: [`STH_control.0`](https://www.stnewhorizons.org/ai/events/STH_control.0.md)
+- depth 1: [Breakthrough in AI Tech](https://www.stnewhorizons.org/ai/events/STH_control.1.md) (`STH_control.1`)
+- depth 2: [`STH_control.2`](https://www.stnewhorizons.org/ai/events/STH_control.2.md)
+- depth 3: [Control Program](https://www.stnewhorizons.org/ai/events/STH_control.20.md) (`STH_control.20`)
+- depth 3: [`STH_control.5`](https://www.stnewhorizons.org/ai/events/STH_control.5.md)
+- depth 4: [Trouble at Research Base](https://www.stnewhorizons.org/ai/events/STH_control.6.md) (`STH_control.6`)
+- depth 2: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.804.md) (`STH_federation_story.804`) <- **this event**
+- depth 2: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.805.md) (`STH_federation_story.805`)
+- depth 3: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.803.md) (`STH_federation_story.803`)
 
 ## Flags set by this event
 
@@ -224,4 +224,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

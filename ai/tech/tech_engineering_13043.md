@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13043`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13043](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13043)
 
 ## Properties
@@ -26,13 +26,13 @@ Dedicated replication platforms allow for more complex machinery to simply be re
 
 All of these must be researched first:
 
-- [Hyper-Linked Motivators](tech_engineering_22648.md) (`tech_engineering_22648`)
+- [Hyper-Linked Motivators](https://www.stnewhorizons.org/ai/tech/tech_engineering_22648.md) (`tech_engineering_22648`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Nano Motivators](tech_engineering_22650.md) (`tech_engineering_22650`)
+- [Nano Motivators](https://www.stnewhorizons.org/ai/tech/tech_engineering_22650.md) (`tech_engineering_22650`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

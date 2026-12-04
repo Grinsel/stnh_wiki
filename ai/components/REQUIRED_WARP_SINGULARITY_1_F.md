@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_SINGULARITY_1_F`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](groups/utility.small.component-set-required-warp.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 3 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_SINGULARITY_1_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_SINGULARITY_1_F)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Artificial Quantum Singularity](../tech/tech_physics_artificial_70.md) (`tech_physics_artificial_70`)
+- [Artificial Quantum Singularity](https://www.stnewhorizons.org/ai/tech/tech_physics_artificial_70.md) (`tech_physics_artificial_70`)
 
 ## Resources
 
@@ -62,8 +62,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-6 Artificial Micro-Singularity Core II](REQUIRED_WARP_SINGULARITY_2_F.md) (`REQUIRED_WARP_SINGULARITY_2_F`)
-- **Upgrade path from here:** Type-6 Artificial Singularity Core -> [Type-6 Artificial Micro-Singularity Core II](REQUIRED_WARP_SINGULARITY_2_F.md) (`REQUIRED_WARP_SINGULARITY_2_F`) -> [Type-6 Artificial Macro-Singularity Core III](REQUIRED_WARP_SINGULARITY_3_F.md) (`REQUIRED_WARP_SINGULARITY_3_F`) -> [Type-6 Artificial Thoron-Enriched Singularity Core IV](REQUIRED_WARP_SINGULARITY_4_F.md) (`REQUIRED_WARP_SINGULARITY_4_F`) -> [Type-6 Artificial Quantum Singularity Core V](REQUIRED_WARP_SINGULARITY_5_F.md) (`REQUIRED_WARP_SINGULARITY_5_F`) -> [Type-6 Artificial Quantum Singularity Core VI](REQUIRED_WARP_SINGULARITY_6_F.md) (`REQUIRED_WARP_SINGULARITY_6_F`) -> [Type-6 Artificial Quantum Singularity Core VII](REQUIRED_WARP_SINGULARITY_7_F.md) (`REQUIRED_WARP_SINGULARITY_7_F`) -> [Type-6 Artificial Lower-Space Singularity Core VIII](REQUIRED_WARP_SINGULARITY_8_F.md) (`REQUIRED_WARP_SINGULARITY_8_F`)
+- **Upgrades to:** [Type-6 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_F.md) (`REQUIRED_WARP_SINGULARITY_2_F`)
+- **Upgrade path from here:** Type-6 Artificial Singularity Core -> [Type-6 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_F.md) (`REQUIRED_WARP_SINGULARITY_2_F`) -> [Type-6 Artificial Macro-Singularity Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_3_F.md) (`REQUIRED_WARP_SINGULARITY_3_F`) -> [Type-6 Artificial Thoron-Enriched Singularity Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_4_F.md) (`REQUIRED_WARP_SINGULARITY_4_F`) -> [Type-6 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_F.md) (`REQUIRED_WARP_SINGULARITY_5_F`) -> [Type-6 Artificial Quantum Singularity Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_6_F.md) (`REQUIRED_WARP_SINGULARITY_6_F`) -> [Type-6 Artificial Quantum Singularity Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_7_F.md) (`REQUIRED_WARP_SINGULARITY_7_F`) -> [Type-6 Artificial Lower-Space Singularity Core VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_8_F.md) (`REQUIRED_WARP_SINGULARITY_8_F`)
 
 ## Same component set
 
@@ -71,4 +71,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

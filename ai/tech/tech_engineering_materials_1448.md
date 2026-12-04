@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1448`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1448](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1448)
 
 ## Properties
@@ -26,13 +26,13 @@ Improved force fields that can snap into place around any breach or person to se
 
 All of these must be researched first:
 
-- [Emergency Backup Systems](tech_emergency_backup.md) (`tech_emergency_backup`)
+- [Emergency Backup Systems](https://www.stnewhorizons.org/ai/tech/tech_emergency_backup.md) (`tech_emergency_backup`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hull Plating Relay Array](tech_engineering_improved_604.md) (`tech_engineering_improved_604`)
+- [Hull Plating Relay Array](https://www.stnewhorizons.org/ai/tech/tech_engineering_improved_604.md) (`tech_engineering_improved_604`)
 
 ## Effects (4)
 
@@ -40,10 +40,10 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +10% Armor Hit Points (`ship_armor_mult` = `0.1`; via component [Engineering Console](../components/required_tactical_engineering.md) (`required_tactical_engineering`))
-- +10% Ship Hull Points (`ship_hull_mult` = `0.1`; via component [Engineering Console](../components/required_tactical_engineering.md) (`required_tactical_engineering`))
-- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Engineering Console](../components/required_tactical_engineering.md) (`required_tactical_engineering`))
-- +360 Ship Hull Points (`ship_hull_add` = `360`; via component [Emergency Forcefields](../components/utility_small_forcefield_1.md) (`utility_small_forcefield_1`))
+- +10% Armor Hit Points (`ship_armor_mult` = `0.1`; via component [Engineering Console](https://www.stnewhorizons.org/ai/components/required_tactical_engineering.md) (`required_tactical_engineering`))
+- +10% Ship Hull Points (`ship_hull_mult` = `0.1`; via component [Engineering Console](https://www.stnewhorizons.org/ai/components/required_tactical_engineering.md) (`required_tactical_engineering`))
+- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Engineering Console](https://www.stnewhorizons.org/ai/components/required_tactical_engineering.md) (`required_tactical_engineering`))
+- +360 Ship Hull Points (`ship_hull_add` = `360`; via component [Emergency Forcefields](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_1.md) (`utility_small_forcefield_1`))
 
 ## Unlocks
 
@@ -57,9 +57,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Engineering Console](../components/required_tactical_engineering.md) (`required_tactical_engineering`)
-- [Emergency Forcefields](../components/utility_small_forcefield_1.md) (`utility_small_forcefield_1`)
+- [Engineering Console](https://www.stnewhorizons.org/ai/components/required_tactical_engineering.md) (`required_tactical_engineering`)
+- [Emergency Forcefields](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_1.md) (`utility_small_forcefield_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

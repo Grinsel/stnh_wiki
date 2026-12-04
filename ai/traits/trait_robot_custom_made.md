@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_custom_made`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_custom_made](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_custom_made)
 
 ## Description
@@ -26,8 +26,8 @@ Each new unit is crafted with unparalleled attention to detail. A marvel of engi
 
 Cannot be combined with:
 
-- [Mass-Produced](trait_robot_mass_produced.md) (`trait_robot_mass_produced`)
+- [Mass-Produced](https://www.stnewhorizons.org/ai/traits/trait_robot_mass_produced.md) (`trait_robot_mass_produced`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_necrophage`
-- **Listed in:** [Traits > Species traits > Species traits basic characteristics](index.md)
+- **Listed in:** [Traits > Species traits > Species traits basic characteristics](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-basic-characteristics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_necrophage](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_necrophage)
 
 ## Description
@@ -34,8 +34,8 @@ This species of near-immortals procreates by consuming pops of other species.
 
 Cannot be combined with:
 
-- [Budding](trait_plantoid_budding.md) (`trait_plantoid_budding`)
+- [Budding](https://www.stnewhorizons.org/ai/traits/trait_plantoid_budding.md) (`trait_plantoid_budding`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

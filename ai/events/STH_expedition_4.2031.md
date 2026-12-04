@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.2031`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2031](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2031)
 
 ## Properties
@@ -40,14 +40,14 @@ Button text key: `STH_expedition.478.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_expedition_4.2032](STH_expedition_4.2032.md) after 5 days
+      - Trigger event [STH_expedition_4.2032](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.md) after 5 days
     - **40:**
-      - Trigger event [STH_expedition_4.2033](STH_expedition_4.2033.md) after 5 days
+      - Trigger event [STH_expedition_4.2033](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.md) after 5 days
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2032.md) (`STH_expedition_4.2032`)
-- [World in a Bottle](STH_expedition_4.2033.md) (`STH_expedition_4.2033`)
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.md) (`STH_expedition_4.2032`)
+- [World in a Bottle](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.md) (`STH_expedition_4.2033`)
 
 ## Option 2 of 2: Destroy the holodeck.
 
@@ -61,26 +61,26 @@ Button text key: `STH_expedition.478.b`
 
 Events that fire this event:
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2030.md) (`STH_expedition_4.2030`) - via option 1 "Let the crew enjoy themselves."
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.md) (`STH_expedition_4.2030`) - via option 1 "Let the crew enjoy themselves."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2032.md) (`STH_expedition_4.2032`) - from option 1
-- [World in a Bottle](STH_expedition_4.2033.md) (`STH_expedition_4.2033`) - from option 1
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.md) (`STH_expedition_4.2032`) - from option 1
+- [World in a Bottle](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.md) (`STH_expedition_4.2033`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2030.md) (`STH_expedition_4.2030`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.md) (`STH_expedition_4.2030`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2030.md) (`STH_expedition_4.2030`)
-- depth 1: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2031.md) (`STH_expedition_4.2031`) <- **this event**
-- depth 2: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2032.md) (`STH_expedition_4.2032`)
-- depth 2: [World in a Bottle](STH_expedition_4.2033.md) (`STH_expedition_4.2033`)
+- depth 0: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.md) (`STH_expedition_4.2030`)
+- depth 1: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.md) (`STH_expedition_4.2031`) <- **this event**
+- depth 2: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.md) (`STH_expedition_4.2032`)
+- depth 2: [World in a Bottle](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.md) (`STH_expedition_4.2033`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_REVERSE_POLARON_5`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_REVERSE_POLARON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_REVERSE_POLARON_5)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Phased Neutronic-Polaron Beam](../tech/tech_physics_02004.md) (`tech_physics_02004`)
+- [Phased Neutronic-Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02004.md) (`tech_physics_02004`)
 
 ## Resources
 
@@ -67,16 +67,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_REVERSE_POLARON_6`](LARGE_REVERSE_POLARON_6.md)
-- **Upgraded from:** [`LARGE_REVERSE_POLARON_4`](LARGE_REVERSE_POLARON_4.md)
+- **Upgrades to:** [`LARGE_REVERSE_POLARON_6`](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_6.md)
+- **Upgraded from:** [`LARGE_REVERSE_POLARON_4`](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_4.md)
 
 ## Same component set (2)
 
 Other components in set `REVERSE_POLARON_5`:
 
-- [Light Phased Polaron Beam](SMALL_REVERSE_POLARON_5.md) (`SMALL_REVERSE_POLARON_5`) - Small
-- [Medium Phased Polaron Beam](MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`) - Medium
+- [Light Phased Polaron Beam](https://www.stnewhorizons.org/ai/components/SMALL_REVERSE_POLARON_5.md) (`SMALL_REVERSE_POLARON_5`) - Small
+- [Medium Phased Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

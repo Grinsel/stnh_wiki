@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.22`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.22](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.22)
 
 ## Properties
@@ -49,20 +49,20 @@ Button text key: `STH_MirrorUniverse_event.22.a`
 
 Events that fire this event:
 
-- [Renegade Mutiny](STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`) - via option 1 "Storm the Bridge!"
+- [Renegade Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`) - via option 1 "Storm the Bridge!"
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 4.
+Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
-- depth 1: [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
-- depth 2: [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
-- depth 3: [Renegade Mutiny](STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`)
-- depth 4: [Renegade Defeat](STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`) <- **this event**
+- depth 0: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
+- depth 1: [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
+- depth 2: [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
+- depth 3: [Renegade Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`)
+- depth 4: [Renegade Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

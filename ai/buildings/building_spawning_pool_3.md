@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_spawning_pool_3`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_spawning_pool_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_spawning_pool_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Population Assembly The process of growing clones within vast rows of tubes has 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Birth Pools](../tech/tech_society_biology_1078.md) (`tech_society_biology_1078`)
+- [Birth Pools](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1078.md) (`tech_society_biology_1078`)
 
 ## Upgrades To
 
-- [Fully Automated Cloning Facility](building_spawning_pool_4.md) (`building_spawning_pool_4`)
+- [Fully Automated Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`)
 
 ## Upgraded from
 
-- [Cloning Complex](building_spawning_pool_2.md) (`building_spawning_pool_2`)
+- [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Cloning Facility](building_spawning_pool_1.md) (`building_spawning_pool_1`)
-2. [Cloning Complex](building_spawning_pool_2.md) (`building_spawning_pool_2`)
-3. [Automated Cloning Centre](building_spawning_pool_3.md) (`building_spawning_pool_3`) (this building)
-4. [Fully Automated Cloning Facility](building_spawning_pool_4.md) (`building_spawning_pool_4`)
+1. [Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`)
+2. [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`)
+3. [Automated Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`) (this building)
+4. [Fully Automated Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`)
 
 ## Resources
 
@@ -56,14 +56,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Cloning Expert](../jobs/roboticist_dominion.md) (`roboticist_dominion`): +200 (planet modifier)
-- [Artisan](../jobs/artisan.md) (`artisan`): +200 (planet modifier)
+- [Cloning Expert](https://www.stnewhorizons.org/ai/jobs/roboticist_dominion.md) (`roboticist_dominion`): +200 (planet modifier)
+- [Artisan](https://www.stnewhorizons.org/ai/jobs/artisan.md) (`artisan`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

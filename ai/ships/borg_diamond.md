@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `borg_diamond`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_diamond](https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_diamond)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [The Intricacy of the Diamond](../tech/tech_engineering_industry_1252.md) (`tech_engineering_industry_1252`)
+- [The Intricacy of the Diamond](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1252.md) (`tech_engineering_industry_1252`)
 
 ## Resources
 
@@ -68,4 +68,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

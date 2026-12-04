@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_HYPER_TETRYON_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_HYPER_TETRYON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_HYPER_TETRYON_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Hyper-Thermic Charge III: 5 Gigawatts
 
 Technologies required to use this component:
 
-- [Superheated Thermic Charge](../tech/tech_physics_particles_758.md) (`tech_physics_particles_758`)
+- [Superheated Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_758.md) (`tech_physics_particles_758`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Hyper-Thermic Charge IV](SMALL_HYPER_TETRYON_4.md) (`SMALL_HYPER_TETRYON_4`)
-- **Upgraded from:** [Light Hyper-Thermic Charge II](SMALL_HYPER_TETRYON_2.md) (`SMALL_HYPER_TETRYON_2`)
-- **Upgrade path from here:** Light Hyper-Thermic Charge III -> [Light Hyper-Thermic Charge IV](SMALL_HYPER_TETRYON_4.md) (`SMALL_HYPER_TETRYON_4`) -> [Light Hyper-Thermic Charge V](SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`) -> [Light Hyper-Thermic Charge VI](SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`)
+- **Upgrades to:** [Light Hyper-Thermic Charge IV](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_4.md) (`SMALL_HYPER_TETRYON_4`)
+- **Upgraded from:** [Light Hyper-Thermic Charge II](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_2.md) (`SMALL_HYPER_TETRYON_2`)
+- **Upgrade path from here:** Light Hyper-Thermic Charge III -> [Light Hyper-Thermic Charge IV](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_4.md) (`SMALL_HYPER_TETRYON_4`) -> [Light Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`) -> [Light Hyper-Thermic Charge VI](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_6.md) (`SMALL_HYPER_TETRYON_6`)
 
 ## Same component set (2)
 
 Other components in set `HYPER_TETRYON_3`:
 
-- [`LARGE_HYPER_TETRYON_3`](LARGE_HYPER_TETRYON_3.md) - Large
-- [Medium Hyper-Thermic Charge III](MEDIUM_HYPER_TETRYON_3.md) (`MEDIUM_HYPER_TETRYON_3`) - Medium
+- [`LARGE_HYPER_TETRYON_3`](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_3.md) - Large
+- [Medium Hyper-Thermic Charge III](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_3.md) (`MEDIUM_HYPER_TETRYON_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

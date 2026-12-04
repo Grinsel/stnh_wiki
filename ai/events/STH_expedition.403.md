@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition.403`
-- **Listed in:** [Events > STH_expedition](groups/sth-expedition.md)
+- **Listed in:** [Events > STH_expedition](https://www.stnewhorizons.org/ai/events/groups/sth-expedition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition&selectedEvent=STH_expedition.403](https://www.stnewhorizons.org/events.html?namespace=STH_expedition&selectedEvent=STH_expedition.403)
 
 ## Properties
@@ -116,28 +116,28 @@ The option is only shown if:
 ### Effects
 
 - **The owner:**
-  - Trigger event [STH_expedition.401](STH_expedition.401.md) after 5 days
+  - Trigger event [STH_expedition.401](https://www.stnewhorizons.org/ai/events/STH_expedition.401.md) after 5 days
 
 ### Triggers events
 
-- [Send a ship to prepare](STH_expedition.401.md) (`STH_expedition.401`)
+- [Send a ship to prepare](https://www.stnewhorizons.org/ai/events/STH_expedition.401.md) (`STH_expedition.401`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Send a ship to prepare](STH_expedition.401.md) (`STH_expedition.401`) - from option 3
+- [Send a ship to prepare](https://www.stnewhorizons.org/ai/events/STH_expedition.401.md) (`STH_expedition.401`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_expedition.399`](STH_expedition.399.md); this event is at depth 3.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_expedition.399`](https://www.stnewhorizons.org/ai/events/STH_expedition.399.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_expedition.399`](STH_expedition.399.md)
-- depth 1: [A new 3 year mission awaits our Flagship](STH_expedition.400.md) (`STH_expedition.400`)
-- depth 2: [Send a ship to prepare](STH_expedition.401.md) (`STH_expedition.401`)
-- depth 3: [Where no man has gone before](STH_expedition.403.md) (`STH_expedition.403`) <- **this event**
+- depth 0: [`STH_expedition.399`](https://www.stnewhorizons.org/ai/events/STH_expedition.399.md)
+- depth 1: [A new 3 year mission awaits our Flagship](https://www.stnewhorizons.org/ai/events/STH_expedition.400.md) (`STH_expedition.400`)
+- depth 2: [Send a ship to prepare](https://www.stnewhorizons.org/ai/events/STH_expedition.401.md) (`STH_expedition.401`)
+- depth 3: [Where no man has gone before](https://www.stnewhorizons.org/ai/events/STH_expedition.403.md) (`STH_expedition.403`) <- **this event**
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

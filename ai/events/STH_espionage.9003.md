@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage.9003`
-- **Listed in:** [Events > STH_espionage](groups/sth-espionage.md)
+- **Listed in:** [Events > STH_espionage](https://www.stnewhorizons.org/ai/events/groups/sth-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.9003](https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.9003)
 
 ## Properties
@@ -86,19 +86,19 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Counter-Intelligence Alert](STH_espionage.9001.md) (`STH_espionage.9001`) - via option 6 "Expose their interference."
+- [Counter-Intelligence Alert](https://www.stnewhorizons.org/ai/events/STH_espionage.9001.md) (`STH_espionage.9001`) - via option 6 "Expose their interference."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Counter-Intelligence Alert](STH_espionage.9001.md) (`STH_espionage.9001`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Counter-Intelligence Alert](https://www.stnewhorizons.org/ai/events/STH_espionage.9001.md) (`STH_espionage.9001`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Counter-Intelligence Alert](STH_espionage.9001.md) (`STH_espionage.9001`)
-- depth 1: [Interference Exposed](STH_espionage.9002.md) (`STH_espionage.9002`)
-- depth 1: [Federation Council Hearing](STH_espionage.9003.md) (`STH_espionage.9003`) <- **this event**
-- depth 1: [Pattern of Interference](STH_espionage.9004.md) (`STH_espionage.9004`)
+- depth 0: [Counter-Intelligence Alert](https://www.stnewhorizons.org/ai/events/STH_espionage.9001.md) (`STH_espionage.9001`)
+- depth 1: [Interference Exposed](https://www.stnewhorizons.org/ai/events/STH_espionage.9002.md) (`STH_espionage.9002`)
+- depth 1: [Federation Council Hearing](https://www.stnewhorizons.org/ai/events/STH_espionage.9003.md) (`STH_espionage.9003`) <- **this event**
+- depth 1: [Pattern of Interference](https://www.stnewhorizons.org/ai/events/STH_espionage.9004.md) (`STH_espionage.9004`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

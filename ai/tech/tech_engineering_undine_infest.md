@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_undine_infest`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_infest](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_infest)
 
 ## Properties
@@ -26,8 +26,8 @@ The Fluidic realm must expand and experience the perfectation that comes from li
 
 All of these must be researched first:
 
-- [Undine Biological Infestation](tech_society_biology_14040.md) (`tech_society_biology_14040`)
-- [Large Scale Shipyards](tech_engineering_12805.md) (`tech_engineering_12805`)
+- [Undine Biological Infestation](https://www.stnewhorizons.org/ai/tech/tech_society_biology_14040.md) (`tech_society_biology_14040`)
+- [Large Scale Shipyards](https://www.stnewhorizons.org/ai/tech/tech_engineering_12805.md) (`tech_engineering_12805`)
 
 ## Leads to
 
@@ -59,12 +59,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Bio-Proton Beam](../components/PLANET_KILLER_SUPER_BIO_INFEST_0.md) (`PLANET_KILLER_SUPER_BIO_INFEST_0`)
+- [Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_SUPER_BIO_INFEST_0.md) (`PLANET_KILLER_SUPER_BIO_INFEST_0`)
 
 ### Ship types (1)
 
-- [Bio-Infester](../ships/undine_01_bio_infester.md) (`undine_01_bio_infester`)
+- [Bio-Infester](https://www.stnewhorizons.org/ai/ships/undine_01_bio_infester.md) (`undine_01_bio_infester`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `STH_abronath_3_site`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=STH_abronath_3_site](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=STH_abronath_3_site)
 
 ## Description
@@ -20,11 +20,11 @@ A large artificial spire that has toppled to the ground lies upon the surface.
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [Broken Spire](../events/STH_abronath_site.301.md) (`STH_abronath_site.301`) (difficulty 2, icon `GFX_archaeology_runes_F1`)
-- Stage 2: event [Broken Spire](../events/STH_abronath_site.302.md) (`STH_abronath_site.302`) (difficulty 3, icon `GFX_archaeology_runes_F2`)
-- Stage 3: event [Broken Spire](../events/STH_abronath_site.303.md) (`STH_abronath_site.303`) (difficulty 3, icon `GFX_archaeology_runes_F3`)
-- Stage 4: event [Broken Spire](../events/STH_abronath_site.304.md) (`STH_abronath_site.304`) (difficulty 3, icon `GFX_archaeology_runes_F4`)
-- Stage 5: event [Broken Spire](../events/STH_abronath_site.305.md) (`STH_abronath_site.305`) (difficulty 4, icon `GFX_archaeology_runes_F5`) - leads to: [Re-engineering the Engineering](../events/STH_abronath_site.306.md) (`STH_abronath_site.306`), [Re-engineering the Engineering](../events/STH_abronath_site.307.md) (`STH_abronath_site.307`), [Re-engineering the Engineering](../events/STH_abronath_site.308.md) (`STH_abronath_site.308`)
+- Stage 1: event [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.301.md) (`STH_abronath_site.301`) (difficulty 2, icon `GFX_archaeology_runes_F1`)
+- Stage 2: event [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.302.md) (`STH_abronath_site.302`) (difficulty 3, icon `GFX_archaeology_runes_F2`)
+- Stage 3: event [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.303.md) (`STH_abronath_site.303`) (difficulty 3, icon `GFX_archaeology_runes_F3`)
+- Stage 4: event [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.304.md) (`STH_abronath_site.304`) (difficulty 3, icon `GFX_archaeology_runes_F4`)
+- Stage 5: event [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.305.md) (`STH_abronath_site.305`) (difficulty 4, icon `GFX_archaeology_runes_F5`) - leads to: [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.306.md) (`STH_abronath_site.306`), [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.307.md) (`STH_abronath_site.307`), [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.308.md) (`STH_abronath_site.308`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -48,4 +48,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

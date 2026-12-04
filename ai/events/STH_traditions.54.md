@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_traditions.54`
-- **Listed in:** [Events > STH_traditions](groups/sth-traditions.md)
+- **Listed in:** [Events > STH_traditions](https://www.stnewhorizons.org/ai/events/groups/sth-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_traditions&selectedEvent=STH_traditions.54](https://www.stnewhorizons.org/events.html?namespace=STH_traditions&selectedEvent=STH_traditions.54)
 
 ## Properties
@@ -59,21 +59,21 @@ Button text key: `STH_traditions.54.a`
 
 Events that fire this event:
 
-- [`STH_traditions.53`](STH_traditions.53.md) - via its own effects (not a specific option)
+- [`STH_traditions.53`](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Every Man Has His Price](STH_traditions.50.md) (`STH_traditions.50`); this event is at depth 4.
+Part of a chain of 6 events linked by triggering. Chain start: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.50.md) (`STH_traditions.50`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Every Man Has His Price](STH_traditions.50.md) (`STH_traditions.50`)
-- depth 1: [Every Man Has His Price](STH_traditions.51.md) (`STH_traditions.51`)
-- depth 2: [Every Man Has His Price](STH_traditions.52.md) (`STH_traditions.52`)
-- depth 3: [`STH_traditions.53`](STH_traditions.53.md)
-- depth 4: [Bribe Successful](STH_traditions.54.md) (`STH_traditions.54`) <- **this event**
-- depth 4: [Bribe Failed](STH_traditions.55.md) (`STH_traditions.55`)
+- depth 0: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.50.md) (`STH_traditions.50`)
+- depth 1: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.51.md) (`STH_traditions.51`)
+- depth 2: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.52.md) (`STH_traditions.52`)
+- depth 3: [`STH_traditions.53`](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md)
+- depth 4: [Bribe Successful](https://www.stnewhorizons.org/ai/events/STH_traditions.54.md) (`STH_traditions.54`) <- **this event**
+- depth 4: [Bribe Failed](https://www.stnewhorizons.org/ai/events/STH_traditions.55.md) (`STH_traditions.55`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

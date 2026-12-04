@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.408`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.408](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.408)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Where:**
       - Is Situation Type: The Gamma Quadrant.
     - Set Situation Locked: **no**
-  - Trigger event [STH_dominion_story.411](STH_dominion_story.411.md) after 3 days
+  - Trigger event [STH_dominion_story.411](https://www.stnewhorizons.org/ai/events/STH_dominion_story.411.md) after 3 days
 
 ## Triggered by On-Actions
 
@@ -57,16 +57,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Defeat against the Jem'Hadar](STH_dominion_story.411.md) (`STH_dominion_story.411`) - from the event's own effects (not a specific option)
+- [Defeat against the Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.411.md) (`STH_dominion_story.411`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_story.408`](STH_dominion_story.408.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_story.408`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.408.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_story.408`](STH_dominion_story.408.md) <- **this event**
-- depth 1: [Defeat against the Jem'Hadar](STH_dominion_story.411.md) (`STH_dominion_story.411`)
+- depth 0: [`STH_dominion_story.408`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.408.md) <- **this event**
+- depth 1: [Defeat against the Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.411.md) (`STH_dominion_story.411`)
 
 ## Flags set by this event
 
@@ -74,4 +74,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

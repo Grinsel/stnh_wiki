@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.4`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.4](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.4)
 
 ## Properties
@@ -83,31 +83,31 @@ Executed after the player has picked an option (whichever it is):
     - Set Location: Event Target:Augment Research Target 1
     - Transfer ownership to: Target "augmentKhanate"
     - Transfer control to: Target "augmentKhanate"
-    - Trigger event [STH_federation_story.6](STH_federation_story.6.md) after 360 days (random delay up to 30 days)
+    - Trigger event [STH_federation_story.6](https://www.stnewhorizons.org/ai/events/STH_federation_story.6.md) after 360 days (random delay up to 30 days)
     - Assign leader: Target "augmentAdmiral"
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Augmented Realities](STH_federation_story.2.md) (`STH_federation_story.2`) - via its own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.2.md) (`STH_federation_story.2`) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_federation_story.6`](STH_federation_story.6.md) - from the event's own effects (not a specific option)
+- [`STH_federation_story.6`](https://www.stnewhorizons.org/ai/events/STH_federation_story.6.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 2.
+Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`)
-- depth 1: [Augmented Realities](STH_federation_story.2.md) (`STH_federation_story.2`)
-- depth 2: [Augmented Realities](STH_federation_story.4.md) (`STH_federation_story.4`) <- **this event**
+- depth 0: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`)
+- depth 1: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.2.md) (`STH_federation_story.2`)
+- depth 2: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.4.md) (`STH_federation_story.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

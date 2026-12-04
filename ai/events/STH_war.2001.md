@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.2001`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.2001](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.2001)
 
 ## Properties
@@ -31,4 +31,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

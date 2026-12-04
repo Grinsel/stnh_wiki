@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_322`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_322](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_322)
 
 ## Properties
@@ -26,13 +26,13 @@ Our energy dissipators can be improved with new targeting data, allowing them to
 
 All of these must be researched first:
 
-- [Energy Dissipator](tech_physics_energy_134.md) (`tech_physics_energy_134`)
+- [Energy Dissipator](https://www.stnewhorizons.org/ai/tech/tech_physics_energy_134.md) (`tech_physics_energy_134`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Intermix-Dampening Enhanced Dissipator](tech_physics_01555.md) (`tech_physics_01555`)
+- [Intermix-Dampening Enhanced Dissipator](https://www.stnewhorizons.org/ai/tech/tech_physics_01555.md) (`tech_physics_01555`)
 
 ## Effects (1)
 
@@ -41,9 +41,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - -20% Ship Fire Rate (`ship_fire_rate_mult` = `-0.2`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Enhanced Energy Dissipator II](../components/required_aura_destroyer_breen_2.md) (`required_aura_destroyer_breen_2`)
-  - [Enhanced Energy Dissipator II](../components/required_aura_cruiser_breen_2.md) (`required_aura_cruiser_breen_2`)
-  - [Enhanced Energy Dissipator II](../components/required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`)
+  - [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_breen_2.md) (`required_aura_destroyer_breen_2`)
+  - [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_breen_2.md) (`required_aura_cruiser_breen_2`)
+  - [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`)
 
 ## Unlocks
 
@@ -57,9 +57,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Enhanced Energy Dissipator II](../components/required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`)
-- [Enhanced Energy Dissipator II](../components/required_aura_cruiser_breen_2.md) (`required_aura_cruiser_breen_2`)
-- [Enhanced Energy Dissipator II](../components/required_aura_destroyer_breen_2.md) (`required_aura_destroyer_breen_2`)
+- [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`)
+- [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_breen_2.md) (`required_aura_cruiser_breen_2`)
+- [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_breen_2.md) (`required_aura_destroyer_breen_2`)
 
 ## Faction availability
 
@@ -69,4 +69,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

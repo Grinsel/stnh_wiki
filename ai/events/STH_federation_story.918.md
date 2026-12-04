@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.918`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.918](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.918)
 
 ## Properties
@@ -137,16 +137,16 @@ Button text key: `STH_federation_story.918.a`
 
 Events that fire this event:
 
-- [Khaaaannnn](STH_federation_story.917.md) (`STH_federation_story.917`) - via option 3 "You cannot be allowed to keep Genesis!"
+- [Khaaaannnn](https://www.stnewhorizons.org/ai/events/STH_federation_story.917.md) (`STH_federation_story.917`) - via option 3 "You cannot be allowed to keep Genesis!"
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Khaaaannnn](STH_federation_story.917.md) (`STH_federation_story.917`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Khaaaannnn](https://www.stnewhorizons.org/ai/events/STH_federation_story.917.md) (`STH_federation_story.917`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khaaaannnn](STH_federation_story.917.md) (`STH_federation_story.917`)
-- depth 1: [Round Perdition's Flames](STH_federation_story.918.md) (`STH_federation_story.918`) <- **this event**
+- depth 0: [Khaaaannnn](https://www.stnewhorizons.org/ai/events/STH_federation_story.917.md) (`STH_federation_story.917`)
+- depth 1: [Round Perdition's Flames](https://www.stnewhorizons.org/ai/events/STH_federation_story.918.md) (`STH_federation_story.918`) <- **this event**
 
 ## Flags set by this event
 
@@ -154,4 +154,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

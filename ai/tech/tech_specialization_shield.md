@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_shield`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_shield](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_shield)
 
 ## Properties
@@ -26,13 +26,13 @@ In recent years we have begun running limited tests on prototypes of advanced ne
 
 All of these must be researched first:
 
-- [Shield Emitter Array](tech_physics_shield_88.md) (`tech_physics_shield_88`)
+- [Shield Emitter Array](https://www.stnewhorizons.org/ai/tech/tech_physics_shield_88.md) (`tech_physics_shield_88`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Starbase Central Shield Generator](tech_engineering_spaceport_564.md) (`tech_engineering_spaceport_564`)
+- [Starbase Central Shield Generator](https://www.stnewhorizons.org/ai/tech/tech_engineering_spaceport_564.md) (`tech_engineering_spaceport_564`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

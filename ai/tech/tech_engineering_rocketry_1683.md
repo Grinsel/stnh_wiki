@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1683`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1683](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1683)
 
 ## Properties
@@ -26,13 +26,13 @@ Calabi Yau manifolds are shapes that satisfy the requirement of space for the si
 
 All of these must be researched first:
 
-- [Harmonic Resonance Torpedo](tech_engineering_rocketry_1682.md) (`tech_engineering_rocketry_1682`)
+- [Harmonic Resonance Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1682.md) (`tech_engineering_rocketry_1682`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hyper-Harmonics Torpedo](tech_engineering_rocketry_1684.md) (`tech_engineering_rocketry_1684`)
+- [Hyper-Harmonics Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1684.md) (`tech_engineering_rocketry_1684`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Calabi-Yau Manifold Torpedo](../components/TORPEDO_A_RESONANCE_TORPEDO_3.md) (`TORPEDO_A_RESONANCE_TORPEDO_3`)
-- [Light Calabi-Yau Manifold Torpedo](../components/TORPEDO_B_RESONANCE_TORPEDO_3.md) (`TORPEDO_B_RESONANCE_TORPEDO_3`)
-- [Medium Calabi-Yau Manifold Torpedo](../components/TORPEDO_C_RESONANCE_TORPEDO_3.md) (`TORPEDO_C_RESONANCE_TORPEDO_3`)
-- [Heavy Calabi-Yau Manifold Torpedo](../components/TORPEDO_D_RESONANCE_TORPEDO_3.md) (`TORPEDO_D_RESONANCE_TORPEDO_3`)
-- [Very Heavy Calabi-Yau Manifold Torpedo](../components/TORPEDO_E_RESONANCE_TORPEDO_3.md) (`TORPEDO_E_RESONANCE_TORPEDO_3`)
+- [Miniaturised Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_RESONANCE_TORPEDO_3.md) (`TORPEDO_A_RESONANCE_TORPEDO_3`)
+- [Light Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_RESONANCE_TORPEDO_3.md) (`TORPEDO_B_RESONANCE_TORPEDO_3`)
+- [Medium Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_RESONANCE_TORPEDO_3.md) (`TORPEDO_C_RESONANCE_TORPEDO_3`)
+- [Heavy Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_RESONANCE_TORPEDO_3.md) (`TORPEDO_D_RESONANCE_TORPEDO_3`)
+- [Very Heavy Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_RESONANCE_TORPEDO_3.md) (`TORPEDO_E_RESONANCE_TORPEDO_3`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

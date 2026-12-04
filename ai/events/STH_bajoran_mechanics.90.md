@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_mechanics.90`
-- **Listed in:** [Events > STH_bajoran_mechanics](groups/sth-bajoran-mechanics.md)
+- **Listed in:** [Events > STH_bajoran_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.90](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.90)
 
 ## Properties
@@ -134,4 +134,4 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

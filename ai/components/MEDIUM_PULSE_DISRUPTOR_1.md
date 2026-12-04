@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PULSE_DISRUPTOR_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSE_DISRUPTOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSE_DISRUPTOR_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Pulse Disruptor Cannon: 3.2 Gigawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Pulse Disruptor Beam](../tech/tech_physics_tetryonic_225.md) (`tech_physics_tetryonic_225`)
+- [Tetryonic Pulse Disruptor Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_225.md) (`tech_physics_tetryonic_225`)
 
 ## Resources
 
@@ -48,16 +48,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Pulse Disruptor Cannon II](MEDIUM_PULSE_DISRUPTOR_2.md) (`MEDIUM_PULSE_DISRUPTOR_2`)
-- **Upgrade path from here:** Medium Pulse Disruptor Cannon -> [Medium Pulse Disruptor Cannon II](MEDIUM_PULSE_DISRUPTOR_2.md) (`MEDIUM_PULSE_DISRUPTOR_2`) -> [Medium Pulse Disruptor Cannon III](MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`) -> [Medium Pulse Disruptor Cannon IV](MEDIUM_PULSE_DISRUPTOR_4.md) (`MEDIUM_PULSE_DISRUPTOR_4`)
+- **Upgrades to:** [Medium Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_2.md) (`MEDIUM_PULSE_DISRUPTOR_2`)
+- **Upgrade path from here:** Medium Pulse Disruptor Cannon -> [Medium Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_2.md) (`MEDIUM_PULSE_DISRUPTOR_2`) -> [Medium Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`) -> [Medium Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_4.md) (`MEDIUM_PULSE_DISRUPTOR_4`)
 
 ## Same component set (2)
 
 Other components in set `PULSE_DISRUPTOR_1`:
 
-- [Heavy Pulse Disruptor Cannon](LARGE_PULSE_DISRUPTOR_1.md) (`LARGE_PULSE_DISRUPTOR_1`) - Large
-- [Light Pulse Disruptor Cannon](SMALL_PULSE_DISRUPTOR_1.md) (`SMALL_PULSE_DISRUPTOR_1`) - Small
+- [Heavy Pulse Disruptor Cannon](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_1.md) (`LARGE_PULSE_DISRUPTOR_1`) - Large
+- [Light Pulse Disruptor Cannon](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_1.md) (`SMALL_PULSE_DISRUPTOR_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

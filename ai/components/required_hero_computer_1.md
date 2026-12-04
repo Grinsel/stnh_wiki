@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_hero_computer_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_hero_computer_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_hero_computer_1)
 
 ## Properties
@@ -51,20 +51,20 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Optical Computer](required_hero_computer_2.md) (`required_hero_computer_2`)
-- **Upgrade path from here:** Spintronic Computer -> [Optical Computer](required_hero_computer_2.md) (`required_hero_computer_2`) -> [Duotronic Computer](required_hero_computer_3.md) (`required_hero_computer_3`) -> [Multitronic Computer](required_hero_computer_4.md) (`required_hero_computer_4`) -> [Isolinear Computer](required_hero_computer_5.md) (`required_hero_computer_5`) -> [Neural Gel Computer](required_hero_computer_6.md) (`required_hero_computer_6`) -> [Direct Mind-to-Computer Interface](required_hero_computer_7.md) (`required_hero_computer_7`)
+- **Upgrades to:** [Optical Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_2.md) (`required_hero_computer_2`)
+- **Upgrade path from here:** Spintronic Computer -> [Optical Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_2.md) (`required_hero_computer_2`) -> [Duotronic Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_3.md) (`required_hero_computer_3`) -> [Multitronic Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_4.md) (`required_hero_computer_4`) -> [Isolinear Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_5.md) (`required_hero_computer_5`) -> [Neural Gel Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_6.md) (`required_hero_computer_6`) -> [Direct Mind-to-Computer Interface](https://www.stnewhorizons.org/ai/components/required_hero_computer_7.md) (`required_hero_computer_7`)
 
 ## Same component set (6)
 
 Other components in set `required_hero_computer`:
 
-- [Direct Mind-to-Computer Interface](required_hero_computer_7.md) (`required_hero_computer_7`) - Small
-- [Duotronic Computer](required_hero_computer_3.md) (`required_hero_computer_3`) - Small
-- [Isolinear Computer](required_hero_computer_5.md) (`required_hero_computer_5`) - Small
-- [Multitronic Computer](required_hero_computer_4.md) (`required_hero_computer_4`) - Small
-- [Neural Gel Computer](required_hero_computer_6.md) (`required_hero_computer_6`) - Small
-- [Optical Computer](required_hero_computer_2.md) (`required_hero_computer_2`) - Small
+- [Direct Mind-to-Computer Interface](https://www.stnewhorizons.org/ai/components/required_hero_computer_7.md) (`required_hero_computer_7`) - Small
+- [Duotronic Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_3.md) (`required_hero_computer_3`) - Small
+- [Isolinear Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_5.md) (`required_hero_computer_5`) - Small
+- [Multitronic Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_4.md) (`required_hero_computer_4`) - Small
+- [Neural Gel Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_6.md) (`required_hero_computer_6`) - Small
+- [Optical Computer](https://www.stnewhorizons.org/ai/components/required_hero_computer_2.md) (`required_hero_computer_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

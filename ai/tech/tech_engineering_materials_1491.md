@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1491`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1491](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1491)
 
 ## Properties
@@ -26,13 +26,13 @@ Current generation impulse drives use as much of the high energy plasma as they 
 
 All of these must be researched first:
 
-- [High-Gain Impulse Thruster](tech_engineering_impulse_631.md) (`tech_engineering_impulse_631`)
+- [High-Gain Impulse Thruster](https://www.stnewhorizons.org/ai/tech/tech_engineering_impulse_631.md) (`tech_engineering_impulse_631`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Avidyne Impulse](tech_engineering_avidyne_633.md) (`tech_engineering_avidyne_633`)
+- [Avidyne Impulse](https://www.stnewhorizons.org/ai/tech/tech_engineering_avidyne_633.md) (`tech_engineering_avidyne_633`)
 
 ## Effects (1)
 
@@ -41,21 +41,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 15 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 15 times this value):
-  - [Type-1 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_A.md) (`REQUIRED_THRUSTER_A_3_A`)
-  - [Type-2 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_B.md) (`REQUIRED_THRUSTER_A_3_B`)
-  - [Type-3 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_C.md) (`REQUIRED_THRUSTER_A_3_C`)
-  - [Type-4 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_D.md) (`REQUIRED_THRUSTER_A_3_D`)
-  - [Type-5 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_E.md) (`REQUIRED_THRUSTER_A_3_E`)
-  - [Type-6 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_F.md) (`REQUIRED_THRUSTER_A_3_F`)
-  - [Type-7 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_G.md) (`REQUIRED_THRUSTER_A_3_G`)
-  - [Type-8 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_H.md) (`REQUIRED_THRUSTER_A_3_H`)
-  - [Type-9 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_I.md) (`REQUIRED_THRUSTER_A_3_I`)
-  - [Type-10 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_J.md) (`REQUIRED_THRUSTER_A_3_J`)
-  - [Type-12 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_K.md) (`REQUIRED_THRUSTER_A_3_K`)
-  - [Type-14 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_L.md) (`REQUIRED_THRUSTER_A_3_L`)
-  - [Type-16 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_M.md) (`REQUIRED_THRUSTER_A_3_M`)
-  - [Type-18 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_N.md) (`REQUIRED_THRUSTER_A_3_N`)
-  - [Type-20 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_O.md) (`REQUIRED_THRUSTER_A_3_O`)
+  - [Type-1 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_A.md) (`REQUIRED_THRUSTER_A_3_A`)
+  - [Type-2 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_B.md) (`REQUIRED_THRUSTER_A_3_B`)
+  - [Type-3 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_C.md) (`REQUIRED_THRUSTER_A_3_C`)
+  - [Type-4 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_D.md) (`REQUIRED_THRUSTER_A_3_D`)
+  - [Type-5 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_E.md) (`REQUIRED_THRUSTER_A_3_E`)
+  - [Type-6 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_F.md) (`REQUIRED_THRUSTER_A_3_F`)
+  - [Type-7 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_G.md) (`REQUIRED_THRUSTER_A_3_G`)
+  - [Type-8 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_H.md) (`REQUIRED_THRUSTER_A_3_H`)
+  - [Type-9 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_I.md) (`REQUIRED_THRUSTER_A_3_I`)
+  - [Type-10 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_J.md) (`REQUIRED_THRUSTER_A_3_J`)
+  - [Type-12 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_K.md) (`REQUIRED_THRUSTER_A_3_K`)
+  - [Type-14 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_L.md) (`REQUIRED_THRUSTER_A_3_L`)
+  - [Type-16 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_M.md) (`REQUIRED_THRUSTER_A_3_M`)
+  - [Type-18 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_N.md) (`REQUIRED_THRUSTER_A_3_N`)
+  - [Type-20 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_O.md) (`REQUIRED_THRUSTER_A_3_O`)
 
 ## Unlocks
 
@@ -69,22 +69,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_A.md) (`REQUIRED_THRUSTER_A_3_A`)
-- [Type-2 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_B.md) (`REQUIRED_THRUSTER_A_3_B`)
-- [Type-3 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_C.md) (`REQUIRED_THRUSTER_A_3_C`)
-- [Type-4 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_D.md) (`REQUIRED_THRUSTER_A_3_D`)
-- [Type-5 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_E.md) (`REQUIRED_THRUSTER_A_3_E`)
-- [Type-6 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_F.md) (`REQUIRED_THRUSTER_A_3_F`)
-- [Type-7 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_G.md) (`REQUIRED_THRUSTER_A_3_G`)
-- [Type-8 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_H.md) (`REQUIRED_THRUSTER_A_3_H`)
-- [Type-9 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_I.md) (`REQUIRED_THRUSTER_A_3_I`)
-- [Type-10 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_J.md) (`REQUIRED_THRUSTER_A_3_J`)
-- [Type-12 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_K.md) (`REQUIRED_THRUSTER_A_3_K`)
-- [Type-14 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_L.md) (`REQUIRED_THRUSTER_A_3_L`)
-- [Type-16 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_M.md) (`REQUIRED_THRUSTER_A_3_M`)
-- [Type-18 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_N.md) (`REQUIRED_THRUSTER_A_3_N`)
-- [Type-20 Impulse Thrusters](../components/REQUIRED_THRUSTER_A_3_O.md) (`REQUIRED_THRUSTER_A_3_O`)
+- [Type-1 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_A.md) (`REQUIRED_THRUSTER_A_3_A`)
+- [Type-2 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_B.md) (`REQUIRED_THRUSTER_A_3_B`)
+- [Type-3 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_C.md) (`REQUIRED_THRUSTER_A_3_C`)
+- [Type-4 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_D.md) (`REQUIRED_THRUSTER_A_3_D`)
+- [Type-5 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_E.md) (`REQUIRED_THRUSTER_A_3_E`)
+- [Type-6 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_F.md) (`REQUIRED_THRUSTER_A_3_F`)
+- [Type-7 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_G.md) (`REQUIRED_THRUSTER_A_3_G`)
+- [Type-8 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_H.md) (`REQUIRED_THRUSTER_A_3_H`)
+- [Type-9 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_I.md) (`REQUIRED_THRUSTER_A_3_I`)
+- [Type-10 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_J.md) (`REQUIRED_THRUSTER_A_3_J`)
+- [Type-12 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_K.md) (`REQUIRED_THRUSTER_A_3_K`)
+- [Type-14 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_L.md) (`REQUIRED_THRUSTER_A_3_L`)
+- [Type-16 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_M.md) (`REQUIRED_THRUSTER_A_3_M`)
+- [Type-18 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_N.md) (`REQUIRED_THRUSTER_A_3_N`)
+- [Type-20 Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_3_O.md) (`REQUIRED_THRUSTER_A_3_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

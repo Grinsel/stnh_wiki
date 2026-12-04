@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21854`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21854](https://www.stnewhorizons.org/tech.html?focus=tech_society_21854)
 
 ## Properties
@@ -26,8 +26,8 @@ The resonance within the lattice allows two Tholians to share the same bond, and
 
 All of these must be researched first:
 
-- [Quasicrystal Formation Study](tech_society_new_worlds_1190.md) (`tech_society_new_worlds_1190`)
-- [Large Scale Modular Habitation Dome](tech_society_12548.md) (`tech_society_12548`)
+- [Quasicrystal Formation Study](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1190.md) (`tech_society_new_worlds_1190`)
+- [Large Scale Modular Habitation Dome](https://www.stnewhorizons.org/ai/tech/tech_society_12548.md) (`tech_society_12548`)
 
 ## Leads to
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Tholian Integral Vitality Institute](../buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`)
+- [Tholian Integral Vitality Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_arsenalOfFreedom_event.1`
-- **Listed in:** [Events > STH_arsenalOfFreedom_event](groups/sth-arsenaloffreedom-event.md)
+- **Listed in:** [Events > STH_arsenalOfFreedom_event](https://www.stnewhorizons.org/ai/events/groups/sth-arsenaloffreedom-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_arsenalOfFreedom_event&selectedEvent=STH_arsenalOfFreedom_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_arsenalOfFreedom_event&selectedEvent=STH_arsenalOfFreedom_event.1)
 
 ## Properties
@@ -42,17 +42,17 @@ Button text key: `STH_arsenalOfFreedom_event.1.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_arsenalOfFreedom_event.2](STH_arsenalOfFreedom_event.2.md) after 2 days
+      - Trigger event [STH_arsenalOfFreedom_event.2](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.2.md) after 2 days
     - **60:**
-      - Trigger event [STH_arsenalOfFreedom_event.3](STH_arsenalOfFreedom_event.3.md) after 2 days
+      - Trigger event [STH_arsenalOfFreedom_event.3](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.3.md) after 2 days
     - **30:**
-      - Trigger event [STH_arsenalOfFreedom_event.4](STH_arsenalOfFreedom_event.4.md) after 2 days
+      - Trigger event [STH_arsenalOfFreedom_event.4](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.4.md) after 2 days
 
 ### Triggers events
 
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.2.md) (`STH_arsenalOfFreedom_event.2`)
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.3.md) (`STH_arsenalOfFreedom_event.3`)
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.4.md) (`STH_arsenalOfFreedom_event.4`)
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.2.md) (`STH_arsenalOfFreedom_event.2`)
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.3.md) (`STH_arsenalOfFreedom_event.3`)
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.4.md) (`STH_arsenalOfFreedom_event.4`)
 
 ## Option 2 of 3: Open a channel, let's negotiate.
 
@@ -79,14 +79,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_arsenalOfFreedom_event.5](STH_arsenalOfFreedom_event.5.md) after 2 days
+      - Trigger event [STH_arsenalOfFreedom_event.5](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.5.md) after 2 days
     - **50:**
-      - Trigger event [STH_arsenalOfFreedom_event.6](STH_arsenalOfFreedom_event.6.md) after 2 days
+      - Trigger event [STH_arsenalOfFreedom_event.6](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.6.md) after 2 days
 
 ### Triggers events
 
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.5.md) (`STH_arsenalOfFreedom_event.5`)
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.6.md) (`STH_arsenalOfFreedom_event.6`)
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.5.md) (`STH_arsenalOfFreedom_event.5`)
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.6.md) (`STH_arsenalOfFreedom_event.6`)
 
 ## Option 3 of 3: The away team is expendable, leave orbit.
 
@@ -97,42 +97,42 @@ Button text key: `STH_arsenalOfFreedom_event.1.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_arsenalOfFreedom_event.7](STH_arsenalOfFreedom_event.7.md) after 2 days
+      - Trigger event [STH_arsenalOfFreedom_event.7](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.7.md) after 2 days
     - **90:**
-      - Trigger event [STH_arsenalOfFreedom_event.8](STH_arsenalOfFreedom_event.8.md) after 2 days
+      - Trigger event [STH_arsenalOfFreedom_event.8](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.8.md) after 2 days
 
 ### Triggers events
 
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.7.md) (`STH_arsenalOfFreedom_event.7`)
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.8.md) (`STH_arsenalOfFreedom_event.8`)
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.7.md) (`STH_arsenalOfFreedom_event.7`)
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.8.md) (`STH_arsenalOfFreedom_event.8`)
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.2.md) (`STH_arsenalOfFreedom_event.2`) - from option 1
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.3.md) (`STH_arsenalOfFreedom_event.3`) - from option 1
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.4.md) (`STH_arsenalOfFreedom_event.4`) - from option 1
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.5.md) (`STH_arsenalOfFreedom_event.5`) - from option 2
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.6.md) (`STH_arsenalOfFreedom_event.6`) - from option 2
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.7.md) (`STH_arsenalOfFreedom_event.7`) - from option 3
-- [Arsenal of Freedom](STH_arsenalOfFreedom_event.8.md) (`STH_arsenalOfFreedom_event.8`) - from option 3
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.2.md) (`STH_arsenalOfFreedom_event.2`) - from option 1
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.3.md) (`STH_arsenalOfFreedom_event.3`) - from option 1
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.4.md) (`STH_arsenalOfFreedom_event.4`) - from option 1
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.5.md) (`STH_arsenalOfFreedom_event.5`) - from option 2
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.6.md) (`STH_arsenalOfFreedom_event.6`) - from option 2
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.7.md) (`STH_arsenalOfFreedom_event.7`) - from option 3
+- [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.8.md) (`STH_arsenalOfFreedom_event.8`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Arsenal of Freedom](STH_arsenalOfFreedom_event.1.md) (`STH_arsenalOfFreedom_event.1`) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.1.md) (`STH_arsenalOfFreedom_event.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Arsenal of Freedom](STH_arsenalOfFreedom_event.1.md) (`STH_arsenalOfFreedom_event.1`) <- **this event**
-- depth 1: [Arsenal of Freedom](STH_arsenalOfFreedom_event.2.md) (`STH_arsenalOfFreedom_event.2`)
-- depth 1: [Arsenal of Freedom](STH_arsenalOfFreedom_event.3.md) (`STH_arsenalOfFreedom_event.3`)
-- depth 1: [Arsenal of Freedom](STH_arsenalOfFreedom_event.4.md) (`STH_arsenalOfFreedom_event.4`)
-- depth 1: [Arsenal of Freedom](STH_arsenalOfFreedom_event.5.md) (`STH_arsenalOfFreedom_event.5`)
-- depth 1: [Arsenal of Freedom](STH_arsenalOfFreedom_event.6.md) (`STH_arsenalOfFreedom_event.6`)
-- depth 1: [Arsenal of Freedom](STH_arsenalOfFreedom_event.7.md) (`STH_arsenalOfFreedom_event.7`)
-- depth 1: [Arsenal of Freedom](STH_arsenalOfFreedom_event.8.md) (`STH_arsenalOfFreedom_event.8`)
+- depth 0: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.1.md) (`STH_arsenalOfFreedom_event.1`) <- **this event**
+- depth 1: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.2.md) (`STH_arsenalOfFreedom_event.2`)
+- depth 1: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.3.md) (`STH_arsenalOfFreedom_event.3`)
+- depth 1: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.4.md) (`STH_arsenalOfFreedom_event.4`)
+- depth 1: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.5.md) (`STH_arsenalOfFreedom_event.5`)
+- depth 1: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.6.md) (`STH_arsenalOfFreedom_event.6`)
+- depth 1: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.7.md) (`STH_arsenalOfFreedom_event.7`)
+- depth 1: [Arsenal of Freedom](https://www.stnewhorizons.org/ai/events/STH_arsenalOfFreedom_event.8.md) (`STH_arsenalOfFreedom_event.8`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

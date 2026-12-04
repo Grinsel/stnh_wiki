@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anticloak_1`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anticloak_1](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anticloak_1)
 
 ## Properties
@@ -26,14 +26,14 @@ A Gravitational Field Emitter can be used to detect micro-shifts in the gravitat
 
 All of these must be researched first:
 
-- [Advanced Quantum Theory](tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
+- [Advanced Quantum Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Metaphasic Sensors](tech_physics_anticloak_2.md) (`tech_physics_anticloak_2`)
-- [Starbase Graviton Scanner](tech_physics_starbase_anticloak_1.md) (`tech_physics_starbase_anticloak_1`)
+- [Metaphasic Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_2.md) (`tech_physics_anticloak_2`)
+- [Starbase Graviton Scanner](https://www.stnewhorizons.org/ai/tech/tech_physics_starbase_anticloak_1.md) (`tech_physics_starbase_anticloak_1`)
 
 ## Effects
 
@@ -51,10 +51,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [`REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE`](../components/REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE.md)
-- [Graviton Field Emitter](../components/required_science_anti_cloak_1.md) (`required_science_anti_cloak_1`)
-- [Graviton Field Emitter](../components/required_tactical_anti_cloak_1_1.md) (`required_tactical_anti_cloak_1_1`)
+- [`REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE`](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE.md)
+- [Graviton Field Emitter](https://www.stnewhorizons.org/ai/components/required_science_anti_cloak_1.md) (`required_science_anti_cloak_1`)
+- [Graviton Field Emitter](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_1_1.md) (`required_tactical_anti_cloak_1_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

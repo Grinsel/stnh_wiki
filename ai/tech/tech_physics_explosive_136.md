@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_explosive_136`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_explosive_136](https://www.stnewhorizons.org/tech.html?focus=tech_physics_explosive_136)
 
 ## Properties
@@ -30,8 +30,8 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Miniaturized Pre-Igniters](tech_physics_miniaturized_346.md) (`tech_physics_miniaturized_346`)
-- [Thermodynamic Yield Control](tech_physics_thermodynamic_347.md) (`tech_physics_thermodynamic_347`)
+- [Miniaturized Pre-Igniters](https://www.stnewhorizons.org/ai/tech/tech_physics_miniaturized_346.md) (`tech_physics_miniaturized_346`)
+- [Thermodynamic Yield Control](https://www.stnewhorizons.org/ai/tech/tech_physics_thermodynamic_347.md) (`tech_physics_thermodynamic_347`)
 
 ## Effects
 
@@ -43,4 +43,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

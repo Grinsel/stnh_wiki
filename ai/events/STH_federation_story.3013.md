@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.3013`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3013](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3013)
 
 ## Properties
@@ -25,7 +25,7 @@ Apparently satisfied with the words from its visitors, the V'Ger probe promptly 
 Executed as soon as the event fires, before the player picks an option:
 
 - **Target "vger probe fleet":**
-  - Trigger event [STH_federation_story.3014](STH_federation_story.3014.md) after 7 days
+  - Trigger event [STH_federation_story.3014](https://www.stnewhorizons.org/ai/events/STH_federation_story.3014.md) after 7 days
 
 ## Options (1)
 
@@ -55,30 +55,30 @@ Button text key: `STH_federation_story.3013.a`
 
 Events that fire this event:
 
-- [The avatar of V'Ger](STH_federation_story.3011.md) (`STH_federation_story.3011`) - via option 4 "Attempt to convince V'Ger that the quest for knowledge is never complete."
+- [The avatar of V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.md) (`STH_federation_story.3011`) - via option 4 "Attempt to convince V'Ger that the quest for knowledge is never complete."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_federation_story.3014`](STH_federation_story.3014.md) - from the event's own effects (not a specific option)
+- [`STH_federation_story.3014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3014.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](STH_federation_story.2000.md); this event is at depth 9.
+Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.2000`](STH_federation_story.2000.md)
-- depth 1: [`STH_federation_story.3000`](STH_federation_story.3000.md)
-- depth 2: [Mysterious Vessel Detected](STH_federation_story.3001.md) (`STH_federation_story.3001`)
-- depth 3: [`STH_federation_story.3003`](STH_federation_story.3003.md)
-- depth 4: [`STH_federation_story.3005`](STH_federation_story.3005.md)
-- depth 5: [We have rendezvoused with V'Ger](STH_federation_story.3007.md) (`STH_federation_story.3007`)
-- depth 6: [Docked with V'Ger](STH_federation_story.3008.md) (`STH_federation_story.3008`)
-- depth 7: [Into the belly of the beast](STH_federation_story.3010.md) (`STH_federation_story.3010`)
-- depth 8: [The avatar of V'Ger](STH_federation_story.3011.md) (`STH_federation_story.3011`)
-- depth 9: [V'Ger departs the Sol System](STH_federation_story.3013.md) (`STH_federation_story.3013`) <- **this event**
+- depth 0: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md)
+- depth 1: [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md)
+- depth 2: [Mysterious Vessel Detected](https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.md) (`STH_federation_story.3001`)
+- depth 3: [`STH_federation_story.3003`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.md)
+- depth 4: [`STH_federation_story.3005`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3005.md)
+- depth 5: [We have rendezvoused with V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3007.md) (`STH_federation_story.3007`)
+- depth 6: [Docked with V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3008.md) (`STH_federation_story.3008`)
+- depth 7: [Into the belly of the beast](https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.md) (`STH_federation_story.3010`)
+- depth 8: [The avatar of V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3011.md) (`STH_federation_story.3011`)
+- depth 9: [V'Ger departs the Sol System](https://www.stnewhorizons.org/ai/events/STH_federation_story.3013.md) (`STH_federation_story.3013`) <- **this event**
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

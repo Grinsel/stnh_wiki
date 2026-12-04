@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_enigma_tales`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_enigma_tales](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_enigma_tales)
 
 ## Description
@@ -57,9 +57,9 @@ Description: Written by Shoggoth, the novel covers numerous suspects, all being 
   - **If the following is true:**
     - Species class is **Humanoid**
   - **Then do:**
-    - Trigger event [STH_relics_flavour.501](../events/STH_relics_flavour.501.md)
+    - Trigger event [STH_relics_flavour.501](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.501.md)
   - **Otherwise:**
-    - Trigger event [STH_relic_hunters.301](../events/STH_relic_hunters.301.md)
+    - Trigger event [STH_relic_hunters.301](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.301.md)
 
 ## Possible (conditions to activate)
 
@@ -71,4 +71,4 @@ Description: Written by Shoggoth, the novel covers numerous suspects, all being 
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

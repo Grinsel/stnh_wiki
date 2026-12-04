@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BASIC_TETRYON_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_TETRYON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_TETRYON_3)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Tetryonic Disruptor: 98 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Gatling Cannon](../tech/tech_physics_tetryonic_322.md) (`tech_physics_tetryonic_322`)
+- [Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_322.md) (`tech_physics_tetryonic_322`)
 
 ## Resources
 
@@ -50,14 +50,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Tetryonic Cannon II](MEDIUM_BASIC_TETRYON_2.md) (`MEDIUM_BASIC_TETRYON_2`)
+- **Upgraded from:** [Medium Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_TETRYON_2.md) (`MEDIUM_BASIC_TETRYON_2`)
 
 ## Same component set (1)
 
 Other components in set `BASIC_TETRYON_3`:
 
-- [Light Tetryonic Cannon III](SMALL_BASIC_TETRYON_3.md) (`SMALL_BASIC_TETRYON_3`) - Small
+- [Light Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_TETRYON_3.md) (`SMALL_BASIC_TETRYON_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

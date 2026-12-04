@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21816`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21816](https://www.stnewhorizons.org/tech.html?focus=tech_society_21816)
 
 ## Properties
@@ -26,13 +26,13 @@ The primal urge to hunt is deep within each of us. Dedicating a world to be a hu
 
 All of these must be researched first:
 
-- [Medical Nano-bots](tech_society_21803.md) (`tech_society_21803`)
+- [Medical Nano-bots](https://www.stnewhorizons.org/ai/tech/tech_society_21803.md) (`tech_society_21803`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Preservation Protocols](tech_society_21817.md) (`tech_society_21817`)
+- [Preservation Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_21817.md) (`tech_society_21817`)
 
 ## Effects
 
@@ -58,9 +58,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Worthy Prey Reserve](../buildings/building_hirogen_worthy_prey_reserve.md) (`building_hirogen_worthy_prey_reserve`)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`)
+- [Worthy Prey Reserve](https://www.stnewhorizons.org/ai/buildings/building_hirogen_worthy_prey_reserve.md) (`building_hirogen_worthy_prey_reserve`)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

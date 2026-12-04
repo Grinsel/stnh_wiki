@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_13`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_13](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_13)
 
 ## Properties
@@ -26,13 +26,13 @@ To give our scientists more avenues of research, we have developed and built a v
 
 All of these must be researched first:
 
-- [Cybernetic Enhancements](tech_physics_11063.md) (`tech_physics_11063`)
+- [Cybernetic Enhancements](https://www.stnewhorizons.org/ai/tech/tech_physics_11063.md) (`tech_physics_11063`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Positronic Processing Chips](tech_physics_positronic_13.md) (`tech_physics_positronic_13`)
+- [Positronic Processing Chips](https://www.stnewhorizons.org/ai/tech/tech_physics_positronic_13.md) (`tech_physics_positronic_13`)
 
 ## Effects (2)
 
@@ -40,8 +40,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Multitronic Secondary Computer Core](../components/utility_large_tracking_3.md) (`utility_large_tracking_3`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Multitronic Secondary Computer Core](../components/utility_large_tracking_3.md) (`utility_large_tracking_3`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Multitronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_3.md) (`utility_large_tracking_3`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Multitronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_3.md) (`utility_large_tracking_3`))
 
 ## Unlocks
 
@@ -57,7 +57,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Multitronic Secondary Computer Core](../components/utility_large_tracking_3.md) (`utility_large_tracking_3`)
+- [Multitronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_3.md) (`utility_large_tracking_3`)
 
 ## Faction availability
 
@@ -67,4 +67,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

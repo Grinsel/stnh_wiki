@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_singularity_81`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_singularity_81](https://www.stnewhorizons.org/tech.html?focus=tech_physics_singularity_81)
 
 ## Properties
@@ -26,13 +26,13 @@ Through recent advances in singularity manipulations we found out, that particle
 
 All of these must be researched first:
 
-- [Thoron-Enriched Singularity](tech_physics_singularity_78.md) (`tech_physics_singularity_78`)
+- [Thoron-Enriched Singularity](https://www.stnewhorizons.org/ai/tech/tech_physics_singularity_78.md) (`tech_physics_singularity_78`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Singularity Manipulations](tech_physics_field_manipulation_169.md) (`tech_physics_field_manipulation_169`)
+- [Advanced Singularity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_169.md) (`tech_physics_field_manipulation_169`)
 
 ## Effects (13)
 
@@ -41,22 +41,22 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +4% Shield Hit Points (`ship_shield_mult` = `0.04`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Type-1 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_A.md) (`REQUIRED_WARP_SINGULARITY_5_A`)
-  - [Type-2 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_B.md) (`REQUIRED_WARP_SINGULARITY_5_B`)
+  - [Type-1 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_A.md) (`REQUIRED_WARP_SINGULARITY_5_A`)
+  - [Type-2 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_B.md) (`REQUIRED_WARP_SINGULARITY_5_B`)
 - +5% Shield Hit Points (`ship_shield_mult` = `0.05`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Type-3 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_C.md) (`REQUIRED_WARP_SINGULARITY_5_C`)
-  - [Type-4 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_D.md) (`REQUIRED_WARP_SINGULARITY_5_D`)
-- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-5 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_E.md) (`REQUIRED_WARP_SINGULARITY_5_E`))
-- +7% Shield Hit Points (`ship_shield_mult` = `0.07`; via component [Type-6 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_F.md) (`REQUIRED_WARP_SINGULARITY_5_F`))
-- +8% Shield Hit Points (`ship_shield_mult` = `0.08`; via component [Type-7 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_G.md) (`REQUIRED_WARP_SINGULARITY_5_G`))
-- +9% Shield Hit Points (`ship_shield_mult` = `0.09`; via component [Type-8 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_H.md) (`REQUIRED_WARP_SINGULARITY_5_H`))
-- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Type-9 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_I.md) (`REQUIRED_WARP_SINGULARITY_5_I`))
-- +12% Shield Hit Points (`ship_shield_mult` = `0.12`; via component [Type-10 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_J.md) (`REQUIRED_WARP_SINGULARITY_5_J`))
-- +13% Shield Hit Points (`ship_shield_mult` = `0.13`; via component [Type-12 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_K.md) (`REQUIRED_WARP_SINGULARITY_5_K`))
-- +15% Shield Hit Points (`ship_shield_mult` = `0.15`; via component [Type-14 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_L.md) (`REQUIRED_WARP_SINGULARITY_5_L`))
-- +18% Shield Hit Points (`ship_shield_mult` = `0.18`; via component [Type-16 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_M.md) (`REQUIRED_WARP_SINGULARITY_5_M`))
-- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Type-18 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_N.md) (`REQUIRED_WARP_SINGULARITY_5_N`))
-- +23% Shield Hit Points (`ship_shield_mult` = `0.23`; via component [Type-20 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_O.md) (`REQUIRED_WARP_SINGULARITY_5_O`))
+  - [Type-3 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_C.md) (`REQUIRED_WARP_SINGULARITY_5_C`)
+  - [Type-4 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_D.md) (`REQUIRED_WARP_SINGULARITY_5_D`)
+- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-5 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_E.md) (`REQUIRED_WARP_SINGULARITY_5_E`))
+- +7% Shield Hit Points (`ship_shield_mult` = `0.07`; via component [Type-6 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_F.md) (`REQUIRED_WARP_SINGULARITY_5_F`))
+- +8% Shield Hit Points (`ship_shield_mult` = `0.08`; via component [Type-7 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_G.md) (`REQUIRED_WARP_SINGULARITY_5_G`))
+- +9% Shield Hit Points (`ship_shield_mult` = `0.09`; via component [Type-8 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_H.md) (`REQUIRED_WARP_SINGULARITY_5_H`))
+- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Type-9 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_I.md) (`REQUIRED_WARP_SINGULARITY_5_I`))
+- +12% Shield Hit Points (`ship_shield_mult` = `0.12`; via component [Type-10 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_J.md) (`REQUIRED_WARP_SINGULARITY_5_J`))
+- +13% Shield Hit Points (`ship_shield_mult` = `0.13`; via component [Type-12 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_K.md) (`REQUIRED_WARP_SINGULARITY_5_K`))
+- +15% Shield Hit Points (`ship_shield_mult` = `0.15`; via component [Type-14 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_L.md) (`REQUIRED_WARP_SINGULARITY_5_L`))
+- +18% Shield Hit Points (`ship_shield_mult` = `0.18`; via component [Type-16 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_M.md) (`REQUIRED_WARP_SINGULARITY_5_M`))
+- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Type-18 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_N.md) (`REQUIRED_WARP_SINGULARITY_5_N`))
+- +23% Shield Hit Points (`ship_shield_mult` = `0.23`; via component [Type-20 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_O.md) (`REQUIRED_WARP_SINGULARITY_5_O`))
 
 ## Unlocks
 
@@ -70,22 +70,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_A.md) (`REQUIRED_WARP_SINGULARITY_5_A`)
-- [Type-2 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_B.md) (`REQUIRED_WARP_SINGULARITY_5_B`)
-- [Type-3 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_C.md) (`REQUIRED_WARP_SINGULARITY_5_C`)
-- [Type-4 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_D.md) (`REQUIRED_WARP_SINGULARITY_5_D`)
-- [Type-5 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_E.md) (`REQUIRED_WARP_SINGULARITY_5_E`)
-- [Type-6 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_F.md) (`REQUIRED_WARP_SINGULARITY_5_F`)
-- [Type-7 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_G.md) (`REQUIRED_WARP_SINGULARITY_5_G`)
-- [Type-8 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_H.md) (`REQUIRED_WARP_SINGULARITY_5_H`)
-- [Type-9 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_I.md) (`REQUIRED_WARP_SINGULARITY_5_I`)
-- [Type-10 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_J.md) (`REQUIRED_WARP_SINGULARITY_5_J`)
-- [Type-12 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_K.md) (`REQUIRED_WARP_SINGULARITY_5_K`)
-- [Type-14 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_L.md) (`REQUIRED_WARP_SINGULARITY_5_L`)
-- [Type-16 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_M.md) (`REQUIRED_WARP_SINGULARITY_5_M`)
-- [Type-18 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_N.md) (`REQUIRED_WARP_SINGULARITY_5_N`)
-- [Type-20 Artificial Quantum Singularity Core V](../components/REQUIRED_WARP_SINGULARITY_5_O.md) (`REQUIRED_WARP_SINGULARITY_5_O`)
+- [Type-1 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_A.md) (`REQUIRED_WARP_SINGULARITY_5_A`)
+- [Type-2 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_B.md) (`REQUIRED_WARP_SINGULARITY_5_B`)
+- [Type-3 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_C.md) (`REQUIRED_WARP_SINGULARITY_5_C`)
+- [Type-4 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_D.md) (`REQUIRED_WARP_SINGULARITY_5_D`)
+- [Type-5 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_E.md) (`REQUIRED_WARP_SINGULARITY_5_E`)
+- [Type-6 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_F.md) (`REQUIRED_WARP_SINGULARITY_5_F`)
+- [Type-7 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_G.md) (`REQUIRED_WARP_SINGULARITY_5_G`)
+- [Type-8 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_H.md) (`REQUIRED_WARP_SINGULARITY_5_H`)
+- [Type-9 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_I.md) (`REQUIRED_WARP_SINGULARITY_5_I`)
+- [Type-10 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_J.md) (`REQUIRED_WARP_SINGULARITY_5_J`)
+- [Type-12 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_K.md) (`REQUIRED_WARP_SINGULARITY_5_K`)
+- [Type-14 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_L.md) (`REQUIRED_WARP_SINGULARITY_5_L`)
+- [Type-16 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_M.md) (`REQUIRED_WARP_SINGULARITY_5_M`)
+- [Type-18 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_N.md) (`REQUIRED_WARP_SINGULARITY_5_N`)
+- [Type-20 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_O.md) (`REQUIRED_WARP_SINGULARITY_5_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

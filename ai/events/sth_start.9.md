@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.9`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.9](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.9)
 
 ## Properties
@@ -204,23 +204,23 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_MirrorUniverse_event.999`](STH_MirrorUniverse_event.999.md) - via its own effects (not a specific option)
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - via option 12 "Continue without adding Empires."
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`) - via option 1 "Create all major countries.", option 2 "Create all major countries.", option 3 "Create all major countries.", option 4 "Create all major countries.", option 5 "Add the Alpha Quadrant Powers.", option 6 "Add the Beta Quadrant Powers.", option 7 "Add the Gamma Quadrant Powers.", option 8 "Add the Delta Quadrant Powers.", option 11 "Randomise Empires."
-- [Multiplayer Naval Cap Setup](sth_start.10015.md) (`sth_start.10015`) - via option 1 "Enable Naval Cap Penalty (Host Decision).", option 2 "Keep Naval Cap Penalty ON (Host Decision).", option 3 "Disable Naval Cap Penalty (Host Decision).", option 4 "Keep Naval Cap Penalty OFF (Host Decision)."
-- [`STH_tng.1`](STH_tng.1.md) - via its own effects (not a specific option)
-- [`STH_tng_mu.12`](STH_tng_mu.12.md) - via its own effects (not a specific option)
+- [`STH_MirrorUniverse_event.999`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md) - via its own effects (not a specific option)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - via option 12 "Continue without adding Empires."
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`) - via option 1 "Create all major countries.", option 2 "Create all major countries.", option 3 "Create all major countries.", option 4 "Create all major countries.", option 5 "Add the Alpha Quadrant Powers.", option 6 "Add the Beta Quadrant Powers.", option 7 "Add the Gamma Quadrant Powers.", option 8 "Add the Delta Quadrant Powers.", option 11 "Randomise Empires."
+- [Multiplayer Naval Cap Setup](https://www.stnewhorizons.org/ai/events/sth_start.10015.md) (`sth_start.10015`) - via option 1 "Enable Naval Cap Penalty (Host Decision).", option 2 "Keep Naval Cap Penalty ON (Host Decision).", option 3 "Disable Naval Cap Penalty (Host Decision).", option 4 "Keep Naval Cap Penalty OFF (Host Decision)."
+- [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md) - via its own effects (not a specific option)
+- [`STH_tng_mu.12`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 2.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [`sth_start.9`](sth_start.9.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

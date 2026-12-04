@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_habitat_1`
-- **Listed in:** [Technologies > Engineering > Voidcraft](groups/engineering.voidcraft.md)
+- **Listed in:** [Technologies > Engineering > Voidcraft](https://www.stnewhorizons.org/ai/tech/groups/engineering.voidcraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_habitat_1](https://www.stnewhorizons.org/tech.html?focus=tech_habitat_1)
 
 ## Properties
@@ -26,13 +26,13 @@ Allows the construction of largely self-sustaining Orbital Habitats.
 
 All of these must be researched first:
 
-- [Large Scale Space Manufacturing](tech_starbase_3.md) (`tech_starbase_3`)
+- [Large Scale Space Manufacturing](https://www.stnewhorizons.org/ai/tech/tech_starbase_3.md) (`tech_starbase_3`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Habitat Expansion](tech_habitat_2.md) (`tech_habitat_2`)
+- [Habitat Expansion](https://www.stnewhorizons.org/ai/tech/tech_habitat_2.md) (`tech_habitat_2`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

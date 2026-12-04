@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.200`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.200](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.200)
 
 ## Properties
@@ -51,18 +51,18 @@ Button text key: `preftl.200.a`
 
 Events that fire this event:
 
-- [`preftl.199`](preftl.199.md) - via its own effects (not a specific option)
+- [`preftl.199`](https://www.stnewhorizons.org/ai/events/preftl.199.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](preftl.0.md); this event is at depth 2.
+Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl.0`](preftl.0.md)
-- depth 1: [`preftl.199`](preftl.199.md)
-- depth 2: [Bronze Age Civilization Appears](preftl.200.md) (`preftl.200`) <- **this event**
+- depth 0: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md)
+- depth 1: [`preftl.199`](https://www.stnewhorizons.org/ai/events/preftl.199.md)
+- depth 2: [Bronze Age Civilization Appears](https://www.stnewhorizons.org/ai/events/preftl.200.md) (`preftl.200`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

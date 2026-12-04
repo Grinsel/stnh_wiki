@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_advanced_cruiser_excelsior_3`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_advanced_cruiser_excelsior_3](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_advanced_cruiser_excelsior_3)
 
 ## Properties
@@ -76,7 +76,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Heavy Escort Blueprints](../tech/tech_engineering_03520.md) (`tech_engineering_03520`)
+- [Heavy Escort Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03520.md) (`tech_engineering_03520`)
 
 ## Resources
 
@@ -98,9 +98,9 @@ Technologies required to use this component:
 
 Other components in set `required_data_fed_advanced_cruiser_excelsior`:
 
-- [Excelsior-Class Advanced Cruiser](required_data_fed_advanced_cruiser_excelsior_1.md) (`required_data_fed_advanced_cruiser_excelsior_1`) - Small
-- [Lakota-Type Refit](required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`) - Small
+- [Excelsior-Class Advanced Cruiser](https://www.stnewhorizons.org/ai/components/required_data_fed_advanced_cruiser_excelsior_1.md) (`required_data_fed_advanced_cruiser_excelsior_1`) - Small
+- [Lakota-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_advanced_cruiser_excelsior_2.md) (`required_data_fed_advanced_cruiser_excelsior_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_418`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_418](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_418)
 
 ## Properties
@@ -26,8 +26,8 @@ Using phase modulators plugged directly into the plasma chamber will allow stron
 
 All of these must be researched first:
 
-- [Compressed Phased Plasma Beam](tech_physics_auto-phaser_173.md) (`tech_physics_auto-phaser_173`)
-- [Co-Variant Pulse](tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
+- [Compressed Phased Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_auto-phaser_173.md) (`tech_physics_auto-phaser_173`)
+- [Co-Variant Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
 
 ## Leads to
 
@@ -47,11 +47,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Particle Phaser VI](../components/EXTRA_LARGE_VULCAN_PHASER_6.md) (`EXTRA_LARGE_VULCAN_PHASER_6`)
-- [`LARGE_VULCAN_PHASER_6`](../components/LARGE_VULCAN_PHASER_6.md)
-- [Medium Particle Phaser VI](../components/MEDIUM_VULCAN_PHASER_6.md) (`MEDIUM_VULCAN_PHASER_6`)
-- [Light Particle Phaser VI](../components/SMALL_VULCAN_PHASER_6.md) (`SMALL_VULCAN_PHASER_6`)
+- [Very Heavy Particle Phaser VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_6.md) (`EXTRA_LARGE_VULCAN_PHASER_6`)
+- [`LARGE_VULCAN_PHASER_6`](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_6.md)
+- [Medium Particle Phaser VI](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_6.md) (`MEDIUM_VULCAN_PHASER_6`)
+- [Light Particle Phaser VI](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_6.md) (`SMALL_VULCAN_PHASER_6`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

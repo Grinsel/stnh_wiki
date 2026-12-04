@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.120`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.120](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.120)
 
 ## Properties
@@ -86,25 +86,25 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_borg_story.119`](STH_borg_story.119.md) - via its own effects (not a specific option)
+- [`STH_borg_story.119`](https://www.stnewhorizons.org/ai/events/STH_borg_story.119.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 10.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
-- depth 3: [`STH_borg_story.51`](STH_borg_story.51.md)
-- depth 4: [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`)
-- depth 5: [Assimilation Cube Ready](STH_borg_story.56.md) (`STH_borg_story.56`)
-- depth 6: [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`)
-- depth 7: [\[borg_target_invasion.GetName\] Defense Perimeter Breached](STH_borg_story.53.md) (`STH_borg_story.53`)
-- depth 8: [`STH_borg_story.115`](STH_borg_story.115.md)
-- depth 9: [`STH_borg_story.119`](STH_borg_story.119.md)
-- depth 10: [Report from \[FromFrom.GetName\]](STH_borg_story.120.md) (`STH_borg_story.120`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
+- depth 3: [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
+- depth 4: [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`)
+- depth 5: [Assimilation Cube Ready](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) (`STH_borg_story.56`)
+- depth 6: [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`)
+- depth 7: [\[borg_target_invasion.GetName\] Defense Perimeter Breached](https://www.stnewhorizons.org/ai/events/STH_borg_story.53.md) (`STH_borg_story.53`)
+- depth 8: [`STH_borg_story.115`](https://www.stnewhorizons.org/ai/events/STH_borg_story.115.md)
+- depth 9: [`STH_borg_story.119`](https://www.stnewhorizons.org/ai/events/STH_borg_story.119.md)
+- depth 10: [Report from \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.120.md) (`STH_borg_story.120`) <- **this event**
 
 ## Flags set by this event
 
@@ -112,4 +112,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

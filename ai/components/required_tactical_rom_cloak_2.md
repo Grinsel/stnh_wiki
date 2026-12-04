@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_tactical_rom_cloak_2`
-- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](groups/utility.small.component-set-required-tactical.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_rom_cloak_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_rom_cloak_2)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Multiphasic Cloaking](../tech/tech_physics_field_manipulation_182.md) (`tech_physics_field_manipulation_182`)
+- [Multiphasic Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_182.md) (`tech_physics_field_manipulation_182`)
 
 ## Resources
 
@@ -59,8 +59,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Scimitar Prototype Cloak](required_tactical_rom_cloak_3.md) (`required_tactical_rom_cloak_3`)
-- **Upgraded from:** [Holographic Cloaking](required_tactical_rom_cloak_1.md) (`required_tactical_rom_cloak_1`)
+- **Upgrades to:** [Scimitar Prototype Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_rom_cloak_3.md) (`required_tactical_rom_cloak_3`)
+- **Upgraded from:** [Holographic Cloaking](https://www.stnewhorizons.org/ai/components/required_tactical_rom_cloak_1.md) (`required_tactical_rom_cloak_1`)
 
 ## Same component set
 
@@ -68,4 +68,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

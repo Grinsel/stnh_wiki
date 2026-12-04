@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_high_148`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_high_148](https://www.stnewhorizons.org/tech.html?focus=tech_physics_high_148)
 
 ## Properties
@@ -26,7 +26,7 @@ This extremely efficient heat conducting gas allows for the usage of higher powe
 
 All of these must be researched first:
 
-- [Cannon Weapons Superiority](tech_physics_cannon_135.md) (`tech_physics_cannon_135`)
+- [Cannon Weapons Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_cannon_135.md) (`tech_physics_cannon_135`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

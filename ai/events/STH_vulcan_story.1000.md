@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_story.1000`
-- **Listed in:** [Events > STH_vulcan_story](groups/sth-vulcan-story.md)
+- **Listed in:** [Events > STH_vulcan_story](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1000](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1000)
 
 ## Properties
@@ -67,7 +67,7 @@ Button text key: `STH_vulcan_story.1000.a`
 
 - ***Behind the scenes:***
   - **Target "earthCountry":**
-    - Trigger event [STH_vulcan_story.1001](STH_vulcan_story.1001.md) after 2 days (random delay up to 3 days)
+    - Trigger event [STH_vulcan_story.1001](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) after 2 days (random delay up to 3 days)
   - **Every Relation:**
     - **Where:**
       - **None of these:**
@@ -75,12 +75,12 @@ Button text key: `STH_vulcan_story.1000.a`
         - Is the same as The root scope
       - Has communications with The root scope
       - Has communications with Target "earthCountry"
-    - Trigger event [STH_vulcan_story.1002](STH_vulcan_story.1002.md) after 2 days (random delay up to 3 days)
+    - Trigger event [STH_vulcan_story.1002](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1002.md) after 2 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
-- [Embassy Bombing](STH_vulcan_story.1002.md) (`STH_vulcan_story.1002`)
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1002.md) (`STH_vulcan_story.1002`)
 
 ## Triggered by On-Actions
 
@@ -92,64 +92,64 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`) - from option 1
-- [Embassy Bombing](STH_vulcan_story.1002.md) (`STH_vulcan_story.1002`) - from option 1
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`) - from option 1
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1002.md) (`STH_vulcan_story.1002`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`) (this event); this event is at depth 0.
+Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`) <- **this event**
-- depth 1: [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
-- depth 1: [Embassy Bombing](STH_vulcan_story.1002.md) (`STH_vulcan_story.1002`)
-- depth 2: [Embassy Bombing](STH_vulcan_story.1003.md) (`STH_vulcan_story.1003`)
-- depth 2: [Embassy Bombing](STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
-- depth 3: [Embassy Bombing](STH_vulcan_story.1004.md) (`STH_vulcan_story.1004`)
-- depth 3: [Embassy Bombing](STH_vulcan_story.1034.md) (`STH_vulcan_story.1034`)
-- depth 3: [Embassy Bombing](STH_vulcan_story.1035.md) (`STH_vulcan_story.1035`)
-- depth 3: [Embassy Bombing](STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
-- depth 3: [Syrrannite Protests](STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`)
-- depth 3: [Embassy Bombing](STH_vulcan_story.1060.md) (`STH_vulcan_story.1060`)
-- depth 3: [The Forge](STH_vulcan_story.1061.md) (`STH_vulcan_story.1061`)
-- depth 4: [Syrrannite Protests](STH_vulcan_story.1053.md) (`STH_vulcan_story.1053`)
-- depth 4: [Embassy Bombing](STH_vulcan_story.1062.md) (`STH_vulcan_story.1062`)
-- depth 4: [The Forge](STH_vulcan_story.1063.md) (`STH_vulcan_story.1063`)
-- depth 5: [Syrrannite Protests](STH_vulcan_story.1054.md) (`STH_vulcan_story.1054`)
-- depth 5: [Syrrannite Protests](STH_vulcan_story.1055.md) (`STH_vulcan_story.1055`)
-- depth 5: [The Forge](STH_vulcan_story.1064.md) (`STH_vulcan_story.1064`)
-- depth 6: [Syrrannite Protests](STH_vulcan_story.1056.md) (`STH_vulcan_story.1056`)
-- depth 7: [Civil War](STH_vulcan_story.1022.md) (`STH_vulcan_story.1022`)
-- depth 7: [Civil Reconciliation](STH_vulcan_story.1024.md) (`STH_vulcan_story.1024`)
-- depth 7: [\[Root.GetSpeciesName\] Reformation](STH_vulcan_story.1026.md) (`STH_vulcan_story.1026`)
-- depth 8: [\[From.GetSpeciesName\] Civil War](STH_vulcan_story.1023.md) (`STH_vulcan_story.1023`)
-- depth 8: [\[From.GetSpeciesName\] Civil Reconciliation](STH_vulcan_story.1025.md) (`STH_vulcan_story.1025`)
-- depth 8: [\[From.GetSpeciesName\] Reformation](STH_vulcan_story.1027.md) (`STH_vulcan_story.1027`)
-- depth 4: [Embassy Bombing](STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
-- depth 4: [Embassy Bombing](STH_vulcan_story.1038.md) (`STH_vulcan_story.1038`)
-- depth 5: [Embassy Bombing](STH_vulcan_story.1005.md) (`STH_vulcan_story.1005`)
-- depth 6: [The Forge](STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`)
-- depth 7: [The Forge](STH_vulcan_story.1008.md) (`STH_vulcan_story.1008`)
-- depth 8: [The Forge](STH_vulcan_story.1009.md) (`STH_vulcan_story.1009`)
-- depth 8: [Kir'Shara](STH_vulcan_story.1029.md) (`STH_vulcan_story.1029`)
-- depth 8: [Syrrannite Protests](STH_vulcan_story.1021.md) (`STH_vulcan_story.1021`)
-- depth 9: [The Forge](STH_vulcan_story.1010.md) (`STH_vulcan_story.1010`)
-- depth 9: [The Forge](STH_vulcan_story.1012.md) (`STH_vulcan_story.1012`)
-- depth 9: [Kir'Shara](STH_vulcan_story.1017.md) (`STH_vulcan_story.1017`)
-- depth 9: [Syrrannite Protests](STH_vulcan_story.1020.md) (`STH_vulcan_story.1020`)
-- depth 10: [The Forge](STH_vulcan_story.1011.md) (`STH_vulcan_story.1011`)
-- depth 10: [Kir'Shara](STH_vulcan_story.1013.md) (`STH_vulcan_story.1013`)
-- depth 10: [Kir'Shara](STH_vulcan_story.1016.md) (`STH_vulcan_story.1016`)
-- depth 10: [Kir'Shara](STH_vulcan_story.1018.md) (`STH_vulcan_story.1018`)
-- depth 10: [Kir'Shara](STH_vulcan_story.1019.md) (`STH_vulcan_story.1019`)
-- depth 10: [Kir'Shara](STH_vulcan_story.1028.md) (`STH_vulcan_story.1028`)
-- depth 10: [Destroyed Shuttle](STH_vulcan_story.1031.md) (`STH_vulcan_story.1031`)
-- depth 11: [Kir'Shara](STH_vulcan_story.1014.md) (`STH_vulcan_story.1014`)
-- depth 11: [Destroyed Shuttle](STH_vulcan_story.1030.md) (`STH_vulcan_story.1030`)
-- depth 11: [Disabled Shuttle](STH_vulcan_story.1032.md) (`STH_vulcan_story.1032`)
-- depth 11: [Kir'Shara](STH_vulcan_story.1015.md) (`STH_vulcan_story.1015`)
-- depth 12: [Disabled Shuttle](STH_vulcan_story.1033.md) (`STH_vulcan_story.1033`)
+- depth 0: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`) <- **this event**
+- depth 1: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
+- depth 1: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1002.md) (`STH_vulcan_story.1002`)
+- depth 2: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1003.md) (`STH_vulcan_story.1003`)
+- depth 2: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
+- depth 3: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1004.md) (`STH_vulcan_story.1004`)
+- depth 3: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1034.md) (`STH_vulcan_story.1034`)
+- depth 3: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1035.md) (`STH_vulcan_story.1035`)
+- depth 3: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
+- depth 3: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`)
+- depth 3: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1060.md) (`STH_vulcan_story.1060`)
+- depth 3: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1061.md) (`STH_vulcan_story.1061`)
+- depth 4: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1053.md) (`STH_vulcan_story.1053`)
+- depth 4: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1062.md) (`STH_vulcan_story.1062`)
+- depth 4: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1063.md) (`STH_vulcan_story.1063`)
+- depth 5: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1054.md) (`STH_vulcan_story.1054`)
+- depth 5: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1055.md) (`STH_vulcan_story.1055`)
+- depth 5: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1064.md) (`STH_vulcan_story.1064`)
+- depth 6: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1056.md) (`STH_vulcan_story.1056`)
+- depth 7: [Civil War](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1022.md) (`STH_vulcan_story.1022`)
+- depth 7: [Civil Reconciliation](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1024.md) (`STH_vulcan_story.1024`)
+- depth 7: [\[Root.GetSpeciesName\] Reformation](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1026.md) (`STH_vulcan_story.1026`)
+- depth 8: [\[From.GetSpeciesName\] Civil War](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1023.md) (`STH_vulcan_story.1023`)
+- depth 8: [\[From.GetSpeciesName\] Civil Reconciliation](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1025.md) (`STH_vulcan_story.1025`)
+- depth 8: [\[From.GetSpeciesName\] Reformation](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1027.md) (`STH_vulcan_story.1027`)
+- depth 4: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1006.md) (`STH_vulcan_story.1006`)
+- depth 4: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1038.md) (`STH_vulcan_story.1038`)
+- depth 5: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1005.md) (`STH_vulcan_story.1005`)
+- depth 6: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1007.md) (`STH_vulcan_story.1007`)
+- depth 7: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1008.md) (`STH_vulcan_story.1008`)
+- depth 8: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1009.md) (`STH_vulcan_story.1009`)
+- depth 8: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1029.md) (`STH_vulcan_story.1029`)
+- depth 8: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1021.md) (`STH_vulcan_story.1021`)
+- depth 9: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1010.md) (`STH_vulcan_story.1010`)
+- depth 9: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1012.md) (`STH_vulcan_story.1012`)
+- depth 9: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1017.md) (`STH_vulcan_story.1017`)
+- depth 9: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1020.md) (`STH_vulcan_story.1020`)
+- depth 10: [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1011.md) (`STH_vulcan_story.1011`)
+- depth 10: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1013.md) (`STH_vulcan_story.1013`)
+- depth 10: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1016.md) (`STH_vulcan_story.1016`)
+- depth 10: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1018.md) (`STH_vulcan_story.1018`)
+- depth 10: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1019.md) (`STH_vulcan_story.1019`)
+- depth 10: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1028.md) (`STH_vulcan_story.1028`)
+- depth 10: [Destroyed Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1031.md) (`STH_vulcan_story.1031`)
+- depth 11: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1014.md) (`STH_vulcan_story.1014`)
+- depth 11: [Destroyed Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1030.md) (`STH_vulcan_story.1030`)
+- depth 11: [Disabled Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1032.md) (`STH_vulcan_story.1032`)
+- depth 11: [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1015.md) (`STH_vulcan_story.1015`)
+- depth 12: [Disabled Shuttle](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1033.md) (`STH_vulcan_story.1033`)
 
 ## Flags set by this event
 
@@ -157,4 +157,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

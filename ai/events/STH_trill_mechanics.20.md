@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_trill_mechanics.20`
-- **Listed in:** [Events > STH_trill_mechanics](groups/sth-trill-mechanics.md)
+- **Listed in:** [Events > STH_trill_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.20](https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.20)
 
 ## Properties
@@ -146,11 +146,11 @@ The option is only shown if:
     - Flag: Host Ready To Join
     - `days = 4`
 - ***Behind the scenes:***
-  - Trigger event [STH_trill_mechanics.21](STH_trill_mechanics.21.md)
+  - Trigger event [STH_trill_mechanics.21](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md)
 
 ### Triggers events
 
-- [The Trill Joining](STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
+- [The Trill Joining](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
 
 ### Flags set
 
@@ -173,11 +173,11 @@ The option is only shown if:
     - Flag: Host Ready To Join
     - `days = 4`
 - ***Behind the scenes:***
-  - Trigger event [STH_trill_mechanics.21](STH_trill_mechanics.21.md)
+  - Trigger event [STH_trill_mechanics.21](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md)
 
 ### Triggers events
 
-- [The Trill Joining](STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
+- [The Trill Joining](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
 
 ### Flags set
 
@@ -200,11 +200,11 @@ The option is only shown if:
     - Flag: Host Ready To Join
     - `days = 4`
 - ***Behind the scenes:***
-  - Trigger event [STH_trill_mechanics.21](STH_trill_mechanics.21.md)
+  - Trigger event [STH_trill_mechanics.21](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md)
 
 ### Triggers events
 
-- [The Trill Joining](STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
+- [The Trill Joining](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
 
 ### Flags set
 
@@ -227,11 +227,11 @@ The option is only shown if:
     - Flag: Host Ready To Join
     - `days = 4`
 - ***Behind the scenes:***
-  - Trigger event [STH_trill_mechanics.21](STH_trill_mechanics.21.md)
+  - Trigger event [STH_trill_mechanics.21](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md)
 
 ### Triggers events
 
-- [The Trill Joining](STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
+- [The Trill Joining](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
 
 ### Flags set
 
@@ -254,11 +254,11 @@ The option is only shown if:
     - Flag: Host Ready To Join
     - `days = 4`
 - ***Behind the scenes:***
-  - Trigger event [STH_trill_mechanics.21](STH_trill_mechanics.21.md)
+  - Trigger event [STH_trill_mechanics.21](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md)
 
 ### Triggers events
 
-- [The Trill Joining](STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
+- [The Trill Joining](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`)
 
 ### Flags set
 
@@ -270,11 +270,11 @@ Button text key: `STH_trill_mechanics.10.y`
 
 ### Effects
 
-- Trigger event [STH_trill_mechanics.9](STH_trill_mechanics.9.md)
+- Trigger event [STH_trill_mechanics.9](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md)
 
 ### Triggers events
 
-- [Trill Symbiosis Commission](STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`)
+- [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`)
 
 ## Option 7 of 7: Exit.
 
@@ -291,33 +291,33 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Trill Symbiosis Commission](STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`) - via option 4 "Begin the joining ritual."
-- [Trill Symbiosis Commission](STH_trill_mechanics.10.md) (`STH_trill_mechanics.10`) - via option 4 "Begin the joining ritual."
+- [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`) - via option 4 "Begin the joining ritual."
+- [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.10.md) (`STH_trill_mechanics.10`) - via option 4 "Begin the joining ritual."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Trill Symbiosis Commission](STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`) - from option 6
-- [The Trill Joining](STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`) - from option 1, option 2, option 3, option 4, option 5
+- [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`) - from option 6
+- [The Trill Joining](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.21.md) (`STH_trill_mechanics.21`) - from option 1, option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Trill Symbiosis Commission](STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`)
-- depth 10: [The Trill Joining](STH_trill_mechanics.20.md) (`STH_trill_mechanics.20`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`)
+- depth 10: [The Trill Joining](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.20.md) (`STH_trill_mechanics.20`) <- **this event**
 
 ## Flags set by this event
 
@@ -325,4 +325,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

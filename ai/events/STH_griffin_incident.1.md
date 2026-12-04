@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_griffin_incident.1`
-- **Listed in:** [Events > STH_griffin_incident](groups/sth-griffin-incident.md)
+- **Listed in:** [Events > STH_griffin_incident](https://www.stnewhorizons.org/ai/events/groups/sth-griffin-incident.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&selectedEvent=STH_griffin_incident.1](https://www.stnewhorizons.org/events.html?namespace=STH_griffin_incident&selectedEvent=STH_griffin_incident.1)
 
 ## Properties
@@ -37,11 +37,11 @@ Button text key: `STH_griffin_incident.1.a`
 
 - **The owner:**
   - Gain Physics Research +300, Society Research +300
-- Trigger event [STH_griffin_incident.10](STH_griffin_incident.10.md) after 3 days
+- Trigger event [STH_griffin_incident.10](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.md) after 3 days
 
 ### Triggers events
 
-- [The Casefile Secured](STH_griffin_incident.10.md) (`STH_griffin_incident.10`)
+- [The Casefile Secured](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.md) (`STH_griffin_incident.10`)
 
 ## Option 2 of 3: Send an away team aboard. We need answers.
 
@@ -49,11 +49,11 @@ Button text key: `STH_griffin_incident.1.b`
 
 ### Effects
 
-- Trigger event [STH_griffin_incident.5](STH_griffin_incident.5.md) after 3 days
+- Trigger event [STH_griffin_incident.5](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.5.md) after 3 days
 
 ### Triggers events
 
-- [The Mind Reflected](STH_griffin_incident.5.md) (`STH_griffin_incident.5`)
+- [The Mind Reflected](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.5.md) (`STH_griffin_incident.5`)
 
 ## Option 3 of 3: Mark the wreck and leave it sealed.
 
@@ -63,34 +63,34 @@ Button text key: `STH_griffin_incident.1.c`
 
 - **The owner:**
   - Gain Physics Research +150, Society Research +150, Unity +50
-- Trigger event [STH_griffin_incident.13](STH_griffin_incident.13.md) after 3 days
+- Trigger event [STH_griffin_incident.13](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.13.md) after 3 days
 
 ### Triggers events
 
-- [Quarantine Marker Deployed](STH_griffin_incident.13.md) (`STH_griffin_incident.13`)
+- [Quarantine Marker Deployed](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.13.md) (`STH_griffin_incident.13`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Mind Reflected](STH_griffin_incident.5.md) (`STH_griffin_incident.5`) - from option 2
-- [The Casefile Secured](STH_griffin_incident.10.md) (`STH_griffin_incident.10`) - from option 1
-- [Quarantine Marker Deployed](STH_griffin_incident.13.md) (`STH_griffin_incident.13`) - from option 3
+- [The Mind Reflected](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.5.md) (`STH_griffin_incident.5`) - from option 2
+- [The Casefile Secured](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.md) (`STH_griffin_incident.10`) - from option 1
+- [Quarantine Marker Deployed](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.13.md) (`STH_griffin_incident.13`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [The Griffin Incident](STH_griffin_incident.1.md) (`STH_griffin_incident.1`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [The Griffin Incident](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.1.md) (`STH_griffin_incident.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Griffin Incident](STH_griffin_incident.1.md) (`STH_griffin_incident.1`) <- **this event**
-- depth 1: [The Casefile Secured](STH_griffin_incident.10.md) (`STH_griffin_incident.10`)
-- depth 1: [Quarantine Marker Deployed](STH_griffin_incident.13.md) (`STH_griffin_incident.13`)
-- depth 1: [The Mind Reflected](STH_griffin_incident.5.md) (`STH_griffin_incident.5`)
-- depth 2: [No Logical Exit](STH_griffin_incident.6.md) (`STH_griffin_incident.6`)
-- depth 3: [An Officer Lost](STH_griffin_incident.11.md) (`STH_griffin_incident.11`)
-- depth 3: [A Partial Recovery](STH_griffin_incident.12.md) (`STH_griffin_incident.12`)
+- depth 0: [The Griffin Incident](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.1.md) (`STH_griffin_incident.1`) <- **this event**
+- depth 1: [The Casefile Secured](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.10.md) (`STH_griffin_incident.10`)
+- depth 1: [Quarantine Marker Deployed](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.13.md) (`STH_griffin_incident.13`)
+- depth 1: [The Mind Reflected](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.5.md) (`STH_griffin_incident.5`)
+- depth 2: [No Logical Exit](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.6.md) (`STH_griffin_incident.6`)
+- depth 3: [An Officer Lost](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.11.md) (`STH_griffin_incident.11`)
+- depth 3: [A Partial Recovery](https://www.stnewhorizons.org/ai/events/STH_griffin_incident.12.md) (`STH_griffin_incident.12`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

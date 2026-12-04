@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13128`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13128](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13128)
 
 ## Properties
@@ -26,13 +26,13 @@ Small replication devices for complex machinery allow for the replacement of par
 
 All of these must be researched first:
 
-- [Industrial Hive](tech_engineering_13044.md) (`tech_engineering_13044`)
+- [Industrial Hive](https://www.stnewhorizons.org/ai/tech/tech_engineering_13044.md) (`tech_engineering_13044`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Dynamic Infrastructure](tech_engineering_13045.md) (`tech_engineering_13045`)
+- [Dynamic Infrastructure](https://www.stnewhorizons.org/ai/tech/tech_engineering_13045.md) (`tech_engineering_13045`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

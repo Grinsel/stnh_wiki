@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `undine_building_nursery_1`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=undine_building_nursery_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=undine_building_nursery_1)
 
 ## Properties
@@ -24,17 +24,17 @@ Population Assembly Undine spawning grounds are a sacred and well guarded locati
 
 All of these technologies must be researched before the building becomes available:
 
-- [The Reef](../tech/tech_society_21931.md) (`tech_society_21931`)
+- [The Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21931.md) (`tech_society_21931`)
 
 ## Upgrades To
 
-- [Improved Undine Hatchery](undine_building_nursery_2.md) (`undine_building_nursery_2`)
+- [Improved Undine Hatchery](https://www.stnewhorizons.org/ai/buildings/undine_building_nursery_2.md) (`undine_building_nursery_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Undine Hatchery](undine_building_nursery_1.md) (`undine_building_nursery_1`) (this building)
-2. [Improved Undine Hatchery](undine_building_nursery_2.md) (`undine_building_nursery_2`)
-3. [Advanced Undine Hatchery](undine_building_nursery_3.md) (`undine_building_nursery_3`)
+1. [Undine Hatchery](https://www.stnewhorizons.org/ai/buildings/undine_building_nursery_1.md) (`undine_building_nursery_1`) (this building)
+2. [Improved Undine Hatchery](https://www.stnewhorizons.org/ai/buildings/undine_building_nursery_2.md) (`undine_building_nursery_2`)
+3. [Advanced Undine Hatchery](https://www.stnewhorizons.org/ai/buildings/undine_building_nursery_3.md) (`undine_building_nursery_3`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Spawner](../jobs/bio_assembler_undine.md) (`bio_assembler_undine`): +100 (planet modifier)
+- [Spawner](https://www.stnewhorizons.org/ai/jobs/bio_assembler_undine.md) (`bio_assembler_undine`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -74,4 +74,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

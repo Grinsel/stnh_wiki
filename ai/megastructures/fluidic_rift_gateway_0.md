@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `fluidic_rift_gateway_0`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=fluidic_rift_gateway_0](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=fluidic_rift_gateway_0)
 
 ## Description
@@ -57,7 +57,7 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`fluidic_rift_gateway_N`, usually the construction stages in order): **this entry** (`fluidic_rift_gateway_0`) -> [Fluidic Rift Gateway](fluidic_rift_gateway_1.md) (`fluidic_rift_gateway_1`)
+- Same series (`fluidic_rift_gateway_N`, usually the construction stages in order): **this entry** (`fluidic_rift_gateway_0`) -> [Fluidic Rift Gateway](https://www.stnewhorizons.org/ai/megastructures/fluidic_rift_gateway_1.md) (`fluidic_rift_gateway_1`)
 
 ## Flags set
 
@@ -67,4 +67,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

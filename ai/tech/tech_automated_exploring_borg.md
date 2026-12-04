@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_automated_exploring_borg`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_automated_exploring_borg](https://www.stnewhorizons.org/tech.html?focus=tech_automated_exploring_borg)
 
 ## Properties
@@ -40,4 +40,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

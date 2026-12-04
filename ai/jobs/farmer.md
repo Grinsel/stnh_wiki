@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `farmer`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=farmer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=farmer)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +6
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +6
 
 ## Modifiers
 
@@ -85,13 +85,13 @@ Buildings, districts and deposits whose modifiers add this job (`job_farmer_add`
 
 ### Buildings (2)
 
-- [Food Conglomerate](../buildings/building_food_conglomerate.md) (`building_food_conglomerate`): +300 (triggered planet modifier, only while its condition is met)
-- [Ranch](../buildings/building_north_ranch.md) (`building_north_ranch`): +500 (planet modifier)
+- [Food Conglomerate](https://www.stnewhorizons.org/ai/buildings/building_food_conglomerate.md) (`building_food_conglomerate`): +300 (triggered planet modifier, only while its condition is met)
+- [Ranch](https://www.stnewhorizons.org/ai/buildings/building_north_ranch.md) (`building_north_ranch`): +500 (planet modifier)
 
 ### Deposits (1)
 
-- [Botanical Wing](../deposits/d_helix_botanical.md) (`d_helix_botanical`): +300 (planet modifier)
+- [Botanical Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_botanical.md) (`d_helix_botanical`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

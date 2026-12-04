@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.200`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.200](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.200)
 
 ## Properties
@@ -239,11 +239,11 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_story.200](STH_borg_story.200.md)
+  - Trigger event [STH_borg_story.200](https://www.stnewhorizons.org/ai/events/STH_borg_story.200.md)
 
 ### Triggers events
 
-- [Bombardment Protocol Enhancement](STH_borg_story.200.md) (`STH_borg_story.200`)
+- [Bombardment Protocol Enhancement](https://www.stnewhorizons.org/ai/events/STH_borg_story.200.md) (`STH_borg_story.200`)
 
 ## Option 8 of 8: Ask again in six months.
 
@@ -252,7 +252,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_story.200](STH_borg_story.200.md) after 180 days
+  - Trigger event [STH_borg_story.200](https://www.stnewhorizons.org/ai/events/STH_borg_story.200.md) after 180 days
 
 ### AI weight
 
@@ -262,42 +262,42 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Bombardment Protocol Enhancement](STH_borg_story.200.md) (`STH_borg_story.200`)
+- [Bombardment Protocol Enhancement](https://www.stnewhorizons.org/ai/events/STH_borg_story.200.md) (`STH_borg_story.200`)
 
 ## After Effects
 
 Executed after the player has picked an option (whichever it is):
 
 - **Every Owned Ship:**
-  - Trigger event [STH_borg.6](STH_borg.6.md)
+  - Trigger event [STH_borg.6](https://www.stnewhorizons.org/ai/events/STH_borg.6.md)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Bombardment Protocol Enhancement](STH_borg_story.200.md) (`STH_borg_story.200`) - via option 7 "Revise list.", option 8 "Ask again in six months."
-- [`STH_technology.2`](STH_technology.2.md) - via its own effects (not a specific option)
+- [Bombardment Protocol Enhancement](https://www.stnewhorizons.org/ai/events/STH_borg_story.200.md) (`STH_borg_story.200`) - via option 7 "Revise list.", option 8 "Ask again in six months."
+- [`STH_technology.2`](https://www.stnewhorizons.org/ai/events/STH_technology.2.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_borg.6`](STH_borg.6.md) - from the event's own effects (not a specific option)
-- [Bombardment Protocol Enhancement](STH_borg_story.200.md) (`STH_borg_story.200`) - from option 7, option 8
+- [`STH_borg.6`](https://www.stnewhorizons.org/ai/events/STH_borg.6.md) - from the event's own effects (not a specific option)
+- [Bombardment Protocol Enhancement](https://www.stnewhorizons.org/ai/events/STH_borg_story.200.md) (`STH_borg_story.200`) - from option 7, option 8
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_technology.2`](STH_technology.2.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_technology.2`](https://www.stnewhorizons.org/ai/events/STH_technology.2.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.2`](STH_technology.2.md)
-- depth 1: [Bombardment Protocol Enhancement](STH_borg_story.200.md) (`STH_borg_story.200`) <- **this event**
-- depth 1: [Anomalous Chronometric Signal](STH_borg_story.250.md) (`STH_borg_story.250`)
-- depth 1: [Anti-Proton Technology Breakthrough](STH_technology.1021.md) (`STH_technology.1021`)
-- depth 1: [Plasma Torpedo Technology Breakthrough](STH_technology.1022.md) (`STH_technology.1022`)
-- depth 1: [Weapons Technology Breakthrough](STH_technology.1023.md) (`STH_technology.1023`)
-- depth 2: [`STH_borg.6`](STH_borg.6.md)
+- depth 0: [`STH_technology.2`](https://www.stnewhorizons.org/ai/events/STH_technology.2.md)
+- depth 1: [Bombardment Protocol Enhancement](https://www.stnewhorizons.org/ai/events/STH_borg_story.200.md) (`STH_borg_story.200`) <- **this event**
+- depth 1: [Anomalous Chronometric Signal](https://www.stnewhorizons.org/ai/events/STH_borg_story.250.md) (`STH_borg_story.250`)
+- depth 1: [Anti-Proton Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1021.md) (`STH_technology.1021`)
+- depth 1: [Plasma Torpedo Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1022.md) (`STH_technology.1022`)
+- depth 1: [Weapons Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1023.md) (`STH_technology.1023`)
+- depth 2: [`STH_borg.6`](https://www.stnewhorizons.org/ai/events/STH_borg.6.md)
 
 ## Flags set by this event
 
@@ -305,4 +305,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

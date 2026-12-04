@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `holo_healthcare`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=holo_healthcare](https://www.stnewhorizons.org/economy.html?tab=jobs&select=holo_healthcare)
 
 ## Info
@@ -32,7 +32,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +5
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +5
 
 ## Modifiers
 
@@ -81,12 +81,12 @@ Buildings, districts and deposits whose modifiers add this job (`job_holo_health
 
 ### Buildings (5)
 
-- [Cetacean Research Centre](../buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`): +1 (triggered planet modifier, only while its condition is met)
-- [Tholian Crystal Healing Clinic](../buildings/building_frontier_clinic_1_tholian.md) (`building_frontier_clinic_1_tholian`): +100 (triggered planet modifier, only while its condition is met)
-- [Tholian Crystal Regeneration Centre](../buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`): +200 (triggered planet modifier, only while its condition is met)
-- [Tholian Crystalline Integrity Institute](../buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`): +300 (triggered planet modifier, only while its condition is met)
-- [Tholian Integral Vitality Institute](../buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`): +400 (triggered planet modifier, only while its condition is met)
+- [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`): +1 (triggered planet modifier, only while its condition is met)
+- [Tholian Crystal Healing Clinic](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_tholian.md) (`building_frontier_clinic_1_tholian`): +100 (triggered planet modifier, only while its condition is met)
+- [Tholian Crystal Regeneration Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`): +200 (triggered planet modifier, only while its condition is met)
+- [Tholian Crystalline Integrity Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`): +300 (triggered planet modifier, only while its condition is met)
+- [Tholian Integral Vitality Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`): +400 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

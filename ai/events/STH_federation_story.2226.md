@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.2226`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2226](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2226)
 
 ## Properties
@@ -64,39 +64,39 @@ Button text key: `STH_federation_story.2226.a`
           - +5 Has Total Skill
       - Large Timeline Change: **yes**
   - **Target "whale probe fleet":**
-    - Trigger event [STH_federation_story.2250](STH_federation_story.2250.md) after 7 days
+    - Trigger event [STH_federation_story.2250](https://www.stnewhorizons.org/ai/events/STH_federation_story.2250.md) after 7 days
   - Set Event Locked: **no**
 
 ### Triggers events
 
-- [`STH_federation_story.2250`](STH_federation_story.2250.md)
+- [`STH_federation_story.2250`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2250.md)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [A Voyage In Time](STH_federation_story.2224.md) (`STH_federation_story.2224`) - via option 1 "Prepare to go back to the future."
-- [A Voyage In Time](STH_federation_story.2231.md) (`STH_federation_story.2231`) - via option 1 "Prepare to go back to the future."
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2224.md) (`STH_federation_story.2224`) - via option 1 "Prepare to go back to the future."
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2231.md) (`STH_federation_story.2231`) - via option 1 "Prepare to go back to the future."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_federation_story.2250`](STH_federation_story.2250.md) - from option 1
+- [`STH_federation_story.2250`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2250.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [A Voyage In Time](STH_federation_story.2220.md) (`STH_federation_story.2220`); this event is at depth 5.
+Part of a chain of 14 events linked by triggering. Chain start: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2220.md) (`STH_federation_story.2220`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [A Voyage In Time](STH_federation_story.2220.md) (`STH_federation_story.2220`)
-- depth 1: [A Voyage In Time](STH_federation_story.2221.md) (`STH_federation_story.2221`)
-- depth 2: [A Voyage In Time](STH_federation_story.2222.md) (`STH_federation_story.2222`)
-- depth 3: [A Voyage In Time](STH_federation_story.2223.md) (`STH_federation_story.2223`)
-- depth 4: [A Voyage In Time](STH_federation_story.2224.md) (`STH_federation_story.2224`)
-- depth 5: [A Voyage In Time](STH_federation_story.2226.md) (`STH_federation_story.2226`) <- **this event**
+- depth 0: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2220.md) (`STH_federation_story.2220`)
+- depth 1: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2221.md) (`STH_federation_story.2221`)
+- depth 2: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2222.md) (`STH_federation_story.2222`)
+- depth 3: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2223.md) (`STH_federation_story.2223`)
+- depth 4: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2224.md) (`STH_federation_story.2224`)
+- depth 5: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2226.md) (`STH_federation_story.2226`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

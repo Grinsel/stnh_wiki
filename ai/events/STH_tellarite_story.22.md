@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_story.22`
-- **Listed in:** [Events > STH_tellarite_story](groups/sth-tellarite-story.md)
+- **Listed in:** [Events > STH_tellarite_story](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.22](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.22)
 
 ## Properties
@@ -32,19 +32,19 @@ Button text key: `STH_tellarite_story.22.a`
 
 Events that fire this event:
 
-- [`STH_tellarite_story.18`](STH_tellarite_story.18.md) - via its own effects (not a specific option)
+- [`STH_tellarite_story.18`](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.18.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_tellarite_story.18`](STH_tellarite_story.18.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_tellarite_story.18`](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.18.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tellarite_story.18`](STH_tellarite_story.18.md)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.20.md) (`STH_tellarite_story.20`)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.21.md) (`STH_tellarite_story.21`)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.22.md) (`STH_tellarite_story.22`) <- **this event**
+- depth 0: [`STH_tellarite_story.18`](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.18.md)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.20.md) (`STH_tellarite_story.20`)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.21.md) (`STH_tellarite_story.21`)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.22.md) (`STH_tellarite_story.22`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

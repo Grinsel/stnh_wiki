@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_warlike_2`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_warlike_2](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_warlike_2)
 
 ## Description
@@ -33,4 +33,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

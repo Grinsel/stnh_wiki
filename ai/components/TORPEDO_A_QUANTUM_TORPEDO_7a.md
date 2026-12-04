@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_QUANTUM_TORPEDO_7a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_QUANTUM_TORPEDO_7a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_QUANTUM_TORPEDO_7a)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Armor Piercing Quantum Torpedo III: 190 Isotons
 
 Technologies required to use this component:
 
-- [Experimental Vector Quantum Torpedo](../tech/tech_engineering_14028.md) (`tech_engineering_14028`)
+- [Experimental Vector Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14028.md) (`tech_engineering_14028`)
 
 ## Resources
 
@@ -48,4 +48,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `slave_vidiian`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_vidiian](https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_vidiian)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +2.5
-- **Upkeep:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) -2
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +2.5
+- **Upkeep:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) -2
 
 ## Possible (pre-triggers)
 
@@ -52,8 +52,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_slave_vidii
 
 ### Buildings (1)
 
-- [Harvesting Centre](../buildings/building_harvesting_centre_1.md) (`building_harvesting_centre_1`): +100 (planet modifier)
+- [Harvesting Centre](https://www.stnewhorizons.org/ai/buildings/building_harvesting_centre_1.md) (`building_harvesting_centre_1`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

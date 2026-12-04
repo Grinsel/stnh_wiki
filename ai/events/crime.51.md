@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `crime.51`
-- **Listed in:** [Events > crime](groups/crime.md)
+- **Listed in:** [Events > crime](https://www.stnewhorizons.org/ai/events/groups/crime.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=crime&selectedEvent=crime.51](https://www.stnewhorizons.org/events.html?namespace=crime&selectedEvent=crime.51)
 
 ## Properties
@@ -234,4 +234,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

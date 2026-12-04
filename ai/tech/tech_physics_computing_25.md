@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_25`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_25](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_25)
 
 ## Properties
@@ -26,14 +26,14 @@ The Collective has grown to the point that the unicomplex based thought harmonis
 
 All of these must be researched first:
 
-- [Nano-Processors Laced Hull Frame](tech_physics_computing_73.md) (`tech_physics_computing_73`)
-- [Research Drone Academic Optimization](tech_physics_11103.md) (`tech_physics_11103`)
+- [Nano-Processors Laced Hull Frame](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_73.md) (`tech_physics_computing_73`)
+- [Research Drone Academic Optimization](https://www.stnewhorizons.org/ai/tech/tech_physics_11103.md) (`tech_physics_11103`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Interlinked Vinculum](tech_physics_computing_26.md) (`tech_physics_computing_26`)
+- [Interlinked Vinculum](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_26.md) (`tech_physics_computing_26`)
 
 ## Effects (4)
 
@@ -41,15 +41,15 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.39 Ship Weapons Damage (`ship_weapon_damage` = `0.39`; via component [Type-18 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N`))
-- +0.45 Ship Weapons Damage (`ship_weapon_damage` = `0.45`; via component [Type-20 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O`))
-- +0.30 Ship Weapons Damage (`ship_weapon_damage` = `0.3`; via component [Type-14 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SNIPER_6_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_6_L`))
+- +0.39 Ship Weapons Damage (`ship_weapon_damage` = `0.39`; via component [Type-18 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N`))
+- +0.45 Ship Weapons Damage (`ship_weapon_damage` = `0.45`; via component [Type-20 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O`))
+- +0.30 Ship Weapons Damage (`ship_weapon_damage` = `0.3`; via component [Type-14 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_6_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_6_L`))
 
 ### Ships
 
 - +15% Sublight Speed (`ship_speed_mult` = `0.15`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Type-3 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_CHARGE_6_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_C`)
-  - [Type-4 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_D`)
+  - [Type-3 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_6_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_C`)
+  - [Type-4 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_D`)
 
 ## Unlocks
 
@@ -63,14 +63,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (8)
 
-- [Type-3 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_CHARGE_6_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_C`)
-- [Type-4 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_D`)
-- [Type-10 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_PICKET_6_J.md) (`REQUIRED_COMPUTER_BORG_PICKET_6_J`)
-- [Type-12 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K`)
-- [Type-16 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_M.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_M`)
-- [Type-18 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N`)
-- [Type-20 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O`)
-- [Type-14 Vinculum Basic](../components/REQUIRED_COMPUTER_BORG_SNIPER_6_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_6_L`)
+- [Type-3 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_6_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_C`)
+- [Type-4 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_6_D`)
+- [Type-10 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_PICKET_6_J.md) (`REQUIRED_COMPUTER_BORG_PICKET_6_J`)
+- [Type-12 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K`)
+- [Type-16 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_M.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_M`)
+- [Type-18 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_N`)
+- [Type-20 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_O`)
+- [Type-14 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_6_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_6_L`)
 
 ## Faction availability
 
@@ -80,4 +80,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_holodeck_undine_4`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_undine_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_undine_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Amenity Building The Omicron Psi Field economises the technology used in a holod
 
 All of these technologies must be researched before the building becomes available:
 
-- [Anti-Gravity Construction](../tech/tech_engineering_22651.md) (`tech_engineering_22651`)
+- [Anti-Gravity Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22651.md) (`tech_engineering_22651`)
 
 ## Upgraded from
 
-- [Mind Merge Centre](building_holodeck_undine_3.md) (`building_holodeck_undine_3`)
+- [Mind Merge Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_3.md) (`building_holodeck_undine_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Communal Merging Centre](building_holodeck_undine_1.md) (`building_holodeck_undine_1`)
-2. [Psi-Theatre](building_holodeck_undine_2.md) (`building_holodeck_undine_2`)
-3. [Mind Merge Centre](building_holodeck_undine_3.md) (`building_holodeck_undine_3`)
-4. [Omicron Psi Field Projector](building_holodeck_undine_4.md) (`building_holodeck_undine_4`) (this building)
+1. [Communal Merging Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_1.md) (`building_holodeck_undine_1`)
+2. [Psi-Theatre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_2.md) (`building_holodeck_undine_2`)
+3. [Mind Merge Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_3.md) (`building_holodeck_undine_3`)
+4. [Omicron Psi Field Projector](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_4.md) (`building_holodeck_undine_4`) (this building)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Psi Master](../jobs/administrator_UND.md) (`administrator_UND`): +800 (planet modifier)
+- [Psi Master](https://www.stnewhorizons.org/ai/jobs/administrator_UND.md) (`administrator_UND`): +800 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.26`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.26](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.26)
 
 ## Properties
@@ -40,18 +40,18 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Shinzon defeated](STH_nemesis.24.md) (`STH_nemesis.24`) - via option 2 "There has been enough death for one day."
+- [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.24.md) (`STH_nemesis.24`) - via option 2 "There has been enough death for one day."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Shinzon defeated](STH_nemesis.24.md) (`STH_nemesis.24`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.24.md) (`STH_nemesis.24`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Shinzon defeated](STH_nemesis.24.md) (`STH_nemesis.24`)
-- depth 1: [Reman population slaughtered](STH_nemesis.25.md) (`STH_nemesis.25`)
-- depth 1: [Reman population slaughtered](STH_nemesis.26.md) (`STH_nemesis.26`) <- **this event**
+- depth 0: [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.24.md) (`STH_nemesis.24`)
+- depth 1: [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.25.md) (`STH_nemesis.25`)
+- depth 1: [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.26.md) (`STH_nemesis.26`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

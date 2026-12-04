@@ -4,208 +4,208 @@
 
 Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
 
-Up: [Technologies > Society](society.md) | [Technologies index](../index.md) | [All areas](../../index.md)
+Up: [Technologies > Society](https://www.stnewhorizons.org/ai/tech/groups/society.md) | [Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Adaptive Bureucracy](../tech_adaptive_bureaucracy.md) - `tech_adaptive_bureaucracy` - tier 0, cost 0
-- [Advanced Pedagogic Theory](../tech_society_biology_1028.md) - `tech_society_biology_1028` - tier 0, cost 0
-- [Armor](../tech_ship_armor_1.md) - `tech_ship_armor_1` - tier 0, cost 0
-- [Basic Espionage](../tech_society_14056.md) - `tech_society_14056` - tier 0, cost 0
-- [Betharian Mine](../tech_mine_betharian.md) - `tech_mine_betharian` - tier 0, cost 0
-- [Bio Torpedo](../tech_undine_torpedo_1.md) - `tech_undine_torpedo_1` - tier 0, cost 0
-- [Cultural Heritage](../tech_cultural_heritage.md) - `tech_cultural_heritage` - tier 0, cost 0
-- [Digital Commerce](../tech_society_12421.md) - `tech_society_12421` - tier 0, cost 0
-- [Droid Workers](../tech_droid_workers.md) - `tech_droid_workers` - tier 0, cost 0
-- [Exotic Materials Labs](../tech_society_12458.md) - `tech_society_12458` - tier 0, cost 0
-- [Hyper Drive](../tech_hyper_drive_1.md) - `tech_hyper_drive_1` - tier 0, cost 0
-- [Hypercomms Forums](../tech_hypercomms_forum.md) - `tech_hypercomms_forum` - tier 0, cost 0
-- [Industrial Farming](../tech_society_12423.md) - `tech_society_12423` - tier 0, cost 0
-- [Jem'Hadar](../tech_jem_hadar_cloning.md) - `tech_jem_hadar_cloning` - tier 0, cost 0
-- [Jump Drive](../tech_jump_drive_1.md) - `tech_jump_drive_1` - tier 0, cost 0
-- [Ketracel White Distillation](../tech_ketracel_white.md) - `tech_ketracel_white` - tier 0, cost 0
-- [Living Hull](../tech_undine_hull.md) - `tech_undine_hull` - tier 0, cost 0
-- [Mercenary Corps](../tech_society_12290.md) - `tech_society_12290` - tier 0, cost 0
-- [Nanite Fabrication](../tech_society_12552.md) - `tech_society_12552` - tier 0, cost 0, rare
-- [Nanite Transformation](../tech_society_12553.md) - `tech_society_12553` - tier 0, cost 0, rare
-- [Neural Implants](../tech_neural_implants.md) - `tech_neural_implants` - tier 0, cost 0
-- [Orbital Trash Dispersal](../tech_orbital_trash_dispersal.md) - `tech_orbital_trash_dispersal` - tier 0, cost 0
-- [Robotic Workers](../tech_robotic_workers.md) - `tech_robotic_workers` - tier 0, cost 0
-- [Shields](../tech_shields_1.md) - `tech_shields_1` - tier 0, cost 0
-- [Solar Panel Network](../tech_solar_panel_network.md) - `tech_solar_panel_network` - tier 0, cost 0
-- [Syntetic Workers](../tech_synthetic_workers.md) - `tech_synthetic_workers` - tier 0, cost 0
-- [Tal Shiar](../tech_society_12293.md) - `tech_society_12293` - tier 0, cost 0
-- [The Breadbasket](../tech_society_12515.md) - `tech_society_12515` - tier 0, cost 0
-- [Universal Currency](../tech_society_biology_1021.md) - `tech_society_biology_1021` - tier 0, cost 0
-- [Vorta](../tech_society_12495.md) - `tech_society_12495` - tier 0, cost 0
-- [Xeno Diplomacy](../tech_xeno_diplomacy.md) - `tech_xeno_diplomacy` - tier 0, cost 0
-- [Xenobiology](../tech_society_xenobiology_441.md) - `tech_society_xenobiology_441` - tier 0, cost 0
-- [Adaptive Linguacode Translator](../tech_society_adapting_429.md) - `tech_society_adapting_429` - tier 1, cost 550, rare
-- [Artificial Ketracel White Synthesis](../tech_society_12425.md) - `tech_society_12425` - tier 1, cost 550
-- [Confederacy Intelligence Agency](../tech_society_confed_intelligence.md) - `tech_society_confed_intelligence` - tier 1, cost 550
-- [Dominion Intelligence Agency](../tech_society_14058.md) - `tech_society_14058` - tier 1, cost 550
-- [Evolutionary Algorithms](../tech_society_12459.md) - `tech_society_12459` - tier 1, cost 550
-- [Federalisation](../tech_society_statecraft_915.md) - `tech_society_statecraft_915` - tier 1, cost 550, rare
-- [Institute for Slave Labour](../tech_society_that_487.md) - `tech_society_that_487` - tier 1, cost 550, rare
-- [Jevonite Jewellery](../tech_engineering_materials_1427.md) - `tech_engineering_materials_1427` - tier 1, cost 550
-- [Mind-Training Leadership Programs](../tech_society_biology_1040.md) - `tech_society_biology_1040` - tier 1, cost 550
-- [Orbital Hydroponics](../tech_society_12542.md) - `tech_society_12542` - tier 1, cost 550
-- [Organic Adaptive Hull](../tech_society_02492.md) - `tech_society_02492` - tier 1, cost 550
-- [Planetary Economic Forum](../tech_society_12457.md) - `tech_society_12457` - tier 1, cost 550
-- [Private Military Firms](../tech_society_21543.md) - `tech_society_21543` - tier 1, cost 550
-- [Reman Indoctrination](../tech_society_21652.md) - `tech_society_21652` - tier 1, cost 550
-- [Starfleet Intelligence](../tech_society_14057.md) - `tech_society_14057` - tier 1, cost 550
-- [The Divergent Path](../tech_specialization_diplomacy.md) - `tech_specialization_diplomacy` - tier 1, cost 550
-- [The Word of Alar](../tech_society_the_382.md) - `tech_society_the_382` - tier 1, cost 550, rare
-- [Undine Supreme Genetics](../tech_supreme_genetics_undine.md) - `tech_supreme_genetics_undine` - tier 1, cost 0
-- [Zhat Vash](../tech_society_21550.md) - `tech_society_21550` - tier 1, cost 550
-- [Advanced Fertilisation Techniques](../tech_society_advanced_486.md) - `tech_society_advanced_486` - tier 2, cost 1,500
-- [Advanced Scientific Method](../tech_scientific_method.md) - `tech_scientific_method` - tier 2, cost 1,500
-- [Agony Booth](../tech_society_02488.md) - `tech_society_02488` - tier 2, cost 1,500
-- [Astrometrics Studies](../tech_society_21562.md) - `tech_society_21562` - tier 2, cost 1,500
-- [Bio-Adaptive Hull](../tech_society_02493.md) - `tech_society_02493` - tier 2, cost 1,500
-- [Bounty Hunter Market](../tech_society_21544.md) - `tech_society_21544` - tier 2, cost 1,500, rare
-- [Cellular Quarantine Protocols](../tech_society_undine_cell_containment.md) - `tech_society_undine_cell_containment` - tier 2, cost 1,500, rare
-- [Charged Bio Torpedo](../tech_undine_torpedo_2.md) - `tech_undine_torpedo_2` - tier 2, cost 1,500
-- [Gene Crops](../tech_society_gene_481.md) - `tech_society_gene_481` - tier 2, cost 1,500
-- [Genome Mapping](../tech_society_genome_447.md) - `tech_society_genome_447` - tier 2, cost 1,500
-- [Harvest of the Weak](../tech_society_14518.md) - `tech_society_14518` - tier 2, cost 1,500
-- [Interplanetary Commerce](../tech_society_12418.md) - `tech_society_12418` - tier 2, cost 1,500
-- [Interstellar Tourism Association](../tech_society_21537.md) - `tech_society_21537` - tier 2, cost 1,500
-- [Open-standard Translation Matrix](../tech_society_open-standard_430.md) - `tech_society_open-standard_430` - tier 2, cost 1,500
-- [Population Management](../tech_living_state.md) - `tech_living_state` - tier 2, cost 1,500, rare
-- [Sapient Resource Management](../tech_society_21518.md) - `tech_society_21518` - tier 2, cost 1,500
-- [Telepathic Remote Control](../tech_society_21653.md) - `tech_society_21653` - tier 2, cost 1,500
-- [The Great Link Acorn](../tech_society_scion_663.md) - `tech_society_scion_663` - tier 2, cost 1,500
-- [Triple-Stage Water Purification](../tech_society_12543.md) - `tech_society_12543` - tier 2, cost 1,500
-- [Zero Gravity Data Archive](../tech_society_12460.md) - `tech_society_12460` - tier 2, cost 1,500
-- [Advanced Hydroponics](../tech_society_orbital_480.md) - `tech_society_orbital_480` - tier 3, cost 3,200
-- [Agony Chambers](../tech_society_21634.md) - `tech_society_21634` - tier 3, cost 3,200
-- [Alien Overseers](../tech_society_12522.md) - `tech_society_12522` - tier 3, cost 3,200
-- [Applied Paranoia](../tech_society_applied_435.md) - `tech_society_applied_435` - tier 3, cost 3,200
-- [Bio-Molecular Counteragent](../tech_society_undine_biomolecular_counteragent.md) - `tech_society_undine_biomolecular_counteragent` - tier 3, cost 3,200, rare
-- [Centre of Anomaly Studies](../tech_society_biology_1048.md) - `tech_society_biology_1048` - tier 3, cost 3,200
-- [Corner the Market](../tech_society_02499.md) - `tech_society_02499` - tier 3, cost 3,200
-- [Entropic Recursion](../tech_society_21557.md) - `tech_society_21557` - tier 3, cost 3,200, rare
-- [Galactic Forum](../tech_society_12521.md) - `tech_society_12521` - tier 3, cost 3,200
-- [Galactic Merchant Association](../tech_space_trading.md) - `tech_space_trading` - tier 3, cost 3,200, rare
-- [Galactic Research Centre](../tech_society_21654.md) - `tech_society_21654` - tier 3, cost 3,200, rare
-- [Harvesting Centre](../tech_society_12415.md) - `tech_society_12415` - tier 3, cost 3,200
-- [Heuristic Evolutionary Models](../tech_society_heuristic_450.md) - `tech_society_heuristic_450` - tier 3, cost 3,200
-- [High Density Bio Torpedo](../tech_undine_torpedo_3.md) - `tech_undine_torpedo_3` - tier 3, cost 3,200
-- [Labour Camps](../tech_society_12541.md) - `tech_society_12541` - tier 3, cost 3,200
-- [Private Contractors](../tech_society_counter-intelligence_438.md) - `tech_society_counter-intelligence_438` - tier 3, cost 3,200
-- [Self-Arranging Compounds](../tech_society_21643.md) - `tech_society_21643` - tier 3, cost 3,200
-- [Slave Resource Optimisation](../tech_society_12517.md) - `tech_society_12517` - tier 3, cost 3,200
-- [Talent Nurturing](../tech_society_talent_463.md) - `tech_society_talent_463` - tier 3, cost 3,200
-- [Uplift](../tech_epigenetic_triggers.md) - `tech_epigenetic_triggers` - tier 3, cost 3,200, rare
-- [Vorta Cloning Complex](../tech_society_12535.md) - `tech_society_12535` - tier 3, cost 3,200
-- [Xenology](../tech_alien_life_studies.md) - `tech_alien_life_studies` - tier 3, cost 3,200
-- [Automated Crop Gathering Drones](../tech_society_21625.md) - `tech_society_21625` - tier 4, cost 5,500
-- [Biodiversity Studies](../tech_society_biodiversity_483.md) - `tech_society_biodiversity_483` - tier 4, cost 5,500
-- [Brunali Hydroponics](../tech_society_12510.md) - `tech_society_12510` - tier 4, cost 5,500
-- [Diplomatic Corps](../tech_society_diplomatic_432.md) - `tech_society_diplomatic_432` - tier 4, cost 5,500
-- [Embodied Dynamism](../tech_society_12461.md) - `tech_society_12461` - tier 4, cost 5,500
-- [Enriched Yridium Processing](../tech_society_12497.md) - `tech_society_12497` - tier 4, cost 5,500
-- [Ferengi Gaming Commission](../tech_society_12432.md) - `tech_society_12432` - tier 4, cost 5,500, rare
-- [Fluidic Immunisation Matrix](../tech_society_undine_fluidic_immunisation.md) - `tech_society_undine_fluidic_immunisation` - tier 4, cost 5,500, rare
-- [Guild of Entertainment Directors](../tech_society_02420.md) - `tech_society_02420` - tier 4, cost 5,500, rare
-- [InterPhased Bio Torpedo](../tech_undine_torpedo_4.md) - `tech_undine_torpedo_4` - tier 4, cost 5,500
-- [Interstellar Academic Board](../tech_society_interstellar_446.md) - `tech_society_interstellar_446` - tier 4, cost 5,500
-- [Kelpien Breeding](../tech_society_02489.md) - `tech_society_02489` - tier 4, cost 5,500, rare
-- [Long-Range Cargo Freighters](../tech_society_21528.md) - `tech_society_21528` - tier 4, cost 5,500
-- [Memory Alpha](../tech_society_12456.md) - `tech_society_12456` - tier 4, cost 5,500, rare
-- [Orbital Panopticon](../tech_society_02669.md) - `tech_society_02669` - tier 4, cost 5,500
-- [Organic Learning Material](../tech_society_02494.md) - `tech_society_02494` - tier 4, cost 5,500
-- [Perfected Cloning](../tech_society_mass_471.md) - `tech_society_mass_471` - tier 4, cost 5,500
-- [Planetary Cloning Complex](../tech_society_21612.md) - `tech_society_21612` - tier 4, cost 5,500
-- [University Planet](../tech_society_biology_1050.md) - `tech_society_biology_1050` - tier 4, cost 5,500, rare
-- [Xeno Compatibility](../tech_society_12538.md) - `tech_society_12538` - tier 4, cost 5,500
-- [Bio Field Co-ordination](../tech_undine_coordination.md) - `tech_undine_coordination` - tier 5, cost 8,400
-- [Bureau of Cultural Exchange](../tech_society_biology_1005.md) - `tech_society_biology_1005` - tier 5, cost 8,400
-- [Eco Simulation](../tech_society_12545.md) - `tech_society_12545` - tier 5, cost 8,400
-- [Embassy World](../tech_society_21511.md) - `tech_society_21511` - tier 5, cost 8,400, rare
-- [Improved Ketracel White Synthesis](../tech_society_improved_477.md) - `tech_society_improved_477` - tier 5, cost 8,400
-- [Mass-Scale Cloning](../tech_society_12518.md) - `tech_society_12518` - tier 5, cost 8,400
-- [Ministry of Public Enlightenment](../tech_society_biology_1013.md) - `tech_society_biology_1013` - tier 5, cost 8,400
-- [Multi-Phased Bio Torpedo](../tech_undine_torpedo_5.md) - `tech_undine_torpedo_5` - tier 5, cost 8,400
-- [Predictive Tutoring](../tech_society_predictive_454.md) - `tech_society_predictive_454` - tier 5, cost 8,400
-- [Self-Aware Ship Material](../tech_society_02495.md) - `tech_society_02495` - tier 5, cost 8,400
-- [Stasis Nutrient Storage Techniques](../tech_society_12511.md) - `tech_society_12511` - tier 5, cost 8,400
-- [The Secret History of the D'Arsay](../tech_darsay_history.md) - `tech_darsay_history` - tier 5, cost 8,400, rare
-- [Trans-Stellar Hotel Alliance](../tech_society_biology_1025.md) - `tech_society_biology_1025` - tier 5, cost 8,400
-- [Zero-G Research Centre](../tech_society_zero-g_449.md) - `tech_society_zero-g_449` - tier 5, cost 8,400
-- [Birth Pools](../tech_society_biology_1078.md) - `tech_society_biology_1078` - tier 6, cost 12,000
-- [Communal Urban Planning](../tech_society_12426.md) - `tech_society_12426` - tier 6, cost 12,000, rare
-- [Cross-Breeding](../tech_cross_breeding.md) - `tech_cross_breeding` - tier 6, cost 12,000, rare
-- [Enriched Chroniton Bio Torpedo](../tech_undine_torpedo_6.md) - `tech_undine_torpedo_6` - tier 6, cost 12,000
-- [Galactic Administration](../tech_society_galactic_356.md) - `tech_society_galactic_356` - tier 6, cost 12,000
-- [Interstellar Trade Association](../tech_society_interstellar_427.md) - `tech_society_interstellar_427` - tier 6, cost 12,000
-- [Memory Engram Interface](../tech_society_biology_1061.md) - `tech_society_biology_1061` - tier 6, cost 12,000
-- [Selected Lineage](../tech_society_selected_470.md) - `tech_society_selected_470` - tier 6, cost 12,000
-- [Sentient Human Resource Management](../tech_society_sentient_464.md) - `tech_society_sentient_464` - tier 6, cost 12,000
-- [Vacuum-Grade Tissue](../tech_society_21646.md) - `tech_society_21646` - tier 6, cost 12,000
-- [Will to Power](../tech_society_biology_1020.md) - `tech_society_biology_1020` - tier 6, cost 12,000
-- [Xenobotany](../tech_society_xenobotany_482.md) - `tech_society_xenobotany_482` - tier 6, cost 12,000
-- [Bio-Molecular Cybernetics](../tech_society_bio-molecular_457.md) - `tech_society_bio-molecular_457` - tier 7, cost 16,300
-- [Biomass Farm](../tech_society_12549.md) - `tech_society_12549` - tier 7, cost 16,300, rare
-- [Capacity Boosters](../tech_society_capacity_472.md) - `tech_society_capacity_472` - tier 7, cost 16,300
-- [Chitin Hull](../tech_society_02496.md) - `tech_society_02496` - tier 7, cost 16,300
-- [Empathic Unity](../tech_society_02472.md) - `tech_society_02472` - tier 7, cost 16,300, rare
-- [Gagarin Genetic Enhancements](../tech_society_gagarin_458.md) - `tech_society_gagarin_458` - tier 7, cost 16,300, rare
-- [Galactic Market Economics](../tech_society_02425.md) - `tech_society_02425` - tier 7, cost 16,300
-- [Genetic Engineering](../tech_gene_tailoring.md) - `tech_gene_tailoring` - tier 7, cost 16,300, dangerous
-- [Regional Sector Archive](../tech_society_12463.md) - `tech_society_12463` - tier 7, cost 16,300
-- [Risan Hospitality Practices](../tech_society_21657.md) - `tech_society_21657` - tier 7, cost 16,300, rare
-- [Secret Military Police](../tech_society_secret_436.md) - `tech_society_secret_436` - tier 7, cost 16,300
-- [Section 31 Agency](../tech_society_s31.md) - `tech_society_s31` - tier 7, cost 16,300, rare
-- [Stimulant Diet](../tech_society_stimulant_491.md) - `tech_society_stimulant_491` - tier 7, cost 16,300
-- [University Complex](../tech_society_university_452.md) - `tech_society_university_452` - tier 7, cost 16,300
-- [Xeno Relations](../tech_society_biology_1008.md) - `tech_society_biology_1008` - tier 7, cost 16,300
-- [Adaptive Bureaucracy](../tech_society_12464.md) - `tech_society_12464` - tier 8, cost 21,400
-- [Alpha Jem'Hadar Programme](../tech_society_enhanced_478.md) - `tech_society_enhanced_478` - tier 8, cost 21,400
-- [Bioform Sculpting](../tech_society_bioform_443.md) - `tech_society_bioform_443` - tier 8, cost 21,400, rare
-- [Central Quadrant Data Archive](../tech_society_12466.md) - `tech_society_12466` - tier 8, cost 21,400, rare
-- [Deep DNA Resequencing](../tech_society_deep_475.md) - `tech_society_deep_475` - tier 8, cost 21,400, dangerous
-- [Galactic Cuisine](../tech_society_galactic_433.md) - `tech_society_galactic_433` - tier 8, cost 21,400, rare
-- [Galactic Sponsorship Engineering](../tech_society_12450.md) - `tech_society_12450` - tier 8, cost 21,400, rare
-- [Galactic Sponsorship Physics](../tech_society_12448.md) - `tech_society_12448` - tier 8, cost 21,400, rare
-- [Galactic Sponsorship Programme](../tech_society_galactic_456.md) - `tech_society_galactic_456` - tier 8, cost 21,400, rare
-- [Galactic Sponsorship Society](../tech_society_12449.md) - `tech_society_12449` - tier 8, cost 21,400, rare
-- [Jem'Hadar Fully Automated Cloning Vault](../tech_society_12536.md) - `tech_society_12536` - tier 8, cost 21,400
-- [Mass Scale Modular Habitation Dome](../tech_society_12550.md) - `tech_society_12550` - tier 8, cost 21,400, rare
-- [Nano-Vitality Crops](../tech_society_nano-vitality_484.md) - `tech_society_nano-vitality_484` - tier 8, cost 21,400
-- [Paths of Industry](../tech_society_12514.md) - `tech_society_12514` - tier 8, cost 21,400, rare
-- [Psionics](../tech_telepathy.md) - `tech_telepathy` - tier 8, cost 21,400, rare
-- [Radical Longevity Treatments](../tech_society_radical_453.md) - `tech_society_radical_453` - tier 8, cost 21,400
-- [Self-Polarizing Hull](../tech_society_02497.md) - `tech_society_02497` - tier 8, cost 21,400
-- [Tailored Biological Weapon](../tech_society_biological_451.md) - `tech_society_biological_451` - tier 8, cost 21,400, dangerous
-- [The Emporium](../tech_society_21532.md) - `tech_society_21532` - tier 8, cost 21,400, rare
-- [Vitality Boosters](../tech_society_biology_1070.md) - `tech_society_biology_1070` - tier 8, cost 21,400, rare
-- [Cell Revitalisation](../tech_society_cell_465.md) - `tech_society_cell_465` - tier 9, cost 27,200
-- [Code of Hospitality](../tech_society_code_431.md) - `tech_society_code_431` - tier 9, cost 27,200
-- [Counter-Espionage](../tech_society_21517.md) - `tech_society_21517` - tier 9, cost 27,200
-- [Galactic Stock Exchange](../tech_society_galactic_388.md) - `tech_society_galactic_388` - tier 9, cost 27,200, rare
-- [Global Production Strategy](../tech_society_12516.md) - `tech_society_12516` - tier 9, cost 27,200, rare
-- [Holographic Education](../tech_society_holographic_461.md) - `tech_society_holographic_461` - tier 9, cost 27,200, rare
-- [Intelligent Algo-Traders](../tech_society_21533.md) - `tech_society_21533` - tier 9, cost 27,200, rare
-- [Interstellar Research Initiative](../tech_society_21564.md) - `tech_society_21564` - tier 9, cost 27,200, rare
-- [Jem'Hadar Optimised Cloning Process](../tech_society_21618.md) - `tech_society_21618` - tier 9, cost 27,200
-- [Large Scale Protein Grow House](../tech_society_12547.md) - `tech_society_12547` - tier 9, cost 27,200
-- [Organic Buckyball Hull](../tech_society_21649.md) - `tech_society_21649` - tier 9, cost 27,200
-- [Psycho-History](../tech_society_psycho-history_444.md) - `tech_society_psycho-history_444` - tier 9, cost 27,200, rare
-- [Retroviral Genome Resequencing](../tech_society_retrovirus_468.md) - `tech_society_retrovirus_468` - tier 9, cost 27,200, dangerous
-- [Self-Learning Eco-System](../tech_society_21627.md) - `tech_society_21627` - tier 9, cost 27,200
-- [The Perfect Soldier](../tech_society_the_476.md) - `tech_society_the_476` - tier 9, cost 27,200, dangerous
-- [Transcendence](../tech_society_biology_1065.md) - `tech_society_biology_1065` - tier 9, cost 27,200, rare
-- [Applied Precognition](../tech_society_applied_462.md) - `tech_society_applied_462` - tier 10, cost 33,800, rare
-- [Everlasting Control](../tech_society_21659.md) - `tech_society_21659` - tier 10, cost 33,800, rare
-- [Morphogenic Field](../tech_society_morphegenic_474.md) - `tech_society_morphegenic_474` - tier 10, cost 33,800, dangerous
-- [New Frontiers](../tech_society_21656.md) - `tech_society_21656` - tier 10, cost 33,800, rare
-- [Organic Diamond Hull](../tech_society_02498.md) - `tech_society_02498` - tier 10, cost 33,800
-- [Precognition Crime Prevention](../tech_society_biology_1066.md) - `tech_society_biology_1066` - tier 10, cost 33,800, rare
-- [Psionic Operatives](../tech_society_biology_1067.md) - `tech_society_biology_1067` - tier 10, cost 33,800, rare
-- [Stone of Gol](../tech_society_12492.md) - `tech_society_12492` - tier 10, cost 33,800, rare
-- [Synthetic White Procedures](../tech_society_12501.md) - `tech_society_12501` - tier 10, cost 33,800
-- [Targeted Gene Expressions](../tech_society_targeted_473.md) - `tech_society_targeted_473` - tier 10, cost 33,800, dangerous
-- [Transgenic Crop](../tech_society_transgenic_485.md) - `tech_society_transgenic_485` - tier 10, cost 33,800
-- [Transgenic Crops](../tech_society_12551.md) - `tech_society_12551` - tier 10, cost 33,800, rare
-- [Xeno-Sociology](../tech_society_12540.md) - `tech_society_12540` - tier 10, cost 33,800, rare
+- [Adaptive Bureucracy](https://www.stnewhorizons.org/ai/tech/tech_adaptive_bureaucracy.md) - `tech_adaptive_bureaucracy` - tier 0, cost 0
+- [Advanced Pedagogic Theory](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1028.md) - `tech_society_biology_1028` - tier 0, cost 0
+- [Armor](https://www.stnewhorizons.org/ai/tech/tech_ship_armor_1.md) - `tech_ship_armor_1` - tier 0, cost 0
+- [Basic Espionage](https://www.stnewhorizons.org/ai/tech/tech_society_14056.md) - `tech_society_14056` - tier 0, cost 0
+- [Betharian Mine](https://www.stnewhorizons.org/ai/tech/tech_mine_betharian.md) - `tech_mine_betharian` - tier 0, cost 0
+- [Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_1.md) - `tech_undine_torpedo_1` - tier 0, cost 0
+- [Cultural Heritage](https://www.stnewhorizons.org/ai/tech/tech_cultural_heritage.md) - `tech_cultural_heritage` - tier 0, cost 0
+- [Digital Commerce](https://www.stnewhorizons.org/ai/tech/tech_society_12421.md) - `tech_society_12421` - tier 0, cost 0
+- [Droid Workers](https://www.stnewhorizons.org/ai/tech/tech_droid_workers.md) - `tech_droid_workers` - tier 0, cost 0
+- [Exotic Materials Labs](https://www.stnewhorizons.org/ai/tech/tech_society_12458.md) - `tech_society_12458` - tier 0, cost 0
+- [Hyper Drive](https://www.stnewhorizons.org/ai/tech/tech_hyper_drive_1.md) - `tech_hyper_drive_1` - tier 0, cost 0
+- [Hypercomms Forums](https://www.stnewhorizons.org/ai/tech/tech_hypercomms_forum.md) - `tech_hypercomms_forum` - tier 0, cost 0
+- [Industrial Farming](https://www.stnewhorizons.org/ai/tech/tech_society_12423.md) - `tech_society_12423` - tier 0, cost 0
+- [Jem'Hadar](https://www.stnewhorizons.org/ai/tech/tech_jem_hadar_cloning.md) - `tech_jem_hadar_cloning` - tier 0, cost 0
+- [Jump Drive](https://www.stnewhorizons.org/ai/tech/tech_jump_drive_1.md) - `tech_jump_drive_1` - tier 0, cost 0
+- [Ketracel White Distillation](https://www.stnewhorizons.org/ai/tech/tech_ketracel_white.md) - `tech_ketracel_white` - tier 0, cost 0
+- [Living Hull](https://www.stnewhorizons.org/ai/tech/tech_undine_hull.md) - `tech_undine_hull` - tier 0, cost 0
+- [Mercenary Corps](https://www.stnewhorizons.org/ai/tech/tech_society_12290.md) - `tech_society_12290` - tier 0, cost 0
+- [Nanite Fabrication](https://www.stnewhorizons.org/ai/tech/tech_society_12552.md) - `tech_society_12552` - tier 0, cost 0, rare
+- [Nanite Transformation](https://www.stnewhorizons.org/ai/tech/tech_society_12553.md) - `tech_society_12553` - tier 0, cost 0, rare
+- [Neural Implants](https://www.stnewhorizons.org/ai/tech/tech_neural_implants.md) - `tech_neural_implants` - tier 0, cost 0
+- [Orbital Trash Dispersal](https://www.stnewhorizons.org/ai/tech/tech_orbital_trash_dispersal.md) - `tech_orbital_trash_dispersal` - tier 0, cost 0
+- [Robotic Workers](https://www.stnewhorizons.org/ai/tech/tech_robotic_workers.md) - `tech_robotic_workers` - tier 0, cost 0
+- [Shields](https://www.stnewhorizons.org/ai/tech/tech_shields_1.md) - `tech_shields_1` - tier 0, cost 0
+- [Solar Panel Network](https://www.stnewhorizons.org/ai/tech/tech_solar_panel_network.md) - `tech_solar_panel_network` - tier 0, cost 0
+- [Syntetic Workers](https://www.stnewhorizons.org/ai/tech/tech_synthetic_workers.md) - `tech_synthetic_workers` - tier 0, cost 0
+- [Tal Shiar](https://www.stnewhorizons.org/ai/tech/tech_society_12293.md) - `tech_society_12293` - tier 0, cost 0
+- [The Breadbasket](https://www.stnewhorizons.org/ai/tech/tech_society_12515.md) - `tech_society_12515` - tier 0, cost 0
+- [Universal Currency](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1021.md) - `tech_society_biology_1021` - tier 0, cost 0
+- [Vorta](https://www.stnewhorizons.org/ai/tech/tech_society_12495.md) - `tech_society_12495` - tier 0, cost 0
+- [Xeno Diplomacy](https://www.stnewhorizons.org/ai/tech/tech_xeno_diplomacy.md) - `tech_xeno_diplomacy` - tier 0, cost 0
+- [Xenobiology](https://www.stnewhorizons.org/ai/tech/tech_society_xenobiology_441.md) - `tech_society_xenobiology_441` - tier 0, cost 0
+- [Adaptive Linguacode Translator](https://www.stnewhorizons.org/ai/tech/tech_society_adapting_429.md) - `tech_society_adapting_429` - tier 1, cost 550, rare
+- [Artificial Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_12425.md) - `tech_society_12425` - tier 1, cost 550
+- [Confederacy Intelligence Agency](https://www.stnewhorizons.org/ai/tech/tech_society_confed_intelligence.md) - `tech_society_confed_intelligence` - tier 1, cost 550
+- [Dominion Intelligence Agency](https://www.stnewhorizons.org/ai/tech/tech_society_14058.md) - `tech_society_14058` - tier 1, cost 550
+- [Evolutionary Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_12459.md) - `tech_society_12459` - tier 1, cost 550
+- [Federalisation](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_915.md) - `tech_society_statecraft_915` - tier 1, cost 550, rare
+- [Institute for Slave Labour](https://www.stnewhorizons.org/ai/tech/tech_society_that_487.md) - `tech_society_that_487` - tier 1, cost 550, rare
+- [Jevonite Jewellery](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1427.md) - `tech_engineering_materials_1427` - tier 1, cost 550
+- [Mind-Training Leadership Programs](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1040.md) - `tech_society_biology_1040` - tier 1, cost 550
+- [Orbital Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_12542.md) - `tech_society_12542` - tier 1, cost 550
+- [Organic Adaptive Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02492.md) - `tech_society_02492` - tier 1, cost 550
+- [Planetary Economic Forum](https://www.stnewhorizons.org/ai/tech/tech_society_12457.md) - `tech_society_12457` - tier 1, cost 550
+- [Private Military Firms](https://www.stnewhorizons.org/ai/tech/tech_society_21543.md) - `tech_society_21543` - tier 1, cost 550
+- [Reman Indoctrination](https://www.stnewhorizons.org/ai/tech/tech_society_21652.md) - `tech_society_21652` - tier 1, cost 550
+- [Starfleet Intelligence](https://www.stnewhorizons.org/ai/tech/tech_society_14057.md) - `tech_society_14057` - tier 1, cost 550
+- [The Divergent Path](https://www.stnewhorizons.org/ai/tech/tech_specialization_diplomacy.md) - `tech_specialization_diplomacy` - tier 1, cost 550
+- [The Word of Alar](https://www.stnewhorizons.org/ai/tech/tech_society_the_382.md) - `tech_society_the_382` - tier 1, cost 550, rare
+- [Undine Supreme Genetics](https://www.stnewhorizons.org/ai/tech/tech_supreme_genetics_undine.md) - `tech_supreme_genetics_undine` - tier 1, cost 0
+- [Zhat Vash](https://www.stnewhorizons.org/ai/tech/tech_society_21550.md) - `tech_society_21550` - tier 1, cost 550
+- [Advanced Fertilisation Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_advanced_486.md) - `tech_society_advanced_486` - tier 2, cost 1,500
+- [Advanced Scientific Method](https://www.stnewhorizons.org/ai/tech/tech_scientific_method.md) - `tech_scientific_method` - tier 2, cost 1,500
+- [Agony Booth](https://www.stnewhorizons.org/ai/tech/tech_society_02488.md) - `tech_society_02488` - tier 2, cost 1,500
+- [Astrometrics Studies](https://www.stnewhorizons.org/ai/tech/tech_society_21562.md) - `tech_society_21562` - tier 2, cost 1,500
+- [Bio-Adaptive Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02493.md) - `tech_society_02493` - tier 2, cost 1,500
+- [Bounty Hunter Market](https://www.stnewhorizons.org/ai/tech/tech_society_21544.md) - `tech_society_21544` - tier 2, cost 1,500, rare
+- [Cellular Quarantine Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_undine_cell_containment.md) - `tech_society_undine_cell_containment` - tier 2, cost 1,500, rare
+- [Charged Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_2.md) - `tech_undine_torpedo_2` - tier 2, cost 1,500
+- [Gene Crops](https://www.stnewhorizons.org/ai/tech/tech_society_gene_481.md) - `tech_society_gene_481` - tier 2, cost 1,500
+- [Genome Mapping](https://www.stnewhorizons.org/ai/tech/tech_society_genome_447.md) - `tech_society_genome_447` - tier 2, cost 1,500
+- [Harvest of the Weak](https://www.stnewhorizons.org/ai/tech/tech_society_14518.md) - `tech_society_14518` - tier 2, cost 1,500
+- [Interplanetary Commerce](https://www.stnewhorizons.org/ai/tech/tech_society_12418.md) - `tech_society_12418` - tier 2, cost 1,500
+- [Interstellar Tourism Association](https://www.stnewhorizons.org/ai/tech/tech_society_21537.md) - `tech_society_21537` - tier 2, cost 1,500
+- [Open-standard Translation Matrix](https://www.stnewhorizons.org/ai/tech/tech_society_open-standard_430.md) - `tech_society_open-standard_430` - tier 2, cost 1,500
+- [Population Management](https://www.stnewhorizons.org/ai/tech/tech_living_state.md) - `tech_living_state` - tier 2, cost 1,500, rare
+- [Sapient Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_21518.md) - `tech_society_21518` - tier 2, cost 1,500
+- [Telepathic Remote Control](https://www.stnewhorizons.org/ai/tech/tech_society_21653.md) - `tech_society_21653` - tier 2, cost 1,500
+- [The Great Link Acorn](https://www.stnewhorizons.org/ai/tech/tech_society_scion_663.md) - `tech_society_scion_663` - tier 2, cost 1,500
+- [Triple-Stage Water Purification](https://www.stnewhorizons.org/ai/tech/tech_society_12543.md) - `tech_society_12543` - tier 2, cost 1,500
+- [Zero Gravity Data Archive](https://www.stnewhorizons.org/ai/tech/tech_society_12460.md) - `tech_society_12460` - tier 2, cost 1,500
+- [Advanced Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_orbital_480.md) - `tech_society_orbital_480` - tier 3, cost 3,200
+- [Agony Chambers](https://www.stnewhorizons.org/ai/tech/tech_society_21634.md) - `tech_society_21634` - tier 3, cost 3,200
+- [Alien Overseers](https://www.stnewhorizons.org/ai/tech/tech_society_12522.md) - `tech_society_12522` - tier 3, cost 3,200
+- [Applied Paranoia](https://www.stnewhorizons.org/ai/tech/tech_society_applied_435.md) - `tech_society_applied_435` - tier 3, cost 3,200
+- [Bio-Molecular Counteragent](https://www.stnewhorizons.org/ai/tech/tech_society_undine_biomolecular_counteragent.md) - `tech_society_undine_biomolecular_counteragent` - tier 3, cost 3,200, rare
+- [Centre of Anomaly Studies](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1048.md) - `tech_society_biology_1048` - tier 3, cost 3,200
+- [Corner the Market](https://www.stnewhorizons.org/ai/tech/tech_society_02499.md) - `tech_society_02499` - tier 3, cost 3,200
+- [Entropic Recursion](https://www.stnewhorizons.org/ai/tech/tech_society_21557.md) - `tech_society_21557` - tier 3, cost 3,200, rare
+- [Galactic Forum](https://www.stnewhorizons.org/ai/tech/tech_society_12521.md) - `tech_society_12521` - tier 3, cost 3,200
+- [Galactic Merchant Association](https://www.stnewhorizons.org/ai/tech/tech_space_trading.md) - `tech_space_trading` - tier 3, cost 3,200, rare
+- [Galactic Research Centre](https://www.stnewhorizons.org/ai/tech/tech_society_21654.md) - `tech_society_21654` - tier 3, cost 3,200, rare
+- [Harvesting Centre](https://www.stnewhorizons.org/ai/tech/tech_society_12415.md) - `tech_society_12415` - tier 3, cost 3,200
+- [Heuristic Evolutionary Models](https://www.stnewhorizons.org/ai/tech/tech_society_heuristic_450.md) - `tech_society_heuristic_450` - tier 3, cost 3,200
+- [High Density Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_3.md) - `tech_undine_torpedo_3` - tier 3, cost 3,200
+- [Labour Camps](https://www.stnewhorizons.org/ai/tech/tech_society_12541.md) - `tech_society_12541` - tier 3, cost 3,200
+- [Private Contractors](https://www.stnewhorizons.org/ai/tech/tech_society_counter-intelligence_438.md) - `tech_society_counter-intelligence_438` - tier 3, cost 3,200
+- [Self-Arranging Compounds](https://www.stnewhorizons.org/ai/tech/tech_society_21643.md) - `tech_society_21643` - tier 3, cost 3,200
+- [Slave Resource Optimisation](https://www.stnewhorizons.org/ai/tech/tech_society_12517.md) - `tech_society_12517` - tier 3, cost 3,200
+- [Talent Nurturing](https://www.stnewhorizons.org/ai/tech/tech_society_talent_463.md) - `tech_society_talent_463` - tier 3, cost 3,200
+- [Uplift](https://www.stnewhorizons.org/ai/tech/tech_epigenetic_triggers.md) - `tech_epigenetic_triggers` - tier 3, cost 3,200, rare
+- [Vorta Cloning Complex](https://www.stnewhorizons.org/ai/tech/tech_society_12535.md) - `tech_society_12535` - tier 3, cost 3,200
+- [Xenology](https://www.stnewhorizons.org/ai/tech/tech_alien_life_studies.md) - `tech_alien_life_studies` - tier 3, cost 3,200
+- [Automated Crop Gathering Drones](https://www.stnewhorizons.org/ai/tech/tech_society_21625.md) - `tech_society_21625` - tier 4, cost 5,500
+- [Biodiversity Studies](https://www.stnewhorizons.org/ai/tech/tech_society_biodiversity_483.md) - `tech_society_biodiversity_483` - tier 4, cost 5,500
+- [Brunali Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_12510.md) - `tech_society_12510` - tier 4, cost 5,500
+- [Diplomatic Corps](https://www.stnewhorizons.org/ai/tech/tech_society_diplomatic_432.md) - `tech_society_diplomatic_432` - tier 4, cost 5,500
+- [Embodied Dynamism](https://www.stnewhorizons.org/ai/tech/tech_society_12461.md) - `tech_society_12461` - tier 4, cost 5,500
+- [Enriched Yridium Processing](https://www.stnewhorizons.org/ai/tech/tech_society_12497.md) - `tech_society_12497` - tier 4, cost 5,500
+- [Ferengi Gaming Commission](https://www.stnewhorizons.org/ai/tech/tech_society_12432.md) - `tech_society_12432` - tier 4, cost 5,500, rare
+- [Fluidic Immunisation Matrix](https://www.stnewhorizons.org/ai/tech/tech_society_undine_fluidic_immunisation.md) - `tech_society_undine_fluidic_immunisation` - tier 4, cost 5,500, rare
+- [Guild of Entertainment Directors](https://www.stnewhorizons.org/ai/tech/tech_society_02420.md) - `tech_society_02420` - tier 4, cost 5,500, rare
+- [InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_4.md) - `tech_undine_torpedo_4` - tier 4, cost 5,500
+- [Interstellar Academic Board](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_446.md) - `tech_society_interstellar_446` - tier 4, cost 5,500
+- [Kelpien Breeding](https://www.stnewhorizons.org/ai/tech/tech_society_02489.md) - `tech_society_02489` - tier 4, cost 5,500, rare
+- [Long-Range Cargo Freighters](https://www.stnewhorizons.org/ai/tech/tech_society_21528.md) - `tech_society_21528` - tier 4, cost 5,500
+- [Memory Alpha](https://www.stnewhorizons.org/ai/tech/tech_society_12456.md) - `tech_society_12456` - tier 4, cost 5,500, rare
+- [Orbital Panopticon](https://www.stnewhorizons.org/ai/tech/tech_society_02669.md) - `tech_society_02669` - tier 4, cost 5,500
+- [Organic Learning Material](https://www.stnewhorizons.org/ai/tech/tech_society_02494.md) - `tech_society_02494` - tier 4, cost 5,500
+- [Perfected Cloning](https://www.stnewhorizons.org/ai/tech/tech_society_mass_471.md) - `tech_society_mass_471` - tier 4, cost 5,500
+- [Planetary Cloning Complex](https://www.stnewhorizons.org/ai/tech/tech_society_21612.md) - `tech_society_21612` - tier 4, cost 5,500
+- [University Planet](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1050.md) - `tech_society_biology_1050` - tier 4, cost 5,500, rare
+- [Xeno Compatibility](https://www.stnewhorizons.org/ai/tech/tech_society_12538.md) - `tech_society_12538` - tier 4, cost 5,500
+- [Bio Field Co-ordination](https://www.stnewhorizons.org/ai/tech/tech_undine_coordination.md) - `tech_undine_coordination` - tier 5, cost 8,400
+- [Bureau of Cultural Exchange](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1005.md) - `tech_society_biology_1005` - tier 5, cost 8,400
+- [Eco Simulation](https://www.stnewhorizons.org/ai/tech/tech_society_12545.md) - `tech_society_12545` - tier 5, cost 8,400
+- [Embassy World](https://www.stnewhorizons.org/ai/tech/tech_society_21511.md) - `tech_society_21511` - tier 5, cost 8,400, rare
+- [Improved Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_improved_477.md) - `tech_society_improved_477` - tier 5, cost 8,400
+- [Mass-Scale Cloning](https://www.stnewhorizons.org/ai/tech/tech_society_12518.md) - `tech_society_12518` - tier 5, cost 8,400
+- [Ministry of Public Enlightenment](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1013.md) - `tech_society_biology_1013` - tier 5, cost 8,400
+- [Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_5.md) - `tech_undine_torpedo_5` - tier 5, cost 8,400
+- [Predictive Tutoring](https://www.stnewhorizons.org/ai/tech/tech_society_predictive_454.md) - `tech_society_predictive_454` - tier 5, cost 8,400
+- [Self-Aware Ship Material](https://www.stnewhorizons.org/ai/tech/tech_society_02495.md) - `tech_society_02495` - tier 5, cost 8,400
+- [Stasis Nutrient Storage Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_12511.md) - `tech_society_12511` - tier 5, cost 8,400
+- [The Secret History of the D'Arsay](https://www.stnewhorizons.org/ai/tech/tech_darsay_history.md) - `tech_darsay_history` - tier 5, cost 8,400, rare
+- [Trans-Stellar Hotel Alliance](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1025.md) - `tech_society_biology_1025` - tier 5, cost 8,400
+- [Zero-G Research Centre](https://www.stnewhorizons.org/ai/tech/tech_society_zero-g_449.md) - `tech_society_zero-g_449` - tier 5, cost 8,400
+- [Birth Pools](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1078.md) - `tech_society_biology_1078` - tier 6, cost 12,000
+- [Communal Urban Planning](https://www.stnewhorizons.org/ai/tech/tech_society_12426.md) - `tech_society_12426` - tier 6, cost 12,000, rare
+- [Cross-Breeding](https://www.stnewhorizons.org/ai/tech/tech_cross_breeding.md) - `tech_cross_breeding` - tier 6, cost 12,000, rare
+- [Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_6.md) - `tech_undine_torpedo_6` - tier 6, cost 12,000
+- [Galactic Administration](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_356.md) - `tech_society_galactic_356` - tier 6, cost 12,000
+- [Interstellar Trade Association](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_427.md) - `tech_society_interstellar_427` - tier 6, cost 12,000
+- [Memory Engram Interface](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1061.md) - `tech_society_biology_1061` - tier 6, cost 12,000
+- [Selected Lineage](https://www.stnewhorizons.org/ai/tech/tech_society_selected_470.md) - `tech_society_selected_470` - tier 6, cost 12,000
+- [Sentient Human Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_sentient_464.md) - `tech_society_sentient_464` - tier 6, cost 12,000
+- [Vacuum-Grade Tissue](https://www.stnewhorizons.org/ai/tech/tech_society_21646.md) - `tech_society_21646` - tier 6, cost 12,000
+- [Will to Power](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1020.md) - `tech_society_biology_1020` - tier 6, cost 12,000
+- [Xenobotany](https://www.stnewhorizons.org/ai/tech/tech_society_xenobotany_482.md) - `tech_society_xenobotany_482` - tier 6, cost 12,000
+- [Bio-Molecular Cybernetics](https://www.stnewhorizons.org/ai/tech/tech_society_bio-molecular_457.md) - `tech_society_bio-molecular_457` - tier 7, cost 16,300
+- [Biomass Farm](https://www.stnewhorizons.org/ai/tech/tech_society_12549.md) - `tech_society_12549` - tier 7, cost 16,300, rare
+- [Capacity Boosters](https://www.stnewhorizons.org/ai/tech/tech_society_capacity_472.md) - `tech_society_capacity_472` - tier 7, cost 16,300
+- [Chitin Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02496.md) - `tech_society_02496` - tier 7, cost 16,300
+- [Empathic Unity](https://www.stnewhorizons.org/ai/tech/tech_society_02472.md) - `tech_society_02472` - tier 7, cost 16,300, rare
+- [Gagarin Genetic Enhancements](https://www.stnewhorizons.org/ai/tech/tech_society_gagarin_458.md) - `tech_society_gagarin_458` - tier 7, cost 16,300, rare
+- [Galactic Market Economics](https://www.stnewhorizons.org/ai/tech/tech_society_02425.md) - `tech_society_02425` - tier 7, cost 16,300
+- [Genetic Engineering](https://www.stnewhorizons.org/ai/tech/tech_gene_tailoring.md) - `tech_gene_tailoring` - tier 7, cost 16,300, dangerous
+- [Regional Sector Archive](https://www.stnewhorizons.org/ai/tech/tech_society_12463.md) - `tech_society_12463` - tier 7, cost 16,300
+- [Risan Hospitality Practices](https://www.stnewhorizons.org/ai/tech/tech_society_21657.md) - `tech_society_21657` - tier 7, cost 16,300, rare
+- [Secret Military Police](https://www.stnewhorizons.org/ai/tech/tech_society_secret_436.md) - `tech_society_secret_436` - tier 7, cost 16,300
+- [Section 31 Agency](https://www.stnewhorizons.org/ai/tech/tech_society_s31.md) - `tech_society_s31` - tier 7, cost 16,300, rare
+- [Stimulant Diet](https://www.stnewhorizons.org/ai/tech/tech_society_stimulant_491.md) - `tech_society_stimulant_491` - tier 7, cost 16,300
+- [University Complex](https://www.stnewhorizons.org/ai/tech/tech_society_university_452.md) - `tech_society_university_452` - tier 7, cost 16,300
+- [Xeno Relations](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1008.md) - `tech_society_biology_1008` - tier 7, cost 16,300
+- [Adaptive Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_12464.md) - `tech_society_12464` - tier 8, cost 21,400
+- [Alpha Jem'Hadar Programme](https://www.stnewhorizons.org/ai/tech/tech_society_enhanced_478.md) - `tech_society_enhanced_478` - tier 8, cost 21,400
+- [Bioform Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_bioform_443.md) - `tech_society_bioform_443` - tier 8, cost 21,400, rare
+- [Central Quadrant Data Archive](https://www.stnewhorizons.org/ai/tech/tech_society_12466.md) - `tech_society_12466` - tier 8, cost 21,400, rare
+- [Deep DNA Resequencing](https://www.stnewhorizons.org/ai/tech/tech_society_deep_475.md) - `tech_society_deep_475` - tier 8, cost 21,400, dangerous
+- [Galactic Cuisine](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_433.md) - `tech_society_galactic_433` - tier 8, cost 21,400, rare
+- [Galactic Sponsorship Engineering](https://www.stnewhorizons.org/ai/tech/tech_society_12450.md) - `tech_society_12450` - tier 8, cost 21,400, rare
+- [Galactic Sponsorship Physics](https://www.stnewhorizons.org/ai/tech/tech_society_12448.md) - `tech_society_12448` - tier 8, cost 21,400, rare
+- [Galactic Sponsorship Programme](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_456.md) - `tech_society_galactic_456` - tier 8, cost 21,400, rare
+- [Galactic Sponsorship Society](https://www.stnewhorizons.org/ai/tech/tech_society_12449.md) - `tech_society_12449` - tier 8, cost 21,400, rare
+- [Jem'Hadar Fully Automated Cloning Vault](https://www.stnewhorizons.org/ai/tech/tech_society_12536.md) - `tech_society_12536` - tier 8, cost 21,400
+- [Mass Scale Modular Habitation Dome](https://www.stnewhorizons.org/ai/tech/tech_society_12550.md) - `tech_society_12550` - tier 8, cost 21,400, rare
+- [Nano-Vitality Crops](https://www.stnewhorizons.org/ai/tech/tech_society_nano-vitality_484.md) - `tech_society_nano-vitality_484` - tier 8, cost 21,400
+- [Paths of Industry](https://www.stnewhorizons.org/ai/tech/tech_society_12514.md) - `tech_society_12514` - tier 8, cost 21,400, rare
+- [Psionics](https://www.stnewhorizons.org/ai/tech/tech_telepathy.md) - `tech_telepathy` - tier 8, cost 21,400, rare
+- [Radical Longevity Treatments](https://www.stnewhorizons.org/ai/tech/tech_society_radical_453.md) - `tech_society_radical_453` - tier 8, cost 21,400
+- [Self-Polarizing Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02497.md) - `tech_society_02497` - tier 8, cost 21,400
+- [Tailored Biological Weapon](https://www.stnewhorizons.org/ai/tech/tech_society_biological_451.md) - `tech_society_biological_451` - tier 8, cost 21,400, dangerous
+- [The Emporium](https://www.stnewhorizons.org/ai/tech/tech_society_21532.md) - `tech_society_21532` - tier 8, cost 21,400, rare
+- [Vitality Boosters](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1070.md) - `tech_society_biology_1070` - tier 8, cost 21,400, rare
+- [Cell Revitalisation](https://www.stnewhorizons.org/ai/tech/tech_society_cell_465.md) - `tech_society_cell_465` - tier 9, cost 27,200
+- [Code of Hospitality](https://www.stnewhorizons.org/ai/tech/tech_society_code_431.md) - `tech_society_code_431` - tier 9, cost 27,200
+- [Counter-Espionage](https://www.stnewhorizons.org/ai/tech/tech_society_21517.md) - `tech_society_21517` - tier 9, cost 27,200
+- [Galactic Stock Exchange](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_388.md) - `tech_society_galactic_388` - tier 9, cost 27,200, rare
+- [Global Production Strategy](https://www.stnewhorizons.org/ai/tech/tech_society_12516.md) - `tech_society_12516` - tier 9, cost 27,200, rare
+- [Holographic Education](https://www.stnewhorizons.org/ai/tech/tech_society_holographic_461.md) - `tech_society_holographic_461` - tier 9, cost 27,200, rare
+- [Intelligent Algo-Traders](https://www.stnewhorizons.org/ai/tech/tech_society_21533.md) - `tech_society_21533` - tier 9, cost 27,200, rare
+- [Interstellar Research Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_21564.md) - `tech_society_21564` - tier 9, cost 27,200, rare
+- [Jem'Hadar Optimised Cloning Process](https://www.stnewhorizons.org/ai/tech/tech_society_21618.md) - `tech_society_21618` - tier 9, cost 27,200
+- [Large Scale Protein Grow House](https://www.stnewhorizons.org/ai/tech/tech_society_12547.md) - `tech_society_12547` - tier 9, cost 27,200
+- [Organic Buckyball Hull](https://www.stnewhorizons.org/ai/tech/tech_society_21649.md) - `tech_society_21649` - tier 9, cost 27,200
+- [Psycho-History](https://www.stnewhorizons.org/ai/tech/tech_society_psycho-history_444.md) - `tech_society_psycho-history_444` - tier 9, cost 27,200, rare
+- [Retroviral Genome Resequencing](https://www.stnewhorizons.org/ai/tech/tech_society_retrovirus_468.md) - `tech_society_retrovirus_468` - tier 9, cost 27,200, dangerous
+- [Self-Learning Eco-System](https://www.stnewhorizons.org/ai/tech/tech_society_21627.md) - `tech_society_21627` - tier 9, cost 27,200
+- [The Perfect Soldier](https://www.stnewhorizons.org/ai/tech/tech_society_the_476.md) - `tech_society_the_476` - tier 9, cost 27,200, dangerous
+- [Transcendence](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1065.md) - `tech_society_biology_1065` - tier 9, cost 27,200, rare
+- [Applied Precognition](https://www.stnewhorizons.org/ai/tech/tech_society_applied_462.md) - `tech_society_applied_462` - tier 10, cost 33,800, rare
+- [Everlasting Control](https://www.stnewhorizons.org/ai/tech/tech_society_21659.md) - `tech_society_21659` - tier 10, cost 33,800, rare
+- [Morphogenic Field](https://www.stnewhorizons.org/ai/tech/tech_society_morphegenic_474.md) - `tech_society_morphegenic_474` - tier 10, cost 33,800, dangerous
+- [New Frontiers](https://www.stnewhorizons.org/ai/tech/tech_society_21656.md) - `tech_society_21656` - tier 10, cost 33,800, rare
+- [Organic Diamond Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02498.md) - `tech_society_02498` - tier 10, cost 33,800
+- [Precognition Crime Prevention](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1066.md) - `tech_society_biology_1066` - tier 10, cost 33,800, rare
+- [Psionic Operatives](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1067.md) - `tech_society_biology_1067` - tier 10, cost 33,800, rare
+- [Stone of Gol](https://www.stnewhorizons.org/ai/tech/tech_society_12492.md) - `tech_society_12492` - tier 10, cost 33,800, rare
+- [Synthetic White Procedures](https://www.stnewhorizons.org/ai/tech/tech_society_12501.md) - `tech_society_12501` - tier 10, cost 33,800
+- [Targeted Gene Expressions](https://www.stnewhorizons.org/ai/tech/tech_society_targeted_473.md) - `tech_society_targeted_473` - tier 10, cost 33,800, dangerous
+- [Transgenic Crop](https://www.stnewhorizons.org/ai/tech/tech_society_transgenic_485.md) - `tech_society_transgenic_485` - tier 10, cost 33,800
+- [Transgenic Crops](https://www.stnewhorizons.org/ai/tech/tech_society_12551.md) - `tech_society_12551` - tier 10, cost 33,800, rare
+- [Xeno-Sociology](https://www.stnewhorizons.org/ai/tech/tech_society_12540.md) - `tech_society_12540` - tier 10, cost 33,800, rare

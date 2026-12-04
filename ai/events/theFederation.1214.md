@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.1214`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1214](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1214)
 
 ## Properties
@@ -34,11 +34,11 @@ Button text key: `theFederation.1214.a`
 ### Effects
 
 - **Target "united federation of planets":**
-  - Trigger event [theFederation.1215](theFederation.1215.md) after 2 days
+  - Trigger event [theFederation.1215](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) after 2 days
 
 ### Triggers events
 
-- [Branch Office Closed](theFederation.1215.md) (`theFederation.1215`)
+- [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) (`theFederation.1215`)
 
 ## Option 2 of 3: Remove the Office Angrily.
 
@@ -52,11 +52,11 @@ Button text key: `theFederation.1214.b`
   - Who: Event Target:United Federation Of Planets
   - `days = 600`
 - **Target "united federation of planets":**
-  - Trigger event [theFederation.1215](theFederation.1215.md) after 2 days
+  - Trigger event [theFederation.1215](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) after 2 days
 
 ### Triggers events
 
-- [Branch Office Closed](theFederation.1215.md) (`theFederation.1215`)
+- [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) (`theFederation.1215`)
 
 ## Option 3 of 3: We will not comply!
 
@@ -70,36 +70,36 @@ Button text key: `theFederation.1214.c`
   - Who: Event Target:United Federation Of Planets
   - `days = 600`
 - **Target "united federation of planets":**
-  - Trigger event [theFederation.1216](theFederation.1216.md) after 2 days
+  - Trigger event [theFederation.1216](https://www.stnewhorizons.org/ai/events/theFederation.1216.md) after 2 days
 
 ### Triggers events
 
-- [Branch Office Remains Open!](theFederation.1216.md) (`theFederation.1216`)
+- [Branch Office Remains Open!](https://www.stnewhorizons.org/ai/events/theFederation.1216.md) (`theFederation.1216`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Clearing Crime](theFederation.1213.md) (`theFederation.1213`) - via option 1 "Demand the Branch be closed."
+- [Clearing Crime](https://www.stnewhorizons.org/ai/events/theFederation.1213.md) (`theFederation.1213`) - via option 1 "Demand the Branch be closed."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Branch Office Closed](theFederation.1215.md) (`theFederation.1215`) - from option 1, option 2
-- [Branch Office Remains Open!](theFederation.1216.md) (`theFederation.1216`) - from option 3
+- [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) (`theFederation.1215`) - from option 1, option 2
+- [Branch Office Remains Open!](https://www.stnewhorizons.org/ai/events/theFederation.1216.md) (`theFederation.1216`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Clearing Crime](theFederation.1213.md) (`theFederation.1213`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Clearing Crime](https://www.stnewhorizons.org/ai/events/theFederation.1213.md) (`theFederation.1213`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Clearing Crime](theFederation.1213.md) (`theFederation.1213`)
-- depth 1: [Incoming Demand!](theFederation.1214.md) (`theFederation.1214`) <- **this event**
-- depth 2: [Branch Office Closed](theFederation.1215.md) (`theFederation.1215`)
-- depth 2: [Branch Office Remains Open!](theFederation.1216.md) (`theFederation.1216`)
+- depth 0: [Clearing Crime](https://www.stnewhorizons.org/ai/events/theFederation.1213.md) (`theFederation.1213`)
+- depth 1: [Incoming Demand!](https://www.stnewhorizons.org/ai/events/theFederation.1214.md) (`theFederation.1214`) <- **this event**
+- depth 2: [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) (`theFederation.1215`)
+- depth 2: [Branch Office Remains Open!](https://www.stnewhorizons.org/ai/events/theFederation.1216.md) (`theFederation.1216`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

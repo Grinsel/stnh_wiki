@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.6201`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6201](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6201)
 
 ## Properties
@@ -41,11 +41,11 @@ Button text key: `STH_borg.6201.a`
   - Destroy Ship: THIS
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_borg.6006](STH_borg.6006.md) after 1 days
+    - Trigger event [STH_borg.6006](https://www.stnewhorizons.org/ai/events/STH_borg.6006.md) after 1 days
 
 ### Triggers events
 
-- [Assimilation target destroyed](STH_borg.6006.md) (`STH_borg.6006`)
+- [Assimilation target destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.6006.md) (`STH_borg.6006`)
 
 ## Option 2 of 2: Prepare to defend the ship.
 
@@ -56,58 +56,58 @@ Button text key: `STH_borg.6201.b`
 - **Target "borg invaded ship":**
   - Apply modifier **"Ship under threat of assimilation"**
 - **The source:**
-  - Trigger event [STH_borg.6203](STH_borg.6203.md) after 1 days
+  - Trigger event [STH_borg.6203](https://www.stnewhorizons.org/ai/events/STH_borg.6203.md) after 1 days
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **70:**
       - **The source:**
-        - Trigger event [STH_borg.6208](STH_borg.6208.md) after 5 days
+        - Trigger event [STH_borg.6208](https://www.stnewhorizons.org/ai/events/STH_borg.6208.md) after 5 days
       - **Modifier:**
         - `factor = 0.5`
         - Has Edict: Edict Anti Borg Assimilation
     - **30:**
       - **The source:**
-        - Trigger event [STH_borg.6207](STH_borg.6207.md) after 5 days
-      - Trigger event [STH_borg.6206](STH_borg.6206.md) after 5 days
+        - Trigger event [STH_borg.6207](https://www.stnewhorizons.org/ai/events/STH_borg.6207.md) after 5 days
+      - Trigger event [STH_borg.6206](https://www.stnewhorizons.org/ai/events/STH_borg.6206.md) after 5 days
 
 ### Triggers events
 
-- [Assimilation Protocol Engaged](STH_borg.6203.md) (`STH_borg.6203`)
-- [Ship repelled Borg invasion](STH_borg.6206.md) (`STH_borg.6206`)
-- [Assimilation target lost](STH_borg.6207.md) (`STH_borg.6207`)
-- [`STH_borg.6208`](STH_borg.6208.md)
+- [Assimilation Protocol Engaged](https://www.stnewhorizons.org/ai/events/STH_borg.6203.md) (`STH_borg.6203`)
+- [Ship repelled Borg invasion](https://www.stnewhorizons.org/ai/events/STH_borg.6206.md) (`STH_borg.6206`)
+- [Assimilation target lost](https://www.stnewhorizons.org/ai/events/STH_borg.6207.md) (`STH_borg.6207`)
+- [`STH_borg.6208`](https://www.stnewhorizons.org/ai/events/STH_borg.6208.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_borg.6200`](STH_borg.6200.md) - via its own effects (not a specific option)
+- [`STH_borg.6200`](https://www.stnewhorizons.org/ai/events/STH_borg.6200.md) - via its own effects (not a specific option)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Assimilation target destroyed](STH_borg.6006.md) (`STH_borg.6006`) - from option 1
-- [Assimilation Protocol Engaged](STH_borg.6203.md) (`STH_borg.6203`) - from option 2
-- [Ship repelled Borg invasion](STH_borg.6206.md) (`STH_borg.6206`) - from option 2
-- [Assimilation target lost](STH_borg.6207.md) (`STH_borg.6207`) - from option 2
-- [`STH_borg.6208`](STH_borg.6208.md) - from option 2
+- [Assimilation target destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.6006.md) (`STH_borg.6006`) - from option 1
+- [Assimilation Protocol Engaged](https://www.stnewhorizons.org/ai/events/STH_borg.6203.md) (`STH_borg.6203`) - from option 2
+- [Ship repelled Borg invasion](https://www.stnewhorizons.org/ai/events/STH_borg.6206.md) (`STH_borg.6206`) - from option 2
+- [Assimilation target lost](https://www.stnewhorizons.org/ai/events/STH_borg.6207.md) (`STH_borg.6207`) - from option 2
+- [`STH_borg.6208`](https://www.stnewhorizons.org/ai/events/STH_borg.6208.md) - from option 2
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_borg.6200`](STH_borg.6200.md); this event is at depth 1.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_borg.6200`](https://www.stnewhorizons.org/ai/events/STH_borg.6200.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.6200`](STH_borg.6200.md)
-- depth 1: [Borg presence detected on our ship](STH_borg.6201.md) (`STH_borg.6201`) <- **this event**
-- depth 2: [Assimilation target destroyed](STH_borg.6006.md) (`STH_borg.6006`)
-- depth 2: [Assimilation Protocol Engaged](STH_borg.6203.md) (`STH_borg.6203`)
-- depth 2: [Ship repelled Borg invasion](STH_borg.6206.md) (`STH_borg.6206`)
-- depth 2: [Assimilation target lost](STH_borg.6207.md) (`STH_borg.6207`)
-- depth 2: [`STH_borg.6208`](STH_borg.6208.md)
-- depth 3: [Ship lost to the Borg Collective](STH_borg.6205.md) (`STH_borg.6205`)
+- depth 0: [`STH_borg.6200`](https://www.stnewhorizons.org/ai/events/STH_borg.6200.md)
+- depth 1: [Borg presence detected on our ship](https://www.stnewhorizons.org/ai/events/STH_borg.6201.md) (`STH_borg.6201`) <- **this event**
+- depth 2: [Assimilation target destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.6006.md) (`STH_borg.6006`)
+- depth 2: [Assimilation Protocol Engaged](https://www.stnewhorizons.org/ai/events/STH_borg.6203.md) (`STH_borg.6203`)
+- depth 2: [Ship repelled Borg invasion](https://www.stnewhorizons.org/ai/events/STH_borg.6206.md) (`STH_borg.6206`)
+- depth 2: [Assimilation target lost](https://www.stnewhorizons.org/ai/events/STH_borg.6207.md) (`STH_borg.6207`)
+- depth 2: [`STH_borg.6208`](https://www.stnewhorizons.org/ai/events/STH_borg.6208.md)
+- depth 3: [Ship lost to the Borg Collective](https://www.stnewhorizons.org/ai/events/STH_borg.6205.md) (`STH_borg.6205`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

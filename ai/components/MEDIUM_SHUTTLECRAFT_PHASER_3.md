@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_SHUTTLECRAFT_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SHUTTLECRAFT_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SHUTTLECRAFT_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Coherent Phaser III: 34 Gigawatts
 
 Technologies required to use this component:
 
-- [Quad-Interlinked Phaser Blaster](../tech/tech_physics_quad-interlinked_162.md) (`tech_physics_quad-interlinked_162`)
+- [Quad-Interlinked Phaser Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_quad-interlinked_162.md) (`tech_physics_quad-interlinked_162`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Coherent Phaser II](MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`)
+- **Upgraded from:** [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`)
 
 ## Same component set (2)
 
 Other components in set `SHUTTLECRAFT_PHASER_3`:
 
-- [Heavy Coherent Phaser III](LARGE_SHUTTLECRAFT_PHASER_3.md) (`LARGE_SHUTTLECRAFT_PHASER_3`) - Large
-- [Light Coherent Phaser III](SMALL_SHUTTLECRAFT_PHASER_3.md) (`SMALL_SHUTTLECRAFT_PHASER_3`) - Small
+- [Heavy Coherent Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_3.md) (`LARGE_SHUTTLECRAFT_PHASER_3`) - Large
+- [Light Coherent Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_SHUTTLECRAFT_PHASER_3.md) (`SMALL_SHUTTLECRAFT_PHASER_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

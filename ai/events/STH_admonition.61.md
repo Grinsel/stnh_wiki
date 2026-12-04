@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.61`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.61](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.61)
 
 ## Properties
@@ -33,17 +33,17 @@ Button text key: `STH_admonition.61.a`
 
 Events that fire this event:
 
-- [Ferengi Pirates Sighted near Borg Cube](STH_admonition.60.md) (`STH_admonition.60`) - via option 1 "Understood."
+- [Ferengi Pirates Sighted near Borg Cube](https://www.stnewhorizons.org/ai/events/STH_admonition.60.md) (`STH_admonition.60`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Ferengi Pirates Sighted near Borg Cube](STH_admonition.60.md) (`STH_admonition.60`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Ferengi Pirates Sighted near Borg Cube](https://www.stnewhorizons.org/ai/events/STH_admonition.60.md) (`STH_admonition.60`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ferengi Pirates Sighted near Borg Cube](STH_admonition.60.md) (`STH_admonition.60`)
-- depth 1: [Incoming Message](STH_admonition.61.md) (`STH_admonition.61`) <- **this event**
+- depth 0: [Ferengi Pirates Sighted near Borg Cube](https://www.stnewhorizons.org/ai/events/STH_admonition.60.md) (`STH_admonition.60`)
+- depth 1: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_admonition.61.md) (`STH_admonition.61`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_research_node`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_node](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_node)
 
 ## Properties
@@ -43,12 +43,12 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](../resources/physics_research.md) (`physics_research`) +1, [Society Research](../resources/society_research.md) (`society_research`) +1
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +1, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 - **Modifies resources (3):**
-  - +4% Output of [Engineering Research](../resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, planet modifier)
-  - +4% Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_researchers_physics_research_produces_mult`, planet modifier)
-  - +4% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_researchers_society_research_produces_mult`, planet modifier)
+  - +4% Output of [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, planet modifier)
+  - +4% Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_researchers_physics_research_produces_mult`, planet modifier)
+  - +4% Output of [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) (`planet_researchers_society_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -76,4 +76,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

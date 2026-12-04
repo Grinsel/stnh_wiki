@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `space_building_undine_1`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_undine_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_undine_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Unity Building Amidst the vastness of space, a hive node stands as a testament t
 
 All of these technologies must be researched before the building becomes available:
 
-- [Hive Cluster](../tech/tech_society_12705.md) (`tech_society_12705`)
+- [Hive Cluster](https://www.stnewhorizons.org/ai/tech/tech_society_12705.md) (`tech_society_12705`)
 
 ## Upgrades To
 
-- [Undine Hive Junction](space_building_undine_2.md) (`space_building_undine_2`)
+- [Undine Hive Junction](https://www.stnewhorizons.org/ai/buildings/space_building_undine_2.md) (`space_building_undine_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Undine Hive Node](space_building_undine_1.md) (`space_building_undine_1`) (this building)
-2. [Undine Hive Junction](space_building_undine_2.md) (`space_building_undine_2`)
-3. [Undine Hive Conflux](space_building_undine_3.md) (`space_building_undine_3`)
-4. [Undine Hive Hub](space_building_undine_4.md) (`space_building_undine_4`)
+1. [Undine Hive Node](https://www.stnewhorizons.org/ai/buildings/space_building_undine_1.md) (`space_building_undine_1`) (this building)
+2. [Undine Hive Junction](https://www.stnewhorizons.org/ai/buildings/space_building_undine_2.md) (`space_building_undine_2`)
+3. [Undine Hive Conflux](https://www.stnewhorizons.org/ai/buildings/space_building_undine_3.md) (`space_building_undine_3`)
+4. [Undine Hive Hub](https://www.stnewhorizons.org/ai/buildings/space_building_undine_4.md) (`space_building_undine_4`)
 
 ## Resources
 
@@ -56,14 +56,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Psi Master](../jobs/administrator_UND.md) (`administrator_UND`): +200 (planet modifier)
+- [Psi Master](https://www.stnewhorizons.org/ai/jobs/administrator_UND.md) (`administrator_UND`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

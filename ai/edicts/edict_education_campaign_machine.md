@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_education_campaign_machine`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_education_campaign_machine](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_education_campaign_machine)
 
 ## Properties
@@ -23,7 +23,7 @@ Supporting the most effective drones with improved processing priority and suppl
 
 Technologies that must be researched before this edict is available:
 
-- [Alcove Array](../tech/tech_society_12346.md) (`tech_society_12346`)
+- [Alcove Array](https://www.stnewhorizons.org/ai/tech/tech_society_12346.md) (`tech_society_12346`)
 
 ## Resources
 
@@ -55,8 +55,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

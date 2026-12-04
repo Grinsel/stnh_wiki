@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.40`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.40](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.40)
 
 ## Properties
@@ -54,20 +54,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`fircon.30`](fircon.30.md) - via its own effects (not a specific option)
+- [`fircon.30`](https://www.stnewhorizons.org/ai/events/fircon.30.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`fircon.30`](fircon.30.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`fircon.30`](https://www.stnewhorizons.org/ai/events/fircon.30.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`fircon.30`](fircon.30.md)
-- depth 1: [`communications_spread.4`](communications_spread.4.md)
-- depth 1: [`fircon.25`](fircon.25.md)
-- depth 1: [`fircon.5`](fircon.5.md)
-- depth 1: [`preftl.40`](preftl.40.md) <- **this event**
+- depth 0: [`fircon.30`](https://www.stnewhorizons.org/ai/events/fircon.30.md)
+- depth 1: [`communications_spread.4`](https://www.stnewhorizons.org/ai/events/communications_spread.4.md)
+- depth 1: [`fircon.25`](https://www.stnewhorizons.org/ai/events/fircon.25.md)
+- depth 1: [`fircon.5`](https://www.stnewhorizons.org/ai/events/fircon.5.md)
+- depth 1: [`preftl.40`](https://www.stnewhorizons.org/ai/events/preftl.40.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

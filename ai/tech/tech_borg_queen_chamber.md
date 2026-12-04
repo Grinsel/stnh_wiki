@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_borg_queen_chamber`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_borg_queen_chamber](https://www.stnewhorizons.org/tech.html?focus=tech_borg_queen_chamber)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [The Living Hive](tech_society_biology_1768.md) (`tech_society_biology_1768`)
+- [The Living Hive](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1768.md) (`tech_society_biology_1768`)
 
 ## Effects
 
@@ -52,11 +52,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (5)
 
-- [Assimilation Facility](../buildings/building_borg_assimilation_1.md) (`building_borg_assimilation_1`)
-- [Local Node](../buildings/building_borg_capital_2.md) (`building_borg_capital_2`)
-- [Drone Repurposing Centre I](../buildings/building_borg_mustering_1.md) (`building_borg_mustering_1`)
-- [Nanite Foundry I](../buildings/building_nanite_factory_1.md) (`building_nanite_factory_1`)
-- [Secondary Maturation Chamber](../buildings/space_building_nursery_1.md) (`space_building_nursery_1`)
+- [Assimilation Facility](https://www.stnewhorizons.org/ai/buildings/building_borg_assimilation_1.md) (`building_borg_assimilation_1`)
+- [Local Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_2.md) (`building_borg_capital_2`)
+- [Drone Repurposing Centre I](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_1.md) (`building_borg_mustering_1`)
+- [Nanite Foundry I](https://www.stnewhorizons.org/ai/buildings/building_nanite_factory_1.md) (`building_nanite_factory_1`)
+- [Secondary Maturation Chamber](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_1.md) (`space_building_nursery_1`)
 
 ## Faction availability
 
@@ -66,4 +66,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

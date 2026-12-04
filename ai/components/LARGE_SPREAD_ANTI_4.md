@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_SPREAD_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SPREAD_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SPREAD_ANTI_4)
 
 ## Properties
@@ -36,7 +36,7 @@ Heavy Resonance Cutting Beam V: 2060 Gigawatts
 
 Technologies required to use this component:
 
-- [Red Field](../tech/tech_physics_01909.md) (`tech_physics_01909`)
+- [Red Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01909.md) (`tech_physics_01909`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Gluon Cannon](LARGE_POSITRON_CANNON_ANTI_3.md) (`LARGE_POSITRON_CANNON_ANTI_3`)
-- **Upgraded from:** [Heavy Antimatter Spread II](LARGE_SPREAD_ANTI_3.md) (`LARGE_SPREAD_ANTI_3`)
+- **Upgrades to:** [Heavy Gluon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_3.md) (`LARGE_POSITRON_CANNON_ANTI_3`)
+- **Upgraded from:** [Heavy Antimatter Spread II](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_3.md) (`LARGE_SPREAD_ANTI_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_deflector_1`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_deflector_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_deflector_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [YPS Antimatter Intermix Warp Reactor](../tech/tech_physics_field_manipulation_136.md) (`tech_physics_field_manipulation_136`)
+- [YPS Antimatter Intermix Warp Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_136.md) (`tech_physics_field_manipulation_136`)
 
 ## Resources
 
@@ -51,9 +51,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Tachyon-Enriched Navigational Deflector](utility_large_deflector_2.md) (`utility_large_deflector_2`)
-- **Upgrade path from here:** Secondary Navigational Deflector -> [Tachyon-Enriched Navigational Deflector](utility_large_deflector_2.md) (`utility_large_deflector_2`) -> [Interplexing Navigational Deflector](utility_large_deflector_3.md) (`utility_large_deflector_3`)
+- **Upgrades to:** [Tachyon-Enriched Navigational Deflector](https://www.stnewhorizons.org/ai/components/utility_large_deflector_2.md) (`utility_large_deflector_2`)
+- **Upgrade path from here:** Secondary Navigational Deflector -> [Tachyon-Enriched Navigational Deflector](https://www.stnewhorizons.org/ai/components/utility_large_deflector_2.md) (`utility_large_deflector_2`) -> [Interplexing Navigational Deflector](https://www.stnewhorizons.org/ai/components/utility_large_deflector_3.md) (`utility_large_deflector_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.31`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.31](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.31)
 
 ## Properties
@@ -59,22 +59,22 @@ Button text key: `STH_synthetics.31.a`
 
 Events that fire this event:
 
-- [Incoming Transmission](STH_synthetics.29.md) (`STH_synthetics.29`) - via option 2 "Offer Latinum.", option 3 "Offer Energy.", option 4 "Offer Dilithium.", option 5 "Let us in or we shall make you regret it."
-- [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`) - via option 1 "Accept the offer.", option 2 "Reluctantly accept."
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) (`STH_synthetics.29`) - via option 2 "Offer Latinum.", option 3 "Offer Energy.", option 4 "Offer Dilithium.", option 5 "Let us in or we shall make you regret it."
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`) - via option 1 "Accept the offer.", option 2 "Reluctantly accept."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`); this event is at depth 4.
+Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`)
-- depth 1: [`STH_synthetics.26`](STH_synthetics.26.md)
-- depth 2: [The Impossible Box](STH_synthetics.28.md) (`STH_synthetics.28`)
-- depth 3: [Incoming Transmission](STH_synthetics.29.md) (`STH_synthetics.29`)
-- depth 4: [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- depth 4: [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`) <- **this event**
+- depth 0: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`)
+- depth 1: [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md)
+- depth 2: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.28.md) (`STH_synthetics.28`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) (`STH_synthetics.29`)
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

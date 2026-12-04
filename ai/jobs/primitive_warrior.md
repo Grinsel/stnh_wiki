@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_warrior`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_warrior](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_warrior)
 
 ## Info
@@ -47,8 +47,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_w
 
 ### Buildings (1)
 
-- [Stone Palaces](../buildings/building_stone_palace.md) (`building_stone_palace`): +100 (planet modifier)
+- [Stone Palaces](https://www.stnewhorizons.org/ai/buildings/building_stone_palace.md) (`building_stone_palace`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

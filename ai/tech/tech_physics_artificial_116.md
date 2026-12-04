@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_artificial_116`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_artificial_116](https://www.stnewhorizons.org/tech.html?focus=tech_physics_artificial_116)
 
 ## Properties
@@ -26,16 +26,16 @@ Krieger waves are a promising means of generating power outside normal nuclear r
 
 All of these must be researched first:
 
-- [Deuterium/Tritium Reaction Reactor](tech_physics_pure_57.md) (`tech_physics_pure_57`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Deuterium/Tritium Reaction Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_pure_57.md) (`tech_physics_pure_57`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Quantum Energy States](tech_physics_quantum_114.md) (`tech_physics_quantum_114`)
-- [Synchronous Fusion Injection](tech_physics_synchronous_59.md) (`tech_physics_synchronous_59`)
-- [Thalaron Weapons](tech_physics_thalaron_211.md) (`tech_physics_thalaron_211`)
+- [Quantum Energy States](https://www.stnewhorizons.org/ai/tech/tech_physics_quantum_114.md) (`tech_physics_quantum_114`)
+- [Synchronous Fusion Injection](https://www.stnewhorizons.org/ai/tech/tech_physics_synchronous_59.md) (`tech_physics_synchronous_59`)
+- [Thalaron Weapons](https://www.stnewhorizons.org/ai/tech/tech_physics_thalaron_211.md) (`tech_physics_thalaron_211`)
 
 ## Effects
 
@@ -55,8 +55,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Planetary Power Grid](../buildings/building_power_plant_3.md) (`building_power_plant_3`)
+- [Planetary Power Grid](https://www.stnewhorizons.org/ai/buildings/building_power_plant_3.md) (`building_power_plant_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

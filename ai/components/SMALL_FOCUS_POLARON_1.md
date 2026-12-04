@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_FOCUS_POLARON_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_FOCUS_POLARON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_FOCUS_POLARON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Focused Polaron Beam: 31 Gigawatts
 
 Technologies required to use this component:
 
-- [Focused Polaron Beam](../tech/tech_physics_focused_296.md) (`tech_physics_focused_296`)
+- [Focused Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_focused_296.md) (`tech_physics_focused_296`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Focused Polaron Beam II](SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`)
-- **Upgrade path from here:** Light Focused Polaron Beam -> [Light Focused Polaron Beam II](SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`) -> [Light Focused Polaron Beam III](SMALL_FOCUS_POLARON_3.md) (`SMALL_FOCUS_POLARON_3`)
+- **Upgrades to:** [Light Focused Polaron Beam II](https://www.stnewhorizons.org/ai/components/SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`)
+- **Upgrade path from here:** Light Focused Polaron Beam -> [Light Focused Polaron Beam II](https://www.stnewhorizons.org/ai/components/SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`) -> [Light Focused Polaron Beam III](https://www.stnewhorizons.org/ai/components/SMALL_FOCUS_POLARON_3.md) (`SMALL_FOCUS_POLARON_3`)
 
 ## Same component set (1)
 
 Other components in set `FOCUS_POLARON_1`:
 
-- [Medium Focused Polaron Beam](MEDIUM_FOCUS_POLARON_1.md) (`MEDIUM_FOCUS_POLARON_1`) - Medium
+- [Medium Focused Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_FOCUS_POLARON_1.md) (`MEDIUM_FOCUS_POLARON_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

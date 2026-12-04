@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12545`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12545](https://www.stnewhorizons.org/tech.html?focus=tech_society_12545)
 
 ## Properties
@@ -26,13 +26,13 @@ Simulating the optimal growth conditions of a planet's surface whilst in deep sp
 
 All of these must be researched first:
 
-- [Triple-Stage Water Purification](tech_society_12543.md) (`tech_society_12543`)
+- [Triple-Stage Water Purification](https://www.stnewhorizons.org/ai/tech/tech_society_12543.md) (`tech_society_12543`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Large Scale Protein Grow House](tech_society_12547.md) (`tech_society_12547`)
+- [Large Scale Protein Grow House](https://www.stnewhorizons.org/ai/tech/tech_society_12547.md) (`tech_society_12547`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

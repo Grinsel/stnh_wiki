@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_emporium`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_emporium](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_emporium)
 
 ## Properties
@@ -38,13 +38,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Overlord Trader](../jobs/overlord_trader.md) (`overlord_trader`): +200 (triggered planet modifier, only while its condition is met)
+- [Overlord Trader](https://www.stnewhorizons.org/ai/jobs/overlord_trader.md) (`overlord_trader`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -5, [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -5, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -65,4 +65,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

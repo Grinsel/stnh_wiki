@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12917`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12917](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12917)
 
 ## Properties
@@ -26,7 +26,7 @@ The optimisation of all systems within the Helix allows it to grow to an extreme
 
 All of these must be researched first:
 
-- [Advanced Modular Station Designs](tech_engineering_12916.md) (`tech_engineering_12916`)
+- [Advanced Modular Station Designs](https://www.stnewhorizons.org/ai/tech/tech_engineering_12916.md) (`tech_engineering_12916`)
 
 ## Leads to
 
@@ -50,4 +50,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

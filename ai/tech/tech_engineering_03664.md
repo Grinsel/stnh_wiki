@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03664`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03664](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03664)
 
 ## Properties
@@ -26,19 +26,19 @@ The Romulan Star Empire cannot fall behind our neighbours. The Sword class shall
 
 All of these must be researched first:
 
-- [Reman Design Principles Incorporation](tech_engineering_03663.md) (`tech_engineering_03663`)
-- [Large Scale Shipyards](tech_engineering_12805.md) (`tech_engineering_12805`)
-- [Kahleh Light Fighter](tech_engineering_industry_1316.md) (`tech_engineering_industry_1316`)
+- [Reman Design Principles Incorporation](https://www.stnewhorizons.org/ai/tech/tech_engineering_03663.md) (`tech_engineering_03663`)
+- [Large Scale Shipyards](https://www.stnewhorizons.org/ai/tech/tech_engineering_12805.md) (`tech_engineering_12805`)
+- [Kahleh Light Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1316.md) (`tech_engineering_industry_1316`)
 
 ## Leads to (5)
 
 Technologies that list this one as a prerequisite:
 
-- [Scimitar Dual Cloaking Generator](tech_physics_11287.md) (`tech_physics_11287`)
-- [Scimitar Dual Cloaking Generator](tech_physics_11287b.md) (`tech_physics_11287b`)
-- [Scorpion Attack Fighter](tech_engineering_industry_1317.md) (`tech_engineering_industry_1317`)
-- [Thalaron Weapons](tech_physics_thalaron_211.md) (`tech_physics_thalaron_211`)
-- [Ultimate Interceptor Design](tech_engineering_03665.md) (`tech_engineering_03665`)
+- [Scimitar Dual Cloaking Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_11287.md) (`tech_physics_11287`)
+- [Scimitar Dual Cloaking Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_11287b.md) (`tech_physics_11287b`)
+- [Scorpion Attack Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1317.md) (`tech_engineering_industry_1317`)
+- [Thalaron Weapons](https://www.stnewhorizons.org/ai/tech/tech_physics_thalaron_211.md) (`tech_physics_thalaron_211`)
+- [Ultimate Interceptor Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03665.md) (`tech_engineering_03665`)
 
 ## Effects
 
@@ -61,9 +61,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Attack Wing II](../ships/rom_attack_wing_scorpion.md) (`rom_attack_wing_scorpion`)
-- [Scimitar](../ships/rom_sword_scimitar.md) (`rom_sword_scimitar`)
+- [Attack Wing II](https://www.stnewhorizons.org/ai/ships/rom_attack_wing_scorpion.md) (`rom_attack_wing_scorpion`)
+- [Scimitar](https://www.stnewhorizons.org/ai/ships/rom_sword_scimitar.md) (`rom_sword_scimitar`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

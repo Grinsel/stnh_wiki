@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.114`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.114](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.114)
 
 ## Properties
@@ -75,12 +75,12 @@ Button text key: `STH_dominion_story.114.a`
       - **Modifier:**
         - `factor = 2`
         - Set variable *"changeling_research"* = \[object Object\]
-      - Trigger event [STH_dominion_story.150](STH_dominion_story.150.md) after 7 days (random delay up to 2 days)
+      - Trigger event [STH_dominion_story.150](https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.md) after 7 days (random delay up to 2 days)
     - **20:**
       - **Modifier:**
         - `factor = 0.75`
         - Set variable *"changeling_research"* = \[object Object\]
-      - Trigger event [STH_dominion_story.151](STH_dominion_story.151.md) after 7 days (random delay up to 2 days)
+      - Trigger event [STH_dominion_story.151](https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.md) after 7 days (random delay up to 2 days)
     - **20:**
       - **If the following is true:**
         - **None of the following:**
@@ -88,9 +88,9 @@ Button text key: `STH_dominion_story.114.a`
             - Is Changeling Empire: **yes**
             - Has communications with The root scope -> The owner
       - **Then do:**
-        - Trigger event [STH_dominion_story.152](STH_dominion_story.152.md) after 7 days (random delay up to 2 days)
+        - Trigger event [STH_dominion_story.152](https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.md) after 7 days (random delay up to 2 days)
       - **Otherwise:**
-        - Trigger event [STH_dominion_story.153](STH_dominion_story.153.md) after 7 days (random delay up to 2 days)
+        - Trigger event [STH_dominion_story.153](https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.md) after 7 days (random delay up to 2 days)
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -169,33 +169,33 @@ hidden_effect = {
 
 ### Triggers events
 
-- [The Changeling](STH_dominion_story.150.md) (`STH_dominion_story.150`)
-- [The Changeling](STH_dominion_story.151.md) (`STH_dominion_story.151`)
-- [The Changeling](STH_dominion_story.152.md) (`STH_dominion_story.152`)
-- [The Changeling](STH_dominion_story.153.md) (`STH_dominion_story.153`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.md) (`STH_dominion_story.150`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.md) (`STH_dominion_story.151`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.md) (`STH_dominion_story.152`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.md) (`STH_dominion_story.153`)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [The Changeling](STH_dominion_story.150.md) (`STH_dominion_story.150`) - from option 1
-- [The Changeling](STH_dominion_story.151.md) (`STH_dominion_story.151`) - from option 1
-- [The Changeling](STH_dominion_story.152.md) (`STH_dominion_story.152`) - from option 1
-- [The Changeling](STH_dominion_story.153.md) (`STH_dominion_story.153`) - from option 1
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.md) (`STH_dominion_story.150`) - from option 1
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.md) (`STH_dominion_story.151`) - from option 1
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.md) (`STH_dominion_story.152`) - from option 1
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.md) (`STH_dominion_story.153`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [The Changeling](STH_dominion_story.114.md) (`STH_dominion_story.114`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.md) (`STH_dominion_story.114`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Changeling](STH_dominion_story.114.md) (`STH_dominion_story.114`) <- **this event**
-- depth 1: [The Changeling](STH_dominion_story.150.md) (`STH_dominion_story.150`)
-- depth 1: [The Changeling](STH_dominion_story.151.md) (`STH_dominion_story.151`)
-- depth 1: [The Changeling](STH_dominion_story.152.md) (`STH_dominion_story.152`)
-- depth 1: [The Changeling](STH_dominion_story.153.md) (`STH_dominion_story.153`)
-- depth 2: [\[From.GetName\]](STH_dominion_story.160.md) (`STH_dominion_story.160`)
-- depth 2: [The Changeling](STH_dominion_story.154.md) (`STH_dominion_story.154`)
+- depth 0: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.md) (`STH_dominion_story.114`) <- **this event**
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.md) (`STH_dominion_story.150`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.md) (`STH_dominion_story.151`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.md) (`STH_dominion_story.152`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.md) (`STH_dominion_story.153`)
+- depth 2: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_dominion_story.160.md) (`STH_dominion_story.160`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.154.md) (`STH_dominion_story.154`)
 
 ## Flags set by this event
 
@@ -203,4 +203,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

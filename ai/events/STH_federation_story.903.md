@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.903`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.903](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.903)
 
 ## Properties
@@ -47,27 +47,27 @@ Button text key: `STH_federation_story.903.a`
     - **Kill leader:**
       - Show Notification: **no**
 - **The owner:**
-  - Trigger event [STH_federation_story.915](STH_federation_story.915.md) after 30 days (random delay up to 10 days)
+  - Trigger event [STH_federation_story.915](https://www.stnewhorizons.org/ai/events/STH_federation_story.915.md) after 30 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Incoming Hail](STH_federation_story.915.md) (`STH_federation_story.915`)
+- [Incoming Hail](https://www.stnewhorizons.org/ai/events/STH_federation_story.915.md) (`STH_federation_story.915`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Hail](STH_federation_story.915.md) (`STH_federation_story.915`) - from option 1
+- [Incoming Hail](https://www.stnewhorizons.org/ai/events/STH_federation_story.915.md) (`STH_federation_story.915`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Contact lost with \[wok_ship.GetName\]](STH_federation_story.903.md) (`STH_federation_story.903`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Contact lost with \[wok_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_story.903.md) (`STH_federation_story.903`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Contact lost with \[wok_ship.GetName\]](STH_federation_story.903.md) (`STH_federation_story.903`) <- **this event**
-- depth 1: [Incoming Hail](STH_federation_story.915.md) (`STH_federation_story.915`)
+- depth 0: [Contact lost with \[wok_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_story.903.md) (`STH_federation_story.903`) <- **this event**
+- depth 1: [Incoming Hail](https://www.stnewhorizons.org/ai/events/STH_federation_story.915.md) (`STH_federation_story.915`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

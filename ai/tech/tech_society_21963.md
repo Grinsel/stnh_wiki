@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21963`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21963](https://www.stnewhorizons.org/tech.html?focus=tech_society_21963)
 
 ## Properties
@@ -26,13 +26,13 @@ The translation of dead languages is more an art than a science, with very littl
 
 All of these must be researched first:
 
-- [Archaeological Council](tech_society_21962.md) (`tech_society_21962`)
+- [Archaeological Council](https://www.stnewhorizons.org/ai/tech/tech_society_21962.md) (`tech_society_21962`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Ventanan Archaeology](tech_society_21964.md) (`tech_society_21964`)
+- [Ventanan Archaeology](https://www.stnewhorizons.org/ai/tech/tech_society_21964.md) (`tech_society_21964`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

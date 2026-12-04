@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3028`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3028](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3028)
 
 ## Properties
@@ -77,18 +77,18 @@ Button text key: `STH_galactic_features.3028.a`
 
 Events that fire this event:
 
-- [`STH_galactic_features.3027`](STH_galactic_features.3027.md) - via its own effects (not a specific option)
+- [`STH_galactic_features.3027`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.3027`](STH_galactic_features.3027.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.3027`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.3027`](STH_galactic_features.3027.md)
-- depth 1: [Failed to Reach Soran in Time](STH_galactic_features.3028.md) (`STH_galactic_features.3028`) <- **this event**
-- depth 1: [Wrong Choice of Planet](STH_galactic_features.3029.md) (`STH_galactic_features.3029`)
+- depth 0: [`STH_galactic_features.3027`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.md)
+- depth 1: [Failed to Reach Soran in Time](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3028.md) (`STH_galactic_features.3028`) <- **this event**
+- depth 1: [Wrong Choice of Planet](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3029.md) (`STH_galactic_features.3029`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `prey`
-- **Listed in:** [Jobs > purge](index.md)
+- **Listed in:** [Jobs > purge](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=prey](https://www.stnewhorizons.org/economy.html?tab=jobs&select=prey)
 
 ## Info
@@ -30,7 +30,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +3, [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) +0.5, [Unity](../resources/unity.md) (`unity`) +0.5
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +3, [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) +0.5, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +0.5
 
 ## Possible (pre-triggers)
 
@@ -59,4 +59,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

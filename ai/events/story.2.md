@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.2`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.2](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.2)
 
 ## Properties
@@ -107,22 +107,22 @@ Button text key: `FASCINATING`
 
 Events that fire this event:
 
-- [Asteroid Fauna](anomaly.10.md) (`anomaly.10`) - via its own effects (not a specific option)
-- [Atmospheric Ecosystem](anomaly.300.md) (`anomaly.300`) - via its own effects (not a specific option)
-- [Silicon Life Forms](anomaly.695.md) (`anomaly.695`) - via its own effects (not a specific option)
-- [Gigantic Skeleton](anomaly.2520.md) (`anomaly.2520`) - via its own effects (not a specific option)
+- [Asteroid Fauna](https://www.stnewhorizons.org/ai/events/anomaly.10.md) (`anomaly.10`) - via its own effects (not a specific option)
+- [Atmospheric Ecosystem](https://www.stnewhorizons.org/ai/events/anomaly.300.md) (`anomaly.300`) - via its own effects (not a specific option)
+- [Silicon Life Forms](https://www.stnewhorizons.org/ai/events/anomaly.695.md) (`anomaly.695`) - via its own effects (not a specific option)
+- [Gigantic Skeleton](https://www.stnewhorizons.org/ai/events/anomaly.2520.md) (`anomaly.2520`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Asteroid Fauna](anomaly.10.md) (`anomaly.10`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Asteroid Fauna](https://www.stnewhorizons.org/ai/events/anomaly.10.md) (`anomaly.10`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Asteroid Fauna](anomaly.10.md) (`anomaly.10`)
-- depth 1: [Contact Report: Deep Space Dwellers](story.2.md) (`story.2`) <- **this event**
-- depth 2: [Gigantic Skeleton](anomaly.2520.md) (`anomaly.2520`)
-- depth 2: [Atmospheric Ecosystem](anomaly.300.md) (`anomaly.300`)
-- depth 2: [Silicon Life Forms](anomaly.695.md) (`anomaly.695`)
+- depth 0: [Asteroid Fauna](https://www.stnewhorizons.org/ai/events/anomaly.10.md) (`anomaly.10`)
+- depth 1: [Contact Report: Deep Space Dwellers](https://www.stnewhorizons.org/ai/events/story.2.md) (`story.2`) <- **this event**
+- depth 2: [Gigantic Skeleton](https://www.stnewhorizons.org/ai/events/anomaly.2520.md) (`anomaly.2520`)
+- depth 2: [Atmospheric Ecosystem](https://www.stnewhorizons.org/ai/events/anomaly.300.md) (`anomaly.300`)
+- depth 2: [Silicon Life Forms](https://www.stnewhorizons.org/ai/events/anomaly.695.md) (`anomaly.695`)
 
 ## Flags set by this event
 
@@ -130,4 +130,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

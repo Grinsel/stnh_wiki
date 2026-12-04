@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.1`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.1](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.1)
 
 ## Properties
@@ -103,28 +103,28 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Grasping Vines](anomaly.90.md) (`anomaly.90`) - via option 1 "A triffidian menace."
-- [Old-Timey Tunes](anomaly.105.md) (`anomaly.105`) - via its own effects (not a specific option)
-- [Nimkip](anomaly.180.md) (`anomaly.180`) - via option 1 "Delightful."
-- [Ocean Beneath the Ice](anomaly.2510.md) (`anomaly.2510`) - via its own effects (not a specific option)
-- [Fragments of Life](anomaly.4005.md) (`anomaly.4005`) - via its own effects (not a specific option)
-- [Strength from Small Places](anomaly.4075.md) (`anomaly.4075`) - via its own effects (not a specific option)
+- [Grasping Vines](https://www.stnewhorizons.org/ai/events/anomaly.90.md) (`anomaly.90`) - via option 1 "A triffidian menace."
+- [Old-Timey Tunes](https://www.stnewhorizons.org/ai/events/anomaly.105.md) (`anomaly.105`) - via its own effects (not a specific option)
+- [Nimkip](https://www.stnewhorizons.org/ai/events/anomaly.180.md) (`anomaly.180`) - via option 1 "Delightful."
+- [Ocean Beneath the Ice](https://www.stnewhorizons.org/ai/events/anomaly.2510.md) (`anomaly.2510`) - via its own effects (not a specific option)
+- [Fragments of Life](https://www.stnewhorizons.org/ai/events/anomaly.4005.md) (`anomaly.4005`) - via its own effects (not a specific option)
+- [Strength from Small Places](https://www.stnewhorizons.org/ai/events/anomaly.4075.md) (`anomaly.4075`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [Ocean Beneath the Ice](anomaly.2510.md) (`anomaly.2510`); this event is at depth 1.
+Part of a chain of 9 events linked by triggering. Chain start: [Ocean Beneath the Ice](https://www.stnewhorizons.org/ai/events/anomaly.2510.md) (`anomaly.2510`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ocean Beneath the Ice](anomaly.2510.md) (`anomaly.2510`)
-- depth 1: [Contact Report: Simple Forms of Life](story.1.md) (`story.1`) <- **this event**
-- depth 2: [Old-Timey Tunes](anomaly.105.md) (`anomaly.105`)
-- depth 2: [Nimkip](anomaly.180.md) (`anomaly.180`)
-- depth 2: [Fragments of Life](anomaly.4005.md) (`anomaly.4005`)
-- depth 2: [Strength from Small Places](anomaly.4075.md) (`anomaly.4075`)
-- depth 2: [Grasping Vines](anomaly.90.md) (`anomaly.90`)
-- depth 3: [Strength from Small Places](anomaly.4076.md) (`anomaly.4076`)
-- depth 3: [Strength from Small Places](anomaly.4077.md) (`anomaly.4077`)
+- depth 0: [Ocean Beneath the Ice](https://www.stnewhorizons.org/ai/events/anomaly.2510.md) (`anomaly.2510`)
+- depth 1: [Contact Report: Simple Forms of Life](https://www.stnewhorizons.org/ai/events/story.1.md) (`story.1`) <- **this event**
+- depth 2: [Old-Timey Tunes](https://www.stnewhorizons.org/ai/events/anomaly.105.md) (`anomaly.105`)
+- depth 2: [Nimkip](https://www.stnewhorizons.org/ai/events/anomaly.180.md) (`anomaly.180`)
+- depth 2: [Fragments of Life](https://www.stnewhorizons.org/ai/events/anomaly.4005.md) (`anomaly.4005`)
+- depth 2: [Strength from Small Places](https://www.stnewhorizons.org/ai/events/anomaly.4075.md) (`anomaly.4075`)
+- depth 2: [Grasping Vines](https://www.stnewhorizons.org/ai/events/anomaly.90.md) (`anomaly.90`)
+- depth 3: [Strength from Small Places](https://www.stnewhorizons.org/ai/events/anomaly.4076.md) (`anomaly.4076`)
+- depth 3: [Strength from Small Places](https://www.stnewhorizons.org/ai/events/anomaly.4077.md) (`anomaly.4077`)
 
 ## Flags set by this event
 
@@ -132,4 +132,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

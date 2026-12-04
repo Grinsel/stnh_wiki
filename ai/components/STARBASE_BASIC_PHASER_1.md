@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BASIC_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Phaser: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Phasers](../tech/tech_phaser_1.md) (`tech_phaser_1`)
+- [Phasers](https://www.stnewhorizons.org/ai/tech/tech_phaser_1.md) (`tech_phaser_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Dedicated Phaser II](STARBASE_BASIC_PHASER_2.md) (`STARBASE_BASIC_PHASER_2`)
-- **Upgrade path from here:** Mounted Phaser -> [Mounted Dedicated Phaser II](STARBASE_BASIC_PHASER_2.md) (`STARBASE_BASIC_PHASER_2`) -> [Mounted Dedicated Phaser III](STARBASE_BASIC_PHASER_3.md) (`STARBASE_BASIC_PHASER_3`) -> [Mounted Dedicated Phaser IV](STARBASE_BASIC_PHASER_4.md) (`STARBASE_BASIC_PHASER_4`)
+- **Upgrades to:** [Mounted Dedicated Phaser II](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_2.md) (`STARBASE_BASIC_PHASER_2`)
+- **Upgrade path from here:** Mounted Phaser -> [Mounted Dedicated Phaser II](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_2.md) (`STARBASE_BASIC_PHASER_2`) -> [Mounted Dedicated Phaser III](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_3.md) (`STARBASE_BASIC_PHASER_3`) -> [Mounted Dedicated Phaser IV](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_PHASER_4.md) (`STARBASE_BASIC_PHASER_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

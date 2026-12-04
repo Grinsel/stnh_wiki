@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_breen_prime_city`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 1 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_breen_prime_city](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_breen_prime_city)
 
 ## Info
@@ -30,7 +30,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +5, [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +2
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +5, [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +2
 
 ## Drop Weight
 
@@ -40,4 +40,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

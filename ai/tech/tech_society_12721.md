@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12721`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12721](https://www.stnewhorizons.org/tech.html?focus=tech_society_12721)
 
 ## Properties
@@ -26,15 +26,15 @@ Feedback algorithms allow information that is passed to the main harmonisation c
 
 All of these must be researched first:
 
-- [Militarised Swarm Tactics](tech_society_12739.md) (`tech_society_12739`)
-- [Hive Confluence](tech_society_12740.md) (`tech_society_12740`)
+- [Militarised Swarm Tactics](https://www.stnewhorizons.org/ai/tech/tech_society_12739.md) (`tech_society_12739`)
+- [Hive Confluence](https://www.stnewhorizons.org/ai/tech/tech_society_12740.md) (`tech_society_12740`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Chromodynamic Power Cell](tech_society_12738.md) (`tech_society_12738`)
-- [Improved APU Assembly Automation](tech_society_21892.md) (`tech_society_21892`)
+- [Chromodynamic Power Cell](https://www.stnewhorizons.org/ai/tech/tech_society_12738.md) (`tech_society_12738`)
+- [Improved APU Assembly Automation](https://www.stnewhorizons.org/ai/tech/tech_society_21892.md) (`tech_society_21892`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

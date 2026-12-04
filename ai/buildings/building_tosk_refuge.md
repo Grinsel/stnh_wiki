@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_tosk_refuge`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_tosk_refuge](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_tosk_refuge)
 
 ## Properties
@@ -24,7 +24,7 @@ Unity Building A vast contained ecosystem where Tosk can roam free to create an 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Oschean Hunting Practices](../tech/tech_society_12347.md) (`tech_society_12347`)
+- [Oschean Hunting Practices](https://www.stnewhorizons.org/ai/tech/tech_society_12347.md) (`tech_society_12347`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Tosk](../jobs/tosk.md) (`tosk`): +500 (planet modifier)
+- [Tosk](https://www.stnewhorizons.org/ai/jobs/tosk.md) (`tosk`): +500 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -61,4 +61,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

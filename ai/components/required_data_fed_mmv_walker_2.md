@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_mmv_walker_2`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_mmv_walker_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_mmv_walker_2)
 
 ## Properties
@@ -78,7 +78,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Age of Discovery](../tech/tech_engineering_12353.md) (`tech_engineering_12353`)
+- [Age of Discovery](https://www.stnewhorizons.org/ai/tech/tech_engineering_12353.md) (`tech_engineering_12353`)
 
 ## Resources
 
@@ -96,14 +96,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Walker-Class Multi-Mission-Ship](required_data_fed_mmv_walker_1.md) (`required_data_fed_mmv_walker_1`)
+- **Upgraded from:** [Walker-Class Multi-Mission-Ship](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_walker_1.md) (`required_data_fed_mmv_walker_1`)
 
 ## Same component set (1)
 
 Other components in set `required_data_fed_mmv_walker`:
 
-- [Walker-Class Multi-Mission-Ship](required_data_fed_mmv_walker_1.md) (`required_data_fed_mmv_walker_1`) - Small
+- [Walker-Class Multi-Mission-Ship](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_walker_1.md) (`required_data_fed_mmv_walker_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

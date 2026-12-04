@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_FEDERATION_DELTA_4_LARGE`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_DELTA_4_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_DELTA_4_LARGE)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Delta Flyer Prototype](../tech/tech_engineering_industry_1305.md) (`tech_engineering_industry_1305`)
+- [Delta Flyer Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1305.md) (`tech_engineering_industry_1305`)
 
 ## Resources
 
@@ -55,8 +55,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Peregrine Assault Fighters Wing](HANGAR_FEDERATION_POD_4_LARGE.md) (`HANGAR_FEDERATION_POD_4_LARGE`)
+- **Upgraded from:** [Peregrine Assault Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_POD_4_LARGE.md) (`HANGAR_FEDERATION_POD_4_LARGE`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_nature_preserve_blocker`
-- **Listed in:** [Deposits > deposit_cat_blockers](groups/deposit-cat-blockers.md)
+- **Listed in:** [Deposits > deposit_cat_blockers](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-blockers.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_nature_preserve_blocker](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_nature_preserve_blocker)
 
 ## Info
@@ -36,4 +36,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

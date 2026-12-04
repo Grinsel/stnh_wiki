@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLATFORM_DARK_MATTER_REACTOR`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLATFORM_DARK_MATTER_REACTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=PLATFORM_DARK_MATTER_REACTOR)
 
 ## Properties
@@ -48,7 +48,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Zero Point Reactor](PLATFORM_ZERO_POINT_REACTOR.md) (`PLATFORM_ZERO_POINT_REACTOR`)
+- **Upgraded from:** [Zero Point Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_ZERO_POINT_REACTOR.md) (`PLATFORM_ZERO_POINT_REACTOR`)
 
 ## Same component set
 
@@ -56,4 +56,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

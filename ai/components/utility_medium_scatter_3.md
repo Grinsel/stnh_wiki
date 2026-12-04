@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_medium_scatter_3`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_scatter_3](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_scatter_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [FTL Scattershot Pattern](../tech/tech_physics_01528.md) (`tech_physics_01528`)
+- [FTL Scattershot Pattern](https://www.stnewhorizons.org/ai/tech/tech_physics_01528.md) (`tech_physics_01528`)
 
 ## Resources
 
@@ -51,9 +51,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Subspace Scatter Pattern](utility_medium_scatter_4.md) (`utility_medium_scatter_4`)
-- **Upgraded from:** [Field Burst Pattern](utility_medium_scatter_2.md) (`utility_medium_scatter_2`)
+- **Upgrades to:** [Subspace Scatter Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`)
+- **Upgraded from:** [Field Burst Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_2.md) (`utility_medium_scatter_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_story.1000`
-- **Listed in:** [Events > STH_ferengi_story](groups/sth-ferengi-story.md)
+- **Listed in:** [Events > STH_ferengi_story](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.1000](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.1000)
 
 ## Properties
@@ -72,14 +72,14 @@ Button text key: `STH_ferengi_story.1000.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_ferengi_story.1001](STH_ferengi_story.1001.md) after 360 days (random delay up to 60 days)
+      - Trigger event [STH_ferengi_story.1001](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) after 360 days (random delay up to 60 days)
     - **75:**
-      - Trigger event [STH_ferengi_story.1002](STH_ferengi_story.1002.md) after 360 days (random delay up to 60 days)
+      - Trigger event [STH_ferengi_story.1002](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) after 360 days (random delay up to 60 days)
 
 ### Triggers events
 
-- [Market Troubles Resolved](STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
-- [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
+- [Market Troubles Resolved](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
+- [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
 
 ## Option 2 of 3: Target some small investments.
 
@@ -99,14 +99,14 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_ferengi_story.1001](STH_ferengi_story.1001.md) after 360 days (random delay up to 60 days)
+      - Trigger event [STH_ferengi_story.1001](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) after 360 days (random delay up to 60 days)
     - **50:**
-      - Trigger event [STH_ferengi_story.1002](STH_ferengi_story.1002.md) after 360 days (random delay up to 60 days)
+      - Trigger event [STH_ferengi_story.1002](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) after 360 days (random delay up to 60 days)
 
 ### Triggers events
 
-- [Market Troubles Resolved](STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
-- [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
+- [Market Troubles Resolved](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
+- [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
 
 ## Option 3 of 3: Prepare a large investment package.
 
@@ -126,14 +126,14 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **75:**
-      - Trigger event [STH_ferengi_story.1001](STH_ferengi_story.1001.md) after 360 days (random delay up to 60 days)
+      - Trigger event [STH_ferengi_story.1001](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) after 360 days (random delay up to 60 days)
     - **25:**
-      - Trigger event [STH_ferengi_story.1002](STH_ferengi_story.1002.md) after 360 days (random delay up to 60 days)
+      - Trigger event [STH_ferengi_story.1002](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) after 360 days (random delay up to 60 days)
 
 ### Triggers events
 
-- [Market Troubles Resolved](STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
-- [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
+- [Market Troubles Resolved](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
+- [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
 
 ## Triggered by On-Actions
 
@@ -145,20 +145,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Market Troubles Resolved](STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`) - from option 1, option 2, option 3
-- [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`) - from option 1, option 2, option 3
+- [Market Troubles Resolved](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`) - from option 1, option 2, option 3
+- [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Market Troubles](STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Market Troubles](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Market Troubles](STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`) <- **this event**
-- depth 1: [Market Troubles Resolved](STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
-- depth 1: [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
-- depth 2: [Ferengi Great Monetary Collapse](STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`)
+- depth 0: [Market Troubles](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`) <- **this event**
+- depth 1: [Market Troubles Resolved](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
+- depth 1: [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
+- depth 2: [Ferengi Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

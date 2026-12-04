@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.3`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.3](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.3)
 
 ## Properties
@@ -81,34 +81,34 @@ Button text key: `STH_war.3.a`
   - Event Chain: War Planetary Invasion Chain
   - Location: Event Target:War Target Ship3 Saved
 - ***Behind the scenes:***
-  - Trigger event [STH_war.4](STH_war.4.md) after 500 days
+  - Trigger event [STH_war.4](https://www.stnewhorizons.org/ai/events/STH_war.4.md) after 500 days
 - Colossal Fixed Energy Reward: **yes**
 
 ### Triggers events
 
-- [Enemy Codes Changed](STH_war.4.md) (`STH_war.4`)
+- [Enemy Codes Changed](https://www.stnewhorizons.org/ai/events/STH_war.4.md) (`STH_war.4`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Planet Invasion Successful](STH_war.2.md) (`STH_war.2`) - via option 1 "OK."
+- [Planet Invasion Successful](https://www.stnewhorizons.org/ai/events/STH_war.2.md) (`STH_war.2`) - via option 1 "OK."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Enemy Codes Changed](STH_war.4.md) (`STH_war.4`) - from option 1
+- [Enemy Codes Changed](https://www.stnewhorizons.org/ai/events/STH_war.4.md) (`STH_war.4`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Planet Invasion Successful](STH_war.2.md) (`STH_war.2`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Planet Invasion Successful](https://www.stnewhorizons.org/ai/events/STH_war.2.md) (`STH_war.2`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Planet Invasion Successful](STH_war.2.md) (`STH_war.2`)
-- depth 1: [Strategic Target Identified](STH_war.3.md) (`STH_war.3`) <- **this event**
-- depth 2: [Enemy Codes Changed](STH_war.4.md) (`STH_war.4`)
+- depth 0: [Planet Invasion Successful](https://www.stnewhorizons.org/ai/events/STH_war.2.md) (`STH_war.2`)
+- depth 1: [Strategic Target Identified](https://www.stnewhorizons.org/ai/events/STH_war.3.md) (`STH_war.3`) <- **this event**
+- depth 2: [Enemy Codes Changed](https://www.stnewhorizons.org/ai/events/STH_war.4.md) (`STH_war.4`)
 
 ## Situation log event chains
 
@@ -119,7 +119,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_groundBattle1`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (3):** [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`), [Enemy Codes Changed](STH_war.4.md) (`STH_war.4`), [`STH_war.998`](STH_war.998.md)
+- **Other events referring to it (3):** [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`), [Enemy Codes Changed](https://www.stnewhorizons.org/ai/events/STH_war.4.md) (`STH_war.4`), [`STH_war.998`](https://www.stnewhorizons.org/ai/events/STH_war.998.md)
 
 ## Flags set by this event
 
@@ -127,4 +127,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

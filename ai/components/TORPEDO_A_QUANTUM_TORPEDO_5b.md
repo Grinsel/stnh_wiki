@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_QUANTUM_TORPEDO_5b`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_QUANTUM_TORPEDO_5b](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_QUANTUM_TORPEDO_5b)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Shield Piercing Quantum Torpedo: 90 Isotons
 
 Technologies required to use this component:
 
-- [Shield Damage Quantum Torpedo](../tech/tech_engineering_shield_671.md) (`tech_engineering_shield_671`)
+- [Shield Damage Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_shield_671.md) (`tech_engineering_shield_671`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Miniaturised Shield Piercing Quantum Torpedo II](TORPEDO_A_QUANTUM_TORPEDO_6b.md) (`TORPEDO_A_QUANTUM_TORPEDO_6b`)
-- **Upgrade path from here:** Miniaturised Shield Piercing Quantum Torpedo -> [Miniaturised Shield Piercing Quantum Torpedo II](TORPEDO_A_QUANTUM_TORPEDO_6b.md) (`TORPEDO_A_QUANTUM_TORPEDO_6b`) -> [Medium Shield Piercing Quantum Torpedo III](TORPEDO_A_QUANTUM_TORPEDO_7b.md) (`TORPEDO_A_QUANTUM_TORPEDO_7b`)
+- **Upgrades to:** [Miniaturised Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_A_QUANTUM_TORPEDO_6b.md) (`TORPEDO_A_QUANTUM_TORPEDO_6b`)
+- **Upgrade path from here:** Miniaturised Shield Piercing Quantum Torpedo -> [Miniaturised Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_A_QUANTUM_TORPEDO_6b.md) (`TORPEDO_A_QUANTUM_TORPEDO_6b`) -> [Medium Shield Piercing Quantum Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_A_QUANTUM_TORPEDO_7b.md) (`TORPEDO_A_QUANTUM_TORPEDO_7b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

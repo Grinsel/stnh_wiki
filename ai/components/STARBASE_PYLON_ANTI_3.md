@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_PYLON_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_PYLON_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_PYLON_ANTI_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Muon Cannon: 4470 Gigawatts
 
 Technologies required to use this component:
 
-- [Mounted Heavy Muon Cannon](../tech/tech_physics_01922.md) (`tech_physics_01922`)
+- [Mounted Heavy Muon Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01922.md) (`tech_physics_01922`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Gluon Cannon](STARBASE_PYLON_ANTI_4.md) (`STARBASE_PYLON_ANTI_4`)
-- **Upgraded from:** [Mounted Antimatter Beam](STARBASE_PYLON_ANTI_2.md) (`STARBASE_PYLON_ANTI_2`)
+- **Upgrades to:** [Mounted Gluon Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_ANTI_4.md) (`STARBASE_PYLON_ANTI_4`)
+- **Upgraded from:** [Mounted Antimatter Beam](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_ANTI_2.md) (`STARBASE_PYLON_ANTI_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

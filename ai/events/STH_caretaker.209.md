@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.209`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.209](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.209)
 
 ## Properties
@@ -134,7 +134,7 @@ The option is only shown if:
   - Remember this as target *"intrepidAdmiral_returned"*
 - Spawn Hero Ship VOY FED RET: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_caretaker.2000](STH_caretaker.2000.md) after 600 days (random delay up to 30 days)
+  - Trigger event [STH_caretaker.2000](https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.md) after 600 days (random delay up to 30 days)
 - **The newly created fleet:**
   - Transfer ownership to: The root scope -> The owner
   - **Set Location:**
@@ -146,7 +146,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_caretaker.2000`](STH_caretaker.2000.md)
+- [`STH_caretaker.2000`](https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.md)
 
 ### Flags set
 
@@ -244,39 +244,39 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Endgame - Victory](STH_caretaker.208.md) (`STH_caretaker.208`) - via its own effects (not a specific option)
+- [Endgame - Victory](https://www.stnewhorizons.org/ai/events/STH_caretaker.208.md) (`STH_caretaker.208`) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_caretaker.2000`](STH_caretaker.2000.md) - from option 1
+- [`STH_caretaker.2000`](https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 18.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 18.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`)
-- depth 3: [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`)
-- depth 4: [A debt that can never be repaid](STH_caretaker.14.md) (`STH_caretaker.14`)
-- depth 5: [`STH_caretaker.15`](STH_caretaker.15.md)
-- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](STH_caretaker.16.md) (`STH_caretaker.16`)
-- depth 7: [`STH_caretaker.21`](STH_caretaker.21.md)
-- depth 8: [Ship Destroyed](STH_caretaker.1000.md) (`STH_caretaker.1000`)
-- depth 9: [Cold Fires - A New Array](STH_caretaker.102.md) (`STH_caretaker.102`)
-- depth 10: [Cold Fires - The Ocampa](STH_caretaker.103.md) (`STH_caretaker.103`)
-- depth 11: [Cold Fires - The Meeting](STH_caretaker.104.md) (`STH_caretaker.104`)
-- depth 12: [The Second Caretaker](STH_caretaker.105.md) (`STH_caretaker.105`)
-- depth 13: [`STH_caretaker.111`](STH_caretaker.111.md)
-- depth 14: [Cold Fires - Time to Go Home](STH_caretaker.112.md) (`STH_caretaker.112`)
-- depth 15: [The Endgame](STH_caretaker.1005.md) (`STH_caretaker.1005`)
-- depth 16: [The Endgame - Home](STH_caretaker.1006.md) (`STH_caretaker.1006`)
-- depth 17: [`STH_caretaker.2000`](STH_caretaker.2000.md)
-- depth 18: [Endgame - The Fluidic Invasion](STH_caretaker.209.md) (`STH_caretaker.209`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`)
+- depth 3: [An intervention](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) (`STH_caretaker.13`)
+- depth 4: [A debt that can never be repaid](https://www.stnewhorizons.org/ai/events/STH_caretaker.14.md) (`STH_caretaker.14`)
+- depth 5: [`STH_caretaker.15`](https://www.stnewhorizons.org/ai/events/STH_caretaker.15.md)
+- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](https://www.stnewhorizons.org/ai/events/STH_caretaker.16.md) (`STH_caretaker.16`)
+- depth 7: [`STH_caretaker.21`](https://www.stnewhorizons.org/ai/events/STH_caretaker.21.md)
+- depth 8: [Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_caretaker.1000.md) (`STH_caretaker.1000`)
+- depth 9: [Cold Fires - A New Array](https://www.stnewhorizons.org/ai/events/STH_caretaker.102.md) (`STH_caretaker.102`)
+- depth 10: [Cold Fires - The Ocampa](https://www.stnewhorizons.org/ai/events/STH_caretaker.103.md) (`STH_caretaker.103`)
+- depth 11: [Cold Fires - The Meeting](https://www.stnewhorizons.org/ai/events/STH_caretaker.104.md) (`STH_caretaker.104`)
+- depth 12: [The Second Caretaker](https://www.stnewhorizons.org/ai/events/STH_caretaker.105.md) (`STH_caretaker.105`)
+- depth 13: [`STH_caretaker.111`](https://www.stnewhorizons.org/ai/events/STH_caretaker.111.md)
+- depth 14: [Cold Fires - Time to Go Home](https://www.stnewhorizons.org/ai/events/STH_caretaker.112.md) (`STH_caretaker.112`)
+- depth 15: [The Endgame](https://www.stnewhorizons.org/ai/events/STH_caretaker.1005.md) (`STH_caretaker.1005`)
+- depth 16: [The Endgame - Home](https://www.stnewhorizons.org/ai/events/STH_caretaker.1006.md) (`STH_caretaker.1006`)
+- depth 17: [`STH_caretaker.2000`](https://www.stnewhorizons.org/ai/events/STH_caretaker.2000.md)
+- depth 18: [Endgame - The Fluidic Invasion](https://www.stnewhorizons.org/ai/events/STH_caretaker.209.md) (`STH_caretaker.209`) <- **this event**
 
 ## Flags set by this event
 
@@ -284,4 +284,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

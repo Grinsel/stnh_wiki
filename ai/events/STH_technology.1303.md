@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1303`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1303](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1303)
 
 ## Properties
@@ -102,7 +102,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1303](STH_technology.1303.md) after 180 days
+  - Trigger event [STH_technology.1303](https://www.stnewhorizons.org/ai/events/STH_technology.1303.md) after 180 days
 
 ### AI weight
 
@@ -112,33 +112,33 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Battlecruiser Prototype](STH_technology.1303.md) (`STH_technology.1303`)
+- [Battlecruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1303.md) (`STH_technology.1303`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_technology.5`](STH_technology.5.md) - via its own effects (not a specific option)
-- [Battlecruiser Prototype](STH_technology.1303.md) (`STH_technology.1303`) - via option 5 "Ask again in six months."
+- [`STH_technology.5`](https://www.stnewhorizons.org/ai/events/STH_technology.5.md) - via its own effects (not a specific option)
+- [Battlecruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1303.md) (`STH_technology.1303`) - via option 5 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Battlecruiser Prototype](STH_technology.1303.md) (`STH_technology.1303`) - from option 5
+- [Battlecruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1303.md) (`STH_technology.1303`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_technology.5`](STH_technology.5.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_technology.5`](https://www.stnewhorizons.org/ai/events/STH_technology.5.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.5`](STH_technology.5.md)
-- depth 1: [Raptor Prototype](STH_technology.1301.md) (`STH_technology.1301`)
-- depth 1: [Raider Prototype](STH_technology.1302.md) (`STH_technology.1302`)
-- depth 1: [Battlecruiser Prototype](STH_technology.1303.md) (`STH_technology.1303`) <- **this event**
-- depth 1: [Warship Prototype](STH_technology.1304.md) (`STH_technology.1304`)
+- depth 0: [`STH_technology.5`](https://www.stnewhorizons.org/ai/events/STH_technology.5.md)
+- depth 1: [Raptor Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1301.md) (`STH_technology.1301`)
+- depth 1: [Raider Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1302.md) (`STH_technology.1302`)
+- depth 1: [Battlecruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1303.md) (`STH_technology.1303`) <- **this event**
+- depth 1: [Warship Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1304.md) (`STH_technology.1304`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

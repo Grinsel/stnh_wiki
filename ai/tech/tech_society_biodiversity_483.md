@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biodiversity_483`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biodiversity_483](https://www.stnewhorizons.org/tech.html?focus=tech_society_biodiversity_483)
 
 ## Properties
@@ -26,15 +26,15 @@ Studying the different forms of life that appear on our world, helps us better u
 
 All of these must be researched first:
 
-- [Advanced Hydroponics](tech_society_orbital_480.md) (`tech_society_orbital_480`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Advanced Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_orbital_480.md) (`tech_society_orbital_480`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Stasis Nutrient Storage Techniques](tech_society_12511.md) (`tech_society_12511`)
-- [Xenobotany](tech_society_xenobotany_482.md) (`tech_society_xenobotany_482`)
+- [Stasis Nutrient Storage Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_12511.md) (`tech_society_12511`)
+- [Xenobotany](https://www.stnewhorizons.org/ai/tech/tech_society_xenobotany_482.md) (`tech_society_xenobotany_482`)
 
 ## Effects
 
@@ -56,9 +56,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Engineered Crop Fields](../buildings/building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`)
-- [Protein Growth Facilities](../buildings/space_building_hydroponics_farm_3.md) (`space_building_hydroponics_farm_3`)
+- [Engineered Crop Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`)
+- [Protein Growth Facilities](https://www.stnewhorizons.org/ai/buildings/space_building_hydroponics_farm_3.md) (`space_building_hydroponics_farm_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

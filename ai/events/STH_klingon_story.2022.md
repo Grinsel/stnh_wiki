@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2022`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2022](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2022)
 
 ## Properties
@@ -42,11 +42,11 @@ Button text key: `STH_klingon_story.2022.a`
   - Apply opinion modifier *"opinion_large_boost"* towards Target "united federation of planets"
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [STH_klingon_story.2040](STH_klingon_story.2040.md) after 5 days
+    - Trigger event [STH_klingon_story.2040](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) after 5 days
 
 ### Triggers events
 
-- [Report from the Tal Shiar](STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
+- [Report from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
 
 ## Option 2 of 3: Sell the data.
 
@@ -57,11 +57,11 @@ Button text key: `STH_klingon_story.2022.a`
 - Gain Energy Credits +500, Latinum +100
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [STH_klingon_story.2040](STH_klingon_story.2040.md) after 5 days
+    - Trigger event [STH_klingon_story.2040](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) after 5 days
 
 ### Triggers events
 
-- [Report from the Tal Shiar](STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
+- [Report from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
 
 ## Option 3 of 3: Sell the data.
 
@@ -71,27 +71,27 @@ Button text key: `STH_klingon_story.2022.a`
 
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [STH_klingon_story.2040](STH_klingon_story.2040.md) after 5 days
+    - Trigger event [STH_klingon_story.2040](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) after 5 days
 
 ### Triggers events
 
-- [Report from the Tal Shiar](STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
+- [Report from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Report from the Tal Shiar](STH_klingon_story.2040.md) (`STH_klingon_story.2040`) - from option 1, option 2, option 3
+- [Report from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) (`STH_klingon_story.2040`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Klingon research data found](STH_klingon_story.2022.md) (`STH_klingon_story.2022`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Klingon research data found](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2022.md) (`STH_klingon_story.2022`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer: Klingon research data found](STH_klingon_story.2022.md) (`STH_klingon_story.2022`) <- **this event**
-- depth 1: [Report from the Tal Shiar](STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
+- depth 0: [Khitomer: Klingon research data found](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2022.md) (`STH_klingon_story.2022`) <- **this event**
+- depth 1: [Report from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) (`STH_klingon_story.2040`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

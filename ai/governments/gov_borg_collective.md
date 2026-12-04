@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_borg_collective`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_borg_collective](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_borg_collective)
 
 ## Properties
@@ -34,18 +34,18 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Assimilators](../civics/civic_assimilators.md) (`civic_assimilators`) - in: requirements
+- [Assimilators](https://www.stnewhorizons.org/ai/civics/civic_assimilators.md) (`civic_assimilators`) - in: requirements
 
 ### Authorities (1)
 
-- [Cybernetic Hive Mind](../authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`) - in: requirements
+- [Cybernetic Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Borg Collective](../empires/BorgCollective.md) (`BorgCollective`) - as government
+- [Borg Collective](https://www.stnewhorizons.org/ai/empires/BorgCollective.md) (`BorgCollective`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

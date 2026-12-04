@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.1102`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1102](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1102)
 
 ## Properties
@@ -69,16 +69,16 @@ Button text key: `STH_dominion_flavour.1102.a`
 
 Events that fire this event:
 
-- [Infiltrator Found](STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`) - via its own effects (not a specific option)
+- [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Infiltrator Found](STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Infiltrator Found](STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`)
-- depth 1: [Infiltrator Found](STH_dominion_flavour.1102.md) (`STH_dominion_flavour.1102`) <- **this event**
+- depth 0: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`)
+- depth 1: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1102.md) (`STH_dominion_flavour.1102`) <- **this event**
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

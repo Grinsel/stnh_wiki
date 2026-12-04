@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_227`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_227](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_227)
 
 ## Properties
@@ -26,13 +26,13 @@ Species 2204 superimposed coaxial vessel beams into their tractor technology, st
 
 All of these must be researched first:
 
-- [Self-Adapting Harmonics Force Field](tech_physics_01305.md) (`tech_physics_01305`)
+- [Self-Adapting Harmonics Force Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01305.md) (`tech_physics_01305`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Resonance Cutting Beam](tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
+- [Resonance Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
 
 ## Effects (2)
 
@@ -41,13 +41,13 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -30% Sublight Speed (`ship_speed_mult` = `-0.3`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Borg Focused Cutting Beam](../components/required_aura_destroyer_borg_tractor_4.md) (`required_aura_destroyer_borg_tractor_4`)
-  - [Borg Focused Cutting Beam](../components/required_aura_cruiser_borg_tractor_4.md) (`required_aura_cruiser_borg_tractor_4`)
-  - [Borg Focused Cutting Beam](../components/required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
+  - [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_tractor_4.md) (`required_aura_destroyer_borg_tractor_4`)
+  - [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_borg_tractor_4.md) (`required_aura_cruiser_borg_tractor_4`)
+  - [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
 - -20% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.2`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Borg Focused Cutting Beam](../components/required_aura_destroyer_borg_tractor_4.md) (`required_aura_destroyer_borg_tractor_4`)
-  - [Borg Focused Cutting Beam](../components/required_aura_cruiser_borg_tractor_4.md) (`required_aura_cruiser_borg_tractor_4`)
-  - [Borg Focused Cutting Beam](../components/required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
+  - [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_tractor_4.md) (`required_aura_destroyer_borg_tractor_4`)
+  - [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_borg_tractor_4.md) (`required_aura_cruiser_borg_tractor_4`)
+  - [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
 
 ## Unlocks
 
@@ -61,9 +61,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Borg Focused Cutting Beam](../components/required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
-- [Borg Focused Cutting Beam](../components/required_aura_cruiser_borg_tractor_4.md) (`required_aura_cruiser_borg_tractor_4`)
-- [Borg Focused Cutting Beam](../components/required_aura_destroyer_borg_tractor_4.md) (`required_aura_destroyer_borg_tractor_4`)
+- [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
+- [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_borg_tractor_4.md) (`required_aura_cruiser_borg_tractor_4`)
+- [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_tractor_4.md) (`required_aura_destroyer_borg_tractor_4`)
 
 ## Faction availability
 
@@ -73,4 +73,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

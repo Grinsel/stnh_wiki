@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `behemoth_strong_egg_hatch`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=behemoth_strong_egg_hatch](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=behemoth_strong_egg_hatch)
 
 ## Description
@@ -60,4 +60,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

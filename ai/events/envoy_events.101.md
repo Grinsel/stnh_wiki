@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.101`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.101](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.101)
 
 ## Properties
@@ -44,19 +44,19 @@ This button text is used if:
 
 Events that fire this event:
 
-- [Scandalous Insult](envoy_events.100.md) (`envoy_events.100`) - via option 1 "This is an outrage!"
-- [Smear Campaign Detected](operation.3011.md) (`operation.3011`) - via option 1 "Play along. We'll keep this deception to ourselves."
+- [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.100.md) (`envoy_events.100`) - via option 1 "This is an outrage!"
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3011.md) (`operation.3011`) - via option 1 "Play along. We'll keep this deception to ourselves."
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 2.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Scandalous Insult](envoy_events.100.md) (`envoy_events.100`)
-- depth 2: [Scandalous Insult](envoy_events.101.md) (`envoy_events.101`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.100.md) (`envoy_events.100`)
+- depth 2: [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.101.md) (`envoy_events.101`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

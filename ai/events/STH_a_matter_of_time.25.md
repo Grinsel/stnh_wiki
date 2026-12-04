@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_a_matter_of_time.25`
-- **Listed in:** [Events > STH_a_matter_of_time](groups/sth-a-matter-of-time.md)
+- **Listed in:** [Events > STH_a_matter_of_time](https://www.stnewhorizons.org/ai/events/groups/sth-a-matter-of-time.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_a_matter_of_time&selectedEvent=STH_a_matter_of_time.25](https://www.stnewhorizons.org/events.html?namespace=STH_a_matter_of_time&selectedEvent=STH_a_matter_of_time.25)
 
 ## Properties
@@ -38,38 +38,38 @@ Button text key: `STH_a_matter_of_time.25.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_a_matter_of_time.26](STH_a_matter_of_time.26.md)
+      - Trigger event [STH_a_matter_of_time.26](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.26.md)
     - **15:**
-      - Trigger event [STH_a_matter_of_time.27](STH_a_matter_of_time.27.md)
+      - Trigger event [STH_a_matter_of_time.27](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.27.md)
 
 ### Triggers events
 
-- [A Matter of Time](STH_a_matter_of_time.26.md) (`STH_a_matter_of_time.26`)
-- [A Matter of Time](STH_a_matter_of_time.27.md) (`STH_a_matter_of_time.27`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.26.md) (`STH_a_matter_of_time.26`)
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.27.md) (`STH_a_matter_of_time.27`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A Matter of Time](STH_a_matter_of_time.10.md) (`STH_a_matter_of_time.10`) - via option 1 "Assist the historian."
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.10.md) (`STH_a_matter_of_time.10`) - via option 1 "Assist the historian."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [A Matter of Time](STH_a_matter_of_time.26.md) (`STH_a_matter_of_time.26`) - from option 1
-- [A Matter of Time](STH_a_matter_of_time.27.md) (`STH_a_matter_of_time.27`) - from option 1
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.26.md) (`STH_a_matter_of_time.26`) - from option 1
+- [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.27.md) (`STH_a_matter_of_time.27`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`); this event is at depth 2.
+Part of a chain of 19 events linked by triggering. Chain start: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [A Matter of Time](STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`)
-- depth 1: [A Matter of Time](STH_a_matter_of_time.10.md) (`STH_a_matter_of_time.10`)
-- depth 2: [A Matter of Time](STH_a_matter_of_time.25.md) (`STH_a_matter_of_time.25`) <- **this event**
+- depth 0: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.1.md) (`STH_a_matter_of_time.1`)
+- depth 1: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.10.md) (`STH_a_matter_of_time.10`)
+- depth 2: [A Matter of Time](https://www.stnewhorizons.org/ai/events/STH_a_matter_of_time.25.md) (`STH_a_matter_of_time.25`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

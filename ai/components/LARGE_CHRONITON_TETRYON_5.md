@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_CHRONITON_TETRYON_5`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CHRONITON_TETRYON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CHRONITON_TETRYON_5)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Temporal Wake Cannon](../tech/tech_physics_02152.md) (`tech_physics_02152`)
+- [Temporal Wake Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02152.md) (`tech_physics_02152`)
 
 ## Resources
 
@@ -67,16 +67,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_CHRONITON_TETRYON_6`](LARGE_CHRONITON_TETRYON_6.md)
-- **Upgraded from:** [`LARGE_CHRONITON_TETRYON_4`](LARGE_CHRONITON_TETRYON_4.md)
+- **Upgrades to:** [`LARGE_CHRONITON_TETRYON_6`](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_6.md)
+- **Upgraded from:** [`LARGE_CHRONITON_TETRYON_4`](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_4.md)
 
 ## Same component set (2)
 
 Other components in set `CHRONITON_TETRYON_5`:
 
-- [Light Chroniton Cannon V](SMALL_CHRONITON_TETRYON_5.md) (`SMALL_CHRONITON_TETRYON_5`) - Small
-- [Medium Chroniton Cannon V](MEDIUM_CHRONITON_TETRYON_5.md) (`MEDIUM_CHRONITON_TETRYON_5`) - Medium
+- [Light Chroniton Cannon V](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_5.md) (`SMALL_CHRONITON_TETRYON_5`) - Small
+- [Medium Chroniton Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_5.md) (`MEDIUM_CHRONITON_TETRYON_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

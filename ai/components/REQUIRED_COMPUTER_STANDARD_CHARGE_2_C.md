@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_STANDARD_CHARGE_2_C`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_2_C](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_2_C)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Optical Computers](../tech/tech_physics_optical_2.md) (`tech_physics_optical_2`)
+- [Optical Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_optical_2.md) (`tech_physics_optical_2`)
 
 ## Resources
 
@@ -59,9 +59,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-3 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_3_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_C`)
-- **Upgraded from:** [Type-3 Spintronic Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_1_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_1_C`)
-- **Upgrade path from here:** Type-3 Optical Computer -> [Type-3 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_3_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_C`) -> [Type-3 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_4_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_4_C`) -> [Type-3 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_5_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_5_C`) -> [Type-3 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_6_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_6_C`) -> [Type-3 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_CHARGE_7_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_7_C`)
+- **Upgrades to:** [Type-3 Duotronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_C`)
+- **Upgraded from:** [Type-3 Spintronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_1_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_1_C`)
+- **Upgrade path from here:** Type-3 Optical Computer -> [Type-3 Duotronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_3_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_3_C`) -> [Type-3 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_4_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_4_C`) -> [Type-3 Isolinear Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_5_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_5_C`) -> [Type-3 Neural Gel Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_6_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_6_C`) -> [Type-3 Direct Mind-to-Computer Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_7_C.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_7_C`)
 
 ## Same component set
 
@@ -69,4 +69,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

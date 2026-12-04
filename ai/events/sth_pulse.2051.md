@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_pulse.2051`
-- **Listed in:** [Events > sth_pulse](groups/sth-pulse.md)
+- **Listed in:** [Events > sth_pulse](https://www.stnewhorizons.org/ai/events/groups/sth-pulse.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.2051](https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.2051)
 
 ## Properties
@@ -63,16 +63,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`sth_pulse.2050`](sth_pulse.2050.md) - via its own effects (not a specific option)
+- [`sth_pulse.2050`](https://www.stnewhorizons.org/ai/events/sth_pulse.2050.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_pulse.2050`](sth_pulse.2050.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_pulse.2050`](https://www.stnewhorizons.org/ai/events/sth_pulse.2050.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_pulse.2050`](sth_pulse.2050.md)
-- depth 1: [`sth_pulse.2051`](sth_pulse.2051.md) <- **this event**
+- depth 0: [`sth_pulse.2050`](https://www.stnewhorizons.org/ai/events/sth_pulse.2050.md)
+- depth 1: [`sth_pulse.2051`](https://www.stnewhorizons.org/ai/events/sth_pulse.2051.md) <- **this event**
 
 ## Flags set by this event
 
@@ -80,4 +80,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

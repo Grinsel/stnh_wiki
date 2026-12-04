@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `crisis_sphere_1`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=crisis_sphere_1](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=crisis_sphere_1)
 
 ## Description
@@ -37,8 +37,8 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`crisis_sphere_N`, usually the construction stages in order): [Aetherophasic Engine Frame](crisis_sphere_0.md) (`crisis_sphere_0`) -> **this entry** (`crisis_sphere_1`) -> [Partial Aetherophasic Engine](crisis_sphere_2.md) (`crisis_sphere_2`) -> [Partial Aetherophasic Engine](crisis_sphere_3.md) (`crisis_sphere_3`) -> [Aetherophasic Engine](crisis_sphere_4.md) (`crisis_sphere_4`)
+- Same series (`crisis_sphere_N`, usually the construction stages in order): [Aetherophasic Engine Frame](https://www.stnewhorizons.org/ai/megastructures/crisis_sphere_0.md) (`crisis_sphere_0`) -> **this entry** (`crisis_sphere_1`) -> [Partial Aetherophasic Engine](https://www.stnewhorizons.org/ai/megastructures/crisis_sphere_2.md) (`crisis_sphere_2`) -> [Partial Aetherophasic Engine](https://www.stnewhorizons.org/ai/megastructures/crisis_sphere_3.md) (`crisis_sphere_3`) -> [Aetherophasic Engine](https://www.stnewhorizons.org/ai/megastructures/crisis_sphere_4.md) (`crisis_sphere_4`)
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

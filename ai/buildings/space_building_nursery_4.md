@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `space_building_nursery_4`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_nursery_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_nursery_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Population Assembly The rapid growth of the new drones requires the creation of 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Protector of the Uni-Realm](../tech/tech_society_statecraft_1714.md) (`tech_society_statecraft_1714`)
+- [Protector of the Uni-Realm](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1714.md) (`tech_society_statecraft_1714`)
 
 ## Upgraded from
 
-- [Maturation Complex](space_building_nursery_3.md) (`space_building_nursery_3`)
+- [Maturation Complex](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_3.md) (`space_building_nursery_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Secondary Maturation Chamber](space_building_nursery_1.md) (`space_building_nursery_1`)
-2. [Maturation Chamber](space_building_nursery_2.md) (`space_building_nursery_2`)
-3. [Maturation Complex](space_building_nursery_3.md) (`space_building_nursery_3`)
-4. [Nursery](space_building_nursery_4.md) (`space_building_nursery_4`) (this building)
+1. [Secondary Maturation Chamber](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_1.md) (`space_building_nursery_1`)
+2. [Maturation Chamber](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_2.md) (`space_building_nursery_2`)
+3. [Maturation Complex](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_3.md) (`space_building_nursery_3`)
+4. [Nursery](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_4.md) (`space_building_nursery_4`) (this building)
 
 ## Resources
 
@@ -54,14 +54,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Nursery Drone](../jobs/spawning_drone_borg.md) (`spawning_drone_borg`): +400 (planet modifier)
+- [Nursery Drone](https://www.stnewhorizons.org/ai/jobs/spawning_drone_borg.md) (`spawning_drone_borg`): +400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +20
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +20
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -85,4 +85,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

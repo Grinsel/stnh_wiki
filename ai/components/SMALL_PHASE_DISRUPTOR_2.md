@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PHASE_DISRUPTOR_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASE_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASE_DISRUPTOR_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Harmonics Disruptor: 4.1 Gigawatts
 
 Technologies required to use this component:
 
-- [Harmonics Disruptor](../tech/tech_physics_particles_531.md) (`tech_physics_particles_531`)
+- [Harmonics Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_531.md) (`tech_physics_particles_531`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Photonic Disruptor](SMALL_PHASE_DISRUPTOR_3.md) (`SMALL_PHASE_DISRUPTOR_3`)
-- **Upgraded from:** [Light Phase Disruptor](SMALL_PHASE_DISRUPTOR_1.md) (`SMALL_PHASE_DISRUPTOR_1`)
+- **Upgrades to:** [Light Photonic Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_PHASE_DISRUPTOR_3.md) (`SMALL_PHASE_DISRUPTOR_3`)
+- **Upgraded from:** [Light Phase Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_PHASE_DISRUPTOR_1.md) (`SMALL_PHASE_DISRUPTOR_1`)
 
 ## Same component set (2)
 
 Other components in set `PHASE_DISRUPTOR_2`:
 
-- [Heavy Harmonics Disruptor](LARGE_PHASE_DISRUPTOR_2.md) (`LARGE_PHASE_DISRUPTOR_2`) - Large
-- [Medium Harmonics Disruptor](MEDIUM_PHASE_DISRUPTOR_2.md) (`MEDIUM_PHASE_DISRUPTOR_2`) - Medium
+- [Heavy Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_2.md) (`LARGE_PHASE_DISRUPTOR_2`) - Large
+- [Medium Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_2.md) (`MEDIUM_PHASE_DISRUPTOR_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

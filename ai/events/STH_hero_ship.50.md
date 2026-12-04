@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.50`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.50](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.50)
 
 ## Properties
@@ -59,38 +59,38 @@ Button text key: `STH_hero_ship.50.a`
 
 ### Effects
 
-- Trigger event [STH_hero_ship.51](STH_hero_ship.51.md) after 250 days (random delay up to 45 days)
+- Trigger event [STH_hero_ship.51](https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.md) after 250 days (random delay up to 45 days)
 
 ### Triggers events
 
-- [The NX Project](STH_hero_ship.51.md) (`STH_hero_ship.51`)
+- [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.md) (`STH_hero_ship.51`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_hero_ship.49`](STH_hero_ship.49.md) - via its own effects (not a specific option)
+- [`STH_hero_ship.49`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The NX Project](STH_hero_ship.51.md) (`STH_hero_ship.51`) - from option 1
+- [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.md) (`STH_hero_ship.51`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_hero_ship.49`](STH_hero_ship.49.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_hero_ship.49`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.49`](STH_hero_ship.49.md)
-- depth 1: [The NX Project](STH_hero_ship.50.md) (`STH_hero_ship.50`) <- **this event**
-- depth 2: [The NX Project](STH_hero_ship.51.md) (`STH_hero_ship.51`)
-- depth 3: [Getting from there to here](STH_hero_ship.200.md) (`STH_hero_ship.200`)
-- depth 3: [The NX Project](STH_hero_ship.52.md) (`STH_hero_ship.52`)
-- depth 4: [`STH_hero_ship.201`](STH_hero_ship.201.md)
-- depth 4: [`STH_hero_ship.202`](STH_hero_ship.202.md)
+- depth 0: [`STH_hero_ship.49`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.md)
+- depth 1: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.md) (`STH_hero_ship.50`) <- **this event**
+- depth 2: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.md) (`STH_hero_ship.51`)
+- depth 3: [Getting from there to here](https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.md) (`STH_hero_ship.200`)
+- depth 3: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.md) (`STH_hero_ship.52`)
+- depth 4: [`STH_hero_ship.201`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.md)
+- depth 4: [`STH_hero_ship.202`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

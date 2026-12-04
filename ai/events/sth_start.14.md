@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.14`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.14](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.14)
 
 ## Properties
@@ -74,7 +74,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Ship class is **Military Ship**
     - **Randomly choose one of:**
       - **75:**
-        - Trigger event [enclave.2](enclave.2.md) after 100 days
+        - Trigger event [enclave.2](https://www.stnewhorizons.org/ai/events/enclave.2.md) after 100 days
       - **25:**
 
 ## After Effects
@@ -102,7 +102,7 @@ Executed after the player has picked an option (whichever it is):
     - Policy: Slavery
     - Option: Allowed
     - Cooldown: **yes**
-  - Trigger event [STH_romulan_flavour.1100](STH_romulan_flavour.1100.md) after 3 days
+  - Trigger event [STH_romulan_flavour.1100](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1100.md) after 3 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
@@ -165,51 +165,51 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`) - from the event's own effects (not a specific option)
-- [`STH_romulan_flavour.1100`](STH_romulan_flavour.1100.md) - from the event's own effects (not a specific option)
+- [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`) - from the event's own effects (not a specific option)
+- [`STH_romulan_flavour.1100`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1100.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md) (this event); this event is at depth 0.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_start.14`](sth_start.14.md) <- **this event**
-- depth 1: [`STH_romulan_flavour.1100`](STH_romulan_flavour.1100.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`)
-- depth 2: [`enclave.21`](enclave.21.md)
-- depth 3: [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
-- depth 3: [`enclave.22`](enclave.22.md)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.210.md) (`enclave.210`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.215.md) (`enclave.215`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.220.md) (`enclave.220`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.240.md) (`enclave.240`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.270.md) (`enclave.270`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.280.md) (`enclave.280`)
-- depth 5: [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.211.md) (`enclave.211`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.225.md) (`enclave.225`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.245.md) (`enclave.245`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.250.md) (`enclave.250`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.260.md) (`enclave.260`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.265.md) (`enclave.265`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.2040.md) (`enclave.2040`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.235.md) (`enclave.235`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.285.md) (`enclave.285`)
-- depth 5: [`enclave.289`](enclave.289.md)
-- depth 5: [Termination Notice](enclave.294.md) (`enclave.294`)
-- depth 5: [Termination Notice](enclave.295.md) (`enclave.295`)
-- depth 5: [Termination Notice](enclave.296.md) (`enclave.296`)
-- depth 5: [Termination Notice](enclave.297.md) (`enclave.297`)
-- depth 5: [Termination Notice](enclave.298.md) (`enclave.298`)
-- depth 5: [Termination Notice](enclave.299.md) (`enclave.299`)
-- depth 6: [Commandeered Fleet Arrives.](enclave.290.md) (`enclave.290`)
-- depth 4: [`enclave.200`](enclave.200.md)
-- depth 4: [`enclave.204`](enclave.204.md)
-- depth 4: [Fleet Contract Ended](enclave.2060.md) (`enclave.2060`)
-- depth 5: [`enclave.2059`](enclave.2059.md)
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md) <- **this event**
+- depth 1: [`STH_romulan_flavour.1100`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1100.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`)
+- depth 2: [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
+- depth 3: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
+- depth 3: [`enclave.22`](https://www.stnewhorizons.org/ai/events/enclave.22.md)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.210.md) (`enclave.210`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.215.md) (`enclave.215`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.220.md) (`enclave.220`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.240.md) (`enclave.240`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.270.md) (`enclave.270`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.280.md) (`enclave.280`)
+- depth 5: [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.211.md) (`enclave.211`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.225.md) (`enclave.225`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.245.md) (`enclave.245`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.250.md) (`enclave.250`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.260.md) (`enclave.260`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.265.md) (`enclave.265`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2040.md) (`enclave.2040`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.235.md) (`enclave.235`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.285.md) (`enclave.285`)
+- depth 5: [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md)
+- depth 5: [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.294.md) (`enclave.294`)
+- depth 5: [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.295.md) (`enclave.295`)
+- depth 5: [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.296.md) (`enclave.296`)
+- depth 5: [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.297.md) (`enclave.297`)
+- depth 5: [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.298.md) (`enclave.298`)
+- depth 5: [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.299.md) (`enclave.299`)
+- depth 6: [Commandeered Fleet Arrives.](https://www.stnewhorizons.org/ai/events/enclave.290.md) (`enclave.290`)
+- depth 4: [`enclave.200`](https://www.stnewhorizons.org/ai/events/enclave.200.md)
+- depth 4: [`enclave.204`](https://www.stnewhorizons.org/ai/events/enclave.204.md)
+- depth 4: [Fleet Contract Ended](https://www.stnewhorizons.org/ai/events/enclave.2060.md) (`enclave.2060`)
+- depth 5: [`enclave.2059`](https://www.stnewhorizons.org/ai/events/enclave.2059.md)
 
 ## Flags set by this event
 
@@ -217,4 +217,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

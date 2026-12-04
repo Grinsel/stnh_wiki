@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3100`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3100](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3100)
 
 ## Properties
@@ -50,18 +50,18 @@ Button text key: `anomaly.3100.a`
 
 Events that fire this event:
 
-- [`anomaly.3097`](anomaly.3097.md) - via its own effects (not a specific option)
+- [`anomaly.3097`](https://www.stnewhorizons.org/ai/events/anomaly.3097.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`anomaly.3097`](anomaly.3097.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`anomaly.3097`](https://www.stnewhorizons.org/ai/events/anomaly.3097.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`anomaly.3097`](anomaly.3097.md)
-- depth 1: [The Ransomeers: Dust and Echoes](anomaly.3098.md) (`anomaly.3098`)
-- depth 1: [The Ransomeers: Unexpected Saviors](anomaly.3099.md) (`anomaly.3099`)
-- depth 1: [The Ransomeers: Assailed](anomaly.3100.md) (`anomaly.3100`) <- **this event**
+- depth 0: [`anomaly.3097`](https://www.stnewhorizons.org/ai/events/anomaly.3097.md)
+- depth 1: [The Ransomeers: Dust and Echoes](https://www.stnewhorizons.org/ai/events/anomaly.3098.md) (`anomaly.3098`)
+- depth 1: [The Ransomeers: Unexpected Saviors](https://www.stnewhorizons.org/ai/events/anomaly.3099.md) (`anomaly.3099`)
+- depth 1: [The Ransomeers: Assailed](https://www.stnewhorizons.org/ai/events/anomaly.3100.md) (`anomaly.3100`) <- **this event**
 
 ## Flags set by this event
 
@@ -69,4 +69,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

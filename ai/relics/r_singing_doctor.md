@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_singing_doctor`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_singing_doctor](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_singing_doctor)
 
 ## Description
@@ -42,7 +42,7 @@ Description: This semi-sentient hologram, discovered while researching holograph
 - *Sing us a song, hologram. Sing us a song tonight.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 3600 days
-- Trigger event [STH_technology.1502](../events/STH_technology.1502.md)
+- Trigger event [STH_technology.1502](https://www.stnewhorizons.org/ai/events/STH_technology.1502.md)
 
 ## Possible (conditions to activate)
 
@@ -54,4 +54,4 @@ Description: This semi-sentient hologram, discovered while researching holograph
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

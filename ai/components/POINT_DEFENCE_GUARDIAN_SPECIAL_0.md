@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_GUARDIAN_SPECIAL_0`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_GUARDIAN_SPECIAL_0](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_GUARDIAN_SPECIAL_0)
 
 ## Properties
@@ -30,7 +30,7 @@ Guardian Laser: 5 Gigawatts
 
 Technologies required to use this component:
 
-- [Guardian Laser](../tech/tech_physics_01533.md) (`tech_physics_01533`)
+- [Guardian Laser](https://www.stnewhorizons.org/ai/tech/tech_physics_01533.md) (`tech_physics_01533`)
 
 ## Resources
 
@@ -50,4 +50,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

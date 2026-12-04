@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_2)
 
 ## Properties
@@ -37,7 +37,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Advanced Compression Beam Weaponry](../tech/tech_physics_compression_167.md) (`tech_physics_compression_167`)
+- [Advanced Compression Beam Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_compression_167.md) (`tech_physics_compression_167`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Extra Large Wave Disruptor Phaser 3](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3`)
-- **Upgraded from:** [Very Heavy Wave Disruptor](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1`)
-- **Upgrade path from here:** EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_2 -> [Extra Large Wave Disruptor Phaser 3](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3`) -> [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4`](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4.md) -> [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5`](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5.md) -> [Very Heavy Cresting-Wave Disruptor VI](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6`)
+- **Upgrades to:** [Extra Large Wave Disruptor Phaser 3](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3`)
+- **Upgraded from:** [Very Heavy Wave Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1`)
+- **Upgrade path from here:** EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_2 -> [Extra Large Wave Disruptor Phaser 3](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_3`) -> [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4.md) -> [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5.md) -> [Very Heavy Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

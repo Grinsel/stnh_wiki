@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_ROBOTIC_1_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 3)](groups/utility.small.component-set-required-crew.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROBOTIC_1_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROBOTIC_1_O)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [AI Core](../tech/tech_automated_units.md) (`tech_automated_units`)
+- [AI Core](https://www.stnewhorizons.org/ai/tech/tech_automated_units.md) (`tech_automated_units`)
 
 ## Resources
 
@@ -53,8 +53,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-20 Enhanced APU Crew](REQUIRED_CREW_ROBOTIC_2_O.md) (`REQUIRED_CREW_ROBOTIC_2_O`)
-- **Upgrade path from here:** Type-20 APU Crew -> [Type-20 Enhanced APU Crew](REQUIRED_CREW_ROBOTIC_2_O.md) (`REQUIRED_CREW_ROBOTIC_2_O`) -> [Type-20 Advanced APU Crew](REQUIRED_CREW_ROBOTIC_3_O.md) (`REQUIRED_CREW_ROBOTIC_3_O`) -> [Type-20 Superior APU Crew](REQUIRED_CREW_ROBOTIC_4_O.md) (`REQUIRED_CREW_ROBOTIC_4_O`)
+- **Upgrades to:** [Type-20 Enhanced APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_2_O.md) (`REQUIRED_CREW_ROBOTIC_2_O`)
+- **Upgrade path from here:** Type-20 APU Crew -> [Type-20 Enhanced APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_2_O.md) (`REQUIRED_CREW_ROBOTIC_2_O`) -> [Type-20 Advanced APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_3_O.md) (`REQUIRED_CREW_ROBOTIC_3_O`) -> [Type-20 Superior APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_4_O.md) (`REQUIRED_CREW_ROBOTIC_4_O`)
 
 ## Same component set
 
@@ -62,4 +62,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

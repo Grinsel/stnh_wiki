@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `utopia.2501`
-- **Listed in:** [Events > utopia](groups/utopia.md)
+- **Listed in:** [Events > utopia](https://www.stnewhorizons.org/ai/events/groups/utopia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2501](https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2501)
 
 ## Properties
@@ -207,7 +207,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Has trait **Cybernetic**
     - **Not:** Has trait **Cyborg**
   - Gain trait: **Cyborg**
-- Trigger event [observer.55](observer.55.md)
+- Trigger event [observer.55](https://www.stnewhorizons.org/ai/events/observer.55.md)
 - **For every country:**
   - **Where:**
     - Is player-controlled
@@ -215,7 +215,7 @@ Executed as soon as the event fires, before the player picks an option:
     - Has communications with The root scope
     - **The root scope:**
       - Is not primitive
-  - Trigger event [utopia.2505](utopia.2505.md) after 5 days
+  - Trigger event [utopia.2505](https://www.stnewhorizons.org/ai/events/utopia.2505.md) after 5 days
 
 ## Options (1)
 
@@ -229,17 +229,17 @@ Button text key: `utopia.2501.a`
 
 Events this event fires:
 
-- [\[From.Capital.GetName\] Embraces Cybernetics](utopia.2505.md) (`utopia.2505`) - from the event's own effects (not a specific option)
+- [\[From.Capital.GetName\] Embraces Cybernetics](https://www.stnewhorizons.org/ai/events/utopia.2505.md) (`utopia.2505`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [A Cybernetic Revolution](utopia.2501.md) (`utopia.2501`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [A Cybernetic Revolution](https://www.stnewhorizons.org/ai/events/utopia.2501.md) (`utopia.2501`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A Cybernetic Revolution](utopia.2501.md) (`utopia.2501`) <- **this event**
-- depth 1: [\[From.Capital.GetName\] Embraces Cybernetics](utopia.2505.md) (`utopia.2505`)
+- depth 0: [A Cybernetic Revolution](https://www.stnewhorizons.org/ai/events/utopia.2501.md) (`utopia.2501`) <- **this event**
+- depth 1: [\[From.Capital.GetName\] Embraces Cybernetics](https://www.stnewhorizons.org/ai/events/utopia.2505.md) (`utopia.2505`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

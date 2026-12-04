@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.79`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.79](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.79)
 
 ## Properties
@@ -63,30 +63,30 @@ Button text key: `STH_occupation_situation.79.a`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"cardassian_union"* is set
-    - Trigger event [STH_occupation_situation.80](STH_occupation_situation.80.md) after 5 days
+    - Trigger event [STH_occupation_situation.80](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.md) after 5 days
 
 ### Triggers events
 
-- [Subspace Interferences](STH_occupation_situation.80.md) (`STH_occupation_situation.80`)
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.md) (`STH_occupation_situation.80`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Subspace Interferences](STH_occupation_situation.80.md) (`STH_occupation_situation.80`) - from option 1
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.md) (`STH_occupation_situation.80`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 4.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran population pacified](STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
-- depth 2: [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
-- depth 3: [Subspace Interferences](STH_occupation_situation.80.md) (`STH_occupation_situation.80`)
-- depth 4: [A further oppertunity](STH_occupation_situation.79.md) (`STH_occupation_situation.79`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran population pacified](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
+- depth 2: [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
+- depth 3: [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.md) (`STH_occupation_situation.80`)
+- depth 4: [A further oppertunity](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.79.md) (`STH_occupation_situation.79`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

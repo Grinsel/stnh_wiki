@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_fertile`
-- **Listed in:** [Traits > Species traits > Ascension traits](index.md)
+- **Listed in:** [Traits > Species traits > Ascension traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.ascension-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_fertile](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_fertile)
 
 ## Description
@@ -27,8 +27,8 @@ The natural fecundity and geniality of this species has been dramatically enhanc
 
 Cannot be combined with:
 
-- [Slow Breeders](trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

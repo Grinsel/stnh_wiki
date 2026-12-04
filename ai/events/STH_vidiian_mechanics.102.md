@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vidiian_mechanics.102`
-- **Listed in:** [Events > STH_vidiian_mechanics](groups/sth-vidiian-mechanics.md)
+- **Listed in:** [Events > STH_vidiian_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-vidiian-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_mechanics&selectedEvent=STH_vidiian_mechanics.102](https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_mechanics&selectedEvent=STH_vidiian_mechanics.102)
 
 ## Properties
@@ -62,7 +62,7 @@ Executed as soon as the event fires, before the player picks an option:
         - The owner exists
       - **Then do:**
         - **The owner:**
-          - Trigger event [STH_vidiian_mechanics.103](STH_vidiian_mechanics.103.md) after 7 days (random delay up to 31 days)
+          - Trigger event [STH_vidiian_mechanics.103](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.103.md) after 7 days (random delay up to 31 days)
 
 ## Triggered by On-Actions
 
@@ -74,17 +74,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [We have exhausted a group of organ donors...](STH_vidiian_mechanics.103.md) (`STH_vidiian_mechanics.103`) - from the event's own effects (not a specific option)
+- [We have exhausted a group of organ donors...](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.103.md) (`STH_vidiian_mechanics.103`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_vidiian_mechanics.102`](STH_vidiian_mechanics.102.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_vidiian_mechanics.102`](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.102.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_vidiian_mechanics.102`](STH_vidiian_mechanics.102.md) <- **this event**
-- depth 1: [We have exhausted a group of organ donors...](STH_vidiian_mechanics.103.md) (`STH_vidiian_mechanics.103`)
+- depth 0: [`STH_vidiian_mechanics.102`](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.102.md) <- **this event**
+- depth 1: [We have exhausted a group of organ donors...](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.103.md) (`STH_vidiian_mechanics.103`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

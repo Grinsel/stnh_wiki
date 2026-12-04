@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.4`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.4](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.4)
 
 ## Properties
@@ -91,35 +91,35 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_sona_story.19](STH_sona_story.19.md) after 20 days
+- Trigger event [STH_sona_story.19](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md) after 20 days
 
 ### Triggers events
 
-- [`STH_sona_story.19`](STH_sona_story.19.md)
+- [`STH_sona_story.19`](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`) - via option 4 "We shall engage in a joint venture."
+- [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`) - via option 4 "We shall engage in a joint venture."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_sona_story.19`](STH_sona_story.19.md) - from option 3
+- [`STH_sona_story.19`](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md) - from option 3
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](STH_sona_story.1.md); this event is at depth 3.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_sona_story.1`](STH_sona_story.1.md)
-- depth 1: [Fountain of Youth](STH_sona_story.2.md) (`STH_sona_story.2`)
-- depth 2: [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`)
-- depth 3: [The Ba'ku mission has been approved](STH_sona_story.4.md) (`STH_sona_story.4`) <- **this event**
+- depth 0: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md)
+- depth 1: [Fountain of Youth](https://www.stnewhorizons.org/ai/events/STH_sona_story.2.md) (`STH_sona_story.2`)
+- depth 2: [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`)
+- depth 3: [The Ba'ku mission has been approved](https://www.stnewhorizons.org/ai/events/STH_sona_story.4.md) (`STH_sona_story.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

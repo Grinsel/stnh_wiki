@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_chemical_plant_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_chemical_plant_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_chemical_plant_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Manufacturing Building The creation of a new synthetic Ketracel substitute witho
 
 All of these technologies must be researched before the building becomes available:
 
-- [Artificial Ketracel White Synthesis](../tech/tech_society_12425.md) (`tech_society_12425`)
+- [Artificial Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_12425.md) (`tech_society_12425`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Ketracel White Refiner](../jobs/chemist.md) (`chemist`): +200 (planet modifier)
+- [Ketracel White Refiner](https://www.stnewhorizons.org/ai/jobs/chemist.md) (`chemist`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -63,4 +63,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

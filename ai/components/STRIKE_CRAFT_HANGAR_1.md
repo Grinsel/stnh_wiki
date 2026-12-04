@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STRIKE_CRAFT_HANGAR_1`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STRIKE_CRAFT_HANGAR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=STRIKE_CRAFT_HANGAR_1)
 
 ## Properties
@@ -50,9 +50,9 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Improved Strike Craft](STRIKE_CRAFT_HANGAR_2.md) (`STRIKE_CRAFT_HANGAR_2`)
-- **Upgrade path from here:** Basic Strike Craft -> [Improved Strike Craft](STRIKE_CRAFT_HANGAR_2.md) (`STRIKE_CRAFT_HANGAR_2`) -> [Advanced Strike Craft](STRIKE_CRAFT_HANGAR_3.md) (`STRIKE_CRAFT_HANGAR_3`)
+- **Upgrades to:** [Improved Strike Craft](https://www.stnewhorizons.org/ai/components/STRIKE_CRAFT_HANGAR_2.md) (`STRIKE_CRAFT_HANGAR_2`)
+- **Upgrade path from here:** Basic Strike Craft -> [Improved Strike Craft](https://www.stnewhorizons.org/ai/components/STRIKE_CRAFT_HANGAR_2.md) (`STRIKE_CRAFT_HANGAR_2`) -> [Advanced Strike Craft](https://www.stnewhorizons.org/ai/components/STRIKE_CRAFT_HANGAR_3.md) (`STRIKE_CRAFT_HANGAR_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

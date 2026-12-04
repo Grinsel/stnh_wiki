@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.1000`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.1000](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.1000)
 
 ## Properties
@@ -144,11 +144,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.3010](STH_naval_museum.3010.md)
+  - Trigger event [STH_naval_museum.3010](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3010.md) (`STH_naval_museum.3010`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.md) (`STH_naval_museum.3010`)
 
 ## Option 4 of 18: Show Support Craft.
 
@@ -172,11 +172,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 5 of 18: Show Frigates.
 
@@ -200,11 +200,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1001](STH_naval_museum.1001.md)
+  - Trigger event [STH_naval_museum.1001](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1001.md) (`STH_naval_museum.1001`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.md) (`STH_naval_museum.1001`)
 
 ## Option 6 of 18: Show Light Cruisers.
 
@@ -226,11 +226,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1002](STH_naval_museum.1002.md)
+  - Trigger event [STH_naval_museum.1002](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1002.md) (`STH_naval_museum.1002`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.md) (`STH_naval_museum.1002`)
 
 ## Option 7 of 18: Show Long-Range Explorers.
 
@@ -252,11 +252,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1003](STH_naval_museum.1003.md)
+  - Trigger event [STH_naval_museum.1003](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1003.md) (`STH_naval_museum.1003`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.md) (`STH_naval_museum.1003`)
 
 ## Option 8 of 18: Show Multi-Mission Vessels.
 
@@ -278,11 +278,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1004](STH_naval_museum.1004.md)
+  - Trigger event [STH_naval_museum.1004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1004.md) (`STH_naval_museum.1004`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.md) (`STH_naval_museum.1004`)
 
 ## Option 9 of 18: Show Heavy Cruisers.
 
@@ -304,11 +304,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1005](STH_naval_museum.1005.md)
+  - Trigger event [STH_naval_museum.1005](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1005.md) (`STH_naval_museum.1005`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.md) (`STH_naval_museum.1005`)
 
 ## Option 10 of 18: Show Advanced Cruisers.
 
@@ -330,11 +330,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1006](STH_naval_museum.1006.md)
+  - Trigger event [STH_naval_museum.1006](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1006.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1006.md) (`STH_naval_museum.1006`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1006.md) (`STH_naval_museum.1006`)
 
 ## Option 11 of 18: Show Exploration Cruisers.
 
@@ -356,11 +356,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1007](STH_naval_museum.1007.md)
+  - Trigger event [STH_naval_museum.1007](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1007.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1007.md) (`STH_naval_museum.1007`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1007.md) (`STH_naval_museum.1007`)
 
 ## Option 12 of 18: Show Heavy Escorts.
 
@@ -382,11 +382,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1008](STH_naval_museum.1008.md)
+  - Trigger event [STH_naval_museum.1008](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1008.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1008.md) (`STH_naval_museum.1008`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1008.md) (`STH_naval_museum.1008`)
 
 ## Option 13 of 18: Show Member World designs.
 
@@ -403,11 +403,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.3000](STH_naval_museum.3000.md)
+  - Trigger event [STH_naval_museum.3000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3000.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3000.md) (`STH_naval_museum.3000`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3000.md) (`STH_naval_museum.3000`)
 
 ## Option 14 of 18: Show Troop Transports.
 
@@ -429,11 +429,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1009](STH_naval_museum.1009.md)
+  - Trigger event [STH_naval_museum.1009](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1009.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.1009.md) (`STH_naval_museum.1009`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1009.md) (`STH_naval_museum.1009`)
 
 ## Option 15 of 18: Mothball a Fleet.
 
@@ -450,11 +450,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5000](STH_naval_museum.5000.md)
+  - Trigger event [STH_naval_museum.5000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5000.md)
 
 ### Triggers events
 
-- [Fleet Mothballing Operations](STH_naval_museum.5000.md) (`STH_naval_museum.5000`)
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5000.md) (`STH_naval_museum.5000`)
 
 ## Option 16 of 18: Reactive a Mothballed Fleet.
 
@@ -474,11 +474,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5003](STH_naval_museum.5003.md)
+  - Trigger event [STH_naval_museum.5003](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md)
 
 ### Triggers events
 
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5003.md) (`STH_naval_museum.5003`)
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) (`STH_naval_museum.5003`)
 
 ## Option 17 of 18: Convert Fleet to Historical Museum.
 
@@ -503,11 +503,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5010](STH_naval_museum.5010.md)
+  - Trigger event [STH_naval_museum.5010](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md)
 
 ### Triggers events
 
-- [Convert to a Museum](STH_naval_museum.5010.md) (`STH_naval_museum.5010`)
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) (`STH_naval_museum.5010`)
 
 ## Option 18 of 18: Goodbye.
 
@@ -530,61 +530,61 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`STH_naval_museum.1`](STH_naval_museum.1.md) - via its own effects (not a specific option)
-- [Starfleet Historical Society](STH_naval_museum.1001.md) (`STH_naval_museum.1001`) - via option 15 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1002.md) (`STH_naval_museum.1002`) - via option 23 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1003.md) (`STH_naval_museum.1003`) - via option 17 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1004.md) (`STH_naval_museum.1004`) - via option 21 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1005.md) (`STH_naval_museum.1005`) - via option 21 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1006.md) (`STH_naval_museum.1006`) - via option 11 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1007.md) (`STH_naval_museum.1007`) - via option 9 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1008.md) (`STH_naval_museum.1008`) - via option 11 "Back."
-- [Starfleet Historical Society](STH_naval_museum.1009.md) (`STH_naval_museum.1009`) - via option 15 "Back."
-- [Starfleet Historical Society](STH_naval_museum.3000.md) (`STH_naval_museum.3000`) - via option 11 "Back."
-- [Starfleet Historical Society](STH_naval_museum.3010.md) (`STH_naval_museum.3010`) - via option 15 "Back."
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - via option 17 "Back."
-- [Fleet Mothballing Operations](STH_naval_museum.5000.md) (`STH_naval_museum.5000`) - via option 8 "Back."
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - via option 6 "Back."
-- [Convert to a Museum](STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - via option 6 "Back."
-- [Museum Fleet](STH_naval_museum.5011.md) (`STH_naval_museum.5011`) - via option 5 "Back."
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 5 "Starfleet Naval Museum Menu.", option 6 "Terran Naval Museum Menu.", option 7 "Confederation Naval Museum Menu."
+- [`STH_naval_museum.1`](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1.md) - via its own effects (not a specific option)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.md) (`STH_naval_museum.1001`) - via option 15 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.md) (`STH_naval_museum.1002`) - via option 23 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.md) (`STH_naval_museum.1003`) - via option 17 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.md) (`STH_naval_museum.1004`) - via option 21 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.md) (`STH_naval_museum.1005`) - via option 21 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1006.md) (`STH_naval_museum.1006`) - via option 11 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1007.md) (`STH_naval_museum.1007`) - via option 9 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1008.md) (`STH_naval_museum.1008`) - via option 11 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1009.md) (`STH_naval_museum.1009`) - via option 15 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3000.md) (`STH_naval_museum.3000`) - via option 11 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.md) (`STH_naval_museum.3010`) - via option 15 "Back."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - via option 17 "Back."
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5000.md) (`STH_naval_museum.5000`) - via option 8 "Back."
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - via option 6 "Back."
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - via option 6 "Back."
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) (`STH_naval_museum.5011`) - via option 5 "Back."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 5 "Starfleet Naval Museum Menu.", option 6 "Terran Naval Museum Menu.", option 7 "Confederation Naval Museum Menu."
 
 ## Triggers (15)
 
 Events this event fires:
 
-- [Starfleet Historical Society](STH_naval_museum.1001.md) (`STH_naval_museum.1001`) - from option 5
-- [Starfleet Historical Society](STH_naval_museum.1002.md) (`STH_naval_museum.1002`) - from option 6
-- [Starfleet Historical Society](STH_naval_museum.1003.md) (`STH_naval_museum.1003`) - from option 7
-- [Starfleet Historical Society](STH_naval_museum.1004.md) (`STH_naval_museum.1004`) - from option 8
-- [Starfleet Historical Society](STH_naval_museum.1005.md) (`STH_naval_museum.1005`) - from option 9
-- [Starfleet Historical Society](STH_naval_museum.1006.md) (`STH_naval_museum.1006`) - from option 10
-- [Starfleet Historical Society](STH_naval_museum.1007.md) (`STH_naval_museum.1007`) - from option 11
-- [Starfleet Historical Society](STH_naval_museum.1008.md) (`STH_naval_museum.1008`) - from option 12
-- [Starfleet Historical Society](STH_naval_museum.1009.md) (`STH_naval_museum.1009`) - from option 14
-- [Starfleet Historical Society](STH_naval_museum.3000.md) (`STH_naval_museum.3000`) - from option 13
-- [Starfleet Historical Society](STH_naval_museum.3010.md) (`STH_naval_museum.3010`) - from option 3
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - from option 4
-- [Fleet Mothballing Operations](STH_naval_museum.5000.md) (`STH_naval_museum.5000`) - from option 15
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - from option 16
-- [Convert to a Museum](STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - from option 17
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.md) (`STH_naval_museum.1001`) - from option 5
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.md) (`STH_naval_museum.1002`) - from option 6
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.md) (`STH_naval_museum.1003`) - from option 7
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.md) (`STH_naval_museum.1004`) - from option 8
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.md) (`STH_naval_museum.1005`) - from option 9
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1006.md) (`STH_naval_museum.1006`) - from option 10
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1007.md) (`STH_naval_museum.1007`) - from option 11
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1008.md) (`STH_naval_museum.1008`) - from option 12
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1009.md) (`STH_naval_museum.1009`) - from option 14
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3000.md) (`STH_naval_museum.3000`) - from option 13
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.md) (`STH_naval_museum.3010`) - from option 3
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - from option 4
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5000.md) (`STH_naval_museum.5000`) - from option 15
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - from option 16
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) (`STH_naval_museum.5010`) - from option 17
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) <- **this event**
 
 ## Flags set by this event
 
@@ -592,4 +592,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

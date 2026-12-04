@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_academic`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_academic](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_academic)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](../resources/physics_research.md) (`physics_research`) +1, [Society Research](../resources/society_research.md) (`society_research`) +1
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +1, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Possible (pre-triggers)
 
@@ -63,9 +63,9 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_ac
 
 ### Buildings (2)
 
-- [Satellite Campus](../buildings/holding_satellite_campus.md) (`holding_satellite_campus`): +200 (triggered planet modifier, only while its condition is met)
-- [Starfleet Academy Campus](../buildings/holding_satellite_campus_fed.md) (`holding_satellite_campus_fed`): +100 (triggered planet modifier, only while its condition is met)
+- [Satellite Campus](https://www.stnewhorizons.org/ai/buildings/holding_satellite_campus.md) (`holding_satellite_campus`): +200 (triggered planet modifier, only while its condition is met)
+- [Starfleet Academy Campus](https://www.stnewhorizons.org/ai/buildings/holding_satellite_campus_fed.md) (`holding_satellite_campus_fed`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

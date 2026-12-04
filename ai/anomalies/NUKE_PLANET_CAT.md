@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `NUKE_PLANET_CAT`
-- **Listed in:** [Anomalies > Level 5](index.md)
+- **Listed in:** [Anomalies > Level 5](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=NUKE_PLANET_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=NUKE_PLANET_CAT)
 
 ## Description
@@ -41,4 +41,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

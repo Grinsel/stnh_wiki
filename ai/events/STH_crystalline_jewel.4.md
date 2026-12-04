@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_crystalline_jewel.4`
-- **Listed in:** [Events > STH_crystalline_jewel](groups/sth-crystalline-jewel.md)
+- **Listed in:** [Events > STH_crystalline_jewel](https://www.stnewhorizons.org/ai/events/groups/sth-crystalline-jewel.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_crystalline_jewel&selectedEvent=STH_crystalline_jewel.4](https://www.stnewhorizons.org/events.html?namespace=STH_crystalline_jewel&selectedEvent=STH_crystalline_jewel.4)
 
 ## Properties
@@ -37,20 +37,20 @@ Button text key: `STH_crystalline_jewel.4.a`
 
 Events that fire this event:
 
-- [Relic auction](STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`) - via option 1 "Lets start the auction."
+- [Relic auction](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`) - via option 1 "Lets start the auction."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [A Crystalline jewel is found](STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [A Crystalline jewel is found](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A Crystalline jewel is found](STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`)
-- depth 1: [Relic auction](STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`)
-- depth 2: [The item draws significant interest](STH_crystalline_jewel.3.md) (`STH_crystalline_jewel.3`)
-- depth 2: [There is some interest for the item](STH_crystalline_jewel.4.md) (`STH_crystalline_jewel.4`) <- **this event**
-- depth 2: [The item doesn't seem to interest many buyers.](STH_crystalline_jewel.5.md) (`STH_crystalline_jewel.5`)
+- depth 0: [A Crystalline jewel is found](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`)
+- depth 1: [Relic auction](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`)
+- depth 2: [The item draws significant interest](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.3.md) (`STH_crystalline_jewel.3`)
+- depth 2: [There is some interest for the item](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.4.md) (`STH_crystalline_jewel.4`) <- **this event**
+- depth 2: [The item doesn't seem to interest many buyers.](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.5.md) (`STH_crystalline_jewel.5`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

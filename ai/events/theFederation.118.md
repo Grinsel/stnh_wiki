@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.118`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.118](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.118)
 
 ## Properties
@@ -80,7 +80,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.1219](theFederation.1219.md) after 180 days
+  - Trigger event [theFederation.1219](https://www.stnewhorizons.org/ai/events/theFederation.1219.md) after 180 days
 
 ### AI weight
 
@@ -90,7 +90,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`theFederation.1219`](theFederation.1219.md)
+- [`theFederation.1219`](https://www.stnewhorizons.org/ai/events/theFederation.1219.md)
 
 ## Option 3 of 3: The accession can no longer proceed.
 
@@ -123,24 +123,24 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Time to join the Federation](theFederation.117.md) (`theFederation.117`) - via option 1 "Become a Member World."
-- [`theFederation.1219`](theFederation.1219.md) - via its own effects (not a specific option)
+- [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`) - via option 1 "Become a Member World."
+- [`theFederation.1219`](https://www.stnewhorizons.org/ai/events/theFederation.1219.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`theFederation.1219`](theFederation.1219.md) - from option 2
+- [`theFederation.1219`](https://www.stnewhorizons.org/ai/events/theFederation.1219.md) - from option 2
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 1.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.118.md) (`theFederation.118`) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.118.md) (`theFederation.118`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

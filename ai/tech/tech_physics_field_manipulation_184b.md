@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_184b`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_184b](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_184b)
 
 ## Properties
@@ -26,8 +26,8 @@ Utilising chroniton particles we can project a shell around our vessels that wil
 
 All of these must be researched first:
 
-- [Manheim Gravity/Time interactions](tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
-- [Spatial Displacement Cloaking](tech_physics_field_manipulation_183.md) (`tech_physics_field_manipulation_183`)
+- [Manheim Gravity/Time interactions](https://www.stnewhorizons.org/ai/tech/tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
+- [Spatial Displacement Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_183.md) (`tech_physics_field_manipulation_183`)
 
 ## Leads to
 
@@ -39,11 +39,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +25 Evasion Chance (`ship_evasion_add` = `25`; via component [`required_tactical_basic_generic_cloak_3`](../components/required_tactical_basic_generic_cloak_3.md))
+- +25 Evasion Chance (`ship_evasion_add` = `25`; via component [`required_tactical_basic_generic_cloak_3`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_3.md))
 
 ### Ships
 
-- +20% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.2`; via component [`required_tactical_basic_generic_cloak_3`](../components/required_tactical_basic_generic_cloak_3.md))
+- +20% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.2`; via component [`required_tactical_basic_generic_cloak_3`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_3.md))
 
 ## Unlocks
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_tactical_basic_generic_cloak_3`](../components/required_tactical_basic_generic_cloak_3.md)
+- [`required_tactical_basic_generic_cloak_3`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_3.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

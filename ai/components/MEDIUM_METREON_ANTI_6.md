@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_METREON_ANTI_6`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_METREON_ANTI_6](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_METREON_ANTI_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Metreon Fountain: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Metreon Fountain](../tech/tech_physics_01941.md) (`tech_physics_01941`)
+- [Metreon Fountain](https://www.stnewhorizons.org/ai/tech/tech_physics_01941.md) (`tech_physics_01941`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Excited Dark Matter Beam](MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`)
+- **Upgraded from:** [Medium Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`)
 
 ## Same component set (2)
 
 Other components in set `METREON_ANTI_6`:
 
-- [`LARGE_METREON_ANTI_6`](LARGE_METREON_ANTI_6.md) - Large
-- [Light Metreon Fountain](SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`) - Small
+- [`LARGE_METREON_ANTI_6`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_6.md) - Large
+- [Light Metreon Fountain](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

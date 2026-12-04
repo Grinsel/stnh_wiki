@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `wildlife_sanctuary_2`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_sanctuary_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_sanctuary_2)
 
 ## Properties
@@ -24,21 +24,21 @@ Creatures here are cared for on an individual basis, their unique dietary and me
 
 All of these technologies must be researched before the building becomes available:
 
-- [Galactic Forum](../tech/tech_society_12521.md) (`tech_society_12521`)
+- [Galactic Forum](https://www.stnewhorizons.org/ai/tech/tech_society_12521.md) (`tech_society_12521`)
 
 ## Upgrades To
 
-- [Sanctuary Nexus](wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`)
+- [Sanctuary Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`)
 
 ## Upgraded from
 
-- [Wildlife Sanctuary](wildlife_sanctuary.md) (`wildlife_sanctuary`)
+- [Wildlife Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary.md) (`wildlife_sanctuary`)
 
 ## Upgrade chain (3 levels)
 
-1. [Wildlife Sanctuary](wildlife_sanctuary.md) (`wildlife_sanctuary`)
-2. [Advanced Sanctuary](wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`) (this building)
-3. [Sanctuary Nexus](wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`)
+1. [Wildlife Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary.md) (`wildlife_sanctuary`)
+2. [Advanced Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`) (this building)
+3. [Sanctuary Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`)
 
 ## Resources
 
@@ -54,7 +54,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Allow
 
@@ -64,4 +64,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

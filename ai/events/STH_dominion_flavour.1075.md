@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.1075`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1075](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1075)
 
 ## Properties
@@ -47,21 +47,21 @@ Button text key: `STH_dominion_flavour.1075.a`
 
 Events that fire this event:
 
-- [`STH_dominion_flavour.1070`](STH_dominion_flavour.1070.md) - via its own effects (not a specific option)
+- [`STH_dominion_flavour.1070`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1070.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_dominion_flavour.1070`](STH_dominion_flavour.1070.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_dominion_flavour.1070`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1070.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_flavour.1070`](STH_dominion_flavour.1070.md)
-- depth 1: [Missing \[Root.GetCaptainTitle\]](STH_dominion_flavour.1071.md) (`STH_dominion_flavour.1071`)
-- depth 1: [Exfiltrated Changeling](STH_dominion_flavour.1072.md) (`STH_dominion_flavour.1072`)
-- depth 1: [Damaged Ships](STH_dominion_flavour.1073.md) (`STH_dominion_flavour.1073`)
-- depth 1: [Successful Sabotage](STH_dominion_flavour.1074.md) (`STH_dominion_flavour.1074`)
-- depth 1: [Fleet Incoordination](STH_dominion_flavour.1075.md) (`STH_dominion_flavour.1075`) <- **this event**
+- depth 0: [`STH_dominion_flavour.1070`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1070.md)
+- depth 1: [Missing \[Root.GetCaptainTitle\]](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1071.md) (`STH_dominion_flavour.1071`)
+- depth 1: [Exfiltrated Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1072.md) (`STH_dominion_flavour.1072`)
+- depth 1: [Damaged Ships](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1073.md) (`STH_dominion_flavour.1073`)
+- depth 1: [Successful Sabotage](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1074.md) (`STH_dominion_flavour.1074`)
+- depth 1: [Fleet Incoordination](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1075.md) (`STH_dominion_flavour.1075`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

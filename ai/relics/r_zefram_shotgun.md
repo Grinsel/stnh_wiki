@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_zefram_shotgun`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_zefram_shotgun](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_zefram_shotgun)
 
 ## Description
@@ -55,4 +55,4 @@ Description: Zefram Cochrane used this very shotgun to kill the first Vulcan who
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

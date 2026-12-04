@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_dmz_story.1`
-- **Listed in:** [Events > STH_maquis_dmz_story](groups/sth-maquis-dmz-story.md)
+- **Listed in:** [Events > STH_maquis_dmz_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.1)
 
 ## Properties
@@ -84,21 +84,21 @@ Executed as soon as the event fires, before the player picks an option:
   - **Randomly choose one of:**
     - **10:**
       - *Log: "Maquis 4"*
-      - Trigger event [STH_maquis_dmz_story.4](STH_maquis_dmz_story.4.md) after 20 days (random delay up to 7 days)
+      - Trigger event [STH_maquis_dmz_story.4](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md) after 20 days (random delay up to 7 days)
     - **10:**
       - *Log: "Maquis 2"*
       - **Target "countryB":**
-        - Trigger event [STH_maquis_dmz_story.2](STH_maquis_dmz_story.2.md) after 20 days (random delay up to 7 days)
+        - Trigger event [STH_maquis_dmz_story.2](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.md) after 20 days (random delay up to 7 days)
       - *Log: "Maquis 3"*
       - **Target "countryA":**
-        - Trigger event [STH_maquis_dmz_story.3](STH_maquis_dmz_story.3.md) after 20 days (random delay up to 7 days)
+        - Trigger event [STH_maquis_dmz_story.3](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.md) after 20 days (random delay up to 7 days)
 - **Otherwise:**
   - *Log: "Maquis 2"*
   - **Target "countryB":**
-    - Trigger event [STH_maquis_dmz_story.2](STH_maquis_dmz_story.2.md) after 20 days (random delay up to 7 days)
+    - Trigger event [STH_maquis_dmz_story.2](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.md) after 20 days (random delay up to 7 days)
   - *Log: "Maquis 3"*
   - **Target "countryA":**
-    - Trigger event [STH_maquis_dmz_story.3](STH_maquis_dmz_story.3.md) after 20 days (random delay up to 7 days)
+    - Trigger event [STH_maquis_dmz_story.3](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.md) after 20 days (random delay up to 7 days)
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -170,33 +170,33 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Tensions in the DMZ](STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`) - from the event's own effects (not a specific option)
-- [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.3.md) (`STH_maquis_dmz_story.3`) - from the event's own effects (not a specific option)
-- [`STH_maquis_dmz_story.4`](STH_maquis_dmz_story.4.md) - from the event's own effects (not a specific option)
+- [Tensions in the DMZ](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`) - from the event's own effects (not a specific option)
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.md) (`STH_maquis_dmz_story.3`) - from the event's own effects (not a specific option)
+- [`STH_maquis_dmz_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md) (this event); this event is at depth 0.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md) <- **this event**
-- depth 1: [Tensions in the DMZ](STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`)
-- depth 1: [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.3.md) (`STH_maquis_dmz_story.3`)
-- depth 1: [`STH_maquis_dmz_story.4`](STH_maquis_dmz_story.4.md)
-- depth 2: [Tension in the DMZ Continues](STH_maquis_dmz_story.10.md) (`STH_maquis_dmz_story.10`)
-- depth 2: [Tension in the DMZ Continues](STH_maquis_dmz_story.11.md) (`STH_maquis_dmz_story.11`)
-- depth 2: [Tension in the DMZ Continues](STH_maquis_dmz_story.12.md) (`STH_maquis_dmz_story.12`)
-- depth 2: [Tension in the DMZ Continues](STH_maquis_dmz_story.20.md) (`STH_maquis_dmz_story.20`)
-- depth 2: [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.21.md) (`STH_maquis_dmz_story.21`)
-- depth 2: [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.22.md) (`STH_maquis_dmz_story.22`)
-- depth 2: [The Maquis](STH_maquis_dmz_story.30.md) (`STH_maquis_dmz_story.30`)
-- depth 2: [The \[FromFrom.GetName\]](STH_maquis_dmz_story.31.md) (`STH_maquis_dmz_story.31`)
-- depth 2: [`STH_maquis_dmz_story.40`](STH_maquis_dmz_story.40.md)
-- depth 3: [The \[FromFrom.GetName\]](STH_maquis_dmz_story.34.md) (`STH_maquis_dmz_story.34`)
-- depth 3: [The \[FromFrom.GetName\]](STH_maquis_dmz_story.32.md) (`STH_maquis_dmz_story.32`)
-- depth 3: [The \[FromFrom.GetName\]](STH_maquis_dmz_story.33.md) (`STH_maquis_dmz_story.33`)
+- depth 0: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md) <- **this event**
+- depth 1: [Tensions in the DMZ](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`)
+- depth 1: [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.md) (`STH_maquis_dmz_story.3`)
+- depth 1: [`STH_maquis_dmz_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md)
+- depth 2: [Tension in the DMZ Continues](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.10.md) (`STH_maquis_dmz_story.10`)
+- depth 2: [Tension in the DMZ Continues](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.11.md) (`STH_maquis_dmz_story.11`)
+- depth 2: [Tension in the DMZ Continues](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.12.md) (`STH_maquis_dmz_story.12`)
+- depth 2: [Tension in the DMZ Continues](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.20.md) (`STH_maquis_dmz_story.20`)
+- depth 2: [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.21.md) (`STH_maquis_dmz_story.21`)
+- depth 2: [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.22.md) (`STH_maquis_dmz_story.22`)
+- depth 2: [The Maquis](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.30.md) (`STH_maquis_dmz_story.30`)
+- depth 2: [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.md) (`STH_maquis_dmz_story.31`)
+- depth 2: [`STH_maquis_dmz_story.40`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.40.md)
+- depth 3: [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.34.md) (`STH_maquis_dmz_story.34`)
+- depth 3: [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.32.md) (`STH_maquis_dmz_story.32`)
+- depth 3: [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.33.md) (`STH_maquis_dmz_story.33`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

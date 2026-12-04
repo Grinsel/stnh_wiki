@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.3020`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3020](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3020)
 
 ## Properties
@@ -53,16 +53,16 @@ Button text key: `STH_klingon_story.3020.a`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"klingon_empire"* is set
-    - Trigger event [STH_klingon_story.3021](STH_klingon_story.3021.md) after 2 days
+    - Trigger event [STH_klingon_story.3021](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.md) after 2 days
   - **From:**
     - Destroy country: yes
   - **Target "romulan star empire":**
-    - Trigger event [STH_klingon_story.3022](STH_klingon_story.3022.md) after 2 days
+    - Trigger event [STH_klingon_story.3022](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.md) after 2 days
 
 ### Triggers events
 
-- [Starfleet Aids us in Battle](STH_klingon_story.3021.md) (`STH_klingon_story.3021`)
-- [Starfleet defeats our ships](STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
+- [Starfleet Aids us in Battle](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.md) (`STH_klingon_story.3021`)
+- [Starfleet defeats our ships](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
 
 ## Triggered by On-Actions
 
@@ -74,20 +74,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Starfleet Aids us in Battle](STH_klingon_story.3021.md) (`STH_klingon_story.3021`) - from option 1
-- [Starfleet defeats our ships](STH_klingon_story.3022.md) (`STH_klingon_story.3022`) - from option 1
+- [Starfleet Aids us in Battle](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.md) (`STH_klingon_story.3021`) - from option 1
+- [Starfleet defeats our ships](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.md) (`STH_klingon_story.3022`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Attacking Force Defeated](STH_klingon_story.3020.md) (`STH_klingon_story.3020`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Attacking Force Defeated](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.md) (`STH_klingon_story.3020`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Attacking Force Defeated](STH_klingon_story.3020.md) (`STH_klingon_story.3020`) <- **this event**
-- depth 1: [Starfleet Aids us in Battle](STH_klingon_story.3021.md) (`STH_klingon_story.3021`)
-- depth 1: [Starfleet defeats our ships](STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
-- depth 2: [Incoming Message from Qo'noS](STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
+- depth 0: [Attacking Force Defeated](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.md) (`STH_klingon_story.3020`) <- **this event**
+- depth 1: [Starfleet Aids us in Battle](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.md) (`STH_klingon_story.3021`)
+- depth 1: [Starfleet defeats our ships](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
+- depth 2: [Incoming Message from Qo'noS](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

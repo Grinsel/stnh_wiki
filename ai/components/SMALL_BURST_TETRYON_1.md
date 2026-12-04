@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_BURST_TETRYON_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BURST_TETRYON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BURST_TETRYON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tetryonic Burst Barbette: 1250 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryon Turret](../tech/tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
+- [Tetryon Turret](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
 
 ## Resources
 
@@ -48,15 +48,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Tetryonic Burst Barbette II](SMALL_BURST_TETRYON_2.md) (`SMALL_BURST_TETRYON_2`)
-- **Upgrade path from here:** Light Tetryonic Burst Barbette -> [Light Tetryonic Burst Barbette II](SMALL_BURST_TETRYON_2.md) (`SMALL_BURST_TETRYON_2`) -> [Light Tetryonic Burst Barbette III](SMALL_BURST_TETRYON_3.md) (`SMALL_BURST_TETRYON_3`) -> [Light Tetryonic Burst Barbette IV](SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`)
+- **Upgrades to:** [Light Tetryonic Burst Barbette II](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_2.md) (`SMALL_BURST_TETRYON_2`)
+- **Upgrade path from here:** Light Tetryonic Burst Barbette -> [Light Tetryonic Burst Barbette II](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_2.md) (`SMALL_BURST_TETRYON_2`) -> [Light Tetryonic Burst Barbette III](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_3.md) (`SMALL_BURST_TETRYON_3`) -> [Light Tetryonic Burst Barbette IV](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_4.md) (`SMALL_BURST_TETRYON_4`)
 
 ## Same component set (1)
 
 Other components in set `BURST_TETRYON_1`:
 
-- [Medium Tetryonic Burst Barbette](MEDIUM_BURST_TETRYON_1.md) (`MEDIUM_BURST_TETRYON_1`) - Medium
+- [Medium Tetryonic Burst Barbette](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_1.md) (`MEDIUM_BURST_TETRYON_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

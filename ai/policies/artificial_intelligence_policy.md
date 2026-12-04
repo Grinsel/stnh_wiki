@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `artificial_intelligence_policy`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=artificial_intelligence_policy](https://www.stnewhorizons.org/governments.html?tab=policies&select=artificial_intelligence_policy)
 
 ## Properties
@@ -101,13 +101,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Indentured Assets](../civics/civic_indentured_assets.md) (`civic_indentured_assets`) - in: policy options
-- [Slaver Guilds](../civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: policy options
+- [Indentured Assets](https://www.stnewhorizons.org/ai/civics/civic_indentured_assets.md) (`civic_indentured_assets`) - in: policy options
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: policy options
 
 ### Edicts (1)
 
-- [Support the Zhat Vash](../edicts/edict_zhat_vash.md) (`edict_zhat_vash`) - in: policy options
+- [Support the Zhat Vash](https://www.stnewhorizons.org/ai/edicts/edict_zhat_vash.md) (`edict_zhat_vash`) - in: policy options
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

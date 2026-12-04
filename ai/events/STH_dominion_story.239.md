@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.239`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.239](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.239)
 
 ## Properties
@@ -35,36 +35,36 @@ Button text key: `STH_dominion_story.239.a`
     - **Where:**
       - Fleet flag *"dominionTrapResearchFleet"* is set
     - **The owner:**
-      - Trigger event [STH_dominion_story.239](STH_dominion_story.239.md) after 1 days
+      - Trigger event [STH_dominion_story.239](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) after 1 days
     - Destroy Fleet: THIS
 
 ### Triggers events
 
-- [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`)
+- [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`) - via option 1 "Execute the Prisoners."
-- [The Jem'Hadar](STH_dominion_story.240.md) (`STH_dominion_story.240`) - via option 5 "Abandon the scientist to their fate."
+- [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`) - via option 1 "Execute the Prisoners."
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) (`STH_dominion_story.240`) - via option 5 "Abandon the scientist to their fate."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`) - from option 1
+- [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Inbound Science Report](STH_dominion_story.236.md) (`STH_dominion_story.236`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) (`STH_dominion_story.236`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Inbound Science Report](STH_dominion_story.236.md) (`STH_dominion_story.236`)
-- depth 1: [The Jem'Hadar](STH_dominion_story.240.md) (`STH_dominion_story.240`)
-- depth 2: [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`) <- **this event**
+- depth 0: [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) (`STH_dominion_story.236`)
+- depth 1: [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) (`STH_dominion_story.240`)
+- depth 2: [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

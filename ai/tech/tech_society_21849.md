@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21849`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21849](https://www.stnewhorizons.org/tech.html?focus=tech_society_21849)
 
 ## Properties
@@ -26,13 +26,13 @@ The prevention of shattering and degradation amongst the crystalline form of the
 
 All of these must be researched first:
 
-- [Magma Sculpting](tech_society_tholian_514.md) (`tech_society_tholian_514`)
+- [Magma Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_tholian_514.md) (`tech_society_tholian_514`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Large Scale Modular Habitation Dome](tech_society_12548.md) (`tech_society_12548`)
+- [Large Scale Modular Habitation Dome](https://www.stnewhorizons.org/ai/tech/tech_society_12548.md) (`tech_society_12548`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

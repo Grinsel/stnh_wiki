@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.22`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.22](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.22)
 
 ## Properties
@@ -119,7 +119,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **None of these:**
       - Is the same as Target "united federation of planets"
       - Is the same as Target "cardassian union"
-  - Trigger event [STH_galactic_war.24](STH_galactic_war.24.md)
+  - Trigger event [STH_galactic_war.24](https://www.stnewhorizons.org/ai/events/STH_galactic_war.24.md)
 
 ## Options (4)
 
@@ -145,7 +145,7 @@ The option is only shown if:
   - **Where:**
     - Country flag *"cardassian_union"* is set
   - Set country flag *"ufp_border_threat"*
-  - Trigger event [STH_galactic_war.25](STH_galactic_war.25.md) after 3 days
+  - Trigger event [STH_galactic_war.25](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) after 3 days
 - **Pick a random owned ship:**
   - **Where:**
     - Ship flag *"cardassia_ufp_border_ship_violation"* is set
@@ -153,7 +153,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Transmission from Starfleet](STH_galactic_war.25.md) (`STH_galactic_war.25`)
+- [Transmission from Starfleet](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) (`STH_galactic_war.25`)
 
 ### Flags set
 
@@ -176,7 +176,7 @@ The option is only shown if:
   - **Where:**
     - Country flag *"cardassian_union"* is set
   - Set country flag *"ufp_border_no_threat"*
-  - Trigger event [STH_galactic_war.25](STH_galactic_war.25.md) after 3 days
+  - Trigger event [STH_galactic_war.25](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) after 3 days
 - **Pick a random owned ship:**
   - **Where:**
     - Ship flag *"cardassia_ufp_border_ship_violation"* is set
@@ -184,7 +184,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Transmission from Starfleet](STH_galactic_war.25.md) (`STH_galactic_war.25`)
+- [Transmission from Starfleet](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) (`STH_galactic_war.25`)
 
 ### Flags set
 
@@ -211,11 +211,11 @@ The option is only shown if:
   - **Where:**
     - Country flag *"cardassian_union"* is set
   - Set country flag *"ufp_border_threat"*
-  - Trigger event [STH_galactic_war.25](STH_galactic_war.25.md) after 3 days
+  - Trigger event [STH_galactic_war.25](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) after 3 days
 
 ### Triggers events
 
-- [Transmission from Starfleet](STH_galactic_war.25.md) (`STH_galactic_war.25`)
+- [Transmission from Starfleet](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) (`STH_galactic_war.25`)
 
 ### Flags set
 
@@ -242,11 +242,11 @@ The option is only shown if:
   - **Where:**
     - Country flag *"cardassian_union"* is set
   - Set country flag *"ufp_border_no_threat"*
-  - Trigger event [STH_galactic_war.25](STH_galactic_war.25.md) after 3 days
+  - Trigger event [STH_galactic_war.25](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) after 3 days
 
 ### Triggers events
 
-- [Transmission from Starfleet](STH_galactic_war.25.md) (`STH_galactic_war.25`)
+- [Transmission from Starfleet](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) (`STH_galactic_war.25`)
 
 ### Flags set
 
@@ -265,31 +265,31 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](STH_galactic_war.20.md) (`STH_galactic_war.20`) - via option 2 "Send aid."
+- [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.md) (`STH_galactic_war.20`) - via option 2 "Send aid."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Tension rises between the UFP and Cardassia Prime](STH_galactic_war.24.md) (`STH_galactic_war.24`) - from the event's own effects (not a specific option)
-- [Transmission from Starfleet](STH_galactic_war.25.md) (`STH_galactic_war.25`) - from option 1, option 2, option 3, option 4
+- [Tension rises between the UFP and Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_galactic_war.24.md) (`STH_galactic_war.24`) - from the event's own effects (not a specific option)
+- [Transmission from Starfleet](https://www.stnewhorizons.org/ai/events/STH_galactic_war.25.md) (`STH_galactic_war.25`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](STH_galactic_war.10.md); this event is at depth 9.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_galactic_war.10`](STH_galactic_war.10.md)
-- depth 1: [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`)
-- depth 2: [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`)
-- depth 3: [`STH_galactic_war.13`](STH_galactic_war.13.md)
-- depth 4: [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](STH_galactic_war.14.md) (`STH_galactic_war.14`)
-- depth 5: [Embassy Bombing](STH_galactic_war.17.md) (`STH_galactic_war.17`)
-- depth 6: [Federation-Cardassian Border Tension](STH_galactic_war.18.md) (`STH_galactic_war.18`)
-- depth 7: [Incoming Transmission from Cardassia Prime](STH_galactic_war.19.md) (`STH_galactic_war.19`)
-- depth 8: [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](STH_galactic_war.20.md) (`STH_galactic_war.20`)
-- depth 9: [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](STH_galactic_war.22.md) (`STH_galactic_war.22`) <- **this event**
+- depth 0: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md)
+- depth 1: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`)
+- depth 2: [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`)
+- depth 3: [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
+- depth 4: [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.md) (`STH_galactic_war.14`)
+- depth 5: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.md) (`STH_galactic_war.17`)
+- depth 6: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.md) (`STH_galactic_war.18`)
+- depth 7: [Incoming Transmission from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_galactic_war.19.md) (`STH_galactic_war.19`)
+- depth 8: [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.md) (`STH_galactic_war.20`)
+- depth 9: [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](https://www.stnewhorizons.org/ai/events/STH_galactic_war.22.md) (`STH_galactic_war.22`) <- **this event**
 
 ## Flags set by this event
 
@@ -297,4 +297,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

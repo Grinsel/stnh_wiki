@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_1180`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1180](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1180)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Pakled Grapping Hooks](tech_physics_particles_14014.md) (`tech_physics_particles_14014`)
+- [Pakled Grapping Hooks](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14014.md) (`tech_physics_particles_14014`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

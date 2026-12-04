@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.50`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.50](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.50)
 
 ## Properties
@@ -116,11 +116,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_pulse.400](sth_pulse.400.md)
+  - Trigger event [sth_pulse.400](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md)
 
 ### Triggers events
 
-- [`sth_pulse.400`](sth_pulse.400.md)
+- [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md)
 
 ## Option 2 of 11: (Recommended) Default Play with all selected Empires.
 
@@ -161,11 +161,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.70](sth_start.70.md)
+  - Trigger event [sth_start.70](https://www.stnewhorizons.org/ai/events/sth_start.70.md)
 
 ### Triggers events
 
-- [`sth_start.70`](sth_start.70.md)
+- [`sth_start.70`](https://www.stnewhorizons.org/ai/events/sth_start.70.md)
 
 ## Option 5 of 11: (Developer Chosen) Reduce Main Empires to ~50%.
 
@@ -183,11 +183,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.71](sth_start.71.md)
+  - Trigger event [sth_start.71](https://www.stnewhorizons.org/ai/events/sth_start.71.md)
 
 ### Triggers events
 
-- [`sth_start.71`](sth_start.71.md)
+- [`sth_start.71`](https://www.stnewhorizons.org/ai/events/sth_start.71.md)
 
 ## Option 6 of 11: (Developer Chosen) Reduce Main Empires to ~75%.
 
@@ -205,11 +205,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.72](sth_start.72.md)
+  - Trigger event [sth_start.72](https://www.stnewhorizons.org/ai/events/sth_start.72.md)
 
 ### Triggers events
 
-- [`sth_start.72`](sth_start.72.md)
+- [`sth_start.72`](https://www.stnewhorizons.org/ai/events/sth_start.72.md)
 
 ## Option 7 of 11: (Randomly Chosen) Reduce Main Empires to ~25%.
 
@@ -227,11 +227,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.74](sth_start.74.md)
+  - Trigger event [sth_start.74](https://www.stnewhorizons.org/ai/events/sth_start.74.md)
 
 ### Triggers events
 
-- [`sth_start.74`](sth_start.74.md)
+- [`sth_start.74`](https://www.stnewhorizons.org/ai/events/sth_start.74.md)
 
 ## Option 8 of 11: (Randomly Chosen) Reduce Main Empires to ~50%.
 
@@ -249,11 +249,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.75](sth_start.75.md)
+  - Trigger event [sth_start.75](https://www.stnewhorizons.org/ai/events/sth_start.75.md)
 
 ### Triggers events
 
-- [`sth_start.75`](sth_start.75.md)
+- [`sth_start.75`](https://www.stnewhorizons.org/ai/events/sth_start.75.md)
 
 ## Option 9 of 11: (Randomly Chosen) Reduce Main Empires to ~75%.
 
@@ -271,11 +271,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.76](sth_start.76.md)
+  - Trigger event [sth_start.76](https://www.stnewhorizons.org/ai/events/sth_start.76.md)
 
 ### Triggers events
 
-- [`sth_start.76`](sth_start.76.md)
+- [`sth_start.76`](https://www.stnewhorizons.org/ai/events/sth_start.76.md)
 
 ## Option 10 of 11: Convert all Minors Empires to Static Empires.
 
@@ -293,11 +293,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.78](sth_start.78.md)
+  - Trigger event [sth_start.78](https://www.stnewhorizons.org/ai/events/sth_start.78.md)
 
 ### Triggers events
 
-- [`sth_start.78`](sth_start.78.md)
+- [`sth_start.78`](https://www.stnewhorizons.org/ai/events/sth_start.78.md)
 
 ## Option 11 of 11: (Randomly Convert:) Minor Empires to Static Empires.
 
@@ -315,11 +315,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.73](sth_start.73.md)
+  - Trigger event [sth_start.73](https://www.stnewhorizons.org/ai/events/sth_start.73.md)
 
 ### Triggers events
 
-- [`sth_start.73`](sth_start.73.md)
+- [`sth_start.73`](https://www.stnewhorizons.org/ai/events/sth_start.73.md)
 
 ## After Effects
 
@@ -339,33 +339,33 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Start Conditions](sth_start.77.md) (`sth_start.77`) - via option 6 "Return to previous screen."
+- [Start Conditions](https://www.stnewhorizons.org/ai/events/sth_start.77.md) (`sth_start.77`) - via option 6 "Return to previous screen."
 
 ## Triggers (9)
 
 Events this event fires:
 
-- [`sth_pulse.400`](sth_pulse.400.md) - from option 1
-- [`sth_start.70`](sth_start.70.md) - from option 4
-- [`sth_start.71`](sth_start.71.md) - from option 5
-- [`sth_start.72`](sth_start.72.md) - from option 6
-- [`sth_start.73`](sth_start.73.md) - from option 11
-- [`sth_start.74`](sth_start.74.md) - from option 7
-- [`sth_start.75`](sth_start.75.md) - from option 8
-- [`sth_start.76`](sth_start.76.md) - from option 9
-- [`sth_start.78`](sth_start.78.md) - from option 10
+- [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md) - from option 1
+- [`sth_start.70`](https://www.stnewhorizons.org/ai/events/sth_start.70.md) - from option 4
+- [`sth_start.71`](https://www.stnewhorizons.org/ai/events/sth_start.71.md) - from option 5
+- [`sth_start.72`](https://www.stnewhorizons.org/ai/events/sth_start.72.md) - from option 6
+- [`sth_start.73`](https://www.stnewhorizons.org/ai/events/sth_start.73.md) - from option 11
+- [`sth_start.74`](https://www.stnewhorizons.org/ai/events/sth_start.74.md) - from option 7
+- [`sth_start.75`](https://www.stnewhorizons.org/ai/events/sth_start.75.md) - from option 8
+- [`sth_start.76`](https://www.stnewhorizons.org/ai/events/sth_start.76.md) - from option 9
+- [`sth_start.78`](https://www.stnewhorizons.org/ai/events/sth_start.78.md) - from option 10
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 4.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`sth_pulse.400`](sth_pulse.400.md)
-- depth 4: [Good. Let them keep watching the wrong stars.](sth_start.50.md) (`sth_start.50`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md)
+- depth 4: [Good. Let them keep watching the wrong stars.](https://www.stnewhorizons.org/ai/events/sth_start.50.md) (`sth_start.50`) <- **this event**
 
 ## Flags set by this event
 
@@ -373,4 +373,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_positronic_13`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_positronic_13](https://www.stnewhorizons.org/tech.html?focus=tech_physics_positronic_13)
 
 ## Properties
@@ -26,15 +26,15 @@ Positronic Processing Chips are designed to mimic humanoid brains. They are able
 
 All of these must be researched first:
 
-- [Virtual Research Assistant](tech_physics_computing_13.md) (`tech_physics_computing_13`)
-- [Isolinear Computers](tech_physics_isolinear_6.md) (`tech_physics_isolinear_6`)
+- [Virtual Research Assistant](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_13.md) (`tech_physics_computing_13`)
+- [Isolinear Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_isolinear_6.md) (`tech_physics_isolinear_6`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Android Assembly](tech_engineering_buildable_599.md) (`tech_engineering_buildable_599`)
-- [Exo-Comps](tech_physics_exo-comps_17.md) (`tech_physics_exo-comps_17`)
+- [Android Assembly](https://www.stnewhorizons.org/ai/tech/tech_engineering_buildable_599.md) (`tech_engineering_buildable_599`)
+- [Exo-Comps](https://www.stnewhorizons.org/ai/tech/tech_physics_exo-comps_17.md) (`tech_physics_exo-comps_17`)
 
 ## Effects (2)
 
@@ -42,8 +42,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Positronic Secondary Computer Core](../components/utility_large_tracking_4.md) (`utility_large_tracking_4`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Positronic Secondary Computer Core](../components/utility_large_tracking_4.md) (`utility_large_tracking_4`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Positronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_4.md) (`utility_large_tracking_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Positronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_4.md) (`utility_large_tracking_4`))
 
 ## Unlocks
 
@@ -55,7 +55,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Positronic Secondary Computer Core](../components/utility_large_tracking_4.md) (`utility_large_tracking_4`)
+- [Positronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_4.md) (`utility_large_tracking_4`)
 
 ## Faction availability
 
@@ -65,4 +65,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

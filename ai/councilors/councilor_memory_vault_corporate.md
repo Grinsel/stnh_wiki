@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_memory_vault_corporate`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_memory_vault_corporate](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_memory_vault_corporate)
 
 ## Properties
 
 - **Leader classes:** scientist
-- **Civic:** [Knowledge Mentorship](../civics/civic_memory_vault_corporate.md) (`civic_memory_vault_corporate`) (the data ties this position to this civic)
+- **Civic:** [Knowledge Mentorship](https://www.stnewhorizons.org/ai/civics/civic_memory_vault_corporate.md) (`civic_memory_vault_corporate`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_memory_vault_corporate`
@@ -33,4 +33,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_PLASMA_PHASER_4`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_PLASMA_PHASER_4](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_PLASMA_PHASER_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Co-Variant Hull-Breacher Phasers IV: 11190 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Phaser](../tech/tech_physics_01666.md) (`tech_physics_01666`)
+- [Plasma Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01666.md) (`tech_physics_01666`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Hull-Breacher Phaser III](EXTRA_LARGE_PLASMA_PHASER_3.md) (`EXTRA_LARGE_PLASMA_PHASER_3`)
+- **Upgraded from:** [Very Heavy Hull-Breacher Phaser III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_3.md) (`EXTRA_LARGE_PLASMA_PHASER_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

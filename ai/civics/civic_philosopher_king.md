@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_philosopher_king`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_philosopher_king](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_philosopher_king)
 
 ## Properties
@@ -55,9 +55,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (3)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ## Referenced by (3)
 
@@ -65,21 +65,21 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (2)
 
-- [Elective Monarchy](../governments/gov_elective_monarchy.md) (`gov_elective_monarchy`) - in: requirements
-- [Enlightened Monarchy](../governments/gov_enlightened_monarchy.md) (`gov_enlightened_monarchy`) - in: requirements
+- [Elective Monarchy](https://www.stnewhorizons.org/ai/governments/gov_elective_monarchy.md) (`gov_elective_monarchy`) - in: requirements
+- [Enlightened Monarchy](https://www.stnewhorizons.org/ai/governments/gov_enlightened_monarchy.md) (`gov_enlightened_monarchy`) - in: requirements
 
 ### Councilors (1)
 
-- [Lord Chancellor](../councilors/councilor_philosopher_king.md) (`councilor_philosopher_king`) - in: civic
+- [Lord Chancellor](https://www.stnewhorizons.org/ai/councilors/councilor_philosopher_king.md) (`councilor_philosopher_king`) - in: civic
 
 ## Empires starting with this (3)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Hydran Kingdom](../empires/HydranKingdom.md) (`HydranKingdom`) - as civic
-- [Kessok Heliolatry](../empires/KessokHeliolatry.md) (`KessokHeliolatry`) - as civic
-- [Tamarian Unity](../empires/TamarianUnity.md) (`TamarianUnity`) - as civic
+- [Hydran Kingdom](https://www.stnewhorizons.org/ai/empires/HydranKingdom.md) (`HydranKingdom`) - as civic
+- [Kessok Heliolatry](https://www.stnewhorizons.org/ai/empires/KessokHeliolatry.md) (`KessokHeliolatry`) - as civic
+- [Tamarian Unity](https://www.stnewhorizons.org/ai/empires/TamarianUnity.md) (`TamarianUnity`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

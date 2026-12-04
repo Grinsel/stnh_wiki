@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.51`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.51](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.51)
 
 ## Properties
@@ -49,11 +49,11 @@ Button text key: `STH_war_story.51.a`
   - +4000 Forced
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
-    - Trigger event [STH_war_story.60](STH_war_story.60.md) after 2 days
+    - Trigger event [STH_war_story.60](https://www.stnewhorizons.org/ai/events/STH_war_story.60.md) after 2 days
 
 ### Triggers events
 
-- [Message from Earth](STH_war_story.60.md) (`STH_war_story.60`)
+- [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.60.md) (`STH_war_story.60`)
 
 ## Option 2 of 2: We declare War!
 
@@ -76,61 +76,61 @@ Button text key: `STH_war_story.51.b`
     - **Not:** Global flag *"battle_of_cheron_finished"* is set
     - **Not:** Global flag *"battle_of_cheron_resolved"* is set
   - **Then do:**
-    - Trigger event [STH_war_story.110](STH_war_story.110.md) after 60 days (random delay up to 30 days)
+    - Trigger event [STH_war_story.110](https://www.stnewhorizons.org/ai/events/STH_war_story.110.md) after 60 days (random delay up to 30 days)
   - **Otherwise, if:**
     - Is AI-controlled
     - **Not:** Global flag *"battle_of_cheron_finished"* is set
     - **Not:** Global flag *"battle_of_cheron_resolved"* is set
   - **Then do:**
-    - Trigger event [STH_war_story.118](STH_war_story.118.md) after 75 days (random delay up to 25 days)
+    - Trigger event [STH_war_story.118](https://www.stnewhorizons.org/ai/events/STH_war_story.118.md) after 75 days (random delay up to 25 days)
   - **Pick a random country:**
     - **Where:**
       - Is player-controlled
       - Country flag *"romulan_star_empire"* is set
-    - Trigger event [STH_war_story.52](STH_war_story.52.md) after 2 days
+    - Trigger event [STH_war_story.52](https://www.stnewhorizons.org/ai/events/STH_war_story.52.md) after 2 days
   - **Pick a random country:**
     - **Where:**
       - Is AI-controlled
       - Country flag *"romulan_star_empire"* is set
       - **Not:** Global flag *"battle_of_cheron_finished"* is set
       - **Not:** Global flag *"battle_of_cheron_resolved"* is set
-    - Trigger event [STH_war_story.119](STH_war_story.119.md) after 45 days (random delay up to 20 days)
+    - Trigger event [STH_war_story.119](https://www.stnewhorizons.org/ai/events/STH_war_story.119.md) after 45 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Message from Earth](STH_war_story.52.md) (`STH_war_story.52`)
-- [Federation War Council](STH_war_story.110.md) (`STH_war_story.110`)
-- [`STH_war_story.118`](STH_war_story.118.md)
-- [`STH_war_story.119`](STH_war_story.119.md)
+- [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.52.md) (`STH_war_story.52`)
+- [Federation War Council](https://www.stnewhorizons.org/ai/events/STH_war_story.110.md) (`STH_war_story.110`)
+- [`STH_war_story.118`](https://www.stnewhorizons.org/ai/events/STH_war_story.118.md)
+- [`STH_war_story.119`](https://www.stnewhorizons.org/ai/events/STH_war_story.119.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Attack Averted](STH_war_story.50.md) (`STH_war_story.50`) - via option 1 "Confront the Romulans."
+- [Attack Averted](https://www.stnewhorizons.org/ai/events/STH_war_story.50.md) (`STH_war_story.50`) - via option 1 "Confront the Romulans."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Message from Earth](STH_war_story.52.md) (`STH_war_story.52`) - from option 2
-- [Message from Earth](STH_war_story.60.md) (`STH_war_story.60`) - from option 1
-- [Federation War Council](STH_war_story.110.md) (`STH_war_story.110`) - from option 2
-- [`STH_war_story.118`](STH_war_story.118.md) - from option 2
-- [`STH_war_story.119`](STH_war_story.119.md) - from option 2
+- [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.52.md) (`STH_war_story.52`) - from option 2
+- [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.60.md) (`STH_war_story.60`) - from option 1
+- [Federation War Council](https://www.stnewhorizons.org/ai/events/STH_war_story.110.md) (`STH_war_story.110`) - from option 2
+- [`STH_war_story.118`](https://www.stnewhorizons.org/ai/events/STH_war_story.118.md) - from option 2
+- [`STH_war_story.119`](https://www.stnewhorizons.org/ai/events/STH_war_story.119.md) - from option 2
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 4.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [Federation War Council](STH_war_story.110.md) (`STH_war_story.110`)
-- depth 4: [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [Federation War Council](https://www.stnewhorizons.org/ai/events/STH_war_story.110.md) (`STH_war_story.110`)
+- depth 4: [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.100`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.100](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.100)
 
 ## Properties
@@ -58,22 +58,22 @@ Button text key: `STH_romulan_flavour.100.a`
 
 Events that fire this event:
 
-- [`STH_romulan_flavour.99`](STH_romulan_flavour.99.md) - via its own effects (not a specific option)
+- [`STH_romulan_flavour.99`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_romulan_flavour.99`](STH_romulan_flavour.99.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_romulan_flavour.99`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_romulan_flavour.99`](STH_romulan_flavour.99.md)
-- depth 1: [The Wait](STH_romulan_flavour.100.md) (`STH_romulan_flavour.100`) <- **this event**
-- depth 1: [Latrunculo](STH_romulan_flavour.1000.md) (`STH_romulan_flavour.1000`)
-- depth 2: [Latrunculo](STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`)
-- depth 2: [Latrunculo](STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`)
-- depth 2: [Latrunculo](STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`)
-- depth 2: [Latrunculo](STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`)
+- depth 0: [`STH_romulan_flavour.99`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.md)
+- depth 1: [The Wait](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.100.md) (`STH_romulan_flavour.100`) <- **this event**
+- depth 1: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1000.md) (`STH_romulan_flavour.1000`)
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`)
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`)
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`)
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

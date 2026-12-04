@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.301`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.301](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.301)
 
 ## Properties
@@ -115,12 +115,12 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"gatekeeper_bajor_independant"* is set
-  - Trigger event [STH_dominion_story.302](STH_dominion_story.302.md) after 2 days
+  - Trigger event [STH_dominion_story.302](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) after 2 days
   - Set country flag *"cardassian_dom_enemy"*
 
 ### Triggers events
 
-- [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`)
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`)
 
 ### Flags set
 
@@ -142,12 +142,12 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"gatekeeper_bajor_overlord_owned"* is set
-  - Trigger event [STH_dominion_story.302](STH_dominion_story.302.md) after 2 days
+  - Trigger event [STH_dominion_story.302](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) after 2 days
   - Set country flag *"cardassian_dom_enemy"*
 
 ### Triggers events
 
-- [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`)
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`)
 
 ### Flags set
 
@@ -169,7 +169,7 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_dominion_story.302](STH_dominion_story.302.md) after 2 days
+  - Trigger event [STH_dominion_story.302](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) after 2 days
   - Set country flag *"cardassian_dom_enemy"*
 
 ### AI weight
@@ -180,7 +180,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`)
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`)
 
 ### Flags set
 
@@ -202,7 +202,7 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"dominion_war_situation_target"* is set
-  - Trigger event [STH_dominion_story.302](STH_dominion_story.302.md) after 2 days
+  - Trigger event [STH_dominion_story.302](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) after 2 days
   - Set country flag *"cardassian_dom_enemy"*
 
 ### AI weight
@@ -213,7 +213,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`)
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`)
 
 ### Flags set
 
@@ -235,11 +235,11 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_dominion_story.302](STH_dominion_story.302.md) after 2 days
+  - Trigger event [STH_dominion_story.302](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) after 2 days
 
 ### Triggers events
 
-- [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`)
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`)
 
 ## Option 6 of 6: Approach the Federation.
 
@@ -260,7 +260,7 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_dominion_story.302](STH_dominion_story.302.md) after 2 days
+  - Trigger event [STH_dominion_story.302](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) after 2 days
   - Set country flag *"cardassian_dom_enemy"*
 
 ### AI weight
@@ -271,7 +271,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`)
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`)
 
 ### Flags set
 
@@ -281,33 +281,33 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_dominion_story.300`](STH_dominion_story.300.md) - via its own effects (not a specific option)
+- [`STH_dominion_story.300`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.300.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`) - from option 1, option 2, option 3, option 4, option 5, option 6
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`) - from option 1, option 2, option 3, option 4, option 5, option 6
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [Apocalypse Rising](STH_dominion_story.302.md) (`STH_dominion_story.302`)
-- depth 12: [Apocalypse Rising](STH_dominion_story.301.md) (`STH_dominion_story.301`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) (`STH_dominion_story.302`)
+- depth 12: [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.301.md) (`STH_dominion_story.301`) <- **this event**
 
 ## Flags set by this event
 
@@ -315,4 +315,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

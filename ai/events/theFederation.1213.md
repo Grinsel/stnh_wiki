@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.1213`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1213](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1213)
 
 ## Properties
@@ -46,29 +46,29 @@ Button text key: `theFederation.1213.a`
 ### Effects
 
 - **Target "target branch office world owner":**
-  - Trigger event [theFederation.1214](theFederation.1214.md) after 2 days
+  - Trigger event [theFederation.1214](https://www.stnewhorizons.org/ai/events/theFederation.1214.md) after 2 days
 
 ### Triggers events
 
-- [Incoming Demand!](theFederation.1214.md) (`theFederation.1214`)
+- [Incoming Demand!](https://www.stnewhorizons.org/ai/events/theFederation.1214.md) (`theFederation.1214`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Demand!](theFederation.1214.md) (`theFederation.1214`) - from option 1
+- [Incoming Demand!](https://www.stnewhorizons.org/ai/events/theFederation.1214.md) (`theFederation.1214`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Clearing Crime](theFederation.1213.md) (`theFederation.1213`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Clearing Crime](https://www.stnewhorizons.org/ai/events/theFederation.1213.md) (`theFederation.1213`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Clearing Crime](theFederation.1213.md) (`theFederation.1213`) <- **this event**
-- depth 1: [Incoming Demand!](theFederation.1214.md) (`theFederation.1214`)
-- depth 2: [Branch Office Closed](theFederation.1215.md) (`theFederation.1215`)
-- depth 2: [Branch Office Remains Open!](theFederation.1216.md) (`theFederation.1216`)
+- depth 0: [Clearing Crime](https://www.stnewhorizons.org/ai/events/theFederation.1213.md) (`theFederation.1213`) <- **this event**
+- depth 1: [Incoming Demand!](https://www.stnewhorizons.org/ai/events/theFederation.1214.md) (`theFederation.1214`)
+- depth 2: [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) (`theFederation.1215`)
+- depth 2: [Branch Office Remains Open!](https://www.stnewhorizons.org/ai/events/theFederation.1216.md) (`theFederation.1216`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

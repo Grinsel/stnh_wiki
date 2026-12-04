@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_2.53`
-- **Listed in:** [Events > STH_expedition_2](groups/sth-expedition-2.md)
+- **Listed in:** [Events > STH_expedition_2](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_2&selectedEvent=STH_expedition_2.53](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_2&selectedEvent=STH_expedition_2.53)
 
 ## Properties
@@ -113,4 +113,4 @@ Button text key: `STH_expedition.28.d`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

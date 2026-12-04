@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.2004`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2004](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2004)
 
 ## Properties
@@ -39,11 +39,11 @@ Button text key: `STH_undine_story.2004.a`
 - **Pick a random owned fleet:**
   - **Where:**
     - Fleet flag *"undine_gomtuu_fleet"* is set
-  - Trigger event [STH_undine_story.2007](STH_undine_story.2007.md)
+  - Trigger event [STH_undine_story.2007](https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.md)
 
 ### Triggers events
 
-- [`STH_undine_story.2007`](STH_undine_story.2007.md)
+- [`STH_undine_story.2007`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.md)
 
 ## Option 2 of 2: It is not worth our interest.
 
@@ -54,37 +54,37 @@ Button text key: `STH_undine_story.2004.b`
 - **Pick a random owned fleet:**
   - **Where:**
     - Fleet flag *"undine_gomtuu_fleet"* is set
-  - Trigger event [STH_undine_story.2005](STH_undine_story.2005.md)
+  - Trigger event [STH_undine_story.2005](https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.md)
 
 ### Triggers events
 
-- [Gomtuu Departs](STH_undine_story.2005.md) (`STH_undine_story.2005`)
+- [Gomtuu Departs](https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.md) (`STH_undine_story.2005`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Communication from Gomtuu](STH_undine_story.2003.md) (`STH_undine_story.2003`) - via option 4 "Close communications."
+- [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.md) (`STH_undine_story.2003`) - via option 4 "Close communications."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Gomtuu Departs](STH_undine_story.2005.md) (`STH_undine_story.2005`) - from option 2
-- [`STH_undine_story.2007`](STH_undine_story.2007.md) - from option 1
+- [Gomtuu Departs](https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.md) (`STH_undine_story.2005`) - from option 2
+- [`STH_undine_story.2007`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Gomtuu Found](STH_undine_story.2002.md) (`STH_undine_story.2002`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [Gomtuu Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.md) (`STH_undine_story.2002`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Gomtuu Found](STH_undine_story.2002.md) (`STH_undine_story.2002`)
-- depth 1: [Communication from Gomtuu](STH_undine_story.2003.md) (`STH_undine_story.2003`)
-- depth 2: [Gomtuu Found](STH_undine_story.2004.md) (`STH_undine_story.2004`) <- **this event**
-- depth 3: [Gomtuu Departs](STH_undine_story.2005.md) (`STH_undine_story.2005`)
-- depth 3: [`STH_undine_story.2007`](STH_undine_story.2007.md)
+- depth 0: [Gomtuu Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.2002.md) (`STH_undine_story.2002`)
+- depth 1: [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_undine_story.2003.md) (`STH_undine_story.2003`)
+- depth 2: [Gomtuu Found](https://www.stnewhorizons.org/ai/events/STH_undine_story.2004.md) (`STH_undine_story.2004`) <- **this event**
+- depth 3: [Gomtuu Departs](https://www.stnewhorizons.org/ai/events/STH_undine_story.2005.md) (`STH_undine_story.2005`)
+- depth 3: [`STH_undine_story.2007`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2007.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.2025`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2025](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2025)
 
 ## Properties
@@ -38,11 +38,11 @@ Button text key: `STH_expedition.25.a`
 
 ### Effects
 
-- Trigger event [STH_expedition_4.2026](STH_expedition_4.2026.md) after 3 days
+- Trigger event [STH_expedition_4.2026](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2026.md) after 3 days
 
 ### Triggers events
 
-- [Three Year Mission 1: Distress Call](STH_expedition_4.2026.md) (`STH_expedition_4.2026`)
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2026.md) (`STH_expedition_4.2026`)
 
 ## Option 2 of 3: We cannot spare the ships.
 
@@ -57,11 +57,11 @@ The option is only shown if:
 ### Effects
 
 - Small Fixed Unity Cost: **yes**
-- Trigger event [STH_expedition_4.2027](STH_expedition_4.2027.md) after 2 days
+- Trigger event [STH_expedition_4.2027](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) after 2 days
 
 ### Triggers events
 
-- [Three Year Mission 1: Distress Call](STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
 
 ## Option 3 of 3: This does not concern us.
 
@@ -75,29 +75,29 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_expedition_4.2027](STH_expedition_4.2027.md) after 2 days
+- Trigger event [STH_expedition_4.2027](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) after 2 days
 
 ### Triggers events
 
-- [Three Year Mission 1: Distress Call](STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Three Year Mission 1: Distress Call](STH_expedition_4.2026.md) (`STH_expedition_4.2026`) - from option 1
-- [Three Year Mission 1: Distress Call](STH_expedition_4.2027.md) (`STH_expedition_4.2027`) - from option 2, option 3
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2026.md) (`STH_expedition_4.2026`) - from option 1
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) (`STH_expedition_4.2027`) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Three Year Mission 1: Distress Call](STH_expedition_4.2025.md) (`STH_expedition_4.2025`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2025.md) (`STH_expedition_4.2025`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Three Year Mission 1: Distress Call](STH_expedition_4.2025.md) (`STH_expedition_4.2025`) <- **this event**
-- depth 1: [Three Year Mission 1: Distress Call](STH_expedition_4.2026.md) (`STH_expedition_4.2026`)
-- depth 1: [Three Year Mission 1: Distress Call](STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
+- depth 0: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2025.md) (`STH_expedition_4.2025`) <- **this event**
+- depth 1: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2026.md) (`STH_expedition_4.2026`)
+- depth 1: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

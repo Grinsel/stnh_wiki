@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_imperial_domain_hives`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_imperial_domain_hives](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_imperial_domain_hives)
 
 ## Properties
@@ -33,8 +33,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Galactic Sovereign](../civics/civic_galactic_sovereign.md) (`civic_galactic_sovereign`) - in: requirements
+- [Galactic Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign.md) (`civic_galactic_sovereign`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

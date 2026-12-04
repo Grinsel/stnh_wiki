@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_omega_117`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_omega_117](https://www.stnewhorizons.org/tech.html?focus=tech_physics_omega_117)
 
 ## Properties
@@ -26,7 +26,7 @@ The omega molecule is synonymous with immense power and also destruction. Its or
 
 All of these must be researched first:
 
-- [Thermionic Reactions](tech_physics_thermionic_60.md) (`tech_physics_thermionic_60`)
+- [Thermionic Reactions](https://www.stnewhorizons.org/ai/tech/tech_physics_thermionic_60.md) (`tech_physics_thermionic_60`)
 
 ## Leads to
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Omega Facility](../buildings/building_omega_facility_2.md) (`building_omega_facility_2`)
+- [Omega Facility](https://www.stnewhorizons.org/ai/buildings/building_omega_facility_2.md) (`building_omega_facility_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

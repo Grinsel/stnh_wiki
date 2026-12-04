@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.76`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.76](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.76)
 
 ## Properties
@@ -158,11 +158,11 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_united_earth_story.76](STH_united_earth_story.76.md)
+  - Trigger event [STH_united_earth_story.76](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.76.md)
 
 ### Triggers events
 
-- [Hatchlings](STH_united_earth_story.76.md) (`STH_united_earth_story.76`)
+- [Hatchlings](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.76.md) (`STH_united_earth_story.76`)
 
 ## After Effects
 
@@ -182,14 +182,14 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Hatchlings](STH_united_earth_story.76.md) (`STH_united_earth_story.76`) - via option 5 "Revise list."
+- [Hatchlings](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.76.md) (`STH_united_earth_story.76`) - via option 5 "Revise list."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Hatchlings](STH_united_earth_story.76.md) (`STH_united_earth_story.76`) - from option 5
+- [Hatchlings](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.76.md) (`STH_united_earth_story.76`) - from option 5
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `starbase_ai`
-- **Listed in:** [Ship types > Starbase](groups/starbase.md)
+- **Listed in:** [Ship types > Starbase](https://www.stnewhorizons.org/ai/ships/groups/starbase.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_ai](https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_ai)
 
 ## Properties
@@ -68,4 +68,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

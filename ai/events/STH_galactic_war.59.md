@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.59`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.59](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.59)
 
 ## Properties
@@ -39,13 +39,13 @@ Button text key: `STH_galactic_war.59.a`
 
 - Medium Political Bundle: **yes**
 - Set country flag *"leadership_change_event_attacker"*
-- Trigger event [STH_galactic_war.60](STH_galactic_war.60.md) after 3 days
+- Trigger event [STH_galactic_war.60](https://www.stnewhorizons.org/ai/events/STH_galactic_war.60.md) after 3 days
 - ***Behind the scenes:***
   - **Pick a random country:**
     - **Where:**
       - Country flag *"cardassian_union"* is set
     - Set country flag *"leadership_change_event_defender"*
-    - Trigger event [STH_galactic_war.60](STH_galactic_war.60.md) after 4 days
+    - Trigger event [STH_galactic_war.60](https://www.stnewhorizons.org/ai/events/STH_galactic_war.60.md) after 4 days
 - **Add Casus Belli:**
   - Type: Cb Leadership Change Event
   - Who: Event Target:Cardassian Union
@@ -60,7 +60,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Message from Q'onoS](STH_galactic_war.60.md) (`STH_galactic_war.60`)
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.60.md) (`STH_galactic_war.60`)
 
 ### Flags set
 
@@ -76,11 +76,11 @@ Button text key: `STH_galactic_war.59.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **33:**
-      - Trigger event [STH_galactic_war.55](STH_galactic_war.55.md) after 30 days (random delay up to 5 days)
+      - Trigger event [STH_galactic_war.55](https://www.stnewhorizons.org/ai/events/STH_galactic_war.55.md) after 30 days (random delay up to 5 days)
     - **33:**
-      - Trigger event [STH_galactic_war.56](STH_galactic_war.56.md) after 30 days (random delay up to 5 days)
+      - Trigger event [STH_galactic_war.56](https://www.stnewhorizons.org/ai/events/STH_galactic_war.56.md) after 30 days (random delay up to 5 days)
     - **33:**
-      - Trigger event [STH_galactic_war.57](STH_galactic_war.57.md) after 30 days (random delay up to 5 days)
+      - Trigger event [STH_galactic_war.57](https://www.stnewhorizons.org/ai/events/STH_galactic_war.57.md) after 30 days (random delay up to 5 days)
 
 ### AI weight
 
@@ -90,54 +90,54 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Fleet destroyed by renegade warrior](STH_galactic_war.55.md) (`STH_galactic_war.55`)
-- [Cowardly attack on \[klingon_bombed_planet.GetName\]](STH_galactic_war.56.md) (`STH_galactic_war.56`)
-- [Ship Sabotaged](STH_galactic_war.57.md) (`STH_galactic_war.57`)
+- [Fleet destroyed by renegade warrior](https://www.stnewhorizons.org/ai/events/STH_galactic_war.55.md) (`STH_galactic_war.55`)
+- [Cowardly attack on \[klingon_bombed_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.56.md) (`STH_galactic_war.56`)
+- [Ship Sabotaged](https://www.stnewhorizons.org/ai/events/STH_galactic_war.57.md) (`STH_galactic_war.57`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Incoming Message from Q'onoS](STH_galactic_war.52.md) (`STH_galactic_war.52`) - via option 2 "You'll have to take them by force!"
-- [Incoming Message from Q'onoS](STH_galactic_war.63.md) (`STH_galactic_war.63`) - via option 3 "We will not join you in war."
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.md) (`STH_galactic_war.52`) - via option 2 "You'll have to take them by force!"
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.63.md) (`STH_galactic_war.63`) - via option 3 "We will not join you in war."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Fleet destroyed by renegade warrior](STH_galactic_war.55.md) (`STH_galactic_war.55`) - from option 2
-- [Cowardly attack on \[klingon_bombed_planet.GetName\]](STH_galactic_war.56.md) (`STH_galactic_war.56`) - from option 2
-- [Ship Sabotaged](STH_galactic_war.57.md) (`STH_galactic_war.57`) - from option 2
-- [Incoming Message from Q'onoS](STH_galactic_war.60.md) (`STH_galactic_war.60`) - from option 1
+- [Fleet destroyed by renegade warrior](https://www.stnewhorizons.org/ai/events/STH_galactic_war.55.md) (`STH_galactic_war.55`) - from option 2
+- [Cowardly attack on \[klingon_bombed_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.56.md) (`STH_galactic_war.56`) - from option 2
+- [Ship Sabotaged](https://www.stnewhorizons.org/ai/events/STH_galactic_war.57.md) (`STH_galactic_war.57`) - from option 2
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.60.md) (`STH_galactic_war.60`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 21.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 21.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [A Time to Stand](STH_dominion_story.306.md) (`STH_dominion_story.306`)
-- depth 12: [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
-- depth 13: [Jem'Hadar Ambushed Defeated](STH_dominion_story.244.md) (`STH_dominion_story.244`)
-- depth 14: [Contact from the Cardassian Union](STH_dominion_story.224.md) (`STH_dominion_story.224`)
-- depth 15: [Contact from The Dominion](STH_dominion_story.225.md) (`STH_dominion_story.225`)
-- depth 16: [\[Root.Capital.GetName\] Will Rise Again](STH_cardassian_story.502.md) (`STH_cardassian_story.502`)
-- depth 17: [\[From.GetName\] Interests](STH_cardassian_story.501.md) (`STH_cardassian_story.501`)
-- depth 18: [\[Root.Capital.GetName\] Will Rise Again](STH_cardassian_story.500.md) (`STH_cardassian_story.500`)
-- depth 19: [`STH_cardassian_story.0`](STH_cardassian_story.0.md)
-- depth 20: [Incoming Message from Q'onoS](STH_galactic_war.52.md) (`STH_galactic_war.52`)
-- depth 21: [Cardassia rejects our demands](STH_galactic_war.59.md) (`STH_galactic_war.59`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.md) (`STH_dominion_story.306`)
+- depth 12: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- depth 13: [Jem'Hadar Ambushed Defeated](https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.md) (`STH_dominion_story.244`)
+- depth 14: [Contact from the Cardassian Union](https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.md) (`STH_dominion_story.224`)
+- depth 15: [Contact from The Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.md) (`STH_dominion_story.225`)
+- depth 16: [\[Root.Capital.GetName\] Will Rise Again](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.502.md) (`STH_cardassian_story.502`)
+- depth 17: [\[From.GetName\] Interests](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.501.md) (`STH_cardassian_story.501`)
+- depth 18: [\[Root.Capital.GetName\] Will Rise Again](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.500.md) (`STH_cardassian_story.500`)
+- depth 19: [`STH_cardassian_story.0`](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.0.md)
+- depth 20: [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.md) (`STH_galactic_war.52`)
+- depth 21: [Cardassia rejects our demands](https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.md) (`STH_galactic_war.59`) <- **this event**
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

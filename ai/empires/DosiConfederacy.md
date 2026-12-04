@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `DosiConfederacy`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=DosiConfederacy](https://www.stnewhorizons.org/empires.html?tab=empires&select=DosiConfederacy)
 
 ## Overview
@@ -28,8 +28,8 @@ The Dosi are also extremely aggressive negotiators, the combination of which mea
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Citizen Stratocracy](../governments/gov_citizen_stratocracy.md) (`gov_citizen_stratocracy`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Citizen Stratocracy](https://www.stnewhorizons.org/ai/governments/gov_citizen_stratocracy.md) (`gov_citizen_stratocracy`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Ship Prefix:** DCS
 - **Culture:** `generic_02`
@@ -45,8 +45,8 @@ The Dosi are also extremely aggressive negotiators, the combination of which mea
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Meritocracy](../civics/civic_meritocracy.md) (`civic_meritocracy`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Meritocracy](https://www.stnewhorizons.org/ai/civics/civic_meritocracy.md) (`civic_meritocracy`)
 
 ## Species
 
@@ -69,9 +69,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Slow Learners](../traits/trait_slow_learners.md) (`trait_slow_learners`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Slow Learners](https://www.stnewhorizons.org/ai/traits/trait_slow_learners.md) (`trait_slow_learners`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Zyree
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title female:** Administrator (`PRESCRIPTED_ruler_title_male_DosiConfederacy`)
 
 ## Galaxy maps
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

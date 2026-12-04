@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12741`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12741](https://www.stnewhorizons.org/tech.html?focus=tech_society_12741)
 
 ## Properties
@@ -26,13 +26,13 @@ The reduction in size of the CPM units allows for improved production and more s
 
 All of these must be researched first:
 
-- [Modular Design Concepts](tech_society_modular_407.md) (`tech_society_modular_407`)
+- [Modular Design Concepts](https://www.stnewhorizons.org/ai/tech/tech_society_modular_407.md) (`tech_society_modular_407`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fourth-Generation CPM Core](tech_society_21901.md) (`tech_society_21901`)
+- [Fourth-Generation CPM Core](https://www.stnewhorizons.org/ai/tech/tech_society_21901.md) (`tech_society_21901`)
 
 ## Effects
 
@@ -50,7 +50,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Robot Assembly Plant](../buildings/building_robot_assembly_plant_3.md) (`building_robot_assembly_plant_3`)
+- [Robot Assembly Plant](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_3.md) (`building_robot_assembly_plant_3`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

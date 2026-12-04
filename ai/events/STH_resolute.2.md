@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_resolute.2`
-- **Listed in:** [Events > STH_resolute](groups/sth-resolute.md)
+- **Listed in:** [Events > STH_resolute](https://www.stnewhorizons.org/ai/events/groups/sth-resolute.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.2](https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.2)
 
 ## Properties
@@ -85,14 +85,14 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **40:**
-      - Trigger event [STH_resolute.3](STH_resolute.3.md) after 10 days
+      - Trigger event [STH_resolute.3](https://www.stnewhorizons.org/ai/events/STH_resolute.3.md) after 10 days
     - **60:**
-      - Trigger event [STH_resolute.4](STH_resolute.4.md) after 10 days
+      - Trigger event [STH_resolute.4](https://www.stnewhorizons.org/ai/events/STH_resolute.4.md) after 10 days
 
 ### Triggers events
 
-- [Warp Theory Breakthrough](STH_resolute.3.md) (`STH_resolute.3`)
-- [Failed to make a breakthrough](STH_resolute.4.md) (`STH_resolute.4`)
+- [Warp Theory Breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.3.md) (`STH_resolute.3`)
+- [Failed to make a breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.4.md) (`STH_resolute.4`)
 
 ## Option 2 of 3: More time is required to reduce the costs.
 
@@ -101,11 +101,11 @@ Button text key: `STH_resolute.2.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_resolute.5](STH_resolute.5.md) after 10 days
+  - Trigger event [STH_resolute.5](https://www.stnewhorizons.org/ai/events/STH_resolute.5.md) after 10 days
 
 ### Triggers events
 
-- [Scientist has gone missing](STH_resolute.5.md) (`STH_resolute.5`)
+- [Scientist has gone missing](https://www.stnewhorizons.org/ai/events/STH_resolute.5.md) (`STH_resolute.5`)
 
 ## Option 3 of 3: It is too costly \[resolute_science_leader.GetName\]!
 
@@ -114,37 +114,37 @@ Button text key: `STH_resolute.2.c`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_resolute.5](STH_resolute.5.md) after 10 days
+  - Trigger event [STH_resolute.5](https://www.stnewhorizons.org/ai/events/STH_resolute.5.md) after 10 days
 
 ### Triggers events
 
-- [Scientist has gone missing](STH_resolute.5.md) (`STH_resolute.5`)
+- [Scientist has gone missing](https://www.stnewhorizons.org/ai/events/STH_resolute.5.md) (`STH_resolute.5`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_resolute.1`](STH_resolute.1.md) - via its own effects (not a specific option)
+- [`STH_resolute.1`](https://www.stnewhorizons.org/ai/events/STH_resolute.1.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Warp Theory Breakthrough](STH_resolute.3.md) (`STH_resolute.3`) - from option 1
-- [Failed to make a breakthrough](STH_resolute.4.md) (`STH_resolute.4`) - from option 1
-- [Scientist has gone missing](STH_resolute.5.md) (`STH_resolute.5`) - from option 2, option 3
+- [Warp Theory Breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.3.md) (`STH_resolute.3`) - from option 1
+- [Failed to make a breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.4.md) (`STH_resolute.4`) - from option 1
+- [Scientist has gone missing](https://www.stnewhorizons.org/ai/events/STH_resolute.5.md) (`STH_resolute.5`) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_resolute.1`](STH_resolute.1.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_resolute.1`](https://www.stnewhorizons.org/ai/events/STH_resolute.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_resolute.1`](STH_resolute.1.md)
-- depth 1: [Warp Theory Breakthrough](STH_resolute.2.md) (`STH_resolute.2`) <- **this event**
-- depth 2: [Warp Theory Breakthrough](STH_resolute.3.md) (`STH_resolute.3`)
-- depth 2: [Failed to make a breakthrough](STH_resolute.4.md) (`STH_resolute.4`)
-- depth 2: [Scientist has gone missing](STH_resolute.5.md) (`STH_resolute.5`)
+- depth 0: [`STH_resolute.1`](https://www.stnewhorizons.org/ai/events/STH_resolute.1.md)
+- depth 1: [Warp Theory Breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.2.md) (`STH_resolute.2`) <- **this event**
+- depth 2: [Warp Theory Breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.3.md) (`STH_resolute.3`)
+- depth 2: [Failed to make a breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.4.md) (`STH_resolute.4`)
+- depth 2: [Scientist has gone missing](https://www.stnewhorizons.org/ai/events/STH_resolute.5.md) (`STH_resolute.5`)
 
 ## Flags set by this event
 
@@ -152,4 +152,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

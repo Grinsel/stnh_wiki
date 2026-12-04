@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.64`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.64](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.64)
 
 ## Properties
@@ -60,21 +60,21 @@ Button text key: `STH_klingon_story.64.a`
 
 Events that fire this event:
 
-- [The Sword of Kahless](STH_klingon_story.52.md) (`STH_klingon_story.52`) - via option 3 "For the good of the Empire!"
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`) - via option 3 "For the good of the Empire!"
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [The Sword of Kahless](STH_klingon_story.52.md) (`STH_klingon_story.52`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Sword of Kahless](STH_klingon_story.52.md) (`STH_klingon_story.52`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.60.md) (`STH_klingon_story.60`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.61.md) (`STH_klingon_story.61`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.62.md) (`STH_klingon_story.62`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.63.md) (`STH_klingon_story.63`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.64.md) (`STH_klingon_story.64`) <- **this event**
+- depth 0: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.60.md) (`STH_klingon_story.60`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.61.md) (`STH_klingon_story.61`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.62.md) (`STH_klingon_story.62`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.md) (`STH_klingon_story.63`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.64.md) (`STH_klingon_story.64`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_telepathy`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_telepathy](https://www.stnewhorizons.org/tech.html?focus=tech_telepathy)
 
 ## Properties
@@ -26,14 +26,14 @@ The mind is in many ways a reflection of the universe itself, a microcosmos. All
 
 All of these must be researched first:
 
-- [Empathic Unity](tech_society_02472.md) (`tech_society_02472`)
-- [Combined Arms](tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Empathic Unity](https://www.stnewhorizons.org/ai/tech/tech_society_02472.md) (`tech_society_02472`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Stone of Gol](tech_society_12492.md) (`tech_society_12492`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/tech/tech_society_12492.md) (`tech_society_12492`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

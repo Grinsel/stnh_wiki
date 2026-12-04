@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_interlacing_677`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_interlacing_677](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_interlacing_677)
 
 ## Properties
@@ -26,13 +26,13 @@ These torpedoes weaponise the warp field passed to them at launch. Small and thi
 
 All of these must be researched first:
 
-- [Shield Damage Quantum Torpedo](tech_engineering_shield_671.md) (`tech_engineering_shield_671`)
+- [Shield Damage Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_shield_671.md) (`tech_engineering_shield_671`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Experimental Fields Quantum Torpedo](tech_engineering_14029.md) (`tech_engineering_14029`)
+- [Experimental Fields Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14029.md) (`tech_engineering_14029`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Shield Piercing Quantum Torpedo II](../components/TORPEDO_A_QUANTUM_TORPEDO_6b.md) (`TORPEDO_A_QUANTUM_TORPEDO_6b`)
-- [Light Shield Piercing Quantum Torpedo II](../components/TORPEDO_B_QUANTUM_TORPEDO_6b.md) (`TORPEDO_B_QUANTUM_TORPEDO_6b`)
-- [Medium Shield Piercing Quantum Torpedo II](../components/TORPEDO_C_QUANTUM_TORPEDO_6b.md) (`TORPEDO_C_QUANTUM_TORPEDO_6b`)
-- [Heavy Shield Piercing Quantum Torpedo II](../components/TORPEDO_D_QUANTUM_TORPEDO_6b.md) (`TORPEDO_D_QUANTUM_TORPEDO_6b`)
-- [Very Heavy Shield Piercing Quantum Torpedo II](../components/TORPEDO_E_QUANTUM_TORPEDO_6b.md) (`TORPEDO_E_QUANTUM_TORPEDO_6b`)
+- [Miniaturised Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_A_QUANTUM_TORPEDO_6b.md) (`TORPEDO_A_QUANTUM_TORPEDO_6b`)
+- [Light Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_B_QUANTUM_TORPEDO_6b.md) (`TORPEDO_B_QUANTUM_TORPEDO_6b`)
+- [Medium Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_C_QUANTUM_TORPEDO_6b.md) (`TORPEDO_C_QUANTUM_TORPEDO_6b`)
+- [Heavy Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_D_QUANTUM_TORPEDO_6b.md) (`TORPEDO_D_QUANTUM_TORPEDO_6b`)
+- [Very Heavy Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_E_QUANTUM_TORPEDO_6b.md) (`TORPEDO_E_QUANTUM_TORPEDO_6b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

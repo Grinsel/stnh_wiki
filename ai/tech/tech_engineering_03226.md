@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03226`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03226](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03226)
 
 ## Properties
@@ -26,14 +26,14 @@ Part of the problem of early torpedoes is the redirection of much of the blast a
 
 All of these must be researched first:
 
-- [Thermokinetic Warhead](tech_engineering_03225.md) (`tech_engineering_03225`)
-- [Anti-Matter Bombardment](tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
+- [Thermokinetic Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_03225.md) (`tech_engineering_03225`)
+- [Anti-Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Nucleonic Charge](tech_engineering_03227.md) (`tech_engineering_03227`)
+- [Nucleonic Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03227.md) (`tech_engineering_03227`)
 
 ## Effects
 
@@ -49,12 +49,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Concussive Charge](../components/TORPEDO_A_CHARGE_TORPEDO_3.md) (`TORPEDO_A_CHARGE_TORPEDO_3`)
-- [Light Concussive Charge](../components/TORPEDO_B_CHARGE_TORPEDO_3.md) (`TORPEDO_B_CHARGE_TORPEDO_3`)
-- [Medium Concussive Charge](../components/TORPEDO_C_CHARGE_TORPEDO_3.md) (`TORPEDO_C_CHARGE_TORPEDO_3`)
-- [Heavy Concussive Charge](../components/TORPEDO_D_CHARGE_TORPEDO_3.md) (`TORPEDO_D_CHARGE_TORPEDO_3`)
-- [Very Heavy Concussive Charge](../components/TORPEDO_E_CHARGE_TORPEDO_3.md) (`TORPEDO_E_CHARGE_TORPEDO_3`)
+- [Miniaturised Concussive Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_A_CHARGE_TORPEDO_3.md) (`TORPEDO_A_CHARGE_TORPEDO_3`)
+- [Light Concussive Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_B_CHARGE_TORPEDO_3.md) (`TORPEDO_B_CHARGE_TORPEDO_3`)
+- [Medium Concussive Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_C_CHARGE_TORPEDO_3.md) (`TORPEDO_C_CHARGE_TORPEDO_3`)
+- [Heavy Concussive Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_D_CHARGE_TORPEDO_3.md) (`TORPEDO_D_CHARGE_TORPEDO_3`)
+- [Very Heavy Concussive Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_E_CHARGE_TORPEDO_3.md) (`TORPEDO_E_CHARGE_TORPEDO_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

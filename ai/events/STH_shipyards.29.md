@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.29`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.29](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.29)
 
 ## Properties
@@ -43,11 +43,11 @@ Button text key: `STH_shipyards.29.ue`
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.101](STH_shipyards.101.md)
+- Trigger event [STH_shipyards.101](https://www.stnewhorizons.org/ai/events/STH_shipyards.101.md)
 
 ### Triggers events
 
-- [NX-Class Explorer](STH_shipyards.101.md) (`STH_shipyards.101`)
+- [NX-Class Explorer](https://www.stnewhorizons.org/ai/events/STH_shipyards.101.md) (`STH_shipyards.101`)
 
 ## Option 2 of 6: 2150-2290 Era Ships.
 
@@ -56,11 +56,11 @@ Button text key: `STH_shipyards.29.tos`
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.30](STH_shipyards.30.md)
+- Trigger event [STH_shipyards.30](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md)
 
 ### Triggers events
 
-- [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
 
 ## Option 3 of 6: 2290-2360 Era Ships.
 
@@ -69,11 +69,11 @@ Button text key: `STH_shipyards.29.tng`
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.31](STH_shipyards.31.md)
+- Trigger event [STH_shipyards.31](https://www.stnewhorizons.org/ai/events/STH_shipyards.31.md)
 
 ### Triggers events
 
-- [Available Starship designs](STH_shipyards.31.md) (`STH_shipyards.31`)
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.31.md) (`STH_shipyards.31`)
 
 ## Option 4 of 6: 2360+ Era Ships.
 
@@ -82,11 +82,11 @@ Button text key: `STH_shipyards.29.nem`
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_shipyards.32](STH_shipyards.32.md)
+- Trigger event [STH_shipyards.32](https://www.stnewhorizons.org/ai/events/STH_shipyards.32.md)
 
 ### Triggers events
 
-- [Available Starship designs](STH_shipyards.32.md) (`STH_shipyards.32`)
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.32.md) (`STH_shipyards.32`)
 
 ## Option 5 of 6: Back.
 
@@ -96,12 +96,12 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_shipyards.10](STH_shipyards.10.md)
+  - Trigger event [STH_shipyards.10](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md)
   - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
 
 ## Option 6 of 6: Goodbye.
 
@@ -122,34 +122,34 @@ Button text key: `STH_naval_museum.1001.z`
 
 Events that fire this event:
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`) - via option 4 "Display Available Starship Designs."
-- [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`) - via option 9 "Back."
-- [Available Starship designs](STH_shipyards.31.md) (`STH_shipyards.31`) - via option 15 "Back."
-- [Available Starship designs](STH_shipyards.32.md) (`STH_shipyards.32`) - via option 9 "Back."
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`) - via option 4 "Display Available Starship Designs."
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`) - via option 9 "Back."
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.31.md) (`STH_shipyards.31`) - via option 15 "Back."
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.32.md) (`STH_shipyards.32`) - via option 9 "Back."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`) - from option 5
-- [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`) - from option 2
-- [Available Starship designs](STH_shipyards.31.md) (`STH_shipyards.31`) - from option 3
-- [Available Starship designs](STH_shipyards.32.md) (`STH_shipyards.32`) - from option 4
-- [NX-Class Explorer](STH_shipyards.101.md) (`STH_shipyards.101`) - from option 1
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`) - from option 5
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`) - from option 2
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.31.md) (`STH_shipyards.31`) - from option 3
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.32.md) (`STH_shipyards.32`) - from option 4
+- [NX-Class Explorer](https://www.stnewhorizons.org/ai/events/STH_shipyards.101.md) (`STH_shipyards.101`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`) <- **this event**
 
 ## Flags set by this event
 
@@ -157,4 +157,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

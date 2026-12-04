@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.22`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.22](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.22)
 
 ## Properties
@@ -98,10 +98,10 @@ Button text key: `STH_pirate.22.c`
 
 ### Effects
 
-- Trigger event [STH_pirate.25](STH_pirate.25.md) after 7 days (random delay up to 2 days)
+- Trigger event [STH_pirate.25](https://www.stnewhorizons.org/ai/events/STH_pirate.25.md) after 7 days (random delay up to 2 days)
 - ***Behind the scenes:***
   - **Target "raiding overlord":**
-    - Trigger event [STH_pirate.24](STH_pirate.24.md) after 3 days
+    - Trigger event [STH_pirate.24](https://www.stnewhorizons.org/ai/events/STH_pirate.24.md) after 3 days
 
 ### AI weight
 
@@ -113,8 +113,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Raid Target willing to fight](STH_pirate.24.md) (`STH_pirate.24`)
-- [System under raiding attack](STH_pirate.25.md) (`STH_pirate.25`)
+- [Raid Target willing to fight](https://www.stnewhorizons.org/ai/events/STH_pirate.24.md) (`STH_pirate.24`)
+- [System under raiding attack](https://www.stnewhorizons.org/ai/events/STH_pirate.25.md) (`STH_pirate.25`)
 
 ## Option 3 of 3: You win, take what you want.
 
@@ -146,40 +146,40 @@ The option can only be picked if:
     - Remove planet flag *"raiding_target_planet"*
 - ***Behind the scenes:***
   - **Target "raiding overlord":**
-    - Trigger event [STH_pirate.23](STH_pirate.23.md) after 3 days
+    - Trigger event [STH_pirate.23](https://www.stnewhorizons.org/ai/events/STH_pirate.23.md) after 3 days
     - Remove country flag *"raiding_country_overlord"*
 
 ### Triggers events
 
-- [Raid Target Surrenders](STH_pirate.23.md) (`STH_pirate.23`)
+- [Raid Target Surrenders](https://www.stnewhorizons.org/ai/events/STH_pirate.23.md) (`STH_pirate.23`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Our raiders grow restless](STH_pirate.21.md) (`STH_pirate.21`) - via option 3 "Plunder \[raiding_country_target_1.GetName\].", option 4 "Raid \[raiding_country_target_2.GetName\].", option 5 "Pirate \[raiding_country_target_3.GetName\].", option 6 "Loot \[raiding_country_target_4.GetName\]."
+- [Our raiders grow restless](https://www.stnewhorizons.org/ai/events/STH_pirate.21.md) (`STH_pirate.21`) - via option 3 "Plunder \[raiding_country_target_1.GetName\].", option 4 "Raid \[raiding_country_target_2.GetName\].", option 5 "Pirate \[raiding_country_target_3.GetName\].", option 6 "Loot \[raiding_country_target_4.GetName\]."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Raid Target Surrenders](STH_pirate.23.md) (`STH_pirate.23`) - from option 3
-- [Raid Target willing to fight](STH_pirate.24.md) (`STH_pirate.24`) - from option 2
-- [System under raiding attack](STH_pirate.25.md) (`STH_pirate.25`) - from option 2
+- [Raid Target Surrenders](https://www.stnewhorizons.org/ai/events/STH_pirate.23.md) (`STH_pirate.23`) - from option 3
+- [Raid Target willing to fight](https://www.stnewhorizons.org/ai/events/STH_pirate.24.md) (`STH_pirate.24`) - from option 2
+- [System under raiding attack](https://www.stnewhorizons.org/ai/events/STH_pirate.25.md) (`STH_pirate.25`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_pirate.20`](STH_pirate.20.md); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_pirate.20`](https://www.stnewhorizons.org/ai/events/STH_pirate.20.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_pirate.20`](STH_pirate.20.md)
-- depth 1: [Our raiders grow restless](STH_pirate.21.md) (`STH_pirate.21`)
-- depth 2: [Raiders Detected approaching \[raiding_target_planet.GetName\]](STH_pirate.22.md) (`STH_pirate.22`) <- **this event**
-- depth 3: [Raid Target Surrenders](STH_pirate.23.md) (`STH_pirate.23`)
-- depth 3: [Raid Target willing to fight](STH_pirate.24.md) (`STH_pirate.24`)
-- depth 3: [System under raiding attack](STH_pirate.25.md) (`STH_pirate.25`)
+- depth 0: [`STH_pirate.20`](https://www.stnewhorizons.org/ai/events/STH_pirate.20.md)
+- depth 1: [Our raiders grow restless](https://www.stnewhorizons.org/ai/events/STH_pirate.21.md) (`STH_pirate.21`)
+- depth 2: [Raiders Detected approaching \[raiding_target_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) (`STH_pirate.22`) <- **this event**
+- depth 3: [Raid Target Surrenders](https://www.stnewhorizons.org/ai/events/STH_pirate.23.md) (`STH_pirate.23`)
+- depth 3: [Raid Target willing to fight](https://www.stnewhorizons.org/ai/events/STH_pirate.24.md) (`STH_pirate.24`)
+- depth 3: [System under raiding attack](https://www.stnewhorizons.org/ai/events/STH_pirate.25.md) (`STH_pirate.25`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

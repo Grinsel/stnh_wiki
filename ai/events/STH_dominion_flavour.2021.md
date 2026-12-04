@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.2021`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.2021](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.2021)
 
 ## Properties
@@ -80,19 +80,19 @@ The option is only shown if:
 - **Randomly choose one of:**
   - **75:**
     - ***Behind the scenes:***
-      - Trigger event [STH_dominion_flavour.2022](STH_dominion_flavour.2022.md) after 30 days (random delay up to 7 days)
+      - Trigger event [STH_dominion_flavour.2022](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.md) after 30 days (random delay up to 7 days)
   - **25:**
     - ***Behind the scenes:***
-      - Trigger event [STH_dominion_flavour.2023](STH_dominion_flavour.2023.md) after 30 days (random delay up to 7 days)
+      - Trigger event [STH_dominion_flavour.2023](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.md) after 30 days (random delay up to 7 days)
 - **Target "changelingEmpire":**
-  - Trigger event [STH_dominion_flavour.2025](STH_dominion_flavour.2025.md)
+  - Trigger event [STH_dominion_flavour.2025](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.md)
   - Apply opinion modifier *"opinion_outraged"* towards The root scope -> The owner
 
 ### Triggers events
 
-- [Crash Site](STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`)
-- [Crash Site](STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`)
-- [Crash Site](STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`)
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`)
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`)
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`)
 
 ## Option 2 of 3: Surrender the ship.
 
@@ -115,11 +115,11 @@ The option is only shown if:
 - **The fleet:**
   - Set Event Locked: **no**
 - **Target "changelingEmpire":**
-  - Trigger event [STH_dominion_flavour.2026](STH_dominion_flavour.2026.md)
+  - Trigger event [STH_dominion_flavour.2026](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.md)
 
 ### Triggers events
 
-- [Recovered Founder](STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`)
+- [Recovered Founder](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`)
 
 ## Option 3 of 3: Excellent.
 
@@ -158,31 +158,31 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Crash Site](STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`) - via option 2 "Begin recovery operation."
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`) - via option 2 "Begin recovery operation."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Crash Site](STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`) - from option 1
-- [Crash Site](STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`) - from option 1
-- [Crash Site](STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`) - from option 1
-- [Recovered Founder](STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`) - from option 2
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`) - from option 1
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`) - from option 1
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`) - from option 1
+- [Recovered Founder](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Crash Site](STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Crash Site](STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`)
-- depth 1: [Crash Site](STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`) <- **this event**
-- depth 1: [Recovered Founder](STH_dominion_flavour.2024.md) (`STH_dominion_flavour.2024`)
-- depth 2: [Crash Site](STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`)
-- depth 2: [Crash Site](STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`)
-- depth 2: [Crash Site](STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`)
-- depth 2: [Recovered Founder](STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`)
+- depth 0: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`)
+- depth 1: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`) <- **this event**
+- depth 1: [Recovered Founder](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2024.md) (`STH_dominion_flavour.2024`)
+- depth 2: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2022.md) (`STH_dominion_flavour.2022`)
+- depth 2: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2023.md) (`STH_dominion_flavour.2023`)
+- depth 2: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2025.md) (`STH_dominion_flavour.2025`)
+- depth 2: [Recovered Founder](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2026.md) (`STH_dominion_flavour.2026`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

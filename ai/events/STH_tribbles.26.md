@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tribbles.26`
-- **Listed in:** [Events > STH_tribbles](groups/sth-tribbles.md)
+- **Listed in:** [Events > STH_tribbles](https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.26](https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.26)
 
 ## Properties
@@ -53,27 +53,27 @@ Button text key: `STH_tribbles.26.a`
     - **Randomly choose one of:**
       - **60:**
       - **40:**
-        - Trigger event [STH_tribbles.27](STH_tribbles.27.md) after 5 days
+        - Trigger event [STH_tribbles.27](https://www.stnewhorizons.org/ai/events/STH_tribbles.27.md) after 5 days
 
 ### Triggers events
 
-- [The Klingon and the Tribble](STH_tribbles.27.md) (`STH_tribbles.27`)
+- [The Klingon and the Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.27.md) (`STH_tribbles.27`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Klingon and the Tribble](STH_tribbles.27.md) (`STH_tribbles.27`) - from option 1
+- [The Klingon and the Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.27.md) (`STH_tribbles.27`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Tribbles loose on \[kdf_tribble_ship.GetName\]](STH_tribbles.26.md) (`STH_tribbles.26`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Tribbles loose on \[kdf_tribble_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_tribbles.26.md) (`STH_tribbles.26`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Tribbles loose on \[kdf_tribble_ship.GetName\]](STH_tribbles.26.md) (`STH_tribbles.26`) <- **this event**
-- depth 1: [The Klingon and the Tribble](STH_tribbles.27.md) (`STH_tribbles.27`)
-- depth 2: [Death by Tribble](STH_tribbles.28.md) (`STH_tribbles.28`)
+- depth 0: [Tribbles loose on \[kdf_tribble_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_tribbles.26.md) (`STH_tribbles.26`) <- **this event**
+- depth 1: [The Klingon and the Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.27.md) (`STH_tribbles.27`)
+- depth 2: [Death by Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.28.md) (`STH_tribbles.28`)
 
 ## Flags set by this event
 
@@ -81,4 +81,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

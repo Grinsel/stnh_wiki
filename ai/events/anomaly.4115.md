@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4115`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4115](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4115)
 
 ## Properties
@@ -49,7 +49,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.3](story.3.md) after 30 days
+    - Trigger event [story.3](https://www.stnewhorizons.org/ai/events/story.3.md) after 30 days
 - **The root scope:**
   - ***Behind the scenes:***
     - Set Disabled: **yes**
@@ -91,19 +91,19 @@ Button text key: `anomaly.4115.b`
 
 Events this event fires:
 
-- [Contact Report: Planetary Animalia](story.3.md) (`story.3`) - from the event's own effects (not a specific option)
+- [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 4.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Life Finds a Way](anomaly.4000.md) (`anomaly.4000`)
-- depth 3: [Contact Report: Planetary Animalia](story.3.md) (`story.3`)
-- depth 4: [Lurking in the Dark](anomaly.4115.md) (`anomaly.4115`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Life Finds a Way](https://www.stnewhorizons.org/ai/events/anomaly.4000.md) (`anomaly.4000`)
+- depth 3: [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`)
+- depth 4: [Lurking in the Dark](https://www.stnewhorizons.org/ai/events/anomaly.4115.md) (`anomaly.4115`) <- **this event**
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

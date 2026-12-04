@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andorian_flavour.26`
-- **Listed in:** [Events > STH_andorian_flavour](groups/sth-andorian-flavour.md)
+- **Listed in:** [Events > STH_andorian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.26](https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.26)
 
 ## Properties
@@ -49,7 +49,7 @@ Button text key: `STH_andorian_flavour.26.a`
   - **Where:**
     - Country flag *"united_earth"* is set
   - Set country flag *"weytahn_vulcan"*
-  - Trigger event [STH_andorian_flavour.28](STH_andorian_flavour.28.md) after 3 days
+  - Trigger event [STH_andorian_flavour.28](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.28.md) after 3 days
 
 ### AI weight
 
@@ -59,7 +59,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Andoria to keep Weytahn](STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`)
+- [Andoria to keep Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`)
 
 ### Flags set
 
@@ -77,11 +77,11 @@ Button text key: `STH_andorian_flavour.26.b`
   - **Where:**
     - Country flag *"united_earth"* is set
   - Set country flag *"weytahn_vulcan"*
-  - Trigger event [STH_andorian_flavour.30](STH_andorian_flavour.30.md) after 3 days
+  - Trigger event [STH_andorian_flavour.30](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.30.md) after 3 days
 
 ### Triggers events
 
-- [Vulcan to keep Weytahn](STH_andorian_flavour.30.md) (`STH_andorian_flavour.30`)
+- [Vulcan to keep Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.30.md) (`STH_andorian_flavour.30`)
 
 ### Flags set
 
@@ -91,25 +91,25 @@ Button text key: `STH_andorian_flavour.26.b`
 
 Events this event fires:
 
-- [Andoria to keep Weytahn](STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`) - from option 1
-- [Vulcan to keep Weytahn](STH_andorian_flavour.30.md) (`STH_andorian_flavour.30`) - from option 2
+- [Andoria to keep Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`) - from option 1
+- [Vulcan to keep Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.30.md) (`STH_andorian_flavour.30`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md); this event is at depth 9.
+Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md)
-- depth 1: [Weytahn](STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
-- depth 2: [Incoming Message from Andorian Empire](STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
-- depth 3: [Weytahn request rejected](STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
-- depth 4: [Andorian troops on Paan Mokar](STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`)
-- depth 5: [Incoming communication from Vulcan](STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`)
-- depth 6: [`STH_andorian_flavour.25`](STH_andorian_flavour.25.md)
-- depth 7: [`STH_andorian_flavour.27`](STH_andorian_flavour.27.md)
-- depth 8: [Andoria to keep Weytahn](STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`)
-- depth 9: [Negotiations](STH_andorian_flavour.26.md) (`STH_andorian_flavour.26`) <- **this event**
+- depth 0: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md)
+- depth 1: [Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
+- depth 2: [Incoming Message from Andorian Empire](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
+- depth 3: [Weytahn request rejected](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
+- depth 4: [Andorian troops on Paan Mokar](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`)
+- depth 5: [Incoming communication from Vulcan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`)
+- depth 6: [`STH_andorian_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.25.md)
+- depth 7: [`STH_andorian_flavour.27`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.27.md)
+- depth 8: [Andoria to keep Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.28.md) (`STH_andorian_flavour.28`)
+- depth 9: [Negotiations](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.26.md) (`STH_andorian_flavour.26`) <- **this event**
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

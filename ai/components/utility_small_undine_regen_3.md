@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_small_undine_regen_3`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_undine_regen_3](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_undine_regen_3)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Organic Learning Material](../tech/tech_society_02494.md) (`tech_society_02494`)
+- [Organic Learning Material](https://www.stnewhorizons.org/ai/tech/tech_society_02494.md) (`tech_society_02494`)
 
 ## Resources
 
@@ -46,8 +46,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Rapid Regeneration](utility_small_undine_regen_2.md) (`utility_small_undine_regen_2`)
+- **Upgraded from:** [Rapid Regeneration](https://www.stnewhorizons.org/ai/components/utility_small_undine_regen_2.md) (`utility_small_undine_regen_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

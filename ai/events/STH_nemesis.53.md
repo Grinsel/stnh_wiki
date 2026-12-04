@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.53`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.53](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.53)
 
 ## Properties
@@ -164,7 +164,7 @@ Button text key: `STH_nemesis.53.a`
 - **For every country:**
   - **Where:**
     - Has communications with Target "romulan star empire"
-  - Trigger event [STH_nemesis.55](STH_nemesis.55.md) after 4 days
+  - Trigger event [STH_nemesis.55](https://www.stnewhorizons.org/ai/events/STH_nemesis.55.md) after 4 days
   - Establish Communications No Message: Event Target:Reman Free State
   - **Establish Contact:**
     - Who: Event Target:Reman Free State
@@ -194,35 +194,35 @@ Button text key: `STH_nemesis.53.a`
 
 ### Triggers events
 
-- [Reman freedom granted](STH_nemesis.55.md) (`STH_nemesis.55`)
+- [Reman freedom granted](https://www.stnewhorizons.org/ai/events/STH_nemesis.55.md) (`STH_nemesis.55`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`) - via option 3 "Set the Remans free to fend for themselves."
-- [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`) - via option 2 "We will support your independence."
-- [\[nemesis_leader.GetName\] killed in action](STH_nemesis.56.md) (`STH_nemesis.56`) - via option 1 "Understood."
+- [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`) - via option 3 "Set the Remans free to fend for themselves."
+- [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`) - via option 2 "We will support your independence."
+- [\[nemesis_leader.GetName\] killed in action](https://www.stnewhorizons.org/ai/events/STH_nemesis.56.md) (`STH_nemesis.56`) - via option 1 "Understood."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Reman freedom granted](STH_nemesis.55.md) (`STH_nemesis.55`) - from option 1
+- [Reman freedom granted](https://www.stnewhorizons.org/ai/events/STH_nemesis.55.md) (`STH_nemesis.55`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`)
-- depth 6: [The Reman Free State](STH_nemesis.53.md) (`STH_nemesis.53`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`)
+- depth 6: [The Reman Free State](https://www.stnewhorizons.org/ai/events/STH_nemesis.53.md) (`STH_nemesis.53`) <- **this event**
 
 ## Flags set by this event
 
@@ -230,4 +230,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

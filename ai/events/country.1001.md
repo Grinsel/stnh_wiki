@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1001`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1001](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1001)
 
 ## Properties
@@ -124,21 +124,21 @@ Button text key: `country.1001.a`
 
 Events that fire this event:
 
-- [Wanderlust](country.1000.md) (`country.1000`) - via option 1 "How odd."
+- [Wanderlust](https://www.stnewhorizons.org/ai/events/country.1000.md) (`country.1000`) - via option 1 "How odd."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`country.900`](country.900.md); this event is at depth 3.
+Part of a chain of 7 events linked by triggering. Chain start: [`country.900`](https://www.stnewhorizons.org/ai/events/country.900.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`country.900`](country.900.md)
-- depth 1: [`country.901`](country.901.md)
-- depth 1: [`country.902`](country.902.md)
-- depth 2: [Wanderlust](country.1000.md) (`country.1000`)
-- depth 2: [Mass Extinction](country.1100.md) (`country.1100`)
-- depth 3: [Wanderlust: With Purpose](country.1001.md) (`country.1001`) <- **this event**
-- depth 3: [`country.1101`](country.1101.md)
+- depth 0: [`country.900`](https://www.stnewhorizons.org/ai/events/country.900.md)
+- depth 1: [`country.901`](https://www.stnewhorizons.org/ai/events/country.901.md)
+- depth 1: [`country.902`](https://www.stnewhorizons.org/ai/events/country.902.md)
+- depth 2: [Wanderlust](https://www.stnewhorizons.org/ai/events/country.1000.md) (`country.1000`)
+- depth 2: [Mass Extinction](https://www.stnewhorizons.org/ai/events/country.1100.md) (`country.1100`)
+- depth 3: [Wanderlust: With Purpose](https://www.stnewhorizons.org/ai/events/country.1001.md) (`country.1001`) <- **this event**
+- depth 3: [`country.1101`](https://www.stnewhorizons.org/ai/events/country.1101.md)
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

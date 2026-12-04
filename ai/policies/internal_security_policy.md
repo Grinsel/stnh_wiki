@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `internal_security_policy`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=internal_security_policy](https://www.stnewhorizons.org/governments.html?tab=policies&select=internal_security_policy)
 
 ## Properties
@@ -102,8 +102,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Improved Encryption Protocols](../tech/tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`) - in: allow
+- [Improved Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`) - in: allow
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

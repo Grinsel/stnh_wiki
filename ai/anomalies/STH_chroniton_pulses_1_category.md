@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_chroniton_pulses_1_category`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_chroniton_pulses_1_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_chroniton_pulses_1_category)
 
 ## Description
@@ -22,22 +22,22 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [Chroniton Pulses](../events/STH_minor_anomaly.300.md) (`STH_minor_anomaly.300`)
+- Event: [Chroniton Pulses](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.300.md) (`STH_minor_anomaly.300`)
 - Base weight: 20
 
 ### Outcome 2
 
-- Event: [Chroniton Pulses](../events/STH_minor_anomaly.301.md) (`STH_minor_anomaly.301`)
+- Event: [Chroniton Pulses](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.301.md) (`STH_minor_anomaly.301`)
 - Base weight: 20
 
 ### Outcome 3
 
-- Event: [Chroniton Pulses](../events/STH_minor_anomaly.302.md) (`STH_minor_anomaly.302`)
+- Event: [Chroniton Pulses](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.302.md) (`STH_minor_anomaly.302`)
 - Base weight: 20
 
 ### Outcome 4
 
-- Event: [Chroniton Pulses](../events/STH_minor_anomaly.305.md) (`STH_minor_anomaly.305`)
+- Event: [Chroniton Pulses](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.305.md) (`STH_minor_anomaly.305`)
 - Base weight: 10
 
 #### Weight changes
@@ -46,7 +46,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 5
 
-- Event: [Chroniton Pulses](../events/STH_minor_anomaly.306.md) (`STH_minor_anomaly.306`)
+- Event: [Chroniton Pulses](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.306.md) (`STH_minor_anomaly.306`)
 - Base weight: 10
 
 #### Weight changes
@@ -55,7 +55,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 6
 
-- Event: [Chroniton Pulses](../events/STH_minor_anomaly.307.md) (`STH_minor_anomaly.307`)
+- Event: [Chroniton Pulses](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.307.md) (`STH_minor_anomaly.307`)
 - Base weight: 10
 
 #### Weight changes
@@ -64,7 +64,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 7
 
-- Event: [Chroniton Pulses](../events/STH_minor_anomaly.308.md) (`STH_minor_anomaly.308`)
+- Event: [Chroniton Pulses](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.308.md) (`STH_minor_anomaly.308`)
 - Base weight: 10
 
 #### Weight changes
@@ -101,4 +101,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

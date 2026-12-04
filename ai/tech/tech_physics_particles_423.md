@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_423`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_423](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_423)
 
 ## Properties
@@ -26,13 +26,13 @@ Laboratory experiments have shown that plying the disruptor beam with phased ene
 
 All of these must be researched first:
 
-- [Spiral-Wave Disruptor Miniaturisation](tech_physics_spiral-wave_170.md) (`tech_physics_spiral-wave_170`)
+- [Spiral-Wave Disruptor Miniaturisation](https://www.stnewhorizons.org/ai/tech/tech_physics_spiral-wave_170.md) (`tech_physics_spiral-wave_170`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Spiral Quantum Cresting-Wave Disruptor](tech_physics_particles_425.md) (`tech_physics_particles_425`)
+- [Spiral Quantum Cresting-Wave Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_425.md) (`tech_physics_particles_425`)
 
 ## Effects
 
@@ -48,13 +48,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5`](../components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5.md)
-- [Large Wave Disruptor III](../components/LARGE_WAVE_DISRUPTOR_PHASER_4.md) (`LARGE_WAVE_DISRUPTOR_PHASER_4`)
-- [Large Wave Disruptor Phaser 5](../components/LARGE_WAVE_DISRUPTOR_PHASER_5.md) (`LARGE_WAVE_DISRUPTOR_PHASER_5`)
-- [Very Heavy Wave Disruptor III](../components/MEDIUM_WAVE_DISRUPTOR_PHASER_5.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_5`)
-- [Light Spiral-Wave Disruptor V](../components/SMALL_WAVE_DISRUPTOR_PHASER_5.md) (`SMALL_WAVE_DISRUPTOR_PHASER_5`)
-- [`STARBASE_WAVE_DISRUPTOR_PHASER_5`](../components/STARBASE_WAVE_DISRUPTOR_PHASER_5.md)
+- [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5.md)
+- [Large Wave Disruptor III](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_4.md) (`LARGE_WAVE_DISRUPTOR_PHASER_4`)
+- [Large Wave Disruptor Phaser 5](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_5.md) (`LARGE_WAVE_DISRUPTOR_PHASER_5`)
+- [Very Heavy Wave Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_5.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_5`)
+- [Light Spiral-Wave Disruptor V](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_5.md) (`SMALL_WAVE_DISRUPTOR_PHASER_5`)
+- [`STARBASE_WAVE_DISRUPTOR_PHASER_5`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_5.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

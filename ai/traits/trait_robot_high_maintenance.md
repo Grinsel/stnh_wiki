@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_high_maintenance`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_high_maintenance](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_high_maintenance)
 
 ## Description
@@ -26,8 +26,8 @@ The Progenitors of both the Pralor and Cravic automated personnel units have ele
 
 Cannot be combined with:
 
-- [Durable](trait_robot_durable.md) (`trait_robot_durable`)
+- [Durable](https://www.stnewhorizons.org/ai/traits/trait_robot_durable.md) (`trait_robot_durable`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

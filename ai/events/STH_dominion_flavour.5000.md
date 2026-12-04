@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.5000`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.5000](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.5000)
 
 ## Properties
@@ -149,11 +149,11 @@ The option is only shown if:
 - **The source:**
   - Set country flag *"dominionAccessionState"*
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5001](STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
+  - Trigger event [STH_dominion_flavour.5001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [`STH_dominion_flavour.5001`](STH_dominion_flavour.5001.md)
+- [`STH_dominion_flavour.5001`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md)
 
 ### Flags set
 
@@ -185,11 +185,11 @@ The option is only shown if:
 - **The source:**
   - Set country flag *"dominionAccessionState"*
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5001](STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
+  - Trigger event [STH_dominion_flavour.5001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [`STH_dominion_flavour.5001`](STH_dominion_flavour.5001.md)
+- [`STH_dominion_flavour.5001`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md)
 
 ### Flags set
 
@@ -221,11 +221,11 @@ The option is only shown if:
 - **The source:**
   - Set country flag *"dominionAccessionState"*
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5001](STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
+  - Trigger event [STH_dominion_flavour.5001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [`STH_dominion_flavour.5001`](STH_dominion_flavour.5001.md)
+- [`STH_dominion_flavour.5001`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md)
 
 ### Flags set
 
@@ -257,11 +257,11 @@ The option is only shown if:
 - **The source:**
   - Set country flag *"dominionAccessionState"*
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5001](STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
+  - Trigger event [STH_dominion_flavour.5001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [`STH_dominion_flavour.5001`](STH_dominion_flavour.5001.md)
+- [`STH_dominion_flavour.5001`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md)
 
 ### Flags set
 
@@ -293,11 +293,11 @@ The option is only shown if:
 - **The source:**
   - Set country flag *"dominionAccessionState"*
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5001](STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
+  - Trigger event [STH_dominion_flavour.5001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [`STH_dominion_flavour.5001`](STH_dominion_flavour.5001.md)
+- [`STH_dominion_flavour.5001`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md)
 
 ### Flags set
 
@@ -329,11 +329,11 @@ The option is only shown if:
 - **The source:**
   - Set country flag *"dominionAccessionState"*
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5001](STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
+  - Trigger event [STH_dominion_flavour.5001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md) after 360 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [`STH_dominion_flavour.5001`](STH_dominion_flavour.5001.md)
+- [`STH_dominion_flavour.5001`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md)
 
 ### Flags set
 
@@ -346,11 +346,11 @@ Button text key: `STH_dominion_flavour.5000.y`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5000](STH_dominion_flavour.5000.md)
+  - Trigger event [STH_dominion_flavour.5000](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md)
 
 ### Triggers events
 
-- [Expand the Dominion](STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`)
+- [Expand the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`)
 
 ## Option 8 of 8: Back.
 
@@ -359,46 +359,46 @@ Button text key: `STH_dominion_flavour.5000.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1001](STH_dominion_flavour.1001.md)
+  - Trigger event [STH_dominion_flavour.1001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md)
 
 ### Triggers events
 
-- [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - via option 7 "Invite an ally to join the Dominion."
-- [Expand the Dominion](STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - via option 7 "Revised List."
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - via option 7 "Invite an ally to join the Dominion."
+- [Expand the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - via option 7 "Revised List."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - from option 8
-- [Expand the Dominion](STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - from option 7
-- [`STH_dominion_flavour.5001`](STH_dominion_flavour.5001.md) - from option 1, option 2, option 3, option 4, option 5, option 6
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - from option 8
+- [Expand the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - from option 7
+- [`STH_dominion_flavour.5001`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5001.md) - from option 1, option 2, option 3, option 4, option 5, option 6
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [`STH_onaction.550`](STH_onaction.550.md)
-- depth 11: [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
-- depth 12: [Expand the Dominion](STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
+- depth 11: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
+- depth 12: [Expand the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) <- **this event**
 
 ## Flags set by this event
 
@@ -406,4 +406,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

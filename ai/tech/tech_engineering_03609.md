@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03609`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03609](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03609)
 
 ## Properties
@@ -26,13 +26,13 @@ The Great Houses bicker and shout over what should go into the new advanced raid
 
 All of these must be researched first:
 
-- [Warship Blueprints](tech_engineering_03608.md) (`tech_engineering_03608`)
+- [Warship Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03608.md) (`tech_engineering_03608`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Vor'Cha Project](tech_engineering_03610.md) (`tech_engineering_03610`)
+- [The Vor'Cha Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03610.md) (`tech_engineering_03610`)
 
 ## Effects (2)
 
@@ -40,8 +40,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +3% Evasion Chance (`ship_evasion_mult` = `0.025`; via component [B'Rel Advanced Prototype](../components/required_data_kdf_bop_brel_2.md) (`required_data_kdf_bop_brel_2`))
-- +0.15 Ship Weapons Damage (`ship_weapon_damage` = `0.15`; via component [B'Rel Advanced Prototype](../components/required_data_kdf_bop_brel_2.md) (`required_data_kdf_bop_brel_2`))
+- +3% Evasion Chance (`ship_evasion_mult` = `0.025`; via component [B'Rel Advanced Prototype](https://www.stnewhorizons.org/ai/components/required_data_kdf_bop_brel_2.md) (`required_data_kdf_bop_brel_2`))
+- +0.15 Ship Weapons Damage (`ship_weapon_damage` = `0.15`; via component [B'Rel Advanced Prototype](https://www.stnewhorizons.org/ai/components/required_data_kdf_bop_brel_2.md) (`required_data_kdf_bop_brel_2`))
 
 ## Unlocks
 
@@ -59,11 +59,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [B'Rel Advanced Prototype](../components/required_data_kdf_bop_brel_2.md) (`required_data_kdf_bop_brel_2`)
+- [B'Rel Advanced Prototype](https://www.stnewhorizons.org/ai/components/required_data_kdf_bop_brel_2.md) (`required_data_kdf_bop_brel_2`)
 
 ### Ship types (1)
 
-- [Raider II](../ships/kdf_raider_kvort.md) (`kdf_raider_kvort`)
+- [Raider II](https://www.stnewhorizons.org/ai/ships/kdf_raider_kvort.md) (`kdf_raider_kvort`)
 
 ## Faction availability
 
@@ -73,4 +73,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

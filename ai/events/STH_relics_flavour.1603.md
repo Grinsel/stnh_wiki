@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.1603`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1603](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1603)
 
 ## Properties
@@ -39,11 +39,11 @@ Button text key: `STH_relics_flavour.1603.a`
 - **Large Scaling Research Reward:**
   - Research Type: Physics Research
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.1604](STH_relics_flavour.1604.md)
+  - Trigger event [STH_relics_flavour.1604](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.md)
 
 ### Triggers events
 
-- [Tox Uthat](STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
 
 ## Option 2 of 4: Pretend to destroy the Tox Uthat.
 
@@ -53,13 +53,13 @@ Button text key: `STH_relics_flavour.1603.b`
 
 - Remove Relic: Tox Uthat
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.1604](STH_relics_flavour.1604.md)
-  - Trigger event [STH_relics_flavour.1605](STH_relics_flavour.1605.md) after 36000 days (random delay up to 18000 days)
+  - Trigger event [STH_relics_flavour.1604](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.md)
+  - Trigger event [STH_relics_flavour.1605](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1605.md) after 36000 days (random delay up to 18000 days)
 
 ### Triggers events
 
-- [Tox Uthat](STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
-- [Tox Uthat](STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`)
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`)
 
 ## Option 3 of 4: Bargain to sell the Tox Uthat to them.
 
@@ -70,11 +70,11 @@ Button text key: `STH_relics_flavour.1603.c`
 - Massive Fixed Latinum Reward: **yes**
 - Remove Relic: Tox Uthat
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.1607](STH_relics_flavour.1607.md)
+  - Trigger event [STH_relics_flavour.1607](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.md)
 
 ### Triggers events
 
-- [Tox Uthat](STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
 
 ## Option 4 of 4: Any Ferengi worth their lobes could strike a deal here! (Ferengi Only)
 
@@ -91,39 +91,39 @@ The option can only be picked if:
 - Colossal Fixed Latinum Reward: **yes**
 - Remove Relic: Tox Uthat
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.1607](STH_relics_flavour.1607.md)
+  - Trigger event [STH_relics_flavour.1607](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.md)
 
 ### Triggers events
 
-- [Tox Uthat](STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Tox Uthat](STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`) - via option 1 "Seize it in the name of the Nagus!", option 2 "Pay their price.", option 3 "Attempt to seize these swindlers - and their goods!"
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`) - via option 1 "Seize it in the name of the Nagus!", option 2 "Pay their price.", option 3 "Attempt to seize these swindlers - and their goods!"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Tox Uthat](STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`) - from option 1, option 2
-- [Tox Uthat](STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`) - from option 2
-- [Tox Uthat](STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`) - from option 3, option 4
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`) - from option 1, option 2
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`) - from option 2
+- [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`) - from option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Tox Uthat](STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Tox Uthat](STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`)
-- depth 1: [Tox Uthat](STH_relics_flavour.1602.md) (`STH_relics_flavour.1602`)
-- depth 1: [Tox Uthat](STH_relics_flavour.1603.md) (`STH_relics_flavour.1603`) <- **this event**
-- depth 2: [Tox Uthat](STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
-- depth 2: [Tox Uthat](STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`)
-- depth 2: [Tox Uthat](STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
+- depth 0: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1601.md) (`STH_relics_flavour.1601`)
+- depth 1: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1602.md) (`STH_relics_flavour.1602`)
+- depth 1: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1603.md) (`STH_relics_flavour.1603`) <- **this event**
+- depth 2: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1604.md) (`STH_relics_flavour.1604`)
+- depth 2: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1605.md) (`STH_relics_flavour.1605`)
+- depth 2: [Tox Uthat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1607.md) (`STH_relics_flavour.1607`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

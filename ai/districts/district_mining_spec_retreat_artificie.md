@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_mining_spec_retreat_artificie`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_mining_spec_retreat_artificie](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_mining_spec_retreat_artificie)
 
 ## Properties
@@ -37,11 +37,11 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) -2
+- **Upkeep:** [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) -2
 - **Modifies resources (3):**
-  - +10% Output of [Minor Artifacts](../resources/minor_artifacts.md) (`minor_artifacts`) (`planet_jobs_minor_artifacts_produces_mult`, planet modifier)
-  - +10% Output of [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) (`planet_jobs_sr_luxuries_produces_mult`, planet modifier)
-  - +10% Output of [Time Crystal](../resources/sr_time_crystal.md) (`sr_time_crystal`) (`planet_jobs_sr_time_crystal_produces_mult`, planet modifier)
+  - +10% Output of [Minor Artifacts](https://www.stnewhorizons.org/ai/resources/minor_artifacts.md) (`minor_artifacts`) (`planet_jobs_minor_artifacts_produces_mult`, planet modifier)
+  - +10% Output of [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) (`planet_jobs_sr_luxuries_produces_mult`, planet modifier)
+  - +10% Output of [Time Crystal](https://www.stnewhorizons.org/ai/resources/sr_time_crystal.md) (`sr_time_crystal`) (`planet_jobs_sr_time_crystal_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -62,4 +62,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

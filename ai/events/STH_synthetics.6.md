@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.6`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.6](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.6)
 
 ## Properties
@@ -46,7 +46,7 @@ Button text key: `STH_synthetics.6.a`
 ### Effects
 
 - Medium Fixed Influence Reward: **yes**
-- Trigger event [STH_synthetics.8](STH_synthetics.8.md) after 2 days
+- Trigger event [STH_synthetics.8](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) after 2 days
 - Set variable *"la_sirena_crew"* = 1
 - **Add Event Chain Counter:**
   - Event Chain: Picard 1 Chain
@@ -55,33 +55,33 @@ Button text key: `STH_synthetics.6.a`
 
 ### Triggers events
 
-- [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`)
+- [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`) - via option 1 "Travel to the National Archives.", option 2 "Travel to the Starport."
+- [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`) - via option 1 "Travel to the National Archives.", option 2 "Travel to the Starport."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`) - from option 1
+- [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`)
-- depth 1: [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`) <- **this event**
-- depth 1: [Dahj Asha Dies!](STH_synthetics.7.md) (`STH_synthetics.7`)
-- depth 2: [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`)
-- depth 3: [`STH_synthetics.9`](STH_synthetics.9.md)
-- depth 4: [Stardust City Rag](STH_synthetics.10.md) (`STH_synthetics.10`)
-- depth 4: [Stardust City Rag](STH_synthetics.11.md) (`STH_synthetics.11`)
+- depth 0: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`)
+- depth 1: [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`) <- **this event**
+- depth 1: [Dahj Asha Dies!](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) (`STH_synthetics.7`)
+- depth 2: [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`)
+- depth 3: [`STH_synthetics.9`](https://www.stnewhorizons.org/ai/events/STH_synthetics.9.md)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.10.md) (`STH_synthetics.10`)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.11.md) (`STH_synthetics.11`)
 
 ## Situation log event chains
 
@@ -93,7 +93,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `crew_recruited` (goal 5)
 - **Picture:** `sth_GFX_evt_LaSirena`
 - **Source file:** `STH_picard_1_event_chains.txt`
-- **Other events referring to it (8):** [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`), [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`), [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- **Other events referring to it (8):** [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`), [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`), [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ## Flags set by this event
 
@@ -101,4 +101,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

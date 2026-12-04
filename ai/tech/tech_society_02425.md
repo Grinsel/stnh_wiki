@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02425`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02425](https://www.stnewhorizons.org/tech.html?focus=tech_society_02425)
 
 ## Properties
@@ -26,14 +26,14 @@ Being able to trade goods freely from numerous worlds sounds easy on paper - unt
 
 All of these must be researched first:
 
-- [Interstellar Trade Association](tech_society_interstellar_427.md) (`tech_society_interstellar_427`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Interstellar Trade Association](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_427.md) (`tech_society_interstellar_427`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Emporium](tech_society_21532.md) (`tech_society_21532`)
+- [The Emporium](https://www.stnewhorizons.org/ai/tech/tech_society_21532.md) (`tech_society_21532`)
 
 ## Effects
 
@@ -53,9 +53,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Interstellar Stock Exchange](../buildings/building_bank_3.md) (`building_bank_3`)
-- [Logistics Megaplex](../buildings/building_bank_3_logistics.md) (`building_bank_3_logistics`)
+- [Interstellar Stock Exchange](https://www.stnewhorizons.org/ai/buildings/building_bank_3.md) (`building_bank_3`)
+- [Logistics Megaplex](https://www.stnewhorizons.org/ai/buildings/building_bank_3_logistics.md) (`building_bank_3_logistics`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_02029`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_02029](https://www.stnewhorizons.org/tech.html?focus=tech_physics_02029)
 
 ## Properties
@@ -26,8 +26,8 @@ Large polaron generators can be installed upon starbases which can flip their po
 
 All of these must be researched first:
 
-- [Mounted Multi-Polar Beam](tech_physics_02028.md) (`tech_physics_02028`)
-- [Polaron Modulator Grid](tech_physics_polaron_303.md) (`tech_physics_polaron_303`)
+- [Mounted Multi-Polar Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02028.md) (`tech_physics_02028`)
+- [Polaron Modulator Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_303.md) (`tech_physics_polaron_303`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mounted Stabilized Polaron Emitter IV](../components/STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
+- [Mounted Stabilized Polaron Emitter IV](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

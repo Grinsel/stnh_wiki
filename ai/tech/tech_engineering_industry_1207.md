@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1207`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1207](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1207)
 
 ## Properties
@@ -26,19 +26,19 @@ Our engineering expertise has finally advanced to the point at which we have beg
 
 All of these must be researched first:
 
-- [Planetary Scale Construction](tech_engineering_22106.md) (`tech_engineering_22106`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22106.md) (`tech_engineering_22106`)
 
 ## Leads to (7)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Starbase Construction Methods](tech_starbase_5.md) (`tech_starbase_5`)
-- [Heavy Raider Blueprints](tech_engineering_heavy_545.md) (`tech_engineering_heavy_545`)
-- [Interdimensional Communication Array System](tech_society_12263.md) (`tech_society_12263`)
-- [Particle Fountain](tech_engineering_materials_1436.md) (`tech_engineering_materials_1436`)
-- [Particle Impeller Mining](tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
-- [Solar-Scale Construction](tech_engineering_22108.md) (`tech_engineering_22108`)
-- [Subspace Radio Telescope Array](tech_physics_computing_33.md) (`tech_physics_computing_33`)
+- [Advanced Starbase Construction Methods](https://www.stnewhorizons.org/ai/tech/tech_starbase_5.md) (`tech_starbase_5`)
+- [Heavy Raider Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_heavy_545.md) (`tech_engineering_heavy_545`)
+- [Interdimensional Communication Array System](https://www.stnewhorizons.org/ai/tech/tech_society_12263.md) (`tech_society_12263`)
+- [Particle Fountain](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1436.md) (`tech_engineering_materials_1436`)
+- [Particle Impeller Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
+- [Solar-Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22108.md) (`tech_engineering_22108`)
+- [Subspace Radio Telescope Array](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_33.md) (`tech_physics_computing_33`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

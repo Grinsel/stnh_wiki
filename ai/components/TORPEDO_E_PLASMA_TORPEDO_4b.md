@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_PLASMA_TORPEDO_4b`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PLASMA_TORPEDO_4b](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PLASMA_TORPEDO_4b)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Charged Torpedo IV: 5840 Isotons
 
 Technologies required to use this component:
 
-- [Enriched Plasma Torpedo](../tech/tech_engineering_enriched_692.md) (`tech_engineering_enriched_692`)
+- [Enriched Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_enriched_692.md) (`tech_engineering_enriched_692`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Charged Torpedo V](TORPEDO_E_PLASMA_TORPEDO_5b.md) (`TORPEDO_E_PLASMA_TORPEDO_5b`)
-- **Upgrade path from here:** Very Heavy Charged Torpedo IV -> [Very Heavy Charged Torpedo V](TORPEDO_E_PLASMA_TORPEDO_5b.md) (`TORPEDO_E_PLASMA_TORPEDO_5b`) -> [Very Heavy Charged Torpedo VI](TORPEDO_E_PLASMA_TORPEDO_6b.md) (`TORPEDO_E_PLASMA_TORPEDO_6b`) -> [Very Heavy Charged Torpedo VII](TORPEDO_E_PLASMA_TORPEDO_7b.md) (`TORPEDO_E_PLASMA_TORPEDO_7b`) -> [Very Heavy Charged Torpedo VIII](TORPEDO_E_PLASMA_TORPEDO_8b.md) (`TORPEDO_E_PLASMA_TORPEDO_8b`)
+- **Upgrades to:** [Very Heavy Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_5b.md) (`TORPEDO_E_PLASMA_TORPEDO_5b`)
+- **Upgrade path from here:** Very Heavy Charged Torpedo IV -> [Very Heavy Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_5b.md) (`TORPEDO_E_PLASMA_TORPEDO_5b`) -> [Very Heavy Charged Torpedo VI](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_6b.md) (`TORPEDO_E_PLASMA_TORPEDO_6b`) -> [Very Heavy Charged Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_7b.md) (`TORPEDO_E_PLASMA_TORPEDO_7b`) -> [Very Heavy Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_8b.md) (`TORPEDO_E_PLASMA_TORPEDO_8b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

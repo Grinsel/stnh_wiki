@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `colony.184`
-- **Listed in:** [Events > colony](groups/colony.md)
+- **Listed in:** [Events > colony](https://www.stnewhorizons.org/ai/events/groups/colony.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.184](https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.184)
 
 ## Properties
@@ -31,4 +31,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

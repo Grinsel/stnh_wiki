@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `STH_unimatrix_unfinished`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_unimatrix_unfinished](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_unimatrix_unfinished)
 
 ## Description
@@ -34,4 +34,4 @@ The wiki page has a 3D model viewer for this megastructure, with these faction v
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

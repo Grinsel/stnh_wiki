@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ANDORIAN_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ANDORIAN_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ANDORIAN_PHASER_2)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Advanced Co-Efficient Phasers](../tech/tech_physics_dual-bank_163.md) (`tech_physics_dual-bank_163`)
+- [Advanced Co-Efficient Phasers](https://www.stnewhorizons.org/ai/tech/tech_physics_dual-bank_163.md) (`tech_physics_dual-bank_163`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_ANDORIAN_PHASER_3`](LARGE_ANDORIAN_PHASER_3.md)
-- **Upgraded from:** [Heavy Andorian Phaser](LARGE_ANDORIAN_PHASER_1.md) (`LARGE_ANDORIAN_PHASER_1`)
-- **Upgrade path from here:** LARGE_ANDORIAN_PHASER_2 -> [`LARGE_ANDORIAN_PHASER_3`](LARGE_ANDORIAN_PHASER_3.md) -> [`LARGE_ANDORIAN_PHASER_4`](LARGE_ANDORIAN_PHASER_4.md) -> [`LARGE_ANDORIAN_PHASER_5`](LARGE_ANDORIAN_PHASER_5.md) -> [`LARGE_ANDORIAN_PHASER_6`](LARGE_ANDORIAN_PHASER_6.md)
+- **Upgrades to:** [`LARGE_ANDORIAN_PHASER_3`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_3.md)
+- **Upgraded from:** [Heavy Andorian Phaser](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_1.md) (`LARGE_ANDORIAN_PHASER_1`)
+- **Upgrade path from here:** LARGE_ANDORIAN_PHASER_2 -> [`LARGE_ANDORIAN_PHASER_3`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_3.md) -> [`LARGE_ANDORIAN_PHASER_4`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_4.md) -> [`LARGE_ANDORIAN_PHASER_5`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_5.md) -> [`LARGE_ANDORIAN_PHASER_6`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_6.md)
 
 ## Same component set (2)
 
 Other components in set `ANDORIAN_PHASER_2`:
 
-- [Light Andorian Phaser II](SMALL_ANDORIAN_PHASER_2.md) (`SMALL_ANDORIAN_PHASER_2`) - Small
-- [Medium Andorian Phaser II](MEDIUM_ANDORIAN_PHASER_2.md) (`MEDIUM_ANDORIAN_PHASER_2`) - Medium
+- [Light Andorian Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_2.md) (`SMALL_ANDORIAN_PHASER_2`) - Small
+- [Medium Andorian Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_2.md) (`MEDIUM_ANDORIAN_PHASER_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

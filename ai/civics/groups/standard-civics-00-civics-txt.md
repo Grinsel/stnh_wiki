@@ -1,0 +1,95 @@
+# Civics and origins > Standard civics (00_civics.txt)
+
+87 entries.
+
+Origins (entries marked is_origin) in their own group "Origins", civics grouped by the mod file that defines them; sorted by name. Each line: name, ID, flags (origin, not pickable at start, cannot be changed later).
+
+Up: [Civics and origins](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
+
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) - `civic_agrarian_idyll`
+- [Anglers](https://www.stnewhorizons.org/ai/civics/civic_anglers.md) - `civic_anglers` - cannot be changed later
+- [Antiquarian Expertise](https://www.stnewhorizons.org/ai/civics/civic_corporate_galactic_curators.md) - `civic_corporate_galactic_curators` - cannot be changed later
+- [Aristocratic Elite](https://www.stnewhorizons.org/ai/civics/civic_aristocratic_elite.md) - `civic_aristocratic_elite` - not pickable at start, cannot be changed later
+- [Ascensionists](https://www.stnewhorizons.org/ai/civics/civic_ascensionists.md) - `civic_ascensionists`
+- [Astrometeorology](https://www.stnewhorizons.org/ai/civics/civic_astrometeorology.md) - `civic_astrometeorology`
+- [Barbaric Despoilers](https://www.stnewhorizons.org/ai/civics/civic_barbaric_despoilers.md) - `civic_barbaric_despoilers` - cannot be changed later
+- [Beacon of Liberty](https://www.stnewhorizons.org/ai/civics/civic_beacon_of_liberty.md) - `civic_beacon_of_liberty`
+- [Beastmasters](https://www.stnewhorizons.org/ai/civics/civic_beastmasters.md) - `civic_beastmasters` - cannot be changed later
+- [Byzantine Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_byzantine_bureaucracy.md) - `civic_byzantine_bureaucracy`
+- [Caravan Masters](https://www.stnewhorizons.org/ai/civics/civic_caravan_masters.md) - `civic_caravan_masters`
+- [Catalytic Processing](https://www.stnewhorizons.org/ai/civics/civic_catalytic_processing.md) - `civic_catalytic_processing`
+- [Chosen](https://www.stnewhorizons.org/ai/civics/civic_chosen.md) - `civic_chosen`
+- [Citizen Service](https://www.stnewhorizons.org/ai/civics/civic_citizen_service.md) - `civic_citizen_service`
+- [Civil Education](https://www.stnewhorizons.org/ai/civics/civic_civil_education.md) - `civic_civil_education`
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion.md) - `civic_corporate_dominion`
+- [Corvée System](https://www.stnewhorizons.org/ai/civics/civic_corvee_system.md) - `civic_corvee_system`
+- [Criminal Heritage](https://www.stnewhorizons.org/ai/civics/civic_criminal_heritage.md) - `civic_criminal_heritage` - cannot be changed later
+- [Crowdsourcing](https://www.stnewhorizons.org/ai/civics/civic_crowdsourcing.md) - `civic_crowdsourcing`
+- [Crusader Spirit](https://www.stnewhorizons.org/ai/civics/civic_crusader_spirit.md) - `civic_crusader_spirit`
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) - `civic_cutthroat_politics`
+- [Dark Consortium](https://www.stnewhorizons.org/ai/civics/civic_dark_consortium.md) - `civic_dark_consortium` - cannot be changed later
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) - `civic_death_cult`
+- [Deep Sleep](https://www.stnewhorizons.org/ai/civics/civic_deep_sleep.md) - `civic_deep_sleep`
+- [Dimensional Worship](https://www.stnewhorizons.org/ai/civics/civic_dimensional_worship.md) - `civic_dimensional_worship`
+- [Diplomatic Corps](https://www.stnewhorizons.org/ai/civics/civic_diplomatic_corps.md) - `civic_diplomatic_corps`
+- [Distinguished Admiralty](https://www.stnewhorizons.org/ai/civics/civic_distinguished_admiralty.md) - `civic_distinguished_admiralty`
+- [Eager Explorers](https://www.stnewhorizons.org/ai/civics/civic_eager_explorers.md) - `civic_eager_explorers` - cannot be changed later
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) - `civic_efficient_bureaucracy`
+- [Entropy Drinkers](https://www.stnewhorizons.org/ai/civics/civic_entropy_drinkers.md) - `civic_entropy_drinkers` - cannot be changed later
+- [Environmentalist](https://www.stnewhorizons.org/ai/civics/civic_environmentalist.md) - `civic_environmentalist`
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) - `civic_exalted_priesthood` - cannot be changed later
+- [Experimental Sentencing](https://www.stnewhorizons.org/ai/civics/civic_twisted_experimenters.md) - `civic_twisted_experimenters`
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) - `civic_fanatic_purifiers` - cannot be changed later
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) - `civic_feudal_realm`
+- [Fire Cult](https://www.stnewhorizons.org/ai/civics/civic_pyrolatry.md) - `civic_pyrolatry` - cannot be changed later
+- [Flight Schools](https://www.stnewhorizons.org/ai/civics/civic_flight_schools.md) - `civic_flight_schools`
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) - `civic_free_haven`
+- [Functional Architecture](https://www.stnewhorizons.org/ai/civics/civic_functional_architecture.md) - `civic_functional_architecture`
+- [Galactic Curators](https://www.stnewhorizons.org/ai/civics/civic_galactic_curators.md) - `civic_galactic_curators` - cannot be changed later
+- [Galvanic Synthesis](https://www.stnewhorizons.org/ai/civics/civic_galvanic_symbiosis.md) - `civic_galvanic_symbiosis` - cannot be changed later
+- [Genesis Guides](https://www.stnewhorizons.org/ai/civics/civic_guided_sapience.md) - `civic_guided_sapience`
+- [Genetic Identification](https://www.stnewhorizons.org/ai/civics/civic_genetic_identification.md) - `civic_genetic_identification`
+- [Heroic Past](https://www.stnewhorizons.org/ai/civics/civic_heroic_tales.md) - `civic_heroic_tales`
+- [Hired Guns](https://www.stnewhorizons.org/ai/civics/civic_hired_guns.md) - `civic_hired_guns`
+- [Hyperspace Specialty](https://www.stnewhorizons.org/ai/civics/civic_hyperspace_specialty.md) - `civic_hyperspace_specialty`
+- [Idealistic Foundation](https://www.stnewhorizons.org/ai/civics/civic_idealistic_foundation.md) - `civic_idealistic_foundation`
+- [Idyllic Bloom](https://www.stnewhorizons.org/ai/civics/civic_idyllic_bloom.md) - `civic_idyllic_bloom` - cannot be changed later
+- [Imperial Cult](https://www.stnewhorizons.org/ai/civics/civic_imperial_cult.md) - `civic_imperial_cult`
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) - `civic_inwards_perfection` - cannot be changed later
+- [Life-Seeded](https://www.stnewhorizons.org/ai/civics/civic_life_seeded.md) - `civic_life_seeded` - cannot be changed later
+- [Masterful Crafters](https://www.stnewhorizons.org/ai/civics/civic_crafters.md) - `civic_crafters`
+- [Mechanist](https://www.stnewhorizons.org/ai/civics/civic_mechanists.md) - `civic_mechanists` - cannot be changed later
+- [Memorialists](https://www.stnewhorizons.org/ai/civics/civic_memorialist.md) - `civic_memorialist`
+- [Merchant Guilds](https://www.stnewhorizons.org/ai/civics/civic_merchant_guilds.md) - `civic_merchant_guilds`
+- [Meritocracy](https://www.stnewhorizons.org/ai/civics/civic_meritocracy.md) - `civic_meritocracy`
+- [Mining Guilds](https://www.stnewhorizons.org/ai/civics/civic_mining_guilds.md) - `civic_mining_guilds`
+- [Mutagenic Spas](https://www.stnewhorizons.org/ai/civics/civic_toxic_baths.md) - `civic_toxic_baths`
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) - `civic_nationalistic_zeal`
+- [Oppressive Autocracy](https://www.stnewhorizons.org/ai/civics/civic_dystopian_society.md) - `civic_dystopian_society` - cannot be changed later
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) - `civic_parliamentary_system`
+- [Philosopher King](https://www.stnewhorizons.org/ai/civics/civic_philosopher_king.md) - `civic_philosopher_king`
+- [Planet Forgers](https://www.stnewhorizons.org/ai/civics/civic_world_forgers.md) - `civic_world_forgers` - cannot be changed later
+- [Planetscapers](https://www.stnewhorizons.org/ai/civics/civic_environmental_architects.md) - `civic_environmental_architects` - cannot be changed later
+- [Pleasure Seekers](https://www.stnewhorizons.org/ai/civics/civic_pleasure_seekers.md) - `civic_pleasure_seekers`
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) - `civic_police_state`
+- [Pompous Purists](https://www.stnewhorizons.org/ai/civics/civic_pompous_purists.md) - `civic_pompous_purists`
+- [Post-Apocalyptic](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic.md) - `civic_post_apocalyptic` - cannot be changed later
+- [Reanimators](https://www.stnewhorizons.org/ai/civics/civic_reanimated_armies.md) - `civic_reanimated_armies`
+- [Relentless Industrialists](https://www.stnewhorizons.org/ai/civics/civic_relentless_industrialists.md) - `civic_relentless_industrialists`
+- [Scorched World Heralds](https://www.stnewhorizons.org/ai/civics/civic_scorched_earth.md) - `civic_scorched_earth` - cannot be changed later
+- [Secret Societies](https://www.stnewhorizons.org/ai/civics/civic_secret_societies.md) - `civic_secret_societies` - cannot be changed later
+- [Selective Kinship](https://www.stnewhorizons.org/ai/civics/civic_selective_kinship.md) - `civic_selective_kinship`
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) - `civic_shadow_council`
+- [Shared Burdens](https://www.stnewhorizons.org/ai/civics/civic_shared_burden.md) - `civic_shared_burden`
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) - `civic_slaver_guilds`
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) - `civic_sovereign_guardianship` - cannot be changed later
+- [Space Ranchers](https://www.stnewhorizons.org/ai/civics/civic_corporate_beastmasters.md) - `civic_corporate_beastmasters` - cannot be changed later
+- [Star Seekers](https://www.stnewhorizons.org/ai/civics/civic_star_seekers.md) - `civic_star_seekers`
+- [Storm Devotion](https://www.stnewhorizons.org/ai/civics/civic_storm_callers.md) - `civic_storm_callers` - cannot be changed later
+- [Superstitious Beliefs](https://www.stnewhorizons.org/ai/civics/civic_superstitious_beliefs.md) - `civic_superstitious_beliefs`
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) - `civic_syncretic_evolution` - cannot be changed later
+- [Tankbound](https://www.stnewhorizons.org/ai/civics/civic_tankbound.md) - `civic_tankbound`
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) - `civic_technocracy`
+- [Vaults of Knowledge](https://www.stnewhorizons.org/ai/civics/civic_memory_vault.md) - `civic_memory_vault`
+- [Void Reavers](https://www.stnewhorizons.org/ai/civics/civic_void_reavers.md) - `civic_void_reavers` - cannot be changed later
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) - `civic_warrior_culture`

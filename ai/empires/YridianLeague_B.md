@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `YridianLeague_B`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=YridianLeague_B](https://www.stnewhorizons.org/empires.html?tab=empires&select=YridianLeague_B)
 
 ## Overview
@@ -26,8 +26,8 @@ The Yridians export several beverages to other warp-capable species.
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Direct Democracy](../governments/gov_direct_democracy.md) (`gov_direct_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Direct Democracy](https://www.stnewhorizons.org/ai/governments/gov_direct_democracy.md) (`gov_direct_democracy`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Culture:** `yridian_01`
 - **Homeworld:** Yridia Prime
@@ -42,8 +42,8 @@ The Yridians export several beverages to other warp-capable species.
 
 ## Civics
 
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
-- [Information Brokers](../civics/civic_bandits_yrid.md) (`civic_bandits_yrid`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Information Brokers](https://www.stnewhorizons.org/ai/civics/civic_bandits_yrid.md) (`civic_bandits_yrid`)
 
 ## Species
 
@@ -69,12 +69,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

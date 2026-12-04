@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.19`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.19](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.19)
 
 ## Properties
@@ -58,20 +58,20 @@ Button text key: `STH_gomtuu.19.a`
 
 Events that fire this event:
 
-- [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`) - via option 2 "Now is our chance, attack!", option 3 "We cannot let filth like this live."
-- [Tin Man found injured](STH_gomtuu.9.md) (`STH_gomtuu.9`) - via option 2 "Attack whilst it is injured!", option 3 "It does not deserve to live."
-- [Pirates defeated](STH_gomtuu.17.md) (`STH_gomtuu.17`) - via option 2 "What will happen next?", option 3 "Now is our chance to attack Gomtuu."
-- [`STH_gomtuu.29`](STH_gomtuu.29.md) - via its own effects (not a specific option)
+- [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`) - via option 2 "Now is our chance, attack!", option 3 "We cannot let filth like this live."
+- [Tin Man found injured](https://www.stnewhorizons.org/ai/events/STH_gomtuu.9.md) (`STH_gomtuu.9`) - via option 2 "Attack whilst it is injured!", option 3 "It does not deserve to live."
+- [Pirates defeated](https://www.stnewhorizons.org/ai/events/STH_gomtuu.17.md) (`STH_gomtuu.17`) - via option 2 "What will happen next?", option 3 "Now is our chance to attack Gomtuu."
+- [`STH_gomtuu.29`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.29.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](STH_gomtuu.7.md); this event is at depth 2.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_gomtuu.7`](STH_gomtuu.7.md)
-- depth 1: [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`)
-- depth 2: [Gomtuu seeks revenge](STH_gomtuu.19.md) (`STH_gomtuu.19`) <- **this event**
+- depth 0: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md)
+- depth 1: [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`)
+- depth 2: [Gomtuu seeks revenge](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) (`STH_gomtuu.19`) <- **this event**
 
 ## Flags set by this event
 
@@ -79,4 +79,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

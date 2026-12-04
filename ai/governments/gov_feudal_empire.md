@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_feudal_empire`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_feudal_empire](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_feudal_empire)
 
 ## Properties
@@ -34,12 +34,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Feudal Society](../civics/civic_feudal_realm.md) (`civic_feudal_realm`) - in: requirements
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) (`civic_feudal_realm`) - in: requirements
 
 ### Authorities (1)
 
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

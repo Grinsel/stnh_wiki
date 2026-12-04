@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_blindness`
-- **Listed in:** [Traits > Species traits > Shroud species traits](index.md)
+- **Listed in:** [Traits > Species traits > Shroud species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.shroud-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_blindness](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_blindness)
 
 ## Description
@@ -29,4 +29,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

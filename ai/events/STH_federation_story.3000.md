@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.3000`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3000](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3000)
 
 ## Properties
@@ -46,36 +46,36 @@ Executed as soon as the event fires, before the player picks an option:
   - **Pick a random country:**
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set
-    - Trigger event [STH_federation_story.3001](STH_federation_story.3001.md) after 10 days
+    - Trigger event [STH_federation_story.3001](https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.md) after 10 days
     - Set country flag *"vger_probe_crisis_triggered"*
 - **Otherwise:**
   - **Pick a random country:**
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set
-    - Trigger event [STH_federation_story.3000](STH_federation_story.3000.md) after 360 days
+    - Trigger event [STH_federation_story.3000](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md) after 360 days
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_federation_story.2000`](STH_federation_story.2000.md) - via its own effects (not a specific option)
-- [`STH_federation_story.3000`](STH_federation_story.3000.md) - via its own effects (not a specific option)
+- [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md) - via its own effects (not a specific option)
+- [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_federation_story.3000`](STH_federation_story.3000.md) - from the event's own effects (not a specific option)
-- [Mysterious Vessel Detected](STH_federation_story.3001.md) (`STH_federation_story.3001`) - from the event's own effects (not a specific option)
+- [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md) - from the event's own effects (not a specific option)
+- [Mysterious Vessel Detected](https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.md) (`STH_federation_story.3001`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](STH_federation_story.2000.md); this event is at depth 1.
+Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.2000`](STH_federation_story.2000.md)
-- depth 1: [`STH_federation_story.3000`](STH_federation_story.3000.md) <- **this event**
+- depth 0: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md)
+- depth 1: [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md) <- **this event**
 
 ## Flags set by this event
 
@@ -83,4 +83,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

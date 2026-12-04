@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.51`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.51](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.51)
 
 ## Properties
@@ -34,44 +34,44 @@ Button text key: `STH_MirrorUniverse_event.51.a`
 
 ### Effects
 
-- Trigger event [STH_MirrorUniverse_event.17](STH_MirrorUniverse_event.17.md)
+- Trigger event [STH_MirrorUniverse_event.17](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md)
 
 ### Triggers events
 
-- [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
+- [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`) - from option 1
+- [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`) (this event); this event is at depth 0.
+Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`) <- **this event**
-- depth 1: [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
-- depth 2: [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
-- depth 2: [Disobeyed Orders](STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`)
-- depth 3: [Renegade Mutiny](STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`)
-- depth 3: [Alien Hijack](STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`)
-- depth 3: [Loyalist Mutiny](STH_MirrorUniverse_event.25.md) (`STH_MirrorUniverse_event.25`)
-- depth 4: [Renegade Victory](STH_MirrorUniverse_event.21.md) (`STH_MirrorUniverse_event.21`)
-- depth 4: [Renegade Defeat](STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`)
-- depth 4: [Renegade Victory](STH_MirrorUniverse_event.23.md) (`STH_MirrorUniverse_event.23`)
-- depth 4: [Renegade Defeat](STH_MirrorUniverse_event.24.md) (`STH_MirrorUniverse_event.24`)
-- depth 4: [Alien Victory](STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`)
-- depth 4: [Alien Defeat](STH_MirrorUniverse_event.32.md) (`STH_MirrorUniverse_event.32`)
-- depth 4: [Alien Victory](STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`)
-- depth 4: [Alien Defeat](STH_MirrorUniverse_event.34.md) (`STH_MirrorUniverse_event.34`)
-- depth 4: [Loyalist Victory](STH_MirrorUniverse_event.26.md) (`STH_MirrorUniverse_event.26`)
-- depth 4: [Loyalist Defeat](STH_MirrorUniverse_event.27.md) (`STH_MirrorUniverse_event.27`)
-- depth 4: [Loyalist Victory](STH_MirrorUniverse_event.28.md) (`STH_MirrorUniverse_event.28`)
-- depth 4: [Loyalist Defeat](STH_MirrorUniverse_event.29.md) (`STH_MirrorUniverse_event.29`)
+- depth 0: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`) <- **this event**
+- depth 1: [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
+- depth 2: [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
+- depth 2: [Disobeyed Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`)
+- depth 3: [Renegade Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`)
+- depth 3: [Alien Hijack](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.30.md) (`STH_MirrorUniverse_event.30`)
+- depth 3: [Loyalist Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.25.md) (`STH_MirrorUniverse_event.25`)
+- depth 4: [Renegade Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.21.md) (`STH_MirrorUniverse_event.21`)
+- depth 4: [Renegade Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`)
+- depth 4: [Renegade Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.23.md) (`STH_MirrorUniverse_event.23`)
+- depth 4: [Renegade Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.24.md) (`STH_MirrorUniverse_event.24`)
+- depth 4: [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.31.md) (`STH_MirrorUniverse_event.31`)
+- depth 4: [Alien Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.32.md) (`STH_MirrorUniverse_event.32`)
+- depth 4: [Alien Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.33.md) (`STH_MirrorUniverse_event.33`)
+- depth 4: [Alien Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.34.md) (`STH_MirrorUniverse_event.34`)
+- depth 4: [Loyalist Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.26.md) (`STH_MirrorUniverse_event.26`)
+- depth 4: [Loyalist Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.27.md) (`STH_MirrorUniverse_event.27`)
+- depth 4: [Loyalist Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.28.md) (`STH_MirrorUniverse_event.28`)
+- depth 4: [Loyalist Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.29.md) (`STH_MirrorUniverse_event.29`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

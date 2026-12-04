@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_frontier_clinic_4_bajor`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_4_bajor](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_4_bajor)
 
 ## Properties
@@ -24,18 +24,18 @@ Amenity Building This complex has surpassed all prior medical frontiers, now sta
 
 All of these technologies must be researched before the building becomes available:
 
-- [Long-Term Medical Holographic Program](../tech/tech_society_new_worlds_1105.md) (`tech_society_new_worlds_1105`)
+- [Long-Term Medical Holographic Program](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1105.md) (`tech_society_new_worlds_1105`)
 
 ## Upgraded from
 
-- [Ilvian Bio-Molecular Research Centre](building_frontier_clinic_3_bajor.md) (`building_frontier_clinic_3_bajor`)
+- [Ilvian Bio-Molecular Research Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_bajor.md) (`building_frontier_clinic_3_bajor`)
 
 ## Upgrade chain (4 levels)
 
-1. [Ilvian Medical Complex](building_frontier_clinic_1_bajor.md) (`building_frontier_clinic_1_bajor`)
-2. [Ilvian Healthcare Hub](building_frontier_clinic_2_bajor.md) (`building_frontier_clinic_2_bajor`)
-3. [Ilvian Bio-Molecular Research Centre](building_frontier_clinic_3_bajor.md) (`building_frontier_clinic_3_bajor`)
-4. [Ilvian Transcendent Healing Complex](building_frontier_clinic_4_bajor.md) (`building_frontier_clinic_4_bajor`) (this building)
+1. [Ilvian Medical Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_bajor.md) (`building_frontier_clinic_1_bajor`)
+2. [Ilvian Healthcare Hub](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_bajor.md) (`building_frontier_clinic_2_bajor`)
+3. [Ilvian Bio-Molecular Research Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_bajor.md) (`building_frontier_clinic_3_bajor`)
+4. [Ilvian Transcendent Healing Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_bajor.md) (`building_frontier_clinic_4_bajor`) (this building)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Doctor](../jobs/healthcare.md) (`healthcare`): +400 (triggered planet modifier, only while its condition is met)
+- [Doctor](https://www.stnewhorizons.org/ai/jobs/healthcare.md) (`healthcare`): +400 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Cordrazine](../resources/sr_cordrazine.md) (`sr_cordrazine`) -5
+- **Upkeep:** [Cordrazine](https://www.stnewhorizons.org/ai/resources/sr_cordrazine.md) (`sr_cordrazine`) -5
 
 ## Modifiers
 
@@ -92,4 +92,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

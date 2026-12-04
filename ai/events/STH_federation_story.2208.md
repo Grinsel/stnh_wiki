@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.2208`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2208](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2208)
 
 ## Properties
@@ -72,11 +72,11 @@ The option is only shown if:
   - **Target "whale probe country":**
     - **Set Faction Hostility:**
       - Become hostile towards no
-  - Trigger event [STH_federation_story.2206](STH_federation_story.2206.md) after 2 days
+  - Trigger event [STH_federation_story.2206](https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.md) after 2 days
 
 ### Triggers events
 
-- [Unknown Probe](STH_federation_story.2206.md) (`STH_federation_story.2206`)
+- [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.md) (`STH_federation_story.2206`)
 
 ## Option 2 of 3: Keep hailing frequencies open.
 
@@ -112,28 +112,28 @@ Button text key: `STH_federation_story.2208.c`
 
 Events that fire this event:
 
-- [`STH_federation_story.2207`](STH_federation_story.2207.md) - via its own effects (not a specific option)
+- [`STH_federation_story.2207`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2207.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Unknown Probe](STH_federation_story.2206.md) (`STH_federation_story.2206`) - from option 1
+- [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.md) (`STH_federation_story.2206`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](STH_federation_story.2000.md); this event is at depth 6.
+Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.2000`](STH_federation_story.2000.md)
-- depth 1: [`STH_federation_story.2001`](STH_federation_story.2001.md)
-- depth 2: [Unknown Probe](STH_federation_story.2200.md) (`STH_federation_story.2200`)
-- depth 3: [Unknown Probe](STH_federation_story.2204.md) (`STH_federation_story.2204`)
-- depth 4: [Unknown Probe](STH_federation_story.2205.md) (`STH_federation_story.2205`)
-- depth 5: [Unknown Probe](STH_federation_story.2206.md) (`STH_federation_story.2206`)
-- depth 6: [Unknown Probe](STH_federation_story.2208.md) (`STH_federation_story.2208`) <- **this event**
+- depth 0: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md)
+- depth 1: [`STH_federation_story.2001`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.md)
+- depth 2: [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2200.md) (`STH_federation_story.2200`)
+- depth 3: [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2204.md) (`STH_federation_story.2204`)
+- depth 4: [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2205.md) (`STH_federation_story.2205`)
+- depth 5: [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2206.md) (`STH_federation_story.2206`)
+- depth 6: [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2208.md) (`STH_federation_story.2208`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

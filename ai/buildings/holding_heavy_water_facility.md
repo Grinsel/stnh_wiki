@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_heavy_water_facility`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_heavy_water_facility](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_heavy_water_facility)
 
 ## Properties
@@ -23,7 +23,7 @@ Overlord Building Water that is collected on this world is distributed onwards t
 
 All of these technologies must be researched before the building becomes available:
 
-- [Xenobiology](../tech/tech_society_xenobiology_441.md) (`tech_society_xenobiology_441`)
+- [Xenobiology](https://www.stnewhorizons.org/ai/tech/tech_society_xenobiology_441.md) (`tech_society_xenobiology_441`)
 
 ## Resources
 
@@ -42,8 +42,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Water-Ice](../resources/sr_water.md) (`sr_water`) +20
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Water-Ice](https://www.stnewhorizons.org/ai/resources/sr_water.md) (`sr_water`) +20
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -60,4 +60,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_great_house`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_great_house](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_great_house)
 
 ## Properties
@@ -50,9 +50,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (3)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Cybernetic Hive Mind](../authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`) - in: potential
-- [Psionic Consensus](../authorities/auth_psionic_consensus.md) (`auth_psionic_consensus`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Cybernetic Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`) - in: potential
+- [Psionic Consensus](https://www.stnewhorizons.org/ai/authorities/auth_psionic_consensus.md) (`auth_psionic_consensus`) - in: potential
 
 ## Referenced by (1)
 
@@ -60,8 +60,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Great House](../governments/gov_great_house.md) (`gov_great_house`) - in: requirements
+- [Great House](https://www.stnewhorizons.org/ai/governments/gov_great_house.md) (`gov_great_house`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

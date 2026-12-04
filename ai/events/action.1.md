@@ -2,10 +2,10 @@
 
 - **Type:** Event
 - **ID:** `action.1`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.1](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.1)
 
-This entry is split into 3 parts. Parts: [1](action.1.md) | [2](action.1.part-2.md) | [3](action.1.part-3.md)
+This entry is split into 3 parts. Parts: [1](https://www.stnewhorizons.org/ai/events/action.1.md) | [2](https://www.stnewhorizons.org/ai/events/action.1.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/action.1.part-3.md)
 
 ## Properties
 
@@ -1108,8 +1108,8 @@ Greetings. I am honored to have been chosen by \[contact_empire.GetRulerTitle\] 
     - Country flag *"special_intro_for"* is set
     - *@root = true*
 
-Parts: [1](action.1.md) | [2](action.1.part-2.md) | [3](action.1.part-3.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/action.1.md) | [2](https://www.stnewhorizons.org/ai/events/action.1.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/action.1.part-3.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

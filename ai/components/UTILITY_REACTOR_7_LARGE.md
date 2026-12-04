@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_7_LARGE`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_7_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_7_LARGE)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Chroniton Reactor](../tech/tech_physics_field_manipulation_134.md) (`tech_physics_field_manipulation_134`)
+- [Chroniton Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_134.md) (`tech_physics_field_manipulation_134`)
 
 ## Resources
 
@@ -45,15 +45,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Thermionic Reactor](UTILITY_REACTOR_6_LARGE.md) (`UTILITY_REACTOR_6_LARGE`)
+- **Upgraded from:** [Thermionic Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_6_LARGE.md) (`UTILITY_REACTOR_6_LARGE`)
 
 ## Same component set (2)
 
 Other components in set `utility_reactor_7`:
 
-- [Chroniton Reactor](UTILITY_REACTOR_7_MEDIUM.md) (`UTILITY_REACTOR_7_MEDIUM`) - Medium
-- [Chroniton Reactor](UTILITY_REACTOR_7_SMALL.md) (`UTILITY_REACTOR_7_SMALL`) - Small
+- [Chroniton Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_7_MEDIUM.md) (`UTILITY_REACTOR_7_MEDIUM`) - Medium
+- [Chroniton Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_7_SMALL.md) (`UTILITY_REACTOR_7_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

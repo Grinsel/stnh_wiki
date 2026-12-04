@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.18`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.18](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.18)
 
 ## Properties
@@ -32,19 +32,19 @@ Button text key: `STH_redemption.18.a`
 
 Events that fire this event:
 
-- [Redemption](STH_redemption.17.md) (`STH_redemption.17`) - via option 1 "Let the Rite of Succession begin."
-- [Redemption](STH_redemption.19.md) (`STH_redemption.19`) - via option 1 "Let the Rite of Succession begin."
+- [Redemption](https://www.stnewhorizons.org/ai/events/STH_redemption.17.md) (`STH_redemption.17`) - via option 1 "Let the Rite of Succession begin."
+- [Redemption](https://www.stnewhorizons.org/ai/events/STH_redemption.19.md) (`STH_redemption.19`) - via option 1 "Let the Rite of Succession begin."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Redemption](STH_redemption.17.md) (`STH_redemption.17`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Redemption](https://www.stnewhorizons.org/ai/events/STH_redemption.17.md) (`STH_redemption.17`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Redemption](STH_redemption.17.md) (`STH_redemption.17`)
-- depth 1: [Redemption](STH_redemption.18.md) (`STH_redemption.18`) <- **this event**
-- depth 2: [Redemption](STH_redemption.19.md) (`STH_redemption.19`)
+- depth 0: [Redemption](https://www.stnewhorizons.org/ai/events/STH_redemption.17.md) (`STH_redemption.17`)
+- depth 1: [Redemption](https://www.stnewhorizons.org/ai/events/STH_redemption.18.md) (`STH_redemption.18`) <- **this event**
+- depth 2: [Redemption](https://www.stnewhorizons.org/ai/events/STH_redemption.19.md) (`STH_redemption.19`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

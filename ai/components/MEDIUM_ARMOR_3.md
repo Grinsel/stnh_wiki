@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_ARMOR_3`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARMOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARMOR_3)
 
 ## Properties
@@ -41,17 +41,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Durasteel Armor](MEDIUM_ARMOR_4.md) (`MEDIUM_ARMOR_4`)
-- **Upgraded from:** [Medium Ceramo-Metal Armor](MEDIUM_ARMOR_2.md) (`MEDIUM_ARMOR_2`)
-- **Upgrade path from here:** Medium Plasteel Armor -> [Medium Durasteel Armor](MEDIUM_ARMOR_4.md) (`MEDIUM_ARMOR_4`) -> [Medium Neutronium Armor](MEDIUM_ARMOR_5.md) (`MEDIUM_ARMOR_5`)
+- **Upgrades to:** [Medium Durasteel Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_4.md) (`MEDIUM_ARMOR_4`)
+- **Upgraded from:** [Medium Ceramo-Metal Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_2.md) (`MEDIUM_ARMOR_2`)
+- **Upgrade path from here:** Medium Plasteel Armor -> [Medium Durasteel Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_4.md) (`MEDIUM_ARMOR_4`) -> [Medium Neutronium Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_5.md) (`MEDIUM_ARMOR_5`)
 
 ## Same component set (2)
 
 Other components in set `ARMOR_3`:
 
-- [Large Plasteel Armor](LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`) - Large
-- [Small Plasteel Armor](SMALL_ARMOR_3.md) (`SMALL_ARMOR_3`) - Small
+- [Large Plasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`) - Large
+- [Small Plasteel Armor](https://www.stnewhorizons.org/ai/components/SMALL_ARMOR_3.md) (`SMALL_ARMOR_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

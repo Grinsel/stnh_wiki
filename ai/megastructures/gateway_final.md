@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `gateway_final`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=gateway_final](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=gateway_final)
 
 Note: the game's localisation gives this entry the name `%N/C%` (a placeholder or text filled in by the game at runtime), which the interactive wiki shows as is; this page uses the ID as its title.
@@ -53,7 +53,7 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Its completion effects upgrade a megastructure to: [`gateway_restored`](gateway_restored.md)
+- Its completion effects upgrade a megastructure to: [`gateway_restored`](https://www.stnewhorizons.org/ai/megastructures/gateway_restored.md)
 
 ## 3D Model
 
@@ -64,4 +64,4 @@ The wiki page has a 3D model viewer for this megastructure, with these faction v
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

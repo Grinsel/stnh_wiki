@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.170`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.170](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.170)
 
 ## Properties
@@ -61,16 +61,16 @@ Button text key: `STH_militaryship.170.a`
 
 Events that fire this event:
 
-- [`STH_militaryship.100`](STH_militaryship.100.md) - via its own effects (not a specific option)
+- [`STH_militaryship.100`](https://www.stnewhorizons.org/ai/events/STH_militaryship.100.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_militaryship.100`](STH_militaryship.100.md); this event is at depth 1.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_militaryship.100`](https://www.stnewhorizons.org/ai/events/STH_militaryship.100.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_militaryship.100`](STH_militaryship.100.md)
-- depth 1: [Distress call received](STH_militaryship.170.md) (`STH_militaryship.170`) <- **this event**
+- depth 0: [`STH_militaryship.100`](https://www.stnewhorizons.org/ai/events/STH_militaryship.100.md)
+- depth 1: [Distress call received](https://www.stnewhorizons.org/ai/events/STH_militaryship.170.md) (`STH_militaryship.170`) <- **this event**
 
 ## Flags set by this event
 
@@ -78,4 +78,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

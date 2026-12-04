@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl_espionage.1110`
-- **Listed in:** [Events > preftl_espionage](groups/preftl-espionage.md)
+- **Listed in:** [Events > preftl_espionage](https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1110](https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1110)
 
 ## Properties
@@ -43,18 +43,18 @@ Button text key: `observation.3101.a`
 
 Events that fire this event:
 
-- [`preftl_espionage.1100`](preftl_espionage.1100.md) - via its own effects (not a specific option)
+- [`preftl_espionage.1100`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1100.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](preftl_espionage.2.md); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl_espionage.2`](preftl_espionage.2.md)
-- depth 1: [`preftl_espionage.1100`](preftl_espionage.1100.md)
-- depth 2: [\[prelude_to_war_planet.GetName\]: Growing Tensions](preftl_espionage.1110.md) (`preftl_espionage.1110`) <- **this event**
+- depth 0: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md)
+- depth 1: [`preftl_espionage.1100`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1100.md)
+- depth 2: [\[prelude_to_war_planet.GetName\]: Growing Tensions](https://www.stnewhorizons.org/ai/events/preftl_espionage.1110.md) (`preftl_espionage.1110`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

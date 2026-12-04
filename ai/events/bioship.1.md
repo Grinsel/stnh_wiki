@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `bioship.1`
-- **Listed in:** [Events > bioship](groups/bioship.md)
+- **Listed in:** [Events > bioship](https://www.stnewhorizons.org/ai/events/groups/bioship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=bioship&selectedEvent=bioship.1](https://www.stnewhorizons.org/events.html?namespace=bioship&selectedEvent=bioship.1)
 
 ## Properties
@@ -30,4 +30,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

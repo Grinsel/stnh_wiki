@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11104`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11104](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11104)
 
 ## Properties
@@ -26,13 +26,13 @@ Nodes dedicated to real-time data on space battles can process, simulate, and ca
 
 All of these must be researched first:
 
-- [Applied Quantum Physics](tech_physics_applied_20.md) (`tech_physics_applied_20`)
+- [Applied Quantum Physics](https://www.stnewhorizons.org/ai/tech/tech_physics_applied_20.md) (`tech_physics_applied_20`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Introspective Prioritisation](tech_physics_11054.md) (`tech_physics_11054`)
+- [Introspective Prioritisation](https://www.stnewhorizons.org/ai/tech/tech_physics_11054.md) (`tech_physics_11054`)
 
 ## Effects (2)
 
@@ -40,8 +40,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Interlink Node II](../components/utility_large_borg_tracking_2.md) (`utility_large_borg_tracking_2`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Interlink Node II](../components/utility_large_borg_tracking_2.md) (`utility_large_borg_tracking_2`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Interlink Node II](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_2.md) (`utility_large_borg_tracking_2`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Interlink Node II](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_2.md) (`utility_large_borg_tracking_2`))
 
 ## Unlocks
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Interlink Node II](../components/utility_large_borg_tracking_2.md) (`utility_large_borg_tracking_2`)
+- [Interlink Node II](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_2.md) (`utility_large_borg_tracking_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

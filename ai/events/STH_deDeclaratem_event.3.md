@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_deDeclaratem_event.3`
-- **Listed in:** [Events > STH_deDeclaratem_event](groups/sth-dedeclaratem-event.md)
+- **Listed in:** [Events > STH_deDeclaratem_event](https://www.stnewhorizons.org/ai/events/groups/sth-dedeclaratem-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&selectedEvent=STH_deDeclaratem_event.3](https://www.stnewhorizons.org/events.html?namespace=STH_deDeclaratem_event&selectedEvent=STH_deDeclaratem_event.3)
 
 ## Properties
@@ -138,43 +138,43 @@ Executed after the player has picked an option (whichever it is):
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_deDeclaratem_event.9](STH_deDeclaratem_event.9.md) after 7 days (random delay up to 3 days)
+    - Trigger event [STH_deDeclaratem_event.9](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.9.md) after 7 days (random delay up to 3 days)
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_deDeclaratem_event.10](STH_deDeclaratem_event.10.md) after 7 days (random delay up to 3 days)
+    - Trigger event [STH_deDeclaratem_event.10](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.10.md) after 7 days (random delay up to 3 days)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [De Declaratem](STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`) - via option 1 "Board the vessel."
-- [De Declaratem](STH_deDeclaratem_event.11.md) (`STH_deDeclaratem_event.11`) - via option 1 "Board the vessel."
+- [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`) - via option 1 "Board the vessel."
+- [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.11.md) (`STH_deDeclaratem_event.11`) - via option 1 "Board the vessel."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Research Opportunities](STH_deDeclaratem_event.9.md) (`STH_deDeclaratem_event.9`) - from the event's own effects (not a specific option)
-- [Captain \[UESPManhireCaptain.GetName\]'s Thanks](STH_deDeclaratem_event.10.md) (`STH_deDeclaratem_event.10`) - from the event's own effects (not a specific option)
+- [Research Opportunities](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.9.md) (`STH_deDeclaratem_event.9`) - from the event's own effects (not a specific option)
+- [Captain \[UESPManhireCaptain.GetName\]'s Thanks](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.10.md) (`STH_deDeclaratem_event.10`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [De Declaratem](STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`); this event is at depth 1.
+Part of a chain of 12 events linked by triggering. Chain start: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [De Declaratem](STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`)
-- depth 1: [De Declaratem](STH_deDeclaratem_event.2.md) (`STH_deDeclaratem_event.2`)
-- depth 1: [De Declaratem](STH_deDeclaratem_event.3.md) (`STH_deDeclaratem_event.3`) <- **this event**
-- depth 1: [De Declaratem](STH_deDeclaratem_event.4.md) (`STH_deDeclaratem_event.4`)
-- depth 1: [De Declaratem](STH_deDeclaratem_event.5.md) (`STH_deDeclaratem_event.5`)
-- depth 1: [De Declaratem](STH_deDeclaratem_event.6.md) (`STH_deDeclaratem_event.6`)
-- depth 1: [De Declaratem](STH_deDeclaratem_event.7.md) (`STH_deDeclaratem_event.7`)
-- depth 1: [De Declaratem](STH_deDeclaratem_event.8.md) (`STH_deDeclaratem_event.8`)
-- depth 2: [Research Opportunities](STH_deDeclaratem_event.9.md) (`STH_deDeclaratem_event.9`)
-- depth 2: [Captain \[UESPManhireCaptain.GetName\]'s Thanks](STH_deDeclaratem_event.10.md) (`STH_deDeclaratem_event.10`)
-- depth 2: [De Declaratem](STH_deDeclaratem_event.12.md) (`STH_deDeclaratem_event.12`)
-- depth 2: [De Declaratem](STH_deDeclaratem_event.11.md) (`STH_deDeclaratem_event.11`)
+- depth 0: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`)
+- depth 1: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.2.md) (`STH_deDeclaratem_event.2`)
+- depth 1: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.3.md) (`STH_deDeclaratem_event.3`) <- **this event**
+- depth 1: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.4.md) (`STH_deDeclaratem_event.4`)
+- depth 1: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.5.md) (`STH_deDeclaratem_event.5`)
+- depth 1: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.6.md) (`STH_deDeclaratem_event.6`)
+- depth 1: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.7.md) (`STH_deDeclaratem_event.7`)
+- depth 1: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.8.md) (`STH_deDeclaratem_event.8`)
+- depth 2: [Research Opportunities](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.9.md) (`STH_deDeclaratem_event.9`)
+- depth 2: [Captain \[UESPManhireCaptain.GetName\]'s Thanks](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.10.md) (`STH_deDeclaratem_event.10`)
+- depth 2: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.12.md) (`STH_deDeclaratem_event.12`)
+- depth 2: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.11.md) (`STH_deDeclaratem_event.11`)
 
 ## Flags set by this event
 
@@ -182,4 +182,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

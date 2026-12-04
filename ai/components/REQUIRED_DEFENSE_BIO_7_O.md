@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_BIO_7_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 2)](groups/utility.small.component-set-required-defense.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_7_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_7_O)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Reactive Bio Field VI](../tech/tech_undine_defense_6.md) (`tech_undine_defense_6`)
+- [Reactive Bio Field VI](https://www.stnewhorizons.org/ai/tech/tech_undine_defense_6.md) (`tech_undine_defense_6`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-20 Psi Energy Field VIII](REQUIRED_DEFENSE_BIO_8_O.md) (`REQUIRED_DEFENSE_BIO_8_O`)
-- **Upgraded from:** [Type-20 Psi Energy Field VI](REQUIRED_DEFENSE_BIO_6_O.md) (`REQUIRED_DEFENSE_BIO_6_O`)
-- **Upgrade path from here:** Type-20 Psi Energy Field VII -> [Type-20 Psi Energy Field VIII](REQUIRED_DEFENSE_BIO_8_O.md) (`REQUIRED_DEFENSE_BIO_8_O`) -> [Type-20 Psi Energy Field IX](REQUIRED_DEFENSE_BIO_9_O.md) (`REQUIRED_DEFENSE_BIO_9_O`)
+- **Upgrades to:** [Type-20 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_O.md) (`REQUIRED_DEFENSE_BIO_8_O`)
+- **Upgraded from:** [Type-20 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_O.md) (`REQUIRED_DEFENSE_BIO_6_O`)
+- **Upgrade path from here:** Type-20 Psi Energy Field VII -> [Type-20 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_O.md) (`REQUIRED_DEFENSE_BIO_8_O`) -> [Type-20 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_O.md) (`REQUIRED_DEFENSE_BIO_9_O`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

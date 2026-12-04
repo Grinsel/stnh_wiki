@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_reptilian`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_reptilian](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_reptilian)
 
 ## Description
@@ -30,14 +30,14 @@ None.
 
 ## Pre-scripted empires with this trait (7)
 
-- [Gorn Hegemony](../empires/GornEmpire.md) (`GornEmpire`) - species trait
-- [Saurian League](../empires/SaurianLeague.md) (`SaurianLeague`) - species trait
-- [Selay Clutches](../empires/SelayClutches.md) (`SelayClutches`) - species trait
-- [Turei Commonwealth](../empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
-- [Tzenkethi Coalition](../empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - species trait
-- [Voth Theocracy](../empires/VothTheocracy.md) (`VothTheocracy`) - species trait
-- [Voth Theocracy](../empires/VothTheocracyB.md) (`VothTheocracyB`) - species trait
+- [Gorn Hegemony](https://www.stnewhorizons.org/ai/empires/GornEmpire.md) (`GornEmpire`) - species trait
+- [Saurian League](https://www.stnewhorizons.org/ai/empires/SaurianLeague.md) (`SaurianLeague`) - species trait
+- [Selay Clutches](https://www.stnewhorizons.org/ai/empires/SelayClutches.md) (`SelayClutches`) - species trait
+- [Turei Commonwealth](https://www.stnewhorizons.org/ai/empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
+- [Tzenkethi Coalition](https://www.stnewhorizons.org/ai/empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - species trait
+- [Voth Theocracy](https://www.stnewhorizons.org/ai/empires/VothTheocracy.md) (`VothTheocracy`) - species trait
+- [Voth Theocracy](https://www.stnewhorizons.org/ai/empires/VothTheocracyB.md) (`VothTheocracyB`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

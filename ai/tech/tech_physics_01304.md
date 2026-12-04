@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01304`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01304](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01304)
 
 ## Properties
@@ -26,13 +26,13 @@ Further iterations of adaptive shield technology allow for a rotating force fiel
 
 All of these must be researched first:
 
-- [Integrated Cutting Beam](tech_physics_field_manipulation_223.md) (`tech_physics_field_manipulation_223`)
+- [Integrated Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_223.md) (`tech_physics_field_manipulation_223`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Self-Adapting Harmonics Force Field](tech_physics_01305.md) (`tech_physics_01305`)
+- [Self-Adapting Harmonics Force Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01305.md) (`tech_physics_01305`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -40% Armor Penetration (`ship_armor_penetration_mult` = `-0.4`; via component [Multi-Adaptive Plexus III](../components/required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`))
+- -40% Armor Penetration (`ship_armor_penetration_mult` = `-0.4`; via component [Multi-Adaptive Plexus III](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`))
 
 ## Unlocks
 
@@ -54,7 +54,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Multi-Adaptive Plexus III](../components/required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`)
+- [Multi-Adaptive Plexus III](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

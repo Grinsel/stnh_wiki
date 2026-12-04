@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.6001`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.6001](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.6001)
 
 ## Properties
@@ -59,11 +59,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_dominion_flavour.6005](STH_dominion_flavour.6005.md) after 3 days (random delay up to 10 days)
+- Trigger event [STH_dominion_flavour.6005](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.md) after 3 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [`STH_dominion_flavour.6005`](STH_dominion_flavour.6005.md)
+- [`STH_dominion_flavour.6005`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.md)
 
 ## Option 2 of 6: Present Energy to run their worlds.
 
@@ -86,7 +86,7 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_flavour.6002](STH_dominion_flavour.6002.md) after 2 days
+  - Trigger event [STH_dominion_flavour.6002](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) after 2 days
   - Remember this as target *"dom_owner_target"*
   - Set country flag *"dominion_member_tribute_energy"* (30 days)
   - Huge Fixed Energy Reward: **yes**
@@ -96,7 +96,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
+- [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
 
 ### Flags set
 
@@ -129,7 +129,7 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_flavour.6002](STH_dominion_flavour.6002.md) after 2 days
+  - Trigger event [STH_dominion_flavour.6002](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) after 2 days
   - Remember this as target *"dom_owner_target"*
   - Set country flag *"dominion_member_tribute_resources"* (30 days)
   - Gain Minerals +5000, Alloys +5000, Food +5000
@@ -139,7 +139,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
+- [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
 
 ### Flags set
 
@@ -173,18 +173,18 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_flavour.6002](STH_dominion_flavour.6002.md) after 2 days
+  - Trigger event [STH_dominion_flavour.6002](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) after 2 days
   - Remember this as target *"dom_owner_target"*
   - Set country flag *"dominion_member_tribute_ships"* (30 days)
-  - Trigger event [STH_dominion_flavour.6006](STH_dominion_flavour.6006.md) after 4 days
+  - Trigger event [STH_dominion_flavour.6006](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.md) after 4 days
 - **Add Trust:**
   - `amount = 50`
   - Who: Event Target:Dom Owner Target
 
 ### Triggers events
 
-- [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
-- [A tribute to the Founders](STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
+- [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
+- [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
 
 ### Flags set
 
@@ -214,7 +214,7 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_flavour.6002](STH_dominion_flavour.6002.md) after 2 days
+  - Trigger event [STH_dominion_flavour.6002](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) after 2 days
   - Remember this as target *"dom_owner_target"*
   - Set country flag *"dominion_member_tribute_system"* (30 days)
 - **Add Trust:**
@@ -223,7 +223,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
+- [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
 
 ### Flags set
 
@@ -275,7 +275,7 @@ Button text key: `STH_dominion_flavour.6001.f`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_flavour.6002](STH_dominion_flavour.6002.md) after 2 days
+  - Trigger event [STH_dominion_flavour.6002](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) after 2 days
   - Remember this as target *"dom_owner_target"*
   - Set country flag *"dominion_member_tribute_punish"* (30 days)
 - **Add Trust:**
@@ -284,7 +284,7 @@ Button text key: `STH_dominion_flavour.6001.f`
 
 ### Triggers events
 
-- [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
+- [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
 
 ### Flags set
 
@@ -294,29 +294,29 @@ Button text key: `STH_dominion_flavour.6001.f`
 
 Events that fire this event:
 
-- [`STH_dominion_flavour.6000`](STH_dominion_flavour.6000.md) - via its own effects (not a specific option)
+- [`STH_dominion_flavour.6000`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`) - from option 2, option 3, option 4, option 5, option 6
-- [`STH_dominion_flavour.6005`](STH_dominion_flavour.6005.md) - from option 1
-- [A tribute to the Founders](STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`) - from option 4
+- [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`) - from option 2, option 3, option 4, option 5, option 6
+- [`STH_dominion_flavour.6005`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.md) - from option 1
+- [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_flavour.6000`](STH_dominion_flavour.6000.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_flavour.6000`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_flavour.6000`](STH_dominion_flavour.6000.md)
-- depth 1: [A tribute to the Founders](STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`) <- **this event**
-- depth 2: [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
-- depth 2: [`STH_dominion_flavour.6005`](STH_dominion_flavour.6005.md)
-- depth 2: [A tribute to the Founders](STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
-- depth 3: [A tribute to the Founders](STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
-- depth 3: [A tribute to the Founders](STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`)
+- depth 0: [`STH_dominion_flavour.6000`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.md)
+- depth 1: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`) <- **this event**
+- depth 2: [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
+- depth 2: [`STH_dominion_flavour.6005`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.md)
+- depth 2: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
+- depth 3: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
+- depth 3: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`)
 
 ## Flags set by this event
 
@@ -324,4 +324,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

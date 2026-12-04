@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.71`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.71](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.71)
 
 ## Properties
@@ -43,16 +43,16 @@ Button text key: `STH_occupation_situation.71.a`
 
 - **Target "bajoran republic":**
   - Apply opinion modifier *"opinion_denied_to_leave_hegemony"* towards Target "cardassian union"
-  - Trigger event [STH_occupation_situation.105](STH_occupation_situation.105.md) after 30 days
+  - Trigger event [STH_occupation_situation.105](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.md) after 30 days
 - Apply modifier **"Draining a World"** for 3600 days
 - ***Behind the scenes:***
   - **Every Relation:**
-    - Trigger event [STH_occupation_situation.73](STH_occupation_situation.73.md) after 7 days
+    - Trigger event [STH_occupation_situation.73](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.md) after 7 days
 
 ### Triggers events
 
-- [Bajoran Freedom Rejected](STH_occupation_situation.73.md) (`STH_occupation_situation.73`)
-- [The Occupation must end](STH_occupation_situation.105.md) (`STH_occupation_situation.105`)
+- [Bajoran Freedom Rejected](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.md) (`STH_occupation_situation.73`)
+- [The Occupation must end](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.md) (`STH_occupation_situation.105`)
 
 ## Option 2 of 3: Rejected, steal an Orb as punishment.
 
@@ -62,10 +62,10 @@ Button text key: `STH_occupation_situation.71.b`
 
 - ***Behind the scenes:***
   - **Every Relation:**
-    - Trigger event [STH_occupation_situation.73](STH_occupation_situation.73.md) after 7 days
+    - Trigger event [STH_occupation_situation.73](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.md) after 7 days
 - **Target "bajoran republic":**
   - Apply opinion modifier *"opinion_insult"* towards Target "cardassian union"
-  - Trigger event [STH_occupation_situation.105](STH_occupation_situation.105.md) after 30 days
+  - Trigger event [STH_occupation_situation.105](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.md) after 30 days
 - Apply modifier **"Draining a World"** for 3600 days
 - **Randomly choose one of:**
   - **25:**
@@ -87,8 +87,8 @@ Button text key: `STH_occupation_situation.71.b`
 
 ### Triggers events
 
-- [Bajoran Freedom Rejected](STH_occupation_situation.73.md) (`STH_occupation_situation.73`)
-- [The Occupation must end](STH_occupation_situation.105.md) (`STH_occupation_situation.105`)
+- [Bajoran Freedom Rejected](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.md) (`STH_occupation_situation.73`)
+- [The Occupation must end](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.md) (`STH_occupation_situation.105`)
 
 ## Option 3 of 3: Very well, freedom is yours.
 
@@ -104,7 +104,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **Every Relation:**
-    - Trigger event [STH_occupation_situation.72](STH_occupation_situation.72.md) after 7 days
+    - Trigger event [STH_occupation_situation.72](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.72.md) after 7 days
 - **If the following is true:**
   - **For any country where:**
     - Country flag *"bajoran_republic"* is set
@@ -226,7 +226,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Bajoran Freedom Granted](STH_occupation_situation.72.md) (`STH_occupation_situation.72`)
+- [Bajoran Freedom Granted](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.72.md) (`STH_occupation_situation.72`)
 
 ### Flags set
 
@@ -236,26 +236,26 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Bajoran Freedom](STH_occupation_situation.70.md) (`STH_occupation_situation.70`) - via option 1 "Demand Freedom."
+- [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.70.md) (`STH_occupation_situation.70`) - via option 1 "Demand Freedom."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Bajoran Freedom Granted](STH_occupation_situation.72.md) (`STH_occupation_situation.72`) - from option 3
-- [Bajoran Freedom Rejected](STH_occupation_situation.73.md) (`STH_occupation_situation.73`) - from option 1, option 2
-- [The Occupation must end](STH_occupation_situation.105.md) (`STH_occupation_situation.105`) - from option 1, option 2
+- [Bajoran Freedom Granted](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.72.md) (`STH_occupation_situation.72`) - from option 3
+- [Bajoran Freedom Rejected](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.73.md) (`STH_occupation_situation.73`) - from option 1, option 2
+- [The Occupation must end](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.md) (`STH_occupation_situation.105`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran Freedom](STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
-- depth 2: [The Occupation must end](STH_occupation_situation.105.md) (`STH_occupation_situation.105`)
-- depth 3: [Bajoran Freedom](STH_occupation_situation.71.md) (`STH_occupation_situation.71`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
+- depth 2: [The Occupation must end](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.md) (`STH_occupation_situation.105`)
+- depth 3: [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.71.md) (`STH_occupation_situation.71`) <- **this event**
 
 ## Flags set by this event
 
@@ -263,4 +263,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_holy_order`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_holy_order](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_holy_order)
 
 ## Properties
@@ -34,14 +34,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Exalted Priesthood](../civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Holy Order of the Kinshaya](../empires/KinshayaHolyOrder.md) (`KinshayaHolyOrder`) - as government
+- [Holy Order of the Kinshaya](https://www.stnewhorizons.org/ai/empires/KinshayaHolyOrder.md) (`KinshayaHolyOrder`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

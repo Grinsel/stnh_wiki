@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl_operation.1021`
-- **Listed in:** [Events > preftl_operation](groups/preftl-operation.md)
+- **Listed in:** [Events > preftl_operation](https://www.stnewhorizons.org/ai/events/groups/preftl-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_operation&selectedEvent=preftl_operation.1021](https://www.stnewhorizons.org/events.html?namespace=preftl_operation&selectedEvent=preftl_operation.1021)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `from.target.capital_scope`
-- **Based on event:** [Compelling the Crowds](preftl_operation.1018.md) (`preftl_operation.1018`) (inherits its definition)
+- **Based on event:** [Compelling the Crowds](https://www.stnewhorizons.org/ai/events/preftl_operation.1018.md) (`preftl_operation.1018`) (inherits its definition)
 - **Picture:** `GFX_evt_friendly_infiltration` ([image](https://www.stnewhorizons.org/pictures/friendly_infiltration.webp))
 - **Source file:** `first_contact_dlc_operations_events.txt`
 
@@ -70,4 +70,4 @@ Button text key: `EXCELLENT`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

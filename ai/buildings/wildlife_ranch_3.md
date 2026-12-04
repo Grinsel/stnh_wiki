@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `wildlife_ranch_3`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_ranch_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_ranch_3)
 
 ## Properties
@@ -24,17 +24,17 @@ A vast facility where animals are allowed to roam freely. They are offered comfo
 
 All of these technologies must be researched before the building becomes available:
 
-- [Hypercomms Forums](../tech/tech_hypercomms_forum.md) (`tech_hypercomms_forum`)
+- [Hypercomms Forums](https://www.stnewhorizons.org/ai/tech/tech_hypercomms_forum.md) (`tech_hypercomms_forum`)
 
 ## Upgraded from
 
-- [Wildlife Expanse](wildlife_ranch_2.md) (`wildlife_ranch_2`)
+- [Wildlife Expanse](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_2.md) (`wildlife_ranch_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Wildlife Ranch](wildlife_ranch.md) (`wildlife_ranch`)
-2. [Wildlife Expanse](wildlife_ranch_2.md) (`wildlife_ranch_2`)
-3. [Wildlife Nexus](wildlife_ranch_3.md) (`wildlife_ranch_3`) (this building)
+1. [Wildlife Ranch](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch.md) (`wildlife_ranch`)
+2. [Wildlife Expanse](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_2.md) (`wildlife_ranch_2`)
+3. [Wildlife Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_3.md) (`wildlife_ranch_3`) (this building)
 
 ## Resources
 
@@ -50,7 +50,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -8
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -8
 
 ## Allow
 
@@ -60,4 +60,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

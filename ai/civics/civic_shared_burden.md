@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_shared_burden`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_shared_burden](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_shared_burden)
 
 ## Properties
@@ -65,13 +65,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Technocracy](civic_technocracy.md) (`civic_technocracy`) - in: requirements
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
 
 ### Authorities (3)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
 
 ## Referenced by (5)
 
@@ -79,18 +79,18 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Communal Parity](../governments/gov_communal_parity.md) (`gov_communal_parity`) - in: requirements
+- [Communal Parity](https://www.stnewhorizons.org/ai/governments/gov_communal_parity.md) (`gov_communal_parity`) - in: requirements
 
 ### Civics (3)
 
-- [Pleasure Seekers](civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
-- [Worker Cooperative](civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
+- [Pleasure Seekers](https://www.stnewhorizons.org/ai/civics/civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Worker Cooperative](https://www.stnewhorizons.org/ai/civics/civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
 
 ### Councilors (1)
 
-- [Head Arbiter](../councilors/councilor_shared_burden.md) (`councilor_shared_burden`) - in: civic
+- [Head Arbiter](https://www.stnewhorizons.org/ai/councilors/councilor_shared_burden.md) (`councilor_shared_burden`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

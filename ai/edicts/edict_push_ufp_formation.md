@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_push_ufp_formation`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_push_ufp_formation](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_push_ufp_formation)
 
 ## Properties
@@ -67,8 +67,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (2)
 
-- [Influence](../resources/influence.md) (`influence`) - in: resources
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Influence](https://www.stnewhorizons.org/ai/resources/influence.md) (`influence`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ## Set flags
 
@@ -76,4 +76,4 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

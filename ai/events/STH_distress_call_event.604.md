@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.604`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.604](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.604)
 
 ## Properties
@@ -69,20 +69,20 @@ Button text key: `STH_distress_call_event.604.a`
 
 Events that fire this event:
 
-- [Distress Call](STH_distress_call_event.600.md) (`STH_distress_call_event.600`) - via option 2 "Cover the freighter's retreat."
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.600.md) (`STH_distress_call_event.600`) - via option 2 "Cover the freighter's retreat."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Distress Call](STH_distress_call_event.600.md) (`STH_distress_call_event.600`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.600.md) (`STH_distress_call_event.600`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Distress Call](STH_distress_call_event.600.md) (`STH_distress_call_event.600`)
-- depth 1: [Distress Call](STH_distress_call_event.601.md) (`STH_distress_call_event.601`)
-- depth 1: [Distress Call](STH_distress_call_event.602.md) (`STH_distress_call_event.602`)
-- depth 1: [Distress Call](STH_distress_call_event.603.md) (`STH_distress_call_event.603`)
-- depth 1: [Distress Call](STH_distress_call_event.604.md) (`STH_distress_call_event.604`) <- **this event**
+- depth 0: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.600.md) (`STH_distress_call_event.600`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.601.md) (`STH_distress_call_event.601`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.602.md) (`STH_distress_call_event.602`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.603.md) (`STH_distress_call_event.603`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.604.md) (`STH_distress_call_event.604`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_research_focus_2`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_research_focus_2](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_research_focus_2)
 
 ## Properties
@@ -57,12 +57,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Conviction in Science](../traditions/tr_diversity_4.md) (`tr_diversity_4`) - in: potential
+- [Conviction in Science](https://www.stnewhorizons.org/ai/traditions/tr_diversity_4.md) (`tr_diversity_4`) - in: potential
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.20`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.20](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.20)
 
 ## Properties
@@ -21,10 +21,10 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **Randomly choose one of:**
   - **80:**
-    - Trigger event [STH_caretaker.18](STH_caretaker.18.md)
+    - Trigger event [STH_caretaker.18](https://www.stnewhorizons.org/ai/events/STH_caretaker.18.md)
   - **20:**
     - Set variable *"voyaging_leader_health"* = -5
-    - Trigger event [STH_caretaker.18](STH_caretaker.18.md)
+    - Trigger event [STH_caretaker.18](https://www.stnewhorizons.org/ai/events/STH_caretaker.18.md)
     - **Target "voyaging ship leader":**
       - -20 Add Experience
 
@@ -32,29 +32,29 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](STH_caretaker.16.md) (`STH_caretaker.16`) - via option 2 "This technology is not safe in your hands. Destroy the Caretaker Array!"
+- [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](https://www.stnewhorizons.org/ai/events/STH_caretaker.16.md) (`STH_caretaker.16`) - via option 2 "This technology is not safe in your hands. Destroy the Caretaker Array!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The adventure continues](STH_caretaker.18.md) (`STH_caretaker.18`) - from the event's own effects (not a specific option)
+- [The adventure continues](https://www.stnewhorizons.org/ai/events/STH_caretaker.18.md) (`STH_caretaker.18`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 7.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`)
-- depth 3: [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`)
-- depth 4: [A debt that can never be repaid](STH_caretaker.14.md) (`STH_caretaker.14`)
-- depth 5: [`STH_caretaker.15`](STH_caretaker.15.md)
-- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](STH_caretaker.16.md) (`STH_caretaker.16`)
-- depth 7: [`STH_caretaker.20`](STH_caretaker.20.md) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`)
+- depth 3: [An intervention](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) (`STH_caretaker.13`)
+- depth 4: [A debt that can never be repaid](https://www.stnewhorizons.org/ai/events/STH_caretaker.14.md) (`STH_caretaker.14`)
+- depth 5: [`STH_caretaker.15`](https://www.stnewhorizons.org/ai/events/STH_caretaker.15.md)
+- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](https://www.stnewhorizons.org/ai/events/STH_caretaker.16.md) (`STH_caretaker.16`)
+- depth 7: [`STH_caretaker.20`](https://www.stnewhorizons.org/ai/events/STH_caretaker.20.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.58`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.58](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.58)
 
 ## Properties
@@ -70,7 +70,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
   - **The owner:**
-    - Trigger event [STH_admonition.59](STH_admonition.59.md) after 3 days
+    - Trigger event [STH_admonition.59](https://www.stnewhorizons.org/ai/events/STH_admonition.59.md) after 3 days
 
 ## Triggered by On-Actions
 
@@ -82,16 +82,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Borg Artifact destroyed](STH_admonition.59.md) (`STH_admonition.59`) - from the event's own effects (not a specific option)
+- [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.59.md) (`STH_admonition.59`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Borg Artifact destroyed](STH_admonition.58.md) (`STH_admonition.58`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.58.md) (`STH_admonition.58`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Borg Artifact destroyed](STH_admonition.58.md) (`STH_admonition.58`) <- **this event**
-- depth 1: [Borg Artifact destroyed](STH_admonition.59.md) (`STH_admonition.59`)
+- depth 0: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.58.md) (`STH_admonition.58`) <- **this event**
+- depth 1: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.59.md) (`STH_admonition.59`)
 
 ## Flags set by this event
 
@@ -99,4 +99,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

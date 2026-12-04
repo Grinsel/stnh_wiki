@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `rom_shrike_cruiser_decius`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=rom_shrike_cruiser_decius](https://www.stnewhorizons.org/ships.html?tab=ships&select=rom_shrike_cruiser_decius)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Starbird Blueprints](../tech/tech_engineering_03655.md) (`tech_engineering_03655`)
+- [Starbird Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03655.md) (`tech_engineering_03655`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

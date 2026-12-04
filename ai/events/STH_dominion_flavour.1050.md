@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.1050`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1050](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1050)
 
 ## Properties
@@ -107,14 +107,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1052](STH_dominion_flavour.1052.md)
+  - Trigger event [STH_dominion_flavour.1052](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md)
   - **Target "exfiltrationTarget1.owner":**
-    - Trigger event [STH_dominion_flavour.1051](STH_dominion_flavour.1051.md) after 7 days
+    - Trigger event [STH_dominion_flavour.1051](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) after 7 days
 
 ### Triggers events
 
-- [Missing Leader](STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
-- [The Great Link](STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
+- [Missing Leader](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
 
 ## Option 2 of 6: Exfiltrate \[exfiltrationTarget2.GetName\] from \[exfiltrationTarget2.Owner.GetName\]. (\[exfiltrationTarget2.GetTitle\])
 
@@ -135,14 +135,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1052](STH_dominion_flavour.1052.md)
+  - Trigger event [STH_dominion_flavour.1052](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md)
   - **Target "exfiltrationTarget2.owner":**
-    - Trigger event [STH_dominion_flavour.1051](STH_dominion_flavour.1051.md) after 7 days
+    - Trigger event [STH_dominion_flavour.1051](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) after 7 days
 
 ### Triggers events
 
-- [Missing Leader](STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
-- [The Great Link](STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
+- [Missing Leader](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
 
 ## Option 3 of 6: Exfiltrate \[exfiltrationTarget3.GetName\] from \[exfiltrationTarget3.Owner.GetName\]. (\[exfiltrationTarget3.GetTitle\])
 
@@ -163,14 +163,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1052](STH_dominion_flavour.1052.md)
+  - Trigger event [STH_dominion_flavour.1052](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md)
   - **Target "exfiltrationTarget3.owner":**
-    - Trigger event [STH_dominion_flavour.1051](STH_dominion_flavour.1051.md) after 7 days
+    - Trigger event [STH_dominion_flavour.1051](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) after 7 days
 
 ### Triggers events
 
-- [Missing Leader](STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
-- [The Great Link](STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
+- [Missing Leader](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
 
 ## Option 4 of 6: Exfiltrate \[exfiltrationTarget4.GetName\] from \[exfiltrationTarget4.Owner.GetName\]. (\[exfiltrationTarget4.GetTitle\])
 
@@ -191,14 +191,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1052](STH_dominion_flavour.1052.md)
+  - Trigger event [STH_dominion_flavour.1052](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md)
   - **Target "exfiltrationTarget4.owner":**
-    - Trigger event [STH_dominion_flavour.1051](STH_dominion_flavour.1051.md) after 7 days
+    - Trigger event [STH_dominion_flavour.1051](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) after 7 days
 
 ### Triggers events
 
-- [Missing Leader](STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
-- [The Great Link](STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
+- [Missing Leader](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`)
 
 ## Option 5 of 6: Revise List.
 
@@ -207,11 +207,11 @@ Button text key: `STH_dominion_flavour.1050.y`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1050](STH_dominion_flavour.1050.md)
+  - Trigger event [STH_dominion_flavour.1050](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md)
 
 ### Triggers events
 
-- [The Great Link](STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`)
 
 ## Option 6 of 6: Back.
 
@@ -220,48 +220,48 @@ Button text key: `STH_dominion_flavour.1050.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1001](STH_dominion_flavour.1001.md)
+  - Trigger event [STH_dominion_flavour.1001](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md)
 
 ### Triggers events
 
-- [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - via option 3 "Recall a Changeling Infiltrator."
-- [The Great Link](STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - via option 5 "Revise List."
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - via option 3 "Recall a Changeling Infiltrator."
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - via option 5 "Revise List."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - from option 6
-- [The Great Link](STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - from option 5
-- [Missing Leader](STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`) - from option 1, option 2, option 3, option 4
-- [The Great Link](STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`) - from option 1, option 2, option 3, option 4
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) - from option 6
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - from option 5
+- [Missing Leader](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1051.md) (`STH_dominion_flavour.1051`) - from option 1, option 2, option 3, option 4
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1052.md) (`STH_dominion_flavour.1052`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [`STH_onaction.550`](STH_onaction.550.md)
-- depth 11: [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
-- depth 12: [The Great Link](STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
+- depth 11: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
+- depth 12: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

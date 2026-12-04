@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_QUANTUM_TETRYON_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_QUANTUM_TETRYON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_QUANTUM_TETRYON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Quantum Resonance Charge Turret: 12.5 Megawatts
 
 Technologies required to use this component:
 
-- [Quantum Resonance Charge](../tech/tech_physics_particles_747.md) (`tech_physics_particles_747`)
+- [Quantum Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_747.md) (`tech_physics_particles_747`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Quantum Resonance Charge II](SMALL_QUANTUM_TETRYON_2.md) (`SMALL_QUANTUM_TETRYON_2`)
-- **Upgrade path from here:** Light Quantum Resonance Charge -> [Light Quantum Resonance Charge II](SMALL_QUANTUM_TETRYON_2.md) (`SMALL_QUANTUM_TETRYON_2`) -> [Light Quantum Resonance Charge III](SMALL_QUANTUM_TETRYON_3.md) (`SMALL_QUANTUM_TETRYON_3`) -> [Light Quantum Resonance Charge IV](SMALL_QUANTUM_TETRYON_4.md) (`SMALL_QUANTUM_TETRYON_4`) -> [Light Quantum Resonance Charge V](SMALL_QUANTUM_TETRYON_5.md) (`SMALL_QUANTUM_TETRYON_5`) -> [Light Quantum Resonance Charge VI](SMALL_QUANTUM_TETRYON_6.md) (`SMALL_QUANTUM_TETRYON_6`)
+- **Upgrades to:** [Light Quantum Resonance Charge II](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_2.md) (`SMALL_QUANTUM_TETRYON_2`)
+- **Upgrade path from here:** Light Quantum Resonance Charge -> [Light Quantum Resonance Charge II](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_2.md) (`SMALL_QUANTUM_TETRYON_2`) -> [Light Quantum Resonance Charge III](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_3.md) (`SMALL_QUANTUM_TETRYON_3`) -> [Light Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_4.md) (`SMALL_QUANTUM_TETRYON_4`) -> [Light Quantum Resonance Charge V](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_5.md) (`SMALL_QUANTUM_TETRYON_5`) -> [Light Quantum Resonance Charge VI](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_6.md) (`SMALL_QUANTUM_TETRYON_6`)
 
 ## Same component set (3)
 
 Other components in set `QUANTUM_TETRYON_1`:
 
-- [Heavy Quantum Resonance Charge](LARGE_QUANTUM_TETRYON_1.md) (`LARGE_QUANTUM_TETRYON_1`) - Large
-- [Medium Quantum Resonance Charge](MEDIUM_QUANTUM_TETRYON_1.md) (`MEDIUM_QUANTUM_TETRYON_1`) - Medium
-- [Quantum Resonance Charge Turret](POINT_DEFENCE_QUANTUM_TETRYON_1.md) (`POINT_DEFENCE_QUANTUM_TETRYON_1`) - Point Defence
+- [Heavy Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_1.md) (`LARGE_QUANTUM_TETRYON_1`) - Large
+- [Medium Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_1.md) (`MEDIUM_QUANTUM_TETRYON_1`) - Medium
+- [Quantum Resonance Charge Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_QUANTUM_TETRYON_1.md) (`POINT_DEFENCE_QUANTUM_TETRYON_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

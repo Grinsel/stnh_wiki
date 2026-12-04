@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.40`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.40](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.40)
 
 ## Properties
@@ -64,11 +64,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_war.42](STH_war.42.md) after 3 days
+- Trigger event [STH_war.42](https://www.stnewhorizons.org/ai/events/STH_war.42.md) after 3 days
 
 ### Triggers events
 
-- [Defector located, send the fleet](STH_war.42.md) (`STH_war.42`)
+- [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.42.md) (`STH_war.42`)
 
 ## Option 2 of 3: Send an extraction team.
 
@@ -76,11 +76,11 @@ Button text key: `STH_war.40.a`
 
 ### Effects
 
-- Trigger event [STH_war.43](STH_war.43.md) after 3 days
+- Trigger event [STH_war.43](https://www.stnewhorizons.org/ai/events/STH_war.43.md) after 3 days
 
 ### Triggers events
 
-- [Defector located, send the fleet](STH_war.43.md) (`STH_war.43`)
+- [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.43.md) (`STH_war.43`)
 
 ## Option 3 of 3: It is not worth the risk.
 
@@ -88,35 +88,35 @@ Button text key: `STH_war.40.b`
 
 ### Effects
 
-- Trigger event [STH_war.41](STH_war.41.md) after 4 days
+- Trigger event [STH_war.41](https://www.stnewhorizons.org/ai/events/STH_war.41.md) after 4 days
 
 ### Triggers events
 
-- [Inbound Transmission from Enemy station](STH_war.41.md) (`STH_war.41`)
+- [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.41.md) (`STH_war.41`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_war.0`](STH_war.0.md) - via its own effects (not a specific option)
+- [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Inbound Transmission from Enemy station](STH_war.41.md) (`STH_war.41`) - from option 3
-- [Defector located, send the fleet](STH_war.42.md) (`STH_war.42`) - from option 1
-- [Defector located, send the fleet](STH_war.43.md) (`STH_war.43`) - from option 2
+- [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.41.md) (`STH_war.41`) - from option 3
+- [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.42.md) (`STH_war.42`) - from option 1
+- [Defector located, send the fleet](https://www.stnewhorizons.org/ai/events/STH_war.43.md) (`STH_war.43`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`)
-- depth 1: [`STH_war.0`](STH_war.0.md)
-- depth 2: [Inbound Transmission from Enemy station](STH_war.40.md) (`STH_war.40`) <- **this event**
+- depth 0: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`)
+- depth 1: [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md)
+- depth 2: [Inbound Transmission from Enemy station](https://www.stnewhorizons.org/ai/events/STH_war.40.md) (`STH_war.40`) <- **this event**
 
 ## Flags set by this event
 
@@ -124,4 +124,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

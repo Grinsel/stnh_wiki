@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `HaakonianOrder`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=HaakonianOrder](https://www.stnewhorizons.org/empires.html?tab=empires&select=HaakonianOrder)
 
 ## Overview
@@ -24,8 +24,8 @@ The Haakonians are a warp-capable, humanoid species from the Delta Quadrant. Phy
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Technocratic Dictatorship](../governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Technocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Culture:** `generic_01`
 - **Homeworld:** Haakon
@@ -39,8 +39,8 @@ The Haakonians are a warp-capable, humanoid species from the Delta Quadrant. Phy
 
 ## Civics
 
-- [Technocracy](../civics/civic_technocracy.md) (`civic_technocracy`)
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
 
 ## Species
 
@@ -64,10 +64,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -84,7 +84,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Ma'Tar Met'ol
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Prime Minister`
 
 ## Galaxy maps
@@ -104,4 +104,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

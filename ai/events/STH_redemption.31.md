@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.31`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.31](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.31)
 
 ## Properties
@@ -43,13 +43,13 @@ Button text key: `STH_redemption.31.a`
   - **Where:**
     - Leader flag *"worfLeader"* is set
   - +450 Add Experience
-- Trigger event [STH_redemption.38](STH_redemption.38.md) after 2 days
+- Trigger event [STH_redemption.38](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) after 2 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
   - Set country flag *"redemption_story_arc_duras_dead"*
   - Set global flag *"redemption_story_arc_duras_dead"*
-  - Trigger event [STH_redemption.42](STH_redemption.42.md)
+  - Trigger event [STH_redemption.42](https://www.stnewhorizons.org/ai/events/STH_redemption.42.md)
   - **Random Situation:**
     - **Where:**
       - Is Situation Type: Klingon Civil War.
@@ -64,15 +64,15 @@ Button text key: `STH_redemption.31.a`
     - Country flag *"klingon_empire"* is set
     - Is player-controlled
 - **Then do:**
-  - Trigger event [STH_redemption.33](STH_redemption.33.md)
+  - Trigger event [STH_redemption.33](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md)
 - **Otherwise:**
-  - Trigger event [STH_redemption.33](STH_redemption.33.md)
+  - Trigger event [STH_redemption.33](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md)
 
 ### Triggers events
 
-- [Discommendation](STH_redemption.33.md) (`STH_redemption.33`)
-- [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`)
-- [Duras Heir to the Empire](STH_redemption.42.md) (`STH_redemption.42`)
+- [Discommendation](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md) (`STH_redemption.33`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`)
+- [Duras Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.42.md) (`STH_redemption.42`)
 
 ### Flags set
 
@@ -82,26 +82,26 @@ Button text key: `STH_redemption.31.a`
 
 Events that fire this event:
 
-- [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`) - via option 3 "Today is a Good Day to Die Duras."
+- [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`) - via option 3 "Today is a Good Day to Die Duras."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Discommendation](STH_redemption.33.md) (`STH_redemption.33`) - from option 1
-- [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`) - from option 1
-- [Duras Heir to the Empire](STH_redemption.42.md) (`STH_redemption.42`) - from option 1
+- [Discommendation](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md) (`STH_redemption.33`) - from option 1
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`) - from option 1
+- [Duras Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.42.md) (`STH_redemption.42`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 3.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`)
-- depth 3: [Worf Emerges Victorious](STH_redemption.31.md) (`STH_redemption.31`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`)
+- depth 3: [Worf Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.31.md) (`STH_redemption.31`) <- **this event**
 
 ## Flags set by this event
 
@@ -109,4 +109,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

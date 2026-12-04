@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_early_96b`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_early_96b](https://www.stnewhorizons.org/tech.html?focus=tech_physics_early_96b)
 
 ## Properties
@@ -26,7 +26,7 @@ A use of metamaterials, remote-hacking, and radar distortion, that enable one to
 
 All of these must be researched first:
 
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
 
 ## Leads to
 
@@ -38,11 +38,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +15 Evasion Chance (`ship_evasion_add` = `15`; via component [`required_tactical_basic_generic_cloak_1`](../components/required_tactical_basic_generic_cloak_1.md))
+- +15 Evasion Chance (`ship_evasion_add` = `15`; via component [`required_tactical_basic_generic_cloak_1`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_1.md))
 
 ### Ships
 
-- +10% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.1`; via component [`required_tactical_basic_generic_cloak_1`](../components/required_tactical_basic_generic_cloak_1.md))
+- +10% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.1`; via component [`required_tactical_basic_generic_cloak_1`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_1.md))
 
 ## Unlocks
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_tactical_basic_generic_cloak_1`](../components/required_tactical_basic_generic_cloak_1.md)
+- [`required_tactical_basic_generic_cloak_1`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_1.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BajoranRepublic`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BajoranRepublic](https://www.stnewhorizons.org/empires.html?tab=empires&select=BajoranRepublic)
 
 ## Overview
@@ -28,8 +28,8 @@ The spiritual leader of the Bajorans, or Kai, wields a great deal of moral and p
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Council of Ministers](../governments/gov_vedek_assembly.md) (`gov_vedek_assembly`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Council of Ministers](https://www.stnewhorizons.org/ai/governments/gov_vedek_assembly.md) (`gov_vedek_assembly`)
 - **Origin:** Walk with the Prophets (`origin_bajoran`)
 - **Ship Prefix:** BV
 - **Culture:** `bajoran_01`
@@ -44,8 +44,8 @@ The spiritual leader of the Bajorans, or Kai, wields a great deal of moral and p
 
 ## Civics
 
-- [Words of the Prophets](../civics/civic_prophet_1.md) (`civic_prophet_1`)
-- [D'jarra Caste System](../civics/civic_prophet_2.md) (`civic_prophet_2`)
+- [Words of the Prophets](https://www.stnewhorizons.org/ai/civics/civic_prophet_1.md) (`civic_prophet_1`)
+- [D'jarra Caste System](https://www.stnewhorizons.org/ai/civics/civic_prophet_2.md) (`civic_prophet_2`)
 
 ## Species
 
@@ -69,10 +69,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Agrarian](../traits/trait_agrarian.md) (`trait_agrarian`)
-- [Chosen People](../traits/trait_chosen_people.md) (`trait_chosen_people`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Agrarian](https://www.stnewhorizons.org/ai/traits/trait_agrarian.md) (`trait_agrarian`)
+- [Chosen People](https://www.stnewhorizons.org/ai/traits/trait_chosen_people.md) (`trait_chosen_people`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -90,7 +90,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Nira Meran
-- **Ruler trait:** [Eye for Talent](../traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
+- **Ruler trait:** [Eye for Talent](https://www.stnewhorizons.org/ai/traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
 - **Ruler title:** First Minister (`PRESCRIPTED_ruler_title_male_BajoranRepublic`)
 - **Ruler title female:** First Minister (`PRESCRIPTED_ruler_title_female_BajoranRepublic`)
 
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

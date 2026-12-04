@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2105`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2105](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2105)
 
 ## Properties
@@ -39,11 +39,11 @@ The option can only be picked if:
 
 - **The source:**
   - Set country flag *"leaderKill"* (600 days)
-  - Trigger event [STH_relics_flavour.2103](STH_relics_flavour.2103.md) after 90 days
+  - Trigger event [STH_relics_flavour.2103](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.md) after 90 days
 
 ### Triggers events
 
-- [Leader Killed!](STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`)
+- [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`)
 
 ### Flags set
 
@@ -56,35 +56,35 @@ Button text key: `STH_relics_flavour.2105.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.2101](STH_relics_flavour.2101.md)
+  - Trigger event [STH_relics_flavour.2101](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.md)
 
 ### Triggers events
 
-- [Tantalus Device](STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`)
+- [Tantalus Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Tantalus Device](STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`) - via option 1 "Target the \[leaderKillCandidatePrior.GetName\].", option 2 "Target the \[leaderKillCandidate1.GetName\].", option 3 "Target the \[leaderKillCandidate2.GetName\].", option 4 "Target the \[leaderKillCandidate3.GetName\].", option 5 "Target the \[leaderKillCandidate4.GetName\]."
+- [Tantalus Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`) - via option 1 "Target the \[leaderKillCandidatePrior.GetName\].", option 2 "Target the \[leaderKillCandidate1.GetName\].", option 3 "Target the \[leaderKillCandidate2.GetName\].", option 4 "Target the \[leaderKillCandidate3.GetName\].", option 5 "Target the \[leaderKillCandidate4.GetName\]."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Tantalus Device](STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`) - from option 2
-- [Leader Killed!](STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`) - from option 1
+- [Tantalus Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`) - from option 2
+- [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Tantalus Field](STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Tantalus Field](STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`) <- **this event**
-- depth 1: [Tantalus Device](STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`)
-- depth 1: [Leader Killed!](STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`)
-- depth 2: [Tantalus Field](STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`)
+- depth 0: [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2105.md) (`STH_relics_flavour.2105`) <- **this event**
+- depth 1: [Tantalus Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2101.md) (`STH_relics_flavour.2101`)
+- depth 1: [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2103.md) (`STH_relics_flavour.2103`)
+- depth 2: [Tantalus Field](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2104.md) (`STH_relics_flavour.2104`)
 
 ## Flags set by this event
 
@@ -92,4 +92,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_minor_anomaly.505`
-- **Listed in:** [Events > STH_minor_anomaly](groups/sth-minor-anomaly.md)
+- **Listed in:** [Events > STH_minor_anomaly](https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.505](https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.505)
 
 ## Properties
@@ -55,20 +55,20 @@ Button text key: `UNFORTUNATE`
 
 Events that fire this event:
 
-- [Special Project Completed](STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`) - via option 1 "Investigate a cure."
+- [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`) - via option 1 "Investigate a cure."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`)
-- depth 1: [Chaos Clothed](STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
-- depth 1: [Severed Chaos](STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`)
-- depth 1: [Scarred by Chaos](STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`) <- **this event**
-- depth 1: [Consumed by Chaos](STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`)
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.501.md) (`STH_minor_anomaly.501`)
+- depth 1: [Chaos Clothed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.503.md) (`STH_minor_anomaly.503`)
+- depth 1: [Severed Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.504.md) (`STH_minor_anomaly.504`)
+- depth 1: [Scarred by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.505.md) (`STH_minor_anomaly.505`) <- **this event**
+- depth 1: [Consumed by Chaos](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.506.md) (`STH_minor_anomaly.506`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

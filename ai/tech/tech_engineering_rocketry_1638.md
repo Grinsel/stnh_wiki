@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1638`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1638](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1638)
 
 ## Properties
@@ -26,14 +26,14 @@ These space missiles are armed with fusion warheads which deliver a nuclear payl
 
 All of these must be researched first:
 
-- [Advanced Thermonuclear Warfare](tech_engineering_global_650.md) (`tech_engineering_global_650`)
-- [Kemocite Refining](tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
+- [Advanced Thermonuclear Warfare](https://www.stnewhorizons.org/ai/tech/tech_engineering_global_650.md) (`tech_engineering_global_650`)
+- [Kemocite Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hydrogen Nova Missile Battery](tech_engineering_rocketry_1639.md) (`tech_engineering_rocketry_1639`)
+- [Hydrogen Nova Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1639.md) (`tech_engineering_rocketry_1639`)
 
 ## Effects
 
@@ -49,10 +49,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Miniaturised Fusion Torpedo II](../components/TORPEDO_A_FUSION_TORPEDO_3.md) (`TORPEDO_A_FUSION_TORPEDO_3`)
-- [Light Fusion Torpedo II](../components/TORPEDO_B_FUSION_TORPEDO_3.md) (`TORPEDO_B_FUSION_TORPEDO_3`)
-- [Medium Fusion Torpedo II](../components/TORPEDO_C_FUSION_TORPEDO_3.md) (`TORPEDO_C_FUSION_TORPEDO_3`)
+- [Miniaturised Fusion Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_3.md) (`TORPEDO_A_FUSION_TORPEDO_3`)
+- [Light Fusion Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_3.md) (`TORPEDO_B_FUSION_TORPEDO_3`)
+- [Medium Fusion Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_3.md) (`TORPEDO_C_FUSION_TORPEDO_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

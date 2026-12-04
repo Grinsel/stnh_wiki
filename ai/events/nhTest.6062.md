@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `nhTest.6062`
-- **Listed in:** [Events > nhTest](groups/nhtest.md)
+- **Listed in:** [Events > nhTest](https://www.stnewhorizons.org/ai/events/groups/nhtest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.6062](https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.6062)
 
 ## Properties
@@ -117,23 +117,23 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`nhTest.6075`](nhTest.6075.md) - via its own effects (not a specific option)
-- [`nhTest.6080`](nhTest.6080.md) - via its own effects (not a specific option)
+- [`nhTest.6075`](https://www.stnewhorizons.org/ai/events/nhTest.6075.md) - via its own effects (not a specific option)
+- [`nhTest.6080`](https://www.stnewhorizons.org/ai/events/nhTest.6080.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`nhTest.6075`](nhTest.6075.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`nhTest.6075`](https://www.stnewhorizons.org/ai/events/nhTest.6075.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`nhTest.6075`](nhTest.6075.md)
-- depth 1: [`nhTest.6061`](nhTest.6061.md)
-- depth 1: [`nhTest.6062`](nhTest.6062.md) <- **this event**
-- depth 1: [`nhTest.6063`](nhTest.6063.md)
-- depth 1: [`nhTest.6064`](nhTest.6064.md)
-- depth 1: [`nhTest.6065`](nhTest.6065.md)
-- depth 2: [`nhTest.6080`](nhTest.6080.md)
+- depth 0: [`nhTest.6075`](https://www.stnewhorizons.org/ai/events/nhTest.6075.md)
+- depth 1: [`nhTest.6061`](https://www.stnewhorizons.org/ai/events/nhTest.6061.md)
+- depth 1: [`nhTest.6062`](https://www.stnewhorizons.org/ai/events/nhTest.6062.md) <- **this event**
+- depth 1: [`nhTest.6063`](https://www.stnewhorizons.org/ai/events/nhTest.6063.md)
+- depth 1: [`nhTest.6064`](https://www.stnewhorizons.org/ai/events/nhTest.6064.md)
+- depth 1: [`nhTest.6065`](https://www.stnewhorizons.org/ai/events/nhTest.6065.md)
+- depth 2: [`nhTest.6080`](https://www.stnewhorizons.org/ai/events/nhTest.6080.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

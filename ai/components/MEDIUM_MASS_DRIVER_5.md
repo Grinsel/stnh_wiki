@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_MASS_DRIVER_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_MASS_DRIVER_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_MASS_DRIVER_5)
 
 ## Properties
@@ -28,15 +28,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Advanced Railgun](MEDIUM_MASS_DRIVER_4.md) (`MEDIUM_MASS_DRIVER_4`)
+- **Upgraded from:** [Medium Advanced Railgun](https://www.stnewhorizons.org/ai/components/MEDIUM_MASS_DRIVER_4.md) (`MEDIUM_MASS_DRIVER_4`)
 
 ## Same component set (2)
 
 Other components in set `MASS_DRIVER_5`:
 
-- [Large Gauss Cannon](LARGE_MASS_DRIVER_5.md) (`LARGE_MASS_DRIVER_5`) - Large
-- [Small Gauss Cannon](SMALL_MASS_DRIVER_5.md) (`SMALL_MASS_DRIVER_5`) - Small
+- [Large Gauss Cannon](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_5.md) (`LARGE_MASS_DRIVER_5`) - Large
+- [Small Gauss Cannon](https://www.stnewhorizons.org/ai/components/SMALL_MASS_DRIVER_5.md) (`SMALL_MASS_DRIVER_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

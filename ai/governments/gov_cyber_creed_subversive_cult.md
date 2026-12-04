@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_cyber_creed_subversive_cult`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_cyber_creed_subversive_cult](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_cyber_creed_subversive_cult)
 
 ## Properties
@@ -38,13 +38,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Criminal Heritage](../civics/civic_criminal_heritage.md) (`civic_criminal_heritage`) - in: requirements, weight
-- [Gospel of the Masses](../civics/civic_gospel_of_the_masses.md) (`civic_gospel_of_the_masses`) - in: requirements, weight
+- [Criminal Heritage](https://www.stnewhorizons.org/ai/civics/civic_criminal_heritage.md) (`civic_criminal_heritage`) - in: requirements, weight
+- [Gospel of the Masses](https://www.stnewhorizons.org/ai/civics/civic_gospel_of_the_masses.md) (`civic_gospel_of_the_masses`) - in: requirements, weight
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

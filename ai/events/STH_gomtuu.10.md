@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.10`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.10](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.10)
 
 ## Properties
@@ -114,11 +114,11 @@ The option is only shown if:
 
 - **Response text:** Before Gomtuu can respond...
 - ***Behind the scenes:***
-  - Trigger event [STH_gomtuu.11](STH_gomtuu.11.md) after 1 days
+  - Trigger event [STH_gomtuu.11](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) after 1 days
 
 ### Triggers events
 
-- [Pirates spotted](STH_gomtuu.11.md) (`STH_gomtuu.11`)
+- [Pirates spotted](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) (`STH_gomtuu.11`)
 
 ## Option 7 of 7: Can we help you?
 
@@ -134,35 +134,35 @@ The option is only shown if:
 
 - **Response text:** Before Gomtuu can respond...
 - ***Behind the scenes:***
-  - Trigger event [STH_gomtuu.11](STH_gomtuu.11.md) after 1 days
+  - Trigger event [STH_gomtuu.11](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) after 1 days
 
 ### Triggers events
 
-- [Pirates spotted](STH_gomtuu.11.md) (`STH_gomtuu.11`)
+- [Pirates spotted](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) (`STH_gomtuu.11`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`) - via option 1 "We should talk."
-- [Tin Man found injured](STH_gomtuu.9.md) (`STH_gomtuu.9`) - via option 1 "Make contact with the creature."
+- [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`) - via option 1 "We should talk."
+- [Tin Man found injured](https://www.stnewhorizons.org/ai/events/STH_gomtuu.9.md) (`STH_gomtuu.9`) - via option 1 "Make contact with the creature."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Pirates spotted](STH_gomtuu.11.md) (`STH_gomtuu.11`) - from option 6, option 7
+- [Pirates spotted](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) (`STH_gomtuu.11`) - from option 6, option 7
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](STH_gomtuu.7.md); this event is at depth 2.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_gomtuu.7`](STH_gomtuu.7.md)
-- depth 1: [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`)
-- depth 2: [Communication from Gomtuu](STH_gomtuu.10.md) (`STH_gomtuu.10`) <- **this event**
+- depth 0: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md)
+- depth 1: [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`)
+- depth 2: [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.md) (`STH_gomtuu.10`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `NausicaanTribes`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=NausicaanTribes](https://www.stnewhorizons.org/empires.html?tab=empires&select=NausicaanTribes)
 
 ## Overview
@@ -28,8 +28,8 @@ Often known as pirates and raiders, the Nausicaans are not to be trifled with.
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Assembly of Clans](../governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Assembly of Clans](https://www.stnewhorizons.org/ai/governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Ship Prefix:** NS
 - **Culture:** `nausicaan_01`
@@ -44,8 +44,8 @@ Often known as pirates and raiders, the Nausicaans are not to be trifled with.
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Bandits](../civics/civic_bandits.md) (`civic_bandits`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits.md) (`civic_bandits`)
 
 ## Species
 
@@ -70,11 +70,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Very Strong](../traits/trait_very_strong.md) (`trait_very_strong`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Resilient](../traits/trait_resilient.md) (`trait_resilient`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Very Strong](https://www.stnewhorizons.org/ai/traits/trait_very_strong.md) (`trait_very_strong`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Resilient](https://www.stnewhorizons.org/ai/traits/trait_resilient.md) (`trait_resilient`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Nos
-- **Ruler trait:** [Warlike](../traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
+- **Ruler trait:** [Warlike](https://www.stnewhorizons.org/ai/traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
 - **Ruler title:** `General`
 
 ## Galaxy maps
@@ -115,4 +115,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

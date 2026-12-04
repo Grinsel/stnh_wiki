@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_test.173`
-- **Listed in:** [Events > STH_hero_test](groups/sth-hero-test.md)
+- **Listed in:** [Events > STH_hero_test](https://www.stnewhorizons.org/ai/events/groups/sth-hero-test.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_test&selectedEvent=STH_hero_test.173](https://www.stnewhorizons.org/events.html?namespace=STH_hero_test&selectedEvent=STH_hero_test.173)
 
 ## Properties
@@ -57,11 +57,11 @@ Button text key: `return`
 
 ### Effects
 
-- Trigger event [STH_hero_test.1](STH_hero_test.1.md)
+- Trigger event [STH_hero_test.1](https://www.stnewhorizons.org/ai/events/STH_hero_test.1.md)
 
 ### Triggers events
 
-- [Gas Giant Transmission](STH_hero_test.1.md) (`STH_hero_test.1`)
+- [Gas Giant Transmission](https://www.stnewhorizons.org/ai/events/STH_hero_test.1.md) (`STH_hero_test.1`)
 
 ## Option 2 of 2: OK
 
@@ -71,17 +71,17 @@ Button text key: `OK`
 
 Events this event fires:
 
-- [Gas Giant Transmission](STH_hero_test.1.md) (`STH_hero_test.1`) - from option 1
+- [Gas Giant Transmission](https://www.stnewhorizons.org/ai/events/STH_hero_test.1.md) (`STH_hero_test.1`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 175 events linked by triggering. Chain start: [Gas Giant Transmission](STH_hero_test.10.md) (`STH_hero_test.10`); this event is at depth 2.
+Part of a chain of 175 events linked by triggering. Chain start: [Gas Giant Transmission](https://www.stnewhorizons.org/ai/events/STH_hero_test.10.md) (`STH_hero_test.10`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Gas Giant Transmission](STH_hero_test.10.md) (`STH_hero_test.10`)
-- depth 1: [Gas Giant Transmission](STH_hero_test.1.md) (`STH_hero_test.1`)
-- depth 2: [Gas Giant Transmission](STH_hero_test.173.md) (`STH_hero_test.173`) <- **this event**
+- depth 0: [Gas Giant Transmission](https://www.stnewhorizons.org/ai/events/STH_hero_test.10.md) (`STH_hero_test.10`)
+- depth 1: [Gas Giant Transmission](https://www.stnewhorizons.org/ai/events/STH_hero_test.1.md) (`STH_hero_test.1`)
+- depth 2: [Gas Giant Transmission](https://www.stnewhorizons.org/ai/events/STH_hero_test.173.md) (`STH_hero_test.173`) <- **this event**
 
 ## Flags set by this event
 
@@ -89,4 +89,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

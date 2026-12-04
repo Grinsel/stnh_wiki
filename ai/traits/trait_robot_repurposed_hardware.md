@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_repurposed_hardware`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_repurposed_hardware](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_repurposed_hardware)
 
 ## Description
@@ -26,8 +26,8 @@ Designed to meet the very specific needs of their creators, this line of machine
 
 Cannot be combined with:
 
-- [Learning Algorithms](trait_robot_learning_algorithms.md) (`trait_robot_learning_algorithms`)
+- [Learning Algorithms](https://www.stnewhorizons.org/ai/traits/trait_robot_learning_algorithms.md) (`trait_robot_learning_algorithms`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

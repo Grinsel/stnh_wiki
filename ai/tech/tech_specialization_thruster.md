@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_thruster`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_thruster](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_thruster)
 
 ## Properties
@@ -26,7 +26,7 @@ Despite the importance of a starships propulsion system, they have often receive
 
 All of these must be researched first:
 
-- [Micro-fusion Thrusters](tech_thrusters_1.md) (`tech_thrusters_1`)
+- [Micro-fusion Thrusters](https://www.stnewhorizons.org/ai/tech/tech_thrusters_1.md) (`tech_thrusters_1`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

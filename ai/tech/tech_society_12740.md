@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12740`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12740](https://www.stnewhorizons.org/tech.html?focus=tech_society_12740)
 
 ## Properties
@@ -26,16 +26,16 @@ The flow of information between the central processing units and each autonomous
 
 All of these must be researched first:
 
-- [Multithreaded Processing Algorithms](tech_society_12704.md) (`tech_society_12704`)
-- [Streamlined Planetary Bureaucracy](tech_society_21201.md) (`tech_society_21201`)
+- [Multithreaded Processing Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_12704.md) (`tech_society_12704`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Atmospheric Nanite Dispersal](tech_assimilation_1.md) (`tech_assimilation_1`)
-- [Deviancy Reduction Algorithm](tech_society_12721.md) (`tech_society_12721`)
-- [Hive Production Focus](tech_society_12660.md) (`tech_society_12660`)
+- [Atmospheric Nanite Dispersal](https://www.stnewhorizons.org/ai/tech/tech_assimilation_1.md) (`tech_assimilation_1`)
+- [Deviancy Reduction Algorithm](https://www.stnewhorizons.org/ai/tech/tech_society_12721.md) (`tech_society_12721`)
+- [Hive Production Focus](https://www.stnewhorizons.org/ai/tech/tech_society_12660.md) (`tech_society_12660`)
 
 ## Effects
 
@@ -61,10 +61,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Network Junction](../buildings/building_alpha_hub_2.md) (`building_alpha_hub_2`)
-- [Hive Junction](../buildings/space_building_queen_2.md) (`space_building_queen_2`)
-- [Undine Hive Junction](../buildings/space_building_undine_2.md) (`space_building_undine_2`)
+- [Network Junction](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_2.md) (`building_alpha_hub_2`)
+- [Hive Junction](https://www.stnewhorizons.org/ai/buildings/space_building_queen_2.md) (`space_building_queen_2`)
+- [Undine Hive Junction](https://www.stnewhorizons.org/ai/buildings/space_building_undine_2.md) (`space_building_undine_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

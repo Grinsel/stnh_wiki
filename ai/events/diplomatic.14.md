@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `diplomatic.14`
-- **Listed in:** [Events > diplomatic](groups/diplomatic.md)
+- **Listed in:** [Events > diplomatic](https://www.stnewhorizons.org/ai/events/groups/diplomatic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.14](https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.14)
 
 ## Properties
@@ -35,4 +35,4 @@ Button text key: `diplomatic.14.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

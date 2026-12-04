@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `sr_dark_matter`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_dark_matter](https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_dark_matter)
 
 ## Info
@@ -28,7 +28,7 @@ This exotic substance has many properties that seemingly defy several natural la
 
 All of these technologies must be researched before the resource becomes available:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Producers, consumers and modifiers
 
@@ -36,4 +36,4 @@ The resource index lists no producers, consumers or modifiers for this resource 
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

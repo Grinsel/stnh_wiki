@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_age.21`
-- **Listed in:** [Events > STH_hero_age](groups/sth-hero-age.md)
+- **Listed in:** [Events > STH_hero_age](https://www.stnewhorizons.org/ai/events/groups/sth-hero-age.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.21](https://www.stnewhorizons.org/events.html?namespace=STH_hero_age&selectedEvent=STH_hero_age.21)
 
 ## Properties
@@ -73,25 +73,25 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [A new ship has been commissioned](STH_shipyards.509.md) (`STH_shipyards.509`) - via option 1 "Understood."
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.509.md) (`STH_shipyards.509`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Available Starship designs](STH_shipyards.32.md) (`STH_shipyards.32`)
-- depth 8: [A new ship has been commissioned](STH_shipyards.509.md) (`STH_shipyards.509`)
-- depth 9: [Ezri Dax takes command](STH_hero_age.21.md) (`STH_hero_age.21`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.32.md) (`STH_shipyards.32`)
+- depth 8: [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.509.md) (`STH_shipyards.509`)
+- depth 9: [Ezri Dax takes command](https://www.stnewhorizons.org/ai/events/STH_hero_age.21.md) (`STH_hero_age.21`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

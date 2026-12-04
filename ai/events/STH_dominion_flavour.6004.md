@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.6004`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.6004](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.6004)
 
 ## Properties
@@ -32,22 +32,22 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`) - via option 2 "The price has been paid."
+- [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`) - via option 2 "The price has been paid."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_flavour.6000`](STH_dominion_flavour.6000.md); this event is at depth 3.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_flavour.6000`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_flavour.6000`](STH_dominion_flavour.6000.md)
-- depth 1: [A tribute to the Founders](STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`)
-- depth 2: [An offering from one of our Member Worlds](STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
-- depth 2: [`STH_dominion_flavour.6005`](STH_dominion_flavour.6005.md)
-- depth 2: [A tribute to the Founders](STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
-- depth 3: [A tribute to the Founders](STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
-- depth 3: [A tribute to the Founders](STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`) <- **this event**
+- depth 0: [`STH_dominion_flavour.6000`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6000.md)
+- depth 1: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6001.md) (`STH_dominion_flavour.6001`)
+- depth 2: [An offering from one of our Member Worlds](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6002.md) (`STH_dominion_flavour.6002`)
+- depth 2: [`STH_dominion_flavour.6005`](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6005.md)
+- depth 2: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6006.md) (`STH_dominion_flavour.6006`)
+- depth 3: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6003.md) (`STH_dominion_flavour.6003`)
+- depth 3: [A tribute to the Founders](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6004.md) (`STH_dominion_flavour.6004`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

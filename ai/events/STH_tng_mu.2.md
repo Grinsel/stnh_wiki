@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng_mu.2`
-- **Listed in:** [Events > STH_tng_mu](groups/sth-tng-mu.md)
+- **Listed in:** [Events > STH_tng_mu](https://www.stnewhorizons.org/ai/events/groups/sth-tng-mu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.2](https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.2)
 
 ## Properties
@@ -157,11 +157,11 @@ Button text key: `STH_tng_mu.2.b`
   - Set Capital: **yes**
 - Ensure Klingon Cardassian Alliance Species Rights: **yes**
 - Establish Communications No Message: Event Target:Terran Empire
-- Trigger event [STH_tng_mu.14](STH_tng_mu.14.md) after 1 days
+- Trigger event [STH_tng_mu.14](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md) after 1 days
 
 ### Triggers events
 
-- [`STH_tng_mu.14`](STH_tng_mu.14.md)
+- [`STH_tng_mu.14`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md)
 
 ### Flags set
 
@@ -234,11 +234,11 @@ Button text key: `STH_tng_mu.2.c`
   - Set Capital: **yes**
 - Ensure Klingon Cardassian Alliance Species Rights: **yes**
 - Establish Communications No Message: Event Target:Terran Empire
-- Trigger event [STH_tng_mu.14](STH_tng_mu.14.md) after 1 days
+- Trigger event [STH_tng_mu.14](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md) after 1 days
 
 ### Triggers events
 
-- [`STH_tng_mu.14`](STH_tng_mu.14.md)
+- [`STH_tng_mu.14`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md)
 
 ### Flags set
 
@@ -248,17 +248,17 @@ Button text key: `STH_tng_mu.2.c`
 
 Events this event fires:
 
-- [`STH_tng_mu.14`](STH_tng_mu.14.md) - from option 2, option 3
+- [`STH_tng_mu.14`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Klingon-Cardassian Alliance](STH_tng_mu.2.md) (`STH_tng_mu.2`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Klingon-Cardassian Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.2.md) (`STH_tng_mu.2`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Klingon-Cardassian Alliance](STH_tng_mu.2.md) (`STH_tng_mu.2`) <- **this event**
-- depth 1: [`STH_tng_mu.14`](STH_tng_mu.14.md)
-- depth 2: [`STH_tng_mu.15`](STH_tng_mu.15.md)
+- depth 0: [Klingon-Cardassian Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.2.md) (`STH_tng_mu.2`) <- **this event**
+- depth 1: [`STH_tng_mu.14`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md)
+- depth 2: [`STH_tng_mu.15`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.15.md)
 
 ## Flags set by this event
 
@@ -266,4 +266,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

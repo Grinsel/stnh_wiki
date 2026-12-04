@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.312`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.312](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.312)
 
 ## Properties
@@ -65,34 +65,34 @@ Button text key: `STH_borg_story.312.a`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_borg_collective"* is set
-    - Trigger event [STH_borg_story.313](STH_borg_story.313.md) after 3 days
+    - Trigger event [STH_borg_story.313](https://www.stnewhorizons.org/ai/events/STH_borg_story.313.md) after 3 days
 
 ### Triggers events
 
-- [Borg Tactical Update](STH_borg_story.313.md) (`STH_borg_story.313`)
+- [Borg Tactical Update](https://www.stnewhorizons.org/ai/events/STH_borg_story.313.md) (`STH_borg_story.313`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_borg_story.314`](STH_borg_story.314.md) - via its own effects (not a specific option)
+- [`STH_borg_story.314`](https://www.stnewhorizons.org/ai/events/STH_borg_story.314.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Borg Tactical Update](STH_borg_story.313.md) (`STH_borg_story.313`) - from option 1
+- [Borg Tactical Update](https://www.stnewhorizons.org/ai/events/STH_borg_story.313.md) (`STH_borg_story.313`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg_story.314`](STH_borg_story.314.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg_story.314`](https://www.stnewhorizons.org/ai/events/STH_borg_story.314.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg_story.314`](STH_borg_story.314.md)
-- depth 1: [Flight of the Raven](STH_borg_story.312.md) (`STH_borg_story.312`) <- **this event**
-- depth 2: [Borg Tactical Update](STH_borg_story.313.md) (`STH_borg_story.313`)
+- depth 0: [`STH_borg_story.314`](https://www.stnewhorizons.org/ai/events/STH_borg_story.314.md)
+- depth 1: [Flight of the Raven](https://www.stnewhorizons.org/ai/events/STH_borg_story.312.md) (`STH_borg_story.312`) <- **this event**
+- depth 2: [Borg Tactical Update](https://www.stnewhorizons.org/ai/events/STH_borg_story.313.md) (`STH_borg_story.313`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `terraforming_candidate_category`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=terraforming_candidate_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=terraforming_candidate_category)
 
 ## Description
@@ -22,7 +22,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [Terraforming Candidate Discovered](../events/anomaly.2575.md) (`anomaly.2575`)
+- Event: [Terraforming Candidate Discovered](https://www.stnewhorizons.org/ai/events/anomaly.2575.md) (`anomaly.2575`)
 - Base weight: 1
 
 #### Weight changes
@@ -53,4 +53,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

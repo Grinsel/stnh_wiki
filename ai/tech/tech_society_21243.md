@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21243`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21243](https://www.stnewhorizons.org/tech.html?focus=tech_society_21243)
 
 ## Properties
@@ -26,14 +26,14 @@ By synchronising all of our orbiting defense satellites and ground-to-space weap
 
 All of these must be researched first:
 
-- [Distributed Fleet Logistics](tech_society_distributed_405.md) (`tech_society_distributed_405`)
-- [Space Combat Doctrines](tech_society_space_396.md) (`tech_society_space_396`)
+- [Distributed Fleet Logistics](https://www.stnewhorizons.org/ai/tech/tech_society_distributed_405.md) (`tech_society_distributed_405`)
+- [Space Combat Doctrines](https://www.stnewhorizons.org/ai/tech/tech_society_space_396.md) (`tech_society_space_396`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fortress World](tech_society_21244.md) (`tech_society_21244`)
+- [Fortress World](https://www.stnewhorizons.org/ai/tech/tech_society_21244.md) (`tech_society_21244`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.1006`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.1006](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.1006)
 
 ## Properties
@@ -169,8 +169,8 @@ The option is only shown if:
     - Set global flag *"create_gammaq_main_countries_done"*
     - Set global flag *"create_deltaq_main_countries_done"*
     - **For every country:**
-      - Trigger event [sth_start.9](sth_start.9.md)
-    - Trigger event [sth_start.1005](sth_start.1005.md)
+      - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+    - Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
   - **If the following is true:**
     - Galaxy Size: Milky Way Galaxy (Medium) 900+ Star Systems 30+ Empires Lore-Rich Static Galaxy The entire Milky Way inside a smaller epic map.
   - **Then do:**
@@ -181,13 +181,13 @@ The option is only shown if:
     - Set global flag *"create_gammaq_main_countries_done"*
     - Set global flag *"create_deltaq_main_countries_done"*
     - **For every country:**
-      - Trigger event [sth_start.9](sth_start.9.md)
-    - Trigger event [sth_start.1005](sth_start.1005.md)
+      - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+    - Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
 
 ### Flags set
 
@@ -224,13 +224,13 @@ The option is only shown if:
   - Set global flag *"create_gammaq_main_countries_done"*
   - Set global flag *"create_deltaq_main_countries_done"*
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
-  - Trigger event [sth_tng_tech.1](sth_tng_tech.1.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+  - Trigger event [sth_tng_tech.1](https://www.stnewhorizons.org/ai/events/sth_tng_tech.1.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
-- [`sth_tng_tech.1`](sth_tng_tech.1.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [`sth_tng_tech.1`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.1.md)
 
 ### Flags set
 
@@ -266,13 +266,13 @@ The option is only shown if:
   - Set global flag *"create_gammaq_main_countries_done"*
   - Set global flag *"create_deltaq_main_countries_done"*
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
-  - Trigger event [sth_tng_tech.1](sth_tng_tech.1.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+  - Trigger event [sth_tng_tech.1](https://www.stnewhorizons.org/ai/events/sth_tng_tech.1.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
-- [`sth_tng_tech.1`](sth_tng_tech.1.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [`sth_tng_tech.1`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.1.md)
 
 ### Flags set
 
@@ -308,13 +308,13 @@ The option is only shown if:
   - Set global flag *"create_gammaq_main_countries_done"*
   - Set global flag *"create_deltaq_main_countries_done"*
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
-  - Trigger event [sth_start.1005](sth_start.1005.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+  - Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
 
 ### Flags set
 
@@ -341,7 +341,7 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_start.1006](sth_start.1006.md)
+- Trigger event [sth_start.1006](https://www.stnewhorizons.org/ai/events/sth_start.1006.md)
 - ***Behind the scenes:***
   - Create Alphaq Main Countries: **yes**
   - Set global flag *"create_alphaq_main_countries_done"*
@@ -349,15 +349,15 @@ The option is only shown if:
   - **If the following is true:**
     - Sth Mirror Maps: **yes**
   - **Then do:**
-    - Trigger event [STH_MirrorUniverse_event.999](STH_MirrorUniverse_event.999.md)
+    - Trigger event [STH_MirrorUniverse_event.999](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`STH_MirrorUniverse_event.999`](STH_MirrorUniverse_event.999.md)
-- [`sth_start.9`](sth_start.9.md)
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`)
+- [`STH_MirrorUniverse_event.999`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`)
 
 ### Flags set
 
@@ -384,7 +384,7 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_start.1006](sth_start.1006.md)
+- Trigger event [sth_start.1006](https://www.stnewhorizons.org/ai/events/sth_start.1006.md)
 - ***Behind the scenes:***
   - Create Bethaq Main Countries: **yes**
   - Set global flag *"create_betaq_main_countries_done"*
@@ -392,15 +392,15 @@ The option is only shown if:
   - **If the following is true:**
     - Sth Mirror Maps: **yes**
   - **Then do:**
-    - Trigger event [STH_MirrorUniverse_event.999](STH_MirrorUniverse_event.999.md)
+    - Trigger event [STH_MirrorUniverse_event.999](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`STH_MirrorUniverse_event.999`](STH_MirrorUniverse_event.999.md)
-- [`sth_start.9`](sth_start.9.md)
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`)
+- [`STH_MirrorUniverse_event.999`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`)
 
 ### Flags set
 
@@ -427,7 +427,7 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_start.1006](sth_start.1006.md)
+- Trigger event [sth_start.1006](https://www.stnewhorizons.org/ai/events/sth_start.1006.md)
 - ***Behind the scenes:***
   - Create Gammaq Main Countries: **yes**
   - Set global flag *"create_gammaq_main_countries_done"*
@@ -435,15 +435,15 @@ The option is only shown if:
   - **If the following is true:**
     - Sth Mirror Maps: **yes**
   - **Then do:**
-    - Trigger event [STH_MirrorUniverse_event.999](STH_MirrorUniverse_event.999.md)
+    - Trigger event [STH_MirrorUniverse_event.999](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`STH_MirrorUniverse_event.999`](STH_MirrorUniverse_event.999.md)
-- [`sth_start.9`](sth_start.9.md)
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`)
+- [`STH_MirrorUniverse_event.999`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`)
 
 ### Flags set
 
@@ -470,7 +470,7 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_start.1006](sth_start.1006.md)
+- Trigger event [sth_start.1006](https://www.stnewhorizons.org/ai/events/sth_start.1006.md)
 - ***Behind the scenes:***
   - Create Deltaq Main Countries: **yes**
   - Set global flag *"create_deltaq_main_countries_done"*
@@ -478,15 +478,15 @@ The option is only shown if:
   - **If the following is true:**
     - Sth Mirror Maps: **yes**
   - **Then do:**
-    - Trigger event [STH_MirrorUniverse_event.999](STH_MirrorUniverse_event.999.md)
+    - Trigger event [STH_MirrorUniverse_event.999](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`STH_MirrorUniverse_event.999`](STH_MirrorUniverse_event.999.md)
-- [`sth_start.9`](sth_start.9.md)
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`)
+- [`STH_MirrorUniverse_event.999`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`)
 
 ### Flags set
 
@@ -507,11 +507,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [sth_setup.5](sth_setup.5.md)
+- Trigger event [sth_setup.5](https://www.stnewhorizons.org/ai/events/sth_setup.5.md)
 
 ### Triggers events
 
-- [Manually add Majors](sth_setup.5.md) (`sth_setup.5`)
+- [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`)
 
 ## Option 10 of 12: Progress to Minor Countries.
 
@@ -532,11 +532,11 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_start.1005](sth_start.1005.md)
+- Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
 
 ### Triggers events
 
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
 
 ## Option 11 of 12: Randomise Empires.
 
@@ -560,19 +560,19 @@ The option is only shown if:
   - Set global flag *"create_deltaq_main_countries_done"*
   - Set global flag *"sth_normal_survey_slowdown_on"*
   - **For every country:**
-    - Trigger event [sth_start.9](sth_start.9.md)
+    - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
     - Apply modifier **"Realistic Expansion Random Maps"** for -1 days
     - Remove country flag *"sth_medium_country"*
     - Remove country flag *"sth_minor_country"*
     - Remove country flag *"significant_power"*
     - Set country flag *"major_faction"*
     - Force Remove Civic: Domestic Focus
-  - Trigger event [sth_start.1005](sth_start.1005.md)
+  - Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
 
 ### Flags set
 
@@ -592,11 +592,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [sth_start.1005](sth_start.1005.md)
+- Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
 
 ### Triggers events
 
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
 
 ## After Effects
 
@@ -612,7 +612,7 @@ Executed after the player has picked an option (whichever it is):
       - **Kill leader:**
         - Show Notification: **no**
     - Remove country flag *"q_start_dummy"*
-- Trigger event [sth_start.9](sth_start.9.md)
+- Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ## Triggered by On-Actions
 
@@ -624,30 +624,30 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Manually add Majors](sth_setup.5.md) (`sth_setup.5`) - via option 5 "Return to previous screen."
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`) - via option 5 "Add the Alpha Quadrant Powers.", option 6 "Add the Beta Quadrant Powers.", option 7 "Add the Gamma Quadrant Powers.", option 8 "Add the Delta Quadrant Powers."
+- [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`) - via option 5 "Return to previous screen."
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`) - via option 5 "Add the Alpha Quadrant Powers.", option 6 "Add the Beta Quadrant Powers.", option 7 "Add the Gamma Quadrant Powers.", option 8 "Add the Delta Quadrant Powers."
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [`STH_MirrorUniverse_event.999`](STH_MirrorUniverse_event.999.md) - from option 5, option 6, option 7, option 8
-- [Manually add Majors](sth_setup.5.md) (`sth_setup.5`) - from option 9
-- [`sth_start.9`](sth_start.9.md) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 11
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - from option 1, option 4, option 10, option 11, option 12
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`) - from option 5, option 6, option 7, option 8
-- [`sth_tng_tech.1`](sth_tng_tech.1.md) - from option 2, option 3
+- [`STH_MirrorUniverse_event.999`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.999.md) - from option 5, option 6, option 7, option 8
+- [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`) - from option 9
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 11
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - from option 1, option 4, option 10, option 11, option 12
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`) - from option 5, option 6, option 7, option 8
+- [`sth_tng_tech.1`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.1.md) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 3.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [`sth_start.9`](sth_start.9.md)
-- depth 3: [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- depth 3: [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`) <- **this event**
 
 ## Flags set by this event
 
@@ -655,4 +655,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

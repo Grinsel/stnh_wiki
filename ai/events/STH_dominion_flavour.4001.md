@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.4001`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.4001](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.4001)
 
 ## Properties
@@ -53,7 +53,7 @@ Button text key: `STH_dominion_flavour.4001.b`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_dominion"* is set
-    - Trigger event [STH_dominion_flavour.4002](STH_dominion_flavour.4002.md) after 2 days
+    - Trigger event [STH_dominion_flavour.4002](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4002.md) after 2 days
 
 ### AI weight
 
@@ -72,7 +72,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Offer Rejected](STH_dominion_flavour.4002.md) (`STH_dominion_flavour.4002`)
+- [Offer Rejected](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4002.md) (`STH_dominion_flavour.4002`)
 
 ## Option 3 of 3: We accept your offer.
 
@@ -85,7 +85,7 @@ Button text key: `STH_dominion_flavour.4001.c`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_dominion"* is set
-    - Trigger event [STH_dominion_flavour.4003](STH_dominion_flavour.4003.md) after 2 days
+    - Trigger event [STH_dominion_flavour.4003](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4003.md) after 2 days
 
 ### AI weight
 
@@ -103,41 +103,41 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [New member joins the Dominion](STH_dominion_flavour.4003.md) (`STH_dominion_flavour.4003`)
+- [New member joins the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4003.md) (`STH_dominion_flavour.4003`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Great Link](STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`) - via option 1 "Target \[dom_member_target_1.GetName\].", option 2 "Target \[dom_member_target_2.GetName\].", option 3 "Target \[dom_member_target_3.GetName\].", option 4 "Target \[dom_member_target_4.GetName\]."
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`) - via option 1 "Target \[dom_member_target_1.GetName\].", option 2 "Target \[dom_member_target_2.GetName\].", option 3 "Target \[dom_member_target_3.GetName\].", option 4 "Target \[dom_member_target_4.GetName\]."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Offer Rejected](STH_dominion_flavour.4002.md) (`STH_dominion_flavour.4002`) - from option 2
-- [New member joins the Dominion](STH_dominion_flavour.4003.md) (`STH_dominion_flavour.4003`) - from option 3
+- [Offer Rejected](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4002.md) (`STH_dominion_flavour.4002`) - from option 2
+- [New member joins the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4003.md) (`STH_dominion_flavour.4003`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 13.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 13.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [`STH_onaction.550`](STH_onaction.550.md)
-- depth 11: [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
-- depth 12: [The Great Link](STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`)
-- depth 13: [Greetings from your neighbours the Dominion](STH_dominion_flavour.4001.md) (`STH_dominion_flavour.4001`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
+- depth 11: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`)
+- depth 12: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`)
+- depth 13: [Greetings from your neighbours the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4001.md) (`STH_dominion_flavour.4001`) <- **this event**
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

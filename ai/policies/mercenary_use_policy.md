@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `mercenary_use_policy`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=mercenary_use_policy](https://www.stnewhorizons.org/governments.html?tab=policies&select=mercenary_use_policy)
 
 ## Properties
@@ -94,8 +94,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Force of Will Traditions](../traditions/tr_might_adopt.md) (`tr_might_adopt`) - in: potential
+- [Force of Will Traditions](https://www.stnewhorizons.org/ai/traditions/tr_might_adopt.md) (`tr_might_adopt`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

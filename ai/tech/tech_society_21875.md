@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21875`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21875](https://www.stnewhorizons.org/tech.html?focus=tech_society_21875)
 
 ## Properties
@@ -26,13 +26,13 @@ By introducing new terraforming techniques, it is possible we can change the cli
 
 All of these must be researched first:
 
-- [Silicon-Based Ecological Study](tech_society_new_worlds_1191.md) (`tech_society_new_worlds_1191`)
+- [Silicon-Based Ecological Study](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1191.md) (`tech_society_new_worlds_1191`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Silicon Polymorphs](tech_society_21858.md) (`tech_society_21858`)
+- [Silicon Polymorphs](https://www.stnewhorizons.org/ai/tech/tech_society_21858.md) (`tech_society_21858`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

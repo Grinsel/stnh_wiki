@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.10`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.10](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.10)
 
 ## Properties
@@ -117,7 +117,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.20](STH_policy.20.md)
+  - Trigger event [STH_policy.20](https://www.stnewhorizons.org/ai/events/STH_policy.20.md)
 
 ### AI weight
 
@@ -127,7 +127,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Condemn a War](STH_policy.20.md) (`STH_policy.20`)
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.20.md) (`STH_policy.20`)
 
 ## Option 2 of 13: Improve Relations.
 
@@ -144,11 +144,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.25](STH_policy.25.md)
+  - Trigger event [STH_policy.25](https://www.stnewhorizons.org/ai/events/STH_policy.25.md)
 
 ### Triggers events
 
-- [Improve Relations](STH_policy.25.md) (`STH_policy.25`)
+- [Improve Relations](https://www.stnewhorizons.org/ai/events/STH_policy.25.md) (`STH_policy.25`)
 
 ## Option 3 of 13: End a Rivalry.
 
@@ -165,11 +165,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.33](STH_policy.33.md)
+  - Trigger event [STH_policy.33](https://www.stnewhorizons.org/ai/events/STH_policy.33.md)
 
 ### Triggers events
 
-- [Rivals](STH_policy.33.md) (`STH_policy.33`)
+- [Rivals](https://www.stnewhorizons.org/ai/events/STH_policy.33.md) (`STH_policy.33`)
 
 ## Option 4 of 13: Negotiate a Ceasefire.
 
@@ -186,11 +186,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.40](STH_policy.40.md)
+  - Trigger event [STH_policy.40](https://www.stnewhorizons.org/ai/events/STH_policy.40.md)
 
 ### Triggers events
 
-- [Peacekeeping](STH_policy.40.md) (`STH_policy.40`)
+- [Peacekeeping](https://www.stnewhorizons.org/ai/events/STH_policy.40.md) (`STH_policy.40`)
 
 ## Option 5 of 13: Request War Support.
 
@@ -208,11 +208,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.50](STH_policy.50.md)
+  - Trigger event [STH_policy.50](https://www.stnewhorizons.org/ai/events/STH_policy.50.md)
 
 ### Triggers events
 
-- [War Support](STH_policy.50.md) (`STH_policy.50`)
+- [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.50.md) (`STH_policy.50`)
 
 ## Option 6 of 13: Establish a Truce.
 
@@ -229,11 +229,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.60](STH_policy.60.md)
+  - Trigger event [STH_policy.60](https://www.stnewhorizons.org/ai/events/STH_policy.60.md)
 
 ### Triggers events
 
-- [Establish a Truce](STH_policy.60.md) (`STH_policy.60`)
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.60.md) (`STH_policy.60`)
 
 ## Option 7 of 13: Fleet Maneuvers.
 
@@ -275,11 +275,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [diplomatic.1000](diplomatic.1000.md)
+  - Trigger event [diplomatic.1000](https://www.stnewhorizons.org/ai/events/diplomatic.1000.md)
 
 ### Triggers events
 
-- [Fleet Maneuvers](diplomatic.1000.md) (`diplomatic.1000`)
+- [Fleet Maneuvers](https://www.stnewhorizons.org/ai/events/diplomatic.1000.md) (`diplomatic.1000`)
 
 ## Option 8 of 13: Establish a Neutral Zone.
 
@@ -320,11 +320,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.150](theFederation.150.md)
+  - Trigger event [theFederation.150](https://www.stnewhorizons.org/ai/events/theFederation.150.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`)
 
 ## Option 9 of 13: Renew a Neutral Zone.
 
@@ -348,11 +348,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.170](theFederation.170.md)
+  - Trigger event [theFederation.170](https://www.stnewhorizons.org/ai/events/theFederation.170.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.170.md) (`theFederation.170`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.170.md) (`theFederation.170`)
 
 ## Option 10 of 13: Re-Negotiate a Neutral Zone.
 
@@ -386,11 +386,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.190](theFederation.190.md)
+  - Trigger event [theFederation.190](https://www.stnewhorizons.org/ai/events/theFederation.190.md)
 
 ### Triggers events
 
-- [Re-negotiate a Neutral Zone](theFederation.190.md) (`theFederation.190`)
+- [Re-negotiate a Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.190.md) (`theFederation.190`)
 
 ## Option 11 of 13: Repeal the Treaty of Algeron.
 
@@ -419,11 +419,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.66](STH_policy.66.md)
+  - Trigger event [STH_policy.66](https://www.stnewhorizons.org/ai/events/STH_policy.66.md)
 
 ### Triggers events
 
-- [Repeal the Treaty of Algeron](STH_policy.66.md) (`STH_policy.66`)
+- [Repeal the Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_policy.66.md) (`STH_policy.66`)
 
 ## Option 12 of 13: Return to Previous Menu.
 
@@ -440,11 +440,11 @@ The option can only be picked if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [theFederation.90](theFederation.90.md)
+    - Trigger event [theFederation.90](https://www.stnewhorizons.org/ai/events/theFederation.90.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`)
 
 ## Option 13 of 13: Goodbye.
 
@@ -465,45 +465,45 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) - via option 8 "Galactic Politics."
-- [Condemn a War](STH_policy.20.md) (`STH_policy.20`) - via option 6 "Back."
-- [Repeal the Treaty of Algeron](STH_policy.66.md) (`STH_policy.66`) - via option 2 "Maintain the treaty."
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 2 "Galactic Politics Menu."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`) - via option 11 "Contact our Embassies."
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) - via option 8 "Galactic Politics."
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.20.md) (`STH_policy.20`) - via option 6 "Back."
+- [Repeal the Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_policy.66.md) (`STH_policy.66`) - via option 2 "Maintain the treaty."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 2 "Galactic Politics Menu."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`) - via option 11 "Contact our Embassies."
 
 ## Triggers (12)
 
 Events this event fires:
 
-- [Fleet Maneuvers](diplomatic.1000.md) (`diplomatic.1000`) - from option 7
-- [Condemn a War](STH_policy.20.md) (`STH_policy.20`) - from option 1
-- [Improve Relations](STH_policy.25.md) (`STH_policy.25`) - from option 2
-- [Rivals](STH_policy.33.md) (`STH_policy.33`) - from option 3
-- [Peacekeeping](STH_policy.40.md) (`STH_policy.40`) - from option 4
-- [War Support](STH_policy.50.md) (`STH_policy.50`) - from option 5
-- [Establish a Truce](STH_policy.60.md) (`STH_policy.60`) - from option 6
-- [Repeal the Treaty of Algeron](STH_policy.66.md) (`STH_policy.66`) - from option 11
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`) - from option 12
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`) - from option 8
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.170.md) (`theFederation.170`) - from option 9
-- [Re-negotiate a Neutral Zone](theFederation.190.md) (`theFederation.190`) - from option 10
+- [Fleet Maneuvers](https://www.stnewhorizons.org/ai/events/diplomatic.1000.md) (`diplomatic.1000`) - from option 7
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.20.md) (`STH_policy.20`) - from option 1
+- [Improve Relations](https://www.stnewhorizons.org/ai/events/STH_policy.25.md) (`STH_policy.25`) - from option 2
+- [Rivals](https://www.stnewhorizons.org/ai/events/STH_policy.33.md) (`STH_policy.33`) - from option 3
+- [Peacekeeping](https://www.stnewhorizons.org/ai/events/STH_policy.40.md) (`STH_policy.40`) - from option 4
+- [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.50.md) (`STH_policy.50`) - from option 5
+- [Establish a Truce](https://www.stnewhorizons.org/ai/events/STH_policy.60.md) (`STH_policy.60`) - from option 6
+- [Repeal the Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_policy.66.md) (`STH_policy.66`) - from option 11
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`) - from option 12
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`) - from option 8
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.170.md) (`theFederation.170`) - from option 9
+- [Re-negotiate a Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.190.md) (`theFederation.190`) - from option 10
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) <- **this event**
 
 ## Flags set by this event
 
@@ -511,4 +511,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01962`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01962](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01962)
 
 ## Properties
@@ -26,8 +26,8 @@ Using the power of isolytic weaponry, it should be possible to utilise the side 
 
 All of these must be researched first:
 
-- [Isolytic Charge](tech_physics_01961.md) (`tech_physics_01961`)
-- [Antimatter Relay](tech_physics_particles_727.md) (`tech_physics_particles_727`)
+- [Isolytic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_01961.md) (`tech_physics_01961`)
+- [Antimatter Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_727.md) (`tech_physics_particles_727`)
 
 ## Leads to
 
@@ -47,11 +47,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Isolytic Energy Beam](../components/EXTRA_LARGE_SUBSPACE_ANTI_6.md) (`EXTRA_LARGE_SUBSPACE_ANTI_6`)
-- [Heavy Subspace Fracture Projector](../components/LARGE_SUBSPACE_ANTI_6.md) (`LARGE_SUBSPACE_ANTI_6`)
-- [Medium Subspace Fracture Projector](../components/MEDIUM_SUBSPACE_ANTI_6.md) (`MEDIUM_SUBSPACE_ANTI_6`)
-- [Light Subspace Fracture Projector](../components/SMALL_SUBSPACE_ANTI_6.md) (`SMALL_SUBSPACE_ANTI_6`)
+- [Very Heavy Isolytic Energy Beam](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_SUBSPACE_ANTI_6.md) (`EXTRA_LARGE_SUBSPACE_ANTI_6`)
+- [Heavy Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_6.md) (`LARGE_SUBSPACE_ANTI_6`)
+- [Medium Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_6.md) (`MEDIUM_SUBSPACE_ANTI_6`)
+- [Light Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_6.md) (`SMALL_SUBSPACE_ANTI_6`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

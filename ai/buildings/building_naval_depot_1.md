@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_naval_depot_1`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_depot_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_depot_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Military Facility Maintaining a large fleet requires logistics. Stores of goods,
 
 All of these technologies must be researched before the building becomes available:
 
-- [Distributed Fleet Logistics](../tech/tech_society_distributed_405.md) (`tech_society_distributed_405`)
+- [Distributed Fleet Logistics](https://www.stnewhorizons.org/ai/tech/tech_society_distributed_405.md) (`tech_society_distributed_405`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Commodore](../jobs/commodore.md) (`commodore`): +50 (triggered planet modifier, only while its condition is met)
+- [Commodore](https://www.stnewhorizons.org/ai/jobs/commodore.md) (`commodore`): +50 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -70,4 +70,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

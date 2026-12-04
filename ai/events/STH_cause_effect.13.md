@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.13`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.13](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.13)
 
 ## Properties
@@ -42,13 +42,13 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.12](STH_cause_effect.12.md)
+  - Trigger event [STH_cause_effect.12](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md)
   - **The owner:**
     - Set country flag *"STH_CnE_loop_3"*
 
 ### Triggers events
 
-- [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`)
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`)
 
 ### Flags set
 
@@ -68,13 +68,13 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.12](STH_cause_effect.12.md)
+  - Trigger event [STH_cause_effect.12](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md)
   - **The owner:**
     - Set country flag *"STH_CnE_loop_2"*
 
 ### Triggers events
 
-- [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`)
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`)
 
 ### Flags set
 
@@ -94,13 +94,13 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.12](STH_cause_effect.12.md)
+  - Trigger event [STH_cause_effect.12](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md)
   - **The owner:**
     - Set country flag *"STH_CnE_loop_2"*
 
 ### Triggers events
 
-- [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`)
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`)
 
 ### Flags set
 
@@ -120,13 +120,13 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.12](STH_cause_effect.12.md)
+  - Trigger event [STH_cause_effect.12](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md)
   - **The owner:**
     - Set country flag *"STH_CnE_loop_3"*
 
 ### Triggers events
 
-- [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`)
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`)
 
 ### Flags set
 
@@ -136,28 +136,28 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Caught in a time loop](STH_cause_effect.10.md) (`STH_cause_effect.10`) - via option 1 "Order full reverse.", option 4 "Order full reverse once again."
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.md) (`STH_cause_effect.10`) - via option 1 "Order full reverse.", option 4 "Order full reverse once again."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`) - from option 1, option 2, option 3, option 4
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 7.
+Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`)
-- depth 1: [Cause and Effect](STH_cause_effect.5.md) (`STH_cause_effect.5`)
-- depth 2: [Deja Vu](STH_cause_effect.6.md) (`STH_cause_effect.6`)
-- depth 3: [Deja Vu](STH_cause_effect.7.md) (`STH_cause_effect.7`)
-- depth 4: [Deja Vu](STH_cause_effect.8.md) (`STH_cause_effect.8`)
-- depth 5: [Caught in a time loop](STH_cause_effect.9.md) (`STH_cause_effect.9`)
-- depth 6: [Caught in a time loop](STH_cause_effect.10.md) (`STH_cause_effect.10`)
-- depth 7: [The Final Loop](STH_cause_effect.13.md) (`STH_cause_effect.13`) <- **this event**
+- depth 0: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`)
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md) (`STH_cause_effect.5`)
+- depth 2: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.md) (`STH_cause_effect.6`)
+- depth 3: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.md) (`STH_cause_effect.7`)
+- depth 4: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md) (`STH_cause_effect.8`)
+- depth 5: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.md) (`STH_cause_effect.9`)
+- depth 6: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.md) (`STH_cause_effect.10`)
+- depth 7: [The Final Loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.13.md) (`STH_cause_effect.13`) <- **this event**
 
 ## Flags set by this event
 
@@ -165,4 +165,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

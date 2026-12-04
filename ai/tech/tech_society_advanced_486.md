@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_advanced_486`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_advanced_486](https://www.stnewhorizons.org/tech.html?focus=tech_society_advanced_486)
 
 ## Properties
@@ -26,13 +26,13 @@ Another study into an unidentified mineral based on our current farming techniqu
 
 All of these must be researched first:
 
-- [Orbital Hydroponics](tech_society_12542.md) (`tech_society_12542`)
+- [Orbital Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_12542.md) (`tech_society_12542`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Xenology](tech_alien_life_studies.md) (`tech_alien_life_studies`)
+- [Xenology](https://www.stnewhorizons.org/ai/tech/tech_alien_life_studies.md) (`tech_alien_life_studies`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Soil Enrichment Centre](../buildings/building_compost_1.md) (`building_compost_1`)
+- [Soil Enrichment Centre](https://www.stnewhorizons.org/ai/buildings/building_compost_1.md) (`building_compost_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

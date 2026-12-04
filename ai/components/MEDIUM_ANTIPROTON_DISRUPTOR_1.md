@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_ANTIPROTON_DISRUPTOR_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ANTIPROTON_DISRUPTOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ANTIPROTON_DISRUPTOR_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Plasma Disruptor Turret: 8 Megawatts
 
 Technologies required to use this component:
 
-- [Plasma Disruptor](../tech/tech_plasma_disruptor_beam_1.md) (`tech_plasma_disruptor_beam_1`)
+- [Plasma Disruptor](https://www.stnewhorizons.org/ai/tech/tech_plasma_disruptor_beam_1.md) (`tech_plasma_disruptor_beam_1`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Plasma Disruptor II](MEDIUM_ANTIPROTON_DISRUPTOR_2.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_2`)
-- **Upgrade path from here:** Medium Plasma Disruptor -> [Medium Plasma Disruptor II](MEDIUM_ANTIPROTON_DISRUPTOR_2.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_2`) -> [Medium Positronic Disruptor III](MEDIUM_ANTIPROTON_DISRUPTOR_3.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_3`) -> [Medium Positronic Disruptor IV](MEDIUM_ANTIPROTON_DISRUPTOR_4.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_4`) -> [Medium Radiation Disruptor V](MEDIUM_ANTIPROTON_DISRUPTOR_5.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_5`) -> [Medium Quantum-Wave Disruptor VI](MEDIUM_ANTIPROTON_DISRUPTOR_6.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_6`)
+- **Upgrades to:** [Medium Plasma Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_2.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_2`)
+- **Upgrade path from here:** Medium Plasma Disruptor -> [Medium Plasma Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_2.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_2`) -> [Medium Positronic Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_3.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_3`) -> [Medium Positronic Disruptor IV](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_4.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_4`) -> [Medium Radiation Disruptor V](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_5.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_5`) -> [Medium Quantum-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_6.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_6`)
 
 ## Same component set (3)
 
 Other components in set `ANTIPROTON_DISRUPTOR_1`:
 
-- [Heavy Plasma Disruptor](LARGE_ANTIPROTON_DISRUPTOR_1.md) (`LARGE_ANTIPROTON_DISRUPTOR_1`) - Large
-- [Light Plasma Disruptor](SMALL_ANTIPROTON_DISRUPTOR_1.md) (`SMALL_ANTIPROTON_DISRUPTOR_1`) - Small
-- [Plasma Disruptor Turret](POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1.md) (`POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1`) - Point Defence
+- [Heavy Plasma Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_1.md) (`LARGE_ANTIPROTON_DISRUPTOR_1`) - Large
+- [Light Plasma Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_ANTIPROTON_DISRUPTOR_1.md) (`SMALL_ANTIPROTON_DISRUPTOR_1`) - Small
+- [Plasma Disruptor Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1.md) (`POINT_DEFENCE_ANTIPROTON_DISRUPTOR_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `technician_drone`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=technician_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=technician_drone)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +10
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +10
 
 ## Possible (pre-triggers)
 
@@ -68,28 +68,28 @@ Buildings, districts and deposits whose modifiers add this job (`job_technician_
 
 ### Buildings (15)
 
-- [Local Node](../buildings/building_borg_capital_2.md) (`building_borg_capital_2`): +100 (planet modifier)
-- [Prime Node](../buildings/building_borg_capital_3.md) (`building_borg_capital_3`): +100 (planet modifier)
-- [Central Node](../buildings/building_borg_capital_4.md) (`building_borg_capital_4`): +100 (planet modifier)
-- [Nexus Node](../buildings/building_borg_capital_5.md) (`building_borg_capital_5`): +100 (planet modifier)
-- [Fighter Hangar](../buildings/building_fighter_hangar_1.md) (`building_fighter_hangar_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Geothermal Power Station](../buildings/building_geothermal_power_plant_1.md) (`building_geothermal_power_plant_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Omega Facility](../buildings/building_omega_facility_2.md) (`building_omega_facility_2`): +100 (triggered planet modifier, only while its condition is met)
-- [Pergium Power Station](../buildings/building_pergium_power_plant_1.md) (`building_pergium_power_plant_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Planetary Warp Field Nullifier](../buildings/building_planetary_inhibitor_1.md) (`building_planetary_inhibitor_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Planetary Warp Inhibitor](../buildings/building_planetary_inhibitor_1_tholian.md) (`building_planetary_inhibitor_1_tholian`): +100 (triggered planet modifier, only while its condition is met)
-- [Active Planetary Defense System](../buildings/building_planetary_shield_2.md) (`building_planetary_shield_2`): +100 (triggered planet modifier, only while its condition is met)
-- [Planetary Shield Generator](../buildings/building_planetary_shield_3.md) (`building_planetary_shield_3`): +100 (triggered planet modifier, only while its condition is met)
-- [Aldea Planetary Cloak](../buildings/building_planetary_shield_4.md) (`building_planetary_shield_4`): +100 (triggered planet modifier, only while its condition is met)
-- [Polaric Ion Power Station](../buildings/building_polaric_ion_1.md) (`building_polaric_ion_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Temporal Communication Centre](../buildings/space_building_temporal_1.md) (`space_building_temporal_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Local Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_2.md) (`building_borg_capital_2`): +100 (planet modifier)
+- [Prime Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_3.md) (`building_borg_capital_3`): +100 (planet modifier)
+- [Central Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_4.md) (`building_borg_capital_4`): +100 (planet modifier)
+- [Nexus Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_5.md) (`building_borg_capital_5`): +100 (planet modifier)
+- [Fighter Hangar](https://www.stnewhorizons.org/ai/buildings/building_fighter_hangar_1.md) (`building_fighter_hangar_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Geothermal Power Station](https://www.stnewhorizons.org/ai/buildings/building_geothermal_power_plant_1.md) (`building_geothermal_power_plant_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Omega Facility](https://www.stnewhorizons.org/ai/buildings/building_omega_facility_2.md) (`building_omega_facility_2`): +100 (triggered planet modifier, only while its condition is met)
+- [Pergium Power Station](https://www.stnewhorizons.org/ai/buildings/building_pergium_power_plant_1.md) (`building_pergium_power_plant_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Planetary Warp Field Nullifier](https://www.stnewhorizons.org/ai/buildings/building_planetary_inhibitor_1.md) (`building_planetary_inhibitor_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Planetary Warp Inhibitor](https://www.stnewhorizons.org/ai/buildings/building_planetary_inhibitor_1_tholian.md) (`building_planetary_inhibitor_1_tholian`): +100 (triggered planet modifier, only while its condition is met)
+- [Active Planetary Defense System](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_2.md) (`building_planetary_shield_2`): +100 (triggered planet modifier, only while its condition is met)
+- [Planetary Shield Generator](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_3.md) (`building_planetary_shield_3`): +100 (triggered planet modifier, only while its condition is met)
+- [Aldea Planetary Cloak](https://www.stnewhorizons.org/ai/buildings/building_planetary_shield_4.md) (`building_planetary_shield_4`): +100 (triggered planet modifier, only while its condition is met)
+- [Polaric Ion Power Station](https://www.stnewhorizons.org/ai/buildings/building_polaric_ion_1.md) (`building_polaric_ion_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Temporal Communication Centre](https://www.stnewhorizons.org/ai/buildings/space_building_temporal_1.md) (`space_building_temporal_1`): +100 (triggered planet modifier, only while its condition is met)
 
 ### Districts (3)
 
-- [Energy Node](../districts/district_energy_node.md) (`district_energy_node`): +200 (triggered planet modifier, only while its condition is met)
-- [Commercial District](../districts/district_generator.md) (`district_generator`): +200 (triggered planet modifier, only while its condition is met)
-- [Underground Reactor](../districts/district_generator_underground.md) (`district_generator_underground`): +200 (triggered planet modifier, only while its condition is met)
+- [Energy Node](https://www.stnewhorizons.org/ai/districts/district_energy_node.md) (`district_energy_node`): +200 (triggered planet modifier, only while its condition is met)
+- [Commercial District](https://www.stnewhorizons.org/ai/districts/district_generator.md) (`district_generator`): +200 (triggered planet modifier, only while its condition is met)
+- [Underground Reactor](https://www.stnewhorizons.org/ai/districts/district_generator_underground.md) (`district_generator_underground`): +200 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

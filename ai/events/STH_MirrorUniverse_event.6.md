@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.6`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.6](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.6)
 
 ## Properties
@@ -42,19 +42,19 @@ Button text key: `STH_MirrorUniverse_event.6.a`
 
 Events that fire this event:
 
-- [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`) - via option 1 "Send a fleet at once!"
+- [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`) - via option 1 "Send a fleet at once!"
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
+Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
-- depth 1: [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
-- depth 2: [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
-- depth 3: [Last Hope](STH_MirrorUniverse_event.6.md) (`STH_MirrorUniverse_event.6`) <- **this event**
+- depth 0: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
+- depth 1: [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
+- depth 2: [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
+- depth 3: [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.6.md) (`STH_MirrorUniverse_event.6`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

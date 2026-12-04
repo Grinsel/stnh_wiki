@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_trill_mechanics.105`
-- **Listed in:** [Events > STH_trill_mechanics](groups/sth-trill-mechanics.md)
+- **Listed in:** [Events > STH_trill_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.105](https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.105)
 
 ## Properties
@@ -98,18 +98,18 @@ Button text key: `STH_trill_mechanics.105.a`
 
 Events that fire this event:
 
-- [A joined Trill has died](STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`) - via option 1 "Search for any available Trill hosts."
+- [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`) - via option 1 "Search for any available Trill hosts."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [A joined Trill has died](STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A joined Trill has died](STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`)
-- depth 1: [Death of a Host](STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`)
-- depth 1: [Joining Successful](STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`) <- **this event**
-- depth 1: [Host found within \[Root.GetName\]](STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`)
+- depth 0: [A joined Trill has died](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.100.md) (`STH_trill_mechanics.100`)
+- depth 1: [Death of a Host](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.103.md) (`STH_trill_mechanics.103`)
+- depth 1: [Joining Successful](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.105.md) (`STH_trill_mechanics.105`) <- **this event**
+- depth 1: [Host found within \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.106.md) (`STH_trill_mechanics.106`)
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

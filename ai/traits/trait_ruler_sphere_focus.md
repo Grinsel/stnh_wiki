@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_sphere_focus`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_sphere_focus](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_sphere_focus)
 
 ## Description
@@ -34,16 +34,16 @@ This drone is intent on promoting the construction of Spheres.
 
 Cannot be combined with:
 
-- [Probe Focus](trait_ruler_probe_focus.md) (`trait_ruler_probe_focus`)
-- [Cube Focus](trait_ruler_cube_focus.md) (`trait_ruler_cube_focus`)
-- [Diamond Focus](trait_ruler_diamond_focus.md) (`trait_ruler_diamond_focus`)
+- [Probe Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_probe_focus.md) (`trait_ruler_probe_focus`)
+- [Cube Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_cube_focus.md) (`trait_ruler_cube_focus`)
+- [Diamond Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_diamond_focus.md) (`trait_ruler_diamond_focus`)
 
 ## Prerequisites (1)
 
 Technologies required:
 
-- [The Perfection of the Sphere](../tech/tech_engineering_industry_1251.md) (`tech_engineering_industry_1251`)
+- [The Perfection of the Sphere](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1251.md) (`tech_engineering_industry_1251`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

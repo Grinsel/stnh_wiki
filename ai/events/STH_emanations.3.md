@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_emanations.3`
-- **Listed in:** [Events > STH_emanations](groups/sth-emanations.md)
+- **Listed in:** [Events > STH_emanations](https://www.stnewhorizons.org/ai/events/groups/sth-emanations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_emanations&selectedEvent=STH_emanations.3](https://www.stnewhorizons.org/events.html?namespace=STH_emanations&selectedEvent=STH_emanations.3)
 
 ## Properties
@@ -75,4 +75,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

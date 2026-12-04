@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1166`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1166](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1166)
 
 ## Properties
@@ -26,7 +26,7 @@ Research into subspace radio allows for communications over long distances. By o
 
 All of these must be researched first:
 
-- [Privatised Administration](tech_society_12427.md) (`tech_society_12427`)
+- [Privatised Administration](https://www.stnewhorizons.org/ai/tech/tech_society_12427.md) (`tech_society_12427`)
 
 ## Leads to
 
@@ -59,17 +59,17 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (10)
 
-- [Cultural Nexus](../buildings/building_central_plaza_4.md) (`building_central_plaza_4`)
-- [The Nexus of Humanity](../buildings/building_central_plaza_confederacy_4.md) (`building_central_plaza_confederacy_4`)
-- [Nexus of Triumph](../buildings/building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`)
-- [Citadel of Faith](../buildings/building_central_temple_4.md) (`building_central_temple_4`)
-- [Citadel of the Prophets](../buildings/building_central_temple_bajor_4.md) (`building_central_temple_bajor_4`)
-- [Ministry of the Holy Order](../buildings/building_central_temple_kinshaya_4.md) (`building_central_temple_kinshaya_4`)
-- [Corporate Nexus](../buildings/building_corporate_monument_4.md) (`building_corporate_monument_4`)
-- [Hall of Heroes](../buildings/building_hall_heroes_4.md) (`building_hall_heroes_4`)
-- [Hall of Justice](../buildings/building_hall_justice_4.md) (`building_hall_justice_4`)
-- [Lattice Hub](../buildings/building_tholian_hub_4.md) (`building_tholian_hub_4`)
+- [Cultural Nexus](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_4.md) (`building_central_plaza_4`)
+- [The Nexus of Humanity](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_confederacy_4.md) (`building_central_plaza_confederacy_4`)
+- [Nexus of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`)
+- [Citadel of Faith](https://www.stnewhorizons.org/ai/buildings/building_central_temple_4.md) (`building_central_temple_4`)
+- [Citadel of the Prophets](https://www.stnewhorizons.org/ai/buildings/building_central_temple_bajor_4.md) (`building_central_temple_bajor_4`)
+- [Ministry of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_4.md) (`building_central_temple_kinshaya_4`)
+- [Corporate Nexus](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_4.md) (`building_corporate_monument_4`)
+- [Hall of Heroes](https://www.stnewhorizons.org/ai/buildings/building_hall_heroes_4.md) (`building_hall_heroes_4`)
+- [Hall of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_4.md) (`building_hall_justice_4`)
+- [Lattice Hub](https://www.stnewhorizons.org/ai/buildings/building_tholian_hub_4.md) (`building_tholian_hub_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

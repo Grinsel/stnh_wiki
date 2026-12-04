@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_story.500`
-- **Listed in:** [Events > STH_romulan_story](groups/sth-romulan-story.md)
+- **Listed in:** [Events > STH_romulan_story](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.500](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.500)
 
 ## Properties
@@ -133,7 +133,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The source's source:**
-    - Trigger event [STH_romulan_story.501](STH_romulan_story.501.md)
+    - Trigger event [STH_romulan_story.501](https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.md)
     - Establish Communications No Message: Event Target:Corillian Remnant Country
 - **The source's source:**
   - **Begin event chain:**
@@ -145,7 +145,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Corillian Remnant](STH_romulan_story.501.md) (`STH_romulan_story.501`)
+- [Corillian Remnant](https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.md) (`STH_romulan_story.501`)
 
 ## Triggered by On-Actions
 
@@ -157,23 +157,23 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_first_contact.1001`](STH_first_contact.1001.md) - via its own effects (not a specific option)
+- [`STH_first_contact.1001`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Corillian Remnant](STH_romulan_story.501.md) (`STH_romulan_story.501`) - from option 2
+- [Corillian Remnant](https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.md) (`STH_romulan_story.501`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_first_contact.1001`](STH_first_contact.1001.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_first_contact.1001`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_first_contact.1001`](STH_first_contact.1001.md)
-- depth 1: [The Sundering](STH_romulan_story.500.md) (`STH_romulan_story.500`) <- **this event**
-- depth 2: [Corillian Remnant](STH_romulan_story.501.md) (`STH_romulan_story.501`)
+- depth 0: [`STH_first_contact.1001`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.md)
+- depth 1: [The Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.500.md) (`STH_romulan_story.500`) <- **this event**
+- depth 2: [Corillian Remnant](https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.md) (`STH_romulan_story.501`)
 
 ## Situation log event chains
 
@@ -185,7 +185,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `relics_of_the_sundering_chain_ships` (goal )
 - **Picture:** `sth_GFX_evt_MirrorUniverse1`
 - **Source file:** `STH_romulan_event_chains.txt`
-- **Other events referring to it (16):** [Relics of the Sundering](STH_romulan_story.510.md) (`STH_romulan_story.510`), [Relics of the Sundering](STH_romulan_story.511.md) (`STH_romulan_story.511`), [Relics of the Sundering](STH_romulan_story.512.md) (`STH_romulan_story.512`), [Relics of the Sundering](STH_romulan_story.520.md) (`STH_romulan_story.520`), [Relics of the Sundering](STH_romulan_story.521.md) (`STH_romulan_story.521`), [Relics of the Sundering](STH_romulan_story.522.md) (`STH_romulan_story.522`), [Relics of the Sundering](STH_romulan_story.530.md) (`STH_romulan_story.530`), [Relics of the Sundering](STH_romulan_story.531.md) (`STH_romulan_story.531`), [Relics of the Sundering](STH_romulan_story.532.md) (`STH_romulan_story.532`), [Relics of the Sundering](STH_romulan_story.540.md) (`STH_romulan_story.540`), [Relics of the Sundering](STH_romulan_story.541.md) (`STH_romulan_story.541`), [Relics of the Sundering](STH_romulan_story.542.md) (`STH_romulan_story.542`), [Relics of the Sundering](STH_romulan_story.550.md) (`STH_romulan_story.550`), [Relics of the Sundering](STH_romulan_story.551.md) (`STH_romulan_story.551`), [Relics of the Sundering](STH_romulan_story.552.md) (`STH_romulan_story.552`), [Relics of the Sundering](STH_romulan_story.600.md) (`STH_romulan_story.600`)
+- **Other events referring to it (16):** [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.510.md) (`STH_romulan_story.510`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.511.md) (`STH_romulan_story.511`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.512.md) (`STH_romulan_story.512`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.520.md) (`STH_romulan_story.520`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.521.md) (`STH_romulan_story.521`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.522.md) (`STH_romulan_story.522`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.530.md) (`STH_romulan_story.530`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.531.md) (`STH_romulan_story.531`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.532.md) (`STH_romulan_story.532`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.540.md) (`STH_romulan_story.540`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.541.md) (`STH_romulan_story.541`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.542.md) (`STH_romulan_story.542`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.550.md) (`STH_romulan_story.550`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.551.md) (`STH_romulan_story.551`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.552.md) (`STH_romulan_story.552`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.600.md) (`STH_romulan_story.600`)
 
 ## Flags set by this event
 
@@ -193,4 +193,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

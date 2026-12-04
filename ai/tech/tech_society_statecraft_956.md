@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_956`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_956](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_956)
 
 ## Properties
@@ -26,7 +26,7 @@ While the most obvious use of holodeck technology is recreational, it also carri
 
 All of these must be researched first:
 
-- [Command School](tech_society_02247.md) (`tech_society_02247`)
+- [Command School](https://www.stnewhorizons.org/ai/tech/tech_society_02247.md) (`tech_society_02247`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

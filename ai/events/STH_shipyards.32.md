@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.32`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.32](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.32)
 
 ## Properties
@@ -91,7 +91,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Tiny Fixed Kemocite Reward: **yes**
-- Trigger event [STH_shipyards.515](STH_shipyards.515.md) after 190 days
+- Trigger event [STH_shipyards.515](https://www.stnewhorizons.org/ai/events/STH_shipyards.515.md) after 190 days
 - Set country flag *"voyager_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +191 days
@@ -99,7 +99,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_shipyards.515`](STH_shipyards.515.md)
+- [`STH_shipyards.515`](https://www.stnewhorizons.org/ai/events/STH_shipyards.515.md)
 
 ### Flags set
 
@@ -141,7 +141,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Tiny Fixed Kemocite Reward: **yes**
-- Trigger event [STH_shipyards.510](STH_shipyards.510.md) after 370 days
+- Trigger event [STH_shipyards.510](https://www.stnewhorizons.org/ai/events/STH_shipyards.510.md) after 370 days
 - Set country flag *"titan_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +371 days
@@ -149,7 +149,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.510.md) (`STH_shipyards.510`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.510.md) (`STH_shipyards.510`)
 
 ### Flags set
 
@@ -195,7 +195,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -1650, Trained Officers -640, Dilithium -100, Topaline -20, Kemocite -20
-- Trigger event [STH_shipyards.525](STH_shipyards.525.md) after 300 days
+- Trigger event [STH_shipyards.525](https://www.stnewhorizons.org/ai/events/STH_shipyards.525.md) after 300 days
 - Set country flag *"titanA_complete"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +301 days
@@ -203,7 +203,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.525.md) (`STH_shipyards.525`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.525.md) (`STH_shipyards.525`)
 
 ### Flags set
 
@@ -246,7 +246,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Tiny Fixed Kemocite Reward: **yes**
-- Trigger event [STH_shipyards.509](STH_shipyards.509.md) after 400 days
+- Trigger event [STH_shipyards.509](https://www.stnewhorizons.org/ai/events/STH_shipyards.509.md) after 400 days
 - Set country flag *"aventine_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +401 days
@@ -254,7 +254,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.509.md) (`STH_shipyards.509`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.509.md) (`STH_shipyards.509`)
 
 ### Flags set
 
@@ -297,7 +297,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -1700, Trained Officers -650, Dilithium -100, Topaline -20, Kemocite -20
-- Trigger event [STH_shipyards.522](STH_shipyards.522.md) after 345 days
+- Trigger event [STH_shipyards.522](https://www.stnewhorizons.org/ai/events/STH_shipyards.522.md) after 345 days
 - Set country flag *"stargazer_2_complete"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +346 days
@@ -305,7 +305,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [USS Stargazer NCC-82893 Commissioned](STH_shipyards.522.md) (`STH_shipyards.522`)
+- [USS Stargazer NCC-82893 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.522.md) (`STH_shipyards.522`)
 
 ### Flags set
 
@@ -348,7 +348,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -1700, Trained Officers -650, Dilithium -100, Topaline -20, Kemocite -20
-- Trigger event [STH_shipyards.523](STH_shipyards.523.md) after 345 days
+- Trigger event [STH_shipyards.523](https://www.stnewhorizons.org/ai/events/STH_shipyards.523.md) after 345 days
 - Set country flag *"dauntless_complete"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +346 days
@@ -356,7 +356,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.523.md) (`STH_shipyards.523`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.523.md) (`STH_shipyards.523`)
 
 ### Flags set
 
@@ -399,7 +399,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -1700, Trained Officers -650, Dilithium -100, Topaline -20, Kemocite -20
-- Trigger event [STH_shipyards.518](STH_shipyards.518.md) after 400 days
+- Trigger event [STH_shipyards.518](https://www.stnewhorizons.org/ai/events/STH_shipyards.518.md) after 400 days
 - Set country flag *"zhenghe_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +401 days
@@ -407,7 +407,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [USS Zheng He NCC-78641 Commissioned](STH_shipyards.518.md) (`STH_shipyards.518`)
+- [USS Zheng He NCC-78641 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.518.md) (`STH_shipyards.518`)
 
 ### Flags set
 
@@ -450,7 +450,7 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Gain Alloys -350, Trained Officers -70, Dilithium -35, Topaline -25, Kemocite -25
-- Trigger event [STH_shipyards.535](STH_shipyards.535.md) after 105 days
+- Trigger event [STH_shipyards.535](https://www.stnewhorizons.org/ai/events/STH_shipyards.535.md) after 105 days
 - Set country flag *"protostar_comissioned"*
 - **Sth Advanced Shipyard Begin Construction:**
   - +106 days
@@ -458,7 +458,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [A new ship has been commissioned](STH_shipyards.535.md) (`STH_shipyards.535`)
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.535.md) (`STH_shipyards.535`)
 
 ### Flags set
 
@@ -472,12 +472,12 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_shipyards.29](STH_shipyards.29.md)
+  - Trigger event [STH_shipyards.29](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md)
   - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
 
 ## Option 10 of 10: Goodbye.
 
@@ -498,36 +498,36 @@ Button text key: `STH_naval_museum.1001.z`
 
 Events that fire this event:
 
-- [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`) - via option 4 "2360+ Era Ships."
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`) - via option 4 "2360+ Era Ships."
 
 ## Triggers (9)
 
 Events this event fires:
 
-- [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`) - from option 9
-- [A new ship has been commissioned](STH_shipyards.509.md) (`STH_shipyards.509`) - from option 4
-- [A new ship has been commissioned](STH_shipyards.510.md) (`STH_shipyards.510`) - from option 2
-- [`STH_shipyards.515`](STH_shipyards.515.md) - from option 1
-- [USS Zheng He NCC-78641 Commissioned](STH_shipyards.518.md) (`STH_shipyards.518`) - from option 7
-- [USS Stargazer NCC-82893 Commissioned](STH_shipyards.522.md) (`STH_shipyards.522`) - from option 5
-- [A new ship has been commissioned](STH_shipyards.523.md) (`STH_shipyards.523`) - from option 6
-- [A new ship has been commissioned](STH_shipyards.525.md) (`STH_shipyards.525`) - from option 3
-- [A new ship has been commissioned](STH_shipyards.535.md) (`STH_shipyards.535`) - from option 8
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`) - from option 9
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.509.md) (`STH_shipyards.509`) - from option 4
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.510.md) (`STH_shipyards.510`) - from option 2
+- [`STH_shipyards.515`](https://www.stnewhorizons.org/ai/events/STH_shipyards.515.md) - from option 1
+- [USS Zheng He NCC-78641 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.518.md) (`STH_shipyards.518`) - from option 7
+- [USS Stargazer NCC-82893 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.522.md) (`STH_shipyards.522`) - from option 5
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.523.md) (`STH_shipyards.523`) - from option 6
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.525.md) (`STH_shipyards.525`) - from option 3
+- [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.535.md) (`STH_shipyards.535`) - from option 8
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 7.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Available Starship designs](STH_shipyards.32.md) (`STH_shipyards.32`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.32.md) (`STH_shipyards.32`) <- **this event**
 
 ## Flags set by this event
 
@@ -535,4 +535,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

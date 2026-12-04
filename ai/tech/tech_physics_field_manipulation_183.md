@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_183`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_183](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_183)
 
 ## Properties
@@ -26,15 +26,15 @@ By shifting our ships slightly out of phase with the normal universe, we can shi
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Early Masking Technology](tech_physics_early_96.md) (`tech_physics_early_96`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Early Masking Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_early_96.md) (`tech_physics_early_96`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Temporal Energy Cloak](tech_physics_field_manipulation_184.md) (`tech_physics_field_manipulation_184`)
-- [Temporal Energy Cloak](tech_physics_field_manipulation_184b.md) (`tech_physics_field_manipulation_184b`)
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_184.md) (`tech_physics_field_manipulation_184`)
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_184b.md) (`tech_physics_field_manipulation_184b`)
 
 ## Effects
 
@@ -52,9 +52,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Displacement Cloak](../components/required_science_generic_cloak_2.md) (`required_science_generic_cloak_2`)
-- [Displacement Cloak](../components/required_tactical_generic_cloak_2.md) (`required_tactical_generic_cloak_2`)
+- [Displacement Cloak](https://www.stnewhorizons.org/ai/components/required_science_generic_cloak_2.md) (`required_science_generic_cloak_2`)
+- [Displacement Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_generic_cloak_2.md) (`required_tactical_generic_cloak_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

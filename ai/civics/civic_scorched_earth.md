@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_scorched_earth`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_scorched_earth](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_scorched_earth)
 
 ## Properties
@@ -62,13 +62,13 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Void Reavers](civic_void_reavers.md) (`civic_void_reavers`) - in: requirements
+- [Void Reavers](https://www.stnewhorizons.org/ai/civics/civic_void_reavers.md) (`civic_void_reavers`) - in: requirements
 
 ### Policies (2)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
-- [Orbital Bombardment](../policies/orbital_bombardment.md) (`orbital_bombardment`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Orbital Bombardment](https://www.stnewhorizons.org/ai/policies/orbital_bombardment.md) (`orbital_bombardment`) - in: policy options
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

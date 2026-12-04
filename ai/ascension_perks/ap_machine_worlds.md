@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_machine_worlds`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_machine_worlds](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_machine_worlds)
 
 ## Properties
@@ -57,8 +57,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Rogue Servitor](../civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: AI weight, on enabled
+- [Rogue Servitor](https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: AI weight, on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `assembly_crew_drone_borg`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=assembly_crew_drone_borg](https://www.stnewhorizons.org/economy.html?tab=jobs&select=assembly_crew_drone_borg)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +10
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -5
+- **Produces:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +10
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -5
 
 ## Possible (pre-triggers)
 
@@ -64,11 +64,11 @@ Buildings, districts and deposits whose modifiers add this job (`job_assembly_cr
 
 ### Buildings (4)
 
-- [Drone Repurposing Centre I](../buildings/building_borg_mustering_1.md) (`building_borg_mustering_1`): +400 (planet modifier)
-- [Drone Repurposing Centre II](../buildings/building_borg_mustering_2.md) (`building_borg_mustering_2`): +600 (planet modifier)
-- [Drone Repurposing Centre III](../buildings/building_borg_mustering_3.md) (`building_borg_mustering_3`): +800 (planet modifier)
-- [Drone Repurposing Centre IV](../buildings/building_borg_mustering_4.md) (`building_borg_mustering_4`): +800 (planet modifier)
+- [Drone Repurposing Centre I](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_1.md) (`building_borg_mustering_1`): +400 (planet modifier)
+- [Drone Repurposing Centre II](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_2.md) (`building_borg_mustering_2`): +600 (planet modifier)
+- [Drone Repurposing Centre III](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_3.md) (`building_borg_mustering_3`): +800 (planet modifier)
+- [Drone Repurposing Centre IV](https://www.stnewhorizons.org/ai/buildings/building_borg_mustering_4.md) (`building_borg_mustering_4`): +800 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

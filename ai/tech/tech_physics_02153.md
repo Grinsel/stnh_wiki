@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_02153`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_02153](https://www.stnewhorizons.org/tech.html?focus=tech_physics_02153)
 
 ## Properties
@@ -26,8 +26,8 @@ Further research into directed temporal core energy can create a weapon that wil
 
 All of these must be researched first:
 
-- [Temporal Wake Cannon](tech_physics_02152.md) (`tech_physics_02152`)
-- [Tertiary Subspace Manifold Extruder](tech_physics_02122.md) (`tech_physics_02122`)
+- [Temporal Wake Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02152.md) (`tech_physics_02152`)
+- [Tertiary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_02122.md) (`tech_physics_02122`)
 
 ## Leads to
 
@@ -47,11 +47,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Anoraxian Temporal Wake Weapon](../components/EXTRA_LARGE_CHRONITON_TETRYON_6.md) (`EXTRA_LARGE_CHRONITON_TETRYON_6`)
-- [`LARGE_CHRONITON_TETRYON_6`](../components/LARGE_CHRONITON_TETRYON_6.md)
-- [Medium Chroniton Cannon VI](../components/MEDIUM_CHRONITON_TETRYON_6.md) (`MEDIUM_CHRONITON_TETRYON_6`)
-- [Light Chroniton Cannon VI](../components/SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`)
+- [Very Heavy Anoraxian Temporal Wake Weapon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_CHRONITON_TETRYON_6.md) (`EXTRA_LARGE_CHRONITON_TETRYON_6`)
+- [`LARGE_CHRONITON_TETRYON_6`](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_6.md)
+- [Medium Chroniton Cannon VI](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_6.md) (`MEDIUM_CHRONITON_TETRYON_6`)
+- [Light Chroniton Cannon VI](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

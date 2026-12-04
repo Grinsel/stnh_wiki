@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `CardassianUnion`
-- **Listed in:** [Empires > Major Powers](index.md)
+- **Listed in:** [Empires > Major Powers](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=CardassianUnion](https://www.stnewhorizons.org/empires.html?tab=empires&select=CardassianUnion)
 
 ## Overview
@@ -28,8 +28,8 @@ The Cardassians have a general belief that they are superior to other species in
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Civilian Council](../governments/gov_detapa_council.md) (`gov_detapa_council`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Civilian Council](https://www.stnewhorizons.org/ai/governments/gov_detapa_council.md) (`gov_detapa_council`)
 - **Origin:** Never Ending Sacrifice (`origin_cardassian`)
 - **Ship Prefix:** PRESCRIPTED_ship_prefix_CardassianUnion
 - **Culture:** `cardassian_01`
@@ -45,8 +45,8 @@ The Cardassians have a general belief that they are superior to other species in
 
 ## Civics
 
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
-- [Obsidian Order](../civics/civic_obsidian_order.md) (`civic_obsidian_order`)
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
+- [Obsidian Order](https://www.stnewhorizons.org/ai/civics/civic_obsidian_order.md) (`civic_obsidian_order`)
 
 ## Species
 
@@ -72,10 +72,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Rigid](../traits/trait_rigid.md) (`trait_rigid`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Rigid](https://www.stnewhorizons.org/ai/traits/trait_rigid.md) (`trait_rigid`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -92,7 +92,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Dalket
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Legate`
 
 ## Galaxy maps
@@ -117,4 +117,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

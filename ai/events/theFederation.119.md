@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.119`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.119](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.119)
 
 ## Properties
@@ -37,18 +37,18 @@ Button text key: `theFederation.119.a`
 
 Events that fire this event:
 
-- [Time to join the Federation](theFederation.117.md) (`theFederation.117`) - via option 2 "Reject the Federation."
-- [Time to join the Federation](theFederation.1170.md) (`theFederation.1170`) - via option 2 "Reject the Federation."
+- [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`) - via option 2 "Reject the Federation."
+- [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.1170.md) (`theFederation.1170`) - via option 2 "Reject the Federation."
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 1.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](theFederation.119.md) (`theFederation.119`) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.119.md) (`theFederation.119`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

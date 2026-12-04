@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.132`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.132](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.132)
 
 ## Properties
@@ -34,17 +34,17 @@ Button text key: `theFederation.132.a`
 
 Events that fire this event:
 
-- [\[From.GetName\] - \[FromFrom.GetName\] Mediation](theFederation.130.md) (`theFederation.130`) - via its own effects (not a specific option)
+- [\[From.GetName\] - \[FromFrom.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.130.md) (`theFederation.130`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](theFederation.130.md) (`theFederation.130`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.130.md) (`theFederation.130`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](theFederation.130.md) (`theFederation.130`)
-- depth 1: [\[From.GetName\] Mediation](theFederation.132.md) (`theFederation.132`) <- **this event**
+- depth 0: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.130.md) (`theFederation.130`)
+- depth 1: [\[From.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.132.md) (`theFederation.132`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

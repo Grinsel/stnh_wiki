@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.902`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.902](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.902)
 
 ## Properties
@@ -21,9 +21,9 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **Randomly choose one of:**
   - **1:**
-    - Trigger event [country.1000](country.1000.md) after 30 days (random delay up to 10 days)
+    - Trigger event [country.1000](https://www.stnewhorizons.org/ai/events/country.1000.md) after 30 days (random delay up to 10 days)
   - **10:**
-    - Trigger event [country.1100](country.1100.md) after 30 days (random delay up to 10 days)
+    - Trigger event [country.1100](https://www.stnewhorizons.org/ai/events/country.1100.md) after 30 days (random delay up to 10 days)
   - **69:**
     - Set country flag *"starting_event"*
 
@@ -31,29 +31,29 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`country.900`](country.900.md) - via its own effects (not a specific option)
-- [`country.901`](country.901.md) - via its own effects (not a specific option)
+- [`country.900`](https://www.stnewhorizons.org/ai/events/country.900.md) - via its own effects (not a specific option)
+- [`country.901`](https://www.stnewhorizons.org/ai/events/country.901.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Wanderlust](country.1000.md) (`country.1000`) - from the event's own effects (not a specific option)
-- [Mass Extinction](country.1100.md) (`country.1100`) - from the event's own effects (not a specific option)
+- [Wanderlust](https://www.stnewhorizons.org/ai/events/country.1000.md) (`country.1000`) - from the event's own effects (not a specific option)
+- [Mass Extinction](https://www.stnewhorizons.org/ai/events/country.1100.md) (`country.1100`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`country.900`](country.900.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`country.900`](https://www.stnewhorizons.org/ai/events/country.900.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`country.900`](country.900.md)
-- depth 1: [`country.901`](country.901.md)
-- depth 1: [`country.902`](country.902.md) <- **this event**
-- depth 2: [Wanderlust](country.1000.md) (`country.1000`)
-- depth 2: [Mass Extinction](country.1100.md) (`country.1100`)
-- depth 3: [Wanderlust: With Purpose](country.1001.md) (`country.1001`)
-- depth 3: [`country.1101`](country.1101.md)
+- depth 0: [`country.900`](https://www.stnewhorizons.org/ai/events/country.900.md)
+- depth 1: [`country.901`](https://www.stnewhorizons.org/ai/events/country.901.md)
+- depth 1: [`country.902`](https://www.stnewhorizons.org/ai/events/country.902.md) <- **this event**
+- depth 2: [Wanderlust](https://www.stnewhorizons.org/ai/events/country.1000.md) (`country.1000`)
+- depth 2: [Mass Extinction](https://www.stnewhorizons.org/ai/events/country.1100.md) (`country.1100`)
+- depth 3: [Wanderlust: With Purpose](https://www.stnewhorizons.org/ai/events/country.1001.md) (`country.1001`)
+- depth 3: [`country.1101`](https://www.stnewhorizons.org/ai/events/country.1101.md)
 
 ## Flags set by this event
 
@@ -61,4 +61,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

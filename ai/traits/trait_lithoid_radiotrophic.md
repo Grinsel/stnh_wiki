@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_lithoid_radiotrophic`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_lithoid_radiotrophic](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_lithoid_radiotrophic)
 
 ## Description
@@ -26,9 +26,9 @@ This species is sustained by a combination of both food and low-energy radiation
 
 Cannot be combined with:
 
-- [Phototrophic](trait_plantoid_phototrophic.md) (`trait_plantoid_phototrophic`)
-- [Radiotrophic](trait_plantoid_radiotrophic.md) (`trait_plantoid_radiotrophic`)
+- [Phototrophic](https://www.stnewhorizons.org/ai/traits/trait_plantoid_phototrophic.md) (`trait_plantoid_phototrophic`)
+- [Radiotrophic](https://www.stnewhorizons.org/ai/traits/trait_plantoid_radiotrophic.md) (`trait_plantoid_radiotrophic`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

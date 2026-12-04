@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_story.1050`
-- **Listed in:** [Events > STH_vulcan_story](groups/sth-vulcan-story.md)
+- **Listed in:** [Events > STH_vulcan_story](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1050](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1050)
 
 ## Properties
@@ -39,13 +39,13 @@ Button text key: `STH_vulcan_story.1050.a`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_vulcan_story.1051](STH_vulcan_story.1051.md) after 3 days
-  - Trigger event [STH_vulcan_story.1052](STH_vulcan_story.1052.md) after 56 days (random delay up to 7 days)
+    - Trigger event [STH_vulcan_story.1051](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1051.md) after 3 days
+  - Trigger event [STH_vulcan_story.1052](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1052.md) after 56 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Embassy Bombing](STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
-- [Syrrannite Protests](STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`)
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`)
+- [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`)
 
 ## Option 2 of 2: Continue to investigate.
 
@@ -55,39 +55,39 @@ Button text key: `STH_vulcan_story.1050.b`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_vulcan_story.1061](STH_vulcan_story.1061.md) after 3 days
-  - Trigger event [STH_vulcan_story.1060](STH_vulcan_story.1060.md) after 28 days
+    - Trigger event [STH_vulcan_story.1061](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1061.md) after 3 days
+  - Trigger event [STH_vulcan_story.1060](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1060.md) after 28 days
 
 ### Triggers events
 
-- [Embassy Bombing](STH_vulcan_story.1060.md) (`STH_vulcan_story.1060`)
-- [The Forge](STH_vulcan_story.1061.md) (`STH_vulcan_story.1061`)
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1060.md) (`STH_vulcan_story.1060`)
+- [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1061.md) (`STH_vulcan_story.1061`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`) - via option 2 "Allow \[From.GetName\] to handle matters."
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`) - via option 2 "Allow \[From.GetName\] to handle matters."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Embassy Bombing](STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`) - from option 1
-- [Syrrannite Protests](STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`) - from option 1
-- [Embassy Bombing](STH_vulcan_story.1060.md) (`STH_vulcan_story.1060`) - from option 2
-- [The Forge](STH_vulcan_story.1061.md) (`STH_vulcan_story.1061`) - from option 2
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1051.md) (`STH_vulcan_story.1051`) - from option 1
+- [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`) - from option 1
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1060.md) (`STH_vulcan_story.1060`) - from option 2
+- [The Forge](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1061.md) (`STH_vulcan_story.1061`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 2.
+Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
-- depth 1: [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
-- depth 2: [Embassy Bombing](STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`) <- **this event**
+- depth 0: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
+- depth 1: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
+- depth 2: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.523`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.523](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.523)
 
 ## Properties
@@ -49,19 +49,19 @@ Button text key: `theFederation.125.a`
 
 Events that fire this event:
 
-- [Diplomatic Conference](STH_expedition_4.521.md) (`STH_expedition_4.521`) - via option 2 "Reject."
+- [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) (`STH_expedition_4.521`) - via option 2 "Reject."
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](STH_expedition_4.426.md); this event is at depth 3.
+Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_4.426`](STH_expedition_4.426.md)
-- depth 1: [Diplomatic Conference](STH_expedition_4.520.md) (`STH_expedition_4.520`)
-- depth 2: [Diplomatic Conference](STH_expedition_4.521.md) (`STH_expedition_4.521`)
-- depth 3: [Diplomatic Conference Rejected](STH_expedition_4.523.md) (`STH_expedition_4.523`) <- **this event**
+- depth 0: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md)
+- depth 1: [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.md) (`STH_expedition_4.520`)
+- depth 2: [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) (`STH_expedition_4.521`)
+- depth 3: [Diplomatic Conference Rejected](https://www.stnewhorizons.org/ai/events/STH_expedition_4.523.md) (`STH_expedition_4.523`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

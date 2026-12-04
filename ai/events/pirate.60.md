@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.60`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.60](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.60)
 
 ## Properties
@@ -27,29 +27,29 @@ Executed as soon as the event fires, before the player picks an option:
 - **Then do:**
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [pirate.61](pirate.61.md)
+      - Trigger event [pirate.61](https://www.stnewhorizons.org/ai/events/pirate.61.md)
     - **20:**
-      - Trigger event [pirate.62](pirate.62.md)
+      - Trigger event [pirate.62](https://www.stnewhorizons.org/ai/events/pirate.62.md)
 - **Otherwise:**
-  - Trigger event [pirate.61](pirate.61.md)
+  - Trigger event [pirate.61](https://www.stnewhorizons.org/ai/events/pirate.61.md)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [corrupted Units](pirate.61.md) (`pirate.61`) - from the event's own effects (not a specific option)
-- [Alien Pirates](pirate.62.md) (`pirate.62`) - from the event's own effects (not a specific option)
+- [corrupted Units](https://www.stnewhorizons.org/ai/events/pirate.61.md) (`pirate.61`) - from the event's own effects (not a specific option)
+- [Alien Pirates](https://www.stnewhorizons.org/ai/events/pirate.62.md) (`pirate.62`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`pirate.60`](pirate.60.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`pirate.60`](https://www.stnewhorizons.org/ai/events/pirate.60.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`pirate.60`](pirate.60.md) <- **this event**
-- depth 1: [corrupted Units](pirate.61.md) (`pirate.61`)
-- depth 1: [Alien Pirates](pirate.62.md) (`pirate.62`)
+- depth 0: [`pirate.60`](https://www.stnewhorizons.org/ai/events/pirate.60.md) <- **this event**
+- depth 1: [corrupted Units](https://www.stnewhorizons.org/ai/events/pirate.61.md) (`pirate.61`)
+- depth 1: [Alien Pirates](https://www.stnewhorizons.org/ai/events/pirate.62.md) (`pirate.62`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

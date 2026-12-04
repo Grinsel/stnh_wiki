@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_cloning_capital_3`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cloning_capital_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cloning_capital_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Capitol Building Controlling the vast facilities dedicated to cloning new specie
 
 All of these technologies must be researched before the building becomes available:
 
-- [Streamlined Planetary Bureaucracy](../tech/tech_society_21201.md) (`tech_society_21201`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Upgrades To
 
-- [Cloning Capital](building_cloning_capital_4.md) (`building_cloning_capital_4`)
+- [Cloning Capital](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_4.md) (`building_cloning_capital_4`)
 
 ## Upgraded from
 
-- [Cloning Centre](building_cloning_capital_2.md) (`building_cloning_capital_2`)
+- [Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_2.md) (`building_cloning_capital_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Cloning Centre](building_cloning_capital_2.md) (`building_cloning_capital_2`)
-2. [Cloning Complex](building_cloning_capital_3.md) (`building_cloning_capital_3`) (this building)
-3. [Cloning Capital](building_cloning_capital_4.md) (`building_cloning_capital_4`)
-4. [Main Cloning Capital](building_cloning_capital_5.md) (`building_cloning_capital_5`)
+1. [Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_2.md) (`building_cloning_capital_2`)
+2. [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`) (this building)
+3. [Cloning Capital](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_4.md) (`building_cloning_capital_4`)
+4. [Main Cloning Capital](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_5.md) (`building_cloning_capital_5`)
 
 ## Resources
 
@@ -55,14 +55,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Vorta Administrator](../jobs/administrator_vorta.md) (`administrator_vorta`): +100 (planet modifier)
-- [Cloning Expert](../jobs/roboticist_dominion.md) (`roboticist_dominion`): +200 (planet modifier)
+- [Vorta Administrator](https://www.stnewhorizons.org/ai/jobs/administrator_vorta.md) (`administrator_vorta`): +100 (planet modifier)
+- [Cloning Expert](https://www.stnewhorizons.org/ai/jobs/roboticist_dominion.md) (`roboticist_dominion`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3
 
 ## Modifiers
 
@@ -99,4 +99,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

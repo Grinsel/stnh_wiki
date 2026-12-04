@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_WAVE_DISRUPTOR_PHASER_6`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_WAVE_DISRUPTOR_PHASER_6](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_WAVE_DISRUPTOR_PHASER_6)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Cutting Beam: 7.7 Gigawatts
 
 Technologies required to use this component:
 
-- [Spiral Quantum Cresting-Wave Disruptor](../tech/tech_physics_particles_425.md) (`tech_physics_particles_425`)
+- [Spiral Quantum Cresting-Wave Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_425.md) (`tech_physics_particles_425`)
 
 ## Resources
 
@@ -51,15 +51,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Wave Disruptor III](MEDIUM_WAVE_DISRUPTOR_PHASER_5.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_5`)
+- **Upgraded from:** [Very Heavy Wave Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_5.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_5`)
 
 ## Same component set (2)
 
 Other components in set `WAVE_DISRUPTOR_PHASER_6`:
 
-- [Large Cresting-Wave Disruptor VI](LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`LARGE_WAVE_DISRUPTOR_PHASER_6`) - Large
-- [Light Cresting-Wave Disruptor VI](SMALL_WAVE_DISRUPTOR_PHASER_6.md) (`SMALL_WAVE_DISRUPTOR_PHASER_6`) - Small
+- [Large Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`LARGE_WAVE_DISRUPTOR_PHASER_6`) - Large
+- [Light Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_6.md) (`SMALL_WAVE_DISRUPTOR_PHASER_6`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

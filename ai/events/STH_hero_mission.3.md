@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mission.3`
-- **Listed in:** [Events > STH_hero_mission](groups/sth-hero-mission.md)
+- **Listed in:** [Events > STH_hero_mission](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.3](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.3)
 
 ## Properties
@@ -38,27 +38,27 @@ Button text key: `STH_hero_mission.3.a`
 
 Events that fire this event:
 
-- [Diplomatic Outreach](STH_hero_mission.2.md) (`STH_hero_mission.2`) - via option 1 "The mission is a failure."
+- [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.md) (`STH_hero_mission.2`) - via option 1 "The mission is a failure."
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [Diplomatic Outreach](STH_hero_mission.2.md) (`STH_hero_mission.2`); this event is at depth 1.
+Part of a chain of 12 events linked by triggering. Chain start: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.md) (`STH_hero_mission.2`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Diplomatic Outreach](STH_hero_mission.2.md) (`STH_hero_mission.2`)
-- depth 1: [Rebels attack!](STH_hero_mission.20.md) (`STH_hero_mission.20`)
-- depth 1: [Diplomatic Outreach](STH_hero_mission.3.md) (`STH_hero_mission.3`) <- **this event**
-- depth 1: [Diplomatic Outreach](STH_hero_mission.4.md) (`STH_hero_mission.4`)
-- depth 2: [Rebels attack!](STH_hero_mission.22.md) (`STH_hero_mission.22`)
-- depth 2: [Diplomatic Outreach](STH_hero_mission.10.md) (`STH_hero_mission.10`)
-- depth 2: [Diplomatic Outreach](STH_hero_mission.5.md) (`STH_hero_mission.5`)
-- depth 2: [Diplomatic Outreach](STH_hero_mission.8.md) (`STH_hero_mission.8`)
-- depth 3: [Diplomatic Outreach](STH_hero_mission.11.md) (`STH_hero_mission.11`)
-- depth 3: [Diplomatic Outreach](STH_hero_mission.6.md) (`STH_hero_mission.6`)
-- depth 3: [Diplomatic Outreach](STH_hero_mission.7.md) (`STH_hero_mission.7`)
-- depth 3: [Diplomatic Outreach](STH_hero_mission.9.md) (`STH_hero_mission.9`)
+- depth 0: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.2.md) (`STH_hero_mission.2`)
+- depth 1: [Rebels attack!](https://www.stnewhorizons.org/ai/events/STH_hero_mission.20.md) (`STH_hero_mission.20`)
+- depth 1: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.3.md) (`STH_hero_mission.3`) <- **this event**
+- depth 1: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.4.md) (`STH_hero_mission.4`)
+- depth 2: [Rebels attack!](https://www.stnewhorizons.org/ai/events/STH_hero_mission.22.md) (`STH_hero_mission.22`)
+- depth 2: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.10.md) (`STH_hero_mission.10`)
+- depth 2: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.5.md) (`STH_hero_mission.5`)
+- depth 2: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.8.md) (`STH_hero_mission.8`)
+- depth 3: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.11.md) (`STH_hero_mission.11`)
+- depth 3: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.6.md) (`STH_hero_mission.6`)
+- depth 3: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.7.md) (`STH_hero_mission.7`)
+- depth 3: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.9.md) (`STH_hero_mission.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

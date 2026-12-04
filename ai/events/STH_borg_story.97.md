@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.97`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.97](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.97)
 
 ## Properties
@@ -29,13 +29,13 @@ Executed as soon as the event fires, before the player picks an option:
         - **For any owned leader where:**
           - Leader flag *"sth_first_contact_leader"* is set
           - Is Hero: **yes**
-      - Trigger event [STH_borg_story.98](STH_borg_story.98.md) after 1 days
+      - Trigger event [STH_borg_story.98](https://www.stnewhorizons.org/ai/events/STH_borg_story.98.md) after 1 days
     - **20:**
-      - Trigger event [STH_borg_story.99](STH_borg_story.99.md) after 1 days
+      - Trigger event [STH_borg_story.99](https://www.stnewhorizons.org/ai/events/STH_borg_story.99.md) after 1 days
     - **10:**
-      - Trigger event [STH_borg_story.100](STH_borg_story.100.md) after 1 days
+      - Trigger event [STH_borg_story.100](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md) after 1 days
     - **10:**
-      - Trigger event [STH_borg_story.101](STH_borg_story.101.md) after 1 days
+      - Trigger event [STH_borg_story.101](https://www.stnewhorizons.org/ai/events/STH_borg_story.101.md) after 1 days
 - **If the following is true:**
   - Country flag *"sth_first_contact_leader_no_bonus"* is set
 - **Then do:**
@@ -46,43 +46,43 @@ Executed as soon as the event fires, before the player picks an option:
         - **For any owned leader where:**
           - Leader flag *"sth_first_contact_leader"* is set
           - Is Hero: **yes**
-      - Trigger event [STH_borg_story.98](STH_borg_story.98.md) after 1 days
+      - Trigger event [STH_borg_story.98](https://www.stnewhorizons.org/ai/events/STH_borg_story.98.md) after 1 days
     - **40:**
-      - Trigger event [STH_borg_story.99](STH_borg_story.99.md) after 1 days
+      - Trigger event [STH_borg_story.99](https://www.stnewhorizons.org/ai/events/STH_borg_story.99.md) after 1 days
     - **20:**
-      - Trigger event [STH_borg_story.100](STH_borg_story.100.md) after 1 days
+      - Trigger event [STH_borg_story.100](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md) after 1 days
     - **10:**
-      - Trigger event [STH_borg_story.101](STH_borg_story.101.md) after 1 days
+      - Trigger event [STH_borg_story.101](https://www.stnewhorizons.org/ai/events/STH_borg_story.101.md) after 1 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Queen](STH_borg_story.96.md) (`STH_borg_story.96`) - via option 1 "Fight the Queen."
+- [The Queen](https://www.stnewhorizons.org/ai/events/STH_borg_story.96.md) (`STH_borg_story.96`) - via option 1 "Fight the Queen."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Her reign is over](STH_borg_story.98.md) (`STH_borg_story.98`) - from the event's own effects (not a specific option)
-- [Captain and Borg Queen Dead](STH_borg_story.99.md) (`STH_borg_story.99`) - from the event's own effects (not a specific option)
-- [Resistance is Futile](STH_borg_story.100.md) (`STH_borg_story.100`) - from the event's own effects (not a specific option)
-- [A noble sacrifice.](STH_borg_story.101.md) (`STH_borg_story.101`) - from the event's own effects (not a specific option)
+- [Her reign is over](https://www.stnewhorizons.org/ai/events/STH_borg_story.98.md) (`STH_borg_story.98`) - from the event's own effects (not a specific option)
+- [Captain and Borg Queen Dead](https://www.stnewhorizons.org/ai/events/STH_borg_story.99.md) (`STH_borg_story.99`) - from the event's own effects (not a specific option)
+- [Resistance is Futile](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md) (`STH_borg_story.100`) - from the event's own effects (not a specific option)
+- [A noble sacrifice.](https://www.stnewhorizons.org/ai/events/STH_borg_story.101.md) (`STH_borg_story.101`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 6.
+Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`)
-- depth 1: [They went back and assimilated Earth](STH_borg_story.73.md) (`STH_borg_story.73`)
-- depth 2: [Borg Invasion successful](STH_borg_story.112.md) (`STH_borg_story.112`)
-- depth 3: [First Contact Failed](STH_borg_story.107.md) (`STH_borg_story.107`)
-- depth 4: [`STH_borg_story.102`](STH_borg_story.102.md)
-- depth 5: [Resistance is Futile](STH_borg_story.100.md) (`STH_borg_story.100`)
-- depth 6: [`STH_borg_story.97`](STH_borg_story.97.md) <- **this event**
+- depth 0: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`)
+- depth 1: [They went back and assimilated Earth](https://www.stnewhorizons.org/ai/events/STH_borg_story.73.md) (`STH_borg_story.73`)
+- depth 2: [Borg Invasion successful](https://www.stnewhorizons.org/ai/events/STH_borg_story.112.md) (`STH_borg_story.112`)
+- depth 3: [First Contact Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.107.md) (`STH_borg_story.107`)
+- depth 4: [`STH_borg_story.102`](https://www.stnewhorizons.org/ai/events/STH_borg_story.102.md)
+- depth 5: [Resistance is Futile](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md) (`STH_borg_story.100`)
+- depth 6: [`STH_borg_story.97`](https://www.stnewhorizons.org/ai/events/STH_borg_story.97.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

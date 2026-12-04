@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.402`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.402](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.402)
 
 ## Properties
@@ -45,27 +45,27 @@ Button text key: `STH_dominion_story.402.a`
 
 ### Effects
 
-- Trigger event [STH_dominion_story.403](STH_dominion_story.403.md) after 2 days
+- Trigger event [STH_dominion_story.403](https://www.stnewhorizons.org/ai/events/STH_dominion_story.403.md) after 2 days
 
 ### Triggers events
 
-- [Incoming Message!](STH_dominion_story.403.md) (`STH_dominion_story.403`)
+- [Incoming Message!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.403.md) (`STH_dominion_story.403`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Message!](STH_dominion_story.403.md) (`STH_dominion_story.403`) - from option 1
+- [Incoming Message!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.403.md) (`STH_dominion_story.403`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Science team fail to check in](STH_dominion_story.402.md) (`STH_dominion_story.402`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Science team fail to check in](https://www.stnewhorizons.org/ai/events/STH_dominion_story.402.md) (`STH_dominion_story.402`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Science team fail to check in](STH_dominion_story.402.md) (`STH_dominion_story.402`) <- **this event**
-- depth 1: [Incoming Message!](STH_dominion_story.403.md) (`STH_dominion_story.403`)
+- depth 0: [Science team fail to check in](https://www.stnewhorizons.org/ai/events/STH_dominion_story.402.md) (`STH_dominion_story.402`) <- **this event**
+- depth 1: [Incoming Message!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.403.md) (`STH_dominion_story.403`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

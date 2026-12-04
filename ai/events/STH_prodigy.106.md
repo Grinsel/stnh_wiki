@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.106`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.106](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.106)
 
 ## Properties
@@ -34,24 +34,24 @@ Button text key: `sth_understood`
 - **If the following is true:**
   - Country flag *"prodigy_situation_zero"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.108](STH_prodigy.108.md)
+  - Trigger event [STH_prodigy.108](https://www.stnewhorizons.org/ai/events/STH_prodigy.108.md)
 - **Otherwise, if:**
   - Country flag *"prodigy_situation_gwyn"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.111](STH_prodigy.111.md)
+  - Trigger event [STH_prodigy.111](https://www.stnewhorizons.org/ai/events/STH_prodigy.111.md)
 - **Otherwise, if:**
   - Country flag *"prodigy_situation_leader_rescued"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.114](STH_prodigy.114.md)
+  - Trigger event [STH_prodigy.114](https://www.stnewhorizons.org/ai/events/STH_prodigy.114.md)
 - **Otherwise:**
-  - Trigger event [STH_prodigy.117](STH_prodigy.117.md)
+  - Trigger event [STH_prodigy.117](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md)
 
 ### Triggers events
 
-- [Supernova](STH_prodigy.108.md) (`STH_prodigy.108`)
-- [Supernova](STH_prodigy.111.md) (`STH_prodigy.111`)
-- [Supernova](STH_prodigy.114.md) (`STH_prodigy.114`)
-- [Supernova Part II](STH_prodigy.117.md) (`STH_prodigy.117`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.108.md) (`STH_prodigy.108`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.111.md) (`STH_prodigy.111`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.114.md) (`STH_prodigy.114`)
+- [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md) (`STH_prodigy.117`)
 
 ### Flags set
 
@@ -61,26 +61,26 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Supernova](STH_prodigy.105.md) (`STH_prodigy.105`) - via option 1 "Jankom Pog can do it!"
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.105.md) (`STH_prodigy.105`) - via option 1 "Jankom Pog can do it!"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Supernova](STH_prodigy.108.md) (`STH_prodigy.108`) - from option 1
-- [Supernova](STH_prodigy.111.md) (`STH_prodigy.111`) - from option 1
-- [Supernova](STH_prodigy.114.md) (`STH_prodigy.114`) - from option 1
-- [Supernova Part II](STH_prodigy.117.md) (`STH_prodigy.117`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.108.md) (`STH_prodigy.108`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.111.md) (`STH_prodigy.111`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.114.md) (`STH_prodigy.114`) - from option 1
+- [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md) (`STH_prodigy.117`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`); this event is at depth 2.
+Part of a chain of 19 events linked by triggering. Chain start: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`)
-- depth 1: [Supernova](STH_prodigy.105.md) (`STH_prodigy.105`)
-- depth 2: [Jankom Pog to the rescue](STH_prodigy.106.md) (`STH_prodigy.106`) <- **this event**
+- depth 0: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`)
+- depth 1: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.105.md) (`STH_prodigy.105`)
+- depth 2: [Jankom Pog to the rescue](https://www.stnewhorizons.org/ai/events/STH_prodigy.106.md) (`STH_prodigy.106`) <- **this event**
 
 ## Flags set by this event
 
@@ -88,4 +88,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

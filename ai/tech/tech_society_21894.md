@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21894`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21894](https://www.stnewhorizons.org/tech.html?focus=tech_society_21894)
 
 ## Properties
@@ -26,15 +26,15 @@ Linked raw materials, manufacturing and assembly lines dedicated to the creation
 
 All of these must be researched first:
 
-- [Biomechanics](tech_society_12743.md) (`tech_society_12743`)
-- [Slaved Drone Hives](tech_society_12707.md) (`tech_society_12707`)
+- [Biomechanics](https://www.stnewhorizons.org/ai/tech/tech_society_12743.md) (`tech_society_12743`)
+- [Slaved Drone Hives](https://www.stnewhorizons.org/ai/tech/tech_society_12707.md) (`tech_society_12707`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Fourth-Generation CPM Core](tech_society_21901.md) (`tech_society_21901`)
-- [Robotic Paradise](tech_society_12746.md) (`tech_society_12746`)
+- [Fourth-Generation CPM Core](https://www.stnewhorizons.org/ai/tech/tech_society_21901.md) (`tech_society_21901`)
+- [Robotic Paradise](https://www.stnewhorizons.org/ai/tech/tech_society_12746.md) (`tech_society_12746`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [APU Refitting Centre IV](../buildings/building_apu_mustering_4.md) (`building_apu_mustering_4`)
-- [CPM Manufactury IV](../buildings/building_cpm_factory_4.md) (`building_cpm_factory_4`)
+- [APU Refitting Centre IV](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_4.md) (`building_apu_mustering_4`)
+- [CPM Manufactury IV](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_4.md) (`building_cpm_factory_4`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

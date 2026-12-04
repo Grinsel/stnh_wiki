@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12703`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12703](https://www.stnewhorizons.org/tech.html?focus=tech_society_12703)
 
 ## Properties
@@ -26,13 +26,13 @@ Complex and exotic materials which are otherwise found rarely within the natural
 
 All of these must be researched first:
 
-- [Hive Cluster](tech_society_12705.md) (`tech_society_12705`)
+- [Hive Cluster](https://www.stnewhorizons.org/ai/tech/tech_society_12705.md) (`tech_society_12705`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multithreaded Processing Algorithms](tech_society_12704.md) (`tech_society_12704`)
+- [Multithreaded Processing Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_12704.md) (`tech_society_12704`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Fabrication Complex I](../buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`)
+- [Fabrication Complex I](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

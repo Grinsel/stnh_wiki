@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_rational_consensus`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_rational_consensus](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_rational_consensus)
 
 ## Properties
@@ -34,20 +34,20 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Technocracy](../civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
 
 ### Authorities (1)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ## Empires starting with this (3)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Medusan Corporium](../empires/MedusanCorporium.md) (`MedusanCorporium`) - as government
-- [United Congress of Banea](../empires/UnitedCongressOfBanea.md) (`UnitedCongressOfBanea`) - as government
-- [Zakdornian Comity](../empires/ZakdornAlliance.md) (`ZakdornAlliance`) - as government
+- [Medusan Corporium](https://www.stnewhorizons.org/ai/empires/MedusanCorporium.md) (`MedusanCorporium`) - as government
+- [United Congress of Banea](https://www.stnewhorizons.org/ai/empires/UnitedCongressOfBanea.md) (`UnitedCongressOfBanea`) - as government
+- [Zakdornian Comity](https://www.stnewhorizons.org/ai/empires/ZakdornAlliance.md) (`ZakdornAlliance`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

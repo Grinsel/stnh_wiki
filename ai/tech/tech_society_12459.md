@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12459`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12459](https://www.stnewhorizons.org/tech.html?focus=tech_society_12459)
 
 ## Properties
@@ -26,13 +26,13 @@ What if evolution wasn't random? What if it could be guided, as if by machine?
 
 All of these must be researched first:
 
-- [Exotic Materials Labs](tech_society_12458.md) (`tech_society_12458`)
+- [Exotic Materials Labs](https://www.stnewhorizons.org/ai/tech/tech_society_12458.md) (`tech_society_12458`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Zero Gravity Data Archive](tech_society_12460.md) (`tech_society_12460`)
+- [Zero Gravity Data Archive](https://www.stnewhorizons.org/ai/tech/tech_society_12460.md) (`tech_society_12460`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

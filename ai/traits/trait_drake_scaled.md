@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_drake_scaled`
-- **Listed in:** [Traits > Species traits > Ascension traits](index.md)
+- **Listed in:** [Traits > Species traits > Ascension traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.ascension-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_drake_scaled](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_drake_scaled)
 
 ## Description
@@ -26,13 +26,13 @@ This species has the genetic material from a stellar dragon spliced into its DNA
 
 Cannot be combined with:
 
-- [Gaseous Byproducts](trait_lithoid_gaseous_byproducts.md) (`trait_lithoid_gaseous_byproducts`)
-- [Scintillating Skin](trait_lithoid_scintillating.md) (`trait_lithoid_scintillating`)
-- [Volatile Excretions](trait_lithoid_volatile_excretions.md) (`trait_lithoid_volatile_excretions`)
-- [Gaseous Byproducts](trait_advanced_gaseous_byproducts.md) (`trait_advanced_gaseous_byproducts`)
-- [Scintillating Skin](trait_advanced_scintillating.md) (`trait_advanced_scintillating`)
-- [Volatile Excretions](trait_advanced_volatile_excretions.md) (`trait_advanced_volatile_excretions`)
+- [Gaseous Byproducts](https://www.stnewhorizons.org/ai/traits/trait_lithoid_gaseous_byproducts.md) (`trait_lithoid_gaseous_byproducts`)
+- [Scintillating Skin](https://www.stnewhorizons.org/ai/traits/trait_lithoid_scintillating.md) (`trait_lithoid_scintillating`)
+- [Volatile Excretions](https://www.stnewhorizons.org/ai/traits/trait_lithoid_volatile_excretions.md) (`trait_lithoid_volatile_excretions`)
+- [Gaseous Byproducts](https://www.stnewhorizons.org/ai/traits/trait_advanced_gaseous_byproducts.md) (`trait_advanced_gaseous_byproducts`)
+- [Scintillating Skin](https://www.stnewhorizons.org/ai/traits/trait_advanced_scintillating.md) (`trait_advanced_scintillating`)
+- [Volatile Excretions](https://www.stnewhorizons.org/ai/traits/trait_advanced_volatile_excretions.md) (`trait_advanced_volatile_excretions`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

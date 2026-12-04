@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_galactic_408`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_galactic_408](https://www.stnewhorizons.org/tech.html?focus=tech_society_galactic_408)
 
 ## Properties
@@ -26,13 +26,13 @@ With our continued advancement into the understanding of military theory we can 
 
 All of these must be researched first:
 
-- [Global Defense Initiative](tech_society_global_394.md) (`tech_society_global_394`)
+- [Global Defense Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_global_394.md) (`tech_society_global_394`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Combined Arms](tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

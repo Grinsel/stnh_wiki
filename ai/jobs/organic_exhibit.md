@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `organic_exhibit`
-- **Listed in:** [Jobs > bio_trophy](index.md)
+- **Listed in:** [Jobs > bio_trophy](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=organic_exhibit](https://www.stnewhorizons.org/economy.html?tab=jobs&select=organic_exhibit)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +1
-- **Upkeep:** [Food](../resources/food.md) (`food`) -1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +1
+- **Upkeep:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) -1
 
 ## Possible (pre-triggers)
 
@@ -59,4 +59,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

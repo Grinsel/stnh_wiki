@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gorn_mechanics.15`
-- **Listed in:** [Events > STH_gorn_mechanics](groups/sth-gorn-mechanics.md)
+- **Listed in:** [Events > STH_gorn_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-gorn-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gorn_mechanics&selectedEvent=STH_gorn_mechanics.15](https://www.stnewhorizons.org/events.html?namespace=STH_gorn_mechanics&selectedEvent=STH_gorn_mechanics.15)
 
 ## Properties
@@ -34,4 +34,4 @@ Button text key: `STH_gorn_mechanics.15.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

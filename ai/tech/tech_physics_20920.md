@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_20920`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_20920](https://www.stnewhorizons.org/tech.html?focus=tech_physics_20920)
 
 ## Properties
@@ -26,7 +26,7 @@ With the warhead explosive reaction tightly controlled by missile-board micropro
 
 All of these must be researched first:
 
-- [Thermodynamic Yield Control](tech_physics_11560.md) (`tech_physics_11560`)
+- [Thermodynamic Yield Control](https://www.stnewhorizons.org/ai/tech/tech_physics_11560.md) (`tech_physics_11560`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

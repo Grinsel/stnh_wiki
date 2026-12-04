@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terra_nova_event.3`
-- **Listed in:** [Events > STH_terra_nova_event](groups/sth-terra-nova-event.md)
+- **Listed in:** [Events > STH_terra_nova_event](https://www.stnewhorizons.org/ai/events/groups/sth-terra-nova-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&selectedEvent=STH_terra_nova_event.3](https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&selectedEvent=STH_terra_nova_event.3)
 
 ## Properties
@@ -63,42 +63,42 @@ Button text key: `STH_terra_nova_event.3.a`
       - **Modifier:**
         - `factor = 1000`
         - Global flag *"STH_canon_mode_on"* is set
-      - Trigger event [STH_terra_nova_event.4](STH_terra_nova_event.4.md) after 30 days
+      - Trigger event [STH_terra_nova_event.4](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4.md) after 30 days
     - **25:**
-      - Trigger event [STH_terra_nova_event.5](STH_terra_nova_event.5.md) after 30 days
+      - Trigger event [STH_terra_nova_event.5](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5.md) after 30 days
     - **15:**
-      - Trigger event [STH_terra_nova_event.6](STH_terra_nova_event.6.md) after 30 days
+      - Trigger event [STH_terra_nova_event.6](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.6.md) after 30 days
 
 ### Triggers events
 
-- [Terra Nova](STH_terra_nova_event.4.md) (`STH_terra_nova_event.4`)
-- [Terra Nova](STH_terra_nova_event.5.md) (`STH_terra_nova_event.5`)
-- [Terra Nova](STH_terra_nova_event.6.md) (`STH_terra_nova_event.6`)
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4.md) (`STH_terra_nova_event.4`)
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5.md) (`STH_terra_nova_event.5`)
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.6.md) (`STH_terra_nova_event.6`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Terra Nova](STH_terra_nova_event.1.md) (`STH_terra_nova_event.1`) - via option 2 "Assemble an away team."
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.1.md) (`STH_terra_nova_event.1`) - via option 2 "Assemble an away team."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Terra Nova](STH_terra_nova_event.4.md) (`STH_terra_nova_event.4`) - from option 1
-- [Terra Nova](STH_terra_nova_event.5.md) (`STH_terra_nova_event.5`) - from option 1
-- [Terra Nova](STH_terra_nova_event.6.md) (`STH_terra_nova_event.6`) - from option 1
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4.md) (`STH_terra_nova_event.4`) - from option 1
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.5.md) (`STH_terra_nova_event.5`) - from option 1
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.6.md) (`STH_terra_nova_event.6`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Lost Colony](STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`); this event is at depth 2.
+Part of a chain of 19 events linked by triggering. Chain start: [The Lost Colony](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Lost Colony](STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`)
-- depth 1: [Terra Nova](STH_terra_nova_event.1.md) (`STH_terra_nova_event.1`)
-- depth 2: [Terra Nova](STH_terra_nova_event.3.md) (`STH_terra_nova_event.3`) <- **this event**
+- depth 0: [The Lost Colony](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`)
+- depth 1: [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.1.md) (`STH_terra_nova_event.1`)
+- depth 2: [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.3.md) (`STH_terra_nova_event.3`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

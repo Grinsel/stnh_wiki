@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `focus.40`
-- **Listed in:** [Events > focus](groups/focus.md)
+- **Listed in:** [Events > focus](https://www.stnewhorizons.org/ai/events/groups/focus.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=focus&selectedEvent=focus.40](https://www.stnewhorizons.org/events.html?namespace=focus&selectedEvent=focus.40)
 
 ## Properties
@@ -47,4 +47,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

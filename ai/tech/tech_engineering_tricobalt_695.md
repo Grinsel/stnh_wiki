@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_tricobalt_695`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_tricobalt_695](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_tricobalt_695)
 
 ## Properties
@@ -26,13 +26,13 @@ Dicobalt has an atomic mass twice that of regular cobalt, with a multiplicative 
 
 All of these must be researched first:
 
-- [Kemocite Refining](tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
+- [Kemocite Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tricobalt Explosives](tech_engineering_tricolbat_705.md) (`tech_engineering_tricolbat_705`)
+- [Tricobalt Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricolbat_705.md) (`tech_engineering_tricolbat_705`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Dicobalt Charge](../components/TORPEDO_A_TRICOBALT_TORPEDO_1.md) (`TORPEDO_A_TRICOBALT_TORPEDO_1`)
-- [Light Dicobalt Charge](../components/TORPEDO_B_TRICOBALT_TORPEDO_1.md) (`TORPEDO_B_TRICOBALT_TORPEDO_1`)
-- [Medium Dicobalt Charge](../components/TORPEDO_C_TRICOBALT_TORPEDO_1.md) (`TORPEDO_C_TRICOBALT_TORPEDO_1`)
-- [Heavy Dicobalt Charge](../components/TORPEDO_D_TRICOBALT_TORPEDO_1.md) (`TORPEDO_D_TRICOBALT_TORPEDO_1`)
-- [Very Heavy Dicobalt Charge](../components/TORPEDO_E_TRICOBALT_TORPEDO_1.md) (`TORPEDO_E_TRICOBALT_TORPEDO_1`)
+- [Miniaturised Dicobalt Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_1.md) (`TORPEDO_A_TRICOBALT_TORPEDO_1`)
+- [Light Dicobalt Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_B_TRICOBALT_TORPEDO_1.md) (`TORPEDO_B_TRICOBALT_TORPEDO_1`)
+- [Medium Dicobalt Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_C_TRICOBALT_TORPEDO_1.md) (`TORPEDO_C_TRICOBALT_TORPEDO_1`)
+- [Heavy Dicobalt Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_1.md) (`TORPEDO_D_TRICOBALT_TORPEDO_1`)
+- [Very Heavy Dicobalt Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_E_TRICOBALT_TORPEDO_1.md) (`TORPEDO_E_TRICOBALT_TORPEDO_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

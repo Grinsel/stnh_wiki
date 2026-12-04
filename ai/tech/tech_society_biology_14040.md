@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_14040`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_14040](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_14040)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [The Mutating Death](tech_engineering_undine_infest.md) (`tech_engineering_undine_infest`)
+- [The Mutating Death](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_infest.md) (`tech_engineering_undine_infest`)
 
 ## Effects
 
@@ -59,12 +59,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Undine Infestation Chamber II](../buildings/building_infestation_chamber_2.md) (`building_infestation_chamber_2`)
+- [Undine Infestation Chamber II](https://www.stnewhorizons.org/ai/buildings/building_infestation_chamber_2.md) (`building_infestation_chamber_2`)
 
 ### Edicts (1)
 
-- [Fleet Spawn Drive](../edicts/edict_undine_conscription_campaign.md) (`edict_undine_conscription_campaign`)
+- [Fleet Spawn Drive](https://www.stnewhorizons.org/ai/edicts/edict_undine_conscription_campaign.md) (`edict_undine_conscription_campaign`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

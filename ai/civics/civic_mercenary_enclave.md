@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_mercenary_enclave`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_mercenary_enclave](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_mercenary_enclave)
 
 ## Properties
@@ -44,8 +44,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Mercenary Enclave](../governments/gov_mercenary_enclave.md) (`gov_mercenary_enclave`) - in: requirements
+- [Mercenary Enclave](https://www.stnewhorizons.org/ai/governments/gov_mercenary_enclave.md) (`gov_mercenary_enclave`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

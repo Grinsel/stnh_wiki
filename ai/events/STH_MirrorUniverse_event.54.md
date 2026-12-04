@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.54`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.54](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.54)
 
 ## Properties
@@ -37,23 +37,23 @@ Button text key: `STH_MirrorUniverse_event.54.a`
 
 Events that fire this event:
 
-- [Rebellion Crushed](STH_MirrorUniverse_event.40.md) (`STH_MirrorUniverse_event.40`) - via option 1 "Victory is ours!"
-- [Bright Future Ahead](STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`) - via option 1 "Good times ahead!"
-- [New Leadership](STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`) - via option 1 "Good times ahead!"
+- [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.md) (`STH_MirrorUniverse_event.40`) - via option 1 "Victory is ours!"
+- [Bright Future Ahead](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`) - via option 1 "Good times ahead!"
+- [New Leadership](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`) - via option 1 "Good times ahead!"
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Future Imperfect](STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [Future Imperfect](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Future Imperfect](STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`)
-- depth 1: [Crush the Rebellion](STH_MirrorUniverse_event.39.md) (`STH_MirrorUniverse_event.39`)
-- depth 1: [Bright Future Ahead](STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`)
-- depth 2: [The Mirror Darkens](STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`) <- **this event**
-- depth 3: [Rebellion Crushed](STH_MirrorUniverse_event.40.md) (`STH_MirrorUniverse_event.40`)
-- depth 3: [New Leadership](STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`)
+- depth 0: [Future Imperfect](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.38.md) (`STH_MirrorUniverse_event.38`)
+- depth 1: [Crush the Rebellion](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.39.md) (`STH_MirrorUniverse_event.39`)
+- depth 1: [Bright Future Ahead](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.43.md) (`STH_MirrorUniverse_event.43`)
+- depth 2: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.54.md) (`STH_MirrorUniverse_event.54`) <- **this event**
+- depth 3: [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.40.md) (`STH_MirrorUniverse_event.40`)
+- depth 3: [New Leadership](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.46.md) (`STH_MirrorUniverse_event.46`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

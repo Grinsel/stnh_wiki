@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_battleships`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_battleships](https://www.stnewhorizons.org/tech.html?focus=tech_battleships)
 
 ## Properties
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Traits (1)
 
-- [Battleship Production Focus](../traits/trait_ruler_battleship_focus.md) (`trait_ruler_battleship_focus`)
+- [Battleship Production Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_battleship_focus.md) (`trait_ruler_battleship_focus`)
 
 ### Ship types (1)
 
-- [Ancient Battleship](../ships/battleship.md) (`battleship`)
+- [Ancient Battleship](https://www.stnewhorizons.org/ai/ships/battleship.md) (`battleship`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

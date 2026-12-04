@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_882`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_882](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_882)
 
 ## Properties
@@ -26,7 +26,7 @@ The fixed barrels of previous cannons can be replaced with a set of rotating bar
 
 All of these must be researched first:
 
-- [Modulated Tetryonic Tri-Cannon](tech_physics_particles_880.md) (`tech_physics_particles_880`)
+- [Modulated Tetryonic Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_880.md) (`tech_physics_particles_880`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Modulated Tetryonic Cannon IV](../components/LARGE_MODULATED_TETRYON_4.md) (`LARGE_MODULATED_TETRYON_4`)
-- [Medium Modulated Tetryonic Cannon IV](../components/MEDIUM_MODULATED_TETRYON_4.md) (`MEDIUM_MODULATED_TETRYON_4`)
-- [Light Modulated Tetryonic Cannon IV](../components/SMALL_MODULATED_TETRYON_4.md) (`SMALL_MODULATED_TETRYON_4`)
+- [Heavy Modulated Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_4.md) (`LARGE_MODULATED_TETRYON_4`)
+- [Medium Modulated Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_4.md) (`MEDIUM_MODULATED_TETRYON_4`)
+- [Light Modulated Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_TETRYON_4.md) (`SMALL_MODULATED_TETRYON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

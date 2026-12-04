@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.13`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.13](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.13)
 
 ## Properties
@@ -25,7 +25,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Is AI-controlled
   - **Then do:**
-    - Trigger event [STH_galactic_war.16](STH_galactic_war.16.md) after 10 days (random delay up to 5 days)
+    - Trigger event [STH_galactic_war.16](https://www.stnewhorizons.org/ai/events/STH_galactic_war.16.md) after 10 days (random delay up to 5 days)
     - **Pick a random owned planet:**
       - **Where:**
         - Is a colony
@@ -41,32 +41,32 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
-    - Trigger event [STH_galactic_war.14](STH_galactic_war.14.md) after 10 days (random delay up to 5 days)
+    - Trigger event [STH_galactic_war.14](https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.md) after 10 days (random delay up to 5 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`) - via option 1 "Plan a small operation.", option 2 "Plan a medium operation.", option 3 "Plan a large operation.", option 4 "Plan an operation."
+- [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`) - via option 1 "Plan a small operation.", option 2 "Plan a medium operation.", option 3 "Plan a large operation.", option 4 "Plan an operation."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](STH_galactic_war.14.md) (`STH_galactic_war.14`) - from the event's own effects (not a specific option)
-- [Starbase over \[bw_ufp_planet_target_02.GetName\] sabotaged!](STH_galactic_war.16.md) (`STH_galactic_war.16`) - from the event's own effects (not a specific option)
+- [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.md) (`STH_galactic_war.14`) - from the event's own effects (not a specific option)
+- [Starbase over \[bw_ufp_planet_target_02.GetName\] sabotaged!](https://www.stnewhorizons.org/ai/events/STH_galactic_war.16.md) (`STH_galactic_war.16`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](STH_galactic_war.10.md); this event is at depth 3.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_galactic_war.10`](STH_galactic_war.10.md)
-- depth 1: [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`)
-- depth 2: [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`)
-- depth 3: [`STH_galactic_war.13`](STH_galactic_war.13.md) <- **this event**
+- depth 0: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md)
+- depth 1: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`)
+- depth 2: [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`)
+- depth 3: [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_species.3`
-- **Listed in:** [Events > sth_species](groups/sth-species.md)
+- **Listed in:** [Events > sth_species](https://www.stnewhorizons.org/ai/events/groups/sth-species.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.3](https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.3)
 
 ## Properties
@@ -234,26 +234,26 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`sth_species.1`](sth_species.1.md) - via its own effects (not a specific option)
-- [`sth_species.999`](sth_species.999.md) - via its own effects (not a specific option)
+- [`sth_species.1`](https://www.stnewhorizons.org/ai/events/sth_species.1.md) - via its own effects (not a specific option)
+- [`sth_species.999`](https://www.stnewhorizons.org/ai/events/sth_species.999.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`sth_species.1`](sth_species.1.md); this event is at depth 1.
+Part of a chain of 10 events linked by triggering. Chain start: [`sth_species.1`](https://www.stnewhorizons.org/ai/events/sth_species.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_species.1`](sth_species.1.md)
-- depth 1: [`sth_species.2`](sth_species.2.md)
-- depth 1: [`sth_species.3`](sth_species.3.md) <- **this event**
-- depth 1: [`sth_species.4`](sth_species.4.md)
-- depth 1: [`sth_species.5`](sth_species.5.md)
-- depth 1: [`sth_species.6`](sth_species.6.md)
-- depth 1: [`sth_species.7`](sth_species.7.md)
-- depth 1: [`sth_species.8`](sth_species.8.md)
-- depth 1: [`sth_species.9`](sth_species.9.md)
-- depth 2: [`sth_species.999`](sth_species.999.md)
+- depth 0: [`sth_species.1`](https://www.stnewhorizons.org/ai/events/sth_species.1.md)
+- depth 1: [`sth_species.2`](https://www.stnewhorizons.org/ai/events/sth_species.2.md)
+- depth 1: [`sth_species.3`](https://www.stnewhorizons.org/ai/events/sth_species.3.md) <- **this event**
+- depth 1: [`sth_species.4`](https://www.stnewhorizons.org/ai/events/sth_species.4.md)
+- depth 1: [`sth_species.5`](https://www.stnewhorizons.org/ai/events/sth_species.5.md)
+- depth 1: [`sth_species.6`](https://www.stnewhorizons.org/ai/events/sth_species.6.md)
+- depth 1: [`sth_species.7`](https://www.stnewhorizons.org/ai/events/sth_species.7.md)
+- depth 1: [`sth_species.8`](https://www.stnewhorizons.org/ai/events/sth_species.8.md)
+- depth 1: [`sth_species.9`](https://www.stnewhorizons.org/ai/events/sth_species.9.md)
+- depth 2: [`sth_species.999`](https://www.stnewhorizons.org/ai/events/sth_species.999.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

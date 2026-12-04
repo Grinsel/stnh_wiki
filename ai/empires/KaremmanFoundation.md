@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KaremmanFoundation`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KaremmanFoundation](https://www.stnewhorizons.org/empires.html?tab=empires&select=KaremmanFoundation)
 
 ## Overview
@@ -26,8 +26,8 @@ Despite all of that, they have developed a vibrant economic empire built on long
 
 ## Info
 
-- **Authority:** [Corporate](../authorities/auth_corporate.md) (`auth_corporate`)
-- **Government:** [Mercantile Foundation](../governments/gov_karemman_foundation.md) (`gov_karemman_foundation`)
+- **Authority:** [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`)
+- **Government:** [Mercantile Foundation](https://www.stnewhorizons.org/ai/governments/gov_karemman_foundation.md) (`gov_karemman_foundation`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Ship Prefix:** KFV
 - **Culture:** `karemma_01`
@@ -43,8 +43,8 @@ Despite all of that, they have developed a vibrant economic empire built on long
 
 ## Civics
 
-- [Brand Loyalty](../civics/civic_brand_loyalty.md) (`civic_brand_loyalty`)
-- [Ethical Trading](../civics/civic_megacorp_ethical_trading.md) (`civic_megacorp_ethical_trading`)
+- [Brand Loyalty](https://www.stnewhorizons.org/ai/civics/civic_brand_loyalty.md) (`civic_brand_loyalty`)
+- [Ethical Trading](https://www.stnewhorizons.org/ai/civics/civic_megacorp_ethical_trading.md) (`civic_megacorp_ethical_trading`)
 
 ## Species
 
@@ -66,8 +66,8 @@ Resolved:
 
 ### Species traits (2)
 
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

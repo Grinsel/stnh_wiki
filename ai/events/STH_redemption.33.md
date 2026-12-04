@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.33`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.33](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.33)
 
 ## Properties
@@ -43,7 +43,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.36](STH_redemption.36.md) after 5 days
+  - Trigger event [STH_redemption.36](https://www.stnewhorizons.org/ai/events/STH_redemption.36.md) after 5 days
 
 ## Options (4)
 
@@ -78,11 +78,11 @@ Button text key: `STH_redemption.33.c`
 
 - Discomendation House Mogh: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_redemption.38](STH_redemption.38.md) after 2 days
+  - Trigger event [STH_redemption.38](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) after 2 days
 
 ### Triggers events
 
-- [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`)
 
 ## Option 4 of 4: Expose the House of Duras.
 
@@ -90,38 +90,38 @@ Button text key: `STH_redemption.33.d`
 
 ### Effects
 
-- Trigger event [STH_redemption.56](STH_redemption.56.md) after 10 days
+- Trigger event [STH_redemption.56](https://www.stnewhorizons.org/ai/events/STH_redemption.56.md) after 10 days
 
 ### Triggers events
 
-- [Klingon Civil War](STH_redemption.56.md) (`STH_redemption.56`)
+- [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.56.md) (`STH_redemption.56`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Worf Emerges Victorious](STH_redemption.31.md) (`STH_redemption.31`) - via option 1 "Duras is Dead."
+- [Worf Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.31.md) (`STH_redemption.31`) - via option 1 "Duras is Dead."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Duras Dead](STH_redemption.36.md) (`STH_redemption.36`) - from the event's own effects (not a specific option)
-- [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`) - from option 3
-- [Klingon Civil War](STH_redemption.56.md) (`STH_redemption.56`) - from option 4
+- [Duras Dead](https://www.stnewhorizons.org/ai/events/STH_redemption.36.md) (`STH_redemption.36`) - from the event's own effects (not a specific option)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`) - from option 3
+- [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.56.md) (`STH_redemption.56`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 4.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`)
-- depth 3: [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`)
-- depth 4: [Discommendation](STH_redemption.33.md) (`STH_redemption.33`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`)
+- depth 3: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`)
+- depth 4: [Discommendation](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md) (`STH_redemption.33`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

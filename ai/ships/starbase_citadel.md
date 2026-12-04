@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `starbase_citadel`
-- **Listed in:** [Ship types > Starbase](groups/starbase.md)
+- **Listed in:** [Ship types > Starbase](https://www.stnewhorizons.org/ai/ships/groups/starbase.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_citadel](https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_citadel)
 
 ## Properties
@@ -31,7 +31,7 @@
 
 Technologies required to build this ship type:
 
-- [Advanced Starbase Construction Methods](../tech/tech_starbase_5.md) (`tech_starbase_5`)
+- [Advanced Starbase Construction Methods](https://www.stnewhorizons.org/ai/tech/tech_starbase_5.md) (`tech_starbase_5`)
 
 ## Resources
 
@@ -72,4 +72,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

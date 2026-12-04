@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01666`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01666](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01666)
 
 ## Properties
@@ -26,8 +26,8 @@ Phasers and plasma weapons work on different principles. Attempting to combine t
 
 All of these must be researched first:
 
-- [Co-Variant Reinforced Phaser](tech_physics_01637.md) (`tech_physics_01637`)
-- [Co-Variant Pulse](tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
+- [Co-Variant Reinforced Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01637.md) (`tech_physics_01637`)
+- [Co-Variant Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
 
 ## Leads to
 
@@ -47,10 +47,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Very Heavy Co-Variant Hull-Breacher Phasers IV](../components/EXTRA_LARGE_PLASMA_PHASER_4.md) (`EXTRA_LARGE_PLASMA_PHASER_4`)
-- [Heavy Co-Variant Hull-Breacher Phasers IV](../components/LARGE_PLASMA_PHASER_4.md) (`LARGE_PLASMA_PHASER_4`)
-- [Medium Co-Variant Hull-Breacher Phasers IV](../components/MEDIUM_PLASMA_PHASER_4.md) (`MEDIUM_PLASMA_PHASER_4`)
+- [Very Heavy Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_4.md) (`EXTRA_LARGE_PLASMA_PHASER_4`)
+- [Heavy Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_4.md) (`LARGE_PLASMA_PHASER_4`)
+- [Medium Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_4.md) (`MEDIUM_PLASMA_PHASER_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

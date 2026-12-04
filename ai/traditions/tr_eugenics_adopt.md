@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_eugenics_adopt`
-- **Listed in:** [Traditions > Eugenic Traditions](index.md)
+- **Listed in:** [Traditions > Eugenic Traditions](https://www.stnewhorizons.org/ai/traditions/groups/eugenic-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_eugenics_adopt](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_eugenics_adopt)
 
 ## Properties
@@ -35,14 +35,14 @@ Replacement versions of this tradition for empires matching the trigger:
 
 The whole tree:
 
-- Adoption bonus: [Eugenic Traditions](tr_eugenics_adopt.md) (`tr_eugenics_adopt`)
-- Level 1: [Eugenics Labs](tr_eugenics_1.md) (`tr_eugenics_1`)
-- Level 1: [Biological Mastery](tr_eugenics_3.md) (`tr_eugenics_3`)
-- Level 2: [The evolution of man](tr_eugenics_2.md) (`tr_eugenics_2`) - after Eugenics Labs
-- Level 2: [In our genes](tr_eugenics_4.md) (`tr_eugenics_4`) - after Biological Mastery
-- Level 2: [Mind, body and soul](tr_eugenics_5.md) (`tr_eugenics_5`) - after Biological Mastery
-- Completion bonus: [Eugenics Traditions Finished](tr_eugenics_finish.md) (`tr_eugenics_finish`)
+- Adoption bonus: [Eugenic Traditions](https://www.stnewhorizons.org/ai/traditions/tr_eugenics_adopt.md) (`tr_eugenics_adopt`)
+- Level 1: [Eugenics Labs](https://www.stnewhorizons.org/ai/traditions/tr_eugenics_1.md) (`tr_eugenics_1`)
+- Level 1: [Biological Mastery](https://www.stnewhorizons.org/ai/traditions/tr_eugenics_3.md) (`tr_eugenics_3`)
+- Level 2: [The evolution of man](https://www.stnewhorizons.org/ai/traditions/tr_eugenics_2.md) (`tr_eugenics_2`) - after Eugenics Labs
+- Level 2: [In our genes](https://www.stnewhorizons.org/ai/traditions/tr_eugenics_4.md) (`tr_eugenics_4`) - after Biological Mastery
+- Level 2: [Mind, body and soul](https://www.stnewhorizons.org/ai/traditions/tr_eugenics_5.md) (`tr_eugenics_5`) - after Biological Mastery
+- Completion bonus: [Eugenics Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_eugenics_finish.md) (`tr_eugenics_finish`)
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_torpedo_3`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_torpedo_3](https://www.stnewhorizons.org/tech.html?focus=tech_undine_torpedo_3)
 
 ## Properties
@@ -26,13 +26,13 @@ Increasing the density of the Bio Mass before infusing creates a purer form of t
 
 All of these must be researched first:
 
-- [Charged Bio Torpedo](tech_undine_torpedo_2.md) (`tech_undine_torpedo_2`)
+- [Charged Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_2.md) (`tech_undine_torpedo_2`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [InterPhased Bio Torpedo](tech_undine_torpedo_4.md) (`tech_undine_torpedo_4`)
+- [InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_4.md) (`tech_undine_torpedo_4`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised High Density Bio Torpedo](../components/TORPEDO_A_UNDINE_TORPEDO_3.md) (`TORPEDO_A_UNDINE_TORPEDO_3`)
-- [Light High Density Bio Torpedo](../components/TORPEDO_B_UNDINE_TORPEDO_3.md) (`TORPEDO_B_UNDINE_TORPEDO_3`)
-- [Medium High Density Bio Torpedo](../components/TORPEDO_C_UNDINE_TORPEDO_3.md) (`TORPEDO_C_UNDINE_TORPEDO_3`)
-- [Heavy High Density Bio Torpedo](../components/TORPEDO_D_UNDINE_TORPEDO_3.md) (`TORPEDO_D_UNDINE_TORPEDO_3`)
-- [Very Heavy High Density Bio Torpedo](../components/TORPEDO_E_UNDINE_TORPEDO_3.md) (`TORPEDO_E_UNDINE_TORPEDO_3`)
+- [Miniaturised High Density Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_UNDINE_TORPEDO_3.md) (`TORPEDO_A_UNDINE_TORPEDO_3`)
+- [Light High Density Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_3.md) (`TORPEDO_B_UNDINE_TORPEDO_3`)
+- [Medium High Density Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_UNDINE_TORPEDO_3.md) (`TORPEDO_C_UNDINE_TORPEDO_3`)
+- [Heavy High Density Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_UNDINE_TORPEDO_3.md) (`TORPEDO_D_UNDINE_TORPEDO_3`)
+- [Very Heavy High Density Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_UNDINE_TORPEDO_3.md) (`TORPEDO_E_UNDINE_TORPEDO_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

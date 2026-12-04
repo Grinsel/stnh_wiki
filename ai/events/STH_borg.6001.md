@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.6001`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6001](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6001)
 
 ## Properties
@@ -94,24 +94,24 @@ Button text key: `STH_borg.6001.a`
 - **Then do:**
   - **Target "borg invaded ship":**
     - Destroy Ship: THIS
-  - Trigger event [STH_borg.60021](STH_borg.60021.md) after 30 days (random delay up to 10 days)
+  - Trigger event [STH_borg.60021](https://www.stnewhorizons.org/ai/events/STH_borg.60021.md) after 30 days (random delay up to 10 days)
 - **Otherwise, if:**
   - **Target "borg invaded ship":**
     - Is Medium Ship Size: **yes**
 - **Then do:**
   - **Target "borg invaded ship":**
     - Destroy Ship: THIS
-  - Trigger event [STH_borg.60020](STH_borg.60020.md) after 30 days (random delay up to 10 days)
+  - Trigger event [STH_borg.60020](https://www.stnewhorizons.org/ai/events/STH_borg.60020.md) after 30 days (random delay up to 10 days)
 - **Otherwise:**
   - **Target "borg invaded ship":**
     - Destroy Ship: THIS
-  - Trigger event [STH_borg.6002](STH_borg.6002.md) after 30 days (random delay up to 10 days)
+  - Trigger event [STH_borg.6002](https://www.stnewhorizons.org/ai/events/STH_borg.6002.md) after 30 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Vessel has been assimilated](STH_borg.6002.md) (`STH_borg.6002`)
-- [Vessel has been assimilated](STH_borg.60020.md) (`STH_borg.60020`)
-- [Vessel has been assimilated](STH_borg.60021.md) (`STH_borg.60021`)
+- [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.6002.md) (`STH_borg.6002`)
+- [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60020.md) (`STH_borg.60020`)
+- [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60021.md) (`STH_borg.60021`)
 
 ## Option 2 of 8: Disassemble the vessel.
 
@@ -264,11 +264,11 @@ OR = {
 
 ### Effects
 
-- Trigger event [STH_borg.6009](STH_borg.6009.md)
+- Trigger event [STH_borg.6009](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ### Triggers events
 
-- [`STH_borg.6009`](STH_borg.6009.md)
+- [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ## Option 5 of 8: Continue construction of new Cube. Completion draws near.
 
@@ -342,11 +342,11 @@ NOT = {
 
 ### Effects
 
-- Trigger event [STH_borg.6009](STH_borg.6009.md)
+- Trigger event [STH_borg.6009](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ### Triggers events
 
-- [`STH_borg.6009`](STH_borg.6009.md)
+- [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ## Option 6 of 8: Continue construction of new Cube.
 
@@ -428,11 +428,11 @@ NOT = {
 
 ### Effects
 
-- Trigger event [STH_borg.6009](STH_borg.6009.md)
+- Trigger event [STH_borg.6009](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ### Triggers events
 
-- [`STH_borg.6009`](STH_borg.6009.md)
+- [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ## Option 7 of 8: Prepare for construction of a Cube.
 
@@ -510,11 +510,11 @@ NOT = {
 
 ### Effects
 
-- Trigger event [STH_borg.6009](STH_borg.6009.md)
+- Trigger event [STH_borg.6009](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ### Triggers events
 
-- [`STH_borg.6009`](STH_borg.6009.md)
+- [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ## Option 8 of 8: Prepare for construction of a Cube.
 
@@ -529,45 +529,45 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_borg.6009](STH_borg.6009.md)
+- Trigger event [STH_borg.6009](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ### Triggers events
 
-- [`STH_borg.6009`](STH_borg.6009.md)
+- [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [\[This.GetName\] Under Assimilation](STH_borg.7051.md) (`STH_borg.7051`) - via option 1 "Engage Assimilation Directive."
-- [`sth_borg_situation.20`](sth_borg_situation.20.md) - via its own effects (not a specific option)
+- [\[This.GetName\] Under Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.7051.md) (`STH_borg.7051`) - via option 1 "Engage Assimilation Directive."
+- [`sth_borg_situation.20`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Vessel has been assimilated](STH_borg.6002.md) (`STH_borg.6002`) - from option 1
-- [`STH_borg.6009`](STH_borg.6009.md) - from option 4, option 5, option 6, option 7, option 8
-- [Vessel has been assimilated](STH_borg.60020.md) (`STH_borg.60020`) - from option 1
-- [Vessel has been assimilated](STH_borg.60021.md) (`STH_borg.60021`) - from option 1
+- [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.6002.md) (`STH_borg.6002`) - from option 1
+- [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md) - from option 4, option 5, option 6, option 7, option 8
+- [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60020.md) (`STH_borg.60020`) - from option 1
+- [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60021.md) (`STH_borg.60021`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`sth_borg_situation.20`](sth_borg_situation.20.md); this event is at depth 1.
+Part of a chain of 10 events linked by triggering. Chain start: [`sth_borg_situation.20`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_borg_situation.20`](sth_borg_situation.20.md)
-- depth 1: [Hostile vessel captured](STH_borg.6001.md) (`STH_borg.6001`) <- **this event**
-- depth 2: [Vessel has been assimilated](STH_borg.6002.md) (`STH_borg.6002`)
-- depth 2: [Vessel has been assimilated](STH_borg.60020.md) (`STH_borg.60020`)
-- depth 2: [Vessel has been assimilated](STH_borg.60021.md) (`STH_borg.60021`)
-- depth 2: [`STH_borg.6009`](STH_borg.6009.md)
-- depth 3: [Cube ready for deployment](STH_borg.6004.md) (`STH_borg.6004`)
-- depth 2: [\[This.GetName\] Under Assimilation](STH_borg.7051.md) (`STH_borg.7051`)
-- depth 3: [`STH_borg.7050`](STH_borg.7050.md)
-- depth 3: [\[This.GetName\] Destroyed](STH_borg.7052.md) (`STH_borg.7052`)
+- depth 0: [`sth_borg_situation.20`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.20.md)
+- depth 1: [Hostile vessel captured](https://www.stnewhorizons.org/ai/events/STH_borg.6001.md) (`STH_borg.6001`) <- **this event**
+- depth 2: [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.6002.md) (`STH_borg.6002`)
+- depth 2: [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60020.md) (`STH_borg.60020`)
+- depth 2: [Vessel has been assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.60021.md) (`STH_borg.60021`)
+- depth 2: [`STH_borg.6009`](https://www.stnewhorizons.org/ai/events/STH_borg.6009.md)
+- depth 3: [Cube ready for deployment](https://www.stnewhorizons.org/ai/events/STH_borg.6004.md) (`STH_borg.6004`)
+- depth 2: [\[This.GetName\] Under Assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.7051.md) (`STH_borg.7051`)
+- depth 3: [`STH_borg.7050`](https://www.stnewhorizons.org/ai/events/STH_borg.7050.md)
+- depth 3: [\[This.GetName\] Destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.7052.md) (`STH_borg.7052`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

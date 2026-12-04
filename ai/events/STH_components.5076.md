@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.5076`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.5076](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.5076)
 
 ## Properties
@@ -101,9 +101,9 @@ Executed as soon as the event fires, before the player picks an option:
           - Is Sth Flagship Shadow Actor: **yes**
       - **Then do:**
         - Gain Unity +75, Influence +5
-      - Trigger event [STH_components.5077](STH_components.5077.md)
+      - Trigger event [STH_components.5077](https://www.stnewhorizons.org/ai/events/STH_components.5077.md)
   - **The owner:**
-    - Trigger event [STH_components.5078](STH_components.5078.md)
+    - Trigger event [STH_components.5078](https://www.stnewhorizons.org/ai/events/STH_components.5078.md)
 
 ## Triggered by On-Actions
 
@@ -115,18 +115,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Diplomatic Mission Complete](STH_components.5077.md) (`STH_components.5077`) - from the event's own effects (not a specific option)
-- [Flagship Diplomatic Visit](STH_components.5078.md) (`STH_components.5078`) - from the event's own effects (not a specific option)
+- [Diplomatic Mission Complete](https://www.stnewhorizons.org/ai/events/STH_components.5077.md) (`STH_components.5077`) - from the event's own effects (not a specific option)
+- [Flagship Diplomatic Visit](https://www.stnewhorizons.org/ai/events/STH_components.5078.md) (`STH_components.5078`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.5076`](STH_components.5076.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.5076`](https://www.stnewhorizons.org/ai/events/STH_components.5076.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_components.5076`](STH_components.5076.md) <- **this event**
-- depth 1: [Diplomatic Mission Complete](STH_components.5077.md) (`STH_components.5077`)
-- depth 1: [Flagship Diplomatic Visit](STH_components.5078.md) (`STH_components.5078`)
+- depth 0: [`STH_components.5076`](https://www.stnewhorizons.org/ai/events/STH_components.5076.md) <- **this event**
+- depth 1: [Diplomatic Mission Complete](https://www.stnewhorizons.org/ai/events/STH_components.5077.md) (`STH_components.5077`)
+- depth 1: [Flagship Diplomatic Visit](https://www.stnewhorizons.org/ai/events/STH_components.5078.md) (`STH_components.5078`)
 
 ## Flags set by this event
 
@@ -134,4 +134,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

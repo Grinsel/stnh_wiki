@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_ark_basic`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_ark_basic](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_ark_basic)
 
 ## Properties
@@ -19,7 +19,7 @@ These decks of the arkship are currently used for housing, but could be develope
 
 All of these technologies must be researched before the district becomes available:
 
-- [Industrial Agriculture](../tech/tech_industrial_farming.md) (`tech_industrial_farming`)
+- [Industrial Agriculture](https://www.stnewhorizons.org/ai/tech/tech_industrial_farming.md) (`tech_industrial_farming`)
 
 ## Resources
 
@@ -35,7 +35,7 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -53,4 +53,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

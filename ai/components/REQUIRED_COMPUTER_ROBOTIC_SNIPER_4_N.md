@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_ROBOTIC_SNIPER_4_N`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_4_N](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_4_N)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [High Capacity AI Node](../tech/tech_physics_11045.md) (`tech_physics_11045`)
+- [High Capacity AI Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11045.md) (`tech_physics_11045`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-18 Distributed AI Core V](REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N`)
-- **Upgraded from:** [Type-18 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_N`)
-- **Upgrade path from here:** Type-18 High Capacity AI Core IV -> [Type-18 Distributed AI Core V](REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N`) -> [Type-18 Entangled AI Core VI](REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_N`) -> [Type-18 Full Entangled AI Core VII](REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_N`)
+- **Upgrades to:** [Type-18 Distributed AI Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N`)
+- **Upgraded from:** [Type-18 Central AI Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_3_N`)
+- **Upgrade path from here:** Type-18 High Capacity AI Core IV -> [Type-18 Distributed AI Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_5_N`) -> [Type-18 Entangled AI Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_6_N`) -> [Type-18 Full Entangled AI Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_N.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_7_N`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

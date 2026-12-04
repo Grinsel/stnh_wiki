@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21812`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21812](https://www.stnewhorizons.org/tech.html?focus=tech_society_21812)
 
 ## Properties
@@ -26,9 +26,9 @@ The transformation of a world by the Borg into an assimilated nightmare requires
 
 All of these must be researched first:
 
-- [Interstellar Health Organisation](tech_society_intergalactic_499.md) (`tech_society_intergalactic_499`)
-- [Drone Reprogramming Regime](tech_deassimilate_1.md) (`tech_deassimilate_1`)
-- [Terraforming](tech_terraforming_base_1.md) (`tech_terraforming_base_1`)
+- [Interstellar Health Organisation](https://www.stnewhorizons.org/ai/tech/tech_society_intergalactic_499.md) (`tech_society_intergalactic_499`)
+- [Drone Reprogramming Regime](https://www.stnewhorizons.org/ai/tech/tech_deassimilate_1.md) (`tech_deassimilate_1`)
+- [Terraforming](https://www.stnewhorizons.org/ai/tech/tech_terraforming_base_1.md) (`tech_terraforming_base_1`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

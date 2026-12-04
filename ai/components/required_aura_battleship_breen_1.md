@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_battleship_breen_1`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_breen_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_breen_1)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Energy Dissipator](../tech/tech_physics_energy_134.md) (`tech_physics_energy_134`)
+- [Energy Dissipator](https://www.stnewhorizons.org/ai/tech/tech_physics_energy_134.md) (`tech_physics_energy_134`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Enhanced Energy Dissipator II](required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`)
-- **Upgrade path from here:** Breen Energy Dissipator -> [Enhanced Energy Dissipator II](required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`) -> [Enhanced Energy Dissipator III](required_aura_battleship_breen_3.md) (`required_aura_battleship_breen_3`) -> [Hyper-Spatial Energy Dissipator](required_aura_battleship_breen_4.md) (`required_aura_battleship_breen_4`)
+- **Upgrades to:** [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`)
+- **Upgrade path from here:** Breen Energy Dissipator -> [Enhanced Energy Dissipator II](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_2.md) (`required_aura_battleship_breen_2`) -> [Enhanced Energy Dissipator III](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_3.md) (`required_aura_battleship_breen_3`) -> [Hyper-Spatial Energy Dissipator](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_4.md) (`required_aura_battleship_breen_4`)
 
 ## Same component set
 
@@ -58,4 +58,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

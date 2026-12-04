@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_BIO_5_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BIO_5_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BIO_5_L)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Temporary Fluidic Space Gate](../tech/tech_physics_01346.md) (`tech_physics_01346`)
+- [Temporary Fluidic Space Gate](https://www.stnewhorizons.org/ai/tech/tech_physics_01346.md) (`tech_physics_01346`)
 
 ## Resources
 
@@ -58,9 +58,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Rapid Fluidic Space Shunt](REQUIRED_WARP_BIO_6_L.md) (`REQUIRED_WARP_BIO_6_L`)
-- **Upgraded from:** [Type-14 Extradimensional Drive](REQUIRED_WARP_BIO_4_L.md) (`REQUIRED_WARP_BIO_4_L`)
-- **Upgrade path from here:** Type-14 Fluidic Space Shunt -> [Type-14 Rapid Fluidic Space Shunt](REQUIRED_WARP_BIO_6_L.md) (`REQUIRED_WARP_BIO_6_L`) -> [Type-14 Extra Rapid Fluidic Space Shunt](REQUIRED_WARP_BIO_7_L.md) (`REQUIRED_WARP_BIO_7_L`) -> [Type-14 Oscillating Fluidic Space Shunt](REQUIRED_WARP_BIO_8_L.md) (`REQUIRED_WARP_BIO_8_L`) -> [Type-14 Experimental Fluidic Space Shunt](REQUIRED_WARP_BIO_9_L.md) (`REQUIRED_WARP_BIO_9_L`)
+- **Upgrades to:** [Type-14 Rapid Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_6_L.md) (`REQUIRED_WARP_BIO_6_L`)
+- **Upgraded from:** [Type-14 Extradimensional Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_4_L.md) (`REQUIRED_WARP_BIO_4_L`)
+- **Upgrade path from here:** Type-14 Fluidic Space Shunt -> [Type-14 Rapid Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_6_L.md) (`REQUIRED_WARP_BIO_6_L`) -> [Type-14 Extra Rapid Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_7_L.md) (`REQUIRED_WARP_BIO_7_L`) -> [Type-14 Oscillating Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_8_L.md) (`REQUIRED_WARP_BIO_8_L`) -> [Type-14 Experimental Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_9_L.md) (`REQUIRED_WARP_BIO_9_L`)
 
 ## Same component set
 
@@ -68,4 +68,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_kir_shara`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_kir_shara](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_kir_shara)
 
 ## Description
@@ -56,9 +56,9 @@ Description: The Kir'Shara is an ancient Vulcan artifact containing the writings
   - **If the following is true:**
     - Species class is **Humanoid**
   - **Then do:**
-    - Trigger event [STH_relics_flavour.300](../events/STH_relics_flavour.300.md)
+    - Trigger event [STH_relics_flavour.300](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.300.md)
   - **Otherwise:**
-    - Trigger event [STH_relic_hunters.300](../events/STH_relic_hunters.300.md)
+    - Trigger event [STH_relic_hunters.300](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.300.md)
 
 ## Possible (conditions to activate)
 
@@ -70,4 +70,4 @@ Description: The Kir'Shara is an ancient Vulcan artifact containing the writings
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

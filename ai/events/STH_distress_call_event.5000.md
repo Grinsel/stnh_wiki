@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.5000`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.5000](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.5000)
 
 ## Properties
@@ -38,7 +38,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **Randomly choose one of:**
   - **70:**
-    - Trigger event [STH_distress_call_event.1](STH_distress_call_event.1.md) after 10 days (random delay up to 5 days)
+    - Trigger event [STH_distress_call_event.1](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1.md) after 10 days (random delay up to 5 days)
   - **30:**
 
 ## Triggered by On-Actions
@@ -51,17 +51,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Distress Call](STH_distress_call_event.1.md) (`STH_distress_call_event.1`) - from the event's own effects (not a specific option)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1.md) (`STH_distress_call_event.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_distress_call_event.5000`](STH_distress_call_event.5000.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_distress_call_event.5000`](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.5000.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_distress_call_event.5000`](STH_distress_call_event.5000.md) <- **this event**
-- depth 1: [Distress Call](STH_distress_call_event.1.md) (`STH_distress_call_event.1`)
+- depth 0: [`STH_distress_call_event.5000`](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.5000.md) <- **this event**
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1.md) (`STH_distress_call_event.1`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

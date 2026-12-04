@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.102`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.102](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.102)
 
 ## Properties
@@ -53,40 +53,40 @@ Button text key: `STH_prodigy.102.a`
       - **Modifier:**
         - `factor = 2`
         - Country flag *"prodigy_murf_lives"* is set
-      - Trigger event [STH_prodigy.103](STH_prodigy.103.md)
+      - Trigger event [STH_prodigy.103](https://www.stnewhorizons.org/ai/events/STH_prodigy.103.md)
     - **10:**
       - **Modifier:**
         - `factor = 10`
         - Country flag *"prodigy_murf_died"* is set
-      - Trigger event [STH_prodigy.104](STH_prodigy.104.md)
+      - Trigger event [STH_prodigy.104](https://www.stnewhorizons.org/ai/events/STH_prodigy.104.md)
 
 ### Triggers events
 
-- [Drednok Defeated](STH_prodigy.103.md) (`STH_prodigy.103`)
-- [STH_prodigy.11043.name](STH_prodigy.104.md) (`STH_prodigy.104`)
+- [Drednok Defeated](https://www.stnewhorizons.org/ai/events/STH_prodigy.103.md) (`STH_prodigy.103`)
+- [STH_prodigy.11043.name](https://www.stnewhorizons.org/ai/events/STH_prodigy.104.md) (`STH_prodigy.104`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`) - via option 1 "The Diviner is here."
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`) - via option 1 "The Diviner is here."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Drednok Defeated](STH_prodigy.103.md) (`STH_prodigy.103`) - from option 1
-- [STH_prodigy.11043.name](STH_prodigy.104.md) (`STH_prodigy.104`) - from option 1
+- [Drednok Defeated](https://www.stnewhorizons.org/ai/events/STH_prodigy.103.md) (`STH_prodigy.103`) - from option 1
+- [STH_prodigy.11043.name](https://www.stnewhorizons.org/ai/events/STH_prodigy.104.md) (`STH_prodigy.104`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`); this event is at depth 1.
+Part of a chain of 19 events linked by triggering. Chain start: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`)
-- depth 1: [Supernova](STH_prodigy.102.md) (`STH_prodigy.102`) <- **this event**
+- depth 0: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`)
+- depth 1: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.102.md) (`STH_prodigy.102`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

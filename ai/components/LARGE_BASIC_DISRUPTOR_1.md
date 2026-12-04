@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_BASIC_DISRUPTOR_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BASIC_DISRUPTOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BASIC_DISRUPTOR_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Disruptor Cannon Turret: 4.5 Megawatts
 
 Technologies required to use this component:
 
-- [Disruptor Cannon](../tech/tech_disruptor_cannon_1.md) (`tech_disruptor_cannon_1`)
+- [Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_disruptor_cannon_1.md) (`tech_disruptor_cannon_1`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Phase-Resonance Disruptor](LARGE_PHASE_DISRUPTOR_1.md) (`LARGE_PHASE_DISRUPTOR_1`)
-- **Upgrade path from here:** Heavy Disruptor Cannon -> [Heavy Phase-Resonance Disruptor](LARGE_PHASE_DISRUPTOR_1.md) (`LARGE_PHASE_DISRUPTOR_1`) -> [Heavy Harmonics Disruptor](LARGE_PHASE_DISRUPTOR_2.md) (`LARGE_PHASE_DISRUPTOR_2`) -> [Heavy Photonic Disruptor](LARGE_PHASE_DISRUPTOR_3.md) (`LARGE_PHASE_DISRUPTOR_3`)
+- **Upgrades to:** [Heavy Phase-Resonance Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_1.md) (`LARGE_PHASE_DISRUPTOR_1`)
+- **Upgrade path from here:** Heavy Disruptor Cannon -> [Heavy Phase-Resonance Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_1.md) (`LARGE_PHASE_DISRUPTOR_1`) -> [Heavy Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_2.md) (`LARGE_PHASE_DISRUPTOR_2`) -> [Heavy Photonic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_3.md) (`LARGE_PHASE_DISRUPTOR_3`)
 
 ## Same component set (3)
 
 Other components in set `BASIC_DISRUPTOR_1`:
 
-- [Disruptor Cannon Turret](POINT_DEFENCE_BASIC_DISRUPTOR_1.md) (`POINT_DEFENCE_BASIC_DISRUPTOR_1`) - Point Defence
-- [Light Disruptor Cannon](SMALL_BASIC_DISRUPTOR_1.md) (`SMALL_BASIC_DISRUPTOR_1`) - Small
-- [Medium Disruptor Cannon](MEDIUM_BASIC_DISRUPTOR_1.md) (`MEDIUM_BASIC_DISRUPTOR_1`) - Medium
+- [Disruptor Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BASIC_DISRUPTOR_1.md) (`POINT_DEFENCE_BASIC_DISRUPTOR_1`) - Point Defence
+- [Light Disruptor Cannon](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_DISRUPTOR_1.md) (`SMALL_BASIC_DISRUPTOR_1`) - Small
+- [Medium Disruptor Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_DISRUPTOR_1.md) (`MEDIUM_BASIC_DISRUPTOR_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -1,6 +1,6 @@
 # STH_hero_leader_tng.10 (part 3 of 3)
 
-Continuation of [STH_hero_leader_tng.10](STH_hero_leader_tng.10.md). Parts: [1](STH_hero_leader_tng.10.md) | [2](STH_hero_leader_tng.10.part-2.md) | [3](STH_hero_leader_tng.10.part-3.md)
+Continuation of [STH_hero_leader_tng.10](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-3.md)
 
 ## Immediate Effects (continued)
 
@@ -124,7 +124,7 @@ Continuation of [STH_hero_leader_tng.10](STH_hero_leader_tng.10.md). Parts: [1](
         - +2299 BIRTHDAY
   - Set country flag *"nooniensoong_spawned"*
   - *Log: "Noonien Soong Spawned"*
-  - Trigger event [STH_hero_mission.30](STH_hero_mission.30.md) after 360 days
+  - Trigger event [STH_hero_mission.30](https://www.stnewhorizons.org/ai/events/STH_hero_mission.30.md) after 360 days
 - **If the following is true:**
   - Years passed: 2
   - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
@@ -633,7 +633,7 @@ Continuation of [STH_hero_leader_tng.10](STH_hero_leader_tng.10.md). Parts: [1](
     - Species class is **Humanoid**
   - **Not:** Country flag *"garrett_spawned"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader_tng.25](STH_hero_leader_tng.25.md)
+  - Trigger event [STH_hero_leader_tng.25](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.25.md)
   - Set country flag *"garrett_spawned"*
   - *Log: "Garrett Spawned"*
 - **If the following is true:**
@@ -1019,34 +1019,34 @@ Continuation of [STH_hero_leader_tng.10](STH_hero_leader_tng.10.md). Parts: [1](
 
 Events that fire this event:
 
-- [`STH_hero_leader_tng.1`](STH_hero_leader_tng.1.md) - via its own effects (not a specific option)
+- [`STH_hero_leader_tng.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.1.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Mysterious Signal Detected](STH_cause_effect.102.md) (`STH_cause_effect.102`) - from the event's own effects (not a specific option)
-- [Career decision to be made](STH_hero_leader_tng.23.md) (`STH_hero_leader_tng.23`) - from the event's own effects (not a specific option)
-- [Career decision to be made](STH_hero_leader_tng.25.md) (`STH_hero_leader_tng.25`) - from the event's own effects (not a specific option)
-- [Android Research](STH_hero_mission.30.md) (`STH_hero_mission.30`) - from the event's own effects (not a specific option)
+- [Mysterious Signal Detected](https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.md) (`STH_cause_effect.102`) - from the event's own effects (not a specific option)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.23.md) (`STH_hero_leader_tng.23`) - from the event's own effects (not a specific option)
+- [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.25.md) (`STH_hero_leader_tng.25`) - from the event's own effects (not a specific option)
+- [Android Research](https://www.stnewhorizons.org/ai/events/STH_hero_mission.30.md) (`STH_hero_mission.30`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 3.
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
-- depth 1: [`STH_hero_leader.10`](STH_hero_leader.10.md)
-- depth 2: [Mysterious Signal Detected](STH_cause_effect.102.md) (`STH_cause_effect.102`)
-- depth 3: [`STH_hero_leader_tng.10`](STH_hero_leader_tng.10.md) <- **this event**
+- depth 0: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md)
+- depth 2: [Mysterious Signal Detected](https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.md) (`STH_cause_effect.102`)
+- depth 3: [`STH_hero_leader_tng.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) <- **this event**
 
 ## Flags set by this event
 
 `akaar_spawned`, `alandra_la_forge_spawned`, `alandralaforge`, `AlonzoFreeman`, `AlonzoFreeman_spawned`, `anton_chekov`, `anton_chekov_spawned`, `augmented`, `bacco`, `bacco_spawned`, `barclay`, `barclay_spawned`, `bareilantos`, `bareilantos_spawned`, `beckettmariner`, `beckettmariner_spawned`, `benjaminsisko`, `benjaminsisko_spawned`, `bradboimler`, `bradboimler_spawned`, `brexenijoula`, `brexenijoula_spawned`, `carolfreeman`, `carolfreeman_spawned`, `chekov_spawned`, `chell`, `chell_spawned`, `chrisRios`, `chrisRios_spawned`, `crime_family_known`, `d_troi_spawned`, `deannatroi`, `demora_sulu`, `demora_sulu_spawned`, `disco_po`, `disco_po_spawned`, `doctor_ohk_spawned`, `dougherty`, `drcrusher`, `drcrusher_spawned`, `drmccoy`, `drmccoy_spawned`, `drOhk`, `drPulaski`, `drPulaski_spawned`, `elbrun_spawned`, `elizabethshelby`, `elizabethshelby_spawned`, `erik_pressman`, `erik_pressman_spawned`, `fixPortrait`, `garrett_spawned`, `grinsel`, `grinsel_spawned`, `guinan`, `guinan_spawned`, `hoya`, `hoya_spawned`, `icheb`, `icheb_spawned`, `ishka`, `ishka_spawned`, `jack_crusher`, `jack_crusher_spawned`, `jara_rydek`, `jara_rydek_spawned`, `jaresh-inyo`, `jaresh_inyo_spawned`, `julianbashir`, `julianbashir_spawned`, `kaiopaka`, `kaiopaka_spawned`, `kaiwinn`, `kaiwinn_spawned`, `kayshon`, `kayshon_spawned`, `kehleyr`, `kehleyr_spawned`, `kiranerys`, `kiranerys_spawned`, `klimdokachin`, `klimdokachin_spawned`, `l_troi_spawned`, `laforge`, `laforge_spawned`, `leahbrahms`, `leahbrahms_spawned`, `leyton`, `leyton_spawned`, `liamshaw`, `liamShaw_spawned`, `ljakaar`, `lwaxanatroi`, `marouk`, `marouk_spawned`, `matthewdougherty_spawned`, `mendon`, `mendon_spawned`, `migleemo`, `migleemo_spawned`, `milesobrien`, `milesobrien_spawned`, `minzife`, `minzife_spawned`, `mordock`, `mordock_spawned`, `morgan_bateson`, `morgan_bateson_spawned`, `nakamura`, `nakamura_spawned`, `nechayev`, `nechayev_spawned`, `nog`, `nog_spawned`, `nooniensoong`, `nooniensoong_spawned`, `nyotauhura`, `nyotauhura_spawned`, `owenparis`, `owenparis_spawned`, `pavel_chekov`, `picard_spawned`, `quark`, `quark_spawned`, `riker_spawned`, `rikerdad`, `rikerdad_spawned`, `rixx`, `rixx_spawned`, `rom`, `rom_spawned`, `ross_spawned`, `rudolphransom`, `rudolphransom_spawned`, `russ`, `russ_spawned`, `rutherford`, `rutherford_spawned`, `shaggo`, `shaggo_spawned`, `shakaaredon`, `shakaaredon_spawned`, `sidney_la_forge_spawned`, `sidneylaforge`, `sirnakolrami_spawned`, `solok`, `solok_spawned`, `soniagomez`, `soniagomez_spawned`, `stengineer`, `sthero`, `sthero1`, `stnh_hero_leader`, `tamelbrun`, `tendi`, `tendi_spawned`, `vendome`, `vendome_spawned`, `williamross`, `willriker`, `zimmerman`, `zimmerman_spawned`, `zoom`, `zoom_spawned`
 
-Parts: [1](STH_hero_leader_tng.10.md) | [2](STH_hero_leader_tng.10.part-2.md) | [3](STH_hero_leader_tng.10.part-3.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-3.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

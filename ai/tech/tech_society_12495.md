@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12495`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12495](https://www.stnewhorizons.org/tech.html?focus=tech_society_12495)
 
 ## Properties
@@ -30,8 +30,8 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Artificial Ketracel White Synthesis](tech_society_12425.md) (`tech_society_12425`)
-- [Dominion Intelligence Agency](tech_society_14058.md) (`tech_society_14058`)
+- [Artificial Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_12425.md) (`tech_society_12425`)
+- [Dominion Intelligence Agency](https://www.stnewhorizons.org/ai/tech/tech_society_14058.md) (`tech_society_14058`)
 
 ## Effects
 
@@ -50,9 +50,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Jem'Hadar Mustering Square](../buildings/building_jemhadar_mustering_1.md) (`building_jemhadar_mustering_1`)
-- [Cloning Facility](../buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`)
+- [Jem'Hadar Mustering Square](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_1.md) (`building_jemhadar_mustering_1`)
+- [Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

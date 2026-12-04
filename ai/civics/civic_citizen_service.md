@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_citizen_service`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_citizen_service](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_citizen_service)
 
 ## Properties
@@ -60,13 +60,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Reanimators](civic_reanimated_armies.md) (`civic_reanimated_armies`) - in: requirements
+- [Reanimators](https://www.stnewhorizons.org/ai/civics/civic_reanimated_armies.md) (`civic_reanimated_armies`) - in: requirements
 
 ### Authorities (3)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Referenced by (5)
 
@@ -74,25 +74,25 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (2)
 
-- [Citizen Republic](../governments/gov_citizen_republic.md) (`gov_citizen_republic`) - in: requirements
-- [Citizen Stratocracy](../governments/gov_citizen_stratocracy.md) (`gov_citizen_stratocracy`) - in: requirements
+- [Citizen Republic](https://www.stnewhorizons.org/ai/governments/gov_citizen_republic.md) (`gov_citizen_republic`) - in: requirements
+- [Citizen Stratocracy](https://www.stnewhorizons.org/ai/governments/gov_citizen_stratocracy.md) (`gov_citizen_stratocracy`) - in: requirements
 
 ### Civics (1)
 
-- [Naval Contractors](civic_naval_contractors.md) (`civic_naval_contractors`) - in: requirements
+- [Naval Contractors](https://www.stnewhorizons.org/ai/civics/civic_naval_contractors.md) (`civic_naval_contractors`) - in: requirements
 
 ### Councilors (2)
 
-- [Chairman of Mines](../councilors/councilor_mining_guilds.md) (`councilor_mining_guilds`) - in: requirements
-- [Chief of Service](../councilors/councilor_citizen_service.md) (`councilor_citizen_service`) - in: civic
+- [Chairman of Mines](https://www.stnewhorizons.org/ai/councilors/councilor_mining_guilds.md) (`councilor_mining_guilds`) - in: requirements
+- [Chief of Service](https://www.stnewhorizons.org/ai/councilors/councilor_citizen_service.md) (`councilor_citizen_service`) - in: civic
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Talarian Republic](../empires/TalarianRepublic.md) (`TalarianRepublic`) - as civic
-- [Tzenkethi Coalition](../empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - as civic
+- [Talarian Republic](https://www.stnewhorizons.org/ai/empires/TalarianRepublic.md) (`TalarianRepublic`) - as civic
+- [Tzenkethi Coalition](https://www.stnewhorizons.org/ai/empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21936`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21936](https://www.stnewhorizons.org/tech.html?focus=tech_society_21936)
 
 ## Properties
@@ -26,15 +26,15 @@ Self contained within a fluidic embrace, these hatching chambers provide solace 
 
 All of these must be researched first:
 
-- [Stellar Reef](tech_society_21935.md) (`tech_society_21935`)
-- [Unity of Purpose](tech_society_12742.md) (`tech_society_12742`)
+- [Stellar Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21935.md) (`tech_society_21935`)
+- [Unity of Purpose](https://www.stnewhorizons.org/ai/tech/tech_society_12742.md) (`tech_society_12742`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Dimensional Reef](tech_society_21937.md) (`tech_society_21937`)
-- [Planet-Scale Biomass Production](tech_society_21944.md) (`tech_society_21944`)
+- [Dimensional Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21937.md) (`tech_society_21937`)
+- [Planet-Scale Biomass Production](https://www.stnewhorizons.org/ai/tech/tech_society_21944.md) (`tech_society_21944`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_REVERSE_POLARON_1`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_REVERSE_POLARON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_REVERSE_POLARON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Polaron Beam Turret: 8 Megawatts
 
 Technologies required to use this component:
 
-- [Polaron Beam](../tech/tech_polaron_beam_1.md) (`tech_polaron_beam_1`)
+- [Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_polaron_beam_1.md) (`tech_polaron_beam_1`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Polaron Pylon Turret II](POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`)
-- **Upgrade path from here:** Polaron Beam Turret -> [Polaron Pylon Turret II](POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`) -> [Polaron Pylon Turret III](POINT_DEFENCE_PYLON_POLARON_3.md) (`POINT_DEFENCE_PYLON_POLARON_3`) -> [Polaron Pylon Turret IV](POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`)
+- **Upgrades to:** [Polaron Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`)
+- **Upgrade path from here:** Polaron Beam Turret -> [Polaron Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`) -> [Polaron Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_3.md) (`POINT_DEFENCE_PYLON_POLARON_3`) -> [Polaron Pylon Turret IV](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`)
 
 ## Same component set (3)
 
 Other components in set `REVERSE_POLARON_1`:
 
-- [Heavy Polaron Beam](LARGE_REVERSE_POLARON_1.md) (`LARGE_REVERSE_POLARON_1`) - Large
-- [Light Polaron Beam](SMALL_REVERSE_POLARON_1.md) (`SMALL_REVERSE_POLARON_1`) - Small
-- [Medium Polaron Beam](MEDIUM_REVERSE_POLARON_1.md) (`MEDIUM_REVERSE_POLARON_1`) - Medium
+- [Heavy Polaron Beam](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_1.md) (`LARGE_REVERSE_POLARON_1`) - Large
+- [Light Polaron Beam](https://www.stnewhorizons.org/ai/components/SMALL_REVERSE_POLARON_1.md) (`SMALL_REVERSE_POLARON_1`) - Small
+- [Medium Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_1.md) (`MEDIUM_REVERSE_POLARON_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

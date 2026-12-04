@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_522`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_522](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_522)
 
 ## Properties
@@ -26,7 +26,7 @@ In order to increase the damage of our cannons, it is possible that firing numer
 
 All of these must be researched first:
 
-- [Disruptor Gatling](tech_physics_particles_521.md) (`tech_physics_particles_521`)
+- [Disruptor Gatling](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_521.md) (`tech_physics_particles_521`)
 
 ## Leads to
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Disruptor Autocannon Grid](../components/MEDIUM_BARRAGE_DISRUPTOR_4.md) (`MEDIUM_BARRAGE_DISRUPTOR_4`)
-- [Light Disruptor Autocannon Grid](../components/SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`)
+- [Medium Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_4.md) (`MEDIUM_BARRAGE_DISRUPTOR_4`)
+- [Light Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

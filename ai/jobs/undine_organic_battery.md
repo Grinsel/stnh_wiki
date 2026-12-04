@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `undine_organic_battery`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_organic_battery](https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_organic_battery)
 
 ## Info
@@ -29,9 +29,9 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +4, [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +1
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +4, [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +1
 - **Modifies resources (1):**
-  - +10% Output of [Alloys](../resources/alloys.md) (`alloys`) (`planet_jobs_alloys_produces_mult`, triggered planet modifier)
+  - +10% Output of [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) (`planet_jobs_alloys_produces_mult`, triggered planet modifier)
 
 ## Modifiers
 
@@ -73,8 +73,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_undine_orga
 
 ### Buildings (1)
 
-- [Biomatter Harvesting Centre](../buildings/building_harvesting_undine_1.md) (`building_harvesting_undine_1`): +5 (planet modifier)
+- [Biomatter Harvesting Centre](https://www.stnewhorizons.org/ai/buildings/building_harvesting_undine_1.md) (`building_harvesting_undine_1`): +5 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

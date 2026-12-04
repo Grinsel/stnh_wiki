@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03548`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03548](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03548)
 
 ## Properties
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Andorian Cruiser](../ships/fed_light_cruiser_talas.md) (`fed_light_cruiser_talas`)
+- [Andorian Cruiser](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_talas.md) (`fed_light_cruiser_talas`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

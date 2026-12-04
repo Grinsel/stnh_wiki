@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `healthcare_vidiian_honatta`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=healthcare_vidiian_honatta](https://www.stnewhorizons.org/economy.html?tab=jobs&select=healthcare_vidiian_honatta)
 
 ## Info
@@ -32,7 +32,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +1
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1
 
 ## Modifiers
 
@@ -79,8 +79,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_healthcare_
 
 ### Buildings (1)
 
-- [Organ Storage Facility](../buildings/building_organ_storage_facility.md) (`building_organ_storage_facility`): +200 (planet modifier)
+- [Organ Storage Facility](https://www.stnewhorizons.org/ai/buildings/building_organ_storage_facility.md) (`building_organ_storage_facility`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

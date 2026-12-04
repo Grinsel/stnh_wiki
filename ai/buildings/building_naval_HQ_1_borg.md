@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_naval_HQ_1_borg`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_HQ_1_borg](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_HQ_1_borg)
 
 ## Properties
@@ -39,13 +39,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Queen Adjunct](../jobs/queen_adjunct_drone.md) (`queen_adjunct_drone`): +100 (planet modifier)
+- [Queen Adjunct](https://www.stnewhorizons.org/ai/jobs/queen_adjunct_drone.md) (`queen_adjunct_drone`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +20, [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +30
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +20, [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +30
 
 ## Modifiers
 
@@ -66,4 +66,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

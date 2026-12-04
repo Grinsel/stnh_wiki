@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `paragon.999`
-- **Listed in:** [Events > paragon](groups/paragon.md)
+- **Listed in:** [Events > paragon](https://www.stnewhorizons.org/ai/events/groups/paragon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.999](https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.999)
 
 ## Properties
@@ -79,17 +79,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`paragon.998`](paragon.998.md) - via its own effects (not a specific option)
+- [`paragon.998`](https://www.stnewhorizons.org/ai/events/paragon.998.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`paragon.998`](paragon.998.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`paragon.998`](https://www.stnewhorizons.org/ai/events/paragon.998.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`paragon.998`](paragon.998.md)
-- depth 1: [`paragon.999`](paragon.999.md) <- **this event**
+- depth 0: [`paragon.998`](https://www.stnewhorizons.org/ai/events/paragon.998.md)
+- depth 1: [`paragon.999`](https://www.stnewhorizons.org/ai/events/paragon.999.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_undine_capital_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_capital_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_capital_1)
 
 ## Properties
@@ -25,15 +25,15 @@ No technology required.
 
 ## Upgrades To
 
-- [Planetary Hive Centre](building_undine_capital_2.md) (`building_undine_capital_2`)
+- [Planetary Hive Centre](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_2.md) (`building_undine_capital_2`)
 
 ## Upgrade chain (5 levels)
 
-1. [Local Planetary Hive](building_undine_capital_1.md) (`building_undine_capital_1`) (this building)
-2. [Planetary Hive Centre](building_undine_capital_2.md) (`building_undine_capital_2`)
-3. [Planetary Hive Complex](building_undine_capital_3.md) (`building_undine_capital_3`)
-4. [Planetary Hive Node](building_undine_capital_4.md) (`building_undine_capital_4`)
-5. [Planetary Hive Nexus](building_undine_capital_5.md) (`building_undine_capital_5`)
+1. [Local Planetary Hive](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_1.md) (`building_undine_capital_1`) (this building)
+2. [Planetary Hive Centre](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_2.md) (`building_undine_capital_2`)
+3. [Planetary Hive Complex](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_3.md) (`building_undine_capital_3`)
+4. [Planetary Hive Node](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_4.md) (`building_undine_capital_4`)
+5. [Planetary Hive Nexus](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_5.md) (`building_undine_capital_5`)
 
 ## Resources
 
@@ -47,15 +47,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Psi Master](../jobs/administrator_UND.md) (`administrator_UND`): +100 (planet modifier)
-- [Spawner](../jobs/bio_assembler_undine.md) (`bio_assembler_undine`): +100 (planet modifier)
-- [Bio-Former](../jobs/undine_artisan.md) (`undine_artisan`): +100 (planet modifier)
+- [Psi Master](https://www.stnewhorizons.org/ai/jobs/administrator_UND.md) (`administrator_UND`): +100 (planet modifier)
+- [Spawner](https://www.stnewhorizons.org/ai/jobs/bio_assembler_undine.md) (`bio_assembler_undine`): +100 (planet modifier)
+- [Bio-Former](https://www.stnewhorizons.org/ai/jobs/undine_artisan.md) (`undine_artisan`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

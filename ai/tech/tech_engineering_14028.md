@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_14028`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14028](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14028)
 
 ## Properties
@@ -26,7 +26,7 @@ Prior efforts to focus the internal targeting sensors within the warhead has pre
 
 All of these must be researched first:
 
-- [Intersecting Geometries Quantum Torpedo](tech_engineering_intersecting_676.md) (`tech_engineering_intersecting_676`)
+- [Intersecting Geometries Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_intersecting_676.md) (`tech_engineering_intersecting_676`)
 
 ## Leads to
 
@@ -46,15 +46,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (8)
 
-- [Miniaturised Armor Piercing Quantum Torpedo III](../components/TORPEDO_A_QUANTUM_TORPEDO_7a.md) (`TORPEDO_A_QUANTUM_TORPEDO_7a`)
-- [Light Armor Piercing Quantum Torpedo III](../components/TORPEDO_B_QUANTUM_TORPEDO_7a.md) (`TORPEDO_B_QUANTUM_TORPEDO_7a`)
-- [Medium Type-14 Photon Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_9b.md) (`TORPEDO_C_PHOTON_TORPEDO_9b`)
-- [Medium Armor Piercing Quantum Torpedo III](../components/TORPEDO_C_QUANTUM_TORPEDO_7a.md) (`TORPEDO_C_QUANTUM_TORPEDO_7a`)
-- [Heavy Type-14 Photon Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_9b.md) (`TORPEDO_D_PHOTON_TORPEDO_9b`)
-- [Heavy Armor Piercing Quantum Torpedo III](../components/TORPEDO_D_QUANTUM_TORPEDO_7a.md) (`TORPEDO_D_QUANTUM_TORPEDO_7a`)
-- [Very Heavy Type-14 Photon Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_9b.md) (`TORPEDO_E_PHOTON_TORPEDO_9b`)
-- [Very Heavy Armor Piercing Quantum Torpedo III](../components/TORPEDO_E_QUANTUM_TORPEDO_7a.md) (`TORPEDO_E_QUANTUM_TORPEDO_7a`)
+- [Miniaturised Armor Piercing Quantum Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_A_QUANTUM_TORPEDO_7a.md) (`TORPEDO_A_QUANTUM_TORPEDO_7a`)
+- [Light Armor Piercing Quantum Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_B_QUANTUM_TORPEDO_7a.md) (`TORPEDO_B_QUANTUM_TORPEDO_7a`)
+- [Medium Type-14 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_9b.md) (`TORPEDO_C_PHOTON_TORPEDO_9b`)
+- [Medium Armor Piercing Quantum Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_C_QUANTUM_TORPEDO_7a.md) (`TORPEDO_C_QUANTUM_TORPEDO_7a`)
+- [Heavy Type-14 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_9b.md) (`TORPEDO_D_PHOTON_TORPEDO_9b`)
+- [Heavy Armor Piercing Quantum Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_D_QUANTUM_TORPEDO_7a.md) (`TORPEDO_D_QUANTUM_TORPEDO_7a`)
+- [Very Heavy Type-14 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_9b.md) (`TORPEDO_E_PHOTON_TORPEDO_9b`)
+- [Very Heavy Armor Piercing Quantum Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_E_QUANTUM_TORPEDO_7a.md) (`TORPEDO_E_QUANTUM_TORPEDO_7a`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

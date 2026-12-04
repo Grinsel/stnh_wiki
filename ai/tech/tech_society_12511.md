@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12511`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12511](https://www.stnewhorizons.org/tech.html?focus=tech_society_12511)
 
 ## Properties
@@ -26,7 +26,7 @@ Cryogenically storing mass amounts of food allows for long-term storage with no 
 
 All of these must be researched first:
 
-- [Biodiversity Studies](tech_society_biodiversity_483.md) (`tech_society_biodiversity_483`)
+- [Biodiversity Studies](https://www.stnewhorizons.org/ai/tech/tech_society_biodiversity_483.md) (`tech_society_biodiversity_483`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

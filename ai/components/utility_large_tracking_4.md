@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_tracking_4`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_tracking_4](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_tracking_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Positronic Processing Chips](../tech/tech_physics_positronic_13.md) (`tech_physics_positronic_13`)
+- [Positronic Processing Chips](https://www.stnewhorizons.org/ai/tech/tech_physics_positronic_13.md) (`tech_physics_positronic_13`)
 
 ## Resources
 
@@ -51,9 +51,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Cetacean Ops](utility_large_tracking_5.md) (`utility_large_tracking_5`)
-- **Upgraded from:** [Multitronic Secondary Computer Core](utility_large_tracking_3.md) (`utility_large_tracking_3`)
+- **Upgrades to:** [Cetacean Ops](https://www.stnewhorizons.org/ai/components/utility_large_tracking_5.md) (`utility_large_tracking_5`)
+- **Upgraded from:** [Multitronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_3.md) (`utility_large_tracking_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

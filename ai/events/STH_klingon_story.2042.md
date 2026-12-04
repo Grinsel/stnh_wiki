@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2042`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2042](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2042)
 
 ## Properties
@@ -38,11 +38,11 @@ Button text key: `STH_klingon_story.2041.a`
 ### Effects
 
 - **The owner:**
-  - Trigger event [STH_klingon_story.2044](STH_klingon_story.2044.md) after 2600 days (random delay up to 360 days)
+  - Trigger event [STH_klingon_story.2044](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.md) after 2600 days (random delay up to 360 days)
 
 ### Triggers events
 
-- [Worf, New Hero graduates](STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
+- [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
 
 ## Option 2 of 2: Reject the application.
 
@@ -57,26 +57,26 @@ Button text key: `STH_klingon_story.2041.b`
 
 Events that fire this event:
 
-- [Khitomer: Aid delivered successfully](STH_klingon_story.2019.md) (`STH_klingon_story.2019`) - via option 2 "The orphan's place is with his own kind."
+- [Khitomer: Aid delivered successfully](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.md) (`STH_klingon_story.2019`) - via option 2 "The orphan's place is with his own kind."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Worf, New Hero graduates](STH_klingon_story.2044.md) (`STH_klingon_story.2044`) - from option 1
+- [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.md) (`STH_klingon_story.2044`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Khitomer: Aid delivered successfully](STH_klingon_story.2019.md) (`STH_klingon_story.2019`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Khitomer: Aid delivered successfully](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.md) (`STH_klingon_story.2019`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer: Aid delivered successfully](STH_klingon_story.2019.md) (`STH_klingon_story.2019`)
-- depth 1: [Potential new recruit](STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
-- depth 1: [Potential new recruit](STH_klingon_story.2042.md) (`STH_klingon_story.2042`) <- **this event**
-- depth 2: [Worf, New Hero graduates](STH_klingon_story.2043.md) (`STH_klingon_story.2043`)
-- depth 2: [Worf, New Hero graduates](STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
+- depth 0: [Khitomer: Aid delivered successfully](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2019.md) (`STH_klingon_story.2019`)
+- depth 1: [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2041.md) (`STH_klingon_story.2041`)
+- depth 1: [Potential new recruit](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2042.md) (`STH_klingon_story.2042`) <- **this event**
+- depth 2: [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2043.md) (`STH_klingon_story.2043`)
+- depth 2: [Worf, New Hero graduates](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2044.md) (`STH_klingon_story.2044`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

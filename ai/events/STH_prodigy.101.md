@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.101`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.101](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.101)
 
 ## Properties
@@ -33,72 +33,72 @@ Button text key: `STH_prodigy.101.a`
 - **If the following is true:**
   - Country flag *"prodigy_situation_roktok"* is set OR Country flag *"prodigy_situation_murf"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.102](STH_prodigy.102.md)
+  - Trigger event [STH_prodigy.102](https://www.stnewhorizons.org/ai/events/STH_prodigy.102.md)
 - **Otherwise, if:**
   - Country flag *"prodigy_situation_jankom"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.105](STH_prodigy.105.md)
+  - Trigger event [STH_prodigy.105](https://www.stnewhorizons.org/ai/events/STH_prodigy.105.md)
 - **Otherwise, if:**
   - Country flag *"prodigy_situation_zero"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.108](STH_prodigy.108.md)
+  - Trigger event [STH_prodigy.108](https://www.stnewhorizons.org/ai/events/STH_prodigy.108.md)
 - **Otherwise, if:**
   - Country flag *"prodigy_situation_gwyn"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.111](STH_prodigy.111.md)
+  - Trigger event [STH_prodigy.111](https://www.stnewhorizons.org/ai/events/STH_prodigy.111.md)
 - **Otherwise, if:**
   - Country flag *"prodigy_situation_leader_rescued"* is set
 - **Then do:**
-  - Trigger event [STH_prodigy.114](STH_prodigy.114.md)
+  - Trigger event [STH_prodigy.114](https://www.stnewhorizons.org/ai/events/STH_prodigy.114.md)
 - **Otherwise:**
-  - Trigger event [STH_prodigy.117](STH_prodigy.117.md)
+  - Trigger event [STH_prodigy.117](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md)
 
 ### Triggers events
 
-- [Supernova](STH_prodigy.102.md) (`STH_prodigy.102`)
-- [Supernova](STH_prodigy.105.md) (`STH_prodigy.105`)
-- [Supernova](STH_prodigy.108.md) (`STH_prodigy.108`)
-- [Supernova](STH_prodigy.111.md) (`STH_prodigy.111`)
-- [Supernova](STH_prodigy.114.md) (`STH_prodigy.114`)
-- [Supernova Part II](STH_prodigy.117.md) (`STH_prodigy.117`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.102.md) (`STH_prodigy.102`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.105.md) (`STH_prodigy.105`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.108.md) (`STH_prodigy.108`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.111.md) (`STH_prodigy.111`)
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.114.md) (`STH_prodigy.114`)
+- [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md) (`STH_prodigy.117`)
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [Supernova](STH_prodigy.102.md) (`STH_prodigy.102`) - from option 1
-- [Supernova](STH_prodigy.105.md) (`STH_prodigy.105`) - from option 1
-- [Supernova](STH_prodigy.108.md) (`STH_prodigy.108`) - from option 1
-- [Supernova](STH_prodigy.111.md) (`STH_prodigy.111`) - from option 1
-- [Supernova](STH_prodigy.114.md) (`STH_prodigy.114`) - from option 1
-- [Supernova Part II](STH_prodigy.117.md) (`STH_prodigy.117`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.102.md) (`STH_prodigy.102`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.105.md) (`STH_prodigy.105`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.108.md) (`STH_prodigy.108`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.111.md) (`STH_prodigy.111`) - from option 1
+- [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.114.md) (`STH_prodigy.114`) - from option 1
+- [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md) (`STH_prodigy.117`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`) (this event); this event is at depth 0.
+Part of a chain of 19 events linked by triggering. Chain start: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`) <- **this event**
-- depth 1: [Supernova](STH_prodigy.102.md) (`STH_prodigy.102`)
-- depth 1: [Supernova](STH_prodigy.105.md) (`STH_prodigy.105`)
-- depth 1: [Supernova](STH_prodigy.108.md) (`STH_prodigy.108`)
-- depth 1: [Supernova](STH_prodigy.111.md) (`STH_prodigy.111`)
-- depth 1: [Supernova](STH_prodigy.114.md) (`STH_prodigy.114`)
-- depth 1: [Supernova Part II](STH_prodigy.117.md) (`STH_prodigy.117`)
-- depth 2: [Drednok Defeated](STH_prodigy.103.md) (`STH_prodigy.103`)
-- depth 2: [STH_prodigy.11043.name](STH_prodigy.104.md) (`STH_prodigy.104`)
-- depth 2: [Jankom Pog to the rescue](STH_prodigy.106.md) (`STH_prodigy.106`)
-- depth 2: [Jankom Pog Defeated](STH_prodigy.107.md) (`STH_prodigy.107`)
-- depth 2: [Zero Successful](STH_prodigy.109.md) (`STH_prodigy.109`)
-- depth 2: [Zero Unsuccessful.](STH_prodigy.110.md) (`STH_prodigy.110`)
-- depth 2: [The Diviner Defeated](STH_prodigy.112.md) (`STH_prodigy.112`)
-- depth 2: [The Diviner Victorious](STH_prodigy.113.md) (`STH_prodigy.113`)
-- depth 2: [Escalation Avoided](STH_prodigy.115.md) (`STH_prodigy.115`)
-- depth 2: [Situation Escalates](STH_prodigy.116.md) (`STH_prodigy.116`)
-- depth 2: [Supernova Part II](STH_prodigy.118.md) (`STH_prodigy.118`)
-- depth 3: [Supernova Part II](STH_prodigy.119.md) (`STH_prodigy.119`)
+- depth 0: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`) <- **this event**
+- depth 1: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.102.md) (`STH_prodigy.102`)
+- depth 1: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.105.md) (`STH_prodigy.105`)
+- depth 1: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.108.md) (`STH_prodigy.108`)
+- depth 1: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.111.md) (`STH_prodigy.111`)
+- depth 1: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.114.md) (`STH_prodigy.114`)
+- depth 1: [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md) (`STH_prodigy.117`)
+- depth 2: [Drednok Defeated](https://www.stnewhorizons.org/ai/events/STH_prodigy.103.md) (`STH_prodigy.103`)
+- depth 2: [STH_prodigy.11043.name](https://www.stnewhorizons.org/ai/events/STH_prodigy.104.md) (`STH_prodigy.104`)
+- depth 2: [Jankom Pog to the rescue](https://www.stnewhorizons.org/ai/events/STH_prodigy.106.md) (`STH_prodigy.106`)
+- depth 2: [Jankom Pog Defeated](https://www.stnewhorizons.org/ai/events/STH_prodigy.107.md) (`STH_prodigy.107`)
+- depth 2: [Zero Successful](https://www.stnewhorizons.org/ai/events/STH_prodigy.109.md) (`STH_prodigy.109`)
+- depth 2: [Zero Unsuccessful.](https://www.stnewhorizons.org/ai/events/STH_prodigy.110.md) (`STH_prodigy.110`)
+- depth 2: [The Diviner Defeated](https://www.stnewhorizons.org/ai/events/STH_prodigy.112.md) (`STH_prodigy.112`)
+- depth 2: [The Diviner Victorious](https://www.stnewhorizons.org/ai/events/STH_prodigy.113.md) (`STH_prodigy.113`)
+- depth 2: [Escalation Avoided](https://www.stnewhorizons.org/ai/events/STH_prodigy.115.md) (`STH_prodigy.115`)
+- depth 2: [Situation Escalates](https://www.stnewhorizons.org/ai/events/STH_prodigy.116.md) (`STH_prodigy.116`)
+- depth 2: [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.118.md) (`STH_prodigy.118`)
+- depth 3: [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.119.md) (`STH_prodigy.119`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

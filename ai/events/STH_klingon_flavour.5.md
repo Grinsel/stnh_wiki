@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_flavour.5`
-- **Listed in:** [Events > STH_klingon_flavour](groups/sth-klingon-flavour.md)
+- **Listed in:** [Events > STH_klingon_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.5](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.5)
 
 ## Properties
@@ -49,37 +49,37 @@ Button text key: `STH_klingon_flavour.5.a`
 - Set Leader: ChallengingOfficer
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_klingon_flavour.0](STH_klingon_flavour.0.md) after 7000 days (random delay up to 5000 days)
+    - Trigger event [STH_klingon_flavour.0](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.0.md) after 7000 days (random delay up to 5000 days)
 
 ### Triggers events
 
-- [`STH_klingon_flavour.0`](STH_klingon_flavour.0.md)
+- [`STH_klingon_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.0.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Leadership Challenge](STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`) - via option 1 "The challenge is accepted!"
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`) - via option 1 "The challenge is accepted!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_klingon_flavour.0`](STH_klingon_flavour.0.md) - from option 1
+- [`STH_klingon_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.0.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Leadership Challenge](STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Leadership Challenge](STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`)
-- depth 1: [Leadership Challenge](STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`)
-- depth 1: [Leadership Challenge](STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`)
-- depth 1: [Leadership Challenge](STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`)
-- depth 1: [Leadership Challenge](STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`) <- **this event**
-- depth 1: [`STH_klingon_flavour.0`](STH_klingon_flavour.0.md)
+- depth 0: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`)
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`)
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`)
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`)
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`) <- **this event**
+- depth 1: [`STH_klingon_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.0.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

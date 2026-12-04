@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_TIYANKI_ARMOR`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_TIYANKI_ARMOR](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_TIYANKI_ARMOR)
 
 ## Properties
@@ -43,9 +43,9 @@ None (no technology required).
 
 Other components in set `TIYANKI_ARMOR`:
 
-- [Large Tiyanki Armor](LARGE_TIYANKI_ARMOR.md) (`LARGE_TIYANKI_ARMOR`) - Large
-- [Small Tiyanki Armor](SMALL_TIYANKI_ARMOR.md) (`SMALL_TIYANKI_ARMOR`) - Small
+- [Large Tiyanki Armor](https://www.stnewhorizons.org/ai/components/LARGE_TIYANKI_ARMOR.md) (`LARGE_TIYANKI_ARMOR`) - Large
+- [Small Tiyanki Armor](https://www.stnewhorizons.org/ai/components/SMALL_TIYANKI_ARMOR.md) (`SMALL_TIYANKI_ARMOR`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

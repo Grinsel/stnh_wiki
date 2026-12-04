@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_WAVE_DISRUPTOR_PHASER_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_WAVE_DISRUPTOR_PHASER_5](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_WAVE_DISRUPTOR_PHASER_5)
 
 ## Properties
@@ -18,7 +18,7 @@
 
 Technologies required to use this component:
 
-- [Spiral Cresting-Wave Disruptor](../tech/tech_physics_particles_423.md) (`tech_physics_particles_423`)
+- [Spiral Cresting-Wave Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_423.md) (`tech_physics_particles_423`)
 
 ## Resources
 
@@ -37,9 +37,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`STARBASE_WAVE_DISRUPTOR_PHASER_6`](STARBASE_WAVE_DISRUPTOR_PHASER_6.md)
-- **Upgraded from:** [`STARBASE_WAVE_DISRUPTOR_PHASER_4`](STARBASE_WAVE_DISRUPTOR_PHASER_4.md)
+- **Upgrades to:** [`STARBASE_WAVE_DISRUPTOR_PHASER_6`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_6.md)
+- **Upgraded from:** [`STARBASE_WAVE_DISRUPTOR_PHASER_4`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_4.md)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

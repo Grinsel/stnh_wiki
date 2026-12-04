@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01757`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01757](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01757)
 
 ## Properties
@@ -26,7 +26,7 @@ Improvements to manufacturing have allowed for the fitting of a firing chamber w
 
 All of these must be researched first:
 
-- [Mounted Resonance Disruptor](tech_physics_01756.md) (`tech_physics_01756`)
+- [Mounted Resonance Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_01756.md) (`tech_physics_01756`)
 
 ## Leads to
 
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mounted Sub-Atomic Disruptor](../components/STARBASE_BASIC_DISRUPTOR_4.md) (`STARBASE_BASIC_DISRUPTOR_4`)
+- [Mounted Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_4.md) (`STARBASE_BASIC_DISRUPTOR_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

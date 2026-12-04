@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02247`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02247](https://www.stnewhorizons.org/tech.html?focus=tech_society_02247)
 
 ## Properties
@@ -26,16 +26,16 @@ Learning from the military mistakes of the past is vitally important when our en
 
 All of these must be researched first:
 
-- [Corporate Ethos](tech_society_12287.md) (`tech_society_12287`)
-- [Holodeck](tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Corporate Ethos](https://www.stnewhorizons.org/ai/tech/tech_society_12287.md) (`tech_society_12287`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Holographic Field Training](tech_society_statecraft_956.md) (`tech_society_statecraft_956`)
-- [Global Defense Grid](tech_society_12357.md) (`tech_society_12357`)
-- [Holographic Training Centre](tech_society_statecraft_981.md) (`tech_society_statecraft_981`)
+- [Advanced Holographic Field Training](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_956.md) (`tech_society_statecraft_956`)
+- [Global Defense Grid](https://www.stnewhorizons.org/ai/tech/tech_society_12357.md) (`tech_society_12357`)
+- [Holographic Training Centre](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_981.md) (`tech_society_statecraft_981`)
 
 ## Effects
 
@@ -58,13 +58,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (6)
 
-- [Military Academy](../buildings/building_military_academy_4.md) (`building_military_academy_4`)
-- [Laikan Military Nexus](../buildings/building_military_academy_andoria_4.md) (`building_military_academy_andoria_4`)
-- [Holographic Training Centre](../buildings/building_military_academy_hirogen_4.md) (`building_military_academy_hirogen_4`)
-- [Zakdornian Grand Strategos](../buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
-- [Fortress](../buildings/building_military_camp_4.md) (`building_military_camp_4`)
-- [Bio Fortress](../buildings/building_undine_academy_4.md) (`building_undine_academy_4`)
+- [Military Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_4.md) (`building_military_academy_4`)
+- [Laikan Military Nexus](https://www.stnewhorizons.org/ai/buildings/building_military_academy_andoria_4.md) (`building_military_academy_andoria_4`)
+- [Holographic Training Centre](https://www.stnewhorizons.org/ai/buildings/building_military_academy_hirogen_4.md) (`building_military_academy_hirogen_4`)
+- [Zakdornian Grand Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
+- [Fortress](https://www.stnewhorizons.org/ai/buildings/building_military_camp_4.md) (`building_military_camp_4`)
+- [Bio Fortress](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_4.md) (`building_undine_academy_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

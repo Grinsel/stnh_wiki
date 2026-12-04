@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_first_contact_memento`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_first_contact_memento](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_first_contact_memento)
 
 ## Description
@@ -54,7 +54,7 @@ Description: A memento taken from the actual first contact between Earth and Vul
 - *Activate to remind all of the Federation the importance of First Contact Day.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 3600 days
-- Trigger event [STH_relics_flavour.2150](../events/STH_relics_flavour.2150.md)
+- Trigger event [STH_relics_flavour.2150](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2150.md)
 
 ## Possible (conditions to activate)
 
@@ -66,4 +66,4 @@ Description: A memento taken from the actual first contact between Earth and Vul
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

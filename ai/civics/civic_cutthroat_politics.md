@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_cutthroat_politics`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_cutthroat_politics](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_cutthroat_politics)
 
 ## Properties
@@ -48,7 +48,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (4)
 
@@ -56,29 +56,29 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (3)
 
-- [Gaming Clans](../governments/gov_wadi_surchid.md) (`gov_wadi_surchid`) - in: requirements
-- [Kazon Sects](../governments/gov_kazon_sects.md) (`gov_kazon_sects`) - in: requirements
-- [Martial Empire](../governments/gov_martial_empire.md) (`gov_martial_empire`) - in: requirements
+- [Gaming Clans](https://www.stnewhorizons.org/ai/governments/gov_wadi_surchid.md) (`gov_wadi_surchid`) - in: requirements
+- [Kazon Sects](https://www.stnewhorizons.org/ai/governments/gov_kazon_sects.md) (`gov_kazon_sects`) - in: requirements
+- [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) (`gov_martial_empire`) - in: requirements
 
 ### Civics (1)
 
-- [Worker Cooperative](civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
+- [Worker Cooperative](https://www.stnewhorizons.org/ai/civics/civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
 
 ## Empires starting with this (10)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Ferengi Alliance](../empires/FerengiAlliance_B.md) (`FerengiAlliance_B`) - as civic
-- [Garidian Republic](../empires/GaridianRepublic.md) (`GaridianRepublic`) - as civic
-- [Kazon Sects](../empires/KazonSects.md) (`KazonSects`) - as civic
-- [Klingon-Cardassian Alliance (2300s)](../empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - as civic
-- [Kzinti Patriarchy](../empires/KzintiEmpire.md) (`KzintiEmpire`) - as civic
-- [Romulan Star Empire](../empires/RomulanStarEmpire.md) (`RomulanStarEmpire`) - as civic
-- [Trabe Alliance](../empires/TrabeAlliance.md) (`TrabeAlliance`) - as civic
-- [Valtese Senate](../empires/ValteseSenate.md) (`ValteseSenate`) - as civic
-- [Vau N'Akat Order](../empires/VauNakatOrder.md) (`VauNakatOrder`) - as civic
-- [Wadi Emirates](../empires/WadiEmirates.md) (`WadiEmirates`) - as civic
+- [Ferengi Alliance](https://www.stnewhorizons.org/ai/empires/FerengiAlliance_B.md) (`FerengiAlliance_B`) - as civic
+- [Garidian Republic](https://www.stnewhorizons.org/ai/empires/GaridianRepublic.md) (`GaridianRepublic`) - as civic
+- [Kazon Sects](https://www.stnewhorizons.org/ai/empires/KazonSects.md) (`KazonSects`) - as civic
+- [Klingon-Cardassian Alliance (2300s)](https://www.stnewhorizons.org/ai/empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - as civic
+- [Kzinti Patriarchy](https://www.stnewhorizons.org/ai/empires/KzintiEmpire.md) (`KzintiEmpire`) - as civic
+- [Romulan Star Empire](https://www.stnewhorizons.org/ai/empires/RomulanStarEmpire.md) (`RomulanStarEmpire`) - as civic
+- [Trabe Alliance](https://www.stnewhorizons.org/ai/empires/TrabeAlliance.md) (`TrabeAlliance`) - as civic
+- [Valtese Senate](https://www.stnewhorizons.org/ai/empires/ValteseSenate.md) (`ValteseSenate`) - as civic
+- [Vau N'Akat Order](https://www.stnewhorizons.org/ai/empires/VauNakatOrder.md) (`VauNakatOrder`) - as civic
+- [Wadi Emirates](https://www.stnewhorizons.org/ai/empires/WadiEmirates.md) (`WadiEmirates`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

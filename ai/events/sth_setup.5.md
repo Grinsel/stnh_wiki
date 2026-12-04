@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_setup.5`
-- **Listed in:** [Events > sth_setup](groups/sth-setup.md)
+- **Listed in:** [Events > sth_setup](https://www.stnewhorizons.org/ai/events/groups/sth-setup.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_setup&selectedEvent=sth_setup.5](https://www.stnewhorizons.org/events.html?namespace=sth_setup&selectedEvent=sth_setup.5)
 
 ## Properties
@@ -66,11 +66,11 @@ Button text key: `sth_setup.5.a`
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_start.1005](sth_start.1005.md)
+- Trigger event [sth_start.1005](https://www.stnewhorizons.org/ai/events/sth_start.1005.md)
 
 ### Triggers events
 
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
 
 ## Option 2 of 5: Add Alpha & Beta Empires.
 
@@ -78,11 +78,11 @@ Button text key: `sth_setup.5.b`
 
 ### Effects
 
-- Trigger event [sth_setup.6](sth_setup.6.md)
+- Trigger event [sth_setup.6](https://www.stnewhorizons.org/ai/events/sth_setup.6.md)
 
 ### Triggers events
 
-- [Empires of the Alpha and Beta Quadrants](sth_setup.6.md) (`sth_setup.6`)
+- [Empires of the Alpha and Beta Quadrants](https://www.stnewhorizons.org/ai/events/sth_setup.6.md) (`sth_setup.6`)
 
 ## Option 3 of 5: Add Gamma Empires.
 
@@ -90,11 +90,11 @@ Button text key: `sth_setup.5.c`
 
 ### Effects
 
-- Trigger event [sth_setup.7](sth_setup.7.md)
+- Trigger event [sth_setup.7](https://www.stnewhorizons.org/ai/events/sth_setup.7.md)
 
 ### Triggers events
 
-- [Empires of the Gamma Quadrant](sth_setup.7.md) (`sth_setup.7`)
+- [Empires of the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/sth_setup.7.md) (`sth_setup.7`)
 
 ## Option 4 of 5: Add Delta Empires.
 
@@ -102,11 +102,11 @@ Button text key: `sth_setup.5.d`
 
 ### Effects
 
-- Trigger event [sth_setup.8](sth_setup.8.md)
+- Trigger event [sth_setup.8](https://www.stnewhorizons.org/ai/events/sth_setup.8.md)
 
 ### Triggers events
 
-- [Empires of the Delta Quadrant](sth_setup.8.md) (`sth_setup.8`)
+- [Empires of the Delta Quadrant](https://www.stnewhorizons.org/ai/events/sth_setup.8.md) (`sth_setup.8`)
 
 ## Option 5 of 5: Return to previous screen.
 
@@ -120,11 +120,11 @@ The option can only be picked if:
 
 ### Effects
 
-- Trigger event [sth_start.1006](sth_start.1006.md)
+- Trigger event [sth_start.1006](https://www.stnewhorizons.org/ai/events/sth_start.1006.md)
 
 ### Triggers events
 
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`)
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`)
 
 ## After Effects
 
@@ -144,31 +144,31 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Empires of the Alpha and Beta Quadrants](sth_setup.6.md) (`sth_setup.6`) - via option 1 "Return to previous screen."
-- [Empires of the Gamma Quadrant](sth_setup.7.md) (`sth_setup.7`) - via option 1 "Return to previous screen."
-- [Empires of the Delta Quadrant](sth_setup.8.md) (`sth_setup.8`) - via option 1 "Return to previous screen."
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`) - via option 9 "Manually add major Empires and Factions."
+- [Empires of the Alpha and Beta Quadrants](https://www.stnewhorizons.org/ai/events/sth_setup.6.md) (`sth_setup.6`) - via option 1 "Return to previous screen."
+- [Empires of the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/sth_setup.7.md) (`sth_setup.7`) - via option 1 "Return to previous screen."
+- [Empires of the Delta Quadrant](https://www.stnewhorizons.org/ai/events/sth_setup.8.md) (`sth_setup.8`) - via option 1 "Return to previous screen."
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`) - via option 9 "Manually add major Empires and Factions."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Empires of the Alpha and Beta Quadrants](sth_setup.6.md) (`sth_setup.6`) - from option 2
-- [Empires of the Gamma Quadrant](sth_setup.7.md) (`sth_setup.7`) - from option 3
-- [Empires of the Delta Quadrant](sth_setup.8.md) (`sth_setup.8`) - from option 4
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - from option 1
-- [Galaxy Creation - Major Empires](sth_start.1006.md) (`sth_start.1006`) - from option 5
+- [Empires of the Alpha and Beta Quadrants](https://www.stnewhorizons.org/ai/events/sth_setup.6.md) (`sth_setup.6`) - from option 2
+- [Empires of the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/sth_setup.7.md) (`sth_setup.7`) - from option 3
+- [Empires of the Delta Quadrant](https://www.stnewhorizons.org/ai/events/sth_setup.8.md) (`sth_setup.8`) - from option 4
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - from option 1
+- [Galaxy Creation - Major Empires](https://www.stnewhorizons.org/ai/events/sth_start.1006.md) (`sth_start.1006`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 3.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [Manually add Majors](sth_setup.5.md) (`sth_setup.5`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`) <- **this event**
 
 ## Flags set by this event
 
@@ -176,4 +176,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

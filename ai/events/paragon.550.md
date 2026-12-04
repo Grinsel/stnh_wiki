@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `paragon.550`
-- **Listed in:** [Events > paragon](groups/paragon.md)
+- **Listed in:** [Events > paragon](https://www.stnewhorizons.org/ai/events/groups/paragon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.550](https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.550)
 
 ## Properties
@@ -442,11 +442,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [paragon.552](paragon.552.md)
+  - Trigger event [paragon.552](https://www.stnewhorizons.org/ai/events/paragon.552.md)
 
 ### Triggers events
 
-- [A Private Funeral](paragon.552.md) (`paragon.552`)
+- [A Private Funeral](https://www.stnewhorizons.org/ai/events/paragon.552.md) (`paragon.552`)
 
 ## Option 2 of 13: Let the masses mourn.
 
@@ -466,11 +466,11 @@ The option is only shown if:
   - $RESOURCE$ $VALUE|0$: Energy Credits
   - Amount: Value:Funeral Cost High
 - ***Behind the scenes:***
-  - Trigger event [paragon.551](paragon.551.md)
+  - Trigger event [paragon.551](https://www.stnewhorizons.org/ai/events/paragon.551.md)
 
 ### Triggers events
 
-- [A Public Funeral](paragon.551.md) (`paragon.551`)
+- [A Public Funeral](https://www.stnewhorizons.org/ai/events/paragon.551.md) (`paragon.551`)
 
 ## Option 3 of 13: \[From.GetHeSheCap\] did nothing to deserve such honors.
 
@@ -486,11 +486,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [paragon.553](paragon.553.md)
+  - Trigger event [paragon.553](https://www.stnewhorizons.org/ai/events/paragon.553.md)
 
 ### Triggers events
 
-- [An Awaited Death](paragon.553.md) (`paragon.553`)
+- [An Awaited Death](https://www.stnewhorizons.org/ai/events/paragon.553.md) (`paragon.553`)
 
 ## Option 4 of 13: Donate the body to science.
 
@@ -509,11 +509,11 @@ The option is only shown if:
   - Icon: GFX Ethics Materialist
   - Materialist
 - ***Behind the scenes:***
-  - Trigger event [paragon.554](paragon.554.md)
+  - Trigger event [paragon.554](https://www.stnewhorizons.org/ai/events/paragon.554.md)
 
 ### Triggers events
 
-- [From Matter to Matter](paragon.554.md) (`paragon.554`)
+- [From Matter to Matter](https://www.stnewhorizons.org/ai/events/paragon.554.md) (`paragon.554`)
 
 ## Option 5 of 13: Chant for \[From.GetHisHer\] soul.
 
@@ -532,11 +532,11 @@ The option is only shown if:
   - Icon: GFX Ethics Spiritualist
   - Spiritualist
 - ***Behind the scenes:***
-  - Trigger event [paragon.555](paragon.555.md)
+  - Trigger event [paragon.555](https://www.stnewhorizons.org/ai/events/paragon.555.md)
 
 ### Triggers events
 
-- [A Somber Departure](paragon.555.md) (`paragon.555`)
+- [A Somber Departure](https://www.stnewhorizons.org/ai/events/paragon.555.md) (`paragon.555`)
 
 ## Option 6 of 13: Plan a grand parade. Now.
 
@@ -560,11 +560,11 @@ The option is only shown if:
   - $RESOURCE$ $VALUE|0$: Energy Credits
   - Amount: Value:Funeral Cost Medium
 - ***Behind the scenes:***
-  - Trigger event [paragon.556](paragon.556.md)
+  - Trigger event [paragon.556](https://www.stnewhorizons.org/ai/events/paragon.556.md)
 
 ### Triggers events
 
-- [A Distinguished Farewell](paragon.556.md) (`paragon.556`)
+- [A Distinguished Farewell](https://www.stnewhorizons.org/ai/events/paragon.556.md) (`paragon.556`)
 
 ## Option 7 of 13: Set up a foundation in \[From.GetHisHer\] name.
 
@@ -588,11 +588,11 @@ The option is only shown if:
   - $RESOURCE$ $VALUE|0$: Energy Credits
   - Amount: Value:Funeral Cost Medium
 - ***Behind the scenes:***
-  - Trigger event [paragon.557](paragon.557.md)
+  - Trigger event [paragon.557](https://www.stnewhorizons.org/ai/events/paragon.557.md)
 
 ### Triggers events
 
-- [Foundation](paragon.557.md) (`paragon.557`)
+- [Foundation](https://www.stnewhorizons.org/ai/events/paragon.557.md) (`paragon.557`)
 
 ## Option 8 of 13: Keep it traditional.
 
@@ -616,11 +616,11 @@ The option is only shown if:
   - $RESOURCE$ $VALUE|0$: Energy Credits
   - Amount: Value:Funeral Cost Low
 - ***Behind the scenes:***
-  - Trigger event [paragon.558](paragon.558.md)
+  - Trigger event [paragon.558](https://www.stnewhorizons.org/ai/events/paragon.558.md)
 
 ### Triggers events
 
-- [A Traditional Funeral](paragon.558.md) (`paragon.558`)
+- [A Traditional Funeral](https://www.stnewhorizons.org/ai/events/paragon.558.md) (`paragon.558`)
 
 ## Option 9 of 13: Launch the deceased into space.
 
@@ -644,11 +644,11 @@ The option is only shown if:
   - $RESOURCE$ $VALUE|0$: Energy Credits
   - Amount: Value:Funeral Cost Low
 - ***Behind the scenes:***
-  - Trigger event [paragon.559](paragon.559.md)
+  - Trigger event [paragon.559](https://www.stnewhorizons.org/ai/events/paragon.559.md)
 
 ### Triggers events
 
-- [Silent Voyage](paragon.559.md) (`paragon.559`)
+- [Silent Voyage](https://www.stnewhorizons.org/ai/events/paragon.559.md) (`paragon.559`)
 
 ## Option 10 of 13: Erect an appropriate memorial.
 
@@ -672,11 +672,11 @@ The option is only shown if:
   - $RESOURCE$ $VALUE|0$: Energy Credits
   - Amount: Value:Funeral Cost Medium
 - ***Behind the scenes:***
-  - Trigger event [paragon.560](paragon.560.md)
+  - Trigger event [paragon.560](https://www.stnewhorizons.org/ai/events/paragon.560.md)
 
 ### Triggers events
 
-- [A Towering Figure](paragon.560.md) (`paragon.560`)
+- [A Towering Figure](https://www.stnewhorizons.org/ai/events/paragon.560.md) (`paragon.560`)
 
 ## Option 11 of 13: A small commemoration will suffice.
 
@@ -695,11 +695,11 @@ The option is only shown if:
   - Icon: GFX Ethics Egalitarian
   - Egalitarian
 - ***Behind the scenes:***
-  - Trigger event [paragon.561](paragon.561.md)
+  - Trigger event [paragon.561](https://www.stnewhorizons.org/ai/events/paragon.561.md)
 
 ### Triggers events
 
-- [Name on the Wall](paragon.561.md) (`paragon.561`)
+- [Name on the Wall](https://www.stnewhorizons.org/ai/events/paragon.561.md) (`paragon.561`)
 
 ## Option 12 of 13: Name a landmark in \[From.GetHisHer\] honor.
 
@@ -719,11 +719,11 @@ The option is only shown if:
   - $RESOURCE$ $VALUE|0$: Energy Credits
   - Amount: Value:Funeral Cost Medium
 - ***Behind the scenes:***
-  - Trigger event [paragon.562](paragon.562.md)
+  - Trigger event [paragon.562](https://www.stnewhorizons.org/ai/events/paragon.562.md)
 
 ### Triggers events
 
-- [Landmark](paragon.562.md) (`paragon.562`)
+- [Landmark](https://www.stnewhorizons.org/ai/events/paragon.562.md) (`paragon.562`)
 
 ## Option 13 of 13: \[From.GetHisHerCap\] story does not have to end here...
 
@@ -739,44 +739,44 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [paragon.563](paragon.563.md)
+  - Trigger event [paragon.563](https://www.stnewhorizons.org/ai/events/paragon.563.md)
 
 ### Triggers events
 
-- [New Life](paragon.563.md) (`paragon.563`)
+- [New Life](https://www.stnewhorizons.org/ai/events/paragon.563.md) (`paragon.563`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`paragon.549`](paragon.549.md) - via its own effects (not a specific option)
+- [`paragon.549`](https://www.stnewhorizons.org/ai/events/paragon.549.md) - via its own effects (not a specific option)
 
 ## Triggers (13)
 
 Events this event fires:
 
-- [A Public Funeral](paragon.551.md) (`paragon.551`) - from option 2
-- [A Private Funeral](paragon.552.md) (`paragon.552`) - from option 1
-- [An Awaited Death](paragon.553.md) (`paragon.553`) - from option 3
-- [From Matter to Matter](paragon.554.md) (`paragon.554`) - from option 4
-- [A Somber Departure](paragon.555.md) (`paragon.555`) - from option 5
-- [A Distinguished Farewell](paragon.556.md) (`paragon.556`) - from option 6
-- [Foundation](paragon.557.md) (`paragon.557`) - from option 7
-- [A Traditional Funeral](paragon.558.md) (`paragon.558`) - from option 8
-- [Silent Voyage](paragon.559.md) (`paragon.559`) - from option 9
-- [A Towering Figure](paragon.560.md) (`paragon.560`) - from option 10
-- [Name on the Wall](paragon.561.md) (`paragon.561`) - from option 11
-- [Landmark](paragon.562.md) (`paragon.562`) - from option 12
-- [New Life](paragon.563.md) (`paragon.563`) - from option 13
+- [A Public Funeral](https://www.stnewhorizons.org/ai/events/paragon.551.md) (`paragon.551`) - from option 2
+- [A Private Funeral](https://www.stnewhorizons.org/ai/events/paragon.552.md) (`paragon.552`) - from option 1
+- [An Awaited Death](https://www.stnewhorizons.org/ai/events/paragon.553.md) (`paragon.553`) - from option 3
+- [From Matter to Matter](https://www.stnewhorizons.org/ai/events/paragon.554.md) (`paragon.554`) - from option 4
+- [A Somber Departure](https://www.stnewhorizons.org/ai/events/paragon.555.md) (`paragon.555`) - from option 5
+- [A Distinguished Farewell](https://www.stnewhorizons.org/ai/events/paragon.556.md) (`paragon.556`) - from option 6
+- [Foundation](https://www.stnewhorizons.org/ai/events/paragon.557.md) (`paragon.557`) - from option 7
+- [A Traditional Funeral](https://www.stnewhorizons.org/ai/events/paragon.558.md) (`paragon.558`) - from option 8
+- [Silent Voyage](https://www.stnewhorizons.org/ai/events/paragon.559.md) (`paragon.559`) - from option 9
+- [A Towering Figure](https://www.stnewhorizons.org/ai/events/paragon.560.md) (`paragon.560`) - from option 10
+- [Name on the Wall](https://www.stnewhorizons.org/ai/events/paragon.561.md) (`paragon.561`) - from option 11
+- [Landmark](https://www.stnewhorizons.org/ai/events/paragon.562.md) (`paragon.562`) - from option 12
+- [New Life](https://www.stnewhorizons.org/ai/events/paragon.563.md) (`paragon.563`) - from option 13
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [`paragon.549`](paragon.549.md); this event is at depth 1.
+Part of a chain of 17 events linked by triggering. Chain start: [`paragon.549`](https://www.stnewhorizons.org/ai/events/paragon.549.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`paragon.549`](paragon.549.md)
-- depth 1: [Death of a Great Leader](paragon.550.md) (`paragon.550`) <- **this event**
+- depth 0: [`paragon.549`](https://www.stnewhorizons.org/ai/events/paragon.549.md)
+- depth 1: [Death of a Great Leader](https://www.stnewhorizons.org/ai/events/paragon.550.md) (`paragon.550`) <- **this event**
 
 ## Flags set by this event
 
@@ -784,4 +784,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

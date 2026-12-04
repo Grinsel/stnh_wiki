@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_story.1003`
-- **Listed in:** [Events > STH_ferengi_story](groups/sth-ferengi-story.md)
+- **Listed in:** [Events > STH_ferengi_story](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.1003](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.1003)
 
 ## Properties
@@ -44,19 +44,19 @@ Button text key: `STH_ferengi_story.1003.c`
 
 Events that fire this event:
 
-- [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`) - via its own effects (not a specific option)
+- [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Market Troubles](STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [Market Troubles](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Market Troubles](STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`)
-- depth 1: [Market Troubles Resolved](STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
-- depth 1: [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
-- depth 2: [Ferengi Great Monetary Collapse](STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`) <- **this event**
+- depth 0: [Market Troubles](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`)
+- depth 1: [Market Troubles Resolved](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
+- depth 1: [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`)
+- depth 2: [Ferengi Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

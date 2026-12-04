@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SKIRMISHER_1_O)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Spintronics Computers](../tech/tech_basic_science_lab_1.md) (`tech_basic_science_lab_1`)
+- [Spintronics Computers](https://www.stnewhorizons.org/ai/tech/tech_basic_science_lab_1.md) (`tech_basic_science_lab_1`)
 
 ## Resources
 
@@ -57,8 +57,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-20 Optical Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O`)
-- **Upgrade path from here:** Type-20 Spintronic Computer -> [Type-20 Optical Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O`) -> [Type-20 Duotronic Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O`) -> [Type-20 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_O`) -> [Type-20 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_O`) -> [Type-20 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_O`) -> [Type-20 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_O`)
+- **Upgrades to:** [Type-20 Optical Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O`)
+- **Upgrade path from here:** Type-20 Spintronic Computer -> [Type-20 Optical Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_2_O`) -> [Type-20 Duotronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_3_O`) -> [Type-20 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_4_O`) -> [Type-20 Isolinear Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_5_O`) -> [Type-20 Neural Gel Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_6_O`) -> [Type-20 Direct Mind-to-Computer Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_O.md) (`REQUIRED_COMPUTER_STANDARD_SKIRMISHER_7_O`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

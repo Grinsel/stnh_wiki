@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1022`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1022](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1022)
 
 ## Properties
@@ -51,17 +51,17 @@ Button text key: `OK`
 
 Events that fire this event:
 
-- [`country.1021`](country.1021.md) - via its own effects (not a specific option)
+- [`country.1021`](https://www.stnewhorizons.org/ai/events/country.1021.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`country.1021`](country.1021.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`country.1021`](https://www.stnewhorizons.org/ai/events/country.1021.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`country.1021`](country.1021.md)
-- depth 1: [Wanderlust: The Drones Defeated](country.1022.md) (`country.1022`) <- **this event**
+- depth 0: [`country.1021`](https://www.stnewhorizons.org/ai/events/country.1021.md)
+- depth 1: [Wanderlust: The Drones Defeated](https://www.stnewhorizons.org/ai/events/country.1022.md) (`country.1022`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

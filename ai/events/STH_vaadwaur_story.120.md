@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vaadwaur_story.120`
-- **Listed in:** [Events > STH_vaadwaur_story](groups/sth-vaadwaur-story.md)
+- **Listed in:** [Events > STH_vaadwaur_story](https://www.stnewhorizons.org/ai/events/groups/sth-vaadwaur-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vaadwaur_story&selectedEvent=STH_vaadwaur_story.120](https://www.stnewhorizons.org/events.html?namespace=STH_vaadwaur_story&selectedEvent=STH_vaadwaur_story.120)
 
 ## Properties
@@ -23,11 +23,11 @@ Executed as soon as the event fires, before the player picks an option:
   - Set Site Progress Locked: **yes**
 - **Randomly choose one of:**
   - **50:**
-    - Trigger event [STH_vaadwaur_story.121](STH_vaadwaur_story.121.md)
+    - Trigger event [STH_vaadwaur_story.121](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.121.md)
   - **50:**
-    - Trigger event [STH_vaadwaur_story.122](STH_vaadwaur_story.122.md)
+    - Trigger event [STH_vaadwaur_story.122](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.122.md)
   - **50:**
-    - Trigger event [STH_vaadwaur_story.123](STH_vaadwaur_story.123.md)
+    - Trigger event [STH_vaadwaur_story.123](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.123.md)
 - **The source:**
   - **The planet:**
     - **The star system:**
@@ -45,21 +45,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [The Vaadwaur](STH_vaadwaur_story.121.md) (`STH_vaadwaur_story.121`) - from the event's own effects (not a specific option)
-- [The Vaadwaur](STH_vaadwaur_story.122.md) (`STH_vaadwaur_story.122`) - from the event's own effects (not a specific option)
-- [The Vaadwaur](STH_vaadwaur_story.123.md) (`STH_vaadwaur_story.123`) - from the event's own effects (not a specific option)
+- [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.121.md) (`STH_vaadwaur_story.121`) - from the event's own effects (not a specific option)
+- [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.122.md) (`STH_vaadwaur_story.122`) - from the event's own effects (not a specific option)
+- [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.123.md) (`STH_vaadwaur_story.123`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_vaadwaur_story.120`](STH_vaadwaur_story.120.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_vaadwaur_story.120`](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.120.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_vaadwaur_story.120`](STH_vaadwaur_story.120.md) <- **this event**
-- depth 1: [The Vaadwaur](STH_vaadwaur_story.121.md) (`STH_vaadwaur_story.121`)
-- depth 1: [The Vaadwaur](STH_vaadwaur_story.122.md) (`STH_vaadwaur_story.122`)
-- depth 1: [The Vaadwaur](STH_vaadwaur_story.123.md) (`STH_vaadwaur_story.123`)
+- depth 0: [`STH_vaadwaur_story.120`](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.120.md) <- **this event**
+- depth 1: [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.121.md) (`STH_vaadwaur_story.121`)
+- depth 1: [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.122.md) (`STH_vaadwaur_story.122`)
+- depth 1: [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.123.md) (`STH_vaadwaur_story.123`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13090`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13090](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13090)
 
 ## Properties
@@ -26,13 +26,13 @@ Layered armour plates that counteract weapon attacks are part of the new kelindi
 
 All of these must be researched first:
 
-- [Kelindide Energy Dispersal Hull](tech_engineering_13089.md) (`tech_engineering_13089`)
+- [Kelindide Energy Dispersal Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_13089.md) (`tech_engineering_13089`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Kelindide-Tetraburnium Hull](tech_engineering_tetraburnium_618.md) (`tech_engineering_tetraburnium_618`)
+- [Kelindide-Tetraburnium Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_tetraburnium_618.md) (`tech_engineering_tetraburnium_618`)
 
 ## Effects (15)
 
@@ -40,21 +40,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +160 Armor Hit Points (`ship_armor_add` = `160`; via component [Type-1 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_A.md) (`REQUIRED_HULL_B_7_A`))
-- +220 Armor Hit Points (`ship_armor_add` = `220`; via component [Type-2 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_B.md) (`REQUIRED_HULL_B_7_B`))
-- +310 Armor Hit Points (`ship_armor_add` = `310`; via component [Type-3 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_C.md) (`REQUIRED_HULL_B_7_C`))
-- +420 Armor Hit Points (`ship_armor_add` = `420`; via component [Type-4 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_D.md) (`REQUIRED_HULL_B_7_D`))
-- +580 Armor Hit Points (`ship_armor_add` = `580`; via component [Type-5 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_E.md) (`REQUIRED_HULL_B_7_E`))
-- +800 Ship Hull Points (`ship_hull_add` = `800`; via component [Type-6 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_F.md) (`REQUIRED_HULL_B_7_F`))
-- +1120 Armor Hit Points (`ship_armor_add` = `1120`; via component [Type-7 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_G.md) (`REQUIRED_HULL_B_7_G`))
-- +1540 Armor Hit Points (`ship_armor_add` = `1540`; via component [Type-8 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_H.md) (`REQUIRED_HULL_B_7_H`))
-- +2130 Armor Hit Points (`ship_armor_add` = `2130`; via component [Type-9 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_I.md) (`REQUIRED_HULL_B_7_I`))
-- +2940 Armor Hit Points (`ship_armor_add` = `2940`; via component [Type-10 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_J.md) (`REQUIRED_HULL_B_7_J`))
-- +4070 Armor Hit Points (`ship_armor_add` = `4070`; via component [Type-12 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_K.md) (`REQUIRED_HULL_B_7_K`))
-- +5620 Armor Hit Points (`ship_armor_add` = `5620`; via component [Type-14 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_L.md) (`REQUIRED_HULL_B_7_L`))
-- +7760 Armor Hit Points (`ship_armor_add` = `7760`; via component [Type-16 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_M.md) (`REQUIRED_HULL_B_7_M`))
-- +10730 Armor Hit Points (`ship_armor_add` = `10730`; via component [Type-18 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_N.md) (`REQUIRED_HULL_B_7_N`))
-- +14820 Armor Hit Points (`ship_armor_add` = `14820`; via component [Type-20 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_O.md) (`REQUIRED_HULL_B_7_O`))
+- +160 Armor Hit Points (`ship_armor_add` = `160`; via component [Type-1 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_A.md) (`REQUIRED_HULL_B_7_A`))
+- +220 Armor Hit Points (`ship_armor_add` = `220`; via component [Type-2 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_B.md) (`REQUIRED_HULL_B_7_B`))
+- +310 Armor Hit Points (`ship_armor_add` = `310`; via component [Type-3 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_C.md) (`REQUIRED_HULL_B_7_C`))
+- +420 Armor Hit Points (`ship_armor_add` = `420`; via component [Type-4 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_D.md) (`REQUIRED_HULL_B_7_D`))
+- +580 Armor Hit Points (`ship_armor_add` = `580`; via component [Type-5 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_E.md) (`REQUIRED_HULL_B_7_E`))
+- +800 Ship Hull Points (`ship_hull_add` = `800`; via component [Type-6 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_F.md) (`REQUIRED_HULL_B_7_F`))
+- +1120 Armor Hit Points (`ship_armor_add` = `1120`; via component [Type-7 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_G.md) (`REQUIRED_HULL_B_7_G`))
+- +1540 Armor Hit Points (`ship_armor_add` = `1540`; via component [Type-8 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_H.md) (`REQUIRED_HULL_B_7_H`))
+- +2130 Armor Hit Points (`ship_armor_add` = `2130`; via component [Type-9 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_I.md) (`REQUIRED_HULL_B_7_I`))
+- +2940 Armor Hit Points (`ship_armor_add` = `2940`; via component [Type-10 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_J.md) (`REQUIRED_HULL_B_7_J`))
+- +4070 Armor Hit Points (`ship_armor_add` = `4070`; via component [Type-12 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_K.md) (`REQUIRED_HULL_B_7_K`))
+- +5620 Armor Hit Points (`ship_armor_add` = `5620`; via component [Type-14 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_L.md) (`REQUIRED_HULL_B_7_L`))
+- +7760 Armor Hit Points (`ship_armor_add` = `7760`; via component [Type-16 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_M.md) (`REQUIRED_HULL_B_7_M`))
+- +10730 Armor Hit Points (`ship_armor_add` = `10730`; via component [Type-18 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_N.md) (`REQUIRED_HULL_B_7_N`))
+- +14820 Armor Hit Points (`ship_armor_add` = `14820`; via component [Type-20 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_O.md) (`REQUIRED_HULL_B_7_O`))
 
 ## Unlocks
 
@@ -68,22 +68,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_A.md) (`REQUIRED_HULL_B_7_A`)
-- [Type-2 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_B.md) (`REQUIRED_HULL_B_7_B`)
-- [Type-3 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_C.md) (`REQUIRED_HULL_B_7_C`)
-- [Type-4 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_D.md) (`REQUIRED_HULL_B_7_D`)
-- [Type-5 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_E.md) (`REQUIRED_HULL_B_7_E`)
-- [Type-6 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_F.md) (`REQUIRED_HULL_B_7_F`)
-- [Type-7 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_G.md) (`REQUIRED_HULL_B_7_G`)
-- [Type-8 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_H.md) (`REQUIRED_HULL_B_7_H`)
-- [Type-9 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_I.md) (`REQUIRED_HULL_B_7_I`)
-- [Type-10 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_J.md) (`REQUIRED_HULL_B_7_J`)
-- [Type-12 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_K.md) (`REQUIRED_HULL_B_7_K`)
-- [Type-14 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_L.md) (`REQUIRED_HULL_B_7_L`)
-- [Type-16 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_M.md) (`REQUIRED_HULL_B_7_M`)
-- [Type-18 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_N.md) (`REQUIRED_HULL_B_7_N`)
-- [Type-20 Reactive Kelindide Sheeting](../components/REQUIRED_HULL_B_7_O.md) (`REQUIRED_HULL_B_7_O`)
+- [Type-1 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_A.md) (`REQUIRED_HULL_B_7_A`)
+- [Type-2 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_B.md) (`REQUIRED_HULL_B_7_B`)
+- [Type-3 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_C.md) (`REQUIRED_HULL_B_7_C`)
+- [Type-4 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_D.md) (`REQUIRED_HULL_B_7_D`)
+- [Type-5 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_E.md) (`REQUIRED_HULL_B_7_E`)
+- [Type-6 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_F.md) (`REQUIRED_HULL_B_7_F`)
+- [Type-7 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_G.md) (`REQUIRED_HULL_B_7_G`)
+- [Type-8 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_H.md) (`REQUIRED_HULL_B_7_H`)
+- [Type-9 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_I.md) (`REQUIRED_HULL_B_7_I`)
+- [Type-10 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_J.md) (`REQUIRED_HULL_B_7_J`)
+- [Type-12 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_K.md) (`REQUIRED_HULL_B_7_K`)
+- [Type-14 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_L.md) (`REQUIRED_HULL_B_7_L`)
+- [Type-16 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_M.md) (`REQUIRED_HULL_B_7_M`)
+- [Type-18 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_N.md) (`REQUIRED_HULL_B_7_N`)
+- [Type-20 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_O.md) (`REQUIRED_HULL_B_7_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

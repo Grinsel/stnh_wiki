@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_disruptor_212`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_disruptor_212](https://www.stnewhorizons.org/tech.html?focus=tech_physics_disruptor_212)
 
 ## Properties
@@ -26,13 +26,13 @@ Disruptor turrets are attached to the outside of a ships hull. Lacking armour, t
 
 All of these must be researched first:
 
-- [Hadron Collimator](tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
+- [Hadron Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Disruptor Gatling](tech_physics_particles_521.md) (`tech_physics_particles_521`)
+- [Disruptor Gatling](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_521.md) (`tech_physics_particles_521`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Disruptor Barbette](../components/MEDIUM_BARRAGE_DISRUPTOR_2.md) (`MEDIUM_BARRAGE_DISRUPTOR_2`)
-- [Light Disruptor Barbette](../components/SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`)
+- [Medium Disruptor Barbette](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_2.md) (`MEDIUM_BARRAGE_DISRUPTOR_2`)
+- [Light Disruptor Barbette](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

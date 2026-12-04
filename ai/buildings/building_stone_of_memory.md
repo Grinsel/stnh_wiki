@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_stone_of_memory`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_stone_of_memory](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_stone_of_memory)
 
 ## Properties
@@ -36,8 +36,8 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Stone Archivist](../jobs/horta_stone_archivist.md) (`horta_stone_archivist`): +300 (planet modifier)
-- [Borer](../jobs/horta_borer.md) (`horta_borer`): +900 (planet modifier)
+- [Stone Archivist](https://www.stnewhorizons.org/ai/jobs/horta_stone_archivist.md) (`horta_stone_archivist`): +300 (planet modifier)
+- [Borer](https://www.stnewhorizons.org/ai/jobs/horta_borer.md) (`horta_borer`): +900 (planet modifier)
 
 ## Modifiers
 
@@ -53,4 +53,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

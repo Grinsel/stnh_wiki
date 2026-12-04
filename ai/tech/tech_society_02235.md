@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02235`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02235](https://www.stnewhorizons.org/tech.html?focus=tech_society_02235)
 
 ## Properties
@@ -26,13 +26,13 @@ The vast distances between worlds and sectors require a special kind of logistic
 
 All of these must be researched first:
 
-- [Space Superiority](tech_society_space_393.md) (`tech_society_space_393`)
+- [Space Superiority](https://www.stnewhorizons.org/ai/tech/tech_society_space_393.md) (`tech_society_space_393`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Interstellar Communication Network](tech_society_interstellar_363.md) (`tech_society_interstellar_363`)
+- [Interstellar Communication Network](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_363.md) (`tech_society_interstellar_363`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.4`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.4](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.4)
 
 ## Properties
@@ -131,17 +131,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Transport under attack](STH_pirate.3.md) (`STH_pirate.3`) - via option 1 "It is our duty to rescue those in trouble.", option 2 "Raise shields we must defend the ship."
+- [Transport under attack](https://www.stnewhorizons.org/ai/events/STH_pirate.3.md) (`STH_pirate.3`) - via option 1 "It is our duty to rescue those in trouble.", option 2 "Raise shields we must defend the ship."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Transport under attack](STH_pirate.3.md) (`STH_pirate.3`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Transport under attack](https://www.stnewhorizons.org/ai/events/STH_pirate.3.md) (`STH_pirate.3`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Transport under attack](STH_pirate.3.md) (`STH_pirate.3`)
-- depth 1: [Pirates Attack!](STH_pirate.4.md) (`STH_pirate.4`) <- **this event**
-- depth 1: [`STH_pirate.7`](STH_pirate.7.md)
+- depth 0: [Transport under attack](https://www.stnewhorizons.org/ai/events/STH_pirate.3.md) (`STH_pirate.3`)
+- depth 1: [Pirates Attack!](https://www.stnewhorizons.org/ai/events/STH_pirate.4.md) (`STH_pirate.4`) <- **this event**
+- depth 1: [`STH_pirate.7`](https://www.stnewhorizons.org/ai/events/STH_pirate.7.md)
 
 ## Flags set by this event
 
@@ -149,4 +149,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

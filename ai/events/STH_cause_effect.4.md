@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.4`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.4](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.4)
 
 ## Properties
@@ -46,13 +46,13 @@ Button text key: `STH_cause_effect.4.a`
     - Type: Physics
     - `amount = 50`
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.5](STH_cause_effect.5.md)
+  - Trigger event [STH_cause_effect.5](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md)
   - **The owner:**
     - Set country flag *"STH_CauseAndEffect_flag"*
 
 ### Triggers events
 
-- [Cause and Effect](STH_cause_effect.5.md) (`STH_cause_effect.5`)
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md) (`STH_cause_effect.5`)
 
 ### Flags set
 
@@ -62,31 +62,31 @@ Button text key: `STH_cause_effect.4.a`
 
 Events this event fires:
 
-- [Cause and Effect](STH_cause_effect.5.md) (`STH_cause_effect.5`) - from option 1
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md) (`STH_cause_effect.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`) (this event); this event is at depth 0.
+Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`) <- **this event**
-- depth 1: [Cause and Effect](STH_cause_effect.5.md) (`STH_cause_effect.5`)
-- depth 2: [Deja Vu](STH_cause_effect.6.md) (`STH_cause_effect.6`)
-- depth 3: [Deja Vu](STH_cause_effect.7.md) (`STH_cause_effect.7`)
-- depth 4: [Deja Vu](STH_cause_effect.8.md) (`STH_cause_effect.8`)
-- depth 5: [Caught in a time loop](STH_cause_effect.9.md) (`STH_cause_effect.9`)
-- depth 6: [Caught in a time loop](STH_cause_effect.10.md) (`STH_cause_effect.10`)
-- depth 7: [Caught in a time loop](STH_cause_effect.11.md) (`STH_cause_effect.11`)
-- depth 7: [The Final Loop](STH_cause_effect.13.md) (`STH_cause_effect.13`)
-- depth 8: [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`)
-- depth 9: [The law of three](STH_cause_effect.14.md) (`STH_cause_effect.14`)
-- depth 9: [The final destruction](STH_cause_effect.18.md) (`STH_cause_effect.18`)
-- depth 10: [Back to the future](STH_cause_effect.15.md) (`STH_cause_effect.15`)
-- depth 10: [Free from the loop](STH_cause_effect.16.md) (`STH_cause_effect.16`)
-- depth 10: [The final destruction](STH_cause_effect.17.md) (`STH_cause_effect.17`)
-- depth 10: [The final destruction](STH_cause_effect.19.md) (`STH_cause_effect.19`)
-- depth 11: [STH_cause_effect.20.name](STH_cause_effect.20.md) (`STH_cause_effect.20`)
+- depth 0: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`) <- **this event**
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md) (`STH_cause_effect.5`)
+- depth 2: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.md) (`STH_cause_effect.6`)
+- depth 3: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.md) (`STH_cause_effect.7`)
+- depth 4: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md) (`STH_cause_effect.8`)
+- depth 5: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.md) (`STH_cause_effect.9`)
+- depth 6: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.md) (`STH_cause_effect.10`)
+- depth 7: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.md) (`STH_cause_effect.11`)
+- depth 7: [The Final Loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.13.md) (`STH_cause_effect.13`)
+- depth 8: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`)
+- depth 9: [The law of three](https://www.stnewhorizons.org/ai/events/STH_cause_effect.14.md) (`STH_cause_effect.14`)
+- depth 9: [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.18.md) (`STH_cause_effect.18`)
+- depth 10: [Back to the future](https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.md) (`STH_cause_effect.15`)
+- depth 10: [Free from the loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.16.md) (`STH_cause_effect.16`)
+- depth 10: [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md) (`STH_cause_effect.17`)
+- depth 10: [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.19.md) (`STH_cause_effect.19`)
+- depth 11: [STH_cause_effect.20.name](https://www.stnewhorizons.org/ai/events/STH_cause_effect.20.md) (`STH_cause_effect.20`)
 
 ## Flags set by this event
 
@@ -94,4 +94,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

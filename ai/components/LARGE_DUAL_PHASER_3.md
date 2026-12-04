@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_DUAL_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_DUAL_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_DUAL_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Dual Phaser Bank Type-3: 980 Gigawatts
 
 Technologies required to use this component:
 
-- [Burst Phaser Mk. III](../tech/tech_physics_01671.md) (`tech_physics_01671`)
+- [Burst Phaser Mk. III](https://www.stnewhorizons.org/ai/tech/tech_physics_01671.md) (`tech_physics_01671`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Hull-Breacher Phaser II](LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`)
-- **Upgraded from:** [Heavy Dual Phaser Bank Type-2](LARGE_DUAL_PHASER_2.md) (`LARGE_DUAL_PHASER_2`)
-- **Upgrade path from here:** Heavy Dual Phaser Bank Type-3 -> [Heavy Hull-Breacher Phaser II](LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`) -> [Heavy Co-Variant Hull-Breacher Phasers III](LARGE_PLASMA_PHASER_3.md) (`LARGE_PLASMA_PHASER_3`) -> [Heavy Co-Variant Hull-Breacher Phasers IV](LARGE_PLASMA_PHASER_4.md) (`LARGE_PLASMA_PHASER_4`)
+- **Upgrades to:** [Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`)
+- **Upgraded from:** [Heavy Dual Phaser Bank Type-2](https://www.stnewhorizons.org/ai/components/LARGE_DUAL_PHASER_2.md) (`LARGE_DUAL_PHASER_2`)
+- **Upgrade path from here:** Heavy Dual Phaser Bank Type-3 -> [Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_2.md) (`LARGE_PLASMA_PHASER_2`) -> [Heavy Co-Variant Hull-Breacher Phasers III](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_3.md) (`LARGE_PLASMA_PHASER_3`) -> [Heavy Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_4.md) (`LARGE_PLASMA_PHASER_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

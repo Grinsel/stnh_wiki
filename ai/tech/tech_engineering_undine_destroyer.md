@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_undine_destroyer`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_destroyer](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_destroyer)
 
 ## Properties
@@ -26,13 +26,13 @@ The universe of non-fluidic space is alien to us, we have further adapted our sh
 
 All of these must be researched first:
 
-- [Life among Death](tech_undine_bio_ship.md) (`tech_undine_bio_ship`)
+- [Life among Death](https://www.stnewhorizons.org/ai/tech/tech_undine_bio_ship.md) (`tech_undine_bio_ship`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Determination of the Cruiser](tech_engineering_undine_cruiser.md) (`tech_engineering_undine_cruiser`)
+- [The Determination of the Cruiser](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_cruiser.md) (`tech_engineering_undine_cruiser`)
 
 ## Effects (2)
 
@@ -40,11 +40,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -25 Evasion Chance (`ship_evasion_add` = `-25`; via component [`required_aura_destroyer_undine_snare`](../components/required_aura_destroyer_undine_snare.md))
+- -25 Evasion Chance (`ship_evasion_add` = `-25`; via component [`required_aura_destroyer_undine_snare`](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_undine_snare.md))
 
 ### Ships
 
-- +0.35 Sublight Speed Reduction (`ship_speed_reduction` = `0.35`; via component [`required_aura_destroyer_undine_snare`](../components/required_aura_destroyer_undine_snare.md))
+- +0.35 Sublight Speed Reduction (`ship_speed_reduction` = `0.35`; via component [`required_aura_destroyer_undine_snare`](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_undine_snare.md))
 
 ## Unlocks
 
@@ -60,12 +60,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_aura_destroyer_undine_snare`](../components/required_aura_destroyer_undine_snare.md)
+- [`required_aura_destroyer_undine_snare`](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_undine_snare.md)
 
 ### Ship types (1)
 
-- [Bio-Destroyer](../ships/undine_01_bio_destroyer.md) (`undine_01_bio_destroyer`)
+- [Bio-Destroyer](https://www.stnewhorizons.org/ai/ships/undine_01_bio_destroyer.md) (`undine_01_bio_destroyer`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BIO_ANTI_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BIO_ANTI_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BIO_ANTI_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Fluidic Antiproton Weapon: 100 Gigawatts
 
 Technologies required to use this component:
 
-- [Fluidic Antiproton Weapon](../tech/tech_physics_01949.md) (`tech_physics_01949`)
+- [Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01949.md) (`tech_physics_01949`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Extradimensional Antiproton Weapon](MEDIUM_BIO_ANTI_6.md) (`MEDIUM_BIO_ANTI_6`)
-- **Upgraded from:** [Medium Bio-Antiproton Beam](MEDIUM_BIO_ANTI_4.md) (`MEDIUM_BIO_ANTI_4`)
+- **Upgrades to:** [Medium Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_6.md) (`MEDIUM_BIO_ANTI_6`)
+- **Upgraded from:** [Medium Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_4.md) (`MEDIUM_BIO_ANTI_4`)
 
 ## Same component set (2)
 
 Other components in set `BIO_ANTI_5`:
 
-- [Heavy Fluidic Antiproton Weapon](LARGE_BIO_ANTI_5.md) (`LARGE_BIO_ANTI_5`) - Large
-- [Light Fluidic Antiproton Weapon](SMALL_BIO_ANTI_5.md) (`SMALL_BIO_ANTI_5`) - Small
+- [Heavy Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_5.md) (`LARGE_BIO_ANTI_5`) - Large
+- [Light Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_5.md) (`SMALL_BIO_ANTI_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

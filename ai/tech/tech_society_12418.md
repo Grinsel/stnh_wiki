@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12418`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12418](https://www.stnewhorizons.org/tech.html?focus=tech_society_12418)
 
 ## Properties
@@ -26,13 +26,13 @@ The transactions and guidelines affecting commerce between two or more planetary
 
 All of these must be researched first:
 
-- [Planetary Economic Forum](tech_society_12457.md) (`tech_society_12457`)
+- [Planetary Economic Forum](https://www.stnewhorizons.org/ai/tech/tech_society_12457.md) (`tech_society_12457`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Private Contractors](tech_society_counter-intelligence_438.md) (`tech_society_counter-intelligence_438`)
+- [Private Contractors](https://www.stnewhorizons.org/ai/tech/tech_society_counter-intelligence_438.md) (`tech_society_counter-intelligence_438`)
 
 ## Effects
 
@@ -56,9 +56,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Planetary Stock Exchange](../buildings/building_bank_2.md) (`building_bank_2`)
-- [Distribution Nexus](../buildings/building_bank_2_logistics.md) (`building_bank_2_logistics`)
+- [Planetary Stock Exchange](https://www.stnewhorizons.org/ai/buildings/building_bank_2.md) (`building_bank_2`)
+- [Distribution Nexus](https://www.stnewhorizons.org/ai/buildings/building_bank_2_logistics.md) (`building_bank_2_logistics`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

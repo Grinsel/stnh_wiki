@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_bolias_bank_HQ_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_bolias_bank_HQ_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_bolias_bank_HQ_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Commercial Building The Headquarters of the Bank of Bolias is a monetary institu
 
 All of these technologies must be researched before the building becomes available:
 
-- [Bolian Economics](../tech/tech_society_bank_373.md) (`tech_society_bank_373`)
+- [Bolian Economics](https://www.stnewhorizons.org/ai/tech/tech_society_bank_373.md) (`tech_society_bank_373`)
 
 ## Resources
 
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Merchant](../jobs/merchant.md) (`merchant`): +100 (planet modifier)
+- [Merchant](https://www.stnewhorizons.org/ai/jobs/merchant.md) (`merchant`): +100 (planet modifier)
 
 ## Modifiers
 
@@ -61,4 +61,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

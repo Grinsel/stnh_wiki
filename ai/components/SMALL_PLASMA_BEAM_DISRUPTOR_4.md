@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PLASMA_BEAM_DISRUPTOR_4`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PLASMA_BEAM_DISRUPTOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PLASMA_BEAM_DISRUPTOR_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Disruptor Beam IV: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Disruptor Matrix](../tech/tech_physics_particles_560.md) (`tech_physics_particles_560`)
+- [Plasma Disruptor Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_560.md) (`tech_physics_particles_560`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Plasma Disruptor Beam III](SMALL_PLASMA_BEAM_DISRUPTOR_3.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_3`)
+- **Upgraded from:** [Light Plasma Disruptor Beam III](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_BEAM_DISRUPTOR_3.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_3`)
 
 ## Same component set (2)
 
 Other components in set `PLASMA_BEAM_DISRUPTOR_4`:
 
-- [Heavy Plasma Disruptor Beam IV](LARGE_PLASMA_BEAM_DISRUPTOR_4.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_4`) - Large
-- [Medium Plasma Disruptor Beam IV](MEDIUM_PLASMA_BEAM_DISRUPTOR_4.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_4`) - Medium
+- [Heavy Plasma Disruptor Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_4.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_4`) - Large
+- [Medium Plasma Disruptor Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_4.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

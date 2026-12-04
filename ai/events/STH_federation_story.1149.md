@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1149`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1149](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1149)
 
 ## Properties
@@ -82,16 +82,16 @@ Button text key: `STH_federation_story.1149.d`
 
 Events that fire this event:
 
-- [`STH_federation_story.1148`](STH_federation_story.1148.md) - via its own effects (not a specific option)
+- [`STH_federation_story.1148`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.1148`](STH_federation_story.1148.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.1148`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_story.1148`](STH_federation_story.1148.md)
-- depth 1: [Soul of Alar](STH_federation_story.1149.md) (`STH_federation_story.1149`) <- **this event**
+- depth 0: [`STH_federation_story.1148`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.md)
+- depth 1: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1149.md) (`STH_federation_story.1149`) <- **this event**
 
 ## Flags set by this event
 
@@ -99,4 +99,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

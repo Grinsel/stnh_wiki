@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.801`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.801](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.801)
 
 ## Properties
@@ -59,7 +59,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Set Disabled: **yes**
       - **The fleet:**
         - Set Event Locked: **yes**
-      - Trigger event [STH_federation_story.802](STH_federation_story.802.md)
+      - Trigger event [STH_federation_story.802](https://www.stnewhorizons.org/ai/events/STH_federation_story.802.md)
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -103,17 +103,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The Mycelial Network](STH_federation_story.802.md) (`STH_federation_story.802`) - from the event's own effects (not a specific option)
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.802.md) (`STH_federation_story.802`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.801`](STH_federation_story.801.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.801`](https://www.stnewhorizons.org/ai/events/STH_federation_story.801.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_story.801`](STH_federation_story.801.md) <- **this event**
-- depth 1: [The Mycelial Network](STH_federation_story.802.md) (`STH_federation_story.802`)
+- depth 0: [`STH_federation_story.801`](https://www.stnewhorizons.org/ai/events/STH_federation_story.801.md) <- **this event**
+- depth 1: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.802.md) (`STH_federation_story.802`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

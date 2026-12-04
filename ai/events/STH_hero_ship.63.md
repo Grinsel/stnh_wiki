@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.63`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.63](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.63)
 
 ## Properties
@@ -42,11 +42,11 @@ Button text key: `STH_hero_ship.63.a`
   - **The fleet:**
     - Set fleet flag *"tmp_in_progess"*
   - **The owner:**
-    - Trigger event [STH_hero_ship.64](STH_hero_ship.64.md) after 120 days
+    - Trigger event [STH_hero_ship.64](https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.md) after 120 days
 
 ### Triggers events
 
-- [USS Enterprise Refit](STH_hero_ship.64.md) (`STH_hero_ship.64`)
+- [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.md) (`STH_hero_ship.64`)
 
 ### Flags set
 
@@ -56,24 +56,24 @@ Button text key: `STH_hero_ship.63.a`
 
 Events that fire this event:
 
-- [`STH_hero_ship.62`](STH_hero_ship.62.md) - via its own effects (not a specific option)
+- [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [USS Enterprise Refit](STH_hero_ship.64.md) (`STH_hero_ship.64`) - from option 1
+- [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.md) (`STH_hero_ship.64`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_hero_ship.62`](STH_hero_ship.62.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.62`](STH_hero_ship.62.md)
-- depth 1: [USS Enterprise Refit](STH_hero_ship.63.md) (`STH_hero_ship.63`) <- **this event**
-- depth 1: [USS Enterprise Refit](STH_hero_ship.67.md) (`STH_hero_ship.67`)
-- depth 2: [USS Enterprise Refit](STH_hero_ship.64.md) (`STH_hero_ship.64`)
+- depth 0: [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md)
+- depth 1: [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.63.md) (`STH_hero_ship.63`) <- **this event**
+- depth 1: [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.67.md) (`STH_hero_ship.67`)
+- depth 2: [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.md) (`STH_hero_ship.64`)
 
 ## Flags set by this event
 
@@ -81,4 +81,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

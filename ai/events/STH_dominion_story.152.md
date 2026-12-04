@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.152`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.152](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.152)
 
 ## Properties
@@ -45,22 +45,22 @@ Button text key: `STH_dominion_story.152.a`
 
 Events that fire this event:
 
-- [The Changeling](STH_dominion_story.114.md) (`STH_dominion_story.114`) - via option 1 "Understood."
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.md) (`STH_dominion_story.114`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [The Changeling](STH_dominion_story.114.md) (`STH_dominion_story.114`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.md) (`STH_dominion_story.114`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Changeling](STH_dominion_story.114.md) (`STH_dominion_story.114`)
-- depth 1: [The Changeling](STH_dominion_story.150.md) (`STH_dominion_story.150`)
-- depth 1: [The Changeling](STH_dominion_story.151.md) (`STH_dominion_story.151`)
-- depth 1: [The Changeling](STH_dominion_story.152.md) (`STH_dominion_story.152`) <- **this event**
-- depth 1: [The Changeling](STH_dominion_story.153.md) (`STH_dominion_story.153`)
-- depth 2: [\[From.GetName\]](STH_dominion_story.160.md) (`STH_dominion_story.160`)
-- depth 2: [The Changeling](STH_dominion_story.154.md) (`STH_dominion_story.154`)
+- depth 0: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.md) (`STH_dominion_story.114`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.md) (`STH_dominion_story.150`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.md) (`STH_dominion_story.151`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.md) (`STH_dominion_story.152`) <- **this event**
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.md) (`STH_dominion_story.153`)
+- depth 2: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_dominion_story.160.md) (`STH_dominion_story.160`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.154.md) (`STH_dominion_story.154`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12466`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12466](https://www.stnewhorizons.org/tech.html?focus=tech_society_12466)
 
 ## Properties
@@ -26,7 +26,7 @@ A massive data archive combining data from all corners of the quadrants together
 
 All of these must be researched first:
 
-- [Regional Sector Archive](tech_society_12463.md) (`tech_society_12463`)
+- [Regional Sector Archive](https://www.stnewhorizons.org/ai/tech/tech_society_12463.md) (`tech_society_12463`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

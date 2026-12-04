@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.4`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.4](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.4)
 
 ## Properties
@@ -56,39 +56,39 @@ Button text key: `STH_andromeda.4.a`
 - **If the following is true:**
   - Country flag *"united_federation_of_planets"* is set
 - **Then do:**
-  - Trigger event [STH_andromeda.8](STH_andromeda.8.md) after 5 days
+  - Trigger event [STH_andromeda.8](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) after 5 days
 - **If the following is true:**
   - **Not:** Country flag *"united_federation_of_planets"* is set
 - **Then do:**
-  - Trigger event [STH_andromeda.9](STH_andromeda.9.md) after 5 days
+  - Trigger event [STH_andromeda.9](https://www.stnewhorizons.org/ai/events/STH_andromeda.9.md) after 5 days
 
 ### Triggers events
 
-- [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`)
-- [Incoming hail from Starfleet](STH_andromeda.9.md) (`STH_andromeda.9`)
+- [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`)
+- [Incoming hail from Starfleet](https://www.stnewhorizons.org/ai/events/STH_andromeda.9.md) (`STH_andromeda.9`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`) - via option 1 "Study the attack."
+- [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`) - via option 1 "Study the attack."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`) - from option 1
-- [Incoming hail from Starfleet](STH_andromeda.9.md) (`STH_andromeda.9`) - from option 1
+- [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`) - from option 1
+- [Incoming hail from Starfleet](https://www.stnewhorizons.org/ai/events/STH_andromeda.9.md) (`STH_andromeda.9`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 1.
+Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`)
-- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](STH_andromeda.4.md) (`STH_andromeda.4`) <- **this event**
+- depth 0: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`)
+- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](https://www.stnewhorizons.org/ai/events/STH_andromeda.4.md) (`STH_andromeda.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

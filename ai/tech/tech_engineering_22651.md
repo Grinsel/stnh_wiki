@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22651`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22651](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22651)
 
 ## Properties
@@ -26,13 +26,13 @@ With the invention of controlled gravity plating, the construction of buildings 
 
 All of these must be researched first:
 
-- [Nano Motivators](tech_engineering_22650.md) (`tech_engineering_22650`)
+- [Nano Motivators](https://www.stnewhorizons.org/ai/tech/tech_engineering_22650.md) (`tech_engineering_22650`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Metallic Metropolis](tech_engineering_materials_1443.md) (`tech_engineering_materials_1443`)
+- [Metallic Metropolis](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1443.md) (`tech_engineering_materials_1443`)
 
 ## Effects
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Omicron Psi Field Projector](../buildings/building_holodeck_undine_4.md) (`building_holodeck_undine_4`)
+- [Omicron Psi Field Projector](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_4.md) (`building_holodeck_undine_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

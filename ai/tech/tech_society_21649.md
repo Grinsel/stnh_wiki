@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21649`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21649](https://www.stnewhorizons.org/tech.html?focus=tech_society_21649)
 
 ## Properties
@@ -26,13 +26,13 @@ Lining the hull with a self-repairing buckyball sheet structure will provide imp
 
 All of these must be researched first:
 
-- [Self-Polarizing Hull](tech_society_02497.md) (`tech_society_02497`)
+- [Self-Polarizing Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02497.md) (`tech_society_02497`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Organic Diamond Hull](tech_society_02498.md) (`tech_society_02498`)
+- [Organic Diamond Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02498.md) (`tech_society_02498`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

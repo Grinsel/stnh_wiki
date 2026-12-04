@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_CLONES_1_I`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 3)](groups/utility.small.component-set-required-crew.part-3.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 4 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_CLONES_1_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_CLONES_1_I)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Perfected Cloning](../tech/tech_society_mass_471.md) (`tech_society_mass_471`)
+- [Perfected Cloning](https://www.stnewhorizons.org/ai/tech/tech_society_mass_471.md) (`tech_society_mass_471`)
 
 ## Resources
 
@@ -53,7 +53,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-9 Superior Clone Crew](REQUIRED_CREW_CLONES_2_I.md) (`REQUIRED_CREW_CLONES_2_I`)
+- **Upgrades to:** [Type-9 Superior Clone Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_CLONES_2_I.md) (`REQUIRED_CREW_CLONES_2_I`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

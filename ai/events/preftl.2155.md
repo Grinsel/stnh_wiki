@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.2155`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2155](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2155)
 
 ## Properties
@@ -46,7 +46,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **The owner:**
   - Set country flag *"outbreak_perpetrator"*
   - Set country flag *"engineering_insights"*
-  - Trigger event [preftl.2001](preftl.2001.md) after 10 days
+  - Trigger event [preftl.2001](https://www.stnewhorizons.org/ai/events/preftl.2001.md) after 10 days
 
 ## Options (1)
 
@@ -77,17 +77,17 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Outbreak](preftl.2001.md) (`preftl.2001`) - from the event's own effects (not a specific option)
+- [Outbreak](https://www.stnewhorizons.org/ai/events/preftl.2001.md) (`preftl.2001`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`preftl.2000`](preftl.2000.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`preftl.2000`](https://www.stnewhorizons.org/ai/events/preftl.2000.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.2000`](preftl.2000.md)
-- depth 1: [Outbreak](preftl.2001.md) (`preftl.2001`)
-- depth 2: [Accidental Outbreak](preftl.2155.md) (`preftl.2155`) <- **this event**
+- depth 0: [`preftl.2000`](https://www.stnewhorizons.org/ai/events/preftl.2000.md)
+- depth 1: [Outbreak](https://www.stnewhorizons.org/ai/events/preftl.2001.md) (`preftl.2001`)
+- depth 2: [Accidental Outbreak](https://www.stnewhorizons.org/ai/events/preftl.2155.md) (`preftl.2155`) <- **this event**
 
 ## Flags set by this event
 
@@ -95,4 +95,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

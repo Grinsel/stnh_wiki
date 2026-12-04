@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `apoc.11`
-- **Listed in:** [Events > apoc](groups/apoc.md)
+- **Listed in:** [Events > apoc](https://www.stnewhorizons.org/ai/events/groups/apoc.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=apoc&selectedEvent=apoc.11](https://www.stnewhorizons.org/events.html?namespace=apoc&selectedEvent=apoc.11)
 
 ## Properties
@@ -51,4 +51,4 @@ Button text key: `EXCELLENT`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_counter_esp_3`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_counter_esp_3](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_counter_esp_3)
 
 ## Properties
@@ -23,7 +23,7 @@ Apply tight internal security and counterintelligence methods to ensure that our
 
 Technologies that must be researched before this edict is available:
 
-- [Advanced Encryption Protocols](../tech/tech_espionage_encrypt_3.md) (`tech_espionage_encrypt_3`)
+- [Advanced Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_3.md) (`tech_espionage_encrypt_3`)
 
 ## Resources
 
@@ -71,13 +71,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Edicts (3)
 
-- [Basic Counter Intelligence](edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
-- [Heightened Internal Security Measures](edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
-- [Security State](edict_counter_esp_4.md) (`edict_counter_esp_4`) - in: potential
+- [Basic Counter Intelligence](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
+- [Heightened Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
+- [Security State](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_4.md) (`edict_counter_esp_4`) - in: potential
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ## Referenced by (3)
 
@@ -85,10 +85,10 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Edicts (3)
 
-- [Basic Counter Intelligence](edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
-- [Heightened Internal Security Measures](edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
-- [Security State](edict_counter_esp_4.md) (`edict_counter_esp_4`) - in: potential
+- [Basic Counter Intelligence](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_1.md) (`edict_counter_esp_1`) - in: potential
+- [Heightened Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_2.md) (`edict_counter_esp_2`) - in: potential
+- [Security State](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_4.md) (`edict_counter_esp_4`) - in: potential
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

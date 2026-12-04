@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1425`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1425](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1425)
 
 ## Properties
@@ -26,17 +26,17 @@ Recent investigations into chemistry and astrogeology show the potential for rar
 
 All of these must be researched first:
 
-- [Aperiodic Tiling Quasi-Crystals](tech_engineering_materials_1402.md) (`tech_engineering_materials_1402`)
-- [Theta-Matrix Re-Crystallisation](tech_engineering_theta-matrix_596.md) (`tech_engineering_theta-matrix_596`)
+- [Aperiodic Tiling Quasi-Crystals](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1402.md) (`tech_engineering_materials_1402`)
+- [Theta-Matrix Re-Crystallisation](https://www.stnewhorizons.org/ai/tech/tech_engineering_theta-matrix_596.md) (`tech_engineering_theta-matrix_596`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Dilithium-Hydroxyl Distillation](tech_engineering_dilithium_598.md) (`tech_engineering_dilithium_598`)
-- [Extraction Patterns](tech_engineering_extraction_581.md) (`tech_engineering_extraction_581`)
-- [Matter Compression](tech_engineering_matter_608.md) (`tech_engineering_matter_608`)
-- [Prototyping Engineering Facility](tech_engineering_engineering_577.md) (`tech_engineering_engineering_577`)
+- [Dilithium-Hydroxyl Distillation](https://www.stnewhorizons.org/ai/tech/tech_engineering_dilithium_598.md) (`tech_engineering_dilithium_598`)
+- [Extraction Patterns](https://www.stnewhorizons.org/ai/tech/tech_engineering_extraction_581.md) (`tech_engineering_extraction_581`)
+- [Matter Compression](https://www.stnewhorizons.org/ai/tech/tech_engineering_matter_608.md) (`tech_engineering_matter_608`)
+- [Prototyping Engineering Facility](https://www.stnewhorizons.org/ai/tech/tech_engineering_engineering_577.md) (`tech_engineering_engineering_577`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

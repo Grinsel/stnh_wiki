@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_BORG_TORPEDO_5`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_BORG_TORPEDO_5](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_BORG_TORPEDO_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Interspatial Charge V: 1480 Isotons
 
 Technologies required to use this component:
 
-- [Neural Interlink Guided Charge](../tech/tech_physics_particles_708.md) (`tech_physics_particles_708`)
+- [Neural Interlink Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_708.md) (`tech_physics_particles_708`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Interspatial Charge VI](TORPEDO_C_BORG_TORPEDO_6.md) (`TORPEDO_C_BORG_TORPEDO_6`)
-- **Upgraded from:** [Medium Interspatial Charge IV](TORPEDO_C_BORG_TORPEDO_4.md) (`TORPEDO_C_BORG_TORPEDO_4`)
-- **Upgrade path from here:** Medium Interspatial Charge V -> [Medium Interspatial Charge VI](TORPEDO_C_BORG_TORPEDO_6.md) (`TORPEDO_C_BORG_TORPEDO_6`) -> [Medium Interspatial Charge VII](TORPEDO_C_BORG_TORPEDO_7.md) (`TORPEDO_C_BORG_TORPEDO_7`)
+- **Upgrades to:** [Medium Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_C_BORG_TORPEDO_6.md) (`TORPEDO_C_BORG_TORPEDO_6`)
+- **Upgraded from:** [Medium Interspatial Charge IV](https://www.stnewhorizons.org/ai/components/TORPEDO_C_BORG_TORPEDO_4.md) (`TORPEDO_C_BORG_TORPEDO_4`)
+- **Upgrade path from here:** Medium Interspatial Charge V -> [Medium Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_C_BORG_TORPEDO_6.md) (`TORPEDO_C_BORG_TORPEDO_6`) -> [Medium Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_C_BORG_TORPEDO_7.md) (`TORPEDO_C_BORG_TORPEDO_7`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

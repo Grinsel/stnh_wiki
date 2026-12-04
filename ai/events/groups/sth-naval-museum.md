@@ -4,120 +4,120 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [STH_naval_museum.1](../STH_naval_museum.1.md) - `STH_naval_museum.1` - Country event, 0 options, hidden, triggered only
-- [Naval Museum](../STH_naval_museum.1000.md) - `STH_naval_museum.1000` - Country event, 18 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1001.md) - `STH_naval_museum.1001` - Country event, 16 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1002.md) - `STH_naval_museum.1002` - Country event, 24 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1003.md) - `STH_naval_museum.1003` - Country event, 18 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1004.md) - `STH_naval_museum.1004` - Country event, 22 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1005.md) - `STH_naval_museum.1005` - Country event, 22 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1006.md) - `STH_naval_museum.1006` - Country event, 12 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1007.md) - `STH_naval_museum.1007` - Country event, 10 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1008.md) - `STH_naval_museum.1008` - Country event, 12 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.1009.md) - `STH_naval_museum.1009` - Country event, 16 options, triggered only
-- [STH_naval_museum.1050](../STH_naval_museum.1050.md) - `STH_naval_museum.1050` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.1052](../STH_naval_museum.1052.md) - `STH_naval_museum.1052` - Country event, 0 options, hidden, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.1100.md) - `STH_naval_museum.1100` - Country event, 6 options, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.1101.md) - `STH_naval_museum.1101` - Country event, 12 options, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.1102.md) - `STH_naval_museum.1102` - Country event, 12 options, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.1103.md) - `STH_naval_museum.1103` - Country event, 8 options, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.1104.md) - `STH_naval_museum.1104` - Country event, 10 options, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.1105.md) - `STH_naval_museum.1105` - Country event, 8 options, triggered only
-- [Praetorian Naval Museum](../STH_naval_museum.1200.md) - `STH_naval_museum.1200` - Country event, 10 options, triggered only
-- [Praetorian Naval Museum](../STH_naval_museum.1201.md) - `STH_naval_museum.1201` - Country event, 12 options, triggered only
-- [Praetorian Naval Museum](../STH_naval_museum.1202.md) - `STH_naval_museum.1202` - Country event, 12 options, triggered only
-- [Praetorian Naval Museum](../STH_naval_museum.1203.md) - `STH_naval_museum.1203` - Country event, 12 options, triggered only
-- [Praetorian Naval Museum](../STH_naval_museum.1204.md) - `STH_naval_museum.1204` - Country event, 10 options, triggered only
-- [Praetorian Naval Museum](../STH_naval_museum.1205.md) - `STH_naval_museum.1205` - Country event, 10 options, triggered only
-- [STH_naval_museum.2000](../STH_naval_museum.2000.md) - `STH_naval_museum.2000` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2001](../STH_naval_museum.2001.md) - `STH_naval_museum.2001` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2002](../STH_naval_museum.2002.md) - `STH_naval_museum.2002` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2003](../STH_naval_museum.2003.md) - `STH_naval_museum.2003` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2004](../STH_naval_museum.2004.md) - `STH_naval_museum.2004` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2005](../STH_naval_museum.2005.md) - `STH_naval_museum.2005` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2006](../STH_naval_museum.2006.md) - `STH_naval_museum.2006` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2007](../STH_naval_museum.2007.md) - `STH_naval_museum.2007` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2008](../STH_naval_museum.2008.md) - `STH_naval_museum.2008` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2009](../STH_naval_museum.2009.md) - `STH_naval_museum.2009` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2010](../STH_naval_museum.2010.md) - `STH_naval_museum.2010` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2011](../STH_naval_museum.2011.md) - `STH_naval_museum.2011` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2012](../STH_naval_museum.2012.md) - `STH_naval_museum.2012` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2013](../STH_naval_museum.2013.md) - `STH_naval_museum.2013` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2014](../STH_naval_museum.2014.md) - `STH_naval_museum.2014` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2015](../STH_naval_museum.2015.md) - `STH_naval_museum.2015` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2016](../STH_naval_museum.2016.md) - `STH_naval_museum.2016` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2017](../STH_naval_museum.2017.md) - `STH_naval_museum.2017` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2018](../STH_naval_museum.2018.md) - `STH_naval_museum.2018` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2019](../STH_naval_museum.2019.md) - `STH_naval_museum.2019` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2020](../STH_naval_museum.2020.md) - `STH_naval_museum.2020` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2021](../STH_naval_museum.2021.md) - `STH_naval_museum.2021` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2022](../STH_naval_museum.2022.md) - `STH_naval_museum.2022` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2023](../STH_naval_museum.2023.md) - `STH_naval_museum.2023` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2024](../STH_naval_museum.2024.md) - `STH_naval_museum.2024` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2025](../STH_naval_museum.2025.md) - `STH_naval_museum.2025` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2026](../STH_naval_museum.2026.md) - `STH_naval_museum.2026` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2027](../STH_naval_museum.2027.md) - `STH_naval_museum.2027` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2028](../STH_naval_museum.2028.md) - `STH_naval_museum.2028` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2029](../STH_naval_museum.2029.md) - `STH_naval_museum.2029` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2030](../STH_naval_museum.2030.md) - `STH_naval_museum.2030` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2031](../STH_naval_museum.2031.md) - `STH_naval_museum.2031` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2032](../STH_naval_museum.2032.md) - `STH_naval_museum.2032` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2033](../STH_naval_museum.2033.md) - `STH_naval_museum.2033` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2034](../STH_naval_museum.2034.md) - `STH_naval_museum.2034` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2035](../STH_naval_museum.2035.md) - `STH_naval_museum.2035` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2036](../STH_naval_museum.2036.md) - `STH_naval_museum.2036` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2050](../STH_naval_museum.2050.md) - `STH_naval_museum.2050` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2100](../STH_naval_museum.2100.md) - `STH_naval_museum.2100` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2101](../STH_naval_museum.2101.md) - `STH_naval_museum.2101` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2102](../STH_naval_museum.2102.md) - `STH_naval_museum.2102` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2103](../STH_naval_museum.2103.md) - `STH_naval_museum.2103` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2104](../STH_naval_museum.2104.md) - `STH_naval_museum.2104` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2105](../STH_naval_museum.2105.md) - `STH_naval_museum.2105` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2106](../STH_naval_museum.2106.md) - `STH_naval_museum.2106` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2107](../STH_naval_museum.2107.md) - `STH_naval_museum.2107` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2108](../STH_naval_museum.2108.md) - `STH_naval_museum.2108` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2109](../STH_naval_museum.2109.md) - `STH_naval_museum.2109` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2110](../STH_naval_museum.2110.md) - `STH_naval_museum.2110` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2111](../STH_naval_museum.2111.md) - `STH_naval_museum.2111` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2112](../STH_naval_museum.2112.md) - `STH_naval_museum.2112` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2113](../STH_naval_museum.2113.md) - `STH_naval_museum.2113` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2114](../STH_naval_museum.2114.md) - `STH_naval_museum.2114` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2115](../STH_naval_museum.2115.md) - `STH_naval_museum.2115` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2200](../STH_naval_museum.2200.md) - `STH_naval_museum.2200` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2201](../STH_naval_museum.2201.md) - `STH_naval_museum.2201` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2202](../STH_naval_museum.2202.md) - `STH_naval_museum.2202` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2203](../STH_naval_museum.2203.md) - `STH_naval_museum.2203` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2204](../STH_naval_museum.2204.md) - `STH_naval_museum.2204` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2205](../STH_naval_museum.2205.md) - `STH_naval_museum.2205` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2206](../STH_naval_museum.2206.md) - `STH_naval_museum.2206` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2207](../STH_naval_museum.2207.md) - `STH_naval_museum.2207` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2208](../STH_naval_museum.2208.md) - `STH_naval_museum.2208` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2209](../STH_naval_museum.2209.md) - `STH_naval_museum.2209` - Country event, 0 options, hidden, triggered only
-- [STH_naval_museum.2210](../STH_naval_museum.2210.md) - `STH_naval_museum.2210` - Country event, 0 options, hidden, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.3000.md) - `STH_naval_museum.3000` - Country event, 12 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.3010.md) - `STH_naval_museum.3010` - Country event, 16 options, triggered only
-- [Starfleet Historical Society](../STH_naval_museum.3020.md) - `STH_naval_museum.3020` - Country event, 18 options, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.4000.md) - `STH_naval_museum.4000` - Country event, 12 options, triggered only
-- [wo' noH 'angweD](../STH_naval_museum.4001.md) - `STH_naval_museum.4001` - Country event, 9 options, triggered only
-- [Fleet Mothballing Operations](../STH_naval_museum.5000.md) - `STH_naval_museum.5000` - Country event, 8 options, triggered only
-- [Fleet Ready for Mothballing](../STH_naval_museum.5001.md) - `STH_naval_museum.5001` - Fleet event, 2 options, triggered only
-- [STH_naval_museum.5002](../STH_naval_museum.5002.md) - `STH_naval_museum.5002` - Country event, 0 options, hidden, triggered only
-- [Reactivate a Mothballed Fleet](../STH_naval_museum.5003.md) - `STH_naval_museum.5003` - Country event, 6 options, triggered only
-- [\[This.GetName\] Now Active](../STH_naval_museum.5004.md) - `STH_naval_museum.5004` - Fleet event, 1 option, triggered only
-- [Convert to a Museum](../STH_naval_museum.5010.md) - `STH_naval_museum.5010` - Country event, 6 options, triggered only
-- [Museum Fleet](../STH_naval_museum.5011.md) - `STH_naval_museum.5011` - Country event, 6 options, triggered only
-- [Fleet Mothballing Operations](../STH_naval_museum.5030.md) - `STH_naval_museum.5030` - Country event, 8 options, triggered only
-- [Fleet Ready for Mothballing](../STH_naval_museum.5031.md) - `STH_naval_museum.5031` - Fleet event, 2 options, triggered only
-- [Reactivate a Mothballed Fleet](../STH_naval_museum.5033.md) - `STH_naval_museum.5033` - Country event, 6 options, triggered only
-- [\[This.GetName\] Now Active](../STH_naval_museum.5034.md) - `STH_naval_museum.5034` - Fleet event, 1 option, triggered only
-- [Convert to a Museum](../STH_naval_museum.5040.md) - `STH_naval_museum.5040` - Country event, 6 options, triggered only
-- [Museum Fleet](../STH_naval_museum.5041.md) - `STH_naval_museum.5041` - Country event, 6 options, triggered only
-- [Fleet Mothballing Operations](../STH_naval_museum.5050.md) - `STH_naval_museum.5050` - Country event, 8 options, triggered only
-- [Fleet Ready for Mothballing](../STH_naval_museum.5051.md) - `STH_naval_museum.5051` - Fleet event, 2 options, triggered only
-- [Reactivate a Mothballed Fleet](../STH_naval_museum.5053.md) - `STH_naval_museum.5053` - Country event, 6 options, triggered only
-- [\[This.GetName\] Now Active](../STH_naval_museum.5054.md) - `STH_naval_museum.5054` - Fleet event, 1 option, triggered only
-- [Convert to a Museum](../STH_naval_museum.5060.md) - `STH_naval_museum.5060` - Country event, 6 options, triggered only
-- [Museum Fleet](../STH_naval_museum.5061.md) - `STH_naval_museum.5061` - Country event, 6 options, triggered only
-- [STH_naval_museum.9999](../STH_naval_museum.9999.md) - `STH_naval_museum.9999` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.1](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1.md) - `STH_naval_museum.1` - Country event, 0 options, hidden, triggered only
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) - `STH_naval_museum.1000` - Country event, 18 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1001.md) - `STH_naval_museum.1001` - Country event, 16 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1002.md) - `STH_naval_museum.1002` - Country event, 24 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1003.md) - `STH_naval_museum.1003` - Country event, 18 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1004.md) - `STH_naval_museum.1004` - Country event, 22 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1005.md) - `STH_naval_museum.1005` - Country event, 22 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1006.md) - `STH_naval_museum.1006` - Country event, 12 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1007.md) - `STH_naval_museum.1007` - Country event, 10 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1008.md) - `STH_naval_museum.1008` - Country event, 12 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1009.md) - `STH_naval_museum.1009` - Country event, 16 options, triggered only
+- [STH_naval_museum.1050](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1050.md) - `STH_naval_museum.1050` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.1052](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1052.md) - `STH_naval_museum.1052` - Country event, 0 options, hidden, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) - `STH_naval_museum.1100` - Country event, 6 options, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1101.md) - `STH_naval_museum.1101` - Country event, 12 options, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1102.md) - `STH_naval_museum.1102` - Country event, 12 options, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1103.md) - `STH_naval_museum.1103` - Country event, 8 options, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1104.md) - `STH_naval_museum.1104` - Country event, 10 options, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1105.md) - `STH_naval_museum.1105` - Country event, 8 options, triggered only
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md) - `STH_naval_museum.1200` - Country event, 10 options, triggered only
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1201.md) - `STH_naval_museum.1201` - Country event, 12 options, triggered only
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1202.md) - `STH_naval_museum.1202` - Country event, 12 options, triggered only
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1203.md) - `STH_naval_museum.1203` - Country event, 12 options, triggered only
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1204.md) - `STH_naval_museum.1204` - Country event, 10 options, triggered only
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1205.md) - `STH_naval_museum.1205` - Country event, 10 options, triggered only
+- [STH_naval_museum.2000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2000.md) - `STH_naval_museum.2000` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2001](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2001.md) - `STH_naval_museum.2001` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2002](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2002.md) - `STH_naval_museum.2002` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2003](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2003.md) - `STH_naval_museum.2003` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2004.md) - `STH_naval_museum.2004` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2005](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2005.md) - `STH_naval_museum.2005` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2006](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2006.md) - `STH_naval_museum.2006` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2007](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2007.md) - `STH_naval_museum.2007` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2008](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2008.md) - `STH_naval_museum.2008` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2009](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2009.md) - `STH_naval_museum.2009` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2010](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2010.md) - `STH_naval_museum.2010` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2011](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2011.md) - `STH_naval_museum.2011` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2012](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2012.md) - `STH_naval_museum.2012` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2013](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2013.md) - `STH_naval_museum.2013` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2014](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2014.md) - `STH_naval_museum.2014` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2015](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2015.md) - `STH_naval_museum.2015` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2016](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2016.md) - `STH_naval_museum.2016` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2017](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2017.md) - `STH_naval_museum.2017` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2018](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2018.md) - `STH_naval_museum.2018` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2019](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2019.md) - `STH_naval_museum.2019` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2020.md) - `STH_naval_museum.2020` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2021](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2021.md) - `STH_naval_museum.2021` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2022](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2022.md) - `STH_naval_museum.2022` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2023](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2023.md) - `STH_naval_museum.2023` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2024](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2024.md) - `STH_naval_museum.2024` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2025](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2025.md) - `STH_naval_museum.2025` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2026](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2026.md) - `STH_naval_museum.2026` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2027](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2027.md) - `STH_naval_museum.2027` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2028](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2028.md) - `STH_naval_museum.2028` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2029](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2029.md) - `STH_naval_museum.2029` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2030](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2030.md) - `STH_naval_museum.2030` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2031](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2031.md) - `STH_naval_museum.2031` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2032](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2032.md) - `STH_naval_museum.2032` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2033](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2033.md) - `STH_naval_museum.2033` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2034](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2034.md) - `STH_naval_museum.2034` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2035](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2035.md) - `STH_naval_museum.2035` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2036](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2036.md) - `STH_naval_museum.2036` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2050](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2050.md) - `STH_naval_museum.2050` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2100](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2100.md) - `STH_naval_museum.2100` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2101](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2101.md) - `STH_naval_museum.2101` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2102](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2102.md) - `STH_naval_museum.2102` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2103](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2103.md) - `STH_naval_museum.2103` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2104](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2104.md) - `STH_naval_museum.2104` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2105](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2105.md) - `STH_naval_museum.2105` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2106](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2106.md) - `STH_naval_museum.2106` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2107](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2107.md) - `STH_naval_museum.2107` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2108](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2108.md) - `STH_naval_museum.2108` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2109](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2109.md) - `STH_naval_museum.2109` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2110](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2110.md) - `STH_naval_museum.2110` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2111](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2111.md) - `STH_naval_museum.2111` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2112](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2112.md) - `STH_naval_museum.2112` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2113](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2113.md) - `STH_naval_museum.2113` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2114](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2114.md) - `STH_naval_museum.2114` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2115](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2115.md) - `STH_naval_museum.2115` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2200](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2200.md) - `STH_naval_museum.2200` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2201](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2201.md) - `STH_naval_museum.2201` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2202](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2202.md) - `STH_naval_museum.2202` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2203](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2203.md) - `STH_naval_museum.2203` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2204](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2204.md) - `STH_naval_museum.2204` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2205](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2205.md) - `STH_naval_museum.2205` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2206](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2206.md) - `STH_naval_museum.2206` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2207](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2207.md) - `STH_naval_museum.2207` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2208](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2208.md) - `STH_naval_museum.2208` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2209](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2209.md) - `STH_naval_museum.2209` - Country event, 0 options, hidden, triggered only
+- [STH_naval_museum.2210](https://www.stnewhorizons.org/ai/events/STH_naval_museum.2210.md) - `STH_naval_museum.2210` - Country event, 0 options, hidden, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3000.md) - `STH_naval_museum.3000` - Country event, 12 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3010.md) - `STH_naval_museum.3010` - Country event, 16 options, triggered only
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) - `STH_naval_museum.3020` - Country event, 18 options, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4000.md) - `STH_naval_museum.4000` - Country event, 12 options, triggered only
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.4001.md) - `STH_naval_museum.4001` - Country event, 9 options, triggered only
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5000.md) - `STH_naval_museum.5000` - Country event, 8 options, triggered only
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5001.md) - `STH_naval_museum.5001` - Fleet event, 2 options, triggered only
+- [STH_naval_museum.5002](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5002.md) - `STH_naval_museum.5002` - Country event, 0 options, hidden, triggered only
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) - `STH_naval_museum.5003` - Country event, 6 options, triggered only
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) - `STH_naval_museum.5004` - Fleet event, 1 option, triggered only
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5010.md) - `STH_naval_museum.5010` - Country event, 6 options, triggered only
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5011.md) - `STH_naval_museum.5011` - Country event, 6 options, triggered only
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5030.md) - `STH_naval_museum.5030` - Country event, 8 options, triggered only
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5031.md) - `STH_naval_museum.5031` - Fleet event, 2 options, triggered only
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5033.md) - `STH_naval_museum.5033` - Country event, 6 options, triggered only
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5034.md) - `STH_naval_museum.5034` - Fleet event, 1 option, triggered only
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5040.md) - `STH_naval_museum.5040` - Country event, 6 options, triggered only
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5041.md) - `STH_naval_museum.5041` - Country event, 6 options, triggered only
+- [Fleet Mothballing Operations](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5050.md) - `STH_naval_museum.5050` - Country event, 8 options, triggered only
+- [Fleet Ready for Mothballing](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5051.md) - `STH_naval_museum.5051` - Fleet event, 2 options, triggered only
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5053.md) - `STH_naval_museum.5053` - Country event, 6 options, triggered only
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5054.md) - `STH_naval_museum.5054` - Fleet event, 1 option, triggered only
+- [Convert to a Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5060.md) - `STH_naval_museum.5060` - Country event, 6 options, triggered only
+- [Museum Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5061.md) - `STH_naval_museum.5061` - Country event, 6 options, triggered only
+- [STH_naval_museum.9999](https://www.stnewhorizons.org/ai/events/STH_naval_museum.9999.md) - `STH_naval_museum.9999` - Country event, 0 options, hidden, triggered only

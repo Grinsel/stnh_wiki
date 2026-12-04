@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1027`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1027](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1027)
 
 ## Properties
@@ -38,45 +38,45 @@ Button text key: `STH_federation_story.1026.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_federation_story.1028](STH_federation_story.1028.md)
+  - Trigger event [STH_federation_story.1028](https://www.stnewhorizons.org/ai/events/STH_federation_story.1028.md)
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.1029](STH_federation_story.1029.md)
+  - Trigger event [STH_federation_story.1029](https://www.stnewhorizons.org/ai/events/STH_federation_story.1029.md)
 
 ### Triggers events
 
-- [Time to depart](STH_federation_story.1028.md) (`STH_federation_story.1028`)
-- [`STH_federation_story.1029`](STH_federation_story.1029.md)
+- [Time to depart](https://www.stnewhorizons.org/ai/events/STH_federation_story.1028.md) (`STH_federation_story.1028`)
+- [`STH_federation_story.1029`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1029.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_federation_story.1014`](STH_federation_story.1014.md) - via its own effects (not a specific option)
+- [`STH_federation_story.1014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Time to depart](STH_federation_story.1028.md) (`STH_federation_story.1028`) - from option 1
-- [`STH_federation_story.1029`](STH_federation_story.1029.md) - from option 1
+- [Time to depart](https://www.stnewhorizons.org/ai/events/STH_federation_story.1028.md) (`STH_federation_story.1028`) - from option 1
+- [`STH_federation_story.1029`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1029.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](STH_federation_story.1000.md); this event is at depth 9.
+Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.1000`](STH_federation_story.1000.md)
-- depth 1: [A new beginning for the Empire](STH_federation_story.1001.md) (`STH_federation_story.1001`)
-- depth 2: [General Chang](STH_federation_story.1002.md) (`STH_federation_story.1002`)
-- depth 3: [A Brave New World](STH_federation_story.1003.md) (`STH_federation_story.1003`)
-- depth 4: [The Undiscovered Country](STH_federation_story.1010.md) (`STH_federation_story.1010`)
-- depth 5: [Guess who's coming to dinner?](STH_federation_story.1011.md) (`STH_federation_story.1011`)
-- depth 6: [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
-- depth 7: [The Undiscovered Country](STH_federation_story.1013.md) (`STH_federation_story.1013`)
-- depth 8: [`STH_federation_story.1014`](STH_federation_story.1014.md)
-- depth 9: [Asassination attempted foiled](STH_federation_story.1027.md) (`STH_federation_story.1027`) <- **this event**
+- depth 0: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md)
+- depth 1: [A new beginning for the Empire](https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.md) (`STH_federation_story.1001`)
+- depth 2: [General Chang](https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.md) (`STH_federation_story.1002`)
+- depth 3: [A Brave New World](https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.md) (`STH_federation_story.1003`)
+- depth 4: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.md) (`STH_federation_story.1010`)
+- depth 5: [Guess who's coming to dinner?](https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.md) (`STH_federation_story.1011`)
+- depth 6: [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- depth 7: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.md) (`STH_federation_story.1013`)
+- depth 8: [`STH_federation_story.1014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md)
+- depth 9: [Asassination attempted foiled](https://www.stnewhorizons.org/ai/events/STH_federation_story.1027.md) (`STH_federation_story.1027`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

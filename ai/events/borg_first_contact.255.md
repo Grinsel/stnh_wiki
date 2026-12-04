@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `borg_first_contact.255`
-- **Listed in:** [Events > borg_first_contact](groups/borg-first-contact.md)
+- **Listed in:** [Events > borg_first_contact](https://www.stnewhorizons.org/ai/events/groups/borg-first-contact.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=borg_first_contact&selectedEvent=borg_first_contact.255](https://www.stnewhorizons.org/events.html?namespace=borg_first_contact&selectedEvent=borg_first_contact.255)
 
 ## Properties
@@ -86,4 +86,4 @@ This button text is used if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,10 +2,10 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_leader_tng.10`
-- **Listed in:** [Events > STH_hero_leader_tng](groups/sth-hero-leader-tng.md)
+- **Listed in:** [Events > STH_hero_leader_tng](https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.10](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.10)
 
-This entry is split into 3 parts. Parts: [1](STH_hero_leader_tng.10.md) | [2](STH_hero_leader_tng.10.part-2.md) | [3](STH_hero_leader_tng.10.part-3.md)
+This entry is split into 3 parts. Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-3.md)
 
 ## Properties
 
@@ -17,8 +17,8 @@ This entry is split into 3 parts. Parts: [1](STH_hero_leader_tng.10.md) | [2](ST
 - **Fires only once:** No
 - **Source file:** `STH_tng_scenario_hero_leader_events.txt`
 
-Parts: [1](STH_hero_leader_tng.10.md) | [2](STH_hero_leader_tng.10.part-2.md) | [3](STH_hero_leader_tng.10.part-3.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-3.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

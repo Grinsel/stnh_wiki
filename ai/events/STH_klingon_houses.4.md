@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.4`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.4](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.4)
 
 ## Properties
@@ -126,26 +126,26 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [`STH_klingon_mechanics.1502`](STH_klingon_mechanics.1502.md) - via its own effects (not a specific option)
+- [`STH_klingon_mechanics.1502`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1502.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [`STH_klingon_mechanics.1502`](STH_klingon_mechanics.1502.md); this event is at depth 1.
+Part of a chain of 12 events linked by triggering. Chain start: [`STH_klingon_mechanics.1502`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1502.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics.1502`](STH_klingon_mechanics.1502.md)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.1.md) (`STH_klingon_houses.1`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.10.md) (`STH_klingon_houses.10`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.11.md) (`STH_klingon_houses.11`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.2.md) (`STH_klingon_houses.2`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.3.md) (`STH_klingon_houses.3`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.4.md) (`STH_klingon_houses.4`) <- **this event**
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.5.md) (`STH_klingon_houses.5`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.6.md) (`STH_klingon_houses.6`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.7.md) (`STH_klingon_houses.7`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.8.md) (`STH_klingon_houses.8`)
-- depth 1: [The Klingon Great Houses](STH_klingon_houses.9.md) (`STH_klingon_houses.9`)
+- depth 0: [`STH_klingon_mechanics.1502`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1502.md)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.1.md) (`STH_klingon_houses.1`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.10.md) (`STH_klingon_houses.10`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.11.md) (`STH_klingon_houses.11`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.2.md) (`STH_klingon_houses.2`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3.md) (`STH_klingon_houses.3`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.4.md) (`STH_klingon_houses.4`) <- **this event**
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.5.md) (`STH_klingon_houses.5`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.6.md) (`STH_klingon_houses.6`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.7.md) (`STH_klingon_houses.7`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.8.md) (`STH_klingon_houses.8`)
+- depth 1: [The Klingon Great Houses](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.9.md) (`STH_klingon_houses.9`)
 
 ## Flags set by this event
 
@@ -153,4 +153,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

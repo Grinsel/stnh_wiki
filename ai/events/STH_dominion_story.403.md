@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.403`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.403](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.403)
 
 ## Properties
@@ -100,17 +100,17 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Science team fail to check in](STH_dominion_story.402.md) (`STH_dominion_story.402`) - via option 1 "Continue trying to reach them."
+- [Science team fail to check in](https://www.stnewhorizons.org/ai/events/STH_dominion_story.402.md) (`STH_dominion_story.402`) - via option 1 "Continue trying to reach them."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Science team fail to check in](STH_dominion_story.402.md) (`STH_dominion_story.402`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Science team fail to check in](https://www.stnewhorizons.org/ai/events/STH_dominion_story.402.md) (`STH_dominion_story.402`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Science team fail to check in](STH_dominion_story.402.md) (`STH_dominion_story.402`)
-- depth 1: [Incoming Message!](STH_dominion_story.403.md) (`STH_dominion_story.403`) <- **this event**
+- depth 0: [Science team fail to check in](https://www.stnewhorizons.org/ai/events/STH_dominion_story.402.md) (`STH_dominion_story.402`)
+- depth 1: [Incoming Message!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.403.md) (`STH_dominion_story.403`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

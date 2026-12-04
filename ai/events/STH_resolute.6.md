@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_resolute.6`
-- **Listed in:** [Events > STH_resolute](groups/sth-resolute.md)
+- **Listed in:** [Events > STH_resolute](https://www.stnewhorizons.org/ai/events/groups/sth-resolute.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.6](https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.6)
 
 ## Properties
@@ -31,4 +31,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

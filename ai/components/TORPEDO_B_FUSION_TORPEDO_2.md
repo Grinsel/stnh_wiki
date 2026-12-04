@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_FUSION_TORPEDO_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_FUSION_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_FUSION_TORPEDO_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Fusion Torpedo: 6.8 Isotons
 
 Technologies required to use this component:
 
-- [Advanced Thermonuclear Warfare](../tech/tech_engineering_global_650.md) (`tech_engineering_global_650`)
+- [Advanced Thermonuclear Warfare](https://www.stnewhorizons.org/ai/tech/tech_engineering_global_650.md) (`tech_engineering_global_650`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Fusion Torpedo II](TORPEDO_B_FUSION_TORPEDO_3.md) (`TORPEDO_B_FUSION_TORPEDO_3`)
-- **Upgraded from:** [Light Fusion Warhead](TORPEDO_B_FUSION_TORPEDO_1.md) (`TORPEDO_B_FUSION_TORPEDO_1`)
-- **Upgrade path from here:** Light Fusion Torpedo -> [Light Fusion Torpedo II](TORPEDO_B_FUSION_TORPEDO_3.md) (`TORPEDO_B_FUSION_TORPEDO_3`) -> [Light Fusion Torpedo III](TORPEDO_B_FUSION_TORPEDO_4.md) (`TORPEDO_B_FUSION_TORPEDO_4`) -> [Light Pion Torpedo](TORPEDO_B_FUSION_TORPEDO_5.md) (`TORPEDO_B_FUSION_TORPEDO_5`) -> [Light Kaon Torpedo](TORPEDO_B_FUSION_TORPEDO_6.md) (`TORPEDO_B_FUSION_TORPEDO_6`)
+- **Upgrades to:** [Light Fusion Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_3.md) (`TORPEDO_B_FUSION_TORPEDO_3`)
+- **Upgraded from:** [Light Fusion Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_1.md) (`TORPEDO_B_FUSION_TORPEDO_1`)
+- **Upgrade path from here:** Light Fusion Torpedo -> [Light Fusion Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_3.md) (`TORPEDO_B_FUSION_TORPEDO_3`) -> [Light Fusion Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_4.md) (`TORPEDO_B_FUSION_TORPEDO_4`) -> [Light Pion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_5.md) (`TORPEDO_B_FUSION_TORPEDO_5`) -> [Light Kaon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_6.md) (`TORPEDO_B_FUSION_TORPEDO_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.1011`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1011](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1011)
 
 ## Properties
@@ -174,27 +174,27 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Augmented Realities](STH_klingon_story.1007.md) (`STH_klingon_story.1007`) - via option 1 "Understood."
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1007.md) (`STH_klingon_story.1007`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1000.md) (`STH_klingon_story.1000`); this event is at depth 5.
+Part of a chain of 12 events linked by triggering. Chain start: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.md) (`STH_klingon_story.1000`); this event is at depth 5.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1000.md) (`STH_klingon_story.1000`)
-- depth 1: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
-- depth 1: [`STH_klingon_story.1002`](STH_klingon_story.1002.md)
-- depth 2: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1003.md) (`STH_klingon_story.1003`)
-- depth 3: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1005.md) (`STH_klingon_story.1005`)
-- depth 3: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1006.md) (`STH_klingon_story.1006`)
-- depth 4: [Augmented Realities](STH_klingon_story.1007.md) (`STH_klingon_story.1007`)
-- depth 4: [Augmented Realities](STH_klingon_story.1008.md) (`STH_klingon_story.1008`)
-- depth 5: [Augmented Realities](STH_klingon_story.1011.md) (`STH_klingon_story.1011`) <- **this event**
-- depth 5: [Augmented Realities](STH_klingon_story.1012.md) (`STH_klingon_story.1012`)
-- depth 5: [Augmented Realities](STH_klingon_story.1013.md) (`STH_klingon_story.1013`)
-- depth 5: [Augmented Realities](STH_klingon_story.1010.md) (`STH_klingon_story.1010`)
+- depth 0: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.md) (`STH_klingon_story.1000`)
+- depth 1: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
+- depth 1: [`STH_klingon_story.1002`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.md)
+- depth 2: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1003.md) (`STH_klingon_story.1003`)
+- depth 3: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1005.md) (`STH_klingon_story.1005`)
+- depth 3: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1006.md) (`STH_klingon_story.1006`)
+- depth 4: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1007.md) (`STH_klingon_story.1007`)
+- depth 4: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1008.md) (`STH_klingon_story.1008`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1011.md) (`STH_klingon_story.1011`) <- **this event**
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1012.md) (`STH_klingon_story.1012`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1013.md) (`STH_klingon_story.1013`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1010.md) (`STH_klingon_story.1010`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

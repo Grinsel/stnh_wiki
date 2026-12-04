@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2202`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2202](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2202)
 
 ## Properties
@@ -44,19 +44,19 @@ Button text key: `STH_relics_flavour.2202.a`
 
 Events that fire this event:
 
-- [Gravimetric disturbances getting severe!](STH_relics_flavour.2201.md) (`STH_relics_flavour.2201`) - via option 1 "Continue the experiments."
+- [Gravimetric disturbances getting severe!](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.md) (`STH_relics_flavour.2201`) - via option 1 "Continue the experiments."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_relics_flavour.2200`](STH_relics_flavour.2200.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_relics_flavour.2200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.2200`](STH_relics_flavour.2200.md)
-- depth 1: [Gravimetric disturbances getting severe!](STH_relics_flavour.2201.md) (`STH_relics_flavour.2201`)
-- depth 2: [The station is ripped apart](STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`) <- **this event**
-- depth 2: [The jewel beamed to space](STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`)
+- depth 0: [`STH_relics_flavour.2200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2200.md)
+- depth 1: [Gravimetric disturbances getting severe!](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2201.md) (`STH_relics_flavour.2201`)
+- depth 2: [The station is ripped apart](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2202.md) (`STH_relics_flavour.2202`) <- **this event**
+- depth 2: [The jewel beamed to space](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2203.md) (`STH_relics_flavour.2203`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

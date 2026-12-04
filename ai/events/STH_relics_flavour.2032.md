@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2032`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2032](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2032)
 
 ## Properties
@@ -57,7 +57,7 @@ Button text key: `STH_relics_flavour.2032.a`
         - `add = 50`
         - **The owner:**
           - Has **Fanatic Pacifist** ethic
-      - Trigger event [STH_relics_flavour.2041](STH_relics_flavour.2041.md) after 2 days
+      - Trigger event [STH_relics_flavour.2041](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.md) after 2 days
     - **25:**
       - **Modifier:**
         - `add = 25`
@@ -75,14 +75,14 @@ Button text key: `STH_relics_flavour.2032.a`
         - `add = 50`
         - **The owner:**
           - Has **Fanatic Militarist** ethic
-      - Trigger event [STH_relics_flavour.2042](STH_relics_flavour.2042.md) after 2 days
+      - Trigger event [STH_relics_flavour.2042](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.md) after 2 days
 - **The owner:**
   - End event chain: *"stone_of_gol_chain"*
 
 ### Triggers events
 
-- [Stone of Gol](STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`)
-- [Stone of Gol](STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`)
 
 ## Option 2 of 4: Surrender.
 
@@ -109,7 +109,7 @@ Button text key: `STH_relics_flavour.2032.b`
         - `add = 50`
         - **The owner:**
           - Has **Fanatic Pacifist** ethic
-      - Trigger event [STH_relics_flavour.2043](STH_relics_flavour.2043.md) after 2 days
+      - Trigger event [STH_relics_flavour.2043](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.md) after 2 days
     - **25:**
       - **Modifier:**
         - `add = 25`
@@ -127,14 +127,14 @@ Button text key: `STH_relics_flavour.2032.b`
         - `add = 50`
         - **The owner:**
           - Has **Fanatic Militarist** ethic
-      - Trigger event [STH_relics_flavour.2044](STH_relics_flavour.2044.md) after 2 days
+      - Trigger event [STH_relics_flavour.2044](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.md) after 2 days
 - **The owner:**
   - End event chain: *"stone_of_gol_chain"*
 
 ### Triggers events
 
-- [Stone of Gol](STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`)
-- [Stone of Gol](STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`)
 
 ## Option 3 of 4: (Archaeologist OR Vulcan Only) The three symbols represent War, Death and Peace. You know what to do.
 
@@ -153,13 +153,13 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.2045](STH_relics_flavour.2045.md) after 2 days
+  - Trigger event [STH_relics_flavour.2045](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.md) after 2 days
 - **The owner:**
   - End event chain: *"stone_of_gol_chain"*
 
 ### Triggers events
 
-- [Stone of Gol](STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`)
 
 ## Option 4 of 4: (Romulan Only) Well done agent, excellent work.
 
@@ -175,38 +175,38 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.2046](STH_relics_flavour.2046.md) after 2 days
+  - Trigger event [STH_relics_flavour.2046](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.md) after 2 days
 - **The owner:**
   - End event chain: *"stone_of_gol_chain"*
 
 ### Triggers events
 
-- [Stone of Gol](STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`)
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [Stone of Gol](STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`) - from option 1
-- [Stone of Gol](STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`) - from option 1
-- [Stone of Gol](STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`) - from option 2
-- [Stone of Gol](STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`) - from option 2
-- [Stone of Gol](STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`) - from option 3
-- [Stone of Gol](STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`) - from option 4
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`) - from option 1
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`) - from option 1
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`) - from option 2
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`) - from option 2
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`) - from option 3
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Stone of Gol](STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Stone of Gol](STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`) <- **this event**
-- depth 1: [Stone of Gol](STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`)
+- depth 0: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`) <- **this event**
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`)
 
 ## Situation log event chains
 
@@ -218,8 +218,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `stone_of_gol_clues` (goal 3)
 - **Picture:** `sth_GFX_evt_stone_of_gol`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (4):** [Vulcan Archaeologist](STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`), [Stone of Gol](STH_relics_flavour.2010.md) (`STH_relics_flavour.2010`), [Stone of Gol](STH_relics_flavour.2021.md) (`STH_relics_flavour.2021`), [Stone of Gol](STH_relics_flavour.2031.md) (`STH_relics_flavour.2031`)
+- **Other events referring to it (4):** [Vulcan Archaeologist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2010.md) (`STH_relics_flavour.2010`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2021.md) (`STH_relics_flavour.2021`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2031.md) (`STH_relics_flavour.2031`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

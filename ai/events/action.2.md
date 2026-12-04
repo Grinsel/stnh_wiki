@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.2`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.2](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.2)
 
 ## Properties
@@ -240,26 +240,26 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Exposed!](awareness.910.md) (`awareness.910`) - via option 1 "Unfortunate."
-- [Who Watches the Watchers?](awareness.920.md) (`awareness.920`) - via option 1 "Acknowledged."
-- [`first_contact.6000`](first_contact.6000.md) - via its own effects (not a specific option)
+- [Exposed!](https://www.stnewhorizons.org/ai/events/awareness.910.md) (`awareness.910`) - via option 1 "Unfortunate."
+- [Who Watches the Watchers?](https://www.stnewhorizons.org/ai/events/awareness.920.md) (`awareness.920`) - via option 1 "Acknowledged."
+- [`first_contact.6000`](https://www.stnewhorizons.org/ai/events/first_contact.6000.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [Is There Life Out There?](preftl_operation.1026.md) (`preftl_operation.1026`); this event is at depth 2.
+Part of a chain of 9 events linked by triggering. Chain start: [Is There Life Out There?](https://www.stnewhorizons.org/ai/events/preftl_operation.1026.md) (`preftl_operation.1026`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Is There Life Out There?](preftl_operation.1026.md) (`preftl_operation.1026`)
-- depth 1: [`first_contact.6000`](first_contact.6000.md)
-- depth 2: [First Contact](action.2.md) (`action.2`) <- **this event**
-- depth 2: [Is There Life Out There?](preftl_operation.1027.md) (`preftl_operation.1027`)
-- depth 2: [Is There Life Out There?](preftl_operation.1028.md) (`preftl_operation.1028`)
-- depth 3: [Who Watches the Watchers?](awareness.920.md) (`awareness.920`)
-- depth 3: [Exposed!](awareness.910.md) (`awareness.910`)
-- depth 4: [`preftl.41`](preftl.41.md)
-- depth 4: [`awareness.900`](awareness.900.md)
+- depth 0: [Is There Life Out There?](https://www.stnewhorizons.org/ai/events/preftl_operation.1026.md) (`preftl_operation.1026`)
+- depth 1: [`first_contact.6000`](https://www.stnewhorizons.org/ai/events/first_contact.6000.md)
+- depth 2: [First Contact](https://www.stnewhorizons.org/ai/events/action.2.md) (`action.2`) <- **this event**
+- depth 2: [Is There Life Out There?](https://www.stnewhorizons.org/ai/events/preftl_operation.1027.md) (`preftl_operation.1027`)
+- depth 2: [Is There Life Out There?](https://www.stnewhorizons.org/ai/events/preftl_operation.1028.md) (`preftl_operation.1028`)
+- depth 3: [Who Watches the Watchers?](https://www.stnewhorizons.org/ai/events/awareness.920.md) (`awareness.920`)
+- depth 3: [Exposed!](https://www.stnewhorizons.org/ai/events/awareness.910.md) (`awareness.910`)
+- depth 4: [`preftl.41`](https://www.stnewhorizons.org/ai/events/preftl.41.md)
+- depth 4: [`awareness.900`](https://www.stnewhorizons.org/ai/events/awareness.900.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

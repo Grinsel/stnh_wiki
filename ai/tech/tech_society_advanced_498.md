@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_advanced_498`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_advanced_498](https://www.stnewhorizons.org/tech.html?focus=tech_society_advanced_498)
 
 ## Properties
@@ -26,14 +26,14 @@ As we continue to grow our colonies we are starting to develop more efficient wa
 
 All of these must be researched first:
 
-- [Bio-sculpting Nanites](tech_society_new_worlds_1114.md) (`tech_society_new_worlds_1114`)
+- [Bio-sculpting Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1114.md) (`tech_society_new_worlds_1114`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Assembly Algorithms](tech_society_assembly_502.md) (`tech_society_assembly_502`)
-- [Gravitational Analysis](tech_society_gravitational_501.md) (`tech_society_gravitational_501`)
+- [Assembly Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_assembly_502.md) (`tech_society_assembly_502`)
+- [Gravitational Analysis](https://www.stnewhorizons.org/ai/tech/tech_society_gravitational_501.md) (`tech_society_gravitational_501`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

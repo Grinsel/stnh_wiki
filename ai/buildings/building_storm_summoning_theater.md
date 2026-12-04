@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_storm_summoning_theater`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_storm_summoning_theater](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_storm_summoning_theater)
 
 ## Properties
@@ -38,4 +38,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_TEL_1_I`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 3)](groups/utility.small.component-set-required-crew.part-3.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 4 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_TEL_1_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_TEL_1_I)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Tellarite Force Field Techniques](../tech/tech_physics_01351.md) (`tech_physics_01351`)
+- [Tellarite Force Field Techniques](https://www.stnewhorizons.org/ai/tech/tech_physics_01351.md) (`tech_physics_01351`)
 
 ## Resources
 
@@ -57,4 +57,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_THALARON_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_THALARON_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_THALARON_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Thalaron Array III: 24710 Gigawatts
 
 Technologies required to use this component:
 
-- [Thalaron Launcher](../tech/tech_physics_particles_14013.md) (`tech_physics_particles_14013`)
+- [Thalaron Launcher](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14013.md) (`tech_physics_particles_14013`)
 
 ## Resources
 
@@ -51,8 +51,8 @@ Technologies required to use this component:
 
 Other components in set `THALARON_DISRUPTOR_3_SPINAL`:
 
-- [Thalaron Array IV](PLANET_KILLER_SUPER_THALARON_0.md) (`PLANET_KILLER_SUPER_THALARON_0`) - Planet Killer
+- [Thalaron Array IV](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_SUPER_THALARON_0.md) (`PLANET_KILLER_SUPER_THALARON_0`) - Planet Killer
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.100`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.100](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.100)
 
 ## Properties
@@ -84,11 +84,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_espionage_mechanic.150](STH_espionage_mechanic.150.md)
+- Trigger event [STH_espionage_mechanic.150](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md)
 
 ### Triggers events
 
-- [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`)
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`)
 
 ## Option 3 of 3: End committee session.
 
@@ -104,24 +104,24 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - via option 6 "Back."
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - via option 6 "Back."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - from option 2
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Undine Infiltration](STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Undine Infiltration](STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) <- **this event**
-- depth 1: [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`)
-- depth 2: [Infiltrator Missing in Action](STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
-- depth 2: [Infiltrator Recovered](STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
+- depth 0: [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) <- **this event**
+- depth 1: [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`)
+- depth 2: [Infiltrator Missing in Action](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
+- depth 2: [Infiltrator Recovered](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
 
 ## Flags set by this event
 
@@ -129,4 +129,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

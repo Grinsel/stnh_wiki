@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `COLOSSUS_ZERO_POINT_REACTOR`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 3 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=COLOSSUS_ZERO_POINT_REACTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=COLOSSUS_ZERO_POINT_REACTOR)
 
 ## Properties
@@ -36,7 +36,7 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Dark Matter Reactor](COLOSSUS_DARK_MATTER_REACTOR.md) (`COLOSSUS_DARK_MATTER_REACTOR`)
+- **Upgrades to:** [Dark Matter Reactor](https://www.stnewhorizons.org/ai/components/COLOSSUS_DARK_MATTER_REACTOR.md) (`COLOSSUS_DARK_MATTER_REACTOR`)
 
 ## Same component set
 
@@ -44,4 +44,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

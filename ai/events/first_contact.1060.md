@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `first_contact.1060`
-- **Listed in:** [Events > first_contact](groups/first-contact.md)
+- **Listed in:** [Events > first_contact](https://www.stnewhorizons.org/ai/events/groups/first-contact.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.1060](https://www.stnewhorizons.org/events.html?namespace=first_contact&selectedEvent=first_contact.1060)
 
 ## Properties
@@ -26,22 +26,22 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - Set country flag *"first_contact_protocol_event_happened"*
-- Trigger event [first_contact.1061](first_contact.1061.md)
+- Trigger event [first_contact.1061](https://www.stnewhorizons.org/ai/events/first_contact.1061.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [First Contact Protocols](first_contact.1061.md) (`first_contact.1061`) - from the event's own effects (not a specific option)
+- [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1061.md) (`first_contact.1061`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [First Contact Protocols](first_contact.1060.md) (`first_contact.1060`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1060.md) (`first_contact.1060`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [First Contact Protocols](first_contact.1060.md) (`first_contact.1060`) <- **this event**
-- depth 1: [First Contact Protocols](first_contact.1061.md) (`first_contact.1061`)
+- depth 0: [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1060.md) (`first_contact.1060`) <- **this event**
+- depth 1: [First Contact Protocols](https://www.stnewhorizons.org/ai/events/first_contact.1061.md) (`first_contact.1061`)
 
 ## Flags set by this event
 
@@ -49,4 +49,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

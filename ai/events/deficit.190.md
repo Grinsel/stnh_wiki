@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `deficit.190`
-- **Listed in:** [Events > deficit](groups/deficit.md)
+- **Listed in:** [Events > deficit](https://www.stnewhorizons.org/ai/events/groups/deficit.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.190](https://www.stnewhorizons.org/events.html?namespace=deficit&selectedEvent=deficit.190)
 
 ## Properties
@@ -42,4 +42,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

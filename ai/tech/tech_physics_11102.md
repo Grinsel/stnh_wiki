@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11102`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11102](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11102)
 
 ## Properties
@@ -26,13 +26,13 @@ Processing issues that are resolved locally without requiring the real-time comp
 
 All of these must be researched first:
 
-- [Combat Algorithms](tech_physics_01081.md) (`tech_physics_01081`)
+- [Combat Algorithms](https://www.stnewhorizons.org/ai/tech/tech_physics_01081.md) (`tech_physics_01081`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hive-Distributed Thought Patterns](tech_physics_11101.md) (`tech_physics_11101`)
+- [Hive-Distributed Thought Patterns](https://www.stnewhorizons.org/ai/tech/tech_physics_11101.md) (`tech_physics_11101`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

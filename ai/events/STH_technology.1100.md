@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1100`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1100](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1100)
 
 ## Properties
@@ -112,19 +112,19 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_technology.1`](STH_technology.1.md) - via its own effects (not a specific option)
+- [`STH_technology.1`](https://www.stnewhorizons.org/ai/events/STH_technology.1.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_technology.1`](STH_technology.1.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_technology.1`](https://www.stnewhorizons.org/ai/events/STH_technology.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.1`](STH_technology.1.md)
-- depth 1: [Xeno-relations Technology Breakthrough](STH_technology.1009.md) (`STH_technology.1009`)
-- depth 1: [Destroyer Prototype](STH_technology.1100.md) (`STH_technology.1100`) <- **this event**
-- depth 1: [Galactic Sponsorship](STH_technology.1405.md) (`STH_technology.1405`)
+- depth 0: [`STH_technology.1`](https://www.stnewhorizons.org/ai/events/STH_technology.1.md)
+- depth 1: [Xeno-relations Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1009.md) (`STH_technology.1009`)
+- depth 1: [Destroyer Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1100.md) (`STH_technology.1100`) <- **this event**
+- depth 1: [Galactic Sponsorship](https://www.stnewhorizons.org/ai/events/STH_technology.1405.md) (`STH_technology.1405`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

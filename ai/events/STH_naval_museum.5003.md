@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.5003`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5003](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.5003)
 
 ## Properties
@@ -90,12 +90,12 @@ The option is only shown if:
 - Gain Unity -300, Trained Officers -100
 - **Target "starfleet reactive fleet potential 1":**
   - Set fleet flag *"fleet_activation_in_progress"*
-  - Trigger event [STH_naval_museum.5004](STH_naval_museum.5004.md) after 90 days
+  - Trigger event [STH_naval_museum.5004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) after 90 days
   - Rename to **""**
 
 ### Triggers events
 
-- [\[This.GetName\] Now Active](STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
 
 ### Flags set
 
@@ -124,12 +124,12 @@ The option is only shown if:
 - Gain Unity -300, Trained Officers -100
 - **Target "starfleet reactive fleet potential 2":**
   - Set fleet flag *"fleet_activation_in_progress"*
-  - Trigger event [STH_naval_museum.5004](STH_naval_museum.5004.md) after 90 days
+  - Trigger event [STH_naval_museum.5004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) after 90 days
   - Rename to **""**
 
 ### Triggers events
 
-- [\[This.GetName\] Now Active](STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
 
 ### Flags set
 
@@ -158,12 +158,12 @@ The option is only shown if:
 - Gain Unity -300, Trained Officers -100
 - **Target "starfleet reactive fleet potential 3":**
   - Set fleet flag *"fleet_activation_in_progress"*
-  - Trigger event [STH_naval_museum.5004](STH_naval_museum.5004.md) after 90 days
+  - Trigger event [STH_naval_museum.5004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) after 90 days
   - Rename to **""**
 
 ### Triggers events
 
-- [\[This.GetName\] Now Active](STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
 
 ### Flags set
 
@@ -192,12 +192,12 @@ The option is only shown if:
 - Gain Unity -300, Trained Officers -100
 - **Target "starfleet reactive fleet potential 4":**
   - Set fleet flag *"fleet_activation_in_progress"*
-  - Trigger event [STH_naval_museum.5004](STH_naval_museum.5004.md) after 90 days
+  - Trigger event [STH_naval_museum.5004](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) after 90 days
   - Rename to **""**
 
 ### Triggers events
 
-- [\[This.GetName\] Now Active](STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) (`STH_naval_museum.5004`)
 
 ### Flags set
 
@@ -210,11 +210,11 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.5003](STH_naval_museum.5003.md)
+  - Trigger event [STH_naval_museum.5003](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md)
 
 ### Triggers events
 
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5003.md) (`STH_naval_museum.5003`)
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) (`STH_naval_museum.5003`)
 
 ## Option 6 of 6: Back.
 
@@ -224,45 +224,45 @@ Button text key: `STH_naval_museum.1001.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1000](STH_naval_museum.1000.md)
+  - Trigger event [STH_naval_museum.1000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md)
   - Remove country flag *"naval_museum_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - via option 16 "Reactive a Mothballed Fleet."
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - via option 5 "Revise list."
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - via option 16 "Reactive a Mothballed Fleet."
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - via option 5 "Revise list."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 6
-- [Reactivate a Mothballed Fleet](STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - from option 5
-- [\[This.GetName\] Now Active](STH_naval_museum.5004.md) (`STH_naval_museum.5004`) - from option 1, option 2, option 3, option 4
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 6
+- [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) (`STH_naval_museum.5003`) - from option 5
+- [\[This.GetName\] Now Active](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5004.md) (`STH_naval_museum.5004`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
-- depth 10: [Reactivate a Mothballed Fleet](STH_naval_museum.5003.md) (`STH_naval_museum.5003`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- depth 10: [Reactivate a Mothballed Fleet](https://www.stnewhorizons.org/ai/events/STH_naval_museum.5003.md) (`STH_naval_museum.5003`) <- **this event**
 
 ## Flags set by this event
 
@@ -270,4 +270,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

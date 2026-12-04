@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terranempire_flavour.10`
-- **Listed in:** [Events > STH_terranempire_flavour](groups/sth-terranempire-flavour.md)
+- **Listed in:** [Events > STH_terranempire_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.10](https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.10)
 
 ## Properties
@@ -1181,7 +1181,7 @@ Button text key: `STH_terranempire_flavour.10.a`
         - `add = 5`
         - **The leader:**
           - Has trait **Taskmaster**
-      - Trigger event [STH_terranempire_flavour.11](STH_terranempire_flavour.11.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.11](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.11.md) after 3 days
     - **20:**
       - **Modifier:**
         - `factor = 1.25`
@@ -1275,41 +1275,41 @@ Button text key: `STH_terranempire_flavour.10.a`
         - `add = 5`
         - **Target "terranAssassin":**
           - Has trait **Arrogant**
-      - Trigger event [STH_terranempire_flavour.12](STH_terranempire_flavour.12.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.12](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.12.md) after 3 days
     - **30:**
-      - Trigger event [STH_terranempire_flavour.13](STH_terranempire_flavour.13.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.13](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.13.md) after 3 days
 
 ### Triggers events
 
-- [Assassination Attempt](STH_terranempire_flavour.11.md) (`STH_terranempire_flavour.11`)
-- [Assassination Attempt](STH_terranempire_flavour.12.md) (`STH_terranempire_flavour.12`)
-- [Assassination Attempt](STH_terranempire_flavour.13.md) (`STH_terranempire_flavour.13`)
+- [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.11.md) (`STH_terranempire_flavour.11`)
+- [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.12.md) (`STH_terranempire_flavour.12`)
+- [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.13.md) (`STH_terranempire_flavour.13`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_terranempire_flavour.14`](STH_terranempire_flavour.14.md) - via its own effects (not a specific option)
+- [`STH_terranempire_flavour.14`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.14.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Assassination Attempt](STH_terranempire_flavour.11.md) (`STH_terranempire_flavour.11`) - from option 1
-- [Assassination Attempt](STH_terranempire_flavour.12.md) (`STH_terranempire_flavour.12`) - from option 1
-- [Assassination Attempt](STH_terranempire_flavour.13.md) (`STH_terranempire_flavour.13`) - from option 1
+- [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.11.md) (`STH_terranempire_flavour.11`) - from option 1
+- [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.12.md) (`STH_terranempire_flavour.12`) - from option 1
+- [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.13.md) (`STH_terranempire_flavour.13`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Assassination Attempt](STH_terranempire_flavour.10.md) (`STH_terranempire_flavour.10`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.10.md) (`STH_terranempire_flavour.10`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Assassination Attempt](STH_terranempire_flavour.10.md) (`STH_terranempire_flavour.10`) <- **this event**
-- depth 1: [Assassination Attempt](STH_terranempire_flavour.11.md) (`STH_terranempire_flavour.11`)
-- depth 1: [Assassination Attempt](STH_terranempire_flavour.12.md) (`STH_terranempire_flavour.12`)
-- depth 1: [Assassination Attempt](STH_terranempire_flavour.13.md) (`STH_terranempire_flavour.13`)
-- depth 1: [`STH_terranempire_flavour.14`](STH_terranempire_flavour.14.md)
+- depth 0: [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.10.md) (`STH_terranempire_flavour.10`) <- **this event**
+- depth 1: [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.11.md) (`STH_terranempire_flavour.11`)
+- depth 1: [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.12.md) (`STH_terranempire_flavour.12`)
+- depth 1: [Assassination Attempt](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.13.md) (`STH_terranempire_flavour.13`)
+- depth 1: [`STH_terranempire_flavour.14`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.14.md)
 
 ## Flags set by this event
 
@@ -1317,4 +1317,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

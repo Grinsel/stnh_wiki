@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_qonos_caves_nomat`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 1 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_qonos_caves_nomat](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_qonos_caves_nomat)
 
 ## Info
@@ -30,4 +30,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

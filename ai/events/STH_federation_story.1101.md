@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1101`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1101](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1101)
 
 ## Properties
@@ -146,32 +146,32 @@ Button text key: `STH_federation_story.1101.e`
 
 ### Effects
 
-- Trigger event [STH_federation_story.1144](STH_federation_story.1144.md) after 360 days (random delay up to 90 days)
+- Trigger event [STH_federation_story.1144](https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.md) after 360 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [TChar's Jihad](STH_federation_story.1144.md) (`STH_federation_story.1144`)
+- [TChar's Jihad](https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.md) (`STH_federation_story.1144`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`) - via option 1 "Understood."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`) - via option 1 "Understood."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [TChar's Jihad](STH_federation_story.1144.md) (`STH_federation_story.1144`) - from option 5
+- [TChar's Jihad](https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.md) (`STH_federation_story.1144`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 1.
+Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`)
-- depth 1: [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`) <- **this event**
+- depth 0: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`)
+- depth 1: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) (`STH_federation_story.1101`) <- **this event**
 
 ## Situation log event chains
 
@@ -185,4 +185,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

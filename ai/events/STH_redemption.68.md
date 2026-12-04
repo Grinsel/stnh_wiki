@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.68`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.68](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.68)
 
 ## Properties
@@ -67,11 +67,11 @@ Button text key: `STH_redemption.68.c`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.73](STH_redemption.73.md) after 2 days
+  - Trigger event [STH_redemption.73](https://www.stnewhorizons.org/ai/events/STH_redemption.73.md) after 2 days
 
 ### Triggers events
 
-- [Incoming Message](STH_redemption.73.md) (`STH_redemption.73`)
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_redemption.73.md) (`STH_redemption.73`)
 
 ## Option 4 of 4: We cannot afford a conflict.
 
@@ -82,42 +82,42 @@ Button text key: `STH_redemption.68.d`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.71](STH_redemption.71.md) after 2 days
+  - Trigger event [STH_redemption.71](https://www.stnewhorizons.org/ai/events/STH_redemption.71.md) after 2 days
 
 ### Triggers events
 
-- [Starfleet Backs Down](STH_redemption.71.md) (`STH_redemption.71`)
+- [Starfleet Backs Down](https://www.stnewhorizons.org/ai/events/STH_redemption.71.md) (`STH_redemption.71`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Fleet Detected!](STH_redemption.67.md) (`STH_redemption.67`) - via option 1 "Hail the lead vessel."
+- [Fleet Detected!](https://www.stnewhorizons.org/ai/events/STH_redemption.67.md) (`STH_redemption.67`) - via option 1 "Hail the lead vessel."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Starfleet Backs Down](STH_redemption.71.md) (`STH_redemption.71`) - from option 4
-- [Incoming Message](STH_redemption.73.md) (`STH_redemption.73`) - from option 3
+- [Starfleet Backs Down](https://www.stnewhorizons.org/ai/events/STH_redemption.71.md) (`STH_redemption.71`) - from option 4
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_redemption.73.md) (`STH_redemption.73`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Cloak Ship Detected](STH_redemption.64.md) (`STH_redemption.64`); this event is at depth 2.
+Part of a chain of 10 events linked by triggering. Chain start: [Cloak Ship Detected](https://www.stnewhorizons.org/ai/events/STH_redemption.64.md) (`STH_redemption.64`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Cloak Ship Detected](STH_redemption.64.md) (`STH_redemption.64`)
-- depth 1: [Fleet Detected!](STH_redemption.67.md) (`STH_redemption.67`)
-- depth 2: [... Tasha?](STH_redemption.68.md) (`STH_redemption.68`) <- **this event**
-- depth 2: [Cloaked Fleet Retreats](STH_redemption.69.md) (`STH_redemption.69`)
-- depth 3: [Starfleet Backs Down](STH_redemption.71.md) (`STH_redemption.71`)
-- depth 3: [Incoming Message](STH_redemption.73.md) (`STH_redemption.73`)
-- depth 4: [Starfleet Backs Down](STH_redemption.72.md) (`STH_redemption.72`)
-- depth 4: [Romulans Backs Down](STH_redemption.74.md) (`STH_redemption.74`)
-- depth 4: [Starfleet Exposes a Romulan theat](STH_redemption.75.md) (`STH_redemption.75`)
-- depth 5: [Federation Repel Romulans](STH_redemption.70.md) (`STH_redemption.70`)
+- depth 0: [Cloak Ship Detected](https://www.stnewhorizons.org/ai/events/STH_redemption.64.md) (`STH_redemption.64`)
+- depth 1: [Fleet Detected!](https://www.stnewhorizons.org/ai/events/STH_redemption.67.md) (`STH_redemption.67`)
+- depth 2: [... Tasha?](https://www.stnewhorizons.org/ai/events/STH_redemption.68.md) (`STH_redemption.68`) <- **this event**
+- depth 2: [Cloaked Fleet Retreats](https://www.stnewhorizons.org/ai/events/STH_redemption.69.md) (`STH_redemption.69`)
+- depth 3: [Starfleet Backs Down](https://www.stnewhorizons.org/ai/events/STH_redemption.71.md) (`STH_redemption.71`)
+- depth 3: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_redemption.73.md) (`STH_redemption.73`)
+- depth 4: [Starfleet Backs Down](https://www.stnewhorizons.org/ai/events/STH_redemption.72.md) (`STH_redemption.72`)
+- depth 4: [Romulans Backs Down](https://www.stnewhorizons.org/ai/events/STH_redemption.74.md) (`STH_redemption.74`)
+- depth 4: [Starfleet Exposes a Romulan theat](https://www.stnewhorizons.org/ai/events/STH_redemption.75.md) (`STH_redemption.75`)
+- depth 5: [Federation Repel Romulans](https://www.stnewhorizons.org/ai/events/STH_redemption.70.md) (`STH_redemption.70`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.5078`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.5078](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.5078)
 
 ## Properties
@@ -71,18 +71,18 @@ Button text key: `STH_components.5078.a`
 
 Events that fire this event:
 
-- [`STH_components.5076`](STH_components.5076.md) - via its own effects (not a specific option)
+- [`STH_components.5076`](https://www.stnewhorizons.org/ai/events/STH_components.5076.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.5076`](STH_components.5076.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.5076`](https://www.stnewhorizons.org/ai/events/STH_components.5076.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_components.5076`](STH_components.5076.md)
-- depth 1: [Diplomatic Mission Complete](STH_components.5077.md) (`STH_components.5077`)
-- depth 1: [Flagship Diplomatic Visit](STH_components.5078.md) (`STH_components.5078`) <- **this event**
+- depth 0: [`STH_components.5076`](https://www.stnewhorizons.org/ai/events/STH_components.5076.md)
+- depth 1: [Diplomatic Mission Complete](https://www.stnewhorizons.org/ai/events/STH_components.5077.md) (`STH_components.5077`)
+- depth 1: [Flagship Diplomatic Visit](https://www.stnewhorizons.org/ai/events/STH_components.5078.md) (`STH_components.5078`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

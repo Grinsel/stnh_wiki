@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_BORG_ANTI_7`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BORG_ANTI_7](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BORG_ANTI_7)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Resonance Cutting Beam VII: 310 Gigawatts
 
 Technologies required to use this component:
 
-- [Resonance Cutting Beam](../tech/tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
+- [Resonance Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Resonance Cutting Beam VI](LARGE_BORG_ANTI_6.md) (`LARGE_BORG_ANTI_6`)
+- **Upgraded from:** [Heavy Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_6.md) (`LARGE_BORG_ANTI_6`)
 
 ## Same component set (2)
 
 Other components in set `BORG_ANTI_7`:
 
-- [Light Resonance Cutting Beam VII](SMALL_BORG_ANTI_7.md) (`SMALL_BORG_ANTI_7`) - Small
-- [Medium Resonance Cutting Beam VII](MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`) - Medium
+- [Light Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_7.md) (`SMALL_BORG_ANTI_7`) - Small
+- [Medium Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

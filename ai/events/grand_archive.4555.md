@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `grand_archive.4555`
-- **Listed in:** [Events > grand_archive](groups/grand-archive.md)
+- **Listed in:** [Events > grand_archive](https://www.stnewhorizons.org/ai/events/groups/grand-archive.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.4555](https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.4555)
 
 ## Properties
@@ -34,17 +34,17 @@ Button text key: `VERYWELL`
 
 Events that fire this event:
 
-- [`grand_archive.4570`](grand_archive.4570.md) - via its own effects (not a specific option)
+- [`grand_archive.4570`](https://www.stnewhorizons.org/ai/events/grand_archive.4570.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`grand_archive.4570`](grand_archive.4570.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`grand_archive.4570`](https://www.stnewhorizons.org/ai/events/grand_archive.4570.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`grand_archive.4570`](grand_archive.4570.md)
-- depth 1: [Grand Archive Dismantled](grand_archive.4555.md) (`grand_archive.4555`) <- **this event**
+- depth 0: [`grand_archive.4570`](https://www.stnewhorizons.org/ai/events/grand_archive.4570.md)
+- depth 1: [Grand Archive Dismantled](https://www.stnewhorizons.org/ai/events/grand_archive.4555.md) (`grand_archive.4555`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

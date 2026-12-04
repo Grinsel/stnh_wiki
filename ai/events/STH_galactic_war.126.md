@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.126`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.126](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.126)
 
 ## Properties
@@ -53,11 +53,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_galactic_war.127](STH_galactic_war.127.md) after 25 days
+- Trigger event [STH_galactic_war.127](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) after 25 days
 
 ### Triggers events
 
-- [The Beacon of Kahless](STH_galactic_war.127.md) (`STH_galactic_war.127`)
+- [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) (`STH_galactic_war.127`)
 
 ## Option 2 of 2: For the glory of Kahless.
 
@@ -71,36 +71,36 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_galactic_war.127](STH_galactic_war.127.md) after 4 days
+- Trigger event [STH_galactic_war.127](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) after 4 days
 
 ### Triggers events
 
-- [The Beacon of Kahless](STH_galactic_war.127.md) (`STH_galactic_war.127`)
+- [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) (`STH_galactic_war.127`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_galactic_war.102`](STH_galactic_war.102.md) - via its own effects (not a specific option)
-- [`STH_galactic_war.107`](STH_galactic_war.107.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.107`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.107.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Beacon of Kahless](STH_galactic_war.127.md) (`STH_galactic_war.127`) - from option 1, option 2
+- [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.127.md) (`STH_galactic_war.127`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 3.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [The Beacon of Kahless](STH_galactic_war.126.md) (`STH_galactic_war.126`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [The Beacon of Kahless](https://www.stnewhorizons.org/ai/events/STH_galactic_war.126.md) (`STH_galactic_war.126`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

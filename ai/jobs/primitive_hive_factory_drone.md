@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_hive_factory_drone`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_hive_factory_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_hive_factory_drone)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +2
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -2
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +2
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -2
 
 ## Possible (pre-triggers)
 
@@ -67,8 +67,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_h
 
 ### Buildings (1)
 
-- [Basic Factories](../buildings/building_hive_primitive_factory.md) (`building_hive_primitive_factory`): +200 (planet modifier)
+- [Basic Factories](https://www.stnewhorizons.org/ai/buildings/building_hive_primitive_factory.md) (`building_hive_primitive_factory`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

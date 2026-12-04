@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_dred_assembly_plant_1`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_dred_assembly_plant_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_dred_assembly_plant_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Population Assembly A facility dedicated to the design and production of the dre
 
 All of these technologies must be researched before the building becomes available:
 
-- [The Drednok](../tech/tech_physics_drednok.md) (`tech_physics_drednok`)
+- [The Drednok](https://www.stnewhorizons.org/ai/tech/tech_physics_drednok.md) (`tech_physics_drednok`)
 
 ## Resources
 
@@ -41,13 +41,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Drednok Engineer](../jobs/roboticist_dred.md) (`roboticist_dred`): +200 (planet modifier)
+- [Drednok Engineer](https://www.stnewhorizons.org/ai/jobs/roboticist_dred.md) (`roboticist_dred`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12296`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12296](https://www.stnewhorizons.org/tech.html?focus=tech_society_12296)
 
 ## Properties
@@ -52,7 +52,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [High Council Chambers](../buildings/building_government_1_klingon.md) (`building_government_1_klingon`)
+- [High Council Chambers](https://www.stnewhorizons.org/ai/buildings/building_government_1_klingon.md) (`building_government_1_klingon`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

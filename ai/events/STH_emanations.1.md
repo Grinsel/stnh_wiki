@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_emanations.1`
-- **Listed in:** [Events > STH_emanations](groups/sth-emanations.md)
+- **Listed in:** [Events > STH_emanations](https://www.stnewhorizons.org/ai/events/groups/sth-emanations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_emanations&selectedEvent=STH_emanations.1](https://www.stnewhorizons.org/events.html?namespace=STH_emanations&selectedEvent=STH_emanations.1)
 
 ## Properties
@@ -52,7 +52,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 1.5`
       - Country flag *"kobali_republic"* is set
-    - Trigger event [STH_emanations.2](STH_emanations.2.md) after 15 days (random delay up to 25 days)
+    - Trigger event [STH_emanations.2](https://www.stnewhorizons.org/ai/events/STH_emanations.2.md) after 15 days (random delay up to 25 days)
   - **35:**
     - Set country flag *"emanations_lanched"*
     - *Log: "STH_emanations.1 event random chance no show"*
@@ -67,16 +67,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Unusual readings from an asteroid field](STH_emanations.2.md) (`STH_emanations.2`) - from the event's own effects (not a specific option)
+- [Unusual readings from an asteroid field](https://www.stnewhorizons.org/ai/events/STH_emanations.2.md) (`STH_emanations.2`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_emanations.1`](STH_emanations.1.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_emanations.1`](https://www.stnewhorizons.org/ai/events/STH_emanations.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_emanations.1`](STH_emanations.1.md) <- **this event**
-- depth 1: [Unusual readings from an asteroid field](STH_emanations.2.md) (`STH_emanations.2`)
+- depth 0: [`STH_emanations.1`](https://www.stnewhorizons.org/ai/events/STH_emanations.1.md) <- **this event**
+- depth 1: [Unusual readings from an asteroid field](https://www.stnewhorizons.org/ai/events/STH_emanations.2.md) (`STH_emanations.2`)
 
 ## Flags set by this event
 
@@ -84,4 +84,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

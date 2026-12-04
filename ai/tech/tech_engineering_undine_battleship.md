@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_undine_battleship`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_battleship](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_battleship)
 
 ## Properties
@@ -26,13 +26,13 @@ The Battleship is one of the largest most powerful ships in the fluidic fleet. O
 
 All of these must be researched first:
 
-- [The Wrath of the Unknown](tech_engineering_undine_bioship_2.md) (`tech_engineering_undine_bioship_2`)
+- [The Wrath of the Unknown](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_bioship_2.md) (`tech_engineering_undine_bioship_2`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Extermination of the Impure](tech_engineering_undine_exterminator.md) (`tech_engineering_undine_exterminator`)
+- [The Extermination of the Impure](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_exterminator.md) (`tech_engineering_undine_exterminator`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Bio-Battleship](../ships/undine_01_bio_battleship.md) (`undine_01_bio_battleship`)
+- [Bio-Battleship](https://www.stnewhorizons.org/ai/ships/undine_01_bio_battleship.md) (`undine_01_bio_battleship`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

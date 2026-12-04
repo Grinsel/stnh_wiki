@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `drone_geologist`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=drone_geologist](https://www.stnewhorizons.org/economy.html?tab=jobs&select=drone_geologist)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +6, [Unity](../resources/unity.md) (`unity`) +6
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -4
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +6, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +6
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -4
 
 ## Possible (pre-triggers)
 
@@ -69,4 +69,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

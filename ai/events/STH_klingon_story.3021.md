@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.3021`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3021](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3021)
 
 ## Properties
@@ -56,7 +56,7 @@ Button text key: `STH_klingon_story.3021.a`
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set
     - Set country flag *"narendra_3_ufp_ok_1"*
-    - Trigger event [STH_klingon_story.3023](STH_klingon_story.3023.md) after 2 days
+    - Trigger event [STH_klingon_story.3023](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) after 2 days
 
 ### AI weight
 
@@ -66,7 +66,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Message from Qo'noS](STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
+- [Incoming Message from Qo'noS](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
 
 ### Flags set
 
@@ -84,7 +84,7 @@ Button text key: `STH_klingon_story.3021.b`
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set
     - Set country flag *"narendra_3_ufp_ok_2"*
-    - Trigger event [STH_klingon_story.3023](STH_klingon_story.3023.md) after 2 days
+    - Trigger event [STH_klingon_story.3023](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) after 2 days
 
 ### AI weight
 
@@ -94,7 +94,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Message from Qo'noS](STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
+- [Incoming Message from Qo'noS](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
 
 ### Flags set
 
@@ -104,24 +104,24 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Attacking Force Defeated](STH_klingon_story.3020.md) (`STH_klingon_story.3020`) - via option 1 "A fine victory."
+- [Attacking Force Defeated](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.md) (`STH_klingon_story.3020`) - via option 1 "A fine victory."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Message from Qo'noS](STH_klingon_story.3023.md) (`STH_klingon_story.3023`) - from option 1, option 2
+- [Incoming Message from Qo'noS](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) (`STH_klingon_story.3023`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Attacking Force Defeated](STH_klingon_story.3020.md) (`STH_klingon_story.3020`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Attacking Force Defeated](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.md) (`STH_klingon_story.3020`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Attacking Force Defeated](STH_klingon_story.3020.md) (`STH_klingon_story.3020`)
-- depth 1: [Starfleet Aids us in Battle](STH_klingon_story.3021.md) (`STH_klingon_story.3021`) <- **this event**
-- depth 1: [Starfleet defeats our ships](STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
-- depth 2: [Incoming Message from Qo'noS](STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
+- depth 0: [Attacking Force Defeated](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.md) (`STH_klingon_story.3020`)
+- depth 1: [Starfleet Aids us in Battle](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.md) (`STH_klingon_story.3021`) <- **this event**
+- depth 1: [Starfleet defeats our ships](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
+- depth 2: [Incoming Message from Qo'noS](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) (`STH_klingon_story.3023`)
 
 ## Flags set by this event
 
@@ -129,4 +129,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

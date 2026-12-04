@@ -2,10 +2,10 @@
 
 - **Type:** Event
 - **ID:** `theFederation.100`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.100](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.100)
 
-This entry is split into 2 parts. Parts: [1](theFederation.100.md) | [2](theFederation.100.part-2.md)
+This entry is split into 2 parts. Parts: [1](https://www.stnewhorizons.org/ai/events/theFederation.100.md) | [2](https://www.stnewhorizons.org/ai/events/theFederation.100.part-2.md)
 
 ## Properties
 
@@ -1790,8 +1790,8 @@ The option is only shown if:
 
 `member_world_research_cooldown`, `talarian_members_of_ufp`
 
-Parts: [1](theFederation.100.md) | [2](theFederation.100.part-2.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/theFederation.100.md) | [2](https://www.stnewhorizons.org/ai/events/theFederation.100.part-2.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_gene_tailoring`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_gene_tailoring](https://www.stnewhorizons.org/tech.html?focus=tech_gene_tailoring)
 
 ## Properties
@@ -26,14 +26,14 @@ No longer will we be limited by the basic biological structure of our species wh
 
 All of these must be researched first:
 
-- [Heuristic Evolutionary Models](tech_society_heuristic_450.md) (`tech_society_heuristic_450`)
+- [Heuristic Evolutionary Models](https://www.stnewhorizons.org/ai/tech/tech_society_heuristic_450.md) (`tech_society_heuristic_450`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Augmented Warriors](tech_society_augment_warriors_2.md) (`tech_society_augment_warriors_2`)
-- [Deep DNA Resequencing](tech_society_deep_475.md) (`tech_society_deep_475`)
+- [Advanced Augmented Warriors](https://www.stnewhorizons.org/ai/tech/tech_society_augment_warriors_2.md) (`tech_society_augment_warriors_2`)
+- [Deep DNA Resequencing](https://www.stnewhorizons.org/ai/tech/tech_society_deep_475.md) (`tech_society_deep_475`)
 
 ## Effects
 
@@ -63,4 +63,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

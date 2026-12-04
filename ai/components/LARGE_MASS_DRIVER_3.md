@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_MASS_DRIVER_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_MASS_DRIVER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_MASS_DRIVER_3)
 
 ## Properties
@@ -28,17 +28,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Large Advanced Railgun](LARGE_MASS_DRIVER_4.md) (`LARGE_MASS_DRIVER_4`)
-- **Upgraded from:** [Large Coilgun](LARGE_MASS_DRIVER_2.md) (`LARGE_MASS_DRIVER_2`)
-- **Upgrade path from here:** Large Railgun -> [Large Advanced Railgun](LARGE_MASS_DRIVER_4.md) (`LARGE_MASS_DRIVER_4`) -> [Large Gauss Cannon](LARGE_MASS_DRIVER_5.md) (`LARGE_MASS_DRIVER_5`)
+- **Upgrades to:** [Large Advanced Railgun](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_4.md) (`LARGE_MASS_DRIVER_4`)
+- **Upgraded from:** [Large Coilgun](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_2.md) (`LARGE_MASS_DRIVER_2`)
+- **Upgrade path from here:** Large Railgun -> [Large Advanced Railgun](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_4.md) (`LARGE_MASS_DRIVER_4`) -> [Large Gauss Cannon](https://www.stnewhorizons.org/ai/components/LARGE_MASS_DRIVER_5.md) (`LARGE_MASS_DRIVER_5`)
 
 ## Same component set (2)
 
 Other components in set `MASS_DRIVER_3`:
 
-- [Medium Railgun](MEDIUM_MASS_DRIVER_3.md) (`MEDIUM_MASS_DRIVER_3`) - Medium
-- [Small Railgun](SMALL_MASS_DRIVER_3.md) (`SMALL_MASS_DRIVER_3`) - Small
+- [Medium Railgun](https://www.stnewhorizons.org/ai/components/MEDIUM_MASS_DRIVER_3.md) (`MEDIUM_MASS_DRIVER_3`) - Medium
+- [Small Railgun](https://www.stnewhorizons.org/ai/components/SMALL_MASS_DRIVER_3.md) (`SMALL_MASS_DRIVER_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

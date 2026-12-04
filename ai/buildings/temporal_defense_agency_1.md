@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `temporal_defense_agency_1`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=temporal_defense_agency_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=temporal_defense_agency_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Research Facility Temporal Defense Authority is dedicated to investigating time 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Temporal Sensors](../tech/tech_physics_99999.md) (`tech_physics_99999`)
+- [Temporal Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_99999.md) (`tech_physics_99999`)
 
 ## Resources
 
@@ -40,18 +40,18 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +100 (triggered planet modifier, only while its condition is met)
-- [Chemist](../jobs/researcher_engineering.md) (`researcher_engineering`): +100 (triggered planet modifier, only while its condition is met)
-- [Soldier](../jobs/soldier.md) (`soldier`): +100 (triggered planet modifier, only while its condition is met)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +100 (triggered planet modifier, only while its condition is met)
+- [Chemist](https://www.stnewhorizons.org/ai/jobs/researcher_engineering.md) (`researcher_engineering`): +100 (triggered planet modifier, only while its condition is met)
+- [Soldier](https://www.stnewhorizons.org/ai/jobs/soldier.md) (`soldier`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -10
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -10
 - **Modifies resources (2):**
-  - +10% Output of [Engineering Research](../resources/engineering_research.md) (`engineering_research`) (`planet_jobs_engineering_research_produces_mult`, planet modifier)
-  - +10% Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
+  - +10% Output of [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) (`planet_jobs_engineering_research_produces_mult`, planet modifier)
+  - +10% Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -77,4 +77,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22813`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22813](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22813)
 
 ## Properties
@@ -26,13 +26,13 @@ Sarium krellide is a material which stored large amounts of energy and which is 
 
 All of these must be researched first:
 
-- [Kemocite Torpedo](tech_engineering_03211.md) (`tech_engineering_03211`)
+- [Kemocite Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03211.md) (`tech_engineering_03211`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Anicium Torpedo](tech_engineering_03212.md) (`tech_engineering_03212`)
+- [Anicium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03212.md) (`tech_engineering_03212`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Sarium Torpedo](../components/TORPEDO_A_POLARIZED_TORPEDO_2.md) (`TORPEDO_A_POLARIZED_TORPEDO_2`)
-- [Light Sarium Torpedo](../components/TORPEDO_B_POLARIZED_TORPEDO_2.md) (`TORPEDO_B_POLARIZED_TORPEDO_2`)
-- [Medium Sarium Torpedo](../components/TORPEDO_C_POLARIZED_TORPEDO_2.md) (`TORPEDO_C_POLARIZED_TORPEDO_2`)
-- [Heavy Sarium Torpedo](../components/TORPEDO_D_POLARIZED_TORPEDO_2.md) (`TORPEDO_D_POLARIZED_TORPEDO_2`)
-- [Very Heavy Sarium Torpedo](../components/TORPEDO_E_POLARIZED_TORPEDO_2.md) (`TORPEDO_E_POLARIZED_TORPEDO_2`)
+- [Miniaturised Sarium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_POLARIZED_TORPEDO_2.md) (`TORPEDO_A_POLARIZED_TORPEDO_2`)
+- [Light Sarium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARIZED_TORPEDO_2.md) (`TORPEDO_B_POLARIZED_TORPEDO_2`)
+- [Medium Sarium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARIZED_TORPEDO_2.md) (`TORPEDO_C_POLARIZED_TORPEDO_2`)
+- [Heavy Sarium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARIZED_TORPEDO_2.md) (`TORPEDO_D_POLARIZED_TORPEDO_2`)
+- [Very Heavy Sarium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARIZED_TORPEDO_2.md) (`TORPEDO_E_POLARIZED_TORPEDO_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

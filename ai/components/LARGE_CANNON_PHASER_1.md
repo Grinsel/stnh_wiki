@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_CANNON_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CANNON_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CANNON_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Phaser Cannon: 1300 Megawatts
 
 Technologies required to use this component:
 
-- [Phaser Cannon](../tech/tech_physics_particles_407.md) (`tech_physics_particles_407`)
+- [Phaser Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_407.md) (`tech_physics_particles_407`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Phaser Cannon II](LARGE_CANNON_PHASER_2.md) (`LARGE_CANNON_PHASER_2`)
-- **Upgrade path from here:** Heavy Phaser Cannon -> [Heavy Phaser Cannon II](LARGE_CANNON_PHASER_2.md) (`LARGE_CANNON_PHASER_2`) -> [Heavy Phaser Cannon III](LARGE_CANNON_PHASER_3.md) (`LARGE_CANNON_PHASER_3`)
+- **Upgrades to:** [Heavy Phaser Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_CANNON_PHASER_2.md) (`LARGE_CANNON_PHASER_2`)
+- **Upgrade path from here:** Heavy Phaser Cannon -> [Heavy Phaser Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_CANNON_PHASER_2.md) (`LARGE_CANNON_PHASER_2`) -> [Heavy Phaser Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_CANNON_PHASER_3.md) (`LARGE_CANNON_PHASER_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `impact_uninhabitable_category`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=impact_uninhabitable_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=impact_uninhabitable_category)
 
 ## Description
@@ -20,8 +20,8 @@ A colossal impact crater hints that something big collided with the surface of t
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Asteroid Collision](../events/anomaly.600.md) (`anomaly.600`) (weight: 1 = 50% of the total weight 2)
-- [FTL Impact](../events/anomaly.605.md) (`anomaly.605`) (weight: 1 = 50% of the total weight 2)
+- [Asteroid Collision](https://www.stnewhorizons.org/ai/events/anomaly.600.md) (`anomaly.600`) (weight: 1 = 50% of the total weight 2)
+- [FTL Impact](https://www.stnewhorizons.org/ai/events/anomaly.605.md) (`anomaly.605`) (weight: 1 = 50% of the total weight 2)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -38,4 +38,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

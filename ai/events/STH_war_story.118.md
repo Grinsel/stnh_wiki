@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.118`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.118](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.118)
 
 ## Properties
@@ -39,39 +39,39 @@ Executed as soon as the event fires, before the player picks an option:
   - Relative power: \[{"who":"event_target:romulan_star_empire"},{"category":"all"},{"value":{"\>=":"superior"}}\]
 - **Then do:**
   - Set country flag *"cheron_plan_aggressive"*
-  - Trigger event [STH_war_story.125](STH_war_story.125.md) after 45 days (random delay up to 20 days)
+  - Trigger event [STH_war_story.125](https://www.stnewhorizons.org/ai/events/STH_war_story.125.md) after 45 days (random delay up to 20 days)
 - **Otherwise, if:**
   - Relative power: \[{"who":"event_target:romulan_star_empire"},{"category":"all"},{"value":{"\>=":"equivalent"}}\]
 - **Then do:**
   - Set country flag *"cheron_plan_measured"*
-  - Trigger event [STH_war_story.125](STH_war_story.125.md) after 90 days (random delay up to 30 days)
+  - Trigger event [STH_war_story.125](https://www.stnewhorizons.org/ai/events/STH_war_story.125.md) after 90 days (random delay up to 30 days)
 - **Otherwise:**
   - Set country flag *"cheron_plan_logistical"*
-  - Trigger event [STH_war_story.125](STH_war_story.125.md) after 140 days (random delay up to 40 days)
+  - Trigger event [STH_war_story.125](https://www.stnewhorizons.org/ai/events/STH_war_story.125.md) after 140 days (random delay up to 40 days)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`) - via option 1 "We will defend ourselves."
-- [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`) - via option 2 "We declare War!"
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`) - via option 1 "We will defend ourselves."
+- [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`) - via option 2 "We declare War!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_war_story.125`](STH_war_story.125.md) - from the event's own effects (not a specific option)
+- [`STH_war_story.125`](https://www.stnewhorizons.org/ai/events/STH_war_story.125.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [`STH_war_story.118`](STH_war_story.118.md) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [`STH_war_story.118`](https://www.stnewhorizons.org/ai/events/STH_war_story.118.md) <- **this event**
 
 ## Flags set by this event
 
@@ -79,4 +79,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

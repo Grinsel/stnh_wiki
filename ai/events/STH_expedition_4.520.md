@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.520`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.520](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.520)
 
 ## Properties
@@ -81,11 +81,11 @@ The option can only be picked if:
 - **Target "sth expedition hero Leader 1":**
   - +40 Add Experience
 - **Target "STH expedition 4 rival 1":**
-  - Trigger event [STH_expedition_4.521](STH_expedition_4.521.md) after 3 days
+  - Trigger event [STH_expedition_4.521](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) after 3 days
 
 ### Triggers events
 
-- [Diplomatic Conference](STH_expedition_4.521.md) (`STH_expedition_4.521`)
+- [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) (`STH_expedition_4.521`)
 
 ## Option 2 of 2: It is not our place.
 
@@ -95,22 +95,22 @@ Button text key: `STH_expedition.520.b`
 
 Events that fire this event:
 
-- [`STH_expedition_4.426`](STH_expedition_4.426.md) - via its own effects (not a specific option)
+- [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Diplomatic Conference](STH_expedition_4.521.md) (`STH_expedition_4.521`) - from option 1
+- [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) (`STH_expedition_4.521`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](STH_expedition_4.426.md); this event is at depth 1.
+Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_4.426`](STH_expedition_4.426.md)
-- depth 1: [Diplomatic Conference](STH_expedition_4.520.md) (`STH_expedition_4.520`) <- **this event**
+- depth 0: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md)
+- depth 1: [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.md) (`STH_expedition_4.520`) <- **this event**
 
 ## Flags set by this event
 
@@ -118,4 +118,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

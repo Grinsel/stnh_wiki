@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `AMOEBA_STRIKE_CRAFT`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=AMOEBA_STRIKE_CRAFT](https://www.stnewhorizons.org/ships.html?tab=components&select=AMOEBA_STRIKE_CRAFT)
 
 ## Properties
@@ -50,4 +50,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

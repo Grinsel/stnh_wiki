@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BEAM_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BEAM_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BEAM_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Anti-Photon Beam II: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Antiphoton Bank](../tech/tech_physics_anti-photon_287.md) (`tech_physics_anti-photon_287`)
+- [Antiphoton Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-photon_287.md) (`tech_physics_anti-photon_287`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Anti-Photon Beam III](MEDIUM_BEAM_ANTI_3.md) (`MEDIUM_BEAM_ANTI_3`)
-- **Upgraded from:** [Medium Anti-Photon Beam](MEDIUM_BEAM_ANTI_1.md) (`MEDIUM_BEAM_ANTI_1`)
-- **Upgrade path from here:** Medium Anti-Photon Beam II -> [Medium Anti-Photon Beam III](MEDIUM_BEAM_ANTI_3.md) (`MEDIUM_BEAM_ANTI_3`) -> [Medium Anti-Photon Beam IV](MEDIUM_BEAM_ANTI_4.md) (`MEDIUM_BEAM_ANTI_4`)
+- **Upgrades to:** [Medium Anti-Photon Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_3.md) (`MEDIUM_BEAM_ANTI_3`)
+- **Upgraded from:** [Medium Anti-Photon Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_1.md) (`MEDIUM_BEAM_ANTI_1`)
+- **Upgrade path from here:** Medium Anti-Photon Beam II -> [Medium Anti-Photon Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_3.md) (`MEDIUM_BEAM_ANTI_3`) -> [Medium Anti-Photon Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_4.md) (`MEDIUM_BEAM_ANTI_4`)
 
 ## Same component set (2)
 
 Other components in set `BEAM_ANTI_2`:
 
-- [Heavy Anti-Photon Beam II](LARGE_BEAM_ANTI_2.md) (`LARGE_BEAM_ANTI_2`) - Large
-- [Light Anti-Photon Beam II](SMALL_BEAM_ANTI_2.md) (`SMALL_BEAM_ANTI_2`) - Small
+- [Heavy Anti-Photon Beam II](https://www.stnewhorizons.org/ai/components/LARGE_BEAM_ANTI_2.md) (`LARGE_BEAM_ANTI_2`) - Large
+- [Light Anti-Photon Beam II](https://www.stnewhorizons.org/ai/components/SMALL_BEAM_ANTI_2.md) (`SMALL_BEAM_ANTI_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

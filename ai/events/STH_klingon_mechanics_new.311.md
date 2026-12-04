@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.311`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.311](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.311)
 
 ## Properties
@@ -62,34 +62,34 @@ Button text key: `STH_klingon_mechanics_new.311.b`
     - Who: Event Target:Great House War Pledged Supporter
     - Modifier: Support Pledged
   - Apply opinion modifier *"opinion_house_dishonourable_action"* towards Target "great house war pledged supporter"
-  - Trigger event [STH_klingon_mechanics_new.312](STH_klingon_mechanics_new.312.md) after 1 days
+  - Trigger event [STH_klingon_mechanics_new.312](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.md) after 1 days
 
 ### Triggers events
 
-- [Betrayed!](STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`)
+- [Betrayed!](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Call for assistance](STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`) - via option 1 "Call for aid."
+- [Call for assistance](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`) - via option 1 "Call for aid."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Betrayed!](STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`) - from option 2
+- [Betrayed!](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Call for assistance](STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Call for assistance](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Call for assistance](STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`)
-- depth 1: [A call for help](STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`) <- **this event**
-- depth 2: [Betrayed!](STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`)
+- depth 0: [Call for assistance](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`)
+- depth 1: [A call for help](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`) <- **this event**
+- depth 2: [Betrayed!](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

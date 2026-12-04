@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theAndroid_event.31`
-- **Listed in:** [Events > STH_theAndroid_event](groups/sth-theandroid-event.md)
+- **Listed in:** [Events > STH_theAndroid_event](https://www.stnewhorizons.org/ai/events/groups/sth-theandroid-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&selectedEvent=STH_theAndroid_event.31](https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&selectedEvent=STH_theAndroid_event.31)
 
 ## Properties
@@ -34,11 +34,11 @@ Button text key: `STH_theAndroid_event.31.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_theAndroid_event.32](STH_theAndroid_event.32.md) after 2 days
+  - Trigger event [STH_theAndroid_event.32](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.32.md) after 2 days
 
 ### Triggers events
 
-- [The Android](STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`)
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`)
 
 ## Option 2 of 3: Continue passive study for 10 more years.
 
@@ -47,11 +47,11 @@ Button text key: `STH_theAndroid_event.31.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_theAndroid_event.31](STH_theAndroid_event.31.md) after 3600 days
+  - Trigger event [STH_theAndroid_event.31](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.31.md) after 3600 days
 
 ### Triggers events
 
-- [The Android](STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`)
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`)
 
 ## Option 3 of 3: Continue passive study indefinitely.
 
@@ -65,34 +65,34 @@ Button text key: `STH_theAndroid_event.31.c`
 
 Events that fire this event:
 
-- [The Android](STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`) - via option 1 "Understood."
-- [The Android](STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`) - via option 2 "Continue passive study for 10 more years."
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`) - via option 1 "Understood."
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`) - via option 2 "Continue passive study for 10 more years."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Android](STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`) - from option 2
-- [The Android](STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`) - from option 1
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`) - from option 2
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [`STH_fix.3`](STH_fix.3.md); this event is at depth 3.
+Part of a chain of 11 events linked by triggering. Chain start: [`STH_fix.3`](https://www.stnewhorizons.org/ai/events/STH_fix.3.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_fix.3`](STH_fix.3.md)
-- depth 1: [The Android](STH_theAndroid_event.1.md) (`STH_theAndroid_event.1`)
-- depth 2: [The Android](STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`)
-- depth 2: [The Android](STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`)
-- depth 2: [The Android](STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`)
-- depth 2: [The Android](STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
-- depth 3: [The Android](STH_theAndroid_event.11.md) (`STH_theAndroid_event.11`)
-- depth 3: [The Android](STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`) <- **this event**
-- depth 4: [The Android](STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`)
-- depth 2: [`STH_fix.81`](STH_fix.81.md)
-- depth 2: [`STH_theAndroid_event.1001`](STH_theAndroid_event.1001.md)
+- depth 0: [`STH_fix.3`](https://www.stnewhorizons.org/ai/events/STH_fix.3.md)
+- depth 1: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1.md) (`STH_theAndroid_event.1`)
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`)
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`)
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`)
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
+- depth 3: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.11.md) (`STH_theAndroid_event.11`)
+- depth 3: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`) <- **this event**
+- depth 4: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`)
+- depth 2: [`STH_fix.81`](https://www.stnewhorizons.org/ai/events/STH_fix.81.md)
+- depth 2: [`STH_theAndroid_event.1001`](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1001.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

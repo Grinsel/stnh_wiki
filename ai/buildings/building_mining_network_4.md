@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_mining_network_4`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mining_network_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mining_network_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Mining Network Particle impellers draw the minerals directly from the mantle of 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Aperiodic Tiling Quasi-Crystals](../tech/tech_engineering_materials_1402.md) (`tech_engineering_materials_1402`)
+- [Aperiodic Tiling Quasi-Crystals](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1402.md) (`tech_engineering_materials_1402`)
 
 ## Upgraded from
 
-- [Stratified Mining Complex](building_mining_network_3.md) (`building_mining_network_3`)
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/buildings/building_mining_network_3.md) (`building_mining_network_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Mining Network](building_mining_network_1.md) (`building_mining_network_1`)
-2. [Deep Mining Network](building_mining_network_2.md) (`building_mining_network_2`)
-3. [Stratified Mining Complex](building_mining_network_3.md) (`building_mining_network_3`)
-4. [Particle Impeller Mining Network](building_mining_network_4.md) (`building_mining_network_4`) (this building)
+1. [Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_1.md) (`building_mining_network_1`)
+2. [Deep Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_2.md) (`building_mining_network_2`)
+3. [Stratified Mining Complex](https://www.stnewhorizons.org/ai/buildings/building_mining_network_3.md) (`building_mining_network_3`)
+4. [Particle Impeller Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_4.md) (`building_mining_network_4`) (this building)
 
 ## Resources
 
@@ -56,8 +56,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -86,4 +86,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

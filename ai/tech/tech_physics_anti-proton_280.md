@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anti-proton_280`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-proton_280](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-proton_280)
 
 ## Properties
@@ -26,18 +26,18 @@ The rapid annihilation of anti-matter when it comes into contact with the physic
 
 All of these must be researched first:
 
-- [Antiproton Pylon](tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
+- [Antiproton Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
 
 ## Leads to (6)
 
 Technologies that list this one as a prerequisite:
 
-- [Antimatter Relay](tech_physics_particles_727.md) (`tech_physics_particles_727`)
-- [Excited Dark Matter Beam](tech_physics_01940.md) (`tech_physics_01940`)
-- [Isolytic Charge](tech_physics_01961.md) (`tech_physics_01961`)
-- [Mounted Heavy Muon Cannon](tech_physics_01922.md) (`tech_physics_01922`)
-- [Muon Blaster Cannon](tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
-- [Red Field](tech_physics_01909.md) (`tech_physics_01909`)
+- [Antimatter Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_727.md) (`tech_physics_particles_727`)
+- [Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01940.md) (`tech_physics_01940`)
+- [Isolytic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_01961.md) (`tech_physics_01961`)
+- [Mounted Heavy Muon Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01922.md) (`tech_physics_01922`)
+- [Muon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
+- [Red Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01909.md) (`tech_physics_01909`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Dedicated Antimatter Pylon Turret III](../components/POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`)
+- [Dedicated Antimatter Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

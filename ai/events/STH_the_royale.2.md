@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_the_royale.2`
-- **Listed in:** [Events > STH_the_royale](groups/sth-the-royale.md)
+- **Listed in:** [Events > STH_the_royale](https://www.stnewhorizons.org/ai/events/groups/sth-the-royale.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.2](https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.2)
 
 ## Properties
@@ -42,11 +42,11 @@ Button text key: `STH_the_royale.2.a`
 
 ### Effects
 
-- Trigger event [STH_the_royale.3](STH_the_royale.3.md) after 10 days
+- Trigger event [STH_the_royale.3](https://www.stnewhorizons.org/ai/events/STH_the_royale.3.md) after 10 days
 
 ### Triggers events
 
-- [The structure on the surface](STH_the_royale.3.md) (`STH_the_royale.3`)
+- [The structure on the surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.3.md) (`STH_the_royale.3`)
 
 ## Option 2 of 2: Leave orbit.
 
@@ -61,23 +61,23 @@ Button text key: `STH_the_royale.2.b`
 
 Events that fire this event:
 
-- [`STH_the_royale.1`](STH_the_royale.1.md) - via its own effects (not a specific option)
+- [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The structure on the surface](STH_the_royale.3.md) (`STH_the_royale.3`) - from option 1
+- [The structure on the surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.3.md) (`STH_the_royale.3`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](STH_the_royale.1.md); this event is at depth 1.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_the_royale.1`](STH_the_royale.1.md)
-- depth 1: [A structure found on the planet's surface](STH_the_royale.2.md) (`STH_the_royale.2`) <- **this event**
+- depth 0: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md)
+- depth 1: [A structure found on the planet's surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.2.md) (`STH_the_royale.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

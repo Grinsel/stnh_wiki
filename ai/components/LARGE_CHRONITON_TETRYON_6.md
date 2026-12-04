@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_CHRONITON_TETRYON_6`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CHRONITON_TETRYON_6](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CHRONITON_TETRYON_6)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Annoraxian Temporal Wake Weapon](../tech/tech_physics_02153.md) (`tech_physics_02153`)
+- [Annoraxian Temporal Wake Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_02153.md) (`tech_physics_02153`)
 
 ## Resources
 
@@ -67,15 +67,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [`LARGE_CHRONITON_TETRYON_5`](LARGE_CHRONITON_TETRYON_5.md)
+- **Upgraded from:** [`LARGE_CHRONITON_TETRYON_5`](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_5.md)
 
 ## Same component set (2)
 
 Other components in set `CHRONITON_TETRYON_6`:
 
-- [Light Chroniton Cannon VI](SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`) - Small
-- [Medium Chroniton Cannon VI](MEDIUM_CHRONITON_TETRYON_6.md) (`MEDIUM_CHRONITON_TETRYON_6`) - Medium
+- [Light Chroniton Cannon VI](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`) - Small
+- [Medium Chroniton Cannon VI](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_6.md) (`MEDIUM_CHRONITON_TETRYON_6`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

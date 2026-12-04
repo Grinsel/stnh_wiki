@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.120`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.120](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.120)
 
 ## Properties
@@ -42,11 +42,11 @@ Button text key: `anomaly.120.a`
     - `max = 1000000`
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.5](story.5.md) after 30 days
+    - Trigger event [story.5](https://www.stnewhorizons.org/ai/events/story.5.md) after 30 days
 
 ### Triggers events
 
-- [Contact Report: Remnants](story.5.md) (`story.5`)
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 
 ## Option 2 of 2: They are... beautiful.
 
@@ -70,7 +70,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.5](story.5.md) after 2 days
+    - Trigger event [story.5](https://www.stnewhorizons.org/ai/events/story.5.md) after 2 days
     - **If the following is true:**
       - **Count Owned Pop Amount:**
         - **Where:**
@@ -84,7 +84,7 @@ The option is only shown if:
           - ETHOS: Xenophile
           - +100 Amount
       - Set country flag *"eddic_1"*
-      - Trigger event [anomaly.121](anomaly.121.md) after 4 days
+      - Trigger event [anomaly.121](https://www.stnewhorizons.org/ai/events/anomaly.121.md) after 4 days
     - **Otherwise, if:**
       - **Count Owned Pop Amount:**
         - **Where:**
@@ -98,12 +98,12 @@ The option is only shown if:
           - ETHOS: Xenophile
           - +100 Amount
       - Set country flag *"eddic_2"*
-      - Trigger event [anomaly.121](anomaly.121.md) after 4 days
+      - Trigger event [anomaly.121](https://www.stnewhorizons.org/ai/events/anomaly.121.md) after 4 days
 
 ### Triggers events
 
-- [Eddic, Monolithic](anomaly.121.md) (`anomaly.121`)
-- [Contact Report: Remnants](story.5.md) (`story.5`)
+- [Eddic, Monolithic](https://www.stnewhorizons.org/ai/events/anomaly.121.md) (`anomaly.121`)
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 
 ### Flags set
 
@@ -113,18 +113,18 @@ The option is only shown if:
 
 Events this event fires:
 
-- [Eddic, Monolithic](anomaly.121.md) (`anomaly.121`) - from option 2
-- [Contact Report: Remnants](story.5.md) (`story.5`) - from option 1, option 2
+- [Eddic, Monolithic](https://www.stnewhorizons.org/ai/events/anomaly.121.md) (`anomaly.121`) - from option 2
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Eddic, Monolithic](anomaly.120.md) (`anomaly.120`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Eddic, Monolithic](https://www.stnewhorizons.org/ai/events/anomaly.120.md) (`anomaly.120`) <- **this event**
 
 ## Flags set by this event
 
@@ -132,4 +132,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

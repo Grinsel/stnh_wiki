@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_interstellar_campaigns`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_interstellar_campaigns](https://www.stnewhorizons.org/tech.html?focus=tech_interstellar_campaigns)
 
 ## Properties
@@ -26,17 +26,17 @@ The logistics of interstellar war require a good deal of planning to take place 
 
 All of these must be researched first:
 
-- [Merchant Marines](tech_society_02248.md) (`tech_society_02248`)
-- [Space Superiority](tech_society_space_393.md) (`tech_society_space_393`)
+- [Merchant Marines](https://www.stnewhorizons.org/ai/tech/tech_society_02248.md) (`tech_society_02248`)
+- [Space Superiority](https://www.stnewhorizons.org/ai/tech/tech_society_space_393.md) (`tech_society_space_393`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Automated Repair Depot](tech_society_12340.md) (`tech_society_12340`)
-- [Black Alert Drills](tech_society_02277.md) (`tech_society_02277`)
-- [Optimal Bridge Design](tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
-- [Self-Assembling Fleet](tech_society_self-assembling_402.md) (`tech_society_self-assembling_402`)
+- [Automated Repair Depot](https://www.stnewhorizons.org/ai/tech/tech_society_12340.md) (`tech_society_12340`)
+- [Black Alert Drills](https://www.stnewhorizons.org/ai/tech/tech_society_02277.md) (`tech_society_02277`)
+- [Optimal Bridge Design](https://www.stnewhorizons.org/ai/tech/tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
+- [Self-Assembling Fleet](https://www.stnewhorizons.org/ai/tech/tech_society_self-assembling_402.md) (`tech_society_self-assembling_402`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

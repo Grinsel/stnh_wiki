@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_gouge_578`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_gouge_578](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_gouge_578)
 
 ## Properties
@@ -26,16 +26,16 @@ Intrusive surface mining is extremely useful in the acquisition of arcybite and 
 
 All of these must be researched first:
 
-- [Automated Asteroid Mining](tech_engineering_13001.md) (`tech_engineering_13001`)
-- [Large Scale Space Manufacturing](tech_starbase_3.md) (`tech_starbase_3`)
+- [Automated Asteroid Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_13001.md) (`tech_engineering_13001`)
+- [Large Scale Space Manufacturing](https://www.stnewhorizons.org/ai/tech/tech_starbase_3.md) (`tech_starbase_3`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Artificial Hypersonic Elements](tech_engineering_materials_1403.md) (`tech_engineering_materials_1403`)
-- [Geothermal Fracking](tech_engineering_geothermal_590.md) (`tech_engineering_geothermal_590`)
-- [Private Engineering Contractors](tech_engineering_private_568.md) (`tech_engineering_private_568`)
+- [Artificial Hypersonic Elements](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1403.md) (`tech_engineering_materials_1403`)
+- [Geothermal Fracking](https://www.stnewhorizons.org/ai/tech/tech_engineering_geothermal_590.md) (`tech_engineering_geothermal_590`)
+- [Private Engineering Contractors](https://www.stnewhorizons.org/ai/tech/tech_engineering_private_568.md) (`tech_engineering_private_568`)
 
 ## Effects
 
@@ -67,8 +67,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Mining Subsidies](../edicts/mining_subsidies_nomadic.md) (`mining_subsidies_nomadic`)
+- [Mining Subsidies](https://www.stnewhorizons.org/ai/edicts/mining_subsidies_nomadic.md) (`mining_subsidies_nomadic`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

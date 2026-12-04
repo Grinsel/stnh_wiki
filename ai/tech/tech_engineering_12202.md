@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12202`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12202](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12202)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Plasma Torpedo](tech_engineering_plasma_682.md) (`tech_engineering_plasma_682`)
+- [Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_plasma_682.md) (`tech_engineering_plasma_682`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Plasma Torpedo](../components/TORPEDO_A_PLASMA_TORPEDO_1.md) (`TORPEDO_A_PLASMA_TORPEDO_1`)
-- [Light Plasma Torpedo](../components/TORPEDO_B_PLASMA_TORPEDO_1.md) (`TORPEDO_B_PLASMA_TORPEDO_1`)
-- [Medium Plasma Torpedo](../components/TORPEDO_C_PLASMA_TORPEDO_1.md) (`TORPEDO_C_PLASMA_TORPEDO_1`)
-- [Heavy Plasma Torpedo](../components/TORPEDO_D_PLASMA_TORPEDO_1.md) (`TORPEDO_D_PLASMA_TORPEDO_1`)
-- [Very Heavy Plasma Torpedo](../components/TORPEDO_E_PLASMA_TORPEDO_1.md) (`TORPEDO_E_PLASMA_TORPEDO_1`)
+- [Miniaturised Plasma Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PLASMA_TORPEDO_1.md) (`TORPEDO_A_PLASMA_TORPEDO_1`)
+- [Light Plasma Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_1.md) (`TORPEDO_B_PLASMA_TORPEDO_1`)
+- [Medium Plasma Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_1.md) (`TORPEDO_C_PLASMA_TORPEDO_1`)
+- [Heavy Plasma Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_1.md) (`TORPEDO_D_PLASMA_TORPEDO_1`)
+- [Very Heavy Plasma Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_1.md) (`TORPEDO_E_PLASMA_TORPEDO_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

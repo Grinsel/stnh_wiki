@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `sr_brizeen`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_brizeen](https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_brizeen)
 
 ## Info
@@ -32,8 +32,8 @@ Entries whose output (`produces`) includes this resource, with the flat amount:
 
 ### Buildings (2)
 
-- [Fertiliser Collector](../buildings/building_collector_soil_1.md) (`building_collector_soil_1`) +35
-- [Soil Enrichment Centre](../buildings/building_compost_1.md) (`building_compost_1`) +3
+- [Fertiliser Collector](https://www.stnewhorizons.org/ai/buildings/building_collector_soil_1.md) (`building_collector_soil_1`) +35
+- [Soil Enrichment Centre](https://www.stnewhorizons.org/ai/buildings/building_compost_1.md) (`building_compost_1`) +3
 
 ## Consumers (5)
 
@@ -41,15 +41,15 @@ Entries whose upkeep includes this resource, with the flat amount:
 
 ### Buildings (4)
 
-- [Ministry of Acquisition](../buildings/holding_produce_requisitorium.md) (`holding_produce_requisitorium`) -1
-- [Drone-Assisted Farm](../buildings/building_hydroponics_farm_2.md) (`building_hydroponics_farm_2`) -1
-- [Engineered Crop Fields](../buildings/building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`) -2
-- [Climate-Controlled Farm](../buildings/building_hydroponics_farm_4.md) (`building_hydroponics_farm_4`) -3
+- [Ministry of Acquisition](https://www.stnewhorizons.org/ai/buildings/holding_produce_requisitorium.md) (`holding_produce_requisitorium`) -1
+- [Drone-Assisted Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_2.md) (`building_hydroponics_farm_2`) -1
+- [Engineered Crop Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`) -2
+- [Climate-Controlled Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_4.md) (`building_hydroponics_farm_4`) -3
 
 ### Edicts (1)
 
-- [Farming Subsidies](../edicts/edict_farming_subsidies.md) (`edict_farming_subsidies`) -10
+- [Farming Subsidies](https://www.stnewhorizons.org/ai/edicts/edict_farming_subsidies.md) (`edict_farming_subsidies`) -10
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

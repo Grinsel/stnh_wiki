@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1105`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1105](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1105)
 
 ## Properties
@@ -26,7 +26,7 @@ While flesh and blood doctors may be preferred over their holographic counterpar
 
 All of these must be researched first:
 
-- [Bio-Mimetic Gel](tech_society_12698.md) (`tech_society_12698`)
+- [Bio-Mimetic Gel](https://www.stnewhorizons.org/ai/tech/tech_society_12698.md) (`tech_society_12698`)
 
 ## Leads to
 
@@ -56,11 +56,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (5)
 
-- [Long-Term Medical Holographic Programme](../buildings/building_frontier_clinic_4.md) (`building_frontier_clinic_4`)
-- [Vogt Bio-Genetics Centre](../buildings/building_frontier_clinic_4_acamar.md) (`building_frontier_clinic_4_acamar`)
-- [Ilvian Transcendent Healing Complex](../buildings/building_frontier_clinic_4_bajor.md) (`building_frontier_clinic_4_bajor`)
-- [Starfleet Universal Health Directorate](../buildings/building_frontier_clinic_4_earth.md) (`building_frontier_clinic_4_earth`)
-- [Vulcan Bio-Harmonics Centre](../buildings/building_frontier_clinic_4_vulcan.md) (`building_frontier_clinic_4_vulcan`)
+- [Long-Term Medical Holographic Programme](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4.md) (`building_frontier_clinic_4`)
+- [Vogt Bio-Genetics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_acamar.md) (`building_frontier_clinic_4_acamar`)
+- [Ilvian Transcendent Healing Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_bajor.md) (`building_frontier_clinic_4_bajor`)
+- [Starfleet Universal Health Directorate](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_earth.md) (`building_frontier_clinic_4_earth`)
+- [Vulcan Bio-Harmonics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_vulcan.md) (`building_frontier_clinic_4_vulcan`)
 
 ## Faction availability
 
@@ -70,4 +70,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

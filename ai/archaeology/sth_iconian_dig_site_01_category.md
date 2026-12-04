@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `sth_iconian_dig_site_01_category`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sth_iconian_dig_site_01_category](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sth_iconian_dig_site_01_category)
 
 ## Description
@@ -20,11 +20,11 @@ Our scientists based on this planet have detected an unusual signal from the old
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [Strange signals](../events/sth_iconian_crisis.10.md) (`sth_iconian_crisis.10`) (difficulty 1, icon `GFX_archaeology_runes_B1`)
-- Stage 2: event [Strange signals](../events/sth_iconian_crisis.11.md) (`sth_iconian_crisis.11`) (difficulty 5, icon `GFX_archaeology_runes_B2`)
-- Stage 3: event [New Complex Discovered](../events/sth_iconian_crisis.12.md) (`sth_iconian_crisis.12`) (difficulty 4, icon `GFX_archaeology_runes_B3`)
-- Stage 4: event [Blocked Doorway](../events/sth_iconian_crisis.13.md) (`sth_iconian_crisis.13`) (difficulty 7, icon `GFX_archaeology_runes_B4`)
-- Stage 5: event [Iconian Gateway](../events/sth_iconian_crisis.14.md) (`sth_iconian_crisis.14`) (difficulty 4, icon `GFX_archaeology_runes_B5`) - leads to: [`sth_iconian_crisis.30`](../events/sth_iconian_crisis.30.md)
+- Stage 1: event [Strange signals](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.10.md) (`sth_iconian_crisis.10`) (difficulty 1, icon `GFX_archaeology_runes_B1`)
+- Stage 2: event [Strange signals](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.11.md) (`sth_iconian_crisis.11`) (difficulty 5, icon `GFX_archaeology_runes_B2`)
+- Stage 3: event [New Complex Discovered](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.12.md) (`sth_iconian_crisis.12`) (difficulty 4, icon `GFX_archaeology_runes_B3`)
+- Stage 4: event [Blocked Doorway](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.13.md) (`sth_iconian_crisis.13`) (difficulty 7, icon `GFX_archaeology_runes_B4`)
+- Stage 5: event [Iconian Gateway](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.14.md) (`sth_iconian_crisis.14`) (difficulty 4, icon `GFX_archaeology_runes_B5`) - leads to: [`sth_iconian_crisis.30`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.30.md)
 
 ## Weight (how likely the site is to spawn)
 
@@ -48,4 +48,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

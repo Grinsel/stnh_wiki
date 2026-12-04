@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_naval_HQ_1_undine`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_HQ_1_undine](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_HQ_1_undine)
 
 ## Properties
@@ -38,14 +38,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Coordinator](../jobs/coordinator.md) (`coordinator`): +200 (planet modifier)
-- [Undine Caretaker](../jobs/soldier_UND.md) (`soldier_UND`): +200 (triggered planet modifier, only while its condition is met)
+- [Coordinator](https://www.stnewhorizons.org/ai/jobs/coordinator.md) (`coordinator`): +200 (planet modifier)
+- [Undine Caretaker](https://www.stnewhorizons.org/ai/jobs/soldier_UND.md) (`soldier_UND`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +15
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +15
 
 ## Modifiers
 
@@ -74,4 +74,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_MODULATED_TETRYON_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_MODULATED_TETRYON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_MODULATED_TETRYON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Modulated Tetryonic Cannon IV: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Modulated Tetryonic Autocannon Grid](../tech/tech_physics_particles_882.md) (`tech_physics_particles_882`)
+- [Modulated Tetryonic Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_882.md) (`tech_physics_particles_882`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Modulated Tetryonic Cannon III](MEDIUM_MODULATED_TETRYON_3.md) (`MEDIUM_MODULATED_TETRYON_3`)
+- **Upgraded from:** [Medium Modulated Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_3.md) (`MEDIUM_MODULATED_TETRYON_3`)
 
 ## Same component set (2)
 
 Other components in set `MODULATED_TETRYON_4`:
 
-- [Heavy Modulated Tetryonic Cannon IV](LARGE_MODULATED_TETRYON_4.md) (`LARGE_MODULATED_TETRYON_4`) - Large
-- [Light Modulated Tetryonic Cannon IV](SMALL_MODULATED_TETRYON_4.md) (`SMALL_MODULATED_TETRYON_4`) - Small
+- [Heavy Modulated Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_4.md) (`LARGE_MODULATED_TETRYON_4`) - Large
+- [Light Modulated Tetryonic Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_TETRYON_4.md) (`SMALL_MODULATED_TETRYON_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

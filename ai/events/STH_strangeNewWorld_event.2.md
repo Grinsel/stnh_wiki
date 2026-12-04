@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_strangeNewWorld_event.2`
-- **Listed in:** [Events > STH_strangeNewWorld_event](groups/sth-strangenewworld-event.md)
+- **Listed in:** [Events > STH_strangeNewWorld_event](https://www.stnewhorizons.org/ai/events/groups/sth-strangenewworld-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.2](https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.2)
 
 ## Properties
@@ -39,14 +39,14 @@ Button text key: `STH_strangeNewWorld_event.2.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_strangeNewWorld_event.4](STH_strangeNewWorld_event.4.md) after 2 days
+      - Trigger event [STH_strangeNewWorld_event.4](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.4.md) after 2 days
     - **75:**
-      - Trigger event [STH_strangeNewWorld_event.5](STH_strangeNewWorld_event.5.md) after 2 days
+      - Trigger event [STH_strangeNewWorld_event.5](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.5.md) after 2 days
 
 ### Triggers events
 
-- [Strange New World](STH_strangeNewWorld_event.4.md) (`STH_strangeNewWorld_event.4`)
-- [Strange New World](STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.4.md) (`STH_strangeNewWorld_event.4`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`)
 
 ## Option 2 of 2: Wait until the storm dies down.
 
@@ -55,34 +55,34 @@ Button text key: `STH_strangeNewWorld_event.2.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_strangeNewWorld_event.5](STH_strangeNewWorld_event.5.md) after 2 days
+  - Trigger event [STH_strangeNewWorld_event.5](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.5.md) after 2 days
 
 ### Triggers events
 
-- [Strange New World](STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`) - via option 1 "The Science officer will return to the ship."
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`) - via option 1 "The Science officer will return to the ship."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Strange New World](STH_strangeNewWorld_event.4.md) (`STH_strangeNewWorld_event.4`) - from option 1
-- [Strange New World](STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`) - from option 1, option 2
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.4.md) (`STH_strangeNewWorld_event.4`) - from option 1
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`); this event is at depth 1.
+Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`)
-- depth 1: [Strange New World](STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`) <- **this event**
+- depth 0: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`)
+- depth 1: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

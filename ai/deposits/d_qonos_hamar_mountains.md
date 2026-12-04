@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_qonos_hamar_mountains`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 1 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_qonos_hamar_mountains](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_qonos_hamar_mountains)
 
 ## Info
@@ -22,7 +22,7 @@ The Hamar Mountains are a vast mountain range that straddles the equator of Qo'n
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +20% Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
+  - +20% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -38,4 +38,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

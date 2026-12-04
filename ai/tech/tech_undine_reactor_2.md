@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_reactor_2`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_2](https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_2)
 
 ## Properties
@@ -26,13 +26,13 @@ Specially applied concentrated bursts of nuclear energy against bio-matter gener
 
 All of these must be researched first:
 
-- [Fluidic Generator](tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fluidic Bio Reactor](tech_undine_reactor_3.md) (`tech_undine_reactor_3`)
+- [Fluidic Bio Reactor](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_3.md) (`tech_undine_reactor_3`)
 
 ## Effects
 
@@ -50,10 +50,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Fluidic Amplification Reactor](../components/UTILITY_REACTOR_UNDINE_2_LARGE.md) (`UTILITY_REACTOR_UNDINE_2_LARGE`)
-- [Fluidic Amplification Reactor](../components/UTILITY_REACTOR_UNDINE_2_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_2_MEDIUM`)
-- [Fluidic Amplification Reactor](../components/UTILITY_REACTOR_UNDINE_2_SMALL.md) (`UTILITY_REACTOR_UNDINE_2_SMALL`)
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_2_LARGE.md) (`UTILITY_REACTOR_UNDINE_2_LARGE`)
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_2_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_2_MEDIUM`)
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_2_SMALL.md) (`UTILITY_REACTOR_UNDINE_2_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

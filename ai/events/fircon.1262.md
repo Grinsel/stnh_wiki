@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fircon.1262`
-- **Listed in:** [Events > fircon](groups/fircon.md)
+- **Listed in:** [Events > fircon](https://www.stnewhorizons.org/ai/events/groups/fircon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1262](https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1262)
 
 ## Properties
@@ -70,17 +70,17 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Famine!](fircon.1261.md) (`fircon.1261`) - via option 2 "We have a moral obligation to help."
+- [Famine!](https://www.stnewhorizons.org/ai/events/fircon.1261.md) (`fircon.1261`) - via option 2 "We have a moral obligation to help."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`fircon.1260`](fircon.1260.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`fircon.1260`](https://www.stnewhorizons.org/ai/events/fircon.1260.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`fircon.1260`](fircon.1260.md)
-- depth 1: [Famine!](fircon.1261.md) (`fircon.1261`)
-- depth 2: [The Famine is Over!](fircon.1262.md) (`fircon.1262`) <- **this event**
+- depth 0: [`fircon.1260`](https://www.stnewhorizons.org/ai/events/fircon.1260.md)
+- depth 1: [Famine!](https://www.stnewhorizons.org/ai/events/fircon.1261.md) (`fircon.1261`)
+- depth 2: [The Famine is Over!](https://www.stnewhorizons.org/ai/events/fircon.1262.md) (`fircon.1262`) <- **this event**
 
 ## Flags set by this event
 
@@ -88,4 +88,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

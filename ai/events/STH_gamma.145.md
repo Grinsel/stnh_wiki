@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.145`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.145](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.145)
 
 ## Properties
@@ -79,4 +79,4 @@ Button text key: `STH_gamma.145.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

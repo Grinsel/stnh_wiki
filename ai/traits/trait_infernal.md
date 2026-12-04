@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_infernal`
-- **Listed in:** [Traits > Species traits > Species traits basic characteristics](index.md)
+- **Listed in:** [Traits > Species traits > Species traits basic characteristics](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-basic-characteristics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_infernal](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_infernal)
 
 ## Description
@@ -27,11 +27,11 @@ This species evolved tissues of metallic alloys to grow and thrive on hot planet
 
 Cannot be combined with:
 
-- [Lithoid](trait_lithoid.md) (`trait_lithoid`)
-- [Aquatic](trait_aquatic.md) (`trait_aquatic`)
-- [Organic](trait_organic.md) (`trait_organic`)
-- [Agrarian](trait_agrarian.md) (`trait_agrarian`)
+- [Lithoid](https://www.stnewhorizons.org/ai/traits/trait_lithoid.md) (`trait_lithoid`)
+- [Aquatic](https://www.stnewhorizons.org/ai/traits/trait_aquatic.md) (`trait_aquatic`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
+- [Agrarian](https://www.stnewhorizons.org/ai/traits/trait_agrarian.md) (`trait_agrarian`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

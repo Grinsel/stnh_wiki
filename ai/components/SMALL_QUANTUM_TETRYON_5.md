@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_QUANTUM_TETRYON_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_QUANTUM_TETRYON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_QUANTUM_TETRYON_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Quantum Resonance Charge V: 36 Gigawatts
 
 Technologies required to use this component:
 
-- [Quantum Matrix Resonance Charge](../tech/tech_physics_particles_753.md) (`tech_physics_particles_753`)
+- [Quantum Matrix Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_753.md) (`tech_physics_particles_753`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Quantum Resonance Charge VI](SMALL_QUANTUM_TETRYON_6.md) (`SMALL_QUANTUM_TETRYON_6`)
-- **Upgraded from:** [Light Quantum Resonance Charge IV](SMALL_QUANTUM_TETRYON_4.md) (`SMALL_QUANTUM_TETRYON_4`)
+- **Upgrades to:** [Light Quantum Resonance Charge VI](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_6.md) (`SMALL_QUANTUM_TETRYON_6`)
+- **Upgraded from:** [Light Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_4.md) (`SMALL_QUANTUM_TETRYON_4`)
 
 ## Same component set (2)
 
 Other components in set `QUANTUM_TETRYON_5`:
 
-- [`LARGE_QUANTUM_TETRYON_5`](LARGE_QUANTUM_TETRYON_5.md) - Large
-- [Medium Quantum Resonance Charge V](MEDIUM_QUANTUM_TETRYON_5.md) (`MEDIUM_QUANTUM_TETRYON_5`) - Medium
+- [`LARGE_QUANTUM_TETRYON_5`](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_5.md) - Large
+- [Medium Quantum Resonance Charge V](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_5.md) (`MEDIUM_QUANTUM_TETRYON_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

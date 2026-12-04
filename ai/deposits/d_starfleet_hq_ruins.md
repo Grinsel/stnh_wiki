@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_starfleet_hq_ruins`
-- **Listed in:** [Deposits > deposit_cat_blockers](groups/deposit-cat-blockers.md)
+- **Listed in:** [Deposits > deposit_cat_blockers](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-blockers.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_starfleet_hq_ruins](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_starfleet_hq_ruins)
 
 ## Info
@@ -29,7 +29,7 @@ Production (and cost to clear, for blockers):
 
 Job slots this deposit adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Admiral](../jobs/admiral.md) (`admiral`): -100 (planet modifier)
+- [Admiral](https://www.stnewhorizons.org/ai/jobs/admiral.md) (`admiral`): -100 (planet modifier)
 
 ## Modifiers
 
@@ -44,4 +44,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

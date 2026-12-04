@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ConfederationEarth`
-- **Listed in:** [Empires > Alternate Timeline](index.md)
+- **Listed in:** [Empires > Alternate Timeline](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ConfederationEarth](https://www.stnewhorizons.org/empires.html?tab=empires&select=ConfederationEarth)
 
 ## Overview
@@ -26,8 +26,8 @@ The Road not taken has led humanity down it's darkest path. Humanity's failure t
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Martial Empire](../governments/gov_martial_empire.md) (`gov_martial_empire`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) (`gov_martial_empire`)
 - **Origin:** Confederacy (`origin_confederacy`)
 - **Ship Prefix:** CSS
 - **Culture:** `confederation`
@@ -43,8 +43,8 @@ The Road not taken has led humanity down it's darkest path. Humanity's failure t
 
 ## Civics
 
-- [Relentless Conquest](../civics/civic_relentless_conquest.md) (`civic_relentless_conquest`)
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
+- [Relentless Conquest](https://www.stnewhorizons.org/ai/civics/civic_relentless_conquest.md) (`civic_relentless_conquest`)
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
 
 ## Species
 
@@ -67,9 +67,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -105,4 +105,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

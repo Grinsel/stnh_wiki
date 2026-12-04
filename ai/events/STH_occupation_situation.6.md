@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.6`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.6](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.6)
 
 ## Properties
@@ -37,27 +37,27 @@ Button text key: `STH_occupation_situation.5.a`
   - **Where:**
     - Has communications with Target "cardassian union"
     - **Not:** Is the same as Target "cardassian union"
-  - Trigger event [STH_occupation_situation.8](STH_occupation_situation.8.md) after 1 days
+  - Trigger event [STH_occupation_situation.8](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.8.md) after 1 days
 
 ### Triggers events
 
-- [Cardassia claims Bajor](STH_occupation_situation.8.md) (`STH_occupation_situation.8`)
+- [Cardassia claims Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.8.md) (`STH_occupation_situation.8`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Cardassia claims Bajor](STH_occupation_situation.8.md) (`STH_occupation_situation.8`) - from option 1
+- [Cardassia claims Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.8.md) (`STH_occupation_situation.8`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Declare War on the Bajoran Republic](STH_occupation_situation.6.md) (`STH_occupation_situation.6`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Declare War on the Bajoran Republic](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.6.md) (`STH_occupation_situation.6`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Declare War on the Bajoran Republic](STH_occupation_situation.6.md) (`STH_occupation_situation.6`) <- **this event**
-- depth 1: [Cardassia claims Bajor](STH_occupation_situation.8.md) (`STH_occupation_situation.8`)
+- depth 0: [Declare War on the Bajoran Republic](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.6.md) (`STH_occupation_situation.6`) <- **this event**
+- depth 1: [Cardassia claims Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.8.md) (`STH_occupation_situation.8`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

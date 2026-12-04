@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4060`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4060](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4060)
 
 ## Properties
@@ -86,4 +86,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

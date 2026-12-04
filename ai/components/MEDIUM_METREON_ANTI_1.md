@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_METREON_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_METREON_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_METREON_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Metreon Energy Weapon Turret: 61 Megawatts
 
 Technologies required to use this component:
 
-- [Metreon Energy Weapon](../tech/tech_physics_01936.md) (`tech_physics_01936`)
+- [Metreon Energy Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01936.md) (`tech_physics_01936`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Metreon Plasma Beam](MEDIUM_METREON_ANTI_2.md) (`MEDIUM_METREON_ANTI_2`)
-- **Upgrade path from here:** Medium Metreon Energy Weapon -> [Medium Metreon Plasma Beam](MEDIUM_METREON_ANTI_2.md) (`MEDIUM_METREON_ANTI_2`) -> [Medium Metreon Plasma Launcher](MEDIUM_METREON_ANTI_3.md) (`MEDIUM_METREON_ANTI_3`) -> [Medium Focused Dark Matter Beam](MEDIUM_METREON_ANTI_4.md) (`MEDIUM_METREON_ANTI_4`) -> [Medium Excited Dark Matter Beam](MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`) -> [Medium Metreon Fountain](MEDIUM_METREON_ANTI_6.md) (`MEDIUM_METREON_ANTI_6`)
+- **Upgrades to:** [Medium Metreon Plasma Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_2.md) (`MEDIUM_METREON_ANTI_2`)
+- **Upgrade path from here:** Medium Metreon Energy Weapon -> [Medium Metreon Plasma Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_2.md) (`MEDIUM_METREON_ANTI_2`) -> [Medium Metreon Plasma Launcher](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_3.md) (`MEDIUM_METREON_ANTI_3`) -> [Medium Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_4.md) (`MEDIUM_METREON_ANTI_4`) -> [Medium Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`) -> [Medium Metreon Fountain](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_6.md) (`MEDIUM_METREON_ANTI_6`)
 
 ## Same component set (3)
 
 Other components in set `METREON_ANTI_1`:
 
-- [Heavy Metreon Energy Weapon](LARGE_METREON_ANTI_1.md) (`LARGE_METREON_ANTI_1`) - Large
-- [Light Metreon Energy Weapon](SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`) - Small
-- [Metreon Energy Weapon Turret](POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`) - Point Defence
+- [Heavy Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_1.md) (`LARGE_METREON_ANTI_1`) - Large
+- [Light Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`) - Small
+- [Metreon Energy Weapon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

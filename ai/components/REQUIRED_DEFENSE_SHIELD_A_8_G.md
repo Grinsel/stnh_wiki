@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_SHIELD_A_8_G`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 2)](groups/utility.small.component-set-required-defense.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_8_G](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_8_G)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Modulated Frequency Shielding](../tech/tech_physics_field_manipulation_14006.md) (`tech_physics_field_manipulation_14006`)
+- [Modulated Frequency Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_14006.md) (`tech_physics_field_manipulation_14006`)
 
 ## Resources
 
@@ -57,7 +57,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Type-7 Chromodynamic Covariant Mk. VII Shields](REQUIRED_DEFENSE_SHIELD_A_7_G.md) (`REQUIRED_DEFENSE_SHIELD_A_7_G`)
+- **Upgraded from:** [Type-7 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_G.md) (`REQUIRED_DEFENSE_SHIELD_A_7_G`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

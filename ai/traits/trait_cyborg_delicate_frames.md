@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_delicate_frames`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_delicate_frames](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_delicate_frames)
 
 ## Description
@@ -27,8 +27,8 @@ Subpar components and installation have resulted in a fragile cyborg chassis. Ba
 
 Cannot be combined with:
 
-- [Integrated Weaponry](trait_cyborg_integrated_weaponry.md) (`trait_cyborg_integrated_weaponry`)
+- [Integrated Weaponry](https://www.stnewhorizons.org/ai/traits/trait_cyborg_integrated_weaponry.md) (`trait_cyborg_integrated_weaponry`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_leader_tng_mu.24`
-- **Listed in:** [Events > STH_hero_leader_tng_mu](groups/sth-hero-leader-tng-mu.md)
+- **Listed in:** [Events > STH_hero_leader_tng_mu](https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng-mu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&selectedEvent=STH_hero_leader_tng_mu.24](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng_mu&selectedEvent=STH_hero_leader_tng_mu.24)
 
 ## Properties
@@ -101,4 +101,4 @@ Button text key: `sth_heroic_admiral`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

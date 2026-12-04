@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_galactic_433`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_galactic_433](https://www.stnewhorizons.org/tech.html?focus=tech_society_galactic_433)
 
 ## Properties
@@ -26,13 +26,13 @@
 
 All of these must be researched first:
 
-- [Risan Hospitality Practices](tech_society_21657.md) (`tech_society_21657`)
+- [Risan Hospitality Practices](https://www.stnewhorizons.org/ai/tech/tech_society_21657.md) (`tech_society_21657`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Stock Exchange](tech_society_galactic_388.md) (`tech_society_galactic_388`)
+- [Galactic Stock Exchange](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_388.md) (`tech_society_galactic_388`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

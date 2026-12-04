@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01548`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01548](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01548)
 
 ## Properties
@@ -26,13 +26,13 @@ Improved power and plasma functions allow for the components of an aceton assimi
 
 All of these must be researched first:
 
-- [Aceton Assimilator](tech_physics_aceton_133.md) (`tech_physics_aceton_133`)
+- [Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_aceton_133.md) (`tech_physics_aceton_133`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Comatiser Mk. II Assimilator](tech_physics_particles_308.md) (`tech_physics_particles_308`)
+- [Comatiser Mk. II Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_308.md) (`tech_physics_particles_308`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -25% Shield Hit Points (`ship_shield_mult` = `-0.25`; via component [Miniaturised Mk. II Assimilator](../components/required_aura_cruiser_aceton_2.md) (`required_aura_cruiser_aceton_2`))
+- -25% Shield Hit Points (`ship_shield_mult` = `-0.25`; via component [Miniaturised Mk. II Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_2.md) (`required_aura_cruiser_aceton_2`))
 
 ## Unlocks
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Miniaturised Mk. II Assimilator](../components/required_aura_cruiser_aceton_2.md) (`required_aura_cruiser_aceton_2`)
+- [Miniaturised Mk. II Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_2.md) (`required_aura_cruiser_aceton_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

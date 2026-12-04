@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_the_ship_category`
-- **Listed in:** [Anomalies > Level 3](index.md)
+- **Listed in:** [Anomalies > Level 3](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_ship_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_ship_category)
 
 ## Description
@@ -20,9 +20,9 @@ An alien warship has crashed on the surface of \[Root.GetName\].
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Crash Site](../events/STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`) (weight: 20 = 87% of the total weight 23) - leads to: [Crash Site](../events/STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`), [Recovered Founder](../events/STH_dominion_flavour.2024.md) (`STH_dominion_flavour.2024`)
-- [Crash Site](../events/STH_dominion_flavour.2010.md) (`STH_dominion_flavour.2010`) (weight: 2 = 8.7% of the total weight 23)
-- [Crash Site](../events/STH_dominion_flavour.2010.md) (`STH_dominion_flavour.2010`) (weight: 1 = 4.3% of the total weight 23)
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2020.md) (`STH_dominion_flavour.2020`) (weight: 20 = 87% of the total weight 23) - leads to: [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2021.md) (`STH_dominion_flavour.2021`), [Recovered Founder](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2024.md) (`STH_dominion_flavour.2024`)
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2010.md) (`STH_dominion_flavour.2010`) (weight: 2 = 8.7% of the total weight 23)
+- [Crash Site](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.2010.md) (`STH_dominion_flavour.2010`) (weight: 1 = 4.3% of the total weight 23)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -37,4 +37,4 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

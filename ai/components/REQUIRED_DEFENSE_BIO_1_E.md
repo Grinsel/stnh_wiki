@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_BIO_1_E`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 2)](groups/utility.small.component-set-required-defense.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_1_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_1_E)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Reactive Bio Field](../tech/tech_undine_defense.md) (`tech_undine_defense`)
+- [Reactive Bio Field](https://www.stnewhorizons.org/ai/tech/tech_undine_defense.md) (`tech_undine_defense`)
 
 ## Resources
 
@@ -61,4 +61,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

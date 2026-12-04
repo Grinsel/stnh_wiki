@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03504`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03504](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03504)
 
 ## Properties
@@ -26,13 +26,13 @@ The NX Project, also known as the NX Program or NX Test Program, is Starfleet's 
 
 All of these must be researched first:
 
-- [Light Cruiser Blueprints](tech_engineering_03503.md) (`tech_engineering_03503`)
+- [Light Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03503.md) (`tech_engineering_03503`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Long-Range Explorer Advanced Prototype](tech_engineering_03505.md) (`tech_engineering_03505`)
+- [Long-Range Explorer Advanced Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03505.md) (`tech_engineering_03505`)
 
 ## Effects
 
@@ -63,8 +63,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Explorer](../ships/fed_explorer_nx.md) (`fed_explorer_nx`)
+- [Explorer](https://www.stnewhorizons.org/ai/ships/fed_explorer_nx.md) (`fed_explorer_nx`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

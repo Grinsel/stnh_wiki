@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_POLARON_TORPEDO_3`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_POLARON_TORPEDO_3](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_POLARON_TORPEDO_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Muon-Enriched Polaron Torpedo: 35 Isotons
 
 Technologies required to use this component:
 
-- [Muon Enriched Polaron Torpedo](../tech/tech_engineering_rocketry_1665.md) (`tech_engineering_rocketry_1665`)
+- [Muon Enriched Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1665.md) (`tech_engineering_rocketry_1665`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Chronometric-Shifted Polaron Torpedo](TORPEDO_B_POLARON_TORPEDO_4.md) (`TORPEDO_B_POLARON_TORPEDO_4`)
-- **Upgraded from:** [Light Polaron Torpedo](TORPEDO_B_POLARON_TORPEDO_2.md) (`TORPEDO_B_POLARON_TORPEDO_2`)
-- **Upgrade path from here:** Light Muon-Enriched Polaron Torpedo -> [Light Chronometric-Shifted Polaron Torpedo](TORPEDO_B_POLARON_TORPEDO_4.md) (`TORPEDO_B_POLARON_TORPEDO_4`) -> [Light Rapid Polaron Torpedo Launcher](TORPEDO_B_POLARON_TORPEDO_5a.md) (`TORPEDO_B_POLARON_TORPEDO_5a`) -> [Light Rapid TI-polaron Decay Torpedo](TORPEDO_B_POLARON_TORPEDO_6a.md) (`TORPEDO_B_POLARON_TORPEDO_6a`)
+- **Upgrades to:** [Light Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_4.md) (`TORPEDO_B_POLARON_TORPEDO_4`)
+- **Upgraded from:** [Light Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_2.md) (`TORPEDO_B_POLARON_TORPEDO_2`)
+- **Upgrade path from here:** Light Muon-Enriched Polaron Torpedo -> [Light Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_4.md) (`TORPEDO_B_POLARON_TORPEDO_4`) -> [Light Rapid Polaron Torpedo Launcher](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_5a.md) (`TORPEDO_B_POLARON_TORPEDO_5a`) -> [Light Rapid TI-polaron Decay Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_6a.md) (`TORPEDO_B_POLARON_TORPEDO_6a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

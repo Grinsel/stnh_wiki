@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_holographic_461`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_holographic_461](https://www.stnewhorizons.org/tech.html?focus=tech_society_holographic_461)
 
 ## Properties
@@ -26,8 +26,8 @@ With our continued advancements into holographic fields, we can now make new edu
 
 All of these must be researched first:
 
-- [Adaptive Bureaucracy](tech_society_12464.md) (`tech_society_12464`)
-- [Holodeck](tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Adaptive Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_12464.md) (`tech_society_12464`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
 
 ## Leads to
 
@@ -43,4 +43,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

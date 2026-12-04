@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `AST_CLUSTER_CAT`
-- **Listed in:** [Anomalies > Level 3](index.md)
+- **Listed in:** [Anomalies > Level 3](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=AST_CLUSTER_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=AST_CLUSTER_CAT)
 
 ## Description
@@ -22,7 +22,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [Careless Pawing](../events/anomaly.3000.md) (`anomaly.3000`)
+- Event: [Careless Pawing](https://www.stnewhorizons.org/ai/events/anomaly.3000.md) (`anomaly.3000`)
 - Base weight: 0
 
 #### Weight changes
@@ -40,7 +40,7 @@ Full definition (the summary above omits the conditions of some entries):
 
 ### Outcome 2
 
-- Event: [Gilded Cage](../events/anomaly.3005.md) (`anomaly.3005`) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- Event: [Gilded Cage](https://www.stnewhorizons.org/ai/events/anomaly.3005.md) (`anomaly.3005`) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 - Base weight: 0
 
 #### Weight changes
@@ -68,12 +68,12 @@ Full definition (the summary above omits the conditions of some entries):
 
 ### Outcome 3
 
-- Event: [Crystal Codex](../events/anomaly.3010.md) (`anomaly.3010`) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- Event: [Crystal Codex](https://www.stnewhorizons.org/ai/events/anomaly.3010.md) (`anomaly.3010`) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 - Base weight: 1
 
 ### Outcome 4
 
-- Event: [The Prince](../events/anomaly.3085.md) (`anomaly.3085`)
+- Event: [The Prince](https://www.stnewhorizons.org/ai/events/anomaly.3085.md) (`anomaly.3085`)
 - Base weight: 0
 
 #### Weight changes
@@ -104,4 +104,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

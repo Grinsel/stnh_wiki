@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `researcher_physics`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=researcher_physics](https://www.stnewhorizons.org/economy.html?tab=jobs&select=researcher_physics)
 
 ## Info
@@ -28,9 +28,9 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Physics Research](../resources/physics_research.md) (`physics_research`) +6.5
+- **Produces:** [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +6.5
 - **Modifies resources (1):**
-  - +15% Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
+  - +15% Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -74,21 +74,21 @@ Buildings, districts and deposits whose modifiers add this job (`job_researcher_
 
 ### Buildings (14)
 
-- [Cetacean Research Centre](../buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`): +100 (planet modifier)
-- [Cetacean Operations Centre](../buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`): +200 (planet modifier)
-- [Supercollider](../buildings/building_lab_physics_1.md) (`building_lab_physics_1`): +100 (planet modifier)
-- [Supercollider](../buildings/building_lab_physics_1.md) (`building_lab_physics_1`): +100 (triggered planet modifier, only while its condition is met)
-- [The Great Link](../buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
-- [Master Archive](../buildings/building_master_archive.md) (`building_master_archive`): +500 (triggered planet modifier, only while its condition is met)
-- [Memory Alpha](../buildings/building_memory_alpha.md) (`building_memory_alpha`): +300 (planet modifier)
-- [Campus Centre](../buildings/building_university_capital_2.md) (`building_university_capital_2`): +200 (planet modifier)
-- [Campus Complex](../buildings/building_university_capital_3.md) (`building_university_capital_3`): +200 (planet modifier)
-- [Campus Capital](../buildings/building_university_capital_4.md) (`building_university_capital_4`): +200 (planet modifier)
-- [Campus Nexus](../buildings/building_university_capital_5.md) (`building_university_capital_5`): +200 (planet modifier)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
-- [Temporal Defense Authority](../buildings/temporal_defense_agency_1.md) (`temporal_defense_agency_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`): +100 (planet modifier)
+- [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`): +200 (planet modifier)
+- [Supercollider](https://www.stnewhorizons.org/ai/buildings/building_lab_physics_1.md) (`building_lab_physics_1`): +100 (planet modifier)
+- [Supercollider](https://www.stnewhorizons.org/ai/buildings/building_lab_physics_1.md) (`building_lab_physics_1`): +100 (triggered planet modifier, only while its condition is met)
+- [The Great Link](https://www.stnewhorizons.org/ai/buildings/building_link_capital_2.md) (`building_link_capital_2`): +100 (planet modifier)
+- [Master Archive](https://www.stnewhorizons.org/ai/buildings/building_master_archive.md) (`building_master_archive`): +500 (triggered planet modifier, only while its condition is met)
+- [Memory Alpha](https://www.stnewhorizons.org/ai/buildings/building_memory_alpha.md) (`building_memory_alpha`): +300 (planet modifier)
+- [Campus Centre](https://www.stnewhorizons.org/ai/buildings/building_university_capital_2.md) (`building_university_capital_2`): +200 (planet modifier)
+- [Campus Complex](https://www.stnewhorizons.org/ai/buildings/building_university_capital_3.md) (`building_university_capital_3`): +200 (planet modifier)
+- [Campus Capital](https://www.stnewhorizons.org/ai/buildings/building_university_capital_4.md) (`building_university_capital_4`): +200 (planet modifier)
+- [Campus Nexus](https://www.stnewhorizons.org/ai/buildings/building_university_capital_5.md) (`building_university_capital_5`): +200 (planet modifier)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
+- [Temporal Defense Authority](https://www.stnewhorizons.org/ai/buildings/temporal_defense_agency_1.md) (`temporal_defense_agency_1`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

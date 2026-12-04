@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_BORG_1_G`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 2 of 2)](groups/utility.small.component-set-required-thruster.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BORG_1_G](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BORG_1_G)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Omni-Directional Impulse](../tech/tech_borg_thruster.md) (`tech_borg_thruster`)
+- [Omni-Directional Impulse](https://www.stnewhorizons.org/ai/tech/tech_borg_thruster.md) (`tech_borg_thruster`)
 
 ## Resources
 
@@ -61,4 +61,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

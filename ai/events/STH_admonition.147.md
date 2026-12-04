@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.147`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.147](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.147)
 
 ## Properties
@@ -44,16 +44,16 @@ Button text key: `STH_admonition.147.a`
 
 Events that fire this event:
 
-- [The Sun is in great danger](STH_admonition.104.md) (`STH_admonition.104`) - via option 1 "Convene the disaster committee."
+- [The Sun is in great danger](https://www.stnewhorizons.org/ai/events/STH_admonition.104.md) (`STH_admonition.104`) - via option 1 "Convene the disaster committee."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Sun is in great danger](STH_admonition.104.md) (`STH_admonition.104`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Sun is in great danger](https://www.stnewhorizons.org/ai/events/STH_admonition.104.md) (`STH_admonition.104`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Sun is in great danger](STH_admonition.104.md) (`STH_admonition.104`)
-- depth 1: [Romulan Star in trouble](STH_admonition.147.md) (`STH_admonition.147`) <- **this event**
+- depth 0: [The Sun is in great danger](https://www.stnewhorizons.org/ai/events/STH_admonition.104.md) (`STH_admonition.104`)
+- depth 1: [Romulan Star in trouble](https://www.stnewhorizons.org/ai/events/STH_admonition.147.md) (`STH_admonition.147`) <- **this event**
 
 ## Flags set by this event
 
@@ -61,4 +61,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

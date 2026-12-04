@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_BASIC_DISRUPTOR_1`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BASIC_DISRUPTOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BASIC_DISRUPTOR_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Disruptor Cannon: 20 Gigawatts
 
 Technologies required to use this component:
 
-- [Disruptor Cannon](../tech/tech_disruptor_cannon_1.md) (`tech_disruptor_cannon_1`)
+- [Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_disruptor_cannon_1.md) (`tech_disruptor_cannon_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy System-5 Disruptor](EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2`)
-- **Upgrade path from here:** Very Heavy Disruptor Cannon -> [Very Heavy System-5 Disruptor](EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2`) -> [Very Heavy Sub-Atomic System-6 Disruptor](EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4`)
+- **Upgrades to:** [Very Heavy System-5 Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2`)
+- **Upgrade path from here:** Very Heavy Disruptor Cannon -> [Very Heavy System-5 Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2`) -> [Very Heavy Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

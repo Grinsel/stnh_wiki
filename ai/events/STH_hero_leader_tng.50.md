@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_leader_tng.50`
-- **Listed in:** [Events > STH_hero_leader_tng](groups/sth-hero-leader-tng.md)
+- **Listed in:** [Events > STH_hero_leader_tng](https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.50](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.50)
 
 ## Properties
@@ -175,7 +175,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **For any subject where:**
       - Country flag *"bajoran_republic"* is set
   - **Then do:**
-    - Trigger event [STH_occupation_situation.100](STH_occupation_situation.100.md) after 1800 days
+    - Trigger event [STH_occupation_situation.100](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.100.md) after 1800 days
 - **If the following is true:**
   - Years passed: at least 53
   - **Not:** Country flag *"garak_spawned"* is set
@@ -401,24 +401,24 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_hero_leader_tng.1`](STH_hero_leader_tng.1.md) - via its own effects (not a specific option)
+- [`STH_hero_leader_tng.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_occupation_situation.100`](STH_occupation_situation.100.md) - from the event's own effects (not a specific option)
+- [`STH_occupation_situation.100`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.100.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 3.
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
-- depth 1: [`STH_hero_leader3.11`](STH_hero_leader3.11.md)
-- depth 2: [`STH_occupation_situation.100`](STH_occupation_situation.100.md)
-- depth 3: [`STH_hero_leader_tng.50`](STH_hero_leader_tng.50.md) <- **this event**
+- depth 0: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader3.11`](https://www.stnewhorizons.org/ai/events/STH_hero_leader3.11.md)
+- depth 2: [`STH_occupation_situation.100`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.100.md)
+- depth 3: [`STH_hero_leader_tng.50`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.50.md) <- **this event**
 
 ## Flags set by this event
 
@@ -426,4 +426,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_148`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_148](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_148)
 
 ## Properties
@@ -26,14 +26,14 @@ By utilising unique translink frequencies, our navigational deflector can now pe
 
 All of these must be researched first:
 
-- [Tachyon-Infused Deflector Array](tech_physics_01248.md) (`tech_physics_01248`)
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Tachyon-Infused Deflector Array](https://www.stnewhorizons.org/ai/tech/tech_physics_01248.md) (`tech_physics_01248`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Bi-Polar Flow Junction Array](tech_physics_bipolar_77.md) (`tech_physics_bipolar_77`)
+- [Bi-Polar Flow Junction Array](https://www.stnewhorizons.org/ai/tech/tech_physics_bipolar_77.md) (`tech_physics_bipolar_77`)
 
 ## Effects (2)
 
@@ -41,8 +41,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Interplexing Navigational Deflector](../components/utility_large_deflector_3.md) (`utility_large_deflector_3`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Interplexing Navigational Deflector](../components/utility_large_deflector_3.md) (`utility_large_deflector_3`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Interplexing Navigational Deflector](https://www.stnewhorizons.org/ai/components/utility_large_deflector_3.md) (`utility_large_deflector_3`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Interplexing Navigational Deflector](https://www.stnewhorizons.org/ai/components/utility_large_deflector_3.md) (`utility_large_deflector_3`))
 
 ## Unlocks
 
@@ -56,9 +56,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Auxillary Warp Coils](../components/required_tactical_coil_2.md) (`required_tactical_coil_2`)
-- [Interplexing Navigational Deflector](../components/utility_large_deflector_3.md) (`utility_large_deflector_3`)
+- [Auxillary Warp Coils](https://www.stnewhorizons.org/ai/components/required_tactical_coil_2.md) (`required_tactical_coil_2`)
+- [Interplexing Navigational Deflector](https://www.stnewhorizons.org/ai/components/utility_large_deflector_3.md) (`utility_large_deflector_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

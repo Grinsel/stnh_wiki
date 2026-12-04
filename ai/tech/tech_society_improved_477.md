@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_improved_477`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_improved_477](https://www.stnewhorizons.org/tech.html?focus=tech_society_improved_477)
 
 ## Properties
@@ -26,14 +26,14 @@ Our continued studies in understanding this most important substance that is key
 
 All of these must be researched first:
 
-- [Enriched Yridium Processing](tech_society_12497.md) (`tech_society_12497`)
-- [Planetary Cloning Complex](tech_society_21612.md) (`tech_society_21612`)
+- [Enriched Yridium Processing](https://www.stnewhorizons.org/ai/tech/tech_society_12497.md) (`tech_society_12497`)
+- [Planetary Cloning Complex](https://www.stnewhorizons.org/ai/tech/tech_society_21612.md) (`tech_society_21612`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Birth Pools](tech_society_biology_1078.md) (`tech_society_biology_1078`)
+- [Birth Pools](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1078.md) (`tech_society_biology_1078`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

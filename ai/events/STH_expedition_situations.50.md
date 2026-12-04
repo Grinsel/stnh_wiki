@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_situations.50`
-- **Listed in:** [Events > STH_expedition_situations](groups/sth-expedition-situations.md)
+- **Listed in:** [Events > STH_expedition_situations](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-situations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_situations&selectedEvent=STH_expedition_situations.50](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_situations&selectedEvent=STH_expedition_situations.50)
 
 ## Properties
@@ -127,7 +127,7 @@ The option is only shown if:
       - ***Behind the scenes:***
         - Set variable *"expedition_ship_count"* = 1
         - Update Count Expedition Ships: **yes**
-  - Trigger event [STH_lembatta.1](STH_lembatta.1.md) after 5 days
+  - Trigger event [STH_lembatta.1](https://www.stnewhorizons.org/ai/events/STH_lembatta.1.md) after 5 days
 
 Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):
 
@@ -158,7 +158,7 @@ else_if = {
 
 ### Triggers events
 
-- [The Acheron Signal](STH_lembatta.1.md) (`STH_lembatta.1`)
+- [The Acheron Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.1.md) (`STH_lembatta.1`)
 
 ### Flags set
 
@@ -168,17 +168,17 @@ else_if = {
 
 Events this event fires:
 
-- [The Acheron Signal](STH_lembatta.1.md) (`STH_lembatta.1`) - from option 2
+- [The Acheron Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.1.md) (`STH_lembatta.1`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Expedition to the Lembatta Cluster](STH_expedition_situations.50.md) (`STH_expedition_situations.50`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Expedition to the Lembatta Cluster](https://www.stnewhorizons.org/ai/events/STH_expedition_situations.50.md) (`STH_expedition_situations.50`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Expedition to the Lembatta Cluster](STH_expedition_situations.50.md) (`STH_expedition_situations.50`) <- **this event**
-- depth 1: [The Acheron Signal](STH_lembatta.1.md) (`STH_lembatta.1`)
-- depth 2: [`STH_lembatta.100`](STH_lembatta.100.md)
+- depth 0: [Expedition to the Lembatta Cluster](https://www.stnewhorizons.org/ai/events/STH_expedition_situations.50.md) (`STH_expedition_situations.50`) <- **this event**
+- depth 1: [The Acheron Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.1.md) (`STH_lembatta.1`)
+- depth 2: [`STH_lembatta.100`](https://www.stnewhorizons.org/ai/events/STH_lembatta.100.md)
 
 ## Flags set by this event
 
@@ -186,4 +186,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

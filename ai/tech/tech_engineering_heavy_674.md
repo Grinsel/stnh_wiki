@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_heavy_674`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_heavy_674](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_heavy_674)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Quasi-Interacting Heavy Polaron Torpedo](tech_engineering_quasi-interacting_680.md) (`tech_engineering_quasi-interacting_680`)
+- [Quasi-Interacting Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_quasi-interacting_680.md) (`tech_engineering_quasi-interacting_680`)
 
 ## Effects
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Medium Interlacing Polaron Torpedo](../components/TORPEDO_C_POLARON_TORPEDO_5b.md) (`TORPEDO_C_POLARON_TORPEDO_5b`)
-- [Heavy Interlacing Polaron Torpedo](../components/TORPEDO_D_POLARON_TORPEDO_5b.md) (`TORPEDO_D_POLARON_TORPEDO_5b`)
-- [Very Heavy Interlacing Polaron Torpedo](../components/TORPEDO_E_POLARON_TORPEDO_5b.md) (`TORPEDO_E_POLARON_TORPEDO_5b`)
+- [Medium Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARON_TORPEDO_5b.md) (`TORPEDO_C_POLARON_TORPEDO_5b`)
+- [Heavy Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_5b.md) (`TORPEDO_D_POLARON_TORPEDO_5b`)
+- [Very Heavy Interlacing Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARON_TORPEDO_5b.md) (`TORPEDO_E_POLARON_TORPEDO_5b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

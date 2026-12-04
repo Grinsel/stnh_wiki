@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TureiCommonwealth`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TureiCommonwealth](https://www.stnewhorizons.org/empires.html?tab=empires&select=TureiCommonwealth)
 
 ## Overview
@@ -28,8 +28,8 @@ The Turei once led an alliance against the Vaadwaur centuries ago, breaking the 
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Martial Empire](../governments/gov_martial_empire.md) (`gov_martial_empire`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) (`gov_martial_empire`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Ship Prefix:** TCV
 - **Culture:** `generic_02`
@@ -44,8 +44,8 @@ The Turei once led an alliance against the Vaadwaur centuries ago, breaking the 
 
 ## Civics
 
-- [Functional Architecture](../civics/civic_functional_architecture.md) (`civic_functional_architecture`)
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
+- [Functional Architecture](https://www.stnewhorizons.org/ai/civics/civic_functional_architecture.md) (`civic_functional_architecture`)
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
 
 ## Species
 
@@ -71,12 +71,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Reptilian](../traits/trait_reptilian.md) (`trait_reptilian`)
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Ingenious](../traits/trait_ingenious.md) (`trait_ingenious`)
-- [Weak](../traits/trait_weak.md) (`trait_weak`)
-- [Quarrelsome](../traits/trait_quarrelsome.md) (`trait_quarrelsome`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Reptilian](https://www.stnewhorizons.org/ai/traits/trait_reptilian.md) (`trait_reptilian`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Ingenious](https://www.stnewhorizons.org/ai/traits/trait_ingenious.md) (`trait_ingenious`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Quarrelsome](https://www.stnewhorizons.org/ai/traits/trait_quarrelsome.md) (`trait_quarrelsome`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -93,7 +93,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Norrick
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Chancellor`
 
 ## Galaxy maps
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

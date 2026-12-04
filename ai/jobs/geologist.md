@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `geologist`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=geologist](https://www.stnewhorizons.org/economy.html?tab=jobs&select=geologist)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +6, [Unity](../resources/unity.md) (`unity`) +5
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -4
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +6, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +5
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -4
 
 ## Possible (pre-triggers)
 
@@ -83,8 +83,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_geologist_a
 
 ### Buildings (1)
 
-- [Holo-Museum of Geology](../buildings/xeno_geology_holomuseum.md) (`xeno_geology_holomuseum`): +2 (triggered planet modifier, only while its condition is met)
+- [Holo-Museum of Geology](https://www.stnewhorizons.org/ai/buildings/xeno_geology_holomuseum.md) (`xeno_geology_holomuseum`): +2 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

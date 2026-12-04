@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03611`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03611](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03611)
 
 ## Properties
@@ -26,14 +26,14 @@ In order to secure our power, the Empire should have its own vessels, more power
 
 All of these must be researched first:
 
-- [The Vor'Cha Project](tech_engineering_03610.md) (`tech_engineering_03610`)
-- [Large Scale Shipyards](tech_engineering_12805.md) (`tech_engineering_12805`)
+- [The Vor'Cha Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03610.md) (`tech_engineering_03610`)
+- [Large Scale Shipyards](https://www.stnewhorizons.org/ai/tech/tech_engineering_12805.md) (`tech_engineering_12805`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fist of Kahless](tech_engineering_03612.md) (`tech_engineering_03612`)
+- [Fist of Kahless](https://www.stnewhorizons.org/ai/tech/tech_engineering_03612.md) (`tech_engineering_03612`)
 
 ## Effects
 
@@ -63,10 +63,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (4)
 
-- [Bird-of-Prey V](../ships/kdf_bop_pagh.md) (`kdf_bop_pagh`)
-- [Military Explorer III](../ships/kdf_hero_ship_chtang.md) (`kdf_hero_ship_chtang`)
-- [Warship III](../ships/kdf_warship_neghvar.md) (`kdf_warship_neghvar`)
-- [Great House Warship II](../ships/klingon_houses_warship_neghvar.md) (`klingon_houses_warship_neghvar`)
+- [Bird-of-Prey V](https://www.stnewhorizons.org/ai/ships/kdf_bop_pagh.md) (`kdf_bop_pagh`)
+- [Military Explorer III](https://www.stnewhorizons.org/ai/ships/kdf_hero_ship_chtang.md) (`kdf_hero_ship_chtang`)
+- [Warship III](https://www.stnewhorizons.org/ai/ships/kdf_warship_neghvar.md) (`kdf_warship_neghvar`)
+- [Great House Warship II](https://www.stnewhorizons.org/ai/ships/klingon_houses_warship_neghvar.md) (`klingon_houses_warship_neghvar`)
 
 ## Faction availability
 
@@ -76,4 +76,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.27`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.27](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.27)
 
 ## Properties
@@ -91,7 +91,7 @@ Button text key: `STH_galactic_war.27.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"cardassian_union"* is set
-  - Trigger event [STH_galactic_war.29](STH_galactic_war.29.md) after 1 days
+  - Trigger event [STH_galactic_war.29](https://www.stnewhorizons.org/ai/events/STH_galactic_war.29.md) after 1 days
   - **Declare War:**
     - **Target:** event_target:united_federation_of_planets
     - Attacker War Goal: Border War
@@ -106,19 +106,19 @@ Button text key: `STH_galactic_war.27.a`
       - Has communications with Target "united federation of planets"
       - **None of these:**
         - Is the same as Target "united federation of planets"
-    - Trigger event [STH_galactic_war.28](STH_galactic_war.28.md)
+    - Trigger event [STH_galactic_war.28](https://www.stnewhorizons.org/ai/events/STH_galactic_war.28.md)
   - **If the following is true:**
     - **For any country where:**
       - Country flag *"cardassian_union"* is set
       - Is AI-controlled
   - **Then do:**
-    - Trigger event [STH_galactic_war.31](STH_galactic_war.31.md)
+    - Trigger event [STH_galactic_war.31](https://www.stnewhorizons.org/ai/events/STH_galactic_war.31.md)
 
 ### Triggers events
 
-- [War between Cardassia and the Federation](STH_galactic_war.28.md) (`STH_galactic_war.28`)
-- [UFP cedes worlds to Cardassia](STH_galactic_war.29.md) (`STH_galactic_war.29`)
-- [Massacre on \[bw_massacre_planet.GetName\]](STH_galactic_war.31.md) (`STH_galactic_war.31`)
+- [War between Cardassia and the Federation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.28.md) (`STH_galactic_war.28`)
+- [UFP cedes worlds to Cardassia](https://www.stnewhorizons.org/ai/events/STH_galactic_war.29.md) (`STH_galactic_war.29`)
+- [Massacre on \[bw_massacre_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.31.md) (`STH_galactic_war.31`)
 
 ## Option 2 of 2: Surrender those systems.
 
@@ -129,7 +129,7 @@ Button text key: `STH_galactic_war.27.b`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"cardassian_union"* is set
-  - Trigger event [STH_galactic_war.40](STH_galactic_war.40.md) after 5 days
+  - Trigger event [STH_galactic_war.40](https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.md) after 5 days
   - Apply opinion modifier *"opinion_small_boost"* towards Target "united federation of planets"
   - **Random Situation:**
     - **Where:**
@@ -147,31 +147,31 @@ Button text key: `STH_galactic_war.27.b`
 
 ### Triggers events
 
-- [Time to set up a demilitarized zone](STH_galactic_war.40.md) (`STH_galactic_war.40`)
+- [Time to set up a demilitarized zone](https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.md) (`STH_galactic_war.40`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`) - via option 1 "For the glory of Cardassia."
+- [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`) - via option 1 "For the glory of Cardassia."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [War between Cardassia and the Federation](STH_galactic_war.28.md) (`STH_galactic_war.28`) - from option 1
-- [UFP cedes worlds to Cardassia](STH_galactic_war.29.md) (`STH_galactic_war.29`) - from option 1
-- [Massacre on \[bw_massacre_planet.GetName\]](STH_galactic_war.31.md) (`STH_galactic_war.31`) - from option 1
-- [Time to set up a demilitarized zone](STH_galactic_war.40.md) (`STH_galactic_war.40`) - from option 2
+- [War between Cardassia and the Federation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.28.md) (`STH_galactic_war.28`) - from option 1
+- [UFP cedes worlds to Cardassia](https://www.stnewhorizons.org/ai/events/STH_galactic_war.29.md) (`STH_galactic_war.29`) - from option 1
+- [Massacre on \[bw_massacre_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.31.md) (`STH_galactic_war.31`) - from option 1
+- [Time to set up a demilitarized zone](https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.md) (`STH_galactic_war.40`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 1.
+Part of a chain of 16 events linked by triggering. Chain start: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`)
-- depth 1: [A declaration of War](STH_galactic_war.27.md) (`STH_galactic_war.27`) <- **this event**
+- depth 0: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`)
+- depth 1: [A declaration of War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.md) (`STH_galactic_war.27`) <- **this event**
 
 ## Flags set by this event
 
@@ -179,4 +179,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

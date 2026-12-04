@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLANET_KILLER_SOLAR_CRACKER`
-- **Listed in:** [Ship components > Weapon > Planet Killer](groups/weapon.planet-killer.md)
+- **Listed in:** [Ship components > Weapon > Planet Killer](https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_SOLAR_CRACKER](https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_SOLAR_CRACKER)
 
 ## Properties
@@ -22,8 +22,8 @@ Using the might of the Kessok's Solar forming technology the power of a Sun can 
 
 Technologies required to use this component:
 
-- [Solar Forming](../tech/tech_engineering_kessok_solarforming.md) (`tech_engineering_kessok_solarforming`)
+- [Solar Forming](https://www.stnewhorizons.org/ai/tech/tech_engineering_kessok_solarforming.md) (`tech_engineering_kessok_solarforming`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

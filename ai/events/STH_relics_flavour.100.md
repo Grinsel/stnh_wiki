@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.100`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.100](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.100)
 
 ## Properties
@@ -21,47 +21,47 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **Randomly choose one of:**
   - **5:**
-    - Trigger event [STH_relics_flavour.101](STH_relics_flavour.101.md)
+    - Trigger event [STH_relics_flavour.101](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.101.md)
   - **5:**
-    - Trigger event [STH_relics_flavour.102](STH_relics_flavour.102.md)
+    - Trigger event [STH_relics_flavour.102](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.102.md)
   - **5:**
-    - Trigger event [STH_relics_flavour.103](STH_relics_flavour.103.md)
+    - Trigger event [STH_relics_flavour.103](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.103.md)
   - **5:**
-    - Trigger event [STH_relics_flavour.104](STH_relics_flavour.104.md)
+    - Trigger event [STH_relics_flavour.104](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.104.md)
   - **5:**
-    - Trigger event [STH_relics_flavour.105](STH_relics_flavour.105.md)
+    - Trigger event [STH_relics_flavour.105](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.105.md)
   - **5:**
-    - Trigger event [STH_relics_flavour.106](STH_relics_flavour.106.md)
+    - Trigger event [STH_relics_flavour.106](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.106.md)
   - **5:**
-    - Trigger event [STH_relics_flavour.107](STH_relics_flavour.107.md)
+    - Trigger event [STH_relics_flavour.107](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.107.md)
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [Reading Rules of Acquisition](STH_relics_flavour.101.md) (`STH_relics_flavour.101`) - from the event's own effects (not a specific option)
-- [Reading Rules of Acquisition](STH_relics_flavour.102.md) (`STH_relics_flavour.102`) - from the event's own effects (not a specific option)
-- [Reading Rules of Acquisition](STH_relics_flavour.103.md) (`STH_relics_flavour.103`) - from the event's own effects (not a specific option)
-- [Reading Rules of Acquisition](STH_relics_flavour.104.md) (`STH_relics_flavour.104`) - from the event's own effects (not a specific option)
-- [Reading Rules of Acquisition](STH_relics_flavour.105.md) (`STH_relics_flavour.105`) - from the event's own effects (not a specific option)
-- [Reading Rules of Acquisition](STH_relics_flavour.106.md) (`STH_relics_flavour.106`) - from the event's own effects (not a specific option)
-- [Reading Rules of Acquisition](STH_relics_flavour.107.md) (`STH_relics_flavour.107`) - from the event's own effects (not a specific option)
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.101.md) (`STH_relics_flavour.101`) - from the event's own effects (not a specific option)
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.102.md) (`STH_relics_flavour.102`) - from the event's own effects (not a specific option)
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.103.md) (`STH_relics_flavour.103`) - from the event's own effects (not a specific option)
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.104.md) (`STH_relics_flavour.104`) - from the event's own effects (not a specific option)
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.105.md) (`STH_relics_flavour.105`) - from the event's own effects (not a specific option)
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.106.md) (`STH_relics_flavour.106`) - from the event's own effects (not a specific option)
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.107.md) (`STH_relics_flavour.107`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_relics_flavour.100`](STH_relics_flavour.100.md) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_relics_flavour.100`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.100`](STH_relics_flavour.100.md) <- **this event**
-- depth 1: [Reading Rules of Acquisition](STH_relics_flavour.101.md) (`STH_relics_flavour.101`)
-- depth 1: [Reading Rules of Acquisition](STH_relics_flavour.102.md) (`STH_relics_flavour.102`)
-- depth 1: [Reading Rules of Acquisition](STH_relics_flavour.103.md) (`STH_relics_flavour.103`)
-- depth 1: [Reading Rules of Acquisition](STH_relics_flavour.104.md) (`STH_relics_flavour.104`)
-- depth 1: [Reading Rules of Acquisition](STH_relics_flavour.105.md) (`STH_relics_flavour.105`)
-- depth 1: [Reading Rules of Acquisition](STH_relics_flavour.106.md) (`STH_relics_flavour.106`)
-- depth 1: [Reading Rules of Acquisition](STH_relics_flavour.107.md) (`STH_relics_flavour.107`)
+- depth 0: [`STH_relics_flavour.100`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.100.md) <- **this event**
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.101.md) (`STH_relics_flavour.101`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.102.md) (`STH_relics_flavour.102`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.103.md) (`STH_relics_flavour.103`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.104.md) (`STH_relics_flavour.104`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.105.md) (`STH_relics_flavour.105`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.106.md) (`STH_relics_flavour.106`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.107.md) (`STH_relics_flavour.107`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

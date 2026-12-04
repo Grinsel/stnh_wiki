@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anti-matter_274`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-matter_274](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-matter_274)
 
 ## Properties
@@ -26,13 +26,13 @@ There has been a boom of experimental antimatter weapons. Inevitably most are fl
 
 All of these must be researched first:
 
-- [Anti-Proton Beam](tech_antiproton_cannon_1.md) (`tech_antiproton_cannon_1`)
+- [Anti-Proton Beam](https://www.stnewhorizons.org/ai/tech/tech_antiproton_cannon_1.md) (`tech_antiproton_cannon_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Extended Antimatter Spread](tech_physics_01908.md) (`tech_physics_01908`)
+- [Extended Antimatter Spread](https://www.stnewhorizons.org/ai/tech/tech_physics_01908.md) (`tech_physics_01908`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Antimatter Spread](../components/LARGE_SPREAD_ANTI_2.md) (`LARGE_SPREAD_ANTI_2`)
-- [Medium Antimatter Spread](../components/MEDIUM_SPREAD_ANTI_2.md) (`MEDIUM_SPREAD_ANTI_2`)
-- [Light Antimatter Spread](../components/SMALL_SPREAD_ANTI_2.md) (`SMALL_SPREAD_ANTI_2`)
+- [Heavy Antimatter Spread](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_2.md) (`LARGE_SPREAD_ANTI_2`)
+- [Medium Antimatter Spread](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_2.md) (`MEDIUM_SPREAD_ANTI_2`)
+- [Light Antimatter Spread](https://www.stnewhorizons.org/ai/components/SMALL_SPREAD_ANTI_2.md) (`SMALL_SPREAD_ANTI_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

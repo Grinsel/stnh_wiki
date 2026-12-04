@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_cruiser_web_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_web_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_web_2)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Energy Filament Spinner](../tech/tech_physics_field_manipulation_240.md) (`tech_physics_field_manipulation_240`)
+- [Energy Filament Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_240.md) (`tech_physics_field_manipulation_240`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Tholian Web Spinner II](required_aura_cruiser_web_3.md) (`required_aura_cruiser_web_3`)
-- **Upgraded from:** [Tholian Web](required_aura_cruiser_web_1.md) (`required_aura_cruiser_web_1`)
-- **Upgrade path from here:** Tholian Web Spinner -> [Tholian Web Spinner II](required_aura_cruiser_web_3.md) (`required_aura_cruiser_web_3`) -> [Tholian Superluminal Web Spinner](required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
+- **Upgrades to:** [Tholian Web Spinner II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_web_3.md) (`required_aura_cruiser_web_3`)
+- **Upgraded from:** [Tholian Web](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_web_1.md) (`required_aura_cruiser_web_1`)
+- **Upgrade path from here:** Tholian Web Spinner -> [Tholian Web Spinner II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_web_3.md) (`required_aura_cruiser_web_3`) -> [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
 
 ## Same component set
 
@@ -59,4 +59,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

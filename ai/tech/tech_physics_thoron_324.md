@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_thoron_324`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_thoron_324](https://www.stnewhorizons.org/tech.html?focus=tech_physics_thoron_324)
 
 ## Properties
@@ -26,14 +26,14 @@ Utilising thorons, the radioactive isotope of radon, within our intermix chamber
 
 All of these must be researched first:
 
-- [Heavy Tetryonic Gatling Cannon](tech_physics_02154.md) (`tech_physics_02154`)
-- [Secondary Subspace Manifold Extruder](tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
+- [Heavy Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02154.md) (`tech_physics_02154`)
+- [Secondary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Thoron Autocannon](tech_physics_gatling_325.md) (`tech_physics_gatling_325`)
+- [Thoron Autocannon](https://www.stnewhorizons.org/ai/tech/tech_physics_gatling_325.md) (`tech_physics_gatling_325`)
 
 ## Effects
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Medium Thoron Cannon](../components/MEDIUM_PULSE_TETRYON_2.md) (`MEDIUM_PULSE_TETRYON_2`)
+- [Medium Thoron Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_TETRYON_2.md) (`MEDIUM_PULSE_TETRYON_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

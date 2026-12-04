@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_romulan_ships_of_the_line`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_romulan_ships_of_the_line](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_romulan_ships_of_the_line)
 
 ## Properties
@@ -63,9 +63,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (2)
 
-- [Thalaron Weapons](../tech/tech_physics_thalaron_211.md) (`tech_physics_thalaron_211`) - in: on enabled
-- [The Sword and the Scimitar](../tech/tech_engineering_03664.md) (`tech_engineering_03664`) - in: on enabled, potential
+- [Thalaron Weapons](https://www.stnewhorizons.org/ai/tech/tech_physics_thalaron_211.md) (`tech_physics_thalaron_211`) - in: on enabled
+- [The Sword and the Scimitar](https://www.stnewhorizons.org/ai/tech/tech_engineering_03664.md) (`tech_engineering_03664`) - in: on enabled, potential
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

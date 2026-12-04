@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.104`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.104](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.104)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Remove planet flag *"cult_reported"*
   - Set Carrier Flag: Scientist Revealed
   - **Observation Outpost Owner:**
-    - Trigger event [observation.105](observation.105.md) after 900 days (random delay up to 1800 days)
+    - Trigger event [observation.105](https://www.stnewhorizons.org/ai/events/observation.105.md) after 900 days (random delay up to 1800 days)
 
 ## Options (4)
 
@@ -89,27 +89,27 @@ Button text key: `GOODBYE`
 
 Events that fire this event:
 
-- [Strange Reports from \[pre_ftl_planet.GetName\]](observation.103.md) (`observation.103`) - via option 1 "Curious."
+- [Strange Reports from \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.103.md) (`observation.103`) - via option 1 "Curious."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Rogue Scientist Consolidates Power](observation.105.md) (`observation.105`) - from the event's own effects (not a specific option)
+- [Rogue Scientist Consolidates Power](https://www.stnewhorizons.org/ai/events/observation.105.md) (`observation.105`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`observation.100`](observation.100.md); this event is at depth 3.
+Part of a chain of 6 events linked by triggering. Chain start: [`observation.100`](https://www.stnewhorizons.org/ai/events/observation.100.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.100`](observation.100.md)
-- depth 1: [Missing Scientist](observation.101.md) (`observation.101`)
-- depth 2: [Scientist Found Dead](observation.102.md) (`observation.102`)
-- depth 2: [Strange Reports from \[pre_ftl_planet.GetName\]](observation.103.md) (`observation.103`)
-- depth 3: [Incoming Transmission](observation.104.md) (`observation.104`) <- **this event**
-- depth 4: [Rogue Scientist Consolidates Power](observation.105.md) (`observation.105`)
+- depth 0: [`observation.100`](https://www.stnewhorizons.org/ai/events/observation.100.md)
+- depth 1: [Missing Scientist](https://www.stnewhorizons.org/ai/events/observation.101.md) (`observation.101`)
+- depth 2: [Scientist Found Dead](https://www.stnewhorizons.org/ai/events/observation.102.md) (`observation.102`)
+- depth 2: [Strange Reports from \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.103.md) (`observation.103`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.104.md) (`observation.104`) <- **this event**
+- depth 4: [Rogue Scientist Consolidates Power](https://www.stnewhorizons.org/ai/events/observation.105.md) (`observation.105`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

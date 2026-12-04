@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12540`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12540](https://www.stnewhorizons.org/tech.html?focus=tech_society_12540)
 
 ## Properties
@@ -26,7 +26,7 @@ The advent of new species, created from the cross between two old species, raise
 
 All of these must be researched first:
 
-- [Cross-Breeding](tech_cross_breeding.md) (`tech_cross_breeding`)
+- [Cross-Breeding](https://www.stnewhorizons.org/ai/tech/tech_cross_breeding.md) (`tech_cross_breeding`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

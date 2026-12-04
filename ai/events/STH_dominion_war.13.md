@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_war.13`
-- **Listed in:** [Events > STH_dominion_war](groups/sth-dominion-war.md)
+- **Listed in:** [Events > STH_dominion_war](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&selectedEvent=STH_dominion_war.13](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&selectedEvent=STH_dominion_war.13)
 
 ## Properties
@@ -46,22 +46,22 @@ Button text key: `STH_dominion_war.13.a`
 
 Events that fire this event:
 
-- [`STH_dominion_war.10`](STH_dominion_war.10.md) - via its own effects (not a specific option)
+- [`STH_dominion_war.10`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_war.1`](STH_dominion_war.1.md); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_dominion_war.1`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_war.1`](STH_dominion_war.1.md)
-- depth 1: [`STH_dominion_war.10`](STH_dominion_war.10.md)
-- depth 1: [`STH_dominion_war.11`](STH_dominion_war.11.md)
-- depth 1: [`STH_dominion_war.12`](STH_dominion_war.12.md)
-- depth 1: [The Alpha Quadrant Stands Together](STH_dominion_war.20.md) (`STH_dominion_war.20`)
-- depth 1: [In the Pale Moonlight](STH_dominion_war.30.md) (`STH_dominion_war.30`)
-- depth 2: [The Dominion Arrives](STH_dominion_war.13.md) (`STH_dominion_war.13`) <- **this event**
+- depth 0: [`STH_dominion_war.1`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.1.md)
+- depth 1: [`STH_dominion_war.10`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.10.md)
+- depth 1: [`STH_dominion_war.11`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.11.md)
+- depth 1: [`STH_dominion_war.12`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.12.md)
+- depth 1: [The Alpha Quadrant Stands Together](https://www.stnewhorizons.org/ai/events/STH_dominion_war.20.md) (`STH_dominion_war.20`)
+- depth 1: [In the Pale Moonlight](https://www.stnewhorizons.org/ai/events/STH_dominion_war.30.md) (`STH_dominion_war.30`)
+- depth 2: [The Dominion Arrives](https://www.stnewhorizons.org/ai/events/STH_dominion_war.13.md) (`STH_dominion_war.13`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

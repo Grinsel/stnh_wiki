@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `YridianLeague`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=YridianLeague](https://www.stnewhorizons.org/empires.html?tab=empires&select=YridianLeague)
 
 ## Overview
@@ -26,8 +26,8 @@ The Yridians export several beverages to other warp-capable species.
 
 ## Info
 
-- **Authority:** [Corporate](../authorities/auth_corporate.md) (`auth_corporate`)
-- **Government:** [Direct Democracy](../governments/gov_direct_democracy.md) (`gov_direct_democracy`)
+- **Authority:** [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`)
+- **Government:** [Direct Democracy](https://www.stnewhorizons.org/ai/governments/gov_direct_democracy.md) (`gov_direct_democracy`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Culture:** `yridian_01`
 - **Homeworld:** Yridia Prime
@@ -42,8 +42,8 @@ The Yridians export several beverages to other warp-capable species.
 
 ## Civics
 
-- [Criminal Heritage](../civics/civic_criminal_heritage.md) (`civic_criminal_heritage`)
-- [Information Brokers](../civics/civic_megacorp_bandits_yrid.md) (`civic_megacorp_bandits_yrid`)
+- [Criminal Heritage](https://www.stnewhorizons.org/ai/civics/civic_criminal_heritage.md) (`civic_criminal_heritage`)
+- [Information Brokers](https://www.stnewhorizons.org/ai/civics/civic_megacorp_bandits_yrid.md) (`civic_megacorp_bandits_yrid`)
 
 ## Species
 
@@ -69,12 +69,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Artem Jenox
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title:** Prime Minister (`PRESCRIPTED_ruler_title_male_YridianLeague`)
 
 ## Galaxy maps
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

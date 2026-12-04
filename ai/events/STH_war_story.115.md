@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.115`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.115](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.115)
 
 ## Properties
@@ -48,13 +48,13 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - Is player-controlled
 - **Then do:**
-  - Trigger event [STH_war_story.116](STH_war_story.116.md) after 2 days
+  - Trigger event [STH_war_story.116](https://www.stnewhorizons.org/ai/events/STH_war_story.116.md) after 2 days
 - **FROM:**
   - Set country flag *"cheron_ufp_defeat"*
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
-    - Trigger event [STH_war_story.117](STH_war_story.117.md) after 2 days
+    - Trigger event [STH_war_story.117](https://www.stnewhorizons.org/ai/events/STH_war_story.117.md) after 2 days
 
 ## Triggered by On-Actions
 
@@ -66,18 +66,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Vindicated](STH_war_story.116.md) (`STH_war_story.116`) - from the event's own effects (not a specific option)
-- [Defeat at Cheron](STH_war_story.117.md) (`STH_war_story.117`) - from the event's own effects (not a specific option)
+- [Vindicated](https://www.stnewhorizons.org/ai/events/STH_war_story.116.md) (`STH_war_story.116`) - from the event's own effects (not a specific option)
+- [Defeat at Cheron](https://www.stnewhorizons.org/ai/events/STH_war_story.117.md) (`STH_war_story.117`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_war_story.115`](STH_war_story.115.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_war_story.115`](https://www.stnewhorizons.org/ai/events/STH_war_story.115.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_war_story.115`](STH_war_story.115.md) <- **this event**
-- depth 1: [Vindicated](STH_war_story.116.md) (`STH_war_story.116`)
-- depth 1: [Defeat at Cheron](STH_war_story.117.md) (`STH_war_story.117`)
+- depth 0: [`STH_war_story.115`](https://www.stnewhorizons.org/ai/events/STH_war_story.115.md) <- **this event**
+- depth 1: [Vindicated](https://www.stnewhorizons.org/ai/events/STH_war_story.116.md) (`STH_war_story.116`)
+- depth 1: [Defeat at Cheron](https://www.stnewhorizons.org/ai/events/STH_war_story.117.md) (`STH_war_story.117`)
 
 ## Flags set by this event
 
@@ -85,4 +85,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

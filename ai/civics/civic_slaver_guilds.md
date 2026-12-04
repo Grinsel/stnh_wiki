@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_slaver_guilds`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_slaver_guilds](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_slaver_guilds)
 
 ## Properties
@@ -56,11 +56,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (8)
 
@@ -68,28 +68,28 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (5)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
-- [Corporate Hedonism](civic_corporate_hedonism.md) (`civic_corporate_hedonism`) - in: requirements
-- [Indentured Assets](civic_indentured_assets.md) (`civic_indentured_assets`) - in: requirements
-- [Pleasure Seekers](civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Corporate Hedonism](https://www.stnewhorizons.org/ai/civics/civic_corporate_hedonism.md) (`civic_corporate_hedonism`) - in: requirements
+- [Indentured Assets](https://www.stnewhorizons.org/ai/civics/civic_indentured_assets.md) (`civic_indentured_assets`) - in: requirements
+- [Pleasure Seekers](https://www.stnewhorizons.org/ai/civics/civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
 
 ### Policies (2)
 
-- [Artificial Intelligence](../policies/artificial_intelligence_policy.md) (`artificial_intelligence_policy`) - in: policy options
-- [Slavery](../policies/slavery.md) (`slavery`) - in: policy options
+- [Artificial Intelligence](https://www.stnewhorizons.org/ai/policies/artificial_intelligence_policy.md) (`artificial_intelligence_policy`) - in: policy options
+- [Slavery](https://www.stnewhorizons.org/ai/policies/slavery.md) (`slavery`) - in: policy options
 
 ### Councilors (1)
 
-- [Labor Magistrate](../councilors/councilor_slaver_guilds.md) (`councilor_slaver_guilds`) - in: civic, requirements
+- [Labor Magistrate](https://www.stnewhorizons.org/ai/councilors/councilor_slaver_guilds.md) (`councilor_slaver_guilds`) - in: civic, requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Klingon-Cardassian Alliance (2300s)](../empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - as civic
-- [T'Rogoran Empire](../empires/TRogoranEmpire.md) (`TRogoranEmpire`) - as civic
+- [Klingon-Cardassian Alliance (2300s)](https://www.stnewhorizons.org/ai/empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - as civic
+- [T'Rogoran Empire](https://www.stnewhorizons.org/ai/empires/TRogoranEmpire.md) (`TRogoranEmpire`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

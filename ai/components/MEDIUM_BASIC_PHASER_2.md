@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BASIC_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Phaser II: 2.1 Gigawatts
 
 Technologies required to use this component:
 
-- [Nadion Spinner](../tech/tech_physics_nadion_159.md) (`tech_physics_nadion_159`)
+- [Nadion Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_nadion_159.md) (`tech_physics_nadion_159`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Phaser III](MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`)
-- **Upgraded from:** [Medium Phaser](MEDIUM_BASIC_PHASER_1.md) (`MEDIUM_BASIC_PHASER_1`)
-- **Upgrade path from here:** Medium Phaser II -> [Medium Phaser III](MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`) -> [Medium Coherent Phaser II](MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
+- **Upgrades to:** [Medium Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`)
+- **Upgraded from:** [Medium Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_1.md) (`MEDIUM_BASIC_PHASER_1`)
+- **Upgrade path from here:** Medium Phaser II -> [Medium Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`) -> [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `BASIC_PHASER_2`:
 
-- [Heavy Phaser II](LARGE_BASIC_PHASER_2.md) (`LARGE_BASIC_PHASER_2`) - Large
-- [Light Phaser II](SMALL_BASIC_PHASER_2.md) (`SMALL_BASIC_PHASER_2`) - Small
+- [Heavy Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_2.md) (`LARGE_BASIC_PHASER_2`) - Large
+- [Light Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_PHASER_2.md) (`SMALL_BASIC_PHASER_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

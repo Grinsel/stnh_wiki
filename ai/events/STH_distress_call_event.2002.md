@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.2002`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2002](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2002)
 
 ## Properties
@@ -36,4 +36,4 @@ Button text key: `STH_distress_call_event.2002.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

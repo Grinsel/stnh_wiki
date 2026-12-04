@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.321`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.321](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.321)
 
 ## Properties
@@ -25,19 +25,19 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`) - via its own effects (not a specific option)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](enclave.300.md); this event is at depth 3.
+Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`enclave.300`](enclave.300.md)
-- depth 1: [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
-- depth 2: [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`)
-- depth 3: [`enclave.321`](enclave.321.md) <- **this event**
+- depth 0: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md)
+- depth 1: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
+- depth 2: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`)
+- depth 3: [`enclave.321`](https://www.stnewhorizons.org/ai/events/enclave.321.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

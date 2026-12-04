@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_kobali_democracy`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_kobali_democracy](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_kobali_democracy)
 
 ## Properties
@@ -34,18 +34,18 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Xeno Vultures](../civics/civic_xeno_vultures.md) (`civic_xeno_vultures`) - in: requirements
+- [Xeno Vultures](https://www.stnewhorizons.org/ai/civics/civic_xeno_vultures.md) (`civic_xeno_vultures`) - in: requirements
 
 ### Authorities (1)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Kobali Republic](../empires/KobaliRepublic.md) (`KobaliRepublic`) - as government
+- [Kobali Republic](https://www.stnewhorizons.org/ai/empires/KobaliRepublic.md) (`KobaliRepublic`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

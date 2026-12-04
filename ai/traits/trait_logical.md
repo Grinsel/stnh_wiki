@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_logical`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_logical](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_logical)
 
 ## Description
@@ -30,9 +30,9 @@ This species lives by a strict code of logic, which overwrites all emotional res
 
 Cannot be combined with:
 
-- [Nerve Stapled](trait_nerve_stapled.md) (`trait_nerve_stapled`)
-- [Erudite](trait_erudite.md) (`trait_erudite`)
+- [Nerve Stapled](https://www.stnewhorizons.org/ai/traits/trait_nerve_stapled.md) (`trait_nerve_stapled`)
+- [Erudite](https://www.stnewhorizons.org/ai/traits/trait_erudite.md) (`trait_erudite`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.2`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.2](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.2)
 
 ## Properties
@@ -106,7 +106,7 @@ Button text key: `STH_hero_ship.2.a`
 
 ### Effects
 
-- Trigger event [STH_hero_ship.2](STH_hero_ship.2.md) after 360 days
+- Trigger event [STH_hero_ship.2](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) after 360 days
 - **The owner:**
   - End event chain: *"nx01_refit_event_chain"*
   - Set country flag *"nx_refit_yes"* (300 days)
@@ -114,7 +114,7 @@ Button text key: `STH_hero_ship.2.a`
 
 ### Triggers events
 
-- [NX-01 Enterprise Refit](STH_hero_ship.2.md) (`STH_hero_ship.2`)
+- [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) (`STH_hero_ship.2`)
 
 ### Flags set
 
@@ -124,25 +124,25 @@ Button text key: `STH_hero_ship.2.a`
 
 Events that fire this event:
 
-- [`STH_hero_ship.1`](STH_hero_ship.1.md) - via its own effects (not a specific option)
-- [NX-01 Enterprise Refit](STH_hero_ship.2.md) (`STH_hero_ship.2`) - via option 2 "Delay the decision by a year."
-- [`STH_hero_ship.70`](STH_hero_ship.70.md) - via its own effects (not a specific option)
+- [`STH_hero_ship.1`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.md) - via its own effects (not a specific option)
+- [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) (`STH_hero_ship.2`) - via option 2 "Delay the decision by a year."
+- [`STH_hero_ship.70`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.70.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [NX-01 Enterprise Refit](STH_hero_ship.2.md) (`STH_hero_ship.2`) - from option 2
+- [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) (`STH_hero_ship.2`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_ship.1`](STH_hero_ship.1.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_ship.1`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.1`](STH_hero_ship.1.md)
-- depth 1: [NX-01 Enterprise Refit](STH_hero_ship.2.md) (`STH_hero_ship.2`) <- **this event**
-- depth 2: [`STH_hero_ship.70`](STH_hero_ship.70.md)
+- depth 0: [`STH_hero_ship.1`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.md)
+- depth 1: [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) (`STH_hero_ship.2`) <- **this event**
+- depth 2: [`STH_hero_ship.70`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.70.md)
 
 ## Situation log event chains
 
@@ -153,7 +153,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_nx01Refit1`
 - **Source file:** `STH_hero_ship_event_chains.txt`
-- **Other events referring to it (4):** [`STH_hero_ship.3`](STH_hero_ship.3.md), [NX-01 Enterprise Refit](STH_hero_ship.4.md) (`STH_hero_ship.4`), [NX-01 Refit](STH_hero_ship.68.md) (`STH_hero_ship.68`), [`STH_hero_ship.69`](STH_hero_ship.69.md)
+- **Other events referring to it (4):** [`STH_hero_ship.3`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.3.md), [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.4.md) (`STH_hero_ship.4`), [NX-01 Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.68.md) (`STH_hero_ship.68`), [`STH_hero_ship.69`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.69.md)
 
 ## Flags set by this event
 
@@ -161,4 +161,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

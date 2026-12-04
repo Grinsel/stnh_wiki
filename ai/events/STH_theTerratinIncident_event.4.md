@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theTerratinIncident_event.4`
-- **Listed in:** [Events > STH_theTerratinIncident_event](groups/sth-theterratinincident-event.md)
+- **Listed in:** [Events > STH_theTerratinIncident_event](https://www.stnewhorizons.org/ai/events/groups/sth-theterratinincident-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theTerratinIncident_event&selectedEvent=STH_theTerratinIncident_event.4](https://www.stnewhorizons.org/events.html?namespace=STH_theTerratinIncident_event&selectedEvent=STH_theTerratinIncident_event.4)
 
 ## Properties
@@ -44,18 +44,18 @@ Button text key: `STH_theTerratinIncident_event.4.a`
 
 Events that fire this event:
 
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`) - via option 1 "Leave orbit and prepare to warp."
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`) - via option 2 "Leave orbit and prepare to warp."
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`) - via option 1 "Leave orbit and prepare to warp."
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`) - via option 2 "Leave orbit and prepare to warp."
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`); this event is at depth 1.
+Part of a chain of 13 events linked by triggering. Chain start: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`)
-- depth 1: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`) <- **this event**
+- depth 0: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`)
+- depth 1: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

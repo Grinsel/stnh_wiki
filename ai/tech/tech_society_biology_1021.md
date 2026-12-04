@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1021`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1021](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1021)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Planetary Economic Forum](tech_society_12457.md) (`tech_society_12457`)
+- [Planetary Economic Forum](https://www.stnewhorizons.org/ai/tech/tech_society_12457.md) (`tech_society_12457`)
 
 ## Effects
 
@@ -53,12 +53,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Trading Centre](../buildings/building_starport_1.md) (`building_starport_1`)
+- [Trading Centre](https://www.stnewhorizons.org/ai/buildings/building_starport_1.md) (`building_starport_1`)
 
 ### Resources (1)
 
-- [Latinum](../resources/sr_latinum.md) (`sr_latinum`)
+- [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

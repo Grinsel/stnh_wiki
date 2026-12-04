@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_entropy_drinkers`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_entropy_drinkers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_entropy_drinkers)
 
 ## Properties
@@ -72,12 +72,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Memorialists](civic_memorialist.md) (`civic_memorialist`) - in: requirements
+- [Memorialists](https://www.stnewhorizons.org/ai/civics/civic_memorialist.md) (`civic_memorialist`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

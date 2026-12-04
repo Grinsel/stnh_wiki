@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1614`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1614](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1614)
 
 ## Properties
@@ -26,13 +26,13 @@ Variable yield is an option available on most modern weapons. It allows the oper
 
 All of these must be researched first:
 
-- [Transphasic Torpedo](tech_engineering_transphasic_701.md) (`tech_engineering_transphasic_701`)
+- [Transphasic Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_transphasic_701.md) (`tech_engineering_transphasic_701`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Next Generation Transwarp Torpedo](tech_engineering_rocketry_14001.md) (`tech_engineering_rocketry_14001`)
+- [Next Generation Transwarp Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_14001.md) (`tech_engineering_rocketry_14001`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

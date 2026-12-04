@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_interstellar_427`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_427](https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_427)
 
 ## Properties
@@ -26,13 +26,13 @@ Ferengi Rule of Acquisition #74 'Knowledge equals profit'. Most find them annoyi
 
 All of these must be researched first:
 
-- [Trans-Stellar Hotel Alliance](tech_society_biology_1025.md) (`tech_society_biology_1025`)
+- [Trans-Stellar Hotel Alliance](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1025.md) (`tech_society_biology_1025`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Market Economics](tech_society_02425.md) (`tech_society_02425`)
+- [Galactic Market Economics](https://www.stnewhorizons.org/ai/tech/tech_society_02425.md) (`tech_society_02425`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

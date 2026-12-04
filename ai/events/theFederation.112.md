@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.112`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.112](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.112)
 
 ## Properties
@@ -111,11 +111,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "candidate1":**
     - Set country flag *"federationAccessionCandidate"*
-    - Trigger event [theFederation.113](theFederation.113.md)
+    - Trigger event [theFederation.113](https://www.stnewhorizons.org/ai/events/theFederation.113.md)
 
 ### Triggers events
 
-- [Federation Membership](theFederation.113.md) (`theFederation.113`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/theFederation.113.md) (`theFederation.113`)
 
 ### Flags set
 
@@ -140,11 +140,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "candidate2":**
     - Set country flag *"federationAccessionCandidate"*
-    - Trigger event [theFederation.113](theFederation.113.md)
+    - Trigger event [theFederation.113](https://www.stnewhorizons.org/ai/events/theFederation.113.md)
 
 ### Triggers events
 
-- [Federation Membership](theFederation.113.md) (`theFederation.113`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/theFederation.113.md) (`theFederation.113`)
 
 ### Flags set
 
@@ -169,11 +169,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "candidate3":**
     - Set country flag *"federationAccessionCandidate"*
-    - Trigger event [theFederation.113](theFederation.113.md)
+    - Trigger event [theFederation.113](https://www.stnewhorizons.org/ai/events/theFederation.113.md)
 
 ### Triggers events
 
-- [Federation Membership](theFederation.113.md) (`theFederation.113`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/theFederation.113.md) (`theFederation.113`)
 
 ### Flags set
 
@@ -198,11 +198,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "candidate4":**
     - Set country flag *"federationAccessionCandidate"*
-    - Trigger event [theFederation.113](theFederation.113.md)
+    - Trigger event [theFederation.113](https://www.stnewhorizons.org/ai/events/theFederation.113.md)
 
 ### Triggers events
 
-- [Federation Membership](theFederation.113.md) (`theFederation.113`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/theFederation.113.md) (`theFederation.113`)
 
 ### Flags set
 
@@ -231,11 +231,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "candidate5":**
     - Set country flag *"federationAccessionCandidate"*
-    - Trigger event [theFederation.113](theFederation.113.md)
+    - Trigger event [theFederation.113](https://www.stnewhorizons.org/ai/events/theFederation.113.md)
 
 ### Triggers events
 
-- [Federation Membership](theFederation.113.md) (`theFederation.113`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/theFederation.113.md) (`theFederation.113`)
 
 ### Flags set
 
@@ -248,11 +248,11 @@ Button text key: `STH_klingon_mechanics.1020.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.112](theFederation.112.md)
+  - Trigger event [theFederation.112](https://www.stnewhorizons.org/ai/events/theFederation.112.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.112.md) (`theFederation.112`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.112.md) (`theFederation.112`)
 
 ## Option 7 of 7: Back.
 
@@ -261,7 +261,7 @@ Button text key: `theFederation.91.e`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.90](theFederation.90.md)
+  - Trigger event [theFederation.90](https://www.stnewhorizons.org/ai/events/theFederation.90.md)
 
 ### AI weight
 
@@ -273,41 +273,41 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`) - via option 1 "Begin accession talks with potential member worlds."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.112.md) (`theFederation.112`) - via option 6 "Refresh list."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`) - via option 1 "Begin accession talks with potential member worlds."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.112.md) (`theFederation.112`) - via option 6 "Refresh list."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`) - from option 7
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.112.md) (`theFederation.112`) - from option 6
-- [Federation Membership](theFederation.113.md) (`theFederation.113`) - from option 1, option 2, option 3, option 4, option 5
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`) - from option 7
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.112.md) (`theFederation.112`) - from option 6
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/theFederation.113.md) (`theFederation.113`) - from option 1, option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`)
-- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.112.md) (`theFederation.112`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`)
+- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.112.md) (`theFederation.112`) <- **this event**
 
 ## Flags set by this event
 
@@ -315,4 +315,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

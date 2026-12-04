@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1252`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1252](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1252)
 
 ## Properties
@@ -26,14 +26,14 @@ A Diamond is little more than a cube which has been tilted and stretched. Its pr
 
 All of these must be researched first:
 
-- [The Perfection of the Sphere](tech_engineering_industry_1251.md) (`tech_engineering_industry_1251`)
-- [Large Scale Infrastructure Construction](tech_engineering_12836.md) (`tech_engineering_12836`)
+- [The Perfection of the Sphere](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1251.md) (`tech_engineering_industry_1251`)
+- [Large Scale Infrastructure Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12836.md) (`tech_engineering_12836`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Solidity of the Cube](tech_engineering_industry_1253.md) (`tech_engineering_industry_1253`)
+- [The Solidity of the Cube](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1253.md) (`tech_engineering_industry_1253`)
 
 ## Effects (1)
 
@@ -67,12 +67,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Traits (1)
 
-- [Diamond Focus](../traits/trait_ruler_diamond_focus.md) (`trait_ruler_diamond_focus`)
+- [Diamond Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_diamond_focus.md) (`trait_ruler_diamond_focus`)
 
 ### Ship types (1)
 
-- [Diamond](../ships/borg_diamond.md) (`borg_diamond`)
+- [Diamond](https://www.stnewhorizons.org/ai/ships/borg_diamond.md) (`borg_diamond`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.28`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.28](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.28)
 
 ## Properties
@@ -30,37 +30,37 @@ Button text key: `STH_synthetics.28.a`
 
 ### Effects
 
-- Trigger event [STH_synthetics.29](STH_synthetics.29.md) after 5 days (random delay up to 5 days)
+- Trigger event [STH_synthetics.29](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) after 5 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Incoming Transmission](STH_synthetics.29.md) (`STH_synthetics.29`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) (`STH_synthetics.29`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_synthetics.26`](STH_synthetics.26.md) - via its own effects (not a specific option)
+- [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Transmission](STH_synthetics.29.md) (`STH_synthetics.29`) - from option 1
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) (`STH_synthetics.29`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`)
-- depth 1: [`STH_synthetics.26`](STH_synthetics.26.md)
-- depth 2: [The Impossible Box](STH_synthetics.28.md) (`STH_synthetics.28`) <- **this event**
-- depth 3: [Incoming Transmission](STH_synthetics.29.md) (`STH_synthetics.29`)
-- depth 4: [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- depth 4: [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`)
+- depth 0: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`)
+- depth 1: [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md)
+- depth 2: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.28.md) (`STH_synthetics.28`) <- **this event**
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) (`STH_synthetics.29`)
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

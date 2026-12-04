@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `PakledGroupings`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=PakledGroupings](https://www.stnewhorizons.org/empires.html?tab=empires&select=PakledGroupings)
 
 ## Overview
@@ -24,8 +24,8 @@ Pakleds are noted for their apparently underdeveloped verbal communication skill
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Assembly of Clans](../governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Assembly of Clans](https://www.stnewhorizons.org/ai/governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
 - **Ship Prefix:** PS
 - **Culture:** `pakled_01`
 - **Homeworld:** Pakled Home
@@ -40,8 +40,8 @@ Pakleds are noted for their apparently underdeveloped verbal communication skill
 
 ## Civics
 
-- [Opportunistic Traders](../civics/civic_opportunistic_traders.md) (`civic_opportunistic_traders`)
-- [Relentless Scavengers](../civics/civic_scavengers.md) (`civic_scavengers`)
+- [Opportunistic Traders](https://www.stnewhorizons.org/ai/civics/civic_opportunistic_traders.md) (`civic_opportunistic_traders`)
+- [Relentless Scavengers](https://www.stnewhorizons.org/ai/civics/civic_scavengers.md) (`civic_scavengers`)
 
 ## Species
 
@@ -66,11 +66,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Devious](../traits/trait_cunning.md) (`trait_cunning`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Untrustworthy](../traits/trait_untrustworthy.md) (`trait_untrustworthy`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Devious](https://www.stnewhorizons.org/ai/traits/trait_cunning.md) (`trait_cunning`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Untrustworthy](https://www.stnewhorizons.org/ai/traits/trait_untrustworthy.md) (`trait_untrustworthy`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Berff
-- **Ruler trait:** [Warlike](../traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
+- **Ruler trait:** [Warlike](https://www.stnewhorizons.org/ai/traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
 - **Ruler title:** `Pakled Emperor`
 
 ## Galaxy maps
@@ -107,4 +107,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

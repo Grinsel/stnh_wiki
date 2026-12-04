@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dreman_event.4`
-- **Listed in:** [Events > STH_dreman_event](groups/sth-dreman-event.md)
+- **Listed in:** [Events > STH_dreman_event](https://www.stnewhorizons.org/ai/events/groups/sth-dreman-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dreman_event&selectedEvent=STH_dreman_event.4](https://www.stnewhorizons.org/events.html?namespace=STH_dreman_event&selectedEvent=STH_dreman_event.4)
 
 ## Properties
@@ -41,20 +41,20 @@ Button text key: `STH_dreman_event.4.a`
 
 Events that fire this event:
 
-- [A planet on the edge of destruction](STH_dreman_event.1.md) (`STH_dreman_event.1`) - via option 3 "Crack the planet to gain the Dilithium."
+- [A planet on the edge of destruction](https://www.stnewhorizons.org/ai/events/STH_dreman_event.1.md) (`STH_dreman_event.1`) - via option 3 "Crack the planet to gain the Dilithium."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_dreman_event.1001`](STH_dreman_event.1001.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_dreman_event.1001`](https://www.stnewhorizons.org/ai/events/STH_dreman_event.1001.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dreman_event.1001`](STH_dreman_event.1001.md)
-- depth 1: [A planet on the edge of destruction](STH_dreman_event.1.md) (`STH_dreman_event.1`)
-- depth 1: [`STH_dreman_event.7`](STH_dreman_event.7.md)
-- depth 2: [Save the Colony](STH_dreman_event.3.md) (`STH_dreman_event.3`)
-- depth 2: [Crack the Planet](STH_dreman_event.4.md) (`STH_dreman_event.4`) <- **this event**
+- depth 0: [`STH_dreman_event.1001`](https://www.stnewhorizons.org/ai/events/STH_dreman_event.1001.md)
+- depth 1: [A planet on the edge of destruction](https://www.stnewhorizons.org/ai/events/STH_dreman_event.1.md) (`STH_dreman_event.1`)
+- depth 1: [`STH_dreman_event.7`](https://www.stnewhorizons.org/ai/events/STH_dreman_event.7.md)
+- depth 2: [Save the Colony](https://www.stnewhorizons.org/ai/events/STH_dreman_event.3.md) (`STH_dreman_event.3`)
+- depth 2: [Crack the Planet](https://www.stnewhorizons.org/ai/events/STH_dreman_event.4.md) (`STH_dreman_event.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

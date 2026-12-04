@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.17`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.17](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.17)
 
 ## Properties
@@ -130,11 +130,11 @@ Button text key: `envoy_events.17.A`
 
 - ***Behind the scenes:***
   - **Target "dispute winner":**
-    - Trigger event [envoy_events.18](envoy_events.18.md)
+    - Trigger event [envoy_events.18](https://www.stnewhorizons.org/ai/events/envoy_events.18.md)
 
 ### Triggers events
 
-- [Disputes Among Allies](envoy_events.18.md) (`envoy_events.18`)
+- [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.18.md) (`envoy_events.18`)
 
 ## Option 2 of 3: We shall keep our silence in the interest of unity.
 
@@ -194,11 +194,11 @@ Button text key: `envoy_events.17.B`
   - Apply modifier **"Federation Ideological Diffusion"** for 5400 days
 - ***Behind the scenes:***
   - **Target "dispute winner":**
-    - Trigger event [envoy_events.19](envoy_events.19.md)
+    - Trigger event [envoy_events.19](https://www.stnewhorizons.org/ai/events/envoy_events.19.md)
 
 ### Triggers events
 
-- [Disputes Among Allies](envoy_events.19.md) (`envoy_events.19`)
+- [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.19.md) (`envoy_events.19`)
 
 ## Option 3 of 3: Recall \[dispute_loser_envoy.GetHerHim\] to \[Root.GetName\] for retraining.
 
@@ -218,26 +218,26 @@ This button text is used if:
 
 Events that fire this event:
 
-- [`envoy_events.16`](envoy_events.16.md) - via its own effects (not a specific option)
+- [`envoy_events.16`](https://www.stnewhorizons.org/ai/events/envoy_events.16.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Disputes Among Allies](envoy_events.18.md) (`envoy_events.18`) - from option 1
-- [Disputes Among Allies](envoy_events.19.md) (`envoy_events.19`) - from option 2
+- [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.18.md) (`envoy_events.18`) - from option 1
+- [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.19.md) (`envoy_events.19`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`envoy_events.16`](envoy_events.16.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`envoy_events.16`](https://www.stnewhorizons.org/ai/events/envoy_events.16.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`envoy_events.16`](envoy_events.16.md)
-- depth 1: [Disputes Among Allies](envoy_events.17.md) (`envoy_events.17`) <- **this event**
-- depth 2: [Disputes Among Allies](envoy_events.18.md) (`envoy_events.18`)
-- depth 2: [Disputes Among Allies](envoy_events.19.md) (`envoy_events.19`)
+- depth 0: [`envoy_events.16`](https://www.stnewhorizons.org/ai/events/envoy_events.16.md)
+- depth 1: [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.17.md) (`envoy_events.17`) <- **this event**
+- depth 2: [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.18.md) (`envoy_events.18`)
+- depth 2: [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.19.md) (`envoy_events.19`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

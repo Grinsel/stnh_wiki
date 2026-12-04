@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_dominion`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_dominion](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_dominion)
 
 ## Properties
@@ -59,8 +59,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (2)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Referenced by (8)
 
@@ -68,21 +68,21 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (6)
 
-- [Augmented MegaChurch](../governments/gov_cyber_creed_megachurch.md) (`gov_cyber_creed_megachurch`) - in: requirements, weight
-- [Holy Tribunal](../governments/gov_holy_tribunal.md) (`gov_holy_tribunal`) - in: requirements
-- [MegaChurch](../governments/gov_megachurch.md) (`gov_megachurch`) - in: requirements, weight
-- [Megacorporation](../governments/gov_megacorporation.md) (`gov_megacorporation`) - in: requirements
-- [Trade League](../governments/gov_trade_league.md) (`gov_trade_league`) - in: requirements
-- [Tribunal of Technophants](../governments/gov_cyber_creed_holy_tribunal.md) (`gov_cyber_creed_holy_tribunal`) - in: requirements
+- [Augmented MegaChurch](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_megachurch.md) (`gov_cyber_creed_megachurch`) - in: requirements, weight
+- [Holy Tribunal](https://www.stnewhorizons.org/ai/governments/gov_holy_tribunal.md) (`gov_holy_tribunal`) - in: requirements
+- [MegaChurch](https://www.stnewhorizons.org/ai/governments/gov_megachurch.md) (`gov_megachurch`) - in: requirements, weight
+- [Megacorporation](https://www.stnewhorizons.org/ai/governments/gov_megacorporation.md) (`gov_megacorporation`) - in: requirements
+- [Trade League](https://www.stnewhorizons.org/ai/governments/gov_trade_league.md) (`gov_trade_league`) - in: requirements
+- [Tribunal of Technophants](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_holy_tribunal.md) (`gov_cyber_creed_holy_tribunal`) - in: requirements
 
 ### Policies (1)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
 
 ### Councilors (1)
 
-- [Chief Trade Officer](../councilors/councilor_corporate_dominion.md) (`councilor_corporate_dominion`) - in: civic
+- [Chief Trade Officer](https://www.stnewhorizons.org/ai/councilors/councilor_corporate_dominion.md) (`councilor_corporate_dominion`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

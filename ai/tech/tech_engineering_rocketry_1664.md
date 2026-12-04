@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1664`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1664](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1664)
 
 ## Properties
@@ -26,14 +26,14 @@ Polarons are a quasiparticle with an unexpected quality: they can partially pene
 
 All of these must be researched first:
 
-- [Early Polaron Torpedo](tech_polaron_torp_start.md) (`tech_polaron_torp_start`)
-- [Kemocite Refining](tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
+- [Early Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_polaron_torp_start.md) (`tech_polaron_torp_start`)
+- [Kemocite Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Muon Enriched Polaron Torpedo](tech_engineering_rocketry_1665.md) (`tech_engineering_rocketry_1665`)
+- [Muon Enriched Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1665.md) (`tech_engineering_rocketry_1665`)
 
 ## Effects
 
@@ -49,12 +49,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Polaron Torpedo](../components/TORPEDO_A_POLARON_TORPEDO_2.md) (`TORPEDO_A_POLARON_TORPEDO_2`)
-- [Light Polaron Torpedo](../components/TORPEDO_B_POLARON_TORPEDO_2.md) (`TORPEDO_B_POLARON_TORPEDO_2`)
-- [Medium Polaron Torpedo](../components/TORPEDO_C_POLARON_TORPEDO_2.md) (`TORPEDO_C_POLARON_TORPEDO_2`)
-- [Heavy Polaron Torpedo](../components/TORPEDO_D_POLARON_TORPEDO_2.md) (`TORPEDO_D_POLARON_TORPEDO_2`)
-- [Very Heavy Polaron Torpedo](../components/TORPEDO_E_POLARON_TORPEDO_2.md) (`TORPEDO_E_POLARON_TORPEDO_2`)
+- [Miniaturised Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_POLARON_TORPEDO_2.md) (`TORPEDO_A_POLARON_TORPEDO_2`)
+- [Light Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_2.md) (`TORPEDO_B_POLARON_TORPEDO_2`)
+- [Medium Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARON_TORPEDO_2.md) (`TORPEDO_C_POLARON_TORPEDO_2`)
+- [Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_2.md) (`TORPEDO_D_POLARON_TORPEDO_2`)
+- [Very Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARON_TORPEDO_2.md) (`TORPEDO_E_POLARON_TORPEDO_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

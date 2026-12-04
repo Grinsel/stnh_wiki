@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_malon_flavour.1`
-- **Listed in:** [Events > STH_malon_flavour](groups/sth-malon-flavour.md)
+- **Listed in:** [Events > STH_malon_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-malon-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&selectedEvent=STH_malon_flavour.1](https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&selectedEvent=STH_malon_flavour.1)
 
 ## Properties
@@ -33,7 +33,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Randomly choose one of:**
   - **60:**
   - **45:**
-    - Trigger event [STH_malon_flavour.2](STH_malon_flavour.2.md) after 30 days (random delay up to 7 days)
+    - Trigger event [STH_malon_flavour.2](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.2.md) after 30 days (random delay up to 7 days)
 
 ## Triggered by On-Actions
 
@@ -45,20 +45,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Waste Management](STH_malon_flavour.2.md) (`STH_malon_flavour.2`) - from the event's own effects (not a specific option)
+- [Waste Management](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.2.md) (`STH_malon_flavour.2`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_malon_flavour.1`](STH_malon_flavour.1.md) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_malon_flavour.1`](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_malon_flavour.1`](STH_malon_flavour.1.md) <- **this event**
-- depth 1: [Waste Management](STH_malon_flavour.2.md) (`STH_malon_flavour.2`)
-- depth 2: [Waste ready for collection](STH_malon_flavour.11.md) (`STH_malon_flavour.11`)
-- depth 2: [Theta radiation subsides](STH_malon_flavour.3.md) (`STH_malon_flavour.3`)
-- depth 2: [Theta Radiation ready to be dumped](STH_malon_flavour.4.md) (`STH_malon_flavour.4`)
+- depth 0: [`STH_malon_flavour.1`](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.1.md) <- **this event**
+- depth 1: [Waste Management](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.2.md) (`STH_malon_flavour.2`)
+- depth 2: [Waste ready for collection](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.11.md) (`STH_malon_flavour.11`)
+- depth 2: [Theta radiation subsides](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.3.md) (`STH_malon_flavour.3`)
+- depth 2: [Theta Radiation ready to be dumped](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.4.md) (`STH_malon_flavour.4`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

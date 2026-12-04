@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_ASSAULT_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ASSAULT_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ASSAULT_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Compression Wave Assault Phaser: 34 Gigawatts
 
 Technologies required to use this component:
 
-- [Pulse Compression Wave Phaser](../tech/tech_physics_particles_435.md) (`tech_physics_particles_435`)
+- [Pulse Compression Wave Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_435.md) (`tech_physics_particles_435`)
 
 ## Resources
 
@@ -49,14 +49,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Burst Phaser Type-4](SMALL_MIRANDA_PHASER_3.md) (`SMALL_MIRANDA_PHASER_3`), [Light Compressed Assault Phaser](SMALL_ASSAULT_PHASER_2.md) (`SMALL_ASSAULT_PHASER_2`)
+- **Upgraded from:** [Light Burst Phaser Type-4](https://www.stnewhorizons.org/ai/components/SMALL_MIRANDA_PHASER_3.md) (`SMALL_MIRANDA_PHASER_3`), [Light Compressed Assault Phaser](https://www.stnewhorizons.org/ai/components/SMALL_ASSAULT_PHASER_2.md) (`SMALL_ASSAULT_PHASER_2`)
 
 ## Same component set (1)
 
 Other components in set `ASSAULT_PHASER_3`:
 
-- [Medium Compression Wave Assault Phaser](MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`) - Medium
+- [Medium Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

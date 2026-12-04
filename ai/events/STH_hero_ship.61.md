@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.61`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.61](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.61)
 
 ## Properties
@@ -72,7 +72,7 @@ The option can only be picked if:
   - Name: Enterprise Refit
   - Owner: Root.Owner
   - Location: Event Target:Upgrade Location
-- Trigger event [STH_hero_ship.61](STH_hero_ship.61.md) after 360 days
+- Trigger event [STH_hero_ship.61](https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.md) after 360 days
 - **The owner:**
   - Set country flag *"enterprise_refit_utopia"*
   - **Pick a random owned ship:**
@@ -82,7 +82,7 @@ The option can only be picked if:
 
 ### Triggers events
 
-- [USS Enterprise Refit](STH_hero_ship.61.md) (`STH_hero_ship.61`)
+- [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.md) (`STH_hero_ship.61`)
 
 ### Flags set
 
@@ -95,42 +95,42 @@ Button text key: `STH_hero_ship.63.b`
 ### Effects
 
 - **The owner:**
-  - Trigger event [STH_hero_ship.60](STH_hero_ship.60.md) after 360 days
+  - Trigger event [STH_hero_ship.60](https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.md) after 360 days
 
 ### Triggers events
 
-- [`STH_hero_ship.60`](STH_hero_ship.60.md)
+- [`STH_hero_ship.60`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.md)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [`STH_hero_ship.60`](STH_hero_ship.60.md) - via its own effects (not a specific option)
-- [USS Enterprise Refit](STH_hero_ship.61.md) (`STH_hero_ship.61`) - via option 1 "Understood."
-- [Flagship Designs](STH_shipyards.100.md) (`STH_shipyards.100`) - via option 2 "Refit the Enterprise."
+- [`STH_hero_ship.60`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.md) - via its own effects (not a specific option)
+- [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.md) (`STH_hero_ship.61`) - via option 1 "Understood."
+- [Flagship Designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.100.md) (`STH_shipyards.100`) - via option 2 "Refit the Enterprise."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_hero_ship.60`](STH_hero_ship.60.md) - from option 2
-- [USS Enterprise Refit](STH_hero_ship.61.md) (`STH_hero_ship.61`) - from option 1
+- [`STH_hero_ship.60`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.60.md) - from option 2
+- [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.md) (`STH_hero_ship.61`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Enterprise-B](STH_tng.50.md) (`STH_tng.50`)
-- depth 5: [USS Enterprise NCC-1701-B Commissioned](STH_shipyards.131.md) (`STH_shipyards.131`)
-- depth 6: [Excelsior-Class Starship](STH_shipyards.130.md) (`STH_shipyards.130`)
-- depth 7: [Flagship Designs](STH_shipyards.100.md) (`STH_shipyards.100`)
-- depth 8: [USS Enterprise Refit](STH_hero_ship.61.md) (`STH_hero_ship.61`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Enterprise-B](https://www.stnewhorizons.org/ai/events/STH_tng.50.md) (`STH_tng.50`)
+- depth 5: [USS Enterprise NCC-1701-B Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.131.md) (`STH_shipyards.131`)
+- depth 6: [Excelsior-Class Starship](https://www.stnewhorizons.org/ai/events/STH_shipyards.130.md) (`STH_shipyards.130`)
+- depth 7: [Flagship Designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.100.md) (`STH_shipyards.100`)
+- depth 8: [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.md) (`STH_hero_ship.61`) <- **this event**
 
 ## Situation log event chains
 
@@ -141,7 +141,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_starfleetTMPEra`
 - **Source file:** `STH_hero_ship_event_chains.txt`
-- **Other events referring to it (3):** [`STH_hero_ship.62`](STH_hero_ship.62.md), [USS Enterprise Refit](STH_hero_ship.64.md) (`STH_hero_ship.64`), [USS Enterprise Refit](STH_hero_ship.67.md) (`STH_hero_ship.67`)
+- **Other events referring to it (3):** [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md), [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.md) (`STH_hero_ship.64`), [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.67.md) (`STH_hero_ship.67`)
 
 ## Flags set by this event
 
@@ -149,4 +149,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

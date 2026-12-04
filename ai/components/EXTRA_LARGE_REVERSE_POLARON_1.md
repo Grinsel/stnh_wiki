@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_REVERSE_POLARON_1`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_REVERSE_POLARON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_REVERSE_POLARON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Polaron Beam: 34 Gigawatts
 
 Technologies required to use this component:
 
-- [Polaron Beam](../tech/tech_polaron_beam_1.md) (`tech_polaron_beam_1`)
+- [Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_polaron_beam_1.md) (`tech_polaron_beam_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Polaron Beam II](EXTRA_LARGE_REVERSE_POLARON_2.md) (`EXTRA_LARGE_REVERSE_POLARON_2`)
-- **Upgrade path from here:** Very Heavy Polaron Beam -> [Very Heavy Polaron Beam II](EXTRA_LARGE_REVERSE_POLARON_2.md) (`EXTRA_LARGE_REVERSE_POLARON_2`) -> [Very Heavy Polaron Beam III](EXTRA_LARGE_REVERSE_POLARON_3.md) (`EXTRA_LARGE_REVERSE_POLARON_3`) -> [Very Heavy Polaron Beam IV](EXTRA_LARGE_REVERSE_POLARON_4.md) (`EXTRA_LARGE_REVERSE_POLARON_4`) -> [Very Heavy Polaron Beam](EXTRA_LARGE_REVERSE_POLARON_5.md) (`EXTRA_LARGE_REVERSE_POLARON_5`) -> [Very Heavy Neutronic Lance](EXTRA_LARGE_REVERSE_POLARON_6.md) (`EXTRA_LARGE_REVERSE_POLARON_6`)
+- **Upgrades to:** [Very Heavy Polaron Beam II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_2.md) (`EXTRA_LARGE_REVERSE_POLARON_2`)
+- **Upgrade path from here:** Very Heavy Polaron Beam -> [Very Heavy Polaron Beam II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_2.md) (`EXTRA_LARGE_REVERSE_POLARON_2`) -> [Very Heavy Polaron Beam III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_3.md) (`EXTRA_LARGE_REVERSE_POLARON_3`) -> [Very Heavy Polaron Beam IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_4.md) (`EXTRA_LARGE_REVERSE_POLARON_4`) -> [Very Heavy Polaron Beam](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_5.md) (`EXTRA_LARGE_REVERSE_POLARON_5`) -> [Very Heavy Neutronic Lance](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_6.md) (`EXTRA_LARGE_REVERSE_POLARON_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

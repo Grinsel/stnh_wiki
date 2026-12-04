@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_02012`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_02012](https://www.stnewhorizons.org/tech.html?focus=tech_physics_02012)
 
 ## Properties
@@ -26,8 +26,8 @@ Fixed mounts and cooling brackets allow for extremely-high-energy polaron bursts
 
 All of these must be researched first:
 
-- [Polaron Modulator Grid](tech_physics_polaron_303.md) (`tech_physics_polaron_303`)
-- [Reverse-Polarity Charged Beam](tech_physics_reverse-polarity_298.md) (`tech_physics_reverse-polarity_298`)
+- [Polaron Modulator Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_303.md) (`tech_physics_polaron_303`)
+- [Reverse-Polarity Charged Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_reverse-polarity_298.md) (`tech_physics_reverse-polarity_298`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Very Heavy Polaron Spear](../components/EXTRA_LARGE_FOCUS_POLARON_4.md) (`EXTRA_LARGE_FOCUS_POLARON_4`)
+- [Very Heavy Polaron Spear](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_FOCUS_POLARON_4.md) (`EXTRA_LARGE_FOCUS_POLARON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

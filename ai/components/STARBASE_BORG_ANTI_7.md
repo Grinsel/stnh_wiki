@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BORG_ANTI_7`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BORG_ANTI_7](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BORG_ANTI_7)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Resonance Cutting Beam VII: 20800 Gigawatts
 
 Technologies required to use this component:
 
-- [Resonance Cutting Beam](../tech/tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
+- [Resonance Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Mounted Resonance Cutting Beam VI](STARBASE_BORG_ANTI_6.md) (`STARBASE_BORG_ANTI_6`)
+- **Upgraded from:** [Mounted Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_6.md) (`STARBASE_BORG_ANTI_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

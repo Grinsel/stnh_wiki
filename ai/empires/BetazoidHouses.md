@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BetazoidHouses`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BetazoidHouses](https://www.stnewhorizons.org/empires.html?tab=empires&select=BetazoidHouses)
 
 ## Overview
@@ -26,8 +26,8 @@ Having recently broken the warp barrier in the Avandar, the Betazoids are ready 
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Irenic Bureaucracy](../governments/gov_irenic_bureaucracy.md) (`gov_irenic_bureaucracy`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Irenic Bureaucracy](https://www.stnewhorizons.org/ai/governments/gov_irenic_bureaucracy.md) (`gov_irenic_bureaucracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `generic_01`
 - **Homeworld:** Betazed
@@ -41,8 +41,8 @@ Having recently broken the warp barrier in the Avandar, the Betazoids are ready 
 
 ## Civics
 
-- [Free Haven](../civics/civic_free_haven.md) (`civic_free_haven`)
-- [Sacred Chalice of Rixx](../civics/civic_aristocratic_elite_betazed.md) (`civic_aristocratic_elite_betazed`)
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) (`civic_free_haven`)
+- [Sacred Chalice of Rixx](https://www.stnewhorizons.org/ai/civics/civic_aristocratic_elite_betazed.md) (`civic_aristocratic_elite_betazed`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Telepaths](../traits/trait_telepathy.md) (`trait_telepathy`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Telepaths](https://www.stnewhorizons.org/ai/traits/trait_telepathy.md) (`trait_telepathy`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Bexani Meloi
-- **Ruler trait:** [Eye for Talent](../traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
+- **Ruler trait:** [Eye for Talent](https://www.stnewhorizons.org/ai/traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
 - **Ruler title:** First Minister (`PRESCRIPTED_ruler_title_female_BetazoidHouses`)
 
 ## Galaxy maps
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

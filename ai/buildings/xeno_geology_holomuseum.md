@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `xeno_geology_holomuseum`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=xeno_geology_holomuseum](https://www.stnewhorizons.org/economy.html?tab=buildings&select=xeno_geology_holomuseum)
 
 ## Properties
@@ -38,13 +38,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Xeno-Geologist](../jobs/geologist.md) (`geologist`): +2 (triggered planet modifier, only while its condition is met)
+- [Xeno-Geologist](https://www.stnewhorizons.org/ai/jobs/geologist.md) (`geologist`): +2 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -67,4 +67,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

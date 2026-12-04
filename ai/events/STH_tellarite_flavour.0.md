@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_flavour.0`
-- **Listed in:** [Events > STH_tellarite_flavour](groups/sth-tellarite-flavour.md)
+- **Listed in:** [Events > STH_tellarite_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.0](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.0)
 
 ## Properties
@@ -28,9 +28,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **Pick a random owned fleet:**
     - **Where:**
       - The leader exists
-    - Trigger event [STH_tellarite_flavour.1](STH_tellarite_flavour.1.md) after 7200 days (random delay up to 3600 days)
+    - Trigger event [STH_tellarite_flavour.1](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) after 7200 days (random delay up to 3600 days)
 - **Otherwise:**
-  - Trigger event [STH_tellarite_flavour.0](STH_tellarite_flavour.0.md) after 7000 days (random delay up to 4500 days)
+  - Trigger event [STH_tellarite_flavour.0](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md) after 7000 days (random delay up to 4500 days)
 
 ## Triggered by On-Actions
 
@@ -42,27 +42,27 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md) - via its own effects (not a specific option)
-- [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) - via option 1 "This will settle it!"
+- [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md) - via its own effects (not a specific option)
+- [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) - via option 1 "This will settle it!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md) - from the event's own effects (not a specific option)
-- [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) - from the event's own effects (not a specific option)
+- [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md) - from the event's own effects (not a specific option)
+- [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`)
-- depth 1: [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md) <- **this event**
-- depth 1: [The Debate](STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
-- depth 1: [The Debate](STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`)
+- depth 0: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`)
+- depth 1: [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md) <- **this event**
+- depth 1: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
+- depth 1: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

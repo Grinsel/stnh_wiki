@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_mechanics.103`
-- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Listed in:** [Events > STH_ferengi_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.103](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.103)
 
 ## Properties
@@ -136,13 +136,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Small Fixed Energy Cost: **yes**
     - Set variable *"ferengiEnergyLoanAmount"* = 100
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Small Fixed Energy Reward: **yes**
   - Remove modifier **"Energy Loan Repayment"**
   - Apply modifier **"Energy Loan Repayment"** for 35 days
@@ -154,7 +154,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -166,13 +166,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Gain Energy Credits -250
     - Set variable *"ferengiEnergyLoanAmount"* = 250
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Gain Energy Credits +250
   - Remove modifier **"Energy Loan Repayment"**
   - Apply modifier **"Energy Loan Repayment"** for 35 days
@@ -184,7 +184,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -196,13 +196,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Large Fixed Energy Cost: **yes**
     - Set variable *"ferengiEnergyLoanAmount"* = 500
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Medium Plus Fixed Energy Reward: **yes**
   - Remove modifier **"Energy Loan Repayment"**
   - Apply modifier **"Energy Loan Repayment"** for 35 days
@@ -214,7 +214,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -226,13 +226,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Huge Fixed Energy Cost: **yes**
     - Set variable *"ferengiEnergyLoanAmount"* = 1000
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Large Fixed Energy Reward: **yes**
   - Remove modifier **"Energy Loan Repayment"**
   - Apply modifier **"Energy Loan Repayment"** for 35 days
@@ -244,7 +244,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -256,13 +256,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Gain Minerals -100
     - Set variable *"ferengiMineralsLoanAmount"* = 100
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Small Fixed Minerals Reward: **yes**
   - Remove modifier **"Minerals Loan Repayment"**
   - Apply modifier **"Minerals Loan Repayment"** for 35 days
@@ -274,7 +274,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -286,13 +286,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Gain Minerals -250
     - Set variable *"ferengiMineralsLoanAmount"* = 250
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Gain Minerals +250
   - Remove modifier **"Minerals Loan Repayment"**
   - Apply modifier **"Minerals Loan Repayment"** for 35 days
@@ -304,7 +304,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -316,13 +316,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Large Fixed Minerals Cost: **yes**
     - Set variable *"ferengiMineralsLoanAmount"* = 500
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Medium Plus Fixed Minerals Reward: **yes**
   - Remove modifier **"Minerals Loan Repayment"**
   - Apply modifier **"Minerals Loan Repayment"** for 35 days
@@ -334,7 +334,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -346,13 +346,13 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.105](STH_ferengi_mechanics.105.md)
+      - Trigger event [STH_ferengi_mechanics.105](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md)
       - Huge Fixed Minerals Cost: **yes**
     - Set variable *"ferengiMineralsLoanAmount"* = 1000
     - Set variable *"ferengiProposedLoanAmount"* = 0
     - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
     - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
-    - Trigger event [STH_ferengi_mechanics.104](STH_ferengi_mechanics.104.md) after 30 days
+    - Trigger event [STH_ferengi_mechanics.104](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) after 30 days
   - Large Fixed Minerals Reward: **yes**
   - Remove modifier **"Minerals Loan Repayment"**
   - Apply modifier **"Minerals Loan Repayment"** for 35 days
@@ -364,7 +364,7 @@ Button text key: `STH_ferengi_mechanics.103.a`
 - **Then do:**
   - ***Behind the scenes:***
     - **Target "ferengi alliance":**
-      - Trigger event [STH_ferengi_mechanics.106](STH_ferengi_mechanics.106.md)
+      - Trigger event [STH_ferengi_mechanics.106](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md)
   - Set variable *"ferengiProposedLoanAmount"* = 0
   - Remove country flag *"ferengiLoanOfferCandidateEnergy"*
   - Remove country flag *"ferengiLoanOfferCandidateMinerals"*
@@ -377,9 +377,9 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_ferengi_mechanics.104`](STH_ferengi_mechanics.104.md)
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.105.md) (`STH_ferengi_mechanics.105`)
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`)
+- [`STH_ferengi_mechanics.104`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md) (`STH_ferengi_mechanics.105`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`)
 
 ## Option 2 of 2: Reject the loan.
 
@@ -389,7 +389,7 @@ Button text key: `STH_ferengi_mechanics.103.z`
 
 - ***Behind the scenes:***
   - **Target "ferengi alliance":**
-    - Trigger event [STH_ferengi_mechanics.107](STH_ferengi_mechanics.107.md)
+    - Trigger event [STH_ferengi_mechanics.107](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.107.md)
 
 ### AI weight
 
@@ -416,35 +416,35 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.107.md) (`STH_ferengi_mechanics.107`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.107.md) (`STH_ferengi_mechanics.107`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.102.md) (`STH_ferengi_mechanics.102`) - via option 1 "100", option 2 "250", option 3 "500", option 4 "1000"
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.102.md) (`STH_ferengi_mechanics.102`) - via option 1 "100", option 2 "250", option 3 "500", option 4 "1000"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [`STH_ferengi_mechanics.104`](STH_ferengi_mechanics.104.md) - from option 1
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.105.md) (`STH_ferengi_mechanics.105`) - from option 1
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`) - from option 1
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.107.md) (`STH_ferengi_mechanics.107`) - from option 2
+- [`STH_ferengi_mechanics.104`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.104.md) - from option 1
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.105.md) (`STH_ferengi_mechanics.105`) - from option 1
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`) - from option 1
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.107.md) (`STH_ferengi_mechanics.107`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 4.
+Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
-- depth 1: [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
-- depth 2: [Ferengi Commerce Authority](STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
-- depth 3: [Ferengi Commerce Authority](STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`)
-- depth 4: [Ferengi Loan Offer](STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`) <- **this event**
+- depth 0: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
+- depth 1: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
+- depth 2: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.100.md) (`STH_ferengi_mechanics.100`)
+- depth 3: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.106.md) (`STH_ferengi_mechanics.106`)
+- depth 4: [Ferengi Loan Offer](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.103.md) (`STH_ferengi_mechanics.103`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

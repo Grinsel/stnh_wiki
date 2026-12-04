@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_brightest_star.4`
-- **Listed in:** [Events > STH_brightest_star](groups/sth-brightest-star.md)
+- **Listed in:** [Events > STH_brightest_star](https://www.stnewhorizons.org/ai/events/groups/sth-brightest-star.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_brightest_star&selectedEvent=STH_brightest_star.4](https://www.stnewhorizons.org/events.html?namespace=STH_brightest_star&selectedEvent=STH_brightest_star.4)
 
 ## Properties
@@ -43,11 +43,11 @@ Button text key: `STH_brightest_star.4.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_brightest_star.10](STH_brightest_star.10.md) after 5 days
+  - Trigger event [STH_brightest_star.10](https://www.stnewhorizons.org/ai/events/STH_brightest_star.10.md) after 5 days
 
 ### Triggers events
 
-- [The Brightest Star](STH_brightest_star.10.md) (`STH_brightest_star.10`)
+- [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.10.md) (`STH_brightest_star.10`)
 
 ## Option 2 of 3: Leave him behind.
 
@@ -58,11 +58,11 @@ Button text key: `STH_brightest_star.4.b`
 - **The owner:**
   - Large Plus Fixed Society Reward: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_brightest_star.5](STH_brightest_star.5.md) after 5 days
+  - Trigger event [STH_brightest_star.5](https://www.stnewhorizons.org/ai/events/STH_brightest_star.5.md) after 5 days
 
 ### Triggers events
 
-- [The Brightest Star](STH_brightest_star.5.md) (`STH_brightest_star.5`)
+- [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.5.md) (`STH_brightest_star.5`)
 
 ## Option 3 of 3: Kill him!
 
@@ -80,45 +80,45 @@ The option is only shown if:
 - **The owner:**
   - Gain Energy Credits +200, Society Research +200
 - ***Behind the scenes:***
-  - Trigger event [STH_brightest_star.6](STH_brightest_star.6.md) after 5 days
+  - Trigger event [STH_brightest_star.6](https://www.stnewhorizons.org/ai/events/STH_brightest_star.6.md) after 5 days
 
 ### Triggers events
 
-- [The Brightest Star](STH_brightest_star.6.md) (`STH_brightest_star.6`)
+- [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.6.md) (`STH_brightest_star.6`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Brightest Star](STH_brightest_star.3.md) (`STH_brightest_star.3`) - via option 1 "Start the rescue mission."
+- [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.3.md) (`STH_brightest_star.3`) - via option 1 "Start the rescue mission."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Brightest Star](STH_brightest_star.5.md) (`STH_brightest_star.5`) - from option 2
-- [The Brightest Star](STH_brightest_star.6.md) (`STH_brightest_star.6`) - from option 3
-- [The Brightest Star](STH_brightest_star.10.md) (`STH_brightest_star.10`) - from option 1
+- [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.5.md) (`STH_brightest_star.5`) - from option 2
+- [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.6.md) (`STH_brightest_star.6`) - from option 3
+- [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.10.md) (`STH_brightest_star.10`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [The Brightest Star](STH_brightest_star.1.md) (`STH_brightest_star.1`); this event is at depth 2.
+Part of a chain of 12 events linked by triggering. Chain start: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.1.md) (`STH_brightest_star.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Brightest Star](STH_brightest_star.1.md) (`STH_brightest_star.1`)
-- depth 1: [The Brightest Star](STH_brightest_star.2.md) (`STH_brightest_star.2`)
-- depth 1: [The Brightest Star](STH_brightest_star.201.md) (`STH_brightest_star.201`)
-- depth 1: [The Brightest Star](STH_brightest_star.3.md) (`STH_brightest_star.3`)
-- depth 2: [The Brightest Star](STH_brightest_star.12.md) (`STH_brightest_star.12`)
-- depth 2: [The Brightest Star](STH_brightest_star.4.md) (`STH_brightest_star.4`) <- **this event**
-- depth 3: [The Brightest Star](STH_brightest_star.13.md) (`STH_brightest_star.13`)
-- depth 3: [The Brightest Star](STH_brightest_star.10.md) (`STH_brightest_star.10`)
-- depth 3: [The Brightest Star](STH_brightest_star.5.md) (`STH_brightest_star.5`)
-- depth 3: [The Brightest Star](STH_brightest_star.6.md) (`STH_brightest_star.6`)
-- depth 4: [The First Kelpien to enter service](STH_brightest_star.20.md) (`STH_brightest_star.20`)
-- depth 4: [The Brightest Star](STH_brightest_star.11.md) (`STH_brightest_star.11`)
+- depth 0: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.1.md) (`STH_brightest_star.1`)
+- depth 1: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.2.md) (`STH_brightest_star.2`)
+- depth 1: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.201.md) (`STH_brightest_star.201`)
+- depth 1: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.3.md) (`STH_brightest_star.3`)
+- depth 2: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.12.md) (`STH_brightest_star.12`)
+- depth 2: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.4.md) (`STH_brightest_star.4`) <- **this event**
+- depth 3: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.13.md) (`STH_brightest_star.13`)
+- depth 3: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.10.md) (`STH_brightest_star.10`)
+- depth 3: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.5.md) (`STH_brightest_star.5`)
+- depth 3: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.6.md) (`STH_brightest_star.6`)
+- depth 4: [The First Kelpien to enter service](https://www.stnewhorizons.org/ai/events/STH_brightest_star.20.md) (`STH_brightest_star.20`)
+- depth 4: [The Brightest Star](https://www.stnewhorizons.org/ai/events/STH_brightest_star.11.md) (`STH_brightest_star.11`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

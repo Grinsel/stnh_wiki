@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.28`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.28](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.28)
 
 ## Properties
@@ -128,17 +128,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`pirate.24`](pirate.24.md) - via its own effects (not a specific option)
+- [`pirate.24`](https://www.stnewhorizons.org/ai/events/pirate.24.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`pirate.24`](pirate.24.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`pirate.24`](https://www.stnewhorizons.org/ai/events/pirate.24.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`pirate.24`](pirate.24.md)
-- depth 1: [Pirate Station Raided](pirate.25.md) (`pirate.25`)
-- depth 1: [Rogue Jem'Hadar Station Destroyed](pirate.28.md) (`pirate.28`) <- **this event**
+- depth 0: [`pirate.24`](https://www.stnewhorizons.org/ai/events/pirate.24.md)
+- depth 1: [Pirate Station Raided](https://www.stnewhorizons.org/ai/events/pirate.25.md) (`pirate.25`)
+- depth 1: [Rogue Jem'Hadar Station Destroyed](https://www.stnewhorizons.org/ai/events/pirate.28.md) (`pirate.28`) <- **this event**
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

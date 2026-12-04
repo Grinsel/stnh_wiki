@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21657`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21657](https://www.stnewhorizons.org/tech.html?focus=tech_society_21657)
 
 ## Properties
@@ -26,13 +26,13 @@ The Risan practices combine spiritual, physical and mental techniques to ensure 
 
 All of these must be researched first:
 
-- [Guild of Entertainment Directors](tech_society_02420.md) (`tech_society_02420`)
+- [Guild of Entertainment Directors](https://www.stnewhorizons.org/ai/tech/tech_society_02420.md) (`tech_society_02420`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Cuisine](tech_society_galactic_433.md) (`tech_society_galactic_433`)
+- [Galactic Cuisine](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_433.md) (`tech_society_galactic_433`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

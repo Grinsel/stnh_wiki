@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `sword_of_kahless_1`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sword_of_kahless_1](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sword_of_kahless_1)
 
 ## Description
@@ -20,8 +20,8 @@ An abandoned base in our own system may hold the key to the location of the Swor
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [The Sword of Kahless](../events/STH_klingon_story.10.md) (`STH_klingon_story.10`) (difficulty 1, icon `sth_GFX_archaeology_klingon`)
-- Stage 2: event [The Sword of Kahless](../events/STH_klingon_story.11.md) (`STH_klingon_story.11`) (difficulty 1, icon `sth_GFX_archaeology_klingon`)
+- Stage 1: event [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.10.md) (`STH_klingon_story.10`) (difficulty 1, icon `sth_GFX_archaeology_klingon`)
+- Stage 2: event [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.11.md) (`STH_klingon_story.11`) (difficulty 1, icon `sth_GFX_archaeology_klingon`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -48,4 +48,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

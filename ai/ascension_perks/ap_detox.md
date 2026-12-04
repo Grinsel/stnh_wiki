@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_detox`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_detox](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_detox)
 
 ## Properties
@@ -32,7 +32,7 @@ Conditions for this perk to be shown at all (potential):
 
 Technologies that must be researched first:
 
-- [Climate Restoration](../tech/tech_climate_restoration.md) (`tech_climate_restoration`)
+- [Climate Restoration](https://www.stnewhorizons.org/ai/tech/tech_climate_restoration.md) (`tech_climate_restoration`)
 
 ## On enabled
 
@@ -52,8 +52,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Climate Restoration](../tech/tech_climate_restoration.md) (`tech_climate_restoration`) - in: requirements
+- [Climate Restoration](https://www.stnewhorizons.org/ai/tech/tech_climate_restoration.md) (`tech_climate_restoration`) - in: requirements
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

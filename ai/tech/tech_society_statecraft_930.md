@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_930`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_930](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_930)
 
 ## Properties
@@ -26,13 +26,13 @@ This palatial estate is not just a status symbol for our planetary governors, it
 
 All of these must be researched first:
 
-- [Interstellar Unification](tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
+- [Interstellar Unification](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Polity](tech_society_02223.md) (`tech_society_02223`)
+- [Polity](https://www.stnewhorizons.org/ai/tech/tech_society_02223.md) (`tech_society_02223`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Paradise Dome](../buildings/building_paradise_dome.md) (`building_paradise_dome`)
+- [Paradise Dome](https://www.stnewhorizons.org/ai/buildings/building_paradise_dome.md) (`building_paradise_dome`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

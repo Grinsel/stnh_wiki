@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `patrol_drone`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=patrol_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=patrol_drone)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -71,14 +71,14 @@ Buildings, districts and deposits whose modifiers add this job (`job_patrol_dron
 
 ### Buildings (7)
 
-- [Regional Node](../buildings/building_machine_capital_3.md) (`building_machine_capital_3`): +100 (planet modifier)
-- [Central Processor](../buildings/building_machine_capital_4.md) (`building_machine_capital_4`): +100 (planet modifier)
-- [Primary Nexus](../buildings/building_machine_capital_5.md) (`building_machine_capital_5`): +100 (planet modifier)
-- [Hive Equilibrium Depot](../buildings/building_police_hive_1.md) (`building_police_hive_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Hive Equilibrium Node](../buildings/building_police_hive_2.md) (`building_police_hive_2`): +300 (triggered planet modifier, only while its condition is met)
-- [Hive Equilibrium Segment](../buildings/building_police_hive_3.md) (`building_police_hive_3`): +400 (triggered planet modifier, only while its condition is met)
-- [Hive Equilibrium Complex](../buildings/building_police_hive_4.md) (`building_police_hive_4`): +500 (triggered planet modifier, only while its condition is met)
+- [Regional Node](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_3.md) (`building_machine_capital_3`): +100 (planet modifier)
+- [Central Processor](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_4.md) (`building_machine_capital_4`): +100 (planet modifier)
+- [Primary Nexus](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_5.md) (`building_machine_capital_5`): +100 (planet modifier)
+- [Hive Equilibrium Depot](https://www.stnewhorizons.org/ai/buildings/building_police_hive_1.md) (`building_police_hive_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Hive Equilibrium Node](https://www.stnewhorizons.org/ai/buildings/building_police_hive_2.md) (`building_police_hive_2`): +300 (triggered planet modifier, only while its condition is met)
+- [Hive Equilibrium Segment](https://www.stnewhorizons.org/ai/buildings/building_police_hive_3.md) (`building_police_hive_3`): +400 (triggered planet modifier, only while its condition is met)
+- [Hive Equilibrium Complex](https://www.stnewhorizons.org/ai/buildings/building_police_hive_4.md) (`building_police_hive_4`): +500 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

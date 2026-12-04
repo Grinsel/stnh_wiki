@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_KANG_DISRUPTOR_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_KANG_DISRUPTOR_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_KANG_DISRUPTOR_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Gravimetric Disruptor V: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Gravimetric Disruptor Battery](../tech/tech_physics_crescent-wave_207.md) (`tech_physics_crescent-wave_207`)
+- [Gravimetric Disruptor Battery](https://www.stnewhorizons.org/ai/tech/tech_physics_crescent-wave_207.md) (`tech_physics_crescent-wave_207`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Crescent-Wave Disruptor VI](SMALL_KANG_DISRUPTOR_6.md) (`SMALL_KANG_DISRUPTOR_6`)
-- **Upgraded from:** [Light Gravimetric Disruptor IV](SMALL_KANG_DISRUPTOR_4.md) (`SMALL_KANG_DISRUPTOR_4`)
+- **Upgrades to:** [Light Crescent-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_6.md) (`SMALL_KANG_DISRUPTOR_6`)
+- **Upgraded from:** [Light Gravimetric Disruptor IV](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_4.md) (`SMALL_KANG_DISRUPTOR_4`)
 
 ## Same component set (2)
 
 Other components in set `KANG_DISRUPTOR_5`:
 
-- [`LARGE_KANG_DISRUPTOR_5`](LARGE_KANG_DISRUPTOR_5.md) - Large
-- [Medium Gravimetric Disruptor V](MEDIUM_KANG_DISRUPTOR_5.md) (`MEDIUM_KANG_DISRUPTOR_5`) - Medium
+- [`LARGE_KANG_DISRUPTOR_5`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_5.md) - Large
+- [Medium Gravimetric Disruptor V](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_5.md) (`MEDIUM_KANG_DISRUPTOR_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

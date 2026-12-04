@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_tachyon_329`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_tachyon_329](https://www.stnewhorizons.org/tech.html?focus=tech_physics_tachyon_329)
 
 ## Properties
@@ -26,8 +26,8 @@ A burst-operated beam that delivers a devastating lance of damage. Unlike regula
 
 All of these must be researched first:
 
-- [Tertiary Subspace Manifold Extruder](tech_physics_02122.md) (`tech_physics_02122`)
-- [Tetryon Autocannon Grid](tech_physics_particles_867.md) (`tech_physics_particles_867`)
+- [Tertiary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_02122.md) (`tech_physics_02122`)
+- [Tetryon Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_867.md) (`tech_physics_particles_867`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Very Heavy Tachyon Lance](../components/EXTRA_LARGE_TURRET_TETRYON_5.md) (`EXTRA_LARGE_TURRET_TETRYON_5`)
+- [Very Heavy Tachyon Lance](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_TURRET_TETRYON_5.md) (`EXTRA_LARGE_TURRET_TETRYON_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

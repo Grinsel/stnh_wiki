@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1049`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1049](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1049)
 
 ## Properties
@@ -26,13 +26,13 @@ More advanced research patterns emerge as an insightful tool, offering a systema
 
 All of these must be researched first:
 
-- [Science Centre Complex](tech_society_science_455.md) (`tech_society_science_455`)
+- [Science Centre Complex](https://www.stnewhorizons.org/ai/tech/tech_society_science_455.md) (`tech_society_science_455`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Self-Aware Algorithm](tech_physics_20031.md) (`tech_physics_20031`)
+- [Self-Aware Algorithm](https://www.stnewhorizons.org/ai/tech/tech_physics_20031.md) (`tech_physics_20031`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_REVERSE_POLARON_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_REVERSE_POLARON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_REVERSE_POLARON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Polaron Beam: 34 Gigawatts
 
 Technologies required to use this component:
 
-- [Polaron Beam](../tech/tech_polaron_beam_1.md) (`tech_polaron_beam_1`)
+- [Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_polaron_beam_1.md) (`tech_polaron_beam_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Stabilized Polaron Emitter II](STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`)
-- **Upgrade path from here:** Mounted Polaron Beam -> [Mounted Stabilized Polaron Emitter II](STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`) -> [Mounted Stabilized Polaron Emitter III](STARBASE_PYLON_POLARON_3.md) (`STARBASE_PYLON_POLARON_3`) -> [Mounted Stabilized Polaron Emitter IV](STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
+- **Upgrades to:** [Mounted Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`)
+- **Upgrade path from here:** Mounted Polaron Beam -> [Mounted Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`) -> [Mounted Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_3.md) (`STARBASE_PYLON_POLARON_3`) -> [Mounted Stabilized Polaron Emitter IV](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

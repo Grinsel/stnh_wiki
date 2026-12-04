@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_crystalline_jewel.1`
-- **Listed in:** [Events > STH_crystalline_jewel](groups/sth-crystalline-jewel.md)
+- **Listed in:** [Events > STH_crystalline_jewel](https://www.stnewhorizons.org/ai/events/groups/sth-crystalline-jewel.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_crystalline_jewel&selectedEvent=STH_crystalline_jewel.1](https://www.stnewhorizons.org/events.html?namespace=STH_crystalline_jewel&selectedEvent=STH_crystalline_jewel.1)
 
 ## Properties
@@ -51,29 +51,29 @@ Button text key: `STH_crystalline_jewel.1.b`
 ### Effects
 
 - **The owner:**
-  - Trigger event [STH_crystalline_jewel.2](STH_crystalline_jewel.2.md) after 30 days (random delay up to 5 days)
+  - Trigger event [STH_crystalline_jewel.2](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.2.md) after 30 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Relic auction](STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`)
+- [Relic auction](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Relic auction](STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`) - from option 2
+- [Relic auction](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [A Crystalline jewel is found](STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [A Crystalline jewel is found](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A Crystalline jewel is found](STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`) <- **this event**
-- depth 1: [Relic auction](STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`)
-- depth 2: [The item draws significant interest](STH_crystalline_jewel.3.md) (`STH_crystalline_jewel.3`)
-- depth 2: [There is some interest for the item](STH_crystalline_jewel.4.md) (`STH_crystalline_jewel.4`)
-- depth 2: [The item doesn't seem to interest many buyers.](STH_crystalline_jewel.5.md) (`STH_crystalline_jewel.5`)
+- depth 0: [A Crystalline jewel is found](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.1.md) (`STH_crystalline_jewel.1`) <- **this event**
+- depth 1: [Relic auction](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.2.md) (`STH_crystalline_jewel.2`)
+- depth 2: [The item draws significant interest](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.3.md) (`STH_crystalline_jewel.3`)
+- depth 2: [There is some interest for the item](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.4.md) (`STH_crystalline_jewel.4`)
+- depth 2: [The item doesn't seem to interest many buyers.](https://www.stnewhorizons.org/ai/events/STH_crystalline_jewel.5.md) (`STH_crystalline_jewel.5`)
 
 ## Flags set by this event
 
@@ -81,4 +81,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

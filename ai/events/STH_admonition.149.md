@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.149`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.149](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.149)
 
 ## Properties
@@ -45,24 +45,24 @@ Button text key: `STH_admonition.149.a`
 - **Random Situation:**
   - **Where:**
     - Is Situation Type: Romulan Supernova
-  - Trigger event [STH_admonition.122](STH_admonition.122.md) after 5 days (random delay up to 2 days)
+  - Trigger event [STH_admonition.122](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) after 5 days (random delay up to 2 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Romulan Sun Supernova](STH_admonition.148.md) (`STH_admonition.148`) - via option 1 "So be it."
+- [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.148.md) (`STH_admonition.148`) - via option 1 "So be it."
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 3.
+Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`)
-- depth 1: [Romulan Sun Supernova](STH_admonition.109.md) (`STH_admonition.109`)
-- depth 2: [Romulan Sun Supernova](STH_admonition.148.md) (`STH_admonition.148`)
-- depth 3: [Children of Revenge](STH_admonition.149.md) (`STH_admonition.149`) <- **this event**
+- depth 0: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`)
+- depth 1: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.109.md) (`STH_admonition.109`)
+- depth 2: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.148.md) (`STH_admonition.148`)
+- depth 3: [Children of Revenge](https://www.stnewhorizons.org/ai/events/STH_admonition.149.md) (`STH_admonition.149`) <- **this event**
 
 ## Flags set by this event
 
@@ -70,4 +70,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_megacorp_rules_acquisition`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_megacorp_rules_acquisition](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_megacorp_rules_acquisition)
 
 ## Properties
@@ -29,14 +29,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Head of the FCA](../councilors/councilor_ferengi_fca.md) (`councilor_ferengi_fca`) - in: civic, requirements
+- [Head of the FCA](https://www.stnewhorizons.org/ai/councilors/councilor_ferengi_fca.md) (`councilor_ferengi_fca`) - in: civic, requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Ferengi Alliance](../empires/FerengiAlliance.md) (`FerengiAlliance`) - as civic
+- [Ferengi Alliance](https://www.stnewhorizons.org/ai/empires/FerengiAlliance.md) (`FerengiAlliance`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

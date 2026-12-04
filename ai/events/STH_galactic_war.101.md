@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.101`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.101](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.101)
 
 ## Properties
@@ -111,7 +111,7 @@ The option is only shown if:
   - **Where:**
     - The leader exists
     - Ship class is **Military Ship**
-  - Trigger event [STH_galactic_war.131](STH_galactic_war.131.md) after 30 days
+  - Trigger event [STH_galactic_war.131](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) after 30 days
 
 ### AI weight
 
@@ -121,29 +121,29 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_galactic_war.100`](STH_galactic_war.100.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.100`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.100.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`) - from option 3
+- [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 2.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [An audiance with the House of T'Kuvma](STH_galactic_war.101.md) (`STH_galactic_war.101`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [An audiance with the House of T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.101.md) (`STH_galactic_war.101`) <- **this event**
 
 ## Flags set by this event
 
@@ -151,4 +151,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

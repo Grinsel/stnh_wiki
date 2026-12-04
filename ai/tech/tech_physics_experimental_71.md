@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_experimental_71`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_experimental_71](https://www.stnewhorizons.org/tech.html?focus=tech_physics_experimental_71)
 
 ## Properties
@@ -26,14 +26,14 @@ Transwarp Drives are unique in that they tunnel through space instead of move th
 
 All of these must be researched first:
 
-- [Displacement Hub Spore Drive](tech_physics_field_manipulation_243.md) (`tech_physics_field_manipulation_243`)
-- [The Grand Experiment](tech_engineering_03515.md) (`tech_engineering_03515`)
+- [Displacement Hub Spore Drive](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_243.md) (`tech_physics_field_manipulation_243`)
+- [The Grand Experiment](https://www.stnewhorizons.org/ai/tech/tech_engineering_03515.md) (`tech_engineering_03515`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Experimental Quantum Slipstream Drive](tech_physics_01249.md) (`tech_physics_01249`)
+- [Experimental Quantum Slipstream Drive](https://www.stnewhorizons.org/ai/tech/tech_physics_01249.md) (`tech_physics_01249`)
 
 ## Effects (5)
 
@@ -41,11 +41,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +4% Shield Hit Points (`ship_shield_mult` = `0.04`; via component [Type-3 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_C.md) (`REQUIRED_WARP_Z_TRANSWARP_1_C`))
-- +9% Shield Hit Points (`ship_shield_mult` = `0.09`; via component [Type-9 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_I.md) (`REQUIRED_WARP_Z_TRANSWARP_1_I`))
-- +12% Shield Hit Points (`ship_shield_mult` = `0.12`; via component [Type-12 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_K.md) (`REQUIRED_WARP_Z_TRANSWARP_1_K`))
-- +14% Shield Hit Points (`ship_shield_mult` = `0.14`; via component [Type-14 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_L.md) (`REQUIRED_WARP_Z_TRANSWARP_1_L`))
-- +16% Shield Hit Points (`ship_shield_mult` = `0.16`; via component [Type-16 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_M.md) (`REQUIRED_WARP_Z_TRANSWARP_1_M`))
+- +4% Shield Hit Points (`ship_shield_mult` = `0.04`; via component [Type-3 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_C.md) (`REQUIRED_WARP_Z_TRANSWARP_1_C`))
+- +9% Shield Hit Points (`ship_shield_mult` = `0.09`; via component [Type-9 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_I.md) (`REQUIRED_WARP_Z_TRANSWARP_1_I`))
+- +12% Shield Hit Points (`ship_shield_mult` = `0.12`; via component [Type-12 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_K.md) (`REQUIRED_WARP_Z_TRANSWARP_1_K`))
+- +14% Shield Hit Points (`ship_shield_mult` = `0.14`; via component [Type-14 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_L.md) (`REQUIRED_WARP_Z_TRANSWARP_1_L`))
+- +16% Shield Hit Points (`ship_shield_mult` = `0.16`; via component [Type-16 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_M.md) (`REQUIRED_WARP_Z_TRANSWARP_1_M`))
 
 ## Unlocks
 
@@ -59,12 +59,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Type-3 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_C.md) (`REQUIRED_WARP_Z_TRANSWARP_1_C`)
-- [Type-9 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_I.md) (`REQUIRED_WARP_Z_TRANSWARP_1_I`)
-- [Type-12 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_K.md) (`REQUIRED_WARP_Z_TRANSWARP_1_K`)
-- [Type-14 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_L.md) (`REQUIRED_WARP_Z_TRANSWARP_1_L`)
-- [Type-16 Transwarp Drive](../components/REQUIRED_WARP_Z_TRANSWARP_1_M.md) (`REQUIRED_WARP_Z_TRANSWARP_1_M`)
+- [Type-3 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_C.md) (`REQUIRED_WARP_Z_TRANSWARP_1_C`)
+- [Type-9 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_I.md) (`REQUIRED_WARP_Z_TRANSWARP_1_I`)
+- [Type-12 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_K.md) (`REQUIRED_WARP_Z_TRANSWARP_1_K`)
+- [Type-14 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_L.md) (`REQUIRED_WARP_Z_TRANSWARP_1_L`)
+- [Type-16 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_M.md) (`REQUIRED_WARP_Z_TRANSWARP_1_M`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

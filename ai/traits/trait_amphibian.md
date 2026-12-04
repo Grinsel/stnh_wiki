@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_amphibian`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_amphibian](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_amphibian)
 
 ## Description
@@ -36,8 +36,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [Hydran Kingdom](../empires/HydranKingdom.md) (`HydranKingdom`) - species trait
+- [Hydran Kingdom](https://www.stnewhorizons.org/ai/empires/HydranKingdom.md) (`HydranKingdom`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

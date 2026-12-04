@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_moral_democracy`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_moral_democracy](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_moral_democracy)
 
 ## Properties
@@ -34,23 +34,23 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ## Empires starting with this (10)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Brunali Empire](../empires/BrunaliEmpire.md) (`BrunaliEmpire`) - as government
-- [Deltan Union](../empires/DeltanUnion.md) (`DeltanUnion`) - as government
-- [Denobulan Unity](../empires/DenobulanUnity.md) (`DenobulanUnity`) - as government
-- [Kraylor Sanctum](../empires/KraylorRepublic.md) (`KraylorRepublic`) - as government
-- [Morali States](../empires/MoraliStates.md) (`MoraliStates`) - as government
-- [Nyberrite Alliance](../empires/NyberriteAlliance.md) (`NyberriteAlliance`) - as government
-- [Rigellian Consortium](../empires/RigellianConsortium.md) (`RigellianConsortium`) - as government
-- [Talaxian Commonality](../empires/TalaxianEmpire.md) (`TalaxianEmpire`) - as government
-- [Trill Administration](../empires/TrillRepublic.md) (`TrillRepublic`) - as government
-- [Yaderan Union](../empires/YaderanRepublic.md) (`YaderanRepublic`) - as government
+- [Brunali Empire](https://www.stnewhorizons.org/ai/empires/BrunaliEmpire.md) (`BrunaliEmpire`) - as government
+- [Deltan Union](https://www.stnewhorizons.org/ai/empires/DeltanUnion.md) (`DeltanUnion`) - as government
+- [Denobulan Unity](https://www.stnewhorizons.org/ai/empires/DenobulanUnity.md) (`DenobulanUnity`) - as government
+- [Kraylor Sanctum](https://www.stnewhorizons.org/ai/empires/KraylorRepublic.md) (`KraylorRepublic`) - as government
+- [Morali States](https://www.stnewhorizons.org/ai/empires/MoraliStates.md) (`MoraliStates`) - as government
+- [Nyberrite Alliance](https://www.stnewhorizons.org/ai/empires/NyberriteAlliance.md) (`NyberriteAlliance`) - as government
+- [Rigellian Consortium](https://www.stnewhorizons.org/ai/empires/RigellianConsortium.md) (`RigellianConsortium`) - as government
+- [Talaxian Commonality](https://www.stnewhorizons.org/ai/empires/TalaxianEmpire.md) (`TalaxianEmpire`) - as government
+- [Trill Administration](https://www.stnewhorizons.org/ai/empires/TrillRepublic.md) (`TrillRepublic`) - as government
+- [Yaderan Union](https://www.stnewhorizons.org/ai/empires/YaderanRepublic.md) (`YaderanRepublic`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_early_warning`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_early_warning](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_early_warning)
 
 ## Properties
@@ -23,7 +23,7 @@ Sets up small sensor buoys across the system to increase the sensor range of thi
 
 Technologies that must be researched before this edict is available:
 
-- [Interstellar Unification](../tech/tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
+- [Interstellar Unification](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
 
 ## Resources
 
@@ -58,8 +58,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

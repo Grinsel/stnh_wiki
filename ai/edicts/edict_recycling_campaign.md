@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_recycling_campaign`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_recycling_campaign](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_recycling_campaign)
 
 ## Properties
@@ -21,7 +21,7 @@ The populace must be taught to limit wasteful consumption of resources. A public
 
 Technologies that must be researched before this edict is available:
 
-- [Barystatic Atmospheric Filter](../tech/tech_society_new_worlds_1122.md) (`tech_society_new_worlds_1122`)
+- [Barystatic Atmospheric Filter](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1122.md) (`tech_society_new_worlds_1122`)
 
 ## Resources
 
@@ -53,8 +53,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

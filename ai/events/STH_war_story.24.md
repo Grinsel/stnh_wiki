@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.24`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.24](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.24)
 
 ## Properties
@@ -40,44 +40,44 @@ Button text key: `STH_war_story.24.a`
 
 ### Effects
 
-- Trigger event [STH_war_story.25](STH_war_story.25.md)
+- Trigger event [STH_war_story.25](https://www.stnewhorizons.org/ai/events/STH_war_story.25.md)
 
 ### Triggers events
 
-- [Escape](STH_war_story.25.md) (`STH_war_story.25`)
+- [Escape](https://www.stnewhorizons.org/ai/events/STH_war_story.25.md) (`STH_war_story.25`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Power restored to the Drone](STH_war_story.21.md) (`STH_war_story.21`) - via option 1 "Understood."
+- [Power restored to the Drone](https://www.stnewhorizons.org/ai/events/STH_war_story.21.md) (`STH_war_story.21`) - via option 1 "Understood."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Escape](STH_war_story.25.md) (`STH_war_story.25`) - from option 1
+- [Escape](https://www.stnewhorizons.org/ai/events/STH_war_story.25.md) (`STH_war_story.25`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 13.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 13.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- depth 10: [`STH_babel.1`](STH_babel.1.md)
-- depth 11: [Drones destroyed](STH_war_story.26.md) (`STH_war_story.26`)
-- depth 12: [Escape](STH_war_story.25.md) (`STH_war_story.25`)
-- depth 13: [Captain freed](STH_war_story.24.md) (`STH_war_story.24`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [`STH_babel.1`](https://www.stnewhorizons.org/ai/events/STH_babel.1.md)
+- depth 11: [Drones destroyed](https://www.stnewhorizons.org/ai/events/STH_war_story.26.md) (`STH_war_story.26`)
+- depth 12: [Escape](https://www.stnewhorizons.org/ai/events/STH_war_story.25.md) (`STH_war_story.25`)
+- depth 13: [Captain freed](https://www.stnewhorizons.org/ai/events/STH_war_story.24.md) (`STH_war_story.24`) <- **this event**
 
 ## Flags set by this event
 
@@ -85,4 +85,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.55`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.55](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.55)
 
 ## Properties
@@ -50,18 +50,18 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`) - via option 3 "We must destroy it now."
+- [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`) - via option 3 "We must destroy it now."
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 3.
+Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`)
-- depth 1: [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`)
-- depth 2: [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`)
-- depth 3: [Borg Artifact destroyed](STH_admonition.55.md) (`STH_admonition.55`) <- **this event**
+- depth 0: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`)
+- depth 1: [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`)
+- depth 2: [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`)
+- depth 3: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.55.md) (`STH_admonition.55`) <- **this event**
 
 ## Flags set by this event
 
@@ -69,4 +69,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

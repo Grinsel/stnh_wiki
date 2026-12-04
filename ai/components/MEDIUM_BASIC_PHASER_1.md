@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BASIC_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Phaser Turret: 18 Megawatts
 
 Technologies required to use this component:
 
-- [Phasers](../tech/tech_phaser_1.md) (`tech_phaser_1`)
+- [Phasers](https://www.stnewhorizons.org/ai/tech/tech_phaser_1.md) (`tech_phaser_1`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Phaser II](MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`)
-- **Upgrade path from here:** Medium Phaser -> [Medium Phaser II](MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`) -> [Medium Phaser III](MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`) -> [Medium Coherent Phaser II](MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
+- **Upgrades to:** [Medium Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`)
+- **Upgrade path from here:** Medium Phaser -> [Medium Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`) -> [Medium Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`) -> [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
 
 ## Same component set (3)
 
 Other components in set `BASIC_PHASER_1`:
 
-- [Heavy Phaser](LARGE_BASIC_PHASER_1.md) (`LARGE_BASIC_PHASER_1`) - Large
-- [Light Phaser](SMALL_BASIC_PHASER_1.md) (`SMALL_BASIC_PHASER_1`) - Small
-- [Phaser Turret](POINT_DEFENCE_BASIC_PHASER_1.md) (`POINT_DEFENCE_BASIC_PHASER_1`) - Point Defence
+- [Heavy Phaser](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_1.md) (`LARGE_BASIC_PHASER_1`) - Large
+- [Light Phaser](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_PHASER_1.md) (`SMALL_BASIC_PHASER_1`) - Small
+- [Phaser Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BASIC_PHASER_1.md) (`POINT_DEFENCE_BASIC_PHASER_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

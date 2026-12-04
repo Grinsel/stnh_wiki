@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_naval_HQ_1_hirogen`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_HQ_1_hirogen](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_naval_HQ_1_hirogen)
 
 ## Properties
@@ -36,7 +36,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Administrator](../jobs/administrator.md) (`administrator`): +100 (planet modifier)
+- [Administrator](https://www.stnewhorizons.org/ai/jobs/administrator.md) (`administrator`): +100 (planet modifier)
 
 ## Modifiers
 
@@ -57,4 +57,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

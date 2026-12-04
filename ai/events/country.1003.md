@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1003`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1003](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1003)
 
 ## Properties
@@ -33,4 +33,4 @@ Button text key: `country.1003.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

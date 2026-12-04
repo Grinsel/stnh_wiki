@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.3023`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3023](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3023)
 
 ## Properties
@@ -53,19 +53,19 @@ Button text key: `STH_klingon_story.3023.a`
 
 Events that fire this event:
 
-- [Starfleet Aids us in Battle](STH_klingon_story.3021.md) (`STH_klingon_story.3021`) - via option 1 "Their help was valuable.", option 2 "They do not deserve too much praise."
+- [Starfleet Aids us in Battle](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.md) (`STH_klingon_story.3021`) - via option 1 "Their help was valuable.", option 2 "They do not deserve too much praise."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Attacking Force Defeated](STH_klingon_story.3020.md) (`STH_klingon_story.3020`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [Attacking Force Defeated](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.md) (`STH_klingon_story.3020`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Attacking Force Defeated](STH_klingon_story.3020.md) (`STH_klingon_story.3020`)
-- depth 1: [Starfleet Aids us in Battle](STH_klingon_story.3021.md) (`STH_klingon_story.3021`)
-- depth 1: [Starfleet defeats our ships](STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
-- depth 2: [Incoming Message from Qo'noS](STH_klingon_story.3023.md) (`STH_klingon_story.3023`) <- **this event**
+- depth 0: [Attacking Force Defeated](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3020.md) (`STH_klingon_story.3020`)
+- depth 1: [Starfleet Aids us in Battle](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3021.md) (`STH_klingon_story.3021`)
+- depth 1: [Starfleet defeats our ships](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3022.md) (`STH_klingon_story.3022`)
+- depth 2: [Incoming Message from Qo'noS](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3023.md) (`STH_klingon_story.3023`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

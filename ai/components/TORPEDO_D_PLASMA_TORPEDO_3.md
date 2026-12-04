@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_PLASMA_TORPEDO_3`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_3](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Plasma Torpedo III: 1110 IsotonsHeavy Polaron Beam: 9.7 Isotons
 
 Technologies required to use this component:
 
-- [Sheathed Plasma Torpedo](../tech/tech_engineering_rocketry_1690.md) (`tech_engineering_rocketry_1690`)
+- [Sheathed Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1690.md) (`tech_engineering_rocketry_1690`)
 
 ## Resources
 
@@ -47,8 +47,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Plasma Torpedo II](TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`)
+- **Upgraded from:** [Heavy Plasma Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_xenobotany_482`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_xenobotany_482](https://www.stnewhorizons.org/tech.html?focus=tech_society_xenobotany_482)
 
 ## Properties
@@ -26,15 +26,15 @@ By learning the bio-genetic properties of edible plants, we can increase our foo
 
 All of these must be researched first:
 
-- [Biodiversity Studies](tech_society_biodiversity_483.md) (`tech_society_biodiversity_483`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Biodiversity Studies](https://www.stnewhorizons.org/ai/tech/tech_society_biodiversity_483.md) (`tech_society_biodiversity_483`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Biomass Farm](tech_society_12549.md) (`tech_society_12549`)
-- [Nano-Vitality Crops](tech_society_nano-vitality_484.md) (`tech_society_nano-vitality_484`)
+- [Biomass Farm](https://www.stnewhorizons.org/ai/tech/tech_society_12549.md) (`tech_society_12549`)
+- [Nano-Vitality Crops](https://www.stnewhorizons.org/ai/tech/tech_society_nano-vitality_484.md) (`tech_society_nano-vitality_484`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

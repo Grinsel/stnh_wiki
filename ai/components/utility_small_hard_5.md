@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_small_hard_5`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_hard_5](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_hard_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Multi-Adaptive Shielding](../tech/tech_physics_multi-adaptive_92.md) (`tech_physics_multi-adaptive_92`)
+- [Multi-Adaptive Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_multi-adaptive_92.md) (`tech_physics_multi-adaptive_92`)
 
 ## Resources
 
@@ -52,8 +52,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Refractive Shields](utility_small_hard_4.md) (`utility_small_hard_4`)
+- **Upgraded from:** [Refractive Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_4.md) (`utility_small_hard_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

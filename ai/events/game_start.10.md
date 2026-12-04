@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `game_start.10`
-- **Listed in:** [Events > game_start](groups/game-start.md)
+- **Listed in:** [Events > game_start](https://www.stnewhorizons.org/ai/events/groups/game-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=game_start&selectedEvent=game_start.10](https://www.stnewhorizons.org/events.html?namespace=game_start&selectedEvent=game_start.10)
 
 ## Properties
@@ -44,4 +44,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

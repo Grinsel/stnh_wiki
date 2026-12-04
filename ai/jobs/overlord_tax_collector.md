@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_tax_collector`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_tax_collector](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_tax_collector)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +1, [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +1, [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Possible (pre-triggers)
 
@@ -62,8 +62,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_ta
 
 ### Buildings (1)
 
-- [Tax Collectors Office](../buildings/holding_tax_collectors.md) (`holding_tax_collectors`): +200 (planet modifier)
+- [Tax Collectors Office](https://www.stnewhorizons.org/ai/buildings/holding_tax_collectors.md) (`holding_tax_collectors`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

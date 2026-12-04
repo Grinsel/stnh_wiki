@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_augment.1`
-- **Listed in:** [Events > STH_augment](groups/sth-augment.md)
+- **Listed in:** [Events > STH_augment](https://www.stnewhorizons.org/ai/events/groups/sth-augment.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_augment&selectedEvent=STH_augment.1](https://www.stnewhorizons.org/events.html?namespace=STH_augment&selectedEvent=STH_augment.1)
 
 ## Properties
@@ -92,22 +92,22 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Augmented Realities](STH_federation_story.14.md) (`STH_federation_story.14`) - via its own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.14.md) (`STH_federation_story.14`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 6.
+Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`)
-- depth 1: [Augmented Realities](STH_federation_story.2.md) (`STH_federation_story.2`)
-- depth 2: [Augmented Realities](STH_federation_story.3.md) (`STH_federation_story.3`)
-- depth 3: [Augmented Realities](STH_federation_story.8.md) (`STH_federation_story.8`)
-- depth 4: [Augmented Realities](STH_federation_story.9.md) (`STH_federation_story.9`)
-- depth 5: [Augmented Realities](STH_federation_story.14.md) (`STH_federation_story.14`)
-- depth 6: [`STH_augment.1`](STH_augment.1.md) <- **this event**
+- depth 0: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`)
+- depth 1: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.2.md) (`STH_federation_story.2`)
+- depth 2: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.3.md) (`STH_federation_story.3`)
+- depth 3: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.8.md) (`STH_federation_story.8`)
+- depth 4: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.9.md) (`STH_federation_story.9`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.14.md) (`STH_federation_story.14`)
+- depth 6: [`STH_augment.1`](https://www.stnewhorizons.org/ai/events/STH_augment.1.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

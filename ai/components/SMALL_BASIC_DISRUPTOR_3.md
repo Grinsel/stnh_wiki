@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_BASIC_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BASIC_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BASIC_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Phased Disruptor Cannon III: 3.2 Gigawatts
 
 Technologies required to use this component:
 
-- [Enhanced Phase Disruptors](../tech/tech_physics_01758.md) (`tech_physics_01758`)
+- [Enhanced Phase Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_01758.md) (`tech_physics_01758`)
 
 ## Resources
 
@@ -48,16 +48,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Disruptor Barbette](SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`)
-- **Upgraded from:** [Light Phased Disruptor Cannon II](SMALL_BASIC_DISRUPTOR_2.md) (`SMALL_BASIC_DISRUPTOR_2`)
-- **Upgrade path from here:** Light Phased Disruptor Cannon III -> [Light Disruptor Barbette](SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`) -> [Light Disruptor Gatling](SMALL_BARRAGE_DISRUPTOR_3.md) (`SMALL_BARRAGE_DISRUPTOR_3`) -> [Light Disruptor Autocannon Grid](SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`)
+- **Upgrades to:** [Light Disruptor Barbette](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`)
+- **Upgraded from:** [Light Phased Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_DISRUPTOR_2.md) (`SMALL_BASIC_DISRUPTOR_2`)
+- **Upgrade path from here:** Light Phased Disruptor Cannon III -> [Light Disruptor Barbette](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`) -> [Light Disruptor Gatling](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_3.md) (`SMALL_BARRAGE_DISRUPTOR_3`) -> [Light Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`)
 
 ## Same component set (1)
 
 Other components in set `BASIC_DISRUPTOR_3`:
 
-- [Medium Phased Disruptor Cannon III](MEDIUM_BASIC_DISRUPTOR_3.md) (`MEDIUM_BASIC_DISRUPTOR_3`) - Medium
+- [Medium Phased Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_DISRUPTOR_3.md) (`MEDIUM_BASIC_DISRUPTOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

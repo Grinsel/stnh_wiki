@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.733`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.733](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.733)
 
 ## Properties
@@ -68,11 +68,11 @@ The option is only shown if:
 - Set country flag *"STH_relic_hunters_team_second_chance"*
 - ***Behind the scenes:***
   - Set variable *"STH_relic_hunters_team_detection"* = 15
-- Trigger event [STH_relic_hunters.721](STH_relic_hunters.721.md) after 3 days
+- Trigger event [STH_relic_hunters.721](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.md) after 3 days
 
 ### Triggers events
 
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](STH_relic_hunters.721.md) (`STH_relic_hunters.721`)
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.md) (`STH_relic_hunters.721`)
 
 ### Flags set
 
@@ -95,11 +95,11 @@ The option is only shown if:
 - Relic Hunters Cleanup: **yes**
 - **Target "STH relic hunters mark country":**
   - Apply opinion modifier *"opinion_relic_steal_attempt"* towards Target "STH relic hunters hiring country"
-  - Trigger event [STH_relic_hunters.7000](STH_relic_hunters.7000.md)
+  - Trigger event [STH_relic_hunters.7000](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md)
 
 ### Triggers events
 
-- [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
 
 ## Option 3 of 3: They may have recovered some of our technologies from the ship...
 
@@ -127,39 +127,39 @@ The option is only shown if:
   - **Gain monthly resources (scaled):**
     - Resource: Engineering Research
     - `value = 24`
-  - Trigger event [STH_relic_hunters.7000](STH_relic_hunters.7000.md)
+  - Trigger event [STH_relic_hunters.7000](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md)
 
 ### Triggers events
 
-- [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](STH_relic_hunters.724.md) (`STH_relic_hunters.724`) - via option 1 "This should be successful..."
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.724.md) (`STH_relic_hunters.724`) - via option 1 "This should be successful..."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](STH_relic_hunters.721.md) (`STH_relic_hunters.721`) - from option 1
-- [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`) - from option 2, option 3
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.md) (`STH_relic_hunters.721`) - from option 1
+- [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 7.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
-- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
-- depth 4: [Success!](STH_relic_hunters.704.md) (`STH_relic_hunters.704`)
-- depth 5: [Insertion Phase Successful!](STH_relic_hunters.719.md) (`STH_relic_hunters.719`)
-- depth 6: [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](STH_relic_hunters.721.md) (`STH_relic_hunters.721`)
-- depth 7: [Failure!](STH_relic_hunters.733.md) (`STH_relic_hunters.733`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- depth 4: [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.md) (`STH_relic_hunters.704`)
+- depth 5: [Insertion Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.md) (`STH_relic_hunters.719`)
+- depth 6: [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.md) (`STH_relic_hunters.721`)
+- depth 7: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.733.md) (`STH_relic_hunters.733`) <- **this event**
 
 ## Flags set by this event
 
@@ -167,4 +167,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

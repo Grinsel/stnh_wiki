@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.201`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.201](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.201)
 
 ## Properties
@@ -36,23 +36,23 @@ Button text key: `STH_relic_hunters.201.a`
 
 Events that fire this event:
 
-- [`STH_relic_hunters.200`](STH_relic_hunters.200.md) - via its own effects (not a specific option)
+- [`STH_relic_hunters.200`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.200.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_relic_hunters.200`](STH_relic_hunters.200.md); this event is at depth 1.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_relic_hunters.200`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.200.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relic_hunters.200`](STH_relic_hunters.200.md)
-- depth 1: [Reading Rules of Acquisition](STH_relic_hunters.201.md) (`STH_relic_hunters.201`) <- **this event**
-- depth 1: [Reading Rules of Acquisition](STH_relic_hunters.202.md) (`STH_relic_hunters.202`)
-- depth 1: [Reading Rules of Acquisition](STH_relic_hunters.203.md) (`STH_relic_hunters.203`)
-- depth 1: [Reading Rules of Acquisition](STH_relic_hunters.204.md) (`STH_relic_hunters.204`)
-- depth 1: [Reading Rules of Acquisition](STH_relic_hunters.205.md) (`STH_relic_hunters.205`)
-- depth 1: [Reading Rules of Acquisition](STH_relic_hunters.206.md) (`STH_relic_hunters.206`)
-- depth 1: [Reading Rules of Acquisition](STH_relic_hunters.207.md) (`STH_relic_hunters.207`)
+- depth 0: [`STH_relic_hunters.200`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.200.md)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.201.md) (`STH_relic_hunters.201`) <- **this event**
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.202.md) (`STH_relic_hunters.202`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.203.md) (`STH_relic_hunters.203`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.204.md) (`STH_relic_hunters.204`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.205.md) (`STH_relic_hunters.205`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.206.md) (`STH_relic_hunters.206`)
+- depth 1: [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.207.md) (`STH_relic_hunters.207`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

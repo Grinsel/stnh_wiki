@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_school_1_banea`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_1_banea](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_1_banea)
 
 ## Properties
@@ -24,18 +24,18 @@ Research Facility Combining theoretical knowledge with practical engineering wor
 
 All of these technologies must be researched before the building becomes available:
 
-- [Advanced Pedagogic Theory](../tech/tech_society_biology_1028.md) (`tech_society_biology_1028`)
+- [Advanced Pedagogic Theory](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1028.md) (`tech_society_biology_1028`)
 
 ## Upgrades To
 
-- [Banean Engineering Institute II](building_school_2_banea.md) (`building_school_2_banea`)
+- [Banean Engineering Institute II](https://www.stnewhorizons.org/ai/buildings/building_school_2_banea.md) (`building_school_2_banea`)
 
 ## Upgrade chain (4 levels)
 
-1. [Banean Engineering Institute I](building_school_1_banea.md) (`building_school_1_banea`) (this building)
-2. [Banean Engineering Institute II](building_school_2_banea.md) (`building_school_2_banea`)
-3. [Banean Engineering Institute III](building_school_3_banea.md) (`building_school_3_banea`)
-4. [Banean Engineering Institute IV](building_school_4_banea.md) (`building_school_4_banea`)
+1. [Banean Engineering Institute I](https://www.stnewhorizons.org/ai/buildings/building_school_1_banea.md) (`building_school_1_banea`) (this building)
+2. [Banean Engineering Institute II](https://www.stnewhorizons.org/ai/buildings/building_school_2_banea.md) (`building_school_2_banea`)
+3. [Banean Engineering Institute III](https://www.stnewhorizons.org/ai/buildings/building_school_3_banea.md) (`building_school_3_banea`)
+4. [Banean Engineering Institute IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_banea.md) (`building_school_4_banea`)
 
 ## Resources
 
@@ -51,15 +51,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Academic](../jobs/student.md) (`student`): +200 (planet modifier)
+- [Academic](https://www.stnewhorizons.org/ai/jobs/student.md) (`student`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 - **Modifies resources (1):**
-  - +3% Output of [Engineering Research](../resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, country modifier)
+  - +3% Output of [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -83,4 +83,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

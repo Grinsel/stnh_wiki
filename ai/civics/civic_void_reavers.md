@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_void_reavers`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_void_reavers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_void_reavers)
 
 ## Properties
@@ -75,14 +75,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (3)
 
-- [Barbaric Despoilers](civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Scorched World Heralds](civic_scorched_earth.md) (`civic_scorched_earth`) - in: requirements
+- [Barbaric Despoilers](https://www.stnewhorizons.org/ai/civics/civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Scorched World Heralds](https://www.stnewhorizons.org/ai/civics/civic_scorched_earth.md) (`civic_scorched_earth`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

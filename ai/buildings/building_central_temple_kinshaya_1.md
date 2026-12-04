@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_central_temple_kinshaya_1`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_central_temple_kinshaya_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_central_temple_kinshaya_1)
 
 ## Properties
@@ -23,18 +23,18 @@ Unity Building A central location in every gathering within the Holy Order, wher
 
 All of these technologies must be researched before the building becomes available:
 
-- [Bureau of Colonial Affairs](../tech/tech_society_12666.md) (`tech_society_12666`)
+- [Bureau of Colonial Affairs](https://www.stnewhorizons.org/ai/tech/tech_society_12666.md) (`tech_society_12666`)
 
 ## Upgrades To
 
-- [Shrine of the Holy Order](building_central_temple_kinshaya_2.md) (`building_central_temple_kinshaya_2`)
+- [Shrine of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_2.md) (`building_central_temple_kinshaya_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Altar of the Holy Order](building_central_temple_kinshaya_1.md) (`building_central_temple_kinshaya_1`) (this building)
-2. [Shrine of the Holy Order](building_central_temple_kinshaya_2.md) (`building_central_temple_kinshaya_2`)
-3. [Temple of the Holy Order](building_central_temple_kinshaya_3.md) (`building_central_temple_kinshaya_3`)
-4. [Ministry of the Holy Order](building_central_temple_kinshaya_4.md) (`building_central_temple_kinshaya_4`)
+1. [Altar of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_1.md) (`building_central_temple_kinshaya_1`) (this building)
+2. [Shrine of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_2.md) (`building_central_temple_kinshaya_2`)
+3. [Temple of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_3.md) (`building_central_temple_kinshaya_3`)
+4. [Ministry of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_4.md) (`building_central_temple_kinshaya_4`)
 
 ## Resources
 
@@ -53,14 +53,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Priest](../jobs/priest.md) (`priest`): +100 (planet modifier)
+- [Priest](https://www.stnewhorizons.org/ai/jobs/priest.md) (`priest`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -83,4 +83,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_GRAVIMETRIC_TORPEDO_4`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_GRAVIMETRIC_TORPEDO_4](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_GRAVIMETRIC_TORPEDO_4)
 
 ## Properties
@@ -32,7 +32,7 @@ Miniaturised Gravimetric-Maelstrom Torpedo: 90 Isotons
 
 Technologies required to use this component:
 
-- [Gravity-Maelstrom Torpedo](../tech/tech_engineering_rocketry_1611.md) (`tech_engineering_rocketry_1611`)
+- [Gravity-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1611.md) (`tech_engineering_rocketry_1611`)
 
 ## Resources
 
@@ -50,8 +50,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Miniaturised Gravimetric-Shear Torpedo](TORPEDO_A_GRAVIMETRIC_TORPEDO_3.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_3`)
+- **Upgraded from:** [Miniaturised Gravimetric-Shear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_GRAVIMETRIC_TORPEDO_3.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_orbital_assembly_complex`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_orbital_assembly_complex](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_orbital_assembly_complex)
 
 ## Properties
@@ -43,8 +43,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2, [Minerals](../resources/minerals.md) (`minerals`) -10
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -10
 
 ## Modifiers
 
@@ -65,4 +65,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

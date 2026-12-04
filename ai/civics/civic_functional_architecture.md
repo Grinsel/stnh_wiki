@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_functional_architecture`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_functional_architecture](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_functional_architecture)
 
 ## Properties
@@ -46,16 +46,16 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Empires starting with this (3)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Benzarian Commonwealth](../empires/BenzarianCommonwealth.md) (`BenzarianCommonwealth`) - as civic
-- [Borg Collective](../empires/BorgCollective.md) (`BorgCollective`) - as civic
-- [Turei Commonwealth](../empires/TureiCommonwealth.md) (`TureiCommonwealth`) - as civic
+- [Benzarian Commonwealth](https://www.stnewhorizons.org/ai/empires/BenzarianCommonwealth.md) (`BenzarianCommonwealth`) - as civic
+- [Borg Collective](https://www.stnewhorizons.org/ai/empires/BorgCollective.md) (`BorgCollective`) - as civic
+- [Turei Commonwealth](https://www.stnewhorizons.org/ai/empires/TureiCommonwealth.md) (`TureiCommonwealth`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

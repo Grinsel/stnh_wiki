@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_foundry_machine_2`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_machine_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_machine_2)
 
 ## Properties
@@ -24,21 +24,21 @@ Manufacturing Building Forges capable of producing temperatures in excess of a m
 
 All of these technologies must be researched before the building becomes available:
 
-- [Dynamic Infrastructure](../tech/tech_engineering_13045.md) (`tech_engineering_13045`)
+- [Dynamic Infrastructure](https://www.stnewhorizons.org/ai/tech/tech_engineering_13045.md) (`tech_engineering_13045`)
 
 ## Upgrades To
 
-- [Alloy Forge Complex](building_foundry_machine_3.md) (`building_foundry_machine_3`)
+- [Alloy Forge Complex](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_3.md) (`building_foundry_machine_3`)
 
 ## Upgraded from
 
-- [Alloy Foundries](building_foundry_machine_1.md) (`building_foundry_machine_1`)
+- [Alloy Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_1.md) (`building_foundry_machine_1`)
 
 ## Upgrade chain (3 levels)
 
-1. [Alloy Foundries](building_foundry_machine_1.md) (`building_foundry_machine_1`)
-2. [Alloy Mega-Forges](building_foundry_machine_2.md) (`building_foundry_machine_2`) (this building)
-3. [Alloy Forge Complex](building_foundry_machine_3.md) (`building_foundry_machine_3`)
+1. [Alloy Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_1.md) (`building_foundry_machine_1`)
+2. [Alloy Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_2.md) (`building_foundry_machine_2`) (this building)
+3. [Alloy Forge Complex](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_3.md) (`building_foundry_machine_3`)
 
 ## Resources
 
@@ -52,7 +52,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Fabricator](../jobs/fabricator.md) (`fabricator`): +200 (planet modifier)
+- [Fabricator](https://www.stnewhorizons.org/ai/jobs/fabricator.md) (`fabricator`): +200 (planet modifier)
 
 ## Modifiers
 
@@ -77,4 +77,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

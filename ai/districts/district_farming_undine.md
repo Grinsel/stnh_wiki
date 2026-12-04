@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_farming_undine`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming_undine](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming_undine)
 
 ## Properties
@@ -40,17 +40,17 @@ Cost to build, upkeep and production:
 
 Job slots this district adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Biomass Gatherer](../jobs/farmer_undine.md) (`farmer_undine`): +200 (triggered planet modifier, only while its condition is met)
+- [Biomass Gatherer](https://www.stnewhorizons.org/ai/jobs/farmer_undine.md) (`farmer_undine`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 - **Modifies resources (2):**
-  - +5% Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
-  - +5% Output of [Trained Officers](../resources/sr_crew.md) (`sr_crew`) (`planet_jobs_sr_crew_produces_mult`, planet modifier)
+  - +5% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
+  - +5% Output of [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) (`planet_jobs_sr_crew_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -77,4 +77,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

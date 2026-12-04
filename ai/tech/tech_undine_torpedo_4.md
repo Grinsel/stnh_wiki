@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_torpedo_4`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_torpedo_4](https://www.stnewhorizons.org/tech.html?focus=tech_undine_torpedo_4)
 
 ## Properties
@@ -26,13 +26,13 @@ Offsetting the phase modulation of the Bio Mass generates mltiple instabilities 
 
 All of these must be researched first:
 
-- [High Density Bio Torpedo](tech_undine_torpedo_3.md) (`tech_undine_torpedo_3`)
+- [High Density Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_3.md) (`tech_undine_torpedo_3`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multi-Phased Bio Torpedo](tech_undine_torpedo_5.md) (`tech_undine_torpedo_5`)
+- [Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_5.md) (`tech_undine_torpedo_5`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised InterPhased Bio Torpedo](../components/TORPEDO_A_UNDINE_TORPEDO_4.md) (`TORPEDO_A_UNDINE_TORPEDO_4`)
-- [Light InterPhased Bio Torpedo](../components/TORPEDO_B_UNDINE_TORPEDO_4.md) (`TORPEDO_B_UNDINE_TORPEDO_4`)
-- [Medium InterPhased Bio Torpedo](../components/TORPEDO_C_UNDINE_TORPEDO_4.md) (`TORPEDO_C_UNDINE_TORPEDO_4`)
-- [Heavy InterPhased Bio Torpedo](../components/TORPEDO_D_UNDINE_TORPEDO_4.md) (`TORPEDO_D_UNDINE_TORPEDO_4`)
-- [Very Heavy Interphased Bio Torpedo](../components/TORPEDO_E_UNDINE_TORPEDO_4.md) (`TORPEDO_E_UNDINE_TORPEDO_4`)
+- [Miniaturised InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_UNDINE_TORPEDO_4.md) (`TORPEDO_A_UNDINE_TORPEDO_4`)
+- [Light InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_4.md) (`TORPEDO_B_UNDINE_TORPEDO_4`)
+- [Medium InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_UNDINE_TORPEDO_4.md) (`TORPEDO_C_UNDINE_TORPEDO_4`)
+- [Heavy InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_UNDINE_TORPEDO_4.md) (`TORPEDO_D_UNDINE_TORPEDO_4`)
+- [Very Heavy Interphased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_UNDINE_TORPEDO_4.md) (`TORPEDO_E_UNDINE_TORPEDO_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

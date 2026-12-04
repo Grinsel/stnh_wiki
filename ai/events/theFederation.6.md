@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.6`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.6](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.6)
 
 ## Properties
@@ -176,7 +176,7 @@ The option is only shown if:
     - Wrath Of Khan Era: **yes**
   - **Then do:**
     - Set country flag *"starfleet_tmp"*
-- Trigger event [STH_fix.192](STH_fix.192.md) after 3 days
+- Trigger event [STH_fix.192](https://www.stnewhorizons.org/ai/events/STH_fix.192.md) after 3 days
 
 ### AI weight
 
@@ -186,7 +186,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_fix.192`](STH_fix.192.md)
+- [`STH_fix.192`](https://www.stnewhorizons.org/ai/events/STH_fix.192.md)
 
 ### Flags set
 
@@ -196,49 +196,49 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Executed after the player has picked an option (whichever it is):
 
-- Trigger event [sth_q_events.6000](sth_q_events.6000.md) after 3 days
+- Trigger event [sth_q_events.6000](https://www.stnewhorizons.org/ai/events/sth_q_events.6000.md) after 3 days
 
 ## Triggered By (4)
 
 Events that fire this event:
 
-- [The United Federation of Planets](theFederation.5.md) (`theFederation.5`) - via option 1 "The birth of a federation."
-- [The United Federation of Planets](theFederation.9.md) (`theFederation.9`) - via option 1 "The birth of a federation."
-- [The United Federation of Planets](theFederation.10.md) (`theFederation.10`) - via option 1 "The birth of a federation."
-- [The United Federation of Planets](theFederation.11.md) (`theFederation.11`) - via option 1 "The birth of a federation."
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.5.md) (`theFederation.5`) - via option 1 "The birth of a federation."
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.9.md) (`theFederation.9`) - via option 1 "The birth of a federation."
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.10.md) (`theFederation.10`) - via option 1 "The birth of a federation."
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.11.md) (`theFederation.11`) - via option 1 "The birth of a federation."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_fix.192`](STH_fix.192.md) - from option 3
-- [Federation? Whoop-ti-doo!](sth_q_events.6000.md) (`sth_q_events.6000`) - from the event's own effects (not a specific option)
+- [`STH_fix.192`](https://www.stnewhorizons.org/ai/events/STH_fix.192.md) - from option 3
+- [Federation? Whoop-ti-doo!](https://www.stnewhorizons.org/ai/events/sth_q_events.6000.md) (`sth_q_events.6000`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 18.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 18.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- depth 10: [An invitation to join the peace summit at Babel One](STH_babel.11.md) (`STH_babel.11`)
-- depth 11: [`STH_babel.30`](STH_babel.30.md)
-- depth 12: [`STH_babel.31`](STH_babel.31.md)
-- depth 13: [`STH_babel.32`](STH_babel.32.md)
-- depth 14: [The Coalition of Planets Formed](STH_babel.13.md) (`STH_babel.13`)
-- depth 15: [The United Federation of Planets](theFederation.1.md) (`theFederation.1`)
-- depth 16: [`theFederation.1004`](theFederation.1004.md)
-- depth 17: [The United Federation of Planets](theFederation.10.md) (`theFederation.10`)
-- depth 18: [The United Federation of Planets](theFederation.6.md) (`theFederation.6`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [An invitation to join the peace summit at Babel One](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) (`STH_babel.11`)
+- depth 11: [`STH_babel.30`](https://www.stnewhorizons.org/ai/events/STH_babel.30.md)
+- depth 12: [`STH_babel.31`](https://www.stnewhorizons.org/ai/events/STH_babel.31.md)
+- depth 13: [`STH_babel.32`](https://www.stnewhorizons.org/ai/events/STH_babel.32.md)
+- depth 14: [The Coalition of Planets Formed](https://www.stnewhorizons.org/ai/events/STH_babel.13.md) (`STH_babel.13`)
+- depth 15: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1.md) (`theFederation.1`)
+- depth 16: [`theFederation.1004`](https://www.stnewhorizons.org/ai/events/theFederation.1004.md)
+- depth 17: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.10.md) (`theFederation.10`)
+- depth 18: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.6.md) (`theFederation.6`) <- **this event**
 
 ## Flags set by this event
 
@@ -246,4 +246,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

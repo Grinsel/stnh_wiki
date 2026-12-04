@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_order_of_basai`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_order_of_basai](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_order_of_basai)
 
 ## Description
@@ -56,4 +56,4 @@ Description: The Order of Basai is the name given to the master poets and storyt
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

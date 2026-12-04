@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `hunting_grounds_3`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=hunting_grounds_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=hunting_grounds_3)
 
 ## Properties
@@ -24,17 +24,17 @@ A vast expanse supporting planetary hunting parties on a massive scale. Stocked 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Hypercomms Forums](../tech/tech_hypercomms_forum.md) (`tech_hypercomms_forum`)
+- [Hypercomms Forums](https://www.stnewhorizons.org/ai/tech/tech_hypercomms_forum.md) (`tech_hypercomms_forum`)
 
 ## Upgraded from
 
-- [Hunting Expanse](hunting_grounds_2.md) (`hunting_grounds_2`)
+- [Hunting Expanse](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_2.md) (`hunting_grounds_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Hunting Grounds](hunting_grounds.md) (`hunting_grounds`)
-2. [Hunting Expanse](hunting_grounds_2.md) (`hunting_grounds_2`)
-3. [Hunting Nexus](hunting_grounds_3.md) (`hunting_grounds_3`) (this building)
+1. [Hunting Grounds](https://www.stnewhorizons.org/ai/buildings/hunting_grounds.md) (`hunting_grounds`)
+2. [Hunting Expanse](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_2.md) (`hunting_grounds_2`)
+3. [Hunting Nexus](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_3.md) (`hunting_grounds_3`) (this building)
 
 ## Resources
 
@@ -50,7 +50,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -8
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -8
 
 ## Allow
 
@@ -60,4 +60,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

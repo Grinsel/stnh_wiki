@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `founder_infiltrator`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=founder_infiltrator](https://www.stnewhorizons.org/economy.html?tab=jobs&select=founder_infiltrator)
 
 ## Info
@@ -55,8 +55,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_founder_inf
 
 ### Buildings (1)
 
-- [Dominion Security Division](../buildings/building_secret_1_dominion.md) (`building_secret_1_dominion`): +500 (triggered planet modifier, only while its condition is met)
+- [Dominion Security Division](https://www.stnewhorizons.org/ai/buildings/building_secret_1_dominion.md) (`building_secret_1_dominion`): +500 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

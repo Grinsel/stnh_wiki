@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tribbles.27`
-- **Listed in:** [Events > STH_tribbles](groups/sth-tribbles.md)
+- **Listed in:** [Events > STH_tribbles](https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.27](https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.27)
 
 ## Properties
@@ -51,34 +51,34 @@ Button text key: `STH_tribbles.27.a`
   - Gain trait: **The Evil Tribble**
   - -100 Add Experience
 - ***Behind the scenes:***
-  - Trigger event [STH_tribbles.28](STH_tribbles.28.md) after 900 days (random delay up to 50 days)
+  - Trigger event [STH_tribbles.28](https://www.stnewhorizons.org/ai/events/STH_tribbles.28.md) after 900 days (random delay up to 50 days)
 
 ### Triggers events
 
-- [Death by Tribble](STH_tribbles.28.md) (`STH_tribbles.28`)
+- [Death by Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.28.md) (`STH_tribbles.28`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Tribbles loose on \[kdf_tribble_ship.GetName\]](STH_tribbles.26.md) (`STH_tribbles.26`) - via option 1 "The dishonour."
+- [Tribbles loose on \[kdf_tribble_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_tribbles.26.md) (`STH_tribbles.26`) - via option 1 "The dishonour."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Death by Tribble](STH_tribbles.28.md) (`STH_tribbles.28`) - from option 1
+- [Death by Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.28.md) (`STH_tribbles.28`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Tribbles loose on \[kdf_tribble_ship.GetName\]](STH_tribbles.26.md) (`STH_tribbles.26`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Tribbles loose on \[kdf_tribble_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_tribbles.26.md) (`STH_tribbles.26`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Tribbles loose on \[kdf_tribble_ship.GetName\]](STH_tribbles.26.md) (`STH_tribbles.26`)
-- depth 1: [The Klingon and the Tribble](STH_tribbles.27.md) (`STH_tribbles.27`) <- **this event**
-- depth 2: [Death by Tribble](STH_tribbles.28.md) (`STH_tribbles.28`)
+- depth 0: [Tribbles loose on \[kdf_tribble_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_tribbles.26.md) (`STH_tribbles.26`)
+- depth 1: [The Klingon and the Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.27.md) (`STH_tribbles.27`) <- **this event**
+- depth 2: [Death by Tribble](https://www.stnewhorizons.org/ai/events/STH_tribbles.28.md) (`STH_tribbles.28`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

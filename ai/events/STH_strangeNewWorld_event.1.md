@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_strangeNewWorld_event.1`
-- **Listed in:** [Events > STH_strangeNewWorld_event](groups/sth-strangenewworld-event.md)
+- **Listed in:** [Events > STH_strangeNewWorld_event](https://www.stnewhorizons.org/ai/events/groups/sth-strangenewworld-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.1)
 
 ## Properties
@@ -47,11 +47,11 @@ Button text key: `STH_strangeNewWorld_event.1.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_strangeNewWorld_event.2](STH_strangeNewWorld_event.2.md) after 2 days
+  - Trigger event [STH_strangeNewWorld_event.2](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.2.md) after 2 days
 
 ### Triggers events
 
-- [Strange New World](STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`)
 
 ## Option 2 of 2: Captain \[Root.GetLeaderName\] will return to the ship.
 
@@ -60,42 +60,42 @@ Button text key: `STH_strangeNewWorld_event.1.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_strangeNewWorld_event.3](STH_strangeNewWorld_event.3.md) after 2 days
+  - Trigger event [STH_strangeNewWorld_event.3](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.3.md) after 2 days
 
 ### Triggers events
 
-- [Strange New World](STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Strange New World](STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`) - from option 1
-- [Strange New World](STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`) - from option 2
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`) - from option 1
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`) (this event); this event is at depth 0.
+Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`) <- **this event**
-- depth 1: [Strange New World](STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`)
-- depth 1: [Strange New World](STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`)
-- depth 2: [Strange New World](STH_strangeNewWorld_event.4.md) (`STH_strangeNewWorld_event.4`)
-- depth 2: [Strange New World](STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`)
-- depth 2: [Strange New World](STH_strangeNewWorld_event.6.md) (`STH_strangeNewWorld_event.6`)
-- depth 2: [Strange New World](STH_strangeNewWorld_event.7.md) (`STH_strangeNewWorld_event.7`)
-- depth 3: [Strange New World](STH_strangeNewWorld_event.8.md) (`STH_strangeNewWorld_event.8`)
-- depth 3: [Strange New World](STH_strangeNewWorld_event.9.md) (`STH_strangeNewWorld_event.9`)
-- depth 4: [Strange New World](STH_strangeNewWorld_event.10.md) (`STH_strangeNewWorld_event.10`)
-- depth 4: [Strange New World](STH_strangeNewWorld_event.11.md) (`STH_strangeNewWorld_event.11`)
-- depth 4: [Strange New World](STH_strangeNewWorld_event.12.md) (`STH_strangeNewWorld_event.12`)
-- depth 4: [Strange New World](STH_strangeNewWorld_event.13.md) (`STH_strangeNewWorld_event.13`)
-- depth 4: [Strange New World](STH_strangeNewWorld_event.14.md) (`STH_strangeNewWorld_event.14`)
-- depth 4: [Strange New World](STH_strangeNewWorld_event.15.md) (`STH_strangeNewWorld_event.15`)
-- depth 4: [Strange New World](STH_strangeNewWorld_event.16.md) (`STH_strangeNewWorld_event.16`)
+- depth 0: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`) <- **this event**
+- depth 1: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`)
+- depth 1: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`)
+- depth 2: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.4.md) (`STH_strangeNewWorld_event.4`)
+- depth 2: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`)
+- depth 2: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.6.md) (`STH_strangeNewWorld_event.6`)
+- depth 2: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.7.md) (`STH_strangeNewWorld_event.7`)
+- depth 3: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.8.md) (`STH_strangeNewWorld_event.8`)
+- depth 3: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.9.md) (`STH_strangeNewWorld_event.9`)
+- depth 4: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.10.md) (`STH_strangeNewWorld_event.10`)
+- depth 4: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.11.md) (`STH_strangeNewWorld_event.11`)
+- depth 4: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.12.md) (`STH_strangeNewWorld_event.12`)
+- depth 4: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.13.md) (`STH_strangeNewWorld_event.13`)
+- depth 4: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.14.md) (`STH_strangeNewWorld_event.14`)
+- depth 4: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.15.md) (`STH_strangeNewWorld_event.15`)
+- depth 4: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.16.md) (`STH_strangeNewWorld_event.16`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

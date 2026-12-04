@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3096`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3096](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3096)
 
 ## Properties
@@ -42,17 +42,17 @@ Button text key: `anomaly.3096.a`
 
 Events that fire this event:
 
-- [The Ransomeers: Best Laid Plans](anomaly.3095.md) (`anomaly.3095`) - via option 1 "Open comms. The captives need to be ready."
+- [The Ransomeers: Best Laid Plans](https://www.stnewhorizons.org/ai/events/anomaly.3095.md) (`anomaly.3095`) - via option 1 "Open comms. The captives need to be ready."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Ransomeers: Best Laid Plans](anomaly.3095.md) (`anomaly.3095`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Ransomeers: Best Laid Plans](https://www.stnewhorizons.org/ai/events/anomaly.3095.md) (`anomaly.3095`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Ransomeers: Best Laid Plans](anomaly.3095.md) (`anomaly.3095`)
-- depth 1: [\[Root.GetSpeciesAdj\] Captives](anomaly.3096.md) (`anomaly.3096`) <- **this event**
+- depth 0: [The Ransomeers: Best Laid Plans](https://www.stnewhorizons.org/ai/events/anomaly.3095.md) (`anomaly.3095`)
+- depth 1: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3096.md) (`anomaly.3096`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

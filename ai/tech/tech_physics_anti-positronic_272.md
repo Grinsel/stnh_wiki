@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anti-positronic_272`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-positronic_272](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-positronic_272)
 
 ## Properties
@@ -26,14 +26,14 @@ A blaster is a type of ranged weapon that fires bolts of intense energy, often m
 
 All of these must be researched first:
 
-- [Positron Cannon](tech_physics_positron_270.md) (`tech_physics_positron_270`)
-- [Rapid Antimatter Breeder Chamber](tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
+- [Positron Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_positron_270.md) (`tech_physics_positron_270`)
+- [Rapid Antimatter Breeder Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Gluon Blaster Cannon](tech_physics_particles_717.md) (`tech_physics_particles_717`)
+- [Gluon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_717.md) (`tech_physics_particles_717`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Heavy Muon Cannon](../components/LARGE_POSITRON_CANNON_ANTI_2.md) (`LARGE_POSITRON_CANNON_ANTI_2`)
-- [Medium Muon Cannon](../components/MEDIUM_POSITRON_CANNON_ANTI_2.md) (`MEDIUM_POSITRON_CANNON_ANTI_2`)
+- [Heavy Muon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_2.md) (`LARGE_POSITRON_CANNON_ANTI_2`)
+- [Medium Muon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_2.md) (`MEDIUM_POSITRON_CANNON_ANTI_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

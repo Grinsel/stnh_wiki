@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.34`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.34](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.34)
 
 ## Properties
@@ -54,7 +54,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Is an Assimilator empire
     - Set country flag *"sth_nemesis_target_country"*
     - Remember this globally as target *"sth_nemesis_target_country"*
-    - Trigger event [STH_nemesis.35](STH_nemesis.35.md) after 1 days
+    - Trigger event [STH_nemesis.35](https://www.stnewhorizons.org/ai/events/STH_nemesis.35.md) after 1 days
 - **Otherwise, if:**
   - **For any neighboring country where:**
     - Is player-controlled
@@ -74,38 +74,38 @@ Executed as soon as the event fires, before the player picks an option:
         - Country flag *"romulan_star_empire"* is set
     - Set country flag *"sth_nemesis_target_country"*
     - Remember this globally as target *"sth_nemesis_target_country"*
-    - Trigger event [STH_nemesis.35](STH_nemesis.35.md) after 1 days
+    - Trigger event [STH_nemesis.35](https://www.stnewhorizons.org/ai/events/STH_nemesis.35.md) after 1 days
 - **Otherwise:**
-  - Trigger event [STH_nemesis.100](STH_nemesis.100.md) after 1 days
+  - Trigger event [STH_nemesis.100](https://www.stnewhorizons.org/ai/events/STH_nemesis.100.md) after 1 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_nemesis.33`](STH_nemesis.33.md) - via its own effects (not a specific option)
+- [`STH_nemesis.33`](https://www.stnewhorizons.org/ai/events/STH_nemesis.33.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Urgent Message from Romulus](STH_nemesis.35.md) (`STH_nemesis.35`) - from the event's own effects (not a specific option)
-- [Reman's battle for indepance](STH_nemesis.100.md) (`STH_nemesis.100`) - from the event's own effects (not a specific option)
+- [Urgent Message from Romulus](https://www.stnewhorizons.org/ai/events/STH_nemesis.35.md) (`STH_nemesis.35`) - from the event's own effects (not a specific option)
+- [Reman's battle for indepance](https://www.stnewhorizons.org/ai/events/STH_nemesis.100.md) (`STH_nemesis.100`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [Time to end the Reman threat](STH_nemesis.21.md) (`STH_nemesis.21`)
-- depth 6: [`STH_nemesis.22`](STH_nemesis.22.md)
-- depth 7: [Reman's battle for indepance](STH_nemesis.100.md) (`STH_nemesis.100`)
-- depth 8: [`STH_nemesis.34`](STH_nemesis.34.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [Time to end the Reman threat](https://www.stnewhorizons.org/ai/events/STH_nemesis.21.md) (`STH_nemesis.21`)
+- depth 6: [`STH_nemesis.22`](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md)
+- depth 7: [Reman's battle for indepance](https://www.stnewhorizons.org/ai/events/STH_nemesis.100.md) (`STH_nemesis.100`)
+- depth 8: [`STH_nemesis.34`](https://www.stnewhorizons.org/ai/events/STH_nemesis.34.md) <- **this event**
 
 ## Flags set by this event
 
@@ -113,4 +113,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

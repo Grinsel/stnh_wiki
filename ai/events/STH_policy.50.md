@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.50`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.50](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.50)
 
 ## Properties
@@ -105,11 +105,11 @@ The option is only shown if:
 - Set country flag *"policy_war_cooldown"* (360 days)
 - ***Behind the scenes:***
   - **Target "playerWar joiner 1":**
-    - Trigger event [STH_policy.51](STH_policy.51.md)
+    - Trigger event [STH_policy.51](https://www.stnewhorizons.org/ai/events/STH_policy.51.md)
 
 ### Triggers events
 
-- [War Support](STH_policy.51.md) (`STH_policy.51`)
+- [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.51.md) (`STH_policy.51`)
 
 ### Flags set
 
@@ -130,11 +130,11 @@ The option is only shown if:
 - Set country flag *"policy_war_cooldown"* (360 days)
 - ***Behind the scenes:***
   - **Target "playerWar joiner 2":**
-    - Trigger event [STH_policy.51](STH_policy.51.md)
+    - Trigger event [STH_policy.51](https://www.stnewhorizons.org/ai/events/STH_policy.51.md)
 
 ### Triggers events
 
-- [War Support](STH_policy.51.md) (`STH_policy.51`)
+- [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.51.md) (`STH_policy.51`)
 
 ### Flags set
 
@@ -155,11 +155,11 @@ The option is only shown if:
 - Set country flag *"policy_war_cooldown"* (360 days)
 - ***Behind the scenes:***
   - **Target "playerWar joiner 3":**
-    - Trigger event [STH_policy.51](STH_policy.51.md)
+    - Trigger event [STH_policy.51](https://www.stnewhorizons.org/ai/events/STH_policy.51.md)
 
 ### Triggers events
 
-- [War Support](STH_policy.51.md) (`STH_policy.51`)
+- [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.51.md) (`STH_policy.51`)
 
 ### Flags set
 
@@ -180,11 +180,11 @@ The option is only shown if:
 - Set country flag *"policy_war_cooldown"* (360 days)
 - ***Behind the scenes:***
   - **Target "playerWar joiner 4":**
-    - Trigger event [STH_policy.51](STH_policy.51.md)
+    - Trigger event [STH_policy.51](https://www.stnewhorizons.org/ai/events/STH_policy.51.md)
 
 ### Triggers events
 
-- [War Support](STH_policy.51.md) (`STH_policy.51`)
+- [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.51.md) (`STH_policy.51`)
 
 ### Flags set
 
@@ -204,31 +204,31 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - via option 5 "Request War Support."
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - via option 5 "Request War Support."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [War Support](STH_policy.51.md) (`STH_policy.51`) - from option 1, option 2, option 3, option 4
+- [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.51.md) (`STH_policy.51`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
-- depth 10: [War Support](STH_policy.50.md) (`STH_policy.50`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [War Support](https://www.stnewhorizons.org/ai/events/STH_policy.50.md) (`STH_policy.50`) <- **this event**
 
 ## Flags set by this event
 
@@ -236,4 +236,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

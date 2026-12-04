@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_flavour.3`
-- **Listed in:** [Events > STH_tellarite_flavour](groups/sth-tellarite-flavour.md)
+- **Listed in:** [Events > STH_tellarite_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.3](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_flavour&selectedEvent=STH_tellarite_flavour.3)
 
 ## Properties
@@ -57,18 +57,18 @@ Button text key: `STH_tellarite_flavour.3.a`
 
 Events that fire this event:
 
-- [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) - via option 1 "This will settle it!"
+- [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`) - via option 1 "This will settle it!"
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Debate](STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`)
-- depth 1: [`STH_tellarite_flavour.0`](STH_tellarite_flavour.0.md)
-- depth 1: [The Debate](STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
-- depth 1: [The Debate](STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`) <- **this event**
+- depth 0: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.1.md) (`STH_tellarite_flavour.1`)
+- depth 1: [`STH_tellarite_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.0.md)
+- depth 1: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.2.md) (`STH_tellarite_flavour.2`)
+- depth 1: [The Debate](https://www.stnewhorizons.org/ai/events/STH_tellarite_flavour.3.md) (`STH_tellarite_flavour.3`) <- **this event**
 
 ## Flags set by this event
 
@@ -76,4 +76,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

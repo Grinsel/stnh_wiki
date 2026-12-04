@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_REVERSE_POLARON_4`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_REVERSE_POLARON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_REVERSE_POLARON_4)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Neutronic Reverse-Polarity Beam](../tech/tech_physics_particles_806.md) (`tech_physics_particles_806`)
+- [Neutronic Reverse-Polarity Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_806.md) (`tech_physics_particles_806`)
 
 ## Resources
 
@@ -65,10 +65,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Polaron Beam](EXTRA_LARGE_REVERSE_POLARON_5.md) (`EXTRA_LARGE_REVERSE_POLARON_5`)
-- **Upgraded from:** [Very Heavy Polaron Beam III](EXTRA_LARGE_REVERSE_POLARON_3.md) (`EXTRA_LARGE_REVERSE_POLARON_3`)
-- **Upgrade path from here:** Very Heavy Polaron Beam IV -> [Very Heavy Polaron Beam](EXTRA_LARGE_REVERSE_POLARON_5.md) (`EXTRA_LARGE_REVERSE_POLARON_5`) -> [Very Heavy Neutronic Lance](EXTRA_LARGE_REVERSE_POLARON_6.md) (`EXTRA_LARGE_REVERSE_POLARON_6`)
+- **Upgrades to:** [Very Heavy Polaron Beam](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_5.md) (`EXTRA_LARGE_REVERSE_POLARON_5`)
+- **Upgraded from:** [Very Heavy Polaron Beam III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_3.md) (`EXTRA_LARGE_REVERSE_POLARON_3`)
+- **Upgrade path from here:** Very Heavy Polaron Beam IV -> [Very Heavy Polaron Beam](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_5.md) (`EXTRA_LARGE_REVERSE_POLARON_5`) -> [Very Heavy Neutronic Lance](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_6.md) (`EXTRA_LARGE_REVERSE_POLARON_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

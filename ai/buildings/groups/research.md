@@ -4,91 +4,91 @@
 
 Grouped by building category; sorted by name. Each line: name, ID, category, build time, number of required technologies.
 
-Up: [Buildings](../index.md) | [All areas](../../index.md)
+Up: [Buildings](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Advanced Storm Attraction Center](../building_advanced_storm_attraction_center.md) - `building_advanced_storm_attraction_center` - Research, build time 480
-- [Advanced Storm Repulsion Center](../building_advanced_storm_repellent_center.md) - `building_advanced_storm_repellent_center` - Research, build time 480
-- [Andorian Art Academy I](../building_school_1_andor.md) - `building_school_1_andor` - Research, build time 240, 1 tech prerequisite
-- [Andorian Art Academy II](../building_school_2_andor.md) - `building_school_2_andor` - Research, build time 360, 1 tech prerequisite
-- [Andorian Art Academy III](../building_school_3_andor.md) - `building_school_3_andor` - Research, build time 480, 1 tech prerequisite
-- [Andorian Art Academy IV](../building_school_4_andor.md) - `building_school_4_andor` - Research, build time 600, 1 tech prerequisite
-- [Astrometeorology Observatory](../building_astrometeorology_observation_center.md) - `building_astrometeorology_observation_center` - Research, build time 360
-- [Bajoran Central Archives](../building_galactic_institute_BAJ.md) - `building_galactic_institute_BAJ` - Research, build time 480, 1 tech prerequisite
-- [Banean Engineering Institute I](../building_school_1_banea.md) - `building_school_1_banea` - Research, build time 240, 1 tech prerequisite
-- [Banean Engineering Institute II](../building_school_2_banea.md) - `building_school_2_banea` - Research, build time 360, 1 tech prerequisite
-- [Banean Engineering Institute III](../building_school_3_banea.md) - `building_school_3_banea` - Research, build time 480, 1 tech prerequisite
-- [Banean Engineering Institute IV](../building_school_4_banea.md) - `building_school_4_banea` - Research, build time 600, 1 tech prerequisite
-- [Bio Lab](../building_lab_society_1.md) - `building_lab_society_1` - Research, build time 360, 1 tech prerequisite
-- [Biology Perfection Hive](../building_undine_society_1.md) - `building_undine_society_1` - Research, build time 360, 1 tech prerequisite
-- [Cardassian Science Ministry](../building_galactic_institute_CAR.md) - `building_galactic_institute_CAR` - Research, build time 480, 1 tech prerequisite
-- [Cetacean Operations Centre](../building_cetacean_centre_2.md) - `building_cetacean_centre_2` - Research, build time 240, 1 tech prerequisite
-- [Cetacean Research Centre](../building_cetacean_centre_1.md) - `building_cetacean_centre_1` - Research, build time 480, 1 tech prerequisite
-- [Circle of Science](../building_galactic_institute_VOT.md) - `building_galactic_institute_VOT` - Research, build time 480, 1 tech prerequisite
-- [Data Node](../building_research_lab_1.md) - `building_research_lab_1` - Research, build time 360, 1 tech prerequisite
-- [Daystrom Institute of Technology](../building_daystrom_institute.md) - `building_daystrom_institute` - Research, build time 360
-- [Denobulan Science Academy I](../building_school_1_denobulan.md) - `building_school_1_denobulan` - Research, build time 240, 1 tech prerequisite
-- [Denobulan Science Academy II](../building_school_2_denobulan.md) - `building_school_2_denobulan` - Research, build time 360, 1 tech prerequisite
-- [Denobulan Science Academy III](../building_school_3_denobulan.md) - `building_school_3_denobulan` - Research, build time 480, 1 tech prerequisite
-- [Denobulan Science Academy IV](../building_school_4_denobulan.md) - `building_school_4_denobulan` - Research, build time 600, 1 tech prerequisite
-- [Distributed Processing](../holding_distributed_processing.md) - `holding_distributed_processing` - Research, build time 480
-- [Engineering Advancement Hive](../building_undine_engineering_1.md) - `building_undine_engineering_1` - Research, build time 360, 1 tech prerequisite
-- [Experimental Crater](../holding_experimental_crater.md) - `holding_experimental_crater` - Research, build time 480
-- [Galactic Research Institute](../building_galactic_institute_1.md) - `building_galactic_institute_1` - Research, build time 480, 1 tech prerequisite
-- [Interdimensional Research Archive](../building_undine_research_lab_4.md) - `building_undine_research_lab_4` - Research, build time 720, 1 tech prerequisite
-- [Intergalactic Campus](../building_school_4.md) - `building_school_4` - Research, build time 720, 1 tech prerequisite
-- [Interstellar Data Storage Network](../building_research_lab_4.md) - `building_research_lab_4` - Research, build time 720, 1 tech prerequisite
-- [Interstellar University](../building_school_3.md) - `building_school_3` - Research, build time 600, 1 tech prerequisite
-- [Long-Term Data Archive](../building_research_lab_2.md) - `building_research_lab_2` - Research, build time 480, 1 tech prerequisite
-- [Luna Monitoring Base](../building_monitor_station.md) - `building_monitor_station` - Research, build time 360, 1 tech prerequisite
-- [Master Archive](../building_master_archive.md) - `building_master_archive` - Research, build time 480
-- [Materials Prototype Lab](../building_lab_engineering_1.md) - `building_lab_engineering_1` - Research, build time 360, 1 tech prerequisite
-- [Memory Alpha](../building_memory_alpha.md) - `building_memory_alpha` - Research, build time 360, 1 tech prerequisite
-- [Orion Institute of Cosmology I](../building_school_1_orion.md) - `building_school_1_orion` - Research, build time 240, 1 tech prerequisite
-- [Orion Institute of Cosmology II](../building_school_2_orion.md) - `building_school_2_orion` - Research, build time 360, 1 tech prerequisite
-- [Orion Institute of Cosmology III](../building_school_3_orion.md) - `building_school_3_orion` - Research, build time 480, 1 tech prerequisite
-- [Orion Institute of Cosmology IV](../building_school_4_orion.md) - `building_school_4_orion` - Research, build time 600, 1 tech prerequisite
-- [Physics Commune](../building_undine_physics_1.md) - `building_undine_physics_1` - Research, build time 360, 1 tech prerequisite
-- [Planetary College](../building_school_2.md) - `building_school_2` - Research, build time 480, 1 tech prerequisite
-- [Planetary Data Storage](../building_research_lab_3.md) - `building_research_lab_3` - Research, build time 600, 1 tech prerequisite
-- [Planetary Research Pool](../building_undine_research_lab_3.md) - `building_undine_research_lab_3` - Research, build time 600, 1 tech prerequisite
-- [Planetary Supercomputer](../building_supercomputer_1.md) - `building_supercomputer_1` - Research, build time 360, 1 tech prerequisite
-- [Radio Telescope Array](../building_pre_ftl_radio_telescope.md) - `building_pre_ftl_radio_telescope` - Research
-- [Regional Academy](../building_school_1.md) - `building_school_1` - Research, build time 360, 1 tech prerequisite
-- [Romulan Astrophysical Academy I](../building_school_1_rom.md) - `building_school_1_rom` - Research, build time 240, 1 tech prerequisite
-- [Romulan Astrophysical Academy II](../building_school_2_rom.md) - `building_school_2_rom` - Research, build time 360, 1 tech prerequisite
-- [Romulan Astrophysical Academy III](../building_school_3_rom.md) - `building_school_3_rom` - Research, build time 480, 1 tech prerequisite
-- [Romulan Astrophysical Academy IV](../building_school_4_rom.md) - `building_school_4_rom` - Research, build time 600, 1 tech prerequisite
-- [Romulan Ministry of Science](../building_galactic_institute_ROM.md) - `building_galactic_institute_ROM` - Research, build time 480, 1 tech prerequisite
-- [Satellite Campus](../holding_satellite_campus.md) - `holding_satellite_campus` - Research, build time 480
-- [Starfleet Academy Campus](../holding_satellite_campus_fed.md) - `holding_satellite_campus_fed` - Research, build time 480
-- [Starfleet Science Division](../holding_starfleet_science.md) - `holding_starfleet_science` - Research, build time 480
-- [Storm Attraction Center](../building_storm_attraction_center.md) - `building_storm_attraction_center` - Research, build time 360
-- [Storm Repulsion Center](../building_storm_repellent_center.md) - `building_storm_repellent_center` - Research, build time 360
-- [Supercollider](../building_lab_physics_1.md) - `building_lab_physics_1` - Research, build time 360, 1 tech prerequisite
-- [Temporal Communication Centre](../space_building_temporal_1.md) - `space_building_temporal_1` - Research, build time 3600, 1 tech prerequisite
-- [Temporal Defense Authority](../temporal_defense_agency_1.md) - `temporal_defense_agency_1` - Research, build time 360, 1 tech prerequisite
-- [Trill Science Ministry](../building_galactic_institute_TRI.md) - `building_galactic_institute_TRI` - Research, build time 480, 1 tech prerequisite
-- [Tycho Laboratories](../building_galactic_institute_earth.md) - `building_galactic_institute_earth` - Research, build time 480, 1 tech prerequisite
-- [Undine Research Archive](../building_undine_research_lab_2.md) - `building_undine_research_lab_2` - Research, build time 480, 1 tech prerequisite
-- [Undine Research Pool](../building_undine_research_lab_1.md) - `building_undine_research_lab_1` - Research, build time 360, 1 tech prerequisite
-- [University of Bajor I](../building_school_1_bajor.md) - `building_school_1_bajor` - Research, build time 240, 1 tech prerequisite
-- [University of Bajor II](../building_school_2_bajor.md) - `building_school_2_bajor` - Research, build time 360, 1 tech prerequisite
-- [University of Bajor III](../building_school_3_bajor.md) - `building_school_3_bajor` - Research, build time 480, 1 tech prerequisite
-- [University of Bajor IV](../building_school_4_bajor.md) - `building_school_4_bajor` - Research, build time 600, 1 tech prerequisite
-- [University of Betazed I](../building_school_1_betazed.md) - `building_school_1_betazed` - Research, build time 240, 1 tech prerequisite
-- [University of Betazed II](../building_school_2_betazed.md) - `building_school_2_betazed` - Research, build time 360, 1 tech prerequisite
-- [University of Betazed III](../building_school_3_betazed.md) - `building_school_3_betazed` - Research, build time 480, 1 tech prerequisite
-- [University of Betazed IV](../building_school_4_betazed.md) - `building_school_4_betazed` - Research, build time 600, 1 tech prerequisite
-- [University of Cambridge I](../building_school_1_earth.md) - `building_school_1_earth` - Research, build time 240, 1 tech prerequisite
-- [University of Cambridge II](../building_school_2_earth.md) - `building_school_2_earth` - Research, build time 360, 1 tech prerequisite
-- [University of Cambridge III](../building_school_3_earth.md) - `building_school_3_earth` - Research, build time 480, 1 tech prerequisite
-- [University of Cambridge IV](../building_school_4_earth.md) - `building_school_4_earth` - Research, build time 600, 1 tech prerequisite
-- [University of Culat I](../building_school_1_cardassia.md) - `building_school_1_cardassia` - Research, build time 240, 1 tech prerequisite
-- [University of Culat II](../building_school_2_cardassia.md) - `building_school_2_cardassia` - Research, build time 360, 1 tech prerequisite
-- [University of Culat III](../building_school_3_cardassia.md) - `building_school_3_cardassia` - Research, build time 480, 1 tech prerequisite
-- [University of Culat IV](../building_school_4_cardassia.md) - `building_school_4_cardassia` - Research, build time 600, 1 tech prerequisite
-- [Vulcan Science Academy I](../building_school_1_vulcan.md) - `building_school_1_vulcan` - Research, build time 240, 1 tech prerequisite
-- [Vulcan Science Academy II](../building_school_2_vulcan.md) - `building_school_2_vulcan` - Research, build time 360, 1 tech prerequisite
-- [Vulcan Science Academy III](../building_school_3_vulcan.md) - `building_school_3_vulcan` - Research, build time 480, 1 tech prerequisite
-- [Vulcan Science Academy IV](../building_school_4_vulcan.md) - `building_school_4_vulcan` - Research, build time 600, 1 tech prerequisite
-- [Vulcan Science Council](../building_galactic_institute_VUL.md) - `building_galactic_institute_VUL` - Research, build time 480, 1 tech prerequisite
+- [Advanced Storm Attraction Center](https://www.stnewhorizons.org/ai/buildings/building_advanced_storm_attraction_center.md) - `building_advanced_storm_attraction_center` - Research, build time 480
+- [Advanced Storm Repulsion Center](https://www.stnewhorizons.org/ai/buildings/building_advanced_storm_repellent_center.md) - `building_advanced_storm_repellent_center` - Research, build time 480
+- [Andorian Art Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_andor.md) - `building_school_1_andor` - Research, build time 240, 1 tech prerequisite
+- [Andorian Art Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_andor.md) - `building_school_2_andor` - Research, build time 360, 1 tech prerequisite
+- [Andorian Art Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_andor.md) - `building_school_3_andor` - Research, build time 480, 1 tech prerequisite
+- [Andorian Art Academy IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_andor.md) - `building_school_4_andor` - Research, build time 600, 1 tech prerequisite
+- [Astrometeorology Observatory](https://www.stnewhorizons.org/ai/buildings/building_astrometeorology_observation_center.md) - `building_astrometeorology_observation_center` - Research, build time 360
+- [Bajoran Central Archives](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_BAJ.md) - `building_galactic_institute_BAJ` - Research, build time 480, 1 tech prerequisite
+- [Banean Engineering Institute I](https://www.stnewhorizons.org/ai/buildings/building_school_1_banea.md) - `building_school_1_banea` - Research, build time 240, 1 tech prerequisite
+- [Banean Engineering Institute II](https://www.stnewhorizons.org/ai/buildings/building_school_2_banea.md) - `building_school_2_banea` - Research, build time 360, 1 tech prerequisite
+- [Banean Engineering Institute III](https://www.stnewhorizons.org/ai/buildings/building_school_3_banea.md) - `building_school_3_banea` - Research, build time 480, 1 tech prerequisite
+- [Banean Engineering Institute IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_banea.md) - `building_school_4_banea` - Research, build time 600, 1 tech prerequisite
+- [Bio Lab](https://www.stnewhorizons.org/ai/buildings/building_lab_society_1.md) - `building_lab_society_1` - Research, build time 360, 1 tech prerequisite
+- [Biology Perfection Hive](https://www.stnewhorizons.org/ai/buildings/building_undine_society_1.md) - `building_undine_society_1` - Research, build time 360, 1 tech prerequisite
+- [Cardassian Science Ministry](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_CAR.md) - `building_galactic_institute_CAR` - Research, build time 480, 1 tech prerequisite
+- [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) - `building_cetacean_centre_2` - Research, build time 240, 1 tech prerequisite
+- [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) - `building_cetacean_centre_1` - Research, build time 480, 1 tech prerequisite
+- [Circle of Science](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_VOT.md) - `building_galactic_institute_VOT` - Research, build time 480, 1 tech prerequisite
+- [Data Node](https://www.stnewhorizons.org/ai/buildings/building_research_lab_1.md) - `building_research_lab_1` - Research, build time 360, 1 tech prerequisite
+- [Daystrom Institute of Technology](https://www.stnewhorizons.org/ai/buildings/building_daystrom_institute.md) - `building_daystrom_institute` - Research, build time 360
+- [Denobulan Science Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_denobulan.md) - `building_school_1_denobulan` - Research, build time 240, 1 tech prerequisite
+- [Denobulan Science Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_denobulan.md) - `building_school_2_denobulan` - Research, build time 360, 1 tech prerequisite
+- [Denobulan Science Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_denobulan.md) - `building_school_3_denobulan` - Research, build time 480, 1 tech prerequisite
+- [Denobulan Science Academy IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_denobulan.md) - `building_school_4_denobulan` - Research, build time 600, 1 tech prerequisite
+- [Distributed Processing](https://www.stnewhorizons.org/ai/buildings/holding_distributed_processing.md) - `holding_distributed_processing` - Research, build time 480
+- [Engineering Advancement Hive](https://www.stnewhorizons.org/ai/buildings/building_undine_engineering_1.md) - `building_undine_engineering_1` - Research, build time 360, 1 tech prerequisite
+- [Experimental Crater](https://www.stnewhorizons.org/ai/buildings/holding_experimental_crater.md) - `holding_experimental_crater` - Research, build time 480
+- [Galactic Research Institute](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_1.md) - `building_galactic_institute_1` - Research, build time 480, 1 tech prerequisite
+- [Interdimensional Research Archive](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_4.md) - `building_undine_research_lab_4` - Research, build time 720, 1 tech prerequisite
+- [Intergalactic Campus](https://www.stnewhorizons.org/ai/buildings/building_school_4.md) - `building_school_4` - Research, build time 720, 1 tech prerequisite
+- [Interstellar Data Storage Network](https://www.stnewhorizons.org/ai/buildings/building_research_lab_4.md) - `building_research_lab_4` - Research, build time 720, 1 tech prerequisite
+- [Interstellar University](https://www.stnewhorizons.org/ai/buildings/building_school_3.md) - `building_school_3` - Research, build time 600, 1 tech prerequisite
+- [Long-Term Data Archive](https://www.stnewhorizons.org/ai/buildings/building_research_lab_2.md) - `building_research_lab_2` - Research, build time 480, 1 tech prerequisite
+- [Luna Monitoring Base](https://www.stnewhorizons.org/ai/buildings/building_monitor_station.md) - `building_monitor_station` - Research, build time 360, 1 tech prerequisite
+- [Master Archive](https://www.stnewhorizons.org/ai/buildings/building_master_archive.md) - `building_master_archive` - Research, build time 480
+- [Materials Prototype Lab](https://www.stnewhorizons.org/ai/buildings/building_lab_engineering_1.md) - `building_lab_engineering_1` - Research, build time 360, 1 tech prerequisite
+- [Memory Alpha](https://www.stnewhorizons.org/ai/buildings/building_memory_alpha.md) - `building_memory_alpha` - Research, build time 360, 1 tech prerequisite
+- [Orion Institute of Cosmology I](https://www.stnewhorizons.org/ai/buildings/building_school_1_orion.md) - `building_school_1_orion` - Research, build time 240, 1 tech prerequisite
+- [Orion Institute of Cosmology II](https://www.stnewhorizons.org/ai/buildings/building_school_2_orion.md) - `building_school_2_orion` - Research, build time 360, 1 tech prerequisite
+- [Orion Institute of Cosmology III](https://www.stnewhorizons.org/ai/buildings/building_school_3_orion.md) - `building_school_3_orion` - Research, build time 480, 1 tech prerequisite
+- [Orion Institute of Cosmology IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_orion.md) - `building_school_4_orion` - Research, build time 600, 1 tech prerequisite
+- [Physics Commune](https://www.stnewhorizons.org/ai/buildings/building_undine_physics_1.md) - `building_undine_physics_1` - Research, build time 360, 1 tech prerequisite
+- [Planetary College](https://www.stnewhorizons.org/ai/buildings/building_school_2.md) - `building_school_2` - Research, build time 480, 1 tech prerequisite
+- [Planetary Data Storage](https://www.stnewhorizons.org/ai/buildings/building_research_lab_3.md) - `building_research_lab_3` - Research, build time 600, 1 tech prerequisite
+- [Planetary Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_3.md) - `building_undine_research_lab_3` - Research, build time 600, 1 tech prerequisite
+- [Planetary Supercomputer](https://www.stnewhorizons.org/ai/buildings/building_supercomputer_1.md) - `building_supercomputer_1` - Research, build time 360, 1 tech prerequisite
+- [Radio Telescope Array](https://www.stnewhorizons.org/ai/buildings/building_pre_ftl_radio_telescope.md) - `building_pre_ftl_radio_telescope` - Research
+- [Regional Academy](https://www.stnewhorizons.org/ai/buildings/building_school_1.md) - `building_school_1` - Research, build time 360, 1 tech prerequisite
+- [Romulan Astrophysical Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_rom.md) - `building_school_1_rom` - Research, build time 240, 1 tech prerequisite
+- [Romulan Astrophysical Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_rom.md) - `building_school_2_rom` - Research, build time 360, 1 tech prerequisite
+- [Romulan Astrophysical Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_rom.md) - `building_school_3_rom` - Research, build time 480, 1 tech prerequisite
+- [Romulan Astrophysical Academy IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_rom.md) - `building_school_4_rom` - Research, build time 600, 1 tech prerequisite
+- [Romulan Ministry of Science](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_ROM.md) - `building_galactic_institute_ROM` - Research, build time 480, 1 tech prerequisite
+- [Satellite Campus](https://www.stnewhorizons.org/ai/buildings/holding_satellite_campus.md) - `holding_satellite_campus` - Research, build time 480
+- [Starfleet Academy Campus](https://www.stnewhorizons.org/ai/buildings/holding_satellite_campus_fed.md) - `holding_satellite_campus_fed` - Research, build time 480
+- [Starfleet Science Division](https://www.stnewhorizons.org/ai/buildings/holding_starfleet_science.md) - `holding_starfleet_science` - Research, build time 480
+- [Storm Attraction Center](https://www.stnewhorizons.org/ai/buildings/building_storm_attraction_center.md) - `building_storm_attraction_center` - Research, build time 360
+- [Storm Repulsion Center](https://www.stnewhorizons.org/ai/buildings/building_storm_repellent_center.md) - `building_storm_repellent_center` - Research, build time 360
+- [Supercollider](https://www.stnewhorizons.org/ai/buildings/building_lab_physics_1.md) - `building_lab_physics_1` - Research, build time 360, 1 tech prerequisite
+- [Temporal Communication Centre](https://www.stnewhorizons.org/ai/buildings/space_building_temporal_1.md) - `space_building_temporal_1` - Research, build time 3600, 1 tech prerequisite
+- [Temporal Defense Authority](https://www.stnewhorizons.org/ai/buildings/temporal_defense_agency_1.md) - `temporal_defense_agency_1` - Research, build time 360, 1 tech prerequisite
+- [Trill Science Ministry](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_TRI.md) - `building_galactic_institute_TRI` - Research, build time 480, 1 tech prerequisite
+- [Tycho Laboratories](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_earth.md) - `building_galactic_institute_earth` - Research, build time 480, 1 tech prerequisite
+- [Undine Research Archive](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_2.md) - `building_undine_research_lab_2` - Research, build time 480, 1 tech prerequisite
+- [Undine Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_1.md) - `building_undine_research_lab_1` - Research, build time 360, 1 tech prerequisite
+- [University of Bajor I](https://www.stnewhorizons.org/ai/buildings/building_school_1_bajor.md) - `building_school_1_bajor` - Research, build time 240, 1 tech prerequisite
+- [University of Bajor II](https://www.stnewhorizons.org/ai/buildings/building_school_2_bajor.md) - `building_school_2_bajor` - Research, build time 360, 1 tech prerequisite
+- [University of Bajor III](https://www.stnewhorizons.org/ai/buildings/building_school_3_bajor.md) - `building_school_3_bajor` - Research, build time 480, 1 tech prerequisite
+- [University of Bajor IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_bajor.md) - `building_school_4_bajor` - Research, build time 600, 1 tech prerequisite
+- [University of Betazed I](https://www.stnewhorizons.org/ai/buildings/building_school_1_betazed.md) - `building_school_1_betazed` - Research, build time 240, 1 tech prerequisite
+- [University of Betazed II](https://www.stnewhorizons.org/ai/buildings/building_school_2_betazed.md) - `building_school_2_betazed` - Research, build time 360, 1 tech prerequisite
+- [University of Betazed III](https://www.stnewhorizons.org/ai/buildings/building_school_3_betazed.md) - `building_school_3_betazed` - Research, build time 480, 1 tech prerequisite
+- [University of Betazed IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_betazed.md) - `building_school_4_betazed` - Research, build time 600, 1 tech prerequisite
+- [University of Cambridge I](https://www.stnewhorizons.org/ai/buildings/building_school_1_earth.md) - `building_school_1_earth` - Research, build time 240, 1 tech prerequisite
+- [University of Cambridge II](https://www.stnewhorizons.org/ai/buildings/building_school_2_earth.md) - `building_school_2_earth` - Research, build time 360, 1 tech prerequisite
+- [University of Cambridge III](https://www.stnewhorizons.org/ai/buildings/building_school_3_earth.md) - `building_school_3_earth` - Research, build time 480, 1 tech prerequisite
+- [University of Cambridge IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_earth.md) - `building_school_4_earth` - Research, build time 600, 1 tech prerequisite
+- [University of Culat I](https://www.stnewhorizons.org/ai/buildings/building_school_1_cardassia.md) - `building_school_1_cardassia` - Research, build time 240, 1 tech prerequisite
+- [University of Culat II](https://www.stnewhorizons.org/ai/buildings/building_school_2_cardassia.md) - `building_school_2_cardassia` - Research, build time 360, 1 tech prerequisite
+- [University of Culat III](https://www.stnewhorizons.org/ai/buildings/building_school_3_cardassia.md) - `building_school_3_cardassia` - Research, build time 480, 1 tech prerequisite
+- [University of Culat IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_cardassia.md) - `building_school_4_cardassia` - Research, build time 600, 1 tech prerequisite
+- [Vulcan Science Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_vulcan.md) - `building_school_1_vulcan` - Research, build time 240, 1 tech prerequisite
+- [Vulcan Science Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_vulcan.md) - `building_school_2_vulcan` - Research, build time 360, 1 tech prerequisite
+- [Vulcan Science Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_vulcan.md) - `building_school_3_vulcan` - Research, build time 480, 1 tech prerequisite
+- [Vulcan Science Academy IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_vulcan.md) - `building_school_4_vulcan` - Research, build time 600, 1 tech prerequisite
+- [Vulcan Science Council](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_VUL.md) - `building_galactic_institute_VUL` - Research, build time 480, 1 tech prerequisite

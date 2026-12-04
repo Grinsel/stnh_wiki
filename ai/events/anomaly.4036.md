@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4036`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4036](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4036)
 
 ## Properties
@@ -38,7 +38,7 @@ Executed as soon as the event fires, before the player picks an option:
     - Remove Point Of Interest: Anomaly.4035.Poi.1
   - **Randomly choose one of:**
     - **40:**
-      - Trigger event [anomaly.4037](anomaly.4037.md)
+      - Trigger event [anomaly.4037](https://www.stnewhorizons.org/ai/events/anomaly.4037.md)
       - **Pick a random system:**
         - **Where:**
           - Star flag *"some_system_2"* is set
@@ -59,7 +59,7 @@ Executed as soon as the event fires, before the player picks an option:
               - Event Chain: Star Power Chain
               - Counter: Systems Visited
       - **Then do:**
-        - Trigger event [anomaly_failure.4037](anomaly_failure.4037.md)
+        - Trigger event [anomaly_failure.4037](https://www.stnewhorizons.org/ai/events/anomaly_failure.4037.md)
       - **If the following is true:**
         - **The owner:**
           - **Not:** Country flag *"finished_star_power_chain"* is set
@@ -69,7 +69,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **Then do:**
         - **The owner:**
           - Set country flag *"finished_star_power_chain"*
-        - Trigger event [anomaly.4037](anomaly.4037.md)
+        - Trigger event [anomaly.4037](https://www.stnewhorizons.org/ai/events/anomaly.4037.md)
 - **If the following is true:**
   - **FROM:**
     - Star flag *"some_system_2"* is set
@@ -80,7 +80,7 @@ Executed as soon as the event fires, before the player picks an option:
     - Remove Point Of Interest: Anomaly.4035.Poi.2
   - **Randomly choose one of:**
     - **40:**
-      - Trigger event [anomaly.4037](anomaly.4037.md)
+      - Trigger event [anomaly.4037](https://www.stnewhorizons.org/ai/events/anomaly.4037.md)
       - **Pick a random system:**
         - **Where:**
           - Star flag *"some_system_1"* is set
@@ -101,7 +101,7 @@ Executed as soon as the event fires, before the player picks an option:
               - Event Chain: Star Power Chain
               - Counter: Systems Visited
       - **Then do:**
-        - Trigger event [anomaly_failure.4037](anomaly_failure.4037.md)
+        - Trigger event [anomaly_failure.4037](https://www.stnewhorizons.org/ai/events/anomaly_failure.4037.md)
       - **If the following is true:**
         - **The owner:**
           - **Not:** Country flag *"finished_star_power_chain"* is set
@@ -111,24 +111,24 @@ Executed as soon as the event fires, before the player picks an option:
       - **Then do:**
         - **The owner:**
           - Set country flag *"finished_star_power_chain"*
-        - Trigger event [anomaly.4037](anomaly.4037.md)
+        - Trigger event [anomaly.4037](https://www.stnewhorizons.org/ai/events/anomaly.4037.md)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Fire of the Furnace](anomaly.4037.md) (`anomaly.4037`) - from the event's own effects (not a specific option)
-- [Fire of the Furnace](anomaly_failure.4037.md) (`anomaly_failure.4037`) - from the event's own effects (not a specific option)
+- [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly.4037.md) (`anomaly.4037`) - from the event's own effects (not a specific option)
+- [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly_failure.4037.md) (`anomaly_failure.4037`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`anomaly.4036`](anomaly.4036.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`anomaly.4036`](https://www.stnewhorizons.org/ai/events/anomaly.4036.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`anomaly.4036`](anomaly.4036.md) <- **this event**
-- depth 1: [Fire of the Furnace](anomaly.4037.md) (`anomaly.4037`)
-- depth 1: [Fire of the Furnace](anomaly_failure.4037.md) (`anomaly_failure.4037`)
+- depth 0: [`anomaly.4036`](https://www.stnewhorizons.org/ai/events/anomaly.4036.md) <- **this event**
+- depth 1: [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly.4037.md) (`anomaly.4037`)
+- depth 1: [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly_failure.4037.md) (`anomaly_failure.4037`)
 
 ## Situation log event chains
 
@@ -140,7 +140,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `systems_visited_poi` (goal 2)
 - **Picture:** `GFX_evt_star_yellow`
 - **Source file:** `00_event_chains_3.txt`
-- **Other events referring to it (2):** [Fire of the Furnace](anomaly.4035.md) (`anomaly.4035`), [Fire of the Furnace](anomaly.4038.md) (`anomaly.4038`)
+- **Other events referring to it (2):** [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly.4035.md) (`anomaly.4035`), [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly.4038.md) (`anomaly.4038`)
 
 ## Flags set by this event
 
@@ -148,4 +148,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

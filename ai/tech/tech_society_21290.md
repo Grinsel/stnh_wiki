@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21290`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21290](https://www.stnewhorizons.org/tech.html?focus=tech_society_21290)
 
 ## Properties
@@ -26,7 +26,7 @@ Updating blood sports to utilise advances in technology allows challenges to be 
 
 All of these must be researched first:
 
-- [Holographic Training Centre](tech_society_statecraft_981.md) (`tech_society_statecraft_981`)
+- [Holographic Training Centre](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_981.md) (`tech_society_statecraft_981`)
 
 ## Leads to
 
@@ -51,4 +51,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

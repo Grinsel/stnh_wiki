@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_performance.100`
-- **Listed in:** [Events > STH_performance](groups/sth-performance.md)
+- **Listed in:** [Events > STH_performance](https://www.stnewhorizons.org/ai/events/groups/sth-performance.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_performance&selectedEvent=STH_performance.100](https://www.stnewhorizons.org/events.html?namespace=STH_performance&selectedEvent=STH_performance.100)
 
 ## Properties
@@ -36,4 +36,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

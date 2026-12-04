@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_helix_industry`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_helix_industry](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_helix_industry)
 
 ## Info
@@ -21,8 +21,8 @@ Modified cellships suited for manufacturing have been added to the helix.
 
 Job slots this deposit adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Artisan](../jobs/artisan.md) (`artisan`): +100 (planet modifier)
-- [Factory Worker](../jobs/foundry.md) (`foundry`): +100 (planet modifier)
+- [Artisan](https://www.stnewhorizons.org/ai/jobs/artisan.md) (`artisan`): +100 (planet modifier)
+- [Factory Worker](https://www.stnewhorizons.org/ai/jobs/foundry.md) (`foundry`): +100 (planet modifier)
 
 ## Modifiers
 
@@ -49,4 +49,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

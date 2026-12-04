@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sthera.18`
-- **Listed in:** [Events > sthera](groups/sthera.md)
+- **Listed in:** [Events > sthera](https://www.stnewhorizons.org/ai/events/groups/sthera.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sthera&selectedEvent=sthera.18](https://www.stnewhorizons.org/events.html?namespace=sthera&selectedEvent=sthera.18)
 
 ## Properties
@@ -48,24 +48,24 @@ Button text key: `BORG_UNDERSTOOD`
 
 Events that fire this event:
 
-- [`sth_pulse.5`](sth_pulse.5.md) - via its own effects (not a specific option)
+- [`sth_pulse.5`](https://www.stnewhorizons.org/ai/events/sth_pulse.5.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`sth_pulse.5`](sth_pulse.5.md); this event is at depth 1.
+Part of a chain of 10 events linked by triggering. Chain start: [`sth_pulse.5`](https://www.stnewhorizons.org/ai/events/sth_pulse.5.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_pulse.5`](sth_pulse.5.md)
-- depth 1: [A Bold New Era](sthera.1.md) (`sthera.1`)
-- depth 1: [A New Era](sthera.13.md) (`sthera.13`)
-- depth 1: [A New Era](sthera.14.md) (`sthera.14`)
-- depth 1: [A New Era](sthera.15.md) (`sthera.15`)
-- depth 1: [The Geometry of Change](sthera.17.md) (`sthera.17`)
-- depth 1: [The Geometry of Change](sthera.18.md) (`sthera.18`) <- **this event**
-- depth 1: [The Geometry of Change](sthera.19.md) (`sthera.19`)
-- depth 1: [A Bold New Era](sthera.2.md) (`sthera.2`)
-- depth 1: [A Bold New Era](sthera.3.md) (`sthera.3`)
+- depth 0: [`sth_pulse.5`](https://www.stnewhorizons.org/ai/events/sth_pulse.5.md)
+- depth 1: [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.1.md) (`sthera.1`)
+- depth 1: [A New Era](https://www.stnewhorizons.org/ai/events/sthera.13.md) (`sthera.13`)
+- depth 1: [A New Era](https://www.stnewhorizons.org/ai/events/sthera.14.md) (`sthera.14`)
+- depth 1: [A New Era](https://www.stnewhorizons.org/ai/events/sthera.15.md) (`sthera.15`)
+- depth 1: [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.17.md) (`sthera.17`)
+- depth 1: [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.18.md) (`sthera.18`) <- **this event**
+- depth 1: [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.19.md) (`sthera.19`)
+- depth 1: [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.2.md) (`sthera.2`)
+- depth 1: [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.3.md) (`sthera.3`)
 
 ## Flags set by this event
 
@@ -73,4 +73,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

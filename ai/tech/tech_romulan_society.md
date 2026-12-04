@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_romulan_society`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_romulan_society](https://www.stnewhorizons.org/tech.html?focus=tech_romulan_society)
 
 ## Properties
@@ -26,7 +26,7 @@ The history of our imperial might is just as important as our future. Older ship
 
 All of these must be researched first:
 
-- [Advanced Starbird Prototype](tech_engineering_03658.md) (`tech_engineering_03658`)
+- [Advanced Starbird Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03658.md) (`tech_engineering_03658`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

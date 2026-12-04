@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.16`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.16](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.16)
 
 ## Properties
@@ -82,20 +82,20 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_galactic_war.13`](STH_galactic_war.13.md) - via its own effects (not a specific option)
-- [Sabotage Operation](STH_galactic_war.15.md) (`STH_galactic_war.15`) - via option 1 "Excellent work."
+- [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) - via its own effects (not a specific option)
+- [Sabotage Operation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.md) (`STH_galactic_war.15`) - via option 1 "Excellent work."
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](STH_galactic_war.10.md); this event is at depth 4.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_galactic_war.10`](STH_galactic_war.10.md)
-- depth 1: [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`)
-- depth 2: [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`)
-- depth 3: [`STH_galactic_war.13`](STH_galactic_war.13.md)
-- depth 4: [Starbase over \[bw_ufp_planet_target_02.GetName\] sabotaged!](STH_galactic_war.16.md) (`STH_galactic_war.16`) <- **this event**
+- depth 0: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md)
+- depth 1: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`)
+- depth 2: [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`)
+- depth 3: [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
+- depth 4: [Starbase over \[bw_ufp_planet_target_02.GetName\] sabotaged!](https://www.stnewhorizons.org/ai/events/STH_galactic_war.16.md) (`STH_galactic_war.16`) <- **this event**
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

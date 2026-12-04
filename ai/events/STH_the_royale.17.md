@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_the_royale.17`
-- **Listed in:** [Events > STH_the_royale](groups/sth-the-royale.md)
+- **Listed in:** [Events > STH_the_royale](https://www.stnewhorizons.org/ai/events/groups/sth-the-royale.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.17](https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.17)
 
 ## Properties
@@ -43,23 +43,23 @@ Button text key: `STH_the_royale.17.a`
 
 Events that fire this event:
 
-- [Big winners!](STH_the_royale.16.md) (`STH_the_royale.16`) - via option 1 "Buy the place."
+- [Big winners!](https://www.stnewhorizons.org/ai/events/STH_the_royale.16.md) (`STH_the_royale.16`) - via option 1 "Buy the place."
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](STH_the_royale.1.md); this event is at depth 7.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_the_royale.1`](STH_the_royale.1.md)
-- depth 1: [A structure found on the planet's surface](STH_the_royale.11.md) (`STH_the_royale.11`)
-- depth 2: [The structure on the surface](STH_the_royale.12.md) (`STH_the_royale.12`)
-- depth 3: [Stuck inside](STH_the_royale.13.md) (`STH_the_royale.13`)
-- depth 4: [Contact with the ship re-established](STH_the_royale.14.md) (`STH_the_royale.14`)
-- depth 5: [Foreign investors](STH_the_royale.15.md) (`STH_the_royale.15`)
-- depth 6: [Big winners!](STH_the_royale.16.md) (`STH_the_royale.16`)
-- depth 7: [Time to leave](STH_the_royale.17.md) (`STH_the_royale.17`) <- **this event**
+- depth 0: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md)
+- depth 1: [A structure found on the planet's surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.11.md) (`STH_the_royale.11`)
+- depth 2: [The structure on the surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.12.md) (`STH_the_royale.12`)
+- depth 3: [Stuck inside](https://www.stnewhorizons.org/ai/events/STH_the_royale.13.md) (`STH_the_royale.13`)
+- depth 4: [Contact with the ship re-established](https://www.stnewhorizons.org/ai/events/STH_the_royale.14.md) (`STH_the_royale.14`)
+- depth 5: [Foreign investors](https://www.stnewhorizons.org/ai/events/STH_the_royale.15.md) (`STH_the_royale.15`)
+- depth 6: [Big winners!](https://www.stnewhorizons.org/ai/events/STH_the_royale.16.md) (`STH_the_royale.16`)
+- depth 7: [Time to leave](https://www.stnewhorizons.org/ai/events/STH_the_royale.17.md) (`STH_the_royale.17`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

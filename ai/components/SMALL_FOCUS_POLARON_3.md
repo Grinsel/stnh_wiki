@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_FOCUS_POLARON_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_FOCUS_POLARON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_FOCUS_POLARON_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Focused Polaron Beam III: 110 Gigawatts
 
 Technologies required to use this component:
 
-- [Reverse-Polarity Charged Beam](../tech/tech_physics_reverse-polarity_298.md) (`tech_physics_reverse-polarity_298`)
+- [Reverse-Polarity Charged Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_reverse-polarity_298.md) (`tech_physics_reverse-polarity_298`)
 
 ## Resources
 
@@ -49,14 +49,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Focused Polaron Beam II](SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`)
+- **Upgraded from:** [Light Focused Polaron Beam II](https://www.stnewhorizons.org/ai/components/SMALL_FOCUS_POLARON_2.md) (`SMALL_FOCUS_POLARON_2`)
 
 ## Same component set (1)
 
 Other components in set `FOCUS_POLARON_3`:
 
-- [Medium Focused Polaron Beam III](MEDIUM_FOCUS_POLARON_3.md) (`MEDIUM_FOCUS_POLARON_3`) - Medium
+- [Medium Focused Polaron Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_FOCUS_POLARON_3.md) (`MEDIUM_FOCUS_POLARON_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

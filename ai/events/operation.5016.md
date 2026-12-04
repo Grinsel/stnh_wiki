@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5016`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5016](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5016)
 
 ## Properties
@@ -48,31 +48,31 @@ Executed after the player has picked an option (whichever it is):
           - Is the same as The root scope
   - **Then do:**
     - **The source's source -> Target:**
-      - Trigger event [espionage.1040](espionage.1040.md)
+      - Trigger event [espionage.1040](https://www.stnewhorizons.org/ai/events/espionage.1040.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Multi-Phasic Force Fields](operation.5015.md) (`operation.5015`) - via option 1 "We shall have to try and adapt."
+- [Multi-Phasic Force Fields](https://www.stnewhorizons.org/ai/events/operation.5015.md) (`operation.5015`) - via option 1 "We shall have to try and adapt."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A Surprise Catch](espionage.1040.md) (`espionage.1040`) - from the event's own effects (not a specific option)
+- [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- depth 3: [Multi-Phasic Force Fields](operation.5016.md) (`operation.5016`) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- depth 3: [Multi-Phasic Force Fields](https://www.stnewhorizons.org/ai/events/operation.5016.md) (`operation.5016`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_space_seed_event.12`
-- **Listed in:** [Events > STH_space_seed_event](groups/sth-space-seed-event.md)
+- **Listed in:** [Events > STH_space_seed_event](https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.12](https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.12)
 
 ## Properties
@@ -71,24 +71,24 @@ Button text key: `STH_space_seed_event.12.a`
 
 Events that fire this event:
 
-- [Space Seed](STH_space_seed_event.101.md) (`STH_space_seed_event.101`) - via option 1 "Attempt to recruit Khan."
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.101.md) (`STH_space_seed_event.101`) - via option 1 "Attempt to recruit Khan."
 
 ## Event Chain
 
-Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 9.
+Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
-- depth 1: [Space Seed](STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
-- depth 2: [Space Seed](STH_space_seed_event.5.md) (`STH_space_seed_event.5`)
-- depth 3: [Space Seed](STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
-- depth 4: [Space Seed](STH_space_seed_event.71.md) (`STH_space_seed_event.71`)
-- depth 5: [Space Seed](STH_space_seed_event.72.md) (`STH_space_seed_event.72`)
-- depth 6: [Space Seed](STH_space_seed_event.73.md) (`STH_space_seed_event.73`)
-- depth 7: [Space Seed](STH_space_seed_event.10.md) (`STH_space_seed_event.10`)
-- depth 8: [Space Seed](STH_space_seed_event.101.md) (`STH_space_seed_event.101`)
-- depth 9: [Space Seed](STH_space_seed_event.12.md) (`STH_space_seed_event.12`) <- **this event**
+- depth 0: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
+- depth 1: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
+- depth 2: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.5.md) (`STH_space_seed_event.5`)
+- depth 3: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
+- depth 4: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.71.md) (`STH_space_seed_event.71`)
+- depth 5: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.72.md) (`STH_space_seed_event.72`)
+- depth 6: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.73.md) (`STH_space_seed_event.73`)
+- depth 7: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.10.md) (`STH_space_seed_event.10`)
+- depth 8: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.101.md) (`STH_space_seed_event.101`)
+- depth 9: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.12.md) (`STH_space_seed_event.12`) <- **this event**
 
 ## Flags set by this event
 
@@ -96,4 +96,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

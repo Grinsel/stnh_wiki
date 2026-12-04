@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mechanics.150`
-- **Listed in:** [Events > STH_hero_mechanics](groups/sth-hero-mechanics.md)
+- **Listed in:** [Events > STH_hero_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.150](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.150)
 
 ## Properties
@@ -60,7 +60,7 @@ Executed as soon as the event fires, before the player picks an option:
   - +30 Add Planet Devastation
   - Apply modifier **"This Planet Burns"** for 5 months
 - **Target "united federation of planets":**
-  - Trigger event [STH_hero_mechanics.151](STH_hero_mechanics.151.md)
+  - Trigger event [STH_hero_mechanics.151](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.151.md)
 
 ## Options (2)
 
@@ -74,7 +74,7 @@ Button text key: `STH_hero_mechanics.150.a`
 ### Effects
 
 - **Target "united federation of planets":**
-  - Trigger event [STH_hero_mechanics.152](STH_hero_mechanics.152.md) after 4 days
+  - Trigger event [STH_hero_mechanics.152](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.md) after 4 days
 
 ### AI weight
 
@@ -85,7 +85,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Message from Cardassia Prime](STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`)
+- [Incoming Message from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`)
 
 ## Option 2 of 2: This is an internal matter.
 
@@ -111,23 +111,23 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Cardassian planet attacked](STH_hero_mechanics.151.md) (`STH_hero_mechanics.151`) - from the event's own effects (not a specific option)
-- [Incoming Message from Cardassia Prime](STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`) - from option 1
+- [Cardassian planet attacked](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.151.md) (`STH_hero_mechanics.151`) - from the event's own effects (not a specific option)
+- [Incoming Message from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`) <- **this event**
-- depth 1: [Cardassian planet attacked](STH_hero_mechanics.151.md) (`STH_hero_mechanics.151`)
-- depth 1: [Incoming Message from Cardassia Prime](STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`)
-- depth 2: [Federation refuse our Request](STH_hero_mechanics.153.md) (`STH_hero_mechanics.153`)
-- depth 2: [Federation condemns the Bajoran Republic](STH_hero_mechanics.154.md) (`STH_hero_mechanics.154`)
-- depth 2: [Federations wishes to investigate](STH_hero_mechanics.155.md) (`STH_hero_mechanics.155`)
-- depth 2: [Ro Laren](STH_hero_mechanics.156.md) (`STH_hero_mechanics.156`)
+- depth 0: [Terrorist Attack on \[bajoran_rebels_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.150.md) (`STH_hero_mechanics.150`) <- **this event**
+- depth 1: [Cardassian planet attacked](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.151.md) (`STH_hero_mechanics.151`)
+- depth 1: [Incoming Message from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.152.md) (`STH_hero_mechanics.152`)
+- depth 2: [Federation refuse our Request](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.153.md) (`STH_hero_mechanics.153`)
+- depth 2: [Federation condemns the Bajoran Republic](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.154.md) (`STH_hero_mechanics.154`)
+- depth 2: [Federations wishes to investigate](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.155.md) (`STH_hero_mechanics.155`)
+- depth 2: [Ro Laren](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.156.md) (`STH_hero_mechanics.156`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gravity.6`
-- **Listed in:** [Events > STH_gravity](groups/sth-gravity.md)
+- **Listed in:** [Events > STH_gravity](https://www.stnewhorizons.org/ai/events/groups/sth-gravity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gravity&selectedEvent=STH_gravity.6](https://www.stnewhorizons.org/events.html?namespace=STH_gravity&selectedEvent=STH_gravity.6)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `STH_gravity.6.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

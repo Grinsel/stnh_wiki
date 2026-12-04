@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_CRYSTAL_ARMOR_1`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CRYSTAL_ARMOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_CRYSTAL_ARMOR_1)
 
 ## Properties
@@ -41,15 +41,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Small Crystal-Forged Plating](SMALL_CRYSTAL_ARMOR_2.md) (`SMALL_CRYSTAL_ARMOR_2`)
+- **Upgrades to:** [Small Crystal-Forged Plating](https://www.stnewhorizons.org/ai/components/SMALL_CRYSTAL_ARMOR_2.md) (`SMALL_CRYSTAL_ARMOR_2`)
 
 ## Same component set (2)
 
 Other components in set `CRYSTAL_ARMOR_1`:
 
-- [Medium Crystal-Infused Plating](MEDIUM_CRYSTAL_ARMOR_1.md) (`MEDIUM_CRYSTAL_ARMOR_1`) - Medium
-- [Small Crystal-Infused Plating](SMALL_CRYSTAL_ARMOR_1.md) (`SMALL_CRYSTAL_ARMOR_1`) - Small
+- [Medium Crystal-Infused Plating](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_ARMOR_1.md) (`MEDIUM_CRYSTAL_ARMOR_1`) - Medium
+- [Small Crystal-Infused Plating](https://www.stnewhorizons.org/ai/components/SMALL_CRYSTAL_ARMOR_1.md) (`SMALL_CRYSTAL_ARMOR_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.54`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.54](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.54)
 
 ## Properties
@@ -38,7 +38,7 @@ Button text key: `sth_understood`
   - **Then do:**
     - **The owner:**
       - Set country flag *"cheron_feint_confirmed"*
-      - Trigger event [STH_war_story.114](STH_war_story.114.md) after 1 days
+      - Trigger event [STH_war_story.114](https://www.stnewhorizons.org/ai/events/STH_war_story.114.md) after 1 days
   - **Otherwise, if:**
     - Global flag *"battle_of_cheron_started"* is set
   - **Then do:**
@@ -51,7 +51,7 @@ Button text key: `sth_understood`
     - **The fleet:**
       - Set fleet flag *"ufp_cheron_task_force"*
     - **The owner:**
-      - Trigger event [STH_war_story.136](STH_war_story.136.md) after 15 days
+      - Trigger event [STH_war_story.136](https://www.stnewhorizons.org/ai/events/STH_war_story.136.md) after 15 days
   - **Otherwise:**
     - Set global flag *"battle_of_cheron_started"*
     - **The owner:**
@@ -114,12 +114,12 @@ Button text key: `sth_understood`
         - +500 Set Aggro Range
         - Set Aggro Range Measure From: Self
     - **The owner:**
-      - Trigger event [STH_war_story.136](STH_war_story.136.md) after 15 days
+      - Trigger event [STH_war_story.136](https://www.stnewhorizons.org/ai/events/STH_war_story.136.md) after 15 days
 
 ### Triggers events
 
-- [Empty Orbit at Cheron](STH_war_story.114.md) (`STH_war_story.114`)
-- [`STH_war_story.136`](STH_war_story.136.md)
+- [Empty Orbit at Cheron](https://www.stnewhorizons.org/ai/events/STH_war_story.114.md) (`STH_war_story.114`)
+- [`STH_war_story.136`](https://www.stnewhorizons.org/ai/events/STH_war_story.136.md)
 
 ### Flags set
 
@@ -129,22 +129,22 @@ Button text key: `sth_understood`
 
 Events this event fires:
 
-- [Empty Orbit at Cheron](STH_war_story.114.md) (`STH_war_story.114`) - from option 1
-- [`STH_war_story.136`](STH_war_story.136.md) - from option 1
+- [Empty Orbit at Cheron](https://www.stnewhorizons.org/ai/events/STH_war_story.114.md) (`STH_war_story.114`) - from option 1
+- [`STH_war_story.136`](https://www.stnewhorizons.org/ai/events/STH_war_story.136.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 6.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [`STH_war_story.118`](STH_war_story.118.md)
-- depth 4: [`STH_war_story.125`](STH_war_story.125.md)
-- depth 5: [`STH_war_story.136`](STH_war_story.136.md)
-- depth 6: [Battle of \[planet_cheron.GetName\]](STH_war_story.54.md) (`STH_war_story.54`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [`STH_war_story.118`](https://www.stnewhorizons.org/ai/events/STH_war_story.118.md)
+- depth 4: [`STH_war_story.125`](https://www.stnewhorizons.org/ai/events/STH_war_story.125.md)
+- depth 5: [`STH_war_story.136`](https://www.stnewhorizons.org/ai/events/STH_war_story.136.md)
+- depth 6: [Battle of \[planet_cheron.GetName\]](https://www.stnewhorizons.org/ai/events/STH_war_story.54.md) (`STH_war_story.54`) <- **this event**
 
 ## Flags set by this event
 
@@ -152,4 +152,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

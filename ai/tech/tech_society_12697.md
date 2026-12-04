@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12697`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12697](https://www.stnewhorizons.org/tech.html?focus=tech_society_12697)
 
 ## Properties
@@ -26,13 +26,13 @@ Cordrazine is an experimental strong chemical stimulant useful for emergency med
 
 All of these must be researched first:
 
-- [Frontier Health](tech_frontier_health.md) (`tech_frontier_health`)
+- [Frontier Health](https://www.stnewhorizons.org/ai/tech/tech_frontier_health.md) (`tech_frontier_health`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Frontier Medicine](tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
+- [Frontier Medicine](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
 
 ## Effects
 
@@ -53,9 +53,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Pharmaceutical Factory](../buildings/building_pharma_factory_1.md) (`building_pharma_factory_1`)
-- [Member Medical Outpost](../buildings/holding_cordrazine_mining_facility.md) (`holding_cordrazine_mining_facility`)
+- [Pharmaceutical Factory](https://www.stnewhorizons.org/ai/buildings/building_pharma_factory_1.md) (`building_pharma_factory_1`)
+- [Member Medical Outpost](https://www.stnewhorizons.org/ai/buildings/holding_cordrazine_mining_facility.md) (`holding_cordrazine_mining_facility`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

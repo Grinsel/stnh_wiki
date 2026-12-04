@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_hull`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_hull](https://www.stnewhorizons.org/tech.html?focus=tech_undine_hull)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Organic Adaptive Hull](tech_society_02492.md) (`tech_society_02492`)
+- [Organic Adaptive Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02492.md) (`tech_society_02492`)
 
 ## Effects
 
@@ -46,23 +46,23 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (16)
 
-- [Type-1 Living Hull](../components/REQUIRED_HULL_BIO_1_A.md) (`REQUIRED_HULL_BIO_1_A`)
-- [Type-2 Living Hull](../components/REQUIRED_HULL_BIO_1_B.md) (`REQUIRED_HULL_BIO_1_B`)
-- [Type-3 Living Hull](../components/REQUIRED_HULL_BIO_1_C.md) (`REQUIRED_HULL_BIO_1_C`)
-- [Type-4 Living Hull](../components/REQUIRED_HULL_BIO_1_D.md) (`REQUIRED_HULL_BIO_1_D`)
-- [Type-5 Living Hull](../components/REQUIRED_HULL_BIO_1_E.md) (`REQUIRED_HULL_BIO_1_E`)
-- [Type-6 Living Hull](../components/REQUIRED_HULL_BIO_1_F.md) (`REQUIRED_HULL_BIO_1_F`)
-- [Type-7 Living Hull](../components/REQUIRED_HULL_BIO_1_G.md) (`REQUIRED_HULL_BIO_1_G`)
-- [Type-8 Living Hull](../components/REQUIRED_HULL_BIO_1_H.md) (`REQUIRED_HULL_BIO_1_H`)
-- [Type-9 Living Hull](../components/REQUIRED_HULL_BIO_1_I.md) (`REQUIRED_HULL_BIO_1_I`)
-- [Type-10 Living Hull](../components/REQUIRED_HULL_BIO_1_J.md) (`REQUIRED_HULL_BIO_1_J`)
-- [Type-12 Living Hull](../components/REQUIRED_HULL_BIO_1_K.md) (`REQUIRED_HULL_BIO_1_K`)
-- [Type-14 Living Hull](../components/REQUIRED_HULL_BIO_1_L.md) (`REQUIRED_HULL_BIO_1_L`)
-- [Type-16 Living Hull](../components/REQUIRED_HULL_BIO_1_M.md) (`REQUIRED_HULL_BIO_1_M`)
-- [Type-18 Living Hull](../components/REQUIRED_HULL_BIO_1_N.md) (`REQUIRED_HULL_BIO_1_N`)
-- [Type-20 Living Hull](../components/REQUIRED_HULL_BIO_1_O.md) (`REQUIRED_HULL_BIO_1_O`)
-- [Adaptive Plating](../components/utility_small_undine_armor_1.md) (`utility_small_undine_armor_1`)
+- [Type-1 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_A.md) (`REQUIRED_HULL_BIO_1_A`)
+- [Type-2 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_B.md) (`REQUIRED_HULL_BIO_1_B`)
+- [Type-3 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_C.md) (`REQUIRED_HULL_BIO_1_C`)
+- [Type-4 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_D.md) (`REQUIRED_HULL_BIO_1_D`)
+- [Type-5 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_E.md) (`REQUIRED_HULL_BIO_1_E`)
+- [Type-6 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_F.md) (`REQUIRED_HULL_BIO_1_F`)
+- [Type-7 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_G.md) (`REQUIRED_HULL_BIO_1_G`)
+- [Type-8 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_H.md) (`REQUIRED_HULL_BIO_1_H`)
+- [Type-9 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_I.md) (`REQUIRED_HULL_BIO_1_I`)
+- [Type-10 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_J.md) (`REQUIRED_HULL_BIO_1_J`)
+- [Type-12 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_K.md) (`REQUIRED_HULL_BIO_1_K`)
+- [Type-14 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_L.md) (`REQUIRED_HULL_BIO_1_L`)
+- [Type-16 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_M.md) (`REQUIRED_HULL_BIO_1_M`)
+- [Type-18 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_N.md) (`REQUIRED_HULL_BIO_1_N`)
+- [Type-20 Living Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BIO_1_O.md) (`REQUIRED_HULL_BIO_1_O`)
+- [Adaptive Plating](https://www.stnewhorizons.org/ai/components/utility_small_undine_armor_1.md) (`utility_small_undine_armor_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_archaeoengineers`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_archaeoengineers](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_archaeoengineers)
 
 ## Properties
@@ -63,8 +63,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Minor Artifacts](../resources/minor_artifacts.md) (`minor_artifacts`) - in: AI weight
+- [Minor Artifacts](https://www.stnewhorizons.org/ai/resources/minor_artifacts.md) (`minor_artifacts`) - in: AI weight
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

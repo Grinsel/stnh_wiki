@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.1000`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.1000](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.1000)
 
 ## Properties
@@ -28,25 +28,25 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [STH_gomtuu.1001](STH_gomtuu.1001.md) after 43200 days
+- Trigger event [STH_gomtuu.1001](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1001.md) after 43200 days
 - Set country flag *"gomtuu_on_route"*
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_gomtuu.1001`](STH_gomtuu.1001.md) - from the event's own effects (not a specific option)
+- [`STH_gomtuu.1001`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1001.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_gomtuu.1000`](STH_gomtuu.1000.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_gomtuu.1000`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1000.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_gomtuu.1000`](STH_gomtuu.1000.md) <- **this event**
-- depth 1: [`STH_gomtuu.1001`](STH_gomtuu.1001.md)
-- depth 2: [The Tin Man Found](STH_gomtuu.1.md) (`STH_gomtuu.1`)
-- depth 3: [Race to find the Tin Man](STH_gomtuu.2.md) (`STH_gomtuu.2`)
+- depth 0: [`STH_gomtuu.1000`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1000.md) <- **this event**
+- depth 1: [`STH_gomtuu.1001`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1001.md)
+- depth 2: [The Tin Man Found](https://www.stnewhorizons.org/ai/events/STH_gomtuu.1.md) (`STH_gomtuu.1`)
+- depth 3: [Race to find the Tin Man](https://www.stnewhorizons.org/ai/events/STH_gomtuu.2.md) (`STH_gomtuu.2`)
 
 ## Flags set by this event
 
@@ -54,4 +54,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

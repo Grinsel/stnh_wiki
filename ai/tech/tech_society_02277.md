@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02277`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02277](https://www.stnewhorizons.org/tech.html?focus=tech_society_02277)
 
 ## Properties
@@ -26,7 +26,7 @@ Black alert encourages all crew get to their stations to prepare for experiment 
 
 All of these must be researched first:
 
-- [Interstellar Campaigns](tech_interstellar_campaigns.md) (`tech_interstellar_campaigns`)
+- [Interstellar Campaigns](https://www.stnewhorizons.org/ai/tech/tech_interstellar_campaigns.md) (`tech_interstellar_campaigns`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

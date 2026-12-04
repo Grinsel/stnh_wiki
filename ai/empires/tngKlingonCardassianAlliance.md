@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `tngKlingonCardassianAlliance`
-- **Listed in:** [Empires > Alternate Timeline](index.md)
+- **Listed in:** [Empires > Alternate Timeline](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=tngKlingonCardassianAlliance](https://www.stnewhorizons.org/empires.html?tab=empires&select=tngKlingonCardassianAlliance)
 
 ## Overview
@@ -16,8 +16,8 @@
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Martial Empire](../governments/gov_martial_empire.md) (`gov_martial_empire`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) (`gov_martial_empire`)
 - **Origin:** Strange Bedfellows (`origin_kc_alliance`)
 - **Ship Prefix:** KCA
 - **Culture:** `kc_alliance_01`
@@ -32,8 +32,8 @@
 
 ## Civics
 
-- [Slaver Guilds](../civics/civic_slaver_guilds.md) (`civic_slaver_guilds`)
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
 
 ## Species
 
@@ -60,11 +60,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Trained Warriors](../traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
-- [Brak'lul](../traits/trait_brakul.md) (`trait_brakul`)
-- [Essentialist](../traits/trait_essentialist.md) (`trait_essentialist`)
-- [Narrowminded](../traits/trait_narrowminded.md) (`trait_narrowminded`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Trained Warriors](https://www.stnewhorizons.org/ai/traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
+- [Brak'lul](https://www.stnewhorizons.org/ai/traits/trait_brakul.md) (`trait_brakul`)
+- [Essentialist](https://www.stnewhorizons.org/ai/traits/trait_essentialist.md) (`trait_essentialist`)
+- [Narrowminded](https://www.stnewhorizons.org/ai/traits/trait_narrowminded.md) (`trait_narrowminded`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,4 +91,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_vaadwaar_underground_bunker`
-- **Listed in:** [Deposits > No category (part 2 of 2)](groups/no-category.part-2.md)
+- **Listed in:** [Deposits > No category (part 2 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_vaadwaar_underground_bunker](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_vaadwaar_underground_bunker)
 
 ## Info
@@ -28,7 +28,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +10
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +10
 
 ## Drop Weight
 
@@ -38,4 +38,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

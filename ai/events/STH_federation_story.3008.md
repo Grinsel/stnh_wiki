@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.3008`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3008](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3008)
 
 ## Properties
@@ -79,45 +79,45 @@ Button text key: `STH_federation_story.3008.b`
           - **Any one of:**
             - Is Hero: **yes**
             - Has Total Skill: at least 4
-      - Trigger event [STH_federation_story.3010](STH_federation_story.3010.md)
+      - Trigger event [STH_federation_story.3010](https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.md)
     - **25:**
       - **Modifier:**
         - `factor = 10`
         - Fleet flag *"vger_no_scientist"* is set
       - **The owner:**
-        - Trigger event [STH_federation_story.3018](STH_federation_story.3018.md)
+        - Trigger event [STH_federation_story.3018](https://www.stnewhorizons.org/ai/events/STH_federation_story.3018.md)
 
 ### Triggers events
 
-- [Into the belly of the beast](STH_federation_story.3010.md) (`STH_federation_story.3010`)
-- [V'Ger becomes hostile](STH_federation_story.3018.md) (`STH_federation_story.3018`)
+- [Into the belly of the beast](https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.md) (`STH_federation_story.3010`)
+- [V'Ger becomes hostile](https://www.stnewhorizons.org/ai/events/STH_federation_story.3018.md) (`STH_federation_story.3018`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [We have rendezvoused with V'Ger](STH_federation_story.3007.md) (`STH_federation_story.3007`) - via option 1 "\[vger_leader.GetName\] can handle this alone.", option 2 "Send \[society_scientist.GetName\].", option 3 "Send \[physics_scientist.GetName\].", option 4 "Send \[engineering_scientist.GetName\]."
+- [We have rendezvoused with V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3007.md) (`STH_federation_story.3007`) - via option 1 "\[vger_leader.GetName\] can handle this alone.", option 2 "Send \[society_scientist.GetName\].", option 3 "Send \[physics_scientist.GetName\].", option 4 "Send \[engineering_scientist.GetName\]."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Into the belly of the beast](STH_federation_story.3010.md) (`STH_federation_story.3010`) - from option 2
-- [V'Ger becomes hostile](STH_federation_story.3018.md) (`STH_federation_story.3018`) - from option 2
+- [Into the belly of the beast](https://www.stnewhorizons.org/ai/events/STH_federation_story.3010.md) (`STH_federation_story.3010`) - from option 2
+- [V'Ger becomes hostile](https://www.stnewhorizons.org/ai/events/STH_federation_story.3018.md) (`STH_federation_story.3018`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](STH_federation_story.2000.md); this event is at depth 6.
+Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.2000`](STH_federation_story.2000.md)
-- depth 1: [`STH_federation_story.3000`](STH_federation_story.3000.md)
-- depth 2: [Mysterious Vessel Detected](STH_federation_story.3001.md) (`STH_federation_story.3001`)
-- depth 3: [`STH_federation_story.3003`](STH_federation_story.3003.md)
-- depth 4: [`STH_federation_story.3005`](STH_federation_story.3005.md)
-- depth 5: [We have rendezvoused with V'Ger](STH_federation_story.3007.md) (`STH_federation_story.3007`)
-- depth 6: [Docked with V'Ger](STH_federation_story.3008.md) (`STH_federation_story.3008`) <- **this event**
+- depth 0: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md)
+- depth 1: [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md)
+- depth 2: [Mysterious Vessel Detected](https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.md) (`STH_federation_story.3001`)
+- depth 3: [`STH_federation_story.3003`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.md)
+- depth 4: [`STH_federation_story.3005`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3005.md)
+- depth 5: [We have rendezvoused with V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3007.md) (`STH_federation_story.3007`)
+- depth 6: [Docked with V'Ger](https://www.stnewhorizons.org/ai/events/STH_federation_story.3008.md) (`STH_federation_story.3008`) <- **this event**
 
 ## Flags set by this event
 
@@ -125,4 +125,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

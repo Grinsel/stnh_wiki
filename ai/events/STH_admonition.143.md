@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.143`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.143](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.143)
 
 ## Properties
@@ -46,21 +46,21 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [The Romulan Free State](STH_admonition.142.md) (`STH_admonition.142`) - via option 1 "Become the Romulan Free State."
+- [The Romulan Free State](https://www.stnewhorizons.org/ai/events/STH_admonition.142.md) (`STH_admonition.142`) - via option 1 "Become the Romulan Free State."
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 6.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan star goes Supernova](STH_admonition.137.md) (`STH_admonition.137`)
-- depth 3: [Romulan star goes Supernova](STH_admonition.138.md) (`STH_admonition.138`)
-- depth 4: [The Romulan System Destroyed](STH_admonition.139.md) (`STH_admonition.139`)
-- depth 5: [The Romulan Free State](STH_admonition.142.md) (`STH_admonition.142`)
-- depth 6: [The Romulan Free State](STH_admonition.143.md) (`STH_admonition.143`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.137.md) (`STH_admonition.137`)
+- depth 3: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.138.md) (`STH_admonition.138`)
+- depth 4: [The Romulan System Destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.139.md) (`STH_admonition.139`)
+- depth 5: [The Romulan Free State](https://www.stnewhorizons.org/ai/events/STH_admonition.142.md) (`STH_admonition.142`)
+- depth 6: [The Romulan Free State](https://www.stnewhorizons.org/ai/events/STH_admonition.143.md) (`STH_admonition.143`) <- **this event**
 
 ## Flags set by this event
 
@@ -68,4 +68,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.62`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.62](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.62)
 
 ## Properties
@@ -65,11 +65,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_event.63](STH_MirrorUniverse_event.63.md) after 90 days (random delay up to 90 days)
+  - Trigger event [STH_MirrorUniverse_event.63](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.63.md) after 90 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Rise of the Vulcans](STH_MirrorUniverse_event.63.md) (`STH_MirrorUniverse_event.63`)
+- [Rise of the Vulcans](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.63.md) (`STH_MirrorUniverse_event.63`)
 
 ## Option 2 of 4: Free the Andorians and Aenar.
 
@@ -85,11 +85,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_event.64](STH_MirrorUniverse_event.64.md) after 90 days (random delay up to 90 days)
+  - Trigger event [STH_MirrorUniverse_event.64](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.64.md) after 90 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Rise of the Andorians](STH_MirrorUniverse_event.64.md) (`STH_MirrorUniverse_event.64`)
+- [Rise of the Andorians](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.64.md) (`STH_MirrorUniverse_event.64`)
 
 ## Option 3 of 4: Free the Tellarites.
 
@@ -105,11 +105,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_event.65](STH_MirrorUniverse_event.65.md) after 90 days (random delay up to 90 days)
+  - Trigger event [STH_MirrorUniverse_event.65](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.65.md) after 90 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Rise of the Tellarites](STH_MirrorUniverse_event.65.md) (`STH_MirrorUniverse_event.65`)
+- [Rise of the Tellarites](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.65.md) (`STH_MirrorUniverse_event.65`)
 
 ## Option 4 of 4: The Throne shall remain Terran!
 
@@ -125,20 +125,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Rise of the Vulcans](STH_MirrorUniverse_event.63.md) (`STH_MirrorUniverse_event.63`) - from option 1
-- [Rise of the Andorians](STH_MirrorUniverse_event.64.md) (`STH_MirrorUniverse_event.64`) - from option 2
-- [Rise of the Tellarites](STH_MirrorUniverse_event.65.md) (`STH_MirrorUniverse_event.65`) - from option 3
+- [Rise of the Vulcans](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.63.md) (`STH_MirrorUniverse_event.63`) - from option 1
+- [Rise of the Andorians](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.64.md) (`STH_MirrorUniverse_event.64`) - from option 2
+- [Rise of the Tellarites](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.65.md) (`STH_MirrorUniverse_event.65`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Unequal Partners](STH_MirrorUniverse_event.62.md) (`STH_MirrorUniverse_event.62`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Unequal Partners](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.62.md) (`STH_MirrorUniverse_event.62`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Unequal Partners](STH_MirrorUniverse_event.62.md) (`STH_MirrorUniverse_event.62`) <- **this event**
-- depth 1: [Rise of the Vulcans](STH_MirrorUniverse_event.63.md) (`STH_MirrorUniverse_event.63`)
-- depth 1: [Rise of the Andorians](STH_MirrorUniverse_event.64.md) (`STH_MirrorUniverse_event.64`)
-- depth 1: [Rise of the Tellarites](STH_MirrorUniverse_event.65.md) (`STH_MirrorUniverse_event.65`)
+- depth 0: [Unequal Partners](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.62.md) (`STH_MirrorUniverse_event.62`) <- **this event**
+- depth 1: [Rise of the Vulcans](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.63.md) (`STH_MirrorUniverse_event.63`)
+- depth 1: [Rise of the Andorians](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.64.md) (`STH_MirrorUniverse_event.64`)
+- depth 1: [Rise of the Tellarites](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.65.md) (`STH_MirrorUniverse_event.65`)
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

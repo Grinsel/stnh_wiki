@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_crime.24`
-- **Listed in:** [Events > STH_crime](groups/sth-crime.md)
+- **Listed in:** [Events > STH_crime](https://www.stnewhorizons.org/ai/events/groups/sth-crime.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_crime&selectedEvent=STH_crime.24](https://www.stnewhorizons.org/events.html?namespace=STH_crime&selectedEvent=STH_crime.24)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `sth_understood`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

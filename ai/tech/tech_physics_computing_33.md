@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_33`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_33](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_33)
 
 ## Properties
@@ -26,14 +26,14 @@ A subspace telescope is a remote imaging device that made use of subspace in its
 
 All of these must be researched first:
 
-- [Verteron Overload Jammer](tech_physics_computing_70.md) (`tech_physics_computing_70`)
-- [Mega-Engineering](tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
+- [Verteron Overload Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_70.md) (`tech_physics_computing_70`)
+- [Mega-Engineering](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Holographic Astrometrics Lab](tech_physics_astrometrics_40.md) (`tech_physics_astrometrics_40`)
+- [Holographic Astrometrics Lab](https://www.stnewhorizons.org/ai/tech/tech_physics_astrometrics_40.md) (`tech_physics_astrometrics_40`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

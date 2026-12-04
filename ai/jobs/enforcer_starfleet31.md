@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `enforcer_starfleet31`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=enforcer_starfleet31](https://www.stnewhorizons.org/economy.html?tab=jobs&select=enforcer_starfleet31)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +4
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -94,9 +94,9 @@ Buildings, districts and deposits whose modifiers add this job (`job_enforcer_st
 
 ### Buildings (2)
 
-- [Confederacy Intelligence Agency HQ](../buildings/building_secret_1_confederacy.md) (`building_secret_1_confederacy`): +100 (planet modifier)
-- [Section 31 Bureau](../buildings/building_secret_s31_starfleet.md) (`building_secret_s31_starfleet`): +200 (triggered planet modifier, only while its condition is met)
+- [Confederacy Intelligence Agency HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_confederacy.md) (`building_secret_1_confederacy`): +100 (planet modifier)
+- [Section 31 Bureau](https://www.stnewhorizons.org/ai/buildings/building_secret_s31_starfleet.md) (`building_secret_s31_starfleet`): +200 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

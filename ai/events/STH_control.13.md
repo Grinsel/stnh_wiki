@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_control.13`
-- **Listed in:** [Events > STH_control](groups/sth-control.md)
+- **Listed in:** [Events > STH_control](https://www.stnewhorizons.org/ai/events/groups/sth-control.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.13](https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.13)
 
 ## Properties
@@ -51,19 +51,19 @@ Button text key: `STH_control.13.a`
 
 Events that fire this event:
 
-- [`STH_control.4`](STH_control.4.md) - via its own effects (not a specific option)
+- [`STH_control.4`](https://www.stnewhorizons.org/ai/events/STH_control.4.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_control.4`](STH_control.4.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_control.4`](https://www.stnewhorizons.org/ai/events/STH_control.4.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_control.4`](STH_control.4.md)
-- depth 1: [Starbase destroyed!](STH_control.10.md) (`STH_control.10`)
-- depth 1: [Hostile ships detected and not responding to hails](STH_control.11.md) (`STH_control.11`)
-- depth 1: [Explosion detected!](STH_control.13.md) (`STH_control.13`) <- **this event**
+- depth 0: [`STH_control.4`](https://www.stnewhorizons.org/ai/events/STH_control.4.md)
+- depth 1: [Starbase destroyed!](https://www.stnewhorizons.org/ai/events/STH_control.10.md) (`STH_control.10`)
+- depth 1: [Hostile ships detected and not responding to hails](https://www.stnewhorizons.org/ai/events/STH_control.11.md) (`STH_control.11`)
+- depth 1: [Explosion detected!](https://www.stnewhorizons.org/ai/events/STH_control.13.md) (`STH_control.13`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

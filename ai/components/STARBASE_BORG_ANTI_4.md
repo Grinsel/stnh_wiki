@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BORG_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BORG_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BORG_ANTI_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Reinforced Cutting Beam IV: 5180 Gigawatts
 
 Technologies required to use this component:
 
-- [Modulated Cutting Beam](../tech/tech_physics_particles_707.md) (`tech_physics_particles_707`)
+- [Modulated Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_707.md) (`tech_physics_particles_707`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Resonance Cutting Beam V](STARBASE_BORG_ANTI_5.md) (`STARBASE_BORG_ANTI_5`)
-- **Upgraded from:** [Mounted Reinforced Cutting Beam III](STARBASE_BORG_ANTI_3.md) (`STARBASE_BORG_ANTI_3`)
-- **Upgrade path from here:** Mounted Reinforced Cutting Beam IV -> [Mounted Resonance Cutting Beam V](STARBASE_BORG_ANTI_5.md) (`STARBASE_BORG_ANTI_5`) -> [Mounted Resonance Cutting Beam VI](STARBASE_BORG_ANTI_6.md) (`STARBASE_BORG_ANTI_6`) -> [Mounted Resonance Cutting Beam VII](STARBASE_BORG_ANTI_7.md) (`STARBASE_BORG_ANTI_7`)
+- **Upgrades to:** [Mounted Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_5.md) (`STARBASE_BORG_ANTI_5`)
+- **Upgraded from:** [Mounted Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_3.md) (`STARBASE_BORG_ANTI_3`)
+- **Upgrade path from here:** Mounted Reinforced Cutting Beam IV -> [Mounted Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_5.md) (`STARBASE_BORG_ANTI_5`) -> [Mounted Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_6.md) (`STARBASE_BORG_ANTI_6`) -> [Mounted Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_7.md) (`STARBASE_BORG_ANTI_7`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

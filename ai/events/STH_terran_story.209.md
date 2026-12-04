@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terran_story.209`
-- **Listed in:** [Events > STH_terran_story](groups/sth-terran-story.md)
+- **Listed in:** [Events > STH_terran_story](https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.209](https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.209)
 
 ## Properties
@@ -44,17 +44,17 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Vengeance destroyed](STH_terran_story.208.md) (`STH_terran_story.208`) - via option 1 "Capture and Repair the USS Vengeance."
+- [Vengeance destroyed](https://www.stnewhorizons.org/ai/events/STH_terran_story.208.md) (`STH_terran_story.208`) - via option 1 "Capture and Repair the USS Vengeance."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Vengeance destroyed](STH_terran_story.208.md) (`STH_terran_story.208`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Vengeance destroyed](https://www.stnewhorizons.org/ai/events/STH_terran_story.208.md) (`STH_terran_story.208`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Vengeance destroyed](STH_terran_story.208.md) (`STH_terran_story.208`)
-- depth 1: [USS Vengeance ready to return to service](STH_terran_story.209.md) (`STH_terran_story.209`) <- **this event**
+- depth 0: [Vengeance destroyed](https://www.stnewhorizons.org/ai/events/STH_terran_story.208.md) (`STH_terran_story.208`)
+- depth 1: [USS Vengeance ready to return to service](https://www.stnewhorizons.org/ai/events/STH_terran_story.209.md) (`STH_terran_story.209`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

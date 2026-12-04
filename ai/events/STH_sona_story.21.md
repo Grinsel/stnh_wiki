@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.21`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.21](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.21)
 
 ## Properties
@@ -49,7 +49,7 @@ Button text key: `STH_sona_story.21.a`
   - **The fleet:**
     - **The leader:**
       - +50 Add Experience
-  - Trigger event [STH_sona_story.22](STH_sona_story.22.md)
+  - Trigger event [STH_sona_story.22](https://www.stnewhorizons.org/ai/events/STH_sona_story.22.md)
 
 ### AI weight
 
@@ -59,7 +59,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Escape to the mountains](STH_sona_story.22.md) (`STH_sona_story.22`)
+- [Escape to the mountains](https://www.stnewhorizons.org/ai/events/STH_sona_story.22.md) (`STH_sona_story.22`)
 
 ## Option 2 of 2: Defend the Village.
 
@@ -74,40 +74,40 @@ Button text key: `STH_sona_story.21.b`
   - **The fleet:**
     - **The leader:**
       - +30 Add Experience
-  - Trigger event [STH_sona_story.23](STH_sona_story.23.md)
+  - Trigger event [STH_sona_story.23](https://www.stnewhorizons.org/ai/events/STH_sona_story.23.md)
 
 ### Triggers events
 
-- [Definitely feeling aggressive tendencies, sir!](STH_sona_story.23.md) (`STH_sona_story.23`)
+- [Definitely feeling aggressive tendencies, sir!](https://www.stnewhorizons.org/ai/events/STH_sona_story.23.md) (`STH_sona_story.23`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [It doesn't have to take centuries to learn](STH_sona_story.20.md) (`STH_sona_story.20`) - via option 1 "The Ba'ku must be protected."
+- [It doesn't have to take centuries to learn](https://www.stnewhorizons.org/ai/events/STH_sona_story.20.md) (`STH_sona_story.20`) - via option 1 "The Ba'ku must be protected."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Escape to the mountains](STH_sona_story.22.md) (`STH_sona_story.22`) - from option 1
-- [Definitely feeling aggressive tendencies, sir!](STH_sona_story.23.md) (`STH_sona_story.23`) - from option 2
+- [Escape to the mountains](https://www.stnewhorizons.org/ai/events/STH_sona_story.22.md) (`STH_sona_story.22`) - from option 1
+- [Definitely feeling aggressive tendencies, sir!](https://www.stnewhorizons.org/ai/events/STH_sona_story.23.md) (`STH_sona_story.23`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](STH_sona_story.1.md); this event is at depth 7.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_sona_story.1`](STH_sona_story.1.md)
-- depth 1: [Fountain of Youth](STH_sona_story.2.md) (`STH_sona_story.2`)
-- depth 2: [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`)
-- depth 3: [The Ba'ku mission has been approved](STH_sona_story.4.md) (`STH_sona_story.4`)
-- depth 4: [`STH_sona_story.19`](STH_sona_story.19.md)
-- depth 5: [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`)
-- depth 6: [It doesn't have to take centuries to learn](STH_sona_story.20.md) (`STH_sona_story.20`)
-- depth 7: [To satisfy the demands of a large one...](STH_sona_story.21.md) (`STH_sona_story.21`) <- **this event**
+- depth 0: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md)
+- depth 1: [Fountain of Youth](https://www.stnewhorizons.org/ai/events/STH_sona_story.2.md) (`STH_sona_story.2`)
+- depth 2: [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`)
+- depth 3: [The Ba'ku mission has been approved](https://www.stnewhorizons.org/ai/events/STH_sona_story.4.md) (`STH_sona_story.4`)
+- depth 4: [`STH_sona_story.19`](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md)
+- depth 5: [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`)
+- depth 6: [It doesn't have to take centuries to learn](https://www.stnewhorizons.org/ai/events/STH_sona_story.20.md) (`STH_sona_story.20`)
+- depth 7: [To satisfy the demands of a large one...](https://www.stnewhorizons.org/ai/events/STH_sona_story.21.md) (`STH_sona_story.21`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

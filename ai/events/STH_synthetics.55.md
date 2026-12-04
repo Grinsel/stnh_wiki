@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.55`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.55](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.55)
 
 ## Properties
@@ -69,12 +69,12 @@ Button text key: `STH_synthetics.55.a`
 
 ### Effects
 
-- Trigger event [STH_synthetics.103](STH_synthetics.103.md) after 14 days (random delay up to 3 days)
+- Trigger event [STH_synthetics.103](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) after 14 days (random delay up to 3 days)
 - Set country flag *"coppelius_council_angry_ignores"* (500 days)
 
 ### Triggers events
 
-- [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ### Flags set
 
@@ -92,7 +92,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_synthetics.103](STH_synthetics.103.md) after 14 days (random delay up to 3 days)
+- Trigger event [STH_synthetics.103](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) after 14 days (random delay up to 3 days)
 - **Pick a random system:**
   - **Where:**
     - Star flag *"android_homeworld"* is set
@@ -183,7 +183,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ### Flags set
 
@@ -201,7 +201,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_synthetics.103](STH_synthetics.103.md) after 14 days (random delay up to 3 days)
+- Trigger event [STH_synthetics.103](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) after 14 days (random delay up to 3 days)
 - **Pick a random system:**
   - **Where:**
     - Star flag *"android_homeworld"* is set
@@ -296,7 +296,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ### Flags set
 
@@ -316,7 +316,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_synthetics.103](STH_synthetics.103.md) after 14 days (random delay up to 3 days)
+- Trigger event [STH_synthetics.103](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) after 14 days (random delay up to 3 days)
 - **Pick a random system:**
   - **Where:**
     - Star flag *"android_homeworld"* is set
@@ -386,7 +386,7 @@ The option is only shown if:
         - null
         - null
     - **The root scope:**
-      - Trigger event [theFederation.1010](theFederation.1010.md) after 2 days
+      - Trigger event [theFederation.1010](https://www.stnewhorizons.org/ai/events/theFederation.1010.md) after 2 days
   - **Pick a random owned ship:**
     - **Where:**
       - Ship size is **Primitive Space Station**
@@ -414,8 +414,8 @@ The option is only shown if:
 
 ### Triggers events
 
-- [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
-- [The United Federation of Planets](theFederation.1010.md) (`theFederation.1010`)
+- [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1010.md) (`theFederation.1010`)
 
 ### Flags set
 
@@ -425,30 +425,30 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [The Day of Judgement](STH_synthetics.51.md) (`STH_synthetics.51`) - via option 2 "Attempt to persuade the Androids against the plan.", option 4 "Do this and we will destroy you."
-- [The Day of Judgement](STH_synthetics.52.md) (`STH_synthetics.52`) - via option 2 "It is time you joined the galactic stage as an empire in your right.", option 3 "Reconsider your decision."
-- [The Day of Judgement](STH_synthetics.53.md) (`STH_synthetics.53`) - via option 1 "Come out of the shadows and join the galactic community.", option 2 "Reconsider your actions."
+- [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.51.md) (`STH_synthetics.51`) - via option 2 "Attempt to persuade the Androids against the plan.", option 4 "Do this and we will destroy you."
+- [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.52.md) (`STH_synthetics.52`) - via option 2 "It is time you joined the galactic stage as an empire in your right.", option 3 "Reconsider your decision."
+- [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.53.md) (`STH_synthetics.53`) - via option 1 "Come out of the shadows and join the galactic community.", option 2 "Reconsider your actions."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`) - from option 1, option 2, option 3, option 4
-- [The United Federation of Planets](theFederation.1010.md) (`theFederation.1010`) - from option 4
+- [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`) - from option 1, option 2, option 3, option 4
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1010.md) (`theFederation.1010`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 6.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](theFederation.119.md) (`theFederation.119`)
-- depth 2: [Time to join the Federation](theFederation.1170.md) (`theFederation.1170`)
-- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.1171.md) (`theFederation.1171`)
-- depth 4: [Federation Membership](STH_observation.600.md) (`STH_observation.600`)
-- depth 5: [The United Federation of Planets](theFederation.1010.md) (`theFederation.1010`)
-- depth 6: [The revolution ends](STH_synthetics.55.md) (`STH_synthetics.55`) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.119.md) (`theFederation.119`)
+- depth 2: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.1170.md) (`theFederation.1170`)
+- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.1171.md) (`theFederation.1171`)
+- depth 4: [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_observation.600.md) (`STH_observation.600`)
+- depth 5: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1010.md) (`theFederation.1010`)
+- depth 6: [The revolution ends](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) (`STH_synthetics.55`) <- **this event**
 
 ## Flags set by this event
 
@@ -456,4 +456,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

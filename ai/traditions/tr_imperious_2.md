@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_imperious_2`
-- **Listed in:** [Traditions > Tr Imperious Adopt](index.md)
+- **Listed in:** [Traditions > Tr Imperious Adopt](https://www.stnewhorizons.org/ai/traditions/groups/tr-imperious-adopt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_imperious_2](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_imperious_2)
 
 ## Properties
@@ -31,17 +31,17 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [Humanity First](tr_imperious_1.md) (`tr_imperious_1`)
+- [Humanity First](https://www.stnewhorizons.org/ai/traditions/tr_imperious_1.md) (`tr_imperious_1`)
 
 The whole tree:
 
-- Adoption bonus: [Tr Imperious Adopt](tr_imperious_adopt.md) (`tr_imperious_adopt`)
-- Level 1: [Humanity First](tr_imperious_1.md) (`tr_imperious_1`)
-- Level 1: [The Empresses Will](tr_imperious_3.md) (`tr_imperious_3`)
-- Level 2: [Long Live the Empire](tr_imperious_2.md) (`tr_imperious_2`) - after Humanity First
-- Level 2: [Human Might](tr_imperious_4.md) (`tr_imperious_4`) - after The Empresses Will
-- Level 2: [Age of the Empire](tr_imperious_5.md) (`tr_imperious_5`) - after The Empresses Will
-- Completion bonus: [Imperious Traditions Finished](tr_imperious_finish.md) (`tr_imperious_finish`)
+- Adoption bonus: [Tr Imperious Adopt](https://www.stnewhorizons.org/ai/traditions/tr_imperious_adopt.md) (`tr_imperious_adopt`)
+- Level 1: [Humanity First](https://www.stnewhorizons.org/ai/traditions/tr_imperious_1.md) (`tr_imperious_1`)
+- Level 1: [The Empresses Will](https://www.stnewhorizons.org/ai/traditions/tr_imperious_3.md) (`tr_imperious_3`)
+- Level 2: [Long Live the Empire](https://www.stnewhorizons.org/ai/traditions/tr_imperious_2.md) (`tr_imperious_2`) - after Humanity First
+- Level 2: [Human Might](https://www.stnewhorizons.org/ai/traditions/tr_imperious_4.md) (`tr_imperious_4`) - after The Empresses Will
+- Level 2: [Age of the Empire](https://www.stnewhorizons.org/ai/traditions/tr_imperious_5.md) (`tr_imperious_5`) - after The Empresses Will
+- Completion bonus: [Imperious Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_imperious_finish.md) (`tr_imperious_finish`)
 
 ## AI weight
 
@@ -55,8 +55,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Humanity First](tr_imperious_1.md) (`tr_imperious_1`) - in: requirements
+- [Humanity First](https://www.stnewhorizons.org/ai/traditions/tr_imperious_1.md) (`tr_imperious_1`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

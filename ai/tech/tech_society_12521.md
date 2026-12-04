@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12521`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12521](https://www.stnewhorizons.org/tech.html?focus=tech_society_12521)
 
 ## Properties
@@ -26,8 +26,8 @@ Providing a meeting place for the galactic powers will promote discussion and di
 
 All of these must be researched first:
 
-- [Open-standard Translation Matrix](tech_society_open-standard_430.md) (`tech_society_open-standard_430`)
-- [Duranium Plating](tech_engineering_22101.md) (`tech_engineering_22101`)
+- [Open-standard Translation Matrix](https://www.stnewhorizons.org/ai/tech/tech_society_open-standard_430.md) (`tech_society_open-standard_430`)
+- [Duranium Plating](https://www.stnewhorizons.org/ai/tech/tech_engineering_22101.md) (`tech_engineering_22101`)
 
 ## Leads to
 
@@ -57,10 +57,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Hunting Expanse](../buildings/hunting_grounds_2.md) (`hunting_grounds_2`)
-- [Wildlife Expanse](../buildings/wildlife_ranch_2.md) (`wildlife_ranch_2`)
-- [Advanced Sanctuary](../buildings/wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`)
+- [Hunting Expanse](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_2.md) (`hunting_grounds_2`)
+- [Wildlife Expanse](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_2.md) (`wildlife_ranch_2`)
+- [Advanced Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_2.md) (`wildlife_sanctuary_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

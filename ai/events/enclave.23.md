@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.23`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.23](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.23)
 
 ## Properties
@@ -32,14 +32,14 @@ Executed as soon as the event fires, before the player picks an option:
   - **The star system:**
     - Remember this as target *"merc_system"*
 - **FROM:**
-  - Trigger event [enclave.25](enclave.25.md)
+  - Trigger event [enclave.25](https://www.stnewhorizons.org/ai/events/enclave.25.md)
   - Remember this as target *"mercenary_destroyer"*
 - **For every country:**
   - **Where:**
     - Has communications with ROOT
     - **Not:** Is Country: Event Target:Mercenary Destroyer
     - Country type is **Fail text**
-  - Trigger event [enclave.26](enclave.26.md)
+  - Trigger event [enclave.26](https://www.stnewhorizons.org/ai/events/enclave.26.md)
 
 ## After Effects
 
@@ -49,27 +49,27 @@ Executed after the player has picked an option (whichever it is):
 - **For every country:**
   - **Where:**
     - Has active modifier **Enclaves Created**
-  - Trigger event [enclave.24](enclave.24.md) after 2 days
+  - Trigger event [enclave.24](https://www.stnewhorizons.org/ai/events/enclave.24.md) after 2 days
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`enclave.24`](enclave.24.md) - from the event's own effects (not a specific option)
-- [Mercenary Enclave Destroyed](enclave.25.md) (`enclave.25`) - from the event's own effects (not a specific option)
-- [Mercenary Enclave Destroyed](enclave.26.md) (`enclave.26`) - from the event's own effects (not a specific option)
+- [`enclave.24`](https://www.stnewhorizons.org/ai/events/enclave.24.md) - from the event's own effects (not a specific option)
+- [Mercenary Enclave Destroyed](https://www.stnewhorizons.org/ai/events/enclave.25.md) (`enclave.25`) - from the event's own effects (not a specific option)
+- [Mercenary Enclave Destroyed](https://www.stnewhorizons.org/ai/events/enclave.26.md) (`enclave.26`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`enclave.23`](enclave.23.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`enclave.23`](https://www.stnewhorizons.org/ai/events/enclave.23.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`enclave.23`](enclave.23.md) <- **this event**
-- depth 1: [`enclave.24`](enclave.24.md)
-- depth 1: [Mercenary Enclave Destroyed](enclave.25.md) (`enclave.25`)
-- depth 1: [Mercenary Enclave Destroyed](enclave.26.md) (`enclave.26`)
+- depth 0: [`enclave.23`](https://www.stnewhorizons.org/ai/events/enclave.23.md) <- **this event**
+- depth 1: [`enclave.24`](https://www.stnewhorizons.org/ai/events/enclave.24.md)
+- depth 1: [Mercenary Enclave Destroyed](https://www.stnewhorizons.org/ai/events/enclave.25.md) (`enclave.25`)
+- depth 1: [Mercenary Enclave Destroyed](https://www.stnewhorizons.org/ai/events/enclave.26.md) (`enclave.26`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

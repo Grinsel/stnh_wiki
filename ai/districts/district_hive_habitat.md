@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_hive_habitat`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_hive_habitat](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_hive_habitat)
 
 ## Properties
@@ -39,13 +39,13 @@ Cost to build, upkeep and production:
 
 Job slots this district adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Undine Caretaker](../jobs/soldier_UND.md) (`soldier_UND`): +100 (triggered planet modifier, only while its condition is met)
+- [Undine Caretaker](https://www.stnewhorizons.org/ai/jobs/soldier_UND.md) (`soldier_UND`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1
 
 ## Modifiers
 
@@ -71,4 +71,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

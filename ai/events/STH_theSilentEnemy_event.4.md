@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theSilentEnemy_event.4`
-- **Listed in:** [Events > STH_theSilentEnemy_event](groups/sth-thesilentenemy-event.md)
+- **Listed in:** [Events > STH_theSilentEnemy_event](https://www.stnewhorizons.org/ai/events/groups/sth-thesilentenemy-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.4](https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.4)
 
 ## Properties
@@ -37,17 +37,17 @@ Button text key: `STH_theSilentEnemy_event.3.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **20:**
-      - Trigger event [STH_theSilentEnemy_event.8](STH_theSilentEnemy_event.8.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.8](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.8.md) after 2 days
     - **20:**
-      - Trigger event [STH_theSilentEnemy_event.9](STH_theSilentEnemy_event.9.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.9](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.9.md) after 2 days
     - **60:**
-      - Trigger event [STH_theSilentEnemy_event.10](STH_theSilentEnemy_event.10.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.10](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.10.md) after 2 days
 
 ### Triggers events
 
-- [The Silent Enemy](STH_theSilentEnemy_event.8.md) (`STH_theSilentEnemy_event.8`)
-- [The Silent Enemy](STH_theSilentEnemy_event.9.md) (`STH_theSilentEnemy_event.9`)
-- [The Silent Enemy](STH_theSilentEnemy_event.10.md) (`STH_theSilentEnemy_event.10`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.8.md) (`STH_theSilentEnemy_event.8`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.9.md) (`STH_theSilentEnemy_event.9`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.10.md) (`STH_theSilentEnemy_event.10`)
 
 ## Option 2 of 2: Full power to the weapons. Engage!
 
@@ -58,40 +58,40 @@ Button text key: `STH_theSilentEnemy_event.3.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **45:**
-      - Trigger event [STH_theSilentEnemy_event.11](STH_theSilentEnemy_event.11.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.11](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.11.md) after 2 days
     - **55:**
-      - Trigger event [STH_theSilentEnemy_event.12](STH_theSilentEnemy_event.12.md) after 2 days
+      - Trigger event [STH_theSilentEnemy_event.12](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.12.md) after 2 days
 
 ### Triggers events
 
-- [The Silent Enemy](STH_theSilentEnemy_event.11.md) (`STH_theSilentEnemy_event.11`)
-- [The Silent Enemy](STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.11.md) (`STH_theSilentEnemy_event.11`)
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) - via option 2 "Wait for the ship to return."
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) - via option 2 "Wait for the ship to return."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [The Silent Enemy](STH_theSilentEnemy_event.8.md) (`STH_theSilentEnemy_event.8`) - from option 1
-- [The Silent Enemy](STH_theSilentEnemy_event.9.md) (`STH_theSilentEnemy_event.9`) - from option 1
-- [The Silent Enemy](STH_theSilentEnemy_event.10.md) (`STH_theSilentEnemy_event.10`) - from option 1
-- [The Silent Enemy](STH_theSilentEnemy_event.11.md) (`STH_theSilentEnemy_event.11`) - from option 2
-- [The Silent Enemy](STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`) - from option 2
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.8.md) (`STH_theSilentEnemy_event.8`) - from option 1
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.9.md) (`STH_theSilentEnemy_event.9`) - from option 1
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.10.md) (`STH_theSilentEnemy_event.10`) - from option 1
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.11.md) (`STH_theSilentEnemy_event.11`) - from option 2
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.12.md) (`STH_theSilentEnemy_event.12`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`) <- **this event**
+- depth 0: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.4.md) (`STH_theSilentEnemy_event.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

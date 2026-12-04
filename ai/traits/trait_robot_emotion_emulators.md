@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_emotion_emulators`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_emotion_emulators](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_emotion_emulators)
 
 ## Description
@@ -26,8 +26,8 @@ Complex social predictive models help autonomous units to not only emulate appro
 
 Cannot be combined with:
 
-- [Uncanny](trait_robot_uncanny.md) (`trait_robot_uncanny`)
+- [Uncanny](https://www.stnewhorizons.org/ai/traits/trait_robot_uncanny.md) (`trait_robot_uncanny`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

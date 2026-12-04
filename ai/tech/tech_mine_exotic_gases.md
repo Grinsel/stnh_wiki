@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_mine_exotic_gases`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_mine_exotic_gases](https://www.stnewhorizons.org/tech.html?focus=tech_mine_exotic_gases)
 
 ## Properties
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Resources (1)
 
-- [Exotic Gases](../resources/exotic_gases.md) (`exotic_gases`)
+- [Exotic Gases](https://www.stnewhorizons.org/ai/resources/exotic_gases.md) (`exotic_gases`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

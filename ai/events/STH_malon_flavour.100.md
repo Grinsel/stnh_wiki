@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_malon_flavour.100`
-- **Listed in:** [Events > STH_malon_flavour](groups/sth-malon-flavour.md)
+- **Listed in:** [Events > STH_malon_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-malon-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&selectedEvent=STH_malon_flavour.100](https://www.stnewhorizons.org/events.html?namespace=STH_malon_flavour&selectedEvent=STH_malon_flavour.100)
 
 ## Properties
@@ -91,23 +91,23 @@ Button text key: `STH_malon_flavour.100.c`
 
 ### Effects
 
-- Trigger event [STH_malon_flavour.100](STH_malon_flavour.100.md) after 3600 days
+- Trigger event [STH_malon_flavour.100](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.100.md) after 3600 days
 
 ### Triggers events
 
-- [Antimatter disposal breakthrough](STH_malon_flavour.100.md) (`STH_malon_flavour.100`)
+- [Antimatter disposal breakthrough](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.100.md) (`STH_malon_flavour.100`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Antimatter disposal breakthrough](STH_malon_flavour.100.md) (`STH_malon_flavour.100`) - via option 3 "Ask again later."
+- [Antimatter disposal breakthrough](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.100.md) (`STH_malon_flavour.100`) - via option 3 "Ask again later."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Antimatter disposal breakthrough](STH_malon_flavour.100.md) (`STH_malon_flavour.100`) - from option 3
+- [Antimatter disposal breakthrough](https://www.stnewhorizons.org/ai/events/STH_malon_flavour.100.md) (`STH_malon_flavour.100`) - from option 3
 
 ## Flags set by this event
 
@@ -115,4 +115,4 @@ Events this event fires:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

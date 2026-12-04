@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_enigmatic_intelligence_failed`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_enigmatic_intelligence_failed](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_enigmatic_intelligence_failed)
 
 ## Description
@@ -28,8 +28,8 @@ This species has suffered the tragic consequences of an uplifting gone wrong.
 
 Cannot be combined with:
 
-- [Intelligent](trait_intelligent.md) (`trait_intelligent`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

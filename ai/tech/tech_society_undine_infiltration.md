@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_undine_infiltration`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_undine_infiltration](https://www.stnewhorizons.org/tech.html?focus=tech_society_undine_infiltration)
 
 ## Properties
@@ -36,15 +36,15 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +1000 Ship Hull Points (`ship_hull_add` = `1000`; via component [Undine Supreme](../components/required_crew_undine_01_bio_cruiser_und_2.md) (`required_crew_undine_01_bio_cruiser_und_2`))
+- +1000 Ship Hull Points (`ship_hull_add` = `1000`; via component [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_cruiser_und_2.md) (`required_crew_undine_01_bio_cruiser_und_2`))
 - +10% Shield Hit Points (`ship_shield_mult` = `0.1`) - carried by each of these 4 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 4 times this value):
-  - [Undine Supreme](../components/required_crew_undine_01_bio_cruiser_und_2.md) (`required_crew_undine_01_bio_cruiser_und_2`)
-  - [Undine Supreme](../components/required_crew_undine_01_bio_battleship_und_2.md) (`required_crew_undine_01_bio_battleship_und_2`)
-  - [Undine Supreme](../components/required_crew_undine_01_bio_warship_und_2.md) (`required_crew_undine_01_bio_warship_und_2`)
-  - [`required_crew_undine_01_bio_vanquisher_und_2`](../components/required_crew_undine_01_bio_vanquisher_und_2.md)
-- +100 Ship Hull Points (`ship_hull_add` = `100`; via component [Undine Supreme](../components/required_crew_undine_01_bio_battleship_und_2.md) (`required_crew_undine_01_bio_battleship_und_2`))
-- +2000 Ship Hull Points (`ship_hull_add` = `2000`; via component [Undine Supreme](../components/required_crew_undine_01_bio_warship_und_2.md) (`required_crew_undine_01_bio_warship_und_2`))
-- +1100 Ship Hull Points (`ship_hull_add` = `1100`; via component [`required_crew_undine_01_bio_vanquisher_und_2`](../components/required_crew_undine_01_bio_vanquisher_und_2.md))
+  - [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_cruiser_und_2.md) (`required_crew_undine_01_bio_cruiser_und_2`)
+  - [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_battleship_und_2.md) (`required_crew_undine_01_bio_battleship_und_2`)
+  - [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_warship_und_2.md) (`required_crew_undine_01_bio_warship_und_2`)
+  - [`required_crew_undine_01_bio_vanquisher_und_2`](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_vanquisher_und_2.md)
+- +100 Ship Hull Points (`ship_hull_add` = `100`; via component [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_battleship_und_2.md) (`required_crew_undine_01_bio_battleship_und_2`))
+- +2000 Ship Hull Points (`ship_hull_add` = `2000`; via component [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_warship_und_2.md) (`required_crew_undine_01_bio_warship_und_2`))
+- +1100 Ship Hull Points (`ship_hull_add` = `1100`; via component [`required_crew_undine_01_bio_vanquisher_und_2`](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_vanquisher_und_2.md))
 
 ## Unlocks
 
@@ -66,19 +66,19 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Local Spawn](../buildings/building_undine_academy_1.md) (`building_undine_academy_1`)
+- [Local Spawn](https://www.stnewhorizons.org/ai/buildings/building_undine_academy_1.md) (`building_undine_academy_1`)
 
 ### Edicts (1)
 
-- [Army Training](../edicts/edict_war_undine_campaign.md) (`edict_war_undine_campaign`)
+- [Army Training](https://www.stnewhorizons.org/ai/edicts/edict_war_undine_campaign.md) (`edict_war_undine_campaign`)
 
 ### Ship components (4)
 
-- [Undine Supreme](../components/required_crew_undine_01_bio_battleship_und_2.md) (`required_crew_undine_01_bio_battleship_und_2`)
-- [Undine Supreme](../components/required_crew_undine_01_bio_cruiser_und_2.md) (`required_crew_undine_01_bio_cruiser_und_2`)
-- [`required_crew_undine_01_bio_vanquisher_und_2`](../components/required_crew_undine_01_bio_vanquisher_und_2.md)
-- [Undine Supreme](../components/required_crew_undine_01_bio_warship_und_2.md) (`required_crew_undine_01_bio_warship_und_2`)
+- [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_battleship_und_2.md) (`required_crew_undine_01_bio_battleship_und_2`)
+- [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_cruiser_und_2.md) (`required_crew_undine_01_bio_cruiser_und_2`)
+- [`required_crew_undine_01_bio_vanquisher_und_2`](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_vanquisher_und_2.md)
+- [Undine Supreme](https://www.stnewhorizons.org/ai/components/required_crew_undine_01_bio_warship_und_2.md) (`required_crew_undine_01_bio_warship_und_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

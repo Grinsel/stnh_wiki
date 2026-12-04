@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_A`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_A](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SNIPER_1_A)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [AI Core](../tech/tech_automated_units.md) (`tech_automated_units`)
+- [AI Core](https://www.stnewhorizons.org/ai/tech/tech_automated_units.md) (`tech_automated_units`)
 
 ## Resources
 
@@ -57,7 +57,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-1 Main AI Core II](REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_A.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_A`)
+- **Upgrades to:** [Type-1 Main AI Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_A.md) (`REQUIRED_COMPUTER_ROBOTIC_SNIPER_2_A`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

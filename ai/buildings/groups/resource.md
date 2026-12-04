@@ -4,93 +4,93 @@
 
 Grouped by building category; sorted by name. Each line: name, ID, category, build time, number of required technologies.
 
-Up: [Buildings](../index.md) | [All areas](../../index.md)
+Up: [Buildings](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Altamid Mine](../building_altamid_mine.md) - `building_altamid_mine` - Resource, build time 360
-- [Ancient Undine Temple](../building_undine_temple.md) - `building_undine_temple` - Resource, build time 360, 1 tech prerequisite
-- [Astro-Mining Bay](../space_building_basic_mine.md) - `space_building_basic_mine` - Resource, build time 240, 1 tech prerequisite
-- [Astro-Mining Complex](../space_building_mining_network_1.md) - `space_building_mining_network_1` - Resource, build time 320, 1 tech prerequisite
-- [Bank of Bolias Branch](../building_bolias_bank_2.md) - `building_bolias_bank_2` - Resource, build time 240, 1 tech prerequisite
-- [Bank of Bolias Headquarters](../building_bolias_bank_HQ_1.md) - `building_bolias_bank_HQ_1` - Resource, build time 180, 1 tech prerequisite
-- [Bioform Farm I](../undine_building_hydroponics_farm_1.md) - `undine_building_hydroponics_farm_1` - Resource, build time 240, 1 tech prerequisite
-- [Bioform Farm II](../undine_building_hydroponics_farm_2.md) - `undine_building_hydroponics_farm_2` - Resource, build time 320, 1 tech prerequisite
-- [Bioform Farm III](../undine_building_hydroponics_farm_3.md) - `undine_building_hydroponics_farm_3` - Resource, build time 400, 1 tech prerequisite
-- [Bioform Farm IV](../undine_building_hydroponics_farm_4.md) - `undine_building_hydroponics_farm_4` - Resource, build time 480, 1 tech prerequisite
-- [Biomass Farm](../space_building_hydroponics_farm_4.md) - `space_building_hydroponics_farm_4` - Resource, build time 480, 1 tech prerequisite
-- [Central Energy Complex](../building_power_plant_4.md) - `building_power_plant_4` - Resource, build time 480, 1 tech prerequisite
-- [Climate Control Facility](../building_weather_control_facility.md) - `building_weather_control_facility` - Resource, build time 360, 1 tech prerequisite
-- [Climate-Controlled Farm](../building_hydroponics_farm_4.md) - `building_hydroponics_farm_4` - Resource, build time 480, 1 tech prerequisite
-- [Crystal Mine](../building_time_crystal_mine_1.md) - `building_time_crystal_mine_1` - Resource, build time 120, 1 tech prerequisite
-- [Deep Mining Network](../building_mining_network_2.md) - `building_mining_network_2` - Resource, build time 320, 1 tech prerequisite
-- [Denobulan Xenological Centre](../building_xeno_zoo_denobulan.md) - `building_xeno_zoo_denobulan` - Resource, build time 240, 1 tech prerequisite
-- [Deuterium Collector](../building_collector_heavy_water_1.md) - `building_collector_heavy_water_1` - Resource, build time 120, 1 tech prerequisite
-- [Dilithium Distribution Facility](../holding_dilithium_mining_facility.md) - `holding_dilithium_mining_facility` - Resource, build time 600, 1 tech prerequisite
-- [Dilithium Mine](../building_dilithium_mine_1.md) - `building_dilithium_mine_1` - Resource, build time 120, 1 tech prerequisite
-- [Drone-Assisted Farm](../building_hydroponics_farm_2.md) - `building_hydroponics_farm_2` - Resource, build time 320, 1 tech prerequisite
-- [Eco Dome](../space_building_hydroponics_farm_2.md) - `space_building_hydroponics_farm_2` - Resource, build time 320, 1 tech prerequisite
-- [Engineered Crop Fields](../building_hydroponics_farm_3.md) - `building_hydroponics_farm_3` - Resource, build time 400, 1 tech prerequisite
-- [Fertiliser Collector](../building_collector_soil_1.md) - `building_collector_soil_1` - Resource, build time 120, 1 tech prerequisite
-- [Food Replicator](../building_food_fabricator_2.md) - `building_food_fabricator_2` - Resource, build time 240, 1 tech prerequisite
-- [Fusion Reactors](../building_power_plant_1.md) - `building_power_plant_1` - Resource, build time 240, 1 tech prerequisite
-- [Geothermal Power Station](../building_geothermal_power_plant_1.md) - `building_geothermal_power_plant_1` - Resource, build time 120, 1 tech prerequisite
-- [Heritage Museum](../building_museum_1.md) - `building_museum_1` - Resource, build time 120, 1 tech prerequisite
-- [Hydroponics Dome](../space_building_hydroponics_farm_1.md) - `space_building_hydroponics_farm_1` - Resource, build time 240, 1 tech prerequisite
-- [Iconian Research Site](../building_iconian_gateway_1.md) - `building_iconian_gateway_1` - Resource, build time 120, 1 tech prerequisite
-- [Impeller Orbital Mining Network](../space_building_mining_network_3.md) - `space_building_mining_network_3` - Resource, build time 480, 1 tech prerequisite
-- [Imperial Museum](../building_museum_2.md) - `building_museum_2` - Resource, build time 240, 1 tech prerequisite
-- [Industrial Replicator](../building_industrial_replicator.md) - `building_industrial_replicator` - Resource, build time 360, 1 tech prerequisite
-- [Jevonite Artisan Shop](../building_javonite_jewellery_1.md) - `building_javonite_jewellery_1` - Resource, build time 120, 1 tech prerequisite
-- [Karemma Trading Post](../building_resource_karemma.md) - `building_resource_karemma` - Resource, build time 240, 1 tech prerequisite
-- [Kemocite Mine](../building_kemocite_mine_1.md) - `building_kemocite_mine_1` - Resource, build time 120, 1 tech prerequisite
-- [Ketracel White Distribution Facility](../holding_ketracel_mining_facility.md) - `holding_ketracel_mining_facility` - Resource, build time 600, 1 tech prerequisite
-- [Ketracel-White Refinery](../building_ketracel_white_refinery_1.md) - `building_ketracel_white_refinery_1` - Resource, build time 120, 1 tech prerequisite
-- [Labour Camps](../holding_labour_camps.md) - `holding_labour_camps` - Resource, build time 480
-- [Large-Scale Hydroponic Fields](../building_hydroponics_farm_1.md) - `building_hydroponics_farm_1` - Resource, build time 240, 1 tech prerequisite
-- [Mars Defense Perimeter](../building_mars_perimeter.md) - `building_mars_perimeter` - Resource, build time 360
-- [Matter Fabricator](../building_fabricator_1.md) - `building_fabricator_1` - Resource, build time 120, 1 tech prerequisite
-- [Matter Synthesiser](../building_fabricator_2.md) - `building_fabricator_2` - Resource, build time 240, 1 tech prerequisite
-- [Member Medical Outpost](../holding_cordrazine_mining_facility.md) - `holding_cordrazine_mining_facility` - Resource, build time 600, 1 tech prerequisite
-- [Metaphasic Collector](../building_metaphstic_collector.md) - `building_metaphstic_collector` - Resource, build time 120, 1 tech prerequisite
-- [Mining Network](../building_mining_network_1.md) - `building_mining_network_1` - Resource, build time 240, 1 tech prerequisite
-- [Ministry of Acquisition](../holding_produce_requisitorium.md) - `holding_produce_requisitorium` - Resource, build time 480
-- [Ministry of Energy](../holding_energy_requisitorium.md) - `holding_energy_requisitorium` - Resource, build time 480
-- [Ministry of Extraction](../holding_material_requisitorium.md) - `holding_material_requisitorium` - Resource, build time 480
-- [Museum of S'harienian Swordcrafting](../building_museam_sharien_1.md) - `building_museam_sharien_1` - Resource, build time 360, 1 tech prerequisite
-- [Omega Facility](../building_omega_facility_2.md) - `building_omega_facility_2` - Resource, build time 360, 1 tech prerequisite
-- [Particle Impeller Mining Network](../building_mining_network_4.md) - `building_mining_network_4` - Resource, build time 480, 1 tech prerequisite
-- [Patriotic Institute of Celebration](../building_adakkaria_patriotic_institute.md) - `building_adakkaria_patriotic_institute` - Resource, build time 600
-- [Pergium Distribution Facility](../holding_pergium_mining_facility.md) - `holding_pergium_mining_facility` - Resource, build time 600, 1 tech prerequisite
-- [Pergium Mine](../building_pergium_mine_1.md) - `building_pergium_mine_1` - Resource, build time 120, 1 tech prerequisite
-- [Pergium Power Station](../building_pergium_power_plant_1.md) - `building_pergium_power_plant_1` - Resource, build time 240, 1 tech prerequisite
-- [Pharmaceutical Factory](../building_pharma_factory_1.md) - `building_pharma_factory_1` - Resource, build time 120, 1 tech prerequisite
-- [Planetary Power Grid](../building_power_plant_3.md) - `building_power_plant_3` - Resource, build time 400, 1 tech prerequisite
-- [Polaric Ion Power Station](../building_polaric_ion_1.md) - `building_polaric_ion_1` - Resource, build time 240, 1 tech prerequisite
-- [Power Hub](../building_power_plant_2.md) - `building_power_plant_2` - Resource, build time 320, 1 tech prerequisite
-- [Primitive Farms](../building_hive_primitive_farm.md) - `building_hive_primitive_farm` - Resource
-- [Primitive Farms](../building_primitive_farm.md) - `building_primitive_farm` - Resource
-- [Primitive Mine](../building_hive_primitive_mine.md) - `building_hive_primitive_mine` - Resource
-- [Primitive Mine](../building_primitive_mine.md) - `building_primitive_mine` - Resource
-- [Primitive Power Plant](../building_hive_primitive_power_plant.md) - `building_hive_primitive_power_plant` - Resource
-- [Primitive Power Plant](../building_primitive_power_plant.md) - `building_primitive_power_plant` - Resource
-- [Protein Fabricator](../building_food_fabricator_1.md) - `building_food_fabricator_1` - Resource, build time 120, 1 tech prerequisite
-- [Protein Growth Facilities](../space_building_hydroponics_farm_3.md) - `space_building_hydroponics_farm_3` - Resource, build time 400, 1 tech prerequisite
-- [Ranch](../building_north_ranch.md) - `building_north_ranch` - Resource, build time 360
-- [Resort Location](../building_resort_1.md) - `building_resort_1` - Resource, build time 120, 1 tech prerequisite
-- [Risian Resorts](../building_resort_risa.md) - `building_resort_risa` - Resource, build time 120, 1 tech prerequisite
-- [Saloon](../building_north_saloon.md) - `building_north_saloon` - Resource, build time 360
-- [Stone of Memory](../building_stone_of_memory.md) - `building_stone_of_memory` - Resource, build time 360
-- [Storage Silo](../building_resource_silo_1.md) - `building_resource_silo_1` - Resource, build time 180, 1 tech prerequisite
-- [Storm Nullifier](../building_advanced_storm_resistant_production.md) - `building_advanced_storm_resistant_production` - Resource, build time 480
-- [Storm Relief Center](../building_storm_resistant_production.md) - `building_storm_resistant_production` - Resource, build time 360
-- [Stratified Astro-Mining Complex](../space_building_mining_network_2.md) - `space_building_mining_network_2` - Resource, build time 400, 1 tech prerequisite
-- [Stratified Mining Complex](../building_mining_network_3.md) - `building_mining_network_3` - Resource, build time 400, 1 tech prerequisite
-- [The Hall of Masaka and Korgano](../building_museam_darsay_1.md) - `building_museam_darsay_1` - Resource, build time 360, 1 tech prerequisite
-- [Time Crystal Artifact Station](../holding_time_crystal_mining_facility.md) - `holding_time_crystal_mining_facility` - Resource, build time 600, 1 tech prerequisite
-- [Tree of Life Sprout](../holding_tree_of_life_sapling.md) - `holding_tree_of_life_sapling` - Resource, build time 360
-- [Trellium Mine](../building_trellium_mine_1.md) - `building_trellium_mine_1` - Resource, build time 120, 1 tech prerequisite
-- [Trellium-D Processing Site](../holding_trellium_mining_facility.md) - `holding_trellium_mining_facility` - Resource, build time 600, 1 tech prerequisite
-- [Verteron Array](../building_verteron_array.md) - `building_verteron_array` - Resource, build time 360, 1 tech prerequisite
-- [War Factory](../building_war_factory.md) - `building_war_factory` - Resource, build time 360
-- [Water Distribution Centre](../holding_heavy_water_facility.md) - `holding_heavy_water_facility` - Resource, build time 600, 1 tech prerequisite
-- [Water-Ice Collector](../building_collector_water_1.md) - `building_collector_water_1` - Resource, build time 120, 1 tech prerequisite
-- [Xeno Zoo](../building_xeno_zoo_1.md) - `building_xeno_zoo_1` - Resource, build time 120, 1 tech prerequisite
+- [Altamid Mine](https://www.stnewhorizons.org/ai/buildings/building_altamid_mine.md) - `building_altamid_mine` - Resource, build time 360
+- [Ancient Undine Temple](https://www.stnewhorizons.org/ai/buildings/building_undine_temple.md) - `building_undine_temple` - Resource, build time 360, 1 tech prerequisite
+- [Astro-Mining Bay](https://www.stnewhorizons.org/ai/buildings/space_building_basic_mine.md) - `space_building_basic_mine` - Resource, build time 240, 1 tech prerequisite
+- [Astro-Mining Complex](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_1.md) - `space_building_mining_network_1` - Resource, build time 320, 1 tech prerequisite
+- [Bank of Bolias Branch](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_2.md) - `building_bolias_bank_2` - Resource, build time 240, 1 tech prerequisite
+- [Bank of Bolias Headquarters](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_HQ_1.md) - `building_bolias_bank_HQ_1` - Resource, build time 180, 1 tech prerequisite
+- [Bioform Farm I](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_1.md) - `undine_building_hydroponics_farm_1` - Resource, build time 240, 1 tech prerequisite
+- [Bioform Farm II](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_2.md) - `undine_building_hydroponics_farm_2` - Resource, build time 320, 1 tech prerequisite
+- [Bioform Farm III](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_3.md) - `undine_building_hydroponics_farm_3` - Resource, build time 400, 1 tech prerequisite
+- [Bioform Farm IV](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_4.md) - `undine_building_hydroponics_farm_4` - Resource, build time 480, 1 tech prerequisite
+- [Biomass Farm](https://www.stnewhorizons.org/ai/buildings/space_building_hydroponics_farm_4.md) - `space_building_hydroponics_farm_4` - Resource, build time 480, 1 tech prerequisite
+- [Central Energy Complex](https://www.stnewhorizons.org/ai/buildings/building_power_plant_4.md) - `building_power_plant_4` - Resource, build time 480, 1 tech prerequisite
+- [Climate Control Facility](https://www.stnewhorizons.org/ai/buildings/building_weather_control_facility.md) - `building_weather_control_facility` - Resource, build time 360, 1 tech prerequisite
+- [Climate-Controlled Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_4.md) - `building_hydroponics_farm_4` - Resource, build time 480, 1 tech prerequisite
+- [Crystal Mine](https://www.stnewhorizons.org/ai/buildings/building_time_crystal_mine_1.md) - `building_time_crystal_mine_1` - Resource, build time 120, 1 tech prerequisite
+- [Deep Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_2.md) - `building_mining_network_2` - Resource, build time 320, 1 tech prerequisite
+- [Denobulan Xenological Centre](https://www.stnewhorizons.org/ai/buildings/building_xeno_zoo_denobulan.md) - `building_xeno_zoo_denobulan` - Resource, build time 240, 1 tech prerequisite
+- [Deuterium Collector](https://www.stnewhorizons.org/ai/buildings/building_collector_heavy_water_1.md) - `building_collector_heavy_water_1` - Resource, build time 120, 1 tech prerequisite
+- [Dilithium Distribution Facility](https://www.stnewhorizons.org/ai/buildings/holding_dilithium_mining_facility.md) - `holding_dilithium_mining_facility` - Resource, build time 600, 1 tech prerequisite
+- [Dilithium Mine](https://www.stnewhorizons.org/ai/buildings/building_dilithium_mine_1.md) - `building_dilithium_mine_1` - Resource, build time 120, 1 tech prerequisite
+- [Drone-Assisted Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_2.md) - `building_hydroponics_farm_2` - Resource, build time 320, 1 tech prerequisite
+- [Eco Dome](https://www.stnewhorizons.org/ai/buildings/space_building_hydroponics_farm_2.md) - `space_building_hydroponics_farm_2` - Resource, build time 320, 1 tech prerequisite
+- [Engineered Crop Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_3.md) - `building_hydroponics_farm_3` - Resource, build time 400, 1 tech prerequisite
+- [Fertiliser Collector](https://www.stnewhorizons.org/ai/buildings/building_collector_soil_1.md) - `building_collector_soil_1` - Resource, build time 120, 1 tech prerequisite
+- [Food Replicator](https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_2.md) - `building_food_fabricator_2` - Resource, build time 240, 1 tech prerequisite
+- [Fusion Reactors](https://www.stnewhorizons.org/ai/buildings/building_power_plant_1.md) - `building_power_plant_1` - Resource, build time 240, 1 tech prerequisite
+- [Geothermal Power Station](https://www.stnewhorizons.org/ai/buildings/building_geothermal_power_plant_1.md) - `building_geothermal_power_plant_1` - Resource, build time 120, 1 tech prerequisite
+- [Heritage Museum](https://www.stnewhorizons.org/ai/buildings/building_museum_1.md) - `building_museum_1` - Resource, build time 120, 1 tech prerequisite
+- [Hydroponics Dome](https://www.stnewhorizons.org/ai/buildings/space_building_hydroponics_farm_1.md) - `space_building_hydroponics_farm_1` - Resource, build time 240, 1 tech prerequisite
+- [Iconian Research Site](https://www.stnewhorizons.org/ai/buildings/building_iconian_gateway_1.md) - `building_iconian_gateway_1` - Resource, build time 120, 1 tech prerequisite
+- [Impeller Orbital Mining Network](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_3.md) - `space_building_mining_network_3` - Resource, build time 480, 1 tech prerequisite
+- [Imperial Museum](https://www.stnewhorizons.org/ai/buildings/building_museum_2.md) - `building_museum_2` - Resource, build time 240, 1 tech prerequisite
+- [Industrial Replicator](https://www.stnewhorizons.org/ai/buildings/building_industrial_replicator.md) - `building_industrial_replicator` - Resource, build time 360, 1 tech prerequisite
+- [Jevonite Artisan Shop](https://www.stnewhorizons.org/ai/buildings/building_javonite_jewellery_1.md) - `building_javonite_jewellery_1` - Resource, build time 120, 1 tech prerequisite
+- [Karemma Trading Post](https://www.stnewhorizons.org/ai/buildings/building_resource_karemma.md) - `building_resource_karemma` - Resource, build time 240, 1 tech prerequisite
+- [Kemocite Mine](https://www.stnewhorizons.org/ai/buildings/building_kemocite_mine_1.md) - `building_kemocite_mine_1` - Resource, build time 120, 1 tech prerequisite
+- [Ketracel White Distribution Facility](https://www.stnewhorizons.org/ai/buildings/holding_ketracel_mining_facility.md) - `holding_ketracel_mining_facility` - Resource, build time 600, 1 tech prerequisite
+- [Ketracel-White Refinery](https://www.stnewhorizons.org/ai/buildings/building_ketracel_white_refinery_1.md) - `building_ketracel_white_refinery_1` - Resource, build time 120, 1 tech prerequisite
+- [Labour Camps](https://www.stnewhorizons.org/ai/buildings/holding_labour_camps.md) - `holding_labour_camps` - Resource, build time 480
+- [Large-Scale Hydroponic Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_1.md) - `building_hydroponics_farm_1` - Resource, build time 240, 1 tech prerequisite
+- [Mars Defense Perimeter](https://www.stnewhorizons.org/ai/buildings/building_mars_perimeter.md) - `building_mars_perimeter` - Resource, build time 360
+- [Matter Fabricator](https://www.stnewhorizons.org/ai/buildings/building_fabricator_1.md) - `building_fabricator_1` - Resource, build time 120, 1 tech prerequisite
+- [Matter Synthesiser](https://www.stnewhorizons.org/ai/buildings/building_fabricator_2.md) - `building_fabricator_2` - Resource, build time 240, 1 tech prerequisite
+- [Member Medical Outpost](https://www.stnewhorizons.org/ai/buildings/holding_cordrazine_mining_facility.md) - `holding_cordrazine_mining_facility` - Resource, build time 600, 1 tech prerequisite
+- [Metaphasic Collector](https://www.stnewhorizons.org/ai/buildings/building_metaphstic_collector.md) - `building_metaphstic_collector` - Resource, build time 120, 1 tech prerequisite
+- [Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_1.md) - `building_mining_network_1` - Resource, build time 240, 1 tech prerequisite
+- [Ministry of Acquisition](https://www.stnewhorizons.org/ai/buildings/holding_produce_requisitorium.md) - `holding_produce_requisitorium` - Resource, build time 480
+- [Ministry of Energy](https://www.stnewhorizons.org/ai/buildings/holding_energy_requisitorium.md) - `holding_energy_requisitorium` - Resource, build time 480
+- [Ministry of Extraction](https://www.stnewhorizons.org/ai/buildings/holding_material_requisitorium.md) - `holding_material_requisitorium` - Resource, build time 480
+- [Museum of S'harienian Swordcrafting](https://www.stnewhorizons.org/ai/buildings/building_museam_sharien_1.md) - `building_museam_sharien_1` - Resource, build time 360, 1 tech prerequisite
+- [Omega Facility](https://www.stnewhorizons.org/ai/buildings/building_omega_facility_2.md) - `building_omega_facility_2` - Resource, build time 360, 1 tech prerequisite
+- [Particle Impeller Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_4.md) - `building_mining_network_4` - Resource, build time 480, 1 tech prerequisite
+- [Patriotic Institute of Celebration](https://www.stnewhorizons.org/ai/buildings/building_adakkaria_patriotic_institute.md) - `building_adakkaria_patriotic_institute` - Resource, build time 600
+- [Pergium Distribution Facility](https://www.stnewhorizons.org/ai/buildings/holding_pergium_mining_facility.md) - `holding_pergium_mining_facility` - Resource, build time 600, 1 tech prerequisite
+- [Pergium Mine](https://www.stnewhorizons.org/ai/buildings/building_pergium_mine_1.md) - `building_pergium_mine_1` - Resource, build time 120, 1 tech prerequisite
+- [Pergium Power Station](https://www.stnewhorizons.org/ai/buildings/building_pergium_power_plant_1.md) - `building_pergium_power_plant_1` - Resource, build time 240, 1 tech prerequisite
+- [Pharmaceutical Factory](https://www.stnewhorizons.org/ai/buildings/building_pharma_factory_1.md) - `building_pharma_factory_1` - Resource, build time 120, 1 tech prerequisite
+- [Planetary Power Grid](https://www.stnewhorizons.org/ai/buildings/building_power_plant_3.md) - `building_power_plant_3` - Resource, build time 400, 1 tech prerequisite
+- [Polaric Ion Power Station](https://www.stnewhorizons.org/ai/buildings/building_polaric_ion_1.md) - `building_polaric_ion_1` - Resource, build time 240, 1 tech prerequisite
+- [Power Hub](https://www.stnewhorizons.org/ai/buildings/building_power_plant_2.md) - `building_power_plant_2` - Resource, build time 320, 1 tech prerequisite
+- [Primitive Farms](https://www.stnewhorizons.org/ai/buildings/building_hive_primitive_farm.md) - `building_hive_primitive_farm` - Resource
+- [Primitive Farms](https://www.stnewhorizons.org/ai/buildings/building_primitive_farm.md) - `building_primitive_farm` - Resource
+- [Primitive Mine](https://www.stnewhorizons.org/ai/buildings/building_hive_primitive_mine.md) - `building_hive_primitive_mine` - Resource
+- [Primitive Mine](https://www.stnewhorizons.org/ai/buildings/building_primitive_mine.md) - `building_primitive_mine` - Resource
+- [Primitive Power Plant](https://www.stnewhorizons.org/ai/buildings/building_hive_primitive_power_plant.md) - `building_hive_primitive_power_plant` - Resource
+- [Primitive Power Plant](https://www.stnewhorizons.org/ai/buildings/building_primitive_power_plant.md) - `building_primitive_power_plant` - Resource
+- [Protein Fabricator](https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_1.md) - `building_food_fabricator_1` - Resource, build time 120, 1 tech prerequisite
+- [Protein Growth Facilities](https://www.stnewhorizons.org/ai/buildings/space_building_hydroponics_farm_3.md) - `space_building_hydroponics_farm_3` - Resource, build time 400, 1 tech prerequisite
+- [Ranch](https://www.stnewhorizons.org/ai/buildings/building_north_ranch.md) - `building_north_ranch` - Resource, build time 360
+- [Resort Location](https://www.stnewhorizons.org/ai/buildings/building_resort_1.md) - `building_resort_1` - Resource, build time 120, 1 tech prerequisite
+- [Risian Resorts](https://www.stnewhorizons.org/ai/buildings/building_resort_risa.md) - `building_resort_risa` - Resource, build time 120, 1 tech prerequisite
+- [Saloon](https://www.stnewhorizons.org/ai/buildings/building_north_saloon.md) - `building_north_saloon` - Resource, build time 360
+- [Stone of Memory](https://www.stnewhorizons.org/ai/buildings/building_stone_of_memory.md) - `building_stone_of_memory` - Resource, build time 360
+- [Storage Silo](https://www.stnewhorizons.org/ai/buildings/building_resource_silo_1.md) - `building_resource_silo_1` - Resource, build time 180, 1 tech prerequisite
+- [Storm Nullifier](https://www.stnewhorizons.org/ai/buildings/building_advanced_storm_resistant_production.md) - `building_advanced_storm_resistant_production` - Resource, build time 480
+- [Storm Relief Center](https://www.stnewhorizons.org/ai/buildings/building_storm_resistant_production.md) - `building_storm_resistant_production` - Resource, build time 360
+- [Stratified Astro-Mining Complex](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_2.md) - `space_building_mining_network_2` - Resource, build time 400, 1 tech prerequisite
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/buildings/building_mining_network_3.md) - `building_mining_network_3` - Resource, build time 400, 1 tech prerequisite
+- [The Hall of Masaka and Korgano](https://www.stnewhorizons.org/ai/buildings/building_museam_darsay_1.md) - `building_museam_darsay_1` - Resource, build time 360, 1 tech prerequisite
+- [Time Crystal Artifact Station](https://www.stnewhorizons.org/ai/buildings/holding_time_crystal_mining_facility.md) - `holding_time_crystal_mining_facility` - Resource, build time 600, 1 tech prerequisite
+- [Tree of Life Sprout](https://www.stnewhorizons.org/ai/buildings/holding_tree_of_life_sapling.md) - `holding_tree_of_life_sapling` - Resource, build time 360
+- [Trellium Mine](https://www.stnewhorizons.org/ai/buildings/building_trellium_mine_1.md) - `building_trellium_mine_1` - Resource, build time 120, 1 tech prerequisite
+- [Trellium-D Processing Site](https://www.stnewhorizons.org/ai/buildings/holding_trellium_mining_facility.md) - `holding_trellium_mining_facility` - Resource, build time 600, 1 tech prerequisite
+- [Verteron Array](https://www.stnewhorizons.org/ai/buildings/building_verteron_array.md) - `building_verteron_array` - Resource, build time 360, 1 tech prerequisite
+- [War Factory](https://www.stnewhorizons.org/ai/buildings/building_war_factory.md) - `building_war_factory` - Resource, build time 360
+- [Water Distribution Centre](https://www.stnewhorizons.org/ai/buildings/holding_heavy_water_facility.md) - `holding_heavy_water_facility` - Resource, build time 600, 1 tech prerequisite
+- [Water-Ice Collector](https://www.stnewhorizons.org/ai/buildings/building_collector_water_1.md) - `building_collector_water_1` - Resource, build time 120, 1 tech prerequisite
+- [Xeno Zoo](https://www.stnewhorizons.org/ai/buildings/building_xeno_zoo_1.md) - `building_xeno_zoo_1` - Resource, build time 120, 1 tech prerequisite

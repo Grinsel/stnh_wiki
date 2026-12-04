@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_surakian_administration`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_surakian_administration](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_surakian_administration)
 
 ## Properties
@@ -32,8 +32,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Kir'Shara](../civics/civic_kir_shara.md) (`civic_kir_shara`) - in: requirements
+- [Kir'Shara](https://www.stnewhorizons.org/ai/civics/civic_kir_shara.md) (`civic_kir_shara`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

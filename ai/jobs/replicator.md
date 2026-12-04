@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `replicator`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=replicator](https://www.stnewhorizons.org/economy.html?tab=jobs&select=replicator)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +1
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -3
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +1
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -3
 
 ## Modifiers
 
@@ -70,16 +70,16 @@ Buildings, districts and deposits whose modifiers add this job (`job_replicator_
 
 ### Buildings (9)
 
-- [Deployment Post](../buildings/building_deployment_post.md) (`building_deployment_post`): +100 (planet modifier)
-- [Administrative Array](../buildings/building_machine_capital_2.md) (`building_machine_capital_2`): +100 (planet modifier)
-- [Regional Node](../buildings/building_machine_capital_3.md) (`building_machine_capital_3`): +100 (planet modifier)
-- [Central Processor](../buildings/building_machine_capital_4.md) (`building_machine_capital_4`): +100 (planet modifier)
-- [Primary Nexus](../buildings/building_machine_capital_5.md) (`building_machine_capital_5`): +100 (planet modifier)
-- [Assembly Yard](../buildings/building_robot_assembly_plant_1.md) (`building_robot_assembly_plant_1`): +100 (planet modifier)
-- [APU Construction Platform](../buildings/building_robot_assembly_plant_2.md) (`building_robot_assembly_plant_2`): +200 (planet modifier)
-- [Robot Assembly Plant](../buildings/building_robot_assembly_plant_3.md) (`building_robot_assembly_plant_3`): +300 (planet modifier)
-- [Main Assembly Complex](../buildings/building_robot_assembly_plant_4.md) (`building_robot_assembly_plant_4`): +400 (planet modifier)
+- [Deployment Post](https://www.stnewhorizons.org/ai/buildings/building_deployment_post.md) (`building_deployment_post`): +100 (planet modifier)
+- [Administrative Array](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_2.md) (`building_machine_capital_2`): +100 (planet modifier)
+- [Regional Node](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_3.md) (`building_machine_capital_3`): +100 (planet modifier)
+- [Central Processor](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_4.md) (`building_machine_capital_4`): +100 (planet modifier)
+- [Primary Nexus](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_5.md) (`building_machine_capital_5`): +100 (planet modifier)
+- [Assembly Yard](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_1.md) (`building_robot_assembly_plant_1`): +100 (planet modifier)
+- [APU Construction Platform](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_2.md) (`building_robot_assembly_plant_2`): +200 (planet modifier)
+- [Robot Assembly Plant](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_3.md) (`building_robot_assembly_plant_3`): +300 (planet modifier)
+- [Main Assembly Complex](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_4.md) (`building_robot_assembly_plant_4`): +400 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

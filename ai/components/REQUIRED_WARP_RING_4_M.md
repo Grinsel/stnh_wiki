@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_RING_4_M`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_RING_4_M](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_RING_4_M)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Interlocking Ring Coleopteric Engine](../tech/tech_physics_field_manipulation_161.md) (`tech_physics_field_manipulation_161`)
+- [Interlocking Ring Coleopteric Engine](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_161.md) (`tech_physics_field_manipulation_161`)
 
 ## Resources
 
@@ -64,9 +64,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-16 Triple-Ring Mk. V Coleopteric Warp Engine](REQUIRED_WARP_RING_5_M.md) (`REQUIRED_WARP_RING_5_M`)
-- **Upgraded from:** [Type-16 Superior Mk. III Coleopteric Warp Engine](REQUIRED_WARP_RING_3_M.md) (`REQUIRED_WARP_RING_3_M`)
-- **Upgrade path from here:** Type-16 Interlocking Mk. IV Coleopteric Warp Engine -> [Type-16 Triple-Ring Mk. V Coleopteric Warp Engine](REQUIRED_WARP_RING_5_M.md) (`REQUIRED_WARP_RING_5_M`) -> [Type-16 Dynamic Arc Mk. VI Coleopteric Warp Engine](REQUIRED_WARP_RING_6_M.md) (`REQUIRED_WARP_RING_6_M`) -> [Type-16 Multi-Ring Mk. VII Coleopteric Warp Engine](REQUIRED_WARP_RING_7_M.md) (`REQUIRED_WARP_RING_7_M`) -> [Type-16 Multi-Ring Mk. VIII Coleopteric Warp Engine](REQUIRED_WARP_RING_8_M.md) (`REQUIRED_WARP_RING_8_M`)
+- **Upgrades to:** [Type-16 Triple-Ring Mk. V Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_5_M.md) (`REQUIRED_WARP_RING_5_M`)
+- **Upgraded from:** [Type-16 Superior Mk. III Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_3_M.md) (`REQUIRED_WARP_RING_3_M`)
+- **Upgrade path from here:** Type-16 Interlocking Mk. IV Coleopteric Warp Engine -> [Type-16 Triple-Ring Mk. V Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_5_M.md) (`REQUIRED_WARP_RING_5_M`) -> [Type-16 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_M.md) (`REQUIRED_WARP_RING_6_M`) -> [Type-16 Multi-Ring Mk. VII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_7_M.md) (`REQUIRED_WARP_RING_7_M`) -> [Type-16 Multi-Ring Mk. VIII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_8_M.md) (`REQUIRED_WARP_RING_8_M`)
 
 ## Same component set
 
@@ -74,4 +74,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `diplomatic.1021`
-- **Listed in:** [Events > diplomatic](groups/diplomatic.md)
+- **Listed in:** [Events > diplomatic](https://www.stnewhorizons.org/ai/events/groups/diplomatic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.1021](https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.1021)
 
 ## Properties
@@ -39,7 +39,7 @@ Button text key: `diplomatic.1021.a`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [diplomatic.1022](diplomatic.1022.md) after 3 days
+    - Trigger event [diplomatic.1022](https://www.stnewhorizons.org/ai/events/diplomatic.1022.md) after 3 days
 
 ### AI weight
 
@@ -56,7 +56,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Transmission](diplomatic.1022.md) (`diplomatic.1022`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1022.md) (`diplomatic.1022`)
 
 ## Option 2 of 3: We can't afford an incident... cancel the exercise.
 
@@ -69,7 +69,7 @@ Button text key: `diplomatic.1021.b`
 - Apply modifier **"Canceled Fleet Maneuvers"** for 1800 days
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [diplomatic.1023](diplomatic.1023.md) after 3 days
+    - Trigger event [diplomatic.1023](https://www.stnewhorizons.org/ai/events/diplomatic.1023.md) after 3 days
   - **If the following is true:**
     - Has Special Project: Conduct Fleet Maneuvers
   - **Then do:**
@@ -104,7 +104,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Transmission](diplomatic.1023.md) (`diplomatic.1023`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1023.md) (`diplomatic.1023`)
 
 ## Option 3 of 3: Our diplomats will smooth things over.
 
@@ -116,7 +116,7 @@ Button text key: `diplomatic.1021.c`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [diplomatic.1024](diplomatic.1024.md) after 3 days
+    - Trigger event [diplomatic.1024](https://www.stnewhorizons.org/ai/events/diplomatic.1024.md) after 3 days
 
 ### AI weight
 
@@ -127,39 +127,39 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Transmission](diplomatic.1024.md) (`diplomatic.1024`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1024.md) (`diplomatic.1024`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Intelligence on \[From.Owner.GetSpeciesName\] Maneuvers](diplomatic.1020.md) (`diplomatic.1020`) - via option 1 "Lodge a diplomatic protest!"
+- [Intelligence on \[From.Owner.GetSpeciesName\] Maneuvers](https://www.stnewhorizons.org/ai/events/diplomatic.1020.md) (`diplomatic.1020`) - via option 1 "Lodge a diplomatic protest!"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Incoming Transmission](diplomatic.1022.md) (`diplomatic.1022`) - from option 1
-- [Incoming Transmission](diplomatic.1023.md) (`diplomatic.1023`) - from option 2
-- [Incoming Transmission](diplomatic.1024.md) (`diplomatic.1024`) - from option 3
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1022.md) (`diplomatic.1022`) - from option 1
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1023.md) (`diplomatic.1023`) - from option 2
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1024.md) (`diplomatic.1024`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`diplomatic.1010`](diplomatic.1010.md); this event is at depth 2.
+Part of a chain of 10 events linked by triggering. Chain start: [`diplomatic.1010`](https://www.stnewhorizons.org/ai/events/diplomatic.1010.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`diplomatic.1010`](diplomatic.1010.md)
-- depth 1: [Fleet Maneuvers: Collisions](diplomatic.1011.md) (`diplomatic.1011`)
-- depth 1: [Fleet Maneuvers: Ships Lost](diplomatic.1012.md) (`diplomatic.1012`)
-- depth 1: [Fleet Maneuvers: Promising Officer](diplomatic.1013.md) (`diplomatic.1013`)
-- depth 1: [Fleet Maneuvers: Public Interest](diplomatic.1014.md) (`diplomatic.1014`)
-- depth 1: [Intelligence on \[From.Owner.GetSpeciesName\] Maneuvers](diplomatic.1020.md) (`diplomatic.1020`)
-- depth 2: [Incoming Transmission](diplomatic.1021.md) (`diplomatic.1021`) <- **this event**
-- depth 3: [Incoming Transmission](diplomatic.1022.md) (`diplomatic.1022`)
-- depth 3: [Incoming Transmission](diplomatic.1023.md) (`diplomatic.1023`)
-- depth 3: [Incoming Transmission](diplomatic.1024.md) (`diplomatic.1024`)
+- depth 0: [`diplomatic.1010`](https://www.stnewhorizons.org/ai/events/diplomatic.1010.md)
+- depth 1: [Fleet Maneuvers: Collisions](https://www.stnewhorizons.org/ai/events/diplomatic.1011.md) (`diplomatic.1011`)
+- depth 1: [Fleet Maneuvers: Ships Lost](https://www.stnewhorizons.org/ai/events/diplomatic.1012.md) (`diplomatic.1012`)
+- depth 1: [Fleet Maneuvers: Promising Officer](https://www.stnewhorizons.org/ai/events/diplomatic.1013.md) (`diplomatic.1013`)
+- depth 1: [Fleet Maneuvers: Public Interest](https://www.stnewhorizons.org/ai/events/diplomatic.1014.md) (`diplomatic.1014`)
+- depth 1: [Intelligence on \[From.Owner.GetSpeciesName\] Maneuvers](https://www.stnewhorizons.org/ai/events/diplomatic.1020.md) (`diplomatic.1020`)
+- depth 2: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1021.md) (`diplomatic.1021`) <- **this event**
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1022.md) (`diplomatic.1022`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1023.md) (`diplomatic.1023`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/diplomatic.1024.md) (`diplomatic.1024`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

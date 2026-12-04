@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_brightest_star_fail.2`
-- **Listed in:** [Events > STH_brightest_star](groups/sth-brightest-star.md)
+- **Listed in:** [Events > STH_brightest_star](https://www.stnewhorizons.org/ai/events/groups/sth-brightest-star.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_brightest_star&selectedEvent=STH_brightest_star_fail.2](https://www.stnewhorizons.org/events.html?namespace=STH_brightest_star&selectedEvent=STH_brightest_star_fail.2)
 
 ## Properties
@@ -38,4 +38,4 @@ Button text key: `sth_understood`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

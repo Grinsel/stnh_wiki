@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_polaron_301`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_polaron_301](https://www.stnewhorizons.org/tech.html?focus=tech_physics_polaron_301)
 
 ## Properties
@@ -26,19 +26,19 @@ While emitters limited firing arcs work for starships, starbases cannot manoeuvr
 
 All of these must be researched first:
 
-- [Neutronic Beam](tech_physics_neutronic_299.md) (`tech_physics_neutronic_299`)
-- [Tallonian Crystal Mining](tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
+- [Neutronic Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_neutronic_299.md) (`tech_physics_neutronic_299`)
+- [Tallonian Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
 
 ## Leads to (6)
 
 Technologies that list this one as a prerequisite:
 
-- [Anti-Coagulant Enriched Polaron Bolt](tech_physics_anti-coagulant_307.md) (`tech_physics_anti-coagulant_307`)
-- [Focused Polaron Beam](tech_physics_focused_296.md) (`tech_physics_focused_296`)
-- [Neutronic Polarized Beam](tech_physics_neutronic_300.md) (`tech_physics_neutronic_300`)
-- [Platform-Mounted Heavy Polaron Beam](tech_physics_02027.md) (`tech_physics_02027`)
-- [Polaron Emitter](tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
-- [Polaron Weaponry Breakthrough](tech_specialization_polaron_beam.md) (`tech_specialization_polaron_beam`)
+- [Anti-Coagulant Enriched Polaron Bolt](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-coagulant_307.md) (`tech_physics_anti-coagulant_307`)
+- [Focused Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_focused_296.md) (`tech_physics_focused_296`)
+- [Neutronic Polarized Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_neutronic_300.md) (`tech_physics_neutronic_300`)
+- [Platform-Mounted Heavy Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02027.md) (`tech_physics_02027`)
+- [Polaron Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
+- [Polaron Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_polaron_beam.md) (`tech_specialization_polaron_beam`)
 
 ## Effects
 
@@ -54,12 +54,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Very Heavy Polaron Beam III](../components/EXTRA_LARGE_REVERSE_POLARON_3.md) (`EXTRA_LARGE_REVERSE_POLARON_3`)
-- [Heavy Stabilized Polaron Emitter II](../components/LARGE_PYLON_POLARON_2.md) (`LARGE_PYLON_POLARON_2`)
-- [`LARGE_REVERSE_POLARON_3`](../components/LARGE_REVERSE_POLARON_3.md)
-- [Medium Stabilized Polaron Emitter II](../components/MEDIUM_PYLON_POLARON_2.md) (`MEDIUM_PYLON_POLARON_2`)
-- [Polaron Pylon Turret II](../components/POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`)
+- [Very Heavy Polaron Beam III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_REVERSE_POLARON_3.md) (`EXTRA_LARGE_REVERSE_POLARON_3`)
+- [Heavy Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/LARGE_PYLON_POLARON_2.md) (`LARGE_PYLON_POLARON_2`)
+- [`LARGE_REVERSE_POLARON_3`](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_3.md)
+- [Medium Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/MEDIUM_PYLON_POLARON_2.md) (`MEDIUM_PYLON_POLARON_2`)
+- [Polaron Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_533`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_533](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_533)
 
 ## Properties
@@ -26,8 +26,8 @@ With the energy emissions stored in a magnetic field, allowing them to coalesce 
 
 All of these must be researched first:
 
-- [Artificial Hadron Generator](tech_physics_01717.md) (`tech_physics_01717`)
-- [Focused System-5 Disruptor](tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
+- [Artificial Hadron Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_01717.md) (`tech_physics_01717`)
+- [Focused System-5 Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
 
 ## Leads to
 
@@ -47,10 +47,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Very Heavy Sub-Atomic System-6 Disruptor](../components/EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4`)
-- [Heavy Sub-Atomic System-6 Disruptor](../components/LARGE_LONG_RANGE_DISRUPTOR_4.md) (`LARGE_LONG_RANGE_DISRUPTOR_4`)
-- [Medium Sub-Atomic System-6 Disruptor](../components/MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`)
+- [Very Heavy Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4`)
+- [Heavy Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_4.md) (`LARGE_LONG_RANGE_DISRUPTOR_4`)
+- [Medium Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

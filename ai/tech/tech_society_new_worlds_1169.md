@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1169`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1169](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1169)
 
 ## Properties
@@ -26,13 +26,13 @@ Xenoarchaeology, a branch of xenology dealing with extraterrestrial cultures, is
 
 All of these must be researched first:
 
-- [Bureau of Colonial Affairs](tech_society_12666.md) (`tech_society_12666`)
+- [Bureau of Colonial Affairs](https://www.stnewhorizons.org/ai/tech/tech_society_12666.md) (`tech_society_12666`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Mobile Archaeological Lab](tech_society_21961.md) (`tech_society_21961`)
+- [Mobile Archaeological Lab](https://www.stnewhorizons.org/ai/tech/tech_society_21961.md) (`tech_society_21961`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Heritage Museum](../buildings/building_museum_1.md) (`building_museum_1`)
+- [Heritage Museum](https://www.stnewhorizons.org/ai/buildings/building_museum_1.md) (`building_museum_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_duranium-victurium_614`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_duranium-victurium_614](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_duranium-victurium_614)
 
 ## Properties
@@ -26,13 +26,13 @@ The implementation of Duranium alloy to our starships have been a monumental suc
 
 All of these must be researched first:
 
-- [Duranium PolyWeave Hull](tech_engineering_materials_1470.md) (`tech_engineering_materials_1470`)
+- [Duranium PolyWeave Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1470.md) (`tech_engineering_materials_1470`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Duranium Composite Sheeting](tech_engineering_materials_1473.md) (`tech_engineering_materials_1473`)
+- [Duranium Composite Sheeting](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1473.md) (`tech_engineering_materials_1473`)
 
 ## Effects
 
@@ -50,22 +50,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_A.md) (`REQUIRED_HULL_C_6_A`)
-- [Type-2 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_B.md) (`REQUIRED_HULL_C_6_B`)
-- [Type-3 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_C.md) (`REQUIRED_HULL_C_6_C`)
-- [Type-4 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_D.md) (`REQUIRED_HULL_C_6_D`)
-- [Type-5 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_E.md) (`REQUIRED_HULL_C_6_E`)
-- [Type-6 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_F.md) (`REQUIRED_HULL_C_6_F`)
-- [Type-7 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_G.md) (`REQUIRED_HULL_C_6_G`)
-- [Type-8 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_H.md) (`REQUIRED_HULL_C_6_H`)
-- [Type-9 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_I.md) (`REQUIRED_HULL_C_6_I`)
-- [Type-10 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_J.md) (`REQUIRED_HULL_C_6_J`)
-- [Type-12 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_K.md) (`REQUIRED_HULL_C_6_K`)
-- [Type-14 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_L.md) (`REQUIRED_HULL_C_6_L`)
-- [Type-16 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_M.md) (`REQUIRED_HULL_C_6_M`)
-- [Type-18 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_N.md) (`REQUIRED_HULL_C_6_N`)
-- [Type-20 Duranium-Victurium Hull](../components/REQUIRED_HULL_C_6_O.md) (`REQUIRED_HULL_C_6_O`)
+- [Type-1 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_A.md) (`REQUIRED_HULL_C_6_A`)
+- [Type-2 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_B.md) (`REQUIRED_HULL_C_6_B`)
+- [Type-3 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_C.md) (`REQUIRED_HULL_C_6_C`)
+- [Type-4 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_D.md) (`REQUIRED_HULL_C_6_D`)
+- [Type-5 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_E.md) (`REQUIRED_HULL_C_6_E`)
+- [Type-6 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_F.md) (`REQUIRED_HULL_C_6_F`)
+- [Type-7 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_G.md) (`REQUIRED_HULL_C_6_G`)
+- [Type-8 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_H.md) (`REQUIRED_HULL_C_6_H`)
+- [Type-9 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_I.md) (`REQUIRED_HULL_C_6_I`)
+- [Type-10 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_J.md) (`REQUIRED_HULL_C_6_J`)
+- [Type-12 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_K.md) (`REQUIRED_HULL_C_6_K`)
+- [Type-14 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_L.md) (`REQUIRED_HULL_C_6_L`)
+- [Type-16 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_M.md) (`REQUIRED_HULL_C_6_M`)
+- [Type-18 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_N.md) (`REQUIRED_HULL_C_6_N`)
+- [Type-20 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_O.md) (`REQUIRED_HULL_C_6_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

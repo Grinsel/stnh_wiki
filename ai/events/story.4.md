@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.4`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.4](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.4)
 
 ## Properties
@@ -136,27 +136,27 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Echoes from the Deep](anomaly.4046.md) (`anomaly.4046`) - via its own effects (not a specific option)
-- [Echoes from the Deep](anomaly.4049.md) (`anomaly.4049`) - via its own effects (not a specific option)
-- [Echoes from the Deep](anomaly.4052.md) (`anomaly.4052`) - via its own effects (not a specific option)
-- [uplift.6000.name.1](uplift.6000.md) (`uplift.6000`) - via its own effects (not a specific option)
+- [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4046.md) (`anomaly.4046`) - via its own effects (not a specific option)
+- [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4049.md) (`anomaly.4049`) - via its own effects (not a specific option)
+- [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4052.md) (`anomaly.4052`) - via its own effects (not a specific option)
+- [uplift.6000.name.1](https://www.stnewhorizons.org/ai/events/uplift.6000.md) (`uplift.6000`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Echoes from the Deep](anomaly.4045.md) (`anomaly.4045`); this event is at depth 2.
+Part of a chain of 10 events linked by triggering. Chain start: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4045.md) (`anomaly.4045`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Echoes from the Deep](anomaly.4045.md) (`anomaly.4045`)
-- depth 1: [Echoes from the Deep](anomaly.4046.md) (`anomaly.4046`)
-- depth 1: [Echoes from the Deep](anomaly.4049.md) (`anomaly.4049`)
-- depth 1: [Echoes from the Deep](anomaly.4051.md) (`anomaly.4051`)
-- depth 1: [Echoes from the Deep](anomaly.4052.md) (`anomaly.4052`)
-- depth 2: [Echoes from the Deep](anomaly.4047.md) (`anomaly.4047`)
-- depth 2: [Echoes from the Deep](anomaly.4048.md) (`anomaly.4048`)
-- depth 2: [Contact Report: Pre-Sapient Beings](story.4.md) (`story.4`) <- **this event**
-- depth 2: [Echoes from the Deep](anomaly.4050.md) (`anomaly.4050`)
-- depth 3: [uplift.6000.name.1](uplift.6000.md) (`uplift.6000`)
+- depth 0: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4045.md) (`anomaly.4045`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4046.md) (`anomaly.4046`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4049.md) (`anomaly.4049`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4051.md) (`anomaly.4051`)
+- depth 1: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4052.md) (`anomaly.4052`)
+- depth 2: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4047.md) (`anomaly.4047`)
+- depth 2: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4048.md) (`anomaly.4048`)
+- depth 2: [Contact Report: Pre-Sapient Beings](https://www.stnewhorizons.org/ai/events/story.4.md) (`story.4`) <- **this event**
+- depth 2: [Echoes from the Deep](https://www.stnewhorizons.org/ai/events/anomaly.4050.md) (`anomaly.4050`)
+- depth 3: [uplift.6000.name.1](https://www.stnewhorizons.org/ai/events/uplift.6000.md) (`uplift.6000`)
 
 ## Flags set by this event
 
@@ -164,4 +164,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

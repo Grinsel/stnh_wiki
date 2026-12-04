@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_defense_null`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_defense_null](https://www.stnewhorizons.org/ships.html?tab=components&select=required_defense_null)
 
 ## Properties
@@ -43,4 +43,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

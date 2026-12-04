@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_close_the_portals`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_close_the_portals](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_close_the_portals)
 
 ## Properties
@@ -46,8 +46,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Gateway Closure Technology](../tech/tech_physics_close_rifts.md) (`tech_physics_close_rifts`) - in: on enabled
+- [Gateway Closure Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_close_rifts.md) (`tech_physics_close_rifts`) - in: on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

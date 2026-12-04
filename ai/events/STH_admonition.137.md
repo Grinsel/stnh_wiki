@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.137`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.137](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.137)
 
 ## Properties
@@ -44,7 +44,7 @@ Button text key: `STH_admonition.137.a`
 
 ### Effects
 
-- Trigger event [STH_admonition.138](STH_admonition.138.md) after 7 days
+- Trigger event [STH_admonition.138](https://www.stnewhorizons.org/ai/events/STH_admonition.138.md) after 7 days
 - **Create Ambient Object:**
   - Type: Dust Nebula Orange 03 Object Small
   - Location: Event Target:Romulan Star
@@ -63,30 +63,30 @@ Button text key: `STH_admonition.137.a`
 
 ### Triggers events
 
-- [Romulan star goes Supernova](STH_admonition.138.md) (`STH_admonition.138`)
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.138.md) (`STH_admonition.138`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`) - via option 1 "The end is nigh."
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`) - via option 1 "The end is nigh."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Romulan star goes Supernova](STH_admonition.138.md) (`STH_admonition.138`) - from option 1
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.138.md) (`STH_admonition.138`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 2.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan star goes Supernova](STH_admonition.137.md) (`STH_admonition.137`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.137.md) (`STH_admonition.137`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

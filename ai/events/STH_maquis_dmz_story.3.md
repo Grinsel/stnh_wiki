@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_dmz_story.3`
-- **Listed in:** [Events > STH_maquis_dmz_story](groups/sth-maquis-dmz-story.md)
+- **Listed in:** [Events > STH_maquis_dmz_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.3](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.3)
 
 ## Properties
@@ -128,7 +128,7 @@ Button text key: `STH_maquis_story.3.a`
   - **The source (4th level):**
     - Set variable *"nzTensionDMZ"* = 25
   - **The source:**
-    - Trigger event [STH_maquis_dmz_story.20](STH_maquis_dmz_story.20.md) after 28 days (random delay up to 7 days)
+    - Trigger event [STH_maquis_dmz_story.20](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.20.md) after 28 days (random delay up to 7 days)
 
 ### AI weight
 
@@ -138,7 +138,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Tension in the DMZ Continues](STH_maquis_dmz_story.20.md) (`STH_maquis_dmz_story.20`)
+- [Tension in the DMZ Continues](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.20.md) (`STH_maquis_dmz_story.20`)
 
 ## Option 2 of 4: Offer economic support.
 
@@ -158,7 +158,7 @@ The option can only be picked if:
     - Set variable *"nzTensionDMZ"* = -25
     - Medium Fixed Energy Reward: **yes**
   - **The source:**
-    - Trigger event [STH_maquis_dmz_story.21](STH_maquis_dmz_story.21.md) after 14 days (random delay up to 4 days)
+    - Trigger event [STH_maquis_dmz_story.21](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.21.md) after 14 days (random delay up to 4 days)
 
 ### AI weight
 
@@ -168,7 +168,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.21.md) (`STH_maquis_dmz_story.21`)
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.21.md) (`STH_maquis_dmz_story.21`)
 
 ## Option 3 of 4: Offer defence support.
 
@@ -206,7 +206,7 @@ fromfromfromfrom = {
     - Set variable *"nzTensionDMZ"* = 45
     - Medium Fixed Minerals Reward: **yes**
   - **The source:**
-    - Trigger event [STH_maquis_dmz_story.22](STH_maquis_dmz_story.22.md) after 7 days (random delay up to 2 days)
+    - Trigger event [STH_maquis_dmz_story.22](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.22.md) after 7 days (random delay up to 2 days)
 
 ### AI weight
 
@@ -216,7 +216,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.22.md) (`STH_maquis_dmz_story.22`)
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.22.md) (`STH_maquis_dmz_story.22`)
 
 ## Option 4 of 4: Do not respond.
 
@@ -232,25 +232,25 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md) - via its own effects (not a specific option)
+- [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Tension in the DMZ Continues](STH_maquis_dmz_story.20.md) (`STH_maquis_dmz_story.20`) - from option 1
-- [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.21.md) (`STH_maquis_dmz_story.21`) - from option 2
-- [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.22.md) (`STH_maquis_dmz_story.22`) - from option 3
+- [Tension in the DMZ Continues](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.20.md) (`STH_maquis_dmz_story.20`) - from option 1
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.21.md) (`STH_maquis_dmz_story.21`) - from option 2
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.22.md) (`STH_maquis_dmz_story.22`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md); this event is at depth 1.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md)
-- depth 1: [\[FromFromFromFrom.GetName\]](STH_maquis_dmz_story.3.md) (`STH_maquis_dmz_story.3`) <- **this event**
+- depth 0: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md)
+- depth 1: [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.3.md) (`STH_maquis_dmz_story.3`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

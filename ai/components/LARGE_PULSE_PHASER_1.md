@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PULSE_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Pulse Cannon Turret: 4.5 Megawatts
 
 Technologies required to use this component:
 
-- [Pulse Cannons](../tech/tech_phaser_cannon_1.md) (`tech_phaser_cannon_1`)
+- [Pulse Cannons](https://www.stnewhorizons.org/ai/tech/tech_phaser_cannon_1.md) (`tech_phaser_cannon_1`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_PULSE_PHASER_2`](LARGE_PULSE_PHASER_2.md)
-- **Upgrade path from here:** Heavy Pulse Cannon -> [`LARGE_PULSE_PHASER_2`](LARGE_PULSE_PHASER_2.md) -> [`LARGE_PULSE_PHASER_3`](LARGE_PULSE_PHASER_3.md) -> [`LARGE_PULSE_PHASER_4`](LARGE_PULSE_PHASER_4.md) -> [`LARGE_PULSE_PHASER_5`](LARGE_PULSE_PHASER_5.md)
+- **Upgrades to:** [`LARGE_PULSE_PHASER_2`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_2.md)
+- **Upgrade path from here:** Heavy Pulse Cannon -> [`LARGE_PULSE_PHASER_2`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_2.md) -> [`LARGE_PULSE_PHASER_3`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_3.md) -> [`LARGE_PULSE_PHASER_4`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_4.md) -> [`LARGE_PULSE_PHASER_5`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_5.md)
 
 ## Same component set (3)
 
 Other components in set `PULSE_PHASER_1`:
 
-- [Light Pulse Cannon](SMALL_PULSE_PHASER_1.md) (`SMALL_PULSE_PHASER_1`) - Small
-- [Medium Pulse Cannon](MEDIUM_PULSE_PHASER_1.md) (`MEDIUM_PULSE_PHASER_1`) - Medium
-- [Pulse Cannon Turret](POINT_DEFENCE_PULSE_PHASER_1.md) (`POINT_DEFENCE_PULSE_PHASER_1`) - Point Defence
+- [Light Pulse Cannon](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_PHASER_1.md) (`SMALL_PULSE_PHASER_1`) - Small
+- [Medium Pulse Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_1.md) (`MEDIUM_PULSE_PHASER_1`) - Medium
+- [Pulse Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PULSE_PHASER_1.md) (`POINT_DEFENCE_PULSE_PHASER_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

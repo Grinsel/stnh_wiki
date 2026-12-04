@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_voth_city_storage`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 2 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_voth_city_storage](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_voth_city_storage)
 
 ## Info
@@ -31,7 +31,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +20, [Food](../resources/food.md) (`food`) +5, [Minerals](../resources/minerals.md) (`minerals`) +20
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +20, [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +5, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +20
 
 ## Drop Weight
 
@@ -41,4 +41,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

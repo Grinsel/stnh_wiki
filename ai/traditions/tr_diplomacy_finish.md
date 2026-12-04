@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_diplomacy_finish`
-- **Listed in:** [Traditions > Diplomacy Traditions](index.md)
+- **Listed in:** [Traditions > Diplomacy Traditions](https://www.stnewhorizons.org/ai/traditions/groups/diplomacy-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_diplomacy_finish](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_diplomacy_finish)
 
 ## Properties
@@ -60,13 +60,13 @@ Replacement versions of this tradition for empires matching the trigger:
 
 The whole tree:
 
-- Adoption bonus: [Diplomacy Traditions](tr_diplomacy_adopt.md) (`tr_diplomacy_adopt`)
-- Level 1: [Trade Agreements](tr_diplomacy_open_markets.md) (`tr_diplomacy_open_markets`)
-- Level 1: [Bureau of Interplanetary Treaties](tr_diplomacy_the_federation.md) (`tr_diplomacy_the_federation`)
-- Level 2: [Secure Shipping](tr_diplomacy_secure_shipping.md) (`tr_diplomacy_secure_shipping`) - after Trade Agreements
-- Level 2: [Entente Coordination](tr_diplomacy_entente_coordination.md) (`tr_diplomacy_entente_coordination`) - after Bureau of Interplanetary Treaties
-- Level 2: [Tourism](tr_diplomacy_insider_trading.md) (`tr_diplomacy_insider_trading`) - after Bureau of Interplanetary Treaties
-- Completion bonus: [Diplomacy Traditions Finished](tr_diplomacy_finish.md) (`tr_diplomacy_finish`)
+- Adoption bonus: [Diplomacy Traditions](https://www.stnewhorizons.org/ai/traditions/tr_diplomacy_adopt.md) (`tr_diplomacy_adopt`)
+- Level 1: [Trade Agreements](https://www.stnewhorizons.org/ai/traditions/tr_diplomacy_open_markets.md) (`tr_diplomacy_open_markets`)
+- Level 1: [Bureau of Interplanetary Treaties](https://www.stnewhorizons.org/ai/traditions/tr_diplomacy_the_federation.md) (`tr_diplomacy_the_federation`)
+- Level 2: [Secure Shipping](https://www.stnewhorizons.org/ai/traditions/tr_diplomacy_secure_shipping.md) (`tr_diplomacy_secure_shipping`) - after Trade Agreements
+- Level 2: [Entente Coordination](https://www.stnewhorizons.org/ai/traditions/tr_diplomacy_entente_coordination.md) (`tr_diplomacy_entente_coordination`) - after Bureau of Interplanetary Treaties
+- Level 2: [Tourism](https://www.stnewhorizons.org/ai/traditions/tr_diplomacy_insider_trading.md) (`tr_diplomacy_insider_trading`) - after Bureau of Interplanetary Treaties
+- Completion bonus: [Diplomacy Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_diplomacy_finish.md) (`tr_diplomacy_finish`)
 
 ## Mentioned in this entry (1)
 
@@ -74,8 +74,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: tradition swaps
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: tradition swaps
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

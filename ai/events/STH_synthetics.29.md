@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.29`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.29](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.29)
 
 ## Properties
@@ -62,15 +62,15 @@ Button text key: `STH_synthetics.29.b`
       - Country flag *"romulan_star_empire"* is set
       - Is AI-controlled
   - **Then do:**
-    - Trigger event [STH_synthetics.31](STH_synthetics.31.md) after 2 days
+    - Trigger event [STH_synthetics.31](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) after 2 days
   - **Otherwise:**
     - **Target "romulan star empire":**
-      - Trigger event [STH_synthetics.30](STH_synthetics.30.md)
+      - Trigger event [STH_synthetics.30](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md)
 
 ### Triggers events
 
-- [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`)
 
 ## Option 3 of 5: Offer Energy.
 
@@ -86,15 +86,15 @@ Button text key: `STH_synthetics.29.c`
       - Country flag *"romulan_star_empire"* is set
       - Is AI-controlled
   - **Then do:**
-    - Trigger event [STH_synthetics.31](STH_synthetics.31.md) after 2 days
+    - Trigger event [STH_synthetics.31](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) after 2 days
   - **Otherwise:**
     - **Target "romulan star empire":**
-      - Trigger event [STH_synthetics.30](STH_synthetics.30.md)
+      - Trigger event [STH_synthetics.30](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md)
 
 ### Triggers events
 
-- [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`)
 
 ## Option 4 of 5: Offer Dilithium.
 
@@ -110,15 +110,15 @@ Button text key: `STH_synthetics.29.d`
       - Country flag *"romulan_star_empire"* is set
       - Is AI-controlled
   - **Then do:**
-    - Trigger event [STH_synthetics.31](STH_synthetics.31.md) after 2 days
+    - Trigger event [STH_synthetics.31](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) after 2 days
   - **Otherwise:**
     - **Target "romulan star empire":**
-      - Trigger event [STH_synthetics.30](STH_synthetics.30.md)
+      - Trigger event [STH_synthetics.30](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md)
 
 ### Triggers events
 
-- [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`)
 
 ## Option 5 of 5: Let us in or we shall make you regret it.
 
@@ -139,43 +139,43 @@ The option is only shown if:
       - Country flag *"romulan_star_empire"* is set
       - Is AI-controlled
   - **Then do:**
-    - Trigger event [STH_synthetics.31](STH_synthetics.31.md) after 2 days
+    - Trigger event [STH_synthetics.31](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) after 2 days
   - **Otherwise:**
     - **Target "romulan star empire":**
-      - Trigger event [STH_synthetics.30](STH_synthetics.30.md)
+      - Trigger event [STH_synthetics.30](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md)
       - Apply opinion modifier *"opinion_insult"* towards The root scope
 
 ### Triggers events
 
-- [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Impossible Box](STH_synthetics.28.md) (`STH_synthetics.28`) - via option 1 "Contact the Romulans."
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.28.md) (`STH_synthetics.28`) - via option 1 "Contact the Romulans."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`) - from option 2, option 3, option 4, option 5
-- [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`) - from option 2, option 3, option 4, option 5
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`) - from option 2, option 3, option 4, option 5
+- [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`) - from option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`); this event is at depth 3.
+Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`)
-- depth 1: [`STH_synthetics.26`](STH_synthetics.26.md)
-- depth 2: [The Impossible Box](STH_synthetics.28.md) (`STH_synthetics.28`)
-- depth 3: [Incoming Transmission](STH_synthetics.29.md) (`STH_synthetics.29`) <- **this event**
-- depth 4: [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- depth 4: [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`)
+- depth 0: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`)
+- depth 1: [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md)
+- depth 2: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.28.md) (`STH_synthetics.28`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) (`STH_synthetics.29`) <- **this event**
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

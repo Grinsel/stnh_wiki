@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `fed_explorer_kiri_kin_tha`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_explorer_kiri_kin_tha](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_explorer_kiri_kin_tha)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Kiri Kin Tha Heavy Vulcan Explorer](../tech/tech_engineering_03551.md) (`tech_engineering_03551`)
+- [Kiri Kin Tha Heavy Vulcan Explorer](https://www.stnewhorizons.org/ai/tech/tech_engineering_03551.md) (`tech_engineering_03551`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

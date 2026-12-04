@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.132`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.132](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.132)
 
 ## Properties
@@ -64,35 +64,35 @@ Button text key: `STH_gamma.132.a`
   - **The fleet:**
     - Fleet flag *"gamma_mission_3"* is set
 - **Then do:**
-  - Trigger event [STH_gamma.400](STH_gamma.400.md) after 360 days (random delay up to 30 days)
+  - Trigger event [STH_gamma.400](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) after 360 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Unusual Asteroid Detected](STH_gamma.130.md) (`STH_gamma.130`) - via option 2 "Investigate the facility.", option 4 "Accept the invitation."
+- [Unusual Asteroid Detected](https://www.stnewhorizons.org/ai/events/STH_gamma.130.md) (`STH_gamma.130`) - via option 2 "Investigate the facility.", option 4 "Accept the invitation."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`) - from option 1
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 3.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`)
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 2: [Unusual Asteroid Detected](STH_gamma.130.md) (`STH_gamma.130`)
-- depth 3: [Asteroid Facility](STH_gamma.132.md) (`STH_gamma.132`) <- **this event**
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`)
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 2: [Unusual Asteroid Detected](https://www.stnewhorizons.org/ai/events/STH_gamma.130.md) (`STH_gamma.130`)
+- depth 3: [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) (`STH_gamma.132`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

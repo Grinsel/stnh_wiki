@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.3001`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3001](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.3001)
 
 ## Properties
@@ -139,7 +139,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **The newly created fleet:**
         - Set fleet flag *"vger_probe_fleet"*
         - Remember this globally as target *"vger_probe_fleet"*
-        - Trigger event [STH_federation_story.3003](STH_federation_story.3003.md) after 1 days
+        - Trigger event [STH_federation_story.3003](https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.md) after 1 days
       - **Set Faction Hostility:**
         - Become hostile towards no
         - **Target:** event_target:vger_creator_country
@@ -150,7 +150,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Source: Event Target:VgerProbeSpawnPlanet
         - Max Distance: at most 100
     - **Not:** Is the same as Root
-  - Trigger event [STH_federation_story.3002](STH_federation_story.3002.md)
+  - Trigger event [STH_federation_story.3002](https://www.stnewhorizons.org/ai/events/STH_federation_story.3002.md)
 - **Randomly choose one of:**
   - **75:**
     - Set variable *"original_series_era_crisis"* = 2
@@ -187,24 +187,24 @@ Button text key: `STH_federation_story.3001.b`
 
 Events that fire this event:
 
-- [`STH_federation_story.3000`](STH_federation_story.3000.md) - via its own effects (not a specific option)
+- [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Strange Vessel approaching Human homeworld](STH_federation_story.3002.md) (`STH_federation_story.3002`) - from the event's own effects (not a specific option)
-- [`STH_federation_story.3003`](STH_federation_story.3003.md) - from the event's own effects (not a specific option)
+- [Strange Vessel approaching Human homeworld](https://www.stnewhorizons.org/ai/events/STH_federation_story.3002.md) (`STH_federation_story.3002`) - from the event's own effects (not a specific option)
+- [`STH_federation_story.3003`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3003.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](STH_federation_story.2000.md); this event is at depth 2.
+Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.2000`](STH_federation_story.2000.md)
-- depth 1: [`STH_federation_story.3000`](STH_federation_story.3000.md)
-- depth 2: [Mysterious Vessel Detected](STH_federation_story.3001.md) (`STH_federation_story.3001`) <- **this event**
+- depth 0: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md)
+- depth 1: [`STH_federation_story.3000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.3000.md)
+- depth 2: [Mysterious Vessel Detected](https://www.stnewhorizons.org/ai/events/STH_federation_story.3001.md) (`STH_federation_story.3001`) <- **this event**
 
 ## Flags set by this event
 
@@ -212,4 +212,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

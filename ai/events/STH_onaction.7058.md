@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_onaction.7058`
-- **Listed in:** [Events > STH_onaction](groups/sth-onaction.md)
+- **Listed in:** [Events > STH_onaction](https://www.stnewhorizons.org/ai/events/groups/sth-onaction.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_onaction&selectedEvent=STH_onaction.7058](https://www.stnewhorizons.org/events.html?namespace=STH_onaction&selectedEvent=STH_onaction.7058)
 
 ## Properties
@@ -28,7 +28,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - Set global flag *"sth_start_country_sweep_done"*
 - **For every country:**
-  - Trigger event [sth_start.26](sth_start.26.md)
+  - Trigger event [sth_start.26](https://www.stnewhorizons.org/ai/events/sth_start.26.md)
 
 ## Triggered by On-Actions
 
@@ -40,17 +40,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`sth_start.26`](sth_start.26.md) - from the event's own effects (not a specific option)
+- [`sth_start.26`](https://www.stnewhorizons.org/ai/events/sth_start.26.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_onaction.7058`](STH_onaction.7058.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_onaction.7058`](https://www.stnewhorizons.org/ai/events/STH_onaction.7058.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_onaction.7058`](STH_onaction.7058.md) <- **this event**
-- depth 1: [`sth_start.26`](sth_start.26.md)
-- depth 2: [`STH_fix.201`](STH_fix.201.md)
+- depth 0: [`STH_onaction.7058`](https://www.stnewhorizons.org/ai/events/STH_onaction.7058.md) <- **this event**
+- depth 1: [`sth_start.26`](https://www.stnewhorizons.org/ai/events/sth_start.26.md)
+- depth 2: [`STH_fix.201`](https://www.stnewhorizons.org/ai/events/STH_fix.201.md)
 
 ## Flags set by this event
 
@@ -58,4 +58,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

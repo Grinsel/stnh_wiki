@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.1`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.1](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.1)
 
 ## Properties
@@ -45,34 +45,34 @@ Executed as soon as the event fires, before the player picks an option:
           - Is In Combat: **no**
     - Generate Arkship Event: **yes**
   - **100:**
-    - Trigger event [arkship.1](arkship.1.md) after 1080 days (random delay up to 720 days)
-- Trigger event [nomads.7000](nomads.7000.md)
+    - Trigger event [arkship.1](https://www.stnewhorizons.org/ai/events/arkship.1.md) after 1080 days (random delay up to 720 days)
+- Trigger event [nomads.7000](https://www.stnewhorizons.org/ai/events/nomads.7000.md)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`arkship.1`](arkship.1.md) - via its own effects (not a specific option)
-- [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`) - via its own effects (not a specific option)
+- [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md) - via its own effects (not a specific option)
+- [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`arkship.1`](arkship.1.md) - from the event's own effects (not a specific option)
-- [`nomads.7000`](nomads.7000.md) - from the event's own effects (not a specific option)
+- [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md) - from the event's own effects (not a specific option)
+- [`nomads.7000`](https://www.stnewhorizons.org/ai/events/nomads.7000.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`)
-- depth 1: [`arkship.1`](arkship.1.md) <- **this event**
-- depth 2: [`nomads.7000`](nomads.7000.md)
-- depth 3: [Drifters and Settlers](STH_nomads.7005.md) (`STH_nomads.7005`)
+- depth 0: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`)
+- depth 1: [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md) <- **this event**
+- depth 2: [`nomads.7000`](https://www.stnewhorizons.org/ai/events/nomads.7000.md)
+- depth 3: [Drifters and Settlers](https://www.stnewhorizons.org/ai/events/STH_nomads.7005.md) (`STH_nomads.7005`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

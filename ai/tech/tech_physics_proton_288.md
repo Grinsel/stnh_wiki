@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_proton_288`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_proton_288](https://www.stnewhorizons.org/tech.html?focus=tech_physics_proton_288)
 
 ## Properties
@@ -26,13 +26,13 @@ Grouping the emitters into banks, whilst controlling the phase of the charged pr
 
 All of these must be researched first:
 
-- [Tunneling Proton Beam](tech_physics_proton_286.md) (`tech_physics_proton_286`)
+- [Tunneling Proton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_286.md) (`tech_physics_proton_286`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tunneling Proton Beam Array](tech_physics_proton_290.md) (`tech_physics_proton_290`)
+- [Tunneling Proton Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_290.md) (`tech_physics_proton_290`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Tunneling Proton Beam II](../components/LARGE_PROTON_ANTI_2.md) (`LARGE_PROTON_ANTI_2`)
-- [Medium Tunneling Proton Beam II](../components/MEDIUM_PROTON_ANTI_2.md) (`MEDIUM_PROTON_ANTI_2`)
-- [Light Tunneling Proton Beam II](../components/SMALL_PROTON_ANTI_2.md) (`SMALL_PROTON_ANTI_2`)
+- [Heavy Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_2.md) (`LARGE_PROTON_ANTI_2`)
+- [Medium Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_2.md) (`MEDIUM_PROTON_ANTI_2`)
+- [Light Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/SMALL_PROTON_ANTI_2.md) (`SMALL_PROTON_ANTI_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

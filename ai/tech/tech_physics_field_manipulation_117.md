@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_117`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_117](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_117)
 
 ## Properties
@@ -26,13 +26,13 @@ Polaric Ion energy is a highly volatile form of energy based on Polaric Ion part
 
 All of these must be researched first:
 
-- [Superconducting MetaMaterial](tech_physics_superconducting_107.md) (`tech_physics_superconducting_107`)
+- [Superconducting MetaMaterial](https://www.stnewhorizons.org/ai/tech/tech_physics_superconducting_107.md) (`tech_physics_superconducting_107`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Synchronous Fusion Injection](tech_physics_synchronous_59.md) (`tech_physics_synchronous_59`)
+- [Synchronous Fusion Injection](https://www.stnewhorizons.org/ai/tech/tech_physics_synchronous_59.md) (`tech_physics_synchronous_59`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Polaric Ion Power Station](../buildings/building_polaric_ion_1.md) (`building_polaric_ion_1`)
+- [Polaric Ion Power Station](https://www.stnewhorizons.org/ai/buildings/building_polaric_ion_1.md) (`building_polaric_ion_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

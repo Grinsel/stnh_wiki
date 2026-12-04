@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3047`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3047](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3047)
 
 ## Properties
@@ -114,11 +114,11 @@ Button text key: `STH_galactic_features.3015.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_galactic_features.3017](STH_galactic_features.3017.md) after 30 days
+  - Trigger event [STH_galactic_features.3017](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) after 30 days
 
 ### Triggers events
 
-- [Star Explodes Unexpectedly](STH_galactic_features.3017.md) (`STH_galactic_features.3017`)
+- [Star Explodes Unexpectedly](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) (`STH_galactic_features.3017`)
 
 ## Triggered by On-Actions
 
@@ -130,17 +130,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Star Explodes Unexpectedly](STH_galactic_features.3017.md) (`STH_galactic_features.3017`) - from option 2
+- [Star Explodes Unexpectedly](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) (`STH_galactic_features.3017`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Distress Call from Observatory](STH_galactic_features.3047.md) (`STH_galactic_features.3047`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) (`STH_galactic_features.3047`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Distress Call from Observatory](STH_galactic_features.3047.md) (`STH_galactic_features.3047`) <- **this event**
-- depth 1: [Star Explodes Unexpectedly](STH_galactic_features.3017.md) (`STH_galactic_features.3017`)
-- depth 2: [Another Star Explodes](STH_galactic_features.3018.md) (`STH_galactic_features.3018`)
+- depth 0: [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) (`STH_galactic_features.3047`) <- **this event**
+- depth 1: [Star Explodes Unexpectedly](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) (`STH_galactic_features.3017`)
+- depth 2: [Another Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.md) (`STH_galactic_features.3018`)
 
 ## Flags set by this event
 
@@ -148,4 +148,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

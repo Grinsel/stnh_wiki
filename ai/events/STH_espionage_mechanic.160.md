@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.160`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.160](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.160)
 
 ## Properties
@@ -38,16 +38,16 @@ Executed as soon as the event fires, before the player picks an option:
   - Remember this as target *"und_enemyFleet"*
 - **Randomly choose one of:**
   - **40:**
-    - Trigger event [STH_espionage_mechanic.161](STH_espionage_mechanic.161.md)
+    - Trigger event [STH_espionage_mechanic.161](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.161.md)
     - **FROM:**
-      - Trigger event [STH_espionage_mechanic.162](STH_espionage_mechanic.162.md)
+      - Trigger event [STH_espionage_mechanic.162](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.162.md)
   - **30:**
-    - Trigger event [STH_espionage_mechanic.163](STH_espionage_mechanic.163.md)
+    - Trigger event [STH_espionage_mechanic.163](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.163.md)
     - **FROM:**
-      - Trigger event [STH_espionage_mechanic.164](STH_espionage_mechanic.164.md)
+      - Trigger event [STH_espionage_mechanic.164](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.164.md)
   - **30:**
     - **FROM:**
-      - Trigger event [STH_espionage_mechanic.165](STH_espionage_mechanic.165.md)
+      - Trigger event [STH_espionage_mechanic.165](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.165.md)
 
 ## Triggered by On-Actions
 
@@ -59,25 +59,25 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Missing \[Root.GetCaptainTitle\]](STH_espionage_mechanic.161.md) (`STH_espionage_mechanic.161`) - from the event's own effects (not a specific option)
-- [Infiltration Successful](STH_espionage_mechanic.162.md) (`STH_espionage_mechanic.162`) - from the event's own effects (not a specific option)
-- [Ships Damaged prior to Combat](STH_espionage_mechanic.163.md) (`STH_espionage_mechanic.163`) - from the event's own effects (not a specific option)
-- [Infiltration Successful](STH_espionage_mechanic.164.md) (`STH_espionage_mechanic.164`) - from the event's own effects (not a specific option)
-- [Infiltration Successful](STH_espionage_mechanic.165.md) (`STH_espionage_mechanic.165`) - from the event's own effects (not a specific option)
+- [Missing \[Root.GetCaptainTitle\]](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.161.md) (`STH_espionage_mechanic.161`) - from the event's own effects (not a specific option)
+- [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.162.md) (`STH_espionage_mechanic.162`) - from the event's own effects (not a specific option)
+- [Ships Damaged prior to Combat](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.163.md) (`STH_espionage_mechanic.163`) - from the event's own effects (not a specific option)
+- [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.164.md) (`STH_espionage_mechanic.164`) - from the event's own effects (not a specific option)
+- [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.165.md) (`STH_espionage_mechanic.165`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_espionage_mechanic.160`](STH_espionage_mechanic.160.md) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_espionage_mechanic.160`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.160.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_espionage_mechanic.160`](STH_espionage_mechanic.160.md) <- **this event**
-- depth 1: [Missing \[Root.GetCaptainTitle\]](STH_espionage_mechanic.161.md) (`STH_espionage_mechanic.161`)
-- depth 1: [Infiltration Successful](STH_espionage_mechanic.162.md) (`STH_espionage_mechanic.162`)
-- depth 1: [Ships Damaged prior to Combat](STH_espionage_mechanic.163.md) (`STH_espionage_mechanic.163`)
-- depth 1: [Infiltration Successful](STH_espionage_mechanic.164.md) (`STH_espionage_mechanic.164`)
-- depth 1: [Infiltration Successful](STH_espionage_mechanic.165.md) (`STH_espionage_mechanic.165`)
+- depth 0: [`STH_espionage_mechanic.160`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.160.md) <- **this event**
+- depth 1: [Missing \[Root.GetCaptainTitle\]](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.161.md) (`STH_espionage_mechanic.161`)
+- depth 1: [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.162.md) (`STH_espionage_mechanic.162`)
+- depth 1: [Ships Damaged prior to Combat](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.163.md) (`STH_espionage_mechanic.163`)
+- depth 1: [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.164.md) (`STH_espionage_mechanic.164`)
+- depth 1: [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.165.md) (`STH_espionage_mechanic.165`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

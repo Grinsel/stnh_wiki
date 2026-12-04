@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1482`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1482](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1482)
 
 ## Properties
@@ -26,13 +26,13 @@ Cortical Implants are devices to interface humanoids with various technology. Th
 
 All of these must be researched first:
 
-- [Regenerative Weave Hull](tech_engineering_materials_1512.md) (`tech_engineering_materials_1512`)
+- [Regenerative Weave Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1512.md) (`tech_engineering_materials_1512`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Warp Energy Matrices](tech_engineering_materials_1537.md) (`tech_engineering_materials_1537`)
+- [Warp Energy Matrices](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1537.md) (`tech_engineering_materials_1537`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

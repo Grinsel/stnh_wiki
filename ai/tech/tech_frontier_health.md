@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_frontier_health`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_frontier_health](https://www.stnewhorizons.org/tech.html?focus=tech_frontier_health)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Cordrazine](tech_society_12697.md) (`tech_society_12697`)
+- [Cordrazine](https://www.stnewhorizons.org/ai/tech/tech_society_12697.md) (`tech_society_12697`)
 
 ## Effects
 
@@ -69,21 +69,21 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (5)
 
-- [Frontier Hospital](../buildings/building_frontier_clinic_1.md) (`building_frontier_clinic_1`)
-- [Vogt Clinic](../buildings/building_frontier_clinic_1_acamar.md) (`building_frontier_clinic_1_acamar`)
-- [Ilvian Medical Complex](../buildings/building_frontier_clinic_1_bajor.md) (`building_frontier_clinic_1_bajor`)
-- [Starfleet Medical](../buildings/building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`)
-- [Vulcan Medical Institute](../buildings/building_frontier_clinic_1_vulcan.md) (`building_frontier_clinic_1_vulcan`)
+- [Frontier Hospital](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1.md) (`building_frontier_clinic_1`)
+- [Vogt Clinic](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_acamar.md) (`building_frontier_clinic_1_acamar`)
+- [Ilvian Medical Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_bajor.md) (`building_frontier_clinic_1_bajor`)
+- [Starfleet Medical](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`)
+- [Vulcan Medical Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_vulcan.md) (`building_frontier_clinic_1_vulcan`)
 
 ### Edicts (2)
 
-- [First Contact Protocols](../edicts/edict_fc_union.md) (`edict_fc_union`)
-- [Starfleet First Contact Protocols](../edicts/edict_ufp_union.md) (`edict_ufp_union`)
+- [First Contact Protocols](https://www.stnewhorizons.org/ai/edicts/edict_fc_union.md) (`edict_fc_union`)
+- [Starfleet First Contact Protocols](https://www.stnewhorizons.org/ai/edicts/edict_ufp_union.md) (`edict_ufp_union`)
 
 ### Ship components (1)
 
-- [Boarding Pods](../components/required_tactical_boarding_pods_1.md) (`required_tactical_boarding_pods_1`)
+- [Boarding Pods](https://www.stnewhorizons.org/ai/components/required_tactical_boarding_pods_1.md) (`required_tactical_boarding_pods_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_discovery_faith_in_science`
-- **Listed in:** [Traditions > Discovery Traditions](index.md)
+- **Listed in:** [Traditions > Discovery Traditions](https://www.stnewhorizons.org/ai/traditions/groups/discovery-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_discovery_faith_in_science](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_discovery_faith_in_science)
 
 ## Properties
@@ -49,18 +49,18 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [To Boldly Go](tr_discovery_to_boldly_go.md) (`tr_discovery_to_boldly_go`)
-- [Planetary Survey Corps](tr_discovery_databank_uplinks.md) (`tr_discovery_databank_uplinks`)
+- [To Boldly Go](https://www.stnewhorizons.org/ai/traditions/tr_discovery_to_boldly_go.md) (`tr_discovery_to_boldly_go`)
+- [Planetary Survey Corps](https://www.stnewhorizons.org/ai/traditions/tr_discovery_databank_uplinks.md) (`tr_discovery_databank_uplinks`)
 
 The whole tree:
 
-- Adoption bonus: [Discovery Traditions](tr_discovery_adopt.md) (`tr_discovery_adopt`)
-- Level 1: [Department of Cartography](tr_discovery_science_division.md) (`tr_discovery_science_division`)
-- Level 1: [Standards Measurement Bureau](tr_discovery_faith_in_science.md) (`tr_discovery_faith_in_science`)
-- Level 2: [Pushing the Frontier](tr_discovery_polytechnic_education.md) (`tr_discovery_polytechnic_education`) - after Department of Cartography
-- Level 2: [To Boldly Go](tr_discovery_to_boldly_go.md) (`tr_discovery_to_boldly_go`) - after Standards Measurement Bureau
-- Level 2: [Planetary Survey Corps](tr_discovery_databank_uplinks.md) (`tr_discovery_databank_uplinks`) - after Standards Measurement Bureau
-- Completion bonus: [Discovery Traditions Finished](tr_discovery_finish.md) (`tr_discovery_finish`)
+- Adoption bonus: [Discovery Traditions](https://www.stnewhorizons.org/ai/traditions/tr_discovery_adopt.md) (`tr_discovery_adopt`)
+- Level 1: [Department of Cartography](https://www.stnewhorizons.org/ai/traditions/tr_discovery_science_division.md) (`tr_discovery_science_division`)
+- Level 1: [Standards Measurement Bureau](https://www.stnewhorizons.org/ai/traditions/tr_discovery_faith_in_science.md) (`tr_discovery_faith_in_science`)
+- Level 2: [Pushing the Frontier](https://www.stnewhorizons.org/ai/traditions/tr_discovery_polytechnic_education.md) (`tr_discovery_polytechnic_education`) - after Department of Cartography
+- Level 2: [To Boldly Go](https://www.stnewhorizons.org/ai/traditions/tr_discovery_to_boldly_go.md) (`tr_discovery_to_boldly_go`) - after Standards Measurement Bureau
+- Level 2: [Planetary Survey Corps](https://www.stnewhorizons.org/ai/traditions/tr_discovery_databank_uplinks.md) (`tr_discovery_databank_uplinks`) - after Standards Measurement Bureau
+- Completion bonus: [Discovery Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_discovery_finish.md) (`tr_discovery_finish`)
 
 ## AI weight
 
@@ -74,7 +74,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: tradition swaps
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: tradition swaps
 
 ## Referenced by (2)
 
@@ -82,9 +82,9 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (2)
 
-- [Planetary Survey Corps](tr_discovery_databank_uplinks.md) (`tr_discovery_databank_uplinks`) - in: requirements
-- [To Boldly Go](tr_discovery_to_boldly_go.md) (`tr_discovery_to_boldly_go`) - in: requirements
+- [Planetary Survey Corps](https://www.stnewhorizons.org/ai/traditions/tr_discovery_databank_uplinks.md) (`tr_discovery_databank_uplinks`) - in: requirements
+- [To Boldly Go](https://www.stnewhorizons.org/ai/traditions/tr_discovery_to_boldly_go.md) (`tr_discovery_to_boldly_go`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

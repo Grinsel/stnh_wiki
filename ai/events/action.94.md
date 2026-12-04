@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.94`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.94](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.94)
 
 ## Properties
@@ -228,4 +228,4 @@ Button text key: `OK`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

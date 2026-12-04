@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `VothTheocracyB`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=VothTheocracyB](https://www.stnewhorizons.org/empires.html?tab=empires&select=VothTheocracyB)
 
 ## Overview
@@ -28,8 +28,8 @@ Governed by a Ministry of Elders, at the heart of their society is the Doctrine,
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Ministry of Elders](../governments/gov_ministry_elder.md) (`gov_ministry_elder`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Ministry of Elders](https://www.stnewhorizons.org/ai/governments/gov_ministry_elder.md) (`gov_ministry_elder`)
 - **Origin:** The Great Journey (`origin_voth_great_journey`)
 - **Culture:** `voth_01`
 - **Homeworld:** City Ship
@@ -43,8 +43,8 @@ Governed by a Ministry of Elders, at the heart of their society is the Doctrine,
 
 ## Civics
 
-- [Circle of Elders](../civics/civic_circle_of_elders.md) (`civic_circle_of_elders`)
-- [Distant Origins](../civics/civic_distant_origins.md) (`civic_distant_origins`)
+- [Circle of Elders](https://www.stnewhorizons.org/ai/civics/civic_circle_of_elders.md) (`civic_circle_of_elders`)
+- [Distant Origins](https://www.stnewhorizons.org/ai/civics/civic_distant_origins.md) (`civic_distant_origins`)
 
 ## Species
 
@@ -70,12 +70,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Reptilian](../traits/trait_reptilian.md) (`trait_reptilian`)
-- [Venerable](../traits/trait_venerable.md) (`trait_venerable`)
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Orthodox](../traits/trait_antiquated.md) (`trait_antiquated`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Reptilian](https://www.stnewhorizons.org/ai/traits/trait_reptilian.md) (`trait_reptilian`)
+- [Venerable](https://www.stnewhorizons.org/ai/traits/trait_venerable.md) (`trait_venerable`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Orthodox](https://www.stnewhorizons.org/ai/traits/trait_antiquated.md) (`trait_antiquated`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -92,7 +92,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Odala
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Revered Elder`
 
 ## Galaxy maps
@@ -104,4 +104,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

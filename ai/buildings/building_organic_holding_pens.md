@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_organic_holding_pens`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_organic_holding_pens](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_organic_holding_pens)
 
 ## Properties
@@ -38,13 +38,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Order Drone](../jobs/patrol_drone_undine.md) (`patrol_drone_undine`): +500 (planet modifier)
+- [Order Drone](https://www.stnewhorizons.org/ai/jobs/patrol_drone_undine.md) (`patrol_drone_undine`): +500 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -69,4 +69,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

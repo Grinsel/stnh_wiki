@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_iconian_crisis.3`
-- **Listed in:** [Events > sth_iconian_crisis](groups/sth-iconian-crisis.md)
+- **Listed in:** [Events > sth_iconian_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.3](https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.3)
 
 ## Properties
@@ -57,33 +57,33 @@ Executed as soon as the event fires, before the player picks an option:
     - The owner exists
   - **Then do:**
     - **The owner:**
-      - Trigger event [sth_iconian_crisis.4](sth_iconian_crisis.4.md) after 4 days
+      - Trigger event [sth_iconian_crisis.4](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.4.md) after 4 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Iconian Dig Sites](sth_iconian_crisis.2.md) (`sth_iconian_crisis.2`) - via option 1 "Fascinating."
+- [Iconian Dig Sites](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.2.md) (`sth_iconian_crisis.2`) - via option 1 "Fascinating."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Further Iconian Activity](sth_iconian_crisis.4.md) (`sth_iconian_crisis.4`) - from the event's own effects (not a specific option)
+- [Further Iconian Activity](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.4.md) (`sth_iconian_crisis.4`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`sth_iconian_crisis.1`](sth_iconian_crisis.1.md); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [`sth_iconian_crisis.1`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.1.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_iconian_crisis.1`](sth_iconian_crisis.1.md)
-- depth 1: [Iconian Dig Sites](sth_iconian_crisis.2.md) (`sth_iconian_crisis.2`)
-- depth 2: [`sth_iconian_crisis.3`](sth_iconian_crisis.3.md) <- **this event**
-- depth 3: [Further Iconian Activity](sth_iconian_crisis.4.md) (`sth_iconian_crisis.4`)
-- depth 4: [`sth_iconian_crisis.5`](sth_iconian_crisis.5.md)
-- depth 5: [More Iconian Activity](sth_iconian_crisis.6.md) (`sth_iconian_crisis.6`)
+- depth 0: [`sth_iconian_crisis.1`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.1.md)
+- depth 1: [Iconian Dig Sites](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.2.md) (`sth_iconian_crisis.2`)
+- depth 2: [`sth_iconian_crisis.3`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.3.md) <- **this event**
+- depth 3: [Further Iconian Activity](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.4.md) (`sth_iconian_crisis.4`)
+- depth 4: [`sth_iconian_crisis.5`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.5.md)
+- depth 5: [More Iconian Activity](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.6.md) (`sth_iconian_crisis.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

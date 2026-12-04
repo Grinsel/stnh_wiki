@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath.138`
-- **Listed in:** [Events > STH_abronath](groups/sth-abronath.md)
+- **Listed in:** [Events > STH_abronath](https://www.stnewhorizons.org/ai/events/groups/sth-abronath.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.138](https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.138)
 
 ## Properties
@@ -37,33 +37,33 @@ Button text key: `STH_abronath.138.a`
     - **Where:**
       - Country type is **Fail text**
       - Is independent
-    - Trigger event [STH_abronath.139](STH_abronath.139.md)
+    - Trigger event [STH_abronath.139](https://www.stnewhorizons.org/ai/events/STH_abronath.139.md)
 
 ### Triggers events
 
-- [The Mysterious Trader](STH_abronath.139.md) (`STH_abronath.139`)
+- [The Mysterious Trader](https://www.stnewhorizons.org/ai/events/STH_abronath.139.md) (`STH_abronath.139`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Mysterious Trader](STH_abronath.139.md) (`STH_abronath.139`) - via option 3 "No deal."
+- [The Mysterious Trader](https://www.stnewhorizons.org/ai/events/STH_abronath.139.md) (`STH_abronath.139`) - via option 3 "No deal."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Mysterious Trader](STH_abronath.139.md) (`STH_abronath.139`) - from option 1
+- [The Mysterious Trader](https://www.stnewhorizons.org/ai/events/STH_abronath.139.md) (`STH_abronath.139`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Abronath Missing](STH_abronath.138.md) (`STH_abronath.138`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Abronath Missing](https://www.stnewhorizons.org/ai/events/STH_abronath.138.md) (`STH_abronath.138`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Abronath Missing](STH_abronath.138.md) (`STH_abronath.138`) <- **this event**
-- depth 1: [The Mysterious Trader](STH_abronath.139.md) (`STH_abronath.139`)
+- depth 0: [Abronath Missing](https://www.stnewhorizons.org/ai/events/STH_abronath.138.md) (`STH_abronath.138`) <- **this event**
+- depth 1: [The Mysterious Trader](https://www.stnewhorizons.org/ai/events/STH_abronath.139.md) (`STH_abronath.139`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

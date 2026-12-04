@@ -4,106 +4,106 @@
 
 Grouped by building category; sorted by name. Each line: name, ID, category, build time, number of required technologies.
 
-Up: [Buildings](../index.md) | [All areas](../../index.md)
+Up: [Buildings](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Advanced Sanctuary](../wildlife_sanctuary_2.md) - `wildlife_sanctuary_2` - Amenity, build time 480, 1 tech prerequisite
-- [Aid Agency](../holding_aid_agency.md) - `holding_aid_agency` - Amenity, build time 480
-- [Borg Alcove Facility](../building_alcove_storage.md) - `building_alcove_storage` - Amenity, build time 360, 1 tech prerequisite
-- [Combat Arena](../building_holodeck_1_combat.md) - `building_holodeck_1_combat` - Amenity, build time 120, 1 tech prerequisite
-- [Commercial Forum](../building_commercial_forum.md) - `building_commercial_forum` - Amenity, build time 480, 1 tech prerequisite
-- [Communal Housing Outreach](../holding_communal_housing_outreach.md) - `holding_communal_housing_outreach` - Amenity, build time 360
-- [Communal Merging Centre](../building_holodeck_undine_1.md) - `building_holodeck_undine_1` - Amenity, build time 120, 1 tech prerequisite
-- [Crude Huts](../building_crude_huts.md) - `building_crude_huts` - Amenity, capital
-- [Cyberdome](../building_cyberdome.md) - `building_cyberdome` - Amenity, build time 600
-- [Dominion Outpost](../holding_propaganda_office_dom.md) - `holding_propaganda_office_dom` - Amenity, build time 480
-- [Dominion Proving Grounds](../building_holodeck_3_jemhadar.md) - `building_holodeck_3_jemhadar` - Amenity, build time 360, 1 tech prerequisite
-- [Drone Storage](../building_drone_storage.md) - `building_drone_storage` - Amenity, build time 360, 1 tech prerequisite
-- [Drone Storage](../building_hive_urban_dwellings.md) - `building_hive_urban_dwellings` - Amenity
-- [Early Colony](../building_hive_primitive_dwellings.md) - `building_hive_primitive_dwellings` - Amenity
-- [Emporium](../holding_emporium.md) - `holding_emporium` - Amenity, build time 480
-- [Empyrean Dome](../building_fe_dome.md) - `building_fe_dome` - Amenity, build time 480
-- [Entertainment Centre](../building_holodeck_1.md) - `building_holodeck_1` - Amenity, build time 120, 1 tech prerequisite
-- [Ferengi Bar](../building_ferengi_bar.md) - `building_ferengi_bar` - Amenity, build time 480, 1 tech prerequisite
-- [Food Conglomerate](../building_food_conglomerate.md) - `building_food_conglomerate` - Amenity, build time 480, 1 tech prerequisite
-- [Frontier Hospital](../building_frontier_clinic_1.md) - `building_frontier_clinic_1` - Amenity, build time 120, 1 tech prerequisite
-- [Genetics Laboratory](../building_gene_clinic.md) - `building_gene_clinic` - Amenity, build time 350
-- [Gladiatorial Pit](../building_holodeck_2_combat.md) - `building_holodeck_2_combat` - Amenity, build time 240, 1 tech prerequisite
-- [Grand Games Complex](../building_holodeck_4_tsunkate.md) - `building_holodeck_4_tsunkate` - Amenity, build time 480, 1 tech prerequisite
-- [Holo Suite Megacomplex](../building_ferengi_holosuite.md) - `building_ferengi_holosuite` - Amenity, build time 480, 1 tech prerequisite
-- [Holo-Theatre](../building_holodeck_2.md) - `building_holodeck_2` - Amenity, build time 240, 1 tech prerequisite
-- [Holographic Centre](../building_holodeck_3.md) - `building_holodeck_3` - Amenity, build time 360, 1 tech prerequisite
-- [Holosuite Entertainment Centre](../building_holodeck_4.md) - `building_holodeck_4` - Amenity, build time 480, 1 tech prerequisite
-- [Hospital Complex](../building_frontier_clinic_2.md) - `building_frontier_clinic_2` - Amenity, build time 240, 1 tech prerequisite
-- [Housing Complex](../building_housing.md) - `building_housing` - Amenity, build time 360, 1 tech prerequisite
-- [Hunting Expanse](../hunting_grounds_2.md) - `hunting_grounds_2` - Amenity, build time 480, 1 tech prerequisite
-- [Hunting Grounds](../hunting_grounds.md) - `hunting_grounds` - Amenity, build time 360
-- [Hunting Nexus](../hunting_grounds_3.md) - `hunting_grounds_3` - Amenity, build time 600, 1 tech prerequisite
-- [Ilvian Bio-Molecular Research Centre](../building_frontier_clinic_3_bajor.md) - `building_frontier_clinic_3_bajor` - Amenity, build time 360, 1 tech prerequisite
-- [Ilvian Healthcare Hub](../building_frontier_clinic_2_bajor.md) - `building_frontier_clinic_2_bajor` - Amenity, build time 240, 1 tech prerequisite
-- [Ilvian Medical Complex](../building_frontier_clinic_1_bajor.md) - `building_frontier_clinic_1_bajor` - Amenity, build time 120, 1 tech prerequisite
-- [Ilvian Transcendent Healing Complex](../building_frontier_clinic_4_bajor.md) - `building_frontier_clinic_4_bajor` - Amenity, build time 480, 1 tech prerequisite
-- [Information Broker](../building_information_broker.md) - `building_information_broker` - Amenity, build time 480, 1 tech prerequisite
-- [Jem'Hadar Gladiatorium](../building_holodeck_2_jemhadar.md) - `building_holodeck_2_jemhadar` - Amenity, build time 240, 1 tech prerequisite
-- [Jem'Hadar Training Arena](../building_holodeck_1_jemhadar.md) - `building_holodeck_1_jemhadar` - Amenity, build time 120, 1 tech prerequisite
-- [Large Borg Alcove Facility](../building_alcove_megastorage.md) - `building_alcove_megastorage` - Amenity, build time 480, 1 tech prerequisite
-- [Large Drone Storage](../building_drone_megastorage.md) - `building_drone_megastorage` - Amenity, build time 480, 1 tech prerequisite
-- [Large Housing Complex](../building_housing_large.md) - `building_housing_large` - Amenity, build time 480, 1 tech prerequisite
-- [Life-Support Dome](../building_dome_1.md) - `building_dome_1` - Amenity, build time 360
-- [Long-Term Medical Holographic Programme](../building_frontier_clinic_4.md) - `building_frontier_clinic_4` - Amenity, build time 480, 1 tech prerequisite
-- [Luxury Residence](../building_luxury_residence.md) - `building_luxury_residence` - Amenity, build time 360, 1 tech prerequisite
-- [Maintenance Complex](../building_maintenance_depot_3.md) - `building_maintenance_depot_3` - Amenity, build time 360, 1 tech prerequisite
-- [Maintenance Depot](../building_maintenance_depot_1.md) - `building_maintenance_depot_1` - Amenity, build time 120, 1 tech prerequisite
-- [Maintenance Station](../building_maintenance_depot_2.md) - `building_maintenance_depot_2` - Amenity, build time 240, 1 tech prerequisite
-- [Mind Merge Centre](../building_holodeck_undine_3.md) - `building_holodeck_undine_3` - Amenity, build time 360, 1 tech prerequisite
-- [Mutagenic Spa](../holding_toxic_bath.md) - `holding_toxic_bath` - Amenity, build time 360
-- [Noble Chateaus](../holding_noble_vacation_homes.md) - `holding_noble_vacation_homes` - Amenity, build time 480
-- [Omicron Psi Field Projector](../building_holodeck_undine_4.md) - `building_holodeck_undine_4` - Amenity, build time 480, 1 tech prerequisite
-- [Paradise Dome](../building_paradise_dome.md) - `building_paradise_dome` - Amenity, build time 480, 1 tech prerequisite
-- [Pirate Haven](../building_pirate_haven.md) - `building_pirate_haven` - Amenity, build time 480, 1 tech prerequisite
-- [Primitive Dwellings](../building_primitive_dwellings.md) - `building_primitive_dwellings` - Amenity
-- [Private Mining Consortium](../building_private_mining_consortium.md) - `building_private_mining_consortium` - Amenity, build time 480, 1 tech prerequisite
-- [Private Shipyards](../building_private_shipyards.md) - `building_private_shipyards` - Amenity, build time 480, 1 tech prerequisite
-- [Psi-Theatre](../building_holodeck_undine_2.md) - `building_holodeck_undine_2` - Amenity, build time 240, 1 tech prerequisite
-- [Psycho-Neural Medical Complex](../building_frontier_clinic_3.md) - `building_frontier_clinic_3` - Amenity, build time 360, 1 tech prerequisite
-- [Public Relations Office](../building_public_relations_office.md) - `building_public_relations_office` - Amenity, build time 480, 1 tech prerequisite
-- [Ranger Lodge](../holding_park_ranger_lodge.md) - `holding_park_ranger_lodge` - Amenity, build time 480
-- [Sanctuary Nexus](../wildlife_sanctuary_3.md) - `wildlife_sanctuary_3` - Amenity, build time 600, 1 tech prerequisite
-- [Sheliak Institute of Cellular Reconstruction](../building_frontier_clinic_3_sheliak.md) - `building_frontier_clinic_3_sheliak` - Amenity, build time 360, 1 tech prerequisite
-- [Sheliak Medical Centre](../building_frontier_clinic_1_sheliak.md) - `building_frontier_clinic_1_sheliak` - Amenity, build time 120, 1 tech prerequisite
-- [Sheliak Prime Regeneration Nexus](../building_frontier_clinic_4_sheliak.md) - `building_frontier_clinic_4_sheliak` - Amenity, build time 480, 1 tech prerequisite
-- [Sheliak Regenerative Centre](../building_frontier_clinic_2_sheliak.md) - `building_frontier_clinic_2_sheliak` - Amenity, build time 240, 1 tech prerequisite
-- [Simple Nests](../building_hive_crude_huts.md) - `building_hive_crude_huts` - Amenity, capital
-- [Slave Bazaar](../building_slave_bazaar.md) - `building_slave_bazaar` - Amenity, build time 480, 1 tech prerequisite
-- [Starfleet Advanced Medical Unit](../building_frontier_clinic_2_earth.md) - `building_frontier_clinic_2_earth` - Amenity, build time 240, 1 tech prerequisite
-- [Starfleet Cybernetic & Organics Centre](../building_frontier_clinic_3_earth.md) - `building_frontier_clinic_3_earth` - Amenity, build time 360, 1 tech prerequisite
-- [Starfleet Medical](../building_frontier_clinic_1_earth.md) - `building_frontier_clinic_1_earth` - Amenity, build time 120, 1 tech prerequisite
-- [Starfleet Universal Health Directorate](../building_frontier_clinic_4_earth.md) - `building_frontier_clinic_4_earth` - Amenity, build time 480, 1 tech prerequisite
-- [Storm Grand Theater](../building_storm_grand_theater.md) - `building_storm_grand_theater` - Amenity, build time 600
-- [Storm Holo Hall](../building_storm_holo_theater.md) - `building_storm_holo_theater` - Amenity, build time 480
-- [Storm Summoning Theater](../building_storm_summoning_theater.md) - `building_storm_summoning_theater` - Amenity, build time 360
-- [The Blood Dome](../building_holodeck_4_combat.md) - `building_holodeck_4_combat` - Amenity, build time 480, 1 tech prerequisite
-- [The Colosseum](../building_holodeck_3_combat.md) - `building_holodeck_3_combat` - Amenity, build time 360, 1 tech prerequisite
-- [The Final Crucible](../building_holodeck_4_jemhadar.md) - `building_holodeck_4_jemhadar` - Amenity, build time 480, 1 tech prerequisite
-- [Tholian Crystal Healing Clinic](../building_frontier_clinic_1_tholian.md) - `building_frontier_clinic_1_tholian` - Amenity, build time 120, 1 tech prerequisite
-- [Tholian Crystal Regeneration Centre](../building_frontier_clinic_2_tholian.md) - `building_frontier_clinic_2_tholian` - Amenity, build time 240, 1 tech prerequisite
-- [Tholian Crystalline Integrity Institute](../building_frontier_clinic_3_tholian.md) - `building_frontier_clinic_3_tholian` - Amenity, build time 360, 1 tech prerequisite
-- [Tholian Integral Vitality Institute](../building_frontier_clinic_4_tholian.md) - `building_frontier_clinic_4_tholian` - Amenity, build time 480, 1 tech prerequisite
-- [Tsunkatse Arena](../building_holodeck_1_tsunkate.md) - `building_holodeck_1_tsunkate` - Amenity, build time 120, 1 tech prerequisite
-- [Tsunkatse Colosseum](../building_holodeck_2_tsunkate.md) - `building_holodeck_2_tsunkate` - Amenity, build time 240, 1 tech prerequisite
-- [Tsunkatse Primus](../building_holodeck_3_tsunkate.md) - `building_holodeck_3_tsunkate` - Amenity, build time 360, 1 tech prerequisite
-- [Underground Club](../building_underground_clubs.md) - `building_underground_clubs` - Amenity, build time 480, 1 tech prerequisite
-- [Undine Hive Arena](../building_undine_arena.md) - `building_undine_arena` - Amenity, build time 480, 1 tech prerequisite
-- [Urban Dwellings](../building_urban_dwellings.md) - `building_urban_dwellings` - Amenity
-- [Vogt Bio-Genetics Centre](../building_frontier_clinic_4_acamar.md) - `building_frontier_clinic_4_acamar` - Amenity, build time 480, 1 tech prerequisite
-- [Vogt Clinic](../building_frontier_clinic_1_acamar.md) - `building_frontier_clinic_1_acamar` - Amenity, build time 120, 1 tech prerequisite
-- [Vogt Health Centre](../building_frontier_clinic_2_acamar.md) - `building_frontier_clinic_2_acamar` - Amenity, build time 240, 1 tech prerequisite
-- [Vogt Institute of Health](../building_frontier_clinic_3_acamar.md) - `building_frontier_clinic_3_acamar` - Amenity, build time 360, 1 tech prerequisite
-- [Vulcan Advanced Healing Centre](../building_frontier_clinic_2_vulcan.md) - `building_frontier_clinic_2_vulcan` - Amenity, build time 240, 1 tech prerequisite
-- [Vulcan Bio-Harmonics Centre](../building_frontier_clinic_4_vulcan.md) - `building_frontier_clinic_4_vulcan` - Amenity, build time 480, 1 tech prerequisite
-- [Vulcan Inter-Species Medical Academy](../building_frontier_clinic_3_vulcan.md) - `building_frontier_clinic_3_vulcan` - Amenity, build time 360, 1 tech prerequisite
-- [Vulcan Medical Institute](../building_frontier_clinic_1_vulcan.md) - `building_frontier_clinic_1_vulcan` - Amenity, build time 120, 1 tech prerequisite
-- [Wildlife Expanse](../wildlife_ranch_2.md) - `wildlife_ranch_2` - Amenity, build time 480, 1 tech prerequisite
-- [Wildlife Nexus](../wildlife_ranch_3.md) - `wildlife_ranch_3` - Amenity, build time 600, 1 tech prerequisite
-- [Wildlife Ranch](../wildlife_ranch.md) - `wildlife_ranch` - Amenity, build time 360
-- [Wildlife Sanctuary](../wildlife_sanctuary.md) - `wildlife_sanctuary` - Amenity, build time 360
-- [Xeno Preserve](../building_fe_xeno_zoo.md) - `building_fe_xeno_zoo` - Amenity, build time 480, capital
+- [Advanced Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_2.md) - `wildlife_sanctuary_2` - Amenity, build time 480, 1 tech prerequisite
+- [Aid Agency](https://www.stnewhorizons.org/ai/buildings/holding_aid_agency.md) - `holding_aid_agency` - Amenity, build time 480
+- [Borg Alcove Facility](https://www.stnewhorizons.org/ai/buildings/building_alcove_storage.md) - `building_alcove_storage` - Amenity, build time 360, 1 tech prerequisite
+- [Combat Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_combat.md) - `building_holodeck_1_combat` - Amenity, build time 120, 1 tech prerequisite
+- [Commercial Forum](https://www.stnewhorizons.org/ai/buildings/building_commercial_forum.md) - `building_commercial_forum` - Amenity, build time 480, 1 tech prerequisite
+- [Communal Housing Outreach](https://www.stnewhorizons.org/ai/buildings/holding_communal_housing_outreach.md) - `holding_communal_housing_outreach` - Amenity, build time 360
+- [Communal Merging Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_1.md) - `building_holodeck_undine_1` - Amenity, build time 120, 1 tech prerequisite
+- [Crude Huts](https://www.stnewhorizons.org/ai/buildings/building_crude_huts.md) - `building_crude_huts` - Amenity, capital
+- [Cyberdome](https://www.stnewhorizons.org/ai/buildings/building_cyberdome.md) - `building_cyberdome` - Amenity, build time 600
+- [Dominion Outpost](https://www.stnewhorizons.org/ai/buildings/holding_propaganda_office_dom.md) - `holding_propaganda_office_dom` - Amenity, build time 480
+- [Dominion Proving Grounds](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_jemhadar.md) - `building_holodeck_3_jemhadar` - Amenity, build time 360, 1 tech prerequisite
+- [Drone Storage](https://www.stnewhorizons.org/ai/buildings/building_drone_storage.md) - `building_drone_storage` - Amenity, build time 360, 1 tech prerequisite
+- [Drone Storage](https://www.stnewhorizons.org/ai/buildings/building_hive_urban_dwellings.md) - `building_hive_urban_dwellings` - Amenity
+- [Early Colony](https://www.stnewhorizons.org/ai/buildings/building_hive_primitive_dwellings.md) - `building_hive_primitive_dwellings` - Amenity
+- [Emporium](https://www.stnewhorizons.org/ai/buildings/holding_emporium.md) - `holding_emporium` - Amenity, build time 480
+- [Empyrean Dome](https://www.stnewhorizons.org/ai/buildings/building_fe_dome.md) - `building_fe_dome` - Amenity, build time 480
+- [Entertainment Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1.md) - `building_holodeck_1` - Amenity, build time 120, 1 tech prerequisite
+- [Ferengi Bar](https://www.stnewhorizons.org/ai/buildings/building_ferengi_bar.md) - `building_ferengi_bar` - Amenity, build time 480, 1 tech prerequisite
+- [Food Conglomerate](https://www.stnewhorizons.org/ai/buildings/building_food_conglomerate.md) - `building_food_conglomerate` - Amenity, build time 480, 1 tech prerequisite
+- [Frontier Hospital](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1.md) - `building_frontier_clinic_1` - Amenity, build time 120, 1 tech prerequisite
+- [Genetics Laboratory](https://www.stnewhorizons.org/ai/buildings/building_gene_clinic.md) - `building_gene_clinic` - Amenity, build time 350
+- [Gladiatorial Pit](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_combat.md) - `building_holodeck_2_combat` - Amenity, build time 240, 1 tech prerequisite
+- [Grand Games Complex](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_tsunkate.md) - `building_holodeck_4_tsunkate` - Amenity, build time 480, 1 tech prerequisite
+- [Holo Suite Megacomplex](https://www.stnewhorizons.org/ai/buildings/building_ferengi_holosuite.md) - `building_ferengi_holosuite` - Amenity, build time 480, 1 tech prerequisite
+- [Holo-Theatre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2.md) - `building_holodeck_2` - Amenity, build time 240, 1 tech prerequisite
+- [Holographic Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3.md) - `building_holodeck_3` - Amenity, build time 360, 1 tech prerequisite
+- [Holosuite Entertainment Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4.md) - `building_holodeck_4` - Amenity, build time 480, 1 tech prerequisite
+- [Hospital Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2.md) - `building_frontier_clinic_2` - Amenity, build time 240, 1 tech prerequisite
+- [Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing.md) - `building_housing` - Amenity, build time 360, 1 tech prerequisite
+- [Hunting Expanse](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_2.md) - `hunting_grounds_2` - Amenity, build time 480, 1 tech prerequisite
+- [Hunting Grounds](https://www.stnewhorizons.org/ai/buildings/hunting_grounds.md) - `hunting_grounds` - Amenity, build time 360
+- [Hunting Nexus](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_3.md) - `hunting_grounds_3` - Amenity, build time 600, 1 tech prerequisite
+- [Ilvian Bio-Molecular Research Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_bajor.md) - `building_frontier_clinic_3_bajor` - Amenity, build time 360, 1 tech prerequisite
+- [Ilvian Healthcare Hub](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_bajor.md) - `building_frontier_clinic_2_bajor` - Amenity, build time 240, 1 tech prerequisite
+- [Ilvian Medical Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_bajor.md) - `building_frontier_clinic_1_bajor` - Amenity, build time 120, 1 tech prerequisite
+- [Ilvian Transcendent Healing Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_bajor.md) - `building_frontier_clinic_4_bajor` - Amenity, build time 480, 1 tech prerequisite
+- [Information Broker](https://www.stnewhorizons.org/ai/buildings/building_information_broker.md) - `building_information_broker` - Amenity, build time 480, 1 tech prerequisite
+- [Jem'Hadar Gladiatorium](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_jemhadar.md) - `building_holodeck_2_jemhadar` - Amenity, build time 240, 1 tech prerequisite
+- [Jem'Hadar Training Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_jemhadar.md) - `building_holodeck_1_jemhadar` - Amenity, build time 120, 1 tech prerequisite
+- [Large Borg Alcove Facility](https://www.stnewhorizons.org/ai/buildings/building_alcove_megastorage.md) - `building_alcove_megastorage` - Amenity, build time 480, 1 tech prerequisite
+- [Large Drone Storage](https://www.stnewhorizons.org/ai/buildings/building_drone_megastorage.md) - `building_drone_megastorage` - Amenity, build time 480, 1 tech prerequisite
+- [Large Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing_large.md) - `building_housing_large` - Amenity, build time 480, 1 tech prerequisite
+- [Life-Support Dome](https://www.stnewhorizons.org/ai/buildings/building_dome_1.md) - `building_dome_1` - Amenity, build time 360
+- [Long-Term Medical Holographic Programme](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4.md) - `building_frontier_clinic_4` - Amenity, build time 480, 1 tech prerequisite
+- [Luxury Residence](https://www.stnewhorizons.org/ai/buildings/building_luxury_residence.md) - `building_luxury_residence` - Amenity, build time 360, 1 tech prerequisite
+- [Maintenance Complex](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_3.md) - `building_maintenance_depot_3` - Amenity, build time 360, 1 tech prerequisite
+- [Maintenance Depot](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_1.md) - `building_maintenance_depot_1` - Amenity, build time 120, 1 tech prerequisite
+- [Maintenance Station](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_2.md) - `building_maintenance_depot_2` - Amenity, build time 240, 1 tech prerequisite
+- [Mind Merge Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_3.md) - `building_holodeck_undine_3` - Amenity, build time 360, 1 tech prerequisite
+- [Mutagenic Spa](https://www.stnewhorizons.org/ai/buildings/holding_toxic_bath.md) - `holding_toxic_bath` - Amenity, build time 360
+- [Noble Chateaus](https://www.stnewhorizons.org/ai/buildings/holding_noble_vacation_homes.md) - `holding_noble_vacation_homes` - Amenity, build time 480
+- [Omicron Psi Field Projector](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_4.md) - `building_holodeck_undine_4` - Amenity, build time 480, 1 tech prerequisite
+- [Paradise Dome](https://www.stnewhorizons.org/ai/buildings/building_paradise_dome.md) - `building_paradise_dome` - Amenity, build time 480, 1 tech prerequisite
+- [Pirate Haven](https://www.stnewhorizons.org/ai/buildings/building_pirate_haven.md) - `building_pirate_haven` - Amenity, build time 480, 1 tech prerequisite
+- [Primitive Dwellings](https://www.stnewhorizons.org/ai/buildings/building_primitive_dwellings.md) - `building_primitive_dwellings` - Amenity
+- [Private Mining Consortium](https://www.stnewhorizons.org/ai/buildings/building_private_mining_consortium.md) - `building_private_mining_consortium` - Amenity, build time 480, 1 tech prerequisite
+- [Private Shipyards](https://www.stnewhorizons.org/ai/buildings/building_private_shipyards.md) - `building_private_shipyards` - Amenity, build time 480, 1 tech prerequisite
+- [Psi-Theatre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_2.md) - `building_holodeck_undine_2` - Amenity, build time 240, 1 tech prerequisite
+- [Psycho-Neural Medical Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3.md) - `building_frontier_clinic_3` - Amenity, build time 360, 1 tech prerequisite
+- [Public Relations Office](https://www.stnewhorizons.org/ai/buildings/building_public_relations_office.md) - `building_public_relations_office` - Amenity, build time 480, 1 tech prerequisite
+- [Ranger Lodge](https://www.stnewhorizons.org/ai/buildings/holding_park_ranger_lodge.md) - `holding_park_ranger_lodge` - Amenity, build time 480
+- [Sanctuary Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_3.md) - `wildlife_sanctuary_3` - Amenity, build time 600, 1 tech prerequisite
+- [Sheliak Institute of Cellular Reconstruction](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_sheliak.md) - `building_frontier_clinic_3_sheliak` - Amenity, build time 360, 1 tech prerequisite
+- [Sheliak Medical Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_sheliak.md) - `building_frontier_clinic_1_sheliak` - Amenity, build time 120, 1 tech prerequisite
+- [Sheliak Prime Regeneration Nexus](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_sheliak.md) - `building_frontier_clinic_4_sheliak` - Amenity, build time 480, 1 tech prerequisite
+- [Sheliak Regenerative Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_sheliak.md) - `building_frontier_clinic_2_sheliak` - Amenity, build time 240, 1 tech prerequisite
+- [Simple Nests](https://www.stnewhorizons.org/ai/buildings/building_hive_crude_huts.md) - `building_hive_crude_huts` - Amenity, capital
+- [Slave Bazaar](https://www.stnewhorizons.org/ai/buildings/building_slave_bazaar.md) - `building_slave_bazaar` - Amenity, build time 480, 1 tech prerequisite
+- [Starfleet Advanced Medical Unit](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_earth.md) - `building_frontier_clinic_2_earth` - Amenity, build time 240, 1 tech prerequisite
+- [Starfleet Cybernetic & Organics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_earth.md) - `building_frontier_clinic_3_earth` - Amenity, build time 360, 1 tech prerequisite
+- [Starfleet Medical](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_earth.md) - `building_frontier_clinic_1_earth` - Amenity, build time 120, 1 tech prerequisite
+- [Starfleet Universal Health Directorate](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_earth.md) - `building_frontier_clinic_4_earth` - Amenity, build time 480, 1 tech prerequisite
+- [Storm Grand Theater](https://www.stnewhorizons.org/ai/buildings/building_storm_grand_theater.md) - `building_storm_grand_theater` - Amenity, build time 600
+- [Storm Holo Hall](https://www.stnewhorizons.org/ai/buildings/building_storm_holo_theater.md) - `building_storm_holo_theater` - Amenity, build time 480
+- [Storm Summoning Theater](https://www.stnewhorizons.org/ai/buildings/building_storm_summoning_theater.md) - `building_storm_summoning_theater` - Amenity, build time 360
+- [The Blood Dome](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_combat.md) - `building_holodeck_4_combat` - Amenity, build time 480, 1 tech prerequisite
+- [The Colosseum](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_combat.md) - `building_holodeck_3_combat` - Amenity, build time 360, 1 tech prerequisite
+- [The Final Crucible](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_jemhadar.md) - `building_holodeck_4_jemhadar` - Amenity, build time 480, 1 tech prerequisite
+- [Tholian Crystal Healing Clinic](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_tholian.md) - `building_frontier_clinic_1_tholian` - Amenity, build time 120, 1 tech prerequisite
+- [Tholian Crystal Regeneration Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_tholian.md) - `building_frontier_clinic_2_tholian` - Amenity, build time 240, 1 tech prerequisite
+- [Tholian Crystalline Integrity Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_tholian.md) - `building_frontier_clinic_3_tholian` - Amenity, build time 360, 1 tech prerequisite
+- [Tholian Integral Vitality Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_tholian.md) - `building_frontier_clinic_4_tholian` - Amenity, build time 480, 1 tech prerequisite
+- [Tsunkatse Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_tsunkate.md) - `building_holodeck_1_tsunkate` - Amenity, build time 120, 1 tech prerequisite
+- [Tsunkatse Colosseum](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_tsunkate.md) - `building_holodeck_2_tsunkate` - Amenity, build time 240, 1 tech prerequisite
+- [Tsunkatse Primus](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_tsunkate.md) - `building_holodeck_3_tsunkate` - Amenity, build time 360, 1 tech prerequisite
+- [Underground Club](https://www.stnewhorizons.org/ai/buildings/building_underground_clubs.md) - `building_underground_clubs` - Amenity, build time 480, 1 tech prerequisite
+- [Undine Hive Arena](https://www.stnewhorizons.org/ai/buildings/building_undine_arena.md) - `building_undine_arena` - Amenity, build time 480, 1 tech prerequisite
+- [Urban Dwellings](https://www.stnewhorizons.org/ai/buildings/building_urban_dwellings.md) - `building_urban_dwellings` - Amenity
+- [Vogt Bio-Genetics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_acamar.md) - `building_frontier_clinic_4_acamar` - Amenity, build time 480, 1 tech prerequisite
+- [Vogt Clinic](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_acamar.md) - `building_frontier_clinic_1_acamar` - Amenity, build time 120, 1 tech prerequisite
+- [Vogt Health Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_acamar.md) - `building_frontier_clinic_2_acamar` - Amenity, build time 240, 1 tech prerequisite
+- [Vogt Institute of Health](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_acamar.md) - `building_frontier_clinic_3_acamar` - Amenity, build time 360, 1 tech prerequisite
+- [Vulcan Advanced Healing Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_vulcan.md) - `building_frontier_clinic_2_vulcan` - Amenity, build time 240, 1 tech prerequisite
+- [Vulcan Bio-Harmonics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_vulcan.md) - `building_frontier_clinic_4_vulcan` - Amenity, build time 480, 1 tech prerequisite
+- [Vulcan Inter-Species Medical Academy](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_vulcan.md) - `building_frontier_clinic_3_vulcan` - Amenity, build time 360, 1 tech prerequisite
+- [Vulcan Medical Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_vulcan.md) - `building_frontier_clinic_1_vulcan` - Amenity, build time 120, 1 tech prerequisite
+- [Wildlife Expanse](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_2.md) - `wildlife_ranch_2` - Amenity, build time 480, 1 tech prerequisite
+- [Wildlife Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_3.md) - `wildlife_ranch_3` - Amenity, build time 600, 1 tech prerequisite
+- [Wildlife Ranch](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch.md) - `wildlife_ranch` - Amenity, build time 360
+- [Wildlife Sanctuary](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary.md) - `wildlife_sanctuary` - Amenity, build time 360
+- [Xeno Preserve](https://www.stnewhorizons.org/ai/buildings/building_fe_xeno_zoo.md) - `building_fe_xeno_zoo` - Amenity, build time 480, capital

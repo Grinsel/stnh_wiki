@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_mirrorMirror_category`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_mirrorMirror_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_mirrorMirror_category)
 
 ## Description
@@ -20,9 +20,9 @@ We have found a planet worth exploring, but an ion storm is quickly moving in.
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [`STH_mirrorMirror_event.1000`](../events/STH_mirrorMirror_event.1000.md) (weight: 20 = 87% of the total weight 23) - leads to: [Mirror, Mirror](../events/STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`), [Mirror, Mirror](../events/STH_mirrorMirror_event.10.md) (`STH_mirrorMirror_event.10`)
-- [Mirror, Mirror](../events/STH_mirrorMirror_event.9.md) (`STH_mirrorMirror_event.9`) (weight: 2 = 8.7% of the total weight 23)
-- [Mirror, Mirror](../events/STH_mirrorMirror_event.9.md) (`STH_mirrorMirror_event.9`) (weight: 1 = 4.3% of the total weight 23)
+- [`STH_mirrorMirror_event.1000`](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1000.md) (weight: 20 = 87% of the total weight 23) - leads to: [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`), [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.10.md) (`STH_mirrorMirror_event.10`)
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.9.md) (`STH_mirrorMirror_event.9`) (weight: 2 = 8.7% of the total weight 23)
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.9.md) (`STH_mirrorMirror_event.9`) (weight: 1 = 4.3% of the total weight 23)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -44,4 +44,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

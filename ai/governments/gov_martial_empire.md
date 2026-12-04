@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_martial_empire`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_martial_empire](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_martial_empire)
 
 ## Properties
@@ -34,24 +34,24 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`) - in: requirements
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`) - in: requirements
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`) - in: requirements
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`) - in: requirements
 
 ### Authorities (1)
 
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ## Empires starting with this (6)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Confederation of Earth](../empires/ConfederationEarth.md) (`ConfederationEarth`) - as government
-- [Husnock Ascendency](../empires/HusnockAscendency.md) (`HusnockAscendency`) - as government
-- [Klingon-Cardassian Alliance (2300s)](../empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - as government
-- [Trabe Alliance](../empires/TrabeAlliance.md) (`TrabeAlliance`) - as government
-- [Turei Commonwealth](../empires/TureiCommonwealth.md) (`TureiCommonwealth`) - as government
-- [Vaadwaur Supremacy](../empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - as government
+- [Confederation of Earth](https://www.stnewhorizons.org/ai/empires/ConfederationEarth.md) (`ConfederationEarth`) - as government
+- [Husnock Ascendency](https://www.stnewhorizons.org/ai/empires/HusnockAscendency.md) (`HusnockAscendency`) - as government
+- [Klingon-Cardassian Alliance (2300s)](https://www.stnewhorizons.org/ai/empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - as government
+- [Trabe Alliance](https://www.stnewhorizons.org/ai/empires/TrabeAlliance.md) (`TrabeAlliance`) - as government
+- [Turei Commonwealth](https://www.stnewhorizons.org/ai/empires/TureiCommonwealth.md) (`TureiCommonwealth`) - as government
+- [Vaadwaur Supremacy](https://www.stnewhorizons.org/ai/empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

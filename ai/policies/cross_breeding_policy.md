@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `cross_breeding_policy`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=cross_breeding_policy](https://www.stnewhorizons.org/governments.html?tab=policies&select=cross_breeding_policy)
 
 ## Properties
@@ -68,8 +68,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Cross-Breeding](../tech/tech_cross_breeding.md) (`tech_cross_breeding`) - in: potential
+- [Cross-Breeding](https://www.stnewhorizons.org/ai/tech/tech_cross_breeding.md) (`tech_cross_breeding`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

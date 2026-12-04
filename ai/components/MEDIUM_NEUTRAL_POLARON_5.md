@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_NEUTRAL_POLARON_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_NEUTRAL_POLARON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_NEUTRAL_POLARON_5)
 
 ## Properties
@@ -28,7 +28,7 @@ Light Neutral Particle Beam V: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Experimental Phased Particle Weapon Matrix](../tech/tech_physics_particles_14012.md) (`tech_physics_particles_14012`)
+- [Experimental Phased Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14012.md) (`tech_physics_particles_14012`)
 
 ## Resources
 
@@ -47,15 +47,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Neutral Particle Beam IV](MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`)
+- **Upgraded from:** [Medium Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`)
 
 ## Same component set (2)
 
 Other components in set `NEUTRAL_POLARON_5`:
 
-- [Heavy Neutral Particle Beam V](LARGE_NEUTRAL_POLARON_5.md) (`LARGE_NEUTRAL_POLARON_5`) - Large
-- [Light Neutral Particle Beam V](SMALL_NEUTRAL_POLARON_5.md) (`SMALL_NEUTRAL_POLARON_5`) - Small
+- [Heavy Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_5.md) (`LARGE_NEUTRAL_POLARON_5`) - Large
+- [Light Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/SMALL_NEUTRAL_POLARON_5.md) (`SMALL_NEUTRAL_POLARON_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

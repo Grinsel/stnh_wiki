@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_undine_research_lab_4`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_research_lab_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_undine_research_lab_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Research Facility The Interdimensional Research Archive coordinates the work of 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Sentient Human Resource Management](../tech/tech_society_sentient_464.md) (`tech_society_sentient_464`)
+- [Sentient Human Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_sentient_464.md) (`tech_society_sentient_464`)
 
 ## Upgraded from
 
-- [Planetary Research Pool](building_undine_research_lab_3.md) (`building_undine_research_lab_3`)
+- [Planetary Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_3.md) (`building_undine_research_lab_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Undine Research Pool](building_undine_research_lab_1.md) (`building_undine_research_lab_1`)
-2. [Undine Research Archive](building_undine_research_lab_2.md) (`building_undine_research_lab_2`)
-3. [Planetary Research Pool](building_undine_research_lab_3.md) (`building_undine_research_lab_3`)
-4. [Interdimensional Research Archive](building_undine_research_lab_4.md) (`building_undine_research_lab_4`) (this building)
+1. [Undine Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_1.md) (`building_undine_research_lab_1`)
+2. [Undine Research Archive](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_2.md) (`building_undine_research_lab_2`)
+3. [Planetary Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_3.md) (`building_undine_research_lab_3`)
+4. [Interdimensional Research Archive](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_4.md) (`building_undine_research_lab_4`) (this building)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Calculator](../jobs/calculator.md) (`calculator`): +800 (triggered planet modifier, only while its condition is met)
+- [Calculator](https://www.stnewhorizons.org/ai/jobs/calculator.md) (`calculator`): +800 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -85,4 +85,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

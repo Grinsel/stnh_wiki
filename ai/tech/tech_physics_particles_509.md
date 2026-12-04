@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_509`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_509](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_509)
 
 ## Properties
@@ -26,8 +26,8 @@ A line shaped disruptor can create a new effect. By creating a line of impacts, 
 
 All of these must be researched first:
 
-- [Gravimetric Disruptor Battery](tech_physics_crescent-wave_207.md) (`tech_physics_crescent-wave_207`)
-- [Artificial Hadron Generator](tech_physics_01717.md) (`tech_physics_01717`)
+- [Gravimetric Disruptor Battery](https://www.stnewhorizons.org/ai/tech/tech_physics_crescent-wave_207.md) (`tech_physics_crescent-wave_207`)
+- [Artificial Hadron Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_01717.md) (`tech_physics_01717`)
 
 ## Leads to
 
@@ -47,11 +47,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Tetryonic Disruptor VI](../components/EXTRA_LARGE_KANG_DISRUPTOR_6.md) (`EXTRA_LARGE_KANG_DISRUPTOR_6`)
-- [`LARGE_KANG_DISRUPTOR_6`](../components/LARGE_KANG_DISRUPTOR_6.md)
-- [Medium Crescent-Wave Disruptor VI](../components/MEDIUM_KANG_DISRUPTOR_6.md) (`MEDIUM_KANG_DISRUPTOR_6`)
-- [Light Crescent-Wave Disruptor VI](../components/SMALL_KANG_DISRUPTOR_6.md) (`SMALL_KANG_DISRUPTOR_6`)
+- [Very Heavy Tetryonic Disruptor VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_KANG_DISRUPTOR_6.md) (`EXTRA_LARGE_KANG_DISRUPTOR_6`)
+- [`LARGE_KANG_DISRUPTOR_6`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_6.md)
+- [Medium Crescent-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_6.md) (`MEDIUM_KANG_DISRUPTOR_6`)
+- [Light Crescent-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_6.md) (`SMALL_KANG_DISRUPTOR_6`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

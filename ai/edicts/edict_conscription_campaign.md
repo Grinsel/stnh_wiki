@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_conscription_campaign`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_conscription_campaign](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_conscription_campaign)
 
 ## Properties
@@ -23,7 +23,7 @@ Puts into place a national draft where personnel with the skills to become crew 
 
 Technologies that must be researched before this edict is available:
 
-- [Special Forces Training](../tech/tech_society_special_395.md) (`tech_society_special_395`)
+- [Special Forces Training](https://www.stnewhorizons.org/ai/tech/tech_society_special_395.md) (`tech_society_special_395`)
 
 ## Resources
 
@@ -58,9 +58,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (2)
 
-- [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
-- [Trained Officers](../resources/sr_crew.md) (`sr_crew`) - in: AI weight
+- [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
+- [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) - in: AI weight
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

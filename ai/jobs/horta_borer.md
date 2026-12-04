@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `horta_borer`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=horta_borer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=horta_borer)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Minerals](../resources/minerals.md) (`minerals`) +6
+- **Produces:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +6
 
 ## Possible (pre-triggers)
 
@@ -58,8 +58,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_horta_borer
 
 ### Buildings (1)
 
-- [Stone of Memory](../buildings/building_stone_of_memory.md) (`building_stone_of_memory`): +900 (planet modifier)
+- [Stone of Memory](https://www.stnewhorizons.org/ai/buildings/building_stone_of_memory.md) (`building_stone_of_memory`): +900 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

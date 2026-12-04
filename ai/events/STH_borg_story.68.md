@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.68`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.68](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.68)
 
 ## Properties
@@ -40,7 +40,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_borg_collective"* is set
-  - Trigger event [STH_borg_story.69](STH_borg_story.69.md) after 1 days
+  - Trigger event [STH_borg_story.69](https://www.stnewhorizons.org/ai/events/STH_borg_story.69.md) after 1 days
 
 ## Options (1)
 
@@ -62,11 +62,11 @@ Button text key: `sth_understood`
       - **None of these:**
         - Is the same as The root scope
         - Is the same as Target "borgCollective"
-    - Trigger event [STH_borg_story.70](STH_borg_story.70.md) after 4 days
+    - Trigger event [STH_borg_story.70](https://www.stnewhorizons.org/ai/events/STH_borg_story.70.md) after 4 days
 
 ### Triggers events
 
-- [Borg Defeated on \[borg_planet_target.GetName\]](STH_borg_story.70.md) (`STH_borg_story.70`)
+- [Borg Defeated on \[borg_planet_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.70.md) (`STH_borg_story.70`)
 
 ### Flags set
 
@@ -76,19 +76,19 @@ Button text key: `sth_understood`
 
 Events this event fires:
 
-- [Assimilation of \[borg_planet_target.GetName\] Failed](STH_borg_story.69.md) (`STH_borg_story.69`) - from the event's own effects (not a specific option)
-- [Borg Defeated on \[borg_planet_target.GetName\]](STH_borg_story.70.md) (`STH_borg_story.70`) - from option 1
+- [Assimilation of \[borg_planet_target.GetName\] Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.69.md) (`STH_borg_story.69`) - from the event's own effects (not a specific option)
+- [Borg Defeated on \[borg_planet_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.70.md) (`STH_borg_story.70`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`) <- **this event**
-- depth 1: [Assimilation of \[borg_planet_target.GetName\] Failed](STH_borg_story.69.md) (`STH_borg_story.69`)
-- depth 1: [Borg Defeated on \[borg_planet_target.GetName\]](STH_borg_story.70.md) (`STH_borg_story.70`)
-- depth 2: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.129.md) (`STH_borg_story.129`)
+- depth 0: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`) <- **this event**
+- depth 1: [Assimilation of \[borg_planet_target.GetName\] Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.69.md) (`STH_borg_story.69`)
+- depth 1: [Borg Defeated on \[borg_planet_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.70.md) (`STH_borg_story.70`)
+- depth 2: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.129.md) (`STH_borg_story.129`)
 
 ## Flags set by this event
 
@@ -96,4 +96,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

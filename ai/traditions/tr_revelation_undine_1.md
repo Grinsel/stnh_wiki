@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_revelation_undine_1`
-- **Listed in:** [Traditions > revelation undine](index.md)
+- **Listed in:** [Traditions > revelation undine](https://www.stnewhorizons.org/ai/traditions/groups/revelation-undine.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_revelation_undine_1](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_revelation_undine_1)
 
 ## Properties
@@ -26,17 +26,17 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Push the boundaries](tr_revelation_undine_2.md) (`tr_revelation_undine_2`)
+- [Push the boundaries](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_2.md) (`tr_revelation_undine_2`)
 
 The whole tree:
 
-- Level 1: [Revelation Traditions](tr_revelation_adopt_undine.md) (`tr_revelation_adopt_undine`)
-- Level 1: [Advancement through the Biotic](tr_revelation_undine_1.md) (`tr_revelation_undine_1`)
-- Level 1: [Breaking the Mold](tr_revelation_undine_3.md) (`tr_revelation_undine_3`)
-- Level 2: [Push the boundaries](tr_revelation_undine_2.md) (`tr_revelation_undine_2`) - after Advancement through the Biotic
-- Level 2: [Superior Minds](tr_revelation_undine_4.md) (`tr_revelation_undine_4`) - after Breaking the Mold
-- Level 2: [Led by Greatness](tr_revelation_undine_5.md) (`tr_revelation_undine_5`) - after Breaking the Mold
-- Completion bonus: [Revelation Traditions Finished](tr_revelation_undine_finish.md) (`tr_revelation_undine_finish`)
+- Level 1: [Revelation Traditions](https://www.stnewhorizons.org/ai/traditions/tr_revelation_adopt_undine.md) (`tr_revelation_adopt_undine`)
+- Level 1: [Advancement through the Biotic](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_1.md) (`tr_revelation_undine_1`)
+- Level 1: [Breaking the Mold](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_3.md) (`tr_revelation_undine_3`)
+- Level 2: [Push the boundaries](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_2.md) (`tr_revelation_undine_2`) - after Advancement through the Biotic
+- Level 2: [Superior Minds](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_4.md) (`tr_revelation_undine_4`) - after Breaking the Mold
+- Level 2: [Led by Greatness](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_5.md) (`tr_revelation_undine_5`) - after Breaking the Mold
+- Completion bonus: [Revelation Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_finish.md) (`tr_revelation_undine_finish`)
 
 ## AI weight
 
@@ -50,8 +50,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (1)
 
-- [Push the boundaries](tr_revelation_undine_2.md) (`tr_revelation_undine_2`) - in: requirements
+- [Push the boundaries](https://www.stnewhorizons.org/ai/traditions/tr_revelation_undine_2.md) (`tr_revelation_undine_2`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

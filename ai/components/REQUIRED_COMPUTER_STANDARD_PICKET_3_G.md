@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_STANDARD_PICKET_3_G`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 3 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_PICKET_3_G](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_PICKET_3_G)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Duotronic Computers](../tech/tech_physics_duotronic_4.md) (`tech_physics_duotronic_4`)
+- [Duotronic Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_duotronic_4.md) (`tech_physics_duotronic_4`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-7 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_PICKET_4_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_4_G`)
-- **Upgraded from:** [Type-7 Optical Computer](REQUIRED_COMPUTER_STANDARD_PICKET_2_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_2_G`)
-- **Upgrade path from here:** Type-7 Duotronic Computer -> [Type-7 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_PICKET_4_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_4_G`) -> [Type-7 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_PICKET_5_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_5_G`) -> [Type-7 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_PICKET_6_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_6_G`)
+- **Upgrades to:** [Type-7 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_PICKET_4_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_4_G`)
+- **Upgraded from:** [Type-7 Optical Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_PICKET_2_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_2_G`)
+- **Upgrade path from here:** Type-7 Duotronic Computer -> [Type-7 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_PICKET_4_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_4_G`) -> [Type-7 Isolinear Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_PICKET_5_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_5_G`) -> [Type-7 Neural Gel Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_PICKET_6_G.md) (`REQUIRED_COMPUTER_STANDARD_PICKET_6_G`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

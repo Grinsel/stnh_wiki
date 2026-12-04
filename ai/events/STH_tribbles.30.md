@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tribbles.30`
-- **Listed in:** [Events > STH_tribbles](groups/sth-tribbles.md)
+- **Listed in:** [Events > STH_tribbles](https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.30](https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.30)
 
 ## Properties
@@ -38,27 +38,27 @@ Executed as soon as the event fires, before the player picks an option:
       - **The owner:**
         - Add Relic: Tribble
     - **30:**
-      - Trigger event [STH_tribbles.7](STH_tribbles.7.md) after 7 days (random delay up to 6 days)
+      - Trigger event [STH_tribbles.7](https://www.stnewhorizons.org/ai/events/STH_tribbles.7.md) after 7 days (random delay up to 6 days)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Tribbles on the loose!](STH_tribbles.7.md) (`STH_tribbles.7`) - from the event's own effects (not a specific option)
+- [Tribbles on the loose!](https://www.stnewhorizons.org/ai/events/STH_tribbles.7.md) (`STH_tribbles.7`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_tribbles.30`](STH_tribbles.30.md) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_tribbles.30`](https://www.stnewhorizons.org/ai/events/STH_tribbles.30.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tribbles.30`](STH_tribbles.30.md) <- **this event**
-- depth 1: [Tribbles on the loose!](STH_tribbles.7.md) (`STH_tribbles.7`)
-- depth 2: [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`)
-- depth 2: [Ship damaged](STH_tribbles.11.md) (`STH_tribbles.11`)
-- depth 2: [A Tribble free zone](STH_tribbles.12.md) (`STH_tribbles.12`)
-- depth 2: [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`)
-- depth 3: [Victory!](STH_tribbles.9.md) (`STH_tribbles.9`)
+- depth 0: [`STH_tribbles.30`](https://www.stnewhorizons.org/ai/events/STH_tribbles.30.md) <- **this event**
+- depth 1: [Tribbles on the loose!](https://www.stnewhorizons.org/ai/events/STH_tribbles.7.md) (`STH_tribbles.7`)
+- depth 2: [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`)
+- depth 2: [Ship damaged](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) (`STH_tribbles.11`)
+- depth 2: [A Tribble free zone](https://www.stnewhorizons.org/ai/events/STH_tribbles.12.md) (`STH_tribbles.12`)
+- depth 2: [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`)
+- depth 3: [Victory!](https://www.stnewhorizons.org/ai/events/STH_tribbles.9.md) (`STH_tribbles.9`)
 
 ## Flags set by this event
 
@@ -66,4 +66,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03526`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03526](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03526)
 
 ## Properties
@@ -26,7 +26,7 @@ Improvements from the field, and technological progress, have allowed us to work
 
 All of these must be researched first:
 
-- [Future-Tech Overhaul](tech_engineering_03524.md) (`tech_engineering_03524`)
+- [Future-Tech Overhaul](https://www.stnewhorizons.org/ai/tech/tech_engineering_03524.md) (`tech_engineering_03524`)
 
 ## Leads to
 
@@ -38,12 +38,12 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +25% Ship Hull Points (`ship_hull_mult` = `0.25`; via component [Multi-Layered Shielding System](../components/required_tactical_inquiry.md) (`required_tactical_inquiry`))
-- +50% Shield Hit Points (`ship_shield_mult` = `0.5`; via component [Multi-Layered Shielding System](../components/required_tactical_inquiry.md) (`required_tactical_inquiry`))
-- +0.20 Ship Weapons Damage (`ship_weapon_damage` = `0.2`; via component [Proteus-Class Refit](../components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
-- +23% Armor Hit Points (`ship_armor_mult` = `0.23`; via component [Proteus-Class Refit](../components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
-- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Proteus-Class Refit](../components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
-- +25% Shield Hit Points (`ship_shield_mult` = `0.25`; via component [Proteus-Class Refit](../components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
+- +25% Ship Hull Points (`ship_hull_mult` = `0.25`; via component [Multi-Layered Shielding System](https://www.stnewhorizons.org/ai/components/required_tactical_inquiry.md) (`required_tactical_inquiry`))
+- +50% Shield Hit Points (`ship_shield_mult` = `0.5`; via component [Multi-Layered Shielding System](https://www.stnewhorizons.org/ai/components/required_tactical_inquiry.md) (`required_tactical_inquiry`))
+- +0.20 Ship Weapons Damage (`ship_weapon_damage` = `0.2`; via component [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
+- +23% Armor Hit Points (`ship_armor_mult` = `0.23`; via component [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
+- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
+- +25% Shield Hit Points (`ship_shield_mult` = `0.25`; via component [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`))
 
 ## Unlocks
 
@@ -63,15 +63,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Proteus-Class Refit](../components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`)
-- [Multi-Layered Shielding System](../components/required_tactical_inquiry.md) (`required_tactical_inquiry`)
+- [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`)
+- [Multi-Layered Shielding System](https://www.stnewhorizons.org/ai/components/required_tactical_inquiry.md) (`required_tactical_inquiry`)
 
 ### Ship types (3)
 
-- [Advanced Heavy Cruiser](../ships/fed_adv_heavy_cruiser_inquiry.md) (`fed_adv_heavy_cruiser_inquiry`)
-- [Transport Cruiser VII](../ships/fed_carrier_samson.md) (`fed_carrier_samson`)
-- [Frigate VI](../ships/fed_frigate_galen.md) (`fed_frigate_galen`)
+- [Advanced Heavy Cruiser](https://www.stnewhorizons.org/ai/ships/fed_adv_heavy_cruiser_inquiry.md) (`fed_adv_heavy_cruiser_inquiry`)
+- [Transport Cruiser VII](https://www.stnewhorizons.org/ai/ships/fed_carrier_samson.md) (`fed_carrier_samson`)
+- [Frigate VI](https://www.stnewhorizons.org/ai/ships/fed_frigate_galen.md) (`fed_frigate_galen`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_TUNNELING_SPECIAL_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_TUNNELING_SPECIAL_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_TUNNELING_SPECIAL_1)
 
 ## Properties
@@ -28,7 +28,7 @@ Pakled Grappling Arms: 6410 Gigawatts
 
 Technologies required to use this component:
 
-- [Pakled Grapping Hooks](../tech/tech_physics_particles_14014.md) (`tech_physics_particles_14014`)
+- [Pakled Grapping Hooks](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14014.md) (`tech_physics_particles_14014`)
 
 ## Resources
 
@@ -47,4 +47,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

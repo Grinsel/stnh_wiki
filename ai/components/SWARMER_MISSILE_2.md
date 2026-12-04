@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SWARMER_MISSILE_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SWARMER_MISSILE_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SWARMER_MISSILE_2)
 
 ## Properties
@@ -40,8 +40,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Swarmer Missiles](SWARMER_MISSILE_1.md) (`SWARMER_MISSILE_1`)
+- **Upgraded from:** [Swarmer Missiles](https://www.stnewhorizons.org/ai/components/SWARMER_MISSILE_1.md) (`SWARMER_MISSILE_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

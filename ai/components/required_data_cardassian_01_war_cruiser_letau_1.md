@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_cardassian_01_war_cruiser_letau_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_cardassian_01_war_cruiser_letau_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_cardassian_01_war_cruiser_letau_1)
 
 ## Properties
@@ -65,4 +65,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

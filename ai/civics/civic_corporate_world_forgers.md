@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_world_forgers`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_world_forgers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_world_forgers)
 
 ## Properties
@@ -63,13 +63,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Relentless Industrialists](civic_relentless_industrialists.md) (`civic_relentless_industrialists`) - in: requirements
-- [Shareholder Values](civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
+- [Relentless Industrialists](https://www.stnewhorizons.org/ai/civics/civic_relentless_industrialists.md) (`civic_relentless_industrialists`) - in: requirements
+- [Shareholder Values](https://www.stnewhorizons.org/ai/civics/civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

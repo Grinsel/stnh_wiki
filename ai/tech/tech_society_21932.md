@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21932`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21932](https://www.stnewhorizons.org/tech.html?focus=tech_society_21932)
 
 ## Properties
@@ -26,14 +26,14 @@ Hatching new life within this universe requires some evolutionary adjustments.
 
 All of these must be researched first:
 
-- [The Reef](tech_society_21931.md) (`tech_society_21931`)
+- [The Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21931.md) (`tech_society_21931`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Mass-Scale Biomass Production](tech_society_21940.md) (`tech_society_21940`)
-- [Planetary Reef](tech_society_21933.md) (`tech_society_21933`)
+- [Mass-Scale Biomass Production](https://www.stnewhorizons.org/ai/tech/tech_society_21940.md) (`tech_society_21940`)
+- [Planetary Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21933.md) (`tech_society_21933`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

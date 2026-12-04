@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3032`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3032](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3032)
 
 ## Properties
@@ -150,16 +150,16 @@ Button text key: `STH_galactic_features.3032.a`
 
 Events that fire this event:
 
-- [It's like a predator; it's stalking you](STH_galactic_features.3031.md) (`STH_galactic_features.3031`) - via option 1 "The doctor must be stopped."
+- [It's like a predator; it's stalking you](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3031.md) (`STH_galactic_features.3031`) - via option 1 "The doctor must be stopped."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [It's like a predator; it's stalking you](STH_galactic_features.3031.md) (`STH_galactic_features.3031`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [It's like a predator; it's stalking you](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3031.md) (`STH_galactic_features.3031`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [It's like a predator; it's stalking you](STH_galactic_features.3031.md) (`STH_galactic_features.3031`)
-- depth 1: [Time is going to hunt you down... and make the kill](STH_galactic_features.3032.md) (`STH_galactic_features.3032`) <- **this event**
+- depth 0: [It's like a predator; it's stalking you](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3031.md) (`STH_galactic_features.3031`)
+- depth 1: [Time is going to hunt you down... and make the kill](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3032.md) (`STH_galactic_features.3032`) <- **this event**
 
 ## Flags set by this event
 
@@ -167,4 +167,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

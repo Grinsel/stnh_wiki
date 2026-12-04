@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.1000`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.1000](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.1000)
 
 ## Properties
@@ -71,17 +71,17 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_borg_story.5](STH_borg_story.5.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.5](https://www.stnewhorizons.org/ai/events/STH_borg_story.5.md) after 180 days (random delay up to 20 days)
     - **65:**
-      - Trigger event [STH_borg_story.2](STH_borg_story.2.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.2](https://www.stnewhorizons.org/ai/events/STH_borg_story.2.md) after 180 days (random delay up to 20 days)
     - **10:**
-      - Trigger event [STH_borg_story.3](STH_borg_story.3.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.3](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) after 180 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Imperfect Thinking](STH_borg_story.2.md) (`STH_borg_story.2`)
-- [Imperfect Thinking](STH_borg_story.3.md) (`STH_borg_story.3`)
-- [Imperfect Thinking](STH_borg_story.5.md) (`STH_borg_story.5`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.2.md) (`STH_borg_story.2`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) (`STH_borg_story.3`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.5.md) (`STH_borg_story.5`)
 
 ## Option 2 of 3: Expend sufficient resources.
 
@@ -99,20 +99,20 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_borg_story.5](STH_borg_story.5.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.5](https://www.stnewhorizons.org/ai/events/STH_borg_story.5.md) after 180 days (random delay up to 20 days)
     - **55:**
-      - Trigger event [STH_borg_story.2](STH_borg_story.2.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.2](https://www.stnewhorizons.org/ai/events/STH_borg_story.2.md) after 180 days (random delay up to 20 days)
     - **25:**
-      - Trigger event [STH_borg_story.3](STH_borg_story.3.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.3](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) after 180 days (random delay up to 20 days)
     - **10:**
-      - Trigger event [STH_borg_story.4](STH_borg_story.4.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.4](https://www.stnewhorizons.org/ai/events/STH_borg_story.4.md) after 180 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Imperfect Thinking](STH_borg_story.2.md) (`STH_borg_story.2`)
-- [Imperfect Thinking](STH_borg_story.3.md) (`STH_borg_story.3`)
-- [Imperfect Thinking](STH_borg_story.4.md) (`STH_borg_story.4`)
-- [Imperfect Thinking](STH_borg_story.5.md) (`STH_borg_story.5`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.2.md) (`STH_borg_story.2`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) (`STH_borg_story.3`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.4.md) (`STH_borg_story.4`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.5.md) (`STH_borg_story.5`)
 
 ## Option 3 of 3: Expend minimal resources.
 
@@ -123,14 +123,14 @@ Button text key: `STH_borg_story.1.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **40:**
-      - Trigger event [STH_borg_story.3](STH_borg_story.3.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.3](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) after 180 days (random delay up to 20 days)
     - **60:**
-      - Trigger event [STH_borg_story.4](STH_borg_story.4.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.4](https://www.stnewhorizons.org/ai/events/STH_borg_story.4.md) after 180 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Imperfect Thinking](STH_borg_story.3.md) (`STH_borg_story.3`)
-- [Imperfect Thinking](STH_borg_story.4.md) (`STH_borg_story.4`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) (`STH_borg_story.3`)
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.4.md) (`STH_borg_story.4`)
 
 ## Triggered by On-Actions
 
@@ -142,24 +142,24 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Imperfect Thinking](STH_borg_story.2.md) (`STH_borg_story.2`) - from option 1, option 2
-- [Imperfect Thinking](STH_borg_story.3.md) (`STH_borg_story.3`) - from option 1, option 2, option 3
-- [Imperfect Thinking](STH_borg_story.4.md) (`STH_borg_story.4`) - from option 2, option 3
-- [Imperfect Thinking](STH_borg_story.5.md) (`STH_borg_story.5`) - from option 1, option 2
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.2.md) (`STH_borg_story.2`) - from option 1, option 2
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) (`STH_borg_story.3`) - from option 1, option 2, option 3
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.4.md) (`STH_borg_story.4`) - from option 2, option 3
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.5.md) (`STH_borg_story.5`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Imperfect Thinking](STH_borg_story.1000.md) (`STH_borg_story.1000`) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1000.md) (`STH_borg_story.1000`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Imperfect Thinking](STH_borg_story.1000.md) (`STH_borg_story.1000`) <- **this event**
-- depth 1: [Imperfect Thinking](STH_borg_story.2.md) (`STH_borg_story.2`)
-- depth 1: [Imperfect Thinking](STH_borg_story.3.md) (`STH_borg_story.3`)
-- depth 1: [Imperfect Thinking](STH_borg_story.4.md) (`STH_borg_story.4`)
-- depth 1: [Imperfect Thinking](STH_borg_story.5.md) (`STH_borg_story.5`)
-- depth 2: [`STH_borg_story.6`](STH_borg_story.6.md)
-- depth 2: [Imperfect Thinking](STH_borg_story.1.md) (`STH_borg_story.1`)
+- depth 0: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1000.md) (`STH_borg_story.1000`) <- **this event**
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.2.md) (`STH_borg_story.2`)
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) (`STH_borg_story.3`)
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.4.md) (`STH_borg_story.4`)
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.5.md) (`STH_borg_story.5`)
+- depth 2: [`STH_borg_story.6`](https://www.stnewhorizons.org/ai/events/STH_borg_story.6.md)
+- depth 2: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1.md) (`STH_borg_story.1`)
 
 ## Flags set by this event
 
@@ -167,4 +167,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

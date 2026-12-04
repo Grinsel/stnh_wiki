@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.3`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.3](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.3)
 
 ## Properties
@@ -93,17 +93,17 @@ Button text key: `STH_federation_flavour.3.a`
 
 Events that fire this event:
 
-- [Incoming Transmission From Kai \[bajoranKai.GetName\]](STH_federation_flavour.2.md) (`STH_federation_flavour.2`) - via option 3 "The dress code is non-negotiable."
+- [Incoming Transmission From Kai \[bajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.2.md) (`STH_federation_flavour.2`) - via option 3 "The dress code is non-negotiable."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [\[bajoran_republic.GetName\] Accession Process](STH_federation_flavour.1.md) (`STH_federation_flavour.1`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [\[bajoran_republic.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.md) (`STH_federation_flavour.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[bajoran_republic.GetName\] Accession Process](STH_federation_flavour.1.md) (`STH_federation_flavour.1`)
-- depth 1: [Incoming Transmission From Kai \[bajoranKai.GetName\]](STH_federation_flavour.2.md) (`STH_federation_flavour.2`)
-- depth 2: [Bajor Backs out of Federation Membership](STH_federation_flavour.3.md) (`STH_federation_flavour.3`) <- **this event**
+- depth 0: [\[bajoran_republic.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.md) (`STH_federation_flavour.1`)
+- depth 1: [Incoming Transmission From Kai \[bajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.2.md) (`STH_federation_flavour.2`)
+- depth 2: [Bajor Backs out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.md) (`STH_federation_flavour.3`) <- **this event**
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

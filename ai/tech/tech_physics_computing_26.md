@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_26`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_26](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_26)
 
 ## Properties
@@ -26,7 +26,7 @@ It would be beneficial to our vessels if they could generate the hive mind local
 
 All of these must be researched first:
 
-- [Vinculum](tech_physics_computing_25.md) (`tech_physics_computing_25`)
+- [Vinculum](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_25.md) (`tech_physics_computing_25`)
 
 ## Leads to
 
@@ -38,17 +38,17 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.50 Ship Weapons Damage (`ship_weapon_damage` = `0.5`; via component [Type-12 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K`))
-- +0.55 Ship Weapons Damage (`ship_weapon_damage` = `0.55`; via component [Type-16 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M`))
-- +0.60 Ship Weapons Damage (`ship_weapon_damage` = `0.6`; via component [Type-18 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N`))
-- +0.65 Ship Weapons Damage (`ship_weapon_damage` = `0.65`; via component [Type-20 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O`))
-- +0.35 Ship Weapons Damage (`ship_weapon_damage` = `0.35`; via component [Type-14 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SNIPER_7_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_7_L`))
+- +0.50 Ship Weapons Damage (`ship_weapon_damage` = `0.5`; via component [Type-12 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K`))
+- +0.55 Ship Weapons Damage (`ship_weapon_damage` = `0.55`; via component [Type-16 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M`))
+- +0.60 Ship Weapons Damage (`ship_weapon_damage` = `0.6`; via component [Type-18 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N`))
+- +0.65 Ship Weapons Damage (`ship_weapon_damage` = `0.65`; via component [Type-20 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O`))
+- +0.35 Ship Weapons Damage (`ship_weapon_damage` = `0.35`; via component [Type-14 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_7_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_7_L`))
 
 ### Ships
 
 - +15% Sublight Speed (`ship_speed_mult` = `0.15`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Type-3 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_CHARGE_7_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_C`)
-  - [Type-4 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_CHARGE_7_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_D`)
+  - [Type-3 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_7_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_C`)
+  - [Type-4 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_7_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_D`)
 
 ## Unlocks
 
@@ -62,14 +62,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (8)
 
-- [Type-3 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_CHARGE_7_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_C`)
-- [Type-4 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_CHARGE_7_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_D`)
-- [Type-10 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_PICKET_7_J.md) (`REQUIRED_COMPUTER_BORG_PICKET_7_J`)
-- [Type-12 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K`)
-- [Type-16 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M`)
-- [Type-18 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N`)
-- [Type-20 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O`)
-- [Type-14 Interlinked Vinculum](../components/REQUIRED_COMPUTER_BORG_SNIPER_7_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_7_L`)
+- [Type-3 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_7_C.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_C`)
+- [Type-4 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_CHARGE_7_D.md) (`REQUIRED_COMPUTER_BORG_CHARGE_7_D`)
+- [Type-10 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_PICKET_7_J.md) (`REQUIRED_COMPUTER_BORG_PICKET_7_J`)
+- [Type-12 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K`)
+- [Type-16 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_M`)
+- [Type-18 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_N`)
+- [Type-20 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_O`)
+- [Type-14 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_7_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_7_L`)
 
 ## Faction availability
 
@@ -79,4 +79,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

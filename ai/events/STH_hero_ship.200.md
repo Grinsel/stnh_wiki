@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.200`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.200](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.200)
 
 ## Properties
@@ -95,11 +95,11 @@ Button text key: `STH_hero_ship.200.a`
     - Set leader flag *"sthero"*
     - Change Leader Portrait: AG Robinson
     - Change Background Job: Test Pilot
-- Trigger event [STH_hero_ship.201](STH_hero_ship.201.md) after 10 days
+- Trigger event [STH_hero_ship.201](https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.md) after 10 days
 
 ### Triggers events
 
-- [`STH_hero_ship.201`](STH_hero_ship.201.md)
+- [`STH_hero_ship.201`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.md)
 
 ### Flags set
 
@@ -155,11 +155,11 @@ Button text key: `STH_hero_ship.200.b`
     - Set leader flag *"sthero"*
     - Change Leader Portrait: Jon Archer
     - Change Background Job: Test Pilot
-- Trigger event [STH_hero_ship.202](STH_hero_ship.202.md) after 10 days
+- Trigger event [STH_hero_ship.202](https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.md) after 10 days
 
 ### Triggers events
 
-- [`STH_hero_ship.202`](STH_hero_ship.202.md)
+- [`STH_hero_ship.202`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.md)
 
 ### Flags set
 
@@ -169,28 +169,28 @@ Button text key: `STH_hero_ship.200.b`
 
 Events that fire this event:
 
-- [The NX Project](STH_hero_ship.51.md) (`STH_hero_ship.51`) - via option 3 "Accelerate the project."
+- [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.md) (`STH_hero_ship.51`) - via option 3 "Accelerate the project."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_hero_ship.201`](STH_hero_ship.201.md) - from option 1
-- [`STH_hero_ship.202`](STH_hero_ship.202.md) - from option 2
+- [`STH_hero_ship.201`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.md) - from option 1
+- [`STH_hero_ship.202`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.md) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_hero_ship.49`](STH_hero_ship.49.md); this event is at depth 3.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_hero_ship.49`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.49`](STH_hero_ship.49.md)
-- depth 1: [The NX Project](STH_hero_ship.50.md) (`STH_hero_ship.50`)
-- depth 2: [The NX Project](STH_hero_ship.51.md) (`STH_hero_ship.51`)
-- depth 3: [Getting from there to here](STH_hero_ship.200.md) (`STH_hero_ship.200`) <- **this event**
-- depth 3: [The NX Project](STH_hero_ship.52.md) (`STH_hero_ship.52`)
-- depth 4: [`STH_hero_ship.201`](STH_hero_ship.201.md)
-- depth 4: [`STH_hero_ship.202`](STH_hero_ship.202.md)
+- depth 0: [`STH_hero_ship.49`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.md)
+- depth 1: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.md) (`STH_hero_ship.50`)
+- depth 2: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.md) (`STH_hero_ship.51`)
+- depth 3: [Getting from there to here](https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.md) (`STH_hero_ship.200`) <- **this event**
+- depth 3: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.md) (`STH_hero_ship.52`)
+- depth 4: [`STH_hero_ship.201`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.md)
+- depth 4: [`STH_hero_ship.202`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.md)
 
 ## Flags set by this event
 
@@ -198,4 +198,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

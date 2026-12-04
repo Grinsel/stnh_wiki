@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_thruster_2`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_thruster_2](https://www.stnewhorizons.org/tech.html?focus=tech_undine_thruster_2)
 
 ## Properties
@@ -26,13 +26,13 @@ Using chemical processes produced naturally by the bioships Undine vessels are a
 
 All of these must be researched first:
 
-- [Bio Propulsion Unit](tech_undine_thruster.md) (`tech_undine_thruster`)
+- [Bio Propulsion Unit](https://www.stnewhorizons.org/ai/tech/tech_undine_thruster.md) (`tech_undine_thruster`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Bio Propulsion Impulse Array](tech_undine_thruster_3.md) (`tech_undine_thruster_3`)
+- [Bio Propulsion Impulse Array](https://www.stnewhorizons.org/ai/tech/tech_undine_thruster_3.md) (`tech_undine_thruster_3`)
 
 ## Effects
 
@@ -50,15 +50,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (8)
 
-- [Type-1 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_A.md) (`REQUIRED_THRUSTER_BIO_2_A`)
-- [Type-4 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_D.md) (`REQUIRED_THRUSTER_BIO_2_D`)
-- [Type-10 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_J.md) (`REQUIRED_THRUSTER_BIO_2_J`)
-- [Type-12 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_K.md) (`REQUIRED_THRUSTER_BIO_2_K`)
-- [Type-14 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_L.md) (`REQUIRED_THRUSTER_BIO_2_L`)
-- [Type-16 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_M.md) (`REQUIRED_THRUSTER_BIO_2_M`)
-- [Type-18 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_N.md) (`REQUIRED_THRUSTER_BIO_2_N`)
-- [Type-20 Bio Propulsion Array](../components/REQUIRED_THRUSTER_BIO_2_O.md) (`REQUIRED_THRUSTER_BIO_2_O`)
+- [Type-1 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_A.md) (`REQUIRED_THRUSTER_BIO_2_A`)
+- [Type-4 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_D.md) (`REQUIRED_THRUSTER_BIO_2_D`)
+- [Type-10 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_J.md) (`REQUIRED_THRUSTER_BIO_2_J`)
+- [Type-12 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_K.md) (`REQUIRED_THRUSTER_BIO_2_K`)
+- [Type-14 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_L.md) (`REQUIRED_THRUSTER_BIO_2_L`)
+- [Type-16 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_M.md) (`REQUIRED_THRUSTER_BIO_2_M`)
+- [Type-18 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_N.md) (`REQUIRED_THRUSTER_BIO_2_N`)
+- [Type-20 Bio Propulsion Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_2_O.md) (`REQUIRED_THRUSTER_BIO_2_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

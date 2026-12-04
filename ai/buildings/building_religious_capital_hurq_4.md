@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_religious_capital_hurq_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_religious_capital_hurq_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_religious_capital_hurq_4)
 
 ## Properties
@@ -24,17 +24,17 @@ Capitol Building The heart of the Hur'Q's collection. This immense complex is a 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgraded from
 
-- [Imperial Museum](building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`)
+- [Imperial Museum](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Central Museum](building_religious_capital_hurq_2.md) (`building_religious_capital_hurq_2`)
-2. [Imperial Museum](building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`)
-3. [Central Museum Complex](building_religious_capital_hurq_4.md) (`building_religious_capital_hurq_4`) (this building)
+1. [Central Museum](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_2.md) (`building_religious_capital_hurq_2`)
+2. [Imperial Museum](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`)
+3. [Central Museum Complex](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_4.md) (`building_religious_capital_hurq_4`) (this building)
 
 ## Resources
 
@@ -50,13 +50,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Administrator](../jobs/administrator.md) (`administrator`): +600 (planet modifier)
+- [Administrator](https://www.stnewhorizons.org/ai/jobs/administrator.md) (`administrator`): +600 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -94,4 +94,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

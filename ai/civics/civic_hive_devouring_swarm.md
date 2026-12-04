@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_hive_devouring_swarm`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_devouring_swarm](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_hive_devouring_swarm)
 
 ## Properties
@@ -60,7 +60,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
+- [Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: potential
 
 ## Referenced by (9)
 
@@ -68,25 +68,25 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Ravenous Hive](../governments/gov_devouring_swarm.md) (`gov_devouring_swarm`) - in: requirements
+- [Ravenous Hive](https://www.stnewhorizons.org/ai/governments/gov_devouring_swarm.md) (`gov_devouring_swarm`) - in: requirements
 
 ### Civics (5)
 
-- [Bodysnatcher](civic_hive_bodysnatcher.md) (`civic_hive_bodysnatcher`) - in: requirements
-- [Empath](civic_hive_empath.md) (`civic_hive_empath`) - in: requirements
-- [Familiar Face](civic_hive_familiar_face.md) (`civic_hive_familiar_face`) - in: requirements
-- [Guardian Cluster](civic_hive_sovereign_guardianship.md) (`civic_hive_sovereign_guardianship`) - in: requirements
-- [Memorialist](civic_hive_memorialist.md) (`civic_hive_memorialist`) - in: requirements
+- [Bodysnatcher](https://www.stnewhorizons.org/ai/civics/civic_hive_bodysnatcher.md) (`civic_hive_bodysnatcher`) - in: requirements
+- [Empath](https://www.stnewhorizons.org/ai/civics/civic_hive_empath.md) (`civic_hive_empath`) - in: requirements
+- [Familiar Face](https://www.stnewhorizons.org/ai/civics/civic_hive_familiar_face.md) (`civic_hive_familiar_face`) - in: requirements
+- [Guardian Cluster](https://www.stnewhorizons.org/ai/civics/civic_hive_sovereign_guardianship.md) (`civic_hive_sovereign_guardianship`) - in: requirements
+- [Memorialist](https://www.stnewhorizons.org/ai/civics/civic_hive_memorialist.md) (`civic_hive_memorialist`) - in: requirements
 
 ### Policies (2)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
-- [Pre-Sapients](../policies/pre_sapients.md) (`pre_sapients`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Pre-Sapients](https://www.stnewhorizons.org/ai/policies/pre_sapients.md) (`pre_sapients`) - in: policy options
 
 ### Ascension perks (1)
 
-- [Shared Destiny](../ascension_perks/ap_shared_destiny.md) (`ap_shared_destiny`) - in: potential
+- [Shared Destiny](https://www.stnewhorizons.org/ai/ascension_perks/ap_shared_destiny.md) (`ap_shared_destiny`) - in: potential
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `gorn_infant`
-- **Listed in:** [Jobs > gorn_infant](index.md)
+- **Listed in:** [Jobs > gorn_infant](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=gorn_infant](https://www.stnewhorizons.org/economy.html?tab=jobs&select=gorn_infant)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Influence](../resources/influence.md) (`influence`) +1, [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Influence](https://www.stnewhorizons.org/ai/resources/influence.md) (`influence`) +1, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -72,8 +72,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_gorn_infant
 
 ### Buildings (1)
 
-- [Gorn Harvesting Compounds](../buildings/building_harvesting_gorn_1.md) (`building_harvesting_gorn_1`): +500 (planet modifier)
+- [Gorn Harvesting Compounds](https://www.stnewhorizons.org/ai/buildings/building_harvesting_gorn_1.md) (`building_harvesting_gorn_1`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

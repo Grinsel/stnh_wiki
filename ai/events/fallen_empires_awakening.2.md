@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fallen_empires_awakening.2`
-- **Listed in:** [Events > fallen_empires_awakening](groups/fallen-empires-awakening.md)
+- **Listed in:** [Events > fallen_empires_awakening](https://www.stnewhorizons.org/ai/events/groups/fallen-empires-awakening.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&selectedEvent=fallen_empires_awakening.2](https://www.stnewhorizons.org/events.html?namespace=fallen_empires_awakening&selectedEvent=fallen_empires_awakening.2)
 
 ## Properties
@@ -51,18 +51,18 @@ Button text key: `fallen_empires_awakening.2.a`
 
 Events that fire this event:
 
-- [`fallen_empires_awakening.1`](fallen_empires_awakening.1.md) - via its own effects (not a specific option)
+- [`fallen_empires_awakening.1`](https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [`fallen_empires_awakening.1`](fallen_empires_awakening.1.md)
-- depth 3: [Sleepers Awake](fallen_empires_awakening.2.md) (`fallen_empires_awakening.2`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [`fallen_empires_awakening.1`](https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.md)
+- depth 3: [Sleepers Awake](https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.2.md) (`fallen_empires_awakening.2`) <- **this event**
 
 ## Flags set by this event
 
@@ -70,4 +70,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

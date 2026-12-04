@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_research_spec_forge_consumer`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_spec_forge_consumer](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_spec_forge_consumer)
 
 ## Properties
@@ -37,9 +37,9 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) -2
+- **Upkeep:** [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) -2
 - **Modifies resources (1):**
-  - +15% Output of [Supplies](../resources/consumer_goods.md) (`consumer_goods`) (`planet_jobs_consumer_goods_produces_mult`, planet modifier)
+  - +15% Output of [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) (`planet_jobs_consumer_goods_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -57,4 +57,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

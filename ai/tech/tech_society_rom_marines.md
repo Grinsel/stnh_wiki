@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_rom_marines`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_rom_marines](https://www.stnewhorizons.org/tech.html?focus=tech_society_rom_marines)
 
 ## Properties
@@ -26,7 +26,7 @@ The Reman's serve little purpose in our military, but their impressive strength 
 
 All of these must be researched first:
 
-- [Space Combat Doctrines](tech_society_space_396.md) (`tech_society_space_396`)
+- [Space Combat Doctrines](https://www.stnewhorizons.org/ai/tech/tech_society_space_396.md) (`tech_society_space_396`)
 
 ## Leads to
 
@@ -48,7 +48,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Reman Infiltration Unit](../components/required_tactical_rom_marines.md) (`required_tactical_rom_marines`)
+- [Reman Infiltration Unit](https://www.stnewhorizons.org/ai/components/required_tactical_rom_marines.md) (`required_tactical_rom_marines`)
 
 ## Faction availability
 
@@ -68,4 +68,4 @@ Faction-specific names of this technology:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

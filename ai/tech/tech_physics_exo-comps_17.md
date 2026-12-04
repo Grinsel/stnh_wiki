@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_exo-comps_17`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_exo-comps_17](https://www.stnewhorizons.org/tech.html?focus=tech_physics_exo-comps_17)
 
 ## Properties
@@ -26,7 +26,7 @@ An exocomp consists of a micro-replicator, a boridium power converter and an axi
 
 All of these must be researched first:
 
-- [Positronic Processing Chips](tech_physics_positronic_13.md) (`tech_physics_positronic_13`)
+- [Positronic Processing Chips](https://www.stnewhorizons.org/ai/tech/tech_physics_positronic_13.md) (`tech_physics_positronic_13`)
 
 ## Leads to
 
@@ -48,20 +48,20 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (14)
 
-- [Type-2 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_B.md) (`REQUIRED_CREW_EXOCOMP_B`)
-- [Type-3 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_C.md) (`REQUIRED_CREW_EXOCOMP_C`)
-- [Type-4 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_D.md) (`REQUIRED_CREW_EXOCOMP_D`)
-- [Type-5 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_E.md) (`REQUIRED_CREW_EXOCOMP_E`)
-- [Type-6 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_F.md) (`REQUIRED_CREW_EXOCOMP_F`)
-- [Type-7 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_G.md) (`REQUIRED_CREW_EXOCOMP_G`)
-- [Type-8 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_H.md) (`REQUIRED_CREW_EXOCOMP_H`)
-- [Type-9 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_I.md) (`REQUIRED_CREW_EXOCOMP_I`)
-- [Type-10 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_J.md) (`REQUIRED_CREW_EXOCOMP_J`)
-- [Type-12 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_K.md) (`REQUIRED_CREW_EXOCOMP_K`)
-- [Type-14 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_L.md) (`REQUIRED_CREW_EXOCOMP_L`)
-- [Type-16 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_M.md) (`REQUIRED_CREW_EXOCOMP_M`)
-- [Type-18 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_N.md) (`REQUIRED_CREW_EXOCOMP_N`)
-- [Type-20 Exocomp Team](../components/REQUIRED_CREW_EXOCOMP_O.md) (`REQUIRED_CREW_EXOCOMP_O`)
+- [Type-2 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_B.md) (`REQUIRED_CREW_EXOCOMP_B`)
+- [Type-3 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_C.md) (`REQUIRED_CREW_EXOCOMP_C`)
+- [Type-4 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_D.md) (`REQUIRED_CREW_EXOCOMP_D`)
+- [Type-5 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_E.md) (`REQUIRED_CREW_EXOCOMP_E`)
+- [Type-6 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_F.md) (`REQUIRED_CREW_EXOCOMP_F`)
+- [Type-7 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_G.md) (`REQUIRED_CREW_EXOCOMP_G`)
+- [Type-8 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_H.md) (`REQUIRED_CREW_EXOCOMP_H`)
+- [Type-9 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_I.md) (`REQUIRED_CREW_EXOCOMP_I`)
+- [Type-10 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_J.md) (`REQUIRED_CREW_EXOCOMP_J`)
+- [Type-12 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_K.md) (`REQUIRED_CREW_EXOCOMP_K`)
+- [Type-14 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_L.md) (`REQUIRED_CREW_EXOCOMP_L`)
+- [Type-16 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_M.md) (`REQUIRED_CREW_EXOCOMP_M`)
+- [Type-18 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_N.md) (`REQUIRED_CREW_EXOCOMP_N`)
+- [Type-20 Exocomp Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_EXOCOMP_O.md) (`REQUIRED_CREW_EXOCOMP_O`)
 
 ## Faction availability
 
@@ -71,4 +71,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

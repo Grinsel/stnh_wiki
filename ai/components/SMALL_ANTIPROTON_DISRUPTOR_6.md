@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_ANTIPROTON_DISRUPTOR_6`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANTIPROTON_DISRUPTOR_6](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANTIPROTON_DISRUPTOR_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Quantum-Wave Disruptor VI: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Quantum Carrier-Wave Weaponry](../tech/tech_physics_quantum_210.md) (`tech_physics_quantum_210`)
+- [Quantum Carrier-Wave Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_quantum_210.md) (`tech_physics_quantum_210`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Radiation Disruptor V](SMALL_ANTIPROTON_DISRUPTOR_5.md) (`SMALL_ANTIPROTON_DISRUPTOR_5`)
+- **Upgraded from:** [Light Radiation Disruptor V](https://www.stnewhorizons.org/ai/components/SMALL_ANTIPROTON_DISRUPTOR_5.md) (`SMALL_ANTIPROTON_DISRUPTOR_5`)
 
 ## Same component set (2)
 
 Other components in set `ANTIPROTON_DISRUPTOR_6`:
 
-- [`LARGE_ANTIPROTON_DISRUPTOR_6`](LARGE_ANTIPROTON_DISRUPTOR_6.md) - Large
-- [Medium Quantum-Wave Disruptor VI](MEDIUM_ANTIPROTON_DISRUPTOR_6.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_6`) - Medium
+- [`LARGE_ANTIPROTON_DISRUPTOR_6`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_6.md) - Large
+- [Medium Quantum-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_6.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_6`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

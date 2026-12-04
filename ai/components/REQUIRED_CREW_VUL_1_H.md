@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_VUL_1_H`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 3)](groups/utility.small.component-set-required-crew.part-3.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 4 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_VUL_1_H](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_VUL_1_H)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Vulcan Expeditionary Group](../tech/tech_society_12300.md) (`tech_society_12300`)
+- [Vulcan Expeditionary Group](https://www.stnewhorizons.org/ai/tech/tech_society_12300.md) (`tech_society_12300`)
 
 ## Resources
 
@@ -53,7 +53,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-8 Vulcan Expeditionary Team](REQUIRED_CREW_VUL_2_H.md) (`REQUIRED_CREW_VUL_2_H`)
+- **Upgrades to:** [Type-8 Vulcan Expeditionary Team](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_VUL_2_H.md) (`REQUIRED_CREW_VUL_2_H`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

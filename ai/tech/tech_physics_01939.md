@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01939`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01939](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01939)
 
 ## Properties
@@ -26,13 +26,13 @@ By combining the reactive metreon particles with a focused dark matter beam, it 
 
 All of these must be researched first:
 
-- [Metreon Plasma Launcher](tech_physics_01938.md) (`tech_physics_01938`)
+- [Metreon Plasma Launcher](https://www.stnewhorizons.org/ai/tech/tech_physics_01938.md) (`tech_physics_01938`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Excited Dark Matter Beam](tech_physics_01940.md) (`tech_physics_01940`)
+- [Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01940.md) (`tech_physics_01940`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [`EXTRA_LARGE_METREON_ANTI_4`](../components/EXTRA_LARGE_METREON_ANTI_4.md)
-- [`LARGE_METREON_ANTI_4`](../components/LARGE_METREON_ANTI_4.md)
-- [Medium Focused Dark Matter Beam](../components/MEDIUM_METREON_ANTI_4.md) (`MEDIUM_METREON_ANTI_4`)
-- [Light Focused Dark Matter Beam](../components/SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`)
+- [`EXTRA_LARGE_METREON_ANTI_4`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_METREON_ANTI_4.md)
+- [`LARGE_METREON_ANTI_4`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_4.md)
+- [Medium Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_4.md) (`MEDIUM_METREON_ANTI_4`)
+- [Light Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

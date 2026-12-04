@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.20`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.20](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.20)
 
 ## Properties
@@ -43,11 +43,11 @@ Button text key: `sth_voth_distant_origin.20.a`
 - Set variable *"sth_voth_remembrance_pressure"* = 1
 - Gain Society Research +250, Unity +25
 - Apply modifier **"Uneasiness in the society"** for 2400 days
-- Trigger event [sth_voth_distant_origin.30](sth_voth_distant_origin.30.md) after 50 days (random delay up to 10 days)
+- Trigger event [sth_voth_distant_origin.30](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) after 50 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [The Heresy Index](sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
+- [The Heresy Index](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
 
 ## Option 2 of 3: Affirm the canon and condemn these drafts.
 
@@ -58,11 +58,11 @@ Button text key: `sth_voth_distant_origin.20.b`
 - Set variable *"sth_voth_doctrine_pressure"* = 2
 - Gain Unity +150
 - Apply modifier **"Clerical edict"** for 2400 days
-- Trigger event [sth_voth_distant_origin.30](sth_voth_distant_origin.30.md) after 50 days (random delay up to 10 days)
+- Trigger event [sth_voth_distant_origin.30](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) after 50 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [The Heresy Index](sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
+- [The Heresy Index](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
 
 ## Option 3 of 3: Commission scouts to prepare for future reclamation.
 
@@ -72,34 +72,34 @@ Button text key: `sth_voth_distant_origin.20.c`
 
 - Set variable *"sth_voth_reclamation_pressure"* = 2
 - Gain Influence +100, Alloys +500
-- Trigger event [sth_voth_distant_origin.30](sth_voth_distant_origin.30.md) after 50 days (random delay up to 10 days)
+- Trigger event [sth_voth_distant_origin.30](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) after 50 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [The Heresy Index](sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
+- [The Heresy Index](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Fossil Discontinuity](sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`) - via option 1 "Assign more researchers to the fossil records.", option 2 "Seal the disputed vaults and suppress the speculation.", option 3 "Expand security patrols around the archive decks."
+- [The Fossil Discontinuity](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`) - via option 1 "Assign more researchers to the fossil records.", option 2 "Seal the disputed vaults and suppress the speculation.", option 3 "Expand security patrols around the archive decks."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Heresy Index](sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`) - from option 1, option 2, option 3
+- [The Heresy Index](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [The Fossil Discontinuity](sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [The Fossil Discontinuity](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Fossil Discontinuity](sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`)
-- depth 1: [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`) <- **this event**
-- depth 2: [The Heresy Index](sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
+- depth 0: [The Fossil Discontinuity](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`)
+- depth 1: [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`) <- **this event**
+- depth 2: [The Heresy Index](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

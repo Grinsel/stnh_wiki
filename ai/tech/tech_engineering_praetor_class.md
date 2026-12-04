@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_praetor_class`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_praetor_class](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_praetor_class)
 
 ## Properties
@@ -26,13 +26,13 @@ The Romulan flagship is a type of warship that is in service with the military o
 
 All of these must be researched first:
 
-- [Advanced Starbird Prototype](tech_engineering_03658.md) (`tech_engineering_03658`)
+- [Advanced Starbird Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03658.md) (`tech_engineering_03658`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Battleship Blueprints](tech_engineering_03659.md) (`tech_engineering_03659`)
+- [Battleship Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03659.md) (`tech_engineering_03659`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Battleship Ia](../ships/rom_battleship_praetor.md) (`rom_battleship_praetor`)
+- [Battleship Ia](https://www.stnewhorizons.org/ai/ships/rom_battleship_praetor.md) (`rom_battleship_praetor`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

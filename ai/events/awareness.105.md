@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `awareness.105`
-- **Listed in:** [Events > awareness](groups/awareness.md)
+- **Listed in:** [Events > awareness](https://www.stnewhorizons.org/ai/events/groups/awareness.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=awareness&selectedEvent=awareness.105](https://www.stnewhorizons.org/events.html?namespace=awareness&selectedEvent=awareness.105)
 
 ## Properties
@@ -50,4 +50,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

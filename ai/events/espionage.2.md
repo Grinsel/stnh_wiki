@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `espionage.2`
-- **Listed in:** [Events > espionage](groups/espionage.md)
+- **Listed in:** [Events > espionage](https://www.stnewhorizons.org/ai/events/groups/espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.2](https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.2)
 
 ## Properties
@@ -31,43 +31,43 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 3`
       - Country flag *"has_disavowed_operative"* is set
-    - Trigger event [espionage.1000](espionage.1000.md)
+    - Trigger event [espionage.1000](https://www.stnewhorizons.org/ai/events/espionage.1000.md)
   - **2:**
     - **Modifier:**
       - `factor = 0`
       - Is not a Gestalt Consciousness
-    - Trigger event [espionage.1030](espionage.1030.md)
+    - Trigger event [espionage.1030](https://www.stnewhorizons.org/ai/events/espionage.1030.md)
   - **2:**
     - **Modifier:**
       - `factor = 0`
       - Nemesis DLC not installed
-    - Trigger event [espionage.1040](espionage.1040.md)
+    - Trigger event [espionage.1040](https://www.stnewhorizons.org/ai/events/espionage.1040.md)
   - **1:**
-    - Trigger event [espionage.1050](espionage.1050.md)
+    - Trigger event [espionage.1050](https://www.stnewhorizons.org/ai/events/espionage.1050.md)
   - **1:**
-    - Trigger event [espionage.1060](espionage.1060.md)
+    - Trigger event [espionage.1060](https://www.stnewhorizons.org/ai/events/espionage.1060.md)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [`espionage.1000`](espionage.1000.md) - from the event's own effects (not a specific option)
-- [Hiding in Vivid Sight](espionage.1030.md) (`espionage.1030`) - from the event's own effects (not a specific option)
-- [A Surprise Catch](espionage.1040.md) (`espionage.1040`) - from the event's own effects (not a specific option)
-- [Finders Keepers](espionage.1050.md) (`espionage.1050`) - from the event's own effects (not a specific option)
-- [Stray Communiqué](espionage.1060.md) (`espionage.1060`) - from the event's own effects (not a specific option)
+- [`espionage.1000`](https://www.stnewhorizons.org/ai/events/espionage.1000.md) - from the event's own effects (not a specific option)
+- [Hiding in Vivid Sight](https://www.stnewhorizons.org/ai/events/espionage.1030.md) (`espionage.1030`) - from the event's own effects (not a specific option)
+- [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`) - from the event's own effects (not a specific option)
+- [Finders Keepers](https://www.stnewhorizons.org/ai/events/espionage.1050.md) (`espionage.1050`) - from the event's own effects (not a specific option)
+- [Stray Communiqué](https://www.stnewhorizons.org/ai/events/espionage.1060.md) (`espionage.1060`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- depth 3: [`espionage.2`](espionage.2.md) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- depth 3: [`espionage.2`](https://www.stnewhorizons.org/ai/events/espionage.2.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

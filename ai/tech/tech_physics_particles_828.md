@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_828`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_828](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_828)
 
 ## Properties
@@ -26,14 +26,14 @@ Unlocking new dimensions of particle beam manipulation, this technology leverage
 
 All of these must be researched first:
 
-- [Particle Weapon Array](tech_physics_particle_315.md) (`tech_physics_particle_315`)
+- [Particle Weapon Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particle_315.md) (`tech_physics_particle_315`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Experimental Phased Particle Weapon Matrix](tech_physics_particles_14012.md) (`tech_physics_particles_14012`)
-- [High-Dimension Phased Particle Weapon Matrix](tech_physics_particles_830.md) (`tech_physics_particles_830`)
+- [Experimental Phased Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14012.md) (`tech_physics_particles_14012`)
+- [High-Dimension Phased Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_830.md) (`tech_physics_particles_830`)
 
 ## Effects
 
@@ -49,10 +49,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Neutral Particle Beam IV](../components/LARGE_NEUTRAL_POLARON_4.md) (`LARGE_NEUTRAL_POLARON_4`)
-- [Medium Neutral Particle Beam IV](../components/MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`)
-- [Light Neutral Particle Beam IV](../components/SMALL_NEUTRAL_POLARON_4.md) (`SMALL_NEUTRAL_POLARON_4`)
+- [Heavy Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_4.md) (`LARGE_NEUTRAL_POLARON_4`)
+- [Medium Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`)
+- [Light Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_NEUTRAL_POLARON_4.md) (`SMALL_NEUTRAL_POLARON_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

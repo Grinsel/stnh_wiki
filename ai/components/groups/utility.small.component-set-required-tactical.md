@@ -4,91 +4,91 @@
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [Ship components > Utility > Small](utility.small.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+Up: [Ship components > Utility > Small](https://www.stnewhorizons.org/ai/components/groups/utility.small.md) | [Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Ablative Plating](../required_tactical_defiant.md) - `required_tactical_defiant` - Utility, Small
-- [Agony Booth](../required_tactical_agony.md) - `required_tactical_agony` - Utility, Small, Tech: 1
-- [Auxillary Warp Coils](../required_tactical_coil_2.md) - `required_tactical_coil_2` - Utility, Small, Tech: 1
-- [Backup Warp Coils](../required_tactical_coil_1.md) - `required_tactical_coil_1` - Utility, Small, Tech: 1
-- [Bio Module I](../required_tactical_bio_mod_1.md) - `required_tactical_bio_mod_1` - Utility, Small, Tech: 1
-- [Bio Module II](../required_tactical_bio_mod_2.md) - `required_tactical_bio_mod_2` - Utility, Small, Tech: 1
-- [Bio Module III](../required_tactical_bio_mod_3.md) - `required_tactical_bio_mod_3` - Utility, Small, Tech: 1
-- [Bio Module IV](../required_tactical_bio_mod_4.md) - `required_tactical_bio_mod_4` - Utility, Small, Tech: 1
-- [Bio Module V](../required_tactical_bio_mod_5.md) - `required_tactical_bio_mod_5` - Utility, Small, Tech: 1
-- [Boarding Pods](../required_tactical_boarding_pods_1.md) - `required_tactical_boarding_pods_1` - Utility, Small, Tech: 1
-- [Borg Upgrades](../required_tactical_sagan.md) - `required_tactical_sagan` - Utility, Small
-- [Breakaway Escape Pod Panels](../required_tactical_walker.md) - `required_tactical_walker` - Utility, Small
-- [Central Structural Integrity Field](../required_tactical_structural.md) - `required_tactical_structural` - Utility, Small, Tech: 1
-- [Dedicated Torpedo Bay](../required_tactical_akira.md) - `required_tactical_akira` - Utility, Small
-- [Dervish Device](../required_tactical_dervish.md) - `required_tactical_dervish` - Utility, Small, Tech: 1
-- [Displacement Cloak](../required_tactical_generic_cloak_2.md) - `required_tactical_generic_cloak_2` - Utility, Small, Tech: 1
-- [Emergency Medical Hologram](../required_tactical_intrepid_hologram.md) - `required_tactical_intrepid_hologram` - Utility, Small
-- [Engineering Console](../required_tactical_engineering.md) - `required_tactical_engineering` - Utility, Small, Tech: 1
-- [Engineering Installation](../required_tactical_space_station_2.md) - `required_tactical_space_station_2` - Utility, Small
-- [Escape Pods](../required_tactical_escape_1.md) - `required_tactical_escape_1` - Utility, Small, Tech: 1
-- [Excess Energy Cavitation](../required_tactical_crossfield.md) - `required_tactical_crossfield` - Utility, Small
-- [Exographic Targeting Sensor](../required_tactical_tracking.md) - `required_tactical_tracking` - Utility, Small, Tech: 1
-- [Failsafe System](../required_tactical_backup.md) - `required_tactical_backup` - Utility, Small
-- [First-Stage Flux Chiller](../required_tactical_ares.md) - `required_tactical_ares` - Utility, Small
-- [Fortress Mode](../required_tactical_typhon.md) - `required_tactical_typhon` - Utility, Small
-- [Gorn Hunting Module](../required_tactical_gorn_hunter.md) - `required_tactical_gorn_hunter` - Utility, Small, Tech: 1
-- [Graviton Field Emitter](../required_tactical_anti_cloak_1_1.md) - `required_tactical_anti_cloak_1_1` - Utility, Small, Tech: 1
-- [High-Energy Focusing Array](../required_tactical_focus.md) - `required_tactical_focus` - Utility, Small, Tech: 1
-- [High-Powered Mining Laser](../required_tactical_freedom_tng.md) - `required_tactical_freedom_tng` - Utility, Small
-- [Holo Projection Module](../required_tactical_snakehead.md) - `required_tactical_snakehead` - Utility, Small, Tech: 1
-- [Holographic Camouflage](../required_tactical_fed_cloak_1.md) - `required_tactical_fed_cloak_1` - Utility, Small, Tech: 1
-- [Holographic Cloaking](../required_tactical_rom_cloak_1.md) - `required_tactical_rom_cloak_1` - Utility, Small, Tech: 1
-- [Interphase Cloaking Generator](../required_tactical_fed_cloak_2.md) - `required_tactical_fed_cloak_2` - Utility, Small, Tech: 1
-- [Invisibility Barrier](../required_tactical_kdf_cloak_1.md) - `required_tactical_kdf_cloak_1` - Utility, Small, Tech: 1
-- [Kessok Solar Panels](../required_tactical_kessok_solar.md) - `required_tactical_kessok_solar` - Utility, Small, Tech: 1
-- [Klingon Boarding Party I](../required_tactical_kdf_marines_1.md) - `required_tactical_kdf_marines_1` - Utility, Small, Tech: 1
-- [Klingon Boarding Party II](../required_tactical_kdf_marines_2.md) - `required_tactical_kdf_marines_2` - Utility, Small, Tech: 1
-- [Klingon Boarding Party III](../required_tactical_kdf_marines_3.md) - `required_tactical_kdf_marines_3` - Utility, Small, Tech: 1
-- [Long Range Sensor Array](../required_tactical_duderstadt.md) - `required_tactical_duderstadt` - Utility, Small, Tech: 1
-- [MACO Division](../required_tactical_fed_marines_1.md) - `required_tactical_fed_marines_1` - Utility, Small, Tech: 1
-- [Masking Cloak](../required_tactical_generic_cloak_1.md) - `required_tactical_generic_cloak_1` - Utility, Small, Tech: 1
-- [Medical Facilities](../required_tactical_olympic.md) - `required_tactical_olympic` - Utility, Small
-- [Metaphasic Sensor Sweep](../required_tactical_anti_cloak_2_2.md) - `required_tactical_anti_cloak_2_2` - Utility, Small, Tech: 1
-- [Micro-Jump Controller](../required_tactical_crossfield_jump.md) - `required_tactical_crossfield_jump` - Utility, Small
-- [Multi-Layered Shielding System](../required_tactical_inquiry.md) - `required_tactical_inquiry` - Utility, Small, Tech: 1
-- [Multi-Vector Assault system](../required_tactical_prometheus_multi.md) - `required_tactical_prometheus_multi` - Utility, Small
-- [Multiphasic Cloaking](../required_tactical_rom_cloak_2.md) - `required_tactical_rom_cloak_2` - Utility, Small, Tech: 1
-- [Pack Hunting](../required_tactical_pack_1.md) - `required_tactical_pack_1` - Utility, Small, Tech: 1
-- [Plasma Exhaust Sensor](../required_tactical_constitution.md) - `required_tactical_constitution` - Utility, Small
-- [Precog Chamber](../required_tactical_precog.md) - `required_tactical_precog` - Utility, Small, Tech: 1
-- [Prototype Impulse Boosters](../required_tactical_shangri_la.md) - `required_tactical_shangri_la` - Utility, Small, Tech: 1
-- [Prototype Raider Cloak](../required_tactical_kdf_cloak_2.md) - `required_tactical_kdf_cloak_2` - Utility, Small, Tech: 1
-- [Quantum Beacons](../required_tactical_anti_cloak_4_4.md) - `required_tactical_anti_cloak_4_4` - Utility, Small, Tech: 1
-- [Quantum slipstream Calculator](../required_tactical_dauntless.md) - `required_tactical_dauntless` - Utility, Small
-- [Quantum Slipstream Deflector](../required_tactical_pathfinder.md) - `required_tactical_pathfinder` - Utility, Small, Tech: 1
-- [Reman Infiltration Unit](../required_tactical_rom_marines.md) - `required_tactical_rom_marines` - Utility, Small, Tech: 1
-- [required_tactical_basic_fed_cloak_1](../required_tactical_basic_fed_cloak_1.md) - `required_tactical_basic_fed_cloak_1` - Utility, Small, Tech: 1
-- [required_tactical_basic_fed_cloak_2](../required_tactical_basic_fed_cloak_2.md) - `required_tactical_basic_fed_cloak_2` - Utility, Small, Tech: 1
-- [required_tactical_basic_generic_cloak_1](../required_tactical_basic_generic_cloak_1.md) - `required_tactical_basic_generic_cloak_1` - Utility, Small, Tech: 1
-- [required_tactical_basic_generic_cloak_2](../required_tactical_basic_generic_cloak_2.md) - `required_tactical_basic_generic_cloak_2` - Utility, Small, Tech: 1
-- [required_tactical_basic_generic_cloak_3](../required_tactical_basic_generic_cloak_3.md) - `required_tactical_basic_generic_cloak_3` - Utility, Small, Tech: 1
-- [required_tactical_basic_kdf_cloak_1](../required_tactical_basic_kdf_cloak_1.md) - `required_tactical_basic_kdf_cloak_1` - Utility, Small, Tech: 1
-- [required_tactical_basic_kdf_cloak_2](../required_tactical_basic_kdf_cloak_2.md) - `required_tactical_basic_kdf_cloak_2` - Utility, Small, Tech: 1
-- [required_tactical_basic_rom_cloak_1](../required_tactical_basic_rom_cloak_1.md) - `required_tactical_basic_rom_cloak_1` - Utility, Small, Tech: 1
-- [required_tactical_basic_rom_cloak_2](../required_tactical_basic_rom_cloak_2.md) - `required_tactical_basic_rom_cloak_2` - Utility, Small, Tech: 1
-- [required_tactical_basic_rom_cloak_3](../required_tactical_basic_rom_cloak_3.md) - `required_tactical_basic_rom_cloak_3` - Utility, Small, Tech: 1
-- [required_tactical_basic_scimitar_shield_3](../required_tactical_basic_scimitar_shield_3.md) - `required_tactical_basic_scimitar_shield_3` - Utility, Small, Tech: 1
-- [Saucer Separation](../required_tactical_chevron.md) - `required_tactical_chevron` - Utility, Small
-- [Science Console](../required_tactical_science.md) - `required_tactical_science` - Utility, Small, Tech: 1
-- [Science Installation](../required_tactical_space_station_3.md) - `required_tactical_space_station_3` - Utility, Small
-- [Scimitar Prototype Cloak](../required_tactical_rom_cloak_3.md) - `required_tactical_rom_cloak_3` - Utility, Small, Tech: 1
-- [Scout Class Sensors](../required_tactical_scout_sensors.md) - `required_tactical_scout_sensors` - Utility, Small
-- [Sensor Pod](../required_tactical_miranda.md) - `required_tactical_miranda` - Utility, Small
-- [Sensor Pod](../required_tactical_nebula.md) - `required_tactical_nebula` - Utility, Small
-- [Short-Range Warp Jump Controller](../required_tactical_constellation.md) - `required_tactical_constellation` - Utility, Small
-- [Starfleet Marine Division](../required_tactical_fed_marines_2.md) - `required_tactical_fed_marines_2` - Utility, Small, Tech: 1
-- [Sublight Impulse Boosters](../required_tactical_neo_constitution.md) - `required_tactical_neo_constitution` - Utility, Small
-- [Subspace Differential Sensor Suite](../required_tactical_range_sensor.md) - `required_tactical_range_sensor` - Utility, Small, Tech: 1
-- [Tachyon Detection Grid](../required_tactical_anti_cloak_3_3.md) - `required_tactical_anti_cloak_3_3` - Utility, Small, Tech: 1
-- [Tactical Console](../required_tactical_tactical.md) - `required_tactical_tactical` - Utility, Small, Tech: 1
-- [Tactical Installation](../required_tactical_space_station_1.md) - `required_tactical_space_station_1` - Utility, Small
-- [Temporal Energy Cloak](../required_tactical_generic_cloak_3.md) - `required_tactical_generic_cloak_3` - Utility, Small, Tech: 1
-- [Temporal Rewinder](../required_tactical_rewinder.md) - `required_tactical_rewinder` - Utility, Small, Tech: 1
-- [Temporal Spitfire](../required_tactical_spitfire.md) - `required_tactical_spitfire` - Utility, Small, Tech: 1
-- [Transwarp Computer](../required_tactical_excelsior.md) - `required_tactical_excelsior` - Utility, Small
-- [Variable Geometry Pylons](../required_tactical_intrepid_pylon.md) - `required_tactical_intrepid_pylon` - Utility, Small
+- [Ablative Plating](https://www.stnewhorizons.org/ai/components/required_tactical_defiant.md) - `required_tactical_defiant` - Utility, Small
+- [Agony Booth](https://www.stnewhorizons.org/ai/components/required_tactical_agony.md) - `required_tactical_agony` - Utility, Small, Tech: 1
+- [Auxillary Warp Coils](https://www.stnewhorizons.org/ai/components/required_tactical_coil_2.md) - `required_tactical_coil_2` - Utility, Small, Tech: 1
+- [Backup Warp Coils](https://www.stnewhorizons.org/ai/components/required_tactical_coil_1.md) - `required_tactical_coil_1` - Utility, Small, Tech: 1
+- [Bio Module I](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_1.md) - `required_tactical_bio_mod_1` - Utility, Small, Tech: 1
+- [Bio Module II](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_2.md) - `required_tactical_bio_mod_2` - Utility, Small, Tech: 1
+- [Bio Module III](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_3.md) - `required_tactical_bio_mod_3` - Utility, Small, Tech: 1
+- [Bio Module IV](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_4.md) - `required_tactical_bio_mod_4` - Utility, Small, Tech: 1
+- [Bio Module V](https://www.stnewhorizons.org/ai/components/required_tactical_bio_mod_5.md) - `required_tactical_bio_mod_5` - Utility, Small, Tech: 1
+- [Boarding Pods](https://www.stnewhorizons.org/ai/components/required_tactical_boarding_pods_1.md) - `required_tactical_boarding_pods_1` - Utility, Small, Tech: 1
+- [Borg Upgrades](https://www.stnewhorizons.org/ai/components/required_tactical_sagan.md) - `required_tactical_sagan` - Utility, Small
+- [Breakaway Escape Pod Panels](https://www.stnewhorizons.org/ai/components/required_tactical_walker.md) - `required_tactical_walker` - Utility, Small
+- [Central Structural Integrity Field](https://www.stnewhorizons.org/ai/components/required_tactical_structural.md) - `required_tactical_structural` - Utility, Small, Tech: 1
+- [Dedicated Torpedo Bay](https://www.stnewhorizons.org/ai/components/required_tactical_akira.md) - `required_tactical_akira` - Utility, Small
+- [Dervish Device](https://www.stnewhorizons.org/ai/components/required_tactical_dervish.md) - `required_tactical_dervish` - Utility, Small, Tech: 1
+- [Displacement Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_generic_cloak_2.md) - `required_tactical_generic_cloak_2` - Utility, Small, Tech: 1
+- [Emergency Medical Hologram](https://www.stnewhorizons.org/ai/components/required_tactical_intrepid_hologram.md) - `required_tactical_intrepid_hologram` - Utility, Small
+- [Engineering Console](https://www.stnewhorizons.org/ai/components/required_tactical_engineering.md) - `required_tactical_engineering` - Utility, Small, Tech: 1
+- [Engineering Installation](https://www.stnewhorizons.org/ai/components/required_tactical_space_station_2.md) - `required_tactical_space_station_2` - Utility, Small
+- [Escape Pods](https://www.stnewhorizons.org/ai/components/required_tactical_escape_1.md) - `required_tactical_escape_1` - Utility, Small, Tech: 1
+- [Excess Energy Cavitation](https://www.stnewhorizons.org/ai/components/required_tactical_crossfield.md) - `required_tactical_crossfield` - Utility, Small
+- [Exographic Targeting Sensor](https://www.stnewhorizons.org/ai/components/required_tactical_tracking.md) - `required_tactical_tracking` - Utility, Small, Tech: 1
+- [Failsafe System](https://www.stnewhorizons.org/ai/components/required_tactical_backup.md) - `required_tactical_backup` - Utility, Small
+- [First-Stage Flux Chiller](https://www.stnewhorizons.org/ai/components/required_tactical_ares.md) - `required_tactical_ares` - Utility, Small
+- [Fortress Mode](https://www.stnewhorizons.org/ai/components/required_tactical_typhon.md) - `required_tactical_typhon` - Utility, Small
+- [Gorn Hunting Module](https://www.stnewhorizons.org/ai/components/required_tactical_gorn_hunter.md) - `required_tactical_gorn_hunter` - Utility, Small, Tech: 1
+- [Graviton Field Emitter](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_1_1.md) - `required_tactical_anti_cloak_1_1` - Utility, Small, Tech: 1
+- [High-Energy Focusing Array](https://www.stnewhorizons.org/ai/components/required_tactical_focus.md) - `required_tactical_focus` - Utility, Small, Tech: 1
+- [High-Powered Mining Laser](https://www.stnewhorizons.org/ai/components/required_tactical_freedom_tng.md) - `required_tactical_freedom_tng` - Utility, Small
+- [Holo Projection Module](https://www.stnewhorizons.org/ai/components/required_tactical_snakehead.md) - `required_tactical_snakehead` - Utility, Small, Tech: 1
+- [Holographic Camouflage](https://www.stnewhorizons.org/ai/components/required_tactical_fed_cloak_1.md) - `required_tactical_fed_cloak_1` - Utility, Small, Tech: 1
+- [Holographic Cloaking](https://www.stnewhorizons.org/ai/components/required_tactical_rom_cloak_1.md) - `required_tactical_rom_cloak_1` - Utility, Small, Tech: 1
+- [Interphase Cloaking Generator](https://www.stnewhorizons.org/ai/components/required_tactical_fed_cloak_2.md) - `required_tactical_fed_cloak_2` - Utility, Small, Tech: 1
+- [Invisibility Barrier](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_cloak_1.md) - `required_tactical_kdf_cloak_1` - Utility, Small, Tech: 1
+- [Kessok Solar Panels](https://www.stnewhorizons.org/ai/components/required_tactical_kessok_solar.md) - `required_tactical_kessok_solar` - Utility, Small, Tech: 1
+- [Klingon Boarding Party I](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_marines_1.md) - `required_tactical_kdf_marines_1` - Utility, Small, Tech: 1
+- [Klingon Boarding Party II](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_marines_2.md) - `required_tactical_kdf_marines_2` - Utility, Small, Tech: 1
+- [Klingon Boarding Party III](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_marines_3.md) - `required_tactical_kdf_marines_3` - Utility, Small, Tech: 1
+- [Long Range Sensor Array](https://www.stnewhorizons.org/ai/components/required_tactical_duderstadt.md) - `required_tactical_duderstadt` - Utility, Small, Tech: 1
+- [MACO Division](https://www.stnewhorizons.org/ai/components/required_tactical_fed_marines_1.md) - `required_tactical_fed_marines_1` - Utility, Small, Tech: 1
+- [Masking Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_generic_cloak_1.md) - `required_tactical_generic_cloak_1` - Utility, Small, Tech: 1
+- [Medical Facilities](https://www.stnewhorizons.org/ai/components/required_tactical_olympic.md) - `required_tactical_olympic` - Utility, Small
+- [Metaphasic Sensor Sweep](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_2_2.md) - `required_tactical_anti_cloak_2_2` - Utility, Small, Tech: 1
+- [Micro-Jump Controller](https://www.stnewhorizons.org/ai/components/required_tactical_crossfield_jump.md) - `required_tactical_crossfield_jump` - Utility, Small
+- [Multi-Layered Shielding System](https://www.stnewhorizons.org/ai/components/required_tactical_inquiry.md) - `required_tactical_inquiry` - Utility, Small, Tech: 1
+- [Multi-Vector Assault system](https://www.stnewhorizons.org/ai/components/required_tactical_prometheus_multi.md) - `required_tactical_prometheus_multi` - Utility, Small
+- [Multiphasic Cloaking](https://www.stnewhorizons.org/ai/components/required_tactical_rom_cloak_2.md) - `required_tactical_rom_cloak_2` - Utility, Small, Tech: 1
+- [Pack Hunting](https://www.stnewhorizons.org/ai/components/required_tactical_pack_1.md) - `required_tactical_pack_1` - Utility, Small, Tech: 1
+- [Plasma Exhaust Sensor](https://www.stnewhorizons.org/ai/components/required_tactical_constitution.md) - `required_tactical_constitution` - Utility, Small
+- [Precog Chamber](https://www.stnewhorizons.org/ai/components/required_tactical_precog.md) - `required_tactical_precog` - Utility, Small, Tech: 1
+- [Prototype Impulse Boosters](https://www.stnewhorizons.org/ai/components/required_tactical_shangri_la.md) - `required_tactical_shangri_la` - Utility, Small, Tech: 1
+- [Prototype Raider Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_cloak_2.md) - `required_tactical_kdf_cloak_2` - Utility, Small, Tech: 1
+- [Quantum Beacons](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_4_4.md) - `required_tactical_anti_cloak_4_4` - Utility, Small, Tech: 1
+- [Quantum slipstream Calculator](https://www.stnewhorizons.org/ai/components/required_tactical_dauntless.md) - `required_tactical_dauntless` - Utility, Small
+- [Quantum Slipstream Deflector](https://www.stnewhorizons.org/ai/components/required_tactical_pathfinder.md) - `required_tactical_pathfinder` - Utility, Small, Tech: 1
+- [Reman Infiltration Unit](https://www.stnewhorizons.org/ai/components/required_tactical_rom_marines.md) - `required_tactical_rom_marines` - Utility, Small, Tech: 1
+- [required_tactical_basic_fed_cloak_1](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_1.md) - `required_tactical_basic_fed_cloak_1` - Utility, Small, Tech: 1
+- [required_tactical_basic_fed_cloak_2](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_2.md) - `required_tactical_basic_fed_cloak_2` - Utility, Small, Tech: 1
+- [required_tactical_basic_generic_cloak_1](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_1.md) - `required_tactical_basic_generic_cloak_1` - Utility, Small, Tech: 1
+- [required_tactical_basic_generic_cloak_2](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_2.md) - `required_tactical_basic_generic_cloak_2` - Utility, Small, Tech: 1
+- [required_tactical_basic_generic_cloak_3](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_3.md) - `required_tactical_basic_generic_cloak_3` - Utility, Small, Tech: 1
+- [required_tactical_basic_kdf_cloak_1](https://www.stnewhorizons.org/ai/components/required_tactical_basic_kdf_cloak_1.md) - `required_tactical_basic_kdf_cloak_1` - Utility, Small, Tech: 1
+- [required_tactical_basic_kdf_cloak_2](https://www.stnewhorizons.org/ai/components/required_tactical_basic_kdf_cloak_2.md) - `required_tactical_basic_kdf_cloak_2` - Utility, Small, Tech: 1
+- [required_tactical_basic_rom_cloak_1](https://www.stnewhorizons.org/ai/components/required_tactical_basic_rom_cloak_1.md) - `required_tactical_basic_rom_cloak_1` - Utility, Small, Tech: 1
+- [required_tactical_basic_rom_cloak_2](https://www.stnewhorizons.org/ai/components/required_tactical_basic_rom_cloak_2.md) - `required_tactical_basic_rom_cloak_2` - Utility, Small, Tech: 1
+- [required_tactical_basic_rom_cloak_3](https://www.stnewhorizons.org/ai/components/required_tactical_basic_rom_cloak_3.md) - `required_tactical_basic_rom_cloak_3` - Utility, Small, Tech: 1
+- [required_tactical_basic_scimitar_shield_3](https://www.stnewhorizons.org/ai/components/required_tactical_basic_scimitar_shield_3.md) - `required_tactical_basic_scimitar_shield_3` - Utility, Small, Tech: 1
+- [Saucer Separation](https://www.stnewhorizons.org/ai/components/required_tactical_chevron.md) - `required_tactical_chevron` - Utility, Small
+- [Science Console](https://www.stnewhorizons.org/ai/components/required_tactical_science.md) - `required_tactical_science` - Utility, Small, Tech: 1
+- [Science Installation](https://www.stnewhorizons.org/ai/components/required_tactical_space_station_3.md) - `required_tactical_space_station_3` - Utility, Small
+- [Scimitar Prototype Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_rom_cloak_3.md) - `required_tactical_rom_cloak_3` - Utility, Small, Tech: 1
+- [Scout Class Sensors](https://www.stnewhorizons.org/ai/components/required_tactical_scout_sensors.md) - `required_tactical_scout_sensors` - Utility, Small
+- [Sensor Pod](https://www.stnewhorizons.org/ai/components/required_tactical_miranda.md) - `required_tactical_miranda` - Utility, Small
+- [Sensor Pod](https://www.stnewhorizons.org/ai/components/required_tactical_nebula.md) - `required_tactical_nebula` - Utility, Small
+- [Short-Range Warp Jump Controller](https://www.stnewhorizons.org/ai/components/required_tactical_constellation.md) - `required_tactical_constellation` - Utility, Small
+- [Starfleet Marine Division](https://www.stnewhorizons.org/ai/components/required_tactical_fed_marines_2.md) - `required_tactical_fed_marines_2` - Utility, Small, Tech: 1
+- [Sublight Impulse Boosters](https://www.stnewhorizons.org/ai/components/required_tactical_neo_constitution.md) - `required_tactical_neo_constitution` - Utility, Small
+- [Subspace Differential Sensor Suite](https://www.stnewhorizons.org/ai/components/required_tactical_range_sensor.md) - `required_tactical_range_sensor` - Utility, Small, Tech: 1
+- [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_3_3.md) - `required_tactical_anti_cloak_3_3` - Utility, Small, Tech: 1
+- [Tactical Console](https://www.stnewhorizons.org/ai/components/required_tactical_tactical.md) - `required_tactical_tactical` - Utility, Small, Tech: 1
+- [Tactical Installation](https://www.stnewhorizons.org/ai/components/required_tactical_space_station_1.md) - `required_tactical_space_station_1` - Utility, Small
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_generic_cloak_3.md) - `required_tactical_generic_cloak_3` - Utility, Small, Tech: 1
+- [Temporal Rewinder](https://www.stnewhorizons.org/ai/components/required_tactical_rewinder.md) - `required_tactical_rewinder` - Utility, Small, Tech: 1
+- [Temporal Spitfire](https://www.stnewhorizons.org/ai/components/required_tactical_spitfire.md) - `required_tactical_spitfire` - Utility, Small, Tech: 1
+- [Transwarp Computer](https://www.stnewhorizons.org/ai/components/required_tactical_excelsior.md) - `required_tactical_excelsior` - Utility, Small
+- [Variable Geometry Pylons](https://www.stnewhorizons.org/ai/components/required_tactical_intrepid_pylon.md) - `required_tactical_intrepid_pylon` - Utility, Small

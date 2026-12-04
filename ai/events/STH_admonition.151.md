@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.151`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.151](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.151)
 
 ## Properties
@@ -26,4 +26,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

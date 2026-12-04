@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_tetryon_330`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryon_330](https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryon_330)
 
 ## Properties
@@ -26,26 +26,26 @@ Early versions of the tetryon turret have been promising. The addition of more c
 
 All of these must be researched first:
 
-- [Tetryonic Weapon Principles](tech_physics_12122.md) (`tech_physics_12122`)
-- [Tallonian Crystal Mining](tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
+- [Tetryonic Weapon Principles](https://www.stnewhorizons.org/ai/tech/tech_physics_12122.md) (`tech_physics_12122`)
+- [Tallonian Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
 
 ## Leads to (13)
 
 Technologies that list this one as a prerequisite:
 
-- [Graviton Beam](tech_physics_graviton_326.md) (`tech_physics_graviton_326`)
-- [Harmonic Resonance Charge](tech_physics_particles_750.md) (`tech_physics_particles_750`)
-- [Heavy Tetryonic Gatling Cannon](tech_physics_02154.md) (`tech_physics_02154`)
-- [Neural Disruptor](tech_physics_tetryon_334.md) (`tech_physics_tetryon_334`)
-- [Plasma Whip](tech_physics_plasma_332.md) (`tech_physics_plasma_332`)
-- [Secondary Subspace Manifold Extruder](tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
-- [Superheated Thermic Charge](tech_physics_particles_758.md) (`tech_physics_particles_758`)
-- [Tetryon Barbette](tech_physics_tetryon_331.md) (`tech_physics_tetryon_331`)
-- [Tetryonic Gatling Cannon](tech_physics_tetryonic_322.md) (`tech_physics_tetryonic_322`)
-- [Tetryonic Weaponry Breakthrough](tech_specialization_tetryon.md) (`tech_specialization_tetryon`)
-- [Time-Shifted Chroniton Cannon](tech_physics_particles_766.md) (`tech_physics_particles_766`)
-- [Turbo-Tetryon Emplacement](tech_physics_02149.md) (`tech_physics_02149`)
-- [Weaponised Medical Scanner](tech_physics_particles_884.md) (`tech_physics_particles_884`)
+- [Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_graviton_326.md) (`tech_physics_graviton_326`)
+- [Harmonic Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_750.md) (`tech_physics_particles_750`)
+- [Heavy Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02154.md) (`tech_physics_02154`)
+- [Neural Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_334.md) (`tech_physics_tetryon_334`)
+- [Plasma Whip](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_332.md) (`tech_physics_plasma_332`)
+- [Secondary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
+- [Superheated Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_758.md) (`tech_physics_particles_758`)
+- [Tetryon Barbette](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_331.md) (`tech_physics_tetryon_331`)
+- [Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_322.md) (`tech_physics_tetryonic_322`)
+- [Tetryonic Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_tetryon.md) (`tech_specialization_tetryon`)
+- [Time-Shifted Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_766.md) (`tech_physics_particles_766`)
+- [Turbo-Tetryon Emplacement](https://www.stnewhorizons.org/ai/tech/tech_physics_02149.md) (`tech_physics_02149`)
+- [Weaponised Medical Scanner](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_884.md) (`tech_physics_particles_884`)
 
 ## Effects
 
@@ -61,10 +61,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Medium Tetryonic Burst Barbette](../components/MEDIUM_BURST_TETRYON_1.md) (`MEDIUM_BURST_TETRYON_1`)
-- [Dedicated Tetryonic Turret II](../components/POINT_DEFENCE_TURRET_TETRYON_2.md) (`POINT_DEFENCE_TURRET_TETRYON_2`)
-- [Light Tetryonic Burst Barbette](../components/SMALL_BURST_TETRYON_1.md) (`SMALL_BURST_TETRYON_1`)
+- [Medium Tetryonic Burst Barbette](https://www.stnewhorizons.org/ai/components/MEDIUM_BURST_TETRYON_1.md) (`MEDIUM_BURST_TETRYON_1`)
+- [Dedicated Tetryonic Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_TETRYON_2.md) (`POINT_DEFENCE_TURRET_TETRYON_2`)
+- [Light Tetryonic Burst Barbette](https://www.stnewhorizons.org/ai/components/SMALL_BURST_TETRYON_1.md) (`SMALL_BURST_TETRYON_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

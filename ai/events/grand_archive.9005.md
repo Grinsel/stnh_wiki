@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `grand_archive.9005`
-- **Listed in:** [Events > grand_archive](groups/grand-archive.md)
+- **Listed in:** [Events > grand_archive](https://www.stnewhorizons.org/ai/events/groups/grand-archive.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.9005](https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.9005)
 
 ## Properties
@@ -102,11 +102,11 @@ The option is only shown if:
 - Set country flag *"captured_leader_decision_postponed"*
 - *@fromfrom = true*
 - ***Behind the scenes:***
-  - Trigger event [grand_archive.9005](grand_archive.9005.md) after 180 days
+  - Trigger event [grand_archive.9005](https://www.stnewhorizons.org/ai/events/grand_archive.9005.md) after 180 days
 
 ### Triggers events
 
-- [\[fromfrom.GetName\] Captured](grand_archive.9005.md) (`grand_archive.9005`)
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/grand_archive.9005.md) (`grand_archive.9005`)
 
 ### Flags set
 
@@ -121,33 +121,33 @@ Button text key: `grand_archive.9005.c`
 - Tag: Dismiss Leader
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [grand_archive.9010](grand_archive.9010.md) after 2 days
+    - Trigger event [grand_archive.9010](https://www.stnewhorizons.org/ai/events/grand_archive.9010.md) after 2 days
 
 ### Triggers events
 
-- [Walk the Plank](grand_archive.9010.md) (`grand_archive.9010`)
+- [Walk the Plank](https://www.stnewhorizons.org/ai/events/grand_archive.9010.md) (`grand_archive.9010`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[fromfrom.GetName\] Captured](grand_archive.9005.md) (`grand_archive.9005`) - via option 2 "We should think about it."
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/grand_archive.9005.md) (`grand_archive.9005`) - via option 2 "We should think about it."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[fromfrom.GetName\] Captured](grand_archive.9005.md) (`grand_archive.9005`) - from option 2
-- [Walk the Plank](grand_archive.9010.md) (`grand_archive.9010`) - from option 3
+- [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/grand_archive.9005.md) (`grand_archive.9005`) - from option 2
+- [Walk the Plank](https://www.stnewhorizons.org/ai/events/grand_archive.9010.md) (`grand_archive.9010`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [\[fromfrom.GetName\] Captured](grand_archive.9005.md) (`grand_archive.9005`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/grand_archive.9005.md) (`grand_archive.9005`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[fromfrom.GetName\] Captured](grand_archive.9005.md) (`grand_archive.9005`) <- **this event**
-- depth 1: [Walk the Plank](grand_archive.9010.md) (`grand_archive.9010`)
+- depth 0: [\[fromfrom.GetName\] Captured](https://www.stnewhorizons.org/ai/events/grand_archive.9005.md) (`grand_archive.9005`) <- **this event**
+- depth 1: [Walk the Plank](https://www.stnewhorizons.org/ai/events/grand_archive.9010.md) (`grand_archive.9010`)
 
 ## Flags set by this event
 
@@ -155,4 +155,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

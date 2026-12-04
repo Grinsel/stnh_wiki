@@ -4,85 +4,85 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [\[bajoran_republic.GetName\] Accession Process](../STH_federation_flavour.1.md) - `STH_federation_flavour.1` - Country event, 2 options, triggered only, fires once
-- [Incoming Transmission From Kai \[bajoranKai.GetName\]](../STH_federation_flavour.2.md) - `STH_federation_flavour.2` - Country event, 3 options, triggered only
-- [Bajor Backs out of Federation Membership](../STH_federation_flavour.3.md) - `STH_federation_flavour.3` - Country event, 1 option, triggered only
-- [Klingon House Markings](../STH_federation_flavour.4.md) - `STH_federation_flavour.4` - Country event, 2 options, triggered only, fires once
-- [Meeting with the Chancellor](../STH_federation_flavour.5.md) - `STH_federation_flavour.5` - Country event, 3 options, triggered only
-- [The Klingons back out of Federation Membership](../STH_federation_flavour.6.md) - `STH_federation_flavour.6` - Country event, 1 option, triggered only
-- [Klingon House Markings](../STH_federation_flavour.7.md) - `STH_federation_flavour.7` - Country event, 2 options, triggered only, fires once
-- [Message from the Nagus](../STH_federation_flavour.8.md) - `STH_federation_flavour.8` - Country event, 3 options, triggered only
-- [Urgent Message from \[objecting_country.GetName\] Ambassador](../STH_federation_flavour.9.md) - `STH_federation_flavour.9` - Country event, 2 options, triggered only
-- [Successful Negotiations](../STH_federation_flavour.10.md) - `STH_federation_flavour.10` - Ship event, 1 option, triggered only
-- [Failed Negotiations](../STH_federation_flavour.11.md) - `STH_federation_flavour.11` - Ship event, 1 option, triggered only
-- [Federation Membership](../STH_federation_flavour.12.md) - `STH_federation_flavour.12` - Country event, 2 options, triggered only
-- [\[accessionState.GetName\] Accession Process](../STH_federation_flavour.100.md) - `STH_federation_flavour.100` - Country event, 3 options, triggered only
-- [\[accessionState.GetName\] Accession Process](../STH_federation_flavour.101.md) - `STH_federation_flavour.101` - Country event, 3 options, triggered only
-- [\[accessionState.GetName\] Accession Process](../STH_federation_flavour.102.md) - `STH_federation_flavour.102` - Country event, 3 options, triggered only
-- [\[From.GetName\] Membership Process](../STH_federation_flavour.105.md) - `STH_federation_flavour.105` - Country event, 2 options, triggered only
-- [Fleet Operations Successful](../STH_federation_flavour.106.md) - `STH_federation_flavour.106` - Ship event, 1 option, triggered only
-- [Fleet Operations Failed](../STH_federation_flavour.107.md) - `STH_federation_flavour.107` - Ship event, 1 option, triggered only
-- [\[From.GetName\] Membership Process](../STH_federation_flavour.108.md) - `STH_federation_flavour.108` - Country event, 2 options, triggered only
-- [Fleet Operations Successful](../STH_federation_flavour.109.md) - `STH_federation_flavour.109` - Ship event, 1 option, triggered only
-- [Fleet Operations Failed](../STH_federation_flavour.110.md) - `STH_federation_flavour.110` - Ship event, 1 option, triggered only
-- [Diplomatic Mission](../STH_federation_flavour.111.md) - `STH_federation_flavour.111` - Country event, 3 options, triggered only
-- [Successful Diplomatic Mission](../STH_federation_flavour.112.md) - `STH_federation_flavour.112` - Ship event, 1 option, triggered only
-- [Unsuccessful Diplomatic Mission](../STH_federation_flavour.113.md) - `STH_federation_flavour.113` - Ship event, 1 option, triggered only
-- [Trill Symbiosis Commission](../STH_federation_flavour.114.md) - `STH_federation_flavour.114` - Country event, 2 options, triggered only, fires once
-- [High Profile Leader Backs Federation Integration](../STH_federation_flavour.115.md) - `STH_federation_flavour.115` - Country event, 2 options, triggered only
-- [High Profile Leader rejects Federation Integration](../STH_federation_flavour.116.md) - `STH_federation_flavour.116` - Country event, 2 options, triggered only
-- [The Great Houses](../STH_federation_flavour.117.md) - `STH_federation_flavour.117` - Country event, 2 options, triggered only, fires once
-- [The Great House Fleets](../STH_federation_flavour.118.md) - `STH_federation_flavour.118` - Country event, 1 option, triggered only
-- [Gender Policy Concerns](../STH_federation_flavour.120.md) - `STH_federation_flavour.120` - Country event, 2 options, triggered only
-- [Gender Policy Concerns](../STH_federation_flavour.121.md) - `STH_federation_flavour.121` - Country event, 2 options, triggered only
-- [Gender Policy Reformed](../STH_federation_flavour.122.md) - `STH_federation_flavour.122` - Country event, 1 option, triggered only
-- [Gender Policy Rejected](../STH_federation_flavour.123.md) - `STH_federation_flavour.123` - Country event, 1 option, triggered only
-- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](../STH_federation_flavour.124.md) - `STH_federation_flavour.124` - Country event, 1 option, triggered only
-- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](../STH_federation_flavour.125.md) - `STH_federation_flavour.125` - Country event, 1 option, triggered only
-- [Member State Objections](../STH_federation_flavour.126.md) - `STH_federation_flavour.126` - Country event, 2 options, triggered only, fires once
-- [Member State Objections](../STH_federation_flavour.127.md) - `STH_federation_flavour.127` - Country event, 2 options, triggered only, fires once
-- [Member State Objections](../STH_federation_flavour.128.md) - `STH_federation_flavour.128` - Country event, 2 options, triggered only, fires once
-- [Talks Successful](../STH_federation_flavour.129.md) - `STH_federation_flavour.129` - Ship event, 1 option, triggered only
-- [Talks Fail](../STH_federation_flavour.130.md) - `STH_federation_flavour.130` - Ship event, 1 option, triggered only
-- [Criminal Underworld Concerns](../STH_federation_flavour.131.md) - `STH_federation_flavour.131` - Country event, 3 options, triggered only
-- [Criminal Underworld Concerns](../STH_federation_flavour.132.md) - `STH_federation_flavour.132` - Country event, 3 options, triggered only
-- [\[temp_target.GetName\] agrees to remove crime](../STH_federation_flavour.133.md) - `STH_federation_flavour.133` - Country event, 1 option, triggered only
-- [Bribe Requested](../STH_federation_flavour.134.md) - `STH_federation_flavour.134` - Country event, 2 options, triggered only
-- [\[temp_target.GetName\] refuse to change](../STH_federation_flavour.135.md) - `STH_federation_flavour.135` - Country event, 1 option, triggered only
-- [Message from Member World](../STH_federation_flavour.136.md) - `STH_federation_flavour.136` - Country event, 1 option, triggered only
-- [Slaving Concerns](../STH_federation_flavour.137.md) - `STH_federation_flavour.137` - Country event, 3 options, triggered only
-- [Slaving Concerns](../STH_federation_flavour.138.md) - `STH_federation_flavour.138` - Country event, 2 options, triggered only
-- [\[temp_target.GetName\] agrees to remove crime](../STH_federation_flavour.139.md) - `STH_federation_flavour.139` - Country event, 1 option, triggered only
-- [\[temp_target.GetName\] refuses to change](../STH_federation_flavour.140.md) - `STH_federation_flavour.140` - Country event, 1 option, triggered only
-- [Transfer Leaders to Starfleet](../STH_federation_flavour.144.md) - `STH_federation_flavour.144` - Country event, 7 options, triggered only
-- [Starbase Control](../STH_federation_flavour.145.md) - `STH_federation_flavour.145` - Country event, 2 options, triggered only
-- [Transfer Starbase](../STH_federation_flavour.146.md) - `STH_federation_flavour.146` - Country event, 1 option, triggered only
-- [Federation Membership Process Abandoned](../STH_federation_flavour.147.md) - `STH_federation_flavour.147` - Situation event, 1 option, triggered only
-- [Message from Cardassia Prime](../STH_federation_flavour.149.md) - `STH_federation_flavour.149` - Country event, 2 options, triggered only, fires once
-- [Anbo-jytsu](../STH_federation_flavour.500.md) - `STH_federation_flavour.500` - Fleet event, 2 options, triggered only
-- [Anbo-jytsu](../STH_federation_flavour.501.md) - `STH_federation_flavour.501` - Fleet event, 1 option, triggered only
-- [Anbo-jytsu](../STH_federation_flavour.502.md) - `STH_federation_flavour.502` - Fleet event, 1 option, triggered only
-- [STH_federation_flavour.503](../STH_federation_flavour.503.md) - `STH_federation_flavour.503` - Country event, 0 options, hidden, triggered only
-- [STH_federation_flavour.600](../STH_federation_flavour.600.md) - `STH_federation_flavour.600` - Country event, 0 options, hidden, triggered only
-- [Shipboard Activities](../STH_federation_flavour.602.md) - `STH_federation_flavour.602` - Ship event, 2 options, triggered only
-- [STH_federation_flavour.603](../STH_federation_flavour.603.md) - `STH_federation_flavour.603` - Ship event, 0 options, hidden, triggered only
-- [Shipboard Activities](../STH_federation_flavour.604.md) - `STH_federation_flavour.604` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.605.md) - `STH_federation_flavour.605` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.606.md) - `STH_federation_flavour.606` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.607.md) - `STH_federation_flavour.607` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.608.md) - `STH_federation_flavour.608` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.609.md) - `STH_federation_flavour.609` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.610.md) - `STH_federation_flavour.610` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.620.md) - `STH_federation_flavour.620` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.621.md) - `STH_federation_flavour.621` - Ship event, 2 options, triggered only
-- [Shipboard Activities](../STH_federation_flavour.630.md) - `STH_federation_flavour.630` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.631.md) - `STH_federation_flavour.631` - Ship event, 1 option, triggered only
-- [Shipboard Activities](../STH_federation_flavour.632.md) - `STH_federation_flavour.632` - Ship event, 1 option, triggered only
-- [New Atlantis](../STH_federation_flavour.750.md) - `STH_federation_flavour.750` - Country event, 1 option, triggered only
-- [STH_federation_flavour.1000](../STH_federation_flavour.1000.md) - `STH_federation_flavour.1000` - Situation event, 0 options, hidden, triggered only
-- [STH_federation_flavour.1001](../STH_federation_flavour.1001.md) - `STH_federation_flavour.1001` - Situation event, 0 options, hidden, triggered only
-- [STH_federation_flavour.1002](../STH_federation_flavour.1002.md) - `STH_federation_flavour.1002` - Situation event, 0 options, hidden, triggered only
-- [STH_federation_flavour.1003](../STH_federation_flavour.1003.md) - `STH_federation_flavour.1003` - Situation event, 0 options, hidden, triggered only
-- [Emergency Session of the Federation Council](../STH_federation_flavour.9500.md) - `STH_federation_flavour.9500` - Country event, 3 options, triggered only
+- [\[bajoran_republic.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.md) - `STH_federation_flavour.1` - Country event, 2 options, triggered only, fires once
+- [Incoming Transmission From Kai \[bajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.2.md) - `STH_federation_flavour.2` - Country event, 3 options, triggered only
+- [Bajor Backs out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.md) - `STH_federation_flavour.3` - Country event, 1 option, triggered only
+- [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.4.md) - `STH_federation_flavour.4` - Country event, 2 options, triggered only, fires once
+- [Meeting with the Chancellor](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.5.md) - `STH_federation_flavour.5` - Country event, 3 options, triggered only
+- [The Klingons back out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.6.md) - `STH_federation_flavour.6` - Country event, 1 option, triggered only
+- [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) - `STH_federation_flavour.7` - Country event, 2 options, triggered only, fires once
+- [Message from the Nagus](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) - `STH_federation_flavour.8` - Country event, 3 options, triggered only
+- [Urgent Message from \[objecting_country.GetName\] Ambassador](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) - `STH_federation_flavour.9` - Country event, 2 options, triggered only
+- [Successful Negotiations](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.10.md) - `STH_federation_flavour.10` - Ship event, 1 option, triggered only
+- [Failed Negotiations](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.11.md) - `STH_federation_flavour.11` - Ship event, 1 option, triggered only
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.12.md) - `STH_federation_flavour.12` - Country event, 2 options, triggered only
+- [\[accessionState.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.100.md) - `STH_federation_flavour.100` - Country event, 3 options, triggered only
+- [\[accessionState.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.101.md) - `STH_federation_flavour.101` - Country event, 3 options, triggered only
+- [\[accessionState.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.102.md) - `STH_federation_flavour.102` - Country event, 3 options, triggered only
+- [\[From.GetName\] Membership Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.105.md) - `STH_federation_flavour.105` - Country event, 2 options, triggered only
+- [Fleet Operations Successful](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.106.md) - `STH_federation_flavour.106` - Ship event, 1 option, triggered only
+- [Fleet Operations Failed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.107.md) - `STH_federation_flavour.107` - Ship event, 1 option, triggered only
+- [\[From.GetName\] Membership Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.108.md) - `STH_federation_flavour.108` - Country event, 2 options, triggered only
+- [Fleet Operations Successful](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.109.md) - `STH_federation_flavour.109` - Ship event, 1 option, triggered only
+- [Fleet Operations Failed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.110.md) - `STH_federation_flavour.110` - Ship event, 1 option, triggered only
+- [Diplomatic Mission](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.111.md) - `STH_federation_flavour.111` - Country event, 3 options, triggered only
+- [Successful Diplomatic Mission](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.112.md) - `STH_federation_flavour.112` - Ship event, 1 option, triggered only
+- [Unsuccessful Diplomatic Mission](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.113.md) - `STH_federation_flavour.113` - Ship event, 1 option, triggered only
+- [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.114.md) - `STH_federation_flavour.114` - Country event, 2 options, triggered only, fires once
+- [High Profile Leader Backs Federation Integration](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.115.md) - `STH_federation_flavour.115` - Country event, 2 options, triggered only
+- [High Profile Leader rejects Federation Integration](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.116.md) - `STH_federation_flavour.116` - Country event, 2 options, triggered only
+- [The Great Houses](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.117.md) - `STH_federation_flavour.117` - Country event, 2 options, triggered only, fires once
+- [The Great House Fleets](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.118.md) - `STH_federation_flavour.118` - Country event, 1 option, triggered only
+- [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) - `STH_federation_flavour.120` - Country event, 2 options, triggered only
+- [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) - `STH_federation_flavour.121` - Country event, 2 options, triggered only
+- [Gender Policy Reformed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.md) - `STH_federation_flavour.122` - Country event, 1 option, triggered only
+- [Gender Policy Rejected](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.md) - `STH_federation_flavour.123` - Country event, 1 option, triggered only
+- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.md) - `STH_federation_flavour.124` - Country event, 1 option, triggered only
+- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.md) - `STH_federation_flavour.125` - Country event, 1 option, triggered only
+- [Member State Objections](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.126.md) - `STH_federation_flavour.126` - Country event, 2 options, triggered only, fires once
+- [Member State Objections](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.127.md) - `STH_federation_flavour.127` - Country event, 2 options, triggered only, fires once
+- [Member State Objections](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.128.md) - `STH_federation_flavour.128` - Country event, 2 options, triggered only, fires once
+- [Talks Successful](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.129.md) - `STH_federation_flavour.129` - Ship event, 1 option, triggered only
+- [Talks Fail](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.130.md) - `STH_federation_flavour.130` - Ship event, 1 option, triggered only
+- [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.md) - `STH_federation_flavour.131` - Country event, 3 options, triggered only
+- [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.md) - `STH_federation_flavour.132` - Country event, 3 options, triggered only
+- [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.md) - `STH_federation_flavour.133` - Country event, 1 option, triggered only
+- [Bribe Requested](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.134.md) - `STH_federation_flavour.134` - Country event, 2 options, triggered only
+- [\[temp_target.GetName\] refuse to change](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.135.md) - `STH_federation_flavour.135` - Country event, 1 option, triggered only
+- [Message from Member World](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.md) - `STH_federation_flavour.136` - Country event, 1 option, triggered only
+- [Slaving Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.137.md) - `STH_federation_flavour.137` - Country event, 3 options, triggered only
+- [Slaving Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.138.md) - `STH_federation_flavour.138` - Country event, 2 options, triggered only
+- [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.139.md) - `STH_federation_flavour.139` - Country event, 1 option, triggered only
+- [\[temp_target.GetName\] refuses to change](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.140.md) - `STH_federation_flavour.140` - Country event, 1 option, triggered only
+- [Transfer Leaders to Starfleet](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.144.md) - `STH_federation_flavour.144` - Country event, 7 options, triggered only
+- [Starbase Control](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.145.md) - `STH_federation_flavour.145` - Country event, 2 options, triggered only
+- [Transfer Starbase](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.146.md) - `STH_federation_flavour.146` - Country event, 1 option, triggered only
+- [Federation Membership Process Abandoned](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.147.md) - `STH_federation_flavour.147` - Situation event, 1 option, triggered only
+- [Message from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.149.md) - `STH_federation_flavour.149` - Country event, 2 options, triggered only, fires once
+- [Anbo-jytsu](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.500.md) - `STH_federation_flavour.500` - Fleet event, 2 options, triggered only
+- [Anbo-jytsu](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.501.md) - `STH_federation_flavour.501` - Fleet event, 1 option, triggered only
+- [Anbo-jytsu](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.502.md) - `STH_federation_flavour.502` - Fleet event, 1 option, triggered only
+- [STH_federation_flavour.503](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.503.md) - `STH_federation_flavour.503` - Country event, 0 options, hidden, triggered only
+- [STH_federation_flavour.600](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.600.md) - `STH_federation_flavour.600` - Country event, 0 options, hidden, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.602.md) - `STH_federation_flavour.602` - Ship event, 2 options, triggered only
+- [STH_federation_flavour.603](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.md) - `STH_federation_flavour.603` - Ship event, 0 options, hidden, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.604.md) - `STH_federation_flavour.604` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.605.md) - `STH_federation_flavour.605` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.606.md) - `STH_federation_flavour.606` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.607.md) - `STH_federation_flavour.607` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.608.md) - `STH_federation_flavour.608` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.609.md) - `STH_federation_flavour.609` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.610.md) - `STH_federation_flavour.610` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.620.md) - `STH_federation_flavour.620` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) - `STH_federation_flavour.621` - Ship event, 2 options, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.630.md) - `STH_federation_flavour.630` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.631.md) - `STH_federation_flavour.631` - Ship event, 1 option, triggered only
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.632.md) - `STH_federation_flavour.632` - Ship event, 1 option, triggered only
+- [New Atlantis](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.750.md) - `STH_federation_flavour.750` - Country event, 1 option, triggered only
+- [STH_federation_flavour.1000](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1000.md) - `STH_federation_flavour.1000` - Situation event, 0 options, hidden, triggered only
+- [STH_federation_flavour.1001](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1001.md) - `STH_federation_flavour.1001` - Situation event, 0 options, hidden, triggered only
+- [STH_federation_flavour.1002](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1002.md) - `STH_federation_flavour.1002` - Situation event, 0 options, hidden, triggered only
+- [STH_federation_flavour.1003](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1003.md) - `STH_federation_flavour.1003` - Situation event, 0 options, hidden, triggered only
+- [Emergency Session of the Federation Council](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9500.md) - `STH_federation_flavour.9500` - Country event, 3 options, triggered only

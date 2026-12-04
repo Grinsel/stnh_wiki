@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_PLASMA_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Plasma Torpedo: 120 Isotons
 
 Technologies required to use this component:
 
-- [Principles of Plasma Warhead Weaponry](../tech/tech_engineering_12202.md) (`tech_engineering_12202`)
+- [Principles of Plasma Warhead Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_12202.md) (`tech_engineering_12202`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Plasma Torpedo II](TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`)
-- **Upgraded from:** [Heavy Fusion Warhead](TORPEDO_D_FUSION_TORPEDO_1.md) (`TORPEDO_D_FUSION_TORPEDO_1`)
-- **Upgrade path from here:** Heavy Plasma Torpedo -> [Heavy Plasma Torpedo II](TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`) -> [Heavy Plasma Torpedo III](TORPEDO_D_PLASMA_TORPEDO_3.md) (`TORPEDO_D_PLASMA_TORPEDO_3`)
+- **Upgrades to:** [Heavy Plasma Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`)
+- **Upgraded from:** [Heavy Fusion Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_FUSION_TORPEDO_1.md) (`TORPEDO_D_FUSION_TORPEDO_1`)
+- **Upgrade path from here:** Heavy Plasma Torpedo -> [Heavy Plasma Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_2.md) (`TORPEDO_D_PLASMA_TORPEDO_2`) -> [Heavy Plasma Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_3.md) (`TORPEDO_D_PLASMA_TORPEDO_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

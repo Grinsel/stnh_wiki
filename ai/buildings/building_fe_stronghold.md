@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_fe_stronghold`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_fe_stronghold](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_fe_stronghold)
 
 ## Properties
@@ -35,13 +35,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +500 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +500 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -10
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -10
 
 ## Modifiers
 
@@ -58,4 +58,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

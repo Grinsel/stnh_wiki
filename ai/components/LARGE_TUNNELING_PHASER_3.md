@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_TUNNELING_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_TUNNELING_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_TUNNELING_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tunneling Phaser III: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Tunneling Phaser Array](../tech/tech_physics_coherent_193.md) (`tech_physics_coherent_193`)
+- [Tunneling Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_coherent_193.md) (`tech_physics_coherent_193`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Tunneling Phaser IV](LARGE_TUNNELING_PHASER_4.md) (`LARGE_TUNNELING_PHASER_4`)
-- **Upgraded from:** [Heavy Tunneling Phaser II](LARGE_TUNNELING_PHASER_2.md) (`LARGE_TUNNELING_PHASER_2`)
+- **Upgrades to:** [Heavy Tunneling Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_4.md) (`LARGE_TUNNELING_PHASER_4`)
+- **Upgraded from:** [Heavy Tunneling Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_2.md) (`LARGE_TUNNELING_PHASER_2`)
 
 ## Same component set (2)
 
 Other components in set `TUNNELING_PHASER_3`:
 
-- [Light Tunneling Phaser III](SMALL_TUNNELING_PHASER_3.md) (`SMALL_TUNNELING_PHASER_3`) - Small
-- [Medium Tunneling Phaser III](MEDIUM_TUNNELING_PHASER_3.md) (`MEDIUM_TUNNELING_PHASER_3`) - Medium
+- [Light Tunneling Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_TUNNELING_PHASER_3.md) (`SMALL_TUNNELING_PHASER_3`) - Small
+- [Medium Tunneling Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_PHASER_3.md) (`MEDIUM_TUNNELING_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

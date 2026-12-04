@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.96`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.96](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.96)
 
 ## Properties
@@ -48,11 +48,11 @@ Button text key: `STH_borg_story.96.a`
 
 - Set country flag *"first_contact_fight_queen"*
 - Set country flag *"first_contact_blow_up"*
-- Trigger event [STH_borg_story.97](STH_borg_story.97.md)
+- Trigger event [STH_borg_story.97](https://www.stnewhorizons.org/ai/events/STH_borg_story.97.md)
 
 ### Triggers events
 
-- [`STH_borg_story.97`](STH_borg_story.97.md)
+- [`STH_borg_story.97`](https://www.stnewhorizons.org/ai/events/STH_borg_story.97.md)
 
 ### Flags set
 
@@ -73,17 +73,17 @@ Button text key: `STH_borg_story.96.b`
         - **For any owned leader where:**
           - Leader flag *"sth_first_contact_leader"* is set
           - Is Hero: **yes**
-      - Trigger event [STH_borg_story.98](STH_borg_story.98.md)
+      - Trigger event [STH_borg_story.98](https://www.stnewhorizons.org/ai/events/STH_borg_story.98.md)
     - **20:**
-      - Trigger event [STH_borg_story.100](STH_borg_story.100.md)
+      - Trigger event [STH_borg_story.100](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md)
     - **10:**
-      - Trigger event [STH_borg_story.101](STH_borg_story.101.md)
+      - Trigger event [STH_borg_story.101](https://www.stnewhorizons.org/ai/events/STH_borg_story.101.md)
 
 ### Triggers events
 
-- [Her reign is over](STH_borg_story.98.md) (`STH_borg_story.98`)
-- [Resistance is Futile](STH_borg_story.100.md) (`STH_borg_story.100`)
-- [A noble sacrifice.](STH_borg_story.101.md) (`STH_borg_story.101`)
+- [Her reign is over](https://www.stnewhorizons.org/ai/events/STH_borg_story.98.md) (`STH_borg_story.98`)
+- [Resistance is Futile](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md) (`STH_borg_story.100`)
+- [A noble sacrifice.](https://www.stnewhorizons.org/ai/events/STH_borg_story.101.md) (`STH_borg_story.101`)
 
 ### Flags set
 
@@ -93,30 +93,30 @@ Button text key: `STH_borg_story.96.b`
 
 Events that fire this event:
 
-- [This far, no further!](STH_borg_story.95.md) (`STH_borg_story.95`) - via option 2 "Confront the Queen."
+- [This far, no further!](https://www.stnewhorizons.org/ai/events/STH_borg_story.95.md) (`STH_borg_story.95`) - via option 2 "Confront the Queen."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [`STH_borg_story.97`](STH_borg_story.97.md) - from option 1
-- [Her reign is over](STH_borg_story.98.md) (`STH_borg_story.98`) - from option 2
-- [Resistance is Futile](STH_borg_story.100.md) (`STH_borg_story.100`) - from option 2
-- [A noble sacrifice.](STH_borg_story.101.md) (`STH_borg_story.101`) - from option 2
+- [`STH_borg_story.97`](https://www.stnewhorizons.org/ai/events/STH_borg_story.97.md) - from option 1
+- [Her reign is over](https://www.stnewhorizons.org/ai/events/STH_borg_story.98.md) (`STH_borg_story.98`) - from option 2
+- [Resistance is Futile](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md) (`STH_borg_story.100`) - from option 2
+- [A noble sacrifice.](https://www.stnewhorizons.org/ai/events/STH_borg_story.101.md) (`STH_borg_story.101`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 6.
+Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`)
-- depth 1: [They went back and assimilated Earth](STH_borg_story.73.md) (`STH_borg_story.73`)
-- depth 2: [Borg Invasion successful](STH_borg_story.112.md) (`STH_borg_story.112`)
-- depth 3: [First Contact Failed](STH_borg_story.107.md) (`STH_borg_story.107`)
-- depth 4: [`STH_borg_story.102`](STH_borg_story.102.md)
-- depth 5: [Resistance is Futile](STH_borg_story.100.md) (`STH_borg_story.100`)
-- depth 6: [The Queen](STH_borg_story.96.md) (`STH_borg_story.96`) <- **this event**
+- depth 0: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`)
+- depth 1: [They went back and assimilated Earth](https://www.stnewhorizons.org/ai/events/STH_borg_story.73.md) (`STH_borg_story.73`)
+- depth 2: [Borg Invasion successful](https://www.stnewhorizons.org/ai/events/STH_borg_story.112.md) (`STH_borg_story.112`)
+- depth 3: [First Contact Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.107.md) (`STH_borg_story.107`)
+- depth 4: [`STH_borg_story.102`](https://www.stnewhorizons.org/ai/events/STH_borg_story.102.md)
+- depth 5: [Resistance is Futile](https://www.stnewhorizons.org/ai/events/STH_borg_story.100.md) (`STH_borg_story.100`)
+- depth 6: [The Queen](https://www.stnewhorizons.org/ai/events/STH_borg_story.96.md) (`STH_borg_story.96`) <- **this event**
 
 ## Flags set by this event
 
@@ -124,4 +124,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

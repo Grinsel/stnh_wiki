@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_terraforming_base_1`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_terraforming_base_1](https://www.stnewhorizons.org/tech.html?focus=tech_terraforming_base_1)
 
 ## Properties
@@ -26,14 +26,14 @@ There are many planets out there that could be habitable if we are able to someh
 
 All of these must be researched first:
 
-- [Barystatic Atmospheric Filter](tech_society_new_worlds_1122.md) (`tech_society_new_worlds_1122`)
+- [Barystatic Atmospheric Filter](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1122.md) (`tech_society_new_worlds_1122`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Foreign Soil Enrichment](tech_society_02635.md) (`tech_society_02635`)
-- [Planetary Restoration](tech_society_21812.md) (`tech_society_21812`)
+- [Foreign Soil Enrichment](https://www.stnewhorizons.org/ai/tech/tech_society_02635.md) (`tech_society_02635`)
+- [Planetary Restoration](https://www.stnewhorizons.org/ai/tech/tech_society_21812.md) (`tech_society_21812`)
 
 ## Effects
 
@@ -55,4 +55,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

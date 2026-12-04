@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_TUNNELING_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_TUNNELING_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_TUNNELING_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tunneling Phaser II: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Tunneling Phaser Bank](../tech/tech_physics_coherent_189.md) (`tech_physics_coherent_189`)
+- [Tunneling Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_coherent_189.md) (`tech_physics_coherent_189`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Tunneling Phaser III](SMALL_TUNNELING_PHASER_3.md) (`SMALL_TUNNELING_PHASER_3`)
-- **Upgraded from:** [Light Tunneling Phaser](SMALL_TUNNELING_PHASER_1.md) (`SMALL_TUNNELING_PHASER_1`)
-- **Upgrade path from here:** Light Tunneling Phaser II -> [Light Tunneling Phaser III](SMALL_TUNNELING_PHASER_3.md) (`SMALL_TUNNELING_PHASER_3`) -> [Light Tunneling Phaser IV](SMALL_TUNNELING_PHASER_4.md) (`SMALL_TUNNELING_PHASER_4`)
+- **Upgrades to:** [Light Tunneling Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_TUNNELING_PHASER_3.md) (`SMALL_TUNNELING_PHASER_3`)
+- **Upgraded from:** [Light Tunneling Phaser](https://www.stnewhorizons.org/ai/components/SMALL_TUNNELING_PHASER_1.md) (`SMALL_TUNNELING_PHASER_1`)
+- **Upgrade path from here:** Light Tunneling Phaser II -> [Light Tunneling Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_TUNNELING_PHASER_3.md) (`SMALL_TUNNELING_PHASER_3`) -> [Light Tunneling Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_TUNNELING_PHASER_4.md) (`SMALL_TUNNELING_PHASER_4`)
 
 ## Same component set (2)
 
 Other components in set `TUNNELING_PHASER_2`:
 
-- [Heavy Tunneling Phaser II](LARGE_TUNNELING_PHASER_2.md) (`LARGE_TUNNELING_PHASER_2`) - Large
-- [Medium Tunneling Phaser II](MEDIUM_TUNNELING_PHASER_2.md) (`MEDIUM_TUNNELING_PHASER_2`) - Medium
+- [Heavy Tunneling Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_2.md) (`LARGE_TUNNELING_PHASER_2`) - Large
+- [Medium Tunneling Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_PHASER_2.md) (`MEDIUM_TUNNELING_PHASER_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_noble`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_noble](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_noble)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +1
 
 ## Modifiers
 
@@ -73,8 +73,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_n
 
 ### Buildings (1)
 
-- [Stone Palaces](../buildings/building_stone_palace.md) (`building_stone_palace`): +100 (planet modifier)
+- [Stone Palaces](https://www.stnewhorizons.org/ai/buildings/building_stone_palace.md) (`building_stone_palace`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

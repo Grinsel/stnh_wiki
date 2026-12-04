@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_10`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_10](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_10)
 
 ## Properties
@@ -26,15 +26,15 @@ ODN relays are an integral part of any advanced optical data computer networks. 
 
 All of these must be researched first:
 
-- [Synchronised Defences](tech_synchronized_defences.md) (`tech_synchronized_defences`)
-- [Optical Computers](tech_physics_optical_2.md) (`tech_physics_optical_2`)
+- [Synchronised Defences](https://www.stnewhorizons.org/ai/tech/tech_synchronized_defences.md) (`tech_synchronized_defences`)
+- [Optical Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_optical_2.md) (`tech_physics_optical_2`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Cybernetic Enhancements](tech_physics_11063.md) (`tech_physics_11063`)
-- [Threat Assessment Algorithm](tech_physics_20061.md) (`tech_physics_20061`)
+- [Cybernetic Enhancements](https://www.stnewhorizons.org/ai/tech/tech_physics_11063.md) (`tech_physics_11063`)
+- [Threat Assessment Algorithm](https://www.stnewhorizons.org/ai/tech/tech_physics_20061.md) (`tech_physics_20061`)
 
 ## Effects (4)
 
@@ -42,13 +42,13 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +3% Evasion Chance (`ship_evasion_mult` = `0.025`; via component [Science Console](../components/required_tactical_science.md) (`required_tactical_science`))
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Optical Secondary Computer Core](../components/utility_large_tracking_2.md) (`utility_large_tracking_2`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Optical Secondary Computer Core](../components/utility_large_tracking_2.md) (`utility_large_tracking_2`))
+- +3% Evasion Chance (`ship_evasion_mult` = `0.025`; via component [Science Console](https://www.stnewhorizons.org/ai/components/required_tactical_science.md) (`required_tactical_science`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Optical Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_2.md) (`utility_large_tracking_2`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Optical Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_2.md) (`utility_large_tracking_2`))
 
 ### Ships
 
-- +5% Sublight Speed (`ship_speed_mult` = `0.05`; via component [Science Console](../components/required_tactical_science.md) (`required_tactical_science`))
+- +5% Sublight Speed (`ship_speed_mult` = `0.05`; via component [Science Console](https://www.stnewhorizons.org/ai/components/required_tactical_science.md) (`required_tactical_science`))
 
 ## Unlocks
 
@@ -62,8 +62,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Science Console](../components/required_tactical_science.md) (`required_tactical_science`)
-- [Optical Secondary Computer Core](../components/utility_large_tracking_2.md) (`utility_large_tracking_2`)
+- [Science Console](https://www.stnewhorizons.org/ai/components/required_tactical_science.md) (`required_tactical_science`)
+- [Optical Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_2.md) (`utility_large_tracking_2`)
 
 ## Faction availability
 
@@ -73,4 +73,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

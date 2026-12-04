@@ -1285,6 +1285,11 @@
   <url><loc>https://www.stnewhorizons.org/ai/civics/civic_worker_coop.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/civics/civic_world_forgers.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/civics/civic_xeno_vultures.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/civics/index.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/AFTERBURNER_1.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/AFTERBURNER_2.md</loc></url>
@@ -6852,16 +6857,20 @@
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-3.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-4.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-1.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-2.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-3.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-4.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-1.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-3.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-3.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-station-reactor.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.md</loc></url>
@@ -6875,10 +6884,13 @@
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-3.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.large.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.medium.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/components/groups/weapon.small.md</loc></url>
@@ -14893,6 +14905,7 @@
   <url><loc>https://www.stnewhorizons.org/ai/events/STH_tng.6.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/events/STH_tng.6.part-2.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/events/STH_tng.6.part-3.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/events/STH_tng.6.part-4.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/events/STH_tng.9.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/events/STH_tng_mu.12.md</loc></url>
@@ -19021,6 +19034,8 @@
   <url><loc>https://www.stnewhorizons.org/ai/ships/groups/constructor.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/ships/groups/military-station.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/ships/groups/military.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/ships/groups/military.part-2.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/ships/groups/mining-station.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/ships/groups/observation-station.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/ships/groups/research-station.md</loc></url>
@@ -19246,6 +19261,8 @@
   <url><loc>https://www.stnewhorizons.org/ai/ships/xindi_weapon.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/ships/yridian_destroyer.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/engineering.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md</loc></url>
@@ -19255,6 +19272,8 @@
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/physics.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/physics.military-theory.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/physics.particles.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/society.biology.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/society.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/groups/society.military-theory.md</loc></url>
@@ -21260,6 +21279,72 @@
   <url><loc>https://www.stnewhorizons.org/ai/tech/tech_xeno_diplomacy.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/tech_ynorian_pox_1.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/tech/tech_ynorian_pox_2.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/adaptability-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/adaptation-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/aptitude-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/archivism-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/assimilation-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/automation-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/connectivity-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/cunning-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/diplomacy-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/discovery-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/distant-origins-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/diversity-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/dominance-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/domination-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/dominion-over-the-solids-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/enmity-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/eugenic-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/force-of-will-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/fortification-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/frontier-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/futility-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/glory-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/harmony-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/honour-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/imperial-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/logic-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/logistics-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/masters-of-time-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/nanotech-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/order-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/perfection-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/politics-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/power-overwhelming-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/productivity-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/prophecy-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/prosperity-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/resilience-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/revelation-undine.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/statecraft-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/strength-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/subterfuge-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/supremacy-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/synchronicity-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tal-shiar-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tanagra-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/the-council-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/the-great-houses-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-cardassian-2-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-federation-2-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-federation-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-ferengi-2-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-harvesting-borg-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-holographic-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-imperious-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-klingon-2-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-obsidian-order-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-preservation-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-romulan-2-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-section-31-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-the-link-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/tr-ufp-ships-adopt.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/undine-supremacy-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/versatility-traditions-versatility-borg.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/versatility-traditions-versatility.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/victory-traditions.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traditions/groups/virtuality-traditions.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traditions/index.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traditions/tr_adaptability_adaptive_ecology.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traditions/tr_adaptability_appropriation.md</loc></url>
@@ -21718,6 +21803,24 @@
   <url><loc>https://www.stnewhorizons.org/ai/traditions/tr_xindi_5.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traditions/tr_xindi_adopt.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traditions/tr_xindi_finish.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.ascension-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.astral-planes-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.biogenesis-species-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.first-contact-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.machine-age-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.megacorp-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.shroud-species-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-basic-characteristics.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-habitability.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-presapients.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.tox-traits.md</loc></url>
+  <url><loc>https://www.stnewhorizons.org/ai/traits/groups/species-traits.unplugged-traits.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traits/index.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traits/trait_adaptive.md</loc></url>
   <url><loc>https://www.stnewhorizons.org/ai/traits/trait_adaptive_lithoid.md</loc></url>

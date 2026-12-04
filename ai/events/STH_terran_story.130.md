@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terran_story.130`
-- **Listed in:** [Events > STH_terran_story](groups/sth-terran-story.md)
+- **Listed in:** [Events > STH_terran_story](https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.130](https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.130)
 
 ## Properties
@@ -81,32 +81,32 @@ Executed as soon as the event fires, before the player picks an option:
         - Apply modifier **"ENT"**
         - Remember this as target *"terran_nx_03"*
         - Rename to **"Avenger NX-03"**
-- Trigger event [STH_MirrorUniverse_event.5](STH_MirrorUniverse_event.5.md) after 365 days (random delay up to 365 days)
+- Trigger event [STH_MirrorUniverse_event.5](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) after 365 days (random delay up to 365 days)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [To Boldly Conquer](STH_terran_story.114.md) (`STH_terran_story.114`) - via its own effects (not a specific option)
-- [To Boldly Conquer](STH_terran_story.117.md) (`STH_terran_story.117`) - via its own effects (not a specific option)
-- [To Boldly Conquer](STH_terran_story.123.md) (`STH_terran_story.123`) - via its own effects (not a specific option)
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.114.md) (`STH_terran_story.114`) - via its own effects (not a specific option)
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.117.md) (`STH_terran_story.117`) - via its own effects (not a specific option)
+- [To Boldly Conquer](https://www.stnewhorizons.org/ai/events/STH_terran_story.123.md) (`STH_terran_story.123`) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`) - from the event's own effects (not a specific option)
+- [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
+Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
-- depth 1: [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
-- depth 2: [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
-- depth 3: [`STH_terran_story.130`](STH_terran_story.130.md) <- **this event**
+- depth 0: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
+- depth 1: [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
+- depth 2: [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
+- depth 3: [`STH_terran_story.130`](https://www.stnewhorizons.org/ai/events/STH_terran_story.130.md) <- **this event**
 
 ## Flags set by this event
 
@@ -114,4 +114,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

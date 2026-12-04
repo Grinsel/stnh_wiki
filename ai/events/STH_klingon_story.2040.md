@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2040`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2040](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2040)
 
 ## Properties
@@ -43,17 +43,17 @@ Button text key: `STH_klingon_story.2040.a`
 
 Events that fire this event:
 
-- [Khitomer: Klingon research data found](STH_klingon_story.2022.md) (`STH_klingon_story.2022`) - via option 1 "Sell the data.", option 2 "Sell the data.", option 3 "Sell the data."
+- [Khitomer: Klingon research data found](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2022.md) (`STH_klingon_story.2022`) - via option 1 "Sell the data.", option 2 "Sell the data.", option 3 "Sell the data."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Klingon research data found](STH_klingon_story.2022.md) (`STH_klingon_story.2022`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Klingon research data found](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2022.md) (`STH_klingon_story.2022`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer: Klingon research data found](STH_klingon_story.2022.md) (`STH_klingon_story.2022`)
-- depth 1: [Report from the Tal Shiar](STH_klingon_story.2040.md) (`STH_klingon_story.2040`) <- **this event**
+- depth 0: [Khitomer: Klingon research data found](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2022.md) (`STH_klingon_story.2022`)
+- depth 1: [Report from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2040.md) (`STH_klingon_story.2040`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

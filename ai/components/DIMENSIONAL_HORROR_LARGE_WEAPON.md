@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `DIMENSIONAL_HORROR_LARGE_WEAPON`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=DIMENSIONAL_HORROR_LARGE_WEAPON](https://www.stnewhorizons.org/ships.html?tab=components&select=DIMENSIONAL_HORROR_LARGE_WEAPON)
 
 ## Properties
@@ -27,4 +27,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

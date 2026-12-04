@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.53`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.53](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.53)
 
 ## Properties
@@ -43,7 +43,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Set variable *"cube_power_level"* = 0
   - Establish Communications No Message: Event Target:Borg Target Invasion
 - **Target "borg target invasion":**
-  - Trigger event [STH_borg_story.57](STH_borg_story.57.md) after 1 days
+  - Trigger event [STH_borg_story.57](https://www.stnewhorizons.org/ai/events/STH_borg_story.57.md) after 1 days
   - Set variable *"wolf359_level"* = trigger:fleet_power
   - **Depending on:**
     - Trigger: Is Difficulty
@@ -106,7 +106,7 @@ Executed as soon as the event fires, before the player picks an option:
       - +100 Angle
     - Set fleet flag *"borg_assimilation_fleet_1"*
     - Remember this globally as target *"borg_assimilation_fleet_1"*
-    - Trigger event [STH_borg_story.115](STH_borg_story.115.md)
+    - Trigger event [STH_borg_story.115](https://www.stnewhorizons.org/ai/events/STH_borg_story.115.md)
     - Transfer ownership to: Target "assimilation cube country"
     - **If the following is true:**
       - Target "current locutus" exists
@@ -142,30 +142,30 @@ Button text key: `STH_borg_story.53.a`
 
 Events that fire this event:
 
-- [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`) - via its own effects (not a specific option)
-- [`STH_fix.5`](STH_fix.5.md) - via its own effects (not a specific option)
+- [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`) - via its own effects (not a specific option)
+- [`STH_fix.5`](https://www.stnewhorizons.org/ai/events/STH_fix.5.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Borg Cube on Direct Course for \[Root.capital_scope.GetName\]](STH_borg_story.57.md) (`STH_borg_story.57`) - from the event's own effects (not a specific option)
-- [`STH_borg_story.115`](STH_borg_story.115.md) - from the event's own effects (not a specific option)
+- [Borg Cube on Direct Course for \[Root.capital_scope.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.57.md) (`STH_borg_story.57`) - from the event's own effects (not a specific option)
+- [`STH_borg_story.115`](https://www.stnewhorizons.org/ai/events/STH_borg_story.115.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 7.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
-- depth 3: [`STH_borg_story.51`](STH_borg_story.51.md)
-- depth 4: [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`)
-- depth 5: [Assimilation Cube Ready](STH_borg_story.56.md) (`STH_borg_story.56`)
-- depth 6: [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`)
-- depth 7: [\[borg_target_invasion.GetName\] Defense Perimeter Breached](STH_borg_story.53.md) (`STH_borg_story.53`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
+- depth 3: [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
+- depth 4: [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`)
+- depth 5: [Assimilation Cube Ready](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) (`STH_borg_story.56`)
+- depth 6: [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`)
+- depth 7: [\[borg_target_invasion.GetName\] Defense Perimeter Breached](https://www.stnewhorizons.org/ai/events/STH_borg_story.53.md) (`STH_borg_story.53`) <- **this event**
 
 ## Situation log event chains
 
@@ -176,7 +176,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_borgTMPEra`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (5):** [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`), [Planetary Assimilation Underway](STH_borg_story.65.md) (`STH_borg_story.65`), [Assimilation of \[borg_planet_target.GetName\] Failed](STH_borg_story.69.md) (`STH_borg_story.69`), [Borg Invasion defeated](STH_borg_story.110.md) (`STH_borg_story.110`), [Borg Invasion defeated](STH_borg_story.111.md) (`STH_borg_story.111`)
+- **Other events referring to it (5):** [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`), [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.65.md) (`STH_borg_story.65`), [Assimilation of \[borg_planet_target.GetName\] Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.69.md) (`STH_borg_story.69`), [Borg Invasion defeated](https://www.stnewhorizons.org/ai/events/STH_borg_story.110.md) (`STH_borg_story.110`), [Borg Invasion defeated](https://www.stnewhorizons.org/ai/events/STH_borg_story.111.md) (`STH_borg_story.111`)
 
 ## Flags set by this event
 
@@ -184,4 +184,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

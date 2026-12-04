@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03211`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03211](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03211)
 
 ## Properties
@@ -26,13 +26,13 @@ Kemocite is a mineral that is a multiphasic isotope of a radiolytic compound. It
 
 All of these must be researched first:
 
-- [Kemocite Refining](tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
+- [Kemocite Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Sarium Torpedo](tech_engineering_22813.md) (`tech_engineering_22813`)
+- [Sarium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_22813.md) (`tech_engineering_22813`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Kemocite Torpedo](../components/TORPEDO_A_POLARIZED_TORPEDO_1.md) (`TORPEDO_A_POLARIZED_TORPEDO_1`)
-- [Light Kemocite Torpedo](../components/TORPEDO_B_POLARIZED_TORPEDO_1.md) (`TORPEDO_B_POLARIZED_TORPEDO_1`)
-- [Medium Kemocite Torpedo](../components/TORPEDO_C_POLARIZED_TORPEDO_1.md) (`TORPEDO_C_POLARIZED_TORPEDO_1`)
-- [Heavy Kemocite Torpedo](../components/TORPEDO_D_POLARIZED_TORPEDO_1.md) (`TORPEDO_D_POLARIZED_TORPEDO_1`)
-- [Very Heavy Kemocite Torpedo](../components/TORPEDO_E_POLARIZED_TORPEDO_1.md) (`TORPEDO_E_POLARIZED_TORPEDO_1`)
+- [Miniaturised Kemocite Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_POLARIZED_TORPEDO_1.md) (`TORPEDO_A_POLARIZED_TORPEDO_1`)
+- [Light Kemocite Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARIZED_TORPEDO_1.md) (`TORPEDO_B_POLARIZED_TORPEDO_1`)
+- [Medium Kemocite Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARIZED_TORPEDO_1.md) (`TORPEDO_C_POLARIZED_TORPEDO_1`)
+- [Heavy Kemocite Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARIZED_TORPEDO_1.md) (`TORPEDO_D_POLARIZED_TORPEDO_1`)
+- [Very Heavy Kemocite Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARIZED_TORPEDO_1.md) (`TORPEDO_E_POLARIZED_TORPEDO_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

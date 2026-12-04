@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.123`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.123](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.123)
 
 ## Properties
@@ -58,14 +58,14 @@ Button text key: `STH_borg_story.123.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_borg_story.124](STH_borg_story.124.md) after 5 days
+      - Trigger event [STH_borg_story.124](https://www.stnewhorizons.org/ai/events/STH_borg_story.124.md) after 5 days
     - **40:**
-      - Trigger event [STH_borg_story.125](STH_borg_story.125.md) after 5 days
+      - Trigger event [STH_borg_story.125](https://www.stnewhorizons.org/ai/events/STH_borg_story.125.md) after 5 days
 
 ### Triggers events
 
-- [Locutus Killed](STH_borg_story.124.md) (`STH_borg_story.124`)
-- [Lost Contact](STH_borg_story.125.md) (`STH_borg_story.125`)
+- [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.124.md) (`STH_borg_story.124`)
+- [Lost Contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.125.md) (`STH_borg_story.125`)
 
 ## Option 2 of 2: Send the science team.
 
@@ -76,17 +76,17 @@ Button text key: `STH_borg_story.123.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **40:**
-      - Trigger event [STH_borg_story.124](STH_borg_story.124.md) after 5 days
+      - Trigger event [STH_borg_story.124](https://www.stnewhorizons.org/ai/events/STH_borg_story.124.md) after 5 days
     - **20:**
-      - Trigger event [STH_borg_story.125](STH_borg_story.125.md) after 5 days
+      - Trigger event [STH_borg_story.125](https://www.stnewhorizons.org/ai/events/STH_borg_story.125.md) after 5 days
     - **40:**
-      - Trigger event [STH_borg_story.126](STH_borg_story.126.md) after 5 days
+      - Trigger event [STH_borg_story.126](https://www.stnewhorizons.org/ai/events/STH_borg_story.126.md) after 5 days
 
 ### Triggers events
 
-- [Locutus Killed](STH_borg_story.124.md) (`STH_borg_story.124`)
-- [Lost Contact](STH_borg_story.125.md) (`STH_borg_story.125`)
-- [Locutus Recovered](STH_borg_story.126.md) (`STH_borg_story.126`)
+- [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.124.md) (`STH_borg_story.124`)
+- [Lost Contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.125.md) (`STH_borg_story.125`)
+- [Locutus Recovered](https://www.stnewhorizons.org/ai/events/STH_borg_story.126.md) (`STH_borg_story.126`)
 
 ## Triggered by On-Actions
 
@@ -98,22 +98,22 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Locutus Killed](STH_borg_story.124.md) (`STH_borg_story.124`) - from option 1, option 2
-- [Lost Contact](STH_borg_story.125.md) (`STH_borg_story.125`) - from option 1, option 2
-- [Locutus Recovered](STH_borg_story.126.md) (`STH_borg_story.126`) - from option 2
+- [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.124.md) (`STH_borg_story.124`) - from option 1, option 2
+- [Lost Contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.125.md) (`STH_borg_story.125`) - from option 1, option 2
+- [Locutus Recovered](https://www.stnewhorizons.org/ai/events/STH_borg_story.126.md) (`STH_borg_story.126`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Rescue Attempt](STH_borg_story.123.md) (`STH_borg_story.123`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Rescue Attempt](https://www.stnewhorizons.org/ai/events/STH_borg_story.123.md) (`STH_borg_story.123`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rescue Attempt](STH_borg_story.123.md) (`STH_borg_story.123`) <- **this event**
-- depth 1: [Locutus Killed](STH_borg_story.124.md) (`STH_borg_story.124`)
-- depth 1: [Lost Contact](STH_borg_story.125.md) (`STH_borg_story.125`)
-- depth 1: [Locutus Recovered](STH_borg_story.126.md) (`STH_borg_story.126`)
-- depth 2: [Locutus Killed](STH_borg_story.127.md) (`STH_borg_story.127`)
-- depth 2: [Locutus Captured](STH_borg_story.128.md) (`STH_borg_story.128`)
+- depth 0: [Rescue Attempt](https://www.stnewhorizons.org/ai/events/STH_borg_story.123.md) (`STH_borg_story.123`) <- **this event**
+- depth 1: [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.124.md) (`STH_borg_story.124`)
+- depth 1: [Lost Contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.125.md) (`STH_borg_story.125`)
+- depth 1: [Locutus Recovered](https://www.stnewhorizons.org/ai/events/STH_borg_story.126.md) (`STH_borg_story.126`)
+- depth 2: [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.127.md) (`STH_borg_story.127`)
+- depth 2: [Locutus Captured](https://www.stnewhorizons.org/ai/events/STH_borg_story.128.md) (`STH_borg_story.128`)
 
 ## Flags set by this event
 
@@ -121,4 +121,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

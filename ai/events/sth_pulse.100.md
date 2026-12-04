@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_pulse.100`
-- **Listed in:** [Events > sth_pulse](groups/sth-pulse.md)
+- **Listed in:** [Events > sth_pulse](https://www.stnewhorizons.org/ai/events/groups/sth-pulse.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.100](https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.100)
 
 ## Properties
@@ -35,7 +35,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Has communications with The root scope
     - **Not:** Is the same as The root scope
-  - Trigger event [sth_pulse.101](sth_pulse.101.md) after 2 days
+  - Trigger event [sth_pulse.101](https://www.stnewhorizons.org/ai/events/sth_pulse.101.md) after 2 days
 - **Randomly choose one of:**
   - **50:**
     - Set country flag *"sth_minor_country"*
@@ -47,16 +47,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [\[From.GetName\] Isolationism](sth_pulse.101.md) (`sth_pulse.101`) - from the event's own effects (not a specific option)
+- [\[From.GetName\] Isolationism](https://www.stnewhorizons.org/ai/events/sth_pulse.101.md) (`sth_pulse.101`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_pulse.100`](sth_pulse.100.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_pulse.100`](https://www.stnewhorizons.org/ai/events/sth_pulse.100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_pulse.100`](sth_pulse.100.md) <- **this event**
-- depth 1: [\[From.GetName\] Isolationism](sth_pulse.101.md) (`sth_pulse.101`)
+- depth 0: [`sth_pulse.100`](https://www.stnewhorizons.org/ai/events/sth_pulse.100.md) <- **this event**
+- depth 1: [\[From.GetName\] Isolationism](https://www.stnewhorizons.org/ai/events/sth_pulse.101.md) (`sth_pulse.101`)
 
 ## Flags set by this event
 
@@ -64,4 +64,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

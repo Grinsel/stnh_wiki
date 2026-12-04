@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `prisoner`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=prisoner](https://www.stnewhorizons.org/economy.html?tab=jobs&select=prisoner)
 
 ## Info
@@ -30,7 +30,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +2, [Food](../resources/food.md) (`food`) +2, [Minerals](../resources/minerals.md) (`minerals`) +2
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +2, [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +2, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +2
 
 ## Modifiers
 
@@ -68,8 +68,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_prisoner_ad
 
 ### Districts (1)
 
-- [Prison Complex](../districts/district_research_spec_penal_prison.md) (`district_research_spec_penal_prison`): +500 (planet modifier)
+- [Prison Complex](https://www.stnewhorizons.org/ai/districts/district_research_spec_penal_prison.md) (`district_research_spec_penal_prison`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_imperial_370`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_imperial_370](https://www.stnewhorizons.org/tech.html?focus=tech_society_imperial_370)
 
 ## Properties
@@ -26,7 +26,7 @@ We have come up with better methods to present our edicts in a more favorable li
 
 All of these must be researched first:
 
-- [Interstellar Unification](tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
+- [Interstellar Unification](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_993.md) (`tech_society_statecraft_993`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

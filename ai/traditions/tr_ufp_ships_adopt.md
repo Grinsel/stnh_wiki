@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_ufp_ships_adopt`
-- **Listed in:** [Traditions > Tr Ufp Ships Adopt](index.md)
+- **Listed in:** [Traditions > Tr Ufp Ships Adopt](https://www.stnewhorizons.org/ai/traditions/groups/tr-ufp-ships-adopt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_ufp_ships_adopt](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_ufp_ships_adopt)
 
 ## Properties
@@ -21,13 +21,13 @@ Adopting all the Starfleet Ships of the Line traditions unlocks access to a vari
 
 The whole tree:
 
-- Adoption bonus: [Tr Ufp Ships Adopt](tr_ufp_ships_adopt.md) (`tr_ufp_ships_adopt`)
-- Level 1: [Getting from There to Here](tr_ufp_ships_1.md) (`tr_ufp_ships_1`)
-- Level 1: [The Age of Discovery](tr_ufp_ships_2.md) (`tr_ufp_ships_2`)
-- Level 2: [The Original Voyages](tr_ufp_ships_3.md) (`tr_ufp_ships_3`)
-- Level 3: [Big Screen Adventures](tr_ufp_ships_4.md) (`tr_ufp_ships_4`)
-- Level 3: [The Next Generation and Beyond](tr_ufp_ships_5.md) (`tr_ufp_ships_5`)
-- Completion bonus: [Ships of the Line Traditions Finished](tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`)
+- Adoption bonus: [Tr Ufp Ships Adopt](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_adopt.md) (`tr_ufp_ships_adopt`)
+- Level 1: [Getting from There to Here](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_1.md) (`tr_ufp_ships_1`)
+- Level 1: [The Age of Discovery](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_2.md) (`tr_ufp_ships_2`)
+- Level 2: [The Original Voyages](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_3.md) (`tr_ufp_ships_3`)
+- Level 3: [Big Screen Adventures](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_4.md) (`tr_ufp_ships_4`)
+- Level 3: [The Next Generation and Beyond](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_5.md) (`tr_ufp_ships_5`)
+- Completion bonus: [Ships of the Line Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`)
 
 ## AI weight
 
@@ -38,4 +38,4 @@ How strongly the AI prefers this tradition (not shown on the interactive page):
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

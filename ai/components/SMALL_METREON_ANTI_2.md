@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_METREON_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_METREON_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_METREON_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Metreon Plasma Beam: 4.3 Gigawatts
 
 Technologies required to use this component:
 
-- [Metreon Plasma Beam](../tech/tech_physics_01937.md) (`tech_physics_01937`)
+- [Metreon Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01937.md) (`tech_physics_01937`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Metreon Plasma Launcher](SMALL_METREON_ANTI_3.md) (`SMALL_METREON_ANTI_3`)
-- **Upgraded from:** [Light Metreon Energy Weapon](SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`)
-- **Upgrade path from here:** Light Metreon Plasma Beam -> [Light Metreon Plasma Launcher](SMALL_METREON_ANTI_3.md) (`SMALL_METREON_ANTI_3`) -> [Light Focused Dark Matter Beam](SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`) -> [Light Excited Dark Matter Beam](SMALL_METREON_ANTI_5.md) (`SMALL_METREON_ANTI_5`) -> [Light Metreon Fountain](SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`)
+- **Upgrades to:** [Light Metreon Plasma Launcher](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_3.md) (`SMALL_METREON_ANTI_3`)
+- **Upgraded from:** [Light Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`)
+- **Upgrade path from here:** Light Metreon Plasma Beam -> [Light Metreon Plasma Launcher](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_3.md) (`SMALL_METREON_ANTI_3`) -> [Light Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`) -> [Light Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_5.md) (`SMALL_METREON_ANTI_5`) -> [Light Metreon Fountain](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`)
 
 ## Same component set (2)
 
 Other components in set `METREON_ANTI_2`:
 
-- [`LARGE_METREON_ANTI_2`](LARGE_METREON_ANTI_2.md) - Large
-- [Medium Metreon Plasma Beam](MEDIUM_METREON_ANTI_2.md) (`MEDIUM_METREON_ANTI_2`) - Medium
+- [`LARGE_METREON_ANTI_2`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_2.md) - Large
+- [Medium Metreon Plasma Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_2.md) (`MEDIUM_METREON_ANTI_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

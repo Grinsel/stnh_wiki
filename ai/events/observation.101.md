@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.101`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.101](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.101)
 
 ## Properties
@@ -50,15 +50,15 @@ Button text key: `observation.101.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [observation.102](observation.102.md) after 10 days (random delay up to 5 days)
+      - Trigger event [observation.102](https://www.stnewhorizons.org/ai/events/observation.102.md) after 10 days (random delay up to 5 days)
     - **75:**
-      - Trigger event [observation.103](observation.103.md) after 900 days (random delay up to 1800 days)
+      - Trigger event [observation.103](https://www.stnewhorizons.org/ai/events/observation.103.md) after 900 days (random delay up to 1800 days)
       - Set country flag *"missing_scientist_chain"*
 
 ### Triggers events
 
-- [Scientist Found Dead](observation.102.md) (`observation.102`)
-- [Strange Reports from \[pre_ftl_planet.GetName\]](observation.103.md) (`observation.103`)
+- [Scientist Found Dead](https://www.stnewhorizons.org/ai/events/observation.102.md) (`observation.102`)
+- [Strange Reports from \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.103.md) (`observation.103`)
 
 ### Flags set
 
@@ -75,27 +75,27 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`observation.100`](observation.100.md) - via its own effects (not a specific option)
+- [`observation.100`](https://www.stnewhorizons.org/ai/events/observation.100.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Scientist Found Dead](observation.102.md) (`observation.102`) - from option 1
-- [Strange Reports from \[pre_ftl_planet.GetName\]](observation.103.md) (`observation.103`) - from option 1
+- [Scientist Found Dead](https://www.stnewhorizons.org/ai/events/observation.102.md) (`observation.102`) - from option 1
+- [Strange Reports from \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.103.md) (`observation.103`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`observation.100`](observation.100.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`observation.100`](https://www.stnewhorizons.org/ai/events/observation.100.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.100`](observation.100.md)
-- depth 1: [Missing Scientist](observation.101.md) (`observation.101`) <- **this event**
-- depth 2: [Scientist Found Dead](observation.102.md) (`observation.102`)
-- depth 2: [Strange Reports from \[pre_ftl_planet.GetName\]](observation.103.md) (`observation.103`)
-- depth 3: [Incoming Transmission](observation.104.md) (`observation.104`)
-- depth 4: [Rogue Scientist Consolidates Power](observation.105.md) (`observation.105`)
+- depth 0: [`observation.100`](https://www.stnewhorizons.org/ai/events/observation.100.md)
+- depth 1: [Missing Scientist](https://www.stnewhorizons.org/ai/events/observation.101.md) (`observation.101`) <- **this event**
+- depth 2: [Scientist Found Dead](https://www.stnewhorizons.org/ai/events/observation.102.md) (`observation.102`)
+- depth 2: [Strange Reports from \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.103.md) (`observation.103`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.104.md) (`observation.104`)
+- depth 4: [Rogue Scientist Consolidates Power](https://www.stnewhorizons.org/ai/events/observation.105.md) (`observation.105`)
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

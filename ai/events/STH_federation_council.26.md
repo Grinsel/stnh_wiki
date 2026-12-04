@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_council.26`
-- **Listed in:** [Events > STH_federation_council](groups/sth-federation-council.md)
+- **Listed in:** [Events > STH_federation_council](https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.26](https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.26)
 
 ## Properties
@@ -99,13 +99,13 @@ The option is only shown if:
 ### Effects
 
 - Small Fixed Influence Cost: **yes**
-- Trigger event [STH_federation_council.22](STH_federation_council.22.md) after 3 days
+- Trigger event [STH_federation_council.22](https://www.stnewhorizons.org/ai/events/STH_federation_council.22.md) after 3 days
 - **FromFrom:**
   - Set Situation Locked: **yes**
 
 ### Triggers events
 
-- [Federation Diplomatic Escort](STH_federation_council.22.md) (`STH_federation_council.22`)
+- [Federation Diplomatic Escort](https://www.stnewhorizons.org/ai/events/STH_federation_council.22.md) (`STH_federation_council.22`)
 
 ## Option 3 of 3: This is not your concern.
 
@@ -123,16 +123,16 @@ Button text key: `STH_federation_council.26.c`
 
 Events this event fires:
 
-- [Federation Diplomatic Escort](STH_federation_council.22.md) (`STH_federation_council.22`) - from option 2
+- [Federation Diplomatic Escort](https://www.stnewhorizons.org/ai/events/STH_federation_council.22.md) (`STH_federation_council.22`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Federation Council Session](STH_federation_council.26.md) (`STH_federation_council.26`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.26.md) (`STH_federation_council.26`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Federation Council Session](STH_federation_council.26.md) (`STH_federation_council.26`) <- **this event**
-- depth 1: [Federation Diplomatic Escort](STH_federation_council.22.md) (`STH_federation_council.22`)
+- depth 0: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.26.md) (`STH_federation_council.26`) <- **this event**
+- depth 1: [Federation Diplomatic Escort](https://www.stnewhorizons.org/ai/events/STH_federation_council.22.md) (`STH_federation_council.22`)
 
 ## Flags set by this event
 
@@ -140,4 +140,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

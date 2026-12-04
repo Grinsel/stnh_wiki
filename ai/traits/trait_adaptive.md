@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_adaptive`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_adaptive](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_adaptive)
 
 ## Description
@@ -26,15 +26,15 @@ This species is highly adaptive when it comes to foreign environments.
 
 Cannot be combined with:
 
-- [Nonadaptive](trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Extremely Adaptive](trait_extremely_adaptive.md) (`trait_extremely_adaptive`)
-- [Robust](trait_robust.md) (`trait_robust`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Extremely Adaptive](https://www.stnewhorizons.org/ai/traits/trait_extremely_adaptive.md) (`trait_extremely_adaptive`)
+- [Robust](https://www.stnewhorizons.org/ai/traits/trait_robust.md) (`trait_robust`)
 
 ## Pre-scripted empires with this trait (2)
 
-- [Kazon Sects](../empires/KazonSects.md) (`KazonSects`) - species trait
-- [Trabe Alliance](../empires/TrabeAlliance.md) (`TrabeAlliance`) - species trait
+- [Kazon Sects](https://www.stnewhorizons.org/ai/empires/KazonSects.md) (`KazonSects`) - species trait
+- [Trabe Alliance](https://www.stnewhorizons.org/ai/empires/TrabeAlliance.md) (`TrabeAlliance`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

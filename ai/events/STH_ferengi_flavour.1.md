@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_flavour.1`
-- **Listed in:** [Events > STH_ferengi_flavour](groups/sth-ferengi-flavour.md)
+- **Listed in:** [Events > STH_ferengi_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&selectedEvent=STH_ferengi_flavour.1](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_flavour&selectedEvent=STH_ferengi_flavour.1)
 
 ## Properties
@@ -74,17 +74,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **0:**
-      - Trigger event [STH_ferengi_flavour.2](STH_ferengi_flavour.2.md)
+      - Trigger event [STH_ferengi_flavour.2](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.2.md)
     - **45:**
-      - Trigger event [STH_ferengi_flavour.3](STH_ferengi_flavour.3.md)
+      - Trigger event [STH_ferengi_flavour.3](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.3.md)
     - **55:**
-      - Trigger event [STH_ferengi_flavour.4](STH_ferengi_flavour.4.md)
+      - Trigger event [STH_ferengi_flavour.4](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.4.md)
 
 ### Triggers events
 
-- [Spin The Wheel!](STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`)
-- [Spin The Wheel!](STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`)
-- [Spin The Wheel!](STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`)
 
 ## Option 2 of 6: Quartz Quasar!
 
@@ -104,17 +104,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_ferengi_flavour.2](STH_ferengi_flavour.2.md)
+      - Trigger event [STH_ferengi_flavour.2](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.2.md)
     - **30:**
-      - Trigger event [STH_ferengi_flavour.3](STH_ferengi_flavour.3.md)
+      - Trigger event [STH_ferengi_flavour.3](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.3.md)
     - **60:**
-      - Trigger event [STH_ferengi_flavour.4](STH_ferengi_flavour.4.md)
+      - Trigger event [STH_ferengi_flavour.4](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.4.md)
 
 ### Triggers events
 
-- [Spin The Wheel!](STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`)
-- [Spin The Wheel!](STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`)
-- [Spin The Wheel!](STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`)
 
 ## Option 3 of 6: Veridian Vortex!
 
@@ -134,17 +134,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **0:**
-      - Trigger event [STH_ferengi_flavour.5](STH_ferengi_flavour.5.md)
+      - Trigger event [STH_ferengi_flavour.5](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.md)
     - **45:**
-      - Trigger event [STH_ferengi_flavour.6](STH_ferengi_flavour.6.md)
+      - Trigger event [STH_ferengi_flavour.6](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.6.md)
     - **55:**
-      - Trigger event [STH_ferengi_flavour.7](STH_ferengi_flavour.7.md)
+      - Trigger event [STH_ferengi_flavour.7](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.7.md)
 
 ### Triggers events
 
-- [Spin The Wheel!](STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`)
-- [Spin The Wheel!](STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`)
-- [Spin The Wheel!](STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`)
 
 ## Option 4 of 6: Black Hole!
 
@@ -164,17 +164,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_ferengi_flavour.5](STH_ferengi_flavour.5.md)
+      - Trigger event [STH_ferengi_flavour.5](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.md)
     - **30:**
-      - Trigger event [STH_ferengi_flavour.6](STH_ferengi_flavour.6.md)
+      - Trigger event [STH_ferengi_flavour.6](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.6.md)
     - **60:**
-      - Trigger event [STH_ferengi_flavour.7](STH_ferengi_flavour.7.md)
+      - Trigger event [STH_ferengi_flavour.7](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.7.md)
 
 ### Triggers events
 
-- [Spin The Wheel!](STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`)
-- [Spin The Wheel!](STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`)
-- [Spin The Wheel!](STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`)
 
 ## Option 5 of 6: Blue Wormhole!
 
@@ -194,17 +194,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **15:**
-      - Trigger event [STH_ferengi_flavour.8](STH_ferengi_flavour.8.md)
+      - Trigger event [STH_ferengi_flavour.8](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.8.md)
     - **10:**
-      - Trigger event [STH_ferengi_flavour.9](STH_ferengi_flavour.9.md)
+      - Trigger event [STH_ferengi_flavour.9](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.9.md)
     - **75:**
-      - Trigger event [STH_ferengi_flavour.10](STH_ferengi_flavour.10.md)
+      - Trigger event [STH_ferengi_flavour.10](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.10.md)
 
 ### Triggers events
 
-- [Spin The Wheel!](STH_ferengi_flavour.8.md) (`STH_ferengi_flavour.8`)
-- [Spin The Wheel!](STH_ferengi_flavour.9.md) (`STH_ferengi_flavour.9`)
-- [Spin The Wheel!](STH_ferengi_flavour.10.md) (`STH_ferengi_flavour.10`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.8.md) (`STH_ferengi_flavour.8`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.9.md) (`STH_ferengi_flavour.9`)
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.10.md) (`STH_ferengi_flavour.10`)
 
 ## Option 6 of 6: On second thoughts...
 
@@ -220,34 +220,34 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Spin The Wheel!](STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`) - from option 1, option 2
-- [Spin The Wheel!](STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`) - from option 1, option 2
-- [Spin The Wheel!](STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`) - from option 1, option 2
-- [Spin The Wheel!](STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`) - from option 3, option 4
-- [Spin The Wheel!](STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`) - from option 3, option 4
-- [Spin The Wheel!](STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`) - from option 3, option 4
-- [Spin The Wheel!](STH_ferengi_flavour.8.md) (`STH_ferengi_flavour.8`) - from option 5
-- [Spin The Wheel!](STH_ferengi_flavour.9.md) (`STH_ferengi_flavour.9`) - from option 5
-- [Spin The Wheel!](STH_ferengi_flavour.10.md) (`STH_ferengi_flavour.10`) - from option 5
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`) - from option 1, option 2
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`) - from option 1, option 2
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`) - from option 1, option 2
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`) - from option 3, option 4
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`) - from option 3, option 4
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`) - from option 3, option 4
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.8.md) (`STH_ferengi_flavour.8`) - from option 5
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.9.md) (`STH_ferengi_flavour.9`) - from option 5
+- [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.10.md) (`STH_ferengi_flavour.10`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [Spin The Wheel!](STH_ferengi_flavour.1.md) (`STH_ferengi_flavour.1`) (this event); this event is at depth 0.
+Part of a chain of 11 events linked by triggering. Chain start: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.1.md) (`STH_ferengi_flavour.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Spin The Wheel!](STH_ferengi_flavour.1.md) (`STH_ferengi_flavour.1`) <- **this event**
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.10.md) (`STH_ferengi_flavour.10`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.8.md) (`STH_ferengi_flavour.8`)
-- depth 1: [Spin The Wheel!](STH_ferengi_flavour.9.md) (`STH_ferengi_flavour.9`)
-- depth 2: [Spin The Wheel!](STH_ferengi_flavour.11.md) (`STH_ferengi_flavour.11`)
+- depth 0: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.1.md) (`STH_ferengi_flavour.1`) <- **this event**
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.10.md) (`STH_ferengi_flavour.10`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.2.md) (`STH_ferengi_flavour.2`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.3.md) (`STH_ferengi_flavour.3`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.4.md) (`STH_ferengi_flavour.4`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.5.md) (`STH_ferengi_flavour.5`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.6.md) (`STH_ferengi_flavour.6`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.7.md) (`STH_ferengi_flavour.7`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.8.md) (`STH_ferengi_flavour.8`)
+- depth 1: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.9.md) (`STH_ferengi_flavour.9`)
+- depth 2: [Spin The Wheel!](https://www.stnewhorizons.org/ai/events/STH_ferengi_flavour.11.md) (`STH_ferengi_flavour.11`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

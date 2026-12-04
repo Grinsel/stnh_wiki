@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `gorn_livestock`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=gorn_livestock](https://www.stnewhorizons.org/economy.html?tab=jobs&select=gorn_livestock)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +0.5, [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +1, [Energy Credits](../resources/energy.md) (`energy`) +1
-- **Upkeep:** [Food](../resources/food.md) (`food`) --0.1
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +0.5, [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +1, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +1
+- **Upkeep:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) --0.1
 
 ## Modifiers
 
@@ -89,8 +89,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_gorn_livest
 
 ### Buildings (1)
 
-- [Gorn Harvesting Compounds](../buildings/building_harvesting_gorn_1.md) (`building_harvesting_gorn_1`): +500 (planet modifier)
+- [Gorn Harvesting Compounds](https://www.stnewhorizons.org/ai/buildings/building_harvesting_gorn_1.md) (`building_harvesting_gorn_1`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

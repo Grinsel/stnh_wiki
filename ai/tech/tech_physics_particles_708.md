@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_708`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_708](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_708)
 
 ## Properties
@@ -26,13 +26,13 @@ We have concluded that physical feature guidance systems have insufficient effic
 
 All of these must be researched first:
 
-- [Hyper-Interspatial Guided Charge](tech_physics_particles_706.md) (`tech_physics_particles_706`)
+- [Hyper-Interspatial Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_706.md) (`tech_physics_particles_706`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Triaxiliation-Modified Guided Charge](tech_physics_particles_710.md) (`tech_physics_particles_710`)
+- [Triaxiliation-Modified Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_710.md) (`tech_physics_particles_710`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Interspatial Charge V](../components/TORPEDO_A_BORG_TORPEDO_5.md) (`TORPEDO_A_BORG_TORPEDO_5`)
-- [Light Interspatial Charge V](../components/TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`)
-- [Medium Interspatial Charge V](../components/TORPEDO_C_BORG_TORPEDO_5.md) (`TORPEDO_C_BORG_TORPEDO_5`)
-- [Heavy Interspatial Charge V](../components/TORPEDO_D_BORG_TORPEDO_5.md) (`TORPEDO_D_BORG_TORPEDO_5`)
-- [Very Heavy Interspatial Charge V](../components/TORPEDO_E_BORG_TORPEDO_5.md) (`TORPEDO_E_BORG_TORPEDO_5`)
+- [Miniaturised Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_A_BORG_TORPEDO_5.md) (`TORPEDO_A_BORG_TORPEDO_5`)
+- [Light Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`)
+- [Medium Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_C_BORG_TORPEDO_5.md) (`TORPEDO_C_BORG_TORPEDO_5`)
+- [Heavy Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_D_BORG_TORPEDO_5.md) (`TORPEDO_D_BORG_TORPEDO_5`)
+- [Very Heavy Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_E_BORG_TORPEDO_5.md) (`TORPEDO_E_BORG_TORPEDO_5`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

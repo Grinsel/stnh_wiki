@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `artisan_jevonite`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=artisan_jevonite](https://www.stnewhorizons.org/economy.html?tab=jobs&select=artisan_jevonite)
 
 ## Info
@@ -30,7 +30,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +6, [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) +10, [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +6, [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) +10, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -79,8 +79,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_artisan_jev
 
 ### Buildings (1)
 
-- [Jevonite Artisan Shop](../buildings/building_javonite_jewellery_1.md) (`building_javonite_jewellery_1`): +100 (planet modifier)
+- [Jevonite Artisan Shop](https://www.stnewhorizons.org/ai/buildings/building_javonite_jewellery_1.md) (`building_javonite_jewellery_1`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

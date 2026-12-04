@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BolianLeague`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BolianLeague](https://www.stnewhorizons.org/empires.html?tab=empires&select=BolianLeague)
 
 ## Overview
@@ -26,8 +26,8 @@ They are curious and sociable, and one of their most important institutions is t
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Representative Democracy](../governments/gov_representative_democracy.md) (`gov_representative_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Representative Democracy](https://www.stnewhorizons.org/ai/governments/gov_representative_democracy.md) (`gov_representative_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** BLS
 - **Culture:** `bolian_01`
@@ -43,8 +43,8 @@ They are curious and sociable, and one of their most important institutions is t
 
 ## Civics
 
-- [Beacon of Liberty](../civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
-- [Idealistic Foundation](../civics/civic_idealistic_foundation.md) (`civic_idealistic_foundation`)
+- [Beacon of Liberty](https://www.stnewhorizons.org/ai/civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
+- [Idealistic Foundation](https://www.stnewhorizons.org/ai/civics/civic_idealistic_foundation.md) (`civic_idealistic_foundation`)
 
 ## Species
 
@@ -68,10 +68,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Deviants](../traits/trait_deviants.md) (`trait_deviants`)
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Deviants](https://www.stnewhorizons.org/ai/traits/trait_deviants.md) (`trait_deviants`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_compressed_176`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_compressed_176](https://www.stnewhorizons.org/tech.html?focus=tech_physics_compressed_176)
 
 ## Properties
@@ -26,13 +26,13 @@ The success of assault phasers against hull material has led to the formal decla
 
 All of these must be researched first:
 
-- [Phaser Coil](tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
+- [Phaser Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Auto-Phaser Interlock](tech_physics_01665.md) (`tech_physics_01665`)
+- [Auto-Phaser Interlock](https://www.stnewhorizons.org/ai/tech/tech_physics_01665.md) (`tech_physics_01665`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Very Heavy Hull-Breacher Phaser](../components/EXTRA_LARGE_PLASMA_PHASER_1.md) (`EXTRA_LARGE_PLASMA_PHASER_1`)
-- [Heavy Hull-Breacher Phaser](../components/LARGE_PLASMA_PHASER_1.md) (`LARGE_PLASMA_PHASER_1`)
-- [Medium Hull-Breacher Phaser](../components/MEDIUM_PLASMA_PHASER_1.md) (`MEDIUM_PLASMA_PHASER_1`)
+- [Very Heavy Hull-Breacher Phaser](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_1.md) (`EXTRA_LARGE_PLASMA_PHASER_1`)
+- [Heavy Hull-Breacher Phaser](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_1.md) (`LARGE_PLASMA_PHASER_1`)
+- [Medium Hull-Breacher Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_1.md) (`MEDIUM_PLASMA_PHASER_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

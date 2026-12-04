@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_embassy_fed`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_embassy_fed](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_embassy_fed)
 
 ## Properties
@@ -37,15 +37,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Politician](../jobs/politician.md) (`politician`): +100 (planet modifier)
-- [Ambassador](../jobs/ambassador.md) (`ambassador`): +100 (planet modifier)
-- [Federation Ambassador](../jobs/overlord_fed_ambassador.md) (`overlord_fed_ambassador`): +100 (triggered planet modifier, only while its condition is met)
+- [Politician](https://www.stnewhorizons.org/ai/jobs/politician.md) (`politician`): +100 (planet modifier)
+- [Ambassador](https://www.stnewhorizons.org/ai/jobs/ambassador.md) (`ambassador`): +100 (planet modifier)
+- [Federation Ambassador](https://www.stnewhorizons.org/ai/jobs/overlord_fed_ambassador.md) (`overlord_fed_ambassador`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -84,4 +84,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

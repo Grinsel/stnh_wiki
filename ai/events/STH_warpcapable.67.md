@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.67`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.67](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.67)
 
 ## Properties
@@ -48,27 +48,27 @@ Button text key: `STH_warpcapable.67.a`
       - Lose trait: **Drug Addiction**
       - Gain trait: **Extremely Adaptive**
       - Change Scoped Species: **yes**
-- Trigger event [STH_warpcapable.68](STH_warpcapable.68.md) after 4 days
+- Trigger event [STH_warpcapable.68](https://www.stnewhorizons.org/ai/events/STH_warpcapable.68.md) after 4 days
 
 ### Triggers events
 
-- [Symbiosis](STH_warpcapable.68.md) (`STH_warpcapable.68`)
+- [Symbiosis](https://www.stnewhorizons.org/ai/events/STH_warpcapable.68.md) (`STH_warpcapable.68`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Symbiosis](STH_warpcapable.68.md) (`STH_warpcapable.68`) - from option 1
+- [Symbiosis](https://www.stnewhorizons.org/ai/events/STH_warpcapable.68.md) (`STH_warpcapable.68`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Symbiosis - Cure found](STH_warpcapable.67.md) (`STH_warpcapable.67`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Symbiosis - Cure found](https://www.stnewhorizons.org/ai/events/STH_warpcapable.67.md) (`STH_warpcapable.67`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Symbiosis - Cure found](STH_warpcapable.67.md) (`STH_warpcapable.67`) <- **this event**
-- depth 1: [Symbiosis](STH_warpcapable.68.md) (`STH_warpcapable.68`)
+- depth 0: [Symbiosis - Cure found](https://www.stnewhorizons.org/ai/events/STH_warpcapable.67.md) (`STH_warpcapable.67`) <- **this event**
+- depth 1: [Symbiosis](https://www.stnewhorizons.org/ai/events/STH_warpcapable.68.md) (`STH_warpcapable.68`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

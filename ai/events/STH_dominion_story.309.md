@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.309`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.309](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.309)
 
 ## Properties
@@ -78,7 +78,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country flag *"cardassian_dom_enemy"* is set
   - Remember this as target *"quadrant_invasion_target_1"*
-  - Trigger event [STH_dominion_story.314](STH_dominion_story.314.md) after 2 days
+  - Trigger event [STH_dominion_story.314](https://www.stnewhorizons.org/ai/events/STH_dominion_story.314.md) after 2 days
   - Set country flag *"quadrant_invasion_target_1"*
 - **If the following is true:**
   - **Not:** Target "quadrant invasion target" exists
@@ -87,7 +87,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Where:**
       - Country flag *"quadrant_invasion_defender"* is set
     - Remember this globally as target *"quadrant_invasion_target"*
-    - Trigger event [STH_dominion_story.314](STH_dominion_story.314.md) after 2 days
+    - Trigger event [STH_dominion_story.314](https://www.stnewhorizons.org/ai/events/STH_dominion_story.314.md) after 2 days
 - **If the following is true:**
   - Global flag *"STH_canon_mode_on"* is set OR Global flag *"galactic_war_YES"* is set
 - **Then do:**
@@ -111,11 +111,11 @@ Executed as soon as the event fires, before the player picks an option:
   - **Pick a random country:**
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set
-    - Trigger event [STH_dominion_story.325](STH_dominion_story.325.md) after 4 days
+    - Trigger event [STH_dominion_story.325](https://www.stnewhorizons.org/ai/events/STH_dominion_story.325.md) after 4 days
   - **Pick a random country:**
     - **Where:**
       - Country flag *"klingon_empire"* is set
-    - Trigger event [STH_dominion_story.326](STH_dominion_story.326.md) after 4 days
+    - Trigger event [STH_dominion_story.326](https://www.stnewhorizons.org/ai/events/STH_dominion_story.326.md) after 4 days
 
 ## Options (1)
 
@@ -171,7 +171,7 @@ Button text key: `STH_dominion_story.309.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"the_dominion"* is set
-  - Trigger event [STH_dominion_story.360](STH_dominion_story.360.md) after 90 days
+  - Trigger event [STH_dominion_story.360](https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.md) after 90 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"quadrant_invasion_target_1"* is set
@@ -190,47 +190,47 @@ Button text key: `STH_dominion_story.309.a`
       - Country flag *"kzinti_empire"* is set
     - Is independent
     - **Not:** Is the same as The root scope -> The source
-  - Trigger event [STH_dominion_story.322](STH_dominion_story.322.md) after 3 days
+  - Trigger event [STH_dominion_story.322](https://www.stnewhorizons.org/ai/events/STH_dominion_story.322.md) after 3 days
 
 ### Triggers events
 
-- [A Time to Stand](STH_dominion_story.322.md) (`STH_dominion_story.322`)
-- [Alpha Quadrant Expansion](STH_dominion_story.360.md) (`STH_dominion_story.360`)
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.322.md) (`STH_dominion_story.322`)
+- [Alpha Quadrant Expansion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.md) (`STH_dominion_story.360`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`) - via option 1 "Time for war."
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`) - via option 1 "Time for war."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Cardassian revenge](STH_dominion_story.314.md) (`STH_dominion_story.314`) - from the event's own effects (not a specific option)
-- [A Time to Stand](STH_dominion_story.322.md) (`STH_dominion_story.322`) - from option 1
-- [Message from the Klingons](STH_dominion_story.325.md) (`STH_dominion_story.325`) - from the event's own effects (not a specific option)
-- [Message from the Federation](STH_dominion_story.326.md) (`STH_dominion_story.326`) - from the event's own effects (not a specific option)
-- [Alpha Quadrant Expansion](STH_dominion_story.360.md) (`STH_dominion_story.360`) - from option 1
+- [Cardassian revenge](https://www.stnewhorizons.org/ai/events/STH_dominion_story.314.md) (`STH_dominion_story.314`) - from the event's own effects (not a specific option)
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.322.md) (`STH_dominion_story.322`) - from option 1
+- [Message from the Klingons](https://www.stnewhorizons.org/ai/events/STH_dominion_story.325.md) (`STH_dominion_story.325`) - from the event's own effects (not a specific option)
+- [Message from the Federation](https://www.stnewhorizons.org/ai/events/STH_dominion_story.326.md) (`STH_dominion_story.326`) - from the event's own effects (not a specific option)
+- [Alpha Quadrant Expansion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.md) (`STH_dominion_story.360`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`)
-- depth 11: [A Sacrifice of Angels](STH_dominion_story.309.md) (`STH_dominion_story.309`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`)
+- depth 11: [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.md) (`STH_dominion_story.309`) <- **this event**
 
 ## Flags set by this event
 
@@ -238,4 +238,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

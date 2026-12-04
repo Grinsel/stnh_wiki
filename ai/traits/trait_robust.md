@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robust`
-- **Listed in:** [Traits > Species traits > Ascension traits](index.md)
+- **Listed in:** [Traits > Species traits > Ascension traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.ascension-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robust](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robust)
 
 ## Description
@@ -28,11 +28,11 @@ Bio-optimized organs with redundant functions have made this species extraordina
 
 Cannot be combined with:
 
-- [Nonadaptive](trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Adaptive](trait_adaptive.md) (`trait_adaptive`)
-- [Extremely Adaptive](trait_extremely_adaptive.md) (`trait_extremely_adaptive`)
-- [Adaptive](trait_adaptive_lithoid.md) (`trait_adaptive_lithoid`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Adaptive](https://www.stnewhorizons.org/ai/traits/trait_adaptive.md) (`trait_adaptive`)
+- [Extremely Adaptive](https://www.stnewhorizons.org/ai/traits/trait_extremely_adaptive.md) (`trait_extremely_adaptive`)
+- [Adaptive](https://www.stnewhorizons.org/ai/traits/trait_adaptive_lithoid.md) (`trait_adaptive_lithoid`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

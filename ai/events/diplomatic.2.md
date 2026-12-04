@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `diplomatic.2`
-- **Listed in:** [Events > diplomatic](groups/diplomatic.md)
+- **Listed in:** [Events > diplomatic](https://www.stnewhorizons.org/ai/events/groups/diplomatic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.2](https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.2)
 
 ## Properties
@@ -42,11 +42,11 @@ The option is only shown if:
 ### Effects
 
 - **FROM:**
-  - Trigger event [diplomatic.3](diplomatic.3.md)
+  - Trigger event [diplomatic.3](https://www.stnewhorizons.org/ai/events/diplomatic.3.md)
 
 ### Triggers events
 
-- [Commander Insults the \[From.GetSpeciesNamePlural\]](diplomatic.3.md) (`diplomatic.3`)
+- [Commander Insults the \[From.GetSpeciesNamePlural\]](https://www.stnewhorizons.org/ai/events/diplomatic.3.md) (`diplomatic.3`)
 
 ## Option 2 of 3: \[broadcasted_insult_leader.GetName\] must be brought to us and put to death!
 
@@ -62,11 +62,11 @@ The option is only shown if:
 ### Effects
 
 - **FROM:**
-  - Trigger event [diplomatic.4](diplomatic.4.md)
+  - Trigger event [diplomatic.4](https://www.stnewhorizons.org/ai/events/diplomatic.4.md)
 
 ### Triggers events
 
-- [Commander Insults the \[From.GetSpeciesNamePlural\]](diplomatic.4.md) (`diplomatic.4`)
+- [Commander Insults the \[From.GetSpeciesNamePlural\]](https://www.stnewhorizons.org/ai/events/diplomatic.4.md) (`diplomatic.4`)
 
 ## Option 3 of 3: These are just words. We can't afford to be petty.
 
@@ -80,29 +80,29 @@ Button text key: `diplomatic.2.c`
 
 Events that fire this event:
 
-- [`diplomatic.1`](diplomatic.1.md) - via its own effects (not a specific option)
+- [`diplomatic.1`](https://www.stnewhorizons.org/ai/events/diplomatic.1.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Commander Insults the \[From.GetSpeciesNamePlural\]](diplomatic.3.md) (`diplomatic.3`) - from option 1
-- [Commander Insults the \[From.GetSpeciesNamePlural\]](diplomatic.4.md) (`diplomatic.4`) - from option 2
+- [Commander Insults the \[From.GetSpeciesNamePlural\]](https://www.stnewhorizons.org/ai/events/diplomatic.3.md) (`diplomatic.3`) - from option 1
+- [Commander Insults the \[From.GetSpeciesNamePlural\]](https://www.stnewhorizons.org/ai/events/diplomatic.4.md) (`diplomatic.4`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`diplomatic.1`](diplomatic.1.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`diplomatic.1`](https://www.stnewhorizons.org/ai/events/diplomatic.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`diplomatic.1`](diplomatic.1.md)
-- depth 1: [\[From.From.Owner.GetAdj\] Commander Insults Us](diplomatic.2.md) (`diplomatic.2`) <- **this event**
-- depth 2: [Commander Insults the \[From.GetSpeciesNamePlural\]](diplomatic.3.md) (`diplomatic.3`)
-- depth 2: [Commander Insults the \[From.GetSpeciesNamePlural\]](diplomatic.4.md) (`diplomatic.4`)
-- depth 3: [\[From.GetName\] Retires Commander](diplomatic.5.md) (`diplomatic.5`)
-- depth 3: [\[From.GetName\] Defends Commander](diplomatic.7.md) (`diplomatic.7`)
-- depth 3: [\[From.GetName\] Extradites Commander](diplomatic.6.md) (`diplomatic.6`)
+- depth 0: [`diplomatic.1`](https://www.stnewhorizons.org/ai/events/diplomatic.1.md)
+- depth 1: [\[From.From.Owner.GetAdj\] Commander Insults Us](https://www.stnewhorizons.org/ai/events/diplomatic.2.md) (`diplomatic.2`) <- **this event**
+- depth 2: [Commander Insults the \[From.GetSpeciesNamePlural\]](https://www.stnewhorizons.org/ai/events/diplomatic.3.md) (`diplomatic.3`)
+- depth 2: [Commander Insults the \[From.GetSpeciesNamePlural\]](https://www.stnewhorizons.org/ai/events/diplomatic.4.md) (`diplomatic.4`)
+- depth 3: [\[From.GetName\] Retires Commander](https://www.stnewhorizons.org/ai/events/diplomatic.5.md) (`diplomatic.5`)
+- depth 3: [\[From.GetName\] Defends Commander](https://www.stnewhorizons.org/ai/events/diplomatic.7.md) (`diplomatic.7`)
+- depth 3: [\[From.GetName\] Extradites Commander](https://www.stnewhorizons.org/ai/events/diplomatic.6.md) (`diplomatic.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

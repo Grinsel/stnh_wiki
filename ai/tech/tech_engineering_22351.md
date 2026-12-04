@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22351`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22351](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22351)
 
 ## Properties
@@ -47,7 +47,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Stealth Escort](../ships/fed_stealth_escort_modin.md) (`fed_stealth_escort_modin`)
+- [Stealth Escort](https://www.stnewhorizons.org/ai/ships/fed_stealth_escort_modin.md) (`fed_stealth_escort_modin`)
 
 ## Faction availability
 
@@ -57,4 +57,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

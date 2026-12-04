@@ -2,7 +2,7 @@
 
 - **Type:** Council position
 - **ID:** `councilor_gestalt_legion`
-- **Listed in:** [Council positions > General council positions](index.md)
+- **Listed in:** [Council positions > General council positions](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_gestalt_legion](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_gestalt_legion)
 
 ## Properties
@@ -38,4 +38,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

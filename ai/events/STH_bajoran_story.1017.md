@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_story.1017`
-- **Listed in:** [Events > STH_bajoran_story](groups/sth-bajoran-story.md)
+- **Listed in:** [Events > STH_bajoran_story](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&selectedEvent=STH_bajoran_story.1017](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&selectedEvent=STH_bajoran_story.1017)
 
 ## Properties
@@ -32,8 +32,8 @@ Button text key: `STH_bajoran_story.1017.a`
 
 - **The owner:**
   - Set country flag *"the_emissary"*
-  - Trigger event [STH_bajoran_story.1010](STH_bajoran_story.1010.md)
-  - Trigger event [STH_bajoran_story.1019](STH_bajoran_story.1019.md) after 5 days
+  - Trigger event [STH_bajoran_story.1010](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1010.md)
+  - Trigger event [STH_bajoran_story.1019](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1019.md) after 5 days
 - **The leader:**
   - +400 Add Experience
   - Gain trait: **Emissary of the Prophets**
@@ -42,8 +42,8 @@ Button text key: `STH_bajoran_story.1017.a`
 
 ### Triggers events
 
-- [Explore the Denorios Belt](STH_bajoran_story.1010.md) (`STH_bajoran_story.1010`)
-- [The Bajoran Emissary](STH_bajoran_story.1019.md) (`STH_bajoran_story.1019`)
+- [Explore the Denorios Belt](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1010.md) (`STH_bajoran_story.1010`)
+- [The Bajoran Emissary](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1019.md) (`STH_bajoran_story.1019`)
 
 ### Flags set
 
@@ -53,35 +53,35 @@ Button text key: `STH_bajoran_story.1017.a`
 
 Events that fire this event:
 
-- [The Emissary](STH_bajoran_story.1016.md) (`STH_bajoran_story.1016`) - via option 1 "We learn through our experiences."
+- [The Emissary](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1016.md) (`STH_bajoran_story.1016`) - via option 1 "We learn through our experiences."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Explore the Denorios Belt](STH_bajoran_story.1010.md) (`STH_bajoran_story.1010`) - from option 1
-- [The Bajoran Emissary](STH_bajoran_story.1019.md) (`STH_bajoran_story.1019`) - from option 1
+- [Explore the Denorios Belt](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1010.md) (`STH_bajoran_story.1010`) - from option 1
+- [The Bajoran Emissary](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1019.md) (`STH_bajoran_story.1019`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 13.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 13.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- depth 10: [`STH_quadrant_isolation.1`](STH_quadrant_isolation.1.md)
-- depth 11: [`STH_quadrant_isolation.3`](STH_quadrant_isolation.3.md)
-- depth 12: [Explore the Denorios Belt](STH_bajoran_story.1010.md) (`STH_bajoran_story.1010`)
-- depth 13: [The Emissary](STH_bajoran_story.1017.md) (`STH_bajoran_story.1017`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [`STH_quadrant_isolation.1`](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.1.md)
+- depth 11: [`STH_quadrant_isolation.3`](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.3.md)
+- depth 12: [Explore the Denorios Belt](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1010.md) (`STH_bajoran_story.1010`)
+- depth 13: [The Emissary](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1017.md) (`STH_bajoran_story.1017`) <- **this event**
 
 ## Flags set by this event
 
@@ -89,4 +89,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

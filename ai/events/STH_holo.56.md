@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_holo.56`
-- **Listed in:** [Events > STH_holo](groups/sth-holo.md)
+- **Listed in:** [Events > STH_holo](https://www.stnewhorizons.org/ai/events/groups/sth-holo.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_holo&selectedEvent=STH_holo.56](https://www.stnewhorizons.org/events.html?namespace=STH_holo&selectedEvent=STH_holo.56)
 
 ## Properties
@@ -72,7 +72,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 2`
       - Country flag *"holo_revolution_1_spare"* is set OR Country flag *"holo_revolution_2_spare"* is set OR Country flag *"holo_revolution_3_spare"* is set
-    - Trigger event [STH_holo.57](STH_holo.57.md) after 90 days (random delay up to 20 days)
+    - Trigger event [STH_holo.57](https://www.stnewhorizons.org/ai/events/STH_holo.57.md) after 90 days (random delay up to 20 days)
   - **10:**
     - **Modifier:**
       - `factor = 0`
@@ -83,24 +83,24 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 2`
       - Country flag *"holo_revolution_1_terminated"* is set OR Country flag *"holo_revolution_2_terminated"* is set OR Country flag *"holo_revolution_3_terminated"* is set
-    - Trigger event [STH_holo.58](STH_holo.58.md) after 90 days (random delay up to 20 days)
+    - Trigger event [STH_holo.58](https://www.stnewhorizons.org/ai/events/STH_holo.58.md) after 90 days (random delay up to 20 days)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Photons be Free](STH_holo.57.md) (`STH_holo.57`) - from the event's own effects (not a specific option)
-- [Photonic Freedom](STH_holo.58.md) (`STH_holo.58`) - from the event's own effects (not a specific option)
+- [Photons be Free](https://www.stnewhorizons.org/ai/events/STH_holo.57.md) (`STH_holo.57`) - from the event's own effects (not a specific option)
+- [Photonic Freedom](https://www.stnewhorizons.org/ai/events/STH_holo.58.md) (`STH_holo.58`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_holo.56`](STH_holo.56.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_holo.56`](https://www.stnewhorizons.org/ai/events/STH_holo.56.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_holo.56`](STH_holo.56.md) <- **this event**
-- depth 1: [Photons be Free](STH_holo.57.md) (`STH_holo.57`)
-- depth 1: [Photonic Freedom](STH_holo.58.md) (`STH_holo.58`)
+- depth 0: [`STH_holo.56`](https://www.stnewhorizons.org/ai/events/STH_holo.56.md) <- **this event**
+- depth 1: [Photons be Free](https://www.stnewhorizons.org/ai/events/STH_holo.57.md) (`STH_holo.57`)
+- depth 1: [Photonic Freedom](https://www.stnewhorizons.org/ai/events/STH_holo.58.md) (`STH_holo.58`)
 
 ## Flags set by this event
 
@@ -108,4 +108,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_synthetic_age`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_synthetic_age](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_synthetic_age)
 
 ## Properties
@@ -52,13 +52,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
 
 ### Technologies (2)
 
-- [Machine Template System](../tech/tech_robomodding.md) (`tech_robomodding`) - in: requirements
-- [Machine Template System](../tech/tech_robomodding_m.md) (`tech_robomodding_m`) - in: requirements
+- [Machine Template System](https://www.stnewhorizons.org/ai/tech/tech_robomodding.md) (`tech_robomodding`) - in: requirements
+- [Machine Template System](https://www.stnewhorizons.org/ai/tech/tech_robomodding_m.md) (`tech_robomodding_m`) - in: requirements
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

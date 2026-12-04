@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `espionage_policy_ufp`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=espionage_policy_ufp](https://www.stnewhorizons.org/governments.html?tab=policies&select=espionage_policy_ufp)
 
 ## Properties
@@ -124,4 +124,4 @@ Effects while this option is active:
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.39`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.39](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.39)
 
 ## Properties
@@ -75,41 +75,41 @@ Button text key: `STH_MirrorUniverse_tng_event.39.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_MirrorUniverse_tng_event.40](STH_MirrorUniverse_tng_event.40.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_tng_event.40](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.md) after 1 days
     - **30:**
-      - Trigger event [STH_MirrorUniverse_tng_event.41](STH_MirrorUniverse_tng_event.41.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_tng_event.41](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.41.md) after 1 days
     - **20:**
-      - Trigger event [STH_MirrorUniverse_tng_event.42](STH_MirrorUniverse_tng_event.42.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_tng_event.42](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.md) after 1 days
 
 ### Triggers events
 
-- [Shattered Mirror](STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`)
-- [Ships follow us through the portal](STH_MirrorUniverse_tng_event.41.md) (`STH_MirrorUniverse_tng_event.41`)
-- [Ambush](STH_MirrorUniverse_tng_event.42.md) (`STH_MirrorUniverse_tng_event.42`)
+- [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`)
+- [Ships follow us through the portal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.41.md) (`STH_MirrorUniverse_tng_event.41`)
+- [Ambush](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.md) (`STH_MirrorUniverse_tng_event.42`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md) - via its own effects (not a specific option)
+- [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Shattered Mirror](STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`) - from option 1
-- [Ships follow us through the portal](STH_MirrorUniverse_tng_event.41.md) (`STH_MirrorUniverse_tng_event.41`) - from option 1
-- [Ambush](STH_MirrorUniverse_tng_event.42.md) (`STH_MirrorUniverse_tng_event.42`) - from option 1
+- [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.40.md) (`STH_MirrorUniverse_tng_event.40`) - from option 1
+- [Ships follow us through the portal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.41.md) (`STH_MirrorUniverse_tng_event.41`) - from option 1
+- [Ambush](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.42.md) (`STH_MirrorUniverse_tng_event.42`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md); this event is at depth 1.
+Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md)
-- depth 1: [Shattered Mirror](STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`) <- **this event**
+- depth 0: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md)
+- depth 1: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

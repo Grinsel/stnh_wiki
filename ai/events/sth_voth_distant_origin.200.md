@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.200`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.200](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.200)
 
 ## Properties
@@ -200,16 +200,16 @@ modifier = {
 
 Events that fire this event:
 
-- [`sth_voth_distant_origin.201`](sth_voth_distant_origin.201.md) - via its own effects (not a specific option)
+- [`sth_voth_distant_origin.201`](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.201.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_voth_distant_origin.201`](sth_voth_distant_origin.201.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_voth_distant_origin.201`](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.201.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_voth_distant_origin.201`](sth_voth_distant_origin.201.md)
-- depth 1: [The Verdict of the Ministry](sth_voth_distant_origin.200.md) (`sth_voth_distant_origin.200`) <- **this event**
+- depth 0: [`sth_voth_distant_origin.201`](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.201.md)
+- depth 1: [The Verdict of the Ministry](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.200.md) (`sth_voth_distant_origin.200`) <- **this event**
 
 ## Flags set by this event
 
@@ -217,4 +217,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

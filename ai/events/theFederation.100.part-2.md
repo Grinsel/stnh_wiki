@@ -1,6 +1,6 @@
 # Research opportunities from member worlds (part 2 of 2)
 
-Continuation of [Research opportunities from member worlds](theFederation.100.md). Parts: [1](theFederation.100.md) | [2](theFederation.100.part-2.md)
+Continuation of [Research opportunities from member worlds](https://www.stnewhorizons.org/ai/events/theFederation.100.md). Parts: [1](https://www.stnewhorizons.org/ai/events/theFederation.100.md) | [2](https://www.stnewhorizons.org/ai/events/theFederation.100.part-2.md)
 
 ## Option 33 of 48: Tamarian: Mythological Dictionary.
 
@@ -840,49 +840,49 @@ Button text key: `theFederation.100.zz`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.99](theFederation.99.md)
+  - Trigger event [theFederation.99](https://www.stnewhorizons.org/ai/events/theFederation.99.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.99.md) (`theFederation.99`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.99.md) (`theFederation.99`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.99.md) (`theFederation.99`) - via option 1 "Fund member world research programmes."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.99.md) (`theFederation.99`) - via option 1 "Fund member world research programmes."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.99.md) (`theFederation.99`) - from option 48
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.99.md) (`theFederation.99`) - from option 48
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.99.md) (`theFederation.99`)
-- depth 11: [Research opportunities from member worlds](theFederation.100.md) (`theFederation.100`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.99.md) (`theFederation.99`)
+- depth 11: [Research opportunities from member worlds](https://www.stnewhorizons.org/ai/events/theFederation.100.md) (`theFederation.100`) <- **this event**
 
 ## Flags set by this event
 
 `member_world_research_cooldown`, `pakled_members_of_ufp`, `talarian_members_of_ufp`
 
-Parts: [1](theFederation.100.md) | [2](theFederation.100.part-2.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/theFederation.100.md) | [2](https://www.stnewhorizons.org/ai/events/theFederation.100.part-2.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

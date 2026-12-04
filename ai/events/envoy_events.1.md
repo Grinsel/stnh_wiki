@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.1`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.1](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.1)
 
 ## Properties
@@ -126,22 +126,22 @@ Executed after the player has picked an option (whichever it is):
 
 - ***Behind the scenes:***
   - **Target "envoy source":**
-    - Trigger event [envoy_events.2](envoy_events.2.md)
+    - Trigger event [envoy_events.2](https://www.stnewhorizons.org/ai/events/envoy_events.2.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Translation Software Malfunction](envoy_events.2.md) (`envoy_events.2`) - from the event's own effects (not a specific option)
+- [Translation Software Malfunction](https://www.stnewhorizons.org/ai/events/envoy_events.2.md) (`envoy_events.2`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Insulting \[envoy_source.GetAdj\] Envoy](envoy_events.1.md) (`envoy_events.1`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Insulting \[envoy_source.GetAdj\] Envoy](https://www.stnewhorizons.org/ai/events/envoy_events.1.md) (`envoy_events.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Insulting \[envoy_source.GetAdj\] Envoy](envoy_events.1.md) (`envoy_events.1`) <- **this event**
-- depth 1: [Translation Software Malfunction](envoy_events.2.md) (`envoy_events.2`)
+- depth 0: [Insulting \[envoy_source.GetAdj\] Envoy](https://www.stnewhorizons.org/ai/events/envoy_events.1.md) (`envoy_events.1`) <- **this event**
+- depth 1: [Translation Software Malfunction](https://www.stnewhorizons.org/ai/events/envoy_events.2.md) (`envoy_events.2`)
 
 ## Flags set by this event
 
@@ -149,4 +149,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

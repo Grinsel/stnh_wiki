@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `undine_building_hydroponics_farm_2`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=undine_building_hydroponics_farm_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=undine_building_hydroponics_farm_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Hydroponic Farm An upgraded nutrient production facility. Instead of simple deco
 
 All of these technologies must be researched before the building becomes available:
 
-- [Multithreaded Processing Algorithms](../tech/tech_society_12704.md) (`tech_society_12704`)
+- [Multithreaded Processing Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_12704.md) (`tech_society_12704`)
 
 ## Upgrades To
 
-- [Bioform Farm III](undine_building_hydroponics_farm_3.md) (`undine_building_hydroponics_farm_3`)
+- [Bioform Farm III](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_3.md) (`undine_building_hydroponics_farm_3`)
 
 ## Upgraded from
 
-- [Bioform Farm I](undine_building_hydroponics_farm_1.md) (`undine_building_hydroponics_farm_1`)
+- [Bioform Farm I](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_1.md) (`undine_building_hydroponics_farm_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Bioform Farm I](undine_building_hydroponics_farm_1.md) (`undine_building_hydroponics_farm_1`)
-2. [Bioform Farm II](undine_building_hydroponics_farm_2.md) (`undine_building_hydroponics_farm_2`) (this building)
-3. [Bioform Farm III](undine_building_hydroponics_farm_3.md) (`undine_building_hydroponics_farm_3`)
-4. [Bioform Farm IV](undine_building_hydroponics_farm_4.md) (`undine_building_hydroponics_farm_4`)
+1. [Bioform Farm I](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_1.md) (`undine_building_hydroponics_farm_1`)
+2. [Bioform Farm II](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_2.md) (`undine_building_hydroponics_farm_2`) (this building)
+3. [Bioform Farm III](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_3.md) (`undine_building_hydroponics_farm_3`)
+4. [Bioform Farm IV](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_4.md) (`undine_building_hydroponics_farm_4`)
 
 ## Resources
 
@@ -59,7 +59,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Water-Ice](../resources/sr_water.md) (`sr_water`) -2
+- **Upkeep:** [Water-Ice](https://www.stnewhorizons.org/ai/resources/sr_water.md) (`sr_water`) -2
 
 ## Modifiers
 
@@ -86,4 +86,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

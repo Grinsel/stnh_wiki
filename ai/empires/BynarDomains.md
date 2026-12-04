@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BynarDomains`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BynarDomains](https://www.stnewhorizons.org/empires.html?tab=empires&select=BynarDomains)
 
 ## Overview
@@ -24,8 +24,8 @@ Like the Borg, the Bynars have also reached technological perfection - the merge
 
 ## Info
 
-- **Authority:** [Cybernetic Consensus](../authorities/auth_cybernetic_consensus.md) (`auth_cybernetic_consensus`)
-- **Government:** [Virtual Democracy](../governments/gov_virtual_democracy.md) (`gov_virtual_democracy`)
+- **Authority:** [Cybernetic Consensus](https://www.stnewhorizons.org/ai/authorities/auth_cybernetic_consensus.md) (`auth_cybernetic_consensus`)
+- **Government:** [Virtual Democracy](https://www.stnewhorizons.org/ai/governments/gov_virtual_democracy.md) (`gov_virtual_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** 01
 - **Culture:** `generic_01`
@@ -41,8 +41,8 @@ Like the Borg, the Bynars have also reached technological perfection - the merge
 
 ## Civics
 
-- [Duality](../civics/civic_duality.md) (`civic_duality`)
-- [Technocracy](../civics/civic_technocracy.md) (`civic_technocracy`)
+- [Duality](https://www.stnewhorizons.org/ai/civics/civic_duality.md) (`civic_duality`)
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Synaptic Processors](../traits/trait_synaptic_processors.md) (`trait_synaptic_processors`)
-- [Weak](../traits/trait_weak.md) (`trait_weak`)
-- [Fleeting](../traits/trait_fleeting.md) (`trait_fleeting`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Synaptic Processors](https://www.stnewhorizons.org/ai/traits/trait_synaptic_processors.md) (`trait_synaptic_processors`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Fleeting](https://www.stnewhorizons.org/ai/traits/trait_fleeting.md) (`trait_fleeting`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

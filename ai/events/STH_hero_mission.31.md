@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mission.31`
-- **Listed in:** [Events > STH_hero_mission](groups/sth-hero-mission.md)
+- **Listed in:** [Events > STH_hero_mission](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.31](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.31)
 
 ## Properties
@@ -55,7 +55,7 @@ Button text key: `STH_hero_mission.31.a`
 
 - ***Behind the scenes:***
   - Set country flag *"nooniensoong_preference_lore"*
-  - Trigger event [STH_hero_mission.32](STH_hero_mission.32.md) after 2880 days (random delay up to 60 days)
+  - Trigger event [STH_hero_mission.32](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) after 2880 days (random delay up to 60 days)
 
 ### AI weight
 
@@ -66,7 +66,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Lost Contact with Colony](STH_hero_mission.32.md) (`STH_hero_mission.32`)
+- [Lost Contact with Colony](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) (`STH_hero_mission.32`)
 
 ### Flags set
 
@@ -80,7 +80,7 @@ Button text key: `STH_hero_mission.31.b`
 
 - ***Behind the scenes:***
   - Set country flag *"nooniensoong_preference_data"*
-  - Trigger event [STH_hero_mission.32](STH_hero_mission.32.md) after 2880 days (random delay up to 60 days)
+  - Trigger event [STH_hero_mission.32](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) after 2880 days (random delay up to 60 days)
 
 ### AI weight
 
@@ -92,7 +92,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Lost Contact with Colony](STH_hero_mission.32.md) (`STH_hero_mission.32`)
+- [Lost Contact with Colony](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) (`STH_hero_mission.32`)
 
 ### Flags set
 
@@ -106,11 +106,11 @@ Button text key: `STH_hero_mission.31.c`
 
 - ***Behind the scenes:***
   - Set country flag *"nooniensoong_preference_b4"*
-  - Trigger event [STH_hero_mission.32](STH_hero_mission.32.md) after 2880 days (random delay up to 60 days)
+  - Trigger event [STH_hero_mission.32](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) after 2880 days (random delay up to 60 days)
 
 ### Triggers events
 
-- [Lost Contact with Colony](STH_hero_mission.32.md) (`STH_hero_mission.32`)
+- [Lost Contact with Colony](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) (`STH_hero_mission.32`)
 
 ### Flags set
 
@@ -126,16 +126,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Lost Contact with Colony](STH_hero_mission.32.md) (`STH_hero_mission.32`) - from option 1, option 2, option 3
+- [Lost Contact with Colony](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) (`STH_hero_mission.32`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Android Research](STH_hero_mission.31.md) (`STH_hero_mission.31`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Android Research](https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.md) (`STH_hero_mission.31`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Android Research](STH_hero_mission.31.md) (`STH_hero_mission.31`) <- **this event**
-- depth 1: [Lost Contact with Colony](STH_hero_mission.32.md) (`STH_hero_mission.32`)
+- depth 0: [Android Research](https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.md) (`STH_hero_mission.31`) <- **this event**
+- depth 1: [Lost Contact with Colony](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) (`STH_hero_mission.32`)
 
 ## Flags set by this event
 
@@ -143,4 +143,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

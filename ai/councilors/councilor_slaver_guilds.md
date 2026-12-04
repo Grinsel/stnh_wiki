@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_slaver_guilds`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_slaver_guilds](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_slaver_guilds)
 
 ## Properties
 
 - **Leader classes:** official
-- **Civic:** [Slaver Guilds](../civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) (the data ties this position to this civic)
+- **Civic:** [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_slaver_guilds`
@@ -42,9 +42,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Slave Masters](../civics/civic_slaver_superior.md) (`civic_slaver_superior`) - in: requirements
-- [Slaver Guilds](../civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
+- [Slave Masters](https://www.stnewhorizons.org/ai/civics/civic_slaver_superior.md) (`civic_slaver_superior`) - in: requirements
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

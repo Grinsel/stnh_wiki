@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.384`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.384](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.384)
 
 ## Properties
@@ -34,20 +34,20 @@ Button text key: `STH_dominion_story.384.a`
 
 Events that fire this event:
 
-- [Minefield Removed](STH_dominion_story.383.md) (`STH_dominion_story.383`) - via option 1 "The Quadrant is ours!"
+- [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.383.md) (`STH_dominion_story.383`) - via option 1 "The Quadrant is ours!"
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_dominion_story.380`](STH_dominion_story.380.md); this event is at depth 3.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_dominion_story.380`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.380.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_story.380`](STH_dominion_story.380.md)
-- depth 1: [Defeat at the Battle of Bajor](STH_dominion_story.381.md) (`STH_dominion_story.381`)
-- depth 1: [Victory at the Battle of Bajor](STH_dominion_story.382.md) (`STH_dominion_story.382`)
-- depth 2: [Minefield Removed](STH_dominion_story.383.md) (`STH_dominion_story.383`)
-- depth 3: [Minefield Removed](STH_dominion_story.384.md) (`STH_dominion_story.384`) <- **this event**
+- depth 0: [`STH_dominion_story.380`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.380.md)
+- depth 1: [Defeat at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.381.md) (`STH_dominion_story.381`)
+- depth 1: [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.382.md) (`STH_dominion_story.382`)
+- depth 2: [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.383.md) (`STH_dominion_story.383`)
+- depth 3: [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.384.md) (`STH_dominion_story.384`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

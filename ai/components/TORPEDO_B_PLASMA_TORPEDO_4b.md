@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_PLASMA_TORPEDO_4b`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_PLASMA_TORPEDO_4b](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_PLASMA_TORPEDO_4b)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Charged Torpedo IV: 260 Isotons
 
 Technologies required to use this component:
 
-- [Enriched Plasma Torpedo](../tech/tech_engineering_enriched_692.md) (`tech_engineering_enriched_692`)
+- [Enriched Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_enriched_692.md) (`tech_engineering_enriched_692`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Charged Torpedo V](TORPEDO_B_PLASMA_TORPEDO_5b.md) (`TORPEDO_B_PLASMA_TORPEDO_5b`)
-- **Upgrade path from here:** Light Charged Torpedo IV -> [Light Charged Torpedo V](TORPEDO_B_PLASMA_TORPEDO_5b.md) (`TORPEDO_B_PLASMA_TORPEDO_5b`) -> [Light Charged Torpedo VI](TORPEDO_B_PLASMA_TORPEDO_6b.md) (`TORPEDO_B_PLASMA_TORPEDO_6b`) -> [Light Charged Torpedo VII](TORPEDO_B_PLASMA_TORPEDO_7b.md) (`TORPEDO_B_PLASMA_TORPEDO_7b`) -> [Light Charged Torpedo VIII](TORPEDO_B_PLASMA_TORPEDO_8b.md) (`TORPEDO_B_PLASMA_TORPEDO_8b`)
+- **Upgrades to:** [Light Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_5b.md) (`TORPEDO_B_PLASMA_TORPEDO_5b`)
+- **Upgrade path from here:** Light Charged Torpedo IV -> [Light Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_5b.md) (`TORPEDO_B_PLASMA_TORPEDO_5b`) -> [Light Charged Torpedo VI](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_6b.md) (`TORPEDO_B_PLASMA_TORPEDO_6b`) -> [Light Charged Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_7b.md) (`TORPEDO_B_PLASMA_TORPEDO_7b`) -> [Light Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_8b.md) (`TORPEDO_B_PLASMA_TORPEDO_8b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

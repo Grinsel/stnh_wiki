@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly_failure.4011`
-- **Listed in:** [Events > anomaly_failure](groups/anomaly-failure.md)
+- **Listed in:** [Events > anomaly_failure](https://www.stnewhorizons.org/ai/events/groups/anomaly-failure.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.4011](https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.4011)
 
 ## Properties
@@ -32,31 +32,31 @@ Button text key: `WORRYING`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly_failure.4012](anomaly_failure.4012.md) after 10 days
+  - Trigger event [anomaly_failure.4012](https://www.stnewhorizons.org/ai/events/anomaly_failure.4012.md) after 10 days
   - **The source's source:**
     - Destroy Ambient Object: This
 
 ### Triggers events
 
-- [Critical Failure](anomaly_failure.4012.md) (`anomaly_failure.4012`)
+- [Critical Failure](https://www.stnewhorizons.org/ai/events/anomaly_failure.4012.md) (`anomaly_failure.4012`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Critical Failure](anomaly_failure.4012.md) (`anomaly_failure.4012`) - from option 1
+- [Critical Failure](https://www.stnewhorizons.org/ai/events/anomaly_failure.4012.md) (`anomaly_failure.4012`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Critical Failure](anomaly_failure.4012.md) (`anomaly_failure.4012`)
-- depth 3: [Special Project Failed](anomaly_failure.4011.md) (`anomaly_failure.4011`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Critical Failure](https://www.stnewhorizons.org/ai/events/anomaly_failure.4012.md) (`anomaly_failure.4012`)
+- depth 3: [Special Project Failed](https://www.stnewhorizons.org/ai/events/anomaly_failure.4011.md) (`anomaly_failure.4011`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

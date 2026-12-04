@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.28`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.28](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.28)
 
 ## Properties
@@ -41,19 +41,19 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [A declaration of War](STH_galactic_war.27.md) (`STH_galactic_war.27`) - via option 1 "Prepare for War."
-- [`STH_galactic_war.32`](STH_galactic_war.32.md) - via its own effects (not a specific option)
+- [A declaration of War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.md) (`STH_galactic_war.27`) - via option 1 "Prepare for War."
+- [`STH_galactic_war.32`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.32.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`)
-- depth 1: [A declaration of War](STH_galactic_war.27.md) (`STH_galactic_war.27`)
-- depth 2: [War between Cardassia and the Federation](STH_galactic_war.28.md) (`STH_galactic_war.28`) <- **this event**
+- depth 0: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`)
+- depth 1: [A declaration of War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.md) (`STH_galactic_war.27`)
+- depth 2: [War between Cardassia and the Federation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.28.md) (`STH_galactic_war.28`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

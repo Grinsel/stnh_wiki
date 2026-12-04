@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `planet_destruction.615`
-- **Listed in:** [Events > planet_destruction](groups/planet-destruction.md)
+- **Listed in:** [Events > planet_destruction](https://www.stnewhorizons.org/ai/events/groups/planet-destruction.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=planet_destruction&selectedEvent=planet_destruction.615](https://www.stnewhorizons.org/events.html?namespace=planet_destruction&selectedEvent=planet_destruction.615)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:outraged_FE.capital_scope`
-- **Based on event:** [\[outraged_FE.GetName\]](planet_destruction.610.md) (`planet_destruction.610`) (inherits its definition)
+- **Based on event:** [\[outraged_FE.GetName\]](https://www.stnewhorizons.org/ai/events/planet_destruction.610.md) (`planet_destruction.610`) (inherits its definition)
 - **Picture:** `earth_room` ([image](https://www.stnewhorizons.org/pictures/earth_room.webp))
 - **Source file:** `planet_destruction_events.txt`
 
@@ -41,8 +41,8 @@ Executed after the player has picked an option (whichever it is):
 - ***Behind the scenes:***
   - **Target "outraged FE":**
     - Set country flag *"holy_world_killed"*
-    - Trigger event [fallen_empires_awakening.1](fallen_empires_awakening.1.md)
+    - Trigger event [fallen_empires_awakening.1](https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

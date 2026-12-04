@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.21`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.21](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.21)
 
 ## Properties
@@ -175,7 +175,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Set fleet flag *"shinzon_rebellion_fleet_1"*
   - +500 Set Aggro Range
   - Set Aggro Range Measure From: Self
-  - Trigger event [STH_nemesis.22](STH_nemesis.22.md)
+  - Trigger event [STH_nemesis.22](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md)
 - **The newly created leader:**
   - Set leader flag *"shinzon_rebel_leader"*
   - Remember this as target *"shinzon_rebel_leader"*
@@ -196,12 +196,12 @@ Button text key: `STH_nemesis.21.a`
 
 ### Effects
 
-- Trigger event [STH_nemesis.23](STH_nemesis.23.md)
+- Trigger event [STH_nemesis.23](https://www.stnewhorizons.org/ai/events/STH_nemesis.23.md)
 - Set country flag *"shinzon_rebellion_1"*
 
 ### Triggers events
 
-- [Message from Shinzon of Remus](STH_nemesis.23.md) (`STH_nemesis.23`)
+- [Message from Shinzon of Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.23.md) (`STH_nemesis.23`)
 
 ### Flags set
 
@@ -211,27 +211,27 @@ Button text key: `STH_nemesis.21.a`
 
 Events that fire this event:
 
-- [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`) - via option 4 "Enough is enough, the Reman's must die."
+- [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`) - via option 4 "Enough is enough, the Reman's must die."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_nemesis.22`](STH_nemesis.22.md) - from the event's own effects (not a specific option)
-- [Message from Shinzon of Remus](STH_nemesis.23.md) (`STH_nemesis.23`) - from option 1
+- [`STH_nemesis.22`](https://www.stnewhorizons.org/ai/events/STH_nemesis.22.md) - from the event's own effects (not a specific option)
+- [Message from Shinzon of Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.23.md) (`STH_nemesis.23`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 5.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [Time to end the Reman threat](STH_nemesis.21.md) (`STH_nemesis.21`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [Time to end the Reman threat](https://www.stnewhorizons.org/ai/events/STH_nemesis.21.md) (`STH_nemesis.21`) <- **this event**
 
 ## Flags set by this event
 
@@ -239,4 +239,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_ufp_ships_finish`
-- **Listed in:** [Traditions > Tr Ufp Ships Adopt](index.md)
+- **Listed in:** [Traditions > Tr Ufp Ships Adopt](https://www.stnewhorizons.org/ai/traditions/groups/tr-ufp-ships-adopt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_ufp_ships_finish](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_ufp_ships_finish)
 
 ## Properties
@@ -28,13 +28,13 @@ Effects of this tradition:
 
 The whole tree:
 
-- Adoption bonus: [Tr Ufp Ships Adopt](tr_ufp_ships_adopt.md) (`tr_ufp_ships_adopt`)
-- Level 1: [Getting from There to Here](tr_ufp_ships_1.md) (`tr_ufp_ships_1`)
-- Level 1: [The Age of Discovery](tr_ufp_ships_2.md) (`tr_ufp_ships_2`)
-- Level 2: [The Original Voyages](tr_ufp_ships_3.md) (`tr_ufp_ships_3`)
-- Level 3: [Big Screen Adventures](tr_ufp_ships_4.md) (`tr_ufp_ships_4`)
-- Level 3: [The Next Generation and Beyond](tr_ufp_ships_5.md) (`tr_ufp_ships_5`)
-- Completion bonus: [Ships of the Line Traditions Finished](tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`)
+- Adoption bonus: [Tr Ufp Ships Adopt](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_adopt.md) (`tr_ufp_ships_adopt`)
+- Level 1: [Getting from There to Here](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_1.md) (`tr_ufp_ships_1`)
+- Level 1: [The Age of Discovery](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_2.md) (`tr_ufp_ships_2`)
+- Level 2: [The Original Voyages](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_3.md) (`tr_ufp_ships_3`)
+- Level 3: [Big Screen Adventures](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_4.md) (`tr_ufp_ships_4`)
+- Level 3: [The Next Generation and Beyond](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_5.md) (`tr_ufp_ships_5`)
+- Completion bonus: [Ships of the Line Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_ufp_ships_finish.md) (`tr_ufp_ships_finish`)
 
 ## Referenced by (1)
 
@@ -42,8 +42,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Ascension perks (1)
 
-- [Starfleet Ships of the Line](../ascension_perks/ap_starfleet_ships_of_the_line.md) (`ap_starfleet_ships_of_the_line`) - in: required traditions, requirements
+- [Starfleet Ships of the Line](https://www.stnewhorizons.org/ai/ascension_perks/ap_starfleet_ships_of_the_line.md) (`ap_starfleet_ships_of_the_line`) - in: required traditions, requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1100`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1100](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1100)
 
 ## Properties
@@ -98,12 +98,12 @@ Button text key: `STH_federation_story.1100.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.1101](STH_federation_story.1101.md) after 28 days (random delay up to 7 days)
+  - Trigger event [STH_federation_story.1101](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) after 28 days (random delay up to 7 days)
 - Set global flag *"skorr_jihad_crisis_start"*
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) (`STH_federation_story.1101`)
 
 ### Flags set
 
@@ -119,61 +119,61 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`) - from option 1
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) (`STH_federation_story.1101`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`) (this event); this event is at depth 0.
+Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`) <- **this event**
-- depth 1: [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`)
-- depth 2: [TChar's Jihad](STH_federation_story.1144.md) (`STH_federation_story.1144`)
-- depth 3: [`STH_federation_story.1145`](STH_federation_story.1145.md)
-- depth 3: [Soul of Alar](STH_federation_story.1134.md) (`STH_federation_story.1134`)
-- depth 3: [Soul of Alar](STH_federation_story.1139.md) (`STH_federation_story.1139`)
-- depth 3: [Soul of Alar](STH_federation_story.1142.md) (`STH_federation_story.1142`)
-- depth 4: [`STH_federation_story.1146`](STH_federation_story.1146.md)
-- depth 4: [Soul of Alar](STH_federation_story.1130.md) (`STH_federation_story.1130`)
-- depth 4: [Soul of Alar](STH_federation_story.1135.md) (`STH_federation_story.1135`)
-- depth 4: [Soul of Alar](STH_federation_story.1140.md) (`STH_federation_story.1140`)
-- depth 5: [Soul of Alar](STH_federation_story.1123.md) (`STH_federation_story.1123`)
-- depth 5: [Soul of Alar](STH_federation_story.1126.md) (`STH_federation_story.1126`)
-- depth 5: [Soul of Alar](STH_federation_story.1124.md) (`STH_federation_story.1124`)
-- depth 5: [Soul of Alar](STH_federation_story.1127.md) (`STH_federation_story.1127`)
-- depth 5: [Soul of Alar](STH_federation_story.1125.md) (`STH_federation_story.1125`)
-- depth 5: [Soul of Alar](STH_federation_story.1129.md) (`STH_federation_story.1129`)
-- depth 5: [Soul of Alar](STH_federation_story.1128.md) (`STH_federation_story.1128`)
-- depth 5: [Soul of Alar](STH_federation_story.1131.md) (`STH_federation_story.1131`)
-- depth 5: [Soul of Alar](STH_federation_story.1132.md) (`STH_federation_story.1132`)
-- depth 5: [Soul of Alar](STH_federation_story.1133.md) (`STH_federation_story.1133`)
-- depth 5: [Soul of Alar](STH_federation_story.1136.md) (`STH_federation_story.1136`)
-- depth 5: [Soul of Alar](STH_federation_story.1137.md) (`STH_federation_story.1137`)
-- depth 5: [Soul of Alar](STH_federation_story.1138.md) (`STH_federation_story.1138`)
-- depth 5: [Soul of Alar](STH_federation_story.1141.md) (`STH_federation_story.1141`)
-- depth 6: [Soul of Alar](STH_federation_story.1122.md) (`STH_federation_story.1122`)
-- depth 6: [Soul of Alar](STH_federation_story.1143.md) (`STH_federation_story.1143`)
-- depth 7: [Soul of Alar](STH_federation_story.1118.md) (`STH_federation_story.1118`)
-- depth 7: [Soul of Alar](STH_federation_story.1120.md) (`STH_federation_story.1120`)
-- depth 7: [Soul of Alar](STH_federation_story.1119.md) (`STH_federation_story.1119`)
-- depth 7: [Soul of Alar](STH_federation_story.1121.md) (`STH_federation_story.1121`)
-- depth 8: [Soul of Alar](STH_federation_story.1117.md) (`STH_federation_story.1117`)
-- depth 9: [Soul of Alar](STH_federation_story.1115.md) (`STH_federation_story.1115`)
-- depth 9: [Soul of Alar](STH_federation_story.1110.md) (`STH_federation_story.1110`)
-- depth 9: [Soul of Alar](STH_federation_story.1111.md) (`STH_federation_story.1111`)
-- depth 9: [Soul of Alar](STH_federation_story.1116.md) (`STH_federation_story.1116`)
-- depth 9: [Soul of Alar](STH_federation_story.1112.md) (`STH_federation_story.1112`)
-- depth 9: [Soul of Alar](STH_federation_story.1114.md) (`STH_federation_story.1114`)
-- depth 9: [Soul of Alar](STH_federation_story.1113.md) (`STH_federation_story.1113`)
-- depth 10: [Soul of Alar](STH_federation_story.1109.md) (`STH_federation_story.1109`)
-- depth 11: [Soul of Alar](STH_federation_story.1107.md) (`STH_federation_story.1107`)
-- depth 11: [Soul of Alar](STH_federation_story.1108.md) (`STH_federation_story.1108`)
-- depth 11: [Soul of Alar](STH_federation_story.1104.md) (`STH_federation_story.1104`)
-- depth 11: [Soul of Alar](STH_federation_story.1105.md) (`STH_federation_story.1105`)
-- depth 11: [Soul of Alar](STH_federation_story.1106.md) (`STH_federation_story.1106`)
-- depth 12: [Soul of Alar](STH_federation_story.1103.md) (`STH_federation_story.1103`)
-- depth 13: [Soul of Alar](STH_federation_story.1102.md) (`STH_federation_story.1102`)
+- depth 0: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`) <- **this event**
+- depth 1: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) (`STH_federation_story.1101`)
+- depth 2: [TChar's Jihad](https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.md) (`STH_federation_story.1144`)
+- depth 3: [`STH_federation_story.1145`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1145.md)
+- depth 3: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.md) (`STH_federation_story.1134`)
+- depth 3: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1139.md) (`STH_federation_story.1139`)
+- depth 3: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1142.md) (`STH_federation_story.1142`)
+- depth 4: [`STH_federation_story.1146`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1146.md)
+- depth 4: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.md) (`STH_federation_story.1130`)
+- depth 4: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1135.md) (`STH_federation_story.1135`)
+- depth 4: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1140.md) (`STH_federation_story.1140`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1123.md) (`STH_federation_story.1123`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1126.md) (`STH_federation_story.1126`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1124.md) (`STH_federation_story.1124`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1127.md) (`STH_federation_story.1127`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1125.md) (`STH_federation_story.1125`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1129.md) (`STH_federation_story.1129`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1128.md) (`STH_federation_story.1128`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.md) (`STH_federation_story.1131`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.md) (`STH_federation_story.1132`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.md) (`STH_federation_story.1133`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1136.md) (`STH_federation_story.1136`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1137.md) (`STH_federation_story.1137`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1138.md) (`STH_federation_story.1138`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1141.md) (`STH_federation_story.1141`)
+- depth 6: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1122.md) (`STH_federation_story.1122`)
+- depth 6: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1143.md) (`STH_federation_story.1143`)
+- depth 7: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1118.md) (`STH_federation_story.1118`)
+- depth 7: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1120.md) (`STH_federation_story.1120`)
+- depth 7: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1119.md) (`STH_federation_story.1119`)
+- depth 7: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1121.md) (`STH_federation_story.1121`)
+- depth 8: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1117.md) (`STH_federation_story.1117`)
+- depth 9: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1115.md) (`STH_federation_story.1115`)
+- depth 9: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1110.md) (`STH_federation_story.1110`)
+- depth 9: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1111.md) (`STH_federation_story.1111`)
+- depth 9: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1116.md) (`STH_federation_story.1116`)
+- depth 9: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1112.md) (`STH_federation_story.1112`)
+- depth 9: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1114.md) (`STH_federation_story.1114`)
+- depth 9: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1113.md) (`STH_federation_story.1113`)
+- depth 10: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1109.md) (`STH_federation_story.1109`)
+- depth 11: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1107.md) (`STH_federation_story.1107`)
+- depth 11: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1108.md) (`STH_federation_story.1108`)
+- depth 11: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1104.md) (`STH_federation_story.1104`)
+- depth 11: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1105.md) (`STH_federation_story.1105`)
+- depth 11: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1106.md) (`STH_federation_story.1106`)
+- depth 12: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1103.md) (`STH_federation_story.1103`)
+- depth 13: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1102.md) (`STH_federation_story.1102`)
 
 ## Flags set by this event
 
@@ -181,4 +181,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

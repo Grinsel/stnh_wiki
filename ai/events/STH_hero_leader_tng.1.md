@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_leader_tng.1`
-- **Listed in:** [Events > STH_hero_leader_tng](groups/sth-hero-leader-tng.md)
+- **Listed in:** [Events > STH_hero_leader_tng](https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.1](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader_tng&selectedEvent=STH_hero_leader_tng.1)
 
 ## Properties
@@ -29,31 +29,31 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_earth"* is set OR Country flag *"united_federation_of_planets"* is set OR Country flag *"united_human_remnant"* is set
-  - Trigger event [STH_hero_leader_tng.10](STH_hero_leader_tng.10.md) after 180 days (random delay up to 170 days)
+  - Trigger event [STH_hero_leader_tng.10](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) after 180 days (random delay up to 170 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_hero_leader_tng.40](STH_hero_leader_tng.40.md) after 200 days (random delay up to 190 days)
+  - Trigger event [STH_hero_leader_tng.40](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.40.md) after 200 days (random delay up to 190 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_hero_leader_tng.45](STH_hero_leader_tng.45.md) after 190 days (random delay up to 180 days)
+  - Trigger event [STH_hero_leader_tng.45](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.45.md) after 190 days (random delay up to 180 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"cardassian_union"* is set
-  - Trigger event [STH_hero_leader_tng.50](STH_hero_leader_tng.50.md) after 190 days (random delay up to 180 days)
+  - Trigger event [STH_hero_leader_tng.50](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.50.md) after 190 days (random delay up to 180 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"ferengi_alliance"* is set
-  - Trigger event [STH_hero_leader_tng.55](STH_hero_leader_tng.55.md) after 190 days (random delay up to 180 days)
+  - Trigger event [STH_hero_leader_tng.55](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.55.md) after 190 days (random delay up to 180 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"orion_free_states"* is set
-  - Trigger event [STH_hero_leader_tng.60](STH_hero_leader_tng.60.md) after 190 days (random delay up to 180 days)
+  - Trigger event [STH_hero_leader_tng.60](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.60.md) after 190 days (random delay up to 180 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"bajoran_republic"* is set
-  - Trigger event [STH_hero_leader_tng.65](STH_hero_leader_tng.65.md) after 190 days (random delay up to 180 days)
+  - Trigger event [STH_hero_leader_tng.65](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.65.md) after 190 days (random delay up to 180 days)
 
 ## Triggered by On-Actions
 
@@ -65,26 +65,26 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_hero_leader_tng.10`](STH_hero_leader_tng.10.md) - from the event's own effects (not a specific option)
-- [`STH_hero_leader_tng.40`](STH_hero_leader_tng.40.md) - from the event's own effects (not a specific option)
-- [`STH_hero_leader_tng.45`](STH_hero_leader_tng.45.md) - from the event's own effects (not a specific option)
-- [`STH_hero_leader_tng.50`](STH_hero_leader_tng.50.md) - from the event's own effects (not a specific option)
-- [`STH_hero_leader_tng.55`](STH_hero_leader_tng.55.md) - from the event's own effects (not a specific option)
-- [`STH_hero_leader_tng.60`](STH_hero_leader_tng.60.md) - from the event's own effects (not a specific option)
-- [`STH_hero_leader_tng.65`](STH_hero_leader_tng.65.md) - from the event's own effects (not a specific option)
+- [`STH_hero_leader_tng.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) - from the event's own effects (not a specific option)
+- [`STH_hero_leader_tng.40`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.40.md) - from the event's own effects (not a specific option)
+- [`STH_hero_leader_tng.45`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.45.md) - from the event's own effects (not a specific option)
+- [`STH_hero_leader_tng.50`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.50.md) - from the event's own effects (not a specific option)
+- [`STH_hero_leader_tng.55`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.55.md) - from the event's own effects (not a specific option)
+- [`STH_hero_leader_tng.60`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.60.md) - from the event's own effects (not a specific option)
+- [`STH_hero_leader_tng.65`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.65.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](STH_hero_leader.1.md); this event is at depth 4.
+Part of a chain of 55 events linked by triggering. Chain start: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_hero_leader.1`](STH_hero_leader.1.md)
-- depth 1: [`STH_hero_leader.10`](STH_hero_leader.10.md)
-- depth 2: [Mysterious Signal Detected](STH_cause_effect.102.md) (`STH_cause_effect.102`)
-- depth 3: [`STH_hero_leader_tng.10`](STH_hero_leader_tng.10.md)
-- depth 4: [`STH_hero_leader_tng.1`](STH_hero_leader_tng.1.md) <- **this event**
+- depth 0: [`STH_hero_leader.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.1.md)
+- depth 1: [`STH_hero_leader.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md)
+- depth 2: [Mysterious Signal Detected](https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.md) (`STH_cause_effect.102`)
+- depth 3: [`STH_hero_leader_tng.10`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md)
+- depth 4: [`STH_hero_leader_tng.1`](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.1.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

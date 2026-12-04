@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `artisan`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=artisan](https://www.stnewhorizons.org/economy.html?tab=jobs&select=artisan)
 
 ## Info
@@ -39,8 +39,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +7
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -1.5
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +7
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -1.5
 
 ## Modifiers
 
@@ -89,31 +89,31 @@ Buildings, districts and deposits whose modifiers add this job (`job_artisan_add
 
 ### Buildings (20)
 
-- [Supply Acquisition Site I](../buildings/building_acquisition_plant_1.md) (`building_acquisition_plant_1`): +50 (planet modifier)
-- [Supply Acquisition Site II](../buildings/building_acquisition_plant_2.md) (`building_acquisition_plant_2`): +100 (planet modifier)
-- [Supply Acquisition Site III](../buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`): +150 (planet modifier)
-- [Supply Acquisition Site IV](../buildings/building_acquisition_plant_4.md) (`building_acquisition_plant_4`): +200 (planet modifier)
-- [Affluence Center](../buildings/building_affluence_center.md) (`building_affluence_center`): +500 (planet modifier)
-- [Civilian Industrial Centre](../buildings/building_factory_1.md) (`building_factory_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Civilian Fabricator Complex](../buildings/building_factory_2.md) (`building_factory_2`): +200 (triggered planet modifier, only while its condition is met)
-- [Civilian-Grade Nano-Chambers Replicator](../buildings/building_factory_3.md) (`building_factory_3`): +300 (triggered planet modifier, only while its condition is met)
-- [Main Civilian-Grade Replicator](../buildings/building_factory_4.md) (`building_factory_4`): +400 (triggered planet modifier, only while its condition is met)
-- [Distillery I](../buildings/building_factory_distillery_1.md) (`building_factory_distillery_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Distillery II](../buildings/building_factory_distillery_2.md) (`building_factory_distillery_2`): +200 (triggered planet modifier, only while its condition is met)
-- [Distillery III](../buildings/building_factory_distillery_3.md) (`building_factory_distillery_3`): +300 (triggered planet modifier, only while its condition is met)
-- [Distillery IV](../buildings/building_factory_distillery_4.md) (`building_factory_distillery_4`): +400 (triggered planet modifier, only while its condition is met)
-- [Saloon](../buildings/building_north_saloon.md) (`building_north_saloon`): +200 (planet modifier)
-- [Rura Penthe Penal Complex](../buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +300 (planet modifier)
-- [Rura Penthe Penal Citadel](../buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +800 (planet modifier)
-- [Cloning Facility](../buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`): +100 (planet modifier)
-- [Cloning Complex](../buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`): +150 (planet modifier)
-- [Automated Cloning Centre](../buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`): +200 (planet modifier)
-- [Fully Automated Cloning Facility](../buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`): +250 (planet modifier)
+- [Supply Acquisition Site I](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_1.md) (`building_acquisition_plant_1`): +50 (planet modifier)
+- [Supply Acquisition Site II](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_2.md) (`building_acquisition_plant_2`): +100 (planet modifier)
+- [Supply Acquisition Site III](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`): +150 (planet modifier)
+- [Supply Acquisition Site IV](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_4.md) (`building_acquisition_plant_4`): +200 (planet modifier)
+- [Affluence Center](https://www.stnewhorizons.org/ai/buildings/building_affluence_center.md) (`building_affluence_center`): +500 (planet modifier)
+- [Civilian Industrial Centre](https://www.stnewhorizons.org/ai/buildings/building_factory_1.md) (`building_factory_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Civilian Fabricator Complex](https://www.stnewhorizons.org/ai/buildings/building_factory_2.md) (`building_factory_2`): +200 (triggered planet modifier, only while its condition is met)
+- [Civilian-Grade Nano-Chambers Replicator](https://www.stnewhorizons.org/ai/buildings/building_factory_3.md) (`building_factory_3`): +300 (triggered planet modifier, only while its condition is met)
+- [Main Civilian-Grade Replicator](https://www.stnewhorizons.org/ai/buildings/building_factory_4.md) (`building_factory_4`): +400 (triggered planet modifier, only while its condition is met)
+- [Distillery I](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_1.md) (`building_factory_distillery_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Distillery II](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_2.md) (`building_factory_distillery_2`): +200 (triggered planet modifier, only while its condition is met)
+- [Distillery III](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_3.md) (`building_factory_distillery_3`): +300 (triggered planet modifier, only while its condition is met)
+- [Distillery IV](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_4.md) (`building_factory_distillery_4`): +400 (triggered planet modifier, only while its condition is met)
+- [Saloon](https://www.stnewhorizons.org/ai/buildings/building_north_saloon.md) (`building_north_saloon`): +200 (planet modifier)
+- [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +300 (planet modifier)
+- [Rura Penthe Penal Citadel](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +800 (planet modifier)
+- [Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`): +100 (planet modifier)
+- [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`): +150 (planet modifier)
+- [Automated Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`): +200 (planet modifier)
+- [Fully Automated Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`): +250 (planet modifier)
 
 ### Deposits (1)
 
-- [Industrial Wing](../deposits/d_helix_industry.md) (`d_helix_industry`): +100 (planet modifier)
+- [Industrial Wing](https://www.stnewhorizons.org/ai/deposits/d_helix_industry.md) (`d_helix_industry`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

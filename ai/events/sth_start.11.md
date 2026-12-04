@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.11`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.11](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.11)
 
 ## Properties
@@ -65,20 +65,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`sth_start.10002`](sth_start.10002.md) - via its own effects (not a specific option)
+- [`sth_start.10002`](https://www.stnewhorizons.org/ai/events/sth_start.10002.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [What's new in ST Horizons](sth_start.999.md) (`sth_start.999`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [What's new in ST Horizons](https://www.stnewhorizons.org/ai/events/sth_start.999.md) (`sth_start.999`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [What's new in ST Horizons](sth_start.999.md) (`sth_start.999`)
-- depth 1: [`sth_start.10002`](sth_start.10002.md)
-- depth 2: [`STH_fix.139`](STH_fix.139.md)
-- depth 2: [`sth_start.11`](sth_start.11.md) <- **this event**
-- depth 2: [`sth_start.19`](sth_start.19.md)
+- depth 0: [What's new in ST Horizons](https://www.stnewhorizons.org/ai/events/sth_start.999.md) (`sth_start.999`)
+- depth 1: [`sth_start.10002`](https://www.stnewhorizons.org/ai/events/sth_start.10002.md)
+- depth 2: [`STH_fix.139`](https://www.stnewhorizons.org/ai/events/STH_fix.139.md)
+- depth 2: [`sth_start.11`](https://www.stnewhorizons.org/ai/events/sth_start.11.md) <- **this event**
+- depth 2: [`sth_start.19`](https://www.stnewhorizons.org/ai/events/sth_start.19.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

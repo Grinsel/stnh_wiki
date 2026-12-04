@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12728`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12728](https://www.stnewhorizons.org/tech.html?focus=tech_society_12728)
 
 ## Properties
@@ -26,13 +26,13 @@ Research can be taken into self-replicating nanites that utilise outside sources
 
 All of these must be researched first:
 
-- [Genome Optimisation techniques](tech_society_21914.md) (`tech_society_21914`)
+- [Genome Optimisation techniques](https://www.stnewhorizons.org/ai/tech/tech_society_21914.md) (`tech_society_21914`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Accelerated Growth](tech_society_biology_1717.md) (`tech_society_biology_1717`)
+- [Accelerated Growth](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1717.md) (`tech_society_biology_1717`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

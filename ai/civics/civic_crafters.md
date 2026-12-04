@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_crafters`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_crafters](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_crafters)
 
 ## Properties
@@ -46,7 +46,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -54,12 +54,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Mastercraft Inc.](civic_corporate_crafters.md) (`civic_corporate_crafters`) - in: requirements
+- [Mastercraft Inc.](https://www.stnewhorizons.org/ai/civics/civic_corporate_crafters.md) (`civic_corporate_crafters`) - in: requirements
 
 ### Councilors (1)
 
-- [Master Crafter](../councilors/councilor_crafters.md) (`councilor_crafters`) - in: civic
+- [Master Crafter](https://www.stnewhorizons.org/ai/councilors/councilor_crafters.md) (`councilor_crafters`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

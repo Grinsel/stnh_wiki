@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_great_link`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_great_link](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_great_link)
 
 ## Properties
@@ -33,14 +33,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Composite Consciousness](../authorities/auth_great_link.md) (`auth_great_link`) - in: requirements
+- [Composite Consciousness](https://www.stnewhorizons.org/ai/authorities/auth_great_link.md) (`auth_great_link`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Dominion](../empires/TheDominion.md) (`TheDominion`) - as government
+- [Dominion](https://www.stnewhorizons.org/ai/empires/TheDominion.md) (`TheDominion`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

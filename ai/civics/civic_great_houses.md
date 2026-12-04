@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_great_houses`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_great_houses](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_great_houses)
 
 ## Properties
@@ -49,10 +49,10 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (4)
 
-- [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
-- [Klingon High Council](../authorities/auth_kdf_high_council.md) (`auth_kdf_high_council`) - in: requirements
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Klingon High Council](https://www.stnewhorizons.org/ai/authorities/auth_kdf_high_council.md) (`auth_kdf_high_council`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Referenced by (3)
 
@@ -60,19 +60,19 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [High Council](../governments/gov_high_council.md) (`gov_high_council`) - in: requirements
+- [High Council](https://www.stnewhorizons.org/ai/governments/gov_high_council.md) (`gov_high_council`) - in: requirements
 
 ### Councilors (2)
 
-- [Brigadier](../councilors/councilor_klingon_brigadier.md) (`councilor_klingon_brigadier`) - in: civic
-- [High Chancellor](../councilors/councilor_ruler_klingon.md) (`councilor_ruler_klingon`) - in: civic
+- [Brigadier](https://www.stnewhorizons.org/ai/councilors/councilor_klingon_brigadier.md) (`councilor_klingon_brigadier`) - in: civic
+- [High Chancellor](https://www.stnewhorizons.org/ai/councilors/councilor_ruler_klingon.md) (`councilor_ruler_klingon`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Klingon Empire](../empires/KlingonEmpire.md) (`KlingonEmpire`) - as civic
+- [Klingon Empire](https://www.stnewhorizons.org/ai/empires/KlingonEmpire.md) (`KlingonEmpire`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

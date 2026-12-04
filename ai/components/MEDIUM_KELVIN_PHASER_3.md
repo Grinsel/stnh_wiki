@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_KELVIN_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_KELVIN_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_KELVIN_PHASER_3)
 
 ## Properties
@@ -32,7 +32,7 @@ Medium Bach'Hich Disruptor III: 60 Gigawatts
 
 Technologies required to use this component:
 
-- [Burst Phaser Mk. III](../tech/tech_physics_01671.md) (`tech_physics_01671`)
+- [Burst Phaser Mk. III](https://www.stnewhorizons.org/ai/tech/tech_physics_01671.md) (`tech_physics_01671`)
 
 ## Resources
 
@@ -52,9 +52,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Compression Wave Assault Phaser](MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`)
-- **Upgraded from:** [Medium Auto-Fire Phaser Bank Type-3](MEDIUM_KELVIN_PHASER_2.md) (`MEDIUM_KELVIN_PHASER_2`)
+- **Upgrades to:** [Medium Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`)
+- **Upgraded from:** [Medium Auto-Fire Phaser Bank Type-3](https://www.stnewhorizons.org/ai/components/MEDIUM_KELVIN_PHASER_2.md) (`MEDIUM_KELVIN_PHASER_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02339`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02339](https://www.stnewhorizons.org/tech.html?focus=tech_society_02339)
 
 ## Properties
@@ -26,14 +26,14 @@ Older vessels can be scrapped, or alternatively kept in mothballs, a state of wa
 
 All of these must be researched first:
 
-- [Master Situation Monitor](tech_society_statecraft_961.md) (`tech_society_statecraft_961`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Master Situation Monitor](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_961.md) (`tech_society_statecraft_961`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Holographic Command Centre](tech_society_statecraft_965.md) (`tech_society_statecraft_965`)
+- [Holographic Command Centre](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_965.md) (`tech_society_statecraft_965`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

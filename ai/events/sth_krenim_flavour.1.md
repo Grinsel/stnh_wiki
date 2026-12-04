@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_krenim_flavour.1`
-- **Listed in:** [Events > sth_krenim_flavour](groups/sth-krenim-flavour.md)
+- **Listed in:** [Events > sth_krenim_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.1](https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.1)
 
 ## Properties
@@ -206,7 +206,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `probes_searched` (goal 5)
 - **Picture:** `sth_GFX_krenim_probe`
 - **Source file:** `STH_krenim_event_chains.txt`
-- **Other events referring to it (11):** [Year of Hell](sth_krenim_flavour.3.md) (`sth_krenim_flavour.3`), [Year of Hell](sth_krenim_flavour.4.md) (`sth_krenim_flavour.4`), [Year of Hell](sth_krenim_flavour.5.md) (`sth_krenim_flavour.5`), [Year of Hell](sth_krenim_flavour.6.md) (`sth_krenim_flavour.6`), [Year of Hell](sth_krenim_flavour.7.md) (`sth_krenim_flavour.7`), [Year of Hell](sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`), [Year of Hell](sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`), [Year of Hell](sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`), [Year of Hell](sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`), [Year of Hell](sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`), [Year of Hell](sth_krenim_flavour.13.md) (`sth_krenim_flavour.13`)
+- **Other events referring to it (11):** [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.3.md) (`sth_krenim_flavour.3`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.4.md) (`sth_krenim_flavour.4`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.5.md) (`sth_krenim_flavour.5`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.6.md) (`sth_krenim_flavour.6`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.7.md) (`sth_krenim_flavour.7`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.13.md) (`sth_krenim_flavour.13`)
 
 ## Flags set by this event
 
@@ -214,4 +214,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

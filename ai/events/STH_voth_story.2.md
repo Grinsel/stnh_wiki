@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_voth_story.2`
-- **Listed in:** [Events > STH_voth_story](groups/sth-voth-story.md)
+- **Listed in:** [Events > STH_voth_story](https://www.stnewhorizons.org/ai/events/groups/sth-voth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&selectedEvent=STH_voth_story.2](https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&selectedEvent=STH_voth_story.2)
 
 ## Properties
@@ -40,35 +40,35 @@ Button text key: `STH_voth_story.2.b`
 
 ### Effects
 
-- Trigger event [STH_voth_story.3](STH_voth_story.3.md) after 40 days (random delay up to 5 days)
+- Trigger event [STH_voth_story.3](https://www.stnewhorizons.org/ai/events/STH_voth_story.3.md) after 40 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Exodus of the Enlightened](STH_voth_story.3.md) (`STH_voth_story.3`)
+- [Exodus of the Enlightened](https://www.stnewhorizons.org/ai/events/STH_voth_story.3.md) (`STH_voth_story.3`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Doctrinal Crisis](STH_voth_story.1.md) (`STH_voth_story.1`) - via option 2 "A fascinating puzzle. We must investigate this further."
+- [Doctrinal Crisis](https://www.stnewhorizons.org/ai/events/STH_voth_story.1.md) (`STH_voth_story.1`) - via option 2 "A fascinating puzzle. We must investigate this further."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Exodus of the Enlightened](STH_voth_story.3.md) (`STH_voth_story.3`) - from option 2
+- [Exodus of the Enlightened](https://www.stnewhorizons.org/ai/events/STH_voth_story.3.md) (`STH_voth_story.3`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_voth_story.100`](STH_voth_story.100.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_voth_story.100`](https://www.stnewhorizons.org/ai/events/STH_voth_story.100.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_voth_story.100`](STH_voth_story.100.md)
-- depth 1: [Doctrinal Crisis](STH_voth_story.1.md) (`STH_voth_story.1`)
-- depth 2: [Clerical Edict](STH_voth_story.2.md) (`STH_voth_story.2`) <- **this event**
-- depth 3: [Exodus of the Enlightened](STH_voth_story.3.md) (`STH_voth_story.3`)
+- depth 0: [`STH_voth_story.100`](https://www.stnewhorizons.org/ai/events/STH_voth_story.100.md)
+- depth 1: [Doctrinal Crisis](https://www.stnewhorizons.org/ai/events/STH_voth_story.1.md) (`STH_voth_story.1`)
+- depth 2: [Clerical Edict](https://www.stnewhorizons.org/ai/events/STH_voth_story.2.md) (`STH_voth_story.2`) <- **this event**
+- depth 3: [Exodus of the Enlightened](https://www.stnewhorizons.org/ai/events/STH_voth_story.3.md) (`STH_voth_story.3`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

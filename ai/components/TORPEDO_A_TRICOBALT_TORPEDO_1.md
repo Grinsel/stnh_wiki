@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_TRICOBALT_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_TRICOBALT_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_TRICOBALT_TORPEDO_1)
 
 ## Properties
@@ -32,7 +32,7 @@ Miniaturised Dicobalt Charge: 22 Isotons
 
 Technologies required to use this component:
 
-- [Dicobalt Charge](../tech/tech_engineering_tricobalt_695.md) (`tech_engineering_tricobalt_695`)
+- [Dicobalt Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricobalt_695.md) (`tech_engineering_tricobalt_695`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Miniaturised Dicobalt Warhead](TORPEDO_A_TRICOBALT_TORPEDO_2.md) (`TORPEDO_A_TRICOBALT_TORPEDO_2`)
-- **Upgrade path from here:** Miniaturised Dicobalt Charge -> [Miniaturised Dicobalt Warhead](TORPEDO_A_TRICOBALT_TORPEDO_2.md) (`TORPEDO_A_TRICOBALT_TORPEDO_2`) -> [Miniaturised Tricobalt Warhead](TORPEDO_A_TRICOBALT_TORPEDO_3.md) (`TORPEDO_A_TRICOBALT_TORPEDO_3`) -> [Miniaturised Tricobalt Torpedo](TORPEDO_A_TRICOBALT_TORPEDO_4.md) (`TORPEDO_A_TRICOBALT_TORPEDO_4`) -> [Miniaturised Tricobalt Railgun](TORPEDO_A_TRICOBALT_TORPEDO_5.md) (`TORPEDO_A_TRICOBALT_TORPEDO_5`)
+- **Upgrades to:** [Miniaturised Dicobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_2.md) (`TORPEDO_A_TRICOBALT_TORPEDO_2`)
+- **Upgrade path from here:** Miniaturised Dicobalt Charge -> [Miniaturised Dicobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_2.md) (`TORPEDO_A_TRICOBALT_TORPEDO_2`) -> [Miniaturised Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_3.md) (`TORPEDO_A_TRICOBALT_TORPEDO_3`) -> [Miniaturised Tricobalt Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_4.md) (`TORPEDO_A_TRICOBALT_TORPEDO_4`) -> [Miniaturised Tricobalt Railgun](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_5.md) (`TORPEDO_A_TRICOBALT_TORPEDO_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

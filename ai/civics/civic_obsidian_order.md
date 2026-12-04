@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_obsidian_order`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_obsidian_order](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_obsidian_order)
 
 ## Properties
@@ -48,22 +48,22 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Civilian Council](../governments/gov_detapa_council.md) (`gov_detapa_council`) - in: requirements
+- [Civilian Council](https://www.stnewhorizons.org/ai/governments/gov_detapa_council.md) (`gov_detapa_council`) - in: requirements
 
 ### Policies (1)
 
-- [Obsidian Order Policy](../policies/espionage_policy_obsidian.md) (`espionage_policy_obsidian`) - in: potential
+- [Obsidian Order Policy](https://www.stnewhorizons.org/ai/policies/espionage_policy_obsidian.md) (`espionage_policy_obsidian`) - in: potential
 
 ### Councilors (1)
 
-- [Head of the Obsidian Order](../councilors/councilor_obsidian_order.md) (`councilor_obsidian_order`) - in: civic, requirements
+- [Head of the Obsidian Order](https://www.stnewhorizons.org/ai/councilors/councilor_obsidian_order.md) (`councilor_obsidian_order`) - in: civic, requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Cardassian Union](../empires/CardassianUnion.md) (`CardassianUnion`) - as civic
+- [Cardassian Union](https://www.stnewhorizons.org/ai/empires/CardassianUnion.md) (`CardassianUnion`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

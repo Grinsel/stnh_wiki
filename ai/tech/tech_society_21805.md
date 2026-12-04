@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21805`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21805](https://www.stnewhorizons.org/tech.html?focus=tech_society_21805)
 
 ## Properties
@@ -26,15 +26,15 @@ The creation of pain medications that can be quickly and safely administered to 
 
 All of these must be researched first:
 
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
-- [Interstellar Health Organisation](tech_society_intergalactic_499.md) (`tech_society_intergalactic_499`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Interstellar Health Organisation](https://www.stnewhorizons.org/ai/tech/tech_society_intergalactic_499.md) (`tech_society_intergalactic_499`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Necrotic Tissue Revitalisation](tech_kobali_tissue.md) (`tech_kobali_tissue`)
-- [Secrets of Life](tech_society_secrets_442.md) (`tech_society_secrets_442`)
+- [Necrotic Tissue Revitalisation](https://www.stnewhorizons.org/ai/tech/tech_kobali_tissue.md) (`tech_kobali_tissue`)
+- [Secrets of Life](https://www.stnewhorizons.org/ai/tech/tech_society_secrets_442.md) (`tech_society_secrets_442`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

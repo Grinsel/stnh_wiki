@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_situation.31`
-- **Listed in:** [Events > STH_situation](groups/sth-situation.md)
+- **Listed in:** [Events > STH_situation](https://www.stnewhorizons.org/ai/events/groups/sth-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_situation&selectedEvent=STH_situation.31](https://www.stnewhorizons.org/events.html?namespace=STH_situation&selectedEvent=STH_situation.31)
 
 ## Properties
@@ -38,8 +38,8 @@ Executed as soon as the event fires, before the player picks an option:
     - **Set Timed Situation Flag:**
       - Flag: STH Situation.31 C
       - `days = 30`
-- Trigger event [STH_situation.32](STH_situation.32.md) after 2 days
+- Trigger event [STH_situation.32](https://www.stnewhorizons.org/ai/events/STH_situation.32.md) after 2 days
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_naval_museum.3020`
-- **Listed in:** [Events > STH_naval_museum](groups/sth-naval-museum.md)
+- **Listed in:** [Events > STH_naval_museum](https://www.stnewhorizons.org/ai/events/groups/sth-naval-museum.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.3020](https://www.stnewhorizons.org/events.html?namespace=STH_naval_museum&selectedEvent=STH_naval_museum.3020)
 
 ## Properties
@@ -121,11 +121,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_shuttle_shuttlepod"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 2 of 18: Retire Shuttlepod.
 
@@ -149,11 +149,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_shuttle_shuttlepod"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -230,11 +230,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_shuttle_class_c_shuttle"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 4 of 18: Retire Type C Shuttle.
 
@@ -258,11 +258,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_shuttle_class_c_shuttle"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -339,11 +339,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_shuttle_class_f_shuttle"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 6 of 18: Retire Type F Shuttle.
 
@@ -367,11 +367,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_shuttle_class_f_shuttle"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -448,11 +448,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_shuttle_type_7_shuttle"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 8 of 18: Retire Type 7 Shuttle.
 
@@ -476,11 +476,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_shuttle_type_7_shuttle"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -557,11 +557,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_runabout_danube"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 10 of 18: Retire Danube-Class.
 
@@ -585,11 +585,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_runabout_danube"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -666,11 +666,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_attack_wing_nx_beta"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 12 of 18: Retire NX Beta-Class.
 
@@ -694,11 +694,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_attack_wing_nx_beta"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -775,11 +775,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_attack_wing_galileo"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 14 of 18: Retire Galileo-Class.
 
@@ -803,11 +803,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_attack_wing_galileo"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -884,11 +884,11 @@ The option is only shown if:
   - Remove country flag *"drydock_fed_attack_wing_peregrine"*
   - Set variable *"recomissioned_ships"* = 1
   - Set country flag *"5"* (1800 days)
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ## Option 16 of 18: Retire Peregrine-Class.
 
@@ -912,11 +912,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - Set country flag *"drydock_fed_attack_wing_peregrine"*
   - Set variable *"recomissioned_ships"* = -1
-  - Trigger event [STH_naval_museum.3020](STH_naval_museum.3020.md)
+  - Trigger event [STH_naval_museum.3020](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md)
 
 ### Triggers events
 
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`)
 
 ### Flags set
 
@@ -930,12 +930,12 @@ Button text key: `STH_naval_museum.1004.y`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1000](STH_naval_museum.1000.md)
+  - Trigger event [STH_naval_museum.1000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md)
   - Remove country flag *"naval_museum_diplomacy_engaged"*
 
 ### Triggers events
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
 
 ## Option 18 of 18: Goodbye.
 
@@ -951,33 +951,33 @@ Button text key: `STH_naval_museum.1004.z`
 
 Events that fire this event:
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - via option 4 "Show Support Craft."
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - via option 1 "Recommission Shuttlepod.", option 2 "Retire Shuttlepod.", option 3 "Recommission Type C Shuttle.", option 4 "Retire Type C Shuttle.", option 5 "Recommission Type F Shuttle.", option 6 "Retire Type F Shuttle.", option 7 "Recommission Type 7 Shuttle.", option 8 "Retire Type 7 Shuttle.", option 9 "Recommission Danube-Class.", option 10 "Retire Danube-Class.", option 11 "Recommission NX Beta-Class.", option 12 "Retire NX Beta-Class.", option 13 "Recommission Galileo-Class.", option 14 "Retire Galileo-Class.", option 15 "Recommission Peregrine-Class.", option 16 "Retire Peregrine-Class."
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - via option 4 "Show Support Craft."
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - via option 1 "Recommission Shuttlepod.", option 2 "Retire Shuttlepod.", option 3 "Recommission Type C Shuttle.", option 4 "Retire Type C Shuttle.", option 5 "Recommission Type F Shuttle.", option 6 "Retire Type F Shuttle.", option 7 "Recommission Type 7 Shuttle.", option 8 "Retire Type 7 Shuttle.", option 9 "Recommission Danube-Class.", option 10 "Retire Danube-Class.", option 11 "Recommission NX Beta-Class.", option 12 "Retire NX Beta-Class.", option 13 "Recommission Galileo-Class.", option 14 "Retire Galileo-Class.", option 15 "Recommission Peregrine-Class.", option 16 "Retire Peregrine-Class."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 17
-- [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12, option 13, option 14, option 15, option 16
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 17
+- [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12, option 13, option 14, option 15, option 16
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
-- depth 10: [Starfleet Historical Society](STH_naval_museum.3020.md) (`STH_naval_museum.3020`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- depth 10: [Starfleet Historical Society](https://www.stnewhorizons.org/ai/events/STH_naval_museum.3020.md) (`STH_naval_museum.3020`) <- **this event**
 
 ## Flags set by this event
 
@@ -985,4 +985,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

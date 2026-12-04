@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_military_academy_3`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Military Facility Training raw recruits from a civilian life up to a professiona
 
 All of these technologies must be researched before the building becomes available:
 
-- [Corporate Ethos](../tech/tech_society_12287.md) (`tech_society_12287`)
+- [Corporate Ethos](https://www.stnewhorizons.org/ai/tech/tech_society_12287.md) (`tech_society_12287`)
 
 ## Upgrades To
 
-- [Military Academy](building_military_academy_4.md) (`building_military_academy_4`)
+- [Military Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_4.md) (`building_military_academy_4`)
 
 ## Upgraded from
 
-- [Militia Academy](building_military_academy_2.md) (`building_military_academy_2`)
+- [Militia Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_2.md) (`building_military_academy_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Recruit Academy](building_military_academy_1.md) (`building_military_academy_1`)
-2. [Militia Academy](building_military_academy_2.md) (`building_military_academy_2`)
-3. [Army Academy](building_military_academy_3.md) (`building_military_academy_3`) (this building)
-4. [Military Academy](building_military_academy_4.md) (`building_military_academy_4`)
+1. [Recruit Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_1.md) (`building_military_academy_1`)
+2. [Militia Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_2.md) (`building_military_academy_2`)
+3. [Army Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_3.md) (`building_military_academy_3`) (this building)
+4. [Military Academy](https://www.stnewhorizons.org/ai/buildings/building_military_academy_4.md) (`building_military_academy_4`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [ECH](../jobs/holo_commodore.md) (`holo_commodore`): +400 (triggered planet modifier, only while its condition is met)
+- [ECH](https://www.stnewhorizons.org/ai/jobs/holo_commodore.md) (`holo_commodore`): +400 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -96,4 +96,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

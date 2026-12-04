@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_battleship_bridge_1`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_bridge_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_bridge_1)
 
 ## Properties
@@ -45,8 +45,8 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Fleet Battle Bridge](required_aura_battleship_bridge_2.md) (`required_aura_battleship_bridge_2`)
-- **Upgrade path from here:** Battle Bridge -> [Fleet Battle Bridge](required_aura_battleship_bridge_2.md) (`required_aura_battleship_bridge_2`) -> [Holographic Battle Bridge](required_aura_battleship_bridge_3.md) (`required_aura_battleship_bridge_3`)
+- **Upgrades to:** [Fleet Battle Bridge](https://www.stnewhorizons.org/ai/components/required_aura_battleship_bridge_2.md) (`required_aura_battleship_bridge_2`)
+- **Upgrade path from here:** Battle Bridge -> [Fleet Battle Bridge](https://www.stnewhorizons.org/ai/components/required_aura_battleship_bridge_2.md) (`required_aura_battleship_bridge_2`) -> [Holographic Battle Bridge](https://www.stnewhorizons.org/ai/components/required_aura_battleship_bridge_3.md) (`required_aura_battleship_bridge_3`)
 
 ## Same component set
 
@@ -54,4 +54,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

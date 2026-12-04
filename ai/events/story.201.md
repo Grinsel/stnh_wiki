@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.201`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.201](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.201)
 
 ## Properties
@@ -165,16 +165,16 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`story.200`](story.200.md) - via its own effects (not a specific option)
+- [`story.200`](https://www.stnewhorizons.org/ai/events/story.200.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`story.200`](story.200.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`story.200`](https://www.stnewhorizons.org/ai/events/story.200.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`story.200`](story.200.md)
-- depth 1: [Crystalline Entities](story.201.md) (`story.201`) <- **this event**
+- depth 0: [`story.200`](https://www.stnewhorizons.org/ai/events/story.200.md)
+- depth 1: [Crystalline Entities](https://www.stnewhorizons.org/ai/events/story.201.md) (`story.201`) <- **this event**
 
 ## Flags set by this event
 
@@ -182,4 +182,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

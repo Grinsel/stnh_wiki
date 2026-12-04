@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_researcher_2`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_researcher_2](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_researcher_2)
 
 ## Info
@@ -30,7 +30,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](../resources/physics_research.md) (`physics_research`) +1, [Society Research](../resources/society_research.md) (`society_research`) +1
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +1, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +1, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1
 
 ## Possible (pre-triggers)
 
@@ -63,8 +63,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_r
 
 ### Buildings (1)
 
-- [Radio Telescope Array](../buildings/building_pre_ftl_radio_telescope.md) (`building_pre_ftl_radio_telescope`): +200 (triggered planet modifier, only while its condition is met)
+- [Radio Telescope Array](https://www.stnewhorizons.org/ai/buildings/building_pre_ftl_radio_telescope.md) (`building_pre_ftl_radio_telescope`): +200 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

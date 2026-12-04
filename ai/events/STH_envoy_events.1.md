@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_envoy_events.1`
-- **Listed in:** [Events > STH_envoy_events](groups/sth-envoy-events.md)
+- **Listed in:** [Events > STH_envoy_events](https://www.stnewhorizons.org/ai/events/groups/sth-envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.1](https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.1)
 
 ## Properties
@@ -102,7 +102,7 @@ Button text key: `STH_envoy_events.1.b`
   - ***Behind the scenes:***
     - **Randomly choose one of:**
       - **70:**
-        - Trigger event [STH_envoy_events.2](STH_envoy_events.2.md) after 5 days
+        - Trigger event [STH_envoy_events.2](https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.md) after 5 days
         - Set country flag *"recent_envoy_event"* (5400 days)
       - **30:**
 
@@ -117,7 +117,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Murder on \[From.Capital.GetName\]!](STH_envoy_events.2.md) (`STH_envoy_events.2`)
+- [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.md) (`STH_envoy_events.2`)
 
 ### Flags set
 
@@ -135,30 +135,30 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Murder on \[From.Capital.GetName\]!](STH_envoy_events.2.md) (`STH_envoy_events.2`)
+- [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.md) (`STH_envoy_events.2`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_envoy_events.1001`](STH_envoy_events.1001.md) - via its own effects (not a specific option)
+- [`STH_envoy_events.1001`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1001.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Murder on \[From.Capital.GetName\]!](STH_envoy_events.2.md) (`STH_envoy_events.2`) - from option 2, option 3
+- [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.md) (`STH_envoy_events.2`) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_envoy_events.1000`](STH_envoy_events.1000.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_envoy_events.1000`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_envoy_events.1000`](STH_envoy_events.1000.md)
-- depth 1: [`STH_envoy_events.1001`](STH_envoy_events.1001.md)
-- depth 2: [Meddling Envoys](STH_envoy_events.1.md) (`STH_envoy_events.1`) <- **this event**
-- depth 3: [Murder on \[From.Capital.GetName\]!](STH_envoy_events.2.md) (`STH_envoy_events.2`)
+- depth 0: [`STH_envoy_events.1000`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.md)
+- depth 1: [`STH_envoy_events.1001`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1001.md)
+- depth 2: [Meddling Envoys](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.md) (`STH_envoy_events.1`) <- **this event**
+- depth 3: [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.md) (`STH_envoy_events.2`)
 
 ## Flags set by this event
 
@@ -166,4 +166,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

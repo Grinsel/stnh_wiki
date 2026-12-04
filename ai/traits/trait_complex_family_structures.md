@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_complex_family_structures`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_complex_family_structures](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_complex_family_structures)
 
 ## Description
@@ -28,9 +28,9 @@ None.
 
 ## Pre-scripted empires with this trait (2)
 
-- [Denobulan Unity](../empires/DenobulanUnity.md) (`DenobulanUnity`) - species trait
-- [Hydran Kingdom](../empires/HydranKingdom.md) (`HydranKingdom`) - species trait
+- [Denobulan Unity](https://www.stnewhorizons.org/ai/empires/DenobulanUnity.md) (`DenobulanUnity`) - species trait
+- [Hydran Kingdom](https://www.stnewhorizons.org/ai/empires/HydranKingdom.md) (`HydranKingdom`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

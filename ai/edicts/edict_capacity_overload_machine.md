@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_capacity_overload_machine`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_capacity_overload_machine](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_capacity_overload_machine)
 
 ## Properties
@@ -23,7 +23,7 @@ Additional processing power will be redirected to power processing and gathering
 
 Technologies that must be researched before this edict is available:
 
-- [Optimisation Protocols](../tech/tech_society_02338.md) (`tech_society_02338`)
+- [Optimisation Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_02338.md) (`tech_society_02338`)
 
 ## Resources
 
@@ -58,9 +58,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (2)
 
-- [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) - in: resources
-- [Energy Credits](../resources/energy.md) (`energy`) - in: AI weight
+- [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) - in: resources
+- [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) - in: AI weight
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

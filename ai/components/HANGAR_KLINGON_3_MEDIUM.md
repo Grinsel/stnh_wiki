@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_KLINGON_3_MEDIUM`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_3_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_3_MEDIUM)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [B'rel Design Family Miniaturisation](../tech/tech_engineering_industry_1312.md) (`tech_engineering_industry_1312`)
+- [B'rel Design Family Miniaturisation](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1312.md) (`tech_engineering_industry_1312`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [NuQ'Duj Assault Fighter](HANGAR_KLINGON_4_MEDIUM.md) (`HANGAR_KLINGON_4_MEDIUM`)
-- **Upgraded from:** [S'Kul Raider Wing](HANGAR_KLINGON_2_MEDIUM.md) (`HANGAR_KLINGON_2_MEDIUM`)
+- **Upgrades to:** [NuQ'Duj Assault Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_4_MEDIUM.md) (`HANGAR_KLINGON_4_MEDIUM`)
+- **Upgraded from:** [S'Kul Raider Wing](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_2_MEDIUM.md) (`HANGAR_KLINGON_2_MEDIUM`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

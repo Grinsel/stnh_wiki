@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_14011`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_14011](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_14011)
 
 ## Properties
@@ -26,7 +26,7 @@ Breakthroughs in the experimental artificial wormhole production of polarons hav
 
 All of these must be researched first:
 
-- [High-Dimension Phased Polaron Matrix](tech_physics_particles_827.md) (`tech_physics_particles_827`)
+- [High-Dimension Phased Polaron Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_827.md) (`tech_physics_particles_827`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Charged Polaron Beam V](../components/LARGE_PHASED_POLARON_5.md) (`LARGE_PHASED_POLARON_5`)
-- [Medium Charged Polaron Beam V](../components/MEDIUM_PHASED_POLARON_5.md) (`MEDIUM_PHASED_POLARON_5`)
-- [Light Charged Polaron Beam V](../components/SMALL_PHASED_POLARON_5.md) (`SMALL_PHASED_POLARON_5`)
+- [Heavy Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_5.md) (`LARGE_PHASED_POLARON_5`)
+- [Medium Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_5.md) (`MEDIUM_PHASED_POLARON_5`)
+- [Light Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_5.md) (`SMALL_PHASED_POLARON_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

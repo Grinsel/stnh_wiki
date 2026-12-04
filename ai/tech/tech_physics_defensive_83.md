@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_defensive_83`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_defensive_83](https://www.stnewhorizons.org/tech.html?focus=tech_physics_defensive_83)
 
 ## Properties
@@ -26,14 +26,14 @@ It has been found that dense fields of gravitons can absorb or deflect a range o
 
 All of these must be researched first:
 
-- [Deflector Fields](tech_deflector_field.md) (`tech_deflector_field`)
+- [Deflector Fields](https://www.stnewhorizons.org/ai/tech/tech_deflector_field.md) (`tech_deflector_field`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Field Manipulations](tech_physics_advanced_84.md) (`tech_physics_advanced_84`)
-- [Personal Cloaking Device](tech_physics_personal_99.md) (`tech_physics_personal_99`)
+- [Advanced Field Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_84.md) (`tech_physics_advanced_84`)
+- [Personal Cloaking Device](https://www.stnewhorizons.org/ai/tech/tech_physics_personal_99.md) (`tech_physics_personal_99`)
 
 ## Effects (5)
 
@@ -41,11 +41,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +150 Armor Hit Points (`ship_armor_add` = `150`; via component [Hardened Fields](../components/utility_small_hard_1.md) (`utility_small_hard_1`))
-- +150 Ship Hull Points (`ship_hull_add` = `150`; via component [Hardened Fields](../components/utility_small_hard_1.md) (`utility_small_hard_1`))
-- +150 Shield Hit Points (`ship_shield_add` = `150`; via component [Hardened Fields](../components/utility_small_hard_1.md) (`utility_small_hard_1`))
-- +1.00 Daily Armor Regen (`ship_armor_regen_add_static` = `1`; via component [Hardened Fields](../components/utility_small_hard_1.md) (`utility_small_hard_1`))
-- +1.00 Daily Shield Regen (`ship_shield_regen_add_static` = `1`; via component [Hardened Fields](../components/utility_small_hard_1.md) (`utility_small_hard_1`))
+- +150 Armor Hit Points (`ship_armor_add` = `150`; via component [Hardened Fields](https://www.stnewhorizons.org/ai/components/utility_small_hard_1.md) (`utility_small_hard_1`))
+- +150 Ship Hull Points (`ship_hull_add` = `150`; via component [Hardened Fields](https://www.stnewhorizons.org/ai/components/utility_small_hard_1.md) (`utility_small_hard_1`))
+- +150 Shield Hit Points (`ship_shield_add` = `150`; via component [Hardened Fields](https://www.stnewhorizons.org/ai/components/utility_small_hard_1.md) (`utility_small_hard_1`))
+- +1.00 Daily Armor Regen (`ship_armor_regen_add_static` = `1`; via component [Hardened Fields](https://www.stnewhorizons.org/ai/components/utility_small_hard_1.md) (`utility_small_hard_1`))
+- +1.00 Daily Shield Regen (`ship_shield_regen_add_static` = `1`; via component [Hardened Fields](https://www.stnewhorizons.org/ai/components/utility_small_hard_1.md) (`utility_small_hard_1`))
 
 ## Unlocks
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Hardened Fields](../components/utility_small_hard_1.md) (`utility_small_hard_1`)
+- [Hardened Fields](https://www.stnewhorizons.org/ai/components/utility_small_hard_1.md) (`utility_small_hard_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_BORG_TORPEDO_6`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_BORG_TORPEDO_6](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_BORG_TORPEDO_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Interspatial Charge VI: 15860 Isotons
 
 Technologies required to use this component:
 
-- [Triaxiliation-Modified Guided Charge](../tech/tech_physics_particles_710.md) (`tech_physics_particles_710`)
+- [Triaxiliation-Modified Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_710.md) (`tech_physics_particles_710`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Interspatial Charge VII](TORPEDO_E_BORG_TORPEDO_7.md) (`TORPEDO_E_BORG_TORPEDO_7`)
-- **Upgraded from:** [Very Heavy Interspatial Charge V](TORPEDO_E_BORG_TORPEDO_5.md) (`TORPEDO_E_BORG_TORPEDO_5`)
+- **Upgrades to:** [Very Heavy Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_BORG_TORPEDO_7.md) (`TORPEDO_E_BORG_TORPEDO_7`)
+- **Upgraded from:** [Very Heavy Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_E_BORG_TORPEDO_5.md) (`TORPEDO_E_BORG_TORPEDO_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

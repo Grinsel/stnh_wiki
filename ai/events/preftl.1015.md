@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.1015`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1015](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1015)
 
 ## Properties
@@ -60,7 +60,7 @@ Executed as soon as the event fires, before the player picks an option:
     - observation_outpost_owner exists
   - **Then do:**
     - **Observation Outpost Owner:**
-      - Trigger event [preftl.1020](preftl.1020.md)
+      - Trigger event [preftl.1020](https://www.stnewhorizons.org/ai/events/preftl.1020.md)
 
 ## After Effects
 
@@ -73,23 +73,23 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`preftl.1010`](preftl.1010.md) - via its own effects (not a specific option)
+- [`preftl.1010`](https://www.stnewhorizons.org/ai/events/preftl.1010.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Robotic Uprising](preftl.1020.md) (`preftl.1020`) - from the event's own effects (not a specific option)
+- [Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1020.md) (`preftl.1020`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1010`](preftl.1010.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1010`](https://www.stnewhorizons.org/ai/events/preftl.1010.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.1010`](preftl.1010.md)
-- depth 1: [`preftl.1015`](preftl.1015.md) <- **this event**
-- depth 2: [Robotic Uprising](preftl.1020.md) (`preftl.1020`)
+- depth 0: [`preftl.1010`](https://www.stnewhorizons.org/ai/events/preftl.1010.md)
+- depth 1: [`preftl.1015`](https://www.stnewhorizons.org/ai/events/preftl.1015.md) <- **this event**
+- depth 2: [Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1020.md) (`preftl.1020`)
 
 ## Flags set by this event
 
@@ -97,4 +97,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

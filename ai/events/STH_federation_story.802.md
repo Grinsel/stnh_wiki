@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.802`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.802](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.802)
 
 ## Properties
@@ -50,17 +50,17 @@ Button text key: `STH_federation_story.802.a`
 
 Events that fire this event:
 
-- [`STH_federation_story.801`](STH_federation_story.801.md) - via its own effects (not a specific option)
+- [`STH_federation_story.801`](https://www.stnewhorizons.org/ai/events/STH_federation_story.801.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.801`](STH_federation_story.801.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.801`](https://www.stnewhorizons.org/ai/events/STH_federation_story.801.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_story.801`](STH_federation_story.801.md)
-- depth 1: [The Mycelial Network](STH_federation_story.802.md) (`STH_federation_story.802`) <- **this event**
+- depth 0: [`STH_federation_story.801`](https://www.stnewhorizons.org/ai/events/STH_federation_story.801.md)
+- depth 1: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.802.md) (`STH_federation_story.802`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

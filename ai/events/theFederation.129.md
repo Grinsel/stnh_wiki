@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.129`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.129](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.129)
 
 ## Properties
@@ -25,9 +25,9 @@ Our mediation of the dispute between the \[From.GetName\] and the \[FromFrom.Get
 Executed as soon as the event fires, before the player picks an option:
 
 - **The source:**
-  - Trigger event [theFederation.131](theFederation.131.md)
+  - Trigger event [theFederation.131](https://www.stnewhorizons.org/ai/events/theFederation.131.md)
 - **The source's source:**
-  - Trigger event [theFederation.131](theFederation.131.md)
+  - Trigger event [theFederation.131](https://www.stnewhorizons.org/ai/events/theFederation.131.md)
 
 ## Options (1)
 
@@ -58,17 +58,17 @@ Button text key: `theFederation.129.a`
 
 Events this event fires:
 
-- [\[From.GetName\] Mediation](theFederation.131.md) (`theFederation.131`) - from the event's own effects (not a specific option)
+- [\[From.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.131.md) (`theFederation.131`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](theFederation.129.md) (`theFederation.129`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.129.md) (`theFederation.129`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](theFederation.129.md) (`theFederation.129`) <- **this event**
-- depth 1: [\[From.GetName\] Mediation](theFederation.131.md) (`theFederation.131`)
+- depth 0: [\[From.GetName\] - \[FromFrom.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.129.md) (`theFederation.129`) <- **this event**
+- depth 1: [\[From.GetName\] Mediation](https://www.stnewhorizons.org/ai/events/theFederation.131.md) (`theFederation.131`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

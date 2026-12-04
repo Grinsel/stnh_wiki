@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_mars_perimeter`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mars_perimeter](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mars_perimeter)
 
 ## Properties
@@ -39,13 +39,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Soldier](../jobs/soldier.md) (`soldier`): +100 (planet modifier)
+- [Soldier](https://www.stnewhorizons.org/ai/jobs/soldier.md) (`soldier`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +10, [Physics Research](../resources/physics_research.md) (`physics_research`) +10
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +10, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +10
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `HusnockAscendency`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=HusnockAscendency](https://www.stnewhorizons.org/empires.html?tab=empires&select=HusnockAscendency)
 
 ## Overview
@@ -26,8 +26,8 @@ From their homeworld of Hus, the Husnock conducted several blitz attacks on near
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Martial Empire](../governments/gov_martial_empire.md) (`gov_martial_empire`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) (`gov_martial_empire`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Ship Prefix:** HAS
 - **Culture:** `husnock_01`
@@ -43,8 +43,8 @@ From their homeworld of Hus, the Husnock conducted several blitz attacks on near
 
 ## Civics
 
-- [Feudal Society](../civics/civic_feudal_realm.md) (`civic_feudal_realm`)
-- [Barbaric Society](../civics/civic_barbaric_society.md) (`civic_barbaric_society`)
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) (`civic_feudal_realm`)
+- [Barbaric Society](https://www.stnewhorizons.org/ai/civics/civic_barbaric_society.md) (`civic_barbaric_society`)
 
 ## Species
 
@@ -68,10 +68,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Rapid Breeders](../traits/trait_rapid_breeders.md) (`trait_rapid_breeders`)
-- [Quick Learners](../traits/trait_quick_learners.md) (`trait_quick_learners`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Rapid Breeders](https://www.stnewhorizons.org/ai/traits/trait_rapid_breeders.md) (`trait_rapid_breeders`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Hassu
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Imperator`
 
 ## Galaxy maps
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

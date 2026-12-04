@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_crisis.101`
-- **Listed in:** [Events > STH_undine_crisis](groups/sth-undine-crisis.md)
+- **Listed in:** [Events > STH_undine_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-undine-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.101](https://www.stnewhorizons.org/events.html?namespace=STH_undine_crisis&selectedEvent=STH_undine_crisis.101)
 
 ## Properties
@@ -29,7 +29,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country type is **Sth Undine**
   - Remember this as target *"undine"*
-  - Trigger event [STH_fix.29](STH_fix.29.md) after 10 days
+  - Trigger event [STH_fix.29](https://www.stnewhorizons.org/ai/events/STH_fix.29.md) after 10 days
   - Add Research Option: Undine Planet Killer
   - Add Research Option: Planet Ravager
   - Apply modifier **"Undine Biological Superiority"** for -1 days
@@ -99,11 +99,11 @@ The option is only shown if:
     - **Pick a random country:**
       - **Where:**
         - Country flag *"undine_vanguard"* is set
-      - Trigger event [STH_undine_crisis.102](STH_undine_crisis.102.md) after 30 days (random delay up to 5 days)
+      - Trigger event [STH_undine_crisis.102](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.md) after 30 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [`STH_undine_crisis.102`](STH_undine_crisis.102.md)
+- [`STH_undine_crisis.102`](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.md)
 
 ## Option 4 of 4: End transmission.
 
@@ -136,23 +136,23 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`) - via option 1 "Interesting."
+- [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`) - via option 1 "Interesting."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_fix.29`](STH_fix.29.md) - from the event's own effects (not a specific option)
-- [`STH_undine_crisis.102`](STH_undine_crisis.102.md) - from option 3
+- [`STH_fix.29`](https://www.stnewhorizons.org/ai/events/STH_fix.29.md) - from the event's own effects (not a specific option)
+- [`STH_undine_crisis.102`](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.102.md) - from option 3
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`)
-- depth 1: [Incoming Transmission](STH_undine_crisis.101.md) (`STH_undine_crisis.101`) <- **this event**
+- depth 0: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.md) (`STH_undine_crisis.101`) <- **this event**
 
 ## Flags set by this event
 
@@ -160,4 +160,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.55`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.55](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.55)
 
 ## Properties
@@ -49,33 +49,33 @@ Button text key: `STH_espionage_mechanic.55.a`
 
 - **Randomly choose one of:**
   - **10:**
-    - Trigger event [STH_espionage_mechanic.57](STH_espionage_mechanic.57.md) after 2 days
+    - Trigger event [STH_espionage_mechanic.57](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.57.md) after 2 days
   - **30:**
-    - Trigger event [STH_espionage_mechanic.58](STH_espionage_mechanic.58.md) after 2 days
+    - Trigger event [STH_espionage_mechanic.58](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.58.md) after 2 days
   - **30:**
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.57.md) (`STH_espionage_mechanic.57`)
-- [Intelligence Oversight Committee](STH_espionage_mechanic.58.md) (`STH_espionage_mechanic.58`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.57.md) (`STH_espionage_mechanic.57`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.58.md) (`STH_espionage_mechanic.58`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.57.md) (`STH_espionage_mechanic.57`) - from option 1
-- [Intelligence Oversight Committee](STH_espionage_mechanic.58.md) (`STH_espionage_mechanic.58`) - from option 1
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.57.md) (`STH_espionage_mechanic.57`) - from option 1
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.58.md) (`STH_espionage_mechanic.58`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_espionage_mechanic.55.md) (`STH_espionage_mechanic.55`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.55.md) (`STH_espionage_mechanic.55`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Intelligence Oversight Committee](STH_espionage_mechanic.55.md) (`STH_espionage_mechanic.55`) <- **this event**
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.57.md) (`STH_espionage_mechanic.57`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.58.md) (`STH_espionage_mechanic.58`)
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.55.md) (`STH_espionage_mechanic.55`) <- **this event**
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.57.md) (`STH_espionage_mechanic.57`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.58.md) (`STH_espionage_mechanic.58`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

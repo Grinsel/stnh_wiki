@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_power_plant_4`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_power_plant_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_power_plant_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Power Plant This complex utilises advanced algorithms to manage and control ener
 
 All of these technologies must be researched before the building becomes available:
 
-- [Industrial Scale Antimatter Production](../tech/tech_physics_industrial_108.md) (`tech_physics_industrial_108`)
+- [Industrial Scale Antimatter Production](https://www.stnewhorizons.org/ai/tech/tech_physics_industrial_108.md) (`tech_physics_industrial_108`)
 
 ## Upgraded from
 
-- [Planetary Power Grid](building_power_plant_3.md) (`building_power_plant_3`)
+- [Planetary Power Grid](https://www.stnewhorizons.org/ai/buildings/building_power_plant_3.md) (`building_power_plant_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Fusion Reactors](building_power_plant_1.md) (`building_power_plant_1`)
-2. [Power Hub](building_power_plant_2.md) (`building_power_plant_2`)
-3. [Planetary Power Grid](building_power_plant_3.md) (`building_power_plant_3`)
-4. [Central Energy Complex](building_power_plant_4.md) (`building_power_plant_4`) (this building)
+1. [Fusion Reactors](https://www.stnewhorizons.org/ai/buildings/building_power_plant_1.md) (`building_power_plant_1`)
+2. [Power Hub](https://www.stnewhorizons.org/ai/buildings/building_power_plant_2.md) (`building_power_plant_2`)
+3. [Planetary Power Grid](https://www.stnewhorizons.org/ai/buildings/building_power_plant_3.md) (`building_power_plant_3`)
+4. [Central Energy Complex](https://www.stnewhorizons.org/ai/buildings/building_power_plant_4.md) (`building_power_plant_4`) (this building)
 
 ## Resources
 
@@ -55,7 +55,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) -3
+- **Upkeep:** [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) -3
 
 ## Modifiers
 
@@ -77,4 +77,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

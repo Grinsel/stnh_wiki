@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_20906`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_20906](https://www.stnewhorizons.org/tech.html?focus=tech_physics_20906)
 
 ## Properties
@@ -26,13 +26,13 @@ The EPS relays and conduits are infused with plasma from the warp core, allowing
 
 All of these must be researched first:
 
-- [Modulated Cutting Beam](tech_physics_particles_707.md) (`tech_physics_particles_707`)
+- [Modulated Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_707.md) (`tech_physics_particles_707`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Harmonic Resonance Cutting Beam](tech_physics_particles_709.md) (`tech_physics_particles_709`)
+- [Harmonic Resonance Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_709.md) (`tech_physics_particles_709`)
 
 ## Effects (3)
 
@@ -40,9 +40,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.06 Ship Weapons Damage (`ship_weapon_damage` = `0.06`; via component [EPS Matrix](../components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`))
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [EPS Matrix](../components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [EPS Matrix](../components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`))
+- +0.06 Ship Weapons Damage (`ship_weapon_damage` = `0.06`; via component [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`))
 
 ## Unlocks
 
@@ -54,7 +54,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [EPS Matrix](../components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`)
+- [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_borg_eps_4.md) (`utility_medium_borg_eps_4`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

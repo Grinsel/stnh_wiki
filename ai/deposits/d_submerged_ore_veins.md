@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_submerged_ore_veins`
-- **Listed in:** [Deposits > deposit_cat_minerals](groups/deposit-cat-minerals.md)
+- **Listed in:** [Deposits > deposit_cat_minerals](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-minerals.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_submerged_ore_veins](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_submerged_ore_veins)
 
 ## Info
@@ -36,4 +36,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

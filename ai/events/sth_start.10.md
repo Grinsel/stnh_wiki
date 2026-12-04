@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.10`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10)
 
 ## Properties
@@ -338,7 +338,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Policy: Slavery
         - Option: Allowed
         - Cooldown: **yes**
-      - Trigger event [STH_kazon_mechanics.10](STH_kazon_mechanics.10.md) after 3 days
+      - Trigger event [STH_kazon_mechanics.10](https://www.stnewhorizons.org/ai/events/STH_kazon_mechanics.10.md) after 3 days
     - **Target "kazon sects":**
       - Establish Communications No Message: Event Target:Trabe Alliance
       - Apply opinion modifier *"opinion_world_occupied"* towards Target "trabe alliance"
@@ -399,16 +399,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [`STH_kazon_mechanics.10`](STH_kazon_mechanics.10.md) - from the event's own effects (not a specific option)
+- [`STH_kazon_mechanics.10`](https://www.stnewhorizons.org/ai/events/STH_kazon_mechanics.10.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_start.10`](sth_start.10.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_start.10`](https://www.stnewhorizons.org/ai/events/sth_start.10.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_start.10`](sth_start.10.md) <- **this event**
-- depth 1: [`STH_kazon_mechanics.10`](STH_kazon_mechanics.10.md)
+- depth 0: [`sth_start.10`](https://www.stnewhorizons.org/ai/events/sth_start.10.md) <- **this event**
+- depth 1: [`STH_kazon_mechanics.10`](https://www.stnewhorizons.org/ai/events/STH_kazon_mechanics.10.md)
 
 ## Flags set by this event
 
@@ -416,4 +416,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

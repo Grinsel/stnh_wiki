@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.15`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.15](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.15)
 
 ## Properties
@@ -42,7 +42,7 @@ Button text key: `STH_war.15.a`
 - Remove country flag *"sth_war_crashed_ship_ongoing"*
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_war.999](STH_war.999.md)
+    - Trigger event [STH_war.999](https://www.stnewhorizons.org/ai/events/STH_war.999.md)
 - **Pick a random owned ship:**
   - **Where:**
     - Ship flag *"sth_war_ship_rescued_crew"* is set
@@ -54,32 +54,32 @@ Button text key: `STH_war.15.a`
 
 ### Triggers events
 
-- [`STH_war.999`](STH_war.999.md)
+- [`STH_war.999`](https://www.stnewhorizons.org/ai/events/STH_war.999.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_war.14`](STH_war.14.md) - via its own effects (not a specific option)
+- [`STH_war.14`](https://www.stnewhorizons.org/ai/events/STH_war.14.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_war.999`](STH_war.999.md) - from option 1
+- [`STH_war.999`](https://www.stnewhorizons.org/ai/events/STH_war.999.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 5.
+Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
-- depth 1: [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
-- depth 2: [Bajor belongs to us](STH_occupation_situation.7.md) (`STH_occupation_situation.7`)
-- depth 3: [`STH_war.9971`](STH_war.9971.md)
-- depth 4: [`STH_war.999`](STH_war.999.md)
-- depth 5: [Safe Return of Our Missing Crew](STH_war.15.md) (`STH_war.15`) <- **this event**
+- depth 0: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
+- depth 1: [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- depth 2: [Bajor belongs to us](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.md) (`STH_occupation_situation.7`)
+- depth 3: [`STH_war.9971`](https://www.stnewhorizons.org/ai/events/STH_war.9971.md)
+- depth 4: [`STH_war.999`](https://www.stnewhorizons.org/ai/events/STH_war.999.md)
+- depth 5: [Safe Return of Our Missing Crew](https://www.stnewhorizons.org/ai/events/STH_war.15.md) (`STH_war.15`) <- **this event**
 
 ## Flags set by this event
 
@@ -87,4 +87,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

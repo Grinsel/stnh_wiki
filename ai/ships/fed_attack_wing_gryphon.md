@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `fed_attack_wing_gryphon`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_attack_wing_gryphon](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_attack_wing_gryphon)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [SC-Type Fighter](../tech/tech_engineering_13554.md) (`tech_engineering_13554`)
+- [SC-Type Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_13554.md) (`tech_engineering_13554`)
 
 ## Resources
 
@@ -65,4 +65,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

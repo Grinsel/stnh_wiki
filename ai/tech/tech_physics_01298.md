@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01298`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01298](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01298)
 
 ## Properties
@@ -26,7 +26,7 @@ By sheathing the filament spinners in an antimatter web, a superluminal web can 
 
 All of these must be researched first:
 
-- [Enhanced Filament Spinner](tech_physics_field_manipulation_241.md) (`tech_physics_field_manipulation_241`)
+- [Enhanced Filament Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_241.md) (`tech_physics_field_manipulation_241`)
 
 ## Leads to
 
@@ -39,13 +39,13 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -35% Sublight Speed (`ship_speed_mult` = `-0.35`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Tholian Superluminal Web Spinner](../components/required_aura_destroyer_web_4.md) (`required_aura_destroyer_web_4`)
-  - [Tholian Superluminal Web Spinner](../components/required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
-  - [Tholian Superluminal Web Spinner](../components/required_aura_battleship_web_4.md) (`required_aura_battleship_web_4`)
+  - [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_web_4.md) (`required_aura_destroyer_web_4`)
+  - [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
+  - [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_battleship_web_4.md) (`required_aura_battleship_web_4`)
 - -25% Combat Disengagement Chance (`ship_disengage_chance_mult` = `-0.25`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Tholian Superluminal Web Spinner](../components/required_aura_destroyer_web_4.md) (`required_aura_destroyer_web_4`)
-  - [Tholian Superluminal Web Spinner](../components/required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
-  - [Tholian Superluminal Web Spinner](../components/required_aura_battleship_web_4.md) (`required_aura_battleship_web_4`)
+  - [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_web_4.md) (`required_aura_destroyer_web_4`)
+  - [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
+  - [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_battleship_web_4.md) (`required_aura_battleship_web_4`)
 
 ## Unlocks
 
@@ -59,10 +59,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Tholian Superluminal Web Spinner](../components/required_aura_battleship_web_4.md) (`required_aura_battleship_web_4`)
-- [Tholian Superluminal Web Spinner](../components/required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
-- [Tholian Superluminal Web Spinner](../components/required_aura_destroyer_web_4.md) (`required_aura_destroyer_web_4`)
+- [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_battleship_web_4.md) (`required_aura_battleship_web_4`)
+- [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_web_4.md) (`required_aura_cruiser_web_4`)
+- [Tholian Superluminal Web Spinner](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_web_4.md) (`required_aura_destroyer_web_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

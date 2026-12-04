@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `leader_enhancement`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=leader_enhancement](https://www.stnewhorizons.org/governments.html?tab=policies&select=leader_enhancement)
 
 ## Properties
@@ -98,8 +98,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Selected Lineages](../tech/tech_selected_lineages.md) (`tech_selected_lineages`) - in: potential
+- [Selected Lineages](https://www.stnewhorizons.org/ai/tech/tech_selected_lineages.md) (`tech_selected_lineages`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_tactical_generic_cloak_3`
-- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](groups/utility.small.component-set-required-tactical.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_generic_cloak_3](https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_generic_cloak_3)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Temporal Energy Cloak](../tech/tech_physics_field_manipulation_184.md) (`tech_physics_field_manipulation_184`)
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_184.md) (`tech_physics_field_manipulation_184`)
 
 ## Resources
 
@@ -58,7 +58,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Displacement Cloak](required_tactical_generic_cloak_2.md) (`required_tactical_generic_cloak_2`), [`required_tactical_basic_generic_cloak_2`](required_tactical_basic_generic_cloak_2.md)
+- **Upgraded from:** [Displacement Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_generic_cloak_2.md) (`required_tactical_generic_cloak_2`), [`required_tactical_basic_generic_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_generic_cloak_2.md)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

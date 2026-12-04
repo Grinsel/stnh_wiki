@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_anti`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_anti](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_anti)
 
 ## Properties
@@ -26,7 +26,7 @@ Our weapon technology has served us well. The development of new forms of firing
 
 All of these must be researched first:
 
-- [Antiproton Pylon](tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
+- [Antiproton Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.520`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.520](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.520)
 
 ## Properties
@@ -106,11 +106,11 @@ Button text key: `sth_understood`
 - Sth Advanced Shipyard Finish Construction: **yes**
 - Remove country flag *"naval_shipyards_diplomacy_engaged"*
 - Set country flag *"disco_complete"*
-- Trigger event [STH_hero_age.18](STH_hero_age.18.md) after 21000 days (random delay up to 100 days)
+- Trigger event [STH_hero_age.18](https://www.stnewhorizons.org/ai/events/STH_hero_age.18.md) after 21000 days (random delay up to 100 days)
 
 ### Triggers events
 
-- [`STH_hero_age.18`](STH_hero_age.18.md)
+- [`STH_hero_age.18`](https://www.stnewhorizons.org/ai/events/STH_hero_age.18.md)
 
 ### Flags set
 
@@ -120,27 +120,27 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`) - via option 3 "USS Discovery NCC-1031."
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`) - via option 3 "USS Discovery NCC-1031."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_hero_age.18`](STH_hero_age.18.md) - from option 1
+- [`STH_hero_age.18`](https://www.stnewhorizons.org/ai/events/STH_hero_age.18.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [A new ship has been commissioned](STH_shipyards.520.md) (`STH_shipyards.520`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [A new ship has been commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.520.md) (`STH_shipyards.520`) <- **this event**
 
 ## Flags set by this event
 
@@ -148,4 +148,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

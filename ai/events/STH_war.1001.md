@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.1001`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.1001](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.1001)
 
 ## Properties
@@ -23,33 +23,33 @@ Executed as soon as the event fires, before the player picks an option:
   - Country flag *"sth_war_system_ongoing"* is set
 - **Then do:**
   - *Log: "STH_war.1001 - war system ongoing"*
-  - Trigger event [STH_war.0](STH_war.0.md) after 5 days
+  - Trigger event [STH_war.0](https://www.stnewhorizons.org/ai/events/STH_war.0.md) after 5 days
 - **Otherwise:**
-  - Trigger event [STH_war.99](STH_war.99.md) after 1 days
+  - Trigger event [STH_war.99](https://www.stnewhorizons.org/ai/events/STH_war.99.md) after 1 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_war.0`](STH_war.0.md) - via its own effects (not a specific option)
+- [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_war.0`](STH_war.0.md) - from the event's own effects (not a specific option)
-- [System targeted for hostile takeover](STH_war.99.md) (`STH_war.99`) - from the event's own effects (not a specific option)
+- [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md) - from the event's own effects (not a specific option)
+- [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.99.md) (`STH_war.99`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`)
-- depth 1: [`STH_war.0`](STH_war.0.md)
-- depth 2: [`STH_war.1001`](STH_war.1001.md) <- **this event**
+- depth 0: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`)
+- depth 1: [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md)
+- depth 2: [`STH_war.1001`](https://www.stnewhorizons.org/ai/events/STH_war.1001.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

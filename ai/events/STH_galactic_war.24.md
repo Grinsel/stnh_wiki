@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.24`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.24](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.24)
 
 ## Properties
@@ -34,26 +34,26 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](STH_galactic_war.22.md) (`STH_galactic_war.22`) - via its own effects (not a specific option)
+- [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](https://www.stnewhorizons.org/ai/events/STH_galactic_war.22.md) (`STH_galactic_war.22`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](STH_galactic_war.10.md); this event is at depth 10.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_galactic_war.10`](STH_galactic_war.10.md)
-- depth 1: [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`)
-- depth 2: [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`)
-- depth 3: [`STH_galactic_war.13`](STH_galactic_war.13.md)
-- depth 4: [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](STH_galactic_war.14.md) (`STH_galactic_war.14`)
-- depth 5: [Embassy Bombing](STH_galactic_war.17.md) (`STH_galactic_war.17`)
-- depth 6: [Federation-Cardassian Border Tension](STH_galactic_war.18.md) (`STH_galactic_war.18`)
-- depth 7: [Incoming Transmission from Cardassia Prime](STH_galactic_war.19.md) (`STH_galactic_war.19`)
-- depth 8: [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](STH_galactic_war.20.md) (`STH_galactic_war.20`)
-- depth 9: [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](STH_galactic_war.22.md) (`STH_galactic_war.22`)
-- depth 10: [Tension rises between the UFP and Cardassia Prime](STH_galactic_war.24.md) (`STH_galactic_war.24`) <- **this event**
+- depth 0: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md)
+- depth 1: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`)
+- depth 2: [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`)
+- depth 3: [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
+- depth 4: [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.md) (`STH_galactic_war.14`)
+- depth 5: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.md) (`STH_galactic_war.17`)
+- depth 6: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.18.md) (`STH_galactic_war.18`)
+- depth 7: [Incoming Transmission from Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_galactic_war.19.md) (`STH_galactic_war.19`)
+- depth 8: [Healthcare Emergency declared on \[border_war_plague_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_galactic_war.20.md) (`STH_galactic_war.20`)
+- depth 9: [\[cardassia_ufp_border_ship_violation.GetName\] destroyed whilst on humanitarian mission](https://www.stnewhorizons.org/ai/events/STH_galactic_war.22.md) (`STH_galactic_war.22`)
+- depth 10: [Tension rises between the UFP and Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_galactic_war.24.md) (`STH_galactic_war.24`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

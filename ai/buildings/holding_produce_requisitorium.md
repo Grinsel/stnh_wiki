@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_produce_requisitorium`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_produce_requisitorium](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_produce_requisitorium)
 
 ## Properties
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2, [Brizeen Nitrate](../resources/sr_brizeen.md) (`sr_brizeen`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2, [Brizeen Nitrate](https://www.stnewhorizons.org/ai/resources/sr_brizeen.md) (`sr_brizeen`) -1
 
 ## Modifiers
 
@@ -72,4 +72,4 @@ Tooltip texts attached to the conditions above (shown in game when a condition a
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

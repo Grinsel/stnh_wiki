@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_sensors_3`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_sensors_3](https://www.stnewhorizons.org/tech.html?focus=tech_sensors_3)
 
 ## Properties
@@ -26,15 +26,15 @@ Advanced sensors that rely on rotating tachyon beams to detect ship movements ev
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Subspace Differential Calculations](tech_physics_11096.md) (`tech_physics_11096`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Subspace Differential Calculations](https://www.stnewhorizons.org/ai/tech/tech_physics_11096.md) (`tech_physics_11096`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Gigaquad Data Crystal](tech_physics_20035.md) (`tech_physics_20035`)
-- [Trans-Spectral Sensor Array](tech_physics_trans-spectral_42.md) (`tech_physics_trans-spectral_42`)
+- [Gigaquad Data Crystal](https://www.stnewhorizons.org/ai/tech/tech_physics_20035.md) (`tech_physics_20035`)
+- [Trans-Spectral Sensor Array](https://www.stnewhorizons.org/ai/tech/tech_physics_trans-spectral_42.md) (`tech_physics_trans-spectral_42`)
 
 ## Effects
 
@@ -54,11 +54,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Light Inverse Tachyon Sensors](../components/required_sensor_mobile_station_3.md) (`required_sensor_mobile_station_3`)
-- [Inverse Tachyon Sensor Array](../components/required_sensor_science_3.md) (`required_sensor_science_3`)
-- [Fixed-Mount Inverse Tachyon Sensors](../components/required_sensor_starbase_3.md) (`required_sensor_starbase_3`)
-- [Fixed-Mount Inverse Tachyon Sensors](../components/required_sensor_station_3.md) (`required_sensor_station_3`)
+- [Light Inverse Tachyon Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_mobile_station_3.md) (`required_sensor_mobile_station_3`)
+- [Inverse Tachyon Sensor Array](https://www.stnewhorizons.org/ai/components/required_sensor_science_3.md) (`required_sensor_science_3`)
+- [Fixed-Mount Inverse Tachyon Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_starbase_3.md) (`required_sensor_starbase_3`)
+- [Fixed-Mount Inverse Tachyon Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_station_3.md) (`required_sensor_station_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

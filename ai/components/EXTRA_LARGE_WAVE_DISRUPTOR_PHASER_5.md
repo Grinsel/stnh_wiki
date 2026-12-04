@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_5)
 
 ## Properties
@@ -37,7 +37,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Spiral Cresting-Wave Disruptor](../tech/tech_physics_particles_423.md) (`tech_physics_particles_423`)
+- [Spiral Cresting-Wave Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_423.md) (`tech_physics_particles_423`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Cresting-Wave Disruptor VI](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6`)
-- **Upgraded from:** [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4`](EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4.md)
+- **Upgrades to:** [Very Heavy Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_6`)
+- **Upgraded from:** [`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_4.md)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

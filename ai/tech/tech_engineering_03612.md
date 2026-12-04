@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03612`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03612](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03612)
 
 ## Properties
@@ -26,14 +26,14 @@ With the advent of new vessels from other races, we require a vessel filled with
 
 All of these must be researched first:
 
-- [The Negh'Var Project](tech_engineering_03611.md) (`tech_engineering_03611`)
-- [The Ship of the Dead](tech_engineering_22422.md) (`tech_engineering_22422`)
+- [The Negh'Var Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03611.md) (`tech_engineering_03611`)
+- [The Ship of the Dead](https://www.stnewhorizons.org/ai/tech/tech_engineering_22422.md) (`tech_engineering_22422`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Warship Prototype](tech_engineering_03613.md) (`tech_engineering_03613`)
+- [Advanced Warship Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03613.md) (`tech_engineering_03613`)
 
 ## Effects
 
@@ -54,7 +54,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Flagship](../ships/kdf_flagship_jehjhong.md) (`kdf_flagship_jehjhong`)
+- [Flagship](https://www.stnewhorizons.org/ai/ships/kdf_flagship_jehjhong.md) (`kdf_flagship_jehjhong`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

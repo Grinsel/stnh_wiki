@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.10001`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10001](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10001)
 
 ## Properties
@@ -27,16 +27,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`sth_start.10000`](sth_start.10000.md) - via its own effects (not a specific option)
+- [`sth_start.10000`](https://www.stnewhorizons.org/ai/events/sth_start.10000.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_start.10000`](sth_start.10000.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_start.10000`](https://www.stnewhorizons.org/ai/events/sth_start.10000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_start.10000`](sth_start.10000.md)
-- depth 1: [`sth_start.10001`](sth_start.10001.md) <- **this event**
+- depth 0: [`sth_start.10000`](https://www.stnewhorizons.org/ai/events/sth_start.10000.md)
+- depth 1: [`sth_start.10001`](https://www.stnewhorizons.org/ai/events/sth_start.10001.md) <- **this event**
 
 ## Flags set by this event
 
@@ -44,4 +44,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

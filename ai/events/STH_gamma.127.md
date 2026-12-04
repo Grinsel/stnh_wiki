@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.127`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.127](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.127)
 
 ## Properties
@@ -97,23 +97,23 @@ The option can only be picked if:
 
 Events that fire this event:
 
-- [Incoming Transmission from the Dominion](STH_gamma.126.md) (`STH_gamma.126`) - via option 1 "We stand by our actions.", option 2 "We apologise for our actions.", option 3 "It wasn't us!"
+- [Incoming Transmission from the Dominion](https://www.stnewhorizons.org/ai/events/STH_gamma.126.md) (`STH_gamma.126`) - via option 1 "We stand by our actions.", option 2 "We apologise for our actions.", option 3 "It wasn't us!"
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 7.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`)
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 2: [Gamma Quadrant... Intresting Planet on sensors](STH_gamma.110.md) (`STH_gamma.110`)
-- depth 3: [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
-- depth 4: [Unable to find a cure for the Quickening](STH_gamma.124.md) (`STH_gamma.124`)
-- depth 5: [Interference detected on Teplan](STH_gamma.125.md) (`STH_gamma.125`)
-- depth 6: [Incoming Transmission from the Dominion](STH_gamma.126.md) (`STH_gamma.126`)
-- depth 7: [Response to our message](STH_gamma.127.md) (`STH_gamma.127`) <- **this event**
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`)
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 2: [Gamma Quadrant... Intresting Planet on sensors](https://www.stnewhorizons.org/ai/events/STH_gamma.110.md) (`STH_gamma.110`)
+- depth 3: [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
+- depth 4: [Unable to find a cure for the Quickening](https://www.stnewhorizons.org/ai/events/STH_gamma.124.md) (`STH_gamma.124`)
+- depth 5: [Interference detected on Teplan](https://www.stnewhorizons.org/ai/events/STH_gamma.125.md) (`STH_gamma.125`)
+- depth 6: [Incoming Transmission from the Dominion](https://www.stnewhorizons.org/ai/events/STH_gamma.126.md) (`STH_gamma.126`)
+- depth 7: [Response to our message](https://www.stnewhorizons.org/ai/events/STH_gamma.127.md) (`STH_gamma.127`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

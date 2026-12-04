@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_small_hard_4`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_hard_4](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_hard_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Fast Modulating Force Fields](../tech/tech_physics_field_manipulation_192.md) (`tech_physics_field_manipulation_192`)
+- [Fast Modulating Force Fields](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_192.md) (`tech_physics_field_manipulation_192`)
 
 ## Resources
 
@@ -52,9 +52,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Spatial Shield Refractor](utility_small_hard_5.md) (`utility_small_hard_5`)
-- **Upgraded from:** [Enhanced Hardened Shields](utility_small_hard_3.md) (`utility_small_hard_3`)
+- **Upgrades to:** [Spatial Shield Refractor](https://www.stnewhorizons.org/ai/components/utility_small_hard_5.md) (`utility_small_hard_5`)
+- **Upgraded from:** [Enhanced Hardened Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_3.md) (`utility_small_hard_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

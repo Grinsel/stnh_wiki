@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_BEAM_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BEAM_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BEAM_ANTI_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Anti-Photon Beam III: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Antiphoton Array](../tech/tech_physics_anti-photon_289.md) (`tech_physics_anti-photon_289`)
+- [Antiphoton Array](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-photon_289.md) (`tech_physics_anti-photon_289`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Anti-Photon Beam IV](SMALL_BEAM_ANTI_4.md) (`SMALL_BEAM_ANTI_4`)
-- **Upgraded from:** [Light Anti-Photon Beam II](SMALL_BEAM_ANTI_2.md) (`SMALL_BEAM_ANTI_2`)
+- **Upgrades to:** [Light Anti-Photon Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_BEAM_ANTI_4.md) (`SMALL_BEAM_ANTI_4`)
+- **Upgraded from:** [Light Anti-Photon Beam II](https://www.stnewhorizons.org/ai/components/SMALL_BEAM_ANTI_2.md) (`SMALL_BEAM_ANTI_2`)
 
 ## Same component set (2)
 
 Other components in set `BEAM_ANTI_3`:
 
-- [Heavy Anti-Photon Beam III](LARGE_BEAM_ANTI_3.md) (`LARGE_BEAM_ANTI_3`) - Large
-- [Medium Anti-Photon Beam III](MEDIUM_BEAM_ANTI_3.md) (`MEDIUM_BEAM_ANTI_3`) - Medium
+- [Heavy Anti-Photon Beam III](https://www.stnewhorizons.org/ai/components/LARGE_BEAM_ANTI_3.md) (`LARGE_BEAM_ANTI_3`) - Large
+- [Medium Anti-Photon Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BEAM_ANTI_3.md) (`MEDIUM_BEAM_ANTI_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

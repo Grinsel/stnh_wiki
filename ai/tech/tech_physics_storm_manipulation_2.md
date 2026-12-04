@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_storm_manipulation_2`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_storm_manipulation_2](https://www.stnewhorizons.org/tech.html?focus=tech_physics_storm_manipulation_2)
 
 ## Properties
@@ -26,7 +26,7 @@ Utilizing advances in field manipulation and predictive technologies allow for g
 
 All of these must be researched first:
 
-- [Galactic Weather Control](tech_physics_storm_manipulation.md) (`tech_physics_storm_manipulation`)
+- [Galactic Weather Control](https://www.stnewhorizons.org/ai/tech/tech_physics_storm_manipulation.md) (`tech_physics_storm_manipulation`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

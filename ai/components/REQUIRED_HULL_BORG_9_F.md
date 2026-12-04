@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_BORG_9_F`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_9_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_9_F)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Victurium Shape Memory Alloy Hull](../tech/tech_engineering_14018.md) (`tech_engineering_14018`)
+- [Victurium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_14018.md) (`tech_engineering_14018`)
 
 ## Resources
 
@@ -55,7 +55,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Type-6 Tritanium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_8_F.md) (`REQUIRED_HULL_BORG_8_F`)
+- **Upgraded from:** [Type-6 Tritanium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_8_F.md) (`REQUIRED_HULL_BORG_8_F`)
 
 ## Same component set
 
@@ -63,4 +63,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

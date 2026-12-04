@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.24`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.24](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.24)
 
 ## Properties
@@ -33,11 +33,11 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_redemption.34](STH_redemption.34.md) after 1 days
+  - Trigger event [STH_redemption.34](https://www.stnewhorizons.org/ai/events/STH_redemption.34.md) after 1 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.35](STH_redemption.35.md) after 1 days
+  - Trigger event [STH_redemption.35](https://www.stnewhorizons.org/ai/events/STH_redemption.35.md) after 1 days
 
 ## Options (2)
 
@@ -58,7 +58,7 @@ The option can only be picked if:
 ### Effects
 
 - Gain Influence -150, Unity -50
-- Trigger event [STH_redemption.25](STH_redemption.25.md) after 1 days
+- Trigger event [STH_redemption.25](https://www.stnewhorizons.org/ai/events/STH_redemption.25.md) after 1 days
 - **Random Situation:**
   - **Where:**
     - Is Situation Type: Klingon Civil War.
@@ -70,7 +70,7 @@ The option can only be picked if:
 
 ### Triggers events
 
-- [Investigate the Bombing](STH_redemption.25.md) (`STH_redemption.25`)
+- [Investigate the Bombing](https://www.stnewhorizons.org/ai/events/STH_redemption.25.md) (`STH_redemption.25`)
 
 ## Option 2 of 2: Ignore the attack.
 
@@ -82,37 +82,37 @@ Button text key: `STH_redemption.24.b`
   - **Where:**
     - Fleet flag *"federation_redemption_1_fleet"* is set
   - Set Event Locked: **no**
-- Trigger event [STH_redemption.37](STH_redemption.37.md) after 2 days
+- Trigger event [STH_redemption.37](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) after 2 days
 
 ### Triggers events
 
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Klingon Succession Crisis](STH_redemption.22.md) (`STH_redemption.22`) - via option 2 "Do not fail us Sela."
+- [The Klingon Succession Crisis](https://www.stnewhorizons.org/ai/events/STH_redemption.22.md) (`STH_redemption.22`) - via option 2 "Do not fail us Sela."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Investigate the Bombing](STH_redemption.25.md) (`STH_redemption.25`) - from option 1
-- [Bomb Explodes](STH_redemption.34.md) (`STH_redemption.34`) - from the event's own effects (not a specific option)
-- [Bomb Explodes at UFP-Klingon Conference](STH_redemption.35.md) (`STH_redemption.35`) - from the event's own effects (not a specific option)
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`) - from option 2
+- [Investigate the Bombing](https://www.stnewhorizons.org/ai/events/STH_redemption.25.md) (`STH_redemption.25`) - from option 1
+- [Bomb Explodes](https://www.stnewhorizons.org/ai/events/STH_redemption.34.md) (`STH_redemption.34`) - from the event's own effects (not a specific option)
+- [Bomb Explodes at UFP-Klingon Conference](https://www.stnewhorizons.org/ai/events/STH_redemption.35.md) (`STH_redemption.35`) - from the event's own effects (not a specific option)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 2.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [Explosion Rocks the Chamber!](STH_redemption.24.md) (`STH_redemption.24`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [Explosion Rocks the Chamber!](https://www.stnewhorizons.org/ai/events/STH_redemption.24.md) (`STH_redemption.24`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3093`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3093](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3093)
 
 ## Properties
@@ -35,19 +35,19 @@ Button text key: `anomaly.3093.a`
 
 Events that fire this event:
 
-- [\[Root.GetSpeciesAdj\] Captives](anomaly.3092.md) (`anomaly.3092`) - via option 2 "We will not rescue you."
+- [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3092.md) (`anomaly.3092`) - via option 2 "We will not rescue you."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The Ransomeers: SOS](anomaly.3091.md) (`anomaly.3091`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [The Ransomeers: SOS](https://www.stnewhorizons.org/ai/events/anomaly.3091.md) (`anomaly.3091`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Ransomeers: SOS](anomaly.3091.md) (`anomaly.3091`)
-- depth 1: [\[Root.GetSpeciesAdj\] Captives](anomaly.3092.md) (`anomaly.3092`)
-- depth 2: [\[Root.GetSpeciesAdj\] Captives](anomaly.3093.md) (`anomaly.3093`) <- **this event**
-- depth 2: [\[Root.GetSpeciesAdj\] Captives](anomaly.3094.md) (`anomaly.3094`)
+- depth 0: [The Ransomeers: SOS](https://www.stnewhorizons.org/ai/events/anomaly.3091.md) (`anomaly.3091`)
+- depth 1: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3092.md) (`anomaly.3092`)
+- depth 2: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3093.md) (`anomaly.3093`) <- **this event**
+- depth 2: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3094.md) (`anomaly.3094`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

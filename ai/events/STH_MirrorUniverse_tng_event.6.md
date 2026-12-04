@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.6`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.6](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.6)
 
 ## Properties
@@ -109,11 +109,11 @@ Button text key: `STH_MirrorUniverse_tng_event.3.a`
       - +0 Angle
     - Assign leader: Target "sylviatilly"
 - Set country flag *"drydock_fed_advanced_cruiser_crossfield"*
-- Trigger event [STH_MirrorUniverse_tng_event.7](STH_MirrorUniverse_tng_event.7.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_MirrorUniverse_tng_event.7](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.md) after 10 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Lost Relic of the Empire](STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`)
+- [Lost Relic of the Empire](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`)
 
 ### Flags set
 
@@ -137,27 +137,27 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_MirrorUniverse_tng_event.2`](STH_MirrorUniverse_tng_event.2.md) - via its own effects (not a specific option)
+- [`STH_MirrorUniverse_tng_event.2`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.2.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Lost Relic of the Empire](STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`) - from option 1
+- [Lost Relic of the Empire](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.7.md) (`STH_MirrorUniverse_tng_event.7`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng_mu.11`](STH_tng_mu.11.md)
-- depth 4: [Mysterious Contact](STH_MirrorUniverse_tng_event.1.md) (`STH_MirrorUniverse_tng_event.1`)
-- depth 5: [`STH_MirrorUniverse_tng_event.2`](STH_MirrorUniverse_tng_event.2.md)
-- depth 6: [Captain Killy?](STH_MirrorUniverse_tng_event.6.md) (`STH_MirrorUniverse_tng_event.6`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng_mu.11`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.11.md)
+- depth 4: [Mysterious Contact](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.1.md) (`STH_MirrorUniverse_tng_event.1`)
+- depth 5: [`STH_MirrorUniverse_tng_event.2`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.2.md)
+- depth 6: [Captain Killy?](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.6.md) (`STH_MirrorUniverse_tng_event.6`) <- **this event**
 
 ## Flags set by this event
 
@@ -165,4 +165,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

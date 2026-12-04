@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1048`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1048](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1048)
 
 ## Properties
@@ -47,21 +47,21 @@ Button text key: `STH_federation_story.1048.a`
 
 Events that fire this event:
 
-- [Will there be peace](STH_federation_story.1047.md) (`STH_federation_story.1047`) - via option 2 "Reject the Accords."
+- [Will there be peace](https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.md) (`STH_federation_story.1047`) - via option 2 "Reject the Accords."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_federation_story.1058`](STH_federation_story.1058.md); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_federation_story.1058`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1058.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_story.1058`](STH_federation_story.1058.md)
-- depth 1: [General Chang defeated](STH_federation_story.1046.md) (`STH_federation_story.1046`)
-- depth 1: [Will there be peace](STH_federation_story.1047.md) (`STH_federation_story.1047`)
-- depth 2: [Klingon's Reject the Accords](STH_federation_story.1048.md) (`STH_federation_story.1048`) <- **this event**
-- depth 2: [Khitomer Accords Signed](STH_federation_story.1049.md) (`STH_federation_story.1049`)
-- depth 3: [Historic Agreement between Federation and Klingons](STH_federation_story.1050.md) (`STH_federation_story.1050`)
-- depth 2: [`STH_federation_story.1059`](STH_federation_story.1059.md)
+- depth 0: [`STH_federation_story.1058`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1058.md)
+- depth 1: [General Chang defeated](https://www.stnewhorizons.org/ai/events/STH_federation_story.1046.md) (`STH_federation_story.1046`)
+- depth 1: [Will there be peace](https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.md) (`STH_federation_story.1047`)
+- depth 2: [Klingon's Reject the Accords](https://www.stnewhorizons.org/ai/events/STH_federation_story.1048.md) (`STH_federation_story.1048`) <- **this event**
+- depth 2: [Khitomer Accords Signed](https://www.stnewhorizons.org/ai/events/STH_federation_story.1049.md) (`STH_federation_story.1049`)
+- depth 3: [Historic Agreement between Federation and Klingons](https://www.stnewhorizons.org/ai/events/STH_federation_story.1050.md) (`STH_federation_story.1050`)
+- depth 2: [`STH_federation_story.1059`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1059.md)
 
 ## Situation log event chains
 
@@ -72,8 +72,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_klingonTMPEra`
 - **Source file:** `STH_federation_event_chains.txt`
-- **Other events referring to it (7):** [A new beginning for the Empire](STH_federation_story.1001.md) (`STH_federation_story.1001`), [A Brave New World](STH_federation_story.1004.md) (`STH_federation_story.1004`), [Assassination attempt prevented](STH_federation_story.1025.md) (`STH_federation_story.1025`), [Klingons Attacked](STH_federation_story.1026.md) (`STH_federation_story.1026`), [Will there be peace](STH_federation_story.1047.md) (`STH_federation_story.1047`), [Khitomer Accords Signed](STH_federation_story.1049.md) (`STH_federation_story.1049`), [Federation refuse to help](STH_federation_story.1051.md) (`STH_federation_story.1051`)
+- **Other events referring to it (7):** [A new beginning for the Empire](https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.md) (`STH_federation_story.1001`), [A Brave New World](https://www.stnewhorizons.org/ai/events/STH_federation_story.1004.md) (`STH_federation_story.1004`), [Assassination attempt prevented](https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.md) (`STH_federation_story.1025`), [Klingons Attacked](https://www.stnewhorizons.org/ai/events/STH_federation_story.1026.md) (`STH_federation_story.1026`), [Will there be peace](https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.md) (`STH_federation_story.1047`), [Khitomer Accords Signed](https://www.stnewhorizons.org/ai/events/STH_federation_story.1049.md) (`STH_federation_story.1049`), [Federation refuse to help](https://www.stnewhorizons.org/ai/events/STH_federation_story.1051.md) (`STH_federation_story.1051`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

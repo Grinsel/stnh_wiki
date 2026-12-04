@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_story.1`
-- **Listed in:** [Events > STH_bajoran_story](groups/sth-bajoran-story.md)
+- **Listed in:** [Events > STH_bajoran_story](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&selectedEvent=STH_bajoran_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_story&selectedEvent=STH_bajoran_story.1)
 
 ## Properties
@@ -61,14 +61,14 @@ Button text key: `STH_bajoran_story.1.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_story.2](STH_bajoran_story.2.md) after 28 days (random delay up to 7 days)
+  - Trigger event [STH_bajoran_story.2](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.2.md) after 28 days (random delay up to 7 days)
 - **Begin event chain:**
   - Event Chain: Orb Of Prophecy Chain
   - **Target:** Root
 
 ### Triggers events
 
-- [The Orb of Prophecy](STH_bajoran_story.2.md) (`STH_bajoran_story.2`)
+- [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.2.md) (`STH_bajoran_story.2`)
 
 ## Option 2 of 2: Just the folly of an old Ranjen.
 
@@ -88,16 +88,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The Orb of Prophecy](STH_bajoran_story.2.md) (`STH_bajoran_story.2`) - from option 1
+- [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.2.md) (`STH_bajoran_story.2`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Orb of Prophecy](STH_bajoran_story.1.md) (`STH_bajoran_story.1`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1.md) (`STH_bajoran_story.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Orb of Prophecy](STH_bajoran_story.1.md) (`STH_bajoran_story.1`) <- **this event**
-- depth 1: [The Orb of Prophecy](STH_bajoran_story.2.md) (`STH_bajoran_story.2`)
+- depth 0: [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.1.md) (`STH_bajoran_story.1`) <- **this event**
+- depth 1: [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.2.md) (`STH_bajoran_story.2`)
 
 ## Situation log event chains
 
@@ -109,8 +109,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `orb_of_prophecy_clues` (goal 5)
 - **Picture:** `sth_GFX_evt_theOrbOfProphecy1`
 - **Source file:** `STH_bajoran_event_chains.txt`
-- **Other events referring to it (6):** [The Orb of Prophecy](STH_bajoran_story.3.md) (`STH_bajoran_story.3`), [The Orb of Prophecy](STH_bajoran_story.5.md) (`STH_bajoran_story.5`), [The Orb of Prophecy](STH_bajoran_story.7.md) (`STH_bajoran_story.7`), [The Orb of Prophecy](STH_bajoran_story.9.md) (`STH_bajoran_story.9`), [The Orb of Prophecy](STH_bajoran_story.11.md) (`STH_bajoran_story.11`), [The Orb of Prophecy](STH_bajoran_story.12.md) (`STH_bajoran_story.12`)
+- **Other events referring to it (6):** [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.3.md) (`STH_bajoran_story.3`), [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.5.md) (`STH_bajoran_story.5`), [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.7.md) (`STH_bajoran_story.7`), [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.9.md) (`STH_bajoran_story.9`), [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.11.md) (`STH_bajoran_story.11`), [The Orb of Prophecy](https://www.stnewhorizons.org/ai/events/STH_bajoran_story.12.md) (`STH_bajoran_story.12`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

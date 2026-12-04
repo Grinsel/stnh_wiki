@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_military_camp_borg_2`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_camp_borg_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_camp_borg_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Military Facility Large shield generators mixed with active sensors and forcefie
 
 All of these technologies must be researched before the building becomes available:
 
-- [Modular Cybernetic Limbs](../tech/tech_society_statecraft_1765.md) (`tech_society_statecraft_1765`)
+- [Modular Cybernetic Limbs](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_1765.md) (`tech_society_statecraft_1765`)
 
 ## Upgrades To
 
-- [System Defense Node](building_military_camp_borg_3.md) (`building_military_camp_borg_3`)
+- [System Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_3.md) (`building_military_camp_borg_3`)
 
 ## Upgraded from
 
-- [Local Defense Node](building_military_camp_borg_1.md) (`building_military_camp_borg_1`)
+- [Local Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_1.md) (`building_military_camp_borg_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Local Defense Node](building_military_camp_borg_1.md) (`building_military_camp_borg_1`)
-2. [Planetary Defense Node](building_military_camp_borg_2.md) (`building_military_camp_borg_2`) (this building)
-3. [System Defense Node](building_military_camp_borg_3.md) (`building_military_camp_borg_3`)
-4. [Sector Defense Node](building_military_camp_borg_4.md) (`building_military_camp_borg_4`)
+1. [Local Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_1.md) (`building_military_camp_borg_1`)
+2. [Planetary Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_2.md) (`building_military_camp_borg_2`) (this building)
+3. [System Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_3.md) (`building_military_camp_borg_3`)
+4. [Sector Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_4.md) (`building_military_camp_borg_4`)
 
 ## Resources
 
@@ -61,14 +61,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Warrior Drone](../jobs/warrior_drone.md) (`warrior_drone`): +300 (planet modifier)
+- [Warrior Drone](https://www.stnewhorizons.org/ai/jobs/warrior_drone.md) (`warrior_drone`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 
 ## Modifiers
 
@@ -88,4 +88,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

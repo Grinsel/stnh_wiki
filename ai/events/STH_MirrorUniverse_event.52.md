@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.52`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.52](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.52)
 
 ## Properties
@@ -36,7 +36,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Fleet flag *"flag_ship"* is set
 - **Then do:**
   - **The owner:**
-    - Trigger event [STH_MirrorUniverse_event.53](STH_MirrorUniverse_event.53.md)
+    - Trigger event [STH_MirrorUniverse_event.53](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.53.md)
 - **Otherwise:**
   - **The owner:**
     - Set country flag *"DefiantFlagshipHeroSuccess"*
@@ -45,16 +45,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [The Mirror Darkens](STH_MirrorUniverse_event.53.md) (`STH_MirrorUniverse_event.53`) - from the event's own effects (not a specific option)
+- [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.53.md) (`STH_MirrorUniverse_event.53`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Alliance Proposal](STH_MirrorUniverse_event.52.md) (`STH_MirrorUniverse_event.52`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.52.md) (`STH_MirrorUniverse_event.52`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Alliance Proposal](STH_MirrorUniverse_event.52.md) (`STH_MirrorUniverse_event.52`) <- **this event**
-- depth 1: [The Mirror Darkens](STH_MirrorUniverse_event.53.md) (`STH_MirrorUniverse_event.53`)
+- depth 0: [Alliance Proposal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.52.md) (`STH_MirrorUniverse_event.52`) <- **this event**
+- depth 1: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.53.md) (`STH_MirrorUniverse_event.53`)
 
 ## Flags set by this event
 
@@ -62,4 +62,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.405`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.405](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.405)
 
 ## Properties
@@ -66,27 +66,27 @@ Button text key: `STH_dominion_story.402.a`
   - **The leader:**
     - +120 Add Experience
   - Set Location: Event Target:Location Planet Bajor
-- Trigger event [STH_dominion_story.406](STH_dominion_story.406.md) after 2 days
+- Trigger event [STH_dominion_story.406](https://www.stnewhorizons.org/ai/events/STH_dominion_story.406.md) after 2 days
 
 ### Triggers events
 
-- [The Jem'Hadar](STH_dominion_story.406.md) (`STH_dominion_story.406`)
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.406.md) (`STH_dominion_story.406`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Jem'Hadar](STH_dominion_story.406.md) (`STH_dominion_story.406`) - from option 1
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.406.md) (`STH_dominion_story.406`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Jem'Hadar](STH_dominion_story.405.md) (`STH_dominion_story.405`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.405.md) (`STH_dominion_story.405`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Jem'Hadar](STH_dominion_story.405.md) (`STH_dominion_story.405`) <- **this event**
-- depth 1: [The Jem'Hadar](STH_dominion_story.406.md) (`STH_dominion_story.406`)
+- depth 0: [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.405.md) (`STH_dominion_story.405`) <- **this event**
+- depth 1: [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.406.md) (`STH_dominion_story.406`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

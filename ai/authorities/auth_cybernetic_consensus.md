@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_cybernetic_consensus`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_cybernetic_consensus](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_cybernetic_consensus)
 
 ## Properties
@@ -40,14 +40,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Ex-Drone Cooperative](../governments/gov_borg_cooperative.md) (`gov_borg_cooperative`) - in: requirements
+- [Ex-Drone Cooperative](https://www.stnewhorizons.org/ai/governments/gov_borg_cooperative.md) (`gov_borg_cooperative`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Bynar Domains](../empires/BynarDomains.md) (`BynarDomains`) - as authority
+- [Bynar Domains](https://www.stnewhorizons.org/ai/empires/BynarDomains.md) (`BynarDomains`) - as authority
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

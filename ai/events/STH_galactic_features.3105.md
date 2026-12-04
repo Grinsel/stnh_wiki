@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3105`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3105](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3105)
 
 ## Properties
@@ -122,18 +122,18 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Smuggler Ring Found](STH_galactic_features.3104.md) (`STH_galactic_features.3104`) - via option 1 "Tractor beam, lowest tractor factor!"
+- [Smuggler Ring Found](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3104.md) (`STH_galactic_features.3104`) - via option 1 "Tractor beam, lowest tractor factor!"
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Smuggler Ring Found](STH_galactic_features.3104.md) (`STH_galactic_features.3104`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Smuggler Ring Found](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3104.md) (`STH_galactic_features.3104`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Smuggler Ring Found](STH_galactic_features.3104.md) (`STH_galactic_features.3104`)
-- depth 1: [Smugglers Captured](STH_galactic_features.3105.md) (`STH_galactic_features.3105`) <- **this event**
-- depth 1: [Reinforcements arrive for the Smugglers](STH_galactic_features.3106.md) (`STH_galactic_features.3106`)
+- depth 0: [Smuggler Ring Found](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3104.md) (`STH_galactic_features.3104`)
+- depth 1: [Smugglers Captured](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3105.md) (`STH_galactic_features.3105`) <- **this event**
+- depth 1: [Reinforcements arrive for the Smugglers](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3106.md) (`STH_galactic_features.3106`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

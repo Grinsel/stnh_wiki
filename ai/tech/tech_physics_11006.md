@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11006`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11006](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11006)
 
 ## Properties
@@ -26,15 +26,15 @@ Initial forays into utilising transporter technology for more complex goods have
 
 All of these must be researched first:
 
-- [Relativistic Mechanics](tech_physics_11001.md) (`tech_physics_11001`)
+- [Relativistic Mechanics](https://www.stnewhorizons.org/ai/tech/tech_physics_11001.md) (`tech_physics_11001`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Early Holographic Communication](tech_physics_11018.md) (`tech_physics_11018`)
-- [Guild of Entertainment Directors](tech_society_02420.md) (`tech_society_02420`)
-- [Sub-Quantum Teleportation](tech_physics_01038.md) (`tech_physics_01038`)
+- [Early Holographic Communication](https://www.stnewhorizons.org/ai/tech/tech_physics_11018.md) (`tech_physics_11018`)
+- [Guild of Entertainment Directors](https://www.stnewhorizons.org/ai/tech/tech_society_02420.md) (`tech_society_02420`)
+- [Sub-Quantum Teleportation](https://www.stnewhorizons.org/ai/tech/tech_physics_01038.md) (`tech_physics_01038`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

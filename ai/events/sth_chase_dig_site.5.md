@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_chase_dig_site.5`
-- **Listed in:** [Events > STH_site_iconia_probe](groups/sth-site-iconia-probe.md)
+- **Listed in:** [Events > STH_site_iconia_probe](https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=sth_chase_dig_site.5](https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=sth_chase_dig_site.5)
 
 ## Properties
@@ -46,11 +46,11 @@ Button text key: `sth_chase_dig_site.5.a`
 - **The owner:**
   - **Medium Scaling Research Reward:**
     - Research Type: Society Research
-  - Trigger event [sth_chase_dig_site.6](sth_chase_dig_site.6.md) after 7 days
+  - Trigger event [sth_chase_dig_site.6](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) after 7 days
 
 ### Triggers events
 
-- [The Chase](sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
 
 ## Option 2 of 3: Share research freely.
 
@@ -68,7 +68,7 @@ The option is only shown if:
 - **The owner:**
   - **Small Scaling Research Reward:**
     - Research Type: Society Research
-  - Trigger event [sth_chase_dig_site.6](sth_chase_dig_site.6.md) after 7 days
+  - Trigger event [sth_chase_dig_site.6](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) after 7 days
 - **Every Playable Country:**
   - **Where:**
     - Country flag *"alpha_beta_empire"* is set
@@ -76,7 +76,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [The Chase](sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
 
 ## Option 3 of 3: Open fire and get a head start.
 
@@ -95,7 +95,7 @@ The option is only shown if:
 - **The owner:**
   - **Small Scaling Research Reward:**
     - Research Type: Society Research
-  - Trigger event [sth_chase_dig_site.6](sth_chase_dig_site.6.md) after 7 days
+  - Trigger event [sth_chase_dig_site.6](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) after 7 days
 - **Every Playable Country:**
   - **Where:**
     - Country flag *"alpha_beta_empire"* is set
@@ -103,7 +103,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [The Chase](sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
 
 ## After Effects
 
@@ -116,17 +116,17 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [The Chase](sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`) - from option 1, option 2, option 3
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Chase](sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Chase](sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) <- **this event**
-- depth 1: [The Chase](sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
+- depth 0: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) <- **this event**
+- depth 1: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

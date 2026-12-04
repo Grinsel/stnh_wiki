@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl_espionage.1155`
-- **Listed in:** [Events > preftl_espionage](groups/preftl-espionage.md)
+- **Listed in:** [Events > preftl_espionage](https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1155](https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1155)
 
 ## Properties
@@ -90,14 +90,14 @@ Button text key: `observation.3135.b`
         - `factor = 0.5`
         - **Target "great pyramid country":**
           - Is Materialist
-      - Trigger event [preftl_espionage.1160](preftl_espionage.1160.md) after 60 days
+      - Trigger event [preftl_espionage.1160](https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.md) after 60 days
     - **50:**
   - **Target "great pyramid country":**
     - Advance Pre Ftl Tech: **yes**
 
 ### Triggers events
 
-- [The Great Pyramid](preftl_espionage.1160.md) (`preftl_espionage.1160`)
+- [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.md) (`preftl_espionage.1160`)
 
 ## Option 2 of 3: Erase all our traces and keep working.
 
@@ -139,18 +139,18 @@ The option is only shown if:
         - `factor = 0.5`
         - **Target "great pyramid country":**
           - Is Materialist
-      - Trigger event [preftl_espionage.1160](preftl_espionage.1160.md) after 90 days
+      - Trigger event [preftl_espionage.1160](https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.md) after 90 days
     - **40:**
       - **Modifier:**
         - `factor = 1.5`
         - **Target "great pyramid country":**
           - Is Materialist
-      - Trigger event [preftl_espionage.1165](preftl_espionage.1165.md) after 90 days
+      - Trigger event [preftl_espionage.1165](https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.md) after 90 days
 
 ### Triggers events
 
-- [The Great Pyramid](preftl_espionage.1160.md) (`preftl_espionage.1160`)
-- [The Great Pyramid](preftl_espionage.1165.md) (`preftl_espionage.1165`)
+- [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.md) (`preftl_espionage.1160`)
+- [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.md) (`preftl_espionage.1165`)
 
 ## After Effects
 
@@ -165,25 +165,25 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`preftl_espionage.1150`](preftl_espionage.1150.md) - via its own effects (not a specific option)
+- [`preftl_espionage.1150`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Great Pyramid](preftl_espionage.1160.md) (`preftl_espionage.1160`) - from option 1, option 3
-- [The Great Pyramid](preftl_espionage.1165.md) (`preftl_espionage.1165`) - from option 3
+- [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.md) (`preftl_espionage.1160`) - from option 1, option 3
+- [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.md) (`preftl_espionage.1165`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`preftl_espionage.1150`](preftl_espionage.1150.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`preftl_espionage.1150`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl_espionage.1150`](preftl_espionage.1150.md)
-- depth 1: [The Great Pyramid](preftl_espionage.1155.md) (`preftl_espionage.1155`) <- **this event**
-- depth 2: [The Great Pyramid](preftl_espionage.1160.md) (`preftl_espionage.1160`)
-- depth 2: [The Great Pyramid](preftl_espionage.1165.md) (`preftl_espionage.1165`)
+- depth 0: [`preftl_espionage.1150`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1150.md)
+- depth 1: [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1155.md) (`preftl_espionage.1155`) <- **this event**
+- depth 2: [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1160.md) (`preftl_espionage.1160`)
+- depth 2: [The Great Pyramid](https://www.stnewhorizons.org/ai/events/preftl_espionage.1165.md) (`preftl_espionage.1165`)
 
 ## Flags set by this event
 
@@ -191,4 +191,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

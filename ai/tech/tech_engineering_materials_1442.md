@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1442`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1442](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1442)
 
 ## Properties
@@ -26,14 +26,14 @@ A living city has been a dream of many thinkers across the galaxy, but our advan
 
 All of these must be researched first:
 
-- [Arcology Construction](tech_engineering_materials_1440.md) (`tech_engineering_materials_1440`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Arcology Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1440.md) (`tech_engineering_materials_1440`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [X-Seed Megastructure](tech_engineering_materials_1441.md) (`tech_engineering_materials_1441`)
+- [X-Seed Megastructure](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1441.md) (`tech_engineering_materials_1441`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

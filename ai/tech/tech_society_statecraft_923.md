@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_923`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_923](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_923)
 
 ## Properties
@@ -37,19 +37,19 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - -10% Ship Hull Points (`ship_hull_mult` = `-0.1`) - carried by each of these 13 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 13 times this value):
-  - [Type-2 Husnock Crew](../components/REQUIRED_CREW_HUS_1_B.md) (`REQUIRED_CREW_HUS_1_B`)
-  - [Type-3 Husnock Crew](../components/REQUIRED_CREW_HUS_1_C.md) (`REQUIRED_CREW_HUS_1_C`)
-  - [Type-4 Husnock Crew](../components/REQUIRED_CREW_HUS_1_D.md) (`REQUIRED_CREW_HUS_1_D`)
-  - [Type-5 Husnock Crew](../components/REQUIRED_CREW_HUS_1_E.md) (`REQUIRED_CREW_HUS_1_E`)
-  - [Type-6 Husnock Crew](../components/REQUIRED_CREW_HUS_1_F.md) (`REQUIRED_CREW_HUS_1_F`)
-  - [Type-7 Husnock Crew](../components/REQUIRED_CREW_HUS_1_G.md) (`REQUIRED_CREW_HUS_1_G`)
-  - [Type-8 Husnock Crew](../components/REQUIRED_CREW_HUS_1_H.md) (`REQUIRED_CREW_HUS_1_H`)
-  - [Type-9 Husnock Crew](../components/REQUIRED_CREW_HUS_1_I.md) (`REQUIRED_CREW_HUS_1_I`)
-  - [Type-10 Husnock Crew](../components/REQUIRED_CREW_HUS_1_J.md) (`REQUIRED_CREW_HUS_1_J`)
-  - [Type-12 Husnock Crew](../components/REQUIRED_CREW_HUS_1_K.md) (`REQUIRED_CREW_HUS_1_K`)
-  - [Type-14 Husnock Crew](../components/REQUIRED_CREW_HUS_1_L.md) (`REQUIRED_CREW_HUS_1_L`)
-  - [Type-16 Husnock Crew](../components/REQUIRED_CREW_HUS_1_M.md) (`REQUIRED_CREW_HUS_1_M`)
-  - [Type-20 Husnock Crew](../components/REQUIRED_CREW_HUS_1_O.md) (`REQUIRED_CREW_HUS_1_O`)
+  - [Type-2 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_B.md) (`REQUIRED_CREW_HUS_1_B`)
+  - [Type-3 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_C.md) (`REQUIRED_CREW_HUS_1_C`)
+  - [Type-4 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_D.md) (`REQUIRED_CREW_HUS_1_D`)
+  - [Type-5 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_E.md) (`REQUIRED_CREW_HUS_1_E`)
+  - [Type-6 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_F.md) (`REQUIRED_CREW_HUS_1_F`)
+  - [Type-7 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_G.md) (`REQUIRED_CREW_HUS_1_G`)
+  - [Type-8 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_H.md) (`REQUIRED_CREW_HUS_1_H`)
+  - [Type-9 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_I.md) (`REQUIRED_CREW_HUS_1_I`)
+  - [Type-10 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_J.md) (`REQUIRED_CREW_HUS_1_J`)
+  - [Type-12 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_K.md) (`REQUIRED_CREW_HUS_1_K`)
+  - [Type-14 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_L.md) (`REQUIRED_CREW_HUS_1_L`)
+  - [Type-16 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_M.md) (`REQUIRED_CREW_HUS_1_M`)
+  - [Type-20 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_O.md) (`REQUIRED_CREW_HUS_1_O`)
 
 ## Unlocks
 
@@ -63,20 +63,20 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (13)
 
-- [Type-2 Husnock Crew](../components/REQUIRED_CREW_HUS_1_B.md) (`REQUIRED_CREW_HUS_1_B`)
-- [Type-3 Husnock Crew](../components/REQUIRED_CREW_HUS_1_C.md) (`REQUIRED_CREW_HUS_1_C`)
-- [Type-4 Husnock Crew](../components/REQUIRED_CREW_HUS_1_D.md) (`REQUIRED_CREW_HUS_1_D`)
-- [Type-5 Husnock Crew](../components/REQUIRED_CREW_HUS_1_E.md) (`REQUIRED_CREW_HUS_1_E`)
-- [Type-6 Husnock Crew](../components/REQUIRED_CREW_HUS_1_F.md) (`REQUIRED_CREW_HUS_1_F`)
-- [Type-7 Husnock Crew](../components/REQUIRED_CREW_HUS_1_G.md) (`REQUIRED_CREW_HUS_1_G`)
-- [Type-8 Husnock Crew](../components/REQUIRED_CREW_HUS_1_H.md) (`REQUIRED_CREW_HUS_1_H`)
-- [Type-9 Husnock Crew](../components/REQUIRED_CREW_HUS_1_I.md) (`REQUIRED_CREW_HUS_1_I`)
-- [Type-10 Husnock Crew](../components/REQUIRED_CREW_HUS_1_J.md) (`REQUIRED_CREW_HUS_1_J`)
-- [Type-12 Husnock Crew](../components/REQUIRED_CREW_HUS_1_K.md) (`REQUIRED_CREW_HUS_1_K`)
-- [Type-14 Husnock Crew](../components/REQUIRED_CREW_HUS_1_L.md) (`REQUIRED_CREW_HUS_1_L`)
-- [Type-16 Husnock Crew](../components/REQUIRED_CREW_HUS_1_M.md) (`REQUIRED_CREW_HUS_1_M`)
-- [Type-20 Husnock Crew](../components/REQUIRED_CREW_HUS_1_O.md) (`REQUIRED_CREW_HUS_1_O`)
+- [Type-2 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_B.md) (`REQUIRED_CREW_HUS_1_B`)
+- [Type-3 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_C.md) (`REQUIRED_CREW_HUS_1_C`)
+- [Type-4 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_D.md) (`REQUIRED_CREW_HUS_1_D`)
+- [Type-5 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_E.md) (`REQUIRED_CREW_HUS_1_E`)
+- [Type-6 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_F.md) (`REQUIRED_CREW_HUS_1_F`)
+- [Type-7 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_G.md) (`REQUIRED_CREW_HUS_1_G`)
+- [Type-8 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_H.md) (`REQUIRED_CREW_HUS_1_H`)
+- [Type-9 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_I.md) (`REQUIRED_CREW_HUS_1_I`)
+- [Type-10 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_J.md) (`REQUIRED_CREW_HUS_1_J`)
+- [Type-12 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_K.md) (`REQUIRED_CREW_HUS_1_K`)
+- [Type-14 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_L.md) (`REQUIRED_CREW_HUS_1_L`)
+- [Type-16 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_M.md) (`REQUIRED_CREW_HUS_1_M`)
+- [Type-20 Husnock Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HUS_1_O.md) (`REQUIRED_CREW_HUS_1_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

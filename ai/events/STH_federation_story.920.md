@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.920`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.920](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.920)
 
 ## Properties
@@ -31,35 +31,35 @@ Button text key: `STH_federation_story.920.a`
 ### Effects
 
 - Tiny Fixed Influence Cost: **yes**
-- Trigger event [STH_federation_story.921](STH_federation_story.921.md) after 2 days
+- Trigger event [STH_federation_story.921](https://www.stnewhorizons.org/ai/events/STH_federation_story.921.md) after 2 days
 
 ### Triggers events
 
-- [The Needs Of The Many](STH_federation_story.921.md) (`STH_federation_story.921`)
+- [The Needs Of The Many](https://www.stnewhorizons.org/ai/events/STH_federation_story.921.md) (`STH_federation_story.921`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A No-Win Scenario](STH_federation_story.919.md) (`STH_federation_story.919`) - via its own effects (not a specific option)
+- [A No-Win Scenario](https://www.stnewhorizons.org/ai/events/STH_federation_story.919.md) (`STH_federation_story.919`) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Needs Of The Many](STH_federation_story.921.md) (`STH_federation_story.921`) - from option 1
+- [The Needs Of The Many](https://www.stnewhorizons.org/ai/events/STH_federation_story.921.md) (`STH_federation_story.921`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [A No-Win Scenario](STH_federation_story.919.md) (`STH_federation_story.919`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [A No-Win Scenario](https://www.stnewhorizons.org/ai/events/STH_federation_story.919.md) (`STH_federation_story.919`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A No-Win Scenario](STH_federation_story.919.md) (`STH_federation_story.919`)
-- depth 1: [Khhhaaaaaaaaan](STH_federation_story.920.md) (`STH_federation_story.920`) <- **this event**
-- depth 2: [The Needs Of The Many](STH_federation_story.921.md) (`STH_federation_story.921`)
-- depth 3: [Human Augments](STH_federation_story.922.md) (`STH_federation_story.922`)
+- depth 0: [A No-Win Scenario](https://www.stnewhorizons.org/ai/events/STH_federation_story.919.md) (`STH_federation_story.919`)
+- depth 1: [Khhhaaaaaaaaan](https://www.stnewhorizons.org/ai/events/STH_federation_story.920.md) (`STH_federation_story.920`) <- **this event**
+- depth 2: [The Needs Of The Many](https://www.stnewhorizons.org/ai/events/STH_federation_story.921.md) (`STH_federation_story.921`)
+- depth 3: [Human Augments](https://www.stnewhorizons.org/ai/events/STH_federation_story.922.md) (`STH_federation_story.922`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_527`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_527](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_527)
 
 ## Properties
@@ -26,7 +26,7 @@ Improvements to manufacturing and tolerances have allowed for the fitting of a f
 
 All of these must be researched first:
 
-- [Focused System-5 Disruptor](tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
+- [Focused System-5 Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
 
 ## Leads to
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Heavy Sub-Atomic Disruptor](../components/LARGE_LONG_RANGE_DISRUPTOR_3.md) (`LARGE_LONG_RANGE_DISRUPTOR_3`)
-- [Medium Sub-Atomic Disruptor](../components/MEDIUM_LONG_RANGE_DISRUPTOR_3.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_3`)
+- [Heavy Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_3.md) (`LARGE_LONG_RANGE_DISRUPTOR_3`)
+- [Medium Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_3.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

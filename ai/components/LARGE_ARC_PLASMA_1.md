@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ARC_PLASMA_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARC_PLASMA_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARC_PLASMA_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Plasma Arc Turret: 4.5 Megawatts
 
 Technologies required to use this component:
 
-- [Plasma Cannon](../tech/tech_plasma_cannon_1.md) (`tech_plasma_cannon_1`)
+- [Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_plasma_cannon_1.md) (`tech_plasma_cannon_1`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_ARC_PLASMA_2`](LARGE_ARC_PLASMA_2.md)
-- **Upgrade path from here:** Heavy Plasma Arc -> [`LARGE_ARC_PLASMA_2`](LARGE_ARC_PLASMA_2.md) -> [`LARGE_ARC_PLASMA_3`](LARGE_ARC_PLASMA_3.md) -> [`LARGE_ARC_PLASMA_4`](LARGE_ARC_PLASMA_4.md) -> [`LARGE_ARC_PLASMA_5`](LARGE_ARC_PLASMA_5.md) -> [`LARGE_ARC_PLASMA_6`](LARGE_ARC_PLASMA_6.md)
+- **Upgrades to:** [`LARGE_ARC_PLASMA_2`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_2.md)
+- **Upgrade path from here:** Heavy Plasma Arc -> [`LARGE_ARC_PLASMA_2`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_2.md) -> [`LARGE_ARC_PLASMA_3`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_3.md) -> [`LARGE_ARC_PLASMA_4`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_4.md) -> [`LARGE_ARC_PLASMA_5`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_5.md) -> [`LARGE_ARC_PLASMA_6`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_6.md)
 
 ## Same component set (3)
 
 Other components in set `ARC_PLASMA_1`:
 
-- [Light Plasma Arc](SMALL_ARC_PLASMA_1.md) (`SMALL_ARC_PLASMA_1`) - Small
-- [Medium Plasma Arc](MEDIUM_ARC_PLASMA_1.md) (`MEDIUM_ARC_PLASMA_1`) - Medium
-- [Plasma Arc Turret](POINT_DEFENCE_ARC_PLASMA_1.md) (`POINT_DEFENCE_ARC_PLASMA_1`) - Point Defence
+- [Light Plasma Arc](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_1.md) (`SMALL_ARC_PLASMA_1`) - Small
+- [Medium Plasma Arc](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_1.md) (`MEDIUM_ARC_PLASMA_1`) - Medium
+- [Plasma Arc Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_ARC_PLASMA_1.md) (`POINT_DEFENCE_ARC_PLASMA_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

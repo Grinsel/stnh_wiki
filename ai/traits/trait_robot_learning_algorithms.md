@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_learning_algorithms`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_learning_algorithms](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_learning_algorithms)
 
 ## Description
@@ -26,12 +26,12 @@ Sophisticated, self-learning algorithms that stimulate the rapid evolution of a 
 
 Cannot be combined with:
 
-- [Repurposed Hardware](trait_robot_repurposed_hardware.md) (`trait_robot_repurposed_hardware`)
+- [Repurposed Hardware](https://www.stnewhorizons.org/ai/traits/trait_robot_repurposed_hardware.md) (`trait_robot_repurposed_hardware`)
 
 ## Pre-scripted empires with this trait (1)
 
-- [Pralor Auxiliary](../empires/PralorAuxiliary.md) (`PralorAuxiliary`) - species trait
+- [Pralor Auxiliary](https://www.stnewhorizons.org/ai/empires/PralorAuxiliary.md) (`PralorAuxiliary`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

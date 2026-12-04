@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_modulating_89`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulating_89](https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulating_89)
 
 ## Properties
@@ -26,7 +26,7 @@ In order to form a protective shield, all of a ship's shield emitters must opera
 
 All of these must be researched first:
 
-- [Advanced Field Manipulations](tech_physics_advanced_84.md) (`tech_physics_advanced_84`)
+- [Advanced Field Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_84.md) (`tech_physics_advanced_84`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

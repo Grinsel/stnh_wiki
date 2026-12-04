@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_typhon_cluster.3`
-- **Listed in:** [Events > STH_typhon_cluster](groups/sth-typhon-cluster.md)
+- **Listed in:** [Events > STH_typhon_cluster](https://www.stnewhorizons.org/ai/events/groups/sth-typhon-cluster.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_typhon_cluster&selectedEvent=STH_typhon_cluster.3](https://www.stnewhorizons.org/events.html?namespace=STH_typhon_cluster&selectedEvent=STH_typhon_cluster.3)
 
 ## Properties
@@ -62,4 +62,4 @@ Button text key: `STH_typhon_cluster.3.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_617`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_617](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_617)
 
 ## Properties
@@ -26,7 +26,7 @@ Unstable plasma can potentially be sheathed in a pulsar shell, allowing it to co
 
 All of these must be researched first:
 
-- [Charged Pulsar Cannon](tech_physics_plasma_255.md) (`tech_physics_plasma_255`)
+- [Charged Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_255.md) (`tech_physics_plasma_255`)
 
 ## Leads to
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Plasma Pulse Cannon IV](../components/MEDIUM_PULSAR_PLASMA_4.md) (`MEDIUM_PULSAR_PLASMA_4`)
-- [Light Plasma Pulse Cannon IV](../components/SMALL_PULSAR_PLASMA_4.md) (`SMALL_PULSAR_PLASMA_4`)
+- [Medium Plasma Pulse Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_4.md) (`MEDIUM_PULSAR_PLASMA_4`)
+- [Light Plasma Pulse Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_4.md) (`SMALL_PULSAR_PLASMA_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

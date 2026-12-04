@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_C_5_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_C_5_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_C_5_O)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Duranium PolyWeave Hull](../tech/tech_engineering_materials_1470.md) (`tech_engineering_materials_1470`)
+- [Duranium PolyWeave Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1470.md) (`tech_engineering_materials_1470`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-20 Duranium-Victurium Hull](REQUIRED_HULL_C_6_O.md) (`REQUIRED_HULL_C_6_O`)
-- **Upgraded from:** [Type-20 Duranium-Magnesite Hull](REQUIRED_HULL_C_4_O.md) (`REQUIRED_HULL_C_4_O`)
-- **Upgrade path from here:** Type-20 Duranium Weave Hull -> [Type-20 Duranium-Victurium Hull](REQUIRED_HULL_C_6_O.md) (`REQUIRED_HULL_C_6_O`) -> [Type-20 Duranium Composite Sheeting](REQUIRED_HULL_C_7_O.md) (`REQUIRED_HULL_C_7_O`) -> [Type-20 PolyDuranium Weave Hull](REQUIRED_HULL_C_8_O.md) (`REQUIRED_HULL_C_8_O`)
+- **Upgrades to:** [Type-20 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_O.md) (`REQUIRED_HULL_C_6_O`)
+- **Upgraded from:** [Type-20 Duranium-Magnesite Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_4_O.md) (`REQUIRED_HULL_C_4_O`)
+- **Upgrade path from here:** Type-20 Duranium Weave Hull -> [Type-20 Duranium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_6_O.md) (`REQUIRED_HULL_C_6_O`) -> [Type-20 Duranium Composite Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_7_O.md) (`REQUIRED_HULL_C_7_O`) -> [Type-20 PolyDuranium Weave Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_8_O.md) (`REQUIRED_HULL_C_8_O`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12661`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12661](https://www.stnewhorizons.org/tech.html?focus=tech_society_12661)
 
 ## Properties
@@ -26,13 +26,13 @@ Improvements to the neuro-processing in secondary adjuncts allows for improved v
 
 All of these must be researched first:
 
-- [Power-Generation Unicomplex Expansion](tech_society_new_worlds_1709.md) (`tech_society_new_worlds_1709`)
+- [Power-Generation Unicomplex Expansion](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1709.md) (`tech_society_new_worlds_1709`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Primary Matrix Adjunct Autonomy Protocols](tech_society_12664.md) (`tech_society_12664`)
+- [Primary Matrix Adjunct Autonomy Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_12664.md) (`tech_society_12664`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

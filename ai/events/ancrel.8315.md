@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `ancrel.8315`
-- **Listed in:** [Events > ancrel](groups/ancrel.md)
+- **Listed in:** [Events > ancrel](https://www.stnewhorizons.org/ai/events/groups/ancrel.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=ancrel&selectedEvent=ancrel.8315](https://www.stnewhorizons.org/events.html?namespace=ancrel&selectedEvent=ancrel.8315)
 
 ## Properties
@@ -82,4 +82,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

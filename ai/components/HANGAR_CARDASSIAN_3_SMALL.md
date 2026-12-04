@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_CARDASSIAN_3_SMALL`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_CARDASSIAN_3_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_CARDASSIAN_3_SMALL)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Hideki Assault Vessel](../tech/tech_engineering_industry_1308.md) (`tech_engineering_industry_1308`)
+- [Hideki Assault Vessel](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1308.md) (`tech_engineering_industry_1308`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Advanced Pursuit Wing](HANGAR_CARDASSIAN_4_SMALL.md) (`HANGAR_CARDASSIAN_4_SMALL`)
-- **Upgraded from:** [Vystan Stealth Fighters Wing](HANGAR_CARDASSIAN_2_SMALL.md) (`HANGAR_CARDASSIAN_2_SMALL`)
+- **Upgrades to:** [Advanced Pursuit Wing](https://www.stnewhorizons.org/ai/components/HANGAR_CARDASSIAN_4_SMALL.md) (`HANGAR_CARDASSIAN_4_SMALL`)
+- **Upgraded from:** [Vystan Stealth Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_CARDASSIAN_2_SMALL.md) (`HANGAR_CARDASSIAN_2_SMALL`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

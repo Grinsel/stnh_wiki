@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_lithoid_budding`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_lithoid_budding](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_lithoid_budding)
 
 ## Description
@@ -25,14 +25,14 @@ No modifiers in the data.
 
 Cannot be combined with:
 
-- [Slow Breeders](trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Rapid Breeders](trait_rapid_breeders.md) (`trait_rapid_breeders`)
-- [Rapid Breeders](trait_rapid_breeders_lithoid.md) (`trait_rapid_breeders_lithoid`)
-- [Necrophage](trait_necrophage.md) (`trait_necrophage`)
-- [Clone Soldier](trait_clone_soldier_infertile.md) (`trait_clone_soldier_infertile`)
-- [Clone Soldier Ascendant](trait_clone_soldier_infertile_full_potential.md) (`trait_clone_soldier_infertile_full_potential`)
-- [Budding](trait_plantoid_budding.md) (`trait_plantoid_budding`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Rapid Breeders](https://www.stnewhorizons.org/ai/traits/trait_rapid_breeders.md) (`trait_rapid_breeders`)
+- [Rapid Breeders](https://www.stnewhorizons.org/ai/traits/trait_rapid_breeders_lithoid.md) (`trait_rapid_breeders_lithoid`)
+- [Necrophage](https://www.stnewhorizons.org/ai/traits/trait_necrophage.md) (`trait_necrophage`)
+- [Clone Soldier](https://www.stnewhorizons.org/ai/traits/trait_clone_soldier_infertile.md) (`trait_clone_soldier_infertile`)
+- [Clone Soldier Ascendant](https://www.stnewhorizons.org/ai/traits/trait_clone_soldier_infertile_full_potential.md) (`trait_clone_soldier_infertile_full_potential`)
+- [Budding](https://www.stnewhorizons.org/ai/traits/trait_plantoid_budding.md) (`trait_plantoid_budding`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_undine_bioship_2`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_bioship_2](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_bioship_2)
 
 ## Properties
@@ -26,16 +26,16 @@ We have been improvements to our standard bioship, improving its size, speed and
 
 All of these must be researched first:
 
-- [The Determination of the Cruiser](tech_engineering_undine_cruiser.md) (`tech_engineering_undine_cruiser`)
-- [Large Scale Infrastructure Construction](tech_engineering_12836.md) (`tech_engineering_12836`)
+- [The Determination of the Cruiser](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_cruiser.md) (`tech_engineering_undine_cruiser`)
+- [Large Scale Infrastructure Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12836.md) (`tech_engineering_12836`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Bio Field I](tech_undine_aura_1.md) (`tech_undine_aura_1`)
-- [Bio FIeld II](tech_undine_aura_2.md) (`tech_undine_aura_2`)
-- [The Power of the Fluidic](tech_engineering_undine_battleship.md) (`tech_engineering_undine_battleship`)
+- [Bio Field I](https://www.stnewhorizons.org/ai/tech/tech_undine_aura_1.md) (`tech_undine_aura_1`)
+- [Bio FIeld II](https://www.stnewhorizons.org/ai/tech/tech_undine_aura_2.md) (`tech_undine_aura_2`)
+- [The Power of the Fluidic](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_battleship.md) (`tech_engineering_undine_battleship`)
 
 ## Effects
 
@@ -55,8 +55,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Bio-Raider](../ships/undine_01_bio_raider.md) (`undine_01_bio_raider`)
+- [Bio-Raider](https://www.stnewhorizons.org/ai/ships/undine_01_bio_raider.md) (`undine_01_bio_raider`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

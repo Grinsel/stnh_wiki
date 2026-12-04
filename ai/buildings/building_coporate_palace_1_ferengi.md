@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_coporate_palace_1_ferengi`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_coporate_palace_1_ferengi](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_coporate_palace_1_ferengi)
 
 ## Properties
@@ -24,7 +24,7 @@ Commercial Building The Ferengi Sacred Marketplace is central to the conduct of 
 
 All of these technologies must be researched before the building becomes available:
 
-- [The Great Material River](../tech/tech_society_02305.md) (`tech_society_02305`)
+- [The Great Material River](https://www.stnewhorizons.org/ai/tech/tech_society_02305.md) (`tech_society_02305`)
 
 ## Resources
 
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Liquidator](../jobs/liquidator.md) (`liquidator`): +300 (planet modifier)
+- [Liquidator](https://www.stnewhorizons.org/ai/jobs/liquidator.md) (`liquidator`): +300 (planet modifier)
 
 ## Modifiers
 
@@ -65,4 +65,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

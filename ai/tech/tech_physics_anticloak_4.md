@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anticloak_4`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anticloak_4](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anticloak_4)
 
 ## Properties
@@ -26,7 +26,7 @@ Positron-based scanners at an output of two hundred gigawatts. The subassembly t
 
 All of these must be researched first:
 
-- [Metaphasic Sensors](tech_physics_anticloak_2.md) (`tech_physics_anticloak_2`)
+- [Metaphasic Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_2.md) (`tech_physics_anticloak_2`)
 
 ## Leads to
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Quantum Beacons](../components/required_science_anti_cloak_4.md) (`required_science_anti_cloak_4`)
-- [Quantum Beacons](../components/required_tactical_anti_cloak_4_4.md) (`required_tactical_anti_cloak_4_4`)
+- [Quantum Beacons](https://www.stnewhorizons.org/ai/components/required_science_anti_cloak_4.md) (`required_science_anti_cloak_4`)
+- [Quantum Beacons](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_4_4.md) (`required_tactical_anti_cloak_4_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

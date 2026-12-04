@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.101`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.101](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.101)
 
 ## Properties
@@ -131,17 +131,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`story.100`](story.100.md) - via its own effects (not a specific option)
+- [`story.100`](https://www.stnewhorizons.org/ai/events/story.100.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`story.100`](story.100.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`story.100`](https://www.stnewhorizons.org/ai/events/story.100.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`story.100`](story.100.md)
-- depth 1: [Space Amoebas](story.101.md) (`story.101`) <- **this event**
+- depth 0: [`story.100`](https://www.stnewhorizons.org/ai/events/story.100.md)
+- depth 1: [Space Amoebas](https://www.stnewhorizons.org/ai/events/story.101.md) (`story.101`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_BORG_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_BORG_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_BORG_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Cutting Beam Turret: 180 Megawatts
 
 Technologies required to use this component:
 
-- [Weaponised Cutting Beam](../tech/tech_cutting_beam_1.md) (`tech_cutting_beam_1`)
+- [Weaponised Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_cutting_beam_1.md) (`tech_cutting_beam_1`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Antimatter Pylon Turret II](POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
-- **Upgrade path from here:** Cutting Beam Turret -> [Dedicated Antimatter Pylon Turret II](POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`) -> [Dedicated Antimatter Pylon Turret III](POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
+- **Upgrades to:** [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
+- **Upgrade path from here:** Cutting Beam Turret -> [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`) -> [Dedicated Antimatter Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
 
 ## Same component set (3)
 
 Other components in set `BORG_ANTI_1`:
 
-- [Heavy Cutting Beam](LARGE_BORG_ANTI_1.md) (`LARGE_BORG_ANTI_1`) - Large
-- [Light Cutting Beam](SMALL_BORG_ANTI_1.md) (`SMALL_BORG_ANTI_1`) - Small
-- [Medium Cutting Beam](MEDIUM_BORG_ANTI_1.md) (`MEDIUM_BORG_ANTI_1`) - Medium
+- [Heavy Cutting Beam](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_1.md) (`LARGE_BORG_ANTI_1`) - Large
+- [Light Cutting Beam](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_1.md) (`SMALL_BORG_ANTI_1`) - Small
+- [Medium Cutting Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_1.md) (`MEDIUM_BORG_ANTI_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_kessok_solarforming`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_kessok_solarforming](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_kessok_solarforming)
 
 ## Properties
@@ -26,7 +26,7 @@ The power to manipulate stellar matter for power or destruction.
 
 All of these must be researched first:
 
-- [Supercarrier Blueprints](tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`)
+- [Supercarrier Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`)
 
 ## Leads to
 
@@ -39,9 +39,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +0.02 Ship Weapons Damage (`ship_weapon_damage` = `0.02`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Kessok Solar Reactor](../components/UTILITY_REACTOR_SOLAR_SMALL.md) (`UTILITY_REACTOR_SOLAR_SMALL`)
-  - [Kessok Solar Reactor](../components/UTILITY_REACTOR_SOLAR_MEDIUM.md) (`UTILITY_REACTOR_SOLAR_MEDIUM`)
-  - [Kessok Solar Reactor](../components/UTILITY_REACTOR_SOLAR_LARGE.md) (`UTILITY_REACTOR_SOLAR_LARGE`)
+  - [Kessok Solar Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_SOLAR_SMALL.md) (`UTILITY_REACTOR_SOLAR_SMALL`)
+  - [Kessok Solar Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_SOLAR_MEDIUM.md) (`UTILITY_REACTOR_SOLAR_MEDIUM`)
+  - [Kessok Solar Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_SOLAR_LARGE.md) (`UTILITY_REACTOR_SOLAR_LARGE`)
 
 ## Unlocks
 
@@ -53,12 +53,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Solar Former](../components/PLANET_KILLER_SOLAR_CRACKER.md) (`PLANET_KILLER_SOLAR_CRACKER`)
-- [Kessok Solar Reactor](../components/UTILITY_REACTOR_SOLAR_LARGE.md) (`UTILITY_REACTOR_SOLAR_LARGE`)
-- [Kessok Solar Reactor](../components/UTILITY_REACTOR_SOLAR_MEDIUM.md) (`UTILITY_REACTOR_SOLAR_MEDIUM`)
-- [Kessok Solar Reactor](../components/UTILITY_REACTOR_SOLAR_SMALL.md) (`UTILITY_REACTOR_SOLAR_SMALL`)
-- [Kessok Solar Panels](../components/required_tactical_kessok_solar.md) (`required_tactical_kessok_solar`)
+- [Solar Former](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_SOLAR_CRACKER.md) (`PLANET_KILLER_SOLAR_CRACKER`)
+- [Kessok Solar Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_SOLAR_LARGE.md) (`UTILITY_REACTOR_SOLAR_LARGE`)
+- [Kessok Solar Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_SOLAR_MEDIUM.md) (`UTILITY_REACTOR_SOLAR_MEDIUM`)
+- [Kessok Solar Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_SOLAR_SMALL.md) (`UTILITY_REACTOR_SOLAR_SMALL`)
+- [Kessok Solar Panels](https://www.stnewhorizons.org/ai/components/required_tactical_kessok_solar.md) (`required_tactical_kessok_solar`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

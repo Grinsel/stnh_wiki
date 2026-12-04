@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_underground_signals_1_category`
-- **Listed in:** [Anomalies > Level 5](index.md)
+- **Listed in:** [Anomalies > Level 5](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_underground_signals_1_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_underground_signals_1_category)
 
 ## Description
@@ -20,13 +20,13 @@ Sensors have detected potential signs of an ancient civilisation on the surface 
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Ancient Remnants](../events/STH_minor_anomaly.400.md) (`STH_minor_anomaly.400`) (weight: 20 = 20% of the total weight 100)
-- [Ancient Remnants](../events/STH_minor_anomaly.401.md) (`STH_minor_anomaly.401`) (weight: 20 = 20% of the total weight 100)
-- [Ancient Remnants](../events/STH_minor_anomaly.402.md) (`STH_minor_anomaly.402`) (weight: 20 = 20% of the total weight 100)
-- [Ancient Remnants](../events/STH_minor_anomaly.403.md) (`STH_minor_anomaly.403`) (weight: 10 = 10% of the total weight 100)
-- [Ancient Remnants](../events/STH_minor_anomaly.404.md) (`STH_minor_anomaly.404`) (weight: 10 = 10% of the total weight 100)
-- [Ancient Remnants](../events/STH_minor_anomaly.405.md) (`STH_minor_anomaly.405`) (weight: 10 = 10% of the total weight 100)
-- [Ancient Remnants](../events/STH_minor_anomaly.406.md) (`STH_minor_anomaly.406`) (weight: 10 = 10% of the total weight 100)
+- [Ancient Remnants](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.400.md) (`STH_minor_anomaly.400`) (weight: 20 = 20% of the total weight 100)
+- [Ancient Remnants](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.401.md) (`STH_minor_anomaly.401`) (weight: 20 = 20% of the total weight 100)
+- [Ancient Remnants](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.402.md) (`STH_minor_anomaly.402`) (weight: 20 = 20% of the total weight 100)
+- [Ancient Remnants](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.403.md) (`STH_minor_anomaly.403`) (weight: 10 = 10% of the total weight 100)
+- [Ancient Remnants](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.404.md) (`STH_minor_anomaly.404`) (weight: 10 = 10% of the total weight 100)
+- [Ancient Remnants](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.405.md) (`STH_minor_anomaly.405`) (weight: 10 = 10% of the total weight 100)
+- [Ancient Remnants](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.406.md) (`STH_minor_anomaly.406`) (weight: 10 = 10% of the total weight 100)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -48,4 +48,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

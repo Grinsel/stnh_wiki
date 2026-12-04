@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_BASIC_0_J`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BASIC_0_J](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BASIC_0_J)
 
 ## Properties
@@ -53,7 +53,7 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-10 Micro-Fusion Thrusters](REQUIRED_THRUSTER_BASIC_1_J.md) (`REQUIRED_THRUSTER_BASIC_1_J`)
+- **Upgrades to:** [Type-10 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_J.md) (`REQUIRED_THRUSTER_BASIC_1_J`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

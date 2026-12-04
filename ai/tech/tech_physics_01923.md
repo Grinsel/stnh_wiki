@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01923`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01923](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01923)
 
 ## Properties
@@ -26,8 +26,8 @@ Operating under the same principles as laser weaponry, mounted gluon blasters co
 
 All of these must be researched first:
 
-- [Mounted Heavy Muon Cannon](tech_physics_01922.md) (`tech_physics_01922`)
-- [Antimatter Relay](tech_physics_particles_727.md) (`tech_physics_particles_727`)
+- [Mounted Heavy Muon Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01922.md) (`tech_physics_01922`)
+- [Antimatter Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_727.md) (`tech_physics_particles_727`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mounted Gluon Cannon](../components/STARBASE_PYLON_ANTI_4.md) (`STARBASE_PYLON_ANTI_4`)
+- [Mounted Gluon Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_ANTI_4.md) (`STARBASE_PYLON_ANTI_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

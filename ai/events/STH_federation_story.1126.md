@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1126`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1126](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1126)
 
 ## Properties
@@ -43,36 +43,36 @@ Button text key: `STH_federation_story.1126.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.1130](STH_federation_story.1130.md) after 28 days (random delay up to 7 days)
+  - Trigger event [STH_federation_story.1130](https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.md) after 28 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1130.md) (`STH_federation_story.1130`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.md) (`STH_federation_story.1130`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Soul of Alar](STH_federation_story.1122.md) (`STH_federation_story.1122`) - via option 1 "Lara to take the lead."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1122.md) (`STH_federation_story.1122`) - via option 1 "Lara to take the lead."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Soul of Alar](STH_federation_story.1130.md) (`STH_federation_story.1130`) - from option 1
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.md) (`STH_federation_story.1130`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 5.
+Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`)
-- depth 1: [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`)
-- depth 2: [TChar's Jihad](STH_federation_story.1144.md) (`STH_federation_story.1144`)
-- depth 3: [Soul of Alar](STH_federation_story.1134.md) (`STH_federation_story.1134`)
-- depth 4: [Soul of Alar](STH_federation_story.1130.md) (`STH_federation_story.1130`)
-- depth 5: [Soul of Alar](STH_federation_story.1126.md) (`STH_federation_story.1126`) <- **this event**
+- depth 0: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`)
+- depth 1: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) (`STH_federation_story.1101`)
+- depth 2: [TChar's Jihad](https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.md) (`STH_federation_story.1144`)
+- depth 3: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.md) (`STH_federation_story.1134`)
+- depth 4: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.md) (`STH_federation_story.1130`)
+- depth 5: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1126.md) (`STH_federation_story.1126`) <- **this event**
 
 ## Flags set by this event
 
@@ -80,4 +80,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

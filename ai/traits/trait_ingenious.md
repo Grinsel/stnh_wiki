@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ingenious`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ingenious](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ingenious)
 
 ## Description
@@ -28,8 +28,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [Turei Commonwealth](../empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
+- [Turei Commonwealth](https://www.stnewhorizons.org/ai/empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

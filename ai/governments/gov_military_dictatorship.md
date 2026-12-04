@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_military_dictatorship`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_military_dictatorship](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_military_dictatorship)
 
 ## Properties
@@ -36,19 +36,19 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Distinguished Admiralty](../civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
+- [Distinguished Admiralty](https://www.stnewhorizons.org/ai/civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
 
 ### Authorities (1)
 
-- [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
+- [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [T'Rogoran Empire](../empires/TRogoranEmpire.md) (`TRogoranEmpire`) - as government
+- [T'Rogoran Empire](https://www.stnewhorizons.org/ai/empires/TRogoranEmpire.md) (`TRogoranEmpire`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

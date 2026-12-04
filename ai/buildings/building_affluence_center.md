@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_affluence_center`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_affluence_center](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_affluence_center)
 
 ## Properties
@@ -39,14 +39,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Artisan](../jobs/artisan.md) (`artisan`): +500 (planet modifier)
+- [Artisan](https://www.stnewhorizons.org/ai/jobs/artisan.md) (`artisan`): +500 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +60
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -10, [Minerals](../resources/minerals.md) (`minerals`) -25
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +60
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -10, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -25
 
 ## Modifiers
 
@@ -92,4 +92,4 @@ Tooltip texts attached to the conditions above (shown in game when a condition a
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

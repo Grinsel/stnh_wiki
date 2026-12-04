@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_criminal_heritage`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_criminal_heritage](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_criminal_heritage)
 
 ## Properties
@@ -47,11 +47,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (7)
 
@@ -59,24 +59,24 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (4)
 
-- [Criminal Syndicate](../governments/gov_criminal_syndicate.md) (`gov_criminal_syndicate`) - in: requirements
-- [Machine Cult](../governments/gov_cyber_creed_subversive_cult.md) (`gov_cyber_creed_subversive_cult`) - in: requirements, weight
-- [Pirate Haven](../governments/gov_pirate_haven.md) (`gov_pirate_haven`) - in: requirements, weight
-- [Subversive Cult](../governments/gov_subversive_cult.md) (`gov_subversive_cult`) - in: requirements, weight
+- [Criminal Syndicate](https://www.stnewhorizons.org/ai/governments/gov_criminal_syndicate.md) (`gov_criminal_syndicate`) - in: requirements
+- [Machine Cult](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_subversive_cult.md) (`gov_cyber_creed_subversive_cult`) - in: requirements, weight
+- [Pirate Haven](https://www.stnewhorizons.org/ai/governments/gov_pirate_haven.md) (`gov_pirate_haven`) - in: requirements, weight
+- [Subversive Cult](https://www.stnewhorizons.org/ai/governments/gov_subversive_cult.md) (`gov_subversive_cult`) - in: requirements, weight
 
 ### Councilors (3)
 
-- [Beastlord](../councilors/councilor_beastmasters.md) (`councilor_beastmasters`) - in: civic
-- [Orion Syndicate Liaison](../councilors/councilor_orion_syndicate.md) (`councilor_orion_syndicate`) - in: civic, requirements
-- [Syndication Agency Officer](../councilors/councilor_criminal_heritage.md) (`councilor_criminal_heritage`) - in: civic
+- [Beastlord](https://www.stnewhorizons.org/ai/councilors/councilor_beastmasters.md) (`councilor_beastmasters`) - in: civic
+- [Orion Syndicate Liaison](https://www.stnewhorizons.org/ai/councilors/councilor_orion_syndicate.md) (`councilor_orion_syndicate`) - in: civic, requirements
+- [Syndication Agency Officer](https://www.stnewhorizons.org/ai/councilors/councilor_criminal_heritage.md) (`councilor_criminal_heritage`) - in: civic
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Orion Trade Union](../empires/OrionFreeStates.md) (`OrionFreeStates`) - as civic
-- [Yridian League](../empires/YridianLeague.md) (`YridianLeague`) - as civic
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates.md) (`OrionFreeStates`) - as civic
+- [Yridian League](https://www.stnewhorizons.org/ai/empires/YridianLeague.md) (`YridianLeague`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.110`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.110](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.110)
 
 ## Properties
@@ -30,37 +30,37 @@ Button text key: `STH_galactic_war.110.a`
 
 ### Effects
 
-- Trigger event [STH_galactic_war.111](STH_galactic_war.111.md) after 2 days (random delay up to 5 days)
+- Trigger event [STH_galactic_war.111](https://www.stnewhorizons.org/ai/events/STH_galactic_war.111.md) after 2 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Battle of the Binary Stars](STH_galactic_war.111.md) (`STH_galactic_war.111`)
+- [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.111.md) (`STH_galactic_war.111`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`) - via option 1 "Investigate damage."
+- [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`) - via option 1 "Investigate damage."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Battle of the Binary Stars](STH_galactic_war.111.md) (`STH_galactic_war.111`) - from option 1
+- [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.111.md) (`STH_galactic_war.111`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 5.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [Contact lost with remote relay station](STH_galactic_war.108.md) (`STH_galactic_war.108`)
-- depth 4: [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
-- depth 5: [The Vulcan Hello](STH_galactic_war.110.md) (`STH_galactic_war.110`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.md) (`STH_galactic_war.108`)
+- depth 4: [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- depth 5: [The Vulcan Hello](https://www.stnewhorizons.org/ai/events/STH_galactic_war.110.md) (`STH_galactic_war.110`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.20`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.20](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.20)
 
 ## Properties
@@ -164,11 +164,11 @@ The option is only shown if:
   - Set country flag *"policyCondemnStateA"*
 - **Target "war1b":**
   - Set country flag *"policyCondemnStateB"*
-- Trigger event [STH_policy.21](STH_policy.21.md)
+- Trigger event [STH_policy.21](https://www.stnewhorizons.org/ai/events/STH_policy.21.md)
 
 ### Triggers events
 
-- [Condemn a War](STH_policy.21.md) (`STH_policy.21`)
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.21.md) (`STH_policy.21`)
 
 ### Flags set
 
@@ -213,11 +213,11 @@ The option is only shown if:
   - Set country flag *"policyCondemnStateA"*
 - **Target "war2b":**
   - Set country flag *"policyCondemnStateB"*
-- Trigger event [STH_policy.21](STH_policy.21.md)
+- Trigger event [STH_policy.21](https://www.stnewhorizons.org/ai/events/STH_policy.21.md)
 
 ### Triggers events
 
-- [Condemn a War](STH_policy.21.md) (`STH_policy.21`)
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.21.md) (`STH_policy.21`)
 
 ### Flags set
 
@@ -262,11 +262,11 @@ The option is only shown if:
   - Set country flag *"policyCondemnStateA"*
 - **Target "war3b":**
   - Set country flag *"policyCondemnStateB"*
-- Trigger event [STH_policy.21](STH_policy.21.md)
+- Trigger event [STH_policy.21](https://www.stnewhorizons.org/ai/events/STH_policy.21.md)
 
 ### Triggers events
 
-- [Condemn a War](STH_policy.21.md) (`STH_policy.21`)
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.21.md) (`STH_policy.21`)
 
 ### Flags set
 
@@ -311,11 +311,11 @@ The option is only shown if:
   - Set country flag *"policyCondemnStateA"*
 - **Target "war4b":**
   - Set country flag *"policyCondemnStateB"*
-- Trigger event [STH_policy.21](STH_policy.21.md)
+- Trigger event [STH_policy.21](https://www.stnewhorizons.org/ai/events/STH_policy.21.md)
 
 ### Triggers events
 
-- [Condemn a War](STH_policy.21.md) (`STH_policy.21`)
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.21.md) (`STH_policy.21`)
 
 ### Flags set
 
@@ -328,7 +328,7 @@ Button text key: `STH_policy.20.e`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.20](STH_policy.20.md)
+  - Trigger event [STH_policy.20](https://www.stnewhorizons.org/ai/events/STH_policy.20.md)
 
 ### AI weight
 
@@ -338,7 +338,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Condemn a War](STH_policy.20.md) (`STH_policy.20`)
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.20.md) (`STH_policy.20`)
 
 ## Option 6 of 6: Back.
 
@@ -347,47 +347,47 @@ Button text key: `theFederation.95.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.10](STH_policy.10.md)
+  - Trigger event [STH_policy.10](https://www.stnewhorizons.org/ai/events/STH_policy.10.md)
 
 ### Triggers events
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
 
 ## Triggered By (5)
 
 Events that fire this event:
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - via option 1 "Condemn a War."
-- [Condemn a War](STH_policy.20.md) (`STH_policy.20`) - via option 5 "Request a revised list."
-- [Condemn a War](STH_policy.21.md) (`STH_policy.21`) - via option 4 "Back."
-- [Improve Relations](STH_policy.25.md) (`STH_policy.25`) - via option 6 "Back."
-- [Rivals](STH_policy.33.md) (`STH_policy.33`) - via option 6 "Back."
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - via option 1 "Condemn a War."
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.20.md) (`STH_policy.20`) - via option 5 "Request a revised list."
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.21.md) (`STH_policy.21`) - via option 4 "Back."
+- [Improve Relations](https://www.stnewhorizons.org/ai/events/STH_policy.25.md) (`STH_policy.25`) - via option 6 "Back."
+- [Rivals](https://www.stnewhorizons.org/ai/events/STH_policy.33.md) (`STH_policy.33`) - via option 6 "Back."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - from option 6
-- [Condemn a War](STH_policy.20.md) (`STH_policy.20`) - from option 5
-- [Condemn a War](STH_policy.21.md) (`STH_policy.21`) - from option 1, option 2, option 3, option 4
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - from option 6
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.20.md) (`STH_policy.20`) - from option 5
+- [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.21.md) (`STH_policy.21`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
-- depth 10: [Condemn a War](STH_policy.20.md) (`STH_policy.20`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [Condemn a War](https://www.stnewhorizons.org/ai/events/STH_policy.20.md) (`STH_policy.20`) <- **this event**
 
 ## Flags set by this event
 
@@ -395,4 +395,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

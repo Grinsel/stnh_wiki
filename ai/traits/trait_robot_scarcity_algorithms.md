@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_scarcity_algorithms`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_scarcity_algorithms](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_scarcity_algorithms)
 
 ## Description
@@ -27,9 +27,9 @@ Frugality is central to their programming. This often cascades into detrimental 
 
 Cannot be combined with:
 
-- [Trading Algorithms](trait_robot_trading_algorithms.md) (`trait_robot_trading_algorithms`)
-- [Matrix Trading](trait_robot_matrix_trading.md) (`trait_robot_matrix_trading`)
+- [Trading Algorithms](https://www.stnewhorizons.org/ai/traits/trait_robot_trading_algorithms.md) (`trait_robot_trading_algorithms`)
+- [Matrix Trading](https://www.stnewhorizons.org/ai/traits/trait_robot_matrix_trading.md) (`trait_robot_matrix_trading`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

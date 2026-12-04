@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.23`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.23](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.23)
 
 ## Properties
@@ -61,21 +61,21 @@ Button text key: `STH_undine_story.23.a`
 
 Events that fire this event:
 
-- [Incoming message](STH_undine_story.22.md) (`STH_undine_story.22`) - via option 3 "Then it is war!"
+- [Incoming message](https://www.stnewhorizons.org/ai/events/STH_undine_story.22.md) (`STH_undine_story.22`) - via option 3 "Then it is war!"
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Ancient Undine Temple](STH_undine_story.20.md) (`STH_undine_story.20`); this event is at depth 3.
+Part of a chain of 7 events linked by triggering. Chain start: [Ancient Undine Temple](https://www.stnewhorizons.org/ai/events/STH_undine_story.20.md) (`STH_undine_story.20`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ancient Undine Temple](STH_undine_story.20.md) (`STH_undine_story.20`)
-- depth 1: [Under Attack!](STH_undine_story.31.md) (`STH_undine_story.31`)
-- depth 2: [`STH_undine_story.32`](STH_undine_story.32.md)
-- depth 2: [Incoming message](STH_undine_story.22.md) (`STH_undine_story.22`)
-- depth 3: [Andine homeworld located](STH_undine_story.21.md) (`STH_undine_story.21`)
-- depth 3: [Undine Civil War](STH_undine_story.23.md) (`STH_undine_story.23`) <- **this event**
-- depth 3: [No information found](STH_undine_story.30.md) (`STH_undine_story.30`)
+- depth 0: [Ancient Undine Temple](https://www.stnewhorizons.org/ai/events/STH_undine_story.20.md) (`STH_undine_story.20`)
+- depth 1: [Under Attack!](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) (`STH_undine_story.31`)
+- depth 2: [`STH_undine_story.32`](https://www.stnewhorizons.org/ai/events/STH_undine_story.32.md)
+- depth 2: [Incoming message](https://www.stnewhorizons.org/ai/events/STH_undine_story.22.md) (`STH_undine_story.22`)
+- depth 3: [Andine homeworld located](https://www.stnewhorizons.org/ai/events/STH_undine_story.21.md) (`STH_undine_story.21`)
+- depth 3: [Undine Civil War](https://www.stnewhorizons.org/ai/events/STH_undine_story.23.md) (`STH_undine_story.23`) <- **this event**
+- depth 3: [No information found](https://www.stnewhorizons.org/ai/events/STH_undine_story.30.md) (`STH_undine_story.30`)
 
 ## Flags set by this event
 
@@ -83,4 +83,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

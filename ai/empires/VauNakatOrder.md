@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `VauNakatOrder`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=VauNakatOrder](https://www.stnewhorizons.org/empires.html?tab=empires&select=VauNakatOrder)
 
 ## Overview
@@ -24,8 +24,8 @@ The Vau N'Akat once believed that they were the only intelligent species in the 
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [The Order](../governments/gov_the_order.md) (`gov_the_order`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [The Order](https://www.stnewhorizons.org/ai/governments/gov_the_order.md) (`gov_the_order`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** VAU
 - **Culture:** `iconian_01`
@@ -40,8 +40,8 @@ The Vau N'Akat once believed that they were the only intelligent species in the 
 
 ## Civics
 
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
-- [The Order](../civics/civic_the_order.md) (`civic_the_order`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [The Order](https://www.stnewhorizons.org/ai/civics/civic_the_order.md) (`civic_the_order`)
 
 ## Species
 
@@ -67,12 +67,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Venerable](../traits/trait_venerable.md) (`trait_venerable`)
-- [Natural Engineers](../traits/trait_natural_engineers.md) (`trait_natural_engineers`)
-- [Orthodox](../traits/trait_antiquated.md) (`trait_antiquated`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Quarrelsome](../traits/trait_quarrelsome.md) (`trait_quarrelsome`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Venerable](https://www.stnewhorizons.org/ai/traits/trait_venerable.md) (`trait_venerable`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Orthodox](https://www.stnewhorizons.org/ai/traits/trait_antiquated.md) (`trait_antiquated`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Quarrelsome](https://www.stnewhorizons.org/ai/traits/trait_quarrelsome.md) (`trait_quarrelsome`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Asencia
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Vindicator`
 
 ## Galaxy maps
@@ -107,4 +107,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_MODULAR_PHASER_4`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULAR_PHASER_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULAR_PHASER_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Graviton-Phaser IV: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Graviton-Phaser Rotating-Freq Matrix](../tech/tech_physics_particles_463.md) (`tech_physics_particles_463`)
+- [Graviton-Phaser Rotating-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_463.md) (`tech_physics_particles_463`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Graviton-Phaser III](SMALL_MODULAR_PHASER_3.md) (`SMALL_MODULAR_PHASER_3`)
+- **Upgraded from:** [Light Graviton-Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_3.md) (`SMALL_MODULAR_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `MODULAR_PHASER_4`:
 
-- [Heavy Graviton-Phaser V](LARGE_MODULAR_PHASER_4.md) (`LARGE_MODULAR_PHASER_4`) - Large
-- [Medium Graviton-Phaser V](MEDIUM_MODULAR_PHASER_4.md) (`MEDIUM_MODULAR_PHASER_4`) - Medium
+- [Heavy Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_4.md) (`LARGE_MODULAR_PHASER_4`) - Large
+- [Medium Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_4.md) (`MEDIUM_MODULAR_PHASER_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

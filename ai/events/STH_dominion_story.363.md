@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.363`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.363](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.363)
 
 ## Properties
@@ -113,9 +113,9 @@ Button text key: `STH_dominion_story.363.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_dominion_story.364](STH_dominion_story.364.md) after 90 days (random delay up to 30 days)
+      - Trigger event [STH_dominion_story.364](https://www.stnewhorizons.org/ai/events/STH_dominion_story.364.md) after 90 days (random delay up to 30 days)
     - **50:**
-      - Trigger event [STH_dominion_story.365](STH_dominion_story.365.md) after 180 days (random delay up to 10 days)
+      - Trigger event [STH_dominion_story.365](https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.md) after 180 days (random delay up to 10 days)
 
 ### AI weight
 
@@ -126,8 +126,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Dogs of War](STH_dominion_story.364.md) (`STH_dominion_story.364`)
-- [The Dogs of War](STH_dominion_story.365.md) (`STH_dominion_story.365`)
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.364.md) (`STH_dominion_story.364`)
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.md) (`STH_dominion_story.365`)
 
 ### Flags set
 
@@ -158,14 +158,14 @@ Button text key: `STH_dominion_story.363.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_dominion_story.364](STH_dominion_story.364.md) after 30 days (random delay up to 10 days)
+      - Trigger event [STH_dominion_story.364](https://www.stnewhorizons.org/ai/events/STH_dominion_story.364.md) after 30 days (random delay up to 10 days)
     - **50:**
-      - Trigger event [STH_dominion_story.365](STH_dominion_story.365.md) after 40 days (random delay up to 10 days)
+      - Trigger event [STH_dominion_story.365](https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.md) after 40 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [The Dogs of War](STH_dominion_story.364.md) (`STH_dominion_story.364`)
-- [The Dogs of War](STH_dominion_story.365.md) (`STH_dominion_story.365`)
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.364.md) (`STH_dominion_story.364`)
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.md) (`STH_dominion_story.365`)
 
 ### Flags set
 
@@ -175,37 +175,37 @@ Button text key: `STH_dominion_story.363.b`
 
 Events that fire this event:
 
-- [The Dogs of War](STH_dominion_story.362.md) (`STH_dominion_story.362`) - via option 1 "Demand Cardassian Territory."
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.362.md) (`STH_dominion_story.362`) - via option 1 "Demand Cardassian Territory."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Dogs of War](STH_dominion_story.364.md) (`STH_dominion_story.364`) - from option 1, option 2
-- [The Dogs of War](STH_dominion_story.365.md) (`STH_dominion_story.365`) - from option 1, option 2
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.364.md) (`STH_dominion_story.364`) - from option 1, option 2
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.md) (`STH_dominion_story.365`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 15.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 15.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [A Sacrifice of Angels](STH_dominion_story.308.md) (`STH_dominion_story.308`)
-- depth 11: [A Sacrifice of Angels](STH_dominion_story.309.md) (`STH_dominion_story.309`)
-- depth 12: [Alpha Quadrant Expansion](STH_dominion_story.360.md) (`STH_dominion_story.360`)
-- depth 13: [The Dogs of War](STH_dominion_story.361.md) (`STH_dominion_story.361`)
-- depth 14: [The Dogs of War](STH_dominion_story.362.md) (`STH_dominion_story.362`)
-- depth 15: [The Dogs of War](STH_dominion_story.363.md) (`STH_dominion_story.363`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) (`STH_dominion_story.308`)
+- depth 11: [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.md) (`STH_dominion_story.309`)
+- depth 12: [Alpha Quadrant Expansion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.md) (`STH_dominion_story.360`)
+- depth 13: [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.361.md) (`STH_dominion_story.361`)
+- depth 14: [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.362.md) (`STH_dominion_story.362`)
+- depth 15: [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.363.md) (`STH_dominion_story.363`) <- **this event**
 
 ## Flags set by this event
 
@@ -213,4 +213,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

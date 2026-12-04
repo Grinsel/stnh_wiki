@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.56`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.56](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.56)
 
 ## Properties
@@ -66,13 +66,13 @@ Button text key: `sth_understood`
   - **Where:**
     - Star flag *"nemesis_battle_system"* is set
   - Remove star flag *"nemesis_battle_system"*
-- Trigger event [STH_nemesis.51](STH_nemesis.51.md) after 5 days (random delay up to 1 days)
-- Trigger event [STH_nemesis.53](STH_nemesis.53.md) after 20 days (random delay up to 5 days)
+- Trigger event [STH_nemesis.51](https://www.stnewhorizons.org/ai/events/STH_nemesis.51.md) after 5 days (random delay up to 1 days)
+- Trigger event [STH_nemesis.53](https://www.stnewhorizons.org/ai/events/STH_nemesis.53.md) after 20 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Shinzon defeated](STH_nemesis.51.md) (`STH_nemesis.51`)
-- [The Reman Free State](STH_nemesis.53.md) (`STH_nemesis.53`)
+- [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.51.md) (`STH_nemesis.51`)
+- [The Reman Free State](https://www.stnewhorizons.org/ai/events/STH_nemesis.53.md) (`STH_nemesis.53`)
 
 ## Triggered by On-Actions
 
@@ -84,23 +84,23 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Shinzon defeated](STH_nemesis.51.md) (`STH_nemesis.51`) - from option 1
-- [The Reman Free State](STH_nemesis.53.md) (`STH_nemesis.53`) - from option 1
+- [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.51.md) (`STH_nemesis.51`) - from option 1
+- [The Reman Free State](https://www.stnewhorizons.org/ai/events/STH_nemesis.53.md) (`STH_nemesis.53`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 7.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`)
-- depth 6: [The Reman Free State](STH_nemesis.53.md) (`STH_nemesis.53`)
-- depth 7: [\[nemesis_leader.GetName\] killed in action](STH_nemesis.56.md) (`STH_nemesis.56`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`)
+- depth 6: [The Reman Free State](https://www.stnewhorizons.org/ai/events/STH_nemesis.53.md) (`STH_nemesis.53`)
+- depth 7: [\[nemesis_leader.GetName\] killed in action](https://www.stnewhorizons.org/ai/events/STH_nemesis.56.md) (`STH_nemesis.56`) <- **this event**
 
 ## Situation log event chains
 
@@ -111,7 +111,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_romulanCapital`
 - **Source file:** `STH_romulan_event_chains.txt`
-- **Other events referring to it (4):** [Urgent Message from Romulus](STH_nemesis.35.md) (`STH_nemesis.35`), [Reman Scimitar Victorious](STH_nemesis.46.md) (`STH_nemesis.46`), [Shinzon defeated](STH_nemesis.50.md) (`STH_nemesis.50`), [Incoming hail from Remus](STH_nemesis.52.md) (`STH_nemesis.52`)
+- **Other events referring to it (4):** [Urgent Message from Romulus](https://www.stnewhorizons.org/ai/events/STH_nemesis.35.md) (`STH_nemesis.35`), [Reman Scimitar Victorious](https://www.stnewhorizons.org/ai/events/STH_nemesis.46.md) (`STH_nemesis.46`), [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.50.md) (`STH_nemesis.50`), [Incoming hail from Remus](https://www.stnewhorizons.org/ai/events/STH_nemesis.52.md) (`STH_nemesis.52`)
 
 ## Flags set by this event
 
@@ -119,4 +119,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

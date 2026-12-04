@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_nexus`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_nexus](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_nexus)
 
 ## Properties
@@ -34,13 +34,13 @@ Cost to build, upkeep and production:
 
 Job slots this district adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Warrior Drone](../jobs/warrior_drone.md) (`warrior_drone`): +1 (triggered planet modifier, only while its condition is met)
+- [Warrior Drone](https://www.stnewhorizons.org/ai/jobs/warrior_drone.md) (`warrior_drone`): +1 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -71,4 +71,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_SHIELD_B_9_B`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 2)](groups/utility.small.component-set-required-defense.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_B_9_B](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_B_9_B)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Temporal Shielding](../tech/tech_physics_temporal_63.md) (`tech_physics_temporal_63`)
+- [Temporal Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_temporal_63.md) (`tech_physics_temporal_63`)
 
 ## Resources
 
@@ -57,7 +57,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Type-2 Paratrinic Shields](REQUIRED_DEFENSE_SHIELD_B_8_B.md) (`REQUIRED_DEFENSE_SHIELD_B_8_B`)
+- **Upgraded from:** [Type-2 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_B.md) (`REQUIRED_DEFENSE_SHIELD_B_8_B`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

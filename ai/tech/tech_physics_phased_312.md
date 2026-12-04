@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_phased_312`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_phased_312](https://www.stnewhorizons.org/tech.html?focus=tech_physics_phased_312)
 
 ## Properties
@@ -26,13 +26,13 @@ Our prototype phased polaron beam emitters have been used across our starships' 
 
 All of these must be researched first:
 
-- [Charged Polaron Beam](tech_physics_phased_310.md) (`tech_physics_phased_310`)
+- [Charged Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_310.md) (`tech_physics_phased_310`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Charged Polaron Array](tech_physics_phased_314.md) (`tech_physics_phased_314`)
+- [Charged Polaron Array](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_314.md) (`tech_physics_phased_314`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Charged Polaron Beam II](../components/LARGE_PHASED_POLARON_2.md) (`LARGE_PHASED_POLARON_2`)
-- [Medium Charged Polaron Beam II](../components/MEDIUM_PHASED_POLARON_2.md) (`MEDIUM_PHASED_POLARON_2`)
-- [Light Charged Polaron Beam II](../components/SMALL_PHASED_POLARON_2.md) (`SMALL_PHASED_POLARON_2`)
+- [Heavy Charged Polaron Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_2.md) (`LARGE_PHASED_POLARON_2`)
+- [Medium Charged Polaron Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_2.md) (`MEDIUM_PHASED_POLARON_2`)
+- [Light Charged Polaron Beam II](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_2.md) (`SMALL_PHASED_POLARON_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

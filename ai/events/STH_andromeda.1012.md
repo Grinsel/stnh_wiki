@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.1012`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.1012](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.1012)
 
 ## Properties
@@ -42,14 +42,14 @@ Executed as soon as the event fires, before the player picks an option:
 - **Then do:**
   - **FROM:**
     - Remember this as target *"portal_killer"*
-  - Trigger event [observer.35](observer.35.md)
+  - Trigger event [observer.35](https://www.stnewhorizons.org/ai/events/observer.35.md)
   - **Every Playable Country:**
     - **If the following is true:**
       - Has communications with FROM
     - **Then do:**
       - Apply opinion modifier *"opinion_destroyed_portal"* towards FROM
     - Apply modifier **"Extradimensionals Defeated"** for 360 days
-    - Trigger event [STH_andromeda.1013](STH_andromeda.1013.md)
+    - Trigger event [STH_andromeda.1013](https://www.stnewhorizons.org/ai/events/STH_andromeda.1013.md)
 - **Otherwise, if:**
   - Global flag *"extradimensional_second_portal"* is set
   - **None of these:**
@@ -57,7 +57,7 @@ Executed as soon as the event fires, before the player picks an option:
     - Global flag *"extradimensional_third_portal_destroyed"* is set
 - **Then do:**
   - **Every Playable Country:**
-    - Trigger event [STH_andromeda.1016](STH_andromeda.1016.md)
+    - Trigger event [STH_andromeda.1016](https://www.stnewhorizons.org/ai/events/STH_andromeda.1016.md)
 
 ## Triggered by On-Actions
 
@@ -69,18 +69,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Andromedan Portal destroyed](STH_andromeda.1013.md) (`STH_andromeda.1013`) - from the event's own effects (not a specific option)
-- [First Portal Destroyed](STH_andromeda.1016.md) (`STH_andromeda.1016`) - from the event's own effects (not a specific option)
+- [Andromedan Portal destroyed](https://www.stnewhorizons.org/ai/events/STH_andromeda.1013.md) (`STH_andromeda.1013`) - from the event's own effects (not a specific option)
+- [First Portal Destroyed](https://www.stnewhorizons.org/ai/events/STH_andromeda.1016.md) (`STH_andromeda.1016`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_andromeda.1012`](STH_andromeda.1012.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_andromeda.1012`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1012.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_andromeda.1012`](STH_andromeda.1012.md) <- **this event**
-- depth 1: [Andromedan Portal destroyed](STH_andromeda.1013.md) (`STH_andromeda.1013`)
-- depth 1: [First Portal Destroyed](STH_andromeda.1016.md) (`STH_andromeda.1016`)
+- depth 0: [`STH_andromeda.1012`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1012.md) <- **this event**
+- depth 1: [Andromedan Portal destroyed](https://www.stnewhorizons.org/ai/events/STH_andromeda.1013.md) (`STH_andromeda.1013`)
+- depth 1: [First Portal Destroyed](https://www.stnewhorizons.org/ai/events/STH_andromeda.1016.md) (`STH_andromeda.1016`)
 
 ## Flags set by this event
 
@@ -88,4 +88,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

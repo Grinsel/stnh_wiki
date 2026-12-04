@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_exploration_cruiser_galaxy_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_exploration_cruiser_galaxy_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_exploration_cruiser_galaxy_1)
 
 ## Properties
@@ -71,16 +71,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Venture-Type Refit](required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`)
-- **Upgrade path from here:** Galaxy-Class Exploration Cruiser -> [Venture-Type Refit](required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`) -> [Galaxy X-Type Refit](required_data_fed_exploration_cruiser_galaxy_3.md) (`required_data_fed_exploration_cruiser_galaxy_3`)
+- **Upgrades to:** [Venture-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`)
+- **Upgrade path from here:** Galaxy-Class Exploration Cruiser -> [Venture-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`) -> [Galaxy X-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_3.md) (`required_data_fed_exploration_cruiser_galaxy_3`)
 
 ## Same component set (2)
 
 Other components in set `required_data_fed_exploration_cruiser_galaxy`:
 
-- [Galaxy X-Type Refit](required_data_fed_exploration_cruiser_galaxy_3.md) (`required_data_fed_exploration_cruiser_galaxy_3`) - Small
-- [Venture-Type Refit](required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`) - Small
+- [Galaxy X-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_3.md) (`required_data_fed_exploration_cruiser_galaxy_3`) - Small
+- [Venture-Type Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_exploration_cruiser_galaxy_2.md) (`required_data_fed_exploration_cruiser_galaxy_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

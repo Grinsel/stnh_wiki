@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anti-coagulant_307`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-coagulant_307](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-coagulant_307)
 
 ## Properties
@@ -26,8 +26,8 @@ Sometimes when hunting those who oppose the will of the Founders, the Jem'Hadar 
 
 All of these must be researched first:
 
-- [Polaron Pylon](tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
-- [Combined Arms](tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Polaron Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
 
 ## Leads to
 
@@ -49,4 +49,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

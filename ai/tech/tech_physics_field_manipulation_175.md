@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_175`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_175](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_175)
 
 ## Properties
@@ -26,14 +26,14 @@ Transwarp conduits can be modulated in a number of ways. We have calculated a se
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Transwarp Aperture Projector](tech_physics_field_manipulation_174.md) (`tech_physics_field_manipulation_174`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Transwarp Aperture Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_174.md) (`tech_physics_field_manipulation_174`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Dynamic Transwarp Hub](tech_physics_field_manipulation_176.md) (`tech_physics_field_manipulation_176`)
+- [Dynamic Transwarp Hub](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_176.md) (`tech_physics_field_manipulation_176`)
 
 ## Effects (9)
 
@@ -41,15 +41,15 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +6% Ship Hull Points (`ship_hull_mult` = `0.06`; via component [Type-1 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_A.md) (`REQUIRED_WARP_BORG_6_A`))
-- +7% Ship Hull Points (`ship_hull_mult` = `0.07`; via component [Type-3 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`))
-- +9% Ship Hull Points (`ship_hull_mult` = `0.09`; via component [Type-4 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_D.md) (`REQUIRED_WARP_BORG_6_D`))
-- +19% Ship Hull Points (`ship_hull_mult` = `0.19`; via component [Type-10 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_J.md) (`REQUIRED_WARP_BORG_6_J`))
-- +22% Ship Hull Points (`ship_hull_mult` = `0.22`; via component [Type-12 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_K.md) (`REQUIRED_WARP_BORG_6_K`))
-- +26% Ship Hull Points (`ship_hull_mult` = `0.26`; via component [Type-14 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_L.md) (`REQUIRED_WARP_BORG_6_L`))
-- +30% Ship Hull Points (`ship_hull_mult` = `0.3`; via component [Type-16 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_M.md) (`REQUIRED_WARP_BORG_6_M`))
-- +34% Ship Hull Points (`ship_hull_mult` = `0.34`; via component [Type-18 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_N.md) (`REQUIRED_WARP_BORG_6_N`))
-- +39% Ship Hull Points (`ship_hull_mult` = `0.39`; via component [Type-20 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_O.md) (`REQUIRED_WARP_BORG_6_O`))
+- +6% Ship Hull Points (`ship_hull_mult` = `0.06`; via component [Type-1 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_A.md) (`REQUIRED_WARP_BORG_6_A`))
+- +7% Ship Hull Points (`ship_hull_mult` = `0.07`; via component [Type-3 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`))
+- +9% Ship Hull Points (`ship_hull_mult` = `0.09`; via component [Type-4 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_D.md) (`REQUIRED_WARP_BORG_6_D`))
+- +19% Ship Hull Points (`ship_hull_mult` = `0.19`; via component [Type-10 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_J.md) (`REQUIRED_WARP_BORG_6_J`))
+- +22% Ship Hull Points (`ship_hull_mult` = `0.22`; via component [Type-12 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_K.md) (`REQUIRED_WARP_BORG_6_K`))
+- +26% Ship Hull Points (`ship_hull_mult` = `0.26`; via component [Type-14 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_L.md) (`REQUIRED_WARP_BORG_6_L`))
+- +30% Ship Hull Points (`ship_hull_mult` = `0.3`; via component [Type-16 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_M.md) (`REQUIRED_WARP_BORG_6_M`))
+- +34% Ship Hull Points (`ship_hull_mult` = `0.34`; via component [Type-18 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_N.md) (`REQUIRED_WARP_BORG_6_N`))
+- +39% Ship Hull Points (`ship_hull_mult` = `0.39`; via component [Type-20 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_O.md) (`REQUIRED_WARP_BORG_6_O`))
 
 ## Unlocks
 
@@ -63,15 +63,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (9)
 
-- [Type-1 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_A.md) (`REQUIRED_WARP_BORG_6_A`)
-- [Type-3 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`)
-- [Type-4 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_D.md) (`REQUIRED_WARP_BORG_6_D`)
-- [Type-10 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_J.md) (`REQUIRED_WARP_BORG_6_J`)
-- [Type-12 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_K.md) (`REQUIRED_WARP_BORG_6_K`)
-- [Type-14 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_L.md) (`REQUIRED_WARP_BORG_6_L`)
-- [Type-16 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_M.md) (`REQUIRED_WARP_BORG_6_M`)
-- [Type-18 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_N.md) (`REQUIRED_WARP_BORG_6_N`)
-- [Type-20 Transwarp Conduit VI](../components/REQUIRED_WARP_BORG_6_O.md) (`REQUIRED_WARP_BORG_6_O`)
+- [Type-1 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_A.md) (`REQUIRED_WARP_BORG_6_A`)
+- [Type-3 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`)
+- [Type-4 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_D.md) (`REQUIRED_WARP_BORG_6_D`)
+- [Type-10 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_J.md) (`REQUIRED_WARP_BORG_6_J`)
+- [Type-12 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_K.md) (`REQUIRED_WARP_BORG_6_K`)
+- [Type-14 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_L.md) (`REQUIRED_WARP_BORG_6_L`)
+- [Type-16 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_M.md) (`REQUIRED_WARP_BORG_6_M`)
+- [Type-18 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_N.md) (`REQUIRED_WARP_BORG_6_N`)
+- [Type-20 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_O.md) (`REQUIRED_WARP_BORG_6_O`)
 
 ## Faction availability
 
@@ -81,4 +81,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

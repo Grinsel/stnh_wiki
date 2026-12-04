@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12460`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12460](https://www.stnewhorizons.org/tech.html?focus=tech_society_12460)
 
 ## Properties
@@ -26,13 +26,13 @@ The collective wisdom of our society can be stored in these immense data archive
 
 All of these must be researched first:
 
-- [Evolutionary Algorithms](tech_society_12459.md) (`tech_society_12459`)
+- [Evolutionary Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_12459.md) (`tech_society_12459`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Embodied Dynamism](tech_society_12461.md) (`tech_society_12461`)
+- [Embodied Dynamism](https://www.stnewhorizons.org/ai/tech/tech_society_12461.md) (`tech_society_12461`)
 
 ## Effects
 
@@ -57,9 +57,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Long-Term Data Archive](../buildings/building_research_lab_2.md) (`building_research_lab_2`)
-- [Undine Research Archive](../buildings/building_undine_research_lab_2.md) (`building_undine_research_lab_2`)
+- [Long-Term Data Archive](https://www.stnewhorizons.org/ai/buildings/building_research_lab_2.md) (`building_research_lab_2`)
+- [Undine Research Archive](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_2.md) (`building_undine_research_lab_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

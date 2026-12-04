@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_capital_3`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_capital_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_capital_3)
 
 ## Properties
@@ -24,23 +24,23 @@ Capitol Building As we establish our planetary capital, we are announcing to the
 
 All of these technologies must be researched before the building becomes available:
 
-- [Streamlined Planetary Bureaucracy](../tech/tech_society_21201.md) (`tech_society_21201`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Upgrades To
 
-- [Major Capital](building_capital_4.md) (`building_capital_4`)
+- [Major Capital](https://www.stnewhorizons.org/ai/buildings/building_capital_4.md) (`building_capital_4`)
 
 ## Upgraded from
 
-- [Administration Complex](building_capital_2.md) (`building_capital_2`)
+- [Administration Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_2.md) (`building_capital_2`)
 
 ## Upgrade chain (5 levels)
 
-1. [Field Headquarters](building_colony_shelter.md) (`building_colony_shelter`)
-2. [Administration Complex](building_capital_2.md) (`building_capital_2`)
-3. [Regional Capital](building_capital_3.md) (`building_capital_3`) (this building)
-4. [Major Capital](building_capital_4.md) (`building_capital_4`)
-5. [System Capital](building_capital_5.md) (`building_capital_5`)
+1. [Field Headquarters](https://www.stnewhorizons.org/ai/buildings/building_colony_shelter.md) (`building_colony_shelter`)
+2. [Administration Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_2.md) (`building_capital_2`)
+3. [Regional Capital](https://www.stnewhorizons.org/ai/buildings/building_capital_3.md) (`building_capital_3`) (this building)
+4. [Major Capital](https://www.stnewhorizons.org/ai/buildings/building_capital_4.md) (`building_capital_4`)
+5. [System Capital](https://www.stnewhorizons.org/ai/buildings/building_capital_5.md) (`building_capital_5`)
 
 ## Resources
 
@@ -56,7 +56,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3
 
 ## Modifiers
 
@@ -91,4 +91,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

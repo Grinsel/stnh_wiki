@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.301`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.301](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.301)
 
 ## Properties
@@ -49,39 +49,39 @@ Button text key: `STH_klingon_mechanics_new.301.a`
       - **Pick a random country:**
         - **Where:**
           - Country flag *"klingon_empire"* is set
-        - Trigger event [STH_klingon_mechanics_new.304](STH_klingon_mechanics_new.304.md) after 1 days
+        - Trigger event [STH_klingon_mechanics_new.304](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.304.md) after 1 days
         - Apply opinion modifier *"opinion_house_dishonourable_action"* towards The root scope
 
 ### Triggers events
 
-- [A Great House has accepted a bribe](STH_klingon_mechanics_new.304.md) (`STH_klingon_mechanics_new.304`)
+- [A Great House has accepted a bribe](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.304.md) (`STH_klingon_mechanics_new.304`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Incoming Message](STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`) - via option 4 "Offer a bribe to improve relations."
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`) - via option 4 "Offer a bribe to improve relations."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A Great House has accepted a bribe](STH_klingon_mechanics_new.304.md) (`STH_klingon_mechanics_new.304`) - from option 1
+- [A Great House has accepted a bribe](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.304.md) (`STH_klingon_mechanics_new.304`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 6.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
-- depth 2: [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
-- depth 3: [The \[Root.GetName\]](STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`)
-- depth 4: [`STH_klingon_mechanics_new.90`](STH_klingon_mechanics_new.90.md)
-- depth 5: [Incoming Message](STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`)
-- depth 6: [Donation has been accepted](STH_klingon_mechanics_new.301.md) (`STH_klingon_mechanics_new.301`) <- **this event**
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
+- depth 2: [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
+- depth 3: [The \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`)
+- depth 4: [`STH_klingon_mechanics_new.90`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.md)
+- depth 5: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`)
+- depth 6: [Donation has been accepted](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.301.md) (`STH_klingon_mechanics_new.301`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

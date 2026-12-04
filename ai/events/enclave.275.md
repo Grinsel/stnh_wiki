@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.275`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.275](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.275)
 
 ## Properties
@@ -30,21 +30,21 @@ Executed as soon as the event fires, before the player picks an option:
 - **Target "mercenary patron":**
   - **Randomly choose one of:**
     - **24:**
-      - Trigger event [enclave.2000](enclave.2000.md)
+      - Trigger event [enclave.2000](https://www.stnewhorizons.org/ai/events/enclave.2000.md)
     - **24:**
-      - Trigger event [enclave.2005](enclave.2005.md)
+      - Trigger event [enclave.2005](https://www.stnewhorizons.org/ai/events/enclave.2005.md)
     - **24:**
-      - Trigger event [enclave.2010](enclave.2010.md)
+      - Trigger event [enclave.2010](https://www.stnewhorizons.org/ai/events/enclave.2010.md)
     - **24:**
       - **Modifier:**
         - `factor = 0`
         - **Target "mercenary patron":**
           - Used Naval Capacity Percent: more than 0.95
-      - Trigger event [enclave.2015](enclave.2015.md)
+      - Trigger event [enclave.2015](https://www.stnewhorizons.org/ai/events/enclave.2015.md)
     - **2:**
-      - Trigger event [enclave.2020](enclave.2020.md)
+      - Trigger event [enclave.2020](https://www.stnewhorizons.org/ai/events/enclave.2020.md)
     - **2:**
-      - Trigger event [enclave.2025](enclave.2025.md)
+      - Trigger event [enclave.2025](https://www.stnewhorizons.org/ai/events/enclave.2025.md)
 
 ## After Effects
 
@@ -59,27 +59,27 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2000.md) (`enclave.2000`) - from the event's own effects (not a specific option)
-- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2005.md) (`enclave.2005`) - from the event's own effects (not a specific option)
-- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2010.md) (`enclave.2010`) - from the event's own effects (not a specific option)
-- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2015.md) (`enclave.2015`) - from the event's own effects (not a specific option)
-- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2020.md) (`enclave.2020`) - from the event's own effects (not a specific option)
-- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2025.md) (`enclave.2025`) - from the event's own effects (not a specific option)
+- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2000.md) (`enclave.2000`) - from the event's own effects (not a specific option)
+- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2005.md) (`enclave.2005`) - from the event's own effects (not a specific option)
+- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2010.md) (`enclave.2010`) - from the event's own effects (not a specific option)
+- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2015.md) (`enclave.2015`) - from the event's own effects (not a specific option)
+- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2020.md) (`enclave.2020`) - from the event's own effects (not a specific option)
+- [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2025.md) (`enclave.2025`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`enclave.275`](enclave.275.md) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [`enclave.275`](https://www.stnewhorizons.org/ai/events/enclave.275.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`enclave.275`](enclave.275.md) <- **this event**
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2000.md) (`enclave.2000`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2005.md) (`enclave.2005`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2010.md) (`enclave.2010`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2015.md) (`enclave.2015`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2020.md) (`enclave.2020`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2025.md) (`enclave.2025`)
+- depth 0: [`enclave.275`](https://www.stnewhorizons.org/ai/events/enclave.275.md) <- **this event**
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2000.md) (`enclave.2000`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2005.md) (`enclave.2005`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2010.md) (`enclave.2010`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2015.md) (`enclave.2015`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2020.md) (`enclave.2020`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2025.md) (`enclave.2025`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

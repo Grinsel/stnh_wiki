@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.5004`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5004](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5004)
 
 ## Properties
@@ -33,7 +33,7 @@ Button text key: `anomaly.5004.a`
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [anomaly.5006](anomaly.5006.md)
+    - Trigger event [anomaly.5006](https://www.stnewhorizons.org/ai/events/anomaly.5006.md)
   - **Random Galaxy Planet:**
     - **Where:**
       - Has Carrier Flag: Baldarak
@@ -55,23 +55,23 @@ Button text key: `anomaly.5004.a`
 
 ### Triggers events
 
-- [Incoming Transmission](anomaly.5006.md) (`anomaly.5006`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/anomaly.5006.md) (`anomaly.5006`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Transmission](anomaly.5006.md) (`anomaly.5006`) - from option 1
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/anomaly.5006.md) (`anomaly.5006`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Special Project Completed](anomaly.5004.md) (`anomaly.5004`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5004.md) (`anomaly.5004`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](anomaly.5004.md) (`anomaly.5004`) <- **this event**
-- depth 1: [Incoming Transmission](anomaly.5006.md) (`anomaly.5006`)
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5004.md) (`anomaly.5004`) <- **this event**
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/anomaly.5006.md) (`anomaly.5006`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

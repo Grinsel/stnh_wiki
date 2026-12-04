@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_story.2015`
-- **Listed in:** [Events > STH_ferengi_story](groups/sth-ferengi-story.md)
+- **Listed in:** [Events > STH_ferengi_story](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.2015](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.2015)
 
 ## Properties
@@ -33,42 +33,42 @@ Button text key: `STH_ferengi_story.2015.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_story.2016](STH_ferengi_story.2016.md) after 112 days
+  - Trigger event [STH_ferengi_story.2016](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2016.md) after 112 days
 
 ### Triggers events
 
-- [Females and Profits](STH_ferengi_story.2016.md) (`STH_ferengi_story.2016`)
+- [Females and Profits](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2016.md) (`STH_ferengi_story.2016`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Females and Profits](STH_ferengi_story.2014.md) (`STH_ferengi_story.2014`) - via option 1 "Understood."
+- [Females and Profits](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2014.md) (`STH_ferengi_story.2014`) - via option 1 "Understood."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Females and Profits](STH_ferengi_story.2016.md) (`STH_ferengi_story.2016`) - from option 1
+- [Females and Profits](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2016.md) (`STH_ferengi_story.2016`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [Global Tongo Championship](STH_ferengi_story.2000.md) (`STH_ferengi_story.2000`); this event is at depth 6.
+Part of a chain of 11 events linked by triggering. Chain start: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2000.md) (`STH_ferengi_story.2000`); this event is at depth 6.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Global Tongo Championship](STH_ferengi_story.2000.md) (`STH_ferengi_story.2000`)
-- depth 1: [Global Tongo Championship](STH_ferengi_story.2001.md) (`STH_ferengi_story.2001`)
-- depth 2: [Global Tongo Championship](STH_ferengi_story.2005.md) (`STH_ferengi_story.2005`)
-- depth 2: [Global Tongo Championship](STH_ferengi_story.2006.md) (`STH_ferengi_story.2006`)
-- depth 2: [Global Tongo Championship](STH_ferengi_story.2010.md) (`STH_ferengi_story.2010`)
-- depth 2: [Global Tongo Championship](STH_ferengi_story.2011.md) (`STH_ferengi_story.2011`)
-- depth 3: [Global Tongo Championship](STH_ferengi_story.2012.md) (`STH_ferengi_story.2012`)
-- depth 4: [Females and Profits](STH_ferengi_story.2013.md) (`STH_ferengi_story.2013`)
-- depth 5: [Females and Profits](STH_ferengi_story.2014.md) (`STH_ferengi_story.2014`)
-- depth 6: [Females and Profits](STH_ferengi_story.2015.md) (`STH_ferengi_story.2015`) <- **this event**
-- depth 7: [Females and Profits](STH_ferengi_story.2016.md) (`STH_ferengi_story.2016`)
+- depth 0: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2000.md) (`STH_ferengi_story.2000`)
+- depth 1: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2001.md) (`STH_ferengi_story.2001`)
+- depth 2: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2005.md) (`STH_ferengi_story.2005`)
+- depth 2: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2006.md) (`STH_ferengi_story.2006`)
+- depth 2: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2010.md) (`STH_ferengi_story.2010`)
+- depth 2: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2011.md) (`STH_ferengi_story.2011`)
+- depth 3: [Global Tongo Championship](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2012.md) (`STH_ferengi_story.2012`)
+- depth 4: [Females and Profits](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2013.md) (`STH_ferengi_story.2013`)
+- depth 5: [Females and Profits](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2014.md) (`STH_ferengi_story.2014`)
+- depth 6: [Females and Profits](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2015.md) (`STH_ferengi_story.2015`) <- **this event**
+- depth 7: [Females and Profits](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.2016.md) (`STH_ferengi_story.2016`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

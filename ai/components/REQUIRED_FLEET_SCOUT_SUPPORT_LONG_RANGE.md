@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_SCOUT_SUPPORT_LONG_RANGE)
 
 ## Properties
@@ -22,7 +22,7 @@ Scout Tactics
 
 Technologies required to use this component:
 
-- [Graviton Field Emitting Pylons](../tech/tech_physics_anticloak_1.md) (`tech_physics_anticloak_1`)
+- [Graviton Field Emitting Pylons](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_1.md) (`tech_physics_anticloak_1`)
 
 ## Modifiers
 
@@ -35,9 +35,9 @@ Technologies required to use this component:
 
 Other components in set `required_fleet_scout`:
 
-- [Hit & Run Tactics](REQUIRED_FLEET_SCOUT_HIT_AND_RUN.md) (`REQUIRED_FLEET_SCOUT_HIT_AND_RUN`) - Small
-- [Skirmisher Tactics](REQUIRED_FLEET_SCOUT_SKIRMISHER_SHORT_RANGE.md) (`REQUIRED_FLEET_SCOUT_SKIRMISHER_SHORT_RANGE`) - Small
+- [Hit & Run Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_SCOUT_HIT_AND_RUN.md) (`REQUIRED_FLEET_SCOUT_HIT_AND_RUN`) - Small
+- [Skirmisher Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_SCOUT_SKIRMISHER_SHORT_RANGE.md) (`REQUIRED_FLEET_SCOUT_SKIRMISHER_SHORT_RANGE`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_espionage_encrypt_2`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_espionage_encrypt_2](https://www.stnewhorizons.org/tech.html?focus=tech_espionage_encrypt_2)
 
 ## Properties
@@ -26,14 +26,14 @@ Using technology breakthroughs and faster processing speeds our encryptions meth
 
 All of these must be researched first:
 
-- [Encryption Protocols](tech_espionage_encrypt_1.md) (`tech_espionage_encrypt_1`)
+- [Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_1.md) (`tech_espionage_encrypt_1`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Encryption Protocols](tech_espionage_encrypt_3.md) (`tech_espionage_encrypt_3`)
-- [Improved Decryption Protocols](tech_espionage_decrypt_2.md) (`tech_espionage_decrypt_2`)
+- [Advanced Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_3.md) (`tech_espionage_encrypt_3`)
+- [Improved Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_2.md) (`tech_espionage_decrypt_2`)
 
 ## Effects (1)
 
@@ -59,10 +59,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (3)
 
-- [Heightened Internal Security Measures](../edicts/edict_counter_esp_2.md) (`edict_counter_esp_2`)
-- [Active Internal Defence Protocols](../edicts/edict_spy_counter_borg.md) (`edict_spy_counter_borg`)
-- [Information Lockdown and Quarantine](../edicts/edict_spy_counter_undine.md) (`edict_spy_counter_undine`)
+- [Heightened Internal Security Measures](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_2.md) (`edict_counter_esp_2`)
+- [Active Internal Defence Protocols](https://www.stnewhorizons.org/ai/edicts/edict_spy_counter_borg.md) (`edict_spy_counter_borg`)
+- [Information Lockdown and Quarantine](https://www.stnewhorizons.org/ai/edicts/edict_spy_counter_undine.md) (`edict_spy_counter_undine`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

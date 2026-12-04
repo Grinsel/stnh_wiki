@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_conservational`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_conservational](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_conservational)
 
 ## Description
@@ -26,8 +26,8 @@ Members of this species believe that resources must be conserved and recycled.
 
 Cannot be combined with:
 
-- [Greedy](trait_wasteful.md) (`trait_wasteful`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

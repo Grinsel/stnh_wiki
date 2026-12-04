@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_super_battleship_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_super_battleship_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_super_battleship_1)
 
 ## Properties
@@ -67,8 +67,8 @@ None (no technology required).
 
 Other components in set `required_data_super_battleship`:
 
-- [Hutet-Class Super-Carrier](required_data_super_battleship_2.md) (`required_data_super_battleship_2`) - Small
+- [Hutet-Class Super-Carrier](https://www.stnewhorizons.org/ai/components/required_data_super_battleship_2.md) (`required_data_super_battleship_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

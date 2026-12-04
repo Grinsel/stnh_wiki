@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_adaptation_borg_collective`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_adaptation_borg_collective](https://www.stnewhorizons.org/ships.html?tab=components&select=required_adaptation_borg_collective)
 
 ## Properties
@@ -28,7 +28,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Borg Adaption Protocols](../tech/tech_physics_borg_adaption.md) (`tech_physics_borg_adaption`)
+- [Borg Adaption Protocols](https://www.stnewhorizons.org/ai/tech/tech_physics_borg_adaption.md) (`tech_physics_borg_adaption`)
 
 ## Resources
 
@@ -42,16 +42,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [`required_adaptation_borg_null`](required_adaptation_borg_null.md)
+- **Upgraded from:** [`required_adaptation_borg_null`](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_null.md)
 
 ## Same component set (3)
 
 Other components in set `required_adaptation`:
 
-- [Borg Central Plexus](required_adaptation_borg_cooperative.md) (`required_adaptation_borg_cooperative`) - Small
-- [Borg Central Plexus](required_adaptation_unimatrix_zero.md) (`required_adaptation_unimatrix_zero`) - Small
-- [`required_adaptation_borg_null`](required_adaptation_borg_null.md) - Small
+- [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_cooperative.md) (`required_adaptation_borg_cooperative`) - Small
+- [Borg Central Plexus](https://www.stnewhorizons.org/ai/components/required_adaptation_unimatrix_zero.md) (`required_adaptation_unimatrix_zero`) - Small
+- [`required_adaptation_borg_null`](https://www.stnewhorizons.org/ai/components/required_adaptation_borg_null.md) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

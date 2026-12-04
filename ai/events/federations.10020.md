@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `federations.10020`
-- **Listed in:** [Events > federations](groups/federations.md)
+- **Listed in:** [Events > federations](https://www.stnewhorizons.org/ai/events/groups/federations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=federations&selectedEvent=federations.10020](https://www.stnewhorizons.org/events.html?namespace=federations&selectedEvent=federations.10020)
 
 ## Properties
@@ -52,4 +52,4 @@ Button text key: `EXCELLENT`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

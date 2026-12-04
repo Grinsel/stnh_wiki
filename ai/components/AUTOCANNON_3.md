@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `AUTOCANNON_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=AUTOCANNON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=AUTOCANNON_3)
 
 ## Properties
@@ -28,8 +28,8 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Ripper Autocannon](AUTOCANNON_2.md) (`AUTOCANNON_2`)
+- **Upgraded from:** [Ripper Autocannon](https://www.stnewhorizons.org/ai/components/AUTOCANNON_2.md) (`AUTOCANNON_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

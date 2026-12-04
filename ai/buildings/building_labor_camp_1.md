@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_labor_camp_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_labor_camp_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_labor_camp_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility Labour Camps are facilities where prisoners are forced to pe
 
 All of these technologies must be researched before the building becomes available:
 
-- [Labour Camps](../tech/tech_society_12541.md) (`tech_society_12541`)
+- [Labour Camps](https://www.stnewhorizons.org/ai/tech/tech_society_12541.md) (`tech_society_12541`)
 
 ## Resources
 
@@ -38,15 +38,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Labour Camp Warden](../jobs/slave_camp.md) (`slave_camp`): +100 (planet modifier)
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +200 (triggered planet modifier, only while its condition is met)
+- [Labour Camp Warden](https://www.stnewhorizons.org/ai/jobs/slave_camp.md) (`slave_camp`): +100 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +5 Output of [Minerals](../resources/minerals.md) (`minerals`) (`country_minerals_produces_add`, country modifier)
+  - +5 Output of [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) (`country_minerals_produces_add`, country modifier)
 
 ## Modifiers
 
@@ -77,4 +77,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

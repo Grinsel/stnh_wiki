@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_laborer`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_laborer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_laborer)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +2
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -2
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +2
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -2
 
 ## Possible (pre-triggers)
 
@@ -65,8 +65,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_l
 
 ### Buildings (1)
 
-- [Basic Factories](../buildings/building_primitive_factory.md) (`building_primitive_factory`): +200 (planet modifier)
+- [Basic Factories](https://www.stnewhorizons.org/ai/buildings/building_primitive_factory.md) (`building_primitive_factory`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_uncanny`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_uncanny](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_uncanny)
 
 ## Description
@@ -26,8 +26,8 @@ These monstrous machines were created in the image of one of the most horrific s
 
 Cannot be combined with:
 
-- [Emotion Emulators](trait_robot_emotion_emulators.md) (`trait_robot_emotion_emulators`)
+- [Emotion Emulators](https://www.stnewhorizons.org/ai/traits/trait_robot_emotion_emulators.md) (`trait_robot_emotion_emulators`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

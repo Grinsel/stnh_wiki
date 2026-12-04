@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.3025`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3025](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3025)
 
 ## Properties
@@ -31,27 +31,27 @@ Button text key: `sth_understood`
 ### Effects
 
 - **Target "klingon empire":**
-  - Trigger event [STH_klingon_story.3026](STH_klingon_story.3026.md)
+  - Trigger event [STH_klingon_story.3026](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3026.md)
 
 ### Triggers events
 
-- [Failed to provide Aid](STH_klingon_story.3026.md) (`STH_klingon_story.3026`)
+- [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3026.md) (`STH_klingon_story.3026`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Failed to provide Aid](STH_klingon_story.3026.md) (`STH_klingon_story.3026`) - from option 1
+- [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3026.md) (`STH_klingon_story.3026`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Failed to provide Aid](STH_klingon_story.3025.md) (`STH_klingon_story.3025`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3025.md) (`STH_klingon_story.3025`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Failed to provide Aid](STH_klingon_story.3025.md) (`STH_klingon_story.3025`) <- **this event**
-- depth 1: [Failed to provide Aid](STH_klingon_story.3026.md) (`STH_klingon_story.3026`)
+- depth 0: [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3025.md) (`STH_klingon_story.3025`) <- **this event**
+- depth 1: [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3026.md) (`STH_klingon_story.3026`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_hull`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_hull](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_hull)
 
 ## Properties
@@ -26,7 +26,7 @@ Through exploring space, we have seen many wondrous new materials that we never 
 
 All of these must be researched first:
 
-- [Magnesite Refining](tech_engineering_13076.md) (`tech_engineering_13076`)
+- [Magnesite Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_13076.md) (`tech_engineering_13076`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.4`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.4](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.4)
 
 ## Properties
@@ -66,11 +66,11 @@ Button text key: `STH_nemesis.4.a`
   - **Where:**
     - Has communications with The root scope
     - **Not:** Is the same as The root scope
-  - Trigger event [STH_nemesis.5](STH_nemesis.5.md) after 2 days
+  - Trigger event [STH_nemesis.5](https://www.stnewhorizons.org/ai/events/STH_nemesis.5.md) after 2 days
 
 ### Triggers events
 
-- [Dissatisfaction amongst the population of Romulus](STH_nemesis.5.md) (`STH_nemesis.5`)
+- [Dissatisfaction amongst the population of Romulus](https://www.stnewhorizons.org/ai/events/STH_nemesis.5.md) (`STH_nemesis.5`)
 
 ## Option 2 of 2: We do not submit to terrorists.
 
@@ -99,40 +99,40 @@ Button text key: `STH_nemesis.4.b`
   - **Where:**
     - Has communications with The root scope
     - **Not:** Is the same as The root scope
-  - Trigger event [STH_nemesis.6](STH_nemesis.6.md) after 2 days
+  - Trigger event [STH_nemesis.6](https://www.stnewhorizons.org/ai/events/STH_nemesis.6.md) after 2 days
 
 ### Triggers events
 
-- [Reman returned to slavery](STH_nemesis.6.md) (`STH_nemesis.6`)
+- [Reman returned to slavery](https://www.stnewhorizons.org/ai/events/STH_nemesis.6.md) (`STH_nemesis.6`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Reman Discontent](STH_nemesis.1.md) (`STH_nemesis.1`) - via option 2 "Grant them their freedom."
-- [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`) - via option 2 "Allow the Reman's their freedom in society."
+- [Reman Discontent](https://www.stnewhorizons.org/ai/events/STH_nemesis.1.md) (`STH_nemesis.1`) - via option 2 "Grant them their freedom."
+- [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`) - via option 2 "Allow the Reman's their freedom in society."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Dissatisfaction amongst the population of Romulus](STH_nemesis.5.md) (`STH_nemesis.5`) - from option 1
-- [Reman returned to slavery](STH_nemesis.6.md) (`STH_nemesis.6`) - from option 2
+- [Dissatisfaction amongst the population of Romulus](https://www.stnewhorizons.org/ai/events/STH_nemesis.5.md) (`STH_nemesis.5`) - from option 1
+- [Reman returned to slavery](https://www.stnewhorizons.org/ai/events/STH_nemesis.6.md) (`STH_nemesis.6`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`)
-- depth 6: [Reman population attacked](STH_nemesis.4.md) (`STH_nemesis.4`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`)
+- depth 6: [Reman population attacked](https://www.stnewhorizons.org/ai/events/STH_nemesis.4.md) (`STH_nemesis.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

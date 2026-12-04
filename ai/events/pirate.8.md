@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.8`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.8](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.8)
 
 ## Properties
@@ -70,19 +70,19 @@ Button text key: `pirate.50.a`
 
 Events that fire this event:
 
-- [Space Pirates](pirate.5.md) (`pirate.5`) - via its own effects (not a specific option)
+- [Space Pirates](https://www.stnewhorizons.org/ai/events/pirate.5.md) (`pirate.5`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Space Pirates](pirate.5.md) (`pirate.5`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Space Pirates](https://www.stnewhorizons.org/ai/events/pirate.5.md) (`pirate.5`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Space Pirates](pirate.5.md) (`pirate.5`)
-- depth 1: [The Birth of Space Piracy](pirate.1.md) (`pirate.1`)
-- depth 1: [Rogue Units](pirate.6.md) (`pirate.6`)
-- depth 1: [The Birth of Space Piracy](pirate.7.md) (`pirate.7`)
-- depth 1: [Rogue Jem'Hadar](pirate.8.md) (`pirate.8`) <- **this event**
+- depth 0: [Space Pirates](https://www.stnewhorizons.org/ai/events/pirate.5.md) (`pirate.5`)
+- depth 1: [The Birth of Space Piracy](https://www.stnewhorizons.org/ai/events/pirate.1.md) (`pirate.1`)
+- depth 1: [Rogue Units](https://www.stnewhorizons.org/ai/events/pirate.6.md) (`pirate.6`)
+- depth 1: [The Birth of Space Piracy](https://www.stnewhorizons.org/ai/events/pirate.7.md) (`pirate.7`)
+- depth 1: [Rogue Jem'Hadar](https://www.stnewhorizons.org/ai/events/pirate.8.md) (`pirate.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -90,4 +90,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

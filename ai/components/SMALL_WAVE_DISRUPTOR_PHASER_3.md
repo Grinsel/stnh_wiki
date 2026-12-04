@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_WAVE_DISRUPTOR_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_WAVE_DISRUPTOR_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_WAVE_DISRUPTOR_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Wave Disruptor III: 22 Gigawatts
 
 Technologies required to use this component:
 
-- [Spiral-Wave Disruptor](../tech/tech_physics_spiral-wave_169.md) (`tech_physics_spiral-wave_169`)
+- [Spiral-Wave Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_spiral-wave_169.md) (`tech_physics_spiral-wave_169`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Spiral-Wave Disruptor IV](SMALL_WAVE_DISRUPTOR_PHASER_4.md) (`SMALL_WAVE_DISRUPTOR_PHASER_4`)
-- **Upgraded from:** [Light Wave Disruptor II](SMALL_WAVE_DISRUPTOR_PHASER_2.md) (`SMALL_WAVE_DISRUPTOR_PHASER_2`)
-- **Upgrade path from here:** Light Wave Disruptor III -> [Light Spiral-Wave Disruptor IV](SMALL_WAVE_DISRUPTOR_PHASER_4.md) (`SMALL_WAVE_DISRUPTOR_PHASER_4`) -> [Light Spiral-Wave Disruptor V](SMALL_WAVE_DISRUPTOR_PHASER_5.md) (`SMALL_WAVE_DISRUPTOR_PHASER_5`) -> [Light Cresting-Wave Disruptor VI](SMALL_WAVE_DISRUPTOR_PHASER_6.md) (`SMALL_WAVE_DISRUPTOR_PHASER_6`)
+- **Upgrades to:** [Light Spiral-Wave Disruptor IV](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_4.md) (`SMALL_WAVE_DISRUPTOR_PHASER_4`)
+- **Upgraded from:** [Light Wave Disruptor II](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_2.md) (`SMALL_WAVE_DISRUPTOR_PHASER_2`)
+- **Upgrade path from here:** Light Wave Disruptor III -> [Light Spiral-Wave Disruptor IV](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_4.md) (`SMALL_WAVE_DISRUPTOR_PHASER_4`) -> [Light Spiral-Wave Disruptor V](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_5.md) (`SMALL_WAVE_DISRUPTOR_PHASER_5`) -> [Light Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_6.md) (`SMALL_WAVE_DISRUPTOR_PHASER_6`)
 
 ## Same component set (2)
 
 Other components in set `WAVE_DISRUPTOR_PHASER_3`:
 
-- [Large Wave Disruptor Phaser 3](LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`LARGE_WAVE_DISRUPTOR_PHASER_3`) - Large
-- [Medium Wave Disruptor III](MEDIUM_WAVE_DISRUPTOR_PHASER_3.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_3`) - Medium
+- [Large Wave Disruptor Phaser 3](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`LARGE_WAVE_DISRUPTOR_PHASER_3`) - Large
+- [Medium Wave Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_3.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `purge`
-- **Listed in:** [Jobs > purge](index.md)
+- **Listed in:** [Jobs > purge](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=purge](https://www.stnewhorizons.org/economy.html?tab=jobs&select=purge)
 
 ## Info
@@ -78,4 +78,4 @@ Tooltip texts attached to the conditions above (shown in game when a condition a
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

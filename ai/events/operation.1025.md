@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.1025`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.1025](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.1025)
 
 ## Properties
@@ -60,24 +60,24 @@ Executed as soon as the event fires, before the player picks an option:
         - `factor = 0.3`
         - **The source:**
           - Has Espionage Asset Technology: OR Has Espionage Asset Subterfuge:
-- Trigger event [operation.1026](operation.1026.md) after 3 days
+- Trigger event [operation.1026](https://www.stnewhorizons.org/ai/events/operation.1026.md) after 3 days
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[fromfrom.target.GetAdj\] Research Secured](operation.1026.md) (`operation.1026`) - from the event's own effects (not a specific option)
+- [\[fromfrom.target.GetAdj\] Research Secured](https://www.stnewhorizons.org/ai/events/operation.1026.md) (`operation.1026`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`operation.1025`](operation.1025.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`operation.1025`](https://www.stnewhorizons.org/ai/events/operation.1025.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`operation.1025`](operation.1025.md) <- **this event**
-- depth 1: [\[fromfrom.target.GetAdj\] Research Secured](operation.1026.md) (`operation.1026`)
-- depth 2: [Research Sabotaged!](operation.1030.md) (`operation.1030`)
+- depth 0: [`operation.1025`](https://www.stnewhorizons.org/ai/events/operation.1025.md) <- **this event**
+- depth 1: [\[fromfrom.target.GetAdj\] Research Secured](https://www.stnewhorizons.org/ai/events/operation.1026.md) (`operation.1026`)
+- depth 2: [Research Sabotaged!](https://www.stnewhorizons.org/ai/events/operation.1030.md) (`operation.1030`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

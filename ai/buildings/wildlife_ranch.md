@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `wildlife_ranch`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_ranch](https://www.stnewhorizons.org/economy.html?tab=buildings&select=wildlife_ranch)
 
 ## Properties
@@ -26,13 +26,13 @@ No technology required.
 
 ## Upgrades To
 
-- [Wildlife Expanse](wildlife_ranch_2.md) (`wildlife_ranch_2`)
+- [Wildlife Expanse](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_2.md) (`wildlife_ranch_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Wildlife Ranch](wildlife_ranch.md) (`wildlife_ranch`) (this building)
-2. [Wildlife Expanse](wildlife_ranch_2.md) (`wildlife_ranch_2`)
-3. [Wildlife Nexus](wildlife_ranch_3.md) (`wildlife_ranch_3`)
+1. [Wildlife Ranch](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch.md) (`wildlife_ranch`) (this building)
+2. [Wildlife Expanse](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_2.md) (`wildlife_ranch_2`)
+3. [Wildlife Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_3.md) (`wildlife_ranch_3`)
 
 ## Resources
 
@@ -48,7 +48,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Potential
 
@@ -59,4 +59,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.70`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.70](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.70)
 
 ## Properties
@@ -37,7 +37,7 @@ Button text key: `STH_prodigy.70.a`
   - **The owner:**
     - Medium Fixed Influence Reward: **yes**
     - Set country flag *"prodigy_all_the_world_no_jankom"*
-- Trigger event [STH_prodigy.71](STH_prodigy.71.md) after 1 days
+- Trigger event [STH_prodigy.71](https://www.stnewhorizons.org/ai/events/STH_prodigy.71.md) after 1 days
 
 ### Flags set
 
@@ -64,4 +64,4 @@ Button text key: `STH_prodigy.70.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -1,6 +1,6 @@
 # STH_hero_leader_tng.10 (part 2 of 3)
 
-Continuation of [STH_hero_leader_tng.10](STH_hero_leader_tng.10.md). Parts: [1](STH_hero_leader_tng.10.md) | [2](STH_hero_leader_tng.10.part-2.md) | [3](STH_hero_leader_tng.10.part-3.md)
+Continuation of [STH_hero_leader_tng.10](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-3.md)
 
 ## Immediate Effects
 
@@ -85,7 +85,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Legend Hero Recruit Message: **yes**
       - Set leader flag *"sthero"*
   - Set country flag *"morgan_bateson_spawned"*
-  - Trigger event [STH_cause_effect.102](STH_cause_effect.102.md) after 20 days
+  - Trigger event [STH_cause_effect.102](https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.md) after 20 days
   - *Log: "Morgan Bateson Spawned"*
 - **If the following is true:**
   - Years passed: more than 17
@@ -147,7 +147,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Is Any Starfleet Empire: **yes**
   - **Not:** Country flag *"picard_spawned"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader_tng.23](STH_hero_leader_tng.23.md) after 5 days
+  - Trigger event [STH_hero_leader_tng.23](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.23.md) after 5 days
   - Set country flag *"picard_spawned"*
   - *Log: "Picard Spawned"*
 - **If the following is true:**
@@ -1433,8 +1433,8 @@ Executed as soon as the event fires, before the player picks an option:
   - Set country flag *"drPulaski_spawned"*
   - *Log: "Dr Pulaski Spawned"*
 
-Parts: [1](STH_hero_leader_tng.10.md) | [2](STH_hero_leader_tng.10.part-2.md) | [3](STH_hero_leader_tng.10.part-3.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader_tng.10.part-3.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

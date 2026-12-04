@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.3`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.3](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.3)
 
 ## Properties
@@ -34,7 +34,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Pick a random owned fleet:**
     - **Where:**
       - Fleet flag *"gorn_target_ship"* is set
-    - Trigger event [STH_pirate.7](STH_pirate.7.md) after 15 days
+    - Trigger event [STH_pirate.7](https://www.stnewhorizons.org/ai/events/STH_pirate.7.md) after 15 days
 
 ## Options (2)
 
@@ -49,11 +49,11 @@ Button text key: `STH_pirate.3.a`
 
 - **The owner:**
   - Set country flag *"attempt_rescue"*
-  - Trigger event [STH_pirate.4](STH_pirate.4.md) after 1 days
+  - Trigger event [STH_pirate.4](https://www.stnewhorizons.org/ai/events/STH_pirate.4.md) after 1 days
 
 ### Triggers events
 
-- [Pirates Attack!](STH_pirate.4.md) (`STH_pirate.4`)
+- [Pirates Attack!](https://www.stnewhorizons.org/ai/events/STH_pirate.4.md) (`STH_pirate.4`)
 
 ### Flags set
 
@@ -67,11 +67,11 @@ Button text key: `STH_pirate.3.b`
 
 - **The owner:**
   - Set country flag *"no_attempt_rescue"*
-  - Trigger event [STH_pirate.4](STH_pirate.4.md) after 1 days
+  - Trigger event [STH_pirate.4](https://www.stnewhorizons.org/ai/events/STH_pirate.4.md) after 1 days
 
 ### Triggers events
 
-- [Pirates Attack!](STH_pirate.4.md) (`STH_pirate.4`)
+- [Pirates Attack!](https://www.stnewhorizons.org/ai/events/STH_pirate.4.md) (`STH_pirate.4`)
 
 ### Flags set
 
@@ -81,18 +81,18 @@ Button text key: `STH_pirate.3.b`
 
 Events this event fires:
 
-- [Pirates Attack!](STH_pirate.4.md) (`STH_pirate.4`) - from option 1, option 2
-- [`STH_pirate.7`](STH_pirate.7.md) - from the event's own effects (not a specific option)
+- [Pirates Attack!](https://www.stnewhorizons.org/ai/events/STH_pirate.4.md) (`STH_pirate.4`) - from option 1, option 2
+- [`STH_pirate.7`](https://www.stnewhorizons.org/ai/events/STH_pirate.7.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Transport under attack](STH_pirate.3.md) (`STH_pirate.3`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Transport under attack](https://www.stnewhorizons.org/ai/events/STH_pirate.3.md) (`STH_pirate.3`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Transport under attack](STH_pirate.3.md) (`STH_pirate.3`) <- **this event**
-- depth 1: [Pirates Attack!](STH_pirate.4.md) (`STH_pirate.4`)
-- depth 1: [`STH_pirate.7`](STH_pirate.7.md)
+- depth 0: [Transport under attack](https://www.stnewhorizons.org/ai/events/STH_pirate.3.md) (`STH_pirate.3`) <- **this event**
+- depth 1: [Pirates Attack!](https://www.stnewhorizons.org/ai/events/STH_pirate.4.md) (`STH_pirate.4`)
+- depth 1: [`STH_pirate.7`](https://www.stnewhorizons.org/ai/events/STH_pirate.7.md)
 
 ## Flags set by this event
 
@@ -100,4 +100,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

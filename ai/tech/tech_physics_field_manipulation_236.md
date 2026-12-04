@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_236`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_236](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_236)
 
 ## Properties
@@ -26,13 +26,13 @@ Our experiments into subspace have stumbled across an interesting phenomenon. By
 
 All of these must be researched first:
 
-- [Attenuated Graviton Beam](tech_physics_tractor_122.md) (`tech_physics_tractor_122`)
+- [Attenuated Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_tractor_122.md) (`tech_physics_tractor_122`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Gravity Manipulations](tech_physics_advanced_124.md) (`tech_physics_advanced_124`)
+- [Advanced Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_124.md) (`tech_physics_advanced_124`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Inertia Nullifier](../components/required_aura_destroyer_defense.md) (`required_aura_destroyer_defense`)
+- [Inertia Nullifier](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_defense.md) (`required_aura_destroyer_defense`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

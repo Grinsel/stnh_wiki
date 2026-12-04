@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_site_iconia_probe.5`
-- **Listed in:** [Events > STH_site_iconia_probe](groups/sth-site-iconia-probe.md)
+- **Listed in:** [Events > STH_site_iconia_probe](https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_iconia_probe.5](https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=STH_site_iconia_probe.5)
 
 ## Properties
@@ -43,17 +43,17 @@ Button text key: `STH_site_iconia_probe.5.a`
   - **The owner:**
     - **Randomly choose one of:**
       - **10:**
-        - Trigger event [STH_site_iconia_probe.6](STH_site_iconia_probe.6.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_site_iconia_probe.6](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.6.md) after 360 days (random delay up to 90 days)
       - **10:**
-        - Trigger event [STH_site_iconia_probe.7](STH_site_iconia_probe.7.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_site_iconia_probe.7](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.7.md) after 360 days (random delay up to 90 days)
       - **10:**
-        - Trigger event [STH_site_iconia_probe.8](STH_site_iconia_probe.8.md) after 360 days (random delay up to 90 days)
+        - Trigger event [STH_site_iconia_probe.8](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.8.md) after 360 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Iconian Virus Eradicated](STH_site_iconia_probe.6.md) (`STH_site_iconia_probe.6`)
-- [Iconian Virus Eradicated](STH_site_iconia_probe.7.md) (`STH_site_iconia_probe.7`)
-- [Iconian Virus Eradicated](STH_site_iconia_probe.8.md) (`STH_site_iconia_probe.8`)
+- [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.6.md) (`STH_site_iconia_probe.6`)
+- [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.7.md) (`STH_site_iconia_probe.7`)
+- [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.8.md) (`STH_site_iconia_probe.8`)
 
 ## After Effects
 
@@ -66,21 +66,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Iconian Virus Eradicated](STH_site_iconia_probe.6.md) (`STH_site_iconia_probe.6`) - from option 1
-- [Iconian Virus Eradicated](STH_site_iconia_probe.7.md) (`STH_site_iconia_probe.7`) - from option 1
-- [Iconian Virus Eradicated](STH_site_iconia_probe.8.md) (`STH_site_iconia_probe.8`) - from option 1
+- [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.6.md) (`STH_site_iconia_probe.6`) - from option 1
+- [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.7.md) (`STH_site_iconia_probe.7`) - from option 1
+- [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.8.md) (`STH_site_iconia_probe.8`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Purge](STH_site_iconia_probe.5.md) (`STH_site_iconia_probe.5`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Purge](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.5.md) (`STH_site_iconia_probe.5`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Purge](STH_site_iconia_probe.5.md) (`STH_site_iconia_probe.5`) <- **this event**
-- depth 1: [Iconian Virus Eradicated](STH_site_iconia_probe.6.md) (`STH_site_iconia_probe.6`)
-- depth 1: [Iconian Virus Eradicated](STH_site_iconia_probe.7.md) (`STH_site_iconia_probe.7`)
-- depth 1: [Iconian Virus Eradicated](STH_site_iconia_probe.8.md) (`STH_site_iconia_probe.8`)
+- depth 0: [Purge](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.5.md) (`STH_site_iconia_probe.5`) <- **this event**
+- depth 1: [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.6.md) (`STH_site_iconia_probe.6`)
+- depth 1: [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.7.md) (`STH_site_iconia_probe.7`)
+- depth 1: [Iconian Virus Eradicated](https://www.stnewhorizons.org/ai/events/STH_site_iconia_probe.8.md) (`STH_site_iconia_probe.8`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

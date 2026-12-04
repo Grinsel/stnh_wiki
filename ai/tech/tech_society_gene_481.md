@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_gene_481`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_gene_481](https://www.stnewhorizons.org/tech.html?focus=tech_society_gene_481)
 
 ## Properties
@@ -26,13 +26,13 @@ Sophisticated genetic engineering of crops helps increase yield and further impr
 
 All of these must be researched first:
 
-- [Orbital Hydroponics](tech_society_12542.md) (`tech_society_12542`)
+- [Orbital Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_12542.md) (`tech_society_12542`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Hydroponics](tech_society_orbital_480.md) (`tech_society_orbital_480`)
+- [Advanced Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_orbital_480.md) (`tech_society_orbital_480`)
 
 ## Effects
 
@@ -54,9 +54,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Drone-Assisted Farm](../buildings/building_hydroponics_farm_2.md) (`building_hydroponics_farm_2`)
-- [Eco Dome](../buildings/space_building_hydroponics_farm_2.md) (`space_building_hydroponics_farm_2`)
+- [Drone-Assisted Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_2.md) (`building_hydroponics_farm_2`)
+- [Eco Dome](https://www.stnewhorizons.org/ai/buildings/space_building_hydroponics_farm_2.md) (`space_building_hydroponics_farm_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

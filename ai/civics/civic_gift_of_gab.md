@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_gift_of_gab`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_gift_of_gab](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_gift_of_gab)
 
 ## Properties
@@ -37,14 +37,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [The High Courts of Lur](../governments/gov_lurian_court.md) (`gov_lurian_court`) - in: requirements
+- [The High Courts of Lur](https://www.stnewhorizons.org/ai/governments/gov_lurian_court.md) (`gov_lurian_court`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Lurian Principality](../empires/LurianPrincipality.md) (`LurianPrincipality`) - as civic
+- [Lurian Principality](https://www.stnewhorizons.org/ai/empires/LurianPrincipality.md) (`LurianPrincipality`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

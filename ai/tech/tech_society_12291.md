@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12291`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12291](https://www.stnewhorizons.org/tech.html?focus=tech_society_12291)
 
 ## Properties
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Romulan Senate](../buildings/building_government_1_romulan.md) (`building_government_1_romulan`)
+- [Romulan Senate](https://www.stnewhorizons.org/ai/buildings/building_government_1_romulan.md) (`building_government_1_romulan`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

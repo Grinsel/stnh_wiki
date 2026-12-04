@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1135`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1135](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1135)
 
 ## Properties
@@ -39,11 +39,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.1136](STH_federation_story.1136.md)
+  - Trigger event [STH_federation_story.1136](https://www.stnewhorizons.org/ai/events/STH_federation_story.1136.md)
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1136.md) (`STH_federation_story.1136`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1136.md) (`STH_federation_story.1136`)
 
 ## Option 2 of 3: Use Lara's spear as a hand hold.
 
@@ -58,11 +58,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.1137](STH_federation_story.1137.md)
+  - Trigger event [STH_federation_story.1137](https://www.stnewhorizons.org/ai/events/STH_federation_story.1137.md)
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1137.md) (`STH_federation_story.1137`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1137.md) (`STH_federation_story.1137`)
 
 ## Option 3 of 3: Risk jumping across.
 
@@ -82,7 +82,7 @@ Button text key: `STH_federation_story.1135.c`
       - **Modifier:**
         - `factor = 4`
         - Set variable *"skorr_jihad_leader_health"* = \[object Object\]
-      - Trigger event [STH_federation_story.1138](STH_federation_story.1138.md)
+      - Trigger event [STH_federation_story.1138](https://www.stnewhorizons.org/ai/events/STH_federation_story.1138.md)
     - **50:**
       - **Modifier:**
         - `factor = 1.5`
@@ -90,7 +90,7 @@ Button text key: `STH_federation_story.1135.c`
       - **Modifier:**
         - `factor = 2`
         - Set variable *"skorr_jihad_leader_health"* = \[object Object\]
-      - Trigger event [STH_federation_story.1139](STH_federation_story.1139.md)
+      - Trigger event [STH_federation_story.1139](https://www.stnewhorizons.org/ai/events/STH_federation_story.1139.md)
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -148,38 +148,38 @@ hidden_effect = {
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1138.md) (`STH_federation_story.1138`)
-- [Soul of Alar](STH_federation_story.1139.md) (`STH_federation_story.1139`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1138.md) (`STH_federation_story.1138`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1139.md) (`STH_federation_story.1139`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [Soul of Alar](STH_federation_story.1131.md) (`STH_federation_story.1131`) - via option 1 "Proceed."
-- [Soul of Alar](STH_federation_story.1132.md) (`STH_federation_story.1132`) - via option 1 "Proceed."
-- [Soul of Alar](STH_federation_story.1133.md) (`STH_federation_story.1133`) - via option 1 "Proceed."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.md) (`STH_federation_story.1131`) - via option 1 "Proceed."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.md) (`STH_federation_story.1132`) - via option 1 "Proceed."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.md) (`STH_federation_story.1133`) - via option 1 "Proceed."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Soul of Alar](STH_federation_story.1136.md) (`STH_federation_story.1136`) - from option 1
-- [Soul of Alar](STH_federation_story.1137.md) (`STH_federation_story.1137`) - from option 2
-- [Soul of Alar](STH_federation_story.1138.md) (`STH_federation_story.1138`) - from option 3
-- [Soul of Alar](STH_federation_story.1139.md) (`STH_federation_story.1139`) - from option 3
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1136.md) (`STH_federation_story.1136`) - from option 1
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1137.md) (`STH_federation_story.1137`) - from option 2
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1138.md) (`STH_federation_story.1138`) - from option 3
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1139.md) (`STH_federation_story.1139`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 4.
+Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`)
-- depth 1: [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`)
-- depth 2: [TChar's Jihad](STH_federation_story.1144.md) (`STH_federation_story.1144`)
-- depth 3: [Soul of Alar](STH_federation_story.1139.md) (`STH_federation_story.1139`)
-- depth 4: [Soul of Alar](STH_federation_story.1135.md) (`STH_federation_story.1135`) <- **this event**
+- depth 0: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`)
+- depth 1: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) (`STH_federation_story.1101`)
+- depth 2: [TChar's Jihad](https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.md) (`STH_federation_story.1144`)
+- depth 3: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1139.md) (`STH_federation_story.1139`)
+- depth 4: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1135.md) (`STH_federation_story.1135`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `lgate_base`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=lgate_base](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=lgate_base)
 
 ## Description
@@ -29,4 +29,4 @@ No technology prerequisites in the data.
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03659`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03659](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03659)
 
 ## Properties
@@ -26,13 +26,13 @@ Named after our glorious leaders, these potential battleships should be the flag
 
 All of these must be researched first:
 
-- [Praetor Class Battleship](tech_engineering_praetor_class.md) (`tech_engineering_praetor_class`)
+- [Praetor Class Battleship](https://www.stnewhorizons.org/ai/tech/tech_engineering_praetor_class.md) (`tech_engineering_praetor_class`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Romulan Ship Design](tech_engineering_03660.md) (`tech_engineering_03660`)
+- [Advanced Romulan Ship Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03660.md) (`tech_engineering_03660`)
 
 ## Effects
 
@@ -64,10 +64,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (3)
 
-- [Battleship II](../ships/rom_battleship_pontilus.md) (`rom_battleship_pontilus`)
-- [Stealth Explorer II](../ships/rom_hero_ship_falchion.md) (`rom_hero_ship_falchion`)
-- [Warbird III](../ships/rom_warbird_sharien.md) (`rom_warbird_sharien`)
+- [Battleship II](https://www.stnewhorizons.org/ai/ships/rom_battleship_pontilus.md) (`rom_battleship_pontilus`)
+- [Stealth Explorer II](https://www.stnewhorizons.org/ai/ships/rom_hero_ship_falchion.md) (`rom_hero_ship_falchion`)
+- [Warbird III](https://www.stnewhorizons.org/ai/ships/rom_warbird_sharien.md) (`rom_warbird_sharien`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

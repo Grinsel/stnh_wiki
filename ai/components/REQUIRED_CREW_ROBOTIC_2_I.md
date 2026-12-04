@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_ROBOTIC_2_I`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 3)](groups/utility.small.component-set-required-crew.part-3.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 4 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROBOTIC_2_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROBOTIC_2_I)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [High Capacity AI Node](../tech/tech_physics_11045.md) (`tech_physics_11045`)
+- [High Capacity AI Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11045.md) (`tech_physics_11045`)
 
 ## Resources
 
@@ -53,9 +53,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-9 Advanced APU Crew](REQUIRED_CREW_ROBOTIC_3_I.md) (`REQUIRED_CREW_ROBOTIC_3_I`)
-- **Upgraded from:** [Type-9 APU Crew](REQUIRED_CREW_ROBOTIC_1_I.md) (`REQUIRED_CREW_ROBOTIC_1_I`)
-- **Upgrade path from here:** Type-9 Enhanced APU Crew -> [Type-9 Advanced APU Crew](REQUIRED_CREW_ROBOTIC_3_I.md) (`REQUIRED_CREW_ROBOTIC_3_I`) -> [Type-9 Superior APU Crew](REQUIRED_CREW_ROBOTIC_4_I.md) (`REQUIRED_CREW_ROBOTIC_4_I`)
+- **Upgrades to:** [Type-9 Advanced APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_3_I.md) (`REQUIRED_CREW_ROBOTIC_3_I`)
+- **Upgraded from:** [Type-9 APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_1_I.md) (`REQUIRED_CREW_ROBOTIC_1_I`)
+- **Upgrade path from here:** Type-9 Enhanced APU Crew -> [Type-9 Advanced APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_3_I.md) (`REQUIRED_CREW_ROBOTIC_3_I`) -> [Type-9 Superior APU Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROBOTIC_4_I.md) (`REQUIRED_CREW_ROBOTIC_4_I`)
 
 ## Same component set
 
@@ -63,4 +63,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

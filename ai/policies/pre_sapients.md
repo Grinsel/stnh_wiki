@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `pre_sapients`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=pre_sapients](https://www.stnewhorizons.org/governments.html?tab=policies&select=pre_sapients)
 
 ## Properties
@@ -147,16 +147,16 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (5)
 
-- [Determined Exterminator](../civics/civic_machine_terminator.md) (`civic_machine_terminator`) - in: policy options
-- [Devouring Swarm](../civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: policy options
-- [Driven Assimilator](../civics/civic_machine_assimilator.md) (`civic_machine_assimilator`) - in: policy options
-- [Fanatic Purifiers](../civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: policy options
-- [Rogue Servitor](../civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: policy options
+- [Determined Exterminator](https://www.stnewhorizons.org/ai/civics/civic_machine_terminator.md) (`civic_machine_terminator`) - in: policy options
+- [Devouring Swarm](https://www.stnewhorizons.org/ai/civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: policy options
+- [Driven Assimilator](https://www.stnewhorizons.org/ai/civics/civic_machine_assimilator.md) (`civic_machine_assimilator`) - in: policy options
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: policy options
+- [Rogue Servitor](https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: policy options
 
 ### Authorities (2)
 
-- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: policy options
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: policy options
+- [Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: policy options
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: policy options
 
 ## Set flags
 
@@ -164,4 +164,4 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

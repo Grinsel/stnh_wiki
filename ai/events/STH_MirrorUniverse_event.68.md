@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.68`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.68](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.68)
 
 ## Properties
@@ -65,37 +65,37 @@ Button text key: `STH_MirrorUniverse_event.68.c`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_event.69](STH_MirrorUniverse_event.69.md)
+  - Trigger event [STH_MirrorUniverse_event.69](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md)
 
 ### Triggers events
 
-- [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
+- [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`) - from option 3
+- [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`) (this event); this event is at depth 0.
+Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`) <- **this event**
-- depth 1: [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
-- depth 2: [Confrontation](STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
-- depth 2: [Attempted Mutiny](STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`)
-- depth 2: [Disobeying Orders](STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`)
-- depth 3: [Transporter Success](STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`)
-- depth 3: [Another Transporter Accident](STH_MirrorUniverse_event.74.md) (`STH_MirrorUniverse_event.74`)
-- depth 3: [Necessary Measures](STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`)
-- depth 3: [Escaped!](STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`)
-- depth 4: [Orders](STH_MirrorUniverse_event.78.md) (`STH_MirrorUniverse_event.78`)
-- depth 4: [Orders](STH_MirrorUniverse_event.77.md) (`STH_MirrorUniverse_event.77`)
-- depth 5: [No Revolution](STH_MirrorUniverse_event.79.md) (`STH_MirrorUniverse_event.79`)
-- depth 5: [Revolution](STH_MirrorUniverse_event.80.md) (`STH_MirrorUniverse_event.80`)
+- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`) <- **this event**
+- depth 1: [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
+- depth 2: [Confrontation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
+- depth 2: [Attempted Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`)
+- depth 2: [Disobeying Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`)
+- depth 3: [Transporter Success](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`)
+- depth 3: [Another Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.74.md) (`STH_MirrorUniverse_event.74`)
+- depth 3: [Necessary Measures](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`)
+- depth 3: [Escaped!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`)
+- depth 4: [Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.78.md) (`STH_MirrorUniverse_event.78`)
+- depth 4: [Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.77.md) (`STH_MirrorUniverse_event.77`)
+- depth 5: [No Revolution](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.79.md) (`STH_MirrorUniverse_event.79`)
+- depth 5: [Revolution](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.80.md) (`STH_MirrorUniverse_event.80`)
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

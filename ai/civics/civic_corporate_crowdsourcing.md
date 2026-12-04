@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_crowdsourcing`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_crowdsourcing](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_crowdsourcing)
 
 ## Properties
@@ -64,12 +64,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Crowdsourcing](civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
-- [Parliamentary System](civic_parliamentary_system.md) (`civic_parliamentary_system`) - in: requirements
+- [Crowdsourcing](https://www.stnewhorizons.org/ai/civics/civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) (`civic_parliamentary_system`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (1)
 
@@ -77,8 +77,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Crowdsourcing](civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
+- [Crowdsourcing](https://www.stnewhorizons.org/ai/civics/civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

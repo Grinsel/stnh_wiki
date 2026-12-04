@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.38`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.38](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.38)
 
 ## Properties
@@ -31,44 +31,44 @@ Button text key: `sth_understood`
 
 ### Effects
 
-- Trigger event [STH_synthetics.39](STH_synthetics.39.md) after 1 days
+- Trigger event [STH_synthetics.39](https://www.stnewhorizons.org/ai/events/STH_synthetics.39.md) after 1 days
 
 ### Triggers events
 
-- [Et in Arcadia Ego](STH_synthetics.39.md) (`STH_synthetics.39`)
+- [Et in Arcadia Ego](https://www.stnewhorizons.org/ai/events/STH_synthetics.39.md) (`STH_synthetics.39`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Et in Arcadia Ego](STH_synthetics.37.md) (`STH_synthetics.37`) - via its own effects (not a specific option)
+- [Et in Arcadia Ego](https://www.stnewhorizons.org/ai/events/STH_synthetics.37.md) (`STH_synthetics.37`) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Et in Arcadia Ego](STH_synthetics.39.md) (`STH_synthetics.39`) - from option 1
+- [Et in Arcadia Ego](https://www.stnewhorizons.org/ai/events/STH_synthetics.39.md) (`STH_synthetics.39`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 12.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`)
-- depth 2: [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`)
-- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.124.md) (`STH_admonition.124`)
-- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.125.md) (`STH_admonition.125`)
-- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.126.md) (`STH_admonition.126`)
-- depth 6: [`STH_synthetics.1`](STH_synthetics.1.md)
-- depth 7: [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`)
-- depth 8: [Broken Pieces](STH_synthetics.34.md) (`STH_synthetics.34`)
-- depth 9: [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`)
-- depth 10: [Broken Pieces](STH_synthetics.36.md) (`STH_synthetics.36`)
-- depth 11: [Et in Arcadia Ego](STH_synthetics.37.md) (`STH_synthetics.37`)
-- depth 12: [Et in Arcadia Ego](STH_synthetics.38.md) (`STH_synthetics.38`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`)
+- depth 2: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`)
+- depth 3: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.124.md) (`STH_admonition.124`)
+- depth 4: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.125.md) (`STH_admonition.125`)
+- depth 5: [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.126.md) (`STH_admonition.126`)
+- depth 6: [`STH_synthetics.1`](https://www.stnewhorizons.org/ai/events/STH_synthetics.1.md)
+- depth 7: [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`)
+- depth 8: [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.34.md) (`STH_synthetics.34`)
+- depth 9: [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`)
+- depth 10: [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.36.md) (`STH_synthetics.36`)
+- depth 11: [Et in Arcadia Ego](https://www.stnewhorizons.org/ai/events/STH_synthetics.37.md) (`STH_synthetics.37`)
+- depth 12: [Et in Arcadia Ego](https://www.stnewhorizons.org/ai/events/STH_synthetics.38.md) (`STH_synthetics.38`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

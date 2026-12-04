@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `paragon.549`
-- **Listed in:** [Events > paragon](groups/paragon.md)
+- **Listed in:** [Events > paragon](https://www.stnewhorizons.org/ai/events/groups/paragon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.549](https://www.stnewhorizons.org/events.html?namespace=paragon&selectedEvent=paragon.549)
 
 ## Properties
@@ -124,13 +124,13 @@ Executed as soon as the event fires, before the player picks an option:
     - **Then do:**
       - **The source:**
         - Set leader flag *"use_unspecific_death_reason"*
-      - Trigger event [paragon.550](paragon.550.md)
+      - Trigger event [paragon.550](https://www.stnewhorizons.org/ai/events/paragon.550.md)
     - **Otherwise, if:**
       - Is a Hive Mind
     - **Then do:**
       - **The source:**
         - Set leader flag *"use_unspecific_death_reason"*
-      - Trigger event [paragon.571](paragon.571.md)
+      - Trigger event [paragon.571](https://www.stnewhorizons.org/ai/events/paragon.571.md)
     - **Otherwise, if:**
       - **The source:**
         - **The species:**
@@ -140,7 +140,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Then do:**
       - **The source:**
         - Set leader flag *"use_unspecific_death_reason"*
-      - Trigger event [paragon.570](paragon.570.md)
+      - Trigger event [paragon.570](https://www.stnewhorizons.org/ai/events/paragon.570.md)
     - **Otherwise:**
       - **Target "dead leader clone":**
         - **Kill leader:**
@@ -156,33 +156,33 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Death of a Great Leader](paragon.550.md) (`paragon.550`) - from the event's own effects (not a specific option)
-- [Servitude in Death](paragon.570.md) (`paragon.570`) - from the event's own effects (not a specific option)
-- [The \[root.GetGestaltEntityName\] Endures](paragon.571.md) (`paragon.571`) - from the event's own effects (not a specific option)
+- [Death of a Great Leader](https://www.stnewhorizons.org/ai/events/paragon.550.md) (`paragon.550`) - from the event's own effects (not a specific option)
+- [Servitude in Death](https://www.stnewhorizons.org/ai/events/paragon.570.md) (`paragon.570`) - from the event's own effects (not a specific option)
+- [The \[root.GetGestaltEntityName\] Endures](https://www.stnewhorizons.org/ai/events/paragon.571.md) (`paragon.571`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [`paragon.549`](paragon.549.md) (this event); this event is at depth 0.
+Part of a chain of 17 events linked by triggering. Chain start: [`paragon.549`](https://www.stnewhorizons.org/ai/events/paragon.549.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`paragon.549`](paragon.549.md) <- **this event**
-- depth 1: [Death of a Great Leader](paragon.550.md) (`paragon.550`)
-- depth 1: [Servitude in Death](paragon.570.md) (`paragon.570`)
-- depth 1: [The \[root.GetGestaltEntityName\] Endures](paragon.571.md) (`paragon.571`)
-- depth 2: [A Public Funeral](paragon.551.md) (`paragon.551`)
-- depth 2: [A Private Funeral](paragon.552.md) (`paragon.552`)
-- depth 2: [An Awaited Death](paragon.553.md) (`paragon.553`)
-- depth 2: [From Matter to Matter](paragon.554.md) (`paragon.554`)
-- depth 2: [A Somber Departure](paragon.555.md) (`paragon.555`)
-- depth 2: [A Distinguished Farewell](paragon.556.md) (`paragon.556`)
-- depth 2: [Foundation](paragon.557.md) (`paragon.557`)
-- depth 2: [A Traditional Funeral](paragon.558.md) (`paragon.558`)
-- depth 2: [Silent Voyage](paragon.559.md) (`paragon.559`)
-- depth 2: [A Towering Figure](paragon.560.md) (`paragon.560`)
-- depth 2: [Name on the Wall](paragon.561.md) (`paragon.561`)
-- depth 2: [Landmark](paragon.562.md) (`paragon.562`)
-- depth 2: [New Life](paragon.563.md) (`paragon.563`)
+- depth 0: [`paragon.549`](https://www.stnewhorizons.org/ai/events/paragon.549.md) <- **this event**
+- depth 1: [Death of a Great Leader](https://www.stnewhorizons.org/ai/events/paragon.550.md) (`paragon.550`)
+- depth 1: [Servitude in Death](https://www.stnewhorizons.org/ai/events/paragon.570.md) (`paragon.570`)
+- depth 1: [The \[root.GetGestaltEntityName\] Endures](https://www.stnewhorizons.org/ai/events/paragon.571.md) (`paragon.571`)
+- depth 2: [A Public Funeral](https://www.stnewhorizons.org/ai/events/paragon.551.md) (`paragon.551`)
+- depth 2: [A Private Funeral](https://www.stnewhorizons.org/ai/events/paragon.552.md) (`paragon.552`)
+- depth 2: [An Awaited Death](https://www.stnewhorizons.org/ai/events/paragon.553.md) (`paragon.553`)
+- depth 2: [From Matter to Matter](https://www.stnewhorizons.org/ai/events/paragon.554.md) (`paragon.554`)
+- depth 2: [A Somber Departure](https://www.stnewhorizons.org/ai/events/paragon.555.md) (`paragon.555`)
+- depth 2: [A Distinguished Farewell](https://www.stnewhorizons.org/ai/events/paragon.556.md) (`paragon.556`)
+- depth 2: [Foundation](https://www.stnewhorizons.org/ai/events/paragon.557.md) (`paragon.557`)
+- depth 2: [A Traditional Funeral](https://www.stnewhorizons.org/ai/events/paragon.558.md) (`paragon.558`)
+- depth 2: [Silent Voyage](https://www.stnewhorizons.org/ai/events/paragon.559.md) (`paragon.559`)
+- depth 2: [A Towering Figure](https://www.stnewhorizons.org/ai/events/paragon.560.md) (`paragon.560`)
+- depth 2: [Name on the Wall](https://www.stnewhorizons.org/ai/events/paragon.561.md) (`paragon.561`)
+- depth 2: [Landmark](https://www.stnewhorizons.org/ai/events/paragon.562.md) (`paragon.562`)
+- depth 2: [New Life](https://www.stnewhorizons.org/ai/events/paragon.563.md) (`paragon.563`)
 
 ## Flags set by this event
 
@@ -190,4 +190,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

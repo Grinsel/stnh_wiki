@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.16`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.16](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.16)
 
 ## Properties
@@ -89,11 +89,11 @@ Button text key: `STH_sona_story.16.a`
       - Type: Slaves
       - Empire: Event Target:Sona Command
       - Cooldown: **yes**
-- Trigger event [STH_sona_story.17](STH_sona_story.17.md) after 2 days
+- Trigger event [STH_sona_story.17](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) after 2 days
 
 ### Triggers events
 
-- [Harvest the Planet](STH_sona_story.17.md) (`STH_sona_story.17`)
+- [Harvest the Planet](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) (`STH_sona_story.17`)
 
 ## Option 2 of 5: Relocate to \[bakuPlanet2.GetName\].
 
@@ -115,11 +115,11 @@ The option is only shown if:
     - Type: Slaves
     - Empire: Event Target:Sona Command
     - Cooldown: **yes**
-- Trigger event [STH_sona_story.17](STH_sona_story.17.md) after 2 days
+- Trigger event [STH_sona_story.17](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) after 2 days
 
 ### Triggers events
 
-- [Harvest the Planet](STH_sona_story.17.md) (`STH_sona_story.17`)
+- [Harvest the Planet](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) (`STH_sona_story.17`)
 
 ## Option 3 of 5: Relocate to \[bakuPlanet3.GetName\].
 
@@ -141,11 +141,11 @@ The option is only shown if:
     - Type: Slaves
     - Empire: Event Target:Sona Command
     - Cooldown: **yes**
-- Trigger event [STH_sona_story.17](STH_sona_story.17.md) after 2 days
+- Trigger event [STH_sona_story.17](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) after 2 days
 
 ### Triggers events
 
-- [Harvest the Planet](STH_sona_story.17.md) (`STH_sona_story.17`)
+- [Harvest the Planet](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) (`STH_sona_story.17`)
 
 ## Option 4 of 5: Relocate to \[bakuPlanet4.GetName\].
 
@@ -167,11 +167,11 @@ The option is only shown if:
     - Type: Slaves
     - Empire: Event Target:Sona Command
     - Cooldown: **yes**
-- Trigger event [STH_sona_story.17](STH_sona_story.17.md) after 2 days
+- Trigger event [STH_sona_story.17](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) after 2 days
 
 ### Triggers events
 
-- [Harvest the Planet](STH_sona_story.17.md) (`STH_sona_story.17`)
+- [Harvest the Planet](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) (`STH_sona_story.17`)
 
 ## Option 5 of 5: Revise list.
 
@@ -180,41 +180,41 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_sona_story.16](STH_sona_story.16.md)
+  - Trigger event [STH_sona_story.16](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md)
 
 ### Triggers events
 
-- [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`)
+- [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`)
 
 ## Triggered By (4)
 
 Events that fire this event:
 
-- [Insurrection](STH_sona_story.13.md) (`STH_sona_story.13`) - via option 2 "The mission is more important."
-- [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`) - via option 5 "Revise list."
-- [`STH_sona_story.19`](STH_sona_story.19.md) - via its own effects (not a specific option)
-- [It doesn't have to take centuries to learn](STH_sona_story.20.md) (`STH_sona_story.20`) - via option 2 "The Ba'ku must go."
+- [Insurrection](https://www.stnewhorizons.org/ai/events/STH_sona_story.13.md) (`STH_sona_story.13`) - via option 2 "The mission is more important."
+- [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`) - via option 5 "Revise list."
+- [`STH_sona_story.19`](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md) - via its own effects (not a specific option)
+- [It doesn't have to take centuries to learn](https://www.stnewhorizons.org/ai/events/STH_sona_story.20.md) (`STH_sona_story.20`) - via option 2 "The Ba'ku must go."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`) - from option 5
-- [Harvest the Planet](STH_sona_story.17.md) (`STH_sona_story.17`) - from option 1, option 2, option 3, option 4
+- [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`) - from option 5
+- [Harvest the Planet](https://www.stnewhorizons.org/ai/events/STH_sona_story.17.md) (`STH_sona_story.17`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](STH_sona_story.1.md); this event is at depth 5.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_sona_story.1`](STH_sona_story.1.md)
-- depth 1: [Fountain of Youth](STH_sona_story.2.md) (`STH_sona_story.2`)
-- depth 2: [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`)
-- depth 3: [The Ba'ku mission has been approved](STH_sona_story.4.md) (`STH_sona_story.4`)
-- depth 4: [`STH_sona_story.19`](STH_sona_story.19.md)
-- depth 5: [TIme to get rid of the Baku](STH_sona_story.16.md) (`STH_sona_story.16`) <- **this event**
+- depth 0: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md)
+- depth 1: [Fountain of Youth](https://www.stnewhorizons.org/ai/events/STH_sona_story.2.md) (`STH_sona_story.2`)
+- depth 2: [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`)
+- depth 3: [The Ba'ku mission has been approved](https://www.stnewhorizons.org/ai/events/STH_sona_story.4.md) (`STH_sona_story.4`)
+- depth 4: [`STH_sona_story.19`](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md)
+- depth 5: [TIme to get rid of the Baku](https://www.stnewhorizons.org/ai/events/STH_sona_story.16.md) (`STH_sona_story.16`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

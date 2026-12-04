@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `BATTLESHIP_FUSION_REACTOR`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=BATTLESHIP_FUSION_REACTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=BATTLESHIP_FUSION_REACTOR)
 
 ## Properties
@@ -34,7 +34,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Cold Fusion Reactor](BATTLESHIP_COLD_FUSION_REACTOR.md) (`BATTLESHIP_COLD_FUSION_REACTOR`)
-- **Upgraded from:** [Fission Reactor](BATTLESHIP_FISSION_REACTOR.md) (`BATTLESHIP_FISSION_REACTOR`)
-- **Upgrade path from here:** Fusion Reactor -> [Cold Fusion Reactor](BATTLESHIP_COLD_FUSION_REACTOR.md) (`BATTLESHIP_COLD_FUSION_REACTOR`) -> [Antimatter Reactor](BATTLESHIP_ANTIMATTER_REACTOR.md) (`BATTLESHIP_ANTIMATTER_REACTOR`) -> [Zero Point Reactor](BATTLESHIP_ZERO_POINT_REACTOR.md) (`BATTLESHIP_ZERO_POINT_REACTOR`) -> [Dark Matter Reactor](BATTLESHIP_DARK_MATTER_REACTOR.md) (`BATTLESHIP_DARK_MATTER_REACTOR`)
+- **Upgrades to:** [Cold Fusion Reactor](https://www.stnewhorizons.org/ai/components/BATTLESHIP_COLD_FUSION_REACTOR.md) (`BATTLESHIP_COLD_FUSION_REACTOR`)
+- **Upgraded from:** [Fission Reactor](https://www.stnewhorizons.org/ai/components/BATTLESHIP_FISSION_REACTOR.md) (`BATTLESHIP_FISSION_REACTOR`)
+- **Upgrade path from here:** Fusion Reactor -> [Cold Fusion Reactor](https://www.stnewhorizons.org/ai/components/BATTLESHIP_COLD_FUSION_REACTOR.md) (`BATTLESHIP_COLD_FUSION_REACTOR`) -> [Antimatter Reactor](https://www.stnewhorizons.org/ai/components/BATTLESHIP_ANTIMATTER_REACTOR.md) (`BATTLESHIP_ANTIMATTER_REACTOR`) -> [Zero Point Reactor](https://www.stnewhorizons.org/ai/components/BATTLESHIP_ZERO_POINT_REACTOR.md) (`BATTLESHIP_ZERO_POINT_REACTOR`) -> [Dark Matter Reactor](https://www.stnewhorizons.org/ai/components/BATTLESHIP_DARK_MATTER_REACTOR.md) (`BATTLESHIP_DARK_MATTER_REACTOR`)
 
 ## Same component set
 
@@ -57,4 +57,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

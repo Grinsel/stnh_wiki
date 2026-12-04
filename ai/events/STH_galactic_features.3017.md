@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3017`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3017](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3017)
 
 ## Properties
@@ -72,34 +72,34 @@ Button text key: `STH_galactic_features.3017.a`
 
 - Gain Unity -250, Influence -500
 - ***Behind the scenes:***
-  - Trigger event [STH_galactic_features.3018](STH_galactic_features.3018.md) after 15 days (random delay up to 5 days)
+  - Trigger event [STH_galactic_features.3018](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.md) after 15 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Another Star Explodes](STH_galactic_features.3018.md) (`STH_galactic_features.3018`)
+- [Another Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.md) (`STH_galactic_features.3018`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Distress Call from Observatory](STH_galactic_features.3047.md) (`STH_galactic_features.3047`) - via option 2 "Study the Nexus and leave the ships."
+- [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) (`STH_galactic_features.3047`) - via option 2 "Study the Nexus and leave the ships."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Another Star Explodes](STH_galactic_features.3018.md) (`STH_galactic_features.3018`) - from option 1
+- [Another Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.md) (`STH_galactic_features.3018`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Distress Call from Observatory](STH_galactic_features.3047.md) (`STH_galactic_features.3047`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) (`STH_galactic_features.3047`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Distress Call from Observatory](STH_galactic_features.3047.md) (`STH_galactic_features.3047`)
-- depth 1: [Star Explodes Unexpectedly](STH_galactic_features.3017.md) (`STH_galactic_features.3017`) <- **this event**
-- depth 2: [Another Star Explodes](STH_galactic_features.3018.md) (`STH_galactic_features.3018`)
+- depth 0: [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) (`STH_galactic_features.3047`)
+- depth 1: [Star Explodes Unexpectedly](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) (`STH_galactic_features.3017`) <- **this event**
+- depth 2: [Another Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.md) (`STH_galactic_features.3018`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

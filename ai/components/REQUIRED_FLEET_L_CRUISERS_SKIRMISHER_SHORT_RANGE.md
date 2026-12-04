@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_FLEET_L_CRUISERS_SKIRMISHER_SHORT_RANGE`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_L_CRUISERS_SKIRMISHER_SHORT_RANGE](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_L_CRUISERS_SKIRMISHER_SHORT_RANGE)
 
 ## Properties
@@ -39,9 +39,9 @@ None (no technology required).
 
 Other components in set `required_fleet_light_cruisers`:
 
-- [Interceptor Tactics](REQUIRED_FLEET_L_CRUISERS_INTERCEPT_MID_RANGE.md) (`REQUIRED_FLEET_L_CRUISERS_INTERCEPT_MID_RANGE`) - Small
-- [Support Tactics](REQUIRED_FLEET_L_CRUISERS_SUPPORT_LONG_RANGE.md) (`REQUIRED_FLEET_L_CRUISERS_SUPPORT_LONG_RANGE`) - Small
+- [Interceptor Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_L_CRUISERS_INTERCEPT_MID_RANGE.md) (`REQUIRED_FLEET_L_CRUISERS_INTERCEPT_MID_RANGE`) - Small
+- [Support Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_L_CRUISERS_SUPPORT_LONG_RANGE.md) (`REQUIRED_FLEET_L_CRUISERS_SUPPORT_LONG_RANGE`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

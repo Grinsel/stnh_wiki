@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_farragut_1`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_farragut_1](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_farragut_1)
 
 ## Properties
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Short Range Specialist-Ship](../ships/fed_mmv_farragut.md) (`fed_mmv_farragut`)
+- [Short Range Specialist-Ship](https://www.stnewhorizons.org/ai/ships/fed_mmv_farragut.md) (`fed_mmv_farragut`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

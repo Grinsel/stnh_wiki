@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.50`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.50](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.50)
 
 ## Properties
@@ -73,11 +73,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_war_story.51](STH_war_story.51.md) after 1 days
+- Trigger event [STH_war_story.51](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) after 1 days
 
 ### Triggers events
 
-- [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`)
+- [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`)
 
 ## Option 2 of 3: Who is behind this?
 
@@ -91,11 +91,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_war_story.44](STH_war_story.44.md) after 10 days
+- Trigger event [STH_war_story.44](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) after 10 days
 
 ### Triggers events
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
 
 ## Option 3 of 3: Who is behind this?
 
@@ -111,35 +111,35 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_war_story.44](STH_war_story.44.md) after 10 days
+- Trigger event [STH_war_story.44](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) after 10 days
 
 ### Triggers events
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Message from Earth](STH_war_story.58.md) (`STH_war_story.58`) - via its own effects (not a specific option)
+- [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.58.md) (`STH_war_story.58`) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`) - from option 2, option 3
-- [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`) - from option 1
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`) - from option 2, option 3
+- [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [Attack Averted](STH_war_story.50.md) (`STH_war_story.50`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [Attack Averted](https://www.stnewhorizons.org/ai/events/STH_war_story.50.md) (`STH_war_story.50`) <- **this event**
 
 ## Flags set by this event
 
@@ -147,4 +147,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

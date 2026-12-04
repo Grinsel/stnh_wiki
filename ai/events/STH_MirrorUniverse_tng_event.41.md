@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.41`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.41](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.41)
 
 ## Properties
@@ -137,17 +137,17 @@ Button text key: `STH_MirrorUniverse_tng_event.41.a`
 
 Events that fire this event:
 
-- [Shattered Mirror](STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`) - via option 1 "Obtain the schematics."
+- [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`) - via option 1 "Obtain the schematics."
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_MirrorUniverse_tng_event.36`](STH_MirrorUniverse_tng_event.36.md)
-- depth 1: [Shattered Mirror](STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`)
-- depth 2: [Ships follow us through the portal](STH_MirrorUniverse_tng_event.41.md) (`STH_MirrorUniverse_tng_event.41`) <- **this event**
+- depth 0: [`STH_MirrorUniverse_tng_event.36`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.36.md)
+- depth 1: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.39.md) (`STH_MirrorUniverse_tng_event.39`)
+- depth 2: [Ships follow us through the portal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.41.md) (`STH_MirrorUniverse_tng_event.41`) <- **this event**
 
 ## Flags set by this event
 
@@ -155,4 +155,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

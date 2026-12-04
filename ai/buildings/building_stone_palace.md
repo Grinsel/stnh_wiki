@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_stone_palace`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_stone_palace](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_stone_palace)
 
 ## Properties
@@ -27,9 +27,9 @@ No technology required.
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Feudal Noble](../jobs/primitive_noble.md) (`primitive_noble`): +100 (planet modifier)
-- [Warrior](../jobs/primitive_warrior.md) (`primitive_warrior`): +100 (planet modifier)
-- [Farmer](../jobs/primitive_farmer.md) (`primitive_farmer`): +100 (planet modifier)
+- [Feudal Noble](https://www.stnewhorizons.org/ai/jobs/primitive_noble.md) (`primitive_noble`): +100 (planet modifier)
+- [Warrior](https://www.stnewhorizons.org/ai/jobs/primitive_warrior.md) (`primitive_warrior`): +100 (planet modifier)
+- [Farmer](https://www.stnewhorizons.org/ai/jobs/primitive_farmer.md) (`primitive_farmer`): +100 (planet modifier)
 
 ## Modifiers
 
@@ -58,4 +58,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

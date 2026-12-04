@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_tracking_2`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_tracking_2](https://www.stnewhorizons.org/tech.html?focus=tech_undine_tracking_2)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Telepathic Tracing Node](tech_undine_tracking_3.md) (`tech_undine_tracking_3`)
+- [Advanced Telepathic Tracing Node](https://www.stnewhorizons.org/ai/tech/tech_undine_tracking_3.md) (`tech_undine_tracking_3`)
 
 ## Effects
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Improved Telepathic Tracing Node](../components/utility_large_undine_tracking_2.md) (`utility_large_undine_tracking_2`)
-- [Advanced Suppression Node](../components/utility_undine_tactical_2.md) (`utility_undine_tactical_2`)
+- [Improved Telepathic Tracing Node](https://www.stnewhorizons.org/ai/components/utility_large_undine_tracking_2.md) (`utility_large_undine_tracking_2`)
+- [Advanced Suppression Node](https://www.stnewhorizons.org/ai/components/utility_undine_tactical_2.md) (`utility_undine_tactical_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.28`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.28](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.28)
 
 ## Properties
@@ -36,11 +36,11 @@ Button text key: `STH_occupation_situation.28.a`
 ### Effects
 
 - **Target "bajoran republic":**
-  - Trigger event [STH_occupation_situation.29](STH_occupation_situation.29.md) after 4 days (random delay up to 1 days)
+  - Trigger event [STH_occupation_situation.29](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.29.md) after 4 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Vedek Arrested](STH_occupation_situation.29.md) (`STH_occupation_situation.29`)
+- [Vedek Arrested](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.29.md) (`STH_occupation_situation.29`)
 
 ## Option 2 of 4: Have the leader arrested.
 
@@ -49,11 +49,11 @@ Button text key: `STH_occupation_situation.28.a`
 ### Effects
 
 - **Target "bajoran republic":**
-  - Trigger event [STH_occupation_situation.30](STH_occupation_situation.30.md) after 4 days (random delay up to 1 days)
+  - Trigger event [STH_occupation_situation.30](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.30.md) after 4 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Population Arrested](STH_occupation_situation.30.md) (`STH_occupation_situation.30`)
+- [Population Arrested](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.30.md) (`STH_occupation_situation.30`)
 
 ## Option 3 of 4: Have the leader arrested.
 
@@ -62,7 +62,7 @@ Button text key: `STH_occupation_situation.28.a`
 ### Effects
 
 - **Target "bajoran republic":**
-  - Trigger event [STH_occupation_situation.31](STH_occupation_situation.31.md) after 4 days (random delay up to 1 days)
+  - Trigger event [STH_occupation_situation.31](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.31.md) after 4 days (random delay up to 1 days)
 
 ### AI weight
 
@@ -78,7 +78,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[BajoranReligiousLeader.GetName\] Executed](STH_occupation_situation.31.md) (`STH_occupation_situation.31`)
+- [\[BajoranReligiousLeader.GetName\] Executed](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.31.md) (`STH_occupation_situation.31`)
 
 ## Option 4 of 4: Have the leader arrested.
 
@@ -87,37 +87,37 @@ Button text key: `STH_occupation_situation.28.a`
 ### Effects
 
 - **Target "bajoran republic":**
-  - Trigger event [STH_occupation_situation.32](STH_occupation_situation.32.md) after 4 days (random delay up to 1 days)
+  - Trigger event [STH_occupation_situation.32](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.32.md) after 4 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [A message from Cardassia](STH_occupation_situation.32.md) (`STH_occupation_situation.32`)
+- [A message from Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.32.md) (`STH_occupation_situation.32`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Religious Leader Speaks Out](STH_occupation_situation.27.md) (`STH_occupation_situation.27`) - via option 1 "A Free Bajor!"
+- [Religious Leader Speaks Out](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.27.md) (`STH_occupation_situation.27`) - via option 1 "A Free Bajor!"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Vedek Arrested](STH_occupation_situation.29.md) (`STH_occupation_situation.29`) - from option 1
-- [Population Arrested](STH_occupation_situation.30.md) (`STH_occupation_situation.30`) - from option 2
-- [\[BajoranReligiousLeader.GetName\] Executed](STH_occupation_situation.31.md) (`STH_occupation_situation.31`) - from option 3
-- [A message from Cardassia](STH_occupation_situation.32.md) (`STH_occupation_situation.32`) - from option 4
+- [Vedek Arrested](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.29.md) (`STH_occupation_situation.29`) - from option 1
+- [Population Arrested](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.30.md) (`STH_occupation_situation.30`) - from option 2
+- [\[BajoranReligiousLeader.GetName\] Executed](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.31.md) (`STH_occupation_situation.31`) - from option 3
+- [A message from Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.32.md) (`STH_occupation_situation.32`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](STH_occupation_situation.23.md); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_occupation_situation.23`](STH_occupation_situation.23.md)
-- depth 1: [Religious Leader Speaks Out](STH_occupation_situation.27.md) (`STH_occupation_situation.27`)
-- depth 2: [Bajoran Dissent](STH_occupation_situation.28.md) (`STH_occupation_situation.28`) <- **this event**
+- depth 0: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md)
+- depth 1: [Religious Leader Speaks Out](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.27.md) (`STH_occupation_situation.27`)
+- depth 2: [Bajoran Dissent](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.28.md) (`STH_occupation_situation.28`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

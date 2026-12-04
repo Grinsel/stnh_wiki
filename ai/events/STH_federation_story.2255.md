@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.2255`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2255](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2255)
 
 ## Properties
@@ -66,16 +66,16 @@ Button text key: `STH_federation_story.2255.a`
 
 Events that fire this event:
 
-- [`STH_federation_story.2254`](STH_federation_story.2254.md) - via its own effects (not a specific option)
+- [`STH_federation_story.2254`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2254.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.2254`](STH_federation_story.2254.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.2254`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2254.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_story.2254`](STH_federation_story.2254.md)
-- depth 1: [Whale Population](STH_federation_story.2255.md) (`STH_federation_story.2255`) <- **this event**
+- depth 0: [`STH_federation_story.2254`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2254.md)
+- depth 1: [Whale Population](https://www.stnewhorizons.org/ai/events/STH_federation_story.2255.md) (`STH_federation_story.2255`) <- **this event**
 
 ## Flags set by this event
 
@@ -83,4 +83,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

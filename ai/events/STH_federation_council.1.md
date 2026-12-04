@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_council.1`
-- **Listed in:** [Events > STH_federation_council](groups/sth-federation-council.md)
+- **Listed in:** [Events > STH_federation_council](https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.1](https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.1)
 
 ## Properties
@@ -110,14 +110,14 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_federation_council.4](STH_federation_council.4.md) after 5 days
+      - Trigger event [STH_federation_council.4](https://www.stnewhorizons.org/ai/events/STH_federation_council.4.md) after 5 days
     - **50:**
-      - Trigger event [STH_federation_council.5](STH_federation_council.5.md) after 5 days
+      - Trigger event [STH_federation_council.5](https://www.stnewhorizons.org/ai/events/STH_federation_council.5.md) after 5 days
 
 ### Triggers events
 
-- [Federation War Council Emergency Session](STH_federation_council.4.md) (`STH_federation_council.4`)
-- [Federation War Council Emergency Session](STH_federation_council.5.md) (`STH_federation_council.5`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.4.md) (`STH_federation_council.4`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.5.md) (`STH_federation_council.5`)
 
 ## Option 2 of 6: Give a passionate speach in favour of unity.
 
@@ -146,14 +146,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_federation_council.4](STH_federation_council.4.md) after 5 days
+      - Trigger event [STH_federation_council.4](https://www.stnewhorizons.org/ai/events/STH_federation_council.4.md) after 5 days
     - **20:**
-      - Trigger event [STH_federation_council.5](STH_federation_council.5.md) after 5 days
+      - Trigger event [STH_federation_council.5](https://www.stnewhorizons.org/ai/events/STH_federation_council.5.md) after 5 days
 
 ### Triggers events
 
-- [Federation War Council Emergency Session](STH_federation_council.4.md) (`STH_federation_council.4`)
-- [Federation War Council Emergency Session](STH_federation_council.5.md) (`STH_federation_council.5`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.4.md) (`STH_federation_council.4`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.5.md) (`STH_federation_council.5`)
 
 ## Option 3 of 6: We are seeking a swift end to the conflict.
 
@@ -170,11 +170,11 @@ The option can only be picked if:
 
 - **Response text:** We understand and can only hope that you live up to these words spoken here today.
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_council.8](STH_federation_council.8.md) after 400 days (random delay up to 60 days)
+  - Trigger event [STH_federation_council.8](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) after 400 days (random delay up to 60 days)
 
 ### Triggers events
 
-- [Federation War Council Emergency Session](STH_federation_council.8.md) (`STH_federation_council.8`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) (`STH_federation_council.8`)
 
 ## Option 4 of 6: Dismiss the concerns as trivial.
 
@@ -193,14 +193,14 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_federation_council.8](STH_federation_council.8.md) after 5 days
+      - Trigger event [STH_federation_council.8](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) after 5 days
     - **40:**
-      - Trigger event [STH_federation_council.9](STH_federation_council.9.md) after 5 days
+      - Trigger event [STH_federation_council.9](https://www.stnewhorizons.org/ai/events/STH_federation_council.9.md) after 5 days
 
 ### Triggers events
 
-- [Federation War Council Emergency Session](STH_federation_council.8.md) (`STH_federation_council.8`)
-- [Federation War Council Emergency Session](STH_federation_council.9.md) (`STH_federation_council.9`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) (`STH_federation_council.8`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.9.md) (`STH_federation_council.9`)
 
 ## Option 5 of 6: Offer to send a team to their homeworld.
 
@@ -226,11 +226,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_council.8](STH_federation_council.8.md) after 360 days
+  - Trigger event [STH_federation_council.8](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) after 360 days
 
 ### Triggers events
 
-- [Federation War Council Emergency Session](STH_federation_council.8.md) (`STH_federation_council.8`)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) (`STH_federation_council.8`)
 
 ## Option 6 of 6: Bring Council Session to an end.
 
@@ -240,26 +240,26 @@ Button text key: `STH_federation_council.1.z`
 
 Events this event fires:
 
-- [Federation War Council Emergency Session](STH_federation_council.4.md) (`STH_federation_council.4`) - from option 1, option 2
-- [Federation War Council Emergency Session](STH_federation_council.5.md) (`STH_federation_council.5`) - from option 1, option 2
-- [Federation War Council Emergency Session](STH_federation_council.8.md) (`STH_federation_council.8`) - from option 3, option 4, option 5
-- [Federation War Council Emergency Session](STH_federation_council.9.md) (`STH_federation_council.9`) - from option 4
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.4.md) (`STH_federation_council.4`) - from option 1, option 2
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.5.md) (`STH_federation_council.5`) - from option 1, option 2
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) (`STH_federation_council.8`) - from option 3, option 4, option 5
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.9.md) (`STH_federation_council.9`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [United Federation of Planets Council Session](STH_federation_council.1.md) (`STH_federation_council.1`) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [United Federation of Planets Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.1.md) (`STH_federation_council.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [United Federation of Planets Council Session](STH_federation_council.1.md) (`STH_federation_council.1`) <- **this event**
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.4.md) (`STH_federation_council.4`)
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.5.md) (`STH_federation_council.5`)
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.8.md) (`STH_federation_council.8`)
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.9.md) (`STH_federation_council.9`)
-- depth 2: [Federation War Council Emergency Session](STH_federation_council.6.md) (`STH_federation_council.6`)
-- depth 2: [Federation War Council Emergency Session](STH_federation_council.3.md) (`STH_federation_council.3`)
-- depth 3: [`STH_federation_council.2`](STH_federation_council.2.md)
+- depth 0: [United Federation of Planets Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.1.md) (`STH_federation_council.1`) <- **this event**
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.4.md) (`STH_federation_council.4`)
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.5.md) (`STH_federation_council.5`)
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.8.md) (`STH_federation_council.8`)
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.9.md) (`STH_federation_council.9`)
+- depth 2: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.6.md) (`STH_federation_council.6`)
+- depth 2: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.3.md) (`STH_federation_council.3`)
+- depth 3: [`STH_federation_council.2`](https://www.stnewhorizons.org/ai/events/STH_federation_council.2.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21896`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21896](https://www.stnewhorizons.org/tech.html?focus=tech_society_21896)
 
 ## Properties
@@ -26,7 +26,7 @@ The power within chromodynamic cells can now be regenerated rapidly, allowing th
 
 All of these must be researched first:
 
-- [Robotic Paradise](tech_society_12746.md) (`tech_society_12746`)
+- [Robotic Paradise](https://www.stnewhorizons.org/ai/tech/tech_society_12746.md) (`tech_society_12746`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

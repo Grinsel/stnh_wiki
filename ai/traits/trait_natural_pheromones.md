@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_natural_pheromones`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_natural_pheromones](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_natural_pheromones)
 
 ## Description
@@ -31,11 +31,11 @@ None.
 
 ## Pre-scripted empires with this trait (4)
 
-- [Sovereign Dynasty of Krios Prime](../empires/KriosDynasty.md) (`KriosDynasty`) - species trait
-- [Orion Trade Union](../empires/OrionFreeStates.md) (`OrionFreeStates`) - species trait
-- [Orion Trade Union](../empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - species trait
-- [Paradan Commonwealth](../empires/ParadanCommonwealth.md) (`ParadanCommonwealth`) - species trait
+- [Sovereign Dynasty of Krios Prime](https://www.stnewhorizons.org/ai/empires/KriosDynasty.md) (`KriosDynasty`) - species trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates.md) (`OrionFreeStates`) - species trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - species trait
+- [Paradan Commonwealth](https://www.stnewhorizons.org/ai/empires/ParadanCommonwealth.md) (`ParadanCommonwealth`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.35`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.35](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.35)
 
 ## Properties
@@ -37,17 +37,17 @@ Button text key: `STH_occupation_situation.35.a`
 
 Events that fire this event:
 
-- [`STH_occupation_situation.23`](STH_occupation_situation.23.md) - via its own effects (not a specific option)
+- [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](STH_occupation_situation.23.md); this event is at depth 1.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_occupation_situation.23`](STH_occupation_situation.23.md)
-- depth 1: [Riots Averted](STH_occupation_situation.35.md) (`STH_occupation_situation.35`) <- **this event**
+- depth 0: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md)
+- depth 1: [Riots Averted](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.35.md) (`STH_occupation_situation.35`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

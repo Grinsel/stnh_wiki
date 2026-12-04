@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_admin_spec_fortress_naval`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_admin_spec_fortress_naval](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_admin_spec_fortress_naval)
 
 ## Properties
@@ -37,10 +37,10 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) -2
+- **Upkeep:** [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) -2
 - **Modifies resources (2):**
-  - +5% Output of [Energy Credits](../resources/energy.md) (`energy`) (`planet_technician_energy_produces_mult`, planet modifier)
-  - +10% Output of [Engineering Research](../resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, planet modifier)
+  - +5% Output of [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) (`planet_technician_energy_produces_mult`, planet modifier)
+  - +10% Output of [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -60,4 +60,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

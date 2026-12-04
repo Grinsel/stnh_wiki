@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `clerk`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=clerk](https://www.stnewhorizons.org/economy.html?tab=jobs&select=clerk)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trade](../resources/trade.md) (`trade`) +3, [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) +3, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -77,20 +77,20 @@ Buildings, districts and deposits whose modifiers add this job (`job_clerk_add`)
 
 ### Buildings (13)
 
-- [Banking Complex](../buildings/building_bank_1.md) (`building_bank_1`): +100 (planet modifier)
-- [Administration Centre](../buildings/building_bank_1_logistics.md) (`building_bank_1_logistics`): +50 (planet modifier)
-- [Planetary Stock Exchange](../buildings/building_bank_2.md) (`building_bank_2`): +200 (planet modifier)
-- [Distribution Nexus](../buildings/building_bank_2_logistics.md) (`building_bank_2_logistics`): +100 (planet modifier)
-- [Interstellar Stock Exchange](../buildings/building_bank_3.md) (`building_bank_3`): +300 (planet modifier)
-- [Logistics Megaplex](../buildings/building_bank_3_logistics.md) (`building_bank_3_logistics`): +150 (planet modifier)
-- [Bank of Bolias Branch](../buildings/building_bolias_bank_2.md) (`building_bolias_bank_2`): +100 (planet modifier)
-- [Information Broker](../buildings/building_information_broker.md) (`building_information_broker`): +100 (planet modifier)
-- [Public Relations Office](../buildings/building_public_relations_office.md) (`building_public_relations_office`): +100 (planet modifier)
-- [Karemma Trading Post](../buildings/building_resource_karemma.md) (`building_resource_karemma`): +100 (planet modifier)
-- [Slave Bazaar](../buildings/building_slave_bazaar.md) (`building_slave_bazaar`): +100 (planet modifier)
-- [Smuggling Rings](../buildings/building_smuggling_rings.md) (`building_smuggling_rings`): +100 (planet modifier)
-- [Underground Chemists](../buildings/building_underground_chemists.md) (`building_underground_chemists`): +100 (planet modifier)
+- [Banking Complex](https://www.stnewhorizons.org/ai/buildings/building_bank_1.md) (`building_bank_1`): +100 (planet modifier)
+- [Administration Centre](https://www.stnewhorizons.org/ai/buildings/building_bank_1_logistics.md) (`building_bank_1_logistics`): +50 (planet modifier)
+- [Planetary Stock Exchange](https://www.stnewhorizons.org/ai/buildings/building_bank_2.md) (`building_bank_2`): +200 (planet modifier)
+- [Distribution Nexus](https://www.stnewhorizons.org/ai/buildings/building_bank_2_logistics.md) (`building_bank_2_logistics`): +100 (planet modifier)
+- [Interstellar Stock Exchange](https://www.stnewhorizons.org/ai/buildings/building_bank_3.md) (`building_bank_3`): +300 (planet modifier)
+- [Logistics Megaplex](https://www.stnewhorizons.org/ai/buildings/building_bank_3_logistics.md) (`building_bank_3_logistics`): +150 (planet modifier)
+- [Bank of Bolias Branch](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_2.md) (`building_bolias_bank_2`): +100 (planet modifier)
+- [Information Broker](https://www.stnewhorizons.org/ai/buildings/building_information_broker.md) (`building_information_broker`): +100 (planet modifier)
+- [Public Relations Office](https://www.stnewhorizons.org/ai/buildings/building_public_relations_office.md) (`building_public_relations_office`): +100 (planet modifier)
+- [Karemma Trading Post](https://www.stnewhorizons.org/ai/buildings/building_resource_karemma.md) (`building_resource_karemma`): +100 (planet modifier)
+- [Slave Bazaar](https://www.stnewhorizons.org/ai/buildings/building_slave_bazaar.md) (`building_slave_bazaar`): +100 (planet modifier)
+- [Smuggling Rings](https://www.stnewhorizons.org/ai/buildings/building_smuggling_rings.md) (`building_smuggling_rings`): +100 (planet modifier)
+- [Underground Chemists](https://www.stnewhorizons.org/ai/buildings/building_underground_chemists.md) (`building_underground_chemists`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

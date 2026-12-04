@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.2013`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2013](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2013)
 
 ## Properties
@@ -73,19 +73,19 @@ Button text key: `STH_expedition.13.b`
 
 Events that fire this event:
 
-- [Three Year Mission 1: Ancient Civilisation](STH_expedition_4.2011.md) (`STH_expedition_4.2011`) - via option 1 "Begin the investigation."
+- [Three Year Mission 1: Ancient Civilisation](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2011.md) (`STH_expedition_4.2011`) - via option 1 "Begin the investigation."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Three Year Mission 1: Ancient Civilisation](STH_expedition_4.2011.md) (`STH_expedition_4.2011`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Three Year Mission 1: Ancient Civilisation](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2011.md) (`STH_expedition_4.2011`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Three Year Mission 1: Ancient Civilisation](STH_expedition_4.2011.md) (`STH_expedition_4.2011`)
-- depth 1: [Three Year Mission 1: Ancient Civilisation - Research found](STH_expedition_4.2012.md) (`STH_expedition_4.2012`)
-- depth 1: [Three Year Mission 1: Ancient Civilisation - Weapons!](STH_expedition_4.2013.md) (`STH_expedition_4.2013`) <- **this event**
-- depth 1: [Three Year Mission 1: Ancient Civilisation - Nothing](STH_expedition_4.2014.md) (`STH_expedition_4.2014`)
+- depth 0: [Three Year Mission 1: Ancient Civilisation](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2011.md) (`STH_expedition_4.2011`)
+- depth 1: [Three Year Mission 1: Ancient Civilisation - Research found](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2012.md) (`STH_expedition_4.2012`)
+- depth 1: [Three Year Mission 1: Ancient Civilisation - Weapons!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2013.md) (`STH_expedition_4.2013`) <- **this event**
+- depth 1: [Three Year Mission 1: Ancient Civilisation - Nothing](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2014.md) (`STH_expedition_4.2014`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

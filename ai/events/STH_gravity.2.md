@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gravity.2`
-- **Listed in:** [Events > STH_gravity](groups/sth-gravity.md)
+- **Listed in:** [Events > STH_gravity](https://www.stnewhorizons.org/ai/events/groups/sth-gravity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gravity&selectedEvent=STH_gravity.2](https://www.stnewhorizons.org/events.html?namespace=STH_gravity&selectedEvent=STH_gravity.2)
 
 ## Properties
@@ -53,18 +53,18 @@ Button text key: `STH_gravity.2.b`
 
 Events that fire this event:
 
-- [`STH_gravity.1`](STH_gravity.1.md) - via its own effects (not a specific option)
+- [`STH_gravity.1`](https://www.stnewhorizons.org/ai/events/STH_gravity.1.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_gravity.1`](STH_gravity.1.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_gravity.1`](https://www.stnewhorizons.org/ai/events/STH_gravity.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_gravity.1`](STH_gravity.1.md)
-- depth 1: [Crashed ships detected](STH_gravity.2.md) (`STH_gravity.2`) <- **this event**
-- depth 1: [Our ship has crashed](STH_gravity.3.md) (`STH_gravity.3`)
+- depth 0: [`STH_gravity.1`](https://www.stnewhorizons.org/ai/events/STH_gravity.1.md)
+- depth 1: [Crashed ships detected](https://www.stnewhorizons.org/ai/events/STH_gravity.2.md) (`STH_gravity.2`) <- **this event**
+- depth 1: [Our ship has crashed](https://www.stnewhorizons.org/ai/events/STH_gravity.3.md) (`STH_gravity.3`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

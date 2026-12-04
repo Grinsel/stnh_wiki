@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_17018`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_17018](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_17018)
 
 ## Properties
@@ -37,9 +37,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +0.03 Ship Weapons Damage (`ship_weapon_damage` = `0.03`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Utility Reactor 9 Small](../components/UTILITY_REACTOR_9_SMALL.md) (`UTILITY_REACTOR_9_SMALL`)
-  - [Utility Reactor 9 Medium](../components/UTILITY_REACTOR_9_MEDIUM.md) (`UTILITY_REACTOR_9_MEDIUM`)
-  - [Utility Reactor 9 Large](../components/UTILITY_REACTOR_9_LARGE.md) (`UTILITY_REACTOR_9_LARGE`)
+  - [Utility Reactor 9 Small](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_SMALL.md) (`UTILITY_REACTOR_9_SMALL`)
+  - [Utility Reactor 9 Medium](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_MEDIUM.md) (`UTILITY_REACTOR_9_MEDIUM`)
+  - [Utility Reactor 9 Large](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_LARGE.md) (`UTILITY_REACTOR_9_LARGE`)
 
 ## Unlocks
 
@@ -53,10 +53,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Utility Reactor 9 Large](../components/UTILITY_REACTOR_9_LARGE.md) (`UTILITY_REACTOR_9_LARGE`)
-- [Utility Reactor 9 Medium](../components/UTILITY_REACTOR_9_MEDIUM.md) (`UTILITY_REACTOR_9_MEDIUM`)
-- [Utility Reactor 9 Small](../components/UTILITY_REACTOR_9_SMALL.md) (`UTILITY_REACTOR_9_SMALL`)
+- [Utility Reactor 9 Large](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_LARGE.md) (`UTILITY_REACTOR_9_LARGE`)
+- [Utility Reactor 9 Medium](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_MEDIUM.md) (`UTILITY_REACTOR_9_MEDIUM`)
+- [Utility Reactor 9 Small](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_9_SMALL.md) (`UTILITY_REACTOR_9_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_silver_blood_event.1`
-- **Listed in:** [Events > STH_silver_blood_event](groups/sth-silver-blood-event.md)
+- **Listed in:** [Events > STH_silver_blood_event](https://www.stnewhorizons.org/ai/events/groups/sth-silver-blood-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_silver_blood_event&selectedEvent=STH_silver_blood_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_silver_blood_event&selectedEvent=STH_silver_blood_event.1)
 
 ## Properties
@@ -53,4 +53,4 @@ Button text key: `STH_silver_blood_event.1.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

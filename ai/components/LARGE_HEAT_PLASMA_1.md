@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_HEAT_PLASMA_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_HEAT_PLASMA_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_HEAT_PLASMA_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Heat Beam: 140 Gigawatts
 
 Technologies required to use this component:
 
-- [Forced Plasma Beam](../tech/tech_physics_forced_247.md) (`tech_physics_forced_247`)
+- [Forced Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_forced_247.md) (`tech_physics_forced_247`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Heat Beam II](LARGE_HEAT_PLASMA_2.md) (`LARGE_HEAT_PLASMA_2`)
-- **Upgrade path from here:** Heavy Heat Beam -> [Heavy Heat Beam II](LARGE_HEAT_PLASMA_2.md) (`LARGE_HEAT_PLASMA_2`) -> [Heavy Plank Temperature Heat Beam](LARGE_HEAT_PLASMA_3.md) (`LARGE_HEAT_PLASMA_3`)
+- **Upgrades to:** [Heavy Heat Beam II](https://www.stnewhorizons.org/ai/components/LARGE_HEAT_PLASMA_2.md) (`LARGE_HEAT_PLASMA_2`)
+- **Upgrade path from here:** Heavy Heat Beam -> [Heavy Heat Beam II](https://www.stnewhorizons.org/ai/components/LARGE_HEAT_PLASMA_2.md) (`LARGE_HEAT_PLASMA_2`) -> [Heavy Plank Temperature Heat Beam](https://www.stnewhorizons.org/ai/components/LARGE_HEAT_PLASMA_3.md) (`LARGE_HEAT_PLASMA_3`)
 
 ## Same component set (1)
 
 Other components in set `HEAT_PLASMA_1`:
 
-- [Medium Heat Beam](MEDIUM_HEAT_PLASMA_1.md) (`MEDIUM_HEAT_PLASMA_1`) - Medium
+- [Medium Heat Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_HEAT_PLASMA_1.md) (`MEDIUM_HEAT_PLASMA_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

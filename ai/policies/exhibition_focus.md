@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `exhibition_focus`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=exhibition_focus](https://www.stnewhorizons.org/governments.html?tab=policies&select=exhibition_focus)
 
 ## Properties
@@ -76,4 +76,4 @@ No modifiers listed.
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

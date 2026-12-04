@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tomed.12`
-- **Listed in:** [Events > STH_tomed](groups/sth-tomed.md)
+- **Listed in:** [Events > STH_tomed](https://www.stnewhorizons.org/ai/events/groups/sth-tomed.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.12](https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.12)
 
 ## Properties
@@ -184,7 +184,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Gender: Female
       - +5 Skill
   - Assign leader: last_created_leader
-  - Trigger event [STH_tomed.13](STH_tomed.13.md)
+  - Trigger event [STH_tomed.13](https://www.stnewhorizons.org/ai/events/STH_tomed.13.md)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_tomed_country"* is set
@@ -196,7 +196,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Multiply Variable:**
     - Which: TempFleetValue
     - `value = 1.2`
-  - Trigger event [STH_utility_events.100](STH_utility_events.100.md) after 3 days
+  - Trigger event [STH_utility_events.100](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md) after 3 days
 
 ## Options (1)
 
@@ -210,11 +210,11 @@ Button text key: `STH_tomed.12.a`
 
 - Set global flag *"tomed_attack_ongoing"*
 - **Target "romulan star empire":**
-  - Trigger event [STH_tomed.14](STH_tomed.14.md) after 1 days
+  - Trigger event [STH_tomed.14](https://www.stnewhorizons.org/ai/events/STH_tomed.14.md) after 1 days
 
 ### Triggers events
 
-- [The Tomed Incident](STH_tomed.14.md) (`STH_tomed.14`)
+- [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.14.md) (`STH_tomed.14`)
 
 ### Flags set
 
@@ -224,30 +224,30 @@ Button text key: `STH_tomed.12.a`
 
 Events that fire this event:
 
-- [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`) - via option 1 "Prepare an attack!"
+- [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`) - via option 1 "Prepare an attack!"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_tomed.13`](STH_tomed.13.md) - from the event's own effects (not a specific option)
-- [The Tomed Incident](STH_tomed.14.md) (`STH_tomed.14`) - from option 1
-- [`STH_utility_events.100`](STH_utility_events.100.md) - from the event's own effects (not a specific option)
+- [`STH_tomed.13`](https://www.stnewhorizons.org/ai/events/STH_tomed.13.md) - from the event's own effects (not a specific option)
+- [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.14.md) (`STH_tomed.14`) - from option 1
+- [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 7.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`) <- **this event**
 
 ## Flags set by this event
 
@@ -255,4 +255,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.40`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.40](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.40)
 
 ## Properties
@@ -67,11 +67,11 @@ Button text key: `STH_occupation_situation.40.a`
       - **Init Effect:**
         - Set Megastructure Flag: Terok Nor Station
   - **The owner:**
-    - Trigger event [STH_occupation_situation.41](STH_occupation_situation.41.md) after 6 days
+    - Trigger event [STH_occupation_situation.41](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.md) after 6 days
 
 ### Triggers events
 
-- [Terok Nor](STH_occupation_situation.41.md) (`STH_occupation_situation.41`)
+- [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.md) (`STH_occupation_situation.41`)
 
 ### Flags set
 
@@ -81,19 +81,19 @@ Button text key: `STH_occupation_situation.40.a`
 
 Events this event fires:
 
-- [Terok Nor](STH_occupation_situation.41.md) (`STH_occupation_situation.41`) - from option 1
+- [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.md) (`STH_occupation_situation.41`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Terok Nor](STH_occupation_situation.40.md) (`STH_occupation_situation.40`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.40.md) (`STH_occupation_situation.40`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Terok Nor](STH_occupation_situation.40.md) (`STH_occupation_situation.40`) <- **this event**
-- depth 1: [Terok Nor](STH_occupation_situation.41.md) (`STH_occupation_situation.41`)
-- depth 2: [Terok Nor](STH_occupation_situation.42.md) (`STH_occupation_situation.42`)
-- depth 2: [Labor Camps Open](STH_occupation_situation.43.md) (`STH_occupation_situation.43`)
-- depth 3: [Labor Camps Open](STH_occupation_situation.44.md) (`STH_occupation_situation.44`)
+- depth 0: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.40.md) (`STH_occupation_situation.40`) <- **this event**
+- depth 1: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.41.md) (`STH_occupation_situation.41`)
+- depth 2: [Terok Nor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.42.md) (`STH_occupation_situation.42`)
+- depth 2: [Labor Camps Open](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.43.md) (`STH_occupation_situation.43`)
+- depth 3: [Labor Camps Open](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.44.md) (`STH_occupation_situation.44`)
 
 ## Flags set by this event
 
@@ -101,4 +101,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

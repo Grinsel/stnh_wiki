@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_slave_agony_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_slave_agony_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_slave_agony_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility Built for interrogations of slaves, these chambers are large
 
 All of these technologies must be researched before the building becomes available:
 
-- [Agony Chambers](../tech/tech_society_21634.md) (`tech_society_21634`)
+- [Agony Chambers](https://www.stnewhorizons.org/ai/tech/tech_society_21634.md) (`tech_society_21634`)
 
 ## Resources
 
@@ -38,14 +38,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Torturer](../jobs/slave_terran.md) (`slave_terran`): +100 (planet modifier)
+- [Torturer](https://www.stnewhorizons.org/ai/jobs/slave_terran.md) (`slave_terran`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +5 Output of [Minerals](../resources/minerals.md) (`minerals`) (`country_minerals_produces_add`, country modifier)
+  - +5 Output of [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) (`country_minerals_produces_add`, country modifier)
 
 ## Modifiers
 
@@ -69,4 +69,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

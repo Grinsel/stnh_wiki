@@ -2,7 +2,7 @@
 
 - **Type:** Council position
 - **ID:** `councilor_ruler_machine_intelligence`
-- **Listed in:** [Council positions > General council positions](index.md)
+- **Listed in:** [Council positions > General council positions](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_ruler_machine_intelligence](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_ruler_machine_intelligence)
 
 ## Properties
@@ -28,4 +28,4 @@ Conditions for the empire to have this council position (possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

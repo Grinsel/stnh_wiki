@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLANET_KILLER_SUPER_THALARON_0`
-- **Listed in:** [Ship components > Weapon > Planet Killer](groups/weapon.planet-killer.md)
+- **Listed in:** [Ship components > Weapon > Planet Killer](https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_SUPER_THALARON_0](https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_SUPER_THALARON_0)
 
 ## Properties
@@ -42,7 +42,7 @@ Planet Steriliser Thalaron Weapon: 0 Megawatts
 
 Technologies required to use this component:
 
-- [Thalaron Planet Steriliser](../tech/tech_physics_particles_14055.md) (`tech_physics_particles_14055`)
+- [Thalaron Planet Steriliser](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14055.md) (`tech_physics_particles_14055`)
 
 ## Tags
 
@@ -52,8 +52,8 @@ Technologies required to use this component:
 
 Other components in set `THALARON_DISRUPTOR_3_SPINAL`:
 
-- [Very Heavy Thalaron Array III](EXTRA_LARGE_THALARON_DISRUPTOR_3.md) (`EXTRA_LARGE_THALARON_DISRUPTOR_3`) - Extra Large
+- [Very Heavy Thalaron Array III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_THALARON_DISRUPTOR_3.md) (`EXTRA_LARGE_THALARON_DISRUPTOR_3`) - Extra Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_UNDINE_1_MEDIUM`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_UNDINE_1_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_UNDINE_1_MEDIUM)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Fluidic Generator](../tech/tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
 
 ## Resources
 
@@ -43,9 +43,9 @@ Technologies required to use this component:
 
 Other components in set `utility_reactor_undine_1`:
 
-- [Fluidic Generator](UTILITY_REACTOR_UNDINE_1_LARGE.md) (`UTILITY_REACTOR_UNDINE_1_LARGE`) - Large
-- [Fluidic Generator](UTILITY_REACTOR_UNDINE_1_SMALL.md) (`UTILITY_REACTOR_UNDINE_1_SMALL`) - Small
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_1_LARGE.md) (`UTILITY_REACTOR_UNDINE_1_LARGE`) - Large
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_1_SMALL.md) (`UTILITY_REACTOR_UNDINE_1_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

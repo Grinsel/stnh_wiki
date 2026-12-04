@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_503`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_503](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_503)
 
 ## Properties
@@ -26,13 +26,13 @@ By utilising a particle found native to subspace, tetryons, in our disruptors, w
 
 All of these must be researched first:
 
-- [Tetryonic Disruptors](tech_disruptor_klingon_cannon_1.md) (`tech_disruptor_klingon_cannon_1`)
+- [Tetryonic Disruptors](https://www.stnewhorizons.org/ai/tech/tech_disruptor_klingon_cannon_1.md) (`tech_disruptor_klingon_cannon_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Space-Fitted Blas Assault Disruptor](tech_physics_11750.md) (`tech_physics_11750`)
+- [Space-Fitted Blas Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_11750.md) (`tech_physics_11750`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Tetryonic Disruptor II](../components/EXTRA_LARGE_KANG_DISRUPTOR_2.md) (`EXTRA_LARGE_KANG_DISRUPTOR_2`)
-- [`LARGE_KANG_DISRUPTOR_2`](../components/LARGE_KANG_DISRUPTOR_2.md)
-- [Medium Tetryonic Disruptor II](../components/MEDIUM_KANG_DISRUPTOR_2.md) (`MEDIUM_KANG_DISRUPTOR_2`)
-- [Light Tetryonic Disruptor II](../components/SMALL_KANG_DISRUPTOR_2.md) (`SMALL_KANG_DISRUPTOR_2`)
+- [Very Heavy Tetryonic Disruptor II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_KANG_DISRUPTOR_2.md) (`EXTRA_LARGE_KANG_DISRUPTOR_2`)
+- [`LARGE_KANG_DISRUPTOR_2`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_2.md)
+- [Medium Tetryonic Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_2.md) (`MEDIUM_KANG_DISRUPTOR_2`)
+- [Light Tetryonic Disruptor II](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_2.md) (`SMALL_KANG_DISRUPTOR_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

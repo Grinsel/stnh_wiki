@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_galactic_exchange`
-- **Listed in:** [Buildings > Trade](groups/trade.md)
+- **Listed in:** [Buildings > Trade](https://www.stnewhorizons.org/ai/buildings/groups/trade.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_galactic_exchange](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_galactic_exchange)
 
 ## Properties
@@ -24,7 +24,7 @@ Commercial Building Commodities, stocks and shares from all over the galaxy are 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Galactic Stock Exchange](../tech/tech_society_galactic_388.md) (`tech_society_galactic_388`)
+- [Galactic Stock Exchange](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_388.md) (`tech_society_galactic_388`)
 
 ## Resources
 
@@ -38,14 +38,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Merchant](../jobs/merchant.md) (`merchant`): +100 (planet modifier)
+- [Merchant](https://www.stnewhorizons.org/ai/jobs/merchant.md) (`merchant`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +5% Output of [Trade](../resources/trade.md) (`trade`) (`planet_jobs_trade_produces_mult`, country modifier)
+  - +5% Output of [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) (`planet_jobs_trade_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -72,4 +72,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

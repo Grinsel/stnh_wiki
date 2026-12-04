@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_modulated_337`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulated_337](https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulated_337)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Modulated Tetryonic Dual-Cannon](tech_physics_modulated_341.md) (`tech_physics_modulated_341`)
+- [Modulated Tetryonic Dual-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_341.md) (`tech_physics_modulated_341`)
 
 ## Effects
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Modulated Tetryonic Cannon](../components/LARGE_MODULATED_TETRYON_1.md) (`LARGE_MODULATED_TETRYON_1`)
-- [Medium Modulated Tetryonic Cannon](../components/MEDIUM_MODULATED_TETRYON_1.md) (`MEDIUM_MODULATED_TETRYON_1`)
-- [Light Modulated Tetryonic Cannon](../components/SMALL_MODULATED_TETRYON_1.md) (`SMALL_MODULATED_TETRYON_1`)
+- [Heavy Modulated Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_1.md) (`LARGE_MODULATED_TETRYON_1`)
+- [Medium Modulated Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_1.md) (`MEDIUM_MODULATED_TETRYON_1`)
+- [Light Modulated Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_TETRYON_1.md) (`SMALL_MODULATED_TETRYON_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

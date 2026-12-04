@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_crisis.2`
-- **Listed in:** [Events > STH_borg_crisis](groups/sth-borg-crisis.md)
+- **Listed in:** [Events > STH_borg_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-borg-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.2](https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.2)
 
 ## Properties
@@ -34,23 +34,23 @@ Button text key: `STH_borg_crisis.2.a`
 
 Events that fire this event:
 
-- [Transwarp Anomaly](STH_borg_crisis.1.md) (`STH_borg_crisis.1`) - via option 2 "Investigate these anomalies."
+- [Transwarp Anomaly](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.1.md) (`STH_borg_crisis.1`) - via option 2 "Investigate these anomalies."
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Transwarp Anomaly](STH_borg_crisis.1.md) (`STH_borg_crisis.1`); this event is at depth 1.
+Part of a chain of 8 events linked by triggering. Chain start: [Transwarp Anomaly](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.1.md) (`STH_borg_crisis.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Transwarp Anomaly](STH_borg_crisis.1.md) (`STH_borg_crisis.1`)
-- depth 1: [Strange Readings](STH_borg_crisis.2.md) (`STH_borg_crisis.2`) <- **this event**
-- depth 1: [Transwarp Corridor Discovered](STH_borg_crisis.3.md) (`STH_borg_crisis.3`)
-- depth 1: [Borg Invasion](STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
-- depth 2: [Strange Readings](STH_borg_crisis.4.md) (`STH_borg_crisis.4`)
-- depth 2: [Transwarp Corridor](STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
-- depth 3: [Borg Invasion](STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
-- depth 3: [Transwarp Corridor](STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
+- depth 0: [Transwarp Anomaly](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.1.md) (`STH_borg_crisis.1`)
+- depth 1: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.2.md) (`STH_borg_crisis.2`) <- **this event**
+- depth 1: [Transwarp Corridor Discovered](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.3.md) (`STH_borg_crisis.3`)
+- depth 1: [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
+- depth 2: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.4.md) (`STH_borg_crisis.4`)
+- depth 2: [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
+- depth 3: [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
+- depth 3: [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

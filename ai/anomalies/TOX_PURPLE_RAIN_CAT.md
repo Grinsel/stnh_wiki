@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `TOX_PURPLE_RAIN_CAT`
-- **Listed in:** [Anomalies > Level 7](index.md)
+- **Listed in:** [Anomalies > Level 7](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=TOX_PURPLE_RAIN_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=TOX_PURPLE_RAIN_CAT)
 
 ## Description
@@ -42,4 +42,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

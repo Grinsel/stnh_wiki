@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_sabaks_armour`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_sabaks_armour](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_sabaks_armour)
 
 ## Description
@@ -56,4 +56,4 @@ Description: Sabak's armour is a highly revered artifact from the history of the
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_WAVE_PLASMA_2`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_PLASMA_2](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_WAVE_PLASMA_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Plasma Fog: 4840 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Fog](../tech/tech_physics_miasma_254.md) (`tech_physics_miasma_254`)
+- [Plasma Fog](https://www.stnewhorizons.org/ai/tech/tech_physics_miasma_254.md) (`tech_physics_miasma_254`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Plasma Miasma](EXTRA_LARGE_WAVE_PLASMA_3.md) (`EXTRA_LARGE_WAVE_PLASMA_3`)
-- **Upgraded from:** [Very Heavy Plasma Wave](EXTRA_LARGE_WAVE_PLASMA_1.md) (`EXTRA_LARGE_WAVE_PLASMA_1`)
-- **Upgrade path from here:** Very Heavy Plasma Fog -> [Very Heavy Plasma Miasma](EXTRA_LARGE_WAVE_PLASMA_3.md) (`EXTRA_LARGE_WAVE_PLASMA_3`) -> [Very Heavy Plasma Nimbus](EXTRA_LARGE_WAVE_PLASMA_4.md) (`EXTRA_LARGE_WAVE_PLASMA_4`)
+- **Upgrades to:** [Very Heavy Plasma Miasma](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_3.md) (`EXTRA_LARGE_WAVE_PLASMA_3`)
+- **Upgraded from:** [Very Heavy Plasma Wave](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_1.md) (`EXTRA_LARGE_WAVE_PLASMA_1`)
+- **Upgrade path from here:** Very Heavy Plasma Fog -> [Very Heavy Plasma Miasma](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_3.md) (`EXTRA_LARGE_WAVE_PLASMA_3`) -> [Very Heavy Plasma Nimbus](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_4.md) (`EXTRA_LARGE_WAVE_PLASMA_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

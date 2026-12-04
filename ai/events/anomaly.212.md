@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.212`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.212](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.212)
 
 ## Properties
@@ -45,18 +45,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Dimensional Drift](anomaly.211.md) (`anomaly.211`) - via option 2 "The safety of the \[Root.Owner.GetSpeciesAdj\] people hinges on their destruction.", option 3 "The safety of the \[Root.Owner.GetSpeciesNamePlural\] hinges on their destruction."
+- [Dimensional Drift](https://www.stnewhorizons.org/ai/events/anomaly.211.md) (`anomaly.211`) - via option 2 "The safety of the \[Root.Owner.GetSpeciesAdj\] people hinges on their destruction.", option 3 "The safety of the \[Root.Owner.GetSpeciesNamePlural\] hinges on their destruction."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Dimensional Pocket](anomaly.210.md) (`anomaly.210`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Dimensional Pocket](https://www.stnewhorizons.org/ai/events/anomaly.210.md) (`anomaly.210`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Dimensional Pocket](anomaly.210.md) (`anomaly.210`)
-- depth 1: [Dimensional Drift](anomaly.211.md) (`anomaly.211`)
-- depth 2: [`anomaly.212`](anomaly.212.md) <- **this event**
+- depth 0: [Dimensional Pocket](https://www.stnewhorizons.org/ai/events/anomaly.210.md) (`anomaly.210`)
+- depth 1: [Dimensional Drift](https://www.stnewhorizons.org/ai/events/anomaly.211.md) (`anomaly.211`)
+- depth 2: [`anomaly.212`](https://www.stnewhorizons.org/ai/events/anomaly.212.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

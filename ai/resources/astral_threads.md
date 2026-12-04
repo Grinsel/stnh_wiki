@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `astral_threads`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=astral_threads](https://www.stnewhorizons.org/economy.html?tab=resources&select=astral_threads)
 
 ## Info
@@ -27,15 +27,15 @@ Astral Threads are filaments of condensed space-time: the result of dimensional 
 
 All of these technologies must be researched before the resource becomes available:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Modifiers Affecting This Resource (2)
 
 Boosts and penalties to output, upkeep or cost of this resource, and where they come from. Each line is a separate source with its own value; the lines are not one combined bonus:
 
-- +25% Output from [Dimensional Worship](../civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) (`country_astral_threads_produces_mult`)
-- +25% Output from [Dimensional Enterprise](../civics/civic_corporate_dimensional_worship.md) (`civic_corporate_dimensional_worship`) (`country_astral_threads_produces_mult`)
+- +25% Output from [Dimensional Worship](https://www.stnewhorizons.org/ai/civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) (`country_astral_threads_produces_mult`)
+- +25% Output from [Dimensional Enterprise](https://www.stnewhorizons.org/ai/civics/civic_corporate_dimensional_worship.md) (`civic_corporate_dimensional_worship`) (`country_astral_threads_produces_mult`)
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

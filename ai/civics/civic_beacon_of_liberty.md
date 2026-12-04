@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_beacon_of_liberty`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_beacon_of_liberty](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_beacon_of_liberty)
 
 ## Properties
@@ -61,9 +61,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (3)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
-- [Federation Sector](../authorities/auth_federation_sector.md) (`auth_federation_sector`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Federation Sector](https://www.stnewhorizons.org/ai/authorities/auth_federation_sector.md) (`auth_federation_sector`) - in: requirements
 
 ## Referenced by (4)
 
@@ -71,23 +71,23 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (2)
 
-- [Brand Loyalty](civic_brand_loyalty.md) (`civic_brand_loyalty`) - in: requirements
-- [Crusader Spirit](civic_crusader_spirit.md) (`civic_crusader_spirit`) - in: requirements
+- [Brand Loyalty](https://www.stnewhorizons.org/ai/civics/civic_brand_loyalty.md) (`civic_brand_loyalty`) - in: requirements
+- [Crusader Spirit](https://www.stnewhorizons.org/ai/civics/civic_crusader_spirit.md) (`civic_crusader_spirit`) - in: requirements
 
 ### Councilors (2)
 
-- [Protector of Liberty](../councilors/councilor_beacon_of_liberty.md) (`councilor_beacon_of_liberty`) - in: civic
-- [Senior Ambassador](../councilors/councilor_chief_ambassador.md) (`councilor_chief_ambassador`) - in: requirements
+- [Protector of Liberty](https://www.stnewhorizons.org/ai/councilors/councilor_beacon_of_liberty.md) (`councilor_beacon_of_liberty`) - in: civic
+- [Senior Ambassador](https://www.stnewhorizons.org/ai/councilors/councilor_chief_ambassador.md) (`councilor_chief_ambassador`) - in: requirements
 
 ## Empires starting with this (4)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Bolian League](../empires/BolianLeague.md) (`BolianLeague`) - as civic
-- [Denobulan Unity](../empires/DenobulanUnity.md) (`DenobulanUnity`) - as civic
-- [Saurian League](../empires/SaurianLeague.md) (`SaurianLeague`) - as civic
-- [Talaxian Commonality](../empires/TalaxianEmpire.md) (`TalaxianEmpire`) - as civic
+- [Bolian League](https://www.stnewhorizons.org/ai/empires/BolianLeague.md) (`BolianLeague`) - as civic
+- [Denobulan Unity](https://www.stnewhorizons.org/ai/empires/DenobulanUnity.md) (`DenobulanUnity`) - as civic
+- [Saurian League](https://www.stnewhorizons.org/ai/empires/SaurianLeague.md) (`SaurianLeague`) - as civic
+- [Talaxian Commonality](https://www.stnewhorizons.org/ai/empires/TalaxianEmpire.md) (`TalaxianEmpire`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

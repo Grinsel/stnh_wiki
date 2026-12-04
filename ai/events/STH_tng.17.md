@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng.17`
-- **Listed in:** [Events > STH_tng](groups/sth-tng.md)
+- **Listed in:** [Events > STH_tng](https://www.stnewhorizons.org/ai/events/groups/sth-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.17](https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.17)
 
 ## Properties
@@ -31,22 +31,22 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Federation Neutral Zone](STH_tng.16.md) (`STH_tng.16`) - via option 1 "Form the Neutral Zone."
+- [Federation Neutral Zone](https://www.stnewhorizons.org/ai/events/STH_tng.16.md) (`STH_tng.16`) - via option 1 "Form the Neutral Zone."
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Romulan Neutral Zone](STH_tng.15.md) (`STH_tng.15`)
-- depth 5: [Federation Neutral Zone](STH_tng.16.md) (`STH_tng.16`)
-- depth 6: [`STH_tng.17`](STH_tng.17.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Romulan Neutral Zone](https://www.stnewhorizons.org/ai/events/STH_tng.15.md) (`STH_tng.15`)
+- depth 5: [Federation Neutral Zone](https://www.stnewhorizons.org/ai/events/STH_tng.16.md) (`STH_tng.16`)
+- depth 6: [`STH_tng.17`](https://www.stnewhorizons.org/ai/events/STH_tng.17.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

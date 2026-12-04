@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.865`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.865](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.865)
 
 ## Properties
@@ -35,17 +35,17 @@ Button text key: `arkship.865.a`
 
 Events that fire this event:
 
-- [`arkship.860`](arkship.860.md) - via its own effects (not a specific option)
+- [`arkship.860`](https://www.stnewhorizons.org/ai/events/arkship.860.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`arkship.860`](arkship.860.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`arkship.860`](https://www.stnewhorizons.org/ai/events/arkship.860.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`arkship.860`](arkship.860.md)
-- depth 1: [Nomadic Empire Sighted](arkship.865.md) (`arkship.865`) <- **this event**
+- depth 0: [`arkship.860`](https://www.stnewhorizons.org/ai/events/arkship.860.md)
+- depth 1: [Nomadic Empire Sighted](https://www.stnewhorizons.org/ai/events/arkship.865.md) (`arkship.865`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

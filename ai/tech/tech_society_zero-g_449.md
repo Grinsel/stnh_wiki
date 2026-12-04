@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_zero-g_449`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_zero-g_449](https://www.stnewhorizons.org/tech.html?focus=tech_society_zero-g_449)
 
 ## Properties
@@ -26,14 +26,14 @@ Zero-G: the ability to achieve weightlessness. By applying our understanding of 
 
 All of these must be researched first:
 
-- [Interstellar Academic Board](tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Interstellar Academic Board](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Administration](tech_society_galactic_356.md) (`tech_society_galactic_356`)
+- [Galactic Administration](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_356.md) (`tech_society_galactic_356`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

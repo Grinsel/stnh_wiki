@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.1`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.1](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.1)
 
 ## Properties
@@ -70,20 +70,20 @@ Button text key: `STH_romulan_flavour.1.a`
         - `add = 25`
         - **The leader:**
           - Has Total Skill: more than 4
-      - Trigger event [STH_romulan_flavour.2](STH_romulan_flavour.2.md) after 14 days (random delay up to 14 days)
+      - Trigger event [STH_romulan_flavour.2](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2.md) after 14 days (random delay up to 14 days)
     - **25:**
-      - Trigger event [STH_romulan_flavour.3](STH_romulan_flavour.3.md) after 14 days (random delay up to 14 days)
+      - Trigger event [STH_romulan_flavour.3](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.3.md) after 14 days (random delay up to 14 days)
     - **25:**
-      - Trigger event [STH_romulan_flavour.4](STH_romulan_flavour.4.md) after 14 days (random delay up to 14 days)
+      - Trigger event [STH_romulan_flavour.4](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.4.md) after 14 days (random delay up to 14 days)
     - **25:**
-      - Trigger event [STH_romulan_flavour.5](STH_romulan_flavour.5.md) after 14 days (random delay up to 14 days)
+      - Trigger event [STH_romulan_flavour.5](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.5.md) after 14 days (random delay up to 14 days)
 
 ### Triggers events
 
-- [The Coup!](STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`)
-- [The Coup!](STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`)
-- [The Coup!](STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`)
-- [The Coup!](STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`)
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`)
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`)
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`)
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`)
 
 ## Triggered by On-Actions
 
@@ -95,22 +95,22 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The Coup!](STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`) - from option 1
-- [The Coup!](STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`) - from option 1
-- [The Coup!](STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`) - from option 1
-- [The Coup!](STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`) - from option 1
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`) - from option 1
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`) - from option 1
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`) - from option 1
+- [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Coup Rumblings](STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [Coup Rumblings](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Coup Rumblings](STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`) <- **this event**
-- depth 1: [The Coup!](STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`)
-- depth 1: [The Coup!](STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`)
-- depth 1: [The Coup!](STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`)
-- depth 1: [The Coup!](STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`)
+- depth 0: [Coup Rumblings](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`) <- **this event**
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`)
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`)
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`)
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`)
 
 ## Flags set by this event
 
@@ -118,4 +118,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

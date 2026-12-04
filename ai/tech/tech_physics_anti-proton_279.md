@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_anti-proton_279`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-proton_279](https://www.stnewhorizons.org/tech.html?focus=tech_physics_anti-proton_279)
 
 ## Properties
@@ -26,21 +26,21 @@ Like most weapons, anti-proton emitters have a limited firing arc. Traditionally
 
 All of these must be researched first:
 
-- [Antimatter Weaponry Principles](tech_physics_11932.md) (`tech_physics_11932`)
-- [Tallonian Crystal Mining](tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
+- [Antimatter Weaponry Principles](https://www.stnewhorizons.org/ai/tech/tech_physics_11932.md) (`tech_physics_11932`)
+- [Tallonian Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
 
 ## Leads to (8)
 
 Technologies that list this one as a prerequisite:
 
-- [Antiproton Weaponry Breakthrough](tech_specialization_anti.md) (`tech_specialization_anti`)
-- [Extended Antimatter Spread](tech_physics_01908.md) (`tech_physics_01908`)
-- [Higher-Subspace Radiation Weapon](tech_physics_01957.md) (`tech_physics_01957`)
-- [Metreon Plasma Launcher](tech_physics_01938.md) (`tech_physics_01938`)
-- [Platform-Mounted Heavy Antimatter Beam](tech_physics_01917.md) (`tech_physics_01917`)
-- [Positron Cannon](tech_physics_positron_270.md) (`tech_physics_positron_270`)
-- [Rapid Antimatter Breeder Chamber](tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
-- [Sheathed AM Penetrators](tech_physics_sheathed_275.md) (`tech_physics_sheathed_275`)
+- [Antiproton Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_anti.md) (`tech_specialization_anti`)
+- [Extended Antimatter Spread](https://www.stnewhorizons.org/ai/tech/tech_physics_01908.md) (`tech_physics_01908`)
+- [Higher-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01957.md) (`tech_physics_01957`)
+- [Metreon Plasma Launcher](https://www.stnewhorizons.org/ai/tech/tech_physics_01938.md) (`tech_physics_01938`)
+- [Platform-Mounted Heavy Antimatter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01917.md) (`tech_physics_01917`)
+- [Positron Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_positron_270.md) (`tech_physics_positron_270`)
+- [Rapid Antimatter Breeder Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
+- [Sheathed AM Penetrators](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_275.md) (`tech_physics_sheathed_275`)
 
 ## Effects
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Dedicated Antimatter Pylon Turret II](../components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
+- [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.107`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.107](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.107)
 
 ## Properties
@@ -151,7 +151,7 @@ Button text key: `STH_occupation_situation.107.a`
 
 ### Effects
 
-- Trigger event [STH_occupation_situation.111](STH_occupation_situation.111.md) after 1800 days
+- Trigger event [STH_occupation_situation.111](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.md) after 1800 days
 - **Set Subject Of:**
   - Who: None
 - Remove country flag *"bajoran_republic_resistance_movement"*
@@ -165,36 +165,36 @@ Button text key: `STH_occupation_situation.107.a`
       - Is the same as Target "cardassian union"
       - Is the same as The root scope
     - Has communications with The root scope
-  - Trigger event [STH_occupation_situation.113](STH_occupation_situation.113.md) after 6 days
+  - Trigger event [STH_occupation_situation.113](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.113.md) after 6 days
 
 ### Triggers events
 
-- [`STH_occupation_situation.111`](STH_occupation_situation.111.md)
-- [Bajor Breaks from Cardassia](STH_occupation_situation.113.md) (`STH_occupation_situation.113`)
+- [`STH_occupation_situation.111`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.md)
+- [Bajor Breaks from Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.113.md) (`STH_occupation_situation.113`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Bajoran Freedom](STH_occupation_situation.106.md) (`STH_occupation_situation.106`) - via option 3 "Bajor belongs to us."
+- [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.md) (`STH_occupation_situation.106`) - via option 3 "Bajor belongs to us."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_occupation_situation.111`](STH_occupation_situation.111.md) - from option 1
-- [Bajor Breaks from Cardassia](STH_occupation_situation.113.md) (`STH_occupation_situation.113`) - from option 1
+- [`STH_occupation_situation.111`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.111.md) - from option 1
+- [Bajor Breaks from Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.113.md) (`STH_occupation_situation.113`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 2.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran Freedom](STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
-- depth 2: [Cardassia Denies us Liberation](STH_occupation_situation.107.md) (`STH_occupation_situation.107`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.md) (`STH_occupation_situation.106`)
+- depth 2: [Cardassia Denies us Liberation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.107.md) (`STH_occupation_situation.107`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

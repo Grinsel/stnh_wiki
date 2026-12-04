@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_species.1`
-- **Listed in:** [Events > sth_species](groups/sth-species.md)
+- **Listed in:** [Events > sth_species](https://www.stnewhorizons.org/ai/events/groups/sth-species.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.1](https://www.stnewhorizons.org/events.html?namespace=sth_species&selectedEvent=sth_species.1)
 
 ## Properties
@@ -33,7 +33,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"tamarian_unity"* is set
       - Country flag *"united_congress_of_banea"* is set
       - Country flag *"vau_nakat_order"* is set
-  - Trigger event [sth_species.2](sth_species.2.md) after 5 days
+  - Trigger event [sth_species.2](https://www.stnewhorizons.org/ai/events/sth_species.2.md) after 5 days
 - **For every country:**
   - **Where:**
     - Is AI-controlled
@@ -50,7 +50,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"valerian_freeholds"* is set
       - Country flag *"sheliak_corporate"* is set
       - Country flag *"trogoran_empire"* is set
-  - Trigger event [sth_species.3](sth_species.3.md) after 10 days
+  - Trigger event [sth_species.3](https://www.stnewhorizons.org/ai/events/sth_species.3.md) after 10 days
 - **For every country:**
   - **Where:**
     - Is AI-controlled
@@ -69,7 +69,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"saurian_league"* is set
       - Country flag *"deltan_union"* is set
       - Country flag *"kraylor_republic"* is set
-  - Trigger event [sth_species.4](sth_species.4.md) after 12 days
+  - Trigger event [sth_species.4](https://www.stnewhorizons.org/ai/events/sth_species.4.md) after 12 days
 - **For every country:**
   - **Where:**
     - Is AI-controlled
@@ -90,7 +90,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"acamarian_sovereignty"* is set
       - Country flag *"hazari_tuatara"* is set
       - Country flag *"devorian_solidarity"* is set
-  - Trigger event [sth_species.5](sth_species.5.md) after 15 days
+  - Trigger event [sth_species.5](https://www.stnewhorizons.org/ai/events/sth_species.5.md) after 15 days
 - **For every country:**
   - **Where:**
     - Is AI-controlled
@@ -112,7 +112,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"bolian_league"* is set
       - Country flag *"antedian_shoals"* is set
       - Country flag *"lyridian_diaspora"* is set
-  - Trigger event [sth_species.6](sth_species.6.md) after 17 days
+  - Trigger event [sth_species.6](https://www.stnewhorizons.org/ai/events/sth_species.6.md) after 17 days
 - **For every country:**
   - **Where:**
     - Is AI-controlled
@@ -135,7 +135,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"caldonian_republic"* is set
       - Country flag *"haakonian_order"* is set
       - Country flag *"lurian_principality"* is set
-  - Trigger event [sth_species.7](sth_species.7.md) after 20 days
+  - Trigger event [sth_species.7](https://www.stnewhorizons.org/ai/events/sth_species.7.md) after 20 days
 - **For every country:**
   - **Where:**
     - Is AI-controlled
@@ -157,7 +157,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"morali_states"* is set
       - Country flag *"krios_dynasties"* is set
       - Country flag *"medusan_corporium"* is set
-  - Trigger event [sth_species.8](sth_species.8.md) after 22 days
+  - Trigger event [sth_species.8](https://www.stnewhorizons.org/ai/events/sth_species.8.md) after 22 days
 - **For every country:**
   - **Where:**
     - Is AI-controlled
@@ -203,38 +203,38 @@ Executed as soon as the event fires, before the player picks an option:
       - Country flag *"hotari_sovereignty"* is set
       - Country flag *"alydian_empire"* is set
       - Country flag *"brekkian_alliance"* is set
-  - Trigger event [sth_species.9](sth_species.9.md) after 30 days
+  - Trigger event [sth_species.9](https://www.stnewhorizons.org/ai/events/sth_species.9.md) after 30 days
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [`sth_species.2`](sth_species.2.md) - from the event's own effects (not a specific option)
-- [`sth_species.3`](sth_species.3.md) - from the event's own effects (not a specific option)
-- [`sth_species.4`](sth_species.4.md) - from the event's own effects (not a specific option)
-- [`sth_species.5`](sth_species.5.md) - from the event's own effects (not a specific option)
-- [`sth_species.6`](sth_species.6.md) - from the event's own effects (not a specific option)
-- [`sth_species.7`](sth_species.7.md) - from the event's own effects (not a specific option)
-- [`sth_species.8`](sth_species.8.md) - from the event's own effects (not a specific option)
-- [`sth_species.9`](sth_species.9.md) - from the event's own effects (not a specific option)
+- [`sth_species.2`](https://www.stnewhorizons.org/ai/events/sth_species.2.md) - from the event's own effects (not a specific option)
+- [`sth_species.3`](https://www.stnewhorizons.org/ai/events/sth_species.3.md) - from the event's own effects (not a specific option)
+- [`sth_species.4`](https://www.stnewhorizons.org/ai/events/sth_species.4.md) - from the event's own effects (not a specific option)
+- [`sth_species.5`](https://www.stnewhorizons.org/ai/events/sth_species.5.md) - from the event's own effects (not a specific option)
+- [`sth_species.6`](https://www.stnewhorizons.org/ai/events/sth_species.6.md) - from the event's own effects (not a specific option)
+- [`sth_species.7`](https://www.stnewhorizons.org/ai/events/sth_species.7.md) - from the event's own effects (not a specific option)
+- [`sth_species.8`](https://www.stnewhorizons.org/ai/events/sth_species.8.md) - from the event's own effects (not a specific option)
+- [`sth_species.9`](https://www.stnewhorizons.org/ai/events/sth_species.9.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`sth_species.1`](sth_species.1.md) (this event); this event is at depth 0.
+Part of a chain of 10 events linked by triggering. Chain start: [`sth_species.1`](https://www.stnewhorizons.org/ai/events/sth_species.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_species.1`](sth_species.1.md) <- **this event**
-- depth 1: [`sth_species.2`](sth_species.2.md)
-- depth 1: [`sth_species.3`](sth_species.3.md)
-- depth 1: [`sth_species.4`](sth_species.4.md)
-- depth 1: [`sth_species.5`](sth_species.5.md)
-- depth 1: [`sth_species.6`](sth_species.6.md)
-- depth 1: [`sth_species.7`](sth_species.7.md)
-- depth 1: [`sth_species.8`](sth_species.8.md)
-- depth 1: [`sth_species.9`](sth_species.9.md)
-- depth 2: [`sth_species.999`](sth_species.999.md)
+- depth 0: [`sth_species.1`](https://www.stnewhorizons.org/ai/events/sth_species.1.md) <- **this event**
+- depth 1: [`sth_species.2`](https://www.stnewhorizons.org/ai/events/sth_species.2.md)
+- depth 1: [`sth_species.3`](https://www.stnewhorizons.org/ai/events/sth_species.3.md)
+- depth 1: [`sth_species.4`](https://www.stnewhorizons.org/ai/events/sth_species.4.md)
+- depth 1: [`sth_species.5`](https://www.stnewhorizons.org/ai/events/sth_species.5.md)
+- depth 1: [`sth_species.6`](https://www.stnewhorizons.org/ai/events/sth_species.6.md)
+- depth 1: [`sth_species.7`](https://www.stnewhorizons.org/ai/events/sth_species.7.md)
+- depth 1: [`sth_species.8`](https://www.stnewhorizons.org/ai/events/sth_species.8.md)
+- depth 1: [`sth_species.9`](https://www.stnewhorizons.org/ai/events/sth_species.9.md)
+- depth 2: [`sth_species.999`](https://www.stnewhorizons.org/ai/events/sth_species.999.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_cybernetic_consciousness`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_cybernetic_consciousness](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_cybernetic_consciousness)
 
 ## Properties
@@ -43,22 +43,22 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Borg Collective](../governments/gov_borg_collective.md) (`gov_borg_collective`) - in: requirements
+- [Borg Collective](https://www.stnewhorizons.org/ai/governments/gov_borg_collective.md) (`gov_borg_collective`) - in: requirements
 
 ### Civics (5)
 
-- [Environmentalist](../civics/civic_environmentalist.md) (`civic_environmentalist`) - in: potential
-- [Great House](../civics/civic_great_house.md) (`civic_great_house`) - in: potential
-- [One Mind](../civics/civic_hive_one_mind.md) (`civic_hive_one_mind`) - in: potential
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`) - in: potential, requirements
-- [Subsumed Will](../civics/civic_hive_subsumed_will.md) (`civic_hive_subsumed_will`) - in: potential
+- [Environmentalist](https://www.stnewhorizons.org/ai/civics/civic_environmentalist.md) (`civic_environmentalist`) - in: potential
+- [Great House](https://www.stnewhorizons.org/ai/civics/civic_great_house.md) (`civic_great_house`) - in: potential
+- [One Mind](https://www.stnewhorizons.org/ai/civics/civic_hive_one_mind.md) (`civic_hive_one_mind`) - in: potential
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`) - in: potential, requirements
+- [Subsumed Will](https://www.stnewhorizons.org/ai/civics/civic_hive_subsumed_will.md) (`civic_hive_subsumed_will`) - in: potential
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Borg Collective](../empires/BorgCollective.md) (`BorgCollective`) - as authority
+- [Borg Collective](https://www.stnewhorizons.org/ai/empires/BorgCollective.md) (`BorgCollective`) - as authority
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

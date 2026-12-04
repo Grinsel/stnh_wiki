@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_decadent`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_decadent](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_decadent)
 
 ## Description
@@ -27,8 +27,8 @@ This species believes that whenever there is hard work that needs doing, that wo
 
 Cannot be combined with:
 
-- [Hive-Minded](trait_hive_mind.md) (`trait_hive_mind`)
+- [Hive-Minded](https://www.stnewhorizons.org/ai/traits/trait_hive_mind.md) (`trait_hive_mind`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

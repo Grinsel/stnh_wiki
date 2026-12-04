@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_story.1`
-- **Listed in:** [Events > STH_tellarite_story](groups/sth-tellarite-story.md)
+- **Listed in:** [Events > STH_tellarite_story](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.1)
 
 ## Properties
@@ -65,7 +65,7 @@ Button text key: `STH_tellarite_story.1.a`
 
 - ***Behind the scenes:***
   - **Target "tellariteCountry":**
-    - Trigger event [STH_tellarite_story.2](STH_tellarite_story.2.md) after 7 days
+    - Trigger event [STH_tellarite_story.2](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.md) after 7 days
 
 ### AI weight
 
@@ -75,7 +75,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The colAndor Scrolls](STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
 
 ## Option 2 of 2: The past is the past.
 
@@ -85,7 +85,7 @@ Button text key: `STH_tellarite_story.1.b`
 
 - ***Behind the scenes:***
   - **Target "tellariteCountry":**
-    - Trigger event [STH_tellarite_story.3](STH_tellarite_story.3.md) after 7 days
+    - Trigger event [STH_tellarite_story.3](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.md) after 7 days
 
 ### AI weight
 
@@ -95,7 +95,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The colAndor Scrolls](STH_tellarite_story.3.md) (`STH_tellarite_story.3`)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.md) (`STH_tellarite_story.3`)
 
 ## Triggered by On-Actions
 
@@ -107,37 +107,37 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The colAndor Scrolls](STH_tellarite_story.2.md) (`STH_tellarite_story.2`) - from option 1
-- [The colAndor Scrolls](STH_tellarite_story.3.md) (`STH_tellarite_story.3`) - from option 2
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.md) (`STH_tellarite_story.2`) - from option 1
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.md) (`STH_tellarite_story.3`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [The colAndor Scrolls](STH_tellarite_story.1.md) (`STH_tellarite_story.1`) (this event); this event is at depth 0.
+Part of a chain of 22 events linked by triggering. Chain start: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.md) (`STH_tellarite_story.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The colAndor Scrolls](STH_tellarite_story.1.md) (`STH_tellarite_story.1`) <- **this event**
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.3.md) (`STH_tellarite_story.3`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.25.md) (`STH_tellarite_story.25`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.26.md) (`STH_tellarite_story.26`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.27.md) (`STH_tellarite_story.27`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.28.md) (`STH_tellarite_story.28`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.30.md) (`STH_tellarite_story.30`)
-- depth 2: [The colAndor Scrolls](STH_tellarite_story.4.md) (`STH_tellarite_story.4`)
-- depth 3: [The colAndor Scrolls](STH_tellarite_story.10.md) (`STH_tellarite_story.10`)
-- depth 4: [The colAndor Scrolls](STH_tellarite_story.11.md) (`STH_tellarite_story.11`)
-- depth 4: [The colAndor Scrolls](STH_tellarite_story.15.md) (`STH_tellarite_story.15`)
-- depth 3: [The colAndor Scrolls](STH_tellarite_story.12.md) (`STH_tellarite_story.12`)
-- depth 5: [The colAndor Scrolls](STH_tellarite_story.13.md) (`STH_tellarite_story.13`)
-- depth 5: [The colAndor Scrolls](STH_tellarite_story.5.md) (`STH_tellarite_story.5`)
-- depth 5: [The colAndor Scrolls](STH_tellarite_story.16.md) (`STH_tellarite_story.16`)
-- depth 5: [The colAndor Scrolls](STH_tellarite_story.17.md) (`STH_tellarite_story.17`)
-- depth 5: [The colAndor Scrolls](STH_tellarite_story.19.md) (`STH_tellarite_story.19`)
-- depth 5: [The colAndor Scrolls](STH_tellarite_story.23.md) (`STH_tellarite_story.23`)
-- depth 5: [The colAndor Scrolls](STH_tellarite_story.7.md) (`STH_tellarite_story.7`)
-- depth 4: [The colAndor Scrolls](STH_tellarite_story.14.md) (`STH_tellarite_story.14`)
-- depth 4: [The colAndor Scrolls](STH_tellarite_story.6.md) (`STH_tellarite_story.6`)
+- depth 0: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.1.md) (`STH_tellarite_story.1`) <- **this event**
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.2.md) (`STH_tellarite_story.2`)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.3.md) (`STH_tellarite_story.3`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.25.md) (`STH_tellarite_story.25`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.26.md) (`STH_tellarite_story.26`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.27.md) (`STH_tellarite_story.27`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.28.md) (`STH_tellarite_story.28`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.30.md) (`STH_tellarite_story.30`)
+- depth 2: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.4.md) (`STH_tellarite_story.4`)
+- depth 3: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.10.md) (`STH_tellarite_story.10`)
+- depth 4: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.11.md) (`STH_tellarite_story.11`)
+- depth 4: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.15.md) (`STH_tellarite_story.15`)
+- depth 3: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.12.md) (`STH_tellarite_story.12`)
+- depth 5: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.13.md) (`STH_tellarite_story.13`)
+- depth 5: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.5.md) (`STH_tellarite_story.5`)
+- depth 5: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.16.md) (`STH_tellarite_story.16`)
+- depth 5: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.17.md) (`STH_tellarite_story.17`)
+- depth 5: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.19.md) (`STH_tellarite_story.19`)
+- depth 5: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.23.md) (`STH_tellarite_story.23`)
+- depth 5: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.7.md) (`STH_tellarite_story.7`)
+- depth 4: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.14.md) (`STH_tellarite_story.14`)
+- depth 4: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.6.md) (`STH_tellarite_story.6`)
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

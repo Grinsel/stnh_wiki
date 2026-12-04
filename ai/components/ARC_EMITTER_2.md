@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `ARC_EMITTER_2`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=ARC_EMITTER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=ARC_EMITTER_2)
 
 ## Properties
@@ -40,8 +40,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Arc Emitter](ARC_EMITTER_1.md) (`ARC_EMITTER_1`)
+- **Upgraded from:** [Arc Emitter](https://www.stnewhorizons.org/ai/components/ARC_EMITTER_1.md) (`ARC_EMITTER_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

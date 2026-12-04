@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_strangeNewWorld_event.9`
-- **Listed in:** [Events > STH_strangeNewWorld_event](groups/sth-strangenewworld-event.md)
+- **Listed in:** [Events > STH_strangeNewWorld_event](https://www.stnewhorizons.org/ai/events/groups/sth-strangenewworld-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.9](https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.9)
 
 ## Properties
@@ -39,14 +39,14 @@ Button text key: `STH_strangeNewWorld_event.9.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **65:**
-      - Trigger event [STH_strangeNewWorld_event.14](STH_strangeNewWorld_event.14.md) after 2 days
+      - Trigger event [STH_strangeNewWorld_event.14](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.14.md) after 2 days
     - **35:**
-      - Trigger event [STH_strangeNewWorld_event.15](STH_strangeNewWorld_event.15.md) after 2 days
+      - Trigger event [STH_strangeNewWorld_event.15](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.15.md) after 2 days
 
 ### Triggers events
 
-- [Strange New World](STH_strangeNewWorld_event.14.md) (`STH_strangeNewWorld_event.14`)
-- [Strange New World](STH_strangeNewWorld_event.15.md) (`STH_strangeNewWorld_event.15`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.14.md) (`STH_strangeNewWorld_event.14`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.15.md) (`STH_strangeNewWorld_event.15`)
 
 ## Option 2 of 2: It's too risky.
 
@@ -55,38 +55,38 @@ Button text key: `STH_strangeNewWorld_event.9.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_strangeNewWorld_event.16](STH_strangeNewWorld_event.16.md) after 2 days
+  - Trigger event [STH_strangeNewWorld_event.16](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.16.md) after 2 days
 
 ### Triggers events
 
-- [Strange New World](STH_strangeNewWorld_event.16.md) (`STH_strangeNewWorld_event.16`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.16.md) (`STH_strangeNewWorld_event.16`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Strange New World](STH_strangeNewWorld_event.6.md) (`STH_strangeNewWorld_event.6`) - via option 1 "Leave the caves."
-- [Strange New World](STH_strangeNewWorld_event.7.md) (`STH_strangeNewWorld_event.7`) - via option 1 "Leave the caves."
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.6.md) (`STH_strangeNewWorld_event.6`) - via option 1 "Leave the caves."
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.7.md) (`STH_strangeNewWorld_event.7`) - via option 1 "Leave the caves."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Strange New World](STH_strangeNewWorld_event.14.md) (`STH_strangeNewWorld_event.14`) - from option 1
-- [Strange New World](STH_strangeNewWorld_event.15.md) (`STH_strangeNewWorld_event.15`) - from option 1
-- [Strange New World](STH_strangeNewWorld_event.16.md) (`STH_strangeNewWorld_event.16`) - from option 2
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.14.md) (`STH_strangeNewWorld_event.14`) - from option 1
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.15.md) (`STH_strangeNewWorld_event.15`) - from option 1
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.16.md) (`STH_strangeNewWorld_event.16`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`); this event is at depth 3.
+Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`)
-- depth 1: [Strange New World](STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`)
-- depth 2: [Strange New World](STH_strangeNewWorld_event.6.md) (`STH_strangeNewWorld_event.6`)
-- depth 3: [Strange New World](STH_strangeNewWorld_event.9.md) (`STH_strangeNewWorld_event.9`) <- **this event**
+- depth 0: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`)
+- depth 1: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.3.md) (`STH_strangeNewWorld_event.3`)
+- depth 2: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.6.md) (`STH_strangeNewWorld_event.6`)
+- depth 3: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.9.md) (`STH_strangeNewWorld_event.9`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

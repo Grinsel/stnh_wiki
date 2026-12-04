@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_769`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_769](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_769)
 
 ## Properties
@@ -44,9 +44,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Chroniton Cannon V](../components/MEDIUM_CHRONITON_TETRYON_5.md) (`MEDIUM_CHRONITON_TETRYON_5`)
-- [Light Chroniton Cannon V](../components/SMALL_CHRONITON_TETRYON_5.md) (`SMALL_CHRONITON_TETRYON_5`)
+- [Medium Chroniton Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_5.md) (`MEDIUM_CHRONITON_TETRYON_5`)
+- [Light Chroniton Cannon V](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_5.md) (`SMALL_CHRONITON_TETRYON_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

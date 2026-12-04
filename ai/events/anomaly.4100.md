@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4100`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4100](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4100)
 
 ## Properties
@@ -55,7 +55,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.3](story.3.md) after 30 days
+    - Trigger event [story.3](https://www.stnewhorizons.org/ai/events/story.3.md) after 30 days
 
 ## Options (3)
 
@@ -100,7 +100,7 @@ The option is only shown if:
       - Has **Fanatic Xenophobe** ethic OR Has **Fanatic Militarist** ethic OR Has **Fanatic Egalitarian** ethic OR Has **Xenophobe** ethic OR Has **Militarist** ethic
   - **Then do:**
     - **The owner:**
-      - Trigger event [anomaly.4103](anomaly.4103.md) after 14 days
+      - Trigger event [anomaly.4103](https://www.stnewhorizons.org/ai/events/anomaly.4103.md) after 14 days
   - **If the following is true:**
     - **The owner:**
       - **None of these:**
@@ -111,12 +111,12 @@ The option is only shown if:
         - Has **Militarist** ethic
   - **Then do:**
     - **The owner:**
-      - Trigger event [anomaly.4104](anomaly.4104.md) after 14 days
+      - Trigger event [anomaly.4104](https://www.stnewhorizons.org/ai/events/anomaly.4104.md) after 14 days
 
 ### Triggers events
 
-- [The Rulers of the Water Plains](anomaly.4103.md) (`anomaly.4103`)
-- [The Rulers of the Water Plains](anomaly.4104.md) (`anomaly.4104`)
+- [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4103.md) (`anomaly.4103`)
+- [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4104.md) (`anomaly.4104`)
 
 ## Option 3 of 3: Let them roam free.
 
@@ -138,22 +138,22 @@ The option is only shown if:
 
 Events this event fires:
 
-- [The Rulers of the Water Plains](anomaly.4103.md) (`anomaly.4103`) - from option 2
-- [The Rulers of the Water Plains](anomaly.4104.md) (`anomaly.4104`) - from option 2
-- [Contact Report: Planetary Animalia](story.3.md) (`story.3`) - from the event's own effects (not a specific option)
+- [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4103.md) (`anomaly.4103`) - from option 2
+- [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4104.md) (`anomaly.4104`) - from option 2
+- [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 4.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Life Finds a Way](anomaly.4000.md) (`anomaly.4000`)
-- depth 3: [Contact Report: Planetary Animalia](story.3.md) (`story.3`)
-- depth 4: [The Rulers of the Water Plains](anomaly.4100.md) (`anomaly.4100`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Life Finds a Way](https://www.stnewhorizons.org/ai/events/anomaly.4000.md) (`anomaly.4000`)
+- depth 3: [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`)
+- depth 4: [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4100.md) (`anomaly.4100`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

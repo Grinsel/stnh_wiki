@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `slave_terran`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_terran](https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_terran)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) -2
+- **Upkeep:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) -2
 
 ## Modifiers
 
@@ -54,8 +54,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_slave_terra
 
 ### Buildings (1)
 
-- [Agony Chambers](../buildings/building_slave_agony_1.md) (`building_slave_agony_1`): +100 (planet modifier)
+- [Agony Chambers](https://www.stnewhorizons.org/ai/buildings/building_slave_agony_1.md) (`building_slave_agony_1`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

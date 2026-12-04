@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.67`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.67](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.67)
 
 ## Properties
@@ -69,18 +69,18 @@ Button text key: `STH_hero_ship.67.b`
 
 Events that fire this event:
 
-- [`STH_hero_ship.62`](STH_hero_ship.62.md) - via its own effects (not a specific option)
+- [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_hero_ship.62`](STH_hero_ship.62.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.62`](STH_hero_ship.62.md)
-- depth 1: [USS Enterprise Refit](STH_hero_ship.63.md) (`STH_hero_ship.63`)
-- depth 1: [USS Enterprise Refit](STH_hero_ship.67.md) (`STH_hero_ship.67`) <- **this event**
-- depth 2: [USS Enterprise Refit](STH_hero_ship.64.md) (`STH_hero_ship.64`)
+- depth 0: [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md)
+- depth 1: [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.63.md) (`STH_hero_ship.63`)
+- depth 1: [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.67.md) (`STH_hero_ship.67`) <- **this event**
+- depth 2: [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.md) (`STH_hero_ship.64`)
 
 ## Situation log event chains
 
@@ -91,8 +91,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_starfleetTMPEra`
 - **Source file:** `STH_hero_ship_event_chains.txt`
-- **Other events referring to it (3):** [USS Enterprise Refit](STH_hero_ship.61.md) (`STH_hero_ship.61`), [`STH_hero_ship.62`](STH_hero_ship.62.md), [USS Enterprise Refit](STH_hero_ship.64.md) (`STH_hero_ship.64`)
+- **Other events referring to it (3):** [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.61.md) (`STH_hero_ship.61`), [`STH_hero_ship.62`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.62.md), [USS Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.64.md) (`STH_hero_ship.64`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

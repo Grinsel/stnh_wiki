@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.4`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.4](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.4)
 
 ## Properties
@@ -112,11 +112,11 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_redemption.5](STH_redemption.5.md) after 3 days
+  - Trigger event [STH_redemption.5](https://www.stnewhorizons.org/ai/events/STH_redemption.5.md) after 3 days
 
 ### Triggers events
 
-- [Inbound Message from the Klingon Ambassador](STH_redemption.5.md) (`STH_redemption.5`)
+- [Inbound Message from the Klingon Ambassador](https://www.stnewhorizons.org/ai/events/STH_redemption.5.md) (`STH_redemption.5`)
 
 ## Option 3 of 3: No
 
@@ -139,28 +139,28 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [A meeting with Sela](STH_redemption.3.md) (`STH_redemption.3`) - via option 1 "We will support this plan."
+- [A meeting with Sela](https://www.stnewhorizons.org/ai/events/STH_redemption.3.md) (`STH_redemption.3`) - via option 1 "We will support this plan."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Inbound Message from the Klingon Ambassador](STH_redemption.5.md) (`STH_redemption.5`) - from option 2
+- [Inbound Message from the Klingon Ambassador](https://www.stnewhorizons.org/ai/events/STH_redemption.5.md) (`STH_redemption.5`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 7.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [`STH_redemption.1`](STH_redemption.1.md)
-- depth 5: [Message from the Tal Shiar](STH_redemption.2.md) (`STH_redemption.2`)
-- depth 6: [A meeting with Sela](STH_redemption.3.md) (`STH_redemption.3`)
-- depth 7: [High Council Meeting](STH_redemption.4.md) (`STH_redemption.4`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [`STH_redemption.1`](https://www.stnewhorizons.org/ai/events/STH_redemption.1.md)
+- depth 5: [Message from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_redemption.2.md) (`STH_redemption.2`)
+- depth 6: [A meeting with Sela](https://www.stnewhorizons.org/ai/events/STH_redemption.3.md) (`STH_redemption.3`)
+- depth 7: [High Council Meeting](https://www.stnewhorizons.org/ai/events/STH_redemption.4.md) (`STH_redemption.4`) <- **this event**
 
 ## Flags set by this event
 
@@ -168,4 +168,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

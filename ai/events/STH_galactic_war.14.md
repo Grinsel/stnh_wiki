@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.14`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.14](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.14)
 
 ## Properties
@@ -92,7 +92,7 @@ The option is only shown if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_galactic_war.17](STH_galactic_war.17.md) after 10 days (random delay up to 2 days)
+  - Trigger event [STH_galactic_war.17](https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.md) after 10 days (random delay up to 2 days)
 - Apply opinion modifier *"opinion_common_ground"* towards Target "cardassian federation border war neighbour"
 - **Target "cardassian federation border war neighbour":**
   - Apply opinion modifier *"opinion_common_ground"* towards Target "united federation of planets"
@@ -105,7 +105,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Embassy Bombing](STH_galactic_war.17.md) (`STH_galactic_war.17`)
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.md) (`STH_galactic_war.17`)
 
 ## Option 3 of 3: This is not in our interests.
 
@@ -121,7 +121,7 @@ Button text key: `STH_galactic_war.14.b`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"cardassian_union"* is set
-    - Trigger event [STH_galactic_war.15](STH_galactic_war.15.md) after 10 days (random delay up to 5 days)
+    - Trigger event [STH_galactic_war.15](https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.md) after 10 days (random delay up to 5 days)
     - **Random Situation:**
       - **Where:**
         - Is Situation Type: Federation - Cardassian Border Tension.
@@ -129,32 +129,32 @@ Button text key: `STH_galactic_war.14.b`
 
 ### Triggers events
 
-- [Sabotage Operation](STH_galactic_war.15.md) (`STH_galactic_war.15`)
+- [Sabotage Operation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.md) (`STH_galactic_war.15`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_galactic_war.13`](STH_galactic_war.13.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Sabotage Operation](STH_galactic_war.15.md) (`STH_galactic_war.15`) - from option 3
-- [Embassy Bombing](STH_galactic_war.17.md) (`STH_galactic_war.17`) - from option 2
+- [Sabotage Operation](https://www.stnewhorizons.org/ai/events/STH_galactic_war.15.md) (`STH_galactic_war.15`) - from option 3
+- [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_galactic_war.17.md) (`STH_galactic_war.17`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](STH_galactic_war.10.md); this event is at depth 4.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_galactic_war.10`](STH_galactic_war.10.md)
-- depth 1: [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`)
-- depth 2: [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`)
-- depth 3: [`STH_galactic_war.13`](STH_galactic_war.13.md)
-- depth 4: [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](STH_galactic_war.14.md) (`STH_galactic_war.14`) <- **this event**
+- depth 0: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md)
+- depth 1: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`)
+- depth 2: [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`)
+- depth 3: [`STH_galactic_war.13`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.13.md)
+- depth 4: [Federation-\[cardassian_federation_border_war_neighbour.GetName\] Peace Summit](https://www.stnewhorizons.org/ai/events/STH_galactic_war.14.md) (`STH_galactic_war.14`) <- **this event**
 
 ## Flags set by this event
 
@@ -162,4 +162,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

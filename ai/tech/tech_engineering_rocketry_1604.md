@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1604`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1604](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1604)
 
 ## Properties
@@ -26,14 +26,14 @@ The creation of short lived non-baryonic matter, that is not made of baryons, th
 
 All of these must be researched first:
 
-- [High Yield Fusion Explosives](tech_engineering_nuclear_702.md) (`tech_engineering_nuclear_702`)
+- [High Yield Fusion Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_nuclear_702.md) (`tech_engineering_nuclear_702`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Anti-Matter Bombardment](tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
-- [Core Cracking](tech_pk_cracker.md) (`tech_pk_cracker`)
+- [Anti-Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
+- [Core Cracking](https://www.stnewhorizons.org/ai/tech/tech_pk_cracker.md) (`tech_pk_cracker`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Exotic Matter Torpedo](../components/required_aura_battleship_disrupt.md) (`required_aura_battleship_disrupt`)
+- [Exotic Matter Torpedo](https://www.stnewhorizons.org/ai/components/required_aura_battleship_disrupt.md) (`required_aura_battleship_disrupt`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

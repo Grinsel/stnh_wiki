@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tomed.23`
-- **Listed in:** [Events > STH_tomed](groups/sth-tomed.md)
+- **Listed in:** [Events > STH_tomed](https://www.stnewhorizons.org/ai/events/groups/sth-tomed.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.23](https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.23)
 
 ## Properties
@@ -78,7 +78,7 @@ Button text key: `STH_tomed.23.a`
 - ***Behind the scenes:***
   - **Target "romulan star empire":**
     - Set country flag *"romulan_tomed_war_klingons"*
-    - Trigger event [STH_tomed.26](STH_tomed.26.md) after 1 days
+    - Trigger event [STH_tomed.26](https://www.stnewhorizons.org/ai/events/STH_tomed.26.md) after 1 days
 
 ### AI weight
 
@@ -90,7 +90,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [War has been declared](STH_tomed.26.md) (`STH_tomed.26`)
+- [War has been declared](https://www.stnewhorizons.org/ai/events/STH_tomed.26.md) (`STH_tomed.26`)
 
 ### Flags set
 
@@ -105,7 +105,7 @@ Button text key: `STH_tomed.23.b`
 - Set country flag *"federation_tomed_incident_talk"*
 - **Target "romulan star empire":**
   - Set country flag *"romulan_tomed_talk_klingons"*
-  - Trigger event [STH_tomed.25](STH_tomed.25.md) after 3 days (random delay up to 1 days)
+  - Trigger event [STH_tomed.25](https://www.stnewhorizons.org/ai/events/STH_tomed.25.md) after 3 days (random delay up to 1 days)
 
 ### AI weight
 
@@ -116,7 +116,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Message from Starfleet](STH_tomed.25.md) (`STH_tomed.25`)
+- [Incoming Message from Starfleet](https://www.stnewhorizons.org/ai/events/STH_tomed.25.md) (`STH_tomed.25`)
 
 ### Flags set
 
@@ -126,32 +126,32 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_tomed.20`](STH_tomed.20.md) - via its own effects (not a specific option)
-- [Klingon aid](STH_tomed.22.md) (`STH_tomed.22`) - via option 1 "Thank you."
+- [`STH_tomed.20`](https://www.stnewhorizons.org/ai/events/STH_tomed.20.md) - via its own effects (not a specific option)
+- [Klingon aid](https://www.stnewhorizons.org/ai/events/STH_tomed.22.md) (`STH_tomed.22`) - via option 1 "Thank you."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Incoming Message from Starfleet](STH_tomed.25.md) (`STH_tomed.25`) - from option 2
-- [War has been declared](STH_tomed.26.md) (`STH_tomed.26`) - from option 1
+- [Incoming Message from Starfleet](https://www.stnewhorizons.org/ai/events/STH_tomed.25.md) (`STH_tomed.25`) - from option 2
+- [War has been declared](https://www.stnewhorizons.org/ai/events/STH_tomed.26.md) (`STH_tomed.26`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.16.md) (`STH_tomed.16`)
-- depth 8: [`STH_tomed.20`](STH_tomed.20.md)
-- depth 9: [Starfleet Security Meeting](STH_tomed.23.md) (`STH_tomed.23`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.16.md) (`STH_tomed.16`)
+- depth 8: [`STH_tomed.20`](https://www.stnewhorizons.org/ai/events/STH_tomed.20.md)
+- depth 9: [Starfleet Security Meeting](https://www.stnewhorizons.org/ai/events/STH_tomed.23.md) (`STH_tomed.23`) <- **this event**
 
 ## Flags set by this event
 
@@ -159,4 +159,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

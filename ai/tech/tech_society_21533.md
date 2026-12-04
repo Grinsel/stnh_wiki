@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21533`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21533](https://www.stnewhorizons.org/tech.html?focus=tech_society_21533)
 
 ## Properties
@@ -26,7 +26,7 @@ Capable of crashing a primitive civilisations stock market within an hour, these
 
 All of these must be researched first:
 
-- [The Emporium](tech_society_21532.md) (`tech_society_21532`)
+- [The Emporium](https://www.stnewhorizons.org/ai/tech/tech_society_21532.md) (`tech_society_21532`)
 
 ## Leads to
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

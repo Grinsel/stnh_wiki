@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.220`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.220](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.220)
 
 ## Properties
@@ -53,11 +53,11 @@ Button text key: `STH_gamma.220.a`
 
 - **The owner:**
   - Medium Fixed Influence Reward: **yes**
-- Trigger event [STH_gamma.221](STH_gamma.221.md) after 5 days
+- Trigger event [STH_gamma.221](https://www.stnewhorizons.org/ai/events/STH_gamma.221.md) after 5 days
 
 ### Triggers events
 
-- [`STH_gamma.221`](STH_gamma.221.md)
+- [`STH_gamma.221`](https://www.stnewhorizons.org/ai/events/STH_gamma.221.md)
 
 ## Option 2 of 2: This is not our business.
 
@@ -81,38 +81,38 @@ Button text key: `STH_gamma.220.b`
   - **The fleet:**
     - Fleet flag *"gamma_mission_3"* is set
 - **Then do:**
-  - Trigger event [STH_gamma.400](STH_gamma.400.md) after 360 days (random delay up to 30 days)
+  - Trigger event [STH_gamma.400](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) after 360 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_gamma.201`](STH_gamma.201.md) - via its own effects (not a specific option)
-- [`STH_gamma.301`](STH_gamma.301.md) - via its own effects (not a specific option)
+- [`STH_gamma.201`](https://www.stnewhorizons.org/ai/events/STH_gamma.201.md) - via its own effects (not a specific option)
+- [`STH_gamma.301`](https://www.stnewhorizons.org/ai/events/STH_gamma.301.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_gamma.221`](STH_gamma.221.md) - from option 1
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`) - from option 2
+- [`STH_gamma.221`](https://www.stnewhorizons.org/ai/events/STH_gamma.221.md) - from option 1
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 4.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`)
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 2: [Gamma Quadrant... Intresting Planet on sensors](STH_gamma.110.md) (`STH_gamma.110`)
-- depth 3: [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
-- depth 4: [SOS Call Recieved](STH_gamma.220.md) (`STH_gamma.220`) <- **this event**
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`)
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 2: [Gamma Quadrant... Intresting Planet on sensors](https://www.stnewhorizons.org/ai/events/STH_gamma.110.md) (`STH_gamma.110`)
+- depth 3: [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
+- depth 4: [SOS Call Recieved](https://www.stnewhorizons.org/ai/events/STH_gamma.220.md) (`STH_gamma.220`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

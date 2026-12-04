@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `fed_mobile_carrier_typhon`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_mobile_carrier_typhon](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_mobile_carrier_typhon)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Typhon Class Carrier](../tech/tech_engineering_12355.md) (`tech_engineering_12355`)
+- [Typhon Class Carrier](https://www.stnewhorizons.org/ai/tech/tech_engineering_12355.md) (`tech_engineering_12355`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

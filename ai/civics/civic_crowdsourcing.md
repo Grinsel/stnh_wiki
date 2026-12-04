@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_crowdsourcing`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_crowdsourcing](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_crowdsourcing)
 
 ## Properties
@@ -55,8 +55,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Decentralized R&D](civic_corporate_crowdsourcing.md) (`civic_corporate_crowdsourcing`) - in: requirements
-- [Parliamentary System](civic_parliamentary_system.md) (`civic_parliamentary_system`) - in: requirements
+- [Decentralized R&D](https://www.stnewhorizons.org/ai/civics/civic_corporate_crowdsourcing.md) (`civic_corporate_crowdsourcing`) - in: requirements
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) (`civic_parliamentary_system`) - in: requirements
 
 ## Referenced by (2)
 
@@ -64,9 +64,9 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (2)
 
-- [Decentralized R&D](civic_corporate_crowdsourcing.md) (`civic_corporate_crowdsourcing`) - in: requirements
-- [Secret Societies](civic_secret_societies.md) (`civic_secret_societies`) - in: requirements
+- [Decentralized R&D](https://www.stnewhorizons.org/ai/civics/civic_corporate_crowdsourcing.md) (`civic_corporate_crowdsourcing`) - in: requirements
+- [Secret Societies](https://www.stnewhorizons.org/ai/civics/civic_secret_societies.md) (`civic_secret_societies`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

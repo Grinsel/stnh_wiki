@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_school_1`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Research Facility Schooling for an entire world is now possible with curriculums
 
 All of these technologies must be researched before the building becomes available:
 
-- [Advanced Pedagogic Theory](../tech/tech_society_biology_1028.md) (`tech_society_biology_1028`)
+- [Advanced Pedagogic Theory](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1028.md) (`tech_society_biology_1028`)
 
 ## Upgrades To
 
-- [Planetary College](building_school_2.md) (`building_school_2`)
+- [Planetary College](https://www.stnewhorizons.org/ai/buildings/building_school_2.md) (`building_school_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Regional Academy](building_school_1.md) (`building_school_1`) (this building)
-2. [Planetary College](building_school_2.md) (`building_school_2`)
-3. [Interstellar University](building_school_3.md) (`building_school_3`)
-4. [Intergalactic Campus](building_school_4.md) (`building_school_4`)
+1. [Regional Academy](https://www.stnewhorizons.org/ai/buildings/building_school_1.md) (`building_school_1`) (this building)
+2. [Planetary College](https://www.stnewhorizons.org/ai/buildings/building_school_2.md) (`building_school_2`)
+3. [Interstellar University](https://www.stnewhorizons.org/ai/buildings/building_school_3.md) (`building_school_3`)
+4. [Intergalactic Campus](https://www.stnewhorizons.org/ai/buildings/building_school_4.md) (`building_school_4`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Academic](../jobs/student.md) (`student`): +200 (planet modifier)
+- [Academic](https://www.stnewhorizons.org/ai/jobs/student.md) (`student`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -81,4 +81,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

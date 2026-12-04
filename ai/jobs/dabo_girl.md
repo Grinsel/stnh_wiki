@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `dabo_girl`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=dabo_girl](https://www.stnewhorizons.org/economy.html?tab=jobs&select=dabo_girl)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
 
 ## Modifiers
 
@@ -50,9 +50,9 @@ Buildings, districts and deposits whose modifiers add this job (`job_dabo_girl_a
 
 ### Buildings (2)
 
-- [Ferengi Bar](../buildings/building_ferengi_bar.md) (`building_ferengi_bar`): +200 (planet modifier)
-- [Ferengi Bar](../buildings/building_ferengi_bar.md) (`building_ferengi_bar`): +300 (triggered planet modifier, only while its condition is met)
+- [Ferengi Bar](https://www.stnewhorizons.org/ai/buildings/building_ferengi_bar.md) (`building_ferengi_bar`): +200 (planet modifier)
+- [Ferengi Bar](https://www.stnewhorizons.org/ai/buildings/building_ferengi_bar.md) (`building_ferengi_bar`): +300 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

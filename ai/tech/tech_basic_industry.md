@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_basic_industry`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_basic_industry](https://www.stnewhorizons.org/tech.html?focus=tech_basic_industry)
 
 ## Properties
@@ -30,11 +30,11 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Automated Asteroid Mining](tech_engineering_13001.md) (`tech_engineering_13001`)
-- [Pergium Refining](tech_engineering_pergium_592.md) (`tech_engineering_pergium_592`)
-- [Tallonian Crystal Mining](tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
-- [Topaline Refining](tech_engineering_advanced_589.md) (`tech_engineering_advanced_589`)
-- [Trellium-D Distillation](tech_engineering_materials_1420.md) (`tech_engineering_materials_1420`)
+- [Automated Asteroid Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_13001.md) (`tech_engineering_13001`)
+- [Pergium Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_pergium_592.md) (`tech_engineering_pergium_592`)
+- [Tallonian Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
+- [Topaline Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_advanced_589.md) (`tech_engineering_advanced_589`)
+- [Trellium-D Distillation](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1420.md) (`tech_engineering_materials_1420`)
 
 ## Effects
 
@@ -57,13 +57,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Mining Network](../buildings/building_mining_network_1.md) (`building_mining_network_1`)
-- [Astro-Mining Bay](../buildings/space_building_basic_mine.md) (`space_building_basic_mine`)
+- [Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_1.md) (`building_mining_network_1`)
+- [Astro-Mining Bay](https://www.stnewhorizons.org/ai/buildings/space_building_basic_mine.md) (`space_building_basic_mine`)
 
 ### Ship types (1)
 
-- [Mining Station](../ships/mining_station.md) (`mining_station`)
+- [Mining Station](https://www.stnewhorizons.org/ai/ships/mining_station.md) (`mining_station`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

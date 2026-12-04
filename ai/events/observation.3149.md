@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.3149`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.3149](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.3149)
 
 ## Properties
@@ -35,17 +35,17 @@ Button text key: `observation.3139.a`
 
 Events that fire this event:
 
-- [`observation.3148`](observation.3148.md) - via its own effects (not a specific option)
+- [`observation.3148`](https://www.stnewhorizons.org/ai/events/observation.3148.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`observation.3148`](observation.3148.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`observation.3148`](https://www.stnewhorizons.org/ai/events/observation.3148.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.3148`](observation.3148.md)
-- depth 1: [\[From.GetSpeciesAdj\] Societal Shift](observation.3149.md) (`observation.3149`) <- **this event**
+- depth 0: [`observation.3148`](https://www.stnewhorizons.org/ai/events/observation.3148.md)
+- depth 1: [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3149.md) (`observation.3149`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

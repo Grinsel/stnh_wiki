@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02472`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02472](https://www.stnewhorizons.org/tech.html?focus=tech_society_02472)
 
 ## Properties
@@ -26,14 +26,14 @@ Instilling telepathic or psionic abilities throughout our population can result 
 
 All of these must be researched first:
 
-- [Memory Engram Interface](tech_society_biology_1061.md) (`tech_society_biology_1061`)
+- [Memory Engram Interface](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1061.md) (`tech_society_biology_1061`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Psionics](tech_telepathy.md) (`tech_telepathy`)
-- [Transcendence](tech_society_biology_1065.md) (`tech_society_biology_1065`)
+- [Psionics](https://www.stnewhorizons.org/ai/tech/tech_telepathy.md) (`tech_telepathy`)
+- [Transcendence](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1065.md) (`tech_society_biology_1065`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

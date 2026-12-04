@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_omega_reactor`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_omega_reactor](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_omega_reactor)
 
 ## Properties
@@ -24,7 +24,7 @@ Manufacturing Building A powerhouse of technological prowess, harnesses the intr
 
 All of these technologies must be researched before the building becomes available:
 
-- [Omega](../tech/tech_engineering_12902.md) (`tech_engineering_12902`)
+- [Omega](https://www.stnewhorizons.org/ai/tech/tech_engineering_12902.md) (`tech_engineering_12902`)
 
 ## Resources
 
@@ -42,14 +42,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Omega Molecule](../resources/sr_boronite.md) (`sr_boronite`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -100
+- **Produces:** [Omega Molecule](https://www.stnewhorizons.org/ai/resources/sr_boronite.md) (`sr_boronite`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -100
 
 ## Modifiers
 
@@ -72,4 +72,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

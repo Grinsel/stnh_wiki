@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_pharma_factory_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_pharma_factory_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_pharma_factory_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Resource Building The vast array of medicinal herbs and plants in the area allow
 
 All of these technologies must be researched before the building becomes available:
 
-- [Cordrazine](../tech/tech_society_12697.md) (`tech_society_12697`)
+- [Cordrazine](https://www.stnewhorizons.org/ai/tech/tech_society_12697.md) (`tech_society_12697`)
 
 ## Resources
 
@@ -42,14 +42,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Maintenance Engineer](../jobs/engineer.md) (`engineer`): +100 (planet modifier)
+- [Maintenance Engineer](https://www.stnewhorizons.org/ai/jobs/engineer.md) (`engineer`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Cordrazine](../resources/sr_cordrazine.md) (`sr_cordrazine`) +5
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Produces:** [Cordrazine](https://www.stnewhorizons.org/ai/resources/sr_cordrazine.md) (`sr_cordrazine`) +5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -72,4 +72,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

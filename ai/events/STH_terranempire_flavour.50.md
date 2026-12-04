@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terranempire_flavour.50`
-- **Listed in:** [Events > STH_terranempire_flavour](groups/sth-terranempire-flavour.md)
+- **Listed in:** [Events > STH_terranempire_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.50](https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.50)
 
 ## Properties
@@ -87,17 +87,17 @@ The option can only be picked if:
         - `factor = 1.25`
         - **Target "terranEmperor":**
           - Has trait **Logistic Understanding**
-      - Trigger event [STH_terranempire_flavour.60](STH_terranempire_flavour.60.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.60](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.md) after 90 days (random delay up to 180 days)
     - **4:**
-      - Trigger event [STH_terranempire_flavour.61](STH_terranempire_flavour.61.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.61](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.61.md) after 90 days (random delay up to 180 days)
     - **1:**
-      - Trigger event [STH_terranempire_flavour.62](STH_terranempire_flavour.62.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.62](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`)
-- [The Interregnum](STH_terranempire_flavour.61.md) (`STH_terranempire_flavour.61`)
-- [The Interregnum](STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.61.md) (`STH_terranempire_flavour.61`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`)
 
 ## Option 2 of 9: Lavish opponents with gifts.
 
@@ -138,14 +138,14 @@ The option can only be picked if:
         - `factor = 1.25`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.60](STH_terranempire_flavour.60.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.60](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.md) after 90 days (random delay up to 180 days)
     - **1:**
-      - Trigger event [STH_terranempire_flavour.62](STH_terranempire_flavour.62.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.62](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`)
-- [The Interregnum](STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`)
 
 ## Option 3 of 9: Assassinate major rival.
 
@@ -174,18 +174,18 @@ Button text key: `STH_terranempire_flavour.50.c`
         - `factor = 1.25`
         - **Target "terranEmperor":**
           - Has trait **Logistic Understanding**
-      - Trigger event [STH_terranempire_flavour.65](STH_terranempire_flavour.65.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.65](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.65.md) after 90 days (random delay up to 180 days)
     - **1:**
       - **Modifier:**
         - `add = 2`
         - **Target "terranEmperor":**
           - Has trait **From the Ranks**
-      - Trigger event [STH_terranempire_flavour.66](STH_terranempire_flavour.66.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.66](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.66.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.65.md) (`STH_terranempire_flavour.65`)
-- [The Interregnum](STH_terranempire_flavour.66.md) (`STH_terranempire_flavour.66`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.65.md) (`STH_terranempire_flavour.65`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.66.md) (`STH_terranempire_flavour.66`)
 
 ## Option 4 of 9: Orate to the whole \[Root.GetName\].
 
@@ -222,21 +222,21 @@ Button text key: `STH_terranempire_flavour.50.d`
         - `factor = 1.5`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.67](STH_terranempire_flavour.67.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.67](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.67.md) after 90 days (random delay up to 180 days)
     - **1:**
-      - Trigger event [STH_terranempire_flavour.68](STH_terranempire_flavour.68.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.68](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.68.md) after 90 days (random delay up to 180 days)
     - **1:**
       - **Modifier:**
         - `add = 9`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.69](STH_terranempire_flavour.69.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.69](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.67.md) (`STH_terranempire_flavour.67`)
-- [The Interregnum](STH_terranempire_flavour.68.md) (`STH_terranempire_flavour.68`)
-- [The Interregnum](STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.67.md) (`STH_terranempire_flavour.67`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.68.md) (`STH_terranempire_flavour.68`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`)
 
 ## Option 5 of 9: Execute prominent rebels with Zefram Cochrane's Shotgun.
 
@@ -273,14 +273,14 @@ The option can only be picked if:
         - `factor = 1.25`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.70](STH_terranempire_flavour.70.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.70](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.70.md) after 90 days (random delay up to 180 days)
     - **1:**
-      - Trigger event [STH_terranempire_flavour.71](STH_terranempire_flavour.71.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.71](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.71.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.70.md) (`STH_terranempire_flavour.70`)
-- [The Interregnum](STH_terranempire_flavour.71.md) (`STH_terranempire_flavour.71`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.70.md) (`STH_terranempire_flavour.70`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.71.md) (`STH_terranempire_flavour.71`)
 
 ## Option 6 of 9: Great monuments should be built to my greatness.
 
@@ -334,14 +334,14 @@ The option can only be picked if:
         - `factor = 1.25`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.72](STH_terranempire_flavour.72.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.72](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.72.md) after 90 days (random delay up to 180 days)
     - **1:**
-      - Trigger event [STH_terranempire_flavour.73](STH_terranempire_flavour.73.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.73](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.73.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.72.md) (`STH_terranempire_flavour.72`)
-- [The Interregnum](STH_terranempire_flavour.73.md) (`STH_terranempire_flavour.73`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.72.md) (`STH_terranempire_flavour.72`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.73.md) (`STH_terranempire_flavour.73`)
 
 ## Option 7 of 9: Reform Terran military structure.
 
@@ -390,14 +390,14 @@ Button text key: `STH_terranempire_flavour.50.g`
         - `factor = 1.5`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.74](STH_terranempire_flavour.74.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.74](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.74.md) after 90 days (random delay up to 180 days)
     - **1:**
-      - Trigger event [STH_terranempire_flavour.75](STH_terranempire_flavour.75.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.75](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.74.md) (`STH_terranempire_flavour.74`)
-- [The Interregnum](STH_terranempire_flavour.75.md) (`STH_terranempire_flavour.75`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.74.md) (`STH_terranempire_flavour.74`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.md) (`STH_terranempire_flavour.75`)
 
 ## Option 8 of 9: Political Backstabbing.
 
@@ -435,7 +435,7 @@ The option can only be picked if:
         - `factor = 1.5`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.76](STH_terranempire_flavour.76.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.76](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.76.md) after 90 days (random delay up to 180 days)
     - **1:**
       - **Modifier:**
         - `factor = 2`
@@ -445,12 +445,12 @@ The option can only be picked if:
         - `factor = 2`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.77](STH_terranempire_flavour.77.md) after 90 days (random delay up to 180 days)
+      - Trigger event [STH_terranempire_flavour.77](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.77.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.76.md) (`STH_terranempire_flavour.76`)
-- [The Interregnum](STH_terranempire_flavour.77.md) (`STH_terranempire_flavour.77`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.76.md) (`STH_terranempire_flavour.76`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.77.md) (`STH_terranempire_flavour.77`)
 
 ## Option 9 of 9: Activate the Tantalus Field.
 
@@ -467,48 +467,48 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_terranempire_flavour.78](STH_terranempire_flavour.78.md) after 90 days (random delay up to 180 days)
+  - Trigger event [STH_terranempire_flavour.78](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.78.md) after 90 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [The Interregnum](STH_terranempire_flavour.78.md) (`STH_terranempire_flavour.78`)
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.78.md) (`STH_terranempire_flavour.78`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md) - via its own effects (not a specific option)
+- [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md) - via its own effects (not a specific option)
 
 ## Triggers (17)
 
 Events this event fires:
 
-- [The Interregnum](STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`) - from option 1, option 2
-- [The Interregnum](STH_terranempire_flavour.61.md) (`STH_terranempire_flavour.61`) - from option 1
-- [The Interregnum](STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`) - from option 1, option 2
-- [The Interregnum](STH_terranempire_flavour.65.md) (`STH_terranempire_flavour.65`) - from option 3
-- [The Interregnum](STH_terranempire_flavour.66.md) (`STH_terranempire_flavour.66`) - from option 3
-- [The Interregnum](STH_terranempire_flavour.67.md) (`STH_terranempire_flavour.67`) - from option 4
-- [The Interregnum](STH_terranempire_flavour.68.md) (`STH_terranempire_flavour.68`) - from option 4
-- [The Interregnum](STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`) - from option 4
-- [The Interregnum](STH_terranempire_flavour.70.md) (`STH_terranempire_flavour.70`) - from option 5
-- [The Interregnum](STH_terranempire_flavour.71.md) (`STH_terranempire_flavour.71`) - from option 5
-- [The Interregnum](STH_terranempire_flavour.72.md) (`STH_terranempire_flavour.72`) - from option 6
-- [The Interregnum](STH_terranempire_flavour.73.md) (`STH_terranempire_flavour.73`) - from option 6
-- [The Interregnum](STH_terranempire_flavour.74.md) (`STH_terranempire_flavour.74`) - from option 7
-- [The Interregnum](STH_terranempire_flavour.75.md) (`STH_terranempire_flavour.75`) - from option 7
-- [The Interregnum](STH_terranempire_flavour.76.md) (`STH_terranempire_flavour.76`) - from option 8
-- [The Interregnum](STH_terranempire_flavour.77.md) (`STH_terranempire_flavour.77`) - from option 8
-- [The Interregnum](STH_terranempire_flavour.78.md) (`STH_terranempire_flavour.78`) - from option 9
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`) - from option 1, option 2
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.61.md) (`STH_terranempire_flavour.61`) - from option 1
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`) - from option 1, option 2
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.65.md) (`STH_terranempire_flavour.65`) - from option 3
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.66.md) (`STH_terranempire_flavour.66`) - from option 3
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.67.md) (`STH_terranempire_flavour.67`) - from option 4
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.68.md) (`STH_terranempire_flavour.68`) - from option 4
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.69.md) (`STH_terranempire_flavour.69`) - from option 4
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.70.md) (`STH_terranempire_flavour.70`) - from option 5
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.71.md) (`STH_terranempire_flavour.71`) - from option 5
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.72.md) (`STH_terranempire_flavour.72`) - from option 6
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.73.md) (`STH_terranempire_flavour.73`) - from option 6
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.74.md) (`STH_terranempire_flavour.74`) - from option 7
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.75.md) (`STH_terranempire_flavour.75`) - from option 7
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.76.md) (`STH_terranempire_flavour.76`) - from option 8
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.77.md) (`STH_terranempire_flavour.77`) - from option 8
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.78.md) (`STH_terranempire_flavour.78`) - from option 9
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md); this event is at depth 1.
+Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md)
-- depth 1: [The Interregnum](STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`) <- **this event**
+- depth 0: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md)
+- depth 1: [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`) <- **this event**
 
 ## Flags set by this event
 
@@ -516,4 +516,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

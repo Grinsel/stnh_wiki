@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `fed_hero_ship_ambassador`
-- **Listed in:** [Ship types > Science](groups/science.md)
+- **Listed in:** [Ship types > Science](https://www.stnewhorizons.org/ai/ships/groups/science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_hero_ship_ambassador](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_hero_ship_ambassador)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Exploration Cruiser Blueprints](../tech/tech_engineering_03517.md) (`tech_engineering_03517`)
+- [Exploration Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03517.md) (`tech_engineering_03517`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

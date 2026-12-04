@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.190`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.190](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.190)
 
 ## Properties
@@ -27,7 +27,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **The source:**
   - Root Get Exfiltration Bonus: **yes**
 - **The source's source:**
-  - Trigger event [STH_espionage_mechanic.192](STH_espionage_mechanic.192.md) after 1 days
+  - Trigger event [STH_espionage_mechanic.192](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.192.md) after 1 days
 
 ## Options (1)
 
@@ -41,17 +41,17 @@ Button text key: `STH_espionage_mechanic.190.a`
 
 Events this event fires:
 
-- [Infiltrator Found](STH_espionage_mechanic.192.md) (`STH_espionage_mechanic.192`) - from the event's own effects (not a specific option)
+- [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.192.md) (`STH_espionage_mechanic.192`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Undine Agent Found](STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Undine Agent Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Undine Agent Found](STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`) <- **this event**
-- depth 1: [Infiltrator Found](STH_espionage_mechanic.192.md) (`STH_espionage_mechanic.192`)
+- depth 0: [Undine Agent Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`) <- **this event**
+- depth 1: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.192.md) (`STH_espionage_mechanic.192`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

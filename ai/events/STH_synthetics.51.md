@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.51`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.51](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.51)
 
 ## Properties
@@ -93,7 +93,7 @@ The option can only be picked if:
         - **For any owned leader where:**
           - Leader flag *"jeanlucPicard"* is set
           - Has trait **Loyal Leader**
-      - Trigger event [STH_synthetics.55](STH_synthetics.55.md) after 3 days
+      - Trigger event [STH_synthetics.55](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) after 3 days
     - **30:**
       - **Modifier:**
         - `factor = 0.5`
@@ -101,7 +101,7 @@ The option can only be picked if:
       - **Modifier:**
         - `factor = 1`
         - Global flag *"sutra_takeover"* is set
-      - Trigger event [STH_synthetics.56](STH_synthetics.56.md) after 3 days
+      - Trigger event [STH_synthetics.56](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) after 3 days
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -152,8 +152,8 @@ hidden_effect = {
 
 ### Triggers events
 
-- [The revolution ends](STH_synthetics.55.md) (`STH_synthetics.55`)
-- [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`)
+- [The revolution ends](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) (`STH_synthetics.55`)
+- [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`)
 
 ## Option 3 of 4: We will face any threat you can throw at us.
 
@@ -163,11 +163,11 @@ Button text key: `STH_synthetics.51.c`
 
 - **Response text:** Then you will die.
 - Gain Influence +5000
-- Trigger event [STH_synthetics.56](STH_synthetics.56.md) after 4 days
+- Trigger event [STH_synthetics.56](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) after 4 days
 
 ### Triggers events
 
-- [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`)
+- [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`)
 
 ## Option 4 of 4: Do this and we will destroy you.
 
@@ -194,7 +194,7 @@ The option is only shown if:
       - **Modifier:**
         - `factor = 1`
         - Country flag *"la_sirena_good"* is set
-      - Trigger event [STH_synthetics.55](STH_synthetics.55.md) after 3 days
+      - Trigger event [STH_synthetics.55](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) after 3 days
     - **30:**
       - **Modifier:**
         - `factor = 0.5`
@@ -202,7 +202,7 @@ The option is only shown if:
       - **Modifier:**
         - `factor = 1.5`
         - Global flag *"sutra_takeover"* is set
-      - Trigger event [STH_synthetics.56](STH_synthetics.56.md) after 3 days
+      - Trigger event [STH_synthetics.56](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) after 3 days
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -250,37 +250,37 @@ hidden_effect = {
 
 ### Triggers events
 
-- [The revolution ends](STH_synthetics.55.md) (`STH_synthetics.55`)
-- [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`)
+- [The revolution ends](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) (`STH_synthetics.55`)
+- [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_synthetics.49`](STH_synthetics.49.md) - via its own effects (not a specific option)
-- [`STH_synthetics.50`](STH_synthetics.50.md) - via its own effects (not a specific option)
+- [`STH_synthetics.49`](https://www.stnewhorizons.org/ai/events/STH_synthetics.49.md) - via its own effects (not a specific option)
+- [`STH_synthetics.50`](https://www.stnewhorizons.org/ai/events/STH_synthetics.50.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The revolution ends](STH_synthetics.55.md) (`STH_synthetics.55`) - from option 2, option 4
-- [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`) - from option 2, option 3, option 4
+- [The revolution ends](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) (`STH_synthetics.55`) - from option 2, option 4
+- [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`) - from option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](theFederation.117.md) (`theFederation.117`); this event is at depth 7.
+Part of a chain of 41 events linked by triggering. Chain start: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to join the Federation](theFederation.117.md) (`theFederation.117`)
-- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](theFederation.119.md) (`theFederation.119`)
-- depth 2: [Time to join the Federation](theFederation.1170.md) (`theFederation.1170`)
-- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](theFederation.1171.md) (`theFederation.1171`)
-- depth 4: [Federation Membership](STH_observation.600.md) (`STH_observation.600`)
-- depth 5: [The United Federation of Planets](theFederation.1010.md) (`theFederation.1010`)
-- depth 6: [The revolution ends](STH_synthetics.55.md) (`STH_synthetics.55`)
-- depth 7: [The Day of Judgement](STH_synthetics.51.md) (`STH_synthetics.51`) <- **this event**
+- depth 0: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.117.md) (`theFederation.117`)
+- depth 1: [\[From.GetName\] Rejects the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.119.md) (`theFederation.119`)
+- depth 2: [Time to join the Federation](https://www.stnewhorizons.org/ai/events/theFederation.1170.md) (`theFederation.1170`)
+- depth 3: [\[From.GetName\] Joins the \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/theFederation.1171.md) (`theFederation.1171`)
+- depth 4: [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_observation.600.md) (`STH_observation.600`)
+- depth 5: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/theFederation.1010.md) (`theFederation.1010`)
+- depth 6: [The revolution ends](https://www.stnewhorizons.org/ai/events/STH_synthetics.55.md) (`STH_synthetics.55`)
+- depth 7: [The Day of Judgement](https://www.stnewhorizons.org/ai/events/STH_synthetics.51.md) (`STH_synthetics.51`) <- **this event**
 
 ## Flags set by this event
 
@@ -288,4 +288,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

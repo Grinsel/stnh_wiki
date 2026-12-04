@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_BIO_4_D`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](groups/utility.small.component-set-required-warp.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BIO_4_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BIO_4_D)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Extra-Dimensional Travel](../tech/tech_physics_01345.md) (`tech_physics_01345`)
+- [Extra-Dimensional Travel](https://www.stnewhorizons.org/ai/tech/tech_physics_01345.md) (`tech_physics_01345`)
 
 ## Resources
 
@@ -58,9 +58,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-4 Fluidic Space Shunt](REQUIRED_WARP_BIO_5_D.md) (`REQUIRED_WARP_BIO_5_D`)
-- **Upgraded from:** [Type-4 Transdimensional Drive](REQUIRED_WARP_BIO_3_D.md) (`REQUIRED_WARP_BIO_3_D`)
-- **Upgrade path from here:** Type-4 Extradimensional Drive -> [Type-4 Fluidic Space Shunt](REQUIRED_WARP_BIO_5_D.md) (`REQUIRED_WARP_BIO_5_D`) -> [Type-4 Rapid Fluidic Space Shunt](REQUIRED_WARP_BIO_6_D.md) (`REQUIRED_WARP_BIO_6_D`) -> [Type-4 Extra Rapid Fluidic Space Shunt](REQUIRED_WARP_BIO_7_D.md) (`REQUIRED_WARP_BIO_7_D`) -> [Type-4 Oscillating Fluidic Space Shunt](REQUIRED_WARP_BIO_8_D.md) (`REQUIRED_WARP_BIO_8_D`) -> [Type-4 Experimental Fluidic Space Shunt](REQUIRED_WARP_BIO_9_D.md) (`REQUIRED_WARP_BIO_9_D`)
+- **Upgrades to:** [Type-4 Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_5_D.md) (`REQUIRED_WARP_BIO_5_D`)
+- **Upgraded from:** [Type-4 Transdimensional Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_3_D.md) (`REQUIRED_WARP_BIO_3_D`)
+- **Upgrade path from here:** Type-4 Extradimensional Drive -> [Type-4 Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_5_D.md) (`REQUIRED_WARP_BIO_5_D`) -> [Type-4 Rapid Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_6_D.md) (`REQUIRED_WARP_BIO_6_D`) -> [Type-4 Extra Rapid Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_7_D.md) (`REQUIRED_WARP_BIO_7_D`) -> [Type-4 Oscillating Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_8_D.md) (`REQUIRED_WARP_BIO_8_D`) -> [Type-4 Experimental Fluidic Space Shunt](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_9_D.md) (`REQUIRED_WARP_BIO_9_D`)
 
 ## Same component set
 
@@ -68,4 +68,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

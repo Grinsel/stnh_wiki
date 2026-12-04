@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4104`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4104](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4104)
 
 ## Properties
@@ -79,21 +79,21 @@ Button text key: `anomaly.4104.a`
 
 Events that fire this event:
 
-- [The Rulers of the Water Plains](anomaly.4100.md) (`anomaly.4100`) - via option 2 "Try to domesticate them right away."
+- [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4100.md) (`anomaly.4100`) - via option 2 "Try to domesticate them right away."
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 5.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Life Finds a Way](anomaly.4000.md) (`anomaly.4000`)
-- depth 3: [Contact Report: Planetary Animalia](story.3.md) (`story.3`)
-- depth 4: [The Rulers of the Water Plains](anomaly.4100.md) (`anomaly.4100`)
-- depth 5: [The Rulers of the Water Plains](anomaly.4104.md) (`anomaly.4104`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Life Finds a Way](https://www.stnewhorizons.org/ai/events/anomaly.4000.md) (`anomaly.4000`)
+- depth 3: [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`)
+- depth 4: [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4100.md) (`anomaly.4100`)
+- depth 5: [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4104.md) (`anomaly.4104`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

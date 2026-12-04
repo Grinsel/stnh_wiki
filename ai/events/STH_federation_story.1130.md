@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1130`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1130](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1130)
 
 ## Properties
@@ -43,11 +43,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.1131](STH_federation_story.1131.md)
+  - Trigger event [STH_federation_story.1131](https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.md)
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1131.md) (`STH_federation_story.1131`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.md) (`STH_federation_story.1131`)
 
 ## Option 2 of 3: Use Em/3/Green's lockpicking expertise to open the door.
 
@@ -62,11 +62,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.1132](STH_federation_story.1132.md)
+  - Trigger event [STH_federation_story.1132](https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.md)
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1132.md) (`STH_federation_story.1132`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.md) (`STH_federation_story.1132`)
 
 ## Option 3 of 3: Use \[skorr_jihad_leader.GetName\] to open the door.
 
@@ -95,7 +95,7 @@ Button text key: `STH_federation_story.1130.c`
         - `factor = 2`
         - **Target "skorr jihad leader":**
           - +5 Has Total Skill
-      - Trigger event [STH_federation_story.1133](STH_federation_story.1133.md)
+      - Trigger event [STH_federation_story.1133](https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.md)
     - **50:**
       - **Modifier:**
         - `factor = 1.5`
@@ -107,7 +107,7 @@ Button text key: `STH_federation_story.1130.c`
         - `factor = 1.25`
         - **Target "skorr jihad leader":**
           - +1 Has Total Skill
-      - Trigger event [STH_federation_story.1134](STH_federation_story.1134.md)
+      - Trigger event [STH_federation_story.1134](https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.md)
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -182,42 +182,42 @@ hidden_effect = {
 
 ### Triggers events
 
-- [Soul of Alar](STH_federation_story.1133.md) (`STH_federation_story.1133`)
-- [Soul of Alar](STH_federation_story.1134.md) (`STH_federation_story.1134`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.md) (`STH_federation_story.1133`)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.md) (`STH_federation_story.1134`)
 
 ## Triggered By (7)
 
 Events that fire this event:
 
-- [Soul of Alar](STH_federation_story.1123.md) (`STH_federation_story.1123`) - via option 1 "The Soul must be inside."
-- [Soul of Alar](STH_federation_story.1124.md) (`STH_federation_story.1124`) - via option 1 "The Soul must be inside."
-- [Soul of Alar](STH_federation_story.1125.md) (`STH_federation_story.1125`) - via option 1 "The Soul must be inside."
-- [Soul of Alar](STH_federation_story.1126.md) (`STH_federation_story.1126`) - via option 1 "The Soul must be inside."
-- [Soul of Alar](STH_federation_story.1127.md) (`STH_federation_story.1127`) - via option 1 "The Soul must be inside."
-- [Soul of Alar](STH_federation_story.1128.md) (`STH_federation_story.1128`) - via option 1 "The Soul must be inside."
-- [Soul of Alar](STH_federation_story.1129.md) (`STH_federation_story.1129`) - via option 1 "The Soul must be inside."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1123.md) (`STH_federation_story.1123`) - via option 1 "The Soul must be inside."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1124.md) (`STH_federation_story.1124`) - via option 1 "The Soul must be inside."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1125.md) (`STH_federation_story.1125`) - via option 1 "The Soul must be inside."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1126.md) (`STH_federation_story.1126`) - via option 1 "The Soul must be inside."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1127.md) (`STH_federation_story.1127`) - via option 1 "The Soul must be inside."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1128.md) (`STH_federation_story.1128`) - via option 1 "The Soul must be inside."
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1129.md) (`STH_federation_story.1129`) - via option 1 "The Soul must be inside."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Soul of Alar](STH_federation_story.1131.md) (`STH_federation_story.1131`) - from option 1
-- [Soul of Alar](STH_federation_story.1132.md) (`STH_federation_story.1132`) - from option 2
-- [Soul of Alar](STH_federation_story.1133.md) (`STH_federation_story.1133`) - from option 3
-- [Soul of Alar](STH_federation_story.1134.md) (`STH_federation_story.1134`) - from option 3
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1131.md) (`STH_federation_story.1131`) - from option 1
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1132.md) (`STH_federation_story.1132`) - from option 2
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1133.md) (`STH_federation_story.1133`) - from option 3
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.md) (`STH_federation_story.1134`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 4.
+Part of a chain of 47 events linked by triggering. Chain start: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Soul of Alar](STH_federation_story.1100.md) (`STH_federation_story.1100`)
-- depth 1: [Soul of Alar](STH_federation_story.1101.md) (`STH_federation_story.1101`)
-- depth 2: [TChar's Jihad](STH_federation_story.1144.md) (`STH_federation_story.1144`)
-- depth 3: [Soul of Alar](STH_federation_story.1134.md) (`STH_federation_story.1134`)
-- depth 4: [Soul of Alar](STH_federation_story.1130.md) (`STH_federation_story.1130`) <- **this event**
+- depth 0: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1100.md) (`STH_federation_story.1100`)
+- depth 1: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1101.md) (`STH_federation_story.1101`)
+- depth 2: [TChar's Jihad](https://www.stnewhorizons.org/ai/events/STH_federation_story.1144.md) (`STH_federation_story.1144`)
+- depth 3: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1134.md) (`STH_federation_story.1134`)
+- depth 4: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1130.md) (`STH_federation_story.1130`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

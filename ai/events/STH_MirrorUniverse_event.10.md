@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.10`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.10](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.10)
 
 ## Properties
@@ -152,19 +152,19 @@ Button text key: `STH_MirrorUniverse_event.10.a`
 
 Events that fire this event:
 
-- [Interrogation](STH_MirrorUniverse_event.9.md) (`STH_MirrorUniverse_event.9`) - via option 1 "Try to make a deal..."
+- [Interrogation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.9.md) (`STH_MirrorUniverse_event.9`) - via option 1 "Try to make a deal..."
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 4.
+Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
-- depth 1: [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
-- depth 2: [Shattered](STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`)
-- depth 3: [Interrogation](STH_MirrorUniverse_event.9.md) (`STH_MirrorUniverse_event.9`)
-- depth 4: [An Unlikely Bargain](STH_MirrorUniverse_event.10.md) (`STH_MirrorUniverse_event.10`) <- **this event**
+- depth 0: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
+- depth 1: [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
+- depth 2: [Shattered](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`)
+- depth 3: [Interrogation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.9.md) (`STH_MirrorUniverse_event.9`)
+- depth 4: [An Unlikely Bargain](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.10.md) (`STH_MirrorUniverse_event.10`) <- **this event**
 
 ## Flags set by this event
 
@@ -172,4 +172,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

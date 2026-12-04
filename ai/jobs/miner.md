@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `miner`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=miner](https://www.stnewhorizons.org/economy.html?tab=jobs&select=miner)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Minerals](../resources/minerals.md) (`minerals`) +7
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +7
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -98,14 +98,14 @@ Buildings, districts and deposits whose modifiers add this job (`job_miner_add`)
 
 ### Buildings (7)
 
-- [Rura Penthe Penal HQ](../buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`): +100 (planet modifier)
-- [Rura Penthe Penal Complex](../buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +300 (planet modifier)
-- [Rura Penthe Penal Citadel](../buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +2400 (planet modifier)
-- [Overseer Administration](../buildings/building_penal_slave_colony_2.md) (`building_penal_slave_colony_2`): +100 (planet modifier)
-- [Private Mining Consortium](../buildings/building_private_mining_consortium.md) (`building_private_mining_consortium`): +100 (triggered planet modifier, only while its condition is met)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
-- [Experimental Crater](../buildings/holding_experimental_crater.md) (`holding_experimental_crater`): +3 (triggered planet modifier, only while its condition is met)
+- [Rura Penthe Penal HQ](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`): +100 (planet modifier)
+- [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`): +300 (planet modifier)
+- [Rura Penthe Penal Citadel](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`): +2400 (planet modifier)
+- [Overseer Administration](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_2.md) (`building_penal_slave_colony_2`): +100 (planet modifier)
+- [Private Mining Consortium](https://www.stnewhorizons.org/ai/buildings/building_private_mining_consortium.md) (`building_private_mining_consortium`): +100 (triggered planet modifier, only while its condition is met)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
+- [Experimental Crater](https://www.stnewhorizons.org/ai/buildings/holding_experimental_crater.md) (`holding_experimental_crater`): +3 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

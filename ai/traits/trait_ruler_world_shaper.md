@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_world_shaper`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_world_shaper](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_world_shaper)
 
 ## Description
@@ -40,8 +40,8 @@ None.
 
 Technologies required:
 
-- [Mastery of Nature](../tech/tech_society_new_worlds_1118.md) (`tech_society_new_worlds_1118`)
+- [Mastery of Nature](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1118.md) (`tech_society_new_worlds_1118`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

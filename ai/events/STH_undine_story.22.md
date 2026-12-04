@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.22`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.22](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.22)
 
 ## Properties
@@ -92,12 +92,12 @@ The option is only shown if:
   - Who: Event Target:Undine Rebels
   - `days = 600`
 - ***Behind the scenes:***
-  - Trigger event [STH_undine_story.23](STH_undine_story.23.md) after 5 days
+  - Trigger event [STH_undine_story.23](https://www.stnewhorizons.org/ai/events/STH_undine_story.23.md) after 5 days
 - Establish Communications No Message: Event Target:Undine Rebels
 
 ### Triggers events
 
-- [Undine Civil War](STH_undine_story.23.md) (`STH_undine_story.23`)
+- [Undine Civil War](https://www.stnewhorizons.org/ai/events/STH_undine_story.23.md) (`STH_undine_story.23`)
 
 ## Option 4 of 4: Now we declare war!
 
@@ -117,41 +117,41 @@ The option is only shown if:
   - Who: Event Target:Undine Rebels
   - `days = 600`
 - ***Behind the scenes:***
-  - Trigger event [STH_undine_story.31](STH_undine_story.31.md) after 3 days (random delay up to 2 days)
+  - Trigger event [STH_undine_story.31](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) after 3 days (random delay up to 2 days)
 - Establish Communications No Message: Event Target:Undine Rebels
 
 ### Triggers events
 
-- [Under Attack!](STH_undine_story.31.md) (`STH_undine_story.31`)
+- [Under Attack!](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) (`STH_undine_story.31`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Andine homeworld located](STH_undine_story.21.md) (`STH_undine_story.21`) - via option 1 "Prepare our warriors."
-- [No information found](STH_undine_story.30.md) (`STH_undine_story.30`) - via option 1 "The Weak Shall Perish"
+- [Andine homeworld located](https://www.stnewhorizons.org/ai/events/STH_undine_story.21.md) (`STH_undine_story.21`) - via option 1 "Prepare our warriors."
+- [No information found](https://www.stnewhorizons.org/ai/events/STH_undine_story.30.md) (`STH_undine_story.30`) - via option 1 "The Weak Shall Perish"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Undine Civil War](STH_undine_story.23.md) (`STH_undine_story.23`) - from option 3
-- [Under Attack!](STH_undine_story.31.md) (`STH_undine_story.31`) - from option 4
+- [Undine Civil War](https://www.stnewhorizons.org/ai/events/STH_undine_story.23.md) (`STH_undine_story.23`) - from option 3
+- [Under Attack!](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) (`STH_undine_story.31`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Ancient Undine Temple](STH_undine_story.20.md) (`STH_undine_story.20`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Ancient Undine Temple](https://www.stnewhorizons.org/ai/events/STH_undine_story.20.md) (`STH_undine_story.20`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ancient Undine Temple](STH_undine_story.20.md) (`STH_undine_story.20`)
-- depth 1: [Under Attack!](STH_undine_story.31.md) (`STH_undine_story.31`)
-- depth 2: [`STH_undine_story.32`](STH_undine_story.32.md)
-- depth 2: [Incoming message](STH_undine_story.22.md) (`STH_undine_story.22`) <- **this event**
-- depth 3: [Andine homeworld located](STH_undine_story.21.md) (`STH_undine_story.21`)
-- depth 3: [Undine Civil War](STH_undine_story.23.md) (`STH_undine_story.23`)
-- depth 3: [No information found](STH_undine_story.30.md) (`STH_undine_story.30`)
+- depth 0: [Ancient Undine Temple](https://www.stnewhorizons.org/ai/events/STH_undine_story.20.md) (`STH_undine_story.20`)
+- depth 1: [Under Attack!](https://www.stnewhorizons.org/ai/events/STH_undine_story.31.md) (`STH_undine_story.31`)
+- depth 2: [`STH_undine_story.32`](https://www.stnewhorizons.org/ai/events/STH_undine_story.32.md)
+- depth 2: [Incoming message](https://www.stnewhorizons.org/ai/events/STH_undine_story.22.md) (`STH_undine_story.22`) <- **this event**
+- depth 3: [Andine homeworld located](https://www.stnewhorizons.org/ai/events/STH_undine_story.21.md) (`STH_undine_story.21`)
+- depth 3: [Undine Civil War](https://www.stnewhorizons.org/ai/events/STH_undine_story.23.md) (`STH_undine_story.23`)
+- depth 3: [No information found](https://www.stnewhorizons.org/ai/events/STH_undine_story.30.md) (`STH_undine_story.30`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

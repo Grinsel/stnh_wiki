@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.221`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.221](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.221)
 
 ## Properties
@@ -36,7 +36,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Remove country flag *"wormhole_truce_2"*
 - **Target "dominionTarget":**
   - Remove country flag *"wormhole_truce_1"*
-  - Trigger event [STH_dominion_story.223](STH_dominion_story.223.md) after 3 days
+  - Trigger event [STH_dominion_story.223](https://www.stnewhorizons.org/ai/events/STH_dominion_story.223.md) after 3 days
 
 ## Triggered by On-Actions
 
@@ -48,18 +48,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Truce broken!](STH_dominion_story.223.md) (`STH_dominion_story.223`) - from the event's own effects (not a specific option)
+- [Truce broken!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.223.md) (`STH_dominion_story.223`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_dominion_story.220`](STH_dominion_story.220.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_dominion_story.220`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.220.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_story.220`](STH_dominion_story.220.md)
-- depth 1: [Truce broken!](STH_dominion_story.223.md) (`STH_dominion_story.223`)
-- depth 2: [`STH_dominion_story.221`](STH_dominion_story.221.md) <- **this event**
+- depth 0: [`STH_dominion_story.220`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.220.md)
+- depth 1: [Truce broken!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.223.md) (`STH_dominion_story.223`)
+- depth 2: [`STH_dominion_story.221`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.221.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

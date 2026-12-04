@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.99`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.99](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.99)
 
 ## Properties
@@ -70,7 +70,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"cheron_peace_settlement_accepted"*
-  - Trigger event [STH_war_story.101](STH_war_story.101.md) after 1 days
+  - Trigger event [STH_war_story.101](https://www.stnewhorizons.org/ai/events/STH_war_story.101.md) after 1 days
   - **If the following is true:**
     - Country flag *"united_federation_of_planets"* is set
   - **Then do:**
@@ -110,7 +110,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Neutral Zone](STH_war_story.101.md) (`STH_war_story.101`)
+- [The Neutral Zone](https://www.stnewhorizons.org/ai/events/STH_war_story.101.md) (`STH_war_story.101`)
 
 ### Flags set
 
@@ -132,7 +132,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"cheron_peace_settlement_accepted"*
-  - Trigger event [STH_war_story.100](STH_war_story.100.md)
+  - Trigger event [STH_war_story.100](https://www.stnewhorizons.org/ai/events/STH_war_story.100.md)
   - **If the following is true:**
     - Country flag *"united_federation_of_planets"* is set
   - **Then do:**
@@ -172,7 +172,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_war_story.100`](STH_war_story.100.md)
+- [`STH_war_story.100`](https://www.stnewhorizons.org/ai/events/STH_war_story.100.md)
 
 ### Flags set
 
@@ -194,7 +194,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"cheron_peace_settlement_accepted"*
-  - Trigger event [STH_war_story.102](STH_war_story.102.md)
+  - Trigger event [STH_war_story.102](https://www.stnewhorizons.org/ai/events/STH_war_story.102.md)
   - **If the following is true:**
     - Country flag *"united_federation_of_planets"* is set
   - **Then do:**
@@ -234,7 +234,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_war_story.102`](STH_war_story.102.md)
+- [`STH_war_story.102`](https://www.stnewhorizons.org/ai/events/STH_war_story.102.md)
 
 ### Flags set
 
@@ -256,7 +256,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"cheron_peace_settlement_accepted"*
-  - Trigger event [STH_war_story.103](STH_war_story.103.md)
+  - Trigger event [STH_war_story.103](https://www.stnewhorizons.org/ai/events/STH_war_story.103.md)
   - **If the following is true:**
     - Country flag *"united_federation_of_planets"* is set
   - **Then do:**
@@ -296,7 +296,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_war_story.103`](STH_war_story.103.md)
+- [`STH_war_story.103`](https://www.stnewhorizons.org/ai/events/STH_war_story.103.md)
 
 ### Flags set
 
@@ -318,7 +318,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"cheron_peace_settlement_accepted"*
-  - Trigger event [STH_war_story.104](STH_war_story.104.md)
+  - Trigger event [STH_war_story.104](https://www.stnewhorizons.org/ai/events/STH_war_story.104.md)
   - **If the following is true:**
     - Country flag *"united_federation_of_planets"* is set
   - **Then do:**
@@ -358,7 +358,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_war_story.104`](STH_war_story.104.md)
+- [`STH_war_story.104`](https://www.stnewhorizons.org/ai/events/STH_war_story.104.md)
 
 ### Flags set
 
@@ -418,7 +418,7 @@ Button text key: `STH_war_story.99.g`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [theFederation.156](theFederation.156.md)
+    - Trigger event [theFederation.156](https://www.stnewhorizons.org/ai/events/theFederation.156.md)
 
 ### AI weight
 
@@ -428,7 +428,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](theFederation.156.md) (`theFederation.156`)
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/theFederation.156.md) (`theFederation.156`)
 
 ## After Effects
 
@@ -437,7 +437,7 @@ Executed after the player has picked an option (whichever it is):
 - **If the following is true:**
   - Country flag *"cheron_peace_settlement_accepted"* is set
 - **Then do:**
-  - Trigger event [STH_war_story.133](STH_war_story.133.md) after 1 days
+  - Trigger event [STH_war_story.133](https://www.stnewhorizons.org/ai/events/STH_war_story.133.md) after 1 days
   - Remove country flag *"cheron_peace_settlement_accepted"*
 - **If the following is true:**
   - Country flag *"united_federation_of_planets"* is set
@@ -523,41 +523,41 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`STH_war_story.138`](STH_war_story.138.md) - via its own effects (not a specific option)
+- [`STH_war_story.138`](https://www.stnewhorizons.org/ai/events/STH_war_story.138.md) - via its own effects (not a specific option)
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [`STH_war_story.100`](STH_war_story.100.md) - from option 2
-- [The Neutral Zone](STH_war_story.101.md) (`STH_war_story.101`) - from option 1
-- [`STH_war_story.102`](STH_war_story.102.md) - from option 3
-- [`STH_war_story.103`](STH_war_story.103.md) - from option 4
-- [`STH_war_story.104`](STH_war_story.104.md) - from option 5
-- [`STH_war_story.133`](STH_war_story.133.md) - from the event's own effects (not a specific option)
-- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](theFederation.156.md) (`theFederation.156`) - from option 7
+- [`STH_war_story.100`](https://www.stnewhorizons.org/ai/events/STH_war_story.100.md) - from option 2
+- [The Neutral Zone](https://www.stnewhorizons.org/ai/events/STH_war_story.101.md) (`STH_war_story.101`) - from option 1
+- [`STH_war_story.102`](https://www.stnewhorizons.org/ai/events/STH_war_story.102.md) - from option 3
+- [`STH_war_story.103`](https://www.stnewhorizons.org/ai/events/STH_war_story.103.md) - from option 4
+- [`STH_war_story.104`](https://www.stnewhorizons.org/ai/events/STH_war_story.104.md) - from option 5
+- [`STH_war_story.133`](https://www.stnewhorizons.org/ai/events/STH_war_story.133.md) - from the event's own effects (not a specific option)
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/theFederation.156.md) (`theFederation.156`) - from option 7
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 14.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 14.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`)
-- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.151.md) (`theFederation.151`)
-- depth 12: [Proposed Neutral Zone](theFederation.152.md) (`theFederation.152`)
-- depth 13: [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](theFederation.156.md) (`theFederation.156`)
-- depth 14: [To Secure the Peace](STH_war_story.99.md) (`STH_war_story.99`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`)
+- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.151.md) (`theFederation.151`)
+- depth 12: [Proposed Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.152.md) (`theFederation.152`)
+- depth 13: [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/theFederation.156.md) (`theFederation.156`)
+- depth 14: [To Secure the Peace](https://www.stnewhorizons.org/ai/events/STH_war_story.99.md) (`STH_war_story.99`) <- **this event**
 
 ## Flags set by this event
 
@@ -565,4 +565,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

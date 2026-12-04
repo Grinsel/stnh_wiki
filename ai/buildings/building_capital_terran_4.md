@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_capital_terran_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_capital_terran_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_capital_terran_4)
 
 ## Properties
@@ -24,21 +24,21 @@ Capitol Building This centralised complex contains communication and tracking ha
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgrades To
 
-- [Imperial Mega-Complex](building_capital_terran_5.md) (`building_capital_terran_5`)
+- [Imperial Mega-Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_terran_5.md) (`building_capital_terran_5`)
 
 ## Upgraded from
 
-- [Imperial Palace](building_capital_terran_3.md) (`building_capital_terran_3`)
+- [Imperial Palace](https://www.stnewhorizons.org/ai/buildings/building_capital_terran_3.md) (`building_capital_terran_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Imperial Palace](building_capital_terran_3.md) (`building_capital_terran_3`)
-2. [Imperial Complex](building_capital_terran_4.md) (`building_capital_terran_4`) (this building)
-3. [Imperial Mega-Complex](building_capital_terran_5.md) (`building_capital_terran_5`)
+1. [Imperial Palace](https://www.stnewhorizons.org/ai/buildings/building_capital_terran_3.md) (`building_capital_terran_3`)
+2. [Imperial Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_terran_4.md) (`building_capital_terran_4`) (this building)
+3. [Imperial Mega-Complex](https://www.stnewhorizons.org/ai/buildings/building_capital_terran_5.md) (`building_capital_terran_5`)
 
 ## Resources
 
@@ -54,14 +54,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Admiral](../jobs/admiral.md) (`admiral`): +300 (planet modifier)
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
+- [Admiral](https://www.stnewhorizons.org/ai/jobs/admiral.md) (`admiral`): +300 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -100,4 +100,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

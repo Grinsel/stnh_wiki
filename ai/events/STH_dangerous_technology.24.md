@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dangerous_technology.24`
-- **Listed in:** [Events > STH_dangerous_technology](groups/sth-dangerous-technology.md)
+- **Listed in:** [Events > STH_dangerous_technology](https://www.stnewhorizons.org/ai/events/groups/sth-dangerous-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.24](https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.24)
 
 ## Properties
@@ -43,12 +43,12 @@ Button text key: `STH_dangerous_technology.24.a`
     - **Then do:**
       - **Randomly choose one of:**
         - **50:**
-          - Trigger event [STH_dangerous_technology.25](STH_dangerous_technology.25.md) after 1 days
+          - Trigger event [STH_dangerous_technology.25](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.25.md) after 1 days
         - **0:**
 
 ### Triggers events
 
-- [Romulan Warbird Spotted!](STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`)
+- [Romulan Warbird Spotted!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`)
 
 ### Flags set
 
@@ -58,20 +58,20 @@ Button text key: `STH_dangerous_technology.24.a`
 
 Events this event fires:
 
-- [Romulan Warbird Spotted!](STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`) - from option 1
+- [Romulan Warbird Spotted!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Interphase Cloaking](STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Interphase Cloaking](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Interphase Cloaking](STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`) <- **this event**
-- depth 1: [Romulan Warbird Spotted!](STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`)
-- depth 2: [Urgent Message from the Tal Shiar](STH_dangerous_technology.26.md) (`STH_dangerous_technology.26`)
-- depth 3: [Inbound Message from Romulus](STH_dangerous_technology.27.md) (`STH_dangerous_technology.27`)
-- depth 4: [Federation Reject Our Demand!](STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`)
-- depth 4: [Romulans Backdown](STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`)
+- depth 0: [Interphase Cloaking](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`) <- **this event**
+- depth 1: [Romulan Warbird Spotted!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`)
+- depth 2: [Urgent Message from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.26.md) (`STH_dangerous_technology.26`)
+- depth 3: [Inbound Message from Romulus](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.27.md) (`STH_dangerous_technology.27`)
+- depth 4: [Federation Reject Our Demand!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`)
+- depth 4: [Romulans Backdown](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`)
 
 ## Flags set by this event
 
@@ -79,4 +79,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

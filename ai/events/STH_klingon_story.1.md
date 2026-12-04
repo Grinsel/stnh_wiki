@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.1`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1)
 
 ## Properties
@@ -59,14 +59,14 @@ Button text key: `STH_klingon_story.1.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_story.2](STH_klingon_story.2.md) after 30 days
+  - Trigger event [STH_klingon_story.2](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2.md) after 30 days
 - **Begin event chain:**
   - Event Chain: Sword Of Kahless Chain
   - **Target:** THIS
 
 ### Triggers events
 
-- [The Sword of Kahless](STH_klingon_story.2.md) (`STH_klingon_story.2`)
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2.md) (`STH_klingon_story.2`)
 
 ## Option 2 of 2: No more than the rambling of a drunk.
 
@@ -80,23 +80,23 @@ Button text key: `STH_klingon_story.1.b`
 
 Events that fire this event:
 
-- [`STH_klingon_story.0`](STH_klingon_story.0.md) - via its own effects (not a specific option)
+- [`STH_klingon_story.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.0.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Sword of Kahless](STH_klingon_story.2.md) (`STH_klingon_story.2`) - from option 1
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2.md) (`STH_klingon_story.2`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_story.0`](STH_klingon_story.0.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_story.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.0.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_story.0`](STH_klingon_story.0.md)
-- depth 1: [The Sword of Kahless](STH_klingon_story.1.md) (`STH_klingon_story.1`) <- **this event**
-- depth 2: [The Sword of Kahless](STH_klingon_story.2.md) (`STH_klingon_story.2`)
+- depth 0: [`STH_klingon_story.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.0.md)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1.md) (`STH_klingon_story.1`) <- **this event**
+- depth 2: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2.md) (`STH_klingon_story.2`)
 
 ## Situation log event chains
 
@@ -108,7 +108,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `sword_of_kahless_clues` (goal 5)
 - **Picture:** `sth_GFX_evt_theSwordOfKahless11`
 - **Source file:** `STH_klingon_event_chains.txt`
-- **Other events referring to it (6):** [The Sword of Kahless](STH_klingon_story.10.md) (`STH_klingon_story.10`), [The Sword of Kahless](STH_klingon_story.21.md) (`STH_klingon_story.21`), [The Sword of Kahless](STH_klingon_story.31.md) (`STH_klingon_story.31`), [The Sword of Kahless](STH_klingon_story.41.md) (`STH_klingon_story.41`), [The Sword of Kahless](STH_klingon_story.51.md) (`STH_klingon_story.51`), [The Sword of Kahless](STH_klingon_story.52.md) (`STH_klingon_story.52`)
+- **Other events referring to it (6):** [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.10.md) (`STH_klingon_story.10`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.21.md) (`STH_klingon_story.21`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.31.md) (`STH_klingon_story.31`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.41.md) (`STH_klingon_story.41`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.51.md) (`STH_klingon_story.51`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`)
 
 ## Flags set by this event
 
@@ -116,4 +116,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

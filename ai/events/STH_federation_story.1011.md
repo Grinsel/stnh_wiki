@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1011`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1011](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1011)
 
 ## Properties
@@ -56,7 +56,7 @@ The option can only be picked if:
     - Country flag *"klingon_empire"* is set
   - Set country flag *"vi_tuc_lavish_party"*
   - Apply opinion modifier *"opinion_very_small_boost"* towards Target "united federation of planets"
-  - Trigger event [STH_federation_story.1012](STH_federation_story.1012.md)
+  - Trigger event [STH_federation_story.1012](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md)
 
 ### AI weight
 
@@ -67,7 +67,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
 
 ### Flags set
 
@@ -94,7 +94,7 @@ The option can only be picked if:
     - Country flag *"klingon_empire"* is set
   - Set country flag *"vi_tuc_normal_party"*
   - Apply opinion modifier *"opinion_very_small_boost"* towards Target "united federation of planets"
-  - Trigger event [STH_federation_story.1012](STH_federation_story.1012.md)
+  - Trigger event [STH_federation_story.1012](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md)
 
 ### AI weight
 
@@ -105,7 +105,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
 
 ### Flags set
 
@@ -123,11 +123,11 @@ Button text key: `STH_federation_story.1011.c`
     - Country flag *"klingon_empire"* is set
   - Set country flag *"vi_tuc_poor_party"*
   - Apply opinion modifier *"opinion_insult"* towards Target "united federation of planets"
-  - Trigger event [STH_federation_story.1012](STH_federation_story.1012.md)
+  - Trigger event [STH_federation_story.1012](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md)
 
 ### Triggers events
 
-- [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
 
 ### Flags set
 
@@ -137,26 +137,26 @@ Button text key: `STH_federation_story.1011.c`
 
 Events that fire this event:
 
-- [The Undiscovered Country](STH_federation_story.1010.md) (`STH_federation_story.1010`) - via option 1 "Beam over."
+- [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.md) (`STH_federation_story.1010`) - via option 1 "Beam over."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`) - from option 1, option 2, option 3
+- [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](STH_federation_story.1000.md); this event is at depth 5.
+Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.1000`](STH_federation_story.1000.md)
-- depth 1: [A new beginning for the Empire](STH_federation_story.1001.md) (`STH_federation_story.1001`)
-- depth 2: [General Chang](STH_federation_story.1002.md) (`STH_federation_story.1002`)
-- depth 3: [A Brave New World](STH_federation_story.1003.md) (`STH_federation_story.1003`)
-- depth 4: [The Undiscovered Country](STH_federation_story.1010.md) (`STH_federation_story.1010`)
-- depth 5: [Guess who's coming to dinner?](STH_federation_story.1011.md) (`STH_federation_story.1011`) <- **this event**
+- depth 0: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md)
+- depth 1: [A new beginning for the Empire](https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.md) (`STH_federation_story.1001`)
+- depth 2: [General Chang](https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.md) (`STH_federation_story.1002`)
+- depth 3: [A Brave New World](https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.md) (`STH_federation_story.1003`)
+- depth 4: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.md) (`STH_federation_story.1010`)
+- depth 5: [Guess who's coming to dinner?](https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.md) (`STH_federation_story.1011`) <- **this event**
 
 ## Flags set by this event
 
@@ -164,4 +164,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

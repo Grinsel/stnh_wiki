@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_council.13`
-- **Listed in:** [Events > STH_federation_council](groups/sth-federation-council.md)
+- **Listed in:** [Events > STH_federation_council](https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.13](https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.13)
 
 ## Properties
@@ -57,7 +57,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Remember this as target *"ufp_member_war_concerns"*
       - Set country flag *"fed_council_request_war_good"* (60 days)
       - Set country flag *"fed_council_request"* (60 days)
-    - Trigger event [STH_federation_council.15](STH_federation_council.15.md) after 5 days (random delay up to 2 days)
+    - Trigger event [STH_federation_council.15](https://www.stnewhorizons.org/ai/events/STH_federation_council.15.md) after 5 days (random delay up to 2 days)
 
 ## Triggered by On-Actions
 
@@ -69,16 +69,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Federation War Council Emergency Session](STH_federation_council.15.md) (`STH_federation_council.15`) - from the event's own effects (not a specific option)
+- [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.15.md) (`STH_federation_council.15`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_council.13`](STH_federation_council.13.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_council.13`](https://www.stnewhorizons.org/ai/events/STH_federation_council.13.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_council.13`](STH_federation_council.13.md) <- **this event**
-- depth 1: [Federation War Council Emergency Session](STH_federation_council.15.md) (`STH_federation_council.15`)
+- depth 0: [`STH_federation_council.13`](https://www.stnewhorizons.org/ai/events/STH_federation_council.13.md) <- **this event**
+- depth 1: [Federation War Council Emergency Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.15.md) (`STH_federation_council.15`)
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

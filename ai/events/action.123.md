@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.123`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.123](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.123)
 
 ## Properties
@@ -53,4 +53,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

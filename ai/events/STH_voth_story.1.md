@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_voth_story.1`
-- **Listed in:** [Events > STH_voth_story](groups/sth-voth-story.md)
+- **Listed in:** [Events > STH_voth_story](https://www.stnewhorizons.org/ai/events/groups/sth-voth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&selectedEvent=STH_voth_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&selectedEvent=STH_voth_story.1)
 
 ## Properties
@@ -42,35 +42,35 @@ Button text key: `STH_voth_story.1.b`
 
 - Huge Plus Fixed Physics Reward: **yes**
 - Apply modifier **"Uneasiness in the society"** for 3600 days
-- Trigger event [STH_voth_story.2](STH_voth_story.2.md) after 45 days (random delay up to 5 days)
+- Trigger event [STH_voth_story.2](https://www.stnewhorizons.org/ai/events/STH_voth_story.2.md) after 45 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Clerical Edict](STH_voth_story.2.md) (`STH_voth_story.2`)
+- [Clerical Edict](https://www.stnewhorizons.org/ai/events/STH_voth_story.2.md) (`STH_voth_story.2`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_voth_story.100`](STH_voth_story.100.md) - via its own effects (not a specific option)
+- [`STH_voth_story.100`](https://www.stnewhorizons.org/ai/events/STH_voth_story.100.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Clerical Edict](STH_voth_story.2.md) (`STH_voth_story.2`) - from option 2
+- [Clerical Edict](https://www.stnewhorizons.org/ai/events/STH_voth_story.2.md) (`STH_voth_story.2`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_voth_story.100`](STH_voth_story.100.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_voth_story.100`](https://www.stnewhorizons.org/ai/events/STH_voth_story.100.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_voth_story.100`](STH_voth_story.100.md)
-- depth 1: [Doctrinal Crisis](STH_voth_story.1.md) (`STH_voth_story.1`) <- **this event**
-- depth 2: [Clerical Edict](STH_voth_story.2.md) (`STH_voth_story.2`)
-- depth 3: [Exodus of the Enlightened](STH_voth_story.3.md) (`STH_voth_story.3`)
+- depth 0: [`STH_voth_story.100`](https://www.stnewhorizons.org/ai/events/STH_voth_story.100.md)
+- depth 1: [Doctrinal Crisis](https://www.stnewhorizons.org/ai/events/STH_voth_story.1.md) (`STH_voth_story.1`) <- **this event**
+- depth 2: [Clerical Edict](https://www.stnewhorizons.org/ai/events/STH_voth_story.2.md) (`STH_voth_story.2`)
+- depth 3: [Exodus of the Enlightened](https://www.stnewhorizons.org/ai/events/STH_voth_story.3.md) (`STH_voth_story.3`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

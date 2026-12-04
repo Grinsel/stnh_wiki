@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_rushing_waterfalls`
-- **Listed in:** [Deposits > deposit_cat_energy](groups/deposit-cat-energy.md)
+- **Listed in:** [Deposits > deposit_cat_energy](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-energy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_rushing_waterfalls](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_rushing_waterfalls)
 
 ## Info
@@ -36,4 +36,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

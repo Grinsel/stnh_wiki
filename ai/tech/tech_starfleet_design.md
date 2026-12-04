@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_starfleet_design`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_starfleet_design](https://www.stnewhorizons.org/tech.html?focus=tech_starfleet_design)
 
 ## Properties
@@ -30,8 +30,8 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Light Cruiser Blueprints](tech_engineering_03503.md) (`tech_engineering_03503`)
-- [Shuttlepod](tech_engineering_industry_1302.md) (`tech_engineering_industry_1302`)
+- [Light Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03503.md) (`tech_engineering_03503`)
+- [Shuttlepod](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1302.md) (`tech_engineering_industry_1302`)
 
 ## Effects
 
@@ -51,4 +51,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

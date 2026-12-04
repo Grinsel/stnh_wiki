@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.12`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.12](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.12)
 
 ## Properties
@@ -57,9 +57,9 @@ Button text key: `STH_occupation_situation.12.a`
 - **If the following is true:**
   - **Not:** Target "bajoran republic" exists
 - **Then do:**
-  - Trigger event [STH_occupation_situation.2003](STH_occupation_situation.2003.md) after 2 days
+  - Trigger event [STH_occupation_situation.2003](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2003.md) after 2 days
 - **Otherwise:**
-  - Trigger event [STH_occupation_situation.13](STH_occupation_situation.13.md) after 5 days
+  - Trigger event [STH_occupation_situation.13](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.13.md) after 5 days
 
 ### AI weight
 
@@ -69,8 +69,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Cardassian Occupation Begins](STH_occupation_situation.13.md) (`STH_occupation_situation.13`)
-- [`STH_occupation_situation.2003`](STH_occupation_situation.2003.md)
+- [Cardassian Occupation Begins](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.13.md) (`STH_occupation_situation.13`)
+- [`STH_occupation_situation.2003`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2003.md)
 
 ## Option 2 of 2: Reject the Plan.
 
@@ -80,25 +80,25 @@ Button text key: `STH_occupation_situation.12.b`
 
 Events that fire this event:
 
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - via option 1 "Appoint \[prefect_candidate_01.GetName\].", option 2 "Appoint \[prefect_candidate_02.GetName\].", option 3 "Appoint \[prefect_candidate_03.GetName\].", option 4 "Appoint \[prefect_candidate_04.GetName\]."
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - via option 1 "Appoint \[prefect_candidate_01.GetName\].", option 2 "Appoint \[prefect_candidate_02.GetName\].", option 3 "Appoint \[prefect_candidate_03.GetName\].", option 4 "Appoint \[prefect_candidate_04.GetName\]."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Cardassian Occupation Begins](STH_occupation_situation.13.md) (`STH_occupation_situation.13`) - from option 1
-- [`STH_occupation_situation.2003`](STH_occupation_situation.2003.md) - from option 1
+- [Cardassian Occupation Begins](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.13.md) (`STH_occupation_situation.13`) - from option 1
+- [`STH_occupation_situation.2003`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.2003.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 2.
+Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
-- depth 1: [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
-- depth 2: [The Occupation](STH_occupation_situation.12.md) (`STH_occupation_situation.12`) <- **this event**
+- depth 0: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
+- depth 1: [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- depth 2: [The Occupation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.12.md) (`STH_occupation_situation.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

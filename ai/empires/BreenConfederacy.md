@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BreenConfederacy`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BreenConfederacy](https://www.stnewhorizons.org/empires.html?tab=empires&select=BreenConfederacy)
 
 ## Overview
@@ -28,8 +28,8 @@ The Breen are known to use slave labour of lesser species in their mines and con
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Martial Dictatorship](../governments/gov_martial_dictatorship.md) (`gov_martial_dictatorship`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Martial Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_martial_dictatorship.md) (`gov_martial_dictatorship`)
 - **Origin:** Never turn your back (`origin_breen`)
 - **Ship Prefix:** BCS
 - **Culture:** `breen_01`
@@ -45,8 +45,8 @@ The Breen are known to use slave labour of lesser species in their mines and con
 
 ## Civics
 
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
-- [Slave Masters](../civics/civic_slaver_superior.md) (`civic_slaver_superior`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Slave Masters](https://www.stnewhorizons.org/ai/civics/civic_slaver_superior.md) (`civic_slaver_superior`)
 
 ## Species
 
@@ -71,11 +71,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
-- [Environment Suit Dependency](../traits/trait_environment_suit_dependency.md) (`trait_environment_suit_dependency`)
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Quarrelsome](../traits/trait_quarrelsome.md) (`trait_quarrelsome`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
+- [Environment Suit Dependency](https://www.stnewhorizons.org/ai/traits/trait_environment_suit_dependency.md) (`trait_environment_suit_dependency`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Quarrelsome](https://www.stnewhorizons.org/ai/traits/trait_quarrelsome.md) (`trait_quarrelsome`)
 
 ## Ruler
 
@@ -115,4 +115,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

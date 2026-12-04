@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_mechanics.410`
-- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Listed in:** [Events > STH_ferengi_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.410](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.410)
 
 ## Properties
@@ -84,36 +84,36 @@ Button text key: `STH_ferengi_mechanics.410.a`
         - Move To: Event Target:FerengiPrivateerTargetPlanet
         - **Effect:**
           - Id: STH Ferengi Mechanics.410.Effect.1
-          - Trigger event [STH_ferengi_mechanics.420](STH_ferengi_mechanics.420.md) after 360 days (random delay up to 7 days)
+          - Trigger event [STH_ferengi_mechanics.420](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.420.md) after 360 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [`STH_ferengi_mechanics.420`](STH_ferengi_mechanics.420.md)
+- [`STH_ferengi_mechanics.420`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.420.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.401.md) (`STH_ferengi_mechanics.401`) - via option 1 "Ferengi Marauders."
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.401.md) (`STH_ferengi_mechanics.401`) - via option 1 "Ferengi Marauders."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_ferengi_mechanics.420`](STH_ferengi_mechanics.420.md) - from option 1
+- [`STH_ferengi_mechanics.420`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.420.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 4.
+Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
-- depth 1: [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
-- depth 2: [Ferengi Commerce Authority](STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`)
-- depth 3: [Ferengi Commerce Authority](STH_ferengi_mechanics.401.md) (`STH_ferengi_mechanics.401`)
-- depth 4: [Ferengi Commerce Authority](STH_ferengi_mechanics.410.md) (`STH_ferengi_mechanics.410`) <- **this event**
+- depth 0: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
+- depth 1: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
+- depth 2: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`)
+- depth 3: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.401.md) (`STH_ferengi_mechanics.401`)
+- depth 4: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.410.md) (`STH_ferengi_mechanics.410`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

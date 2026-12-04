@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1298`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1298](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1298)
 
 ## Properties
@@ -47,9 +47,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Destroyer](../ships/fallen_attack.md) (`fallen_attack`)
-- [Interdictor](../ships/fallen_interdictor.md) (`fallen_interdictor`)
+- [Destroyer](https://www.stnewhorizons.org/ai/ships/fallen_attack.md) (`fallen_attack`)
+- [Interdictor](https://www.stnewhorizons.org/ai/ships/fallen_interdictor.md) (`fallen_interdictor`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

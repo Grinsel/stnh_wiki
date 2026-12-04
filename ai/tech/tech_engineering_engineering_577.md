@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_engineering_577`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_engineering_577](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_engineering_577)
 
 ## Properties
@@ -26,8 +26,8 @@ With the need of a specialised workforce comes a need for specialised facilities
 
 All of these must be researched first:
 
-- [Matter Recombinations](tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
-- [Galactic Research Centre](tech_society_21654.md) (`tech_society_21654`)
+- [Matter Recombinations](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
+- [Galactic Research Centre](https://www.stnewhorizons.org/ai/tech/tech_society_21654.md) (`tech_society_21654`)
 
 ## Leads to
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

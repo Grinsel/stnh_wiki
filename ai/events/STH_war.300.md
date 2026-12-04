@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.300`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.300](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.300)
 
 ## Properties
@@ -205,48 +205,48 @@ Executed as soon as the event fires, before the player picks an option:
           - Type: Cb Despoliation
       - **Then do:**
         - *Log: "More Wars - DESP:\[THIS.GetName\]"*
-        - Trigger event [STH_war.304](STH_war.304.md) after 90 days (random delay up to 20 days)
+        - Trigger event [STH_war.304](https://www.stnewhorizons.org/ai/events/STH_war.304.md) after 90 days (random delay up to 20 days)
       - **Otherwise, if:**
         - **Has Casus Belli:**
           - **Target:** event_target:war_target_root
           - Type: Cb Trade Embargo
       - **Then do:**
         - *Log: "More Wars - TRADE:\[THIS.GetName\]"*
-        - Trigger event [STH_war.305](STH_war.305.md) after 90 days (random delay up to 20 days)
+        - Trigger event [STH_war.305](https://www.stnewhorizons.org/ai/events/STH_war.305.md) after 90 days (random delay up to 20 days)
       - **Otherwise, if:**
         - **Has Casus Belli:**
           - **Target:** event_target:war_target_root
           - Type: Cb Demilitarisation
       - **Then do:**
         - *Log: "More Wars - DEMIL:\[THIS.GetName\]"*
-        - Trigger event [STH_war.306](STH_war.306.md) after 90 days (random delay up to 20 days)
+        - Trigger event [STH_war.306](https://www.stnewhorizons.org/ai/events/STH_war.306.md) after 90 days (random delay up to 20 days)
       - **Otherwise, if:**
         - **Has Casus Belli:**
           - **Target:** event_target:war_target_root
           - Type: Cb Pirate Raid
       - **Then do:**
         - *Log: "More Wars - Pirate:\[THIS.GetName\]"*
-        - Trigger event [STH_war.308](STH_war.308.md) after 90 days (random delay up to 20 days)
+        - Trigger event [STH_war.308](https://www.stnewhorizons.org/ai/events/STH_war.308.md) after 90 days (random delay up to 20 days)
       - **Otherwise, if:**
         - **Has Casus Belli:**
           - **Target:** event_target:war_target_root
           - Type: Cb Claim
       - **Then do:**
-        - Trigger event [STH_war.301](STH_war.301.md) after 90 days (random delay up to 20 days)
+        - Trigger event [STH_war.301](https://www.stnewhorizons.org/ai/events/STH_war.301.md) after 90 days (random delay up to 20 days)
       - **Otherwise, if:**
         - **Has Casus Belli:**
           - **Target:** event_target:war_target_root
           - Type: Cb Subjugation
       - **Then do:**
         - *Log: "More Wars - SUBJ:\[THIS.GetName\]"*
-        - Trigger event [STH_war.302](STH_war.302.md) after 90 days (random delay up to 20 days)
+        - Trigger event [STH_war.302](https://www.stnewhorizons.org/ai/events/STH_war.302.md) after 90 days (random delay up to 20 days)
       - **Otherwise, if:**
         - **Has Casus Belli:**
           - **Target:** event_target:war_target_root
           - Type: Cb Ideology
       - **Then do:**
         - *Log: "More Wars - IDEO:\[THIS.GetName\]"*
-        - Trigger event [STH_war.303](STH_war.303.md) after 90 days (random delay up to 20 days)
+        - Trigger event [STH_war.303](https://www.stnewhorizons.org/ai/events/STH_war.303.md) after 90 days (random delay up to 20 days)
 - Set global flag *"sth_more_war_cooldown_global"* (1 days)
 
 ## Triggered by On-Actions
@@ -260,28 +260,28 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_war.301`](STH_war.301.md) - from the event's own effects (not a specific option)
-- [`STH_war.302`](STH_war.302.md) - from the event's own effects (not a specific option)
-- [`STH_war.303`](STH_war.303.md) - from the event's own effects (not a specific option)
-- [`STH_war.304`](STH_war.304.md) - from the event's own effects (not a specific option)
-- [`STH_war.305`](STH_war.305.md) - from the event's own effects (not a specific option)
-- [`STH_war.306`](STH_war.306.md) - from the event's own effects (not a specific option)
-- [`STH_war.308`](STH_war.308.md) - from the event's own effects (not a specific option)
+- [`STH_war.301`](https://www.stnewhorizons.org/ai/events/STH_war.301.md) - from the event's own effects (not a specific option)
+- [`STH_war.302`](https://www.stnewhorizons.org/ai/events/STH_war.302.md) - from the event's own effects (not a specific option)
+- [`STH_war.303`](https://www.stnewhorizons.org/ai/events/STH_war.303.md) - from the event's own effects (not a specific option)
+- [`STH_war.304`](https://www.stnewhorizons.org/ai/events/STH_war.304.md) - from the event's own effects (not a specific option)
+- [`STH_war.305`](https://www.stnewhorizons.org/ai/events/STH_war.305.md) - from the event's own effects (not a specific option)
+- [`STH_war.306`](https://www.stnewhorizons.org/ai/events/STH_war.306.md) - from the event's own effects (not a specific option)
+- [`STH_war.308`](https://www.stnewhorizons.org/ai/events/STH_war.308.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_war.300`](STH_war.300.md) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_war.300`](https://www.stnewhorizons.org/ai/events/STH_war.300.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_war.300`](STH_war.300.md) <- **this event**
-- depth 1: [`STH_war.301`](STH_war.301.md)
-- depth 1: [`STH_war.302`](STH_war.302.md)
-- depth 1: [`STH_war.303`](STH_war.303.md)
-- depth 1: [`STH_war.304`](STH_war.304.md)
-- depth 1: [`STH_war.305`](STH_war.305.md)
-- depth 1: [`STH_war.306`](STH_war.306.md)
-- depth 1: [`STH_war.308`](STH_war.308.md)
+- depth 0: [`STH_war.300`](https://www.stnewhorizons.org/ai/events/STH_war.300.md) <- **this event**
+- depth 1: [`STH_war.301`](https://www.stnewhorizons.org/ai/events/STH_war.301.md)
+- depth 1: [`STH_war.302`](https://www.stnewhorizons.org/ai/events/STH_war.302.md)
+- depth 1: [`STH_war.303`](https://www.stnewhorizons.org/ai/events/STH_war.303.md)
+- depth 1: [`STH_war.304`](https://www.stnewhorizons.org/ai/events/STH_war.304.md)
+- depth 1: [`STH_war.305`](https://www.stnewhorizons.org/ai/events/STH_war.305.md)
+- depth 1: [`STH_war.306`](https://www.stnewhorizons.org/ai/events/STH_war.306.md)
+- depth 1: [`STH_war.308`](https://www.stnewhorizons.org/ai/events/STH_war.308.md)
 
 ## Flags set by this event
 
@@ -289,4 +289,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

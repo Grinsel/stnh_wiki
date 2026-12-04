@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_story.4`
-- **Listed in:** [Events > STH_maquis_story](groups/sth-maquis-story.md)
+- **Listed in:** [Events > STH_maquis_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&selectedEvent=STH_maquis_story.4](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&selectedEvent=STH_maquis_story.4)
 
 ## Properties
@@ -85,31 +85,31 @@ Executed as soon as the event fires, before the player picks an option:
   - Transfer ownership to: Target "maquisCountry"
   - Set Location: Event Target:MaquisCountry.Capital Scope
 - **The source:**
-  - Trigger event [STH_maquis_story.30](STH_maquis_story.30.md) after 2 days
+  - Trigger event [STH_maquis_story.30](https://www.stnewhorizons.org/ai/events/STH_maquis_story.30.md) after 2 days
 - **The source's source:**
-  - Trigger event [STH_maquis_story.31](STH_maquis_story.31.md) after 2 days
+  - Trigger event [STH_maquis_story.31](https://www.stnewhorizons.org/ai/events/STH_maquis_story.31.md) after 2 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_maquis_story.1`](STH_maquis_story.1.md) - via its own effects (not a specific option)
+- [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The \[FromFrom.GetName\]](STH_maquis_story.30.md) (`STH_maquis_story.30`) - from the event's own effects (not a specific option)
-- [The \[FromFrom.GetName\]](STH_maquis_story.31.md) (`STH_maquis_story.31`) - from the event's own effects (not a specific option)
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.30.md) (`STH_maquis_story.30`) - from the event's own effects (not a specific option)
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.31.md) (`STH_maquis_story.31`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [`STH_maquis_story.1`](STH_maquis_story.1.md); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_story.1`](STH_maquis_story.1.md)
-- depth 1: [`STH_maquis_story.4`](STH_maquis_story.4.md) <- **this event**
+- depth 0: [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md)
+- depth 1: [`STH_maquis_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.4.md) <- **this event**
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

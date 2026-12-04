@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_mechanics.900`
-- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Listed in:** [Events > STH_ferengi_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.900](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.900)
 
 ## Properties
@@ -34,39 +34,39 @@ Executed as soon as the event fires, before the player picks an option:
   - **For any country where:**
     - Valid Loan Target: **yes**
 - **Then do:**
-  - Trigger event [STH_ferengi_mechanics.901](STH_ferengi_mechanics.901.md)
+  - Trigger event [STH_ferengi_mechanics.901](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.901.md)
 - **If the following is true:**
   - Is at war
   - Has Latinum: Amount: at least 400
   - **Not:** Country flag *"sth_ferengi_escape_clause_recent"* is set
 - **Then do:**
-  - Trigger event [STH_ferengi_mechanics.902](STH_ferengi_mechanics.902.md)
+  - Trigger event [STH_ferengi_mechanics.902](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.902.md)
 - **If the following is true:**
   - Is at war
   - Has Latinum: Amount: at least 300
   - **Not:** Country flag *"sth_ferengi_privateer_contracts_recent"* is set
 - **Then do:**
-  - Trigger event [STH_ferengi_mechanics.903](STH_ferengi_mechanics.903.md)
+  - Trigger event [STH_ferengi_mechanics.903](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.903.md)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_ferengi_mechanics.901`](STH_ferengi_mechanics.901.md) - from the event's own effects (not a specific option)
-- [`STH_ferengi_mechanics.902`](STH_ferengi_mechanics.902.md) - from the event's own effects (not a specific option)
-- [`STH_ferengi_mechanics.903`](STH_ferengi_mechanics.903.md) - from the event's own effects (not a specific option)
+- [`STH_ferengi_mechanics.901`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.901.md) - from the event's own effects (not a specific option)
+- [`STH_ferengi_mechanics.902`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.902.md) - from the event's own effects (not a specific option)
+- [`STH_ferengi_mechanics.903`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.903.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_ferengi_mechanics.900`](STH_ferengi_mechanics.900.md) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_ferengi_mechanics.900`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.900.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_ferengi_mechanics.900`](STH_ferengi_mechanics.900.md) <- **this event**
-- depth 1: [`STH_ferengi_mechanics.901`](STH_ferengi_mechanics.901.md)
-- depth 1: [`STH_ferengi_mechanics.902`](STH_ferengi_mechanics.902.md)
-- depth 1: [`STH_ferengi_mechanics.903`](STH_ferengi_mechanics.903.md)
-- depth 2: [A Ferengi Commercial Proposal](STH_ferengi_mechanics.904.md) (`STH_ferengi_mechanics.904`)
+- depth 0: [`STH_ferengi_mechanics.900`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.900.md) <- **this event**
+- depth 1: [`STH_ferengi_mechanics.901`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.901.md)
+- depth 1: [`STH_ferengi_mechanics.902`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.902.md)
+- depth 1: [`STH_ferengi_mechanics.903`](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.903.md)
+- depth 2: [A Ferengi Commercial Proposal](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.904.md) (`STH_ferengi_mechanics.904`)
 
 ## Flags set by this event
 
@@ -74,4 +74,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

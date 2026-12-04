@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.511`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.511](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.511)
 
 ## Properties
@@ -99,7 +99,7 @@ Button text key: `STH_expedition.511.b`
         - `factor = 1.25`
         - **For any owned leader where:**
           - Is Hero: **yes**
-      - Trigger event [STH_expedition_4.512](STH_expedition_4.512.md) after 1 days
+      - Trigger event [STH_expedition_4.512](https://www.stnewhorizons.org/ai/events/STH_expedition_4.512.md) after 1 days
     - **50:**
       - **Modifier:**
         - `factor = 4`
@@ -115,20 +115,20 @@ Button text key: `STH_expedition.511.b`
         - `factor = 1.25`
         - **For any owned leader where:**
           - Is Hero: **no**
-      - Trigger event [STH_expedition_4.513](STH_expedition_4.513.md) after 1 days
+      - Trigger event [STH_expedition_4.513](https://www.stnewhorizons.org/ai/events/STH_expedition_4.513.md) after 1 days
     - **20:**
       - **Modifier:**
         - `factor = 2`
         - **For any owned leader where:**
           - Leader flag *"sth_expedition_hero_Leader_1"* is set
           - +3 Has Total Skill
-      - Trigger event [STH_expedition_4.514](STH_expedition_4.514.md) after 1 days
+      - Trigger event [STH_expedition_4.514](https://www.stnewhorizons.org/ai/events/STH_expedition_4.514.md) after 1 days
 
 ### Triggers events
 
-- [Inbound Communications](STH_expedition_4.512.md) (`STH_expedition_4.512`)
-- [Inbound Communications](STH_expedition_4.513.md) (`STH_expedition_4.513`)
-- [Inbound Communications](STH_expedition_4.514.md) (`STH_expedition_4.514`)
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.512.md) (`STH_expedition_4.512`)
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.513.md) (`STH_expedition_4.513`)
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.514.md) (`STH_expedition_4.514`)
 
 ## Option 3 of 3: Negotiate.
 
@@ -149,7 +149,7 @@ Button text key: `STH_expedition.511.c`
         - **For any owned leader where:**
           - Leader flag *"sth_expedition_hero_Leader_1"* is set
           - Is Hero: **yes**
-      - Trigger event [STH_expedition_4.512](STH_expedition_4.512.md) after 1 days
+      - Trigger event [STH_expedition_4.512](https://www.stnewhorizons.org/ai/events/STH_expedition_4.512.md) after 1 days
     - **20:**
       - **Modifier:**
         - `factor = 4`
@@ -166,20 +166,20 @@ Button text key: `STH_expedition.511.c`
         - **For any owned leader where:**
           - Leader flag *"sth_expedition_hero_Leader_1"* is set
           - Is Hero: **no**
-      - Trigger event [STH_expedition_4.513](STH_expedition_4.513.md) after 1 days
+      - Trigger event [STH_expedition_4.513](https://www.stnewhorizons.org/ai/events/STH_expedition_4.513.md) after 1 days
     - **30:**
       - **Modifier:**
         - `factor = 2`
         - **For any owned leader where:**
           - Leader flag *"sth_expedition_hero_Leader_1"* is set
           - +3 Has Total Skill
-      - Trigger event [STH_expedition_4.514](STH_expedition_4.514.md) after 1 days
+      - Trigger event [STH_expedition_4.514](https://www.stnewhorizons.org/ai/events/STH_expedition_4.514.md) after 1 days
 
 ### Triggers events
 
-- [Inbound Communications](STH_expedition_4.512.md) (`STH_expedition_4.512`)
-- [Inbound Communications](STH_expedition_4.513.md) (`STH_expedition_4.513`)
-- [Inbound Communications](STH_expedition_4.514.md) (`STH_expedition_4.514`)
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.512.md) (`STH_expedition_4.512`)
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.513.md) (`STH_expedition_4.513`)
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.514.md) (`STH_expedition_4.514`)
 
 ## After Effects
 
@@ -198,25 +198,25 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Ship Approaching](STH_expedition_4.510.md) (`STH_expedition_4.510`) - via option 1 "Battle stations!"
+- [Ship Approaching](https://www.stnewhorizons.org/ai/events/STH_expedition_4.510.md) (`STH_expedition_4.510`) - via option 1 "Battle stations!"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Inbound Communications](STH_expedition_4.512.md) (`STH_expedition_4.512`) - from option 2, option 3
-- [Inbound Communications](STH_expedition_4.513.md) (`STH_expedition_4.513`) - from option 2, option 3
-- [Inbound Communications](STH_expedition_4.514.md) (`STH_expedition_4.514`) - from option 2, option 3
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.512.md) (`STH_expedition_4.512`) - from option 2, option 3
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.513.md) (`STH_expedition_4.513`) - from option 2, option 3
+- [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.514.md) (`STH_expedition_4.514`) - from option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](STH_expedition_4.426.md); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_4.426`](STH_expedition_4.426.md)
-- depth 1: [Ship Approaching](STH_expedition_4.510.md) (`STH_expedition_4.510`)
-- depth 2: [Inbound Communications](STH_expedition_4.511.md) (`STH_expedition_4.511`) <- **this event**
+- depth 0: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md)
+- depth 1: [Ship Approaching](https://www.stnewhorizons.org/ai/events/STH_expedition_4.510.md) (`STH_expedition_4.510`)
+- depth 2: [Inbound Communications](https://www.stnewhorizons.org/ai/events/STH_expedition_4.511.md) (`STH_expedition_4.511`) <- **this event**
 
 ## Flags set by this event
 
@@ -224,4 +224,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

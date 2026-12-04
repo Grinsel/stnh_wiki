@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.410`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.410](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.410)
 
 ## Properties
@@ -43,17 +43,17 @@ Button text key: `STH_dominion_story.410.a`
 
 Events that fire this event:
 
-- [`STH_dominion_story.407`](STH_dominion_story.407.md) - via its own effects (not a specific option)
+- [`STH_dominion_story.407`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.407.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_story.407`](STH_dominion_story.407.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_story.407`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.407.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_story.407`](STH_dominion_story.407.md)
-- depth 1: [Victory against the Jem'Hadar](STH_dominion_story.410.md) (`STH_dominion_story.410`) <- **this event**
+- depth 0: [`STH_dominion_story.407`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.407.md)
+- depth 1: [Victory against the Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.410.md) (`STH_dominion_story.410`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

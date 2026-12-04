@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `starbase_waystation_3`
-- **Listed in:** [Ship types > Starbase](groups/starbase.md)
+- **Listed in:** [Ship types > Starbase](https://www.stnewhorizons.org/ai/ships/groups/starbase.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_waystation_3](https://www.stnewhorizons.org/ships.html?tab=ships&select=starbase_waystation_3)
 
 ## Properties
@@ -69,4 +69,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

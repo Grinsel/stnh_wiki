@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.31`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.31](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.31)
 
 ## Properties
@@ -38,17 +38,17 @@ Button text key: `STH_pirate.31.a`
 
 Events that fire this event:
 
-- [Raiding Force Defeated](STH_pirate.30.md) (`STH_pirate.30`) - via option 1 "Keep the loot for ourselves.", option 2 "Return the loot."
+- [Raiding Force Defeated](https://www.stnewhorizons.org/ai/events/STH_pirate.30.md) (`STH_pirate.30`) - via option 1 "Keep the loot for ourselves.", option 2 "Return the loot."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Raiding Force Defeated](STH_pirate.30.md) (`STH_pirate.30`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Raiding Force Defeated](https://www.stnewhorizons.org/ai/events/STH_pirate.30.md) (`STH_pirate.30`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Raiding Force Defeated](STH_pirate.30.md) (`STH_pirate.30`)
-- depth 1: [Raiding Force Defeated](STH_pirate.31.md) (`STH_pirate.31`) <- **this event**
+- depth 0: [Raiding Force Defeated](https://www.stnewhorizons.org/ai/events/STH_pirate.30.md) (`STH_pirate.30`)
+- depth 1: [Raiding Force Defeated](https://www.stnewhorizons.org/ai/events/STH_pirate.31.md) (`STH_pirate.31`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

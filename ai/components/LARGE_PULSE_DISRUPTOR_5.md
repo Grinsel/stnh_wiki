@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PULSE_DISRUPTOR_5`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_DISRUPTOR_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PULSE_DISRUPTOR_5)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Quantum Resonance Charge: 360 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Disruptor Grid](../tech/tech_physics_particles_562.md) (`tech_physics_particles_562`)
+- [Tetryonic Disruptor Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_562.md) (`tech_physics_particles_562`)
 
 ## Resources
 
@@ -53,9 +53,9 @@ Technologies required to use this component:
 
 Other components in set `PULSE_DISRUPTOR_5`:
 
-- [Light Pulse Disruptor Cannon V](SMALL_PULSE_DISRUPTOR_5.md) (`SMALL_PULSE_DISRUPTOR_5`) - Small
-- [Medium Pulse Disruptor Cannon V](MEDIUM_PULSE_DISRUPTOR_5.md) (`MEDIUM_PULSE_DISRUPTOR_5`) - Medium
+- [Light Pulse Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_5.md) (`SMALL_PULSE_DISRUPTOR_5`) - Small
+- [Medium Pulse Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_5.md) (`MEDIUM_PULSE_DISRUPTOR_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

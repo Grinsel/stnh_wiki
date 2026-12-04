@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_qpedia.2`
-- **Listed in:** [Events > STH_qpedia](groups/sth-qpedia.md)
+- **Listed in:** [Events > STH_qpedia](https://www.stnewhorizons.org/ai/events/groups/sth-qpedia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&selectedEvent=STH_qpedia.2](https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&selectedEvent=STH_qpedia.2)
 
 ## Properties
@@ -34,4 +34,4 @@ Button text key: `sth_understood`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

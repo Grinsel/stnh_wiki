@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_901`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_901](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_901)
 
 ## Properties
@@ -26,14 +26,14 @@ Before we can continue to expand our borders, we must look inwards and make sure
 
 All of these must be researched first:
 
-- [Mass Media Manipulation](tech_society_02712.md) (`tech_society_02712`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Mass Media Manipulation](https://www.stnewhorizons.org/ai/tech/tech_society_02712.md) (`tech_society_02712`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Distributed Local Governance](tech_society_distributed_390.md) (`tech_society_distributed_390`)
+- [Distributed Local Governance](https://www.stnewhorizons.org/ai/tech/tech_society_distributed_390.md) (`tech_society_distributed_390`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

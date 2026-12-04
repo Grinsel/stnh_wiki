@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `odd_factory_worker`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=odd_factory_worker](https://www.stnewhorizons.org/economy.html?tab=jobs&select=odd_factory_worker)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +4
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +4
 
 ## Possible (pre-triggers)
 
@@ -63,8 +63,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_odd_factory
 
 ### Deposits (1)
 
-- [Odd Factory](../deposits/d_odd_factory.md) (`d_odd_factory`): +100 (planet modifier)
+- [Odd Factory](https://www.stnewhorizons.org/ai/deposits/d_odd_factory.md) (`d_odd_factory`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

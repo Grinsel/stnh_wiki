@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22209`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22209](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22209)
 
 ## Properties
@@ -26,14 +26,14 @@ Outsourcing the creation of new mining and research stations to the private sect
 
 All of these must be researched first:
 
-- [Privatised Trade Stations](tech_engineering_12811.md) (`tech_engineering_12811`)
+- [Privatised Trade Stations](https://www.stnewhorizons.org/ai/tech/tech_engineering_12811.md) (`tech_engineering_12811`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Construction Methods](tech_engineering_industry_1286.md) (`tech_engineering_industry_1286`)
-- [Orbital Station Commercial Zoning](tech_engineering_industry_1285.md) (`tech_engineering_industry_1285`)
+- [Advanced Construction Methods](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1286.md) (`tech_engineering_industry_1286`)
+- [Orbital Station Commercial Zoning](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1285.md) (`tech_engineering_industry_1285`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

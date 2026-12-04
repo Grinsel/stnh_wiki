@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `healthcare`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=healthcare](https://www.stnewhorizons.org/economy.html?tab=jobs&select=healthcare)
 
 ## Info
@@ -32,7 +32,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +2
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +2
 
 ## Possible (pre-triggers)
 
@@ -70,36 +70,36 @@ Buildings, districts and deposits whose modifiers add this job (`job_healthcare_
 
 ### Buildings (29)
 
-- [Frontier Hospital](../buildings/building_frontier_clinic_1.md) (`building_frontier_clinic_1`): +100 (triggered planet modifier, only while its condition is met)
-- [Vogt Clinic](../buildings/building_frontier_clinic_1_acamar.md) (`building_frontier_clinic_1_acamar`): +100 (triggered planet modifier, only while its condition is met)
-- [Ilvian Medical Complex](../buildings/building_frontier_clinic_1_bajor.md) (`building_frontier_clinic_1_bajor`): +100 (triggered planet modifier, only while its condition is met)
-- [Starfleet Medical](../buildings/building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`): +100 (triggered planet modifier, only while its condition is met)
-- [Sheliak Medical Centre](../buildings/building_frontier_clinic_1_sheliak.md) (`building_frontier_clinic_1_sheliak`): +100 (planet modifier)
-- [Tholian Crystal Healing Clinic](../buildings/building_frontier_clinic_1_tholian.md) (`building_frontier_clinic_1_tholian`): +100 (planet modifier)
-- [Vulcan Medical Institute](../buildings/building_frontier_clinic_1_vulcan.md) (`building_frontier_clinic_1_vulcan`): +100 (triggered planet modifier, only while its condition is met)
-- [Hospital Complex](../buildings/building_frontier_clinic_2.md) (`building_frontier_clinic_2`): +200 (triggered planet modifier, only while its condition is met)
-- [Vogt Health Centre](../buildings/building_frontier_clinic_2_acamar.md) (`building_frontier_clinic_2_acamar`): +200 (triggered planet modifier, only while its condition is met)
-- [Ilvian Healthcare Hub](../buildings/building_frontier_clinic_2_bajor.md) (`building_frontier_clinic_2_bajor`): +200 (triggered planet modifier, only while its condition is met)
-- [Starfleet Advanced Medical Unit](../buildings/building_frontier_clinic_2_earth.md) (`building_frontier_clinic_2_earth`): +200 (triggered planet modifier, only while its condition is met)
-- [Sheliak Regenerative Centre](../buildings/building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`): +200 (planet modifier)
-- [Tholian Crystal Regeneration Centre](../buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`): +200 (planet modifier)
-- [Vulcan Advanced Healing Centre](../buildings/building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`): +200 (triggered planet modifier, only while its condition is met)
-- [Psycho-Neural Medical Complex](../buildings/building_frontier_clinic_3.md) (`building_frontier_clinic_3`): +300 (triggered planet modifier, only while its condition is met)
-- [Vogt Institute of Health](../buildings/building_frontier_clinic_3_acamar.md) (`building_frontier_clinic_3_acamar`): +300 (triggered planet modifier, only while its condition is met)
-- [Ilvian Bio-Molecular Research Centre](../buildings/building_frontier_clinic_3_bajor.md) (`building_frontier_clinic_3_bajor`): +300 (triggered planet modifier, only while its condition is met)
-- [Starfleet Cybernetic & Organics Centre](../buildings/building_frontier_clinic_3_earth.md) (`building_frontier_clinic_3_earth`): +300 (triggered planet modifier, only while its condition is met)
-- [Sheliak Institute of Cellular Reconstruction](../buildings/building_frontier_clinic_3_sheliak.md) (`building_frontier_clinic_3_sheliak`): +300 (planet modifier)
-- [Tholian Crystalline Integrity Institute](../buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`): +300 (planet modifier)
-- [Vulcan Inter-Species Medical Academy](../buildings/building_frontier_clinic_3_vulcan.md) (`building_frontier_clinic_3_vulcan`): +300 (triggered planet modifier, only while its condition is met)
-- [Long-Term Medical Holographic Programme](../buildings/building_frontier_clinic_4.md) (`building_frontier_clinic_4`): +400 (triggered planet modifier, only while its condition is met)
-- [Vogt Bio-Genetics Centre](../buildings/building_frontier_clinic_4_acamar.md) (`building_frontier_clinic_4_acamar`): +400 (triggered planet modifier, only while its condition is met)
-- [Ilvian Transcendent Healing Complex](../buildings/building_frontier_clinic_4_bajor.md) (`building_frontier_clinic_4_bajor`): +400 (triggered planet modifier, only while its condition is met)
-- [Starfleet Universal Health Directorate](../buildings/building_frontier_clinic_4_earth.md) (`building_frontier_clinic_4_earth`): +400 (triggered planet modifier, only while its condition is met)
-- [Sheliak Prime Regeneration Nexus](../buildings/building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`): +400 (planet modifier)
-- [Tholian Integral Vitality Institute](../buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`): +400 (planet modifier)
-- [Vulcan Bio-Harmonics Centre](../buildings/building_frontier_clinic_4_vulcan.md) (`building_frontier_clinic_4_vulcan`): +400 (triggered planet modifier, only while its condition is met)
-- [Genetics Laboratory](../buildings/building_gene_clinic.md) (`building_gene_clinic`): +100 (triggered planet modifier, only while its condition is met)
+- [Frontier Hospital](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1.md) (`building_frontier_clinic_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Vogt Clinic](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_acamar.md) (`building_frontier_clinic_1_acamar`): +100 (triggered planet modifier, only while its condition is met)
+- [Ilvian Medical Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_bajor.md) (`building_frontier_clinic_1_bajor`): +100 (triggered planet modifier, only while its condition is met)
+- [Starfleet Medical](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_earth.md) (`building_frontier_clinic_1_earth`): +100 (triggered planet modifier, only while its condition is met)
+- [Sheliak Medical Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_sheliak.md) (`building_frontier_clinic_1_sheliak`): +100 (planet modifier)
+- [Tholian Crystal Healing Clinic](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_tholian.md) (`building_frontier_clinic_1_tholian`): +100 (planet modifier)
+- [Vulcan Medical Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_vulcan.md) (`building_frontier_clinic_1_vulcan`): +100 (triggered planet modifier, only while its condition is met)
+- [Hospital Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2.md) (`building_frontier_clinic_2`): +200 (triggered planet modifier, only while its condition is met)
+- [Vogt Health Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_acamar.md) (`building_frontier_clinic_2_acamar`): +200 (triggered planet modifier, only while its condition is met)
+- [Ilvian Healthcare Hub](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_bajor.md) (`building_frontier_clinic_2_bajor`): +200 (triggered planet modifier, only while its condition is met)
+- [Starfleet Advanced Medical Unit](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_earth.md) (`building_frontier_clinic_2_earth`): +200 (triggered planet modifier, only while its condition is met)
+- [Sheliak Regenerative Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`): +200 (planet modifier)
+- [Tholian Crystal Regeneration Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`): +200 (planet modifier)
+- [Vulcan Advanced Healing Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`): +200 (triggered planet modifier, only while its condition is met)
+- [Psycho-Neural Medical Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3.md) (`building_frontier_clinic_3`): +300 (triggered planet modifier, only while its condition is met)
+- [Vogt Institute of Health](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_acamar.md) (`building_frontier_clinic_3_acamar`): +300 (triggered planet modifier, only while its condition is met)
+- [Ilvian Bio-Molecular Research Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_bajor.md) (`building_frontier_clinic_3_bajor`): +300 (triggered planet modifier, only while its condition is met)
+- [Starfleet Cybernetic & Organics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_earth.md) (`building_frontier_clinic_3_earth`): +300 (triggered planet modifier, only while its condition is met)
+- [Sheliak Institute of Cellular Reconstruction](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_sheliak.md) (`building_frontier_clinic_3_sheliak`): +300 (planet modifier)
+- [Tholian Crystalline Integrity Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`): +300 (planet modifier)
+- [Vulcan Inter-Species Medical Academy](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_vulcan.md) (`building_frontier_clinic_3_vulcan`): +300 (triggered planet modifier, only while its condition is met)
+- [Long-Term Medical Holographic Programme](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4.md) (`building_frontier_clinic_4`): +400 (triggered planet modifier, only while its condition is met)
+- [Vogt Bio-Genetics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_acamar.md) (`building_frontier_clinic_4_acamar`): +400 (triggered planet modifier, only while its condition is met)
+- [Ilvian Transcendent Healing Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_bajor.md) (`building_frontier_clinic_4_bajor`): +400 (triggered planet modifier, only while its condition is met)
+- [Starfleet Universal Health Directorate](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_earth.md) (`building_frontier_clinic_4_earth`): +400 (triggered planet modifier, only while its condition is met)
+- [Sheliak Prime Regeneration Nexus](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`): +400 (planet modifier)
+- [Tholian Integral Vitality Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`): +400 (planet modifier)
+- [Vulcan Bio-Harmonics Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_vulcan.md) (`building_frontier_clinic_4_vulcan`): +400 (triggered planet modifier, only while its condition is met)
+- [Genetics Laboratory](https://www.stnewhorizons.org/ai/buildings/building_gene_clinic.md) (`building_gene_clinic`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

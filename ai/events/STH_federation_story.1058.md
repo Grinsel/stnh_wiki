@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1058`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1058](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1058)
 
 ## Properties
@@ -30,11 +30,11 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_federation_story.1047](STH_federation_story.1047.md) after 2 days
+  - Trigger event [STH_federation_story.1047](https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.md) after 2 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_federation_story.1046](STH_federation_story.1046.md) after 1 days
+  - Trigger event [STH_federation_story.1046](https://www.stnewhorizons.org/ai/events/STH_federation_story.1046.md) after 1 days
 
 ## Triggered by On-Actions
 
@@ -46,23 +46,23 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [General Chang defeated](STH_federation_story.1046.md) (`STH_federation_story.1046`) - from the event's own effects (not a specific option)
-- [Will there be peace](STH_federation_story.1047.md) (`STH_federation_story.1047`) - from the event's own effects (not a specific option)
+- [General Chang defeated](https://www.stnewhorizons.org/ai/events/STH_federation_story.1046.md) (`STH_federation_story.1046`) - from the event's own effects (not a specific option)
+- [Will there be peace](https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.md) (`STH_federation_story.1047`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_federation_story.1058`](STH_federation_story.1058.md) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_federation_story.1058`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1058.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_story.1058`](STH_federation_story.1058.md) <- **this event**
-- depth 1: [General Chang defeated](STH_federation_story.1046.md) (`STH_federation_story.1046`)
-- depth 1: [Will there be peace](STH_federation_story.1047.md) (`STH_federation_story.1047`)
-- depth 2: [Klingon's Reject the Accords](STH_federation_story.1048.md) (`STH_federation_story.1048`)
-- depth 2: [Khitomer Accords Signed](STH_federation_story.1049.md) (`STH_federation_story.1049`)
-- depth 3: [Historic Agreement between Federation and Klingons](STH_federation_story.1050.md) (`STH_federation_story.1050`)
-- depth 2: [`STH_federation_story.1059`](STH_federation_story.1059.md)
+- depth 0: [`STH_federation_story.1058`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1058.md) <- **this event**
+- depth 1: [General Chang defeated](https://www.stnewhorizons.org/ai/events/STH_federation_story.1046.md) (`STH_federation_story.1046`)
+- depth 1: [Will there be peace](https://www.stnewhorizons.org/ai/events/STH_federation_story.1047.md) (`STH_federation_story.1047`)
+- depth 2: [Klingon's Reject the Accords](https://www.stnewhorizons.org/ai/events/STH_federation_story.1048.md) (`STH_federation_story.1048`)
+- depth 2: [Khitomer Accords Signed](https://www.stnewhorizons.org/ai/events/STH_federation_story.1049.md) (`STH_federation_story.1049`)
+- depth 3: [Historic Agreement between Federation and Klingons](https://www.stnewhorizons.org/ai/events/STH_federation_story.1050.md) (`STH_federation_story.1050`)
+- depth 2: [`STH_federation_story.1059`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1059.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

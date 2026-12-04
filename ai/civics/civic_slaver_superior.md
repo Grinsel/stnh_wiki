@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_slaver_superior`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_slaver_superior](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_slaver_superior)
 
 ## Properties
@@ -60,11 +60,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -72,19 +72,19 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Policies (1)
 
-- [Slavery](../policies/slavery.md) (`slavery`) - in: policy options
+- [Slavery](https://www.stnewhorizons.org/ai/policies/slavery.md) (`slavery`) - in: policy options
 
 ### Councilors (1)
 
-- [Labor Magistrate](../councilors/councilor_slaver_guilds.md) (`councilor_slaver_guilds`) - in: requirements
+- [Labor Magistrate](https://www.stnewhorizons.org/ai/councilors/councilor_slaver_guilds.md) (`councilor_slaver_guilds`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Breen Confederacy](../empires/BreenConfederacy.md) (`BreenConfederacy`) - as civic
-- [Hazari Tuatara](../empires/HazariTuatara.md) (`HazariTuatara`) - as civic
+- [Breen Confederacy](https://www.stnewhorizons.org/ai/empires/BreenConfederacy.md) (`BreenConfederacy`) - as civic
+- [Hazari Tuatara](https://www.stnewhorizons.org/ai/empires/HazariTuatara.md) (`HazariTuatara`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

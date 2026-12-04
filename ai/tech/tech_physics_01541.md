@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01541`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01541](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01541)
 
 ## Properties
@@ -26,13 +26,13 @@ A secondary tactical node allows for secondary tasks such as command and control
 
 All of these must be researched first:
 
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Exographic Targeting Sensor](tech_physics_particles_306.md) (`tech_physics_particles_306`)
+- [Exographic Targeting Sensor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_306.md) (`tech_physics_particles_306`)
 
 ## Effects (4)
 
@@ -40,14 +40,14 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.04 Ship Weapons Damage (`ship_weapon_damage` = `0.04`; via component [EPS Relay](../components/utility_medium_eps_3.md) (`utility_medium_eps_3`))
+- +0.04 Ship Weapons Damage (`ship_weapon_damage` = `0.04`; via component [EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_3.md) (`utility_medium_eps_3`))
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [EPS Relay](../components/utility_medium_eps_3.md) (`utility_medium_eps_3`)
-  - [Tactical Station II](../components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`)
+  - [EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_3.md) (`utility_medium_eps_3`)
+  - [Tactical Station II](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [EPS Relay](../components/utility_medium_eps_3.md) (`utility_medium_eps_3`)
-  - [Tactical Station II](../components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`)
-- +0.02 Ship Weapons Damage (`ship_weapon_damage` = `0.02`; via component [Tactical Station II](../components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`))
+  - [EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_3.md) (`utility_medium_eps_3`)
+  - [Tactical Station II](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`)
+- +0.02 Ship Weapons Damage (`ship_weapon_damage` = `0.02`; via component [Tactical Station II](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`))
 
 ## Unlocks
 
@@ -61,9 +61,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [EPS Relay](../components/utility_medium_eps_3.md) (`utility_medium_eps_3`)
-- [Tactical Station II](../components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`)
+- [EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_3.md) (`utility_medium_eps_3`)
+- [Tactical Station II](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_2.md) (`utility_medium_tactical_station_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

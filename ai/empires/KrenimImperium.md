@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KrenimImperium`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KrenimImperium](https://www.stnewhorizons.org/empires.html?tab=empires&select=KrenimImperium)
 
 ## Overview
@@ -28,8 +28,8 @@ The Krenim have also been known to have border disputes with neighbouring specie
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Technochronatic Empire](../governments/gov_krenim_imperium.md) (`gov_krenim_imperium`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Technochronatic Empire](https://www.stnewhorizons.org/ai/governments/gov_krenim_imperium.md) (`gov_krenim_imperium`)
 - **Origin:** Timekeepers (`origin_krenim`)
 - **Culture:** `krenim_01`
 - **Homeworld:** Krenim Prime
@@ -44,8 +44,8 @@ The Krenim have also been known to have border disputes with neighbouring specie
 
 ## Civics
 
-- [Carpe Diem](../civics/civic_carpe_diem.md) (`civic_carpe_diem`)
-- [Masters of Time](../civics/civic_master_time.md) (`civic_master_time`)
+- [Carpe Diem](https://www.stnewhorizons.org/ai/civics/civic_carpe_diem.md) (`civic_carpe_diem`)
+- [Masters of Time](https://www.stnewhorizons.org/ai/civics/civic_master_time.md) (`civic_master_time`)
 
 ## Species
 
@@ -69,10 +69,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -90,7 +90,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Ennorax
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Emperor`
 - **Ruler title female:** `Empress`
 
@@ -116,4 +116,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

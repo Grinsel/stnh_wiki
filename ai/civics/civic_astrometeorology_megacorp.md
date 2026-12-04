@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_astrometeorology_megacorp`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_astrometeorology_megacorp](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_astrometeorology_megacorp)
 
 ## Properties
@@ -41,8 +41,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Chief Executive Forecaster](../councilors/councilor_astrometeorology_megacorp.md) (`councilor_astrometeorology_megacorp`) - in: civic
+- [Chief Executive Forecaster](https://www.stnewhorizons.org/ai/councilors/councilor_astrometeorology_megacorp.md) (`councilor_astrometeorology_megacorp`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_borg_situation.11`
-- **Listed in:** [Events > sth_borg_situation](groups/sth-borg-situation.md)
+- **Listed in:** [Events > sth_borg_situation](https://www.stnewhorizons.org/ai/events/groups/sth-borg-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&selectedEvent=sth_borg_situation.11](https://www.stnewhorizons.org/events.html?namespace=sth_borg_situation&selectedEvent=sth_borg_situation.11)
 
 ## Properties
@@ -69,17 +69,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`sth_borg_situation.10`](sth_borg_situation.10.md) - via its own effects (not a specific option)
+- [`sth_borg_situation.10`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.10.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_borg_situation.10`](sth_borg_situation.10.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_borg_situation.10`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.10.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_borg_situation.10`](sth_borg_situation.10.md)
-- depth 1: [`sth_borg_situation.11`](sth_borg_situation.11.md) <- **this event**
+- depth 0: [`sth_borg_situation.10`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.10.md)
+- depth 1: [`sth_borg_situation.11`](https://www.stnewhorizons.org/ai/events/sth_borg_situation.11.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

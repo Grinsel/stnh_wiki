@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_war.15`
-- **Listed in:** [Events > STH_dominion_war](groups/sth-dominion-war.md)
+- **Listed in:** [Events > STH_dominion_war](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&selectedEvent=STH_dominion_war.15](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_war&selectedEvent=STH_dominion_war.15)
 
 ## Properties
@@ -41,17 +41,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_dominion_war.14`](STH_dominion_war.14.md) - via its own effects (not a specific option)
+- [`STH_dominion_war.14`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.14.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_war.14`](STH_dominion_war.14.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_dominion_war.14`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.14.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_war.14`](STH_dominion_war.14.md)
-- depth 1: [`STH_dominion_war.15`](STH_dominion_war.15.md) <- **this event**
+- depth 0: [`STH_dominion_war.14`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.14.md)
+- depth 1: [`STH_dominion_war.15`](https://www.stnewhorizons.org/ai/events/STH_dominion_war.15.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

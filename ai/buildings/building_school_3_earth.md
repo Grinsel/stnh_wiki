@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_school_3_earth`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_earth](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_earth)
 
 ## Properties
@@ -24,22 +24,22 @@ Research Facility The University has achieved a galaxy-wide reputation, becoming
 
 All of these technologies must be researched before the building becomes available:
 
-- [Interstellar Academic Board](../tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
+- [Interstellar Academic Board](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
 
 ## Upgrades To
 
-- [University of Cambridge IV](building_school_4_earth.md) (`building_school_4_earth`)
+- [University of Cambridge IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_earth.md) (`building_school_4_earth`)
 
 ## Upgraded from
 
-- [University of Cambridge II](building_school_2_earth.md) (`building_school_2_earth`)
+- [University of Cambridge II](https://www.stnewhorizons.org/ai/buildings/building_school_2_earth.md) (`building_school_2_earth`)
 
 ## Upgrade chain (4 levels)
 
-1. [University of Cambridge I](building_school_1_earth.md) (`building_school_1_earth`)
-2. [University of Cambridge II](building_school_2_earth.md) (`building_school_2_earth`)
-3. [University of Cambridge III](building_school_3_earth.md) (`building_school_3_earth`) (this building)
-4. [University of Cambridge IV](building_school_4_earth.md) (`building_school_4_earth`)
+1. [University of Cambridge I](https://www.stnewhorizons.org/ai/buildings/building_school_1_earth.md) (`building_school_1_earth`)
+2. [University of Cambridge II](https://www.stnewhorizons.org/ai/buildings/building_school_2_earth.md) (`building_school_2_earth`)
+3. [University of Cambridge III](https://www.stnewhorizons.org/ai/buildings/building_school_3_earth.md) (`building_school_3_earth`) (this building)
+4. [University of Cambridge IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_earth.md) (`building_school_4_earth`)
 
 ## Resources
 
@@ -55,15 +55,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Academic](../jobs/student.md) (`student`): +400 (planet modifier)
+- [Academic](https://www.stnewhorizons.org/ai/jobs/student.md) (`student`): +400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 - **Modifies resources (1):**
-  - +3% Output of [Engineering Research](../resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, country modifier)
+  - +3% Output of [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) (`planet_researchers_engineering_research_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

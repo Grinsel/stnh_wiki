@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_1_MEDIUM`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_1_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_1_MEDIUM)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Early Fusion Power](../tech/tech_fission_power.md) (`tech_fission_power`)
+- [Early Fusion Power](https://www.stnewhorizons.org/ai/tech/tech_fission_power.md) (`tech_fission_power`)
 
 ## Resources
 
@@ -41,16 +41,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Fusion Reactor](UTILITY_REACTOR_2_MEDIUM.md) (`UTILITY_REACTOR_2_MEDIUM`)
-- **Upgrade path from here:** Nuclear Reactor -> [Fusion Reactor](UTILITY_REACTOR_2_MEDIUM.md) (`UTILITY_REACTOR_2_MEDIUM`) -> [Carbon Reaction Fusion Reactor](UTILITY_REACTOR_3_MEDIUM.md) (`UTILITY_REACTOR_3_MEDIUM`) -> [Advanced Fusion Reactor](UTILITY_REACTOR_4_MEDIUM.md) (`UTILITY_REACTOR_4_MEDIUM`) -> [Fusion Reactor Array](UTILITY_REACTOR_5_MEDIUM.md) (`UTILITY_REACTOR_5_MEDIUM`) -> [Thermionic Reactor](UTILITY_REACTOR_6_MEDIUM.md) (`UTILITY_REACTOR_6_MEDIUM`) -> [Chroniton Reactor](UTILITY_REACTOR_7_MEDIUM.md) (`UTILITY_REACTOR_7_MEDIUM`)
+- **Upgrades to:** [Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_2_MEDIUM.md) (`UTILITY_REACTOR_2_MEDIUM`)
+- **Upgrade path from here:** Nuclear Reactor -> [Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_2_MEDIUM.md) (`UTILITY_REACTOR_2_MEDIUM`) -> [Carbon Reaction Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_3_MEDIUM.md) (`UTILITY_REACTOR_3_MEDIUM`) -> [Advanced Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_4_MEDIUM.md) (`UTILITY_REACTOR_4_MEDIUM`) -> [Fusion Reactor Array](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_5_MEDIUM.md) (`UTILITY_REACTOR_5_MEDIUM`) -> [Thermionic Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_6_MEDIUM.md) (`UTILITY_REACTOR_6_MEDIUM`) -> [Chroniton Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_7_MEDIUM.md) (`UTILITY_REACTOR_7_MEDIUM`)
 
 ## Same component set (2)
 
 Other components in set `utility_reactor_1`:
 
-- [Nuclear Reactor](UTILITY_REACTOR_1_LARGE.md) (`UTILITY_REACTOR_1_LARGE`) - Large
-- [Nuclear Reactor](UTILITY_REACTOR_1_SMALL.md) (`UTILITY_REACTOR_1_SMALL`) - Small
+- [Nuclear Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_1_LARGE.md) (`UTILITY_REACTOR_1_LARGE`) - Large
+- [Nuclear Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_1_SMALL.md) (`UTILITY_REACTOR_1_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

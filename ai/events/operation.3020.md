@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.3020`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.3020](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.3020)
 
 ## Properties
@@ -129,20 +129,20 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Smear Campaign Detected](operation.3010.md) (`operation.3010`) - via option 2 "Inform the \[smear_campaign_target.GetName\]."
-- [Smear Campaign Detected](operation.3011.md) (`operation.3011`) - via option 2 "Inform the \[smear_campaign_target.GetName\]."
-- [Smear Campaign Detected](operation.3012.md) (`operation.3012`) - via option 2 "Inform the \[smear_campaign_target.GetName\]."
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3010.md) (`operation.3010`) - via option 2 "Inform the \[smear_campaign_target.GetName\]."
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3011.md) (`operation.3011`) - via option 2 "Inform the \[smear_campaign_target.GetName\]."
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3012.md) (`operation.3012`) - via option 2 "Inform the \[smear_campaign_target.GetName\]."
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 2.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Smear Campaign Detected](operation.3010.md) (`operation.3010`)
-- depth 2: [Smear Campaign Exposed](operation.3020.md) (`operation.3020`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3010.md) (`operation.3010`)
+- depth 2: [Smear Campaign Exposed](https://www.stnewhorizons.org/ai/events/operation.3020.md) (`operation.3020`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

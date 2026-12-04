@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.701`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.701](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.701)
 
 ## Properties
@@ -45,11 +45,11 @@ Button text key: `STH_relic_hunters.701.mercenaries`
   - Set variable *"STH_relic_hunters_team"* = 1
   - Set variable *"STH_relic_hunters_team_appraisal"* = 5
   - Set variable *"STH_relic_hunters_team_detection"* = 5
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ## Option 2 of 10: Infiltrators.
 
@@ -63,11 +63,11 @@ Button text key: `STH_relic_hunters.701.inflitrators`
   - Set variable *"STH_relic_hunters_team"* = 2
   - Set variable *"STH_relic_hunters_team_appraisal"* = 5
   - Set variable *"STH_relic_hunters_team_detection"* = 5
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ## Option 3 of 10: Nausicaan Pirates.
 
@@ -111,11 +111,11 @@ The option is only shown if:
   - Set variable *"STH_relic_hunters_team_detection"* = 15
   - Set country flag *"STH_relic_hunters_team_specialists_nausicaan"*
   - Set country flag *"STH_relic_hunters_team_specialists"*
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ### Flags set
 
@@ -175,11 +175,11 @@ The option is only shown if:
   - Set variable *"STH_relic_hunters_team_detection"* = 5
   - Set country flag *"STH_relic_hunters_team_specialists_orion"*
   - Set country flag *"STH_relic_hunters_team_specialists"*
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ### Flags set
 
@@ -227,11 +227,11 @@ The option is only shown if:
   - Set variable *"STH_relic_hunters_team_detection"* = 10
   - Set country flag *"STH_relic_hunters_team_specialists_klingon"*
   - Set country flag *"STH_relic_hunters_team_specialists"*
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ### Flags set
 
@@ -279,11 +279,11 @@ The option is only shown if:
   - Set variable *"STH_relic_hunters_team_detection"* = 5
   - Set country flag *"STH_relic_hunters_team_specialists_breen"*
   - Set country flag *"STH_relic_hunters_team_specialists"*
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ### Flags set
 
@@ -327,11 +327,11 @@ The option is only shown if:
   - Set country flag *"STH_relic_hunters_team_specialists_ferengi"*
   - Set country flag *"STH_relic_hunters_team_specialists"*
   - Set country flag *"STH_relic_hunters_team_bribes"*
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ### Flags set
 
@@ -379,11 +379,11 @@ The option is only shown if:
   - Set variable *"STH_relic_hunters_team_detection"* = 5
   - Set country flag *"STH_relic_hunters_team_specialists_yridian"*
   - Set country flag *"STH_relic_hunters_team_specialists"*
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ### Flags set
 
@@ -461,11 +461,11 @@ The option is only shown if:
       - Set variable *"STH_relic_hunters_team_detection"* = 20
   - Set country flag *"STH_relic_hunters_team_specialists_human"*
   - Set country flag *"STH_relic_hunters_team_specialists"*
-- Trigger event [STH_relic_hunters.702](STH_relic_hunters.702.md)
+- Trigger event [STH_relic_hunters.702](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md)
 
 ### Triggers events
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
 
 ### Flags set
 
@@ -483,22 +483,22 @@ Button text key: `STH_relic_hunters.700.nope`
 
 Events that fire this event:
 
-- [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`) - via option 1 "\[STH_relic_hunters_mark_country_1.GetName\].", option 2 "\[STH_relic_hunters_mark_country_2.GetName\].", option 3 "\[STH_relic_hunters_mark_country_3.GetName\].", option 4 "\[STH_relic_hunters_mark_country_4.GetName\].", option 5 "\[STH_relic_hunters_mark_country_5.GetName\]."
+- [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`) - via option 1 "\[STH_relic_hunters_mark_country_1.GetName\].", option 2 "\[STH_relic_hunters_mark_country_2.GetName\].", option 3 "\[STH_relic_hunters_mark_country_3.GetName\].", option 4 "\[STH_relic_hunters_mark_country_4.GetName\].", option 5 "\[STH_relic_hunters_mark_country_5.GetName\]."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 1.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`) <- **this event**
 
 ## Flags set by this event
 
@@ -506,4 +506,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

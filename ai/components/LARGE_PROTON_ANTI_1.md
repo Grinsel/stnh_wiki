@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PROTON_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PROTON_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PROTON_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tunneling Proton Beam: 11 Gigawatts
 
 Technologies required to use this component:
 
-- [Tunneling Proton Beam](../tech/tech_physics_proton_286.md) (`tech_physics_proton_286`)
+- [Tunneling Proton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_286.md) (`tech_physics_proton_286`)
 
 ## Resources
 
@@ -48,16 +48,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Tunneling Proton Beam II](LARGE_PROTON_ANTI_2.md) (`LARGE_PROTON_ANTI_2`)
-- **Upgrade path from here:** Heavy Tunneling Proton Beam -> [Heavy Tunneling Proton Beam II](LARGE_PROTON_ANTI_2.md) (`LARGE_PROTON_ANTI_2`) -> [Heavy Tunneling Proton Beam III](LARGE_PROTON_ANTI_3.md) (`LARGE_PROTON_ANTI_3`) -> [Heavy Tunneling Proton Beam IV](LARGE_PROTON_ANTI_4.md) (`LARGE_PROTON_ANTI_4`)
+- **Upgrades to:** [Heavy Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_2.md) (`LARGE_PROTON_ANTI_2`)
+- **Upgrade path from here:** Heavy Tunneling Proton Beam -> [Heavy Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_2.md) (`LARGE_PROTON_ANTI_2`) -> [Heavy Tunneling Proton Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_3.md) (`LARGE_PROTON_ANTI_3`) -> [Heavy Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_4.md) (`LARGE_PROTON_ANTI_4`)
 
 ## Same component set (2)
 
 Other components in set `PROTON_ANTI_1`:
 
-- [Light Tunneling Proton Beam](SMALL_PROTON_ANTI_1.md) (`SMALL_PROTON_ANTI_1`) - Small
-- [Medium Tunneling Proton Beam](MEDIUM_PROTON_ANTI_1.md) (`MEDIUM_PROTON_ANTI_1`) - Medium
+- [Light Tunneling Proton Beam](https://www.stnewhorizons.org/ai/components/SMALL_PROTON_ANTI_1.md) (`SMALL_PROTON_ANTI_1`) - Small
+- [Medium Tunneling Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_1.md) (`MEDIUM_PROTON_ANTI_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

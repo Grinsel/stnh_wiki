@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1005`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1005](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1005)
 
 ## Properties
@@ -26,14 +26,14 @@ Being able to learn more of the cultural differences and similarities of our ali
 
 All of these must be researched first:
 
-- [Talent Nurturing](tech_society_talent_463.md) (`tech_society_talent_463`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Talent Nurturing](https://www.stnewhorizons.org/ai/tech/tech_society_talent_463.md) (`tech_society_talent_463`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Xeno Relations](tech_society_biology_1008.md) (`tech_society_biology_1008`)
+- [Xeno Relations](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1008.md) (`tech_society_biology_1008`)
 
 ## Effects
 
@@ -51,4 +51,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

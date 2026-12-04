@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `DenobulanUnity`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=DenobulanUnity](https://www.stnewhorizons.org/empires.html?tab=empires&select=DenobulanUnity)
 
 ## Overview
@@ -26,8 +26,8 @@ Due to their communal and upbeat nature, Denobulans prefer to find ways to posit
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `denobulan_01`
 - **Homeworld:** Denobula
@@ -42,8 +42,8 @@ Due to their communal and upbeat nature, Denobulans prefer to find ways to posit
 
 ## Civics
 
-- [Philomaths](../civics/civic_philomaths.md) (`civic_philomaths`)
-- [Beacon of Liberty](../civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
+- [Philomaths](https://www.stnewhorizons.org/ai/civics/civic_philomaths.md) (`civic_philomaths`)
+- [Beacon of Liberty](https://www.stnewhorizons.org/ai/civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Quick Learners](../traits/trait_quick_learners.md) (`trait_quick_learners`)
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Complex Family Structures](../traits/trait_complex_family_structures.md) (`trait_complex_family_structures`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Complex Family Structures](https://www.stnewhorizons.org/ai/traits/trait_complex_family_structures.md) (`trait_complex_family_structures`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Delox
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Prime Minister`
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

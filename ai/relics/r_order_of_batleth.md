@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_order_of_batleth`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_order_of_batleth](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_order_of_batleth)
 
 ## Description
@@ -55,4 +55,4 @@ Description: The Order of the Bat'leth is an exclusive Klingon group, a status a
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

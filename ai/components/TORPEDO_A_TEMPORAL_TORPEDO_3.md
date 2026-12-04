@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_TEMPORAL_TORPEDO_3`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_TEMPORAL_TORPEDO_3](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_TEMPORAL_TORPEDO_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Temporal Torpedo III: 17 Isotons
 
 Technologies required to use this component:
 
-- [Temporal Warheads](../tech/tech_engineering_rocketry_1675.md) (`tech_engineering_rocketry_1675`)
+- [Temporal Warheads](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1675.md) (`tech_engineering_rocketry_1675`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Miniaturised Temporal Torpedo IV](TORPEDO_A_TEMPORAL_TORPEDO_4.md) (`TORPEDO_A_TEMPORAL_TORPEDO_4`)
-- **Upgraded from:** [Miniaturised Temporal Torpedo](TORPEDO_A_TEMPORAL_TORPEDO_2.md) (`TORPEDO_A_TEMPORAL_TORPEDO_2`)
-- **Upgrade path from here:** Miniaturised Temporal Torpedo III -> [Miniaturised Temporal Torpedo IV](TORPEDO_A_TEMPORAL_TORPEDO_4.md) (`TORPEDO_A_TEMPORAL_TORPEDO_4`) -> [Miniaturised Temporal Torpedo V](TORPEDO_A_TEMPORAL_TORPEDO_5.md) (`TORPEDO_A_TEMPORAL_TORPEDO_5`) -> [Miniaturised Chroniton Torpedo](TORPEDO_A_CHRONITON_TORPEDO_1.md) (`TORPEDO_A_CHRONITON_TORPEDO_1`) -> [Miniaturised Chroniton Torpedo II](TORPEDO_A_CHRONITON_TORPEDO_2.md) (`TORPEDO_A_CHRONITON_TORPEDO_2`)
+- **Upgrades to:** [Miniaturised Temporal Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TEMPORAL_TORPEDO_4.md) (`TORPEDO_A_TEMPORAL_TORPEDO_4`)
+- **Upgraded from:** [Miniaturised Temporal Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TEMPORAL_TORPEDO_2.md) (`TORPEDO_A_TEMPORAL_TORPEDO_2`)
+- **Upgrade path from here:** Miniaturised Temporal Torpedo III -> [Miniaturised Temporal Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TEMPORAL_TORPEDO_4.md) (`TORPEDO_A_TEMPORAL_TORPEDO_4`) -> [Miniaturised Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TEMPORAL_TORPEDO_5.md) (`TORPEDO_A_TEMPORAL_TORPEDO_5`) -> [Miniaturised Chroniton Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_CHRONITON_TORPEDO_1.md) (`TORPEDO_A_CHRONITON_TORPEDO_1`) -> [Miniaturised Chroniton Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_A_CHRONITON_TORPEDO_2.md) (`TORPEDO_A_CHRONITON_TORPEDO_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

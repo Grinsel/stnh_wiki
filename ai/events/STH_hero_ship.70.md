@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.70`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.70](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.70)
 
 ## Properties
@@ -32,7 +32,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random owned ship:**
   - **Where:**
     - Ship flag *"nx_01"* is set
-  - Trigger event [STH_hero_ship.2](STH_hero_ship.2.md)
+  - Trigger event [STH_hero_ship.2](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md)
 
 ## Triggered by On-Actions
 
@@ -44,18 +44,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [NX-01 Enterprise Refit](STH_hero_ship.2.md) (`STH_hero_ship.2`) - from the event's own effects (not a specific option)
+- [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) (`STH_hero_ship.2`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_ship.1`](STH_hero_ship.1.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_ship.1`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.1`](STH_hero_ship.1.md)
-- depth 1: [NX-01 Enterprise Refit](STH_hero_ship.2.md) (`STH_hero_ship.2`)
-- depth 2: [`STH_hero_ship.70`](STH_hero_ship.70.md) <- **this event**
+- depth 0: [`STH_hero_ship.1`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.1.md)
+- depth 1: [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) (`STH_hero_ship.2`)
+- depth 2: [`STH_hero_ship.70`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.70.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

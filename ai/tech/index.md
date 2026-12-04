@@ -6,8 +6,8 @@ All research options of the tech tree (physics, society, engineering): cost, tie
 
 Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
 
-Up: [All areas](../index.md)
+Up: [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Engineering](groups/engineering.md) (637 entries)
-- [Physics](groups/physics.md) (739 entries)
-- [Society](groups/society.md) (622 entries)
+- [Engineering](https://www.stnewhorizons.org/ai/tech/groups/engineering.md) (637 entries)
+- [Physics](https://www.stnewhorizons.org/ai/tech/groups/physics.md) (739 entries)
+- [Society](https://www.stnewhorizons.org/ai/tech/groups/society.md) (622 entries)

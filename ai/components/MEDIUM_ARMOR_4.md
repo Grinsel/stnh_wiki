@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_ARMOR_4`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARMOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARMOR_4)
 
 ## Properties
@@ -41,16 +41,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Neutronium Armor](MEDIUM_ARMOR_5.md) (`MEDIUM_ARMOR_5`)
-- **Upgraded from:** [Medium Plasteel Armor](MEDIUM_ARMOR_3.md) (`MEDIUM_ARMOR_3`)
+- **Upgrades to:** [Medium Neutronium Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_5.md) (`MEDIUM_ARMOR_5`)
+- **Upgraded from:** [Medium Plasteel Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_3.md) (`MEDIUM_ARMOR_3`)
 
 ## Same component set (2)
 
 Other components in set `ARMOR_4`:
 
-- [Large Durasteel Armor](LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`) - Large
-- [Small Durasteel Armor](SMALL_ARMOR_4.md) (`SMALL_ARMOR_4`) - Small
+- [Large Durasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`) - Large
+- [Small Durasteel Armor](https://www.stnewhorizons.org/ai/components/SMALL_ARMOR_4.md) (`SMALL_ARMOR_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

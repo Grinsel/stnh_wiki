@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_training_centre_1`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_training_centre_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_training_centre_1)
 
 ## Properties
@@ -24,16 +24,16 @@ Military Facility Whilst headquarters can often produce the best and the brighte
 
 All of these technologies must be researched before the building becomes available:
 
-- [Field Testing](../tech/tech_society_12319.md) (`tech_society_12319`)
+- [Field Testing](https://www.stnewhorizons.org/ai/tech/tech_society_12319.md) (`tech_society_12319`)
 
 ## Upgrades To
 
-- [Zakdornian Training Centre](building_training_centre_2.md) (`building_training_centre_2`)
+- [Zakdornian Training Centre](https://www.stnewhorizons.org/ai/buildings/building_training_centre_2.md) (`building_training_centre_2`)
 
 ## Upgrade chain (2 levels)
 
-1. [Military Training Centre](building_training_centre_1.md) (`building_training_centre_1`) (this building)
-2. [Zakdornian Training Centre](building_training_centre_2.md) (`building_training_centre_2`)
+1. [Military Training Centre](https://www.stnewhorizons.org/ai/buildings/building_training_centre_1.md) (`building_training_centre_1`) (this building)
+2. [Zakdornian Training Centre](https://www.stnewhorizons.org/ai/buildings/building_training_centre_2.md) (`building_training_centre_2`)
 
 ## Resources
 
@@ -55,14 +55,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Soldier](../jobs/soldier.md) (`soldier`): +100 (triggered planet modifier, only while its condition is met)
+- [Soldier](https://www.stnewhorizons.org/ai/jobs/soldier.md) (`soldier`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -84,4 +84,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

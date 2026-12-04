@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.1407`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1407](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1407)
 
 ## Properties
@@ -95,7 +95,7 @@ The option is only shown if:
         - `add = -15`
         - **The source -> Target:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_operation.1408](STH_operation.1408.md)
+      - Trigger event [STH_operation.1408](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md)
     - **10:**
       - **Modifier:**
         - `add = -20`
@@ -115,12 +115,12 @@ The option is only shown if:
         - `add = -15`
         - **The source -> Target:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_operation.1409](STH_operation.1409.md)
+      - Trigger event [STH_operation.1409](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md)
 
 ### Triggers events
 
-- [Operation Failure](STH_operation.1408.md) (`STH_operation.1408`)
-- [Operation Success](STH_operation.1409.md) (`STH_operation.1409`)
+- [Operation Failure](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md) (`STH_operation.1408`)
+- [Operation Success](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md) (`STH_operation.1409`)
 
 ## Option 2 of 4: Destroy that ship.
 
@@ -163,7 +163,7 @@ The option is only shown if:
           - **The fleet:**
             - **The leader:**
               - Is Hero: **yes**
-      - Trigger event [STH_operation.1408](STH_operation.1408.md)
+      - Trigger event [STH_operation.1408](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md)
     - **10:**
       - **Modifier:**
         - `add = -5`
@@ -177,12 +177,12 @@ The option is only shown if:
         - `add = -15`
         - **The source -> Target:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_operation.1409](STH_operation.1409.md)
+      - Trigger event [STH_operation.1409](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md)
 
 ### Triggers events
 
-- [Operation Failure](STH_operation.1408.md) (`STH_operation.1408`)
-- [Operation Success](STH_operation.1409.md) (`STH_operation.1409`)
+- [Operation Failure](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md) (`STH_operation.1408`)
+- [Operation Success](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md) (`STH_operation.1409`)
 
 ## Option 3 of 4: Destroy that ship.
 
@@ -225,7 +225,7 @@ The option is only shown if:
           - **The fleet:**
             - **The leader:**
               - Is Hero: **yes**
-      - Trigger event [STH_operation.1409](STH_operation.1409.md)
+      - Trigger event [STH_operation.1409](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md)
     - **10:**
       - **Modifier:**
         - `add = -5`
@@ -239,12 +239,12 @@ The option is only shown if:
         - `add = -15`
         - **The source -> Target:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_operation.1408](STH_operation.1408.md)
+      - Trigger event [STH_operation.1408](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md)
 
 ### Triggers events
 
-- [Operation Failure](STH_operation.1408.md) (`STH_operation.1408`)
-- [Operation Success](STH_operation.1409.md) (`STH_operation.1409`)
+- [Operation Failure](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md) (`STH_operation.1408`)
+- [Operation Success](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md) (`STH_operation.1409`)
 
 ## Option 4 of 4: Destroy that ship.
 
@@ -290,7 +290,7 @@ The option is only shown if:
           - **The fleet:**
             - **The leader:**
               - Is Hero: **yes**
-      - Trigger event [STH_operation.1409](STH_operation.1409.md)
+      - Trigger event [STH_operation.1409](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md)
     - **10:**
       - **Modifier:**
         - `add = -5`
@@ -304,32 +304,32 @@ The option is only shown if:
         - `add = -15`
         - **The source -> Target:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_operation.1408](STH_operation.1408.md)
+      - Trigger event [STH_operation.1408](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md)
 
 ### Triggers events
 
-- [Operation Failure](STH_operation.1408.md) (`STH_operation.1408`)
-- [Operation Success](STH_operation.1409.md) (`STH_operation.1409`)
+- [Operation Failure](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md) (`STH_operation.1408`)
+- [Operation Success](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md) (`STH_operation.1409`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Operation Failure](STH_operation.1408.md) (`STH_operation.1408`) - from option 1, option 2, option 3, option 4
-- [Operation Success](STH_operation.1409.md) (`STH_operation.1409`) - from option 1, option 2, option 3, option 4
+- [Operation Failure](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md) (`STH_operation.1408`) - from option 1, option 2, option 3, option 4
+- [Operation Success](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md) (`STH_operation.1409`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Operation Report. Begin Operation](STH_operation.1407.md) (`STH_operation.1407`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [Operation Report. Begin Operation](https://www.stnewhorizons.org/ai/events/STH_operation.1407.md) (`STH_operation.1407`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Operation Report. Begin Operation](STH_operation.1407.md) (`STH_operation.1407`) <- **this event**
-- depth 1: [Operation Failure](STH_operation.1408.md) (`STH_operation.1408`)
-- depth 1: [Operation Success](STH_operation.1409.md) (`STH_operation.1409`)
-- depth 2: [Disaster averted](STH_operation.1412.md) (`STH_operation.1412`)
-- depth 2: [Ship Destroyed!](STH_operation.1411.md) (`STH_operation.1411`)
+- depth 0: [Operation Report. Begin Operation](https://www.stnewhorizons.org/ai/events/STH_operation.1407.md) (`STH_operation.1407`) <- **this event**
+- depth 1: [Operation Failure](https://www.stnewhorizons.org/ai/events/STH_operation.1408.md) (`STH_operation.1408`)
+- depth 1: [Operation Success](https://www.stnewhorizons.org/ai/events/STH_operation.1409.md) (`STH_operation.1409`)
+- depth 2: [Disaster averted](https://www.stnewhorizons.org/ai/events/STH_operation.1412.md) (`STH_operation.1412`)
+- depth 2: [Ship Destroyed!](https://www.stnewhorizons.org/ai/events/STH_operation.1411.md) (`STH_operation.1411`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

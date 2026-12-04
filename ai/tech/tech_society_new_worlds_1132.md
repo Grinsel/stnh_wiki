@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1132`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1132](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1132)
 
 ## Properties
@@ -26,7 +26,7 @@ Dedicating a planet to the pursuits of happiness in numerous forms increases its
 
 All of these must be researched first:
 
-- [Planetary Museum](tech_society_new_worlds_1172.md) (`tech_society_new_worlds_1172`)
+- [Planetary Museum](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1172.md) (`tech_society_new_worlds_1172`)
 
 ## Leads to
 
@@ -53,4 +53,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

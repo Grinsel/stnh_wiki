@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.35`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.35](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.35)
 
 ## Properties
@@ -38,23 +38,23 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [`STH_galactic_war.47`](STH_galactic_war.47.md) - via its own effects (not a specific option)
-- [`STH_galactic_war.48`](STH_galactic_war.48.md) - via its own effects (not a specific option)
-- [`STH_galactic_war.49`](STH_galactic_war.49.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.47`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.47.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.48`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.48.md) - via its own effects (not a specific option)
+- [`STH_galactic_war.49`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.49.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 5.
+Part of a chain of 16 events linked by triggering. Chain start: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`)
-- depth 1: [A declaration of War](STH_galactic_war.27.md) (`STH_galactic_war.27`)
-- depth 2: [Time to set up a demilitarized zone](STH_galactic_war.40.md) (`STH_galactic_war.40`)
-- depth 3: [Proposed DMZ](STH_galactic_war.42.md) (`STH_galactic_war.42`)
-- depth 4: [`STH_galactic_war.47`](STH_galactic_war.47.md)
-- depth 5: [Demilitarised Zone Created](STH_galactic_war.35.md) (`STH_galactic_war.35`) <- **this event**
+- depth 0: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`)
+- depth 1: [A declaration of War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.md) (`STH_galactic_war.27`)
+- depth 2: [Time to set up a demilitarized zone](https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.md) (`STH_galactic_war.40`)
+- depth 3: [Proposed DMZ](https://www.stnewhorizons.org/ai/events/STH_galactic_war.42.md) (`STH_galactic_war.42`)
+- depth 4: [`STH_galactic_war.47`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.47.md)
+- depth 5: [Demilitarised Zone Created](https://www.stnewhorizons.org/ai/events/STH_galactic_war.35.md) (`STH_galactic_war.35`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

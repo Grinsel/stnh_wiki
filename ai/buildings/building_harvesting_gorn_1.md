@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_harvesting_gorn_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_harvesting_gorn_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_harvesting_gorn_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Amenity Building Large prison facilities where the Gorn hold those prisoners dee
 
 All of these technologies must be researched before the building becomes available:
 
-- [Sapient Resource Management](../tech/tech_society_21518.md) (`tech_society_21518`)
+- [Sapient Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_21518.md) (`tech_society_21518`)
 
 ## Resources
 
@@ -43,15 +43,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Live Prey](../jobs/gorn_livestock.md) (`gorn_livestock`): +500 (planet modifier)
-- [Admiral](../jobs/admiral.md) (`admiral`): +100 (planet modifier)
-- [Gorn Infant](../jobs/gorn_infant.md) (`gorn_infant`): +500 (planet modifier)
+- [Live Prey](https://www.stnewhorizons.org/ai/jobs/gorn_livestock.md) (`gorn_livestock`): +500 (planet modifier)
+- [Admiral](https://www.stnewhorizons.org/ai/jobs/admiral.md) (`admiral`): +100 (planet modifier)
+- [Gorn Infant](https://www.stnewhorizons.org/ai/jobs/gorn_infant.md) (`gorn_infant`): +500 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +5, [Food](../resources/food.md) (`food`) +1, [Minerals](../resources/minerals.md) (`minerals`) +5, [Unity](../resources/unity.md) (`unity`) +8
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +5, [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +1, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +5, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +8
 
 ## Modifiers
 
@@ -72,4 +72,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

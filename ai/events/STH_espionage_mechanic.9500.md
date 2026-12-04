@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.9500`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.9500](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.9500)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Target "sth romulan covert pressure source" exists
     - **Then do:**
       - Set country flag *"sth_romulan_covert_pressure_recent"* (3600 days)
-      - Trigger event [STH_espionage_mechanic.9501](STH_espionage_mechanic.9501.md) after 3 days (random delay up to 30 days)
+      - Trigger event [STH_espionage_mechanic.9501](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9501.md) after 3 days (random delay up to 30 days)
 
 ## Triggered by On-Actions
 
@@ -57,16 +57,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Tal Shiar Activity Detected](STH_espionage_mechanic.9501.md) (`STH_espionage_mechanic.9501`) - from the event's own effects (not a specific option)
+- [Tal Shiar Activity Detected](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9501.md) (`STH_espionage_mechanic.9501`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_espionage_mechanic.9500`](STH_espionage_mechanic.9500.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_espionage_mechanic.9500`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9500.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_espionage_mechanic.9500`](STH_espionage_mechanic.9500.md) <- **this event**
-- depth 1: [Tal Shiar Activity Detected](STH_espionage_mechanic.9501.md) (`STH_espionage_mechanic.9501`)
+- depth 0: [`STH_espionage_mechanic.9500`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9500.md) <- **this event**
+- depth 1: [Tal Shiar Activity Detected](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9501.md) (`STH_espionage_mechanic.9501`)
 
 ## Flags set by this event
 
@@ -74,4 +74,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_STATION_REACTOR_2_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](groups/utility.small.component-set-required-station-reactor.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-station-reactor.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_2_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_2_L)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Inertial Electrostatic Confinement](../tech/tech_physics_inertial_54.md) (`tech_physics_inertial_54`)
+- [Inertial Electrostatic Confinement](https://www.stnewhorizons.org/ai/tech/tech_physics_inertial_54.md) (`tech_physics_inertial_54`)
 
 ## Resources
 
@@ -56,9 +56,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Carbon Reaction Fusion Power Core](REQUIRED_STATION_REACTOR_3_L.md) (`REQUIRED_STATION_REACTOR_3_L`)
-- **Upgraded from:** [Type-14 Central Fusion Power Core](REQUIRED_STATION_REACTOR_1_L.md) (`REQUIRED_STATION_REACTOR_1_L`)
-- **Upgrade path from here:** Type-14 Electrostatic Fusion Power Core -> [Type-14 Carbon Reaction Fusion Power Core](REQUIRED_STATION_REACTOR_3_L.md) (`REQUIRED_STATION_REACTOR_3_L`) -> [Type-14 Deuterium Fusion Power Core](REQUIRED_STATION_REACTOR_4_L.md) (`REQUIRED_STATION_REACTOR_4_L`) -> [Type-14 Fusion Array Power Core](REQUIRED_STATION_REACTOR_5_L.md) (`REQUIRED_STATION_REACTOR_5_L`)
+- **Upgrades to:** [Type-14 Carbon Reaction Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_3_L.md) (`REQUIRED_STATION_REACTOR_3_L`)
+- **Upgraded from:** [Type-14 Central Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_1_L.md) (`REQUIRED_STATION_REACTOR_1_L`)
+- **Upgrade path from here:** Type-14 Electrostatic Fusion Power Core -> [Type-14 Carbon Reaction Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_3_L.md) (`REQUIRED_STATION_REACTOR_3_L`) -> [Type-14 Deuterium Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_4_L.md) (`REQUIRED_STATION_REACTOR_4_L`) -> [Type-14 Fusion Array Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_5_L.md) (`REQUIRED_STATION_REACTOR_5_L`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

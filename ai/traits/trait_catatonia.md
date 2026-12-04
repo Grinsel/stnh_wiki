@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_catatonia`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_catatonia](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_catatonia)
 
 ## Description
@@ -26,13 +26,13 @@ This species does not handle the rigours of space travel well, and can enter a c
 
 Cannot be combined with:
 
-- [Greedy](trait_wasteful.md) (`trait_wasteful`)
-- [Conservationist](trait_conservational.md) (`trait_conservational`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Conservationist](https://www.stnewhorizons.org/ai/traits/trait_conservational.md) (`trait_conservational`)
 
 ## Pre-scripted empires with this trait (1)
 
-- [Antedean Shoals](../empires/AntedianShoals.md) (`AntedianShoals`) - species trait
+- [Antedean Shoals](https://www.stnewhorizons.org/ai/empires/AntedianShoals.md) (`AntedianShoals`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

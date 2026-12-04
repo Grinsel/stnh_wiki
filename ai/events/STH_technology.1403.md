@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1403`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1403](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1403)
 
 ## Properties
@@ -102,7 +102,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1403](STH_technology.1403.md) after 180 days
+  - Trigger event [STH_technology.1403](https://www.stnewhorizons.org/ai/events/STH_technology.1403.md) after 180 days
 
 ### AI weight
 
@@ -112,32 +112,32 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Starbird Prototype](STH_technology.1403.md) (`STH_technology.1403`)
+- [Starbird Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1403.md) (`STH_technology.1403`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_technology.4`](STH_technology.4.md) - via its own effects (not a specific option)
-- [Starbird Prototype](STH_technology.1403.md) (`STH_technology.1403`) - via option 5 "Ask again in six months."
+- [`STH_technology.4`](https://www.stnewhorizons.org/ai/events/STH_technology.4.md) - via its own effects (not a specific option)
+- [Starbird Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1403.md) (`STH_technology.1403`) - via option 5 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Starbird Prototype](STH_technology.1403.md) (`STH_technology.1403`) - from option 5
+- [Starbird Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1403.md) (`STH_technology.1403`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_technology.4`](STH_technology.4.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_technology.4`](https://www.stnewhorizons.org/ai/events/STH_technology.4.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.4`](STH_technology.4.md)
-- depth 1: [Interceptor Prototype](STH_technology.1401.md) (`STH_technology.1401`)
-- depth 1: [Warbird Prototype](STH_technology.1402.md) (`STH_technology.1402`)
-- depth 1: [Starbird Prototype](STH_technology.1403.md) (`STH_technology.1403`) <- **this event**
+- depth 0: [`STH_technology.4`](https://www.stnewhorizons.org/ai/events/STH_technology.4.md)
+- depth 1: [Interceptor Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1401.md) (`STH_technology.1401`)
+- depth 1: [Warbird Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1402.md) (`STH_technology.1402`)
+- depth 1: [Starbird Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1403.md) (`STH_technology.1403`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

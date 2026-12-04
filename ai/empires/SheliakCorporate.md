@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `SheliakCorporate`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=SheliakCorporate](https://www.stnewhorizons.org/empires.html?tab=empires&select=SheliakCorporate)
 
 ## Overview
@@ -28,8 +28,8 @@ They are known for their incomprehensible language, and place noted value on pre
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Corporatocracy](../governments/gov_sheliak_corporate.md) (`gov_sheliak_corporate`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Corporatocracy](https://www.stnewhorizons.org/ai/governments/gov_sheliak_corporate.md) (`gov_sheliak_corporate`)
 - **Origin:** The Ensigns of Command (`origin_sheliak`)
 - **Ship Prefix:** SCV
 - **Culture:** `sheliak_01`
@@ -45,8 +45,8 @@ They are known for their incomprehensible language, and place noted value on pre
 
 ## Civics
 
-- [Attention to Detail](../civics/civic_attention_detail.md) (`civic_attention_detail`)
-- [Mining Guilds](../civics/civic_mining_guilds.md) (`civic_mining_guilds`)
+- [Attention to Detail](https://www.stnewhorizons.org/ai/civics/civic_attention_detail.md) (`civic_attention_detail`)
+- [Mining Guilds](https://www.stnewhorizons.org/ai/civics/civic_mining_guilds.md) (`civic_mining_guilds`)
 
 ## Species
 
@@ -69,9 +69,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Silicon Lifeform](../traits/trait_silicon.md) (`trait_silicon`)
-- [Natural Engineers](../traits/trait_natural_engineers.md) (`trait_natural_engineers`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
+- [Silicon Lifeform](https://www.stnewhorizons.org/ai/traits/trait_silicon.md) (`trait_silicon`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Sheldon
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** Director (`PRESCRIPTED_ruler_title_male_SheliakCorporate`)
 
 ## Galaxy maps
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

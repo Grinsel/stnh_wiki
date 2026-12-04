@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_mindwarden_enclave`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_mindwarden_enclave](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_mindwarden_enclave)
 
 ## Properties
@@ -28,4 +28,4 @@ Priority when several government forms qualify (higher wins):
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

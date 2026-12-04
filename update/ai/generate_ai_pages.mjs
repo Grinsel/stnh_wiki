@@ -4,15 +4,17 @@
 // (js/humanize.js, js/i18n.js) as the interactive pages, plus the root files llms.txt,
 // robots.txt and sitemap.xml (repo root; <out>/_root/ with --out). See update/ai/README.md.
 //
-// Usage: node update/ai/generate_ai_pages.mjs [--areas a,b] [--only a,b] [--out <dir>] [--strict]
+// Usage: node update/ai/generate_ai_pages.mjs [--areas a,b] [--only a,b] [--out <dir>] [--strict] [--base-url <url>]
 //   --areas   load ONLY these area modules (others count as not implemented / pending)
 //   --only    render only these areas (others stay as they are on disk; ai/index.md is rebuilt)
 //   --out     write to <dir> (absolute or repo-relative) instead of <repo>/ai/
 //   --strict  also fail when search_index has (module, type) pairs without an area module
+//   --base-url  base of every absolute URL (mirror links, wiki links, root files), e.g.
+//             http://127.0.0.1:8765/ for a local test; default (and committed) is DEFAULT_SITE_URL
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { AI_ROOT, AREAS_DIR, REPO_ROOT, MAX_PAGE_BYTES } from './lib/config.mjs';
+import { AI_ROOT, AREAS_DIR, REPO_ROOT, MAX_PAGE_BYTES, DEFAULT_SITE_URL, SITE_URL, setSiteUrl, mirrorUrl, mirrorBase } from './lib/config.mjs';
 import { createRuntime, readRepoJson } from './lib/runtime.mjs';
 import { Registry, buildAreaIndex, makePage, assembleItemPages, siteUrl } from './lib/site.mjs';
 import { itemKey } from './lib/naming.mjs';
@@ -25,7 +27,7 @@ import * as md from './lib/markdown.mjs';
 const AREA_NAME_RE = /^[a-z][a-z0-9_]*$/;
 
 function parseArgs(argv) {
-    const args = { only: null, areas: null, out: null, strict: false };
+    const args = { only: null, areas: null, out: null, strict: false, baseUrl: null };
     const list = (s) => (s || '').split(',').map(x => x.trim()).filter(Boolean);
     for (let i = 0; i < argv.length; i++) {
         const a = argv[i];
@@ -36,6 +38,8 @@ function parseArgs(argv) {
         else if (a.startsWith('--areas=')) args.areas = list(a.slice(8));
         else if (a === '--out') args.out = argv[++i] || '';
         else if (a.startsWith('--out=')) args.out = a.slice(6);
+        else if (a === '--base-url') args.baseUrl = argv[++i] || '';
+        else if (a.startsWith('--base-url=')) args.baseUrl = a.slice(11);
         else if (a === '--help' || a === '-h') { args.help = true; }
         else throw new Error(`unknown argument: ${a}`);
     }
@@ -115,14 +119,15 @@ function rootIndex(modules, itemsByArea, version) {
     if (ver.length) lines.push(`Data version: ${ver.join(', ')}.`, '');
     lines.push('## How to navigate', '');
     lines.push('- Pick an area below and open its index page. Large indexes are split into group pages (for example by category); every group page links back up.');
-    lines.push('- Every entry (technology, building, event, ...) has its own page with its name, in-game ID, type, all properties, requirements, effects and what it unlocks. Links between pages are relative Markdown links.');
-    lines.push('- Entry pages are named after the in-game ID: `ai/<area>/<id>.md`. Characters other than A-Z, a-z, 0-9, ".", "_" and "-" are replaced by "_"; IDs that would clash get a suffix "~" plus 8 hex characters. If you know an ID you can open the page directly.');
+    lines.push('- Every entry (technology, building, event, ...) has its own page with its name, in-game ID, type, all properties, requirements, effects and what it unlocks.');
+    lines.push(`- Every link between mirror pages is a full absolute URL (for example ${mirrorUrl('ships/index.md')}), so each one can be opened exactly as written.`);
+    lines.push(`- Entry pages are named after the in-game ID: ${code(`${mirrorBase()}<area>/<id>.md`)}. Characters other than A-Z, a-z, 0-9, ".", "_" and "-" are replaced by "_"; IDs that would clash get a suffix "~" plus 8 hex characters. If you know an ID you can open the page directly.`);
     lines.push('- Each entry page also links to the interactive wiki page for humans.');
     lines.push('- No page is larger than 50 KB. A very long entry is split into numbered parts that link to each other.', '');
     lines.push('## Areas', '');
     for (const mod of modules) {
         const n = itemsByArea.get(mod.area).length;
-        let l = `- [${escapeMd(mod.title)}](${mod.area}/index.md) - ${formatInt(n)} entries`;
+        let l = `- [${escapeMd(mod.title)}](${mirrorUrl(`${mod.area}/index.md`)}) - ${formatInt(n)} entries`;
         if (mod.description) l += ` - ${escapeMd(mod.description)}`;
         lines.push(l);
     }
@@ -170,8 +175,12 @@ async function main() {
     const t0 = process.hrtime.bigint();
     const args = parseArgs(process.argv.slice(2));
     if (args.help) {
-        console.log('Usage: node update/ai/generate_ai_pages.mjs [--areas a,b] [--only a,b] [--out <dir>] [--strict]');
+        console.log('Usage: node update/ai/generate_ai_pages.mjs [--areas a,b] [--only a,b] [--out <dir>] [--strict] [--base-url <url>]');
         return 0;
+    }
+    if (args.baseUrl !== null) setSiteUrl(args.baseUrl);
+    if (SITE_URL !== DEFAULT_SITE_URL) {
+        console.log(`note: --base-url ${SITE_URL} (not the production URL ${DEFAULT_SITE_URL}); for local testing only, do not commit this output${args.out === null ? ' (ai/ and the root files in the repo root are overwritten)' : ''}`);
     }
     const aiRoot = resolveOutDir(args.out);
     // llms.txt, robots.txt, sitemap.xml: repo root, or <out>/_root/ for --out runs.

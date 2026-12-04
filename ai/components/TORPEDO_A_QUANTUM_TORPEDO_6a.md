@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_QUANTUM_TORPEDO_6a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_QUANTUM_TORPEDO_6a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_QUANTUM_TORPEDO_6a)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Armor Piercing Quantum Torpedo II: 120 Isotons
 
 Technologies required to use this component:
 
-- [Intersecting Geometries Quantum Torpedo](../tech/tech_engineering_intersecting_676.md) (`tech_engineering_intersecting_676`)
+- [Intersecting Geometries Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_intersecting_676.md) (`tech_engineering_intersecting_676`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Miniaturised Armor Piercing Quantum Torpedo](TORPEDO_A_QUANTUM_TORPEDO_5a.md) (`TORPEDO_A_QUANTUM_TORPEDO_5a`)
+- **Upgraded from:** [Miniaturised Armor Piercing Quantum Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_QUANTUM_TORPEDO_5a.md) (`TORPEDO_A_QUANTUM_TORPEDO_5a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

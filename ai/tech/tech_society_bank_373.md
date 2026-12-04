@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_bank_373`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_bank_373](https://www.stnewhorizons.org/tech.html?focus=tech_society_bank_373)
 
 ## Properties
@@ -47,9 +47,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Bank of Bolias Branch](../buildings/building_bolias_bank_2.md) (`building_bolias_bank_2`)
-- [Bank of Bolias Headquarters](../buildings/building_bolias_bank_HQ_1.md) (`building_bolias_bank_HQ_1`)
+- [Bank of Bolias Branch](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_2.md) (`building_bolias_bank_2`)
+- [Bank of Bolias Headquarters](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_HQ_1.md) (`building_bolias_bank_HQ_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_NEUTRAL_POLARON_4`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_NEUTRAL_POLARON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_NEUTRAL_POLARON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Neutral Particle Beam IV: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [High-Dimension Particle Weapon Matrix](../tech/tech_physics_particles_828.md) (`tech_physics_particles_828`)
+- [High-Dimension Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_828.md) (`tech_physics_particles_828`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Neutral Particle Beam V](SMALL_NEUTRAL_POLARON_5.md) (`SMALL_NEUTRAL_POLARON_5`)
-- **Upgraded from:** [Light Neutral Particle Beam III](SMALL_NEUTRAL_POLARON_3.md) (`SMALL_NEUTRAL_POLARON_3`)
+- **Upgrades to:** [Light Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/SMALL_NEUTRAL_POLARON_5.md) (`SMALL_NEUTRAL_POLARON_5`)
+- **Upgraded from:** [Light Neutral Particle Beam III](https://www.stnewhorizons.org/ai/components/SMALL_NEUTRAL_POLARON_3.md) (`SMALL_NEUTRAL_POLARON_3`)
 
 ## Same component set (2)
 
 Other components in set `NEUTRAL_POLARON_4`:
 
-- [Heavy Neutral Particle Beam IV](LARGE_NEUTRAL_POLARON_4.md) (`LARGE_NEUTRAL_POLARON_4`) - Large
-- [Medium Neutral Particle Beam IV](MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`) - Medium
+- [Heavy Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_4.md) (`LARGE_NEUTRAL_POLARON_4`) - Large
+- [Medium Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

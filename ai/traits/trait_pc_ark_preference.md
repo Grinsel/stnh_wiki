@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_pc_ark_preference`
-- **Listed in:** [Traits > Species traits > Species traits habitability](index.md)
+- **Listed in:** [Traits > Species traits > Species traits habitability](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-habitability.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_pc_ark_preference](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_pc_ark_preference)
 
 ## Description
@@ -33,10 +33,10 @@ Climate preference is determined at the genetic level, by eons of evolution or s
 
 Cannot be combined with:
 
-- [Resilient](trait_resilient.md) (`trait_resilient`)
-- [Genetic Memory](trait_genetic_memory.md) (`trait_genetic_memory`)
-- [Sedentary](trait_sedentary.md) (`trait_sedentary`)
+- [Resilient](https://www.stnewhorizons.org/ai/traits/trait_resilient.md) (`trait_resilient`)
+- [Genetic Memory](https://www.stnewhorizons.org/ai/traits/trait_genetic_memory.md) (`trait_genetic_memory`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

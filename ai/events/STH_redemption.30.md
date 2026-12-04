@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.30`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.30](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.30)
 
 ## Properties
@@ -71,18 +71,18 @@ Button text key: `STH_redemption.30.c`
       - **Modifier:**
         - `factor = 5`
         - Global flag *"STH_canon_mode_on"* is set
-      - Trigger event [STH_redemption.31](STH_redemption.31.md) after 2 days
+      - Trigger event [STH_redemption.31](https://www.stnewhorizons.org/ai/events/STH_redemption.31.md) after 2 days
     - **30:**
       - **Modifier:**
         - `factor = 5`
         - **For any owned leader where:**
           - Has Total Skill: at most 3
-      - Trigger event [STH_redemption.32](STH_redemption.32.md) after 2 days
+      - Trigger event [STH_redemption.32](https://www.stnewhorizons.org/ai/events/STH_redemption.32.md) after 2 days
 
 ### Triggers events
 
-- [Worf Emerges Victorious](STH_redemption.31.md) (`STH_redemption.31`)
-- [Duras Emerges Victorious](STH_redemption.32.md) (`STH_redemption.32`)
+- [Worf Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.31.md) (`STH_redemption.31`)
+- [Duras Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.32.md) (`STH_redemption.32`)
 
 ## Option 4 of 4: Stand Down.
 
@@ -90,36 +90,36 @@ Button text key: `STH_redemption.30.d`
 
 ### Effects
 
-- Trigger event [STH_redemption.37](STH_redemption.37.md) after 2 days
+- Trigger event [STH_redemption.37](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) after 2 days
 
 ### Triggers events
 
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Duras finds K'Ehleyr alone](STH_redemption.29.md) (`STH_redemption.29`) - via option 1 "Ambassador K'Ehleyr has been murdered.", option 2 "Ambassador K'Ehleyr dies in the arms of Worf.", option 3 "Ambassador K'Ehleyr lies critically wounded.", option 4 "Ambassador K'Ehleyr lies unconscious."
+- [Duras finds K'Ehleyr alone](https://www.stnewhorizons.org/ai/events/STH_redemption.29.md) (`STH_redemption.29`) - via option 1 "Ambassador K'Ehleyr has been murdered.", option 2 "Ambassador K'Ehleyr dies in the arms of Worf.", option 3 "Ambassador K'Ehleyr lies critically wounded.", option 4 "Ambassador K'Ehleyr lies unconscious."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Worf Emerges Victorious](STH_redemption.31.md) (`STH_redemption.31`) - from option 3
-- [Duras Emerges Victorious](STH_redemption.32.md) (`STH_redemption.32`) - from option 3
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`) - from option 4
+- [Worf Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.31.md) (`STH_redemption.31`) - from option 3
+- [Duras Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.32.md) (`STH_redemption.32`) - from option 3
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 2.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

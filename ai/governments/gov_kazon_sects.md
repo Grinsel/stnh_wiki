@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_kazon_sects`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_kazon_sects](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_kazon_sects)
 
 ## Properties
@@ -35,19 +35,19 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Bandits](../civics/civic_bandits.md) (`civic_bandits`) - in: requirements
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`) - in: requirements
+- [Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits.md) (`civic_bandits`) - in: requirements
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`) - in: requirements
 
 ### Authorities (1)
 
-- [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
+- [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Kazon Sects](../empires/KazonSects.md) (`KazonSects`) - as government
+- [Kazon Sects](https://www.stnewhorizons.org/ai/empires/KazonSects.md) (`KazonSects`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

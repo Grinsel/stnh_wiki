@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `cstorms.910`
-- **Listed in:** [Events > cstorms](groups/cstorms.md)
+- **Listed in:** [Events > cstorms](https://www.stnewhorizons.org/ai/events/groups/cstorms.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=cstorms&selectedEvent=cstorms.910](https://www.stnewhorizons.org/events.html?namespace=cstorms&selectedEvent=cstorms.910)
 
 ## Properties
@@ -23,4 +23,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

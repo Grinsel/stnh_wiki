@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `sth_starbase_doctrine_legacy_policy_flags`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=sth_starbase_doctrine_legacy_policy_flags](https://www.stnewhorizons.org/governments.html?tab=policies&select=sth_starbase_doctrine_legacy_policy_flags)
 
 ## Properties
@@ -40,4 +40,4 @@ No modifiers listed.
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

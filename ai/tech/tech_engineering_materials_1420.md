@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1420`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1420](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1420)
 
 ## Properties
@@ -26,13 +26,13 @@ Trellium is a mineral used as hull plating, which is particularly effective agai
 
 All of these must be researched first:
 
-- [Industrial Mining](tech_basic_industry.md) (`tech_basic_industry`)
+- [Industrial Mining](https://www.stnewhorizons.org/ai/tech/tech_basic_industry.md) (`tech_basic_industry`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Trellium Plating](tech_engineering_22657.md) (`tech_engineering_22657`)
+- [Trellium Plating](https://www.stnewhorizons.org/ai/tech/tech_engineering_22657.md) (`tech_engineering_22657`)
 
 ## Effects
 
@@ -53,13 +53,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Trellium Mine](../buildings/building_trellium_mine_1.md) (`building_trellium_mine_1`)
-- [Trellium-D Processing Site](../buildings/holding_trellium_mining_facility.md) (`holding_trellium_mining_facility`)
+- [Trellium Mine](https://www.stnewhorizons.org/ai/buildings/building_trellium_mine_1.md) (`building_trellium_mine_1`)
+- [Trellium-D Processing Site](https://www.stnewhorizons.org/ai/buildings/holding_trellium_mining_facility.md) (`holding_trellium_mining_facility`)
 
 ### Resources (1)
 
-- [Trellium-D](../resources/sr_trellium.md) (`sr_trellium`)
+- [Trellium-D](https://www.stnewhorizons.org/ai/resources/sr_trellium.md) (`sr_trellium`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

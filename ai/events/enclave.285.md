@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.285`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.285](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.285)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:mercenary_enclave_system`
-- **Based on event:** [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) (inherits its definition)
+- **Based on event:** [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) (inherits its definition)
 - **Picture:** `mercenary_enclave_room` ([image](https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -77,14 +77,14 @@ The option is only shown if:
       - Who: Root
       - `amount = -15`
     - Set country flag *"fleet_commandeered"*
-    - Trigger event [enclave.289](enclave.289.md) after 90 days
+    - Trigger event [enclave.289](https://www.stnewhorizons.org/ai/events/enclave.289.md) after 90 days
   - **Target "current mercenary client":**
-    - Trigger event [enclave.294](enclave.294.md)
+    - Trigger event [enclave.294](https://www.stnewhorizons.org/ai/events/enclave.294.md)
 
 ### Triggers events
 
-- [`enclave.289`](enclave.289.md)
-- [Termination Notice](enclave.294.md) (`enclave.294`)
+- [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md)
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.294.md) (`enclave.294`)
 
 ### Flags set
 
@@ -125,14 +125,14 @@ The option is only shown if:
       - Who: Root
       - `amount = -15`
     - Set country flag *"fleet_commandeered"*
-    - Trigger event [enclave.289](enclave.289.md) after 180 days
+    - Trigger event [enclave.289](https://www.stnewhorizons.org/ai/events/enclave.289.md) after 180 days
   - **Target "current mercenary client":**
-    - Trigger event [enclave.295](enclave.295.md)
+    - Trigger event [enclave.295](https://www.stnewhorizons.org/ai/events/enclave.295.md)
 
 ### Triggers events
 
-- [`enclave.289`](enclave.289.md)
-- [Termination Notice](enclave.295.md) (`enclave.295`)
+- [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md)
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.295.md) (`enclave.295`)
 
 ### Flags set
 
@@ -173,14 +173,14 @@ The option is only shown if:
       - Who: Root
       - `amount = -15`
     - Set country flag *"fleet_commandeered"*
-    - Trigger event [enclave.289](enclave.289.md) after 180 days
+    - Trigger event [enclave.289](https://www.stnewhorizons.org/ai/events/enclave.289.md) after 180 days
   - **Target "current mercenary client":**
-    - Trigger event [enclave.296](enclave.296.md)
+    - Trigger event [enclave.296](https://www.stnewhorizons.org/ai/events/enclave.296.md)
 
 ### Triggers events
 
-- [`enclave.289`](enclave.289.md)
-- [Termination Notice](enclave.296.md) (`enclave.296`)
+- [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md)
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.296.md) (`enclave.296`)
 
 ### Flags set
 
@@ -221,14 +221,14 @@ The option is only shown if:
       - Who: Root
       - `amount = -15`
     - Set country flag *"fleet_commandeered"*
-    - Trigger event [enclave.289](enclave.289.md) after 180 days
+    - Trigger event [enclave.289](https://www.stnewhorizons.org/ai/events/enclave.289.md) after 180 days
   - **Target "current mercenary client":**
-    - Trigger event [enclave.297](enclave.297.md)
+    - Trigger event [enclave.297](https://www.stnewhorizons.org/ai/events/enclave.297.md)
 
 ### Triggers events
 
-- [`enclave.289`](enclave.289.md)
-- [Termination Notice](enclave.297.md) (`enclave.297`)
+- [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md)
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.297.md) (`enclave.297`)
 
 ### Flags set
 
@@ -269,14 +269,14 @@ The option is only shown if:
       - Who: Root
       - `amount = -15`
     - Set country flag *"fleet_commandeered"*
-    - Trigger event [enclave.289](enclave.289.md) after 180 days
+    - Trigger event [enclave.289](https://www.stnewhorizons.org/ai/events/enclave.289.md) after 180 days
   - **Target "current mercenary client":**
-    - Trigger event [enclave.298](enclave.298.md)
+    - Trigger event [enclave.298](https://www.stnewhorizons.org/ai/events/enclave.298.md)
 
 ### Triggers events
 
-- [`enclave.289`](enclave.289.md)
-- [Termination Notice](enclave.298.md) (`enclave.298`)
+- [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md)
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.298.md) (`enclave.298`)
 
 ### Flags set
 
@@ -316,14 +316,14 @@ The option is only shown if:
       - Who: Root
       - `amount = -15`
     - Set country flag *"fleet_commandeered"*
-    - Trigger event [enclave.289](enclave.289.md) after 180 days
+    - Trigger event [enclave.289](https://www.stnewhorizons.org/ai/events/enclave.289.md) after 180 days
   - **Target "current mercenary client":**
-    - Trigger event [enclave.299](enclave.299.md)
+    - Trigger event [enclave.299](https://www.stnewhorizons.org/ai/events/enclave.299.md)
 
 ### Triggers events
 
-- [`enclave.289`](enclave.289.md)
-- [Termination Notice](enclave.299.md) (`enclave.299`)
+- [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md)
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.299.md) (`enclave.299`)
 
 ### Flags set
 
@@ -336,11 +336,11 @@ Button text key: `enclave.215.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.205](enclave.205.md)
+  - Trigger event [enclave.205](https://www.stnewhorizons.org/ai/events/enclave.205.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
 
 ## Option 8 of 8: Goodbye.
 
@@ -357,32 +357,32 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.280.md) (`enclave.280`) - via option 2 "We want you to recall your fleet."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.280.md) (`enclave.280`) - via option 2 "We want you to recall your fleet."
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) - from option 7
-- [`enclave.289`](enclave.289.md) - from option 1, option 2, option 3, option 4, option 5, option 6
-- [Termination Notice](enclave.294.md) (`enclave.294`) - from option 1
-- [Termination Notice](enclave.295.md) (`enclave.295`) - from option 2
-- [Termination Notice](enclave.296.md) (`enclave.296`) - from option 3
-- [Termination Notice](enclave.297.md) (`enclave.297`) - from option 4
-- [Termination Notice](enclave.298.md) (`enclave.298`) - from option 5
-- [Termination Notice](enclave.299.md) (`enclave.299`) - from option 6
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) - from option 7
+- [`enclave.289`](https://www.stnewhorizons.org/ai/events/enclave.289.md) - from option 1, option 2, option 3, option 4, option 5, option 6
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.294.md) (`enclave.294`) - from option 1
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.295.md) (`enclave.295`) - from option 2
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.296.md) (`enclave.296`) - from option 3
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.297.md) (`enclave.297`) - from option 4
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.298.md) (`enclave.298`) - from option 5
+- [Termination Notice](https://www.stnewhorizons.org/ai/events/enclave.299.md) (`enclave.299`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 4.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`)
-- depth 2: [`enclave.21`](enclave.21.md)
-- depth 3: [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.285.md) (`enclave.285`) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`)
+- depth 2: [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
+- depth 3: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.285.md) (`enclave.285`) <- **this event**
 
 ## Flags set by this event
 
@@ -390,4 +390,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

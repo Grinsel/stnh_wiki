@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_UNDINE_TORPEDO_5`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_UNDINE_TORPEDO_5](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_UNDINE_TORPEDO_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Multi-Phased Bio Torpedo: 26 Isotons
 
 Technologies required to use this component:
 
-- [Multi-Phased Bio Torpedo](../tech/tech_undine_torpedo_5.md) (`tech_undine_torpedo_5`)
+- [Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_5.md) (`tech_undine_torpedo_5`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Enriched Chroniton Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_6.md) (`TORPEDO_B_UNDINE_TORPEDO_6`)
-- **Upgraded from:** [Light InterPhased Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_4.md) (`TORPEDO_B_UNDINE_TORPEDO_4`)
+- **Upgrades to:** [Light Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_6.md) (`TORPEDO_B_UNDINE_TORPEDO_6`)
+- **Upgraded from:** [Light InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_4.md) (`TORPEDO_B_UNDINE_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

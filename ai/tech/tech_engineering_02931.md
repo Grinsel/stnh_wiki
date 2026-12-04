@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_02931`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02931](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02931)
 
 ## Properties
@@ -26,13 +26,13 @@ The simple, but effective, conical design of the Cone is ideal for a rapid scout
 
 All of these must be researched first:
 
-- [The Versatility of the Probe](tech_engineering_02891.md) (`tech_engineering_02891`)
+- [The Versatility of the Probe](https://www.stnewhorizons.org/ai/tech/tech_engineering_02891.md) (`tech_engineering_02891`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Geometry of the Pyramid](tech_engineering_02892.md) (`tech_engineering_02892`)
+- [The Geometry of the Pyramid](https://www.stnewhorizons.org/ai/tech/tech_engineering_02892.md) (`tech_engineering_02892`)
 
 ## Effects
 
@@ -64,8 +64,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Cone](../ships/borg_scout.md) (`borg_scout`)
+- [Cone](https://www.stnewhorizons.org/ai/ships/borg_scout.md) (`borg_scout`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

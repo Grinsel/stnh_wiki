@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11096`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11096](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11096)
 
 ## Properties
@@ -26,13 +26,13 @@ Calculations have improved to allow us to decipher the information from sensors 
 
 All of these must be researched first:
 
-- [Gravitic Sensors](tech_sensors_2.md) (`tech_sensors_2`)
+- [Gravitic Sensors](https://www.stnewhorizons.org/ai/tech/tech_sensors_2.md) (`tech_sensors_2`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tachyon Detection Grid](tech_sensors_3.md) (`tech_sensors_3`)
+- [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/tech/tech_sensors_3.md) (`tech_sensors_3`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

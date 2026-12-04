@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5020`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5020](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5020)
 
 ## Properties
@@ -156,4 +156,4 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

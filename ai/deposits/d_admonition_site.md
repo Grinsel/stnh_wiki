@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_admonition_site`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 1 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_admonition_site](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_admonition_site)
 
 ## Info
@@ -22,7 +22,7 @@ A site known only to those who swear loyalty to the mysterious Zhat Vash, its me
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +25% Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
+  - +25% Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -39,4 +39,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

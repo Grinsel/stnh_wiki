@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_borg_tribble`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_borg_tribble](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_borg_tribble)
 
 ## Description
@@ -53,4 +53,4 @@ Description: Not every assimilated creature brings the Collective closer to perf
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_BORG_TORPEDO_4`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_BORG_TORPEDO_4](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_BORG_TORPEDO_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Interspatial Charge IV: 360 Isotons
 
 Technologies required to use this component:
 
-- [Hyper-Interspatial Guided Charge](../tech/tech_physics_particles_706.md) (`tech_physics_particles_706`)
+- [Hyper-Interspatial Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_706.md) (`tech_physics_particles_706`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Interspatial Charge V](TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`)
-- **Upgraded from:** [Light Magnetometric Charge III](TORPEDO_B_BORG_TORPEDO_3.md) (`TORPEDO_B_BORG_TORPEDO_3`)
-- **Upgrade path from here:** Light Interspatial Charge IV -> [Light Interspatial Charge V](TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`) -> [Light Interspatial Charge VI](TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`) -> [Light Interspatial Charge VII](TORPEDO_B_BORG_TORPEDO_7.md) (`TORPEDO_B_BORG_TORPEDO_7`)
+- **Upgrades to:** [Light Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`)
+- **Upgraded from:** [Light Magnetometric Charge III](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_3.md) (`TORPEDO_B_BORG_TORPEDO_3`)
+- **Upgrade path from here:** Light Interspatial Charge IV -> [Light Interspatial Charge V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_5.md) (`TORPEDO_B_BORG_TORPEDO_5`) -> [Light Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`) -> [Light Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_7.md) (`TORPEDO_B_BORG_TORPEDO_7`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21968`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21968](https://www.stnewhorizons.org/tech.html?focus=tech_society_21968)
 
 ## Properties
@@ -26,7 +26,7 @@ Spiritual and religious behaviour requires adjustments once an empire spans mult
 
 All of these must be researched first:
 
-- [Planetary Consecration](tech_society_12675.md) (`tech_society_12675`)
+- [Planetary Consecration](https://www.stnewhorizons.org/ai/tech/tech_society_12675.md) (`tech_society_12675`)
 
 ## Leads to
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

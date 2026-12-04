@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_exd`
-- **Listed in:** [Traits > Species traits > Astral planes traits](index.md)
+- **Listed in:** [Traits > Species traits > Astral planes traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.astral-planes-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_exd](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_exd)
 
 ## Description
@@ -31,4 +31,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

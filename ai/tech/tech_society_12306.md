@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12306`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12306](https://www.stnewhorizons.org/tech.html?focus=tech_society_12306)
 
 ## Properties
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Ferengi Bar](../buildings/building_ferengi_bar.md) (`building_ferengi_bar`)
-- [Holo Suite Megacomplex](../buildings/building_ferengi_holosuite.md) (`building_ferengi_holosuite`)
-- [Private Mining Consortium](../buildings/building_private_mining_consortium.md) (`building_private_mining_consortium`)
+- [Ferengi Bar](https://www.stnewhorizons.org/ai/buildings/building_ferengi_bar.md) (`building_ferengi_bar`)
+- [Holo Suite Megacomplex](https://www.stnewhorizons.org/ai/buildings/building_ferengi_holosuite.md) (`building_ferengi_holosuite`)
+- [Private Mining Consortium](https://www.stnewhorizons.org/ai/buildings/building_private_mining_consortium.md) (`building_private_mining_consortium`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

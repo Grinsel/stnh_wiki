@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.18`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.18](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.18)
 
 ## Properties
@@ -69,11 +69,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_gomtuu.21](STH_gomtuu.21.md) after 3 days
+- Trigger event [STH_gomtuu.21](https://www.stnewhorizons.org/ai/events/STH_gomtuu.21.md) after 3 days
 
 ### Triggers events
 
-- [\[gomtuu_leader.GetName\] & Gomtuu depart together](STH_gomtuu.21.md) (`STH_gomtuu.21`)
+- [\[gomtuu_leader.GetName\] & Gomtuu depart together](https://www.stnewhorizons.org/ai/events/STH_gomtuu.21.md) (`STH_gomtuu.21`)
 
 ## Option 4 of 4: We insist they stay with us.
 
@@ -94,41 +94,41 @@ The option is only shown if:
 
 - **Randomly choose one of:**
   - **50:**
-    - Trigger event [STH_gomtuu.22](STH_gomtuu.22.md) after 2 days
+    - Trigger event [STH_gomtuu.22](https://www.stnewhorizons.org/ai/events/STH_gomtuu.22.md) after 2 days
   - **50:**
-    - Trigger event [STH_gomtuu.23](STH_gomtuu.23.md) after 2 days
+    - Trigger event [STH_gomtuu.23](https://www.stnewhorizons.org/ai/events/STH_gomtuu.23.md) after 2 days
 
 ### Triggers events
 
-- [Gomtuu departs alone](STH_gomtuu.22.md) (`STH_gomtuu.22`)
-- [Gomtuu departs alone](STH_gomtuu.23.md) (`STH_gomtuu.23`)
+- [Gomtuu departs alone](https://www.stnewhorizons.org/ai/events/STH_gomtuu.22.md) (`STH_gomtuu.22`)
+- [Gomtuu departs alone](https://www.stnewhorizons.org/ai/events/STH_gomtuu.23.md) (`STH_gomtuu.23`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Pirates defeated](STH_gomtuu.17.md) (`STH_gomtuu.17`) - via option 1 "The pirates have been destroyed.", option 2 "What will happen next?"
+- [Pirates defeated](https://www.stnewhorizons.org/ai/events/STH_gomtuu.17.md) (`STH_gomtuu.17`) - via option 1 "The pirates have been destroyed.", option 2 "What will happen next?"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[gomtuu_leader.GetName\] & Gomtuu depart together](STH_gomtuu.21.md) (`STH_gomtuu.21`) - from option 3
-- [Gomtuu departs alone](STH_gomtuu.22.md) (`STH_gomtuu.22`) - from option 4
-- [Gomtuu departs alone](STH_gomtuu.23.md) (`STH_gomtuu.23`) - from option 4
+- [\[gomtuu_leader.GetName\] & Gomtuu depart together](https://www.stnewhorizons.org/ai/events/STH_gomtuu.21.md) (`STH_gomtuu.21`) - from option 3
+- [Gomtuu departs alone](https://www.stnewhorizons.org/ai/events/STH_gomtuu.22.md) (`STH_gomtuu.22`) - from option 4
+- [Gomtuu departs alone](https://www.stnewhorizons.org/ai/events/STH_gomtuu.23.md) (`STH_gomtuu.23`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](STH_gomtuu.7.md); this event is at depth 4.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_gomtuu.7`](STH_gomtuu.7.md)
-- depth 1: [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`)
-- depth 2: [Gomtuu seeks revenge](STH_gomtuu.19.md) (`STH_gomtuu.19`)
-- depth 3: [Pirates defeated](STH_gomtuu.17.md) (`STH_gomtuu.17`)
-- depth 4: [Gomtuu reaches out once more](STH_gomtuu.18.md) (`STH_gomtuu.18`) <- **this event**
+- depth 0: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md)
+- depth 1: [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`)
+- depth 2: [Gomtuu seeks revenge](https://www.stnewhorizons.org/ai/events/STH_gomtuu.19.md) (`STH_gomtuu.19`)
+- depth 3: [Pirates defeated](https://www.stnewhorizons.org/ai/events/STH_gomtuu.17.md) (`STH_gomtuu.17`)
+- depth 4: [Gomtuu reaches out once more](https://www.stnewhorizons.org/ai/events/STH_gomtuu.18.md) (`STH_gomtuu.18`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_STANDARD_1_MEDIUM`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_STANDARD_1_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_STANDARD_1_MEDIUM)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Transorbital Fighter Craft](../tech/tech_strike_craft_1.md) (`tech_strike_craft_1`)
+- [Transorbital Fighter Craft](https://www.stnewhorizons.org/ai/tech/tech_strike_craft_1.md) (`tech_strike_craft_1`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Deep-Space Fighters Wing](HANGAR_STANDARD_2_MEDIUM.md) (`HANGAR_STANDARD_2_MEDIUM`)
-- **Upgrade path from here:** Transorbital Fighters Wing -> [Deep-Space Fighters Wing](HANGAR_STANDARD_2_MEDIUM.md) (`HANGAR_STANDARD_2_MEDIUM`) -> [Space Superiority Fighters Wing](HANGAR_STANDARD_3_MEDIUM.md) (`HANGAR_STANDARD_3_MEDIUM`) -> [Elite Fighters Wing](HANGAR_STANDARD_4_MEDIUM.md) (`HANGAR_STANDARD_4_MEDIUM`)
+- **Upgrades to:** [Deep-Space Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_2_MEDIUM.md) (`HANGAR_STANDARD_2_MEDIUM`)
+- **Upgrade path from here:** Transorbital Fighters Wing -> [Deep-Space Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_2_MEDIUM.md) (`HANGAR_STANDARD_2_MEDIUM`) -> [Space Superiority Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_3_MEDIUM.md) (`HANGAR_STANDARD_3_MEDIUM`) -> [Elite Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_4_MEDIUM.md) (`HANGAR_STANDARD_4_MEDIUM`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

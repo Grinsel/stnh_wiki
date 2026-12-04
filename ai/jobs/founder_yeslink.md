@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `founder_yeslink`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=founder_yeslink](https://www.stnewhorizons.org/economy.html?tab=jobs&select=founder_yeslink)
 
 ## Info
@@ -28,9 +28,9 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3.5
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3.5
 - **Modifies resources (1):**
-  - +1% Output of [Unity](../resources/unity.md) (`unity`) (`country_unity_produces_mult`, country modifier)
+  - +1% Output of [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) (`country_unity_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -91,8 +91,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_founder_yes
 
 ### Districts (1)
 
-- [The Great Link](../districts/district_great_link.md) (`district_great_link`): +200 (planet modifier)
+- [The Great Link](https://www.stnewhorizons.org/ai/districts/district_great_link.md) (`district_great_link`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

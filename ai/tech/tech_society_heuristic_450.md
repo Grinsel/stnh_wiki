@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_heuristic_450`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_heuristic_450](https://www.stnewhorizons.org/tech.html?focus=tech_society_heuristic_450)
 
 ## Properties
@@ -26,16 +26,16 @@ Heuristics is a technique that employs a practical method utilising self-learnin
 
 All of these must be researched first:
 
-- [Genome Mapping](tech_society_genome_447.md) (`tech_society_genome_447`)
+- [Genome Mapping](https://www.stnewhorizons.org/ai/tech/tech_society_genome_447.md) (`tech_society_genome_447`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Genetic Engineering](tech_gene_tailoring.md) (`tech_gene_tailoring`)
-- [Memory Engram Interface](tech_society_biology_1061.md) (`tech_society_biology_1061`)
-- [Perfected Cloning](tech_society_mass_471.md) (`tech_society_mass_471`)
-- [Xeno Compatibility](tech_society_12538.md) (`tech_society_12538`)
+- [Genetic Engineering](https://www.stnewhorizons.org/ai/tech/tech_gene_tailoring.md) (`tech_gene_tailoring`)
+- [Memory Engram Interface](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1061.md) (`tech_society_biology_1061`)
+- [Perfected Cloning](https://www.stnewhorizons.org/ai/tech/tech_society_mass_471.md) (`tech_society_mass_471`)
+- [Xeno Compatibility](https://www.stnewhorizons.org/ai/tech/tech_society_12538.md) (`tech_society_12538`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `crystal_mining_drone`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=crystal_mining_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=crystal_mining_drone)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`) +10
+- **Produces:** [Dilithium](https://www.stnewhorizons.org/ai/resources/sr_dilithium.md) (`sr_dilithium`) +10
 
 ## Possible (pre-triggers)
 
@@ -64,8 +64,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_crystal_min
 
 ### Buildings (1)
 
-- [Dilithium Mine](../buildings/building_dilithium_mine_1.md) (`building_dilithium_mine_1`): +100 (triggered planet modifier, only while its condition is met)
+- [Dilithium Mine](https://www.stnewhorizons.org/ai/buildings/building_dilithium_mine_1.md) (`building_dilithium_mine_1`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

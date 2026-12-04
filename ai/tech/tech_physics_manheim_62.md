@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_manheim_62`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_manheim_62](https://www.stnewhorizons.org/tech.html?focus=tech_physics_manheim_62)
 
 ## Properties
@@ -26,19 +26,19 @@ Named after Dr. Paul Manheim and related to the Manheim Effect, noted during a f
 
 All of these must be researched first:
 
-- [Early Temporal Mechanics](tech_physics_temporal_64.md) (`tech_physics_temporal_64`)
-- [Advanced Gravity Manipulations](tech_physics_advanced_124.md) (`tech_physics_advanced_124`)
+- [Early Temporal Mechanics](https://www.stnewhorizons.org/ai/tech/tech_physics_temporal_64.md) (`tech_physics_temporal_64`)
+- [Advanced Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_124.md) (`tech_physics_advanced_124`)
 
 ## Leads to (6)
 
 Technologies that list this one as a prerequisite:
 
-- [Chroniton Reactor](tech_physics_field_manipulation_134.md) (`tech_physics_field_manipulation_134`)
-- [Subatomic Temporal Disruptor](tech_physics_subatomic_145.md) (`tech_physics_subatomic_145`)
-- [Temporal Energy Cloak](tech_physics_field_manipulation_184.md) (`tech_physics_field_manipulation_184`)
-- [Temporal Energy Cloak](tech_physics_field_manipulation_184b.md) (`tech_physics_field_manipulation_184b`)
-- [Temporal Shielding](tech_physics_temporal_63.md) (`tech_physics_temporal_63`)
-- [Temporal Shockwave](tech_physics_field_manipulation_131.md) (`tech_physics_field_manipulation_131`)
+- [Chroniton Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_134.md) (`tech_physics_field_manipulation_134`)
+- [Subatomic Temporal Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_subatomic_145.md) (`tech_physics_subatomic_145`)
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_184.md) (`tech_physics_field_manipulation_184`)
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_184b.md) (`tech_physics_field_manipulation_184b`)
+- [Temporal Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_temporal_63.md) (`tech_physics_temporal_63`)
+- [Temporal Shockwave](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_131.md) (`tech_physics_field_manipulation_131`)
 
 ## Effects (4)
 
@@ -46,17 +46,17 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +8 Evasion Chance (`ship_evasion_add` = `8`; via component [Temporal Adjustment Inertial Damper](../components/utility_large_damper_4.md) (`utility_large_damper_4`))
+- +8 Evasion Chance (`ship_evasion_add` = `8`; via component [Temporal Adjustment Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_4.md) (`utility_large_damper_4`))
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Temporal Adjustment Inertial Damper](../components/utility_large_damper_4.md) (`utility_large_damper_4`)
-  - [Temporal Afterburner](../components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
+  - [Temporal Adjustment Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_4.md) (`utility_large_damper_4`)
+  - [Temporal Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Temporal Adjustment Inertial Damper](../components/utility_large_damper_4.md) (`utility_large_damper_4`)
-  - [Temporal Afterburner](../components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
+  - [Temporal Adjustment Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_4.md) (`utility_large_damper_4`)
+  - [Temporal Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
 
 ### Ships
 
-- +15% Sublight Speed (`ship_speed_mult` = `0.15`; via component [Temporal Afterburner](../components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`))
+- +15% Sublight Speed (`ship_speed_mult` = `0.15`; via component [Temporal Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`))
 
 ## Unlocks
 
@@ -68,9 +68,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Temporal Afterburner](../components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
-- [Temporal Adjustment Inertial Damper](../components/utility_large_damper_4.md) (`utility_large_damper_4`)
+- [Temporal Afterburner](https://www.stnewhorizons.org/ai/components/utility_large_afterburner_4.md) (`utility_large_afterburner_4`)
+- [Temporal Adjustment Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_4.md) (`utility_large_damper_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

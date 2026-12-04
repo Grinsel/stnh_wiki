@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12497`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12497](https://www.stnewhorizons.org/tech.html?focus=tech_society_12497)
 
 ## Properties
@@ -26,13 +26,13 @@ The cultivation of enriched yridium could increase ketracel white production, su
 
 All of these must be researched first:
 
-- [Vorta Cloning Complex](tech_society_12535.md) (`tech_society_12535`)
+- [Vorta Cloning Complex](https://www.stnewhorizons.org/ai/tech/tech_society_12535.md) (`tech_society_12535`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Improved Ketracel White Synthesis](tech_society_improved_477.md) (`tech_society_improved_477`)
+- [Improved Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_improved_477.md) (`tech_society_improved_477`)
 
 ## Effects
 
@@ -54,4 +54,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.600`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.600](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.600)
 
 ## Properties
@@ -51,11 +51,11 @@ Button text key: `sth_voth_distant_origin.600.a`
 - Apply modifier **"Evidence Sealed"** for 3600 days
 - Gain Unity +200
 - Set variable *"sth_voth_doctrine_pressure"* = 1
-- Trigger event [sth_voth_distant_origin.610](sth_voth_distant_origin.610.md) after 180 days
+- Trigger event [sth_voth_distant_origin.610](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) after 180 days
 
 ### Triggers events
 
-- [The Silence of the Archives](sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
+- [The Silence of the Archives](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
 
 ### Flags set
 
@@ -74,11 +74,11 @@ Button text key: `sth_voth_distant_origin.600.b`
 - Apply modifier **"Origin Recast as Doctrine"** for 3600 days
 - Gain Unity +175, Society Research +100
 - Set variable *"sth_voth_doctrine_pressure"* = 1
-- Trigger event [sth_voth_distant_origin.610](sth_voth_distant_origin.610.md) after 180 days
+- Trigger event [sth_voth_distant_origin.610](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) after 180 days
 
 ### Triggers events
 
-- [The Silence of the Archives](sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
+- [The Silence of the Archives](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
 
 ### Flags set
 
@@ -97,11 +97,11 @@ Button text key: `sth_voth_distant_origin.600.c`
 - Apply modifier **"Heretics Discredited"** for 3600 days
 - Gain Unity +150
 - Set variable *"sth_voth_doctrine_pressure"* = 2
-- Trigger event [sth_voth_distant_origin.610](sth_voth_distant_origin.610.md) after 180 days
+- Trigger event [sth_voth_distant_origin.610](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) after 180 days
 
 ### Triggers events
 
-- [The Silence of the Archives](sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
+- [The Silence of the Archives](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
 
 ### Flags set
 
@@ -111,18 +111,18 @@ Button text key: `sth_voth_distant_origin.600.c`
 
 Events this event fires:
 
-- [The Silence of the Archives](sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`) - from option 1, option 2, option 3
+- [The Silence of the Archives](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Doctrine Eternal](sth_voth_distant_origin.600.md) (`sth_voth_distant_origin.600`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Doctrine Eternal](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.md) (`sth_voth_distant_origin.600`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Doctrine Eternal](sth_voth_distant_origin.600.md) (`sth_voth_distant_origin.600`) <- **this event**
-- depth 1: [The Silence of the Archives](sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
-- depth 2: [A Stable Lie](sth_voth_distant_origin.620.md) (`sth_voth_distant_origin.620`)
-- depth 3: [The Voth Withdraw](sth_voth_distant_origin.621.md) (`sth_voth_distant_origin.621`)
+- depth 0: [Doctrine Eternal](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.600.md) (`sth_voth_distant_origin.600`) <- **this event**
+- depth 1: [The Silence of the Archives](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.610.md) (`sth_voth_distant_origin.610`)
+- depth 2: [A Stable Lie](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.620.md) (`sth_voth_distant_origin.620`)
+- depth 3: [The Voth Withdraw](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.621.md) (`sth_voth_distant_origin.621`)
 
 ## Flags set by this event
 
@@ -130,4 +130,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

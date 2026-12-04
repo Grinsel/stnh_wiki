@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.12`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.12](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.12)
 
 ## Properties
@@ -42,11 +42,11 @@ The option is only shown if:
 
 - Set country flag *"sth_gomtuu_defend"*
 - ***Behind the scenes:***
-  - Trigger event [STH_gomtuu.13](STH_gomtuu.13.md) after 3 days
+  - Trigger event [STH_gomtuu.13](https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.md) after 3 days
 
 ### Triggers events
 
-- [The Pirates Attack](STH_gomtuu.13.md) (`STH_gomtuu.13`)
+- [The Pirates Attack](https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.md) (`STH_gomtuu.13`)
 
 ### Flags set
 
@@ -60,21 +60,21 @@ Button text key: `STH_gomtuu.12.b`
 
 - Set country flag *"sth_gomtuu_betrayed"*
 - ***Behind the scenes:***
-  - Trigger event [STH_gomtuu.24](STH_gomtuu.24.md) after 3 days
+  - Trigger event [STH_gomtuu.24](https://www.stnewhorizons.org/ai/events/STH_gomtuu.24.md) after 3 days
 - **Randomly choose one of:**
   - **50:**
     - Set country flag *"sth_gomtuu_health_50"*
   - **10:**
-    - Trigger event [STH_gomtuu.25](STH_gomtuu.25.md) after 360 days (random delay up to 20 days)
+    - Trigger event [STH_gomtuu.25](https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.md) after 360 days (random delay up to 20 days)
   - **15:**
-    - Trigger event [STH_gomtuu.26](STH_gomtuu.26.md) after 360 days (random delay up to 20 days)
+    - Trigger event [STH_gomtuu.26](https://www.stnewhorizons.org/ai/events/STH_gomtuu.26.md) after 360 days (random delay up to 20 days)
   - **25:**
 
 ### Triggers events
 
-- [Gomtuu under attack from Pirates](STH_gomtuu.24.md) (`STH_gomtuu.24`)
-- [Gomtuu Returns](STH_gomtuu.25.md) (`STH_gomtuu.25`)
-- [Gomtuu worshipping Pirates?](STH_gomtuu.26.md) (`STH_gomtuu.26`)
+- [Gomtuu under attack from Pirates](https://www.stnewhorizons.org/ai/events/STH_gomtuu.24.md) (`STH_gomtuu.24`)
+- [Gomtuu Returns](https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.md) (`STH_gomtuu.25`)
+- [Gomtuu worshipping Pirates?](https://www.stnewhorizons.org/ai/events/STH_gomtuu.26.md) (`STH_gomtuu.26`)
 
 ### Flags set
 
@@ -94,11 +94,11 @@ The option is only shown if:
 
 - Set country flag *"sth_gomtuu_defend"*
 - ***Behind the scenes:***
-  - Trigger event [STH_gomtuu.13](STH_gomtuu.13.md) after 3 days
+  - Trigger event [STH_gomtuu.13](https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.md) after 3 days
 
 ### Triggers events
 
-- [The Pirates Attack](STH_gomtuu.13.md) (`STH_gomtuu.13`)
+- [The Pirates Attack](https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.md) (`STH_gomtuu.13`)
 
 ### Flags set
 
@@ -108,28 +108,28 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Pirates spotted](STH_gomtuu.11.md) (`STH_gomtuu.11`) - via option 1 "What could they want?"
+- [Pirates spotted](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) (`STH_gomtuu.11`) - via option 1 "What could they want?"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [The Pirates Attack](STH_gomtuu.13.md) (`STH_gomtuu.13`) - from option 1, option 3
-- [Gomtuu under attack from Pirates](STH_gomtuu.24.md) (`STH_gomtuu.24`) - from option 2
-- [Gomtuu Returns](STH_gomtuu.25.md) (`STH_gomtuu.25`) - from option 2
-- [Gomtuu worshipping Pirates?](STH_gomtuu.26.md) (`STH_gomtuu.26`) - from option 2
+- [The Pirates Attack](https://www.stnewhorizons.org/ai/events/STH_gomtuu.13.md) (`STH_gomtuu.13`) - from option 1, option 3
+- [Gomtuu under attack from Pirates](https://www.stnewhorizons.org/ai/events/STH_gomtuu.24.md) (`STH_gomtuu.24`) - from option 2
+- [Gomtuu Returns](https://www.stnewhorizons.org/ai/events/STH_gomtuu.25.md) (`STH_gomtuu.25`) - from option 2
+- [Gomtuu worshipping Pirates?](https://www.stnewhorizons.org/ai/events/STH_gomtuu.26.md) (`STH_gomtuu.26`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](STH_gomtuu.7.md); this event is at depth 4.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_gomtuu.7`](STH_gomtuu.7.md)
-- depth 1: [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`)
-- depth 2: [Communication from Gomtuu](STH_gomtuu.10.md) (`STH_gomtuu.10`)
-- depth 3: [Pirates spotted](STH_gomtuu.11.md) (`STH_gomtuu.11`)
-- depth 4: [Incoming Message](STH_gomtuu.12.md) (`STH_gomtuu.12`) <- **this event**
+- depth 0: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md)
+- depth 1: [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`)
+- depth 2: [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.md) (`STH_gomtuu.10`)
+- depth 3: [Pirates spotted](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) (`STH_gomtuu.11`)
+- depth 4: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_gomtuu.12.md) (`STH_gomtuu.12`) <- **this event**
 
 ## Flags set by this event
 
@@ -137,4 +137,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

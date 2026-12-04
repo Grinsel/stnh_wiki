@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_technician`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_technician](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_technician)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +1
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +1
 
 ## Possible (pre-triggers)
 
@@ -62,8 +62,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_t
 
 ### Buildings (1)
 
-- [Primitive Power Plant](../buildings/building_primitive_power_plant.md) (`building_primitive_power_plant`): +200 (planet modifier)
+- [Primitive Power Plant](https://www.stnewhorizons.org/ai/buildings/building_primitive_power_plant.md) (`building_primitive_power_plant`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

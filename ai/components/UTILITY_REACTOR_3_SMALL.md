@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_3_SMALL`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_3_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_3_SMALL)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Carbon Reaction Fusion](../tech/tech_physics_carbon_56.md) (`tech_physics_carbon_56`)
+- [Carbon Reaction Fusion](https://www.stnewhorizons.org/ai/tech/tech_physics_carbon_56.md) (`tech_physics_carbon_56`)
 
 ## Resources
 
@@ -41,17 +41,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Advanced Fusion Reactor](UTILITY_REACTOR_4_SMALL.md) (`UTILITY_REACTOR_4_SMALL`)
-- **Upgraded from:** [Fusion Reactor](UTILITY_REACTOR_2_SMALL.md) (`UTILITY_REACTOR_2_SMALL`)
-- **Upgrade path from here:** Carbon Reaction Fusion Reactor -> [Advanced Fusion Reactor](UTILITY_REACTOR_4_SMALL.md) (`UTILITY_REACTOR_4_SMALL`) -> [Fusion Reactor Array](UTILITY_REACTOR_5_SMALL.md) (`UTILITY_REACTOR_5_SMALL`) -> [Thermionic Reactor](UTILITY_REACTOR_6_SMALL.md) (`UTILITY_REACTOR_6_SMALL`) -> [Chroniton Reactor](UTILITY_REACTOR_7_SMALL.md) (`UTILITY_REACTOR_7_SMALL`)
+- **Upgrades to:** [Advanced Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_4_SMALL.md) (`UTILITY_REACTOR_4_SMALL`)
+- **Upgraded from:** [Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_2_SMALL.md) (`UTILITY_REACTOR_2_SMALL`)
+- **Upgrade path from here:** Carbon Reaction Fusion Reactor -> [Advanced Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_4_SMALL.md) (`UTILITY_REACTOR_4_SMALL`) -> [Fusion Reactor Array](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_5_SMALL.md) (`UTILITY_REACTOR_5_SMALL`) -> [Thermionic Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_6_SMALL.md) (`UTILITY_REACTOR_6_SMALL`) -> [Chroniton Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_7_SMALL.md) (`UTILITY_REACTOR_7_SMALL`)
 
 ## Same component set (2)
 
 Other components in set `utility_reactor_3`:
 
-- [Carbon Reaction Fusion Reactor](UTILITY_REACTOR_3_LARGE.md) (`UTILITY_REACTOR_3_LARGE`) - Large
-- [Carbon Reaction Fusion Reactor](UTILITY_REACTOR_3_MEDIUM.md) (`UTILITY_REACTOR_3_MEDIUM`) - Medium
+- [Carbon Reaction Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_3_LARGE.md) (`UTILITY_REACTOR_3_LARGE`) - Large
+- [Carbon Reaction Fusion Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_3_MEDIUM.md) (`UTILITY_REACTOR_3_MEDIUM`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

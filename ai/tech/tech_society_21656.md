@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21656`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21656](https://www.stnewhorizons.org/tech.html?focus=tech_society_21656)
 
 ## Properties
@@ -26,8 +26,8 @@ Extending a limb to those who are the most alien to our way of life can open the
 
 All of these must be researched first:
 
-- [Code of Hospitality](tech_society_code_431.md) (`tech_society_code_431`)
-- [Embassy World](tech_society_21511.md) (`tech_society_21511`)
+- [Code of Hospitality](https://www.stnewhorizons.org/ai/tech/tech_society_code_431.md) (`tech_society_code_431`)
+- [Embassy World](https://www.stnewhorizons.org/ai/tech/tech_society_21511.md) (`tech_society_21511`)
 
 ## Leads to
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

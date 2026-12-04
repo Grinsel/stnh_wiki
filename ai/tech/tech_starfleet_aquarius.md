@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_starfleet_aquarius`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_starfleet_aquarius](https://www.stnewhorizons.org/tech.html?focus=tech_starfleet_aquarius)
 
 ## Properties
@@ -26,8 +26,8 @@ As development progressed on the new Odyssey-class starships, Starfleet Command 
 
 All of these must be researched first:
 
-- [Yellowstone Runabout](tech_engineering_22341.md) (`tech_engineering_22341`)
-- [Future-Tech Starship Design](tech_engineering_03599.md) (`tech_engineering_03599`)
+- [Yellowstone Runabout](https://www.stnewhorizons.org/ai/tech/tech_engineering_22341.md) (`tech_engineering_22341`)
+- [Future-Tech Starship Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03599.md) (`tech_engineering_03599`)
 
 ## Leads to
 
@@ -52,13 +52,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Aquarius Aux Craft](../components/HANGAR_FEDERATION_6_LARGE.md) (`HANGAR_FEDERATION_6_LARGE`)
+- [Aquarius Aux Craft](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_6_LARGE.md) (`HANGAR_FEDERATION_6_LARGE`)
 
 ### Ship types (2)
 
-- [Light Escort](../ships/fed_shuttle_aquarius.md) (`fed_shuttle_aquarius`)
-- [Aquarius Aux Craft](../ships/military_defense_fed_4.md) (`military_defense_fed_4`)
+- [Light Escort](https://www.stnewhorizons.org/ai/ships/fed_shuttle_aquarius.md) (`fed_shuttle_aquarius`)
+- [Aquarius Aux Craft](https://www.stnewhorizons.org/ai/ships/military_defense_fed_4.md) (`military_defense_fed_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

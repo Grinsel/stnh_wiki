@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.11`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.11](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.11)
 
 ## Properties
@@ -106,21 +106,21 @@ Button text key: `STH_synthetics.11.a`
 
 Events that fire this event:
 
-- [`STH_synthetics.9`](STH_synthetics.9.md) - via its own effects (not a specific option)
+- [`STH_synthetics.9`](https://www.stnewhorizons.org/ai/events/STH_synthetics.9.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`); this event is at depth 4.
+Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`)
-- depth 1: [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`)
-- depth 1: [Dahj Asha Dies!](STH_synthetics.7.md) (`STH_synthetics.7`)
-- depth 2: [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`)
-- depth 3: [`STH_synthetics.9`](STH_synthetics.9.md)
-- depth 4: [Stardust City Rag](STH_synthetics.10.md) (`STH_synthetics.10`)
-- depth 4: [Stardust City Rag](STH_synthetics.11.md) (`STH_synthetics.11`) <- **this event**
+- depth 0: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`)
+- depth 1: [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`)
+- depth 1: [Dahj Asha Dies!](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) (`STH_synthetics.7`)
+- depth 2: [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`)
+- depth 3: [`STH_synthetics.9`](https://www.stnewhorizons.org/ai/events/STH_synthetics.9.md)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.10.md) (`STH_synthetics.10`)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.11.md) (`STH_synthetics.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -128,4 +128,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

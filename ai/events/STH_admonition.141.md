@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.141`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.141](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.141)
 
 ## Properties
@@ -44,17 +44,17 @@ Button text key: `STH_admonition.141.a`
 
 Events that fire this event:
 
-- [Romulan Star saved](STH_admonition.135.md) (`STH_admonition.135`) - via option 1 "Long live Romulus."
+- [Romulan Star saved](https://www.stnewhorizons.org/ai/events/STH_admonition.135.md) (`STH_admonition.135`) - via option 1 "Long live Romulus."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Salvation for the Romulan Star](STH_admonition.134.md) (`STH_admonition.134`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Salvation for the Romulan Star](https://www.stnewhorizons.org/ai/events/STH_admonition.134.md) (`STH_admonition.134`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Salvation for the Romulan Star](STH_admonition.134.md) (`STH_admonition.134`)
-- depth 1: [Romulan Star saved](STH_admonition.135.md) (`STH_admonition.135`)
-- depth 2: [Romulan Star Saved](STH_admonition.141.md) (`STH_admonition.141`) <- **this event**
+- depth 0: [Salvation for the Romulan Star](https://www.stnewhorizons.org/ai/events/STH_admonition.134.md) (`STH_admonition.134`)
+- depth 1: [Romulan Star saved](https://www.stnewhorizons.org/ai/events/STH_admonition.135.md) (`STH_admonition.135`)
+- depth 2: [Romulan Star Saved](https://www.stnewhorizons.org/ai/events/STH_admonition.141.md) (`STH_admonition.141`) <- **this event**
 
 ## Flags set by this event
 
@@ -62,4 +62,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,10 +2,10 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.2`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.2](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.2)
 
-This entry is split into 2 parts. Parts: [1](STH_warpcapable.2.md) | [2](STH_warpcapable.2.part-2.md)
+This entry is split into 2 parts. Parts: [1](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.md) | [2](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.part-2.md)
 
 ## Properties
 
@@ -882,8 +882,8 @@ Child of the stars, hear us. We are the \[contact_empire.GetName\], the chosen p
   - Country flag *"stnh_sleeping_giant"* is set
   - Has **Fanatic Xenophile** ethic
 
-Parts: [1](STH_warpcapable.2.md) | [2](STH_warpcapable.2.part-2.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.md) | [2](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.part-2.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

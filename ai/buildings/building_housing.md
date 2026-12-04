@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_housing`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_housing](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_housing)
 
 ## Properties
@@ -24,16 +24,16 @@ Amenity Building This standard housing complex provides functional and secure li
 
 All of these technologies must be researched before the building becomes available:
 
-- [Planetary Government](../tech/tech_planetary_government.md) (`tech_planetary_government`)
+- [Planetary Government](https://www.stnewhorizons.org/ai/tech/tech_planetary_government.md) (`tech_planetary_government`)
 
 ## Upgrades To
 
-- [Large Housing Complex](building_housing_large.md) (`building_housing_large`)
+- [Large Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing_large.md) (`building_housing_large`)
 
 ## Upgrade chain (2 levels)
 
-1. [Housing Complex](building_housing.md) (`building_housing`) (this building)
-2. [Large Housing Complex](building_housing_large.md) (`building_housing_large`)
+1. [Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing.md) (`building_housing`) (this building)
+2. [Large Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing_large.md) (`building_housing_large`)
 
 ## Resources
 
@@ -49,7 +49,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -79,4 +79,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

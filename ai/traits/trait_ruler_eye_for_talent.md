@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_eye_for_talent`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_eye_for_talent](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_eye_for_talent)
 
 ## Description
@@ -31,13 +31,13 @@ None.
 
 ## Pre-scripted empires with this trait (6)
 
-- [Antican Packs](../empires/AnticanPacks.md) (`AnticanPacks`) - ruler trait
-- [Bajoran Second Republic](../empires/BajoranRepublic.md) (`BajoranRepublic`) - ruler trait
-- [Betazoid Houses](../empires/BetazoidHouses.md) (`BetazoidHouses`) - ruler trait
-- [Tellarite Technocracy](../empires/TellarianTechnocracy.md) (`TellarianTechnocracy`) - ruler trait
-- [Tholian Assembly](../empires/TholianAssembly.md) (`TholianAssembly`) - ruler trait
-- [Trill Administration](../empires/TrillRepublic.md) (`TrillRepublic`) - ruler trait
+- [Antican Packs](https://www.stnewhorizons.org/ai/empires/AnticanPacks.md) (`AnticanPacks`) - ruler trait
+- [Bajoran Second Republic](https://www.stnewhorizons.org/ai/empires/BajoranRepublic.md) (`BajoranRepublic`) - ruler trait
+- [Betazoid Houses](https://www.stnewhorizons.org/ai/empires/BetazoidHouses.md) (`BetazoidHouses`) - ruler trait
+- [Tellarite Technocracy](https://www.stnewhorizons.org/ai/empires/TellarianTechnocracy.md) (`TellarianTechnocracy`) - ruler trait
+- [Tholian Assembly](https://www.stnewhorizons.org/ai/empires/TholianAssembly.md) (`TholianAssembly`) - ruler trait
+- [Trill Administration](https://www.stnewhorizons.org/ai/empires/TrillRepublic.md) (`TrillRepublic`) - ruler trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

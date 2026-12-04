@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.1026`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.1026](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.1026)
 
 ## Properties
@@ -179,7 +179,7 @@ The option is only shown if:
   - The Asset we have assigned to this Operation enables us to take this course of action.
 - ***Behind the scenes:***
   - **The source's source -> Target:**
-    - Trigger event [operation.1030](operation.1030.md)
+    - Trigger event [operation.1030](https://www.stnewhorizons.org/ai/events/operation.1030.md)
 - **The root scope:**
   - Tiny Fixed Influence Cost: **yes**
 - **The source's source:**
@@ -195,7 +195,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Research Sabotaged!](operation.1030.md) (`operation.1030`)
+- [Research Sabotaged!](https://www.stnewhorizons.org/ai/events/operation.1030.md) (`operation.1030`)
 
 ## Option 4 of 5: Give us backdoor-access to their future research.
 
@@ -341,23 +341,23 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`operation.1025`](operation.1025.md) - via its own effects (not a specific option)
+- [`operation.1025`](https://www.stnewhorizons.org/ai/events/operation.1025.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Research Sabotaged!](operation.1030.md) (`operation.1030`) - from option 3
+- [Research Sabotaged!](https://www.stnewhorizons.org/ai/events/operation.1030.md) (`operation.1030`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`operation.1025`](operation.1025.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`operation.1025`](https://www.stnewhorizons.org/ai/events/operation.1025.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`operation.1025`](operation.1025.md)
-- depth 1: [\[fromfrom.target.GetAdj\] Research Secured](operation.1026.md) (`operation.1026`) <- **this event**
-- depth 2: [Research Sabotaged!](operation.1030.md) (`operation.1030`)
+- depth 0: [`operation.1025`](https://www.stnewhorizons.org/ai/events/operation.1025.md)
+- depth 1: [\[fromfrom.target.GetAdj\] Research Secured](https://www.stnewhorizons.org/ai/events/operation.1026.md) (`operation.1026`) <- **this event**
+- depth 2: [Research Sabotaged!](https://www.stnewhorizons.org/ai/events/operation.1030.md) (`operation.1030`)
 
 ## Flags set by this event
 
@@ -365,4 +365,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

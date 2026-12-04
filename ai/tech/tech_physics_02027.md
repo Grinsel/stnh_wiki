@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_02027`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_02027](https://www.stnewhorizons.org/tech.html?focus=tech_physics_02027)
 
 ## Properties
@@ -26,14 +26,14 @@ Focused heavy polaron beams can be utilised upon starbases to cause extremely po
 
 All of these must be researched first:
 
-- [Polaron Pylon](tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
+- [Polaron Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Mounted Multi-Polar Beam](tech_physics_02028.md) (`tech_physics_02028`)
+- [Mounted Multi-Polar Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02028.md) (`tech_physics_02028`)
 
 ## Effects
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Mounted Stabilized Polaron Emitter II](../components/STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`)
+- [Mounted Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

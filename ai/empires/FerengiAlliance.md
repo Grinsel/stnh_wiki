@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `FerengiAlliance`
-- **Listed in:** [Empires > Major Powers](index.md)
+- **Listed in:** [Empires > Major Powers](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=FerengiAlliance](https://www.stnewhorizons.org/empires.html?tab=empires&select=FerengiAlliance)
 
 ## Overview
@@ -28,8 +28,8 @@ Their most distinguishing feature is their large ears - or lobes - which give th
 
 ## Info
 
-- **Authority:** [Corporate](../authorities/auth_corporate.md) (`auth_corporate`)
-- **Government:** [Corporate Oligarchy](../governments/gov_ferengi_board.md) (`gov_ferengi_board`)
+- **Authority:** [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`)
+- **Government:** [Corporate Oligarchy](https://www.stnewhorizons.org/ai/governments/gov_ferengi_board.md) (`gov_ferengi_board`)
 - **Origin:** Rules of Acquisition (`origin_ferengi`)
 - **Ship Prefix:** FMS
 - **Culture:** `ferengi_01`
@@ -44,8 +44,8 @@ Their most distinguishing feature is their large ears - or lobes - which give th
 
 ## Civics
 
-- [Ritualised Greed](../civics/civic_ritualized_greed.md) (`civic_ritualized_greed`)
-- [Rules of Acquisition](../civics/civic_megacorp_rules_acquisition.md) (`civic_megacorp_rules_acquisition`)
+- [Ritualised Greed](https://www.stnewhorizons.org/ai/civics/civic_ritualized_greed.md) (`civic_ritualized_greed`)
+- [Rules of Acquisition](https://www.stnewhorizons.org/ai/civics/civic_megacorp_rules_acquisition.md) (`civic_megacorp_rules_acquisition`)
 
 ## Species
 
@@ -70,11 +70,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Cowards](../traits/trait_coward.md) (`trait_coward`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Cowards](https://www.stnewhorizons.org/ai/traits/trait_coward.md) (`trait_coward`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -92,7 +92,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Sekwel
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** Grand Nagus (`PRESCRIPTED_ruler_title_FerengiAlliance`)
 - **Ruler title female:** Grand Nagus (`PRESCRIPTED_ruler_title_FerengiAlliance`)
 
@@ -118,4 +118,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

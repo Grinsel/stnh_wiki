@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22315`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22315](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22315)
 
 ## Properties
@@ -26,13 +26,13 @@ As technology progresses and new hull materials become available, our vessels ne
 
 All of these must be researched first:
 
-- [Second Generation Starship Technologies](tech_engineering_03514.md) (`tech_engineering_03514`)
+- [Second Generation Starship Technologies](https://www.stnewhorizons.org/ai/tech/tech_engineering_03514.md) (`tech_engineering_03514`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Field Refits](tech_engineering_22316.md) (`tech_engineering_22316`)
+- [Field Refits](https://www.stnewhorizons.org/ai/tech/tech_engineering_22316.md) (`tech_engineering_22316`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Scout IV](../ships/fed_scout_oberth.md) (`fed_scout_oberth`)
+- [Scout IV](https://www.stnewhorizons.org/ai/ships/fed_scout_oberth.md) (`fed_scout_oberth`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

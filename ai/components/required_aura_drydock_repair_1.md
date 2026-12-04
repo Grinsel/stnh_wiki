@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_drydock_repair_1`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_drydock_repair_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_drydock_repair_1)
 
 ## Properties
@@ -41,4 +41,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

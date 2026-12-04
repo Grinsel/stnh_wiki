@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.100`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.100](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.100)
 
 ## Properties
@@ -23,23 +23,23 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country type is **Amoeba**
   - Establish Communications No Message: ROOT
-- Trigger event [story.101](story.101.md)
+- Trigger event [story.101](https://www.stnewhorizons.org/ai/events/story.101.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Space Amoebas](story.101.md) (`story.101`) - from the event's own effects (not a specific option)
+- [Space Amoebas](https://www.stnewhorizons.org/ai/events/story.101.md) (`story.101`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`story.100`](story.100.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`story.100`](https://www.stnewhorizons.org/ai/events/story.100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`story.100`](story.100.md) <- **this event**
-- depth 1: [Space Amoebas](story.101.md) (`story.101`)
+- depth 0: [`story.100`](https://www.stnewhorizons.org/ai/events/story.100.md) <- **this event**
+- depth 1: [Space Amoebas](https://www.stnewhorizons.org/ai/events/story.101.md) (`story.101`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

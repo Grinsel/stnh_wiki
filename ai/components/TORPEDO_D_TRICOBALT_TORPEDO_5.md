@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_TRICOBALT_TORPEDO_5`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_TRICOBALT_TORPEDO_5](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_TRICOBALT_TORPEDO_5)
 
 ## Properties
@@ -32,7 +32,7 @@ Heavy Tricobalt Railgun: 3470 IsotonsHeavy Tunneling Phaser III: 440 IsotonsHeav
 
 Technologies required to use this component:
 
-- [Tricobalt Railgun](../tech/tech_engineering_rocketry_1672.md) (`tech_engineering_rocketry_1672`)
+- [Tricobalt Railgun](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1672.md) (`tech_engineering_rocketry_1672`)
 
 ## Resources
 
@@ -50,8 +50,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Tricobalt Torpedo](TORPEDO_D_TRICOBALT_TORPEDO_4.md) (`TORPEDO_D_TRICOBALT_TORPEDO_4`)
+- **Upgraded from:** [Heavy Tricobalt Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_4.md) (`TORPEDO_D_TRICOBALT_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

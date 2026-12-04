@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_born_of_order`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_born_of_order](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_born_of_order)
 
 ## Properties
@@ -47,24 +47,24 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Romulan Senate](../governments/gov_romulan_senate.md) (`gov_romulan_senate`) - in: requirements
+- [Romulan Senate](https://www.stnewhorizons.org/ai/governments/gov_romulan_senate.md) (`gov_romulan_senate`) - in: requirements
 
 ### Policies (3)
 
-- [Population Controls](../policies/population_controls.md) (`population_controls`) - in: policy options
-- [Slavery](../policies/slavery.md) (`slavery`) - in: policy options
-- [Tal Shiar Policy](../policies/espionage_policy_tal_shiar.md) (`espionage_policy_tal_shiar`) - in: potential
+- [Population Controls](https://www.stnewhorizons.org/ai/policies/population_controls.md) (`population_controls`) - in: policy options
+- [Slavery](https://www.stnewhorizons.org/ai/policies/slavery.md) (`slavery`) - in: policy options
+- [Tal Shiar Policy](https://www.stnewhorizons.org/ai/policies/espionage_policy_tal_shiar.md) (`espionage_policy_tal_shiar`) - in: potential
 
 ### Councilors (1)
 
-- [Chairman of the Tal Shiar](../councilors/councilor_tal_shiar.md) (`councilor_tal_shiar`) - in: civic, requirements
+- [Chairman of the Tal Shiar](https://www.stnewhorizons.org/ai/councilors/councilor_tal_shiar.md) (`councilor_tal_shiar`) - in: civic, requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Romulan Star Empire](../empires/RomulanStarEmpire.md) (`RomulanStarEmpire`) - as civic
+- [Romulan Star Empire](https://www.stnewhorizons.org/ai/empires/RomulanStarEmpire.md) (`RomulanStarEmpire`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

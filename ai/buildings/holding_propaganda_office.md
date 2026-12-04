@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_propaganda_office`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_propaganda_office](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_propaganda_office)
 
 ## Properties
@@ -37,13 +37,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Overlord Propagandist](../jobs/overlord_propagandist.md) (`overlord_propagandist`): +200 (triggered planet modifier, only while its condition is met)
+- [Overlord Propagandist](https://www.stnewhorizons.org/ai/jobs/overlord_propagandist.md) (`overlord_propagandist`): +200 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -84,4 +84,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

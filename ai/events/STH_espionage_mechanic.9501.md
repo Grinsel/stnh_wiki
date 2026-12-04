@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.9501`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.9501](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.9501)
 
 ## Properties
@@ -42,17 +42,17 @@ Button text key: `STH_espionage_mechanic.9501.a`
 
 Events that fire this event:
 
-- [`STH_espionage_mechanic.9500`](STH_espionage_mechanic.9500.md) - via its own effects (not a specific option)
+- [`STH_espionage_mechanic.9500`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9500.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_espionage_mechanic.9500`](STH_espionage_mechanic.9500.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_espionage_mechanic.9500`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9500.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_espionage_mechanic.9500`](STH_espionage_mechanic.9500.md)
-- depth 1: [Tal Shiar Activity Detected](STH_espionage_mechanic.9501.md) (`STH_espionage_mechanic.9501`) <- **this event**
+- depth 0: [`STH_espionage_mechanic.9500`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9500.md)
+- depth 1: [Tal Shiar Activity Detected](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9501.md) (`STH_espionage_mechanic.9501`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

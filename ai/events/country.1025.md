@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1025`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1025](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1025)
 
 ## Properties
@@ -51,27 +51,27 @@ Button text key: `OK`
     - Event Chain: Rogue Scientist 2 Chain
     - **Target:** this
   - ***Behind the scenes:***
-    - Trigger event [country.1026](country.1026.md)
+    - Trigger event [country.1026](https://www.stnewhorizons.org/ai/events/country.1026.md)
 
 ### Triggers events
 
-- [`country.1026`](country.1026.md)
+- [`country.1026`](https://www.stnewhorizons.org/ai/events/country.1026.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`country.1026`](country.1026.md) - from option 1
+- [`country.1026`](https://www.stnewhorizons.org/ai/events/country.1026.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Wanderlust: Special Project Completed](country.1025.md) (`country.1025`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Wanderlust: Special Project Completed](https://www.stnewhorizons.org/ai/events/country.1025.md) (`country.1025`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Wanderlust: Special Project Completed](country.1025.md) (`country.1025`) <- **this event**
-- depth 1: [`country.1026`](country.1026.md)
+- depth 0: [Wanderlust: Special Project Completed](https://www.stnewhorizons.org/ai/events/country.1025.md) (`country.1025`) <- **this event**
+- depth 1: [`country.1026`](https://www.stnewhorizons.org/ai/events/country.1026.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

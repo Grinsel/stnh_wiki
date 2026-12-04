@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.30`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.30](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.30)
 
 ## Properties
@@ -40,7 +40,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Then do:**
     - Set leader flag *"zhat_vash_recruit"*
     - **The owner:**
-      - Trigger event [STH_admonition.31](STH_admonition.31.md)
+      - Trigger event [STH_admonition.31](https://www.stnewhorizons.org/ai/events/STH_admonition.31.md)
     - Remember this as target *"zhat_vash_recruit_name"*
   - **If the following is true:**
     - Is Stnh Commander: **yes**
@@ -53,7 +53,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Then do:**
     - Set leader flag *"zhat_vash_recruit"*
     - **The owner:**
-      - Trigger event [STH_admonition.31](STH_admonition.31.md)
+      - Trigger event [STH_admonition.31](https://www.stnewhorizons.org/ai/events/STH_admonition.31.md)
     - Remember this as target *"zhat_vash_recruit_name"*
   - **If the following is true:**
     - Leader Class: Official
@@ -78,20 +78,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Zhat Vash - New Recruit](STH_admonition.31.md) (`STH_admonition.31`) - from the event's own effects (not a specific option)
+- [Zhat Vash - New Recruit](https://www.stnewhorizons.org/ai/events/STH_admonition.31.md) (`STH_admonition.31`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](STH_admonition.1.md); this event is at depth 5.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_admonition.1`](STH_admonition.1.md)
-- depth 1: [The Admonition](STH_admonition.2.md) (`STH_admonition.2`)
-- depth 2: [The Admonition](STH_admonition.3.md) (`STH_admonition.3`)
-- depth 3: [The Admonition](STH_admonition.4.md) (`STH_admonition.4`)
-- depth 4: [Zhat Vash - New Recruit](STH_admonition.31.md) (`STH_admonition.31`)
-- depth 5: [`STH_admonition.30`](STH_admonition.30.md) <- **this event**
+- depth 0: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md)
+- depth 1: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.2.md) (`STH_admonition.2`)
+- depth 2: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) (`STH_admonition.3`)
+- depth 3: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`)
+- depth 4: [Zhat Vash - New Recruit](https://www.stnewhorizons.org/ai/events/STH_admonition.31.md) (`STH_admonition.31`)
+- depth 5: [`STH_admonition.30`](https://www.stnewhorizons.org/ai/events/STH_admonition.30.md) <- **this event**
 
 ## Flags set by this event
 
@@ -99,4 +99,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

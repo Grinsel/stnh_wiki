@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_XINDI_SNIPER_1_J`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_XINDI_SNIPER_1_J](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_XINDI_SNIPER_1_J)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Xindi Hive Mind Interface](../tech/tech_physics_computing_17024.md) (`tech_physics_computing_17024`)
+- [Xindi Hive Mind Interface](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_17024.md) (`tech_physics_computing_17024`)
 
 ## Resources
 
@@ -60,4 +60,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

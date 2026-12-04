@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_PLASMA_TORPEDO_7a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PLASMA_TORPEDO_7a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PLASMA_TORPEDO_7a)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Phased Torpedo VII: 10620 Isotons
 
 Technologies required to use this component:
 
-- [InterPhased Plasma Torpedo](../tech/tech_engineering_interphased_693.md) (`tech_engineering_interphased_693`)
+- [InterPhased Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_interphased_693.md) (`tech_engineering_interphased_693`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Phased Torpedo VIII](TORPEDO_E_PLASMA_TORPEDO_8a.md) (`TORPEDO_E_PLASMA_TORPEDO_8a`)
-- **Upgraded from:** [Very Heavy Phased Torpedo VI](TORPEDO_E_PLASMA_TORPEDO_6a.md) (`TORPEDO_E_PLASMA_TORPEDO_6a`)
+- **Upgrades to:** [Very Heavy Phased Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_8a.md) (`TORPEDO_E_PLASMA_TORPEDO_8a`)
+- **Upgraded from:** [Very Heavy Phased Torpedo VI](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_6a.md) (`TORPEDO_E_PLASMA_TORPEDO_6a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.1`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.1)
 
 ## Properties
@@ -31,7 +31,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"undine_vanguard"* is set
-  - Trigger event [STH_undine_story.2](STH_undine_story.2.md) after 600 days (random delay up to 100 days)
+  - Trigger event [STH_undine_story.2](https://www.stnewhorizons.org/ai/events/STH_undine_story.2.md) after 600 days (random delay up to 100 days)
   - Set country flag *"undine_story_start"*
   - *Log: "STH_undine_story.2 - start queued"*
   - **Every Owned Ship:**
@@ -73,20 +73,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Parasitic Lifeforms detected](STH_undine_story.2.md) (`STH_undine_story.2`) - from the event's own effects (not a specific option)
+- [Parasitic Lifeforms detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2.md) (`STH_undine_story.2`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_undine_story.1`](STH_undine_story.1.md) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_undine_story.1`](https://www.stnewhorizons.org/ai/events/STH_undine_story.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_story.1`](STH_undine_story.1.md) <- **this event**
-- depth 1: [Parasitic Lifeforms detected](STH_undine_story.2.md) (`STH_undine_story.2`)
-- depth 2: [Lifeforms eradicated](STH_undine_story.4.md) (`STH_undine_story.4`)
-- depth 3: [New bio-sculpting method found](STH_undine_story.10.md) (`STH_undine_story.10`)
-- depth 3: [`STH_undine_story.3`](STH_undine_story.3.md)
-- depth 4: [`STH_undine_story.3000`](STH_undine_story.3000.md)
+- depth 0: [`STH_undine_story.1`](https://www.stnewhorizons.org/ai/events/STH_undine_story.1.md) <- **this event**
+- depth 1: [Parasitic Lifeforms detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2.md) (`STH_undine_story.2`)
+- depth 2: [Lifeforms eradicated](https://www.stnewhorizons.org/ai/events/STH_undine_story.4.md) (`STH_undine_story.4`)
+- depth 3: [New bio-sculpting method found](https://www.stnewhorizons.org/ai/events/STH_undine_story.10.md) (`STH_undine_story.10`)
+- depth 3: [`STH_undine_story.3`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3.md)
+- depth 4: [`STH_undine_story.3000`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3000.md)
 
 ## Flags set by this event
 
@@ -94,4 +94,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.11`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.11](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.11)
 
 ## Properties
@@ -56,7 +56,7 @@ Button text key: `STH_galactic_war.11.a`
 ### Effects
 
 - Set country flag *"cardassian_federation_border_war_start"*
-- Trigger event [STH_galactic_war.12](STH_galactic_war.12.md) after 60 days (random delay up to 40 days)
+- Trigger event [STH_galactic_war.12](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) after 60 days (random delay up to 40 days)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
@@ -92,7 +92,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`)
+- [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`)
 
 ### Flags set
 
@@ -104,7 +104,7 @@ Button text key: `STH_galactic_war.11.b`
 
 ### Effects
 
-- Trigger event [STH_galactic_war.11](STH_galactic_war.11.md) after 360 days (random delay up to 10 days)
+- Trigger event [STH_galactic_war.11](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) after 360 days (random delay up to 10 days)
 
 ### AI weight
 
@@ -114,7 +114,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`)
+- [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`)
 
 ## Option 3 of 3: A war is not in our interests.
 
@@ -136,24 +136,24 @@ Button text key: `STH_galactic_war.11.c`
 
 Events that fire this event:
 
-- [`STH_galactic_war.10`](STH_galactic_war.10.md) - via its own effects (not a specific option)
-- [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`) - via option 2 "We should review this decision in a year."
+- [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md) - via its own effects (not a specific option)
+- [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`) - via option 2 "We should review this decision in a year."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`) - from option 2
-- [Federation War Conference](STH_galactic_war.12.md) (`STH_galactic_war.12`) - from option 1
+- [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`) - from option 2
+- [Federation War Conference](https://www.stnewhorizons.org/ai/events/STH_galactic_war.12.md) (`STH_galactic_war.12`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](STH_galactic_war.10.md); this event is at depth 1.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_galactic_war.10`](STH_galactic_war.10.md)
-- depth 1: [Federation-Cardassian Border Tension](STH_galactic_war.11.md) (`STH_galactic_war.11`) <- **this event**
+- depth 0: [`STH_galactic_war.10`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.10.md)
+- depth 1: [Federation-Cardassian Border Tension](https://www.stnewhorizons.org/ai/events/STH_galactic_war.11.md) (`STH_galactic_war.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -161,4 +161,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

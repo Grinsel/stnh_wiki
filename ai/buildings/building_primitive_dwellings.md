@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_primitive_dwellings`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_primitive_dwellings](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_primitive_dwellings)
 
 ## Properties
@@ -53,4 +53,4 @@ How strongly the AI prefers to build it:
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

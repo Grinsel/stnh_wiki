@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1067`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1067](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1067)
 
 ## Properties
@@ -26,8 +26,8 @@ By utilising the rare members of society who have telepathic or psionic abilitie
 
 All of these must be researched first:
 
-- [Transcendence](tech_society_biology_1065.md) (`tech_society_biology_1065`)
-- [Harvesting Centre](tech_society_12415.md) (`tech_society_12415`)
+- [Transcendence](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1065.md) (`tech_society_biology_1065`)
+- [Harvesting Centre](https://www.stnewhorizons.org/ai/tech/tech_society_12415.md) (`tech_society_12415`)
 
 ## Leads to
 
@@ -51,10 +51,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Enhanced Obsidian Order HQ](../buildings/building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
-- [Enhanced Tal Shiar HQ](../buildings/building_secret_3_romulan.md) (`building_secret_3_romulan`)
-- [Enhanced Imperial Intelligence HQ](../buildings/building_secret_3_terran.md) (`building_secret_3_terran`)
+- [Enhanced Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
+- [Enhanced Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_romulan.md) (`building_secret_3_romulan`)
+- [Enhanced Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_terran.md) (`building_secret_3_terran`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

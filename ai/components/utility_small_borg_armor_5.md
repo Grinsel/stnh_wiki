@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_small_borg_armor_5`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_borg_armor_5](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_small_borg_armor_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Tritanium Shape Memory Alloy Hull](../tech/tech_engineering_materials_1522.md) (`tech_engineering_materials_1522`)
+- [Tritanium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1522.md) (`tech_engineering_materials_1522`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Regenerative Armour Plating II](utility_small_borg_armor_4.md) (`utility_small_borg_armor_4`)
+- **Upgraded from:** [Regenerative Armour Plating II](https://www.stnewhorizons.org/ai/components/utility_small_borg_armor_4.md) (`utility_small_borg_armor_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

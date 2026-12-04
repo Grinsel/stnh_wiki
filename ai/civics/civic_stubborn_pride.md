@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_stubborn_pride`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_stubborn_pride](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_stubborn_pride)
 
 ## Properties
@@ -36,14 +36,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Deliberative Democracy](../governments/gov_deliberative_democracy.md) (`gov_deliberative_democracy`) - in: requirements
+- [Deliberative Democracy](https://www.stnewhorizons.org/ai/governments/gov_deliberative_democracy.md) (`gov_deliberative_democracy`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Tellarite Technocracy](../empires/TellarianTechnocracy.md) (`TellarianTechnocracy`) - as civic
+- [Tellarite Technocracy](https://www.stnewhorizons.org/ai/empires/TellarianTechnocracy.md) (`TellarianTechnocracy`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

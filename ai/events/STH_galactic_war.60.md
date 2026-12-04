@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.60`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.60](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.60)
 
 ## Properties
@@ -44,7 +44,7 @@ Button text key: `STH_galactic_war.60.a`
       - Has communications with Target "cardassian union"
       - **None of these:**
         - Is the same as Target "klingon empire"
-    - Trigger event [STH_galactic_war.77](STH_galactic_war.77.md) after 2 days
+    - Trigger event [STH_galactic_war.77](https://www.stnewhorizons.org/ai/events/STH_galactic_war.77.md) after 2 days
   - **Pick a random country:**
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set OR Country flag *"romulan_star_empire"* is set OR Country flag *"breen_confederacy"* is set OR Country flag *"tholian_assembly"* is set
@@ -53,13 +53,13 @@ Button text key: `STH_galactic_war.60.a`
       - **Modifier:**
         - `factor = 10000`
         - Is player-controlled
-    - Trigger event [STH_galactic_war.65](STH_galactic_war.65.md) after 10 days (random delay up to 10 days)
+    - Trigger event [STH_galactic_war.65](https://www.stnewhorizons.org/ai/events/STH_galactic_war.65.md) after 10 days (random delay up to 10 days)
   - **If the following is true:**
     - **For any country where:**
       - Country flag *"klingon_empire"* is set
       - Is AI-controlled
   - **Then do:**
-    - Trigger event [STH_galactic_war.61](STH_galactic_war.61.md) after 3 days
+    - Trigger event [STH_galactic_war.61](https://www.stnewhorizons.org/ai/events/STH_galactic_war.61.md) after 3 days
 
 ### AI weight
 
@@ -69,54 +69,54 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_galactic_war.61`](STH_galactic_war.61.md)
-- [Concerning news from Q'onoS](STH_galactic_war.65.md) (`STH_galactic_war.65`)
-- [The Klingon Empire declares war against Cardassia](STH_galactic_war.77.md) (`STH_galactic_war.77`)
+- [`STH_galactic_war.61`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.61.md)
+- [Concerning news from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.65.md) (`STH_galactic_war.65`)
+- [The Klingon Empire declares war against Cardassia](https://www.stnewhorizons.org/ai/events/STH_galactic_war.77.md) (`STH_galactic_war.77`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Cardassia rejects our demands](STH_galactic_war.59.md) (`STH_galactic_war.59`) - via option 1 "To the glorious battle ahead."
+- [Cardassia rejects our demands](https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.md) (`STH_galactic_war.59`) - via option 1 "To the glorious battle ahead."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_galactic_war.61`](STH_galactic_war.61.md) - from option 1
-- [Concerning news from Q'onoS](STH_galactic_war.65.md) (`STH_galactic_war.65`) - from option 1
-- [The Klingon Empire declares war against Cardassia](STH_galactic_war.77.md) (`STH_galactic_war.77`) - from option 1
+- [`STH_galactic_war.61`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.61.md) - from option 1
+- [Concerning news from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.65.md) (`STH_galactic_war.65`) - from option 1
+- [The Klingon Empire declares war against Cardassia](https://www.stnewhorizons.org/ai/events/STH_galactic_war.77.md) (`STH_galactic_war.77`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 22.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 22.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [A Time to Stand](STH_dominion_story.306.md) (`STH_dominion_story.306`)
-- depth 12: [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
-- depth 13: [Jem'Hadar Ambushed Defeated](STH_dominion_story.244.md) (`STH_dominion_story.244`)
-- depth 14: [Contact from the Cardassian Union](STH_dominion_story.224.md) (`STH_dominion_story.224`)
-- depth 15: [Contact from The Dominion](STH_dominion_story.225.md) (`STH_dominion_story.225`)
-- depth 16: [\[Root.Capital.GetName\] Will Rise Again](STH_cardassian_story.502.md) (`STH_cardassian_story.502`)
-- depth 17: [\[From.GetName\] Interests](STH_cardassian_story.501.md) (`STH_cardassian_story.501`)
-- depth 18: [\[Root.Capital.GetName\] Will Rise Again](STH_cardassian_story.500.md) (`STH_cardassian_story.500`)
-- depth 19: [`STH_cardassian_story.0`](STH_cardassian_story.0.md)
-- depth 20: [Incoming Message from Q'onoS](STH_galactic_war.52.md) (`STH_galactic_war.52`)
-- depth 21: [Cardassia rejects our demands](STH_galactic_war.59.md) (`STH_galactic_war.59`)
-- depth 22: [Incoming Message from Q'onoS](STH_galactic_war.60.md) (`STH_galactic_war.60`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.md) (`STH_dominion_story.306`)
+- depth 12: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- depth 13: [Jem'Hadar Ambushed Defeated](https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.md) (`STH_dominion_story.244`)
+- depth 14: [Contact from the Cardassian Union](https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.md) (`STH_dominion_story.224`)
+- depth 15: [Contact from The Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.md) (`STH_dominion_story.225`)
+- depth 16: [\[Root.Capital.GetName\] Will Rise Again](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.502.md) (`STH_cardassian_story.502`)
+- depth 17: [\[From.GetName\] Interests](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.501.md) (`STH_cardassian_story.501`)
+- depth 18: [\[Root.Capital.GetName\] Will Rise Again](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.500.md) (`STH_cardassian_story.500`)
+- depth 19: [`STH_cardassian_story.0`](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.0.md)
+- depth 20: [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.52.md) (`STH_galactic_war.52`)
+- depth 21: [Cardassia rejects our demands](https://www.stnewhorizons.org/ai/events/STH_galactic_war.59.md) (`STH_galactic_war.59`)
+- depth 22: [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.60.md) (`STH_galactic_war.60`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

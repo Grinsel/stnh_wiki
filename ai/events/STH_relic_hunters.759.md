@@ -2,10 +2,10 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.759`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.759](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.759)
 
-This entry is split into 5 parts. Parts: [1](STH_relic_hunters.759.md) | [2](STH_relic_hunters.759.part-2.md) | [3](STH_relic_hunters.759.part-3.md) | [4](STH_relic_hunters.759.part-4.md) | [5](STH_relic_hunters.759.part-5.md)
+This entry is split into 5 parts. Parts: [1](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) | [2](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-5.md)
 
 ## Properties
 
@@ -922,16 +922,16 @@ Button text key: `STH_relic_hunters.759.rewards`
       - Country flag *"STH_relic_hunters_team_detected"* is set
     - **Then do:**
       - **Target "STH relic hunters mark country":**
-        - Trigger event [STH_relic_hunters.7002](STH_relic_hunters.7002.md)
+        - Trigger event [STH_relic_hunters.7002](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7002.md)
     - **Otherwise:**
       - **Target "STH relic hunters mark country":**
-        - Trigger event [STH_relic_hunters.7001](STH_relic_hunters.7001.md)
-        - Trigger event [STH_relic_hunters.7003](STH_relic_hunters.7003.md) after 720 days
+        - Trigger event [STH_relic_hunters.7001](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7001.md)
+        - Trigger event [STH_relic_hunters.7003](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7003.md) after 720 days
 - **Otherwise, if:**
   - Country flag *"STH_relic_hunters_team_rewards_bought_relics"* is set
 
-Parts: [1](STH_relic_hunters.759.md) | [2](STH_relic_hunters.759.part-2.md) | [3](STH_relic_hunters.759.part-3.md) | [4](STH_relic_hunters.759.part-4.md) | [5](STH_relic_hunters.759.part-5.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) | [2](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-5.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

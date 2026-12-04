@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1065`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1065](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1065)
 
 ## Properties
@@ -26,16 +26,16 @@ Meditations and research into deeper brain activity has allowed us to unlock the
 
 All of these must be researched first:
 
-- [Empathic Unity](tech_society_02472.md) (`tech_society_02472`)
+- [Empathic Unity](https://www.stnewhorizons.org/ai/tech/tech_society_02472.md) (`tech_society_02472`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Applied Precognition](tech_society_applied_462.md) (`tech_society_applied_462`)
-- [Precognition Crime Prevention](tech_society_biology_1066.md) (`tech_society_biology_1066`)
-- [Psionic Operatives](tech_society_biology_1067.md) (`tech_society_biology_1067`)
-- [Stone of Gol](tech_society_12492.md) (`tech_society_12492`)
+- [Applied Precognition](https://www.stnewhorizons.org/ai/tech/tech_society_applied_462.md) (`tech_society_applied_462`)
+- [Precognition Crime Prevention](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1066.md) (`tech_society_biology_1066`)
+- [Psionic Operatives](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1067.md) (`tech_society_biology_1067`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/tech/tech_society_12492.md) (`tech_society_12492`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

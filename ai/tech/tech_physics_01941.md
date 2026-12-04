@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01941`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01941](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01941)
 
 ## Properties
@@ -26,14 +26,14 @@ The combination of dark matter and metreon particles has resulted in the creatio
 
 All of these must be researched first:
 
-- [Excited Dark Matter Beam](tech_physics_01940.md) (`tech_physics_01940`)
-- [Antimatter Relay](tech_physics_particles_727.md) (`tech_physics_particles_727`)
+- [Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01940.md) (`tech_physics_01940`)
+- [Antimatter Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_727.md) (`tech_physics_particles_727`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Metreonic Lance](tech_physics_01944.md) (`tech_physics_01944`)
+- [Metreonic Lance](https://www.stnewhorizons.org/ai/tech/tech_physics_01944.md) (`tech_physics_01944`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [`LARGE_METREON_ANTI_6`](../components/LARGE_METREON_ANTI_6.md)
-- [Medium Metreon Fountain](../components/MEDIUM_METREON_ANTI_6.md) (`MEDIUM_METREON_ANTI_6`)
-- [Light Metreon Fountain](../components/SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`)
+- [`LARGE_METREON_ANTI_6`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_6.md)
+- [Medium Metreon Fountain](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_6.md) (`MEDIUM_METREON_ANTI_6`)
+- [Light Metreon Fountain](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `talos_observer`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=talos_observer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=talos_observer)
 
 ## Info
@@ -35,8 +35,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +3, [Physics Research](../resources/physics_research.md) (`physics_research`) +3, [Society Research](../resources/society_research.md) (`society_research`) +3, [Unity](../resources/unity.md) (`unity`) +4
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +3, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +3, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +3, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -87,8 +87,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_talos_obser
 
 ### Buildings (1)
 
-- [The Menagerie](../buildings/building_menagerie_capital_5.md) (`building_menagerie_capital_5`): +400 (planet modifier)
+- [The Menagerie](https://www.stnewhorizons.org/ai/buildings/building_menagerie_capital_5.md) (`building_menagerie_capital_5`): +400 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

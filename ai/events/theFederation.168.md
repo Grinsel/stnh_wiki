@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.168`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.168](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.168)
 
 ## Properties
@@ -61,17 +61,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`theFederation.167`](theFederation.167.md) - via its own effects (not a specific option)
+- [`theFederation.167`](https://www.stnewhorizons.org/ai/events/theFederation.167.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`theFederation.167`](theFederation.167.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`theFederation.167`](https://www.stnewhorizons.org/ai/events/theFederation.167.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`theFederation.167`](theFederation.167.md)
-- depth 1: [`theFederation.168`](theFederation.168.md) <- **this event**
+- depth 0: [`theFederation.167`](https://www.stnewhorizons.org/ai/events/theFederation.167.md)
+- depth 1: [`theFederation.168`](https://www.stnewhorizons.org/ai/events/theFederation.168.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

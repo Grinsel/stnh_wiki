@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_veridian_ship_crash`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_veridian_ship_crash](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_veridian_ship_crash)
 
 ## Description
@@ -43,7 +43,7 @@ Description: The crashed remains of a hero ship from a battle over Veridian III.
 - *Activate to remind all of the Federation the importance of First Contact Day.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 2500 days
-- Trigger event [STH_relics_flavour.2170](../events/STH_relics_flavour.2170.md)
+- Trigger event [STH_relics_flavour.2170](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2170.md)
 
 ## Possible (conditions to activate)
 
@@ -55,4 +55,4 @@ Description: The crashed remains of a hero ship from a battle over Veridian III.
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

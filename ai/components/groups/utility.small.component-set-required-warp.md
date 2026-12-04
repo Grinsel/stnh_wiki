@@ -4,8 +4,8 @@
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [Ship components > Utility > Small](utility.small.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+Up: [Ship components > Utility > Small](https://www.stnewhorizons.org/ai/components/groups/utility.small.md) | [Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Part 1: REQUIRED_WARP_BORG_5_Ma to Type-2 Dynamic Arc Mk. VI Coleopteric Warp Engine](utility.small.component-set-required-warp.part-1.md) (351 entries)
-- [Part 2: Type-2 Gravimetric Manifold Warp Engine to Type-9 Xindi Subspace Vortex Drive](utility.small.component-set-required-warp.part-2.md) (348 entries)
-- [Part 3: Type-9 Yoyodyne Pulse Fusion Warp Engine to Type-9 Yoyodyne Pulse Fusion Warp Engine](utility.small.component-set-required-warp.part-3.md) (1 entry)
+- [Part 1: REQUIRED_WARP_BORG_5_Ma to Type-16 Transwarp Conduit](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md) (266 entries)
+- [Part 2: Type-16 Transwarp Conduit II to Type-5 Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-2.md) (266 entries)
+- [Part 3: Type-5 Cyclic Warp Engine to Type-9 Yoyodyne Pulse Fusion Warp Engine](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-3.md) (168 entries)

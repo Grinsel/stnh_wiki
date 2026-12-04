@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.12`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.12](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.12)
 
 ## Properties
@@ -40,23 +40,23 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Zhat Vash - Intelligence Report](STH_admonition.11.md) (`STH_admonition.11`) - via option 1 "Begin the investigation."
+- [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.11.md) (`STH_admonition.11`) - via option 1 "Begin the investigation."
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](STH_admonition.1.md); this event is at depth 7.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_admonition.1`](STH_admonition.1.md)
-- depth 1: [The Admonition](STH_admonition.2.md) (`STH_admonition.2`)
-- depth 2: [The Admonition](STH_admonition.3.md) (`STH_admonition.3`)
-- depth 3: [The Admonition](STH_admonition.4.md) (`STH_admonition.4`)
-- depth 4: [Zhat Vash - Intelligence Report](STH_admonition.20.md) (`STH_admonition.20`)
-- depth 5: [`STH_admonition.10`](STH_admonition.10.md)
-- depth 6: [Zhat Vash - Intelligence Report](STH_admonition.11.md) (`STH_admonition.11`)
-- depth 7: [Zhat Vash - Intelligence Report](STH_admonition.12.md) (`STH_admonition.12`) <- **this event**
+- depth 0: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md)
+- depth 1: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.2.md) (`STH_admonition.2`)
+- depth 2: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) (`STH_admonition.3`)
+- depth 3: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`)
+- depth 4: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.20.md) (`STH_admonition.20`)
+- depth 5: [`STH_admonition.10`](https://www.stnewhorizons.org/ai/events/STH_admonition.10.md)
+- depth 6: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.11.md) (`STH_admonition.11`)
+- depth 7: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.12.md) (`STH_admonition.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

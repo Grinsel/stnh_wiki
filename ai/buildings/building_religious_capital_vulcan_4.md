@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_religious_capital_vulcan_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_religious_capital_vulcan_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_religious_capital_vulcan_4)
 
 ## Properties
@@ -24,17 +24,17 @@ Capitol Building P'Jem's sacred halls now preserve the deepest teachings of Sura
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgraded from
 
-- [P'Jem Great Monastery](building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`)
+- [P'Jem Great Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [P'Jem Monastery](building_religious_capital_vulcan_2.md) (`building_religious_capital_vulcan_2`)
-2. [P'Jem Great Monastery](building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`)
-3. [P'Jem Sacred Sanctuary](building_religious_capital_vulcan_4.md) (`building_religious_capital_vulcan_4`) (this building)
+1. [P'Jem Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_2.md) (`building_religious_capital_vulcan_2`)
+2. [P'Jem Great Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`)
+3. [P'Jem Sacred Sanctuary](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_4.md) (`building_religious_capital_vulcan_4`) (this building)
 
 ## Resources
 
@@ -50,14 +50,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Abbot](../jobs/abbot.md) (`abbot`): +300 (planet modifier)
-- [Monk](../jobs/preacher.md) (`preacher`): +300 (planet modifier)
+- [Abbot](https://www.stnewhorizons.org/ai/jobs/abbot.md) (`abbot`): +300 (planet modifier)
+- [Monk](https://www.stnewhorizons.org/ai/jobs/preacher.md) (`preacher`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -91,4 +91,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

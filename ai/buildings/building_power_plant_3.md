@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_power_plant_3`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_power_plant_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_power_plant_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Power Plant The planetary energy grid now spans the entire world, with transmitt
 
 All of these technologies must be researched before the building becomes available:
 
-- [Artificial Krieger Waves](../tech/tech_physics_artificial_116.md) (`tech_physics_artificial_116`)
+- [Artificial Krieger Waves](https://www.stnewhorizons.org/ai/tech/tech_physics_artificial_116.md) (`tech_physics_artificial_116`)
 
 ## Upgrades To
 
-- [Central Energy Complex](building_power_plant_4.md) (`building_power_plant_4`)
+- [Central Energy Complex](https://www.stnewhorizons.org/ai/buildings/building_power_plant_4.md) (`building_power_plant_4`)
 
 ## Upgraded from
 
-- [Power Hub](building_power_plant_2.md) (`building_power_plant_2`)
+- [Power Hub](https://www.stnewhorizons.org/ai/buildings/building_power_plant_2.md) (`building_power_plant_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Fusion Reactors](building_power_plant_1.md) (`building_power_plant_1`)
-2. [Power Hub](building_power_plant_2.md) (`building_power_plant_2`)
-3. [Planetary Power Grid](building_power_plant_3.md) (`building_power_plant_3`) (this building)
-4. [Central Energy Complex](building_power_plant_4.md) (`building_power_plant_4`)
+1. [Fusion Reactors](https://www.stnewhorizons.org/ai/buildings/building_power_plant_1.md) (`building_power_plant_1`)
+2. [Power Hub](https://www.stnewhorizons.org/ai/buildings/building_power_plant_2.md) (`building_power_plant_2`)
+3. [Planetary Power Grid](https://www.stnewhorizons.org/ai/buildings/building_power_plant_3.md) (`building_power_plant_3`) (this building)
+4. [Central Energy Complex](https://www.stnewhorizons.org/ai/buildings/building_power_plant_4.md) (`building_power_plant_4`)
 
 ## Resources
 
@@ -59,7 +59,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) -2
+- **Upkeep:** [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) -2
 
 ## Modifiers
 
@@ -81,4 +81,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_supreme_biology`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_supreme_biology](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_supreme_biology)
 
 ## Description
@@ -29,8 +29,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [Undine Vanguard](../empires/UndineVanguard.md) (`UndineVanguard`) - species trait
+- [Undine Vanguard](https://www.stnewhorizons.org/ai/empires/UndineVanguard.md) (`UndineVanguard`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

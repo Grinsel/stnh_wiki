@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng.50`
-- **Listed in:** [Events > STH_tng](groups/sth-tng.md)
+- **Listed in:** [Events > STH_tng](https://www.stnewhorizons.org/ai/events/groups/sth-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.50](https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.50)
 
 ## Properties
@@ -67,12 +67,12 @@ Button text key: `STH_tng.50.a`
       - **The planet:**
         - Has Carrier Flag: Sol Mars
     - Remember this globally as target *"utopia_planitia_planet"*
-- Trigger event [STH_shipyards.132](STH_shipyards.132.md) after 30 days
+- Trigger event [STH_shipyards.132](https://www.stnewhorizons.org/ai/events/STH_shipyards.132.md) after 30 days
 - Set country flag *"fed_exploration_cruiser_con_decom"*
 
 ### Triggers events
 
-- [USS Enterprise NCC-1701-B Commissioned](STH_shipyards.132.md) (`STH_shipyards.132`)
+- [USS Enterprise NCC-1701-B Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.132.md) (`STH_shipyards.132`)
 
 ### Flags set
 
@@ -90,13 +90,13 @@ Button text key: `STH_tng.50.b`
       - **The planet:**
         - Has Carrier Flag: Sol Mars
     - Remember this globally as target *"utopia_planitia_planet"*
-- Trigger event [STH_shipyards.131](STH_shipyards.131.md) after 30 days
+- Trigger event [STH_shipyards.131](https://www.stnewhorizons.org/ai/events/STH_shipyards.131.md) after 30 days
 - Set country flag *"fed_exploration_cruiser_con_decom"*
 - Set country flag *"flag_ship_owned"*
 
 ### Triggers events
 
-- [USS Enterprise NCC-1701-B Commissioned](STH_shipyards.131.md) (`STH_shipyards.131`)
+- [USS Enterprise NCC-1701-B Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.131.md) (`STH_shipyards.131`)
 
 ### Flags set
 
@@ -119,26 +119,26 @@ Button text key: `STH_tng.50.c`
 
 Events that fire this event:
 
-- [`STH_tng.11`](STH_tng.11.md) - via its own effects (not a specific option)
+- [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [USS Enterprise NCC-1701-B Commissioned](STH_shipyards.131.md) (`STH_shipyards.131`) - from option 2
-- [USS Enterprise NCC-1701-B Commissioned](STH_shipyards.132.md) (`STH_shipyards.132`) - from option 1
+- [USS Enterprise NCC-1701-B Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.131.md) (`STH_shipyards.131`) - from option 2
+- [USS Enterprise NCC-1701-B Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.132.md) (`STH_shipyards.132`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 4.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Enterprise-B](STH_tng.50.md) (`STH_tng.50`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Enterprise-B](https://www.stnewhorizons.org/ai/events/STH_tng.50.md) (`STH_tng.50`) <- **this event**
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

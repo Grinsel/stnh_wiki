@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.240`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.240](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.240)
 
 ## Properties
@@ -104,34 +104,34 @@ Button text key: `STH_dominion_story.240.e`
 - Apply opinion modifier *"opinion_leader_assassinated"* towards Target "the dominion"
 - ***Behind the scenes:***
   - **Target "the dominion":**
-    - Trigger event [STH_dominion_story.239](STH_dominion_story.239.md) after 4 days
+    - Trigger event [STH_dominion_story.239](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) after 4 days
 
 ### Triggers events
 
-- [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`)
+- [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Inbound Science Report](STH_dominion_story.236.md) (`STH_dominion_story.236`) - via option 1 "We've lost comms with the team."
+- [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) (`STH_dominion_story.236`) - via option 1 "We've lost comms with the team."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`) - from option 5
+- [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Inbound Science Report](STH_dominion_story.236.md) (`STH_dominion_story.236`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) (`STH_dominion_story.236`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Inbound Science Report](STH_dominion_story.236.md) (`STH_dominion_story.236`)
-- depth 1: [The Jem'Hadar](STH_dominion_story.240.md) (`STH_dominion_story.240`) <- **this event**
-- depth 2: [Cowards](STH_dominion_story.239.md) (`STH_dominion_story.239`)
+- depth 0: [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) (`STH_dominion_story.236`)
+- depth 1: [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) (`STH_dominion_story.240`) <- **this event**
+- depth 2: [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) (`STH_dominion_story.239`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

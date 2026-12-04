@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_presapient_earthbound`
-- **Listed in:** [Traits > Species traits > Species traits presapients](index.md)
+- **Listed in:** [Traits > Species traits > Species traits presapients](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-presapients.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_earthbound](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_earthbound)
 
 ## Description
@@ -27,9 +27,9 @@ Members of this species are very possessive of the planets they call home.
 
 Cannot be combined with:
 
-- [Starborn](trait_presapient_starborn.md) (`trait_presapient_starborn`)
-- [Migratory](trait_nomadic.md) (`trait_nomadic`)
+- [Starborn](https://www.stnewhorizons.org/ai/traits/trait_presapient_starborn.md) (`trait_presapient_starborn`)
+- [Migratory](https://www.stnewhorizons.org/ai/traits/trait_nomadic.md) (`trait_nomadic`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

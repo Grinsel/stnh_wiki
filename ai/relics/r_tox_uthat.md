@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_tox_uthat`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_tox_uthat](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_tox_uthat)
 
 ## Description
@@ -42,7 +42,7 @@ Description: The Tox Uthat is a quantum phase inhibitor, a device capable of hal
 - *Activate Tox Uthat.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 1800 days
-- Trigger event [STH_relics_flavour.1606](../events/STH_relics_flavour.1606.md)
+- Trigger event [STH_relics_flavour.1606](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1606.md)
 
 ## Possible (conditions to activate)
 
@@ -54,4 +54,4 @@ Description: The Tox Uthat is a quantum phase inhibitor, a device capable of hal
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mirror_invasion.13`
-- **Listed in:** [Events > STH_mirror_invasion](groups/sth-mirror-invasion.md)
+- **Listed in:** [Events > STH_mirror_invasion](https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.13](https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.13)
 
 ## Properties
@@ -86,16 +86,16 @@ Button text key: `STH_mirror_invasion.13.d`
 
 Events that fire this event:
 
-- [Broken Mirror](STH_mirror_invasion.12.md) (`STH_mirror_invasion.12`) - via its own effects (not a specific option)
+- [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.12.md) (`STH_mirror_invasion.12`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Broken Mirror](STH_mirror_invasion.12.md) (`STH_mirror_invasion.12`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.12.md) (`STH_mirror_invasion.12`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Broken Mirror](STH_mirror_invasion.12.md) (`STH_mirror_invasion.12`)
-- depth 1: [Broken Mirror](STH_mirror_invasion.13.md) (`STH_mirror_invasion.13`) <- **this event**
+- depth 0: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.12.md) (`STH_mirror_invasion.12`)
+- depth 1: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.13.md) (`STH_mirror_invasion.13`) <- **this event**
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

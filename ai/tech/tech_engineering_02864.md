@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_02864`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02864](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02864)
 
 ## Properties
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Bio-Ship](../ships/undine_01_bio_ship.md) (`undine_01_bio_ship`)
+- [Bio-Ship](https://www.stnewhorizons.org/ai/ships/undine_01_bio_ship.md) (`undine_01_bio_ship`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

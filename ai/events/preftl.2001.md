@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.2001`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2001](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2001)
 
 ## Properties
@@ -138,18 +138,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`preftl.2000`](preftl.2000.md) - via its own effects (not a specific option)
-- [Accidental Outbreak](preftl.2155.md) (`preftl.2155`) - via its own effects (not a specific option)
+- [`preftl.2000`](https://www.stnewhorizons.org/ai/events/preftl.2000.md) - via its own effects (not a specific option)
+- [Accidental Outbreak](https://www.stnewhorizons.org/ai/events/preftl.2155.md) (`preftl.2155`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`preftl.2000`](preftl.2000.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`preftl.2000`](https://www.stnewhorizons.org/ai/events/preftl.2000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.2000`](preftl.2000.md)
-- depth 1: [Outbreak](preftl.2001.md) (`preftl.2001`) <- **this event**
-- depth 2: [Accidental Outbreak](preftl.2155.md) (`preftl.2155`)
+- depth 0: [`preftl.2000`](https://www.stnewhorizons.org/ai/events/preftl.2000.md)
+- depth 1: [Outbreak](https://www.stnewhorizons.org/ai/events/preftl.2001.md) (`preftl.2001`) <- **this event**
+- depth 2: [Accidental Outbreak](https://www.stnewhorizons.org/ai/events/preftl.2155.md) (`preftl.2155`)
 
 ## Flags set by this event
 
@@ -157,4 +157,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

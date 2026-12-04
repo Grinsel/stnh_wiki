@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.1000`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1000](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.1000)
 
 ## Properties
@@ -65,14 +65,14 @@ Button text key: `STH_klingon_story.1000.a`
 
 - **Response text:** The trials will begin shortly. Qapla'!
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_story.1002](STH_klingon_story.1002.md) after 720 days (random delay up to 360 days)
+  - Trigger event [STH_klingon_story.1002](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.md) after 720 days (random delay up to 360 days)
   - **Begin event chain:**
     - Event Chain: Augmented Realities Chain
     - **Target:** ROOT
 
 ### Triggers events
 
-- [`STH_klingon_story.1002`](STH_klingon_story.1002.md)
+- [`STH_klingon_story.1002`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.md)
 
 ## Option 2 of 4: This does not sound like an honourable venture.
 
@@ -99,37 +99,37 @@ Button text key: `STH_klingon_story.1000.d`
 ### Effects
 
 - **Response text:** Very well \[Root.GetRulerTitle\]. Qapla'...
-- Trigger event [STH_klingon_story.1001](STH_klingon_story.1001.md) after 3600 days (random delay up to 360 days)
+- Trigger event [STH_klingon_story.1001](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.md) after 3600 days (random delay up to 360 days)
 
 ### Triggers events
 
-- [Incoming Transmission - Doctor Antaak](STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
+- [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Incoming Transmission - Doctor Antaak](STH_klingon_story.1001.md) (`STH_klingon_story.1001`) - from option 4
-- [`STH_klingon_story.1002`](STH_klingon_story.1002.md) - from option 1
+- [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.md) (`STH_klingon_story.1001`) - from option 4
+- [`STH_klingon_story.1002`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1000.md) (`STH_klingon_story.1000`) (this event); this event is at depth 0.
+Part of a chain of 12 events linked by triggering. Chain start: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.md) (`STH_klingon_story.1000`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1000.md) (`STH_klingon_story.1000`) <- **this event**
-- depth 1: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
-- depth 1: [`STH_klingon_story.1002`](STH_klingon_story.1002.md)
-- depth 2: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1003.md) (`STH_klingon_story.1003`)
-- depth 3: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1005.md) (`STH_klingon_story.1005`)
-- depth 3: [Incoming Transmission - Doctor Antaak](STH_klingon_story.1006.md) (`STH_klingon_story.1006`)
-- depth 4: [Augmented Realities](STH_klingon_story.1007.md) (`STH_klingon_story.1007`)
-- depth 4: [Augmented Realities](STH_klingon_story.1008.md) (`STH_klingon_story.1008`)
-- depth 5: [Augmented Realities](STH_klingon_story.1011.md) (`STH_klingon_story.1011`)
-- depth 5: [Augmented Realities](STH_klingon_story.1012.md) (`STH_klingon_story.1012`)
-- depth 5: [Augmented Realities](STH_klingon_story.1013.md) (`STH_klingon_story.1013`)
-- depth 5: [Augmented Realities](STH_klingon_story.1010.md) (`STH_klingon_story.1010`)
+- depth 0: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1000.md) (`STH_klingon_story.1000`) <- **this event**
+- depth 1: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.md) (`STH_klingon_story.1001`)
+- depth 1: [`STH_klingon_story.1002`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1002.md)
+- depth 2: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1003.md) (`STH_klingon_story.1003`)
+- depth 3: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1005.md) (`STH_klingon_story.1005`)
+- depth 3: [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1006.md) (`STH_klingon_story.1006`)
+- depth 4: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1007.md) (`STH_klingon_story.1007`)
+- depth 4: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1008.md) (`STH_klingon_story.1008`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1011.md) (`STH_klingon_story.1011`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1012.md) (`STH_klingon_story.1012`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1013.md) (`STH_klingon_story.1013`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1010.md) (`STH_klingon_story.1010`)
 
 ## Situation log event chains
 
@@ -140,7 +140,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_klingonAugmentProject`
 - **Source file:** `STH_klingon_event_chains.txt`
-- **Other events referring to it (2):** [Incoming Transmission - Doctor Antaak](STH_klingon_story.1001.md) (`STH_klingon_story.1001`), [Augmented Realities](STH_klingon_story.1014.md) (`STH_klingon_story.1014`)
+- **Other events referring to it (2):** [Incoming Transmission - Doctor Antaak](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1001.md) (`STH_klingon_story.1001`), [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1014.md) (`STH_klingon_story.1014`)
 
 ## Flags set by this event
 
@@ -148,4 +148,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

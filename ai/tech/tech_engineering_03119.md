@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03119`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03119](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03119)
 
 ## Properties
@@ -26,7 +26,7 @@ The ancient ways of forging weapons have been rediscovered, which created weapon
 
 All of these must be researched first:
 
-- [Superfluid Materials](tech_engineering_superfluid_575.md) (`tech_engineering_superfluid_575`)
+- [Superfluid Materials](https://www.stnewhorizons.org/ai/tech/tech_engineering_superfluid_575.md) (`tech_engineering_superfluid_575`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_despotic_empire`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_despotic_empire](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_despotic_empire)
 
 ## Properties
@@ -33,15 +33,15 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Fail text](../empires/default.md) (`default`) - as government
-- [Terran Rebelion (2300s)](../empires/tngTerranEmpire.md) (`tngTerranEmpire`) - as government
+- [Fail text](https://www.stnewhorizons.org/ai/empires/default.md) (`default`) - as government
+- [Terran Rebelion (2300s)](https://www.stnewhorizons.org/ai/empires/tngTerranEmpire.md) (`tngTerranEmpire`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

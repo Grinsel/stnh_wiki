@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_polaric_ion_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_polaric_ion_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_polaric_ion_1)
 
 ## Properties
@@ -24,16 +24,16 @@ Power Plant A highly-volatile form of energy based on polaric ion particles. Alt
 
 All of these technologies must be researched before the building becomes available:
 
-- [Polaric Ion Power Station](../tech/tech_physics_field_manipulation_117.md) (`tech_physics_field_manipulation_117`)
+- [Polaric Ion Power Station](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_117.md) (`tech_physics_field_manipulation_117`)
 
 ## Upgrades To
 
-- [Omega Facility](building_omega_facility_2.md) (`building_omega_facility_2`)
+- [Omega Facility](https://www.stnewhorizons.org/ai/buildings/building_omega_facility_2.md) (`building_omega_facility_2`)
 
 ## Upgrade chain (2 levels)
 
-1. [Polaric Ion Power Station](building_polaric_ion_1.md) (`building_polaric_ion_1`) (this building)
-2. [Omega Facility](building_omega_facility_2.md) (`building_omega_facility_2`)
+1. [Polaric Ion Power Station](https://www.stnewhorizons.org/ai/buildings/building_polaric_ion_1.md) (`building_polaric_ion_1`) (this building)
+2. [Omega Facility](https://www.stnewhorizons.org/ai/buildings/building_omega_facility_2.md) (`building_omega_facility_2`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Technician Drone](../jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
+- [Technician Drone](https://www.stnewhorizons.org/ai/jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +25
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +25
 - **Modifies resources (1):**
-  - -10% Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
+  - -10% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -91,4 +91,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

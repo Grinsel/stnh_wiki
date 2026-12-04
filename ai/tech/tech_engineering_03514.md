@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03514`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03514](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03514)
 
 ## Properties
@@ -26,13 +26,13 @@ The five-year mission programmes have offered unique insights into the shortcomi
 
 All of these must be researched first:
 
-- [Constitution & Federation Class Heavy Cruisers](tech_engineering_03513.md) (`tech_engineering_03513`)
+- [Constitution & Federation Class Heavy Cruisers](https://www.stnewhorizons.org/ai/tech/tech_engineering_03513.md) (`tech_engineering_03513`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Civilian Ships Retooling](tech_engineering_22315.md) (`tech_engineering_22315`)
+- [Civilian Ships Retooling](https://www.stnewhorizons.org/ai/tech/tech_engineering_22315.md) (`tech_engineering_22315`)
 
 ## Effects (3)
 
@@ -40,9 +40,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Constitution Second Stage Overhaul](../components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`))
-- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Constitution Second Stage Overhaul](../components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`))
-- +20% Ship Fire Rate (`ship_fire_rate_mult` = `0.2`; via component [Constitution Second Stage Overhaul](../components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`))
+- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Constitution Second Stage Overhaul](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`))
+- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Constitution Second Stage Overhaul](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`))
+- +20% Ship Fire Rate (`ship_fire_rate_mult` = `0.2`; via component [Constitution Second Stage Overhaul](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`))
 
 ## Unlocks
 
@@ -64,12 +64,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Constitution Second Stage Overhaul](../components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`)
+- [Constitution Second Stage Overhaul](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`)
 
 ### Ship types (1)
 
-- [Multi-Mission-Ship III](../ships/fed_mmv_radiant.md) (`fed_mmv_radiant`)
+- [Multi-Mission-Ship III](https://www.stnewhorizons.org/ai/ships/fed_mmv_radiant.md) (`fed_mmv_radiant`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

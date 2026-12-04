@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_compost_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_compost_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_compost_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Manufacturing Building By closely monitoring the recycling process with measured
 
 All of these technologies must be researched before the building becomes available:
 
-- [Advanced Fertilisation Techniques](../tech/tech_society_advanced_486.md) (`tech_society_advanced_486`)
+- [Advanced Fertilisation Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_advanced_486.md) (`tech_society_advanced_486`)
 
 ## Resources
 
@@ -43,8 +43,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Brizeen Nitrate](../resources/sr_brizeen.md) (`sr_brizeen`) +3
-- **Upkeep:** [Food](../resources/food.md) (`food`) -24
+- **Produces:** [Brizeen Nitrate](https://www.stnewhorizons.org/ai/resources/sr_brizeen.md) (`sr_brizeen`) +3
+- **Upkeep:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) -24
 
 ## Potential
 
@@ -57,4 +57,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

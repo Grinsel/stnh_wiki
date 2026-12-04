@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_deep_655`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_deep_655](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_deep_655)
 
 ## Properties
@@ -26,7 +26,7 @@ A prototype, extreme-range, high-yield torpedo. Designed for bombarding targets 
 
 All of these must be researched first:
 
-- [Perfected Spatial Torpedo](tech_engineering_rocketry_1688.md) (`tech_engineering_rocketry_1688`)
+- [Perfected Spatial Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1688.md) (`tech_engineering_rocketry_1688`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Medium Advanced Long-Range Photon Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_deep.md) (`TORPEDO_C_PHOTON_TORPEDO_deep`)
-- [Heavy Advanced Long-Range Photon Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_deep.md) (`TORPEDO_D_PHOTON_TORPEDO_deep`)
-- [Very Heavy Advanced Long-Range Photon Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_deep.md) (`TORPEDO_E_PHOTON_TORPEDO_deep`)
+- [Medium Advanced Long-Range Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_deep.md) (`TORPEDO_C_PHOTON_TORPEDO_deep`)
+- [Heavy Advanced Long-Range Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_deep.md) (`TORPEDO_D_PHOTON_TORPEDO_deep`)
+- [Very Heavy Advanced Long-Range Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_deep.md) (`TORPEDO_E_PHOTON_TORPEDO_deep`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

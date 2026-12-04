@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `treasure_gatherer_gestalt`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=treasure_gatherer_gestalt](https://www.stnewhorizons.org/economy.html?tab=jobs&select=treasure_gatherer_gestalt)
 
 ## Info
@@ -37,8 +37,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +10, [Minerals](../resources/minerals.md) (`minerals`) +4, [Society Research](../resources/society_research.md) (`society_research`) +1, [Unity](../resources/unity.md) (`unity`) +4
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -1
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +10, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +4, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +4
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -1
 
 ## Possible (pre-triggers)
 
@@ -64,4 +64,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

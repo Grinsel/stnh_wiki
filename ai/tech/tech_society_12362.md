@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12362`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12362](https://www.stnewhorizons.org/tech.html?focus=tech_society_12362)
 
 ## Properties
@@ -36,12 +36,12 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.25 Ship Weapons Damage (`ship_weapon_damage` = `0.25`; via component [Gorn Hunting Module](../components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`))
+- +0.25 Ship Weapons Damage (`ship_weapon_damage` = `0.25`; via component [Gorn Hunting Module](https://www.stnewhorizons.org/ai/components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`))
 
 ### Ships
 
-- +2 Tracking (`ship_tracking_add` = `2`; via component [Gorn Hunting Module](../components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`))
-- +10% Sublight Speed (`ship_speed_mult` = `0.1`; via component [Gorn Hunting Module](../components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`))
+- +2 Tracking (`ship_tracking_add` = `2`; via component [Gorn Hunting Module](https://www.stnewhorizons.org/ai/components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`))
+- +10% Sublight Speed (`ship_speed_mult` = `0.1`; via component [Gorn Hunting Module](https://www.stnewhorizons.org/ai/components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`))
 
 ## Unlocks
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Gorn Hunting Module](../components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`)
+- [Gorn Hunting Module](https://www.stnewhorizons.org/ai/components/required_tactical_gorn_hunter.md) (`required_tactical_gorn_hunter`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

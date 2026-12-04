@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_BASIC_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BASIC_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BASIC_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Phaser: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Phasers](../tech/tech_phaser_1.md) (`tech_phaser_1`)
+- [Phasers](https://www.stnewhorizons.org/ai/tech/tech_phaser_1.md) (`tech_phaser_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Hull-Breacher Phaser II](EXTRA_LARGE_PLASMA_PHASER_2.md) (`EXTRA_LARGE_PLASMA_PHASER_2`)
-- **Upgrade path from here:** Very Heavy Phaser -> [Very Heavy Hull-Breacher Phaser II](EXTRA_LARGE_PLASMA_PHASER_2.md) (`EXTRA_LARGE_PLASMA_PHASER_2`) -> [Very Heavy Hull-Breacher Phaser III](EXTRA_LARGE_PLASMA_PHASER_3.md) (`EXTRA_LARGE_PLASMA_PHASER_3`) -> [Very Heavy Co-Variant Hull-Breacher Phasers IV](EXTRA_LARGE_PLASMA_PHASER_4.md) (`EXTRA_LARGE_PLASMA_PHASER_4`)
+- **Upgrades to:** [Very Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_2.md) (`EXTRA_LARGE_PLASMA_PHASER_2`)
+- **Upgrade path from here:** Very Heavy Phaser -> [Very Heavy Hull-Breacher Phaser II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_2.md) (`EXTRA_LARGE_PLASMA_PHASER_2`) -> [Very Heavy Hull-Breacher Phaser III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_3.md) (`EXTRA_LARGE_PLASMA_PHASER_3`) -> [Very Heavy Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PLASMA_PHASER_4.md) (`EXTRA_LARGE_PLASMA_PHASER_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

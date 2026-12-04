@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_starfleet_texas_class`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_starfleet_texas_class](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_starfleet_texas_class)
 
 ## Properties
@@ -37,13 +37,13 @@ Conditions for this perk to be shown at all (potential):
 
 Technologies that must be researched first:
 
-- [Galaxy Project Design Principles](../tech/tech_engineering_13519.md) (`tech_engineering_13519`)
+- [Galaxy Project Design Principles](https://www.stnewhorizons.org/ai/tech/tech_engineering_13519.md) (`tech_engineering_13519`)
 
 ## Required traditions
 
 Tradition entries that must be adopted:
 
-- [Tr Automation Finish](../traditions/tr_automation_finish.md) (`tr_automation_finish`)
+- [Tr Automation Finish](https://www.stnewhorizons.org/ai/traditions/tr_automation_finish.md) (`tr_automation_finish`)
 
 ## On enabled
 
@@ -68,13 +68,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Tr Automation Finish](../traditions/tr_automation_finish.md) (`tr_automation_finish`) - in: AI weight, requirements
+- [Tr Automation Finish](https://www.stnewhorizons.org/ai/traditions/tr_automation_finish.md) (`tr_automation_finish`) - in: AI weight, requirements
 
 ### Technologies (2)
 
-- [Galaxy Project Design Principles](../tech/tech_engineering_13519.md) (`tech_engineering_13519`) - in: AI weight, requirements
-- [Texas Class Automation](../tech/tech_engineering_texas.md) (`tech_engineering_texas`) - in: on enabled
+- [Galaxy Project Design Principles](https://www.stnewhorizons.org/ai/tech/tech_engineering_13519.md) (`tech_engineering_13519`) - in: AI weight, requirements
+- [Texas Class Automation](https://www.stnewhorizons.org/ai/tech/tech_engineering_texas.md) (`tech_engineering_texas`) - in: on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

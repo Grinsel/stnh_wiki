@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_cruiser_542`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_cruiser_542](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_cruiser_542)
 
 ## Properties
@@ -26,13 +26,13 @@ A significant advancement in starship design, the cruiser's impressive size is m
 
 All of these must be researched first:
 
-- [Destroyer Blueprints](tech_engineering_destroyer_541.md) (`tech_engineering_destroyer_541`)
+- [Destroyer Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_destroyer_541.md) (`tech_engineering_destroyer_541`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Starship Construction](tech_engineering_12821.md) (`tech_engineering_12821`)
+- [Advanced Starship Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12821.md) (`tech_engineering_12821`)
 
 ## Effects
 
@@ -57,9 +57,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Exploration Cruiser](../ships/exploration_cruiser.md) (`exploration_cruiser`)
-- [Cruiser](../ships/sovereign.md) (`sovereign`)
+- [Exploration Cruiser](https://www.stnewhorizons.org/ai/ships/exploration_cruiser.md) (`exploration_cruiser`)
+- [Cruiser](https://www.stnewhorizons.org/ai/ships/sovereign.md) (`sovereign`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

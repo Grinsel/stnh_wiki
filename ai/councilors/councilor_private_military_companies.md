@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_private_military_companies`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_private_military_companies](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_private_military_companies)
 
 ## Properties
 
 - **Leader classes:** commander, legend
-- **Civic:** [Private Military Companies](../civics/civic_private_military_companies.md) (`civic_private_military_companies`) (the data ties this position to this civic)
+- **Civic:** [Private Military Companies](https://www.stnewhorizons.org/ai/civics/civic_private_military_companies.md) (`civic_private_military_companies`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_private_military_companies`
@@ -25,4 +25,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_531`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_531](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_531)
 
 ## Properties
@@ -26,14 +26,14 @@ Improvements to manufacturing have allowed for the fitting of a firing chamber w
 
 All of these must be researched first:
 
-- [Phase-Resonance Disruptors](tech_physics_phase-resonance_213.md) (`tech_physics_phase-resonance_213`)
-- [Composite Hadron Collider](tech_physics_particles_523.md) (`tech_physics_particles_523`)
+- [Phase-Resonance Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-resonance_213.md) (`tech_physics_phase-resonance_213`)
+- [Composite Hadron Collider](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_523.md) (`tech_physics_particles_523`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Photonic Disruptor](tech_physics_particles_532.md) (`tech_physics_particles_532`)
+- [Photonic Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_532.md) (`tech_physics_particles_532`)
 
 ## Effects
 
@@ -49,10 +49,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Harmonics Disruptor](../components/LARGE_PHASE_DISRUPTOR_2.md) (`LARGE_PHASE_DISRUPTOR_2`)
-- [Medium Harmonics Disruptor](../components/MEDIUM_PHASE_DISRUPTOR_2.md) (`MEDIUM_PHASE_DISRUPTOR_2`)
-- [Light Harmonics Disruptor](../components/SMALL_PHASE_DISRUPTOR_2.md) (`SMALL_PHASE_DISRUPTOR_2`)
+- [Heavy Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_2.md) (`LARGE_PHASE_DISRUPTOR_2`)
+- [Medium Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_2.md) (`MEDIUM_PHASE_DISRUPTOR_2`)
+- [Light Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_PHASE_DISRUPTOR_2.md) (`SMALL_PHASE_DISRUPTOR_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

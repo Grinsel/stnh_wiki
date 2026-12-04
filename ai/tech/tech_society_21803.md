@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21803`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21803](https://www.stnewhorizons.org/tech.html?focus=tech_society_21803)
 
 ## Properties
@@ -26,14 +26,14 @@ Nano-scale bots that can repair damaged tissue allows for life saving surgeries 
 
 All of these must be researched first:
 
-- [Frontier Medicine](tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
+- [Frontier Medicine](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Interstellar Health Organisation](tech_society_intergalactic_499.md) (`tech_society_intergalactic_499`)
-- [Spirit of the Hunt](tech_society_21816.md) (`tech_society_21816`)
+- [Interstellar Health Organisation](https://www.stnewhorizons.org/ai/tech/tech_society_intergalactic_499.md) (`tech_society_intergalactic_499`)
+- [Spirit of the Hunt](https://www.stnewhorizons.org/ai/tech/tech_society_21816.md) (`tech_society_21816`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

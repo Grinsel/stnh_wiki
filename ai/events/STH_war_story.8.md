@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.8`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.8](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.8)
 
 ## Properties
@@ -34,18 +34,18 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Attack Defeated](STH_war_story.7.md) (`STH_war_story.7`) - via option 1 "We have an inbound communication."
+- [Attack Defeated](https://www.stnewhorizons.org/ai/events/STH_war_story.7.md) (`STH_war_story.7`) - via option 1 "We have an inbound communication."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Attack Defeated](STH_war_story.7.md) (`STH_war_story.7`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Attack Defeated](https://www.stnewhorizons.org/ai/events/STH_war_story.7.md) (`STH_war_story.7`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Attack Defeated](STH_war_story.7.md) (`STH_war_story.7`)
-- depth 1: [Battle Report](STH_war_story.8.md) (`STH_war_story.8`) <- **this event**
-- depth 1: [Ally under attack](STH_war_story.9.md) (`STH_war_story.9`)
+- depth 0: [Attack Defeated](https://www.stnewhorizons.org/ai/events/STH_war_story.7.md) (`STH_war_story.7`)
+- depth 1: [Battle Report](https://www.stnewhorizons.org/ai/events/STH_war_story.8.md) (`STH_war_story.8`) <- **this event**
+- depth 1: [Ally under attack](https://www.stnewhorizons.org/ai/events/STH_war_story.9.md) (`STH_war_story.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

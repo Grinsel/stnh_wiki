@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_182b`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_182b](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_182b)
 
 ## Properties
@@ -26,13 +26,13 @@ Multiphasic sensor masking allows for the masking of many emissions from differe
 
 All of these must be researched first:
 
-- [Holographic Chameleon Projection](tech_physics_11285b.md) (`tech_physics_11285b`)
+- [Holographic Chameleon Projection](https://www.stnewhorizons.org/ai/tech/tech_physics_11285b.md) (`tech_physics_11285b`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Scimitar Dual Cloaking Generator](tech_physics_11287b.md) (`tech_physics_11287b`)
+- [Scimitar Dual Cloaking Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_11287b.md) (`tech_physics_11287b`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +75 Evasion Chance (`ship_evasion_add` = `75`; via component [`required_tactical_basic_rom_cloak_2`](../components/required_tactical_basic_rom_cloak_2.md))
+- +75 Evasion Chance (`ship_evasion_add` = `75`; via component [`required_tactical_basic_rom_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_rom_cloak_2.md))
 
 ## Unlocks
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_tactical_basic_rom_cloak_2`](../components/required_tactical_basic_rom_cloak_2.md)
+- [`required_tactical_basic_rom_cloak_2`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_rom_cloak_2.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_machine_hyperspace_specialty`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_hyperspace_specialty](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_hyperspace_specialty)
 
 ## Properties
@@ -51,8 +51,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Exploration Protocols](civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
+- [Exploration Protocols](https://www.stnewhorizons.org/ai/civics/civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

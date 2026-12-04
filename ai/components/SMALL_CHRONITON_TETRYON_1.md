@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_CHRONITON_TETRYON_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CHRONITON_TETRYON_1](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CHRONITON_TETRYON_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Chroniton Cannon Turret: 12.5 Megawatts
 
 Technologies required to use this component:
 
-- [Chroniton Cannon](../tech/tech_physics_particles_763.md) (`tech_physics_particles_763`)
+- [Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_763.md) (`tech_physics_particles_763`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Chroniton Cannon II](SMALL_CHRONITON_TETRYON_2.md) (`SMALL_CHRONITON_TETRYON_2`)
-- **Upgrade path from here:** Light Chroniton Cannon -> [Light Chroniton Cannon II](SMALL_CHRONITON_TETRYON_2.md) (`SMALL_CHRONITON_TETRYON_2`) -> [Light Chroniton Cannon III](SMALL_CHRONITON_TETRYON_3.md) (`SMALL_CHRONITON_TETRYON_3`) -> [Light Chroniton Cannon IV](SMALL_CHRONITON_TETRYON_4.md) (`SMALL_CHRONITON_TETRYON_4`) -> [Light Chroniton Cannon V](SMALL_CHRONITON_TETRYON_5.md) (`SMALL_CHRONITON_TETRYON_5`) -> [Light Chroniton Cannon VI](SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`)
+- **Upgrades to:** [Light Chroniton Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_2.md) (`SMALL_CHRONITON_TETRYON_2`)
+- **Upgrade path from here:** Light Chroniton Cannon -> [Light Chroniton Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_2.md) (`SMALL_CHRONITON_TETRYON_2`) -> [Light Chroniton Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_3.md) (`SMALL_CHRONITON_TETRYON_3`) -> [Light Chroniton Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_4.md) (`SMALL_CHRONITON_TETRYON_4`) -> [Light Chroniton Cannon V](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_5.md) (`SMALL_CHRONITON_TETRYON_5`) -> [Light Chroniton Cannon VI](https://www.stnewhorizons.org/ai/components/SMALL_CHRONITON_TETRYON_6.md) (`SMALL_CHRONITON_TETRYON_6`)
 
 ## Same component set (3)
 
 Other components in set `CHRONITON_TETRYON_1`:
 
-- [Chroniton Cannon Turret](POINT_DEFENCE_CHRONITON_TETRYON_1.md) (`POINT_DEFENCE_CHRONITON_TETRYON_1`) - Point Defence
-- [Heavy Chroniton Cannon](LARGE_CHRONITON_TETRYON_1.md) (`LARGE_CHRONITON_TETRYON_1`) - Large
-- [Medium Chroniton Cannon](MEDIUM_CHRONITON_TETRYON_1.md) (`MEDIUM_CHRONITON_TETRYON_1`) - Medium
+- [Chroniton Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_CHRONITON_TETRYON_1.md) (`POINT_DEFENCE_CHRONITON_TETRYON_1`) - Point Defence
+- [Heavy Chroniton Cannon](https://www.stnewhorizons.org/ai/components/LARGE_CHRONITON_TETRYON_1.md) (`LARGE_CHRONITON_TETRYON_1`) - Large
+- [Medium Chroniton Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_CHRONITON_TETRYON_1.md) (`MEDIUM_CHRONITON_TETRYON_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

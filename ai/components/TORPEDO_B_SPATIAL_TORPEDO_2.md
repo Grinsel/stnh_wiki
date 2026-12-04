@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_SPATIAL_TORPEDO_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_SPATIAL_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_SPATIAL_TORPEDO_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Spatial Torpedo: 4.2 Isotons
 
 Technologies required to use this component:
 
-- [Advanced Space Ballistics](../tech/tech_engineering_advanced_649.md) (`tech_engineering_advanced_649`)
+- [Advanced Space Ballistics](https://www.stnewhorizons.org/ai/tech/tech_engineering_advanced_649.md) (`tech_engineering_advanced_649`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Improved Spatial Torpedo](TORPEDO_B_SPATIAL_TORPEDO_3.md) (`TORPEDO_B_SPATIAL_TORPEDO_3`)
-- **Upgraded from:** [Light Nuclear Torpedo](TORPEDO_B_SPATIAL_TORPEDO_1.md) (`TORPEDO_B_SPATIAL_TORPEDO_1`)
-- **Upgrade path from here:** Light Spatial Torpedo -> [Light Improved Spatial Torpedo](TORPEDO_B_SPATIAL_TORPEDO_3.md) (`TORPEDO_B_SPATIAL_TORPEDO_3`) -> [Miniaturised Pulse Wave Torpedo](TORPEDO_A_GRAVIMETRIC_TORPEDO_1.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_1`) -> [Miniaturised Gravimetric Torpedo](TORPEDO_A_GRAVIMETRIC_TORPEDO_2.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_2`) -> [Miniaturised Gravimetric-Shear Torpedo](TORPEDO_A_GRAVIMETRIC_TORPEDO_3.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_3`) -> [Miniaturised Gravimetric-Maelstrom Torpedo](TORPEDO_A_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_4`)
+- **Upgrades to:** [Light Improved Spatial Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_SPATIAL_TORPEDO_3.md) (`TORPEDO_B_SPATIAL_TORPEDO_3`)
+- **Upgraded from:** [Light Nuclear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_SPATIAL_TORPEDO_1.md) (`TORPEDO_B_SPATIAL_TORPEDO_1`)
+- **Upgrade path from here:** Light Spatial Torpedo -> [Light Improved Spatial Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_SPATIAL_TORPEDO_3.md) (`TORPEDO_B_SPATIAL_TORPEDO_3`) -> [Miniaturised Pulse Wave Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_GRAVIMETRIC_TORPEDO_1.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_1`) -> [Miniaturised Gravimetric Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_GRAVIMETRIC_TORPEDO_2.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_2`) -> [Miniaturised Gravimetric-Shear Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_GRAVIMETRIC_TORPEDO_3.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_3`) -> [Miniaturised Gravimetric-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_GRAVIMETRIC_TORPEDO_4.md) (`TORPEDO_A_GRAVIMETRIC_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

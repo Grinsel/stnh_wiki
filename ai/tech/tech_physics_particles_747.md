@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_747`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_747](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_747)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Resonance Charge](tech_physics_particles_748.md) (`tech_physics_particles_748`)
+- [Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_748.md) (`tech_physics_particles_748`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Quantum Resonance Charge](../components/EXTRA_LARGE_QUANTUM_TETRYON_1.md) (`EXTRA_LARGE_QUANTUM_TETRYON_1`)
-- [Heavy Quantum Resonance Charge](../components/LARGE_QUANTUM_TETRYON_1.md) (`LARGE_QUANTUM_TETRYON_1`)
-- [Medium Quantum Resonance Charge](../components/MEDIUM_QUANTUM_TETRYON_1.md) (`MEDIUM_QUANTUM_TETRYON_1`)
-- [Quantum Resonance Charge Turret](../components/POINT_DEFENCE_QUANTUM_TETRYON_1.md) (`POINT_DEFENCE_QUANTUM_TETRYON_1`)
-- [Light Quantum Resonance Charge](../components/SMALL_QUANTUM_TETRYON_1.md) (`SMALL_QUANTUM_TETRYON_1`)
-- [Mounted Quantum Resonance Charge](../components/STARBASE_QUANTUM_TETRYON_1.md) (`STARBASE_QUANTUM_TETRYON_1`)
+- [Very Heavy Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_1.md) (`EXTRA_LARGE_QUANTUM_TETRYON_1`)
+- [Heavy Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_1.md) (`LARGE_QUANTUM_TETRYON_1`)
+- [Medium Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_1.md) (`MEDIUM_QUANTUM_TETRYON_1`)
+- [Quantum Resonance Charge Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_QUANTUM_TETRYON_1.md) (`POINT_DEFENCE_QUANTUM_TETRYON_1`)
+- [Light Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_1.md) (`SMALL_QUANTUM_TETRYON_1`)
+- [Mounted Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/STARBASE_QUANTUM_TETRYON_1.md) (`STARBASE_QUANTUM_TETRYON_1`)
 
 ## Faction availability
 
@@ -61,4 +61,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

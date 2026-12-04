@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.1100`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.1100](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.1100)
 
 ## Properties
@@ -35,17 +35,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`sth_start.14`](sth_start.14.md) - via its own effects (not a specific option)
+- [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 1.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [`STH_romulan_flavour.1100`](STH_romulan_flavour.1100.md) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [`STH_romulan_flavour.1100`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1100.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_tribbles_deposit`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_tribbles_deposit](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_tribbles_deposit)
 
 ## Info
@@ -34,4 +34,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

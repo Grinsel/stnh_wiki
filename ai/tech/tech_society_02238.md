@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02238`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02238](https://www.stnewhorizons.org/tech.html?focus=tech_society_02238)
 
 ## Properties
@@ -26,14 +26,14 @@ A fleet liaison officer is an officer who represented the interests of his or he
 
 All of these must be researched first:
 
-- [Modular Armada Formations](tech_society_modular_416.md) (`tech_society_modular_416`)
-- [Fluid Fleet Templates](tech_society_fluid_413.md) (`tech_society_fluid_413`)
+- [Modular Armada Formations](https://www.stnewhorizons.org/ai/tech/tech_society_modular_416.md) (`tech_society_modular_416`)
+- [Fluid Fleet Templates](https://www.stnewhorizons.org/ai/tech/tech_society_fluid_413.md) (`tech_society_fluid_413`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Prospector's Union](tech_society_statecraft_916.md) (`tech_society_statecraft_916`)
+- [Prospector's Union](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_916.md) (`tech_society_statecraft_916`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

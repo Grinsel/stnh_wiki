@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_resolute.3`
-- **Listed in:** [Events > STH_resolute](groups/sth-resolute.md)
+- **Listed in:** [Events > STH_resolute](https://www.stnewhorizons.org/ai/events/groups/sth-resolute.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.3](https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.3)
 
 ## Properties
@@ -69,19 +69,19 @@ Button text key: `STH_resolute.3.a`
 
 Events that fire this event:
 
-- [Warp Theory Breakthrough](STH_resolute.2.md) (`STH_resolute.2`) - via option 1 "The cost is worth the risk."
+- [Warp Theory Breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.2.md) (`STH_resolute.2`) - via option 1 "The cost is worth the risk."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_resolute.1`](STH_resolute.1.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_resolute.1`](https://www.stnewhorizons.org/ai/events/STH_resolute.1.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_resolute.1`](STH_resolute.1.md)
-- depth 1: [Warp Theory Breakthrough](STH_resolute.2.md) (`STH_resolute.2`)
-- depth 2: [Warp Theory Breakthrough](STH_resolute.3.md) (`STH_resolute.3`) <- **this event**
-- depth 2: [Failed to make a breakthrough](STH_resolute.4.md) (`STH_resolute.4`)
-- depth 2: [Scientist has gone missing](STH_resolute.5.md) (`STH_resolute.5`)
+- depth 0: [`STH_resolute.1`](https://www.stnewhorizons.org/ai/events/STH_resolute.1.md)
+- depth 1: [Warp Theory Breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.2.md) (`STH_resolute.2`)
+- depth 2: [Warp Theory Breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.3.md) (`STH_resolute.3`) <- **this event**
+- depth 2: [Failed to make a breakthrough](https://www.stnewhorizons.org/ai/events/STH_resolute.4.md) (`STH_resolute.4`)
+- depth 2: [Scientist has gone missing](https://www.stnewhorizons.org/ai/events/STH_resolute.5.md) (`STH_resolute.5`)
 
 ## Flags set by this event
 
@@ -89,4 +89,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

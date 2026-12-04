@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_tankbound_corporate`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_tankbound_corporate](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_tankbound_corporate)
 
 ## Properties
@@ -47,8 +47,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Asset Protection Specialists](civic_corporate_hired_guns.md) (`civic_corporate_hired_guns`) - in: requirements
+- [Asset Protection Specialists](https://www.stnewhorizons.org/ai/civics/civic_corporate_hired_guns.md) (`civic_corporate_hired_guns`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

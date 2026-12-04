@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ufp_policy.10`
-- **Listed in:** [Events > STH_ufp_policy](groups/sth-ufp-policy.md)
+- **Listed in:** [Events > STH_ufp_policy](https://www.stnewhorizons.org/ai/events/groups/sth-ufp-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ufp_policy&selectedEvent=STH_ufp_policy.10](https://www.stnewhorizons.org/events.html?namespace=STH_ufp_policy&selectedEvent=STH_ufp_policy.10)
 
 ## Properties
@@ -45,17 +45,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_ufp_policy.1`](STH_ufp_policy.1.md) - via its own effects (not a specific option)
+- [`STH_ufp_policy.1`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.1.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_ufp_policy.1`](STH_ufp_policy.1.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_ufp_policy.1`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_ufp_policy.1`](STH_ufp_policy.1.md)
-- depth 1: [`STH_ufp_policy.10`](STH_ufp_policy.10.md) <- **this event**
+- depth 0: [`STH_ufp_policy.1`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.1.md)
+- depth 1: [`STH_ufp_policy.10`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.10.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

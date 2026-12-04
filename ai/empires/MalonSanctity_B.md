@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `MalonSanctity_B`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=MalonSanctity_B](https://www.stnewhorizons.org/empires.html?tab=empires&select=MalonSanctity_B)
 
 ## Overview
@@ -24,8 +24,8 @@ The Malon are a warp capable humanoid species from Malon Prime in the Delta Quad
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Technocratic Dictatorship](../governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Technocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** MWE
 - **Culture:** `malon_01`
@@ -40,8 +40,8 @@ The Malon are a warp capable humanoid species from Malon Prime in the Delta Quad
 
 ## Civics
 
-- [Mining Guilds](../civics/civic_mining_guilds.md) (`civic_mining_guilds`)
-- [Technocracy](../civics/civic_technocracy.md) (`civic_technocracy`)
+- [Mining Guilds](https://www.stnewhorizons.org/ai/civics/civic_mining_guilds.md) (`civic_mining_guilds`)
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`)
 
 ## Species
 
@@ -66,11 +66,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Stubborn](../traits/trait_stubborn.md) (`trait_stubborn`)
-- [Natural Engineers](../traits/trait_natural_engineers.md) (`trait_natural_engineers`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Stubborn](https://www.stnewhorizons.org/ai/traits/trait_stubborn.md) (`trait_stubborn`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Pelk
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** High Controller (`PRESCRIPTED_ruler_title_MalonSanctity`)
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

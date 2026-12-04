@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_hazari_mercs`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_hazari_mercs](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_hazari_mercs)
 
 ## Properties
@@ -31,8 +31,8 @@ Priority when several government forms qualify (higher wins):
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Hazari Tuatara](../empires/HazariTuatara.md) (`HazariTuatara`) - as government
+- [Hazari Tuatara](https://www.stnewhorizons.org/ai/empires/HazariTuatara.md) (`HazariTuatara`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

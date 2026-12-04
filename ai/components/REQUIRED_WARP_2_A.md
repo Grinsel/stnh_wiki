@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_2_A`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_2_A](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_2_A)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [YPS Antimatter Intermix Warp Reactor](../tech/tech_physics_field_manipulation_136.md) (`tech_physics_field_manipulation_136`)
+- [YPS Antimatter Intermix Warp Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_136.md) (`tech_physics_field_manipulation_136`)
 
 ## Resources
 
@@ -60,9 +60,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-1 Gravimetric Manifold Warp Engine](REQUIRED_WARP_3_A.md) (`REQUIRED_WARP_3_A`)
-- **Upgraded from:** [Type-1 Basic Warp Engine](REQUIRED_WARP_1_A.md) (`REQUIRED_WARP_1_A`)
-- **Upgrade path from here:** Type-1 Yoyodyne Pulse Fusion Warp Engine -> [Type-1 Gravimetric Manifold Warp Engine](REQUIRED_WARP_3_A.md) (`REQUIRED_WARP_3_A`) -> [Type-1 Main-Stage Exploration Warp Engine](REQUIRED_WARP_EXPLORATION_4_A.md) (`REQUIRED_WARP_EXPLORATION_4_A`) -> [Type-1 Cyclic Warp Engine](REQUIRED_WARP_EXPLORATION_5_A.md) (`REQUIRED_WARP_EXPLORATION_5_A`) -> [Type-1 Dicyclic Warp Engine](REQUIRED_WARP_EXPLORATION_6_A.md) (`REQUIRED_WARP_EXPLORATION_6_A`) -> [Type-1 Tricyclic Warp Engine](REQUIRED_WARP_EXPLORATION_7_A.md) (`REQUIRED_WARP_EXPLORATION_7_A`) -> [Type-1 Isodynamic Warp Engine](REQUIRED_WARP_EXPLORATION_8_A.md) (`REQUIRED_WARP_EXPLORATION_8_A`) -> [Type-1 Coaxial Warp Engine](REQUIRED_WARP_EXPLORATION_9_A.md) (`REQUIRED_WARP_EXPLORATION_9_A`)
+- **Upgrades to:** [Type-1 Gravimetric Manifold Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_3_A.md) (`REQUIRED_WARP_3_A`)
+- **Upgraded from:** [Type-1 Basic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_1_A.md) (`REQUIRED_WARP_1_A`)
+- **Upgrade path from here:** Type-1 Yoyodyne Pulse Fusion Warp Engine -> [Type-1 Gravimetric Manifold Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_3_A.md) (`REQUIRED_WARP_3_A`) -> [Type-1 Main-Stage Exploration Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_4_A.md) (`REQUIRED_WARP_EXPLORATION_4_A`) -> [Type-1 Cyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_5_A.md) (`REQUIRED_WARP_EXPLORATION_5_A`) -> [Type-1 Dicyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_6_A.md) (`REQUIRED_WARP_EXPLORATION_6_A`) -> [Type-1 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_A.md) (`REQUIRED_WARP_EXPLORATION_7_A`) -> [Type-1 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_A.md) (`REQUIRED_WARP_EXPLORATION_8_A`) -> [Type-1 Coaxial Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_9_A.md) (`REQUIRED_WARP_EXPLORATION_9_A`)
 
 ## Same component set
 
@@ -70,4 +70,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

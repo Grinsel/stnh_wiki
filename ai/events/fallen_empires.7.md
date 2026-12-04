@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fallen_empires.7`
-- **Listed in:** [Events > fallen_empires](groups/fallen-empires.md)
+- **Listed in:** [Events > fallen_empires](https://www.stnewhorizons.org/ai/events/groups/fallen-empires.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fallen_empires&selectedEvent=fallen_empires.7](https://www.stnewhorizons.org/events.html?namespace=fallen_empires&selectedEvent=fallen_empires.7)
 
 ## Properties
@@ -70,21 +70,21 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`fallen_empires.3`](fallen_empires.3.md) - via its own effects (not a specific option)
+- [`fallen_empires.3`](https://www.stnewhorizons.org/ai/events/fallen_empires.3.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`fallen_empires.3`](fallen_empires.3.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`fallen_empires.3`](https://www.stnewhorizons.org/ai/events/fallen_empires.3.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`fallen_empires.3`](fallen_empires.3.md)
-- depth 1: [Communication from \[From.GetName\]](fallen_empires.4.md) (`fallen_empires.4`)
-- depth 1: [Communication from \[From.GetName\]](fallen_empires.5.md) (`fallen_empires.5`)
-- depth 1: [Communication from \[From.GetName\]](fallen_empires.6.md) (`fallen_empires.6`)
-- depth 1: [Communication from \[From.GetName\]](fallen_empires.7.md) (`fallen_empires.7`) <- **this event**
-- depth 1: [Communication from \[From.GetName\]](fallen_empires.8.md) (`fallen_empires.8`)
+- depth 0: [`fallen_empires.3`](https://www.stnewhorizons.org/ai/events/fallen_empires.3.md)
+- depth 1: [Communication from \[From.GetName\]](https://www.stnewhorizons.org/ai/events/fallen_empires.4.md) (`fallen_empires.4`)
+- depth 1: [Communication from \[From.GetName\]](https://www.stnewhorizons.org/ai/events/fallen_empires.5.md) (`fallen_empires.5`)
+- depth 1: [Communication from \[From.GetName\]](https://www.stnewhorizons.org/ai/events/fallen_empires.6.md) (`fallen_empires.6`)
+- depth 1: [Communication from \[From.GetName\]](https://www.stnewhorizons.org/ai/events/fallen_empires.7.md) (`fallen_empires.7`) <- **this event**
+- depth 1: [Communication from \[From.GetName\]](https://www.stnewhorizons.org/ai/events/fallen_empires.8.md) (`fallen_empires.8`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

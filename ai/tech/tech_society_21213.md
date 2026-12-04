@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21213`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21213](https://www.stnewhorizons.org/tech.html?focus=tech_society_21213)
 
 ## Properties
@@ -26,7 +26,7 @@ The capitol provinces of an empire provide administration and leadership at the 
 
 All of these must be researched first:
 
-- [Galactic Ambitions](tech_society_galactic_364.md) (`tech_society_galactic_364`)
+- [Galactic Ambitions](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_364.md) (`tech_society_galactic_364`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

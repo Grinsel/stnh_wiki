@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `fed_heavy_cruiser_shangri_la`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_heavy_cruiser_shangri_la](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_heavy_cruiser_shangri_la)
 
 ## Properties
@@ -34,7 +34,7 @@
 
 Technologies required to build this ship type:
 
-- [Krause Inspired Design Aesthetics](../tech/tech_engineering_shangri_la.md) (`tech_engineering_shangri_la`)
+- [Krause Inspired Design Aesthetics](https://www.stnewhorizons.org/ai/tech/tech_engineering_shangri_la.md) (`tech_engineering_shangri_la`)
 
 ## Resources
 
@@ -65,4 +65,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

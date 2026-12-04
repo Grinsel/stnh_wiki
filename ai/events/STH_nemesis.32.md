@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.32`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.32](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.32)
 
 ## Properties
@@ -36,7 +36,7 @@ Button text key: `STH_nemesis.31.a`
 
 ### Effects
 
-- Trigger event [STH_nemesis.33](STH_nemesis.33.md) after 2 days
+- Trigger event [STH_nemesis.33](https://www.stnewhorizons.org/ai/events/STH_nemesis.33.md) after 2 days
 - **Pick a random owned leader:**
   - **Where:**
     - Is the ruler
@@ -68,35 +68,35 @@ Button text key: `STH_nemesis.31.a`
 
 ### Triggers events
 
-- [`STH_nemesis.33`](STH_nemesis.33.md)
+- [`STH_nemesis.33`](https://www.stnewhorizons.org/ai/events/STH_nemesis.33.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Reman Problem](STH_nemesis.31.md) (`STH_nemesis.31`) - via option 1 "What is the meaning of this..."
+- [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.31.md) (`STH_nemesis.31`) - via option 1 "What is the meaning of this..."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_nemesis.33`](STH_nemesis.33.md) - from option 1
+- [`STH_nemesis.33`](https://www.stnewhorizons.org/ai/events/STH_nemesis.33.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 7.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`)
-- depth 6: [The Reman Problem](STH_nemesis.31.md) (`STH_nemesis.31`)
-- depth 7: [The Reman's Revenge](STH_nemesis.32.md) (`STH_nemesis.32`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`)
+- depth 6: [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.31.md) (`STH_nemesis.31`)
+- depth 7: [The Reman's Revenge](https://www.stnewhorizons.org/ai/events/STH_nemesis.32.md) (`STH_nemesis.32`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

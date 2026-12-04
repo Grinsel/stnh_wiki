@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_ROM_1_G`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 3)](groups/utility.small.component-set-required-crew.part-3.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROM_1_G](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_ROM_1_G)
 
 ## Properties
@@ -55,7 +55,7 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-7 Tal Shiar Operatives](REQUIRED_CREW_ROM_2_G.md) (`REQUIRED_CREW_ROM_2_G`)
+- **Upgrades to:** [Type-7 Tal Shiar Operatives](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_ROM_2_G.md) (`REQUIRED_CREW_ROM_2_G`)
 
 ## Same component set
 
@@ -63,4 +63,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

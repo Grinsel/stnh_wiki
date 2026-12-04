@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.103`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.103](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.103)
 
 ## Properties
@@ -72,38 +72,38 @@ Button text key: `CURIOUS`
         - PRE FTL AGE: Industrial Age
       - +30 Add Awareness
     - **Observation Outpost Owner:**
-      - Trigger event [observation.104](observation.104.md) after 900 days (random delay up to 1800 days)
+      - Trigger event [observation.104](https://www.stnewhorizons.org/ai/events/observation.104.md) after 900 days (random delay up to 1800 days)
   - **Target "pre ftl country":**
     - Remove country flag *"new_industrial_age"*
 
 ### Triggers events
 
-- [Incoming Transmission](observation.104.md) (`observation.104`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.104.md) (`observation.104`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Missing Scientist](observation.101.md) (`observation.101`) - via option 1 "Keep up the search."
+- [Missing Scientist](https://www.stnewhorizons.org/ai/events/observation.101.md) (`observation.101`) - via option 1 "Keep up the search."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Transmission](observation.104.md) (`observation.104`) - from option 1
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.104.md) (`observation.104`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`observation.100`](observation.100.md); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [`observation.100`](https://www.stnewhorizons.org/ai/events/observation.100.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.100`](observation.100.md)
-- depth 1: [Missing Scientist](observation.101.md) (`observation.101`)
-- depth 2: [Scientist Found Dead](observation.102.md) (`observation.102`)
-- depth 2: [Strange Reports from \[pre_ftl_planet.GetName\]](observation.103.md) (`observation.103`) <- **this event**
-- depth 3: [Incoming Transmission](observation.104.md) (`observation.104`)
-- depth 4: [Rogue Scientist Consolidates Power](observation.105.md) (`observation.105`)
+- depth 0: [`observation.100`](https://www.stnewhorizons.org/ai/events/observation.100.md)
+- depth 1: [Missing Scientist](https://www.stnewhorizons.org/ai/events/observation.101.md) (`observation.101`)
+- depth 2: [Scientist Found Dead](https://www.stnewhorizons.org/ai/events/observation.102.md) (`observation.102`)
+- depth 2: [Strange Reports from \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.103.md) (`observation.103`) <- **this event**
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.104.md) (`observation.104`)
+- depth 4: [Rogue Scientist Consolidates Power](https://www.stnewhorizons.org/ai/events/observation.105.md) (`observation.105`)
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

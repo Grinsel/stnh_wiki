@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `warrior_drone`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=warrior_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=warrior_drone)
 
 ## Info
@@ -64,25 +64,25 @@ Buildings, districts and deposits whose modifiers add this job (`job_warrior_dro
 
 ### Buildings (13)
 
-- [Local Node](../buildings/building_borg_capital_2.md) (`building_borg_capital_2`): +100 (planet modifier)
-- [Prime Node](../buildings/building_borg_capital_3.md) (`building_borg_capital_3`): +100 (planet modifier)
-- [Central Node](../buildings/building_borg_capital_4.md) (`building_borg_capital_4`): +100 (planet modifier)
-- [Nexus Node](../buildings/building_borg_capital_5.md) (`building_borg_capital_5`): +100 (planet modifier)
-- [Deployment Post](../buildings/building_deployment_post.md) (`building_deployment_post`): +100 (planet modifier)
-- [Administrative Array](../buildings/building_machine_capital_2.md) (`building_machine_capital_2`): +200 (planet modifier)
-- [Regional Node](../buildings/building_machine_capital_3.md) (`building_machine_capital_3`): +200 (planet modifier)
-- [Central Processor](../buildings/building_machine_capital_4.md) (`building_machine_capital_4`): +200 (planet modifier)
-- [Primary Nexus](../buildings/building_machine_capital_5.md) (`building_machine_capital_5`): +200 (planet modifier)
-- [Local Defense Node](../buildings/building_military_camp_borg_1.md) (`building_military_camp_borg_1`): +200 (planet modifier)
-- [Planetary Defense Node](../buildings/building_military_camp_borg_2.md) (`building_military_camp_borg_2`): +300 (planet modifier)
-- [System Defense Node](../buildings/building_military_camp_borg_3.md) (`building_military_camp_borg_3`): +400 (planet modifier)
-- [Sector Defense Node](../buildings/building_military_camp_borg_4.md) (`building_military_camp_borg_4`): +500 (planet modifier)
+- [Local Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_2.md) (`building_borg_capital_2`): +100 (planet modifier)
+- [Prime Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_3.md) (`building_borg_capital_3`): +100 (planet modifier)
+- [Central Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_4.md) (`building_borg_capital_4`): +100 (planet modifier)
+- [Nexus Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_5.md) (`building_borg_capital_5`): +100 (planet modifier)
+- [Deployment Post](https://www.stnewhorizons.org/ai/buildings/building_deployment_post.md) (`building_deployment_post`): +100 (planet modifier)
+- [Administrative Array](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_2.md) (`building_machine_capital_2`): +200 (planet modifier)
+- [Regional Node](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_3.md) (`building_machine_capital_3`): +200 (planet modifier)
+- [Central Processor](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_4.md) (`building_machine_capital_4`): +200 (planet modifier)
+- [Primary Nexus](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_5.md) (`building_machine_capital_5`): +200 (planet modifier)
+- [Local Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_1.md) (`building_military_camp_borg_1`): +200 (planet modifier)
+- [Planetary Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_2.md) (`building_military_camp_borg_2`): +300 (planet modifier)
+- [System Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_3.md) (`building_military_camp_borg_3`): +400 (planet modifier)
+- [Sector Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_4.md) (`building_military_camp_borg_4`): +500 (planet modifier)
 
 ### Districts (2)
 
-- [Drone Hive](../districts/district_habitation_node.md) (`district_habitation_node`): +100 (triggered planet modifier, only while its condition is met)
-- [Central Nexus](../districts/district_nexus.md) (`district_nexus`): +1 (triggered planet modifier, only while its condition is met)
+- [Drone Hive](https://www.stnewhorizons.org/ai/districts/district_habitation_node.md) (`district_habitation_node`): +100 (triggered planet modifier, only while its condition is met)
+- [Central Nexus](https://www.stnewhorizons.org/ai/districts/district_nexus.md) (`district_nexus`): +1 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

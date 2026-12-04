@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_central_plaza_terran_3`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_central_plaza_terran_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_central_plaza_terran_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Unity Building Large areas filled with monuments to Terran triumphs, perfect for
 
 All of these technologies must be researched before the building becomes available:
 
-- [Distributed Local Governance](../tech/tech_society_distributed_390.md) (`tech_society_distributed_390`)
+- [Distributed Local Governance](https://www.stnewhorizons.org/ai/tech/tech_society_distributed_390.md) (`tech_society_distributed_390`)
 
 ## Upgrades To
 
-- [Nexus of Triumph](building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`)
+- [Nexus of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`)
 
 ## Upgraded from
 
-- [Site of Triumph](building_central_plaza_terran_2.md) (`building_central_plaza_terran_2`)
+- [Site of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_2.md) (`building_central_plaza_terran_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Monument of Triumph](building_central_plaza_terran_1.md) (`building_central_plaza_terran_1`)
-2. [Site of Triumph](building_central_plaza_terran_2.md) (`building_central_plaza_terran_2`)
-3. [Plaza of Triumph](building_central_plaza_terran_3.md) (`building_central_plaza_terran_3`) (this building)
-4. [Nexus of Triumph](building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`)
+1. [Monument of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_1.md) (`building_central_plaza_terran_1`)
+2. [Site of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_2.md) (`building_central_plaza_terran_2`)
+3. [Plaza of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_3.md) (`building_central_plaza_terran_3`) (this building)
+4. [Nexus of Triumph](https://www.stnewhorizons.org/ai/buildings/building_central_plaza_terran_4.md) (`building_central_plaza_terran_4`)
 
 ## Resources
 
@@ -60,14 +60,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Artist](../jobs/culture_worker.md) (`culture_worker`): +400 (planet modifier)
+- [Artist](https://www.stnewhorizons.org/ai/jobs/culture_worker.md) (`culture_worker`): +400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -91,4 +91,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

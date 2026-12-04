@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_operation.1155`
-- **Listed in:** [Events > STH_borg_operation](groups/sth-borg-operation.md)
+- **Listed in:** [Events > STH_borg_operation](https://www.stnewhorizons.org/ai/events/groups/sth-borg-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1155](https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1155)
 
 ## Properties
@@ -30,4 +30,4 @@ Button text key: `sth_disaster`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_fridayschild.6`
-- **Listed in:** [Events > STH_fridayschild](groups/sth-fridayschild.md)
+- **Listed in:** [Events > STH_fridayschild](https://www.stnewhorizons.org/ai/events/groups/sth-fridayschild.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&selectedEvent=STH_fridayschild.6](https://www.stnewhorizons.org/events.html?namespace=STH_fridayschild&selectedEvent=STH_fridayschild.6)
 
 ## Properties
@@ -55,42 +55,42 @@ Button text key: `STH_fridayschild.6.a`
   - **If the following is true:**
     - Country flag *"united_federation_of_planets"* is set
   - **Then do:**
-    - Trigger event [STH_hero_leader.35](STH_hero_leader.35.md) after 900 days
+    - Trigger event [STH_hero_leader.35](https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.md) after 900 days
 
 ### Triggers events
 
-- [Young Capellan Hero](STH_hero_leader.35.md) (`STH_hero_leader.35`)
+- [Young Capellan Hero](https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.md) (`STH_hero_leader.35`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_fridayschild.5`](STH_fridayschild.5.md) - via its own effects (not a specific option)
+- [`STH_fridayschild.5`](https://www.stnewhorizons.org/ai/events/STH_fridayschild.5.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Young Capellan Hero](STH_hero_leader.35.md) (`STH_hero_leader.35`) - from option 1
+- [Young Capellan Hero](https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.md) (`STH_hero_leader.35`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [`STH_fridayschild.1`](STH_fridayschild.1.md); this event is at depth 4.
+Part of a chain of 11 events linked by triggering. Chain start: [`STH_fridayschild.1`](https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.md); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_fridayschild.1`](STH_fridayschild.1.md)
-- depth 1: [Friday's Child](STH_fridayschild.2.md) (`STH_fridayschild.2`)
-- depth 2: [Friday's Child Secured the Topaline](STH_fridayschild.10.md) (`STH_fridayschild.10`)
-- depth 2: [Friday's Child](STH_fridayschild.3.md) (`STH_fridayschild.3`)
-- depth 2: [Friday's Child The Coup](STH_fridayschild.4.md) (`STH_fridayschild.4`)
-- depth 2: [Friday's Child Lost the Topaline](STH_fridayschild.9.md) (`STH_fridayschild.9`)
-- depth 3: [`STH_fridayschild.5`](STH_fridayschild.5.md)
-- depth 4: [Saved the Child](STH_fridayschild.6.md) (`STH_fridayschild.6`) <- **this event**
-- depth 4: [Failed to save the Child](STH_fridayschild.7.md) (`STH_fridayschild.7`)
-- depth 5: [Young Capellan Hero](STH_hero_leader.35.md) (`STH_hero_leader.35`)
-- depth 6: [Capellan graduates with honours](STH_hero_leader.36.md) (`STH_hero_leader.36`)
+- depth 0: [`STH_fridayschild.1`](https://www.stnewhorizons.org/ai/events/STH_fridayschild.1.md)
+- depth 1: [Friday's Child](https://www.stnewhorizons.org/ai/events/STH_fridayschild.2.md) (`STH_fridayschild.2`)
+- depth 2: [Friday's Child Secured the Topaline](https://www.stnewhorizons.org/ai/events/STH_fridayschild.10.md) (`STH_fridayschild.10`)
+- depth 2: [Friday's Child](https://www.stnewhorizons.org/ai/events/STH_fridayschild.3.md) (`STH_fridayschild.3`)
+- depth 2: [Friday's Child The Coup](https://www.stnewhorizons.org/ai/events/STH_fridayschild.4.md) (`STH_fridayschild.4`)
+- depth 2: [Friday's Child Lost the Topaline](https://www.stnewhorizons.org/ai/events/STH_fridayschild.9.md) (`STH_fridayschild.9`)
+- depth 3: [`STH_fridayschild.5`](https://www.stnewhorizons.org/ai/events/STH_fridayschild.5.md)
+- depth 4: [Saved the Child](https://www.stnewhorizons.org/ai/events/STH_fridayschild.6.md) (`STH_fridayschild.6`) <- **this event**
+- depth 4: [Failed to save the Child](https://www.stnewhorizons.org/ai/events/STH_fridayschild.7.md) (`STH_fridayschild.7`)
+- depth 5: [Young Capellan Hero](https://www.stnewhorizons.org/ai/events/STH_hero_leader.35.md) (`STH_hero_leader.35`)
+- depth 6: [Capellan graduates with honours](https://www.stnewhorizons.org/ai/events/STH_hero_leader.36.md) (`STH_hero_leader.36`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

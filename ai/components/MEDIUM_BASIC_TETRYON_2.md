@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BASIC_TETRYON_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_TETRYON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_TETRYON_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tetryonic Cannon II: 720 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Pulse Cannon](../tech/tech_physics_tetryon_321.md) (`tech_physics_tetryon_321`)
+- [Tetryonic Pulse Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_321.md) (`tech_physics_tetryon_321`)
 
 ## Resources
 
@@ -48,15 +48,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Tetryonic Cannon III](MEDIUM_BASIC_TETRYON_3.md) (`MEDIUM_BASIC_TETRYON_3`)
-- **Upgraded from:** [Medium Tetryonic Cannon](MEDIUM_BASIC_TETRYON_1.md) (`MEDIUM_BASIC_TETRYON_1`)
+- **Upgrades to:** [Medium Tetryonic Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_TETRYON_3.md) (`MEDIUM_BASIC_TETRYON_3`)
+- **Upgraded from:** [Medium Tetryonic Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_TETRYON_1.md) (`MEDIUM_BASIC_TETRYON_1`)
 
 ## Same component set (1)
 
 Other components in set `BASIC_TETRYON_2`:
 
-- [Light Tetryonic Cannon II](SMALL_BASIC_TETRYON_2.md) (`SMALL_BASIC_TETRYON_2`) - Small
+- [Light Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_TETRYON_2.md) (`SMALL_BASIC_TETRYON_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

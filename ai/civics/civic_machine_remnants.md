@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_machine_remnants`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_remnants](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_remnants)
 
 ## Properties
@@ -36,7 +36,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
 
 ## Referenced by (1)
 
@@ -44,8 +44,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Custodian Matrix](../governments/gov_custodian_matrix.md) (`gov_custodian_matrix`) - in: requirements
+- [Custodian Matrix](https://www.stnewhorizons.org/ai/governments/gov_custodian_matrix.md) (`gov_custodian_matrix`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

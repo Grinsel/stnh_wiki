@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_DRAGON_ARMOR`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_DRAGON_ARMOR](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_DRAGON_ARMOR)
 
 ## Properties
@@ -43,9 +43,9 @@ None (no technology required).
 
 Other components in set `DRAGON_ARMOR`:
 
-- [Medium Dragonscale Armor](MEDIUM_DRAGON_ARMOR.md) (`MEDIUM_DRAGON_ARMOR`) - Medium
-- [Small Dragonscale Armor](SMALL_DRAGON_ARMOR.md) (`SMALL_DRAGON_ARMOR`) - Small
+- [Medium Dragonscale Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_DRAGON_ARMOR.md) (`MEDIUM_DRAGON_ARMOR`) - Medium
+- [Small Dragonscale Armor](https://www.stnewhorizons.org/ai/components/SMALL_DRAGON_ARMOR.md) (`SMALL_DRAGON_ARMOR`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

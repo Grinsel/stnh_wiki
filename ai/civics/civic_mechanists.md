@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_mechanists`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_mechanists](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_mechanists)
 
 ## Properties
@@ -60,13 +60,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (3)
 
-- [Life-Seeded](civic_life_seeded.md) (`civic_life_seeded`) - in: requirements
-- [Post-Apocalyptic](civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Life-Seeded](https://www.stnewhorizons.org/ai/civics/civic_life_seeded.md) (`civic_life_seeded`) - in: requirements
+- [Post-Apocalyptic](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -74,9 +74,9 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (2)
 
-- [Post-Apocalyptic](civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
-- [Syncretic Evolution](civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
+- [Post-Apocalyptic](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
+- [Syncretic Evolution](https://www.stnewhorizons.org/ai/civics/civic_syncretic_evolution.md) (`civic_syncretic_evolution`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21859`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21859](https://www.stnewhorizons.org/tech.html?focus=tech_society_21859)
 
 ## Properties
@@ -26,7 +26,7 @@ Acoustic emitters are now utilised in the regrowth process of the Sheliak body, 
 
 All of these must be researched first:
 
-- [Silicon Polymorphs](tech_society_21858.md) (`tech_society_21858`)
+- [Silicon Polymorphs](https://www.stnewhorizons.org/ai/tech/tech_society_21858.md) (`tech_society_21858`)
 
 ## Leads to
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Sheliak Prime Regeneration Nexus](../buildings/building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`)
+- [Sheliak Prime Regeneration Nexus](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

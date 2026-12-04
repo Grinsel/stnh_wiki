@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_backup_3`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_backup_3](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_backup_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Tricyclic Life Support System](../tech/tech_society_02260.md) (`tech_society_02260`)
+- [Tricyclic Life Support System](https://www.stnewhorizons.org/ai/tech/tech_society_02260.md) (`tech_society_02260`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Emergency Command System](utility_aux_backup_4.md) (`utility_aux_backup_4`)
-- **Upgraded from:** [Dicyclic Life Support System](utility_aux_backup_2.md) (`utility_aux_backup_2`)
+- **Upgrades to:** [Emergency Command System](https://www.stnewhorizons.org/ai/components/utility_aux_backup_4.md) (`utility_aux_backup_4`)
+- **Upgraded from:** [Dicyclic Life Support System](https://www.stnewhorizons.org/ai/components/utility_aux_backup_2.md) (`utility_aux_backup_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

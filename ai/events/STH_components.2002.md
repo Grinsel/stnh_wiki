@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.2002`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2002](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.2002)
 
 ## Properties
@@ -69,9 +69,9 @@ Executed as soon as the event fires, before the player picks an option:
       - Has Shield Hp: more than 9000
     - Apply modifier **"Shields have held"** for 20 days
     - **The owner:**
-      - Trigger event [STH_components.2017](STH_components.2017.md)
+      - Trigger event [STH_components.2017](https://www.stnewhorizons.org/ai/events/STH_components.2017.md)
       - **FromFromFrom:**
-        - Trigger event [STH_components.2018](STH_components.2018.md)
+        - Trigger event [STH_components.2018](https://www.stnewhorizons.org/ai/events/STH_components.2018.md)
   - **10:**
     - **Modifier:**
       - `factor = 5`
@@ -130,9 +130,9 @@ Executed as soon as the event fires, before the player picks an option:
       - `days = 1`
     - +0.25 Reduce Hp Percent
     - **The owner:**
-      - Trigger event [STH_components.2005](STH_components.2005.md)
+      - Trigger event [STH_components.2005](https://www.stnewhorizons.org/ai/events/STH_components.2005.md)
       - **FromFromFrom:**
-        - Trigger event [STH_components.2010](STH_components.2010.md)
+        - Trigger event [STH_components.2010](https://www.stnewhorizons.org/ai/events/STH_components.2010.md)
   - **10:**
     - **Modifier:**
       - `factor = 7`
@@ -191,9 +191,9 @@ Executed as soon as the event fires, before the player picks an option:
       - `days = 1`
     - +0.5 Reduce Hp Percent
     - **The owner:**
-      - Trigger event [STH_components.2006](STH_components.2006.md)
+      - Trigger event [STH_components.2006](https://www.stnewhorizons.org/ai/events/STH_components.2006.md)
       - **FromFromFrom:**
-        - Trigger event [STH_components.2011](STH_components.2011.md)
+        - Trigger event [STH_components.2011](https://www.stnewhorizons.org/ai/events/STH_components.2011.md)
   - **10:**
     - **Modifier:**
       - `add = 10`
@@ -245,9 +245,9 @@ Executed as soon as the event fires, before the player picks an option:
       - Flag: Ship Disabled
       - `days = 1`
     - **The owner:**
-      - Trigger event [STH_components.2007](STH_components.2007.md)
+      - Trigger event [STH_components.2007](https://www.stnewhorizons.org/ai/events/STH_components.2007.md)
       - **FromFromFrom:**
-        - Trigger event [STH_components.2012](STH_components.2012.md)
+        - Trigger event [STH_components.2012](https://www.stnewhorizons.org/ai/events/STH_components.2012.md)
     - +0.75 Reduce Hp Percent
   - **10:**
     - **Modifier:**
@@ -339,9 +339,9 @@ Executed as soon as the event fires, before the player picks an option:
       - Flag: Intruders Repelled
       - `days = 1`
     - **The owner:**
-      - Trigger event [STH_components.2008](STH_components.2008.md)
+      - Trigger event [STH_components.2008](https://www.stnewhorizons.org/ai/events/STH_components.2008.md)
       - **FromFromFrom:**
-        - Trigger event [STH_components.2009](STH_components.2009.md)
+        - Trigger event [STH_components.2009](https://www.stnewhorizons.org/ai/events/STH_components.2009.md)
   - **1:**
     - **Modifier:**
       - `add = 10`
@@ -396,9 +396,9 @@ Executed as soon as the event fires, before the player picks an option:
       - `add = -10`
       - Is Medium Ship Size:
     - **The owner:**
-      - Trigger event [STH_components.2015](STH_components.2015.md)
+      - Trigger event [STH_components.2015](https://www.stnewhorizons.org/ai/events/STH_components.2015.md)
       - **FromFromFrom:**
-        - Trigger event [STH_components.2016](STH_components.2016.md)
+        - Trigger event [STH_components.2016](https://www.stnewhorizons.org/ai/events/STH_components.2016.md)
     - Destroy Ship: THIS
   - **5:**
     - **Modifier:**
@@ -540,9 +540,9 @@ Executed as soon as the event fires, before the player picks an option:
       - `add = -10`
       - Is Medium Ship Size:
     - **The owner:**
-      - Trigger event [STH_components.2014](STH_components.2014.md)
+      - Trigger event [STH_components.2014](https://www.stnewhorizons.org/ai/events/STH_components.2014.md)
     - **The source:**
-      - Trigger event [STH_components.2013](STH_components.2013.md)
+      - Trigger event [STH_components.2013](https://www.stnewhorizons.org/ai/events/STH_components.2013.md)
     - **The fleet:**
       - Transfer ownership to: The source
       - **Set Timed Fleet Flag:**
@@ -556,36 +556,36 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_components.2001`](STH_components.2001.md) - via its own effects (not a specific option)
+- [`STH_components.2001`](https://www.stnewhorizons.org/ai/events/STH_components.2001.md) - via its own effects (not a specific option)
 
 ## Triggers (14)
 
 Events this event fires:
 
-- [Intruders Onboard](STH_components.2005.md) (`STH_components.2005`) - from the event's own effects (not a specific option)
-- [Ship Sabotaged!](STH_components.2006.md) (`STH_components.2006`) - from the event's own effects (not a specific option)
-- [Ship Disabled!](STH_components.2007.md) (`STH_components.2007`) - from the event's own effects (not a specific option)
-- [Ship Defended!](STH_components.2008.md) (`STH_components.2008`) - from the event's own effects (not a specific option)
-- [Ship Boarding unsuccessful](STH_components.2009.md) (`STH_components.2009`) - from the event's own effects (not a specific option)
-- [Enemy Ship Successfully Boarded](STH_components.2010.md) (`STH_components.2010`) - from the event's own effects (not a specific option)
-- [Ship Successfully Sabotaged](STH_components.2011.md) (`STH_components.2011`) - from the event's own effects (not a specific option)
-- [Ship Successfully Disabled](STH_components.2012.md) (`STH_components.2012`) - from the event's own effects (not a specific option)
-- [We have captured a ship](STH_components.2013.md) (`STH_components.2013`) - from the event's own effects (not a specific option)
-- [Ship has been captured](STH_components.2014.md) (`STH_components.2014`) - from the event's own effects (not a specific option)
-- [Ship has been destroyed](STH_components.2015.md) (`STH_components.2015`) - from the event's own effects (not a specific option)
-- [Ship has been destroyed](STH_components.2016.md) (`STH_components.2016`) - from the event's own effects (not a specific option)
-- [Shields hold](STH_components.2017.md) (`STH_components.2017`) - from the event's own effects (not a specific option)
-- [Enemies Shields Hold](STH_components.2018.md) (`STH_components.2018`) - from the event's own effects (not a specific option)
+- [Intruders Onboard](https://www.stnewhorizons.org/ai/events/STH_components.2005.md) (`STH_components.2005`) - from the event's own effects (not a specific option)
+- [Ship Sabotaged!](https://www.stnewhorizons.org/ai/events/STH_components.2006.md) (`STH_components.2006`) - from the event's own effects (not a specific option)
+- [Ship Disabled!](https://www.stnewhorizons.org/ai/events/STH_components.2007.md) (`STH_components.2007`) - from the event's own effects (not a specific option)
+- [Ship Defended!](https://www.stnewhorizons.org/ai/events/STH_components.2008.md) (`STH_components.2008`) - from the event's own effects (not a specific option)
+- [Ship Boarding unsuccessful](https://www.stnewhorizons.org/ai/events/STH_components.2009.md) (`STH_components.2009`) - from the event's own effects (not a specific option)
+- [Enemy Ship Successfully Boarded](https://www.stnewhorizons.org/ai/events/STH_components.2010.md) (`STH_components.2010`) - from the event's own effects (not a specific option)
+- [Ship Successfully Sabotaged](https://www.stnewhorizons.org/ai/events/STH_components.2011.md) (`STH_components.2011`) - from the event's own effects (not a specific option)
+- [Ship Successfully Disabled](https://www.stnewhorizons.org/ai/events/STH_components.2012.md) (`STH_components.2012`) - from the event's own effects (not a specific option)
+- [We have captured a ship](https://www.stnewhorizons.org/ai/events/STH_components.2013.md) (`STH_components.2013`) - from the event's own effects (not a specific option)
+- [Ship has been captured](https://www.stnewhorizons.org/ai/events/STH_components.2014.md) (`STH_components.2014`) - from the event's own effects (not a specific option)
+- [Ship has been destroyed](https://www.stnewhorizons.org/ai/events/STH_components.2015.md) (`STH_components.2015`) - from the event's own effects (not a specific option)
+- [Ship has been destroyed](https://www.stnewhorizons.org/ai/events/STH_components.2016.md) (`STH_components.2016`) - from the event's own effects (not a specific option)
+- [Shields hold](https://www.stnewhorizons.org/ai/events/STH_components.2017.md) (`STH_components.2017`) - from the event's own effects (not a specific option)
+- [Enemies Shields Hold](https://www.stnewhorizons.org/ai/events/STH_components.2018.md) (`STH_components.2018`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`STH_components.2000`](STH_components.2000.md); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [`STH_components.2000`](https://www.stnewhorizons.org/ai/events/STH_components.2000.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_components.2000`](STH_components.2000.md)
-- depth 1: [`STH_components.2001`](STH_components.2001.md)
-- depth 2: [`STH_components.2002`](STH_components.2002.md) <- **this event**
+- depth 0: [`STH_components.2000`](https://www.stnewhorizons.org/ai/events/STH_components.2000.md)
+- depth 1: [`STH_components.2001`](https://www.stnewhorizons.org/ai/events/STH_components.2001.md)
+- depth 2: [`STH_components.2002`](https://www.stnewhorizons.org/ai/events/STH_components.2002.md) <- **this event**
 
 ## Flags set by this event
 
@@ -593,4 +593,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

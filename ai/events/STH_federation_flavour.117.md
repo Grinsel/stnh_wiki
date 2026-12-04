@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.117`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.117](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.117)
 
 ## Properties
@@ -64,13 +64,13 @@ The option can only be picked if:
 - **FromFrom:**
   - Set Situation Flag: Federation Integration Kdf Great Houses
 - Gain Unity -70
-- Trigger event [STH_federation_flavour.118](STH_federation_flavour.118.md) after 360 days (random delay up to 100 days)
+- Trigger event [STH_federation_flavour.118](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.118.md) after 360 days (random delay up to 100 days)
 - **From:**
   - Set country flag *"federation_integration_kdf_great_houses_integrate"*
 
 ### Triggers events
 
-- [The Great House Fleets](STH_federation_flavour.118.md) (`STH_federation_flavour.118`)
+- [The Great House Fleets](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.118.md) (`STH_federation_flavour.118`)
 
 ### Flags set
 
@@ -96,16 +96,16 @@ Button text key: `STH_federation_flavour.117.b`
 
 Events this event fires:
 
-- [The Great House Fleets](STH_federation_flavour.118.md) (`STH_federation_flavour.118`) - from option 1
+- [The Great House Fleets](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.118.md) (`STH_federation_flavour.118`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Great Houses](STH_federation_flavour.117.md) (`STH_federation_flavour.117`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Great Houses](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.117.md) (`STH_federation_flavour.117`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Great Houses](STH_federation_flavour.117.md) (`STH_federation_flavour.117`) <- **this event**
-- depth 1: [The Great House Fleets](STH_federation_flavour.118.md) (`STH_federation_flavour.118`)
+- depth 0: [The Great Houses](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.117.md) (`STH_federation_flavour.117`) <- **this event**
+- depth 1: [The Great House Fleets](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.118.md) (`STH_federation_flavour.118`)
 
 ## Flags set by this event
 
@@ -113,4 +113,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

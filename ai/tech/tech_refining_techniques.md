@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_refining_techniques`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_refining_techniques](https://www.stnewhorizons.org/tech.html?focus=tech_refining_techniques)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Synthetic Dilithium Processing](tech_engineering_materials_1433.md) (`tech_engineering_materials_1433`)
+- [Synthetic Dilithium Processing](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1433.md) (`tech_engineering_materials_1433`)
 
 ## Effects
 
@@ -51,9 +51,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Dilithium Mine](../buildings/building_dilithium_mine_1.md) (`building_dilithium_mine_1`)
-- [Dilithium Distribution Facility](../buildings/holding_dilithium_mining_facility.md) (`holding_dilithium_mining_facility`)
+- [Dilithium Mine](https://www.stnewhorizons.org/ai/buildings/building_dilithium_mine_1.md) (`building_dilithium_mine_1`)
+- [Dilithium Distribution Facility](https://www.stnewhorizons.org/ai/buildings/holding_dilithium_mining_facility.md) (`holding_dilithium_mining_facility`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

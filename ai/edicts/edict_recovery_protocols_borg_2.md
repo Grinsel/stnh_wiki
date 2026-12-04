@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_recovery_protocols_borg_2`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_recovery_protocols_borg_2](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_recovery_protocols_borg_2)
 
 ## Properties
@@ -23,7 +23,7 @@ The collective has been damaged, revert primary operations to restoring control.
 
 Technologies that must be researched before this edict is available:
 
-- [Optimisation Protocols](../tech/tech_society_12345.md) (`tech_society_12345`)
+- [Optimisation Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_12345.md) (`tech_society_12345`)
 
 ## Resources
 
@@ -71,8 +71,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) - in: resources
+- [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

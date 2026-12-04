@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `enforcer_hirogen`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=enforcer_hirogen](https://www.stnewhorizons.org/economy.html?tab=jobs&select=enforcer_hirogen)
 
 ## Info
@@ -32,10 +32,10 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 - **Modifies resources (1):**
-  - +25 Output of [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) (`planet_livestock_sr_luxuries_produces_add`, planet modifier)
+  - +25 Output of [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) (`planet_livestock_sr_luxuries_produces_add`, planet modifier)
 
 ## Modifiers
 
@@ -86,8 +86,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_enforcer_hi
 
 ### Buildings (1)
 
-- [Worthy Prey Reserve](../buildings/building_hirogen_worthy_prey_reserve.md) (`building_hirogen_worthy_prey_reserve`): +100 (planet modifier)
+- [Worthy Prey Reserve](https://www.stnewhorizons.org/ai/buildings/building_hirogen_worthy_prey_reserve.md) (`building_hirogen_worthy_prey_reserve`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

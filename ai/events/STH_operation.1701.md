@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.1701`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1701](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1701)
 
 ## Properties
@@ -62,11 +62,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Target "sabotage relationship target1":**
     - Set country flag *"sabotageRelationsCandidate@Root"*
-  - Trigger event [STH_operation.1702](STH_operation.1702.md)
+  - Trigger event [STH_operation.1702](https://www.stnewhorizons.org/ai/events/STH_operation.1702.md)
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_operation.1702.md) (`STH_operation.1702`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1702.md) (`STH_operation.1702`)
 
 ### Flags set
 
@@ -76,21 +76,21 @@ The option is only shown if:
 
 Events this event fires:
 
-- [Intelligence Oversight Committee](STH_operation.1702.md) (`STH_operation.1702`) - from option 1
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1702.md) (`STH_operation.1702`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 6.
+Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
-- depth 2: [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
-- depth 3: [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
-- depth 4: [Intelligence Oversight Committee](STH_espionage_mechanic.3.md) (`STH_espionage_mechanic.3`)
-- depth 5: [Intelligence Oversight Committee](STH_operation.1702.md) (`STH_operation.1702`)
-- depth 6: [Operations Surveillance Report](STH_operation.1701.md) (`STH_operation.1701`) <- **this event**
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
+- depth 2: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- depth 3: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
+- depth 4: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.3.md) (`STH_espionage_mechanic.3`)
+- depth 5: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1702.md) (`STH_operation.1702`)
+- depth 6: [Operations Surveillance Report](https://www.stnewhorizons.org/ai/events/STH_operation.1701.md) (`STH_operation.1701`) <- **this event**
 
 ## Flags set by this event
 
@@ -98,4 +98,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

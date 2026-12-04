@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `undine_factory`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_factory](https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_factory)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +4
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -4
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +4
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -4
 
 ## Possible (pre-triggers)
 
@@ -64,14 +64,14 @@ Buildings, districts and deposits whose modifiers add this job (`job_undine_fact
 
 ### Buildings (7)
 
-- [Biomass Foundries](../buildings/building_foundry_undine_1.md) (`building_foundry_undine_1`): +300 (planet modifier)
-- [Biomass Mega-Forges](../buildings/building_foundry_undine_2.md) (`building_foundry_undine_2`): +400 (planet modifier)
-- [Biomass Nano-Plant Complex](../buildings/building_foundry_undine_3.md) (`building_foundry_undine_3`): +500 (planet modifier)
-- [Planetary Hive Centre](../buildings/building_undine_capital_2.md) (`building_undine_capital_2`): +100 (planet modifier)
-- [Planetary Hive Complex](../buildings/building_undine_capital_3.md) (`building_undine_capital_3`): +100 (planet modifier)
-- [Planetary Hive Node](../buildings/building_undine_capital_4.md) (`building_undine_capital_4`): +100 (planet modifier)
-- [Planetary Hive Nexus](../buildings/building_undine_capital_5.md) (`building_undine_capital_5`): +100 (planet modifier)
+- [Biomass Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_1.md) (`building_foundry_undine_1`): +300 (planet modifier)
+- [Biomass Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_2.md) (`building_foundry_undine_2`): +400 (planet modifier)
+- [Biomass Nano-Plant Complex](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_3.md) (`building_foundry_undine_3`): +500 (planet modifier)
+- [Planetary Hive Centre](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_2.md) (`building_undine_capital_2`): +100 (planet modifier)
+- [Planetary Hive Complex](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_3.md) (`building_undine_capital_3`): +100 (planet modifier)
+- [Planetary Hive Node](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_4.md) (`building_undine_capital_4`): +100 (planet modifier)
+- [Planetary Hive Nexus](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_5.md) (`building_undine_capital_5`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.50`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.50](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.50)
 
 ## Properties
@@ -47,7 +47,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_hero_leader.34](STH_hero_leader.34.md) after 10 days
+  - Trigger event [STH_hero_leader.34](https://www.stnewhorizons.org/ai/events/STH_hero_leader.34.md) after 10 days
 - **Pick a random owned planet:**
   - **Where:**
     - **The planet:**
@@ -111,7 +111,7 @@ Button text key: `STH_admonition.50.a`
 
 ### Effects
 
-- Trigger event [STH_admonition.51](STH_admonition.51.md) after 2 days
+- Trigger event [STH_admonition.51](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) after 2 days
 - ***Behind the scenes:***
   - **Pick a random owned ship:**
     - **Where:**
@@ -148,7 +148,7 @@ Button text key: `STH_admonition.50.a`
 
 ### Triggers events
 
-- [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`)
+- [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`)
 
 ### Flags set
 
@@ -164,35 +164,35 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`) - from option 1
-- [Synthetic expert recruited from the Daystrom Institute](STH_hero_leader.34.md) (`STH_hero_leader.34`) - from the event's own effects (not a specific option)
+- [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`) - from option 1
+- [Synthetic expert recruited from the Daystrom Institute](https://www.stnewhorizons.org/ai/events/STH_hero_leader.34.md) (`STH_hero_leader.34`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`) (this event); this event is at depth 0.
+Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`) <- **this event**
-- depth 1: [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`)
-- depth 1: [Synthetic expert recruited from the Daystrom Institute](STH_hero_leader.34.md) (`STH_hero_leader.34`)
-- depth 2: [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`)
-- depth 3: [The Borg Reclamation Project](STH_admonition.53.md) (`STH_admonition.53`)
-- depth 3: [Borg Cube claimed by Romulus](STH_admonition.54.md) (`STH_admonition.54`)
-- depth 3: [Borg Artifact destroyed](STH_admonition.55.md) (`STH_admonition.55`)
-- depth 4: [The Borg Reclamation Project](STH_agency.101.md) (`STH_agency.101`)
-- depth 5: [`STH_agency.110`](STH_agency.110.md)
-- depth 6: [The Borg Reclamation Project](STH_agency.112.md) (`STH_agency.112`)
-- depth 7: [The Borg Reclamation Project](STH_agency.111.md) (`STH_agency.111`)
-- depth 7: [The Borg Reclamation Project](STH_agency.114.md) (`STH_agency.114`)
-- depth 7: [The Borg Reclamation Project](STH_agency.115.md) (`STH_agency.115`)
-- depth 7: [The Borg Reclamation Project](STH_agency.116.md) (`STH_agency.116`)
-- depth 8: [The Borg Reclamation Project](STH_agency.107.md) (`STH_agency.107`)
-- depth 3: [Ferengi Pirates destroyed](STH_admonition.63.md) (`STH_admonition.63`)
-- depth 4: [`STH_admonition.62`](STH_admonition.62.md)
-- depth 4: [Ferengi Pirates destroyed](STH_admonition.64.md) (`STH_admonition.64`)
-- depth 7: [The Borg Reclamation Project](STH_agency.104.md) (`STH_agency.104`)
-- depth 8: [`STH_agency.105`](STH_agency.105.md)
+- depth 0: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`) <- **this event**
+- depth 1: [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`)
+- depth 1: [Synthetic expert recruited from the Daystrom Institute](https://www.stnewhorizons.org/ai/events/STH_hero_leader.34.md) (`STH_hero_leader.34`)
+- depth 2: [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`)
+- depth 3: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_admonition.53.md) (`STH_admonition.53`)
+- depth 3: [Borg Cube claimed by Romulus](https://www.stnewhorizons.org/ai/events/STH_admonition.54.md) (`STH_admonition.54`)
+- depth 3: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.55.md) (`STH_admonition.55`)
+- depth 4: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.101.md) (`STH_agency.101`)
+- depth 5: [`STH_agency.110`](https://www.stnewhorizons.org/ai/events/STH_agency.110.md)
+- depth 6: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.112.md) (`STH_agency.112`)
+- depth 7: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.111.md) (`STH_agency.111`)
+- depth 7: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.114.md) (`STH_agency.114`)
+- depth 7: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.115.md) (`STH_agency.115`)
+- depth 7: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.116.md) (`STH_agency.116`)
+- depth 8: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.107.md) (`STH_agency.107`)
+- depth 3: [Ferengi Pirates destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.63.md) (`STH_admonition.63`)
+- depth 4: [`STH_admonition.62`](https://www.stnewhorizons.org/ai/events/STH_admonition.62.md)
+- depth 4: [Ferengi Pirates destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.64.md) (`STH_admonition.64`)
+- depth 7: [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_agency.104.md) (`STH_agency.104`)
+- depth 8: [`STH_agency.105`](https://www.stnewhorizons.org/ai/events/STH_agency.105.md)
 
 ## Flags set by this event
 
@@ -200,4 +200,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

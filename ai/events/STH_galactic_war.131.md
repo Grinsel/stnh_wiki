@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.131`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.131](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.131)
 
 ## Properties
@@ -92,11 +92,11 @@ Button text key: `STH_galactic_war.131.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_galactic_war.102](STH_galactic_war.102.md) after 2 days
+  - Trigger event [STH_galactic_war.102](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md) after 2 days
 
 ### Triggers events
 
-- [`STH_galactic_war.102`](STH_galactic_war.102.md)
+- [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
 
 ### Flags set
 
@@ -128,23 +128,23 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_fix.133`](STH_fix.133.md) - via its own effects (not a specific option)
-- [An audiance with the House of T'Kuvma](STH_galactic_war.101.md) (`STH_galactic_war.101`) - via option 3 "Go recover your relic."
+- [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md) - via its own effects (not a specific option)
+- [An audiance with the House of T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.101.md) (`STH_galactic_war.101`) - via option 3 "Go recover your relic."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_galactic_war.102`](STH_galactic_war.102.md) - from option 1
+- [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 1.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`) <- **this event**
 
 ## Flags set by this event
 
@@ -152,4 +152,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

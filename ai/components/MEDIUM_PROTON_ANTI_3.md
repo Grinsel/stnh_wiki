@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PROTON_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PROTON_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PROTON_ANTI_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tunneling Proton Beam III: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Tunneling Proton Beam Array](../tech/tech_physics_proton_290.md) (`tech_physics_proton_290`)
+- [Tunneling Proton Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_290.md) (`tech_physics_proton_290`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Tunneling Proton Beam IV](MEDIUM_PROTON_ANTI_4.md) (`MEDIUM_PROTON_ANTI_4`)
-- **Upgraded from:** [Medium Tunneling Proton Beam II](MEDIUM_PROTON_ANTI_2.md) (`MEDIUM_PROTON_ANTI_2`)
+- **Upgrades to:** [Medium Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_4.md) (`MEDIUM_PROTON_ANTI_4`)
+- **Upgraded from:** [Medium Tunneling Proton Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_2.md) (`MEDIUM_PROTON_ANTI_2`)
 
 ## Same component set (2)
 
 Other components in set `PROTON_ANTI_3`:
 
-- [Heavy Tunneling Proton Beam III](LARGE_PROTON_ANTI_3.md) (`LARGE_PROTON_ANTI_3`) - Large
-- [Light Tunneling Proton Beam III](SMALL_PROTON_ANTI_3.md) (`SMALL_PROTON_ANTI_3`) - Small
+- [Heavy Tunneling Proton Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_3.md) (`LARGE_PROTON_ANTI_3`) - Large
+- [Light Tunneling Proton Beam III](https://www.stnewhorizons.org/ai/components/SMALL_PROTON_ANTI_3.md) (`SMALL_PROTON_ANTI_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

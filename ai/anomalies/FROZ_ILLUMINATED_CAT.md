@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `FROZ_ILLUMINATED_CAT`
-- **Listed in:** [Anomalies > Level 3](index.md)
+- **Listed in:** [Anomalies > Level 3](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=FROZ_ILLUMINATED_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=FROZ_ILLUMINATED_CAT)
 
 ## Description
@@ -26,4 +26,4 @@ None in the data.
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

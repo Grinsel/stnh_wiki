@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_achilles`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_achilles](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_achilles)
 
 ## Properties
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Heavy Artillery Cruiser](../ships/fed_heavy_cruiser_achilles.md) (`fed_heavy_cruiser_achilles`)
+- [Heavy Artillery Cruiser](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_achilles.md) (`fed_heavy_cruiser_achilles`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_dominion_2_finish`
-- **Listed in:** [Traditions > Dominion over the Solids Traditions](index.md)
+- **Listed in:** [Traditions > Dominion over the Solids Traditions](https://www.stnewhorizons.org/ai/traditions/groups/dominion-over-the-solids-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_dominion_2_finish](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_dominion_2_finish)
 
 ## Properties
@@ -30,14 +30,14 @@ Effects of this tradition:
 
 The whole tree:
 
-- Adoption bonus: [Dominion over the Solids Traditions](tr_dominion_2_adopt.md) (`tr_dominion_2_adopt`)
-- Level 1: [The power of the Dominion](tr_dominion_2_1.md) (`tr_dominion_2_1`)
-- Level 1: [The will of the Dominion](tr_dominion_2_3.md) (`tr_dominion_2_3`)
-- Level 2: [The fleets of the Dominion](tr_dominion_2_2.md) (`tr_dominion_2_2`) - after The power of the Dominion
-- Level 2: [The agents of the Dominion](tr_dominion_2_4.md) (`tr_dominion_2_4`) - after The will of the Dominion
-- Level 2: [The force of the Dominion](tr_dominion_2_5.md) (`tr_dominion_2_5`) - after The will of the Dominion
-- Completion bonus: [Dominion over the Solids Traditions Finished](tr_dominion_2_finish.md) (`tr_dominion_2_finish`)
+- Adoption bonus: [Dominion over the Solids Traditions](https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_adopt.md) (`tr_dominion_2_adopt`)
+- Level 1: [The power of the Dominion](https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_1.md) (`tr_dominion_2_1`)
+- Level 1: [The will of the Dominion](https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_3.md) (`tr_dominion_2_3`)
+- Level 2: [The fleets of the Dominion](https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_2.md) (`tr_dominion_2_2`) - after The power of the Dominion
+- Level 2: [The agents of the Dominion](https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_4.md) (`tr_dominion_2_4`) - after The will of the Dominion
+- Level 2: [The force of the Dominion](https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_5.md) (`tr_dominion_2_5`) - after The will of the Dominion
+- Completion bonus: [Dominion over the Solids Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_dominion_2_finish.md) (`tr_dominion_2_finish`)
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

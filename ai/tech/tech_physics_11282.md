@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11282`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11282](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11282)
 
 ## Properties
@@ -26,13 +26,13 @@ Hiding our vessels has long been a tactician's dream. Our new approach is based 
 
 All of these must be researched first:
 
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Raider Prototype Cloaking](tech_physics_11283.md) (`tech_physics_11283`)
+- [Raider Prototype Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_11283.md) (`tech_physics_11283`)
 
 ## Effects (2)
 
@@ -40,8 +40,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +4 Cloaking Strength (`ship_cloaking_strength_add` = `4`; via component [Invisibility Barrier](../components/required_science_kdf_cloak_1.md) (`required_science_kdf_cloak_1`))
-- +5 Cloaking Strength (`ship_cloaking_strength_add` = `5`; via component [Invisibility Barrier](../components/required_tactical_kdf_cloak_1.md) (`required_tactical_kdf_cloak_1`))
+- +4 Cloaking Strength (`ship_cloaking_strength_add` = `4`; via component [Invisibility Barrier](https://www.stnewhorizons.org/ai/components/required_science_kdf_cloak_1.md) (`required_science_kdf_cloak_1`))
+- +5 Cloaking Strength (`ship_cloaking_strength_add` = `5`; via component [Invisibility Barrier](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_cloak_1.md) (`required_tactical_kdf_cloak_1`))
 
 ## Unlocks
 
@@ -53,9 +53,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Invisibility Barrier](../components/required_science_kdf_cloak_1.md) (`required_science_kdf_cloak_1`)
-- [Invisibility Barrier](../components/required_tactical_kdf_cloak_1.md) (`required_tactical_kdf_cloak_1`)
+- [Invisibility Barrier](https://www.stnewhorizons.org/ai/components/required_science_kdf_cloak_1.md) (`required_science_kdf_cloak_1`)
+- [Invisibility Barrier](https://www.stnewhorizons.org/ai/components/required_tactical_kdf_cloak_1.md) (`required_tactical_kdf_cloak_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

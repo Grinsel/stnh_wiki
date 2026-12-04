@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.3011`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.3011](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.3011)
 
 ## Properties
@@ -70,11 +70,11 @@ The option can only be picked if:
   - *@event_target = true*
   - `smear_campaign_instigator = true`
   - **Target "smear campaign target":**
-    - Trigger event [envoy_events.101](envoy_events.101.md) after 1 days
+    - Trigger event [envoy_events.101](https://www.stnewhorizons.org/ai/events/envoy_events.101.md) after 1 days
 
 ### Triggers events
 
-- [Scandalous Insult](envoy_events.101.md) (`envoy_events.101`)
+- [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.101.md) (`envoy_events.101`)
 
 ## Option 2 of 2: Inform the \[smear_campaign_target.GetName\].
 
@@ -87,34 +87,34 @@ Button text key: `operation.3010.b`
 - **The root scope:**
   - Apply opinion modifier *"opinion_smear_campaign_caught"* towards Target "smear campaign instigator"
 - **Target "smear campaign target":**
-  - Trigger event [operation.3020](operation.3020.md)
+  - Trigger event [operation.3020](https://www.stnewhorizons.org/ai/events/operation.3020.md)
 
 ### Triggers events
 
-- [Smear Campaign Exposed](operation.3020.md) (`operation.3020`)
+- [Smear Campaign Exposed](https://www.stnewhorizons.org/ai/events/operation.3020.md) (`operation.3020`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`) - via option 1 "Excellent."
+- [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`) - via option 1 "Excellent."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Scandalous Insult](envoy_events.101.md) (`envoy_events.101`) - from option 1
-- [Smear Campaign Exposed](operation.3020.md) (`operation.3020`) - from option 2
+- [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.101.md) (`envoy_events.101`) - from option 1
+- [Smear Campaign Exposed](https://www.stnewhorizons.org/ai/events/operation.3020.md) (`operation.3020`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 1.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [Smear Campaign Detected](operation.3011.md) (`operation.3011`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3011.md) (`operation.3011`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

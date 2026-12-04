@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11750`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11750](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11750)
 
 ## Properties
@@ -26,14 +26,14 @@ Although all current disruptors are linked to the primary tactical console, they
 
 All of these must be researched first:
 
-- [Tetryonic Pulse Disruptor](tech_physics_particles_503.md) (`tech_physics_particles_503`)
+- [Tetryonic Pulse Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_503.md) (`tech_physics_particles_503`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced B-Series Bird-of-Prey](tech_engineering_13604.md) (`tech_engineering_13604`)
-- [Bach'Hich Assault Disruptor](tech_physics_space-fitted_205.md) (`tech_physics_space-fitted_205`)
+- [Advanced B-Series Bird-of-Prey](https://www.stnewhorizons.org/ai/tech/tech_engineering_13604.md) (`tech_engineering_13604`)
+- [Bach'Hich Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_space-fitted_205.md) (`tech_physics_space-fitted_205`)
 
 ## Effects
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Medium Pulse Disruptor Type-2](../components/MEDIUM_DISCO_DISRUPTOR_1.md) (`MEDIUM_DISCO_DISRUPTOR_1`)
+- [Medium Pulse Disruptor Type-2](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_DISRUPTOR_1.md) (`MEDIUM_DISCO_DISRUPTOR_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_UNDINE_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_UNDINE_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_UNDINE_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Bio Torpedo: 5.1 Isotons
 
 Technologies required to use this component:
 
-- [Bio Torpedo](../tech/tech_undine_torpedo_1.md) (`tech_undine_torpedo_1`)
+- [Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_1.md) (`tech_undine_torpedo_1`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Charged Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_2.md) (`TORPEDO_B_UNDINE_TORPEDO_2`)
-- **Upgrade path from here:** Light Bio Torpedo -> [Light Charged Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_2.md) (`TORPEDO_B_UNDINE_TORPEDO_2`) -> [Light High Density Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_3.md) (`TORPEDO_B_UNDINE_TORPEDO_3`) -> [Light InterPhased Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_4.md) (`TORPEDO_B_UNDINE_TORPEDO_4`) -> [Light Multi-Phased Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_5.md) (`TORPEDO_B_UNDINE_TORPEDO_5`) -> [Light Enriched Chroniton Bio Torpedo](TORPEDO_B_UNDINE_TORPEDO_6.md) (`TORPEDO_B_UNDINE_TORPEDO_6`)
+- **Upgrades to:** [Light Charged Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_2.md) (`TORPEDO_B_UNDINE_TORPEDO_2`)
+- **Upgrade path from here:** Light Bio Torpedo -> [Light Charged Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_2.md) (`TORPEDO_B_UNDINE_TORPEDO_2`) -> [Light High Density Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_3.md) (`TORPEDO_B_UNDINE_TORPEDO_3`) -> [Light InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_4.md) (`TORPEDO_B_UNDINE_TORPEDO_4`) -> [Light Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_5.md) (`TORPEDO_B_UNDINE_TORPEDO_5`) -> [Light Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_UNDINE_TORPEDO_6.md) (`TORPEDO_B_UNDINE_TORPEDO_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

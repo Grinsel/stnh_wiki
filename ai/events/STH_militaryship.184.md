@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.184`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.184](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.184)
 
 ## Properties
@@ -133,17 +133,17 @@ Button text key: `sth_good_news`
 
 Events that fire this event:
 
-- [Medical Conference](STH_militaryship.183.md) (`STH_militaryship.183`) - via its own effects (not a specific option)
+- [Medical Conference](https://www.stnewhorizons.org/ai/events/STH_militaryship.183.md) (`STH_militaryship.183`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Medical Conference](STH_militaryship.183.md) (`STH_militaryship.183`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Medical Conference](https://www.stnewhorizons.org/ai/events/STH_militaryship.183.md) (`STH_militaryship.183`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Medical Conference](STH_militaryship.183.md) (`STH_militaryship.183`)
-- depth 1: [Medical breakthrough achieved](STH_militaryship.184.md) (`STH_militaryship.184`) <- **this event**
+- depth 0: [Medical Conference](https://www.stnewhorizons.org/ai/events/STH_militaryship.183.md) (`STH_militaryship.183`)
+- depth 1: [Medical breakthrough achieved](https://www.stnewhorizons.org/ai/events/STH_militaryship.184.md) (`STH_militaryship.184`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

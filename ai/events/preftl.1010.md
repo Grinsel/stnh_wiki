@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.1010`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1010](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1010)
 
 ## Properties
@@ -32,7 +32,7 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - **The owner:**
-  - Trigger event [preftl.1015](preftl.1015.md)
+  - Trigger event [preftl.1015](https://www.stnewhorizons.org/ai/events/preftl.1015.md)
   - **The capital planet -> Observation Outpost:**
     - Set Event Locked: **yes**
 - Set Situation Flag: Has Ongoing Observation Event Chain
@@ -41,18 +41,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [`preftl.1015`](preftl.1015.md) - from the event's own effects (not a specific option)
+- [`preftl.1015`](https://www.stnewhorizons.org/ai/events/preftl.1015.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1010`](preftl.1010.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1010`](https://www.stnewhorizons.org/ai/events/preftl.1010.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.1010`](preftl.1010.md) <- **this event**
-- depth 1: [`preftl.1015`](preftl.1015.md)
-- depth 2: [Robotic Uprising](preftl.1020.md) (`preftl.1020`)
+- depth 0: [`preftl.1010`](https://www.stnewhorizons.org/ai/events/preftl.1010.md) <- **this event**
+- depth 1: [`preftl.1015`](https://www.stnewhorizons.org/ai/events/preftl.1015.md)
+- depth 2: [Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1020.md) (`preftl.1020`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.2010`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2010](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2010)
 
 ## Properties
@@ -195,14 +195,14 @@ Button text key: `STH_distress_call_event.2010.a`
         - The leader exists
         - **The leader:**
           - Has Base Skill: at least 5
-      - Trigger event [STH_distress_call_event.2011](STH_distress_call_event.2011.md) after 7 days
+      - Trigger event [STH_distress_call_event.2011](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2011.md) after 7 days
     - **25:**
-      - Trigger event [STH_distress_call_event.2012](STH_distress_call_event.2012.md) after 7 days
+      - Trigger event [STH_distress_call_event.2012](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2012.md) after 7 days
 
 ### Triggers events
 
-- [Distress Call](STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`)
-- [Distress Call](STH_distress_call_event.2012.md) (`STH_distress_call_event.2012`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2012.md) (`STH_distress_call_event.2012`)
 
 ## Option 2 of 2: It's too great a risk.
 
@@ -210,35 +210,35 @@ Button text key: `STH_distress_call_event.2010.b`
 
 ### Effects
 
-- Trigger event [STH_distress_call_event.2013](STH_distress_call_event.2013.md) after 3 days
+- Trigger event [STH_distress_call_event.2013](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2013.md) after 3 days
 
 ### Triggers events
 
-- [Distress Call](STH_distress_call_event.2013.md) (`STH_distress_call_event.2013`)
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2013.md) (`STH_distress_call_event.2013`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Distress Call](STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`) - via option 1 "Attempt to make contact."
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`) - via option 1 "Attempt to make contact."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Distress Call](STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`) - from option 1
-- [Distress Call](STH_distress_call_event.2012.md) (`STH_distress_call_event.2012`) - from option 1
-- [Distress Call](STH_distress_call_event.2013.md) (`STH_distress_call_event.2013`) - from option 2
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`) - from option 1
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2012.md) (`STH_distress_call_event.2012`) - from option 1
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2013.md) (`STH_distress_call_event.2013`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`); this event is at depth 1.
+Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Distress Call](STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`)
-- depth 1: [Distress Call](STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`) <- **this event**
+- depth 0: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

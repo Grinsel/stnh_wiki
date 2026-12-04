@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `arkship_military_dummy`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=arkship_military_dummy](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=arkship_military_dummy)
 
 ## Stats
@@ -29,4 +29,4 @@ The wiki page has a 3D model viewer for this megastructure, with these faction v
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

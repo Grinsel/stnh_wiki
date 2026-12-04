@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_manager`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_manager](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_manager)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trade](../resources/trade.md) (`trade`) +1, [Unity](../resources/unity.md) (`unity`) +4
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) +1, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +4
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Possible (pre-triggers)
 
@@ -55,8 +55,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_ma
 
 ### Buildings (1)
 
-- [Franchise Headquarters](../buildings/holding_franchise_headquarters.md) (`holding_franchise_headquarters`): +200 (planet modifier)
+- [Franchise Headquarters](https://www.stnewhorizons.org/ai/buildings/holding_franchise_headquarters.md) (`holding_franchise_headquarters`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

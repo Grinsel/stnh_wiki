@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `OrionFreeStates_B`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=OrionFreeStates_B](https://www.stnewhorizons.org/empires.html?tab=empires&select=OrionFreeStates_B)
 
 ## Overview
@@ -26,8 +26,8 @@ Orion males are typically bald and, on average, taller and more muscular than th
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Trade Union](../governments/gov_orion_freestates.md) (`gov_orion_freestates`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Trade Union](https://www.stnewhorizons.org/ai/governments/gov_orion_freestates.md) (`gov_orion_freestates`)
 - **Origin:** Proxy State (`origin_proxy_state`)
 - **Culture:** `orion_01`
 - **Homeworld:** Vondem
@@ -42,8 +42,8 @@ Orion males are typically bald and, on average, taller and more muscular than th
 
 ## Civics
 
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
-- [Bandits](../civics/civic_bandits.md) (`civic_bandits`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits.md) (`civic_bandits`)
 
 ## Species
 
@@ -71,12 +71,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Natural Pheromones](../traits/trait_natural_pheromones.md) (`trait_natural_pheromones`)
-- [Deviants](../traits/trait_deviants.md) (`trait_deviants`)
-- [Untrustworthy](../traits/trait_untrustworthy.md) (`trait_untrustworthy`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Natural Pheromones](https://www.stnewhorizons.org/ai/traits/trait_natural_pheromones.md) (`trait_natural_pheromones`)
+- [Deviants](https://www.stnewhorizons.org/ai/traits/trait_deviants.md) (`trait_deviants`)
+- [Untrustworthy](https://www.stnewhorizons.org/ai/traits/trait_untrustworthy.md) (`trait_untrustworthy`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -93,7 +93,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Anaria
-- **Ruler trait:** [Warlike](../traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
+- **Ruler trait:** [Warlike](https://www.stnewhorizons.org/ai/traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
 - **Ruler title:** `Ala Shodar`
 
 ## Galaxy maps
@@ -118,4 +118,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

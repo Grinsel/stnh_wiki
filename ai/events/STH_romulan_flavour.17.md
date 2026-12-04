@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.17`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.17](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.17)
 
 ## Properties
@@ -56,38 +56,38 @@ Button text key: `STH_romulan_flavour.17.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_romulan_flavour.18](STH_romulan_flavour.18.md) after 1 days
+      - Trigger event [STH_romulan_flavour.18](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.18.md) after 1 days
     - **50:**
-      - Trigger event [STH_romulan_flavour.19](STH_romulan_flavour.19.md) after 1 days
+      - Trigger event [STH_romulan_flavour.19](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.19.md) after 1 days
 
 ### Triggers events
 
-- [Obsidian Lockbox](STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`)
-- [Obsidian Lockbox](STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`)
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`)
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_romulan_flavour.26`](STH_romulan_flavour.26.md) - via its own effects (not a specific option)
+- [`STH_romulan_flavour.26`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.26.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Obsidian Lockbox](STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`) - from option 1
-- [Obsidian Lockbox](STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`) - from option 1
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`) - from option 1
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_romulan_flavour.26`](STH_romulan_flavour.26.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_romulan_flavour.26`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.26.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_romulan_flavour.26`](STH_romulan_flavour.26.md)
-- depth 1: [A strange discovery](STH_romulan_flavour.17.md) (`STH_romulan_flavour.17`) <- **this event**
-- depth 2: [Obsidian Lockbox](STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`)
-- depth 2: [Obsidian Lockbox](STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`)
+- depth 0: [`STH_romulan_flavour.26`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.26.md)
+- depth 1: [A strange discovery](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.17.md) (`STH_romulan_flavour.17`) <- **this event**
+- depth 2: [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`)
+- depth 2: [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`)
 
 ## Flags set by this event
 
@@ -95,4 +95,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

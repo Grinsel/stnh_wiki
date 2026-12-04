@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_q_events.7003`
-- **Listed in:** [Events > sth_q_events](groups/sth-q-events.md)
+- **Listed in:** [Events > sth_q_events](https://www.stnewhorizons.org/ai/events/groups/sth-q-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.7003](https://www.stnewhorizons.org/events.html?namespace=sth_q_events&selectedEvent=sth_q_events.7003)
 
 ## Properties
@@ -51,4 +51,4 @@ Button text key: `OK`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

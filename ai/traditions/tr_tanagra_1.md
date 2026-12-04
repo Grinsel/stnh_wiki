@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_tanagra_1`
-- **Listed in:** [Traditions > Tanagra Traditions](index.md)
+- **Listed in:** [Traditions > Tanagra Traditions](https://www.stnewhorizons.org/ai/traditions/groups/tanagra-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_tanagra_1](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_tanagra_1)
 
 ## Properties
@@ -30,17 +30,17 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Under Two Moons](tr_tanagra_2.md) (`tr_tanagra_2`)
+- [Under Two Moons](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_2.md) (`tr_tanagra_2`)
 
 The whole tree:
 
-- Adoption bonus: [Tanagra Traditions](tr_tanagra_adopt.md) (`tr_tanagra_adopt`)
-- Level 1: [Beast at Tanagra](tr_tanagra_1.md) (`tr_tanagra_1`)
-- Level 1: [Their Eyes Uncovered](tr_tanagra_3.md) (`tr_tanagra_3`)
-- Level 2: [Under Two Moons](tr_tanagra_2.md) (`tr_tanagra_2`) - after Beast at Tanagra
-- Level 2: [Temba, His Arms Open](tr_tanagra_4.md) (`tr_tanagra_4`) - after Their Eyes Uncovered
-- Level 2: [Darmok and Jalad at Tanagra](tr_tanagra_5.md) (`tr_tanagra_5`) - after Their Eyes Uncovered
-- Completion bonus: [Tanagra Traditions Finished](tr_tanagra_finish.md) (`tr_tanagra_finish`)
+- Adoption bonus: [Tanagra Traditions](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_adopt.md) (`tr_tanagra_adopt`)
+- Level 1: [Beast at Tanagra](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_1.md) (`tr_tanagra_1`)
+- Level 1: [Their Eyes Uncovered](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_3.md) (`tr_tanagra_3`)
+- Level 2: [Under Two Moons](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_2.md) (`tr_tanagra_2`) - after Beast at Tanagra
+- Level 2: [Temba, His Arms Open](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_4.md) (`tr_tanagra_4`) - after Their Eyes Uncovered
+- Level 2: [Darmok and Jalad at Tanagra](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_5.md) (`tr_tanagra_5`) - after Their Eyes Uncovered
+- Completion bonus: [Tanagra Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_finish.md) (`tr_tanagra_finish`)
 
 ## AI weight
 
@@ -54,8 +54,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (1)
 
-- [Under Two Moons](tr_tanagra_2.md) (`tr_tanagra_2`) - in: requirements
+- [Under Two Moons](https://www.stnewhorizons.org/ai/traditions/tr_tanagra_2.md) (`tr_tanagra_2`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

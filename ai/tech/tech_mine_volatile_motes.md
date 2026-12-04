@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_mine_volatile_motes`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_mine_volatile_motes](https://www.stnewhorizons.org/tech.html?focus=tech_mine_volatile_motes)
 
 ## Properties
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Resources (1)
 
-- [Volatile Motes](../resources/volatile_motes.md) (`volatile_motes`)
+- [Volatile Motes](https://www.stnewhorizons.org/ai/resources/volatile_motes.md) (`volatile_motes`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

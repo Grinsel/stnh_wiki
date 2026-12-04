@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.2020`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.2020](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.2020)
 
 ## Properties
@@ -42,21 +42,21 @@ Button text key: `STH_galactic_features.2020.a`
 
 Events that fire this event:
 
-- [Devil in the Dark](STH_galactic_features.2006.md) (`STH_galactic_features.2006`) - via option 2 "Send a tactical team to hunt the creatures."
-- [Devil in the Dark](STH_galactic_features.2010.md) (`STH_galactic_features.2010`) - via option 2 "Send a tactical team to hunt the creatures."
+- [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2006.md) (`STH_galactic_features.2006`) - via option 2 "Send a tactical team to hunt the creatures."
+- [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2010.md) (`STH_galactic_features.2010`) - via option 2 "Send a tactical team to hunt the creatures."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Devil in the Dark](STH_galactic_features.2006.md) (`STH_galactic_features.2006`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2006.md) (`STH_galactic_features.2006`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Devil in the Dark](STH_galactic_features.2006.md) (`STH_galactic_features.2006`)
-- depth 1: [Devil in the Dark](STH_galactic_features.2010.md) (`STH_galactic_features.2010`)
-- depth 1: [Devil in the Dark](STH_galactic_features.2011.md) (`STH_galactic_features.2011`)
-- depth 1: [Devil in the Dark](STH_galactic_features.2020.md) (`STH_galactic_features.2020`) <- **this event**
-- depth 1: [Devil in the Dark](STH_galactic_features.2021.md) (`STH_galactic_features.2021`)
+- depth 0: [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2006.md) (`STH_galactic_features.2006`)
+- depth 1: [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2010.md) (`STH_galactic_features.2010`)
+- depth 1: [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2011.md) (`STH_galactic_features.2011`)
+- depth 1: [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2020.md) (`STH_galactic_features.2020`) <- **this event**
+- depth 1: [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2021.md) (`STH_galactic_features.2021`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

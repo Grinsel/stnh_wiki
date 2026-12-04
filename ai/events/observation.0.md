@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.0`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.0](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.0)
 
 ## Properties
@@ -54,32 +54,32 @@ Executed as soon as the event fires, before the player picks an option:
     - **Then do:**
       - **Observation Outpost Owner:**
         - Set country flag *"asteroid_sighted_pre_ftl_country"*
-        - Trigger event [observation.2](observation.2.md)
+        - Trigger event [observation.2](https://www.stnewhorizons.org/ai/events/observation.2.md)
     - **Otherwise:**
       - **The owner:**
-        - Trigger event [observation.1](observation.1.md)
+        - Trigger event [observation.1](https://www.stnewhorizons.org/ai/events/observation.1.md)
       - Set global flag *"asteroid_sighted_pre_ftl_global"* (50 years)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`observation.1`](observation.1.md) - from the event's own effects (not a specific option)
-- [Asteroid Approaching \[pre_ftl_planet.GetName\]](observation.2.md) (`observation.2`) - from the event's own effects (not a specific option)
+- [`observation.1`](https://www.stnewhorizons.org/ai/events/observation.1.md) - from the event's own effects (not a specific option)
+- [Asteroid Approaching \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2.md) (`observation.2`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`observation.0`](observation.0.md) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [`observation.0`](https://www.stnewhorizons.org/ai/events/observation.0.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.0`](observation.0.md) <- **this event**
-- depth 1: [`observation.1`](observation.1.md)
-- depth 1: [Asteroid Approaching \[pre_ftl_planet.GetName\]](observation.2.md) (`observation.2`)
-- depth 2: [Asteroid Diverted](observation.10.md) (`observation.10`)
-- depth 2: [`observation.3`](observation.3.md)
-- depth 2: [Observation Post Destroyed](observation.5.md) (`observation.5`)
-- depth 3: [Asteroid Impacts \[pre_ftl_planet.GetName\]](observation.4.md) (`observation.4`)
+- depth 0: [`observation.0`](https://www.stnewhorizons.org/ai/events/observation.0.md) <- **this event**
+- depth 1: [`observation.1`](https://www.stnewhorizons.org/ai/events/observation.1.md)
+- depth 1: [Asteroid Approaching \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2.md) (`observation.2`)
+- depth 2: [Asteroid Diverted](https://www.stnewhorizons.org/ai/events/observation.10.md) (`observation.10`)
+- depth 2: [`observation.3`](https://www.stnewhorizons.org/ai/events/observation.3.md)
+- depth 2: [Observation Post Destroyed](https://www.stnewhorizons.org/ai/events/observation.5.md) (`observation.5`)
+- depth 3: [Asteroid Impacts \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.4.md) (`observation.4`)
 
 ## Flags set by this event
 
@@ -87,4 +87,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

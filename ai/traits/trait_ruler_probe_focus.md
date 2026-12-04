@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_probe_focus`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_probe_focus](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_probe_focus)
 
 ## Description
@@ -34,16 +34,16 @@ This drone is intent on promoting the construction of Probes.
 
 Cannot be combined with:
 
-- [Sphere Focus](trait_ruler_sphere_focus.md) (`trait_ruler_sphere_focus`)
-- [Cube Focus](trait_ruler_cube_focus.md) (`trait_ruler_cube_focus`)
-- [Diamond Focus](trait_ruler_diamond_focus.md) (`trait_ruler_diamond_focus`)
+- [Sphere Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_sphere_focus.md) (`trait_ruler_sphere_focus`)
+- [Cube Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_cube_focus.md) (`trait_ruler_cube_focus`)
+- [Diamond Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_diamond_focus.md) (`trait_ruler_diamond_focus`)
 
 ## Prerequisites (1)
 
 Technologies required:
 
-- [Starbase Construction](../tech/tech_starbase_1.md) (`tech_starbase_1`)
+- [Starbase Construction](https://www.stnewhorizons.org/ai/tech/tech_starbase_1.md) (`tech_starbase_1`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

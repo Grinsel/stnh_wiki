@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.63`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.63](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.63)
 
 ## Properties
@@ -39,7 +39,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **The star system -> Starbase:**
     - Transfer ownership to: Target "borgCollective"
   - **Target "borgCollective":**
-    - Trigger event [STH_borg_story.65](STH_borg_story.65.md) after 1 days
+    - Trigger event [STH_borg_story.65](https://www.stnewhorizons.org/ai/events/STH_borg_story.65.md) after 1 days
   - **Random Owned Pop Group:**
     - **Where:**
       - **Not:** Has trait **Assimilated**
@@ -89,11 +89,11 @@ Button text key: `STH_borg_story.63.a`
       - **None of these:**
         - Is the same as Target "borg target invasion"
         - Is the same as Target "borgCollective"
-    - Trigger event [STH_borg_story.66](STH_borg_story.66.md) after 4 days
+    - Trigger event [STH_borg_story.66](https://www.stnewhorizons.org/ai/events/STH_borg_story.66.md) after 4 days
 
 ### Triggers events
 
-- [Planetary Assimilation Underway](STH_borg_story.66.md) (`STH_borg_story.66`)
+- [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.66.md) (`STH_borg_story.66`)
 
 ### Flags set
 
@@ -112,18 +112,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Planetary Assimilation Underway](STH_borg_story.65.md) (`STH_borg_story.65`) - from the event's own effects (not a specific option)
-- [Planetary Assimilation Underway](STH_borg_story.66.md) (`STH_borg_story.66`) - from option 1
+- [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.65.md) (`STH_borg_story.65`) - from the event's own effects (not a specific option)
+- [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.66.md) (`STH_borg_story.66`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [\[Root.capital_scope.GetName\] has fallen](STH_borg_story.63.md) (`STH_borg_story.63`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [\[Root.capital_scope.GetName\] has fallen](https://www.stnewhorizons.org/ai/events/STH_borg_story.63.md) (`STH_borg_story.63`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[Root.capital_scope.GetName\] has fallen](STH_borg_story.63.md) (`STH_borg_story.63`) <- **this event**
-- depth 1: [Planetary Assimilation Underway](STH_borg_story.65.md) (`STH_borg_story.65`)
-- depth 1: [Planetary Assimilation Underway](STH_borg_story.66.md) (`STH_borg_story.66`)
+- depth 0: [\[Root.capital_scope.GetName\] has fallen](https://www.stnewhorizons.org/ai/events/STH_borg_story.63.md) (`STH_borg_story.63`) <- **this event**
+- depth 1: [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.65.md) (`STH_borg_story.65`)
+- depth 1: [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.66.md) (`STH_borg_story.66`)
 
 ## Flags set by this event
 
@@ -131,4 +131,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath_site.207`
-- **Listed in:** [Events > STH_abronath_site](groups/sth-abronath-site.md)
+- **Listed in:** [Events > STH_abronath_site](https://www.stnewhorizons.org/ai/events/groups/sth-abronath-site.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.207](https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.207)
 
 ## Properties
@@ -39,19 +39,19 @@ Button text key: `STH_abronath_site.207.a`
 
 Events that fire this event:
 
-- [Shattered Crust](STH_abronath_site.205.md) (`STH_abronath_site.205`) - via option 1 "Interesting."
+- [Shattered Crust](https://www.stnewhorizons.org/ai/events/STH_abronath_site.205.md) (`STH_abronath_site.205`) - via option 1 "Interesting."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Shattered Crust](STH_abronath_site.205.md) (`STH_abronath_site.205`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Shattered Crust](https://www.stnewhorizons.org/ai/events/STH_abronath_site.205.md) (`STH_abronath_site.205`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Shattered Crust](STH_abronath_site.205.md) (`STH_abronath_site.205`)
-- depth 1: [Social Butterfly](STH_abronath_site.206.md) (`STH_abronath_site.206`)
-- depth 1: [Social Butterfly](STH_abronath_site.207.md) (`STH_abronath_site.207`) <- **this event**
-- depth 1: [Social Butterfly](STH_abronath_site.208.md) (`STH_abronath_site.208`)
+- depth 0: [Shattered Crust](https://www.stnewhorizons.org/ai/events/STH_abronath_site.205.md) (`STH_abronath_site.205`)
+- depth 1: [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.206.md) (`STH_abronath_site.206`)
+- depth 1: [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.207.md) (`STH_abronath_site.207`) <- **this event**
+- depth 1: [Social Butterfly](https://www.stnewhorizons.org/ai/events/STH_abronath_site.208.md) (`STH_abronath_site.208`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

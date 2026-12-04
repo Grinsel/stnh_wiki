@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_machine_warbots`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_warbots](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_warbots)
 
 ## Properties
@@ -44,8 +44,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (2)
 
-- [Ancient Machine Intelligence](../authorities/auth_ancient_machine_intelligence.md) (`auth_ancient_machine_intelligence`) - in: potential
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
+- [Ancient Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_ancient_machine_intelligence.md) (`auth_ancient_machine_intelligence`) - in: potential
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: potential
 
 ## Referenced by (2)
 
@@ -53,12 +53,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Obsessional Directive](civic_machine_obsessional_directive.md) (`civic_machine_obsessional_directive`) - in: requirements
+- [Obsessional Directive](https://www.stnewhorizons.org/ai/civics/civic_machine_obsessional_directive.md) (`civic_machine_obsessional_directive`) - in: requirements
 
 ### Policies (1)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

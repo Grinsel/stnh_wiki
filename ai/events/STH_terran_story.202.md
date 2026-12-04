@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terran_story.202`
-- **Listed in:** [Events > STH_terran_story](groups/sth-terran-story.md)
+- **Listed in:** [Events > STH_terran_story](https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.202](https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.202)
 
 ## Properties
@@ -56,34 +56,34 @@ Button text key: `STH_terran_story.202.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **70:**
-      - Trigger event [STH_terran_story.205](STH_terran_story.205.md) after 30 days
+      - Trigger event [STH_terran_story.205](https://www.stnewhorizons.org/ai/events/STH_terran_story.205.md) after 30 days
     - **30:**
-      - Trigger event [STH_terran_story.207](STH_terran_story.207.md) after 30 days
+      - Trigger event [STH_terran_story.207](https://www.stnewhorizons.org/ai/events/STH_terran_story.207.md) after 30 days
 
 ### Triggers events
 
-- [Incoming Transmission from experiment site](STH_terran_story.205.md) (`STH_terran_story.205`)
-- [Experiment Complete](STH_terran_story.207.md) (`STH_terran_story.207`)
+- [Incoming Transmission from experiment site](https://www.stnewhorizons.org/ai/events/STH_terran_story.205.md) (`STH_terran_story.205`)
+- [Experiment Complete](https://www.stnewhorizons.org/ai/events/STH_terran_story.207.md) (`STH_terran_story.207`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Incoming Transmission from experiment site](STH_terran_story.205.md) (`STH_terran_story.205`) - from option 1
-- [Experiment Complete](STH_terran_story.207.md) (`STH_terran_story.207`) - from option 1
+- [Incoming Transmission from experiment site](https://www.stnewhorizons.org/ai/events/STH_terran_story.205.md) (`STH_terran_story.205`) - from option 1
+- [Experiment Complete](https://www.stnewhorizons.org/ai/events/STH_terran_story.207.md) (`STH_terran_story.207`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Major scientific breakthrough](STH_terran_story.202.md) (`STH_terran_story.202`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Major scientific breakthrough](https://www.stnewhorizons.org/ai/events/STH_terran_story.202.md) (`STH_terran_story.202`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Major scientific breakthrough](STH_terran_story.202.md) (`STH_terran_story.202`) <- **this event**
-- depth 1: [Incoming Transmission from experiment site](STH_terran_story.205.md) (`STH_terran_story.205`)
-- depth 1: [Experiment Complete](STH_terran_story.207.md) (`STH_terran_story.207`)
-- depth 2: [Terran Empire under attack!](STH_terran_story.206.md) (`STH_terran_story.206`)
-- depth 2: [Khan Noonien Singh Takes over the Empire](STH_terran_story.210.md) (`STH_terran_story.210`)
-- depth 2: [Disappointing results](STH_terran_story.203.md) (`STH_terran_story.203`)
+- depth 0: [Major scientific breakthrough](https://www.stnewhorizons.org/ai/events/STH_terran_story.202.md) (`STH_terran_story.202`) <- **this event**
+- depth 1: [Incoming Transmission from experiment site](https://www.stnewhorizons.org/ai/events/STH_terran_story.205.md) (`STH_terran_story.205`)
+- depth 1: [Experiment Complete](https://www.stnewhorizons.org/ai/events/STH_terran_story.207.md) (`STH_terran_story.207`)
+- depth 2: [Terran Empire under attack!](https://www.stnewhorizons.org/ai/events/STH_terran_story.206.md) (`STH_terran_story.206`)
+- depth 2: [Khan Noonien Singh Takes over the Empire](https://www.stnewhorizons.org/ai/events/STH_terran_story.210.md) (`STH_terran_story.210`)
+- depth 2: [Disappointing results](https://www.stnewhorizons.org/ai/events/STH_terran_story.203.md) (`STH_terran_story.203`)
 
 ## Flags set by this event
 
@@ -91,4 +91,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

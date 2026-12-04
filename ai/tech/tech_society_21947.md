@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21947`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21947](https://www.stnewhorizons.org/tech.html?focus=tech_society_21947)
 
 ## Properties
@@ -26,7 +26,7 @@ The energy requirements to open a breach to and from fluidic space are enormous,
 
 All of these must be researched first:
 
-- [Solar Reef Scale Biomass Production](tech_society_21946.md) (`tech_society_21946`)
+- [Solar Reef Scale Biomass Production](https://www.stnewhorizons.org/ai/tech/tech_society_21946.md) (`tech_society_21946`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

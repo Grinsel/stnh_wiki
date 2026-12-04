@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_truly_8`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_truly_8](https://www.stnewhorizons.org/tech.html?focus=tech_physics_truly_8)
 
 ## Properties
@@ -26,8 +26,8 @@ The final stage of AI creation... how can we know what beings we will create whe
 
 All of these must be researched first:
 
-- [Direct Synaptic Connection](tech_physics_computing_9.md) (`tech_physics_computing_9`)
-- [M5 Multitronic Computer Experiment](tech_physics_computing_17.md) (`tech_physics_computing_17`)
+- [Direct Synaptic Connection](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_9.md) (`tech_physics_computing_9`)
+- [M5 Multitronic Computer Experiment](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_17.md) (`tech_physics_computing_17`)
 
 ## Leads to
 
@@ -49,4 +49,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

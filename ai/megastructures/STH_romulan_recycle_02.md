@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `STH_romulan_recycle_02`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_romulan_recycle_02](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_romulan_recycle_02)
 
 ## Description
@@ -58,7 +58,7 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`STH_romulan_recycle_N`, usually the construction stages in order): [Imperial Reclaimation Plant](STH_romulan_recycle_01.md) (`STH_romulan_recycle_01`) -> **this entry** (`STH_romulan_recycle_02`)
+- Same series (`STH_romulan_recycle_N`, usually the construction stages in order): [Imperial Reclaimation Plant](https://www.stnewhorizons.org/ai/megastructures/STH_romulan_recycle_01.md) (`STH_romulan_recycle_01`) -> **this entry** (`STH_romulan_recycle_02`)
 
 ## 3D Model
 
@@ -68,4 +68,4 @@ The wiki page has a 3D model viewer for this megastructure, with these faction v
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_scarcity_algorithms`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_scarcity_algorithms](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_scarcity_algorithms)
 
 ## Description
@@ -25,10 +25,10 @@ No modifiers in the data.
 
 Cannot be combined with:
 
-- [Trading Algorithms](trait_cyborg_trading_algorithms.md) (`trait_cyborg_trading_algorithms`)
-- [Thrifty](trait_thrifty.md) (`trait_thrifty`)
-- [Hive-Minded](trait_hive_mind.md) (`trait_hive_mind`)
+- [Trading Algorithms](https://www.stnewhorizons.org/ai/traits/trait_cyborg_trading_algorithms.md) (`trait_cyborg_trading_algorithms`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Hive-Minded](https://www.stnewhorizons.org/ai/traits/trait_hive_mind.md) (`trait_hive_mind`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

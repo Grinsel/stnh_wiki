@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BIO_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BIO_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BIO_ANTI_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Bio-Antiproton Beam: 60 Gigawatts
 
 Technologies required to use this component:
 
-- [Bio Antiproton Beam](../tech/tech_physics_01948.md) (`tech_physics_01948`)
+- [Bio Antiproton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01948.md) (`tech_physics_01948`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Fluidic Antiproton Weapon](MEDIUM_BIO_ANTI_5.md) (`MEDIUM_BIO_ANTI_5`)
-- **Upgraded from:** [Medium Bio-Proton Beam](MEDIUM_BIO_ANTI_3.md) (`MEDIUM_BIO_ANTI_3`)
-- **Upgrade path from here:** Medium Bio-Antiproton Beam -> [Medium Fluidic Antiproton Weapon](MEDIUM_BIO_ANTI_5.md) (`MEDIUM_BIO_ANTI_5`) -> [Medium Extradimensional Antiproton Weapon](MEDIUM_BIO_ANTI_6.md) (`MEDIUM_BIO_ANTI_6`)
+- **Upgrades to:** [Medium Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_5.md) (`MEDIUM_BIO_ANTI_5`)
+- **Upgraded from:** [Medium Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_3.md) (`MEDIUM_BIO_ANTI_3`)
+- **Upgrade path from here:** Medium Bio-Antiproton Beam -> [Medium Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_5.md) (`MEDIUM_BIO_ANTI_5`) -> [Medium Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_6.md) (`MEDIUM_BIO_ANTI_6`)
 
 ## Same component set (2)
 
 Other components in set `BIO_ANTI_4`:
 
-- [Heavy Bio-Antiproton Beam](LARGE_BIO_ANTI_4.md) (`LARGE_BIO_ANTI_4`) - Large
-- [Light Bio-Antiproton Beam](SMALL_BIO_ANTI_4.md) (`SMALL_BIO_ANTI_4`) - Small
+- [Heavy Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_4.md) (`LARGE_BIO_ANTI_4`) - Large
+- [Light Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_4.md) (`SMALL_BIO_ANTI_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

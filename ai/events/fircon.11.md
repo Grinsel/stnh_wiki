@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fircon.11`
-- **Listed in:** [Events > fircon](groups/fircon.md)
+- **Listed in:** [Events > fircon](https://www.stnewhorizons.org/ai/events/groups/fircon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.11](https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.11)
 
 ## Properties
@@ -38,4 +38,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

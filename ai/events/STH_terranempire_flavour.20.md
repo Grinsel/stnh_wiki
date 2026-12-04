@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terranempire_flavour.20`
-- **Listed in:** [Events > STH_terranempire_flavour](groups/sth-terranempire-flavour.md)
+- **Listed in:** [Events > STH_terranempire_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.20](https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.20)
 
 ## Properties
@@ -127,7 +127,7 @@ Button text key: `STH_terranempire_flavour.20.a`
         - `add = 5`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.21](STH_terranempire_flavour.21.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.21](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.21.md) after 3 days
     - **50:**
       - **Modifier:**
         - `factor = 1.25`
@@ -233,7 +233,7 @@ Button text key: `STH_terranempire_flavour.20.a`
         - `add = 10`
         - **Target "terranHeir":**
           - +10 Has Total Skill
-      - Trigger event [STH_terranempire_flavour.22](STH_terranempire_flavour.22.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.22](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.22.md) after 3 days
     - **15:**
       - **Modifier:**
         - `factor = 1.25`
@@ -279,7 +279,7 @@ Button text key: `STH_terranempire_flavour.20.a`
         - `add = 5`
         - **Target "terranHeir":**
           - Has trait **From the Ranks**
-      - Trigger event [STH_terranempire_flavour.23](STH_terranempire_flavour.23.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.23](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.23.md) after 3 days
     - **5:**
       - **Modifier:**
         - `add = 15`
@@ -289,14 +289,14 @@ Button text key: `STH_terranempire_flavour.20.a`
         - `factor = 2`
         - **Target "terranHeir":**
           - Has trait **Charismatic**
-      - Trigger event [STH_terranempire_flavour.24](STH_terranempire_flavour.24.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.24](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.24.md) after 3 days
 
 ### Triggers events
 
-- [The Coup](STH_terranempire_flavour.21.md) (`STH_terranempire_flavour.21`)
-- [The Coup](STH_terranempire_flavour.22.md) (`STH_terranempire_flavour.22`)
-- [The Coup](STH_terranempire_flavour.23.md) (`STH_terranempire_flavour.23`)
-- [The Coup](STH_terranempire_flavour.24.md) (`STH_terranempire_flavour.24`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.21.md) (`STH_terranempire_flavour.21`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.22.md) (`STH_terranempire_flavour.22`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.23.md) (`STH_terranempire_flavour.23`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.24.md) (`STH_terranempire_flavour.24`)
 
 ## Option 2 of 2: \[Root.Ruler.GetName\]'s reign has lasted long enough.
 
@@ -379,7 +379,7 @@ Button text key: `STH_terranempire_flavour.20.b`
         - `add = 5`
         - **Target "terranEmperor":**
           - Has trait **Nervous**
-      - Trigger event [STH_terranempire_flavour.21](STH_terranempire_flavour.21.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.21](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.21.md) after 3 days
     - **50:**
       - **Modifier:**
         - `factor = 1.25`
@@ -485,7 +485,7 @@ Button text key: `STH_terranempire_flavour.20.b`
         - `add = 10`
         - **Target "terranHeir":**
           - +10 Has Total Skill
-      - Trigger event [STH_terranempire_flavour.22](STH_terranempire_flavour.22.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.22](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.22.md) after 3 days
     - **15:**
       - **Modifier:**
         - `factor = 1.25`
@@ -531,7 +531,7 @@ Button text key: `STH_terranempire_flavour.20.b`
         - `add = 5`
         - **Target "terranHeir":**
           - Has trait **From the Ranks**
-      - Trigger event [STH_terranempire_flavour.23](STH_terranempire_flavour.23.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.23](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.23.md) after 3 days
     - **5:**
       - **Modifier:**
         - `add = 15`
@@ -541,42 +541,42 @@ Button text key: `STH_terranempire_flavour.20.b`
         - `factor = 2`
         - **Target "terranHeir":**
           - Has trait **Charismatic**
-      - Trigger event [STH_terranempire_flavour.24](STH_terranempire_flavour.24.md) after 3 days
+      - Trigger event [STH_terranempire_flavour.24](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.24.md) after 3 days
 
 ### Triggers events
 
-- [The Coup](STH_terranempire_flavour.21.md) (`STH_terranempire_flavour.21`)
-- [The Coup](STH_terranempire_flavour.22.md) (`STH_terranempire_flavour.22`)
-- [The Coup](STH_terranempire_flavour.23.md) (`STH_terranempire_flavour.23`)
-- [The Coup](STH_terranempire_flavour.24.md) (`STH_terranempire_flavour.24`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.21.md) (`STH_terranempire_flavour.21`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.22.md) (`STH_terranempire_flavour.22`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.23.md) (`STH_terranempire_flavour.23`)
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.24.md) (`STH_terranempire_flavour.24`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_terranempire_flavour.25`](STH_terranempire_flavour.25.md) - via its own effects (not a specific option)
+- [`STH_terranempire_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [The Coup](STH_terranempire_flavour.21.md) (`STH_terranempire_flavour.21`) - from option 1, option 2
-- [The Coup](STH_terranempire_flavour.22.md) (`STH_terranempire_flavour.22`) - from option 1, option 2
-- [The Coup](STH_terranempire_flavour.23.md) (`STH_terranempire_flavour.23`) - from option 1, option 2
-- [The Coup](STH_terranempire_flavour.24.md) (`STH_terranempire_flavour.24`) - from option 1, option 2
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.21.md) (`STH_terranempire_flavour.21`) - from option 1, option 2
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.22.md) (`STH_terranempire_flavour.22`) - from option 1, option 2
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.23.md) (`STH_terranempire_flavour.23`) - from option 1, option 2
+- [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.24.md) (`STH_terranempire_flavour.24`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md); this event is at depth 4.
+Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md)
-- depth 1: [The Interregnum](STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`)
-- depth 2: [The Interregnum](STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`)
-- depth 3: [`STH_terranempire_flavour.25`](STH_terranempire_flavour.25.md)
-- depth 4: [The Coup](STH_terranempire_flavour.20.md) (`STH_terranempire_flavour.20`) <- **this event**
+- depth 0: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md)
+- depth 1: [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`)
+- depth 2: [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.62.md) (`STH_terranempire_flavour.62`)
+- depth 3: [`STH_terranempire_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.25.md)
+- depth 4: [The Coup](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.20.md) (`STH_terranempire_flavour.20`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

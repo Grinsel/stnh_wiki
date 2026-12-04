@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.10015`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10015](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10015)
 
 ## Properties
@@ -59,11 +59,11 @@ The option is only shown if:
 - Remove global flag *"sth_mp_naval_cap_penalty_prompt_active"*
 - *Log: "STH_START: MP host enabled naval cap penalty"*
 - **For every country:**
-  - Trigger event [sth_start.9](sth_start.9.md)
+  - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Flags set
 
@@ -89,11 +89,11 @@ The option is only shown if:
 - Remove global flag *"sth_mp_naval_cap_penalty_prompt_active"*
 - *Log: "STH_START: MP host confirmed naval cap penalty enabled"*
 - **For every country:**
-  - Trigger event [sth_start.9](sth_start.9.md)
+  - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Flags set
 
@@ -120,11 +120,11 @@ The option is only shown if:
 - Remove global flag *"sth_mp_naval_cap_penalty_prompt_active"*
 - *Log: "STH_START: MP host disabled naval cap penalty"*
 - **For every country:**
-  - Trigger event [sth_start.9](sth_start.9.md)
+  - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Flags set
 
@@ -150,11 +150,11 @@ The option is only shown if:
 - Remove global flag *"sth_mp_naval_cap_penalty_prompt_active"*
 - *Log: "STH_START: MP host confirmed naval cap penalty disabled"*
 - **For every country:**
-  - Trigger event [sth_start.9](sth_start.9.md)
+  - Trigger event [sth_start.9](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Triggers events
 
-- [`sth_start.9`](sth_start.9.md)
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
 
 ### Flags set
 
@@ -188,24 +188,24 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`sth_start.10017`](sth_start.10017.md) - via its own effects (not a specific option)
+- [`sth_start.10017`](https://www.stnewhorizons.org/ai/events/sth_start.10017.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`sth_start.9`](sth_start.9.md) - from option 1, option 2, option 3, option 4
+- [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 3.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [`sth_start.9`](sth_start.9.md)
-- depth 3: [Multiplayer Naval Cap Setup](sth_start.10015.md) (`sth_start.10015`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [`sth_start.9`](https://www.stnewhorizons.org/ai/events/sth_start.9.md)
+- depth 3: [Multiplayer Naval Cap Setup](https://www.stnewhorizons.org/ai/events/sth_start.10015.md) (`sth_start.10015`) <- **this event**
 
 ## Flags set by this event
 
@@ -213,4 +213,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

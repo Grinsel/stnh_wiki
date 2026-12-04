@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PROTON_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PROTON_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PROTON_ANTI_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tunneling Proton Beam IV: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Tunneling Proton Beam High-Freq Matrix](../tech/tech_physics_particles_744.md) (`tech_physics_particles_744`)
+- [Tunneling Proton Beam High-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_744.md) (`tech_physics_particles_744`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Tunneling Proton Beam III](LARGE_PROTON_ANTI_3.md) (`LARGE_PROTON_ANTI_3`)
+- **Upgraded from:** [Heavy Tunneling Proton Beam III](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_3.md) (`LARGE_PROTON_ANTI_3`)
 
 ## Same component set (2)
 
 Other components in set `PROTON_ANTI_4`:
 
-- [Light Tunneling Proton Beam IV](SMALL_PROTON_ANTI_4.md) (`SMALL_PROTON_ANTI_4`) - Small
-- [Medium Tunneling Proton Beam IV](MEDIUM_PROTON_ANTI_4.md) (`MEDIUM_PROTON_ANTI_4`) - Medium
+- [Light Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/SMALL_PROTON_ANTI_4.md) (`SMALL_PROTON_ANTI_4`) - Small
+- [Medium Tunneling Proton Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_4.md) (`MEDIUM_PROTON_ANTI_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_xeno_vultures`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_xeno_vultures](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_xeno_vultures)
 
 ## Properties
@@ -36,14 +36,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Quorum of the Dead](../governments/gov_kobali_democracy.md) (`gov_kobali_democracy`) - in: requirements
+- [Quorum of the Dead](https://www.stnewhorizons.org/ai/governments/gov_kobali_democracy.md) (`gov_kobali_democracy`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Kobali Republic](../empires/KobaliRepublic.md) (`KobaliRepublic`) - as civic
+- [Kobali Republic](https://www.stnewhorizons.org/ai/empires/KobaliRepublic.md) (`KobaliRepublic`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

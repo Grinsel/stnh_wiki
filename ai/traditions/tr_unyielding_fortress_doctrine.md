@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_unyielding_fortress_doctrine`
-- **Listed in:** [Traditions > Fortification Traditions](index.md)
+- **Listed in:** [Traditions > Fortification Traditions](https://www.stnewhorizons.org/ai/traditions/groups/fortification-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_unyielding_fortress_doctrine](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_unyielding_fortress_doctrine)
 
 ## Properties
@@ -79,17 +79,17 @@ Replacement versions of this tradition for empires matching the trigger:
 
 Unlocks after (arrows into this tradition):
 
-- [Defensive Zeal](tr_unyielding_defensive_zeal.md) (`tr_unyielding_defensive_zeal`)
+- [Defensive Zeal](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_defensive_zeal.md) (`tr_unyielding_defensive_zeal`)
 
 The whole tree:
 
-- Adoption bonus: [Fortification Traditions](tr_unyielding_adopt.md) (`tr_unyielding_adopt`)
-- Level 1: [Resistance is Frugal](tr_unyielding_resistance_is_frugal.md) (`tr_unyielding_resistance_is_frugal`)
-- Level 1: [Defensive Zeal](tr_unyielding_defensive_zeal.md) (`tr_unyielding_defensive_zeal`)
-- Level 2: [Never Surrender](tr_unyielding_never_surrender.md) (`tr_unyielding_never_surrender`) - after Resistance is Frugal
-- Level 2: [Fortress Doctrine](tr_unyielding_fortress_doctrine.md) (`tr_unyielding_fortress_doctrine`) - after Defensive Zeal
-- Level 3: [Bulwark of Harmony](tr_unyielding_bulwark_of_harmony.md) (`tr_unyielding_bulwark_of_harmony`) - after Never Surrender
-- Completion bonus: [Fortification Traditions Finished](tr_unyielding_finish.md) (`tr_unyielding_finish`)
+- Adoption bonus: [Fortification Traditions](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_adopt.md) (`tr_unyielding_adopt`)
+- Level 1: [Resistance is Frugal](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_resistance_is_frugal.md) (`tr_unyielding_resistance_is_frugal`)
+- Level 1: [Defensive Zeal](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_defensive_zeal.md) (`tr_unyielding_defensive_zeal`)
+- Level 2: [Never Surrender](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_never_surrender.md) (`tr_unyielding_never_surrender`) - after Resistance is Frugal
+- Level 2: [Fortress Doctrine](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_fortress_doctrine.md) (`tr_unyielding_fortress_doctrine`) - after Defensive Zeal
+- Level 3: [Bulwark of Harmony](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_bulwark_of_harmony.md) (`tr_unyielding_bulwark_of_harmony`) - after Never Surrender
+- Completion bonus: [Fortification Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_finish.md) (`tr_unyielding_finish`)
 
 ## AI weight
 
@@ -103,8 +103,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Defensive Zeal](tr_unyielding_defensive_zeal.md) (`tr_unyielding_defensive_zeal`) - in: requirements
+- [Defensive Zeal](https://www.stnewhorizons.org/ai/traditions/tr_unyielding_defensive_zeal.md) (`tr_unyielding_defensive_zeal`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

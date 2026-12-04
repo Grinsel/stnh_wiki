@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.36`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.36](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.36)
 
 ## Properties
@@ -57,4 +57,4 @@ Button text key: `sth_understood`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

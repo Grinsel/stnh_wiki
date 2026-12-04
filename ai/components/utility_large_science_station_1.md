@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_science_station_1`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_science_station_1](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_science_station_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Gravity Manipulations](../tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
 
 ## Resources
 
@@ -53,8 +53,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Holographic Science Station](utility_large_science_station_2.md) (`utility_large_science_station_2`)
+- **Upgrades to:** [Holographic Science Station](https://www.stnewhorizons.org/ai/components/utility_large_science_station_2.md) (`utility_large_science_station_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_storm_manipulation`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_storm_manipulation](https://www.stnewhorizons.org/tech.html?focus=tech_physics_storm_manipulation)
 
 ## Properties
@@ -26,13 +26,13 @@ Cosmic weather is an unavoidable fact of interstellar travel and much time has g
 
 All of these must be researched first:
 
-- [Cosmic Storm Defense](tech_engineering_storm_protection.md) (`tech_engineering_storm_protection`)
+- [Cosmic Storm Defense](https://www.stnewhorizons.org/ai/tech/tech_engineering_storm_protection.md) (`tech_engineering_storm_protection`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Weather Control II](tech_physics_storm_manipulation_2.md) (`tech_physics_storm_manipulation_2`)
+- [Galactic Weather Control II](https://www.stnewhorizons.org/ai/tech/tech_physics_storm_manipulation_2.md) (`tech_physics_storm_manipulation_2`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

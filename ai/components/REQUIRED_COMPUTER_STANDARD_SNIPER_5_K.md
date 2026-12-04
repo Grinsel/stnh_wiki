@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_STANDARD_SNIPER_5_K`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_5_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_SNIPER_5_K)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Isolinear Computers](../tech/tech_physics_isolinear_6.md) (`tech_physics_isolinear_6`)
+- [Isolinear Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_isolinear_6.md) (`tech_physics_isolinear_6`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-12 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_6_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_K`)
-- **Upgraded from:** [Type-12 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_4_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_4_K`)
-- **Upgrade path from here:** Type-12 Isolinear Computer -> [Type-12 Neural Gel Computer](REQUIRED_COMPUTER_STANDARD_SNIPER_6_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_K`) -> [Type-12 Direct Mind-to-Computer Interface](REQUIRED_COMPUTER_STANDARD_SNIPER_7_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_7_K`)
+- **Upgrades to:** [Type-12 Neural Gel Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_6_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_K`)
+- **Upgraded from:** [Type-12 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_4_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_4_K`)
+- **Upgrade path from here:** Type-12 Isolinear Computer -> [Type-12 Neural Gel Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_6_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_6_K`) -> [Type-12 Direct Mind-to-Computer Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_SNIPER_7_K.md) (`REQUIRED_COMPUTER_STANDARD_SNIPER_7_K`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

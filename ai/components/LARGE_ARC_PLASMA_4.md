@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ARC_PLASMA_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARC_PLASMA_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARC_PLASMA_4)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Plasma Arc Emitter](../tech/tech_physics_plasma_244.md) (`tech_physics_plasma_244`)
+- [Plasma Arc Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_244.md) (`tech_physics_plasma_244`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_ARC_PLASMA_5`](LARGE_ARC_PLASMA_5.md)
-- **Upgraded from:** [`LARGE_ARC_PLASMA_3`](LARGE_ARC_PLASMA_3.md)
-- **Upgrade path from here:** LARGE_ARC_PLASMA_4 -> [`LARGE_ARC_PLASMA_5`](LARGE_ARC_PLASMA_5.md) -> [`LARGE_ARC_PLASMA_6`](LARGE_ARC_PLASMA_6.md)
+- **Upgrades to:** [`LARGE_ARC_PLASMA_5`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_5.md)
+- **Upgraded from:** [`LARGE_ARC_PLASMA_3`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_3.md)
+- **Upgrade path from here:** LARGE_ARC_PLASMA_4 -> [`LARGE_ARC_PLASMA_5`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_5.md) -> [`LARGE_ARC_PLASMA_6`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_6.md)
 
 ## Same component set (2)
 
 Other components in set `ARC_PLASMA_4`:
 
-- [Light Plasma Arc Thrower IV](SMALL_ARC_PLASMA_4.md) (`SMALL_ARC_PLASMA_4`) - Small
-- [Medium Plasma Arc Thrower IV](MEDIUM_ARC_PLASMA_4.md) (`MEDIUM_ARC_PLASMA_4`) - Medium
+- [Light Plasma Arc Thrower IV](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_4.md) (`SMALL_ARC_PLASMA_4`) - Small
+- [Medium Plasma Arc Thrower IV](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_4.md) (`MEDIUM_ARC_PLASMA_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

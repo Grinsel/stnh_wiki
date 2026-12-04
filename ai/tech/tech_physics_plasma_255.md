@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_plasma_255`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_255](https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_255)
 
 ## Properties
@@ -26,14 +26,14 @@ Charged energy from magnetic bottles can potentially be sheathed in a pulsar she
 
 All of these must be researched first:
 
-- [Coherent Pulsar Cannon](tech_physics_plasma_250.md) (`tech_physics_plasma_250`)
-- [Reinforced Plasma Chamber](tech_physics_01807.md) (`tech_physics_01807`)
+- [Coherent Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_250.md) (`tech_physics_plasma_250`)
+- [Reinforced Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_01807.md) (`tech_physics_01807`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Plasmatic Pulsar Cannon](tech_physics_particles_617.md) (`tech_physics_particles_617`)
+- [Plasmatic Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_617.md) (`tech_physics_particles_617`)
 
 ## Effects
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Plasma Pulse Cannon III](../components/MEDIUM_PULSAR_PLASMA_3.md) (`MEDIUM_PULSAR_PLASMA_3`)
-- [Light Plasma Pulse Cannon III](../components/SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`)
+- [Medium Plasma Pulse Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_3.md) (`MEDIUM_PULSAR_PLASMA_3`)
+- [Light Plasma Pulse Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

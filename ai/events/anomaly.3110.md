@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3110`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3110](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3110)
 
 ## Properties
@@ -65,32 +65,32 @@ Button text key: `anomaly.3110.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [anomaly.3111](anomaly.3111.md)
+      - Trigger event [anomaly.3111](https://www.stnewhorizons.org/ai/events/anomaly.3111.md)
     - **50:**
-      - Trigger event [anomaly.3112](anomaly.3112.md)
+      - Trigger event [anomaly.3112](https://www.stnewhorizons.org/ai/events/anomaly.3112.md)
 
 ### Triggers events
 
-- [Of Transmissions Crushed](anomaly.3111.md) (`anomaly.3111`)
-- [Of Transmissions Crushed](anomaly.3112.md) (`anomaly.3112`)
+- [Of Transmissions Crushed](https://www.stnewhorizons.org/ai/events/anomaly.3111.md) (`anomaly.3111`)
+- [Of Transmissions Crushed](https://www.stnewhorizons.org/ai/events/anomaly.3112.md) (`anomaly.3112`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Of Transmissions Crushed](anomaly.3111.md) (`anomaly.3111`) - from option 3
-- [Of Transmissions Crushed](anomaly.3112.md) (`anomaly.3112`) - from option 3
+- [Of Transmissions Crushed](https://www.stnewhorizons.org/ai/events/anomaly.3111.md) (`anomaly.3111`) - from option 3
+- [Of Transmissions Crushed](https://www.stnewhorizons.org/ai/events/anomaly.3112.md) (`anomaly.3112`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Of Transmissions Past](anomaly.3110.md) (`anomaly.3110`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Of Transmissions Past](https://www.stnewhorizons.org/ai/events/anomaly.3110.md) (`anomaly.3110`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Of Transmissions Past](anomaly.3110.md) (`anomaly.3110`) <- **this event**
-- depth 1: [Of Transmissions Crushed](anomaly.3111.md) (`anomaly.3111`)
-- depth 1: [Of Transmissions Crushed](anomaly.3112.md) (`anomaly.3112`)
+- depth 0: [Of Transmissions Past](https://www.stnewhorizons.org/ai/events/anomaly.3110.md) (`anomaly.3110`) <- **this event**
+- depth 1: [Of Transmissions Crushed](https://www.stnewhorizons.org/ai/events/anomaly.3111.md) (`anomaly.3111`)
+- depth 1: [Of Transmissions Crushed](https://www.stnewhorizons.org/ai/events/anomaly.3112.md) (`anomaly.3112`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_DISCO_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_DISCO_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_DISCO_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Pulse Phaser Bank Type-3: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Burst Phaser Mk. II](../tech/tech_physics_01670.md) (`tech_physics_01670`)
+- [Burst Phaser Mk. II](https://www.stnewhorizons.org/ai/tech/tech_physics_01670.md) (`tech_physics_01670`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Pulse Phaser Bank Type-4](MEDIUM_DISCO_PHASER_3.md) (`MEDIUM_DISCO_PHASER_3`)
-- **Upgraded from:** [Medium Pulse Phaser Bank Type-2](MEDIUM_DISCO_PHASER_1.md) (`MEDIUM_DISCO_PHASER_1`)
-- **Upgrade path from here:** Medium Pulse Phaser Bank Type-3 -> [Medium Pulse Phaser Bank Type-4](MEDIUM_DISCO_PHASER_3.md) (`MEDIUM_DISCO_PHASER_3`) -> [Medium Compression Wave Assault Phaser](MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`)
+- **Upgrades to:** [Medium Pulse Phaser Bank Type-4](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_PHASER_3.md) (`MEDIUM_DISCO_PHASER_3`)
+- **Upgraded from:** [Medium Pulse Phaser Bank Type-2](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_PHASER_1.md) (`MEDIUM_DISCO_PHASER_1`)
+- **Upgrade path from here:** Medium Pulse Phaser Bank Type-3 -> [Medium Pulse Phaser Bank Type-4](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_PHASER_3.md) (`MEDIUM_DISCO_PHASER_3`) -> [Medium Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

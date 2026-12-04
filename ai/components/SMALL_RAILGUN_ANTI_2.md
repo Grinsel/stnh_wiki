@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_RAILGUN_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_RAILGUN_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_RAILGUN_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Antimatter Gauss Cannon II: 20 Gigawatts
 
 Technologies required to use this component:
 
-- [Sheathed AM Gauss Cannon](../tech/tech_physics_sheathed_276.md) (`tech_physics_sheathed_276`)
+- [Sheathed AM Gauss Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_276.md) (`tech_physics_sheathed_276`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Antimatter Railgun III](SMALL_RAILGUN_ANTI_3.md) (`SMALL_RAILGUN_ANTI_3`)
-- **Upgraded from:** [Light Antimatter Gun](SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`)
+- **Upgrades to:** [Light Antimatter Railgun III](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_3.md) (`SMALL_RAILGUN_ANTI_3`)
+- **Upgraded from:** [Light Antimatter Gun](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`)
 
 ## Same component set (1)
 
 Other components in set `RAILGUN_ANTI_2`:
 
-- [Medium Antimatter Gauss Cannon II](MEDIUM_RAILGUN_ANTI_2.md) (`MEDIUM_RAILGUN_ANTI_2`) - Medium
+- [Medium Antimatter Gauss Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_RAILGUN_ANTI_2.md) (`MEDIUM_RAILGUN_ANTI_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

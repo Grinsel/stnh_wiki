@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.15`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.15](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.15)
 
 ## Properties
@@ -61,16 +61,16 @@ Button text key: `EXCELLENT`
 
 Events that fire this event:
 
-- [`pirate.13`](pirate.13.md) - via its own effects (not a specific option)
+- [`pirate.13`](https://www.stnewhorizons.org/ai/events/pirate.13.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`pirate.13`](pirate.13.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`pirate.13`](https://www.stnewhorizons.org/ai/events/pirate.13.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`pirate.13`](pirate.13.md)
-- depth 1: [Pirate Haven Destroyed](pirate.15.md) (`pirate.15`) <- **this event**
+- depth 0: [`pirate.13`](https://www.stnewhorizons.org/ai/events/pirate.13.md)
+- depth 1: [Pirate Haven Destroyed](https://www.stnewhorizons.org/ai/events/pirate.15.md) (`pirate.15`) <- **this event**
 
 ## Flags set by this event
 
@@ -78,4 +78,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

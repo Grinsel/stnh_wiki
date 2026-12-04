@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_tal_shiar`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_tal_shiar](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_tal_shiar)
 
 ## Properties
 
 - **Leader classes:** scientist, official, commander, legend
-- **Civic:** [Tal Shiar](../civics/civic_born_of_order.md) (`civic_born_of_order`) (the data ties this position to this civic)
+- **Civic:** [Tal Shiar](https://www.stnewhorizons.org/ai/civics/civic_born_of_order.md) (`civic_born_of_order`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_born_of_order`
@@ -53,8 +53,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Tal Shiar](../civics/civic_born_of_order.md) (`civic_born_of_order`) - in: requirements
+- [Tal Shiar](https://www.stnewhorizons.org/ai/civics/civic_born_of_order.md) (`civic_born_of_order`) - in: requirements
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

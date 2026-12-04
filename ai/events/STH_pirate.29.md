@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.29`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.29](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.29)
 
 ## Properties
@@ -110,17 +110,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [\[raiding_target_planet.GetName\] Raided!](STH_pirate.28.md) (`STH_pirate.28`) - via option 1 "We have been raided.", option 2 "This is a disaster.", option 3 "This is an outrage.", option 4 "How dare they!", option 5 "We must not let this happen again."
+- [\[raiding_target_planet.GetName\] Raided!](https://www.stnewhorizons.org/ai/events/STH_pirate.28.md) (`STH_pirate.28`) - via option 1 "We have been raided.", option 2 "This is a disaster.", option 3 "This is an outrage.", option 4 "How dare they!", option 5 "We must not let this happen again."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [\[raiding_target_planet.GetName\] Raided!](STH_pirate.28.md) (`STH_pirate.28`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [\[raiding_target_planet.GetName\] Raided!](https://www.stnewhorizons.org/ai/events/STH_pirate.28.md) (`STH_pirate.28`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[raiding_target_planet.GetName\] Raided!](STH_pirate.28.md) (`STH_pirate.28`)
-- depth 1: [Raid Successful](STH_pirate.29.md) (`STH_pirate.29`) <- **this event**
+- depth 0: [\[raiding_target_planet.GetName\] Raided!](https://www.stnewhorizons.org/ai/events/STH_pirate.28.md) (`STH_pirate.28`)
+- depth 1: [Raid Successful](https://www.stnewhorizons.org/ai/events/STH_pirate.29.md) (`STH_pirate.29`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

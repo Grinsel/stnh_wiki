@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_flavour.101`
-- **Listed in:** [Events > STH_vulcan_flavour](groups/sth-vulcan-flavour.md)
+- **Listed in:** [Events > STH_vulcan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_flavour&selectedEvent=STH_vulcan_flavour.101](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_flavour&selectedEvent=STH_vulcan_flavour.101)
 
 ## Properties
@@ -41,45 +41,45 @@ Button text key: `STH_vulcan_flavour.101.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_vulcan_flavour.102](STH_vulcan_flavour.102.md) after 1440 days (random delay up to 720 days)
+      - Trigger event [STH_vulcan_flavour.102](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.102.md) after 1440 days (random delay up to 720 days)
     - **50:**
       - **Modifier:**
         - `factor = 2`
         - **The source:**
           - Has Base Skill: at least 3
-      - Trigger event [STH_vulcan_flavour.103](STH_vulcan_flavour.103.md) after 1440 days (random delay up to 720 days)
+      - Trigger event [STH_vulcan_flavour.103](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.103.md) after 1440 days (random delay up to 720 days)
     - **25:**
       - **Modifier:**
         - `factor = 2`
         - **The source:**
           - Has Base Skill: at least 4
-      - Trigger event [STH_vulcan_flavour.104](STH_vulcan_flavour.104.md) after 1440 days (random delay up to 720 days)
+      - Trigger event [STH_vulcan_flavour.104](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.104.md) after 1440 days (random delay up to 720 days)
 
 ### Triggers events
 
-- [Kolinahr](STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`)
-- [Kolinahr](STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`)
-- [Kolinahr](STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`)
+- [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`)
+- [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`)
+- [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Kolinahr](STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`) - from option 1
-- [Kolinahr](STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`) - from option 1
-- [Kolinahr](STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`) - from option 1
+- [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`) - from option 1
+- [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`) - from option 1
+- [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Kolinahr](STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Kolinahr](STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`) <- **this event**
-- depth 1: [Kolinahr](STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`)
-- depth 1: [Kolinahr](STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`)
-- depth 1: [Kolinahr](STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`)
+- depth 0: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`) <- **this event**
+- depth 1: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`)
+- depth 1: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`)
+- depth 1: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

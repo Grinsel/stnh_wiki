@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_36`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_36](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_36)
 
 ## Properties
@@ -26,14 +26,14 @@ Replicator technology has now increased to the stage where dematerialised matter
 
 All of these must be researched first:
 
-- [Matter Synthesis](tech_physics_11014.md) (`tech_physics_11014`)
+- [Matter Synthesis](https://www.stnewhorizons.org/ai/tech/tech_physics_11014.md) (`tech_physics_11014`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Holodeck](tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
-- [Industrial Replicator](tech_physics_replicators_24.md) (`tech_physics_replicators_24`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Industrial Replicator](https://www.stnewhorizons.org/ai/tech/tech_physics_replicators_24.md) (`tech_physics_replicators_24`)
 
 ## Effects
 
@@ -52,9 +52,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Matter Synthesiser](../buildings/building_fabricator_2.md) (`building_fabricator_2`)
-- [Food Replicator](../buildings/building_food_fabricator_2.md) (`building_food_fabricator_2`)
+- [Matter Synthesiser](https://www.stnewhorizons.org/ai/buildings/building_fabricator_2.md) (`building_fabricator_2`)
+- [Food Replicator](https://www.stnewhorizons.org/ai/buildings/building_food_fabricator_2.md) (`building_food_fabricator_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

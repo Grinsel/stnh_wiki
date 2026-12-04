@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_ANDORIAN_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ANDORIAN_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ANDORIAN_PHASER_2)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Advanced Co-Efficient Phasers](../tech/tech_physics_dual-bank_163.md) (`tech_physics_dual-bank_163`)
+- [Advanced Co-Efficient Phasers](https://www.stnewhorizons.org/ai/tech/tech_physics_dual-bank_163.md) (`tech_physics_dual-bank_163`)
 
 ## Resources
 
@@ -65,10 +65,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Andorian Phaser III](EXTRA_LARGE_ANDORIAN_PHASER_3.md) (`EXTRA_LARGE_ANDORIAN_PHASER_3`)
-- **Upgraded from:** [Very Heavy Andorian Phaser](EXTRA_LARGE_ANDORIAN_PHASER_1.md) (`EXTRA_LARGE_ANDORIAN_PHASER_1`)
-- **Upgrade path from here:** Very Heavy Andorian Phaser II -> [Very Heavy Andorian Phaser III](EXTRA_LARGE_ANDORIAN_PHASER_3.md) (`EXTRA_LARGE_ANDORIAN_PHASER_3`) -> [Very Heavy Andorian Phaser IV](EXTRA_LARGE_ANDORIAN_PHASER_4.md) (`EXTRA_LARGE_ANDORIAN_PHASER_4`) -> [Very Heavy Andorian Phaser V](EXTRA_LARGE_ANDORIAN_PHASER_5.md) (`EXTRA_LARGE_ANDORIAN_PHASER_5`) -> [Very Heavy Andorian Phaser VI](EXTRA_LARGE_ANDORIAN_PHASER_6.md) (`EXTRA_LARGE_ANDORIAN_PHASER_6`)
+- **Upgrades to:** [Very Heavy Andorian Phaser III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_3.md) (`EXTRA_LARGE_ANDORIAN_PHASER_3`)
+- **Upgraded from:** [Very Heavy Andorian Phaser](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_1.md) (`EXTRA_LARGE_ANDORIAN_PHASER_1`)
+- **Upgrade path from here:** Very Heavy Andorian Phaser II -> [Very Heavy Andorian Phaser III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_3.md) (`EXTRA_LARGE_ANDORIAN_PHASER_3`) -> [Very Heavy Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_4.md) (`EXTRA_LARGE_ANDORIAN_PHASER_4`) -> [Very Heavy Andorian Phaser V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_5.md) (`EXTRA_LARGE_ANDORIAN_PHASER_5`) -> [Very Heavy Andorian Phaser VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_6.md) (`EXTRA_LARGE_ANDORIAN_PHASER_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

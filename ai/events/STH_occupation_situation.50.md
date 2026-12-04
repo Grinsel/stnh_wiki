@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.50`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.50](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.50)
 
 ## Properties
@@ -46,34 +46,34 @@ Button text key: `STH_occupation_situation.49.a`
 - Remove modifier **"Gallitep Labour Camp"**
 - Sth Bajoran Occupation Clear Gallitep Subtract 2: **yes**
 - **Target "cardassian union":**
-  - Trigger event [STH_occupation_situation.52](STH_occupation_situation.52.md)
+  - Trigger event [STH_occupation_situation.52](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.52.md)
 
 ### Triggers events
 
-- [Liberation of Gallitep](STH_occupation_situation.52.md) (`STH_occupation_situation.52`)
+- [Liberation of Gallitep](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.52.md) (`STH_occupation_situation.52`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Liberation of Gallitep](STH_occupation_situation.48.md) (`STH_occupation_situation.48`) - via option 1 "Liberate Gallitep."
+- [Liberation of Gallitep](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.48.md) (`STH_occupation_situation.48`) - via option 1 "Liberate Gallitep."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Liberation of Gallitep](STH_occupation_situation.52.md) (`STH_occupation_situation.52`) - from option 1
+- [Liberation of Gallitep](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.52.md) (`STH_occupation_situation.52`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](STH_occupation_situation.23.md); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_occupation_situation.23`](STH_occupation_situation.23.md)
-- depth 1: [Liberation of Gallitep](STH_occupation_situation.48.md) (`STH_occupation_situation.48`)
-- depth 2: [Liberation of Gallitep](STH_occupation_situation.50.md) (`STH_occupation_situation.50`) <- **this event**
+- depth 0: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md)
+- depth 1: [Liberation of Gallitep](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.48.md) (`STH_occupation_situation.48`)
+- depth 2: [Liberation of Gallitep](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.50.md) (`STH_occupation_situation.50`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

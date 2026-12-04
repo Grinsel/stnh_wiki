@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_history_researchbot`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_history_researchbot](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_history_researchbot)
 
 ## Description
@@ -28,12 +28,12 @@ Initially designed as research assistants, these machines exhibit keen analytica
 
 Cannot be combined with:
 
-- [War Machine](trait_robot_history_warbot.md) (`trait_robot_history_warbot`)
-- [Nannybot](trait_robot_history_artbot.md) (`trait_robot_history_artbot`)
-- [Art Generator](trait_robot_history_explorebot.md) (`trait_robot_history_explorebot`)
-- [Workerbots](trait_robot_history_resourcebot.md) (`trait_robot_history_resourcebot`)
-- [Conversational AI](trait_robot_history_chatbot.md) (`trait_robot_history_chatbot`)
+- [War Machine](https://www.stnewhorizons.org/ai/traits/trait_robot_history_warbot.md) (`trait_robot_history_warbot`)
+- [Nannybot](https://www.stnewhorizons.org/ai/traits/trait_robot_history_artbot.md) (`trait_robot_history_artbot`)
+- [Art Generator](https://www.stnewhorizons.org/ai/traits/trait_robot_history_explorebot.md) (`trait_robot_history_explorebot`)
+- [Workerbots](https://www.stnewhorizons.org/ai/traits/trait_robot_history_resourcebot.md) (`trait_robot_history_resourcebot`)
+- [Conversational AI](https://www.stnewhorizons.org/ai/traits/trait_robot_history_chatbot.md) (`trait_robot_history_chatbot`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

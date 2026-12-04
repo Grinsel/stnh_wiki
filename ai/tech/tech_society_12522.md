@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12522`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12522](https://www.stnewhorizons.org/tech.html?focus=tech_society_12522)
 
 ## Properties
@@ -26,7 +26,7 @@ Overseeing the weak feeble carbon based forms of the slaves requires new techniq
 
 All of these must be researched first:
 
-- [Sapient Resource Management](tech_society_21518.md) (`tech_society_21518`)
+- [Sapient Resource Management](https://www.stnewhorizons.org/ai/tech/tech_society_21518.md) (`tech_society_21518`)
 
 ## Leads to
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Overseer Administration](../buildings/building_penal_slave_colony_2.md) (`building_penal_slave_colony_2`)
+- [Overseer Administration](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_2.md) (`building_penal_slave_colony_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

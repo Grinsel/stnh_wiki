@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_TURRET_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Dedicated Phaser II Turret: 72 Megawatts
 
 Technologies required to use this component:
 
-- [Phaser Coil](../tech/tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
+- [Phaser Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Phaser III Turret](POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`)
-- **Upgraded from:** [Andorian Phaser Turret](POINT_DEFENCE_ANDORIAN_PHASER_1.md) (`POINT_DEFENCE_ANDORIAN_PHASER_1`), [Particle Phaser Turret](POINT_DEFENCE_VULCAN_PHASER_1.md) (`POINT_DEFENCE_VULCAN_PHASER_1`), [Phaser Turret](POINT_DEFENCE_BASIC_PHASER_1.md) (`POINT_DEFENCE_BASIC_PHASER_1`), [Pulse Cannon Turret](POINT_DEFENCE_PULSE_PHASER_1.md) (`POINT_DEFENCE_PULSE_PHASER_1`), [Wave Disruptor Turret](POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1.md) (`POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1`)
-- **Upgrade path from here:** Dedicated Phaser II Turret -> [Dedicated Phaser III Turret](POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`) -> [Dedicated Phaser IV Turret](POINT_DEFENCE_TURRET_PHASER_4.md) (`POINT_DEFENCE_TURRET_PHASER_4`)
+- **Upgrades to:** [Dedicated Phaser III Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`)
+- **Upgraded from:** [Andorian Phaser Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_ANDORIAN_PHASER_1.md) (`POINT_DEFENCE_ANDORIAN_PHASER_1`), [Particle Phaser Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_VULCAN_PHASER_1.md) (`POINT_DEFENCE_VULCAN_PHASER_1`), [Phaser Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BASIC_PHASER_1.md) (`POINT_DEFENCE_BASIC_PHASER_1`), [Pulse Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PULSE_PHASER_1.md) (`POINT_DEFENCE_PULSE_PHASER_1`), [Wave Disruptor Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1.md) (`POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1`)
+- **Upgrade path from here:** Dedicated Phaser II Turret -> [Dedicated Phaser III Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`) -> [Dedicated Phaser IV Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_PHASER_4.md) (`POINT_DEFENCE_TURRET_PHASER_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

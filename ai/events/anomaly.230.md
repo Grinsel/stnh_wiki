@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.230`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.230](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.230)
 
 ## Properties
@@ -90,32 +90,32 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [anomaly.231](anomaly.231.md) after 5 days
+      - Trigger event [anomaly.231](https://www.stnewhorizons.org/ai/events/anomaly.231.md) after 5 days
     - **50:**
-      - Trigger event [anomaly.232](anomaly.232.md) after 5 days
+      - Trigger event [anomaly.232](https://www.stnewhorizons.org/ai/events/anomaly.232.md) after 5 days
 
 ### Triggers events
 
-- [Tactical Terraforming](anomaly.231.md) (`anomaly.231`)
-- [Tactical Terraforming Failed](anomaly.232.md) (`anomaly.232`)
+- [Tactical Terraforming](https://www.stnewhorizons.org/ai/events/anomaly.231.md) (`anomaly.231`)
+- [Tactical Terraforming Failed](https://www.stnewhorizons.org/ai/events/anomaly.232.md) (`anomaly.232`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Tactical Terraforming](anomaly.231.md) (`anomaly.231`) - from option 2
-- [Tactical Terraforming Failed](anomaly.232.md) (`anomaly.232`) - from option 2
+- [Tactical Terraforming](https://www.stnewhorizons.org/ai/events/anomaly.231.md) (`anomaly.231`) - from option 2
+- [Tactical Terraforming Failed](https://www.stnewhorizons.org/ai/events/anomaly.232.md) (`anomaly.232`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Grimacing](anomaly.230.md) (`anomaly.230`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Grimacing](https://www.stnewhorizons.org/ai/events/anomaly.230.md) (`anomaly.230`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Grimacing](anomaly.230.md) (`anomaly.230`) <- **this event**
-- depth 1: [Tactical Terraforming](anomaly.231.md) (`anomaly.231`)
-- depth 1: [Tactical Terraforming Failed](anomaly.232.md) (`anomaly.232`)
+- depth 0: [Grimacing](https://www.stnewhorizons.org/ai/events/anomaly.230.md) (`anomaly.230`) <- **this event**
+- depth 1: [Tactical Terraforming](https://www.stnewhorizons.org/ai/events/anomaly.231.md) (`anomaly.231`)
+- depth 1: [Tactical Terraforming Failed](https://www.stnewhorizons.org/ai/events/anomaly.232.md) (`anomaly.232`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -3,7 +3,7 @@
 // run recognises it as its own; a same-named file without the mark is never overwritten.
 import fs from 'node:fs';
 import path from 'node:path';
-import { REPO_ROOT, SITE_URL, AI_DIR_NAME } from './config.mjs';
+import { REPO_ROOT, SITE_URL, AI_DIR_NAME, mirrorUrl } from './config.mjs';
 import { formatInt } from './markdown.mjs';
 import { asciiTypography } from './typography.mjs';
 
@@ -27,7 +27,7 @@ export function assertRootFilesWritable(dir) {
     }
 }
 
-const aiUrl = (rel) => `${SITE_URL}${AI_DIR_NAME}/${rel.split('/').map(encodeURIComponent).join('/')}`;
+const aiUrl = mirrorUrl;
 const xmlEsc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 /** Plain text for a Markdown link label / note (no brackets that would break the link). */
 const plain = (s) => String(s).replace(/\s+/g, ' ').replace(/[[\]]/g, '').trim();
@@ -41,6 +41,7 @@ function llmsTxt(modules, itemsByArea, version) {
     lines.push('How to navigate the mirror:', '');
     lines.push(`- Start at ${aiUrl('index.md')}; it lists every area with a link to the area index.`);
     lines.push('- Area indexes list all entries (large ones are split into linked group pages). Each entry has its own page with name, in-game ID, type, properties, requirements, effects and cross-links.');
+    lines.push(`- Every link between mirror pages is a full absolute URL (for example ${aiUrl('ships/index.md')}), so it can be opened exactly as written.`);
     lines.push(`- Entry pages are named after the in-game ID: ${SITE_URL}${AI_DIR_NAME}/<area>/<id>.md (characters other than A-Z a-z 0-9 . _ - replaced by _). No page is larger than 50 KB; very long entries are split into numbered parts.`);
     const ver = [];
     if (version.timestamp) ver.push(`data updated ${version.timestamp.slice(0, 10)}`);

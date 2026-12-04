@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.124`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.124](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.124)
 
 ## Properties
@@ -31,7 +31,7 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - **Target "borgCollective":**
-  - Trigger event [STH_borg_story.127](STH_borg_story.127.md) after 1 days
+  - Trigger event [STH_borg_story.127](https://www.stnewhorizons.org/ai/events/STH_borg_story.127.md) after 1 days
 - **The source (3rd level):**
   - **The leader:**
     - **Kill leader:**
@@ -62,26 +62,26 @@ Button text key: `STH_borg_story.124.a`
 
 Events that fire this event:
 
-- [Rescue Attempt](STH_borg_story.123.md) (`STH_borg_story.123`) - via option 1 "Send in the commandos.", option 2 "Send the science team."
+- [Rescue Attempt](https://www.stnewhorizons.org/ai/events/STH_borg_story.123.md) (`STH_borg_story.123`) - via option 1 "Send in the commandos.", option 2 "Send the science team."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Locutus Killed](STH_borg_story.127.md) (`STH_borg_story.127`) - from the event's own effects (not a specific option)
+- [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.127.md) (`STH_borg_story.127`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Rescue Attempt](STH_borg_story.123.md) (`STH_borg_story.123`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [Rescue Attempt](https://www.stnewhorizons.org/ai/events/STH_borg_story.123.md) (`STH_borg_story.123`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rescue Attempt](STH_borg_story.123.md) (`STH_borg_story.123`)
-- depth 1: [Locutus Killed](STH_borg_story.124.md) (`STH_borg_story.124`) <- **this event**
-- depth 1: [Lost Contact](STH_borg_story.125.md) (`STH_borg_story.125`)
-- depth 1: [Locutus Recovered](STH_borg_story.126.md) (`STH_borg_story.126`)
-- depth 2: [Locutus Killed](STH_borg_story.127.md) (`STH_borg_story.127`)
-- depth 2: [Locutus Captured](STH_borg_story.128.md) (`STH_borg_story.128`)
+- depth 0: [Rescue Attempt](https://www.stnewhorizons.org/ai/events/STH_borg_story.123.md) (`STH_borg_story.123`)
+- depth 1: [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.124.md) (`STH_borg_story.124`) <- **this event**
+- depth 1: [Lost Contact](https://www.stnewhorizons.org/ai/events/STH_borg_story.125.md) (`STH_borg_story.125`)
+- depth 1: [Locutus Recovered](https://www.stnewhorizons.org/ai/events/STH_borg_story.126.md) (`STH_borg_story.126`)
+- depth 2: [Locutus Killed](https://www.stnewhorizons.org/ai/events/STH_borg_story.127.md) (`STH_borg_story.127`)
+- depth 2: [Locutus Captured](https://www.stnewhorizons.org/ai/events/STH_borg_story.128.md) (`STH_borg_story.128`)
 
 ## Flags set by this event
 
@@ -89,4 +89,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

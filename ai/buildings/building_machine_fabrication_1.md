@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_machine_fabrication_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_fabrication_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_fabrication_1)
 
 ## Properties
@@ -24,17 +24,17 @@ Manufacturing Building A massive fabrication complex allowing the creation of go
 
 All of these technologies must be researched before the building becomes available:
 
-- [Mass-scale Exotic Matter Synthesisation](../tech/tech_society_12703.md) (`tech_society_12703`)
+- [Mass-scale Exotic Matter Synthesisation](https://www.stnewhorizons.org/ai/tech/tech_society_12703.md) (`tech_society_12703`)
 
 ## Upgrades To
 
-- [Fabrication Complex II](building_machine_fabrication_2.md) (`building_machine_fabrication_2`)
+- [Fabrication Complex II](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_2.md) (`building_machine_fabrication_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Fabrication Complex I](building_machine_fabrication_1.md) (`building_machine_fabrication_1`) (this building)
-2. [Fabrication Complex II](building_machine_fabrication_2.md) (`building_machine_fabrication_2`)
-3. [Fabrication Complex III](building_machine_fabrication_3.md) (`building_machine_fabrication_3`)
+1. [Fabrication Complex I](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`) (this building)
+2. [Fabrication Complex II](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_2.md) (`building_machine_fabrication_2`)
+3. [Fabrication Complex III](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_3.md) (`building_machine_fabrication_3`)
 
 ## Resources
 
@@ -51,14 +51,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Matter Synthesiser](../jobs/commerce_machine.md) (`commerce_machine`): +100 (planet modifier)
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+- [Matter Synthesiser](https://www.stnewhorizons.org/ai/jobs/commerce_machine.md) (`commerce_machine`): +100 (planet modifier)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -14, [Minerals](../resources/minerals.md) (`minerals`) -14
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -14, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -14
 
 ## Modifiers
 
@@ -90,4 +90,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

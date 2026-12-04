@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_high_command_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_high_command_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_high_command_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility Whilst Central Command is the military authority of the Card
 
 All of these technologies must be researched before the building becomes available:
 
-- [Central Command](../tech/tech_society_statecraft_994.md) (`tech_society_statecraft_994`)
+- [Central Command](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_994.md) (`tech_society_statecraft_994`)
 
 ## Resources
 
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Admiral](../jobs/admiral.md) (`admiral`): +300 (planet modifier)
+- [Admiral](https://www.stnewhorizons.org/ai/jobs/admiral.md) (`admiral`): +300 (planet modifier)
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

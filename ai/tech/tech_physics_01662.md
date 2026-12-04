@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01662`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01662](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01662)
 
 ## Properties
@@ -26,8 +26,8 @@ Phasers and disruptors produce nadions when they are fired. A nadion is an artif
 
 All of these must be researched first:
 
-- [Nadion Spinner](tech_physics_nadion_159.md) (`tech_physics_nadion_159`)
-- [Phaser Coil](tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
+- [Nadion Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_nadion_159.md) (`tech_physics_nadion_159`)
+- [Phaser Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
 
 ## Leads to
 
@@ -47,10 +47,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Phaser III](../components/LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`)
-- [Medium Phaser III](../components/MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`)
-- [Light Phaser III](../components/SMALL_BASIC_PHASER_3.md) (`SMALL_BASIC_PHASER_3`)
+- [Heavy Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`)
+- [Medium Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_3.md) (`MEDIUM_BASIC_PHASER_3`)
+- [Light Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_PHASER_3.md) (`SMALL_BASIC_PHASER_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

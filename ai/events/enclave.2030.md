@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.2030`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2030](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2030)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:mercenary_enclave_system`
-- **Based on event:** [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) (inherits its definition)
+- **Based on event:** [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) (inherits its definition)
 - **Picture:** `mercenary_enclave_room` ([image](https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -79,11 +79,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 10`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 2 of 6: It's a deal!
 
@@ -115,11 +115,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 3 of 6: It's a deal!
 
@@ -151,11 +151,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 4 of 6: It's a deal!
 
@@ -187,11 +187,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 5 of 6: It's a deal!
 
@@ -222,11 +222,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 6 of 6: We'd like to discuss another matter.
 
@@ -235,11 +235,11 @@ Button text key: `enclave.215.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.205](enclave.205.md)
+  - Trigger event [enclave.205](https://www.stnewhorizons.org/ai/events/enclave.205.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
 
 ## After Effects
 
@@ -252,34 +252,34 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) - via option 6 "What logistical solutions can you offer?"
-- [\[mercenary_enclave_country.GetName\]](enclave.211.md) (`enclave.211`) - via option 6 "What logistical solutions can you offer?"
-- [\[mercenary_enclave_country.GetName\]](enclave.225.md) (`enclave.225`) - via option 6 "What logistical solutions can you offer?"
-- [\[mercenary_enclave_country.GetName\]](enclave.245.md) (`enclave.245`) - via option 6 "What logistical solutions can you offer?"
-- [\[mercenary_enclave_country.GetName\]](enclave.250.md) (`enclave.250`) - via option 6 "What logistical solutions can you offer?"
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`) - via option 6 "What logistical solutions can you offer?"
-- [\[mercenary_enclave_country.GetName\]](enclave.260.md) (`enclave.260`) - via option 6 "What logistical solutions can you offer?"
-- [\[mercenary_enclave_country.GetName\]](enclave.265.md) (`enclave.265`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.211.md) (`enclave.211`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.225.md) (`enclave.225`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.245.md) (`enclave.245`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.250.md) (`enclave.250`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.260.md) (`enclave.260`) - via option 6 "What logistical solutions can you offer?"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.265.md) (`enclave.265`) - via option 6 "What logistical solutions can you offer?"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) - from option 6
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`) - from option 1, option 2, option 3, option 4, option 5
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) - from option 6
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`) - from option 1, option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 4.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`)
-- depth 2: [`enclave.21`](enclave.21.md)
-- depth 3: [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`)
+- depth 2: [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
+- depth 3: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

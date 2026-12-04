@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `space_building_basic_mine`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_basic_mine](https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_basic_mine)
 
 ## Properties
@@ -24,18 +24,18 @@ Mining Network A zero gravity bay for the mining and processing of minerals. The
 
 All of these technologies must be researched before the building becomes available:
 
-- [Industrial Mining](../tech/tech_basic_industry.md) (`tech_basic_industry`)
+- [Industrial Mining](https://www.stnewhorizons.org/ai/tech/tech_basic_industry.md) (`tech_basic_industry`)
 
 ## Upgrades To
 
-- [Astro-Mining Complex](space_building_mining_network_1.md) (`space_building_mining_network_1`)
+- [Astro-Mining Complex](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_1.md) (`space_building_mining_network_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Astro-Mining Bay](space_building_basic_mine.md) (`space_building_basic_mine`) (this building)
-2. [Astro-Mining Complex](space_building_mining_network_1.md) (`space_building_mining_network_1`)
-3. [Stratified Astro-Mining Complex](space_building_mining_network_2.md) (`space_building_mining_network_2`)
-4. [Impeller Orbital Mining Network](space_building_mining_network_3.md) (`space_building_mining_network_3`)
+1. [Astro-Mining Bay](https://www.stnewhorizons.org/ai/buildings/space_building_basic_mine.md) (`space_building_basic_mine`) (this building)
+2. [Astro-Mining Complex](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_1.md) (`space_building_mining_network_1`)
+3. [Stratified Astro-Mining Complex](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_2.md) (`space_building_mining_network_2`)
+4. [Impeller Orbital Mining Network](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_3.md) (`space_building_mining_network_3`)
 
 ## Resources
 
@@ -56,8 +56,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -79,4 +79,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

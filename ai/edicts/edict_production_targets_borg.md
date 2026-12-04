@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_production_targets_borg`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_production_targets_borg](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_production_targets_borg)
 
 ## Properties
@@ -23,7 +23,7 @@ Additional processing power will be redirected to mineral processing and refinem
 
 Technologies that must be researched before this edict is available:
 
-- [Optimisation Protocols](../tech/tech_society_12345.md) (`tech_society_12345`)
+- [Optimisation Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_12345.md) (`tech_society_12345`)
 
 ## Resources
 
@@ -59,8 +59,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

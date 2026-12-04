@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_kdf_bop_blasrika_2`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_kdf_bop_blasrika_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_kdf_bop_blasrika_2)
 
 ## Properties
@@ -78,7 +78,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Raider Blueprints](../tech/tech_engineering_03604.md) (`tech_engineering_03604`)
+- [Raider Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03604.md) (`tech_engineering_03604`)
 
 ## Resources
 
@@ -98,14 +98,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [B1 Series Bird of Prey](required_data_kdf_bop_blasrika_1.md) (`required_data_kdf_bop_blasrika_1`)
+- **Upgraded from:** [B1 Series Bird of Prey](https://www.stnewhorizons.org/ai/components/required_data_kdf_bop_blasrika_1.md) (`required_data_kdf_bop_blasrika_1`)
 
 ## Same component set (1)
 
 Other components in set `required_data_kdf_bop_blasrika`:
 
-- [B1 Series Bird of Prey](required_data_kdf_bop_blasrika_1.md) (`required_data_kdf_bop_blasrika_1`) - Small
+- [B1 Series Bird of Prey](https://www.stnewhorizons.org/ai/components/required_data_kdf_bop_blasrika_1.md) (`required_data_kdf_bop_blasrika_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

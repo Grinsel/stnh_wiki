@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.405`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.405](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.405)
 
 ## Properties
@@ -83,4 +83,4 @@ Button text key: `story.405.a.spiri`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

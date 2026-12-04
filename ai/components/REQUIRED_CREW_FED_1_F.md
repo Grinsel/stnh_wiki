@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_FED_1_F`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 3)](groups/utility.small.component-set-required-crew.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_FED_1_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_FED_1_F)
 
 ## Properties
@@ -51,7 +51,7 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-6 Interspecies Crew](REQUIRED_CREW_FED_2_F.md) (`REQUIRED_CREW_FED_2_F`)
+- **Upgrades to:** [Type-6 Interspecies Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_FED_2_F.md) (`REQUIRED_CREW_FED_2_F`)
 
 ## Same component set
 
@@ -59,4 +59,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

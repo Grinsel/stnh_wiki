@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_hyper-impulse_637`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_hyper-impulse_637](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_hyper-impulse_637)
 
 ## Properties
@@ -26,7 +26,7 @@ Taking the concept of warp reactor driven impulse engines to its logical conclus
 
 All of these must be researched first:
 
-- [Compound Impulse Assembly](tech_engineering_materials_1495.md) (`tech_engineering_materials_1495`)
+- [Compound Impulse Assembly](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1495.md) (`tech_engineering_materials_1495`)
 
 ## Leads to
 
@@ -48,22 +48,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_A.md) (`REQUIRED_THRUSTER_A_8_A`)
-- [Type-2 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_B.md) (`REQUIRED_THRUSTER_A_8_B`)
-- [Type-3 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_C.md) (`REQUIRED_THRUSTER_A_8_C`)
-- [Type-4 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_D.md) (`REQUIRED_THRUSTER_A_8_D`)
-- [Type-5 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_E.md) (`REQUIRED_THRUSTER_A_8_E`)
-- [Type-6 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_F.md) (`REQUIRED_THRUSTER_A_8_F`)
-- [Type-7 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_G.md) (`REQUIRED_THRUSTER_A_8_G`)
-- [Type-8 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_H.md) (`REQUIRED_THRUSTER_A_8_H`)
-- [Type-9 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_I.md) (`REQUIRED_THRUSTER_A_8_I`)
-- [Type-10 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_J.md) (`REQUIRED_THRUSTER_A_8_J`)
-- [Type-12 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_K.md) (`REQUIRED_THRUSTER_A_8_K`)
-- [Type-14 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_L.md) (`REQUIRED_THRUSTER_A_8_L`)
-- [Type-16 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_M.md) (`REQUIRED_THRUSTER_A_8_M`)
-- [Type-18 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_N.md) (`REQUIRED_THRUSTER_A_8_N`)
-- [Type-20 Hyper-Impulse Engine](../components/REQUIRED_THRUSTER_A_8_O.md) (`REQUIRED_THRUSTER_A_8_O`)
+- [Type-1 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_A.md) (`REQUIRED_THRUSTER_A_8_A`)
+- [Type-2 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_B.md) (`REQUIRED_THRUSTER_A_8_B`)
+- [Type-3 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_C.md) (`REQUIRED_THRUSTER_A_8_C`)
+- [Type-4 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_D.md) (`REQUIRED_THRUSTER_A_8_D`)
+- [Type-5 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_E.md) (`REQUIRED_THRUSTER_A_8_E`)
+- [Type-6 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_F.md) (`REQUIRED_THRUSTER_A_8_F`)
+- [Type-7 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_G.md) (`REQUIRED_THRUSTER_A_8_G`)
+- [Type-8 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_H.md) (`REQUIRED_THRUSTER_A_8_H`)
+- [Type-9 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_I.md) (`REQUIRED_THRUSTER_A_8_I`)
+- [Type-10 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_J.md) (`REQUIRED_THRUSTER_A_8_J`)
+- [Type-12 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_K.md) (`REQUIRED_THRUSTER_A_8_K`)
+- [Type-14 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_L.md) (`REQUIRED_THRUSTER_A_8_L`)
+- [Type-16 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_M.md) (`REQUIRED_THRUSTER_A_8_M`)
+- [Type-18 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_N.md) (`REQUIRED_THRUSTER_A_8_N`)
+- [Type-20 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_O.md) (`REQUIRED_THRUSTER_A_8_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

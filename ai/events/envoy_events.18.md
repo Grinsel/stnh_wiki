@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `envoy_events.18`
-- **Listed in:** [Events > envoy_events](groups/envoy-events.md)
+- **Listed in:** [Events > envoy_events](https://www.stnewhorizons.org/ai/events/groups/envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.18](https://www.stnewhorizons.org/events.html?namespace=envoy_events&selectedEvent=envoy_events.18)
 
 ## Properties
@@ -119,19 +119,19 @@ Button text key: `envoy_events.18.A`
 
 Events that fire this event:
 
-- [Disputes Among Allies](envoy_events.17.md) (`envoy_events.17`) - via option 1 "We cannot compromise on our values."
+- [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.17.md) (`envoy_events.17`) - via option 1 "We cannot compromise on our values."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`envoy_events.16`](envoy_events.16.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`envoy_events.16`](https://www.stnewhorizons.org/ai/events/envoy_events.16.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`envoy_events.16`](envoy_events.16.md)
-- depth 1: [Disputes Among Allies](envoy_events.17.md) (`envoy_events.17`)
-- depth 2: [Disputes Among Allies](envoy_events.18.md) (`envoy_events.18`) <- **this event**
-- depth 2: [Disputes Among Allies](envoy_events.19.md) (`envoy_events.19`)
+- depth 0: [`envoy_events.16`](https://www.stnewhorizons.org/ai/events/envoy_events.16.md)
+- depth 1: [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.17.md) (`envoy_events.17`)
+- depth 2: [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.18.md) (`envoy_events.18`) <- **this event**
+- depth 2: [Disputes Among Allies](https://www.stnewhorizons.org/ai/events/envoy_events.19.md) (`envoy_events.19`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_mars_503`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_mars_503](https://www.stnewhorizons.org/tech.html?focus=tech_society_mars_503)
 
 ## Properties
@@ -26,13 +26,13 @@ Mars, a planet that's been slowly made habitable due to our advances in creating
 
 All of these must be researched first:
 
-- [Bureau of Colonial Affairs](tech_bureau_colonial.md) (`tech_bureau_colonial`)
+- [Bureau of Colonial Affairs](https://www.stnewhorizons.org/ai/tech/tech_bureau_colonial.md) (`tech_bureau_colonial`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [New Atlantis Project](tech_society_12614.md) (`tech_society_12614`)
+- [New Atlantis Project](https://www.stnewhorizons.org/ai/tech/tech_society_12614.md) (`tech_society_12614`)
 
 ## Effects
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Verteron Array](../buildings/building_verteron_array.md) (`building_verteron_array`)
+- [Verteron Array](https://www.stnewhorizons.org/ai/buildings/building_verteron_array.md) (`building_verteron_array`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

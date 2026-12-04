@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_qpedia.1`
-- **Listed in:** [Events > STH_qpedia](groups/sth-qpedia.md)
+- **Listed in:** [Events > STH_qpedia](https://www.stnewhorizons.org/ai/events/groups/sth-qpedia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&selectedEvent=STH_qpedia.1](https://www.stnewhorizons.org/events.html?namespace=STH_qpedia&selectedEvent=STH_qpedia.1)
 
 ## Properties
@@ -102,11 +102,11 @@ Button text key: `STH_qpedia.1.ufp`
 
 - **Response text:** Ahh yes.... Picard said you might be interested in this one. Come this way for all the info you could want on everyone's favorite goody-goodies!
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.10](STH_qpedia.10.md)
+  - Trigger event [STH_qpedia.10](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md)
 
 ### Triggers events
 
-- [The Humans](STH_qpedia.10.md) (`STH_qpedia.10`)
+- [The Humans](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md) (`STH_qpedia.10`)
 
 ## Option 4 of 19: The Klingon Empire.
 
@@ -116,11 +116,11 @@ Button text key: `STH_qpedia.1.kdf`
 
 - **Response text:** Qapla', headbutt and all that Klingony stuff... yes yes honour blah blah...come this way for more info...
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.50](STH_qpedia.50.md)
+  - Trigger event [STH_qpedia.50](https://www.stnewhorizons.org/ai/events/STH_qpedia.50.md)
 
 ### Triggers events
 
-- [The Klingon Empire](STH_qpedia.50.md) (`STH_qpedia.50`)
+- [The Klingon Empire](https://www.stnewhorizons.org/ai/events/STH_qpedia.50.md) (`STH_qpedia.50`)
 
 ## Option 5 of 19: The Romulan Star Empire.
 
@@ -129,11 +129,11 @@ Button text key: `STH_qpedia.1.rom`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.90](STH_qpedia.90.md)
+  - Trigger event [STH_qpedia.90](https://www.stnewhorizons.org/ai/events/STH_qpedia.90.md)
 
 ### Triggers events
 
-- [The Romulan Star Empire](STH_qpedia.90.md) (`STH_qpedia.90`)
+- [The Romulan Star Empire](https://www.stnewhorizons.org/ai/events/STH_qpedia.90.md) (`STH_qpedia.90`)
 
 ## Option 6 of 19: The Borg Collective.
 
@@ -142,11 +142,11 @@ Button text key: `STH_qpedia.1.borg`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.100](STH_qpedia.100.md)
+  - Trigger event [STH_qpedia.100](https://www.stnewhorizons.org/ai/events/STH_qpedia.100.md)
 
 ### Triggers events
 
-- [The Borg Collective](STH_qpedia.100.md) (`STH_qpedia.100`)
+- [The Borg Collective](https://www.stnewhorizons.org/ai/events/STH_qpedia.100.md) (`STH_qpedia.100`)
 
 ## Option 7 of 19: The Undine.
 
@@ -155,11 +155,11 @@ Button text key: `STH_qpedia.1.undine`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.200](STH_qpedia.200.md)
+  - Trigger event [STH_qpedia.200](https://www.stnewhorizons.org/ai/events/STH_qpedia.200.md)
 
 ### Triggers events
 
-- [The Undine](STH_qpedia.200.md) (`STH_qpedia.200`)
+- [The Undine](https://www.stnewhorizons.org/ai/events/STH_qpedia.200.md) (`STH_qpedia.200`)
 
 ## Option 8 of 19: The Dominion.
 
@@ -168,11 +168,11 @@ Button text key: `STH_qpedia.1.dom`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.300](STH_qpedia.300.md)
+  - Trigger event [STH_qpedia.300](https://www.stnewhorizons.org/ai/events/STH_qpedia.300.md)
 
 ### Triggers events
 
-- [The Dominion](STH_qpedia.300.md) (`STH_qpedia.300`)
+- [The Dominion](https://www.stnewhorizons.org/ai/events/STH_qpedia.300.md) (`STH_qpedia.300`)
 
 ## Option 9 of 19: Planet Sectors.
 
@@ -265,11 +265,11 @@ Button text key: `STH_qpedia.1.j`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_qpedia.70](STH_qpedia.70.md)
+  - Trigger event [STH_qpedia.70](https://www.stnewhorizons.org/ai/events/STH_qpedia.70.md)
 
 ### Triggers events
 
-- [War! What is it good for?](STH_qpedia.70.md) (`STH_qpedia.70`)
+- [War! What is it good for?](https://www.stnewhorizons.org/ai/events/STH_qpedia.70.md) (`STH_qpedia.70`)
 
 ## Option 18 of 19: Back.
 
@@ -278,11 +278,11 @@ Button text key: `STH_qpedia.1.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_start.1001](sth_start.1001.md)
+  - Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 19 of 19: Close
 
@@ -306,46 +306,46 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 1 "Access the knowledge of the Q."
-- [The Humans](STH_qpedia.10.md) (`STH_qpedia.10`) - via option 8 "Back."
-- [The Federation Council](STH_qpedia.13.md) (`STH_qpedia.13`) - via option 3 "Back."
-- [The Klingon Empire](STH_qpedia.50.md) (`STH_qpedia.50`) - via option 3 "Back."
-- [War! What is it good for?](STH_qpedia.70.md) (`STH_qpedia.70`) - via option 5 "Back."
-- [The Romulan Star Empire](STH_qpedia.90.md) (`STH_qpedia.90`) - via option 2 "Back."
-- [The Borg Collective](STH_qpedia.100.md) (`STH_qpedia.100`) - via option 6 "Back."
-- [The Undine](STH_qpedia.200.md) (`STH_qpedia.200`) - via option 4 "Back."
-- [The Dominion](STH_qpedia.300.md) (`STH_qpedia.300`) - via option 4 "Back."
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - via option 34 "Access the knowledge of the Q."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 1 "Access the knowledge of the Q."
+- [The Humans](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md) (`STH_qpedia.10`) - via option 8 "Back."
+- [The Federation Council](https://www.stnewhorizons.org/ai/events/STH_qpedia.13.md) (`STH_qpedia.13`) - via option 3 "Back."
+- [The Klingon Empire](https://www.stnewhorizons.org/ai/events/STH_qpedia.50.md) (`STH_qpedia.50`) - via option 3 "Back."
+- [War! What is it good for?](https://www.stnewhorizons.org/ai/events/STH_qpedia.70.md) (`STH_qpedia.70`) - via option 5 "Back."
+- [The Romulan Star Empire](https://www.stnewhorizons.org/ai/events/STH_qpedia.90.md) (`STH_qpedia.90`) - via option 2 "Back."
+- [The Borg Collective](https://www.stnewhorizons.org/ai/events/STH_qpedia.100.md) (`STH_qpedia.100`) - via option 6 "Back."
+- [The Undine](https://www.stnewhorizons.org/ai/events/STH_qpedia.200.md) (`STH_qpedia.200`) - via option 4 "Back."
+- [The Dominion](https://www.stnewhorizons.org/ai/events/STH_qpedia.300.md) (`STH_qpedia.300`) - via option 4 "Back."
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - via option 34 "Access the knowledge of the Q."
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [The Humans](STH_qpedia.10.md) (`STH_qpedia.10`) - from option 3
-- [The Klingon Empire](STH_qpedia.50.md) (`STH_qpedia.50`) - from option 4
-- [War! What is it good for?](STH_qpedia.70.md) (`STH_qpedia.70`) - from option 17
-- [The Romulan Star Empire](STH_qpedia.90.md) (`STH_qpedia.90`) - from option 5
-- [The Borg Collective](STH_qpedia.100.md) (`STH_qpedia.100`) - from option 6
-- [The Undine](STH_qpedia.200.md) (`STH_qpedia.200`) - from option 7
-- [The Dominion](STH_qpedia.300.md) (`STH_qpedia.300`) - from option 8
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - from option 18
+- [The Humans](https://www.stnewhorizons.org/ai/events/STH_qpedia.10.md) (`STH_qpedia.10`) - from option 3
+- [The Klingon Empire](https://www.stnewhorizons.org/ai/events/STH_qpedia.50.md) (`STH_qpedia.50`) - from option 4
+- [War! What is it good for?](https://www.stnewhorizons.org/ai/events/STH_qpedia.70.md) (`STH_qpedia.70`) - from option 17
+- [The Romulan Star Empire](https://www.stnewhorizons.org/ai/events/STH_qpedia.90.md) (`STH_qpedia.90`) - from option 5
+- [The Borg Collective](https://www.stnewhorizons.org/ai/events/STH_qpedia.100.md) (`STH_qpedia.100`) - from option 6
+- [The Undine](https://www.stnewhorizons.org/ai/events/STH_qpedia.200.md) (`STH_qpedia.200`) - from option 7
+- [The Dominion](https://www.stnewhorizons.org/ai/events/STH_qpedia.300.md) (`STH_qpedia.300`) - from option 8
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - from option 18
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](STH_qpedia.1.md) (`STH_qpedia.1`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md) (`STH_qpedia.1`) <- **this event**
 
 ## Flags set by this event
 
@@ -353,4 +353,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics.1042`
-- **Listed in:** [Events > STH_klingon_mechanics](groups/sth-klingon-mechanics.md)
+- **Listed in:** [Events > STH_klingon_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1042](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics&selectedEvent=STH_klingon_mechanics.1042)
 
 ## Properties
@@ -73,11 +73,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_mrek"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1050](STH_klingon_mechanics.1050.md)
+  - Trigger event [STH_klingon_mechanics.1050](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`)
 
 ### Flags set
 
@@ -103,11 +103,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_mogh"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1051](STH_klingon_mechanics.1051.md)
+  - Trigger event [STH_klingon_mechanics.1051](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`)
 
 ### Flags set
 
@@ -133,11 +133,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_duras"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1052](STH_klingon_mechanics.1052.md)
+  - Trigger event [STH_klingon_mechanics.1052](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`)
 
 ### Flags set
 
@@ -163,11 +163,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_martok"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1053](STH_klingon_mechanics.1053.md)
+  - Trigger event [STH_klingon_mechanics.1053](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`)
 
 ### Flags set
 
@@ -193,11 +193,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_antaak"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1054](STH_klingon_mechanics.1054.md)
+  - Trigger event [STH_klingon_mechanics.1054](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`)
 
 ### Flags set
 
@@ -223,11 +223,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_kor"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1055](STH_klingon_mechanics.1055.md)
+  - Trigger event [STH_klingon_mechanics.1055](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`)
 
 ### Flags set
 
@@ -253,11 +253,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_konjah"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1056](STH_klingon_mechanics.1056.md)
+  - Trigger event [STH_klingon_mechanics.1056](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`)
 
 ### Flags set
 
@@ -283,11 +283,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_mokai"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1057](STH_klingon_mechanics.1057.md)
+  - Trigger event [STH_klingon_mechanics.1057](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`)
 
 ### Flags set
 
@@ -313,11 +313,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_gowron"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1058](STH_klingon_mechanics.1058.md)
+  - Trigger event [STH_klingon_mechanics.1058](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`)
 
 ### Flags set
 
@@ -343,11 +343,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_kang"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1059](STH_klingon_mechanics.1059.md)
+  - Trigger event [STH_klingon_mechanics.1059](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`)
 
 ### Flags set
 
@@ -373,11 +373,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_koloth"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1060](STH_klingon_mechanics.1060.md)
+  - Trigger event [STH_klingon_mechanics.1060](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`)
 
 ### Flags set
 
@@ -403,11 +403,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -433,11 +433,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -463,11 +463,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -493,11 +493,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -523,11 +523,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -553,11 +553,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -583,11 +583,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -613,11 +613,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -643,11 +643,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -673,11 +673,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -703,11 +703,11 @@ The option is only shown if:
   - Set country flag *"klingon_house_levy_select"* (5 days)
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1061](STH_klingon_mechanics.1061.md)
+  - Trigger event [STH_klingon_mechanics.1061](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`)
 
 ### Flags set
 
@@ -721,59 +721,59 @@ Button text key: `STH_klingon_mechanics.1042.z`
 
 - Custom Gui: STH Yellow Option
 - ***Behind the scenes:***
-  - Trigger event [STH_klingon_mechanics.1040](STH_klingon_mechanics.1040.md)
+  - Trigger event [STH_klingon_mechanics.1040](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.md)
 
 ### Triggers events
 
-- [Klingon High Council](STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`)
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`)
 
 ## Triggered By (14)
 
 Events that fire this event:
 
-- [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - via option 4 "Administer war levies."
-- [Klingon High Council](STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`) - via option 1 "Contribute resources to the militias.", option 2 "Withdraw resources for the Imperial Fleet."
-- [Klingon High Council](STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`) - via option 7 "Back."
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`) - via option 4 "Administer war levies."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`) - via option 1 "Contribute resources to the militias.", option 2 "Withdraw resources for the Imperial Fleet."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`) - via option 7 "Back."
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`) - via option 7 "Back."
 
 ## Triggers (13)
 
 Events this event fires:
 
-- [Klingon High Council](STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`) - from option 23
-- [Klingon High Council](STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`) - from option 1
-- [Klingon High Council](STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`) - from option 2
-- [Klingon High Council](STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`) - from option 3
-- [Klingon High Council](STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`) - from option 4
-- [Klingon High Council](STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`) - from option 5
-- [Klingon High Council](STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`) - from option 6
-- [Klingon High Council](STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`) - from option 7
-- [Klingon High Council](STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`) - from option 8
-- [Klingon High Council](STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`) - from option 9
-- [Klingon High Council](STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`) - from option 10
-- [Klingon High Council](STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`) - from option 11
-- [Klingon High Council](STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`) - from option 12, option 13, option 14, option 15, option 16, option 17, option 18, option 19, option 20, option 21, option 22
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1040.md) (`STH_klingon_mechanics.1040`) - from option 23
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1050.md) (`STH_klingon_mechanics.1050`) - from option 1
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1051.md) (`STH_klingon_mechanics.1051`) - from option 2
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1052.md) (`STH_klingon_mechanics.1052`) - from option 3
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1053.md) (`STH_klingon_mechanics.1053`) - from option 4
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1054.md) (`STH_klingon_mechanics.1054`) - from option 5
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1055.md) (`STH_klingon_mechanics.1055`) - from option 6
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1056.md) (`STH_klingon_mechanics.1056`) - from option 7
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1057.md) (`STH_klingon_mechanics.1057`) - from option 8
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1058.md) (`STH_klingon_mechanics.1058`) - from option 9
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1059.md) (`STH_klingon_mechanics.1059`) - from option 10
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1060.md) (`STH_klingon_mechanics.1060`) - from option 11
+- [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1061.md) (`STH_klingon_mechanics.1061`) - from option 12, option 13, option 14, option 15, option 16, option 17, option 18, option 19, option 20, option 21, option 22
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Rite of Succession](STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
-- depth 1: [The Rite of Succession](STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
-- depth 2: [Klingon High Council](STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
-- depth 3: [Klingon High Council](STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`) <- **this event**
+- depth 0: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1601.md) (`STH_klingon_mechanics.1601`)
+- depth 1: [The Rite of Succession](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1600.md) (`STH_klingon_mechanics.1600`)
+- depth 2: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1010.md) (`STH_klingon_mechanics.1010`)
+- depth 3: [Klingon High Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.1042.md) (`STH_klingon_mechanics.1042`) <- **this event**
 
 ## Flags set by this event
 
@@ -781,4 +781,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

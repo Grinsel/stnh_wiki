@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_sovereign_guardianship`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_sovereign_guardianship](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_sovereign_guardianship)
 
 ## Properties
@@ -71,11 +71,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (5)
 
-- [Eager Explorers](civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Inward Perfection](civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
-- [Privatized Exploration](civic_privatized_exploration.md) (`civic_privatized_exploration`) - in: requirements
-- [Sovereign Guardianship](civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
+- [Eager Explorers](https://www.stnewhorizons.org/ai/civics/civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
+- [Privatized Exploration](https://www.stnewhorizons.org/ai/civics/civic_privatized_exploration.md) (`civic_privatized_exploration`) - in: requirements
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
 
 ## Referenced by (2)
 
@@ -83,12 +83,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Sovereign Guardianship](civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
 
 ### Councilors (1)
 
-- [Secretary of Defense](../councilors/councilor_sovereign_guardianship_corporate.md) (`councilor_sovereign_guardianship_corporate`) - in: civic
+- [Secretary of Defense](https://www.stnewhorizons.org/ai/councilors/councilor_sovereign_guardianship_corporate.md) (`councilor_sovereign_guardianship_corporate`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

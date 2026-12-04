@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.210`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.210](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.210)
 
 ## Properties
@@ -47,27 +47,27 @@ Button text key: `UNFORTUNATE`
 - **The leader:**
   - +200 Add Experience
 - ***Behind the scenes:***
-  - Trigger event [anomaly.211](anomaly.211.md) after 33 days
+  - Trigger event [anomaly.211](https://www.stnewhorizons.org/ai/events/anomaly.211.md) after 33 days
 
 ### Triggers events
 
-- [Dimensional Drift](anomaly.211.md) (`anomaly.211`)
+- [Dimensional Drift](https://www.stnewhorizons.org/ai/events/anomaly.211.md) (`anomaly.211`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Dimensional Drift](anomaly.211.md) (`anomaly.211`) - from option 1
+- [Dimensional Drift](https://www.stnewhorizons.org/ai/events/anomaly.211.md) (`anomaly.211`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Dimensional Pocket](anomaly.210.md) (`anomaly.210`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Dimensional Pocket](https://www.stnewhorizons.org/ai/events/anomaly.210.md) (`anomaly.210`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Dimensional Pocket](anomaly.210.md) (`anomaly.210`) <- **this event**
-- depth 1: [Dimensional Drift](anomaly.211.md) (`anomaly.211`)
-- depth 2: [`anomaly.212`](anomaly.212.md)
+- depth 0: [Dimensional Pocket](https://www.stnewhorizons.org/ai/events/anomaly.210.md) (`anomaly.210`) <- **this event**
+- depth 1: [Dimensional Drift](https://www.stnewhorizons.org/ai/events/anomaly.211.md) (`anomaly.211`)
+- depth 2: [`anomaly.212`](https://www.stnewhorizons.org/ai/events/anomaly.212.md)
 
 ## Flags set by this event
 
@@ -75,4 +75,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

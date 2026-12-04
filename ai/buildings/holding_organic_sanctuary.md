@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_organic_sanctuary`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_organic_sanctuary](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_organic_sanctuary)
 
 ## Properties
@@ -35,13 +35,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Overlord Bio-Trophy](../jobs/overlord_bio_trophy.md) (`overlord_bio_trophy`): +5 (triggered planet modifier, only while its condition is met)
+- [Overlord Bio-Trophy](https://www.stnewhorizons.org/ai/jobs/overlord_bio_trophy.md) (`overlord_bio_trophy`): +5 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -10
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -10
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

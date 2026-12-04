@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_SHIELD_5`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SHIELD_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SHIELD_5)
 
 ## Properties
@@ -42,16 +42,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Large Dark Matter Deflectors](LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`)
-- **Upgraded from:** [Large Advanced Shields](LARGE_SHIELD_4.md) (`LARGE_SHIELD_4`)
+- **Upgrades to:** [Large Dark Matter Deflectors](https://www.stnewhorizons.org/ai/components/LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`)
+- **Upgraded from:** [Large Advanced Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_4.md) (`LARGE_SHIELD_4`)
 
 ## Same component set (2)
 
 Other components in set `SHIELD_5`:
 
-- [Medium Hyper Shields](MEDIUM_SHIELD_5.md) (`MEDIUM_SHIELD_5`) - Medium
-- [Small Hyper Shields](SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`) - Small
+- [Medium Hyper Shields](https://www.stnewhorizons.org/ai/components/MEDIUM_SHIELD_5.md) (`MEDIUM_SHIELD_5`) - Medium
+- [Small Hyper Shields](https://www.stnewhorizons.org/ai/components/SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

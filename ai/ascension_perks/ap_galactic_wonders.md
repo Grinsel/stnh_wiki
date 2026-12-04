@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_galactic_wonders`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_galactic_wonders](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_galactic_wonders)
 
 ## Properties
@@ -51,8 +51,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Inward Perfection](../civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: AI weight
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: AI weight
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.10`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.10](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.10)
 
 ## Properties
@@ -50,11 +50,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_war.21](STH_war.21.md) after 2 days
+- Trigger event [STH_war.21](https://www.stnewhorizons.org/ai/events/STH_war.21.md) after 2 days
 
 ### Triggers events
 
-- [War Mission: Missing Ship Found](STH_war.21.md) (`STH_war.21`)
+- [War Mission: Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.21.md) (`STH_war.21`)
 
 ## Option 2 of 2: Send a Doctor.
 
@@ -62,35 +62,35 @@ Button text key: `STH_war.10.b`
 
 ### Effects
 
-- Trigger event [STH_war.11](STH_war.11.md) after 2 days
+- Trigger event [STH_war.11](https://www.stnewhorizons.org/ai/events/STH_war.11.md) after 2 days
 
 ### Triggers events
 
-- [Missing Ship Found](STH_war.11.md) (`STH_war.11`)
+- [Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.11.md) (`STH_war.11`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_war.0`](STH_war.0.md) - via its own effects (not a specific option)
+- [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Missing Ship Found](STH_war.11.md) (`STH_war.11`) - from option 2
-- [War Mission: Missing Ship Found](STH_war.21.md) (`STH_war.21`) - from option 1
+- [Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.11.md) (`STH_war.11`) - from option 2
+- [War Mission: Missing Ship Found](https://www.stnewhorizons.org/ai/events/STH_war.21.md) (`STH_war.21`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`)
-- depth 1: [`STH_war.0`](STH_war.0.md)
-- depth 2: [Incoming Distress Call](STH_war.10.md) (`STH_war.10`) <- **this event**
+- depth 0: [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`)
+- depth 1: [`STH_war.0`](https://www.stnewhorizons.org/ai/events/STH_war.0.md)
+- depth 2: [Incoming Distress Call](https://www.stnewhorizons.org/ai/events/STH_war.10.md) (`STH_war.10`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

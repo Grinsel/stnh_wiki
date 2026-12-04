@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21961`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21961](https://www.stnewhorizons.org/tech.html?focus=tech_society_21961)
 
 ## Properties
@@ -26,14 +26,14 @@ Portable scanners and ground machinery designed for the high accuracy work of ar
 
 All of these must be researched first:
 
-- [Xeno-Archeology](tech_society_new_worlds_1169.md) (`tech_society_new_worlds_1169`)
-- [Subspace Differential Sensors](tech_physics_subspace_34.md) (`tech_physics_subspace_34`)
+- [Xeno-Archeology](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1169.md) (`tech_society_new_worlds_1169`)
+- [Subspace Differential Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_subspace_34.md) (`tech_physics_subspace_34`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Iconian Archaeology](tech_society_21969.md) (`tech_society_21969`)
+- [Iconian Archaeology](https://www.stnewhorizons.org/ai/tech/tech_society_21969.md) (`tech_society_21969`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_story.1002`
-- **Listed in:** [Events > STH_ferengi_story](groups/sth-ferengi-story.md)
+- **Listed in:** [Events > STH_ferengi_story](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.1002](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_story&selectedEvent=STH_ferengi_story.1002)
 
 ## Properties
@@ -96,31 +96,31 @@ Executed after the player has picked an option (whichever it is):
       - Is a normal country
       - Is Borg Empire: **no**
       - Has communications with The root scope
-    - Trigger event [STH_ferengi_story.1003](STH_ferengi_story.1003.md) after 7 days
+    - Trigger event [STH_ferengi_story.1003](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.md) after 7 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Market Troubles](STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`) - via option 1 "Let the market decide winners and losers.", option 2 "Target some small investments.", option 3 "Prepare a large investment package."
+- [Market Troubles](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`) - via option 1 "Let the market decide winners and losers.", option 2 "Target some small investments.", option 3 "Prepare a large investment package."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Ferengi Great Monetary Collapse](STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`) - from the event's own effects (not a specific option)
+- [Ferengi Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Market Troubles](STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Market Troubles](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Market Troubles](STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`)
-- depth 1: [Market Troubles Resolved](STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
-- depth 1: [Great Monetary Collapse](STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`) <- **this event**
-- depth 2: [Ferengi Great Monetary Collapse](STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`)
+- depth 0: [Market Troubles](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1000.md) (`STH_ferengi_story.1000`)
+- depth 1: [Market Troubles Resolved](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1001.md) (`STH_ferengi_story.1001`)
+- depth 1: [Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1002.md) (`STH_ferengi_story.1002`) <- **this event**
+- depth 2: [Ferengi Great Monetary Collapse](https://www.stnewhorizons.org/ai/events/STH_ferengi_story.1003.md) (`STH_ferengi_story.1003`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

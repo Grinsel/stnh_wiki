@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.1002`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.1002](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.1002)
 
 ## Properties
@@ -81,20 +81,20 @@ Button text key: `STH_expedition_2.1002.a`
 
 Events that fire this event:
 
-- [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.481.md) (`STH_expedition_4.481`) - via option 1 "Engage the pirates."
+- [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.md) (`STH_expedition_4.481`) - via option 1 "Engage the pirates."
 
 ## Event Chain
 
-Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 4.
+Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`)
-- depth 1: [Flagship 3-Year Mission Year 3: Home](STH_expedition.600.md) (`STH_expedition.600`)
-- depth 2: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.482.md) (`STH_expedition_4.482`)
-- depth 3: [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.481.md) (`STH_expedition_4.481`)
-- depth 4: [Ship Destroyed, escape pods found!](STH_expedition_4.1002.md) (`STH_expedition_4.1002`) <- **this event**
+- depth 0: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`)
+- depth 1: [Flagship 3-Year Mission Year 3: Home](https://www.stnewhorizons.org/ai/events/STH_expedition.600.md) (`STH_expedition.600`)
+- depth 2: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.md) (`STH_expedition_4.482`)
+- depth 3: [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.481.md) (`STH_expedition_4.481`)
+- depth 4: [Ship Destroyed, escape pods found!](https://www.stnewhorizons.org/ai/events/STH_expedition_4.1002.md) (`STH_expedition_4.1002`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

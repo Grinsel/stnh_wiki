@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.2061`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2061](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2061)
 
 ## Properties
@@ -28,7 +28,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **Where:**
         - Is Robotic Species: **no**
       - Kill Single Pop: **yes**
-  - Trigger event [preftl.2062](preftl.2062.md) after 2 days
+  - Trigger event [preftl.2062](https://www.stnewhorizons.org/ai/events/preftl.2062.md) after 2 days
 - **If the following is true:**
   - **Target -> The owner:**
     - Pops on planet: 2
@@ -38,8 +38,8 @@ Executed as soon as the event fires, before the player picks an option:
       - **Where:**
         - Is Robotic Species: **no**
       - Kill Single Pop: **yes**
-  - Trigger event [preftl.2063](preftl.2063.md) after 2 days
+  - Trigger event [preftl.2063](https://www.stnewhorizons.org/ai/events/preftl.2063.md) after 2 days
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.521`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.521](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.521)
 
 ## Properties
@@ -50,7 +50,7 @@ Button text key: `theFederation.123.a`
 
 - ***Behind the scenes:***
   - **Target "STH expedition 4 rival 2":**
-    - Trigger event [STH_expedition_4.522](STH_expedition_4.522.md) after 3 days
+    - Trigger event [STH_expedition_4.522](https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.md) after 3 days
 
 ### AI weight
 
@@ -60,7 +60,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Diplomatic Conference.](STH_expedition_4.522.md) (`STH_expedition_4.522`)
+- [Diplomatic Conference.](https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.md) (`STH_expedition_4.522`)
 
 ## Option 2 of 2: Reject.
 
@@ -70,7 +70,7 @@ Button text key: `theFederation.123.b`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_expedition_4.523](STH_expedition_4.523.md) after 7 days
+    - Trigger event [STH_expedition_4.523](https://www.stnewhorizons.org/ai/events/STH_expedition_4.523.md) after 7 days
 
 ### AI weight
 
@@ -80,31 +80,31 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Diplomatic Conference Rejected](STH_expedition_4.523.md) (`STH_expedition_4.523`)
+- [Diplomatic Conference Rejected](https://www.stnewhorizons.org/ai/events/STH_expedition_4.523.md) (`STH_expedition_4.523`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Diplomatic Conference](STH_expedition_4.520.md) (`STH_expedition_4.520`) - via option 1 "Offer to help."
+- [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.md) (`STH_expedition_4.520`) - via option 1 "Offer to help."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Diplomatic Conference.](STH_expedition_4.522.md) (`STH_expedition_4.522`) - from option 1
-- [Diplomatic Conference Rejected](STH_expedition_4.523.md) (`STH_expedition_4.523`) - from option 2
+- [Diplomatic Conference.](https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.md) (`STH_expedition_4.522`) - from option 1
+- [Diplomatic Conference Rejected](https://www.stnewhorizons.org/ai/events/STH_expedition_4.523.md) (`STH_expedition_4.523`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](STH_expedition_4.426.md); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_4.426`](STH_expedition_4.426.md)
-- depth 1: [Diplomatic Conference](STH_expedition_4.520.md) (`STH_expedition_4.520`)
-- depth 2: [Diplomatic Conference](STH_expedition_4.521.md) (`STH_expedition_4.521`) <- **this event**
+- depth 0: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md)
+- depth 1: [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.md) (`STH_expedition_4.520`)
+- depth 2: [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) (`STH_expedition_4.521`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

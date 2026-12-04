@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_interstellar_446`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_446](https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_446)
 
 ## Properties
@@ -26,13 +26,13 @@ Introducing global buildings of education in each of our planets about our inter
 
 All of these must be researched first:
 
-- [Centre of Anomaly Studies](tech_society_biology_1048.md) (`tech_society_biology_1048`)
+- [Centre of Anomaly Studies](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1048.md) (`tech_society_biology_1048`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Zero-G Research Centre](tech_society_zero-g_449.md) (`tech_society_zero-g_449`)
+- [Zero-G Research Centre](https://www.stnewhorizons.org/ai/tech/tech_society_zero-g_449.md) (`tech_society_zero-g_449`)
 
 ## Effects
 
@@ -60,18 +60,18 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (11)
 
-- [Interstellar University](../buildings/building_school_3.md) (`building_school_3`)
-- [Andorian Art Academy III](../buildings/building_school_3_andor.md) (`building_school_3_andor`)
-- [University of Bajor III](../buildings/building_school_3_bajor.md) (`building_school_3_bajor`)
-- [Banean Engineering Institute III](../buildings/building_school_3_banea.md) (`building_school_3_banea`)
-- [University of Betazed III](../buildings/building_school_3_betazed.md) (`building_school_3_betazed`)
-- [University of Culat III](../buildings/building_school_3_cardassia.md) (`building_school_3_cardassia`)
-- [Denobulan Science Academy III](../buildings/building_school_3_denobulan.md) (`building_school_3_denobulan`)
-- [University of Cambridge III](../buildings/building_school_3_earth.md) (`building_school_3_earth`)
-- [Orion Institute of Cosmology III](../buildings/building_school_3_orion.md) (`building_school_3_orion`)
-- [Romulan Astrophysical Academy III](../buildings/building_school_3_rom.md) (`building_school_3_rom`)
-- [Vulcan Science Academy III](../buildings/building_school_3_vulcan.md) (`building_school_3_vulcan`)
+- [Interstellar University](https://www.stnewhorizons.org/ai/buildings/building_school_3.md) (`building_school_3`)
+- [Andorian Art Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_andor.md) (`building_school_3_andor`)
+- [University of Bajor III](https://www.stnewhorizons.org/ai/buildings/building_school_3_bajor.md) (`building_school_3_bajor`)
+- [Banean Engineering Institute III](https://www.stnewhorizons.org/ai/buildings/building_school_3_banea.md) (`building_school_3_banea`)
+- [University of Betazed III](https://www.stnewhorizons.org/ai/buildings/building_school_3_betazed.md) (`building_school_3_betazed`)
+- [University of Culat III](https://www.stnewhorizons.org/ai/buildings/building_school_3_cardassia.md) (`building_school_3_cardassia`)
+- [Denobulan Science Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_denobulan.md) (`building_school_3_denobulan`)
+- [University of Cambridge III](https://www.stnewhorizons.org/ai/buildings/building_school_3_earth.md) (`building_school_3_earth`)
+- [Orion Institute of Cosmology III](https://www.stnewhorizons.org/ai/buildings/building_school_3_orion.md) (`building_school_3_orion`)
+- [Romulan Astrophysical Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_rom.md) (`building_school_3_rom`)
+- [Vulcan Science Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_vulcan.md) (`building_school_3_vulcan`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

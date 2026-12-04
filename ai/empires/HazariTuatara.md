@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `HazariTuatara`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=HazariTuatara](https://www.stnewhorizons.org/empires.html?tab=empires&select=HazariTuatara)
 
 ## Overview
@@ -24,8 +24,8 @@ The Hazari are a cold blooded reptilian species who thrive on life as a bounty h
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Hazari Mercenary Order](../governments/gov_hazari_mercs.md) (`gov_hazari_mercs`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Hazari Mercenary Order](https://www.stnewhorizons.org/ai/governments/gov_hazari_mercs.md) (`gov_hazari_mercs`)
 - **Culture:** `hazari_01`
 - **Homeworld:** Hazar
 - **Planet Class:** Class M-H (Torrid) (`pc_desert`)
@@ -39,8 +39,8 @@ The Hazari are a cold blooded reptilian species who thrive on life as a bounty h
 
 ## Civics
 
-- [Bounty Hunters](../civics/civic_bounty_hunters.md) (`civic_bounty_hunters`)
-- [Slave Masters](../civics/civic_slaver_superior.md) (`civic_slaver_superior`)
+- [Bounty Hunters](https://www.stnewhorizons.org/ai/civics/civic_bounty_hunters.md) (`civic_bounty_hunters`)
+- [Slave Masters](https://www.stnewhorizons.org/ai/civics/civic_slaver_superior.md) (`civic_slaver_superior`)
 
 ## Species
 
@@ -63,9 +63,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Skilled Hunters](../traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
-- [Untrustworthy](../traits/trait_untrustworthy.md) (`trait_untrustworthy`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Skilled Hunters](https://www.stnewhorizons.org/ai/traits/trait_skilled_hunters.md) (`trait_skilled_hunters`)
+- [Untrustworthy](https://www.stnewhorizons.org/ai/traits/trait_untrustworthy.md) (`trait_untrustworthy`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -82,7 +82,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Shalith K'ela'm
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Bounty Lord`
 
 ## Galaxy maps
@@ -100,4 +100,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

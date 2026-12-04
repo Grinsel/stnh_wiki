@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.1`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.1](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.1)
 
 ## Properties
@@ -79,7 +79,7 @@ Button text key: `STH_nemesis.1.a`
     - **Where:**
       - Has communications with The root scope
       - **Not:** Is the same as The root scope
-    - Trigger event [STH_nemesis.2](STH_nemesis.2.md) after 2 days
+    - Trigger event [STH_nemesis.2](https://www.stnewhorizons.org/ai/events/STH_nemesis.2.md) after 2 days
 
 ### AI weight
 
@@ -90,7 +90,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Reman equal status rejected](STH_nemesis.2.md) (`STH_nemesis.2`)
+- [Reman equal status rejected](https://www.stnewhorizons.org/ai/events/STH_nemesis.2.md) (`STH_nemesis.2`)
 
 ### Flags set
 
@@ -125,12 +125,12 @@ Button text key: `STH_nemesis.1.b`
       - Has Carrier Flag: Planet Romulus
   - Apply modifier **"Romulan anger at Reman freedom"** for 3600 days
 - ***Behind the scenes:***
-  - Trigger event [STH_nemesis.4](STH_nemesis.4.md) after 360 days (random delay up to 60 days)
+  - Trigger event [STH_nemesis.4](https://www.stnewhorizons.org/ai/events/STH_nemesis.4.md) after 360 days (random delay up to 60 days)
   - **For every country:**
     - **Where:**
       - Has communications with The root scope
       - **Not:** Is the same as The root scope
-    - Trigger event [STH_nemesis.3](STH_nemesis.3.md) after 2 days
+    - Trigger event [STH_nemesis.3](https://www.stnewhorizons.org/ai/events/STH_nemesis.3.md) after 2 days
 
 ### AI weight
 
@@ -141,8 +141,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Reman equal status granted](STH_nemesis.3.md) (`STH_nemesis.3`)
-- [Reman population attacked](STH_nemesis.4.md) (`STH_nemesis.4`)
+- [Reman equal status granted](https://www.stnewhorizons.org/ai/events/STH_nemesis.3.md) (`STH_nemesis.3`)
+- [Reman population attacked](https://www.stnewhorizons.org/ai/events/STH_nemesis.4.md) (`STH_nemesis.4`)
 
 ### Flags set
 
@@ -158,24 +158,24 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Reman equal status rejected](STH_nemesis.2.md) (`STH_nemesis.2`) - from option 1
-- [Reman equal status granted](STH_nemesis.3.md) (`STH_nemesis.3`) - from option 2
-- [Reman population attacked](STH_nemesis.4.md) (`STH_nemesis.4`) - from option 2
+- [Reman equal status rejected](https://www.stnewhorizons.org/ai/events/STH_nemesis.2.md) (`STH_nemesis.2`) - from option 1
+- [Reman equal status granted](https://www.stnewhorizons.org/ai/events/STH_nemesis.3.md) (`STH_nemesis.3`) - from option 2
+- [Reman population attacked](https://www.stnewhorizons.org/ai/events/STH_nemesis.4.md) (`STH_nemesis.4`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 7.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`)
-- depth 5: [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`)
-- depth 6: [Reman equal status granted](STH_nemesis.3.md) (`STH_nemesis.3`)
-- depth 7: [Reman Discontent](STH_nemesis.1.md) (`STH_nemesis.1`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`)
+- depth 5: [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`)
+- depth 6: [Reman equal status granted](https://www.stnewhorizons.org/ai/events/STH_nemesis.3.md) (`STH_nemesis.3`)
+- depth 7: [Reman Discontent](https://www.stnewhorizons.org/ai/events/STH_nemesis.1.md) (`STH_nemesis.1`) <- **this event**
 
 ## Flags set by this event
 
@@ -183,4 +183,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

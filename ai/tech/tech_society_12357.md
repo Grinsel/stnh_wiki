@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12357`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12357](https://www.stnewhorizons.org/tech.html?focus=tech_society_12357)
 
 ## Properties
@@ -26,16 +26,16 @@ The transition from armed forces defending individual countries to armed forces 
 
 All of these must be researched first:
 
-- [Central Naval Command](tech_society_holographic_414.md) (`tech_society_holographic_414`)
-- [Command School](tech_society_02247.md) (`tech_society_02247`)
+- [Central Naval Command](https://www.stnewhorizons.org/ai/tech/tech_society_holographic_414.md) (`tech_society_holographic_414`)
+- [Command School](https://www.stnewhorizons.org/ai/tech/tech_society_02247.md) (`tech_society_02247`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Aggressive Conditioning](tech_society_aggressive_418.md) (`tech_society_aggressive_418`)
-- [Galactic Campaigns](tech_galactic_campaigns.md) (`tech_galactic_campaigns`)
-- [Nerve Dampener](tech_society_nerve_420.md) (`tech_society_nerve_420`)
+- [Aggressive Conditioning](https://www.stnewhorizons.org/ai/tech/tech_society_aggressive_418.md) (`tech_society_aggressive_418`)
+- [Galactic Campaigns](https://www.stnewhorizons.org/ai/tech/tech_galactic_campaigns.md) (`tech_galactic_campaigns`)
+- [Nerve Dampener](https://www.stnewhorizons.org/ai/tech/tech_society_nerve_420.md) (`tech_society_nerve_420`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

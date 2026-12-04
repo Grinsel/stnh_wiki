@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.6`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.6](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.6)
 
 ## Properties
@@ -24,37 +24,37 @@ Executed as soon as the event fires, before the player picks an option:
 - **Then do:**
   - Delete Fleet: This
   - **Target "augmentTargetCountry":**
-    - Trigger event [STH_federation_story.7](STH_federation_story.7.md)
+    - Trigger event [STH_federation_story.7](https://www.stnewhorizons.org/ai/events/STH_federation_story.7.md)
   - **The owner:**
     - Destroy country: yes
 - **Otherwise:**
-  - Trigger event [STH_federation_story.6](STH_federation_story.6.md) after 14 days
+  - Trigger event [STH_federation_story.6](https://www.stnewhorizons.org/ai/events/STH_federation_story.6.md) after 14 days
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Augmented Realities](STH_federation_story.4.md) (`STH_federation_story.4`) - via its own effects (not a specific option)
-- [`STH_federation_story.6`](STH_federation_story.6.md) - via its own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.4.md) (`STH_federation_story.4`) - via its own effects (not a specific option)
+- [`STH_federation_story.6`](https://www.stnewhorizons.org/ai/events/STH_federation_story.6.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_federation_story.6`](STH_federation_story.6.md) - from the event's own effects (not a specific option)
-- [Augmented Realities](STH_federation_story.7.md) (`STH_federation_story.7`) - from the event's own effects (not a specific option)
+- [`STH_federation_story.6`](https://www.stnewhorizons.org/ai/events/STH_federation_story.6.md) - from the event's own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.7.md) (`STH_federation_story.7`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 3.
+Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`)
-- depth 1: [Augmented Realities](STH_federation_story.2.md) (`STH_federation_story.2`)
-- depth 2: [Augmented Realities](STH_federation_story.4.md) (`STH_federation_story.4`)
-- depth 3: [`STH_federation_story.6`](STH_federation_story.6.md) <- **this event**
+- depth 0: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`)
+- depth 1: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.2.md) (`STH_federation_story.2`)
+- depth 2: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.4.md) (`STH_federation_story.4`)
+- depth 3: [`STH_federation_story.6`](https://www.stnewhorizons.org/ai/events/STH_federation_story.6.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

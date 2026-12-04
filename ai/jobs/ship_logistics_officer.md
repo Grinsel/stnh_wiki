@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `ship_logistics_officer`
-- **Listed in:** [Jobs > No category](index.md)
+- **Listed in:** [Jobs > No category](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=ship_logistics_officer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=ship_logistics_officer)
 
 ## Info
@@ -20,4 +20,4 @@ Further conditions for a pop to work this job (`possible`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

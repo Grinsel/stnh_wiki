@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `assembly_crew_drone`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=assembly_crew_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=assembly_crew_drone)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +5
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -5
+- **Produces:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +5
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -5
 
 ## Possible (pre-triggers)
 
@@ -61,11 +61,11 @@ Buildings, districts and deposits whose modifiers add this job (`job_assembly_cr
 
 ### Buildings (4)
 
-- [APU Refitting Centre I](../buildings/building_apu_mustering_1.md) (`building_apu_mustering_1`): +200 (planet modifier)
-- [APU Refitting Centre II](../buildings/building_apu_mustering_2.md) (`building_apu_mustering_2`): +300 (planet modifier)
-- [APU Refitting Centre III](../buildings/building_apu_mustering_3.md) (`building_apu_mustering_3`): +400 (planet modifier)
-- [APU Refitting Centre IV](../buildings/building_apu_mustering_4.md) (`building_apu_mustering_4`): +500 (planet modifier)
+- [APU Refitting Centre I](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_1.md) (`building_apu_mustering_1`): +200 (planet modifier)
+- [APU Refitting Centre II](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_2.md) (`building_apu_mustering_2`): +300 (planet modifier)
+- [APU Refitting Centre III](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_3.md) (`building_apu_mustering_3`): +400 (planet modifier)
+- [APU Refitting Centre IV](https://www.stnewhorizons.org/ai/buildings/building_apu_mustering_4.md) (`building_apu_mustering_4`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

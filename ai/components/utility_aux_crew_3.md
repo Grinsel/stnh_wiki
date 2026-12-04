@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_crew_3`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_crew_3](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_crew_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Optimal Bridge Design](../tech/tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
+- [Optimal Bridge Design](https://www.stnewhorizons.org/ai/tech/tech_society_tactical-optimal_399.md) (`tech_society_tactical-optimal_399`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Crew Suites](utility_aux_crew_4.md) (`utility_aux_crew_4`)
-- **Upgraded from:** [Crew Bunks](utility_aux_crew_2.md) (`utility_aux_crew_2`)
+- **Upgrades to:** [Crew Suites](https://www.stnewhorizons.org/ai/components/utility_aux_crew_4.md) (`utility_aux_crew_4`)
+- **Upgraded from:** [Crew Bunks](https://www.stnewhorizons.org/ai/components/utility_aux_crew_2.md) (`utility_aux_crew_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

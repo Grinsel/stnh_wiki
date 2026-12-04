@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.2035`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2035](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2035)
 
 ## Properties
@@ -62,11 +62,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 2 of 6: It's a deal!
 
@@ -98,11 +98,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 3 of 6: It's a deal!
 
@@ -134,11 +134,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 4 of 6: It's a deal!
 
@@ -170,11 +170,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 5 of 6: It's a deal!
 
@@ -205,11 +205,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 20`
-  - Trigger event [enclave.2035](enclave.2035.md) after 3600 days
+  - Trigger event [enclave.2035](https://www.stnewhorizons.org/ai/events/enclave.2035.md) after 3600 days
 
 ### Triggers events
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`)
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`)
 
 ## Option 6 of 6: We don't need this service right now.
 
@@ -219,28 +219,28 @@ Button text key: `enclave.2035.a`
 
 Events that fire this event:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`) - via option 1 "It's a deal!", option 2 "It's a deal!", option 3 "It's a deal!", option 4 "It's a deal!", option 5 "It's a deal!"
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`) - via option 1 "It's a deal!", option 2 "It's a deal!", option 3 "It's a deal!", option 4 "It's a deal!", option 5 "It's a deal!"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`) - via option 1 "It's a deal!", option 2 "It's a deal!", option 3 "It's a deal!", option 4 "It's a deal!", option 5 "It's a deal!"
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`) - via option 1 "It's a deal!", option 2 "It's a deal!", option 3 "It's a deal!", option 4 "It's a deal!", option 5 "It's a deal!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`) - from option 1, option 2, option 3, option 4, option 5
+- [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`) - from option 1, option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 5.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`)
-- depth 2: [`enclave.21`](enclave.21.md)
-- depth 3: [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`)
-- depth 5: [Logistic Support Contract Ending](enclave.2035.md) (`enclave.2035`) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`)
+- depth 2: [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
+- depth 3: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`)
+- depth 5: [Logistic Support Contract Ending](https://www.stnewhorizons.org/ai/events/enclave.2035.md) (`enclave.2035`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

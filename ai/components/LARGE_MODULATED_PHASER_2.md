@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_MODULATED_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_MODULATED_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_MODULATED_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Modulated Phaser II: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Modulated Phaser Bank](../tech/tech_physics_modulated_188.md) (`tech_physics_modulated_188`)
+- [Modulated Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_188.md) (`tech_physics_modulated_188`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Modulated Phaser III](LARGE_MODULATED_PHASER_3.md) (`LARGE_MODULATED_PHASER_3`)
-- **Upgraded from:** [Heavy Modulated Phaser](LARGE_MODULATED_PHASER_1.md) (`LARGE_MODULATED_PHASER_1`)
-- **Upgrade path from here:** Heavy Modulated Phaser II -> [Heavy Modulated Phaser III](LARGE_MODULATED_PHASER_3.md) (`LARGE_MODULATED_PHASER_3`) -> [Heavy Modulated Phaser IV](LARGE_MODULATED_PHASER_4.md) (`LARGE_MODULATED_PHASER_4`)
+- **Upgrades to:** [Heavy Modulated Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_3.md) (`LARGE_MODULATED_PHASER_3`)
+- **Upgraded from:** [Heavy Modulated Phaser](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_1.md) (`LARGE_MODULATED_PHASER_1`)
+- **Upgrade path from here:** Heavy Modulated Phaser II -> [Heavy Modulated Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_3.md) (`LARGE_MODULATED_PHASER_3`) -> [Heavy Modulated Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_4.md) (`LARGE_MODULATED_PHASER_4`)
 
 ## Same component set (2)
 
 Other components in set `MODULATED_PHASER_2`:
 
-- [Light Modulated Phaser II](SMALL_MODULATED_PHASER_2.md) (`SMALL_MODULATED_PHASER_2`) - Small
-- [Medium Modulated Phaser II](MEDIUM_MODULATED_PHASER_2.md) (`MEDIUM_MODULATED_PHASER_2`) - Medium
+- [Light Modulated Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_PHASER_2.md) (`SMALL_MODULATED_PHASER_2`) - Small
+- [Medium Modulated Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_2.md) (`MEDIUM_MODULATED_PHASER_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

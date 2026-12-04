@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3095`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3095](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3095)
 
 ## Properties
@@ -51,11 +51,11 @@ Button text key: `anomaly.3095.a`
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [anomaly.3096](anomaly.3096.md)
+    - Trigger event [anomaly.3096](https://www.stnewhorizons.org/ai/events/anomaly.3096.md)
 
 ### Triggers events
 
-- [\[Root.GetSpeciesAdj\] Captives](anomaly.3096.md) (`anomaly.3096`)
+- [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3096.md) (`anomaly.3096`)
 
 ## Triggered by On-Actions
 
@@ -67,17 +67,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [\[Root.GetSpeciesAdj\] Captives](anomaly.3096.md) (`anomaly.3096`) - from option 1
+- [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3096.md) (`anomaly.3096`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Ransomeers: Best Laid Plans](anomaly.3095.md) (`anomaly.3095`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [The Ransomeers: Best Laid Plans](https://www.stnewhorizons.org/ai/events/anomaly.3095.md) (`anomaly.3095`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Ransomeers: Best Laid Plans](anomaly.3095.md) (`anomaly.3095`) <- **this event**
-- depth 1: [\[Root.GetSpeciesAdj\] Captives](anomaly.3096.md) (`anomaly.3096`)
+- depth 0: [The Ransomeers: Best Laid Plans](https://www.stnewhorizons.org/ai/events/anomaly.3095.md) (`anomaly.3095`) <- **this event**
+- depth 1: [\[Root.GetSpeciesAdj\] Captives](https://www.stnewhorizons.org/ai/events/anomaly.3096.md) (`anomaly.3096`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

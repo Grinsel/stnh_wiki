@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_dimensional_covenant`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_dimensional_covenant](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_dimensional_covenant)
 
 ## Properties
@@ -32,8 +32,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Dimensional Worship](../civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) - in: requirements
+- [Dimensional Worship](https://www.stnewhorizons.org/ai/civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

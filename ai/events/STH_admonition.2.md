@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.2`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.2](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.2)
 
 ## Properties
@@ -43,7 +43,7 @@ Button text key: `STH_admonition.2.a`
 
 ### Effects
 
-- Trigger event [STH_admonition.3](STH_admonition.3.md) after 7 days
+- Trigger event [STH_admonition.3](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) after 7 days
 
 ### AI weight
 
@@ -53,7 +53,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Admonition](STH_admonition.3.md) (`STH_admonition.3`)
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) (`STH_admonition.3`)
 
 ## Option 2 of 2: We have no time for fairy tales.
 
@@ -63,22 +63,22 @@ Button text key: `STH_admonition.2.b`
 
 Events that fire this event:
 
-- [`STH_admonition.1`](STH_admonition.1.md) - via its own effects (not a specific option)
+- [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Admonition](STH_admonition.3.md) (`STH_admonition.3`) - from option 1
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) (`STH_admonition.3`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](STH_admonition.1.md); this event is at depth 1.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_admonition.1`](STH_admonition.1.md)
-- depth 1: [The Admonition](STH_admonition.2.md) (`STH_admonition.2`) <- **this event**
+- depth 0: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md)
+- depth 1: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.2.md) (`STH_admonition.2`) <- **this event**
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

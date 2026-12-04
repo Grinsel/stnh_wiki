@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12734`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12734](https://www.stnewhorizons.org/tech.html?focus=tech_society_12734)
 
 ## Properties
@@ -26,7 +26,7 @@ The infinite regression towards the smallest known particle continues, providing
 
 All of these must be researched first:
 
-- [Rapid-Dispersal Nanite Carpet Bombing](tech_assimilation_2.md) (`tech_assimilation_2`)
+- [Rapid-Dispersal Nanite Carpet Bombing](https://www.stnewhorizons.org/ai/tech/tech_assimilation_2.md) (`tech_assimilation_2`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

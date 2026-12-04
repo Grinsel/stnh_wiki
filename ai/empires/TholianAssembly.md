@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TholianAssembly`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TholianAssembly](https://www.stnewhorizons.org/empires.html?tab=empires&select=TholianAssembly)
 
 ## Overview
@@ -28,8 +28,8 @@ Tholians are isolationist in nature, thus making Tholian silk a highly prized an
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Ruling Conclave](../governments/gov_ruling_conclave.md) (`gov_ruling_conclave`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Ruling Conclave](https://www.stnewhorizons.org/ai/governments/gov_ruling_conclave.md) (`gov_ruling_conclave`)
 - **Origin:** The Encroaching Web (`origin_tholian`)
 - **Ship Prefix:** TSS
 - **Culture:** `tholian_01`
@@ -45,8 +45,8 @@ Tholians are isolationist in nature, thus making Tholian silk a highly prized an
 
 ## Civics
 
-- [Enigmatic Isolationists](../civics/civic_enigmatic_isolationists.md) (`civic_enigmatic_isolationists`)
-- [Search for Perfection](../civics/civic_perfect_memory.md) (`civic_perfect_memory`)
+- [Enigmatic Isolationists](https://www.stnewhorizons.org/ai/civics/civic_enigmatic_isolationists.md) (`civic_enigmatic_isolationists`)
+- [Search for Perfection](https://www.stnewhorizons.org/ai/civics/civic_perfect_memory.md) (`civic_perfect_memory`)
 
 ## Species
 
@@ -69,9 +69,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Crystalline Lifeform](../traits/trait_crystal.md) (`trait_crystal`)
-- [Naturally Grown Structures](../traits/trait_structures.md) (`trait_structures`)
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Crystalline Lifeform](https://www.stnewhorizons.org/ai/traits/trait_crystal.md) (`trait_crystal`)
+- [Naturally Grown Structures](https://www.stnewhorizons.org/ai/traits/trait_structures.md) (`trait_structures`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Taziitzh
-- **Ruler trait:** [Eye for Talent](../traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
+- **Ruler trait:** [Eye for Talent](https://www.stnewhorizons.org/ai/traits/trait_ruler_eye_for_talent.md) (`trait_ruler_eye_for_talent`)
 - **Ruler title:** Administrator (`PRESCRIPTED_ruler_title_male_TholianAssembly`)
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

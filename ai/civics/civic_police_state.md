@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_police_state`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_police_state](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_police_state)
 
 ## Properties
@@ -58,7 +58,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Cybernetic Hive Mind](../authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`) - in: potential, requirements
+- [Cybernetic Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`) - in: potential, requirements
 
 ## Referenced by (6)
 
@@ -66,35 +66,35 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (2)
 
-- [Civil Education](civic_civil_education.md) (`civic_civil_education`) - in: requirements
-- [Worker Cooperative](civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
+- [Civil Education](https://www.stnewhorizons.org/ai/civics/civic_civil_education.md) (`civic_civil_education`) - in: requirements
+- [Worker Cooperative](https://www.stnewhorizons.org/ai/civics/civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
 
 ### Policies (1)
 
-- [Slavery](../policies/slavery.md) (`slavery`) - in: policy options
+- [Slavery](https://www.stnewhorizons.org/ai/policies/slavery.md) (`slavery`) - in: policy options
 
 ### Edicts (2)
 
-- [For your eyes only](../edicts/edict_advanced_spy_network.md) (`edict_advanced_spy_network`) - in: AI weight
-- [Security State](../edicts/edict_counter_esp_4.md) (`edict_counter_esp_4`) - in: AI weight
+- [For your eyes only](https://www.stnewhorizons.org/ai/edicts/edict_advanced_spy_network.md) (`edict_advanced_spy_network`) - in: AI weight
+- [Security State](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_4.md) (`edict_counter_esp_4`) - in: AI weight
 
 ### Councilors (1)
 
-- [Chief of Secret Police](../councilors/councilor_police_state.md) (`councilor_police_state`) - in: civic
+- [Chief of Secret Police](https://www.stnewhorizons.org/ai/councilors/councilor_police_state.md) (`councilor_police_state`) - in: civic
 
 ## Empires starting with this (8)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Antican Packs](../empires/AnticanPacks.md) (`AnticanPacks`) - as civic
-- [Argrathi Commonwealth](../empires/ArgrathianCommonwealth.md) (`ArgrathianCommonwealth`) - as civic
-- [Cheronite Commission](../empires/CheroniteNation.md) (`CheroniteNation`) - as civic
-- [Flaxian Hegemony](../empires/FlaxianHegemony.md) (`FlaxianHegemony`) - as civic
-- [Nygean Sector Authority](../empires/NygeanSectorAuthority.md) (`NygeanSectorAuthority`) - as civic
-- [Rakhari Third Imperium](../empires/RakharianFreeStates.md) (`RakharianFreeStates`) - as civic
-- [Selay Clutches](../empires/SelayClutches.md) (`SelayClutches`) - as civic
-- [Vaadwaur Supremacy](../empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - as civic
+- [Antican Packs](https://www.stnewhorizons.org/ai/empires/AnticanPacks.md) (`AnticanPacks`) - as civic
+- [Argrathi Commonwealth](https://www.stnewhorizons.org/ai/empires/ArgrathianCommonwealth.md) (`ArgrathianCommonwealth`) - as civic
+- [Cheronite Commission](https://www.stnewhorizons.org/ai/empires/CheroniteNation.md) (`CheroniteNation`) - as civic
+- [Flaxian Hegemony](https://www.stnewhorizons.org/ai/empires/FlaxianHegemony.md) (`FlaxianHegemony`) - as civic
+- [Nygean Sector Authority](https://www.stnewhorizons.org/ai/empires/NygeanSectorAuthority.md) (`NygeanSectorAuthority`) - as civic
+- [Rakhari Third Imperium](https://www.stnewhorizons.org/ai/empires/RakharianFreeStates.md) (`RakharianFreeStates`) - as civic
+- [Selay Clutches](https://www.stnewhorizons.org/ai/empires/SelayClutches.md) (`SelayClutches`) - as civic
+- [Vaadwaur Supremacy](https://www.stnewhorizons.org/ai/empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

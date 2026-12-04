@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_mechanics.3`
-- **Listed in:** [Events > STH_undine_mechanics](groups/sth-undine-mechanics.md)
+- **Listed in:** [Events > STH_undine_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-undine-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&selectedEvent=STH_undine_mechanics.3](https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&selectedEvent=STH_undine_mechanics.3)
 
 ## Properties
@@ -38,7 +38,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Is player-controlled
   - **Not:** Country flag *"sth_undine_countermeasure_intro_seen"* is set
 - **Then do:**
-  - Trigger event [STH_undine_mechanics.7000](STH_undine_mechanics.7000.md) after 15 days
+  - Trigger event [STH_undine_mechanics.7000](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.7000.md) after 15 days
 
 ## Options (1)
 
@@ -56,24 +56,24 @@ Button text key: `STH_undine_mechanics.3.a`
 
 Events that fire this event:
 
-- [`STH_undine_mechanics.1`](STH_undine_mechanics.1.md) - via its own effects (not a specific option)
+- [`STH_undine_mechanics.1`](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Aggressive Cells Detected](STH_undine_mechanics.7000.md) (`STH_undine_mechanics.7000`) - from the event's own effects (not a specific option)
+- [Aggressive Cells Detected](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.7000.md) (`STH_undine_mechanics.7000`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_mechanics.1`](STH_undine_mechanics.1.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_mechanics.1`](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_mechanics.1`](STH_undine_mechanics.1.md)
-- depth 1: [Incoming Transmission](STH_undine_mechanics.3.md) (`STH_undine_mechanics.3`) <- **this event**
-- depth 2: [Aggressive Cells Detected](STH_undine_mechanics.7000.md) (`STH_undine_mechanics.7000`)
+- depth 0: [`STH_undine_mechanics.1`](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1.md)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.3.md) (`STH_undine_mechanics.3`) <- **this event**
+- depth 2: [Aggressive Cells Detected](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.7000.md) (`STH_undine_mechanics.7000`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

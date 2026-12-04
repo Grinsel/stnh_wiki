@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_METREON_ANTI_5`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_METREON_ANTI_5](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_METREON_ANTI_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Excited Dark Matter Beam: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Excited Dark Matter Beam](../tech/tech_physics_01940.md) (`tech_physics_01940`)
+- [Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01940.md) (`tech_physics_01940`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Metreon Fountain](SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`)
-- **Upgraded from:** [Light Focused Dark Matter Beam](SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`)
+- **Upgrades to:** [Light Metreon Fountain](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_6.md) (`SMALL_METREON_ANTI_6`)
+- **Upgraded from:** [Light Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`)
 
 ## Same component set (2)
 
 Other components in set `METREON_ANTI_5`:
 
-- [`LARGE_METREON_ANTI_5`](LARGE_METREON_ANTI_5.md) - Large
-- [Medium Excited Dark Matter Beam](MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`) - Medium
+- [`LARGE_METREON_ANTI_5`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_5.md) - Large
+- [Medium Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_5.md) (`MEDIUM_METREON_ANTI_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

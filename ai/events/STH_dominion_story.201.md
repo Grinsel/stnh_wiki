@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.201`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.201](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.201)
 
 ## Properties
@@ -43,7 +43,7 @@ Button text key: `STH_dominion_story.201.a`
   - **The owner:**
     - Set country flag *"dominionTarget"*
     - Set country flag *"1"* (60 days)
-- Trigger event [STH_dominion_story.202](STH_dominion_story.202.md) after 900 days (random delay up to 180 days)
+- Trigger event [STH_dominion_story.202](https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.md) after 900 days (random delay up to 180 days)
 - Set country flag *"wormhole_target_set"*
 - **Pick a random country:**
   - **Where:**
@@ -64,7 +64,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Review Incursion Policy](STH_dominion_story.202.md) (`STH_dominion_story.202`)
+- [Review Incursion Policy](https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.md) (`STH_dominion_story.202`)
 
 ### Flags set
 
@@ -84,40 +84,40 @@ Button text key: `STH_dominion_story.201.c`
 
 ### Effects
 
-- Trigger event [STH_dominion_story.202](STH_dominion_story.202.md) after 900 days (random delay up to 180 days)
+- Trigger event [STH_dominion_story.202](https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.md) after 900 days (random delay up to 180 days)
 
 ### Triggers events
 
-- [Review Incursion Policy](STH_dominion_story.202.md) (`STH_dominion_story.202`)
+- [Review Incursion Policy](https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.md) (`STH_dominion_story.202`)
 
 ## After Effects
 
 Executed after the player has picked an option (whichever it is):
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_story.232](STH_dominion_story.232.md) after 720 days (random delay up to 180 days)
+  - Trigger event [STH_dominion_story.232](https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.md) after 720 days (random delay up to 180 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_dominion_story.200`](STH_dominion_story.200.md) - via its own effects (not a specific option)
+- [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Review Incursion Policy](STH_dominion_story.202.md) (`STH_dominion_story.202`) - from option 1, option 3
-- [Encroaching Threat from the Solids](STH_dominion_story.232.md) (`STH_dominion_story.232`) - from the event's own effects (not a specific option)
+- [Review Incursion Policy](https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.md) (`STH_dominion_story.202`) - from option 1, option 3
+- [Encroaching Threat from the Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.md) (`STH_dominion_story.232`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](STH_dominion_story.200.md); this event is at depth 1.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_dominion_story.200`](STH_dominion_story.200.md)
-- depth 1: [Incursion into the Gamma Quadrant](STH_dominion_story.201.md) (`STH_dominion_story.201`) <- **this event**
+- depth 0: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md)
+- depth 1: [Incursion into the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.md) (`STH_dominion_story.201`) <- **this event**
 
 ## Flags set by this event
 
@@ -125,4 +125,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

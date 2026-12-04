@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_PHOTON_TORPEDO_6`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PHOTON_TORPEDO_6](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PHOTON_TORPEDO_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Type-8 Photon Torpedo: 210 IsotonsMedium Warp Plasma Arc Thrower VI: 110 
 
 Technologies required to use this component:
 
-- [Type-5 Photon Torpedo](../tech/tech_engineering_type-8_668.md) (`tech_engineering_type-8_668`)
+- [Type-5 Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_type-8_668.md) (`tech_engineering_type-8_668`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Type-10 Photon Torpedo](TORPEDO_C_PHOTON_TORPEDO_7b.md) (`TORPEDO_C_PHOTON_TORPEDO_7b`)
-- **Upgraded from:** [Medium Type-6 Photon Torpedo](TORPEDO_C_PHOTON_TORPEDO_5.md) (`TORPEDO_C_PHOTON_TORPEDO_5`)
-- **Upgrade path from here:** Medium Type-8 Photon Torpedo -> [Medium Type-10 Photon Torpedo](TORPEDO_C_PHOTON_TORPEDO_7b.md) (`TORPEDO_C_PHOTON_TORPEDO_7b`) -> [Medium Type-12 Photon Torpedo](TORPEDO_C_PHOTON_TORPEDO_8b.md) (`TORPEDO_C_PHOTON_TORPEDO_8b`)
+- **Upgrades to:** [Medium Type-10 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_7b.md) (`TORPEDO_C_PHOTON_TORPEDO_7b`)
+- **Upgraded from:** [Medium Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_5.md) (`TORPEDO_C_PHOTON_TORPEDO_5`)
+- **Upgrade path from here:** Medium Type-8 Photon Torpedo -> [Medium Type-10 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_7b.md) (`TORPEDO_C_PHOTON_TORPEDO_7b`) -> [Medium Type-12 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_8b.md) (`TORPEDO_C_PHOTON_TORPEDO_8b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

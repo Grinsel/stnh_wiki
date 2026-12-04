@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.56`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.56](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.56)
 
 ## Properties
@@ -74,44 +74,44 @@ Button text key: `STH_redemption.56.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
-  - Trigger event [STH_redemption.58](STH_redemption.58.md) after 1 days
+  - Trigger event [STH_redemption.58](https://www.stnewhorizons.org/ai/events/STH_redemption.58.md) after 1 days
   - Join War: Event Target:Klingon House Duras War
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_redemption.57](STH_redemption.57.md) after 1 days
+  - Trigger event [STH_redemption.57](https://www.stnewhorizons.org/ai/events/STH_redemption.57.md) after 1 days
 
 ### Triggers events
 
-- [Klingon Empire Decends into Civil War](STH_redemption.57.md) (`STH_redemption.57`)
-- [Klingon Empire Decends into Civil War](STH_redemption.58.md) (`STH_redemption.58`)
+- [Klingon Empire Decends into Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.57.md) (`STH_redemption.57`)
+- [Klingon Empire Decends into Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.58.md) (`STH_redemption.58`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Discommendation](STH_redemption.33.md) (`STH_redemption.33`) - via option 4 "Expose the House of Duras."
+- [Discommendation](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md) (`STH_redemption.33`) - via option 4 "Expose the House of Duras."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Klingon Empire Decends into Civil War](STH_redemption.57.md) (`STH_redemption.57`) - from option 1
-- [Klingon Empire Decends into Civil War](STH_redemption.58.md) (`STH_redemption.58`) - from option 1
+- [Klingon Empire Decends into Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.57.md) (`STH_redemption.57`) - from option 1
+- [Klingon Empire Decends into Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.58.md) (`STH_redemption.58`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 5.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`)
-- depth 3: [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`)
-- depth 4: [Discommendation](STH_redemption.33.md) (`STH_redemption.33`)
-- depth 5: [Klingon Civil War](STH_redemption.56.md) (`STH_redemption.56`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`)
+- depth 3: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`)
+- depth 4: [Discommendation](https://www.stnewhorizons.org/ai/events/STH_redemption.33.md) (`STH_redemption.33`)
+- depth 5: [Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.56.md) (`STH_redemption.56`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

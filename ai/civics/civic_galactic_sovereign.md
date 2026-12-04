@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_galactic_sovereign`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_galactic_sovereign](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_galactic_sovereign)
 
 ## Properties
@@ -44,14 +44,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (3)
 
-- [Imperial Domain](../governments/gov_imperial_domain.md) (`gov_imperial_domain`) - in: requirements
-- [Imperial Domain](../governments/gov_imperial_domain_hives.md) (`gov_imperial_domain_hives`) - in: requirements
-- [Imperial Domain](../governments/gov_imperial_domain_machines.md) (`gov_imperial_domain_machines`) - in: requirements
+- [Imperial Domain](https://www.stnewhorizons.org/ai/governments/gov_imperial_domain.md) (`gov_imperial_domain`) - in: requirements
+- [Imperial Domain](https://www.stnewhorizons.org/ai/governments/gov_imperial_domain_hives.md) (`gov_imperial_domain_hives`) - in: requirements
+- [Imperial Domain](https://www.stnewhorizons.org/ai/governments/gov_imperial_domain_machines.md) (`gov_imperial_domain_machines`) - in: requirements
 
 ### Councilors (1)
 
-- [Watcher of the Imperium](../councilors/councilor_galactic_sovereign.md) (`councilor_galactic_sovereign`) - in: civic
+- [Watcher of the Imperium](https://www.stnewhorizons.org/ai/councilors/councilor_galactic_sovereign.md) (`councilor_galactic_sovereign`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

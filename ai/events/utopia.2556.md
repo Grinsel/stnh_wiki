@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `utopia.2556`
-- **Listed in:** [Events > utopia](groups/utopia.md)
+- **Listed in:** [Events > utopia](https://www.stnewhorizons.org/ai/events/groups/utopia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2556](https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2556)
 
 ## Properties
@@ -85,20 +85,20 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [The Synthetic Age](utopia.2551.md) (`utopia.2551`) - via its own effects (not a specific option)
+- [The Synthetic Age](https://www.stnewhorizons.org/ai/events/utopia.2551.md) (`utopia.2551`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Synthetic Age](utopia.2551.md) (`utopia.2551`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [The Synthetic Age](https://www.stnewhorizons.org/ai/events/utopia.2551.md) (`utopia.2551`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Synthetic Age](utopia.2551.md) (`utopia.2551`)
-- depth 1: [Synthetic Transformation](utopia.2555.md) (`utopia.2555`)
-- depth 1: [Incoming Transmission](utopia.2556.md) (`utopia.2556`) <- **this event**
-- depth 1: [`utopia.2557`](utopia.2557.md)
-- depth 2: [Incoming Transmission](utopia.2558.md) (`utopia.2558`)
+- depth 0: [The Synthetic Age](https://www.stnewhorizons.org/ai/events/utopia.2551.md) (`utopia.2551`)
+- depth 1: [Synthetic Transformation](https://www.stnewhorizons.org/ai/events/utopia.2555.md) (`utopia.2555`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/utopia.2556.md) (`utopia.2556`) <- **this event**
+- depth 1: [`utopia.2557`](https://www.stnewhorizons.org/ai/events/utopia.2557.md)
+- depth 2: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/utopia.2558.md) (`utopia.2558`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

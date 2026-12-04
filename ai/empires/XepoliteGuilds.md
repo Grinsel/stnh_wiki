@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `XepoliteGuilds`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=XepoliteGuilds](https://www.stnewhorizons.org/empires.html?tab=empires&select=XepoliteGuilds)
 
 ## Overview
@@ -24,8 +24,8 @@ The Xepolites are a neutral species, which trades with many species but is more 
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Trade League](../governments/gov_trade_league.md) (`gov_trade_league`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Trade League](https://www.stnewhorizons.org/ai/governments/gov_trade_league.md) (`gov_trade_league`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Ship Prefix:** XGS
 - **Culture:** `generic_02`
@@ -41,8 +41,8 @@ The Xepolites are a neutral species, which trades with many species but is more 
 
 ## Civics
 
-- [Corporate Dominion](../civics/civic_corporate_dominion_stnh.md) (`civic_corporate_dominion_stnh`)
-- [Smugglers](../civics/civic_bandits_smugglers.md) (`civic_bandits_smugglers`)
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion_stnh.md) (`civic_corporate_dominion_stnh`)
+- [Smugglers](https://www.stnewhorizons.org/ai/civics/civic_bandits_smugglers.md) (`civic_bandits_smugglers`)
 
 ## Species
 
@@ -68,12 +68,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Deviants](../traits/trait_deviants.md) (`trait_deviants`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Deviants](https://www.stnewhorizons.org/ai/traits/trait_deviants.md) (`trait_deviants`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -90,7 +90,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Degra
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title:** `Councillor`
 
 ## Galaxy maps
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

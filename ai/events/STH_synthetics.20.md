@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.20`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.20](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.20)
 
 ## Properties
@@ -45,29 +45,29 @@ Button text key: `STH_synthetics.20.a`
 
 - Huge Fixed Influence Reward: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_synthetics.22](STH_synthetics.22.md) after 3 days (random delay up to 1 days)
+  - Trigger event [STH_synthetics.22](https://www.stnewhorizons.org/ai/events/STH_synthetics.22.md) after 3 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Sirena under attack](STH_synthetics.22.md) (`STH_synthetics.22`)
+- [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.22.md) (`STH_synthetics.22`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Sirena under attack](STH_synthetics.22.md) (`STH_synthetics.22`) - from option 1
+- [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.22.md) (`STH_synthetics.22`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`) <- **this event**
-- depth 1: [Sirena under attack](STH_synthetics.22.md) (`STH_synthetics.22`)
-- depth 2: [Sirena under attack](STH_synthetics.23.md) (`STH_synthetics.23`)
-- depth 2: [Sirena under attack](STH_synthetics.24.md) (`STH_synthetics.24`)
-- depth 2: [\[admonition_scientist_exile_2.GetName\] dies](STH_synthetics.21.md) (`STH_synthetics.21`)
+- depth 0: [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`) <- **this event**
+- depth 1: [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.22.md) (`STH_synthetics.22`)
+- depth 2: [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.23.md) (`STH_synthetics.23`)
+- depth 2: [Sirena under attack](https://www.stnewhorizons.org/ai/events/STH_synthetics.24.md) (`STH_synthetics.24`)
+- depth 2: [\[admonition_scientist_exile_2.GetName\] dies](https://www.stnewhorizons.org/ai/events/STH_synthetics.21.md) (`STH_synthetics.21`)
 
 ## Situation log event chains
 
@@ -79,7 +79,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `crew_recruited` (goal 5)
 - **Picture:** `sth_GFX_evt_LaSirena`
 - **Source file:** `STH_picard_1_event_chains.txt`
-- **Other events referring to it (8):** [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`), [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- **Other events referring to it (8):** [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`), [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`), [Soji Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ## Flags set by this event
 
@@ -87,4 +87,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

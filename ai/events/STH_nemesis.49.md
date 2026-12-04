@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.49`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.49](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.49)
 
 ## Properties
@@ -66,19 +66,19 @@ Button text key: `STH_nemesis.49.a`
 
 Events that fire this event:
 
-- [Nemesis - Battle at \[nemesis_battle.GetName\]](STH_nemesis.47.md) (`STH_nemesis.47`) - via option 1 "Battle Stations."
-- [Nemesis - Battle at \[nemesis_battle.GetName\]](STH_nemesis.48.md) (`STH_nemesis.48`) - via option 1 "Battle Stations."
+- [Nemesis - Battle at \[nemesis_battle.GetName\]](https://www.stnewhorizons.org/ai/events/STH_nemesis.47.md) (`STH_nemesis.47`) - via option 1 "Battle Stations."
+- [Nemesis - Battle at \[nemesis_battle.GetName\]](https://www.stnewhorizons.org/ai/events/STH_nemesis.48.md) (`STH_nemesis.48`) - via option 1 "Battle Stations."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_nemesis.43`](STH_nemesis.43.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_nemesis.43`](https://www.stnewhorizons.org/ai/events/STH_nemesis.43.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_nemesis.43`](STH_nemesis.43.md)
-- depth 1: [Nemesis - Battle at \[nemesis_battle.GetName\]](STH_nemesis.47.md) (`STH_nemesis.47`)
-- depth 1: [Nemesis - Battle at \[nemesis_battle.GetName\]](STH_nemesis.48.md) (`STH_nemesis.48`)
-- depth 2: [Romulan Backup arrives](STH_nemesis.49.md) (`STH_nemesis.49`) <- **this event**
+- depth 0: [`STH_nemesis.43`](https://www.stnewhorizons.org/ai/events/STH_nemesis.43.md)
+- depth 1: [Nemesis - Battle at \[nemesis_battle.GetName\]](https://www.stnewhorizons.org/ai/events/STH_nemesis.47.md) (`STH_nemesis.47`)
+- depth 1: [Nemesis - Battle at \[nemesis_battle.GetName\]](https://www.stnewhorizons.org/ai/events/STH_nemesis.48.md) (`STH_nemesis.48`)
+- depth 2: [Romulan Backup arrives](https://www.stnewhorizons.org/ai/events/STH_nemesis.49.md) (`STH_nemesis.49`) <- **this event**
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

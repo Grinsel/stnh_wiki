@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.320`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.320](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.320)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:salvager_enclave_system`
-- **Based on event:** [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) (inherits its definition)
+- **Based on event:** [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) (inherits its definition)
 - **Picture:** `salvagers_room` ([image](https://www.stnewhorizons.org/pictures/salvagers_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -92,11 +92,11 @@ Button text key: `enclave.310.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.305](enclave.305.md)
+  - Trigger event [enclave.305](https://www.stnewhorizons.org/ai/events/enclave.305.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
 
 ## Option 2 of 7: Reclaimed Corvette.
 
@@ -138,11 +138,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 1`
-  - Trigger event [enclave.320](enclave.320.md)
+  - Trigger event [enclave.320](https://www.stnewhorizons.org/ai/events/enclave.320.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`)
 
 ## Option 3 of 7: Reclaimed Corvette squadron.
 
@@ -200,11 +200,11 @@ NOR = {
     - **Add Trust:**
       - Who: Root
       - `amount = 5`
-  - Trigger event [enclave.320](enclave.320.md)
+  - Trigger event [enclave.320](https://www.stnewhorizons.org/ai/events/enclave.320.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`)
 
 ## Option 4 of 7: Reclaimed Destroyer.
 
@@ -252,11 +252,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 2`
-  - Trigger event [enclave.320](enclave.320.md)
+  - Trigger event [enclave.320](https://www.stnewhorizons.org/ai/events/enclave.320.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`)
 
 ### Flags set
 
@@ -308,11 +308,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 3`
-  - Trigger event [enclave.320](enclave.320.md)
+  - Trigger event [enclave.320](https://www.stnewhorizons.org/ai/events/enclave.320.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`)
 
 ### Flags set
 
@@ -364,11 +364,11 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 4`
-  - Trigger event [enclave.320](enclave.320.md)
+  - Trigger event [enclave.320](https://www.stnewhorizons.org/ai/events/enclave.320.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`)
 
 ### Flags set
 
@@ -391,7 +391,7 @@ Executed after the player has picked an option (whichever it is):
       - Key: Reclaimed Vessel Timer
       - +720 Days From Present
       - +720 Expires
-    - Trigger event [enclave.321](enclave.321.md) after 720 days
+    - Trigger event [enclave.321](https://www.stnewhorizons.org/ai/events/enclave.321.md) after 720 days
 
 Raw data (game script form) of the entry shown above as "[object Object]" (the wiki's readable view cannot display this value):
 
@@ -425,30 +425,30 @@ hidden_effect = {
 
 Events that fire this event:
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) - via option 2 "What reclaimed vessels do you have?"
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`) - via option 2 "What reclaimed vessels do you have?"
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`) - via option 2 "Reclaimed Corvette.", option 3 "Reclaimed Corvette squadron.", option 4 "Reclaimed Destroyer.", option 5 "Reclaimed Cruiser.", option 6 "Reclaimed Battleship."
-- [\[salvager_enclave_country.GetName\]](enclave.325.md) (`enclave.325`) - via option 2 "What reclaimed vessels do you have?"
-- [\[salvager_enclave_country.GetName\]](enclave.341.md) (`enclave.341`) - via option 2 "What reclaimed vessels do you have?"
-- [\[salvager_enclave_country.GetName\]](enclave.342.md) (`enclave.342`) - via option 2 "What reclaimed vessels do you have?"
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) - via option 2 "What reclaimed vessels do you have?"
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`) - via option 2 "What reclaimed vessels do you have?"
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`) - via option 2 "Reclaimed Corvette.", option 3 "Reclaimed Corvette squadron.", option 4 "Reclaimed Destroyer.", option 5 "Reclaimed Cruiser.", option 6 "Reclaimed Battleship."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.325.md) (`enclave.325`) - via option 2 "What reclaimed vessels do you have?"
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.341.md) (`enclave.341`) - via option 2 "What reclaimed vessels do you have?"
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.342.md) (`enclave.342`) - via option 2 "What reclaimed vessels do you have?"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) - from option 1
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`) - from option 2, option 3, option 4, option 5, option 6
-- [`enclave.321`](enclave.321.md) - from the event's own effects (not a specific option)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) - from option 1
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`) - from option 2, option 3, option 4, option 5, option 6
+- [`enclave.321`](https://www.stnewhorizons.org/ai/events/enclave.321.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](enclave.300.md); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`enclave.300`](enclave.300.md)
-- depth 1: [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
-- depth 2: [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`) <- **this event**
+- depth 0: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md)
+- depth 1: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
+- depth 2: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`) <- **this event**
 
 ## Flags set by this event
 
@@ -456,4 +456,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

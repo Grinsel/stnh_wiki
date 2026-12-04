@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.303`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.303](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.303)
 
 ## Properties
@@ -32,19 +32,19 @@ Button text key: `STH_borg.303.a`
 
 Events that fire this event:
 
-- [De-assimilation](STH_borg.301.md) (`STH_borg.301`) - via option 2 "\[FROMFROM.GetName\] returned to \[FROM.GetName\]."
+- [De-assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.301.md) (`STH_borg.301`) - via option 2 "\[FROMFROM.GetName\] returned to \[FROM.GetName\]."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_borg.300`](STH_borg.300.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_borg.300`](https://www.stnewhorizons.org/ai/events/STH_borg.300.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.300`](STH_borg.300.md)
-- depth 1: [De-assimilation](STH_borg.301.md) (`STH_borg.301`)
-- depth 1: [De-assimilation](STH_borg.302.md) (`STH_borg.302`)
-- depth 2: [De-assimilation](STH_borg.303.md) (`STH_borg.303`) <- **this event**
+- depth 0: [`STH_borg.300`](https://www.stnewhorizons.org/ai/events/STH_borg.300.md)
+- depth 1: [De-assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.301.md) (`STH_borg.301`)
+- depth 1: [De-assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.302.md) (`STH_borg.302`)
+- depth 2: [De-assimilation](https://www.stnewhorizons.org/ai/events/STH_borg.303.md) (`STH_borg.303`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

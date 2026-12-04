@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.30`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.30](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.30)
 
 ## Properties
@@ -68,18 +68,18 @@ Button text key: `sth_voth_distant_origin.30.c`
 
 Events that fire this event:
 
-- [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`) - via option 1 "Cross-reference every migration record we possess.", option 2 "Affirm the canon and condemn these drafts.", option 3 "Commission scouts to prepare for future reclamation."
+- [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`) - via option 1 "Cross-reference every migration record we possess.", option 2 "Affirm the canon and condemn these drafts.", option 3 "Commission scouts to prepare for future reclamation."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [The Fossil Discontinuity](sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [The Fossil Discontinuity](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Fossil Discontinuity](sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`)
-- depth 1: [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
-- depth 2: [The Heresy Index](sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`) <- **this event**
+- depth 0: [The Fossil Discontinuity](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`)
+- depth 1: [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
+- depth 2: [The Heresy Index](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

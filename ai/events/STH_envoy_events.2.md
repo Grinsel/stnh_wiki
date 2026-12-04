@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_envoy_events.2`
-- **Listed in:** [Events > STH_envoy_events](groups/sth-envoy-events.md)
+- **Listed in:** [Events > STH_envoy_events](https://www.stnewhorizons.org/ai/events/groups/sth-envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.2](https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.2)
 
 ## Properties
@@ -77,19 +77,19 @@ Button text key: `STH_envoy_events.2.b`
 
 Events that fire this event:
 
-- [Meddling Envoys](STH_envoy_events.1.md) (`STH_envoy_events.1`) - via option 2 "The envoy must die.", option 3 "Send in an agent to carry out the task."
+- [Meddling Envoys](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.md) (`STH_envoy_events.1`) - via option 2 "The envoy must die.", option 3 "Send in an agent to carry out the task."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_envoy_events.1000`](STH_envoy_events.1000.md); this event is at depth 3.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_envoy_events.1000`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_envoy_events.1000`](STH_envoy_events.1000.md)
-- depth 1: [`STH_envoy_events.1001`](STH_envoy_events.1001.md)
-- depth 2: [Meddling Envoys](STH_envoy_events.1.md) (`STH_envoy_events.1`)
-- depth 3: [Murder on \[From.Capital.GetName\]!](STH_envoy_events.2.md) (`STH_envoy_events.2`) <- **this event**
+- depth 0: [`STH_envoy_events.1000`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.md)
+- depth 1: [`STH_envoy_events.1001`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1001.md)
+- depth 2: [Meddling Envoys](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.md) (`STH_envoy_events.1`)
+- depth 3: [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.md) (`STH_envoy_events.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

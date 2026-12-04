@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `priest`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=priest](https://www.stnewhorizons.org/economy.html?tab=jobs&select=priest)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Modifiers
 
@@ -72,19 +72,19 @@ Buildings, districts and deposits whose modifiers add this job (`job_priest_add`
 
 ### Buildings (12)
 
-- [Temple](../buildings/building_central_temple_1.md) (`building_central_temple_1`): +100 (planet modifier)
-- [Holo-Temple](../buildings/building_central_temple_2.md) (`building_central_temple_2`): +200 (planet modifier)
-- [Sacred Nexus](../buildings/building_central_temple_3.md) (`building_central_temple_3`): +300 (planet modifier)
-- [Citadel of Faith](../buildings/building_central_temple_4.md) (`building_central_temple_4`): +400 (planet modifier)
-- [Altar of the Prophets](../buildings/building_central_temple_bajor_1.md) (`building_central_temple_bajor_1`): +100 (planet modifier)
-- [Shrine of the Prophets](../buildings/building_central_temple_bajor_2.md) (`building_central_temple_bajor_2`): +200 (planet modifier)
-- [Temple of the Prophets](../buildings/building_central_temple_bajor_3.md) (`building_central_temple_bajor_3`): +300 (planet modifier)
-- [Citadel of the Prophets](../buildings/building_central_temple_bajor_4.md) (`building_central_temple_bajor_4`): +400 (planet modifier)
-- [Altar of the Holy Order](../buildings/building_central_temple_kinshaya_1.md) (`building_central_temple_kinshaya_1`): +100 (planet modifier)
-- [Shrine of the Holy Order](../buildings/building_central_temple_kinshaya_2.md) (`building_central_temple_kinshaya_2`): +200 (planet modifier)
-- [Temple of the Holy Order](../buildings/building_central_temple_kinshaya_3.md) (`building_central_temple_kinshaya_3`): +300 (planet modifier)
-- [Ministry of the Holy Order](../buildings/building_central_temple_kinshaya_4.md) (`building_central_temple_kinshaya_4`): +400 (planet modifier)
+- [Temple](https://www.stnewhorizons.org/ai/buildings/building_central_temple_1.md) (`building_central_temple_1`): +100 (planet modifier)
+- [Holo-Temple](https://www.stnewhorizons.org/ai/buildings/building_central_temple_2.md) (`building_central_temple_2`): +200 (planet modifier)
+- [Sacred Nexus](https://www.stnewhorizons.org/ai/buildings/building_central_temple_3.md) (`building_central_temple_3`): +300 (planet modifier)
+- [Citadel of Faith](https://www.stnewhorizons.org/ai/buildings/building_central_temple_4.md) (`building_central_temple_4`): +400 (planet modifier)
+- [Altar of the Prophets](https://www.stnewhorizons.org/ai/buildings/building_central_temple_bajor_1.md) (`building_central_temple_bajor_1`): +100 (planet modifier)
+- [Shrine of the Prophets](https://www.stnewhorizons.org/ai/buildings/building_central_temple_bajor_2.md) (`building_central_temple_bajor_2`): +200 (planet modifier)
+- [Temple of the Prophets](https://www.stnewhorizons.org/ai/buildings/building_central_temple_bajor_3.md) (`building_central_temple_bajor_3`): +300 (planet modifier)
+- [Citadel of the Prophets](https://www.stnewhorizons.org/ai/buildings/building_central_temple_bajor_4.md) (`building_central_temple_bajor_4`): +400 (planet modifier)
+- [Altar of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_1.md) (`building_central_temple_kinshaya_1`): +100 (planet modifier)
+- [Shrine of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_2.md) (`building_central_temple_kinshaya_2`): +200 (planet modifier)
+- [Temple of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_3.md) (`building_central_temple_kinshaya_3`): +300 (planet modifier)
+- [Ministry of the Holy Order](https://www.stnewhorizons.org/ai/buildings/building_central_temple_kinshaya_4.md) (`building_central_temple_kinshaya_4`): +400 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

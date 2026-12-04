@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_warrior_kahless`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_warrior_kahless](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_warrior_kahless)
 
 ## Properties
@@ -35,8 +35,8 @@ Weight when a random or AI empire picks civics (not shown on the interactive pag
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Klingon Empire](../empires/KlingonEmpire.md) (`KlingonEmpire`) - as civic
+- [Klingon Empire](https://www.stnewhorizons.org/ai/empires/KlingonEmpire.md) (`KlingonEmpire`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

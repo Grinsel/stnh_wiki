@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `GEN_OLD_WAR_CAT`
-- **Listed in:** [Anomalies > Level 2](index.md)
+- **Listed in:** [Anomalies > Level 2](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=GEN_OLD_WAR_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=GEN_OLD_WAR_CAT)
 
 ## Description
@@ -22,12 +22,12 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [Leviathan Down](../events/anomaly.4020.md) (`anomaly.4020`) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- Event: [Leviathan Down](https://www.stnewhorizons.org/ai/events/anomaly.4020.md) (`anomaly.4020`) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 - Base weight: 1
 
 ### Outcome 2
 
-- Event: [Teachings of Warriors](../events/anomaly.4165.md) (`anomaly.4165`)
+- Event: [Teachings of Warriors](https://www.stnewhorizons.org/ai/events/anomaly.4165.md) (`anomaly.4165`)
 - Base weight: 0
 
 #### Weight changes
@@ -56,4 +56,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

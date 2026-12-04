@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_METREON_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_METREON_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_METREON_ANTI_4)
 
 ## Properties
@@ -37,7 +37,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Focused Dark Matter Beam](../tech/tech_physics_01939.md) (`tech_physics_01939`)
+- [Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01939.md) (`tech_physics_01939`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Metreonic Cascade](EXTRA_LARGE_METREON_ANTI_5.md) (`EXTRA_LARGE_METREON_ANTI_5`)
-- **Upgraded from:** [`EXTRA_LARGE_METREON_ANTI_3`](EXTRA_LARGE_METREON_ANTI_3.md)
-- **Upgrade path from here:** EXTRA_LARGE_METREON_ANTI_4 -> [Very Heavy Metreonic Cascade](EXTRA_LARGE_METREON_ANTI_5.md) (`EXTRA_LARGE_METREON_ANTI_5`) -> [Very Heavy Metreonic Lance](EXTRA_LARGE_METREON_ANTI_6.md) (`EXTRA_LARGE_METREON_ANTI_6`)
+- **Upgrades to:** [Very Heavy Metreonic Cascade](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_METREON_ANTI_5.md) (`EXTRA_LARGE_METREON_ANTI_5`)
+- **Upgraded from:** [`EXTRA_LARGE_METREON_ANTI_3`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_METREON_ANTI_3.md)
+- **Upgrade path from here:** EXTRA_LARGE_METREON_ANTI_4 -> [Very Heavy Metreonic Cascade](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_METREON_ANTI_5.md) (`EXTRA_LARGE_METREON_ANTI_5`) -> [Very Heavy Metreonic Lance](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_METREON_ANTI_6.md) (`EXTRA_LARGE_METREON_ANTI_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

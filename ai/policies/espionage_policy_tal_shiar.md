@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `espionage_policy_tal_shiar`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=espionage_policy_tal_shiar](https://www.stnewhorizons.org/governments.html?tab=policies&select=espionage_policy_tal_shiar)
 
 ## Properties
@@ -143,8 +143,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Tal Shiar](../civics/civic_born_of_order.md) (`civic_born_of_order`) - in: potential
+- [Tal Shiar](https://www.stnewhorizons.org/ai/civics/civic_born_of_order.md) (`civic_born_of_order`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

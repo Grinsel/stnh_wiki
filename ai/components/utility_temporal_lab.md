@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_temporal_lab`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_temporal_lab](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_temporal_lab)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Temporal Sensors](../tech/tech_physics_99999.md) (`tech_physics_99999`)
+- [Temporal Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_99999.md) (`tech_physics_99999`)
 
 ## Resources
 
@@ -49,4 +49,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

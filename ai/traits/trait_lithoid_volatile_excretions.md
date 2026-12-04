@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_lithoid_volatile_excretions`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_lithoid_volatile_excretions](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_lithoid_volatile_excretions)
 
 ## Description
@@ -25,9 +25,9 @@ No modifiers in the data.
 
 Cannot be combined with:
 
-- [Gaseous Byproducts](trait_lithoid_gaseous_byproducts.md) (`trait_lithoid_gaseous_byproducts`)
-- [Scintillating Skin](trait_lithoid_scintillating.md) (`trait_lithoid_scintillating`)
+- [Gaseous Byproducts](https://www.stnewhorizons.org/ai/traits/trait_lithoid_gaseous_byproducts.md) (`trait_lithoid_gaseous_byproducts`)
+- [Scintillating Skin](https://www.stnewhorizons.org/ai/traits/trait_lithoid_scintillating.md) (`trait_lithoid_scintillating`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

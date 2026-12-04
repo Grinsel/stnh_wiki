@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.803`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.803](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.803)
 
 ## Properties
@@ -38,15 +38,15 @@ Button text key: `STH_federation_story.803.a`
   - **Randomly choose one of:**
     - **80:**
       - **The owner:**
-        - Trigger event [STH_federation_story.804](STH_federation_story.804.md) after 20 days (random delay up to 10 days)
+        - Trigger event [STH_federation_story.804](https://www.stnewhorizons.org/ai/events/STH_federation_story.804.md) after 20 days (random delay up to 10 days)
     - **20:**
       - **The owner:**
-        - Trigger event [STH_federation_story.805](STH_federation_story.805.md) after 20 days (random delay up to 10 days)
+        - Trigger event [STH_federation_story.805](https://www.stnewhorizons.org/ai/events/STH_federation_story.805.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [The Mycelial Network](STH_federation_story.804.md) (`STH_federation_story.804`)
-- [The Mycelial Network](STH_federation_story.805.md) (`STH_federation_story.805`)
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.804.md) (`STH_federation_story.804`)
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.805.md) (`STH_federation_story.805`)
 
 ## Option 2 of 2: Scuttle the ship.
 
@@ -63,25 +63,25 @@ Button text key: `STH_federation_story.803.b`
 
 Events this event fires:
 
-- [The Mycelial Network](STH_federation_story.804.md) (`STH_federation_story.804`) - from option 1
-- [The Mycelial Network](STH_federation_story.805.md) (`STH_federation_story.805`) - from option 1
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.804.md) (`STH_federation_story.804`) - from option 1
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.805.md) (`STH_federation_story.805`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [`STH_control.0`](STH_control.0.md); this event is at depth 3.
+Part of a chain of 9 events linked by triggering. Chain start: [`STH_control.0`](https://www.stnewhorizons.org/ai/events/STH_control.0.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_control.0`](STH_control.0.md)
-- depth 1: [Breakthrough in AI Tech](STH_control.1.md) (`STH_control.1`)
-- depth 2: [`STH_control.2`](STH_control.2.md)
-- depth 3: [Control Program](STH_control.20.md) (`STH_control.20`)
-- depth 3: [`STH_control.5`](STH_control.5.md)
-- depth 4: [Trouble at Research Base](STH_control.6.md) (`STH_control.6`)
-- depth 2: [The Mycelial Network](STH_federation_story.804.md) (`STH_federation_story.804`)
-- depth 2: [The Mycelial Network](STH_federation_story.805.md) (`STH_federation_story.805`)
-- depth 3: [The Mycelial Network](STH_federation_story.803.md) (`STH_federation_story.803`) <- **this event**
+- depth 0: [`STH_control.0`](https://www.stnewhorizons.org/ai/events/STH_control.0.md)
+- depth 1: [Breakthrough in AI Tech](https://www.stnewhorizons.org/ai/events/STH_control.1.md) (`STH_control.1`)
+- depth 2: [`STH_control.2`](https://www.stnewhorizons.org/ai/events/STH_control.2.md)
+- depth 3: [Control Program](https://www.stnewhorizons.org/ai/events/STH_control.20.md) (`STH_control.20`)
+- depth 3: [`STH_control.5`](https://www.stnewhorizons.org/ai/events/STH_control.5.md)
+- depth 4: [Trouble at Research Base](https://www.stnewhorizons.org/ai/events/STH_control.6.md) (`STH_control.6`)
+- depth 2: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.804.md) (`STH_federation_story.804`)
+- depth 2: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.805.md) (`STH_federation_story.805`)
+- depth 3: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.803.md) (`STH_federation_story.803`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

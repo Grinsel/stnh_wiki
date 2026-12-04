@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `toxoids.45`
-- **Listed in:** [Events > toxoids](groups/toxoids.md)
+- **Listed in:** [Events > toxoids](https://www.stnewhorizons.org/ai/events/groups/toxoids.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=toxoids&selectedEvent=toxoids.45](https://www.stnewhorizons.org/events.html?namespace=toxoids&selectedEvent=toxoids.45)
 
 ## Properties
@@ -42,4 +42,4 @@ Button text key: `toxoids.30.A`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

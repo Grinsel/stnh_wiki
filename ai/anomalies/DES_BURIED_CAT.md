@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `DES_BURIED_CAT`
-- **Listed in:** [Anomalies > Level 4](index.md)
+- **Listed in:** [Anomalies > Level 4](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=DES_BURIED_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=DES_BURIED_CAT)
 
 ## Description
@@ -22,12 +22,12 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [The Servants of Sand](../events/anomaly.4030.md) (`anomaly.4030`) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- Event: [The Servants of Sand](https://www.stnewhorizons.org/ai/events/anomaly.4030.md) (`anomaly.4030`) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 - Base weight: 1
 
 ### Outcome 2
 
-- Event: [Teachings of Settlers](../events/anomaly.4135.md) (`anomaly.4135`) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- Event: [Teachings of Settlers](https://www.stnewhorizons.org/ai/events/anomaly.4135.md) (`anomaly.4135`) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 - Base weight: 1
 
 #### Weight changes
@@ -51,4 +51,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

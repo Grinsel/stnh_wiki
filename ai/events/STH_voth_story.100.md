@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_voth_story.100`
-- **Listed in:** [Events > STH_voth_story](groups/sth-voth-story.md)
+- **Listed in:** [Events > STH_voth_story](https://www.stnewhorizons.org/ai/events/groups/sth-voth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&selectedEvent=STH_voth_story.100](https://www.stnewhorizons.org/events.html?namespace=STH_voth_story&selectedEvent=STH_voth_story.100)
 
 ## Properties
@@ -42,7 +42,7 @@ Executed as soon as the event fires, before the player picks an option:
           - Country flag *"united_federation_of_planets"* is set
     - Finish First Contact: **yes**
   - Set country flag *"voth_doctrinal_crisis_started"*
-  - Trigger event [STH_voth_story.1](STH_voth_story.1.md) after 10 days
+  - Trigger event [STH_voth_story.1](https://www.stnewhorizons.org/ai/events/STH_voth_story.1.md) after 10 days
 
 ## Triggered by On-Actions
 
@@ -54,18 +54,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Doctrinal Crisis](STH_voth_story.1.md) (`STH_voth_story.1`) - from the event's own effects (not a specific option)
+- [Doctrinal Crisis](https://www.stnewhorizons.org/ai/events/STH_voth_story.1.md) (`STH_voth_story.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_voth_story.100`](STH_voth_story.100.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_voth_story.100`](https://www.stnewhorizons.org/ai/events/STH_voth_story.100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_voth_story.100`](STH_voth_story.100.md) <- **this event**
-- depth 1: [Doctrinal Crisis](STH_voth_story.1.md) (`STH_voth_story.1`)
-- depth 2: [Clerical Edict](STH_voth_story.2.md) (`STH_voth_story.2`)
-- depth 3: [Exodus of the Enlightened](STH_voth_story.3.md) (`STH_voth_story.3`)
+- depth 0: [`STH_voth_story.100`](https://www.stnewhorizons.org/ai/events/STH_voth_story.100.md) <- **this event**
+- depth 1: [Doctrinal Crisis](https://www.stnewhorizons.org/ai/events/STH_voth_story.1.md) (`STH_voth_story.1`)
+- depth 2: [Clerical Edict](https://www.stnewhorizons.org/ai/events/STH_voth_story.2.md) (`STH_voth_story.2`)
+- depth 3: [Exodus of the Enlightened](https://www.stnewhorizons.org/ai/events/STH_voth_story.3.md) (`STH_voth_story.3`)
 
 ## Flags set by this event
 
@@ -73,4 +73,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

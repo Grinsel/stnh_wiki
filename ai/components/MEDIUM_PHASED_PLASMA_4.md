@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PHASED_PLASMA_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PHASED_PLASMA_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PHASED_PLASMA_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tunneling Plasma Cannon IV: 24 Gigawatts
 
 Technologies required to use this component:
 
-- [Tunneling Plasma Autocannon Grid](../tech/tech_physics_particles_634.md) (`tech_physics_particles_634`)
+- [Tunneling Plasma Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_634.md) (`tech_physics_particles_634`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Tunneling Plasma Cannon III](MEDIUM_PHASED_PLASMA_3.md) (`MEDIUM_PHASED_PLASMA_3`)
+- **Upgraded from:** [Medium Tunneling Plasma Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_PLASMA_3.md) (`MEDIUM_PHASED_PLASMA_3`)
 
 ## Same component set (2)
 
 Other components in set `PHASED_PLASMA_4`:
 
-- [Heavy Tunneling Plasma Cannon IV](LARGE_PHASED_PLASMA_4.md) (`LARGE_PHASED_PLASMA_4`) - Large
-- [Light Tunneling Plasma Cannon IV](SMALL_PHASED_PLASMA_4.md) (`SMALL_PHASED_PLASMA_4`) - Small
+- [Heavy Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_PLASMA_4.md) (`LARGE_PHASED_PLASMA_4`) - Large
+- [Light Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_PLASMA_4.md) (`SMALL_PHASED_PLASMA_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

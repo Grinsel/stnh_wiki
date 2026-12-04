@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_cetacean_centre_1`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cetacean_centre_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cetacean_centre_1)
 
 ## Properties
@@ -24,16 +24,16 @@ Research Facility The Cetacean Research Centre brings together experts from both
 
 All of these technologies must be researched before the building becomes available:
 
-- [Cetacean Studies](../tech/tech_society_14520.md) (`tech_society_14520`)
+- [Cetacean Studies](https://www.stnewhorizons.org/ai/tech/tech_society_14520.md) (`tech_society_14520`)
 
 ## Upgrades To
 
-- [Cetacean Operations Centre](building_cetacean_centre_2.md) (`building_cetacean_centre_2`)
+- [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`)
 
 ## Upgrade chain (2 levels)
 
-1. [Cetacean Research Centre](building_cetacean_centre_1.md) (`building_cetacean_centre_1`) (this building)
-2. [Cetacean Operations Centre](building_cetacean_centre_2.md) (`building_cetacean_centre_2`)
+1. [Cetacean Research Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_1.md) (`building_cetacean_centre_1`) (this building)
+2. [Cetacean Operations Centre](https://www.stnewhorizons.org/ai/buildings/building_cetacean_centre_2.md) (`building_cetacean_centre_2`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Head Researcher](../jobs/head_researcher.md) (`head_researcher`): +100 (planet modifier)
-- [Biologist](../jobs/researcher_society.md) (`researcher_society`): +100 (planet modifier)
-- [Physicist](../jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
-- [Chemist](../jobs/researcher_engineering.md) (`researcher_engineering`): +100 (planet modifier)
-- [EMH](../jobs/holo_healthcare.md) (`holo_healthcare`): +1 (triggered planet modifier, only while its condition is met)
+- [Head Researcher](https://www.stnewhorizons.org/ai/jobs/head_researcher.md) (`head_researcher`): +100 (planet modifier)
+- [Biologist](https://www.stnewhorizons.org/ai/jobs/researcher_society.md) (`researcher_society`): +100 (planet modifier)
+- [Physicist](https://www.stnewhorizons.org/ai/jobs/researcher_physics.md) (`researcher_physics`): +100 (planet modifier)
+- [Chemist](https://www.stnewhorizons.org/ai/jobs/researcher_engineering.md) (`researcher_engineering`): +100 (planet modifier)
+- [EMH](https://www.stnewhorizons.org/ai/jobs/holo_healthcare.md) (`holo_healthcare`): +1 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -100,4 +100,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1666`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1666](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1666)
 
 ## Properties
@@ -26,7 +26,7 @@ Enriching the warhead of polaron torpedoes with unstable chroniton particles shi
 
 All of these must be researched first:
 
-- [Muon Enriched Polaron Torpedo](tech_engineering_rocketry_1665.md) (`tech_engineering_rocketry_1665`)
+- [Muon Enriched Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1665.md) (`tech_engineering_rocketry_1665`)
 
 ## Leads to
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Chronometric-Shifted Polaron Torpedo](../components/TORPEDO_A_POLARON_TORPEDO_4.md) (`TORPEDO_A_POLARON_TORPEDO_4`)
-- [Light Chronometric-Shifted Polaron Torpedo](../components/TORPEDO_B_POLARON_TORPEDO_4.md) (`TORPEDO_B_POLARON_TORPEDO_4`)
-- [Medium Chronometric-Shifted Polaron Torpedo](../components/TORPEDO_C_POLARON_TORPEDO_4.md) (`TORPEDO_C_POLARON_TORPEDO_4`)
-- [Heavy Chronometric-Shifted Polaron Torpedo](../components/TORPEDO_D_POLARON_TORPEDO_4.md) (`TORPEDO_D_POLARON_TORPEDO_4`)
-- [Very Heavy Chronometric-Shifted Polaron Torpedo](../components/TORPEDO_E_POLARON_TORPEDO_4.md) (`TORPEDO_E_POLARON_TORPEDO_4`)
+- [Miniaturised Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_POLARON_TORPEDO_4.md) (`TORPEDO_A_POLARON_TORPEDO_4`)
+- [Light Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_4.md) (`TORPEDO_B_POLARON_TORPEDO_4`)
+- [Medium Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARON_TORPEDO_4.md) (`TORPEDO_C_POLARON_TORPEDO_4`)
+- [Heavy Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_POLARON_TORPEDO_4.md) (`TORPEDO_D_POLARON_TORPEDO_4`)
+- [Very Heavy Chronometric-Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARON_TORPEDO_4.md) (`TORPEDO_E_POLARON_TORPEDO_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

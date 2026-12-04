@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_inwards_perfection`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_inwards_perfection](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_inwards_perfection)
 
 ## Properties
@@ -64,7 +64,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (14)
 
@@ -72,41 +72,41 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Celestial Empire](../governments/gov_celestial_empire.md) (`gov_celestial_empire`) - in: requirements
+- [Celestial Empire](https://www.stnewhorizons.org/ai/governments/gov_celestial_empire.md) (`gov_celestial_empire`) - in: requirements
 
 ### Civics (7)
 
-- [Corporate Death Cult](civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements
-- [Corporate Protectorate](civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
-- [Death Cult](civic_death_cult.md) (`civic_death_cult`) - in: requirements
-- [Diplomatic Corps](civic_diplomatic_corps.md) (`civic_diplomatic_corps`) - in: requirements
-- [Eager Explorers](civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
-- [Pompous Purists](civic_pompous_purists.md) (`civic_pompous_purists`) - in: requirements
-- [Sovereign Guardianship](civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
+- [Corporate Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult_corporate.md) (`civic_death_cult_corporate`) - in: requirements
+- [Corporate Protectorate](https://www.stnewhorizons.org/ai/civics/civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements
+- [Diplomatic Corps](https://www.stnewhorizons.org/ai/civics/civic_diplomatic_corps.md) (`civic_diplomatic_corps`) - in: requirements
+- [Eager Explorers](https://www.stnewhorizons.org/ai/civics/civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
+- [Pompous Purists](https://www.stnewhorizons.org/ai/civics/civic_pompous_purists.md) (`civic_pompous_purists`) - in: requirements
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
 
 ### Policies (1)
 
-- [Diplomatic Stance](../policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
+- [Diplomatic Stance](https://www.stnewhorizons.org/ai/policies/diplomatic_stance.md) (`diplomatic_stance`) - in: policy options
 
 ### Councilors (1)
 
-- [Commander of the Watch](../councilors/councilor_inwards_perfection.md) (`councilor_inwards_perfection`) - in: civic
+- [Commander of the Watch](https://www.stnewhorizons.org/ai/councilors/councilor_inwards_perfection.md) (`councilor_inwards_perfection`) - in: civic
 
 ### Ascension perks (4)
 
-- [Eternal Vigilance](../ascension_perks/ap_eternal_vigilance.md) (`ap_eternal_vigilance`) - in: AI weight
-- [Shared Destiny](../ascension_perks/ap_shared_destiny.md) (`ap_shared_destiny`) - in: potential
-- [Space Fortress](../ascension_perks/ap_master_builders.md) (`ap_master_builders`) - in: AI weight
-- [Starbase Expansion](../ascension_perks/ap_galactic_wonders.md) (`ap_galactic_wonders`) - in: AI weight
+- [Eternal Vigilance](https://www.stnewhorizons.org/ai/ascension_perks/ap_eternal_vigilance.md) (`ap_eternal_vigilance`) - in: AI weight
+- [Shared Destiny](https://www.stnewhorizons.org/ai/ascension_perks/ap_shared_destiny.md) (`ap_shared_destiny`) - in: potential
+- [Space Fortress](https://www.stnewhorizons.org/ai/ascension_perks/ap_master_builders.md) (`ap_master_builders`) - in: AI weight
+- [Starbase Expansion](https://www.stnewhorizons.org/ai/ascension_perks/ap_galactic_wonders.md) (`ap_galactic_wonders`) - in: AI weight
 
 ## Empires starting with this (3)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Morali States](../empires/MoraliStates.md) (`MoraliStates`) - as civic
-- [Tamarian Unity](../empires/TamarianUnity.md) (`TamarianUnity`) - as civic
-- [Yaderan Union](../empires/YaderanRepublic.md) (`YaderanRepublic`) - as civic
+- [Morali States](https://www.stnewhorizons.org/ai/empires/MoraliStates.md) (`MoraliStates`) - as civic
+- [Tamarian Unity](https://www.stnewhorizons.org/ai/empires/TamarianUnity.md) (`TamarianUnity`) - as civic
+- [Yaderan Union](https://www.stnewhorizons.org/ai/empires/YaderanRepublic.md) (`YaderanRepublic`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -1,6 +1,6 @@
 # A Successful Heist! (part 5 of 5)
 
-Continuation of [A Successful Heist!](STH_relic_hunters.759.md). Parts: [1](STH_relic_hunters.759.md) | [2](STH_relic_hunters.759.part-2.md) | [3](STH_relic_hunters.759.part-3.md) | [4](STH_relic_hunters.759.part-4.md) | [5](STH_relic_hunters.759.part-5.md)
+Continuation of [A Successful Heist!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) | [2](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-5.md)
 
 ## Option 1 of 1: Time to share the spoils! (continued)
 
@@ -10,7 +10,8 @@ Continuation of [A Successful Heist!](STH_relic_hunters.759.md). Parts: [1](STH_
   - **Target "STH relic hunters mark country":** *(continued)*
     - ***Behind the scenes:*** *(continued)*
       - **Then do:** *(continued)*
-        - **Target "STH relic hunters hiring country":** *(continued)*
+        - Medium Fixed Deuterium Cost: **yes**
+        - **Target "STH relic hunters hiring country":**
           - Medium Fixed Deuterium Reward: **yes**
       - **If the following is true:**
         - **Resource Stockpile Compare:**
@@ -472,47 +473,47 @@ Continuation of [A Successful Heist!](STH_relic_hunters.759.md). Parts: [1](STH_
 
 ### Triggers events
 
-- [One of our cultural treasures was stolen!](STH_relic_hunters.7001.md) (`STH_relic_hunters.7001`)
-- [One of our cultural treasures was stolen!](STH_relic_hunters.7002.md) (`STH_relic_hunters.7002`)
-- [We have discovered the thieves!](STH_relic_hunters.7003.md) (`STH_relic_hunters.7003`)
+- [One of our cultural treasures was stolen!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7001.md) (`STH_relic_hunters.7001`)
+- [One of our cultural treasures was stolen!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7002.md) (`STH_relic_hunters.7002`)
+- [We have discovered the thieves!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7003.md) (`STH_relic_hunters.7003`)
 
 ## Triggered By (4)
 
 Events that fire this event:
 
-- [It's a fake!](STH_relic_hunters.752.md) (`STH_relic_hunters.752`) - via option 1 "Onwards!"
-- [Escape!](STH_relic_hunters.754.md) (`STH_relic_hunters.754`) - via option 1 "Onwards!"
-- [Escape!](STH_relic_hunters.755.md) (`STH_relic_hunters.755`) - via option 1 "Onwards!"
-- [Escape!](STH_relic_hunters.757.md) (`STH_relic_hunters.757`) - via option 1 "Onwards!"
+- [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.752.md) (`STH_relic_hunters.752`) - via option 1 "Onwards!"
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.754.md) (`STH_relic_hunters.754`) - via option 1 "Onwards!"
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.755.md) (`STH_relic_hunters.755`) - via option 1 "Onwards!"
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.757.md) (`STH_relic_hunters.757`) - via option 1 "Onwards!"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [One of our cultural treasures was stolen!](STH_relic_hunters.7001.md) (`STH_relic_hunters.7001`) - from option 1
-- [One of our cultural treasures was stolen!](STH_relic_hunters.7002.md) (`STH_relic_hunters.7002`) - from option 1
-- [We have discovered the thieves!](STH_relic_hunters.7003.md) (`STH_relic_hunters.7003`) - from option 1
+- [One of our cultural treasures was stolen!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7001.md) (`STH_relic_hunters.7001`) - from option 1
+- [One of our cultural treasures was stolen!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7002.md) (`STH_relic_hunters.7002`) - from option 1
+- [We have discovered the thieves!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7003.md) (`STH_relic_hunters.7003`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 10.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
-- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
-- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
-- depth 5: [Failure!](STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
-- depth 6: [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
-- depth 7: [Failure!](STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
-- depth 8: [It's a fake!](STH_relic_hunters.751.md) (`STH_relic_hunters.751`)
-- depth 9: [Escape!](STH_relic_hunters.755.md) (`STH_relic_hunters.755`)
-- depth 10: [A Successful Heist!](STH_relic_hunters.759.md) (`STH_relic_hunters.759`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
+- depth 5: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
+- depth 6: [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- depth 7: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
+- depth 8: [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.md) (`STH_relic_hunters.751`)
+- depth 9: [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.755.md) (`STH_relic_hunters.755`)
+- depth 10: [A Successful Heist!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) (`STH_relic_hunters.759`) <- **this event**
 
-Parts: [1](STH_relic_hunters.759.md) | [2](STH_relic_hunters.759.part-2.md) | [3](STH_relic_hunters.759.part-3.md) | [4](STH_relic_hunters.759.part-4.md) | [5](STH_relic_hunters.759.part-5.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) | [2](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-5.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1483`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1483](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1483)
 
 ## Properties
@@ -26,14 +26,14 @@ Transwarp Enabled Interlink Nodes allow for drones to communicate with each othe
 
 All of these must be researched first:
 
-- [Warp Energy Matrices](tech_engineering_materials_1537.md) (`tech_engineering_materials_1537`)
-- [Kelindide-Victurium Composite Hull](tech_engineering_materials_1516.md) (`tech_engineering_materials_1516`)
+- [Warp Energy Matrices](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1537.md) (`tech_engineering_materials_1537`)
+- [Kelindide-Victurium Composite Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1516.md) (`tech_engineering_materials_1516`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Transwarp Energy Matrices](tech_engineering_13077.md) (`tech_engineering_13077`)
+- [Transwarp Energy Matrices](https://www.stnewhorizons.org/ai/tech/tech_engineering_13077.md) (`tech_engineering_13077`)
 
 ## Effects
 
@@ -51,4 +51,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

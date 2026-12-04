@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `midas_build_complete`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=midas_build_complete](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=midas_build_complete)
 
 ## Description
@@ -50,4 +50,4 @@ No technology prerequisites in the data.
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

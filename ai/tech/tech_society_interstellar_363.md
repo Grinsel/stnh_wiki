@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_interstellar_363`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_363](https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_363)
 
 ## Properties
@@ -26,14 +26,14 @@ Further advances to our subspace communications will allow us the ability to be 
 
 All of these must be researched first:
 
-- [Interstellar Logistics](tech_society_02235.md) (`tech_society_02235`)
-- [Space Combat Doctrines](tech_society_space_396.md) (`tech_society_space_396`)
+- [Interstellar Logistics](https://www.stnewhorizons.org/ai/tech/tech_society_02235.md) (`tech_society_02235`)
+- [Space Combat Doctrines](https://www.stnewhorizons.org/ai/tech/tech_society_space_396.md) (`tech_society_space_396`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Modular Armada Formations](tech_society_modular_416.md) (`tech_society_modular_416`)
+- [Modular Armada Formations](https://www.stnewhorizons.org/ai/tech/tech_society_modular_416.md) (`tech_society_modular_416`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

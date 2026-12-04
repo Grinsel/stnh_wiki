@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1015`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1015](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1015)
 
 ## Properties
@@ -84,20 +84,20 @@ Button text key: `BATTLESTATIONS`
 
 Events that fire this event:
 
-- [country.1010.name](country.1011.md) (`country.1011`) - via option 1 "This conversation is over."
-- [country.1010.name](country.1012.md) (`country.1012`) - via option 1 "This conversation is over."
+- [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1011.md) (`country.1011`) - via option 1 "This conversation is over."
+- [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1012.md) (`country.1012`) - via option 1 "This conversation is over."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Wanderlust: A Glimpse](country.1005.md) (`country.1005`); this event is at depth 3.
+Part of a chain of 5 events linked by triggering. Chain start: [Wanderlust: A Glimpse](https://www.stnewhorizons.org/ai/events/country.1005.md) (`country.1005`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Wanderlust: A Glimpse](country.1005.md) (`country.1005`)
-- depth 1: [country.1010.name](country.1010.md) (`country.1010`)
-- depth 2: [country.1010.name](country.1011.md) (`country.1011`)
-- depth 2: [country.1010.name](country.1012.md) (`country.1012`)
-- depth 3: [Wanderlust: The Drones](country.1015.md) (`country.1015`) <- **this event**
+- depth 0: [Wanderlust: A Glimpse](https://www.stnewhorizons.org/ai/events/country.1005.md) (`country.1005`)
+- depth 1: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1010.md) (`country.1010`)
+- depth 2: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1011.md) (`country.1011`)
+- depth 2: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1012.md) (`country.1012`)
+- depth 3: [Wanderlust: The Drones](https://www.stnewhorizons.org/ai/events/country.1015.md) (`country.1015`) <- **this event**
 
 ## Flags set by this event
 
@@ -105,4 +105,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

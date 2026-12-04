@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.70`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.70](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.70)
 
 ## Properties
@@ -64,14 +64,14 @@ Button text key: `STH_united_earth_story.70.a`
   - **If the following is true:**
     - Country flag *"expanseDegraPersuaded"* is set
   - **Then do:**
-    - Trigger event [STH_united_earth_story.49](STH_united_earth_story.49.md)
+    - Trigger event [STH_united_earth_story.49](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.md)
   - **Otherwise:**
-    - Trigger event [STH_united_earth_story.50](STH_united_earth_story.50.md)
+    - Trigger event [STH_united_earth_story.50](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.md)
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.49.md) (`STH_united_earth_story.49`)
-- [The Expanse](STH_united_earth_story.50.md) (`STH_united_earth_story.50`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.md) (`STH_united_earth_story.49`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.md) (`STH_united_earth_story.50`)
 
 ## Option 2 of 3: Destroy the vessel from orbit.
 
@@ -81,11 +81,11 @@ Button text key: `STH_united_earth_story.70.b`
 
 - ***Behind the scenes:***
   - Set country flag *"expanseHatcheryDestroyed"*
-  - Trigger event [STH_united_earth_story.71](STH_united_earth_story.71.md)
+  - Trigger event [STH_united_earth_story.71](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.71.md)
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.71.md) (`STH_united_earth_story.71`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.71.md) (`STH_united_earth_story.71`)
 
 ### Flags set
 
@@ -100,56 +100,56 @@ Button text key: `STH_united_earth_story.70.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_united_earth_story.72](STH_united_earth_story.72.md)
+      - Trigger event [STH_united_earth_story.72](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.72.md)
     - **10:**
-      - Trigger event [STH_united_earth_story.73](STH_united_earth_story.73.md)
+      - Trigger event [STH_united_earth_story.73](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.73.md)
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.72.md) (`STH_united_earth_story.72`)
-- [The Expanse](STH_united_earth_story.73.md) (`STH_united_earth_story.73`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.72.md) (`STH_united_earth_story.72`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.73.md) (`STH_united_earth_story.73`)
 
 ## Triggered By (5)
 
 Events that fire this event:
 
-- [The Expanse](STH_united_earth_story.44.md) (`STH_united_earth_story.44`) - via option 1 "Understood."
-- [The Expanse](STH_united_earth_story.45.md) (`STH_united_earth_story.45`) - via option 1 "Excellent."
-- [The Expanse](STH_united_earth_story.46.md) (`STH_united_earth_story.46`) - via option 1 "Understood."
-- [The Expanse](STH_united_earth_story.47.md) (`STH_united_earth_story.47`) - via option 1 "Excellent."
-- [The Expanse](STH_united_earth_story.48.md) (`STH_united_earth_story.48`) - via option 1 "Understood."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.44.md) (`STH_united_earth_story.44`) - via option 1 "Understood."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.45.md) (`STH_united_earth_story.45`) - via option 1 "Excellent."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.46.md) (`STH_united_earth_story.46`) - via option 1 "Understood."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.47.md) (`STH_united_earth_story.47`) - via option 1 "Excellent."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.48.md) (`STH_united_earth_story.48`) - via option 1 "Understood."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [The Expanse](STH_united_earth_story.49.md) (`STH_united_earth_story.49`) - from option 1
-- [The Expanse](STH_united_earth_story.50.md) (`STH_united_earth_story.50`) - from option 1
-- [The Expanse](STH_united_earth_story.71.md) (`STH_united_earth_story.71`) - from option 2
-- [The Expanse](STH_united_earth_story.72.md) (`STH_united_earth_story.72`) - from option 3
-- [The Expanse](STH_united_earth_story.73.md) (`STH_united_earth_story.73`) - from option 3
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.49.md) (`STH_united_earth_story.49`) - from option 1
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.50.md) (`STH_united_earth_story.50`) - from option 1
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.71.md) (`STH_united_earth_story.71`) - from option 2
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.72.md) (`STH_united_earth_story.72`) - from option 3
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.73.md) (`STH_united_earth_story.73`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](STH_united_earth_story.10.md); this event is at depth 14.
+Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md); this event is at depth 14.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_united_earth_story.10`](STH_united_earth_story.10.md)
-- depth 1: [Alien Probe](STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
-- depth 2: [The Expanse](STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
-- depth 3: [The Expanse](STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
-- depth 4: [The Expanse](STH_united_earth_story.17.md) (`STH_united_earth_story.17`)
-- depth 5: [The Expanse](STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
-- depth 6: [The Expanse](STH_united_earth_story.31.md) (`STH_united_earth_story.31`)
-- depth 7: [The Expanse](STH_united_earth_story.32.md) (`STH_united_earth_story.32`)
-- depth 8: [The Expanse](STH_united_earth_story.35.md) (`STH_united_earth_story.35`)
-- depth 9: [The Expanse](STH_united_earth_story.36.md) (`STH_united_earth_story.36`)
-- depth 10: [The Expanse](STH_united_earth_story.39.md) (`STH_united_earth_story.39`)
-- depth 11: [The Expanse](STH_united_earth_story.40.md) (`STH_united_earth_story.40`)
-- depth 12: [The Expanse](STH_united_earth_story.43.md) (`STH_united_earth_story.43`)
-- depth 13: [The Expanse](STH_united_earth_story.44.md) (`STH_united_earth_story.44`)
-- depth 14: [The Expanse](STH_united_earth_story.70.md) (`STH_united_earth_story.70`) <- **this event**
+- depth 0: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md)
+- depth 1: [Alien Probe](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
+- depth 2: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
+- depth 3: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
+- depth 4: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.17.md) (`STH_united_earth_story.17`)
+- depth 5: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
+- depth 6: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.31.md) (`STH_united_earth_story.31`)
+- depth 7: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.32.md) (`STH_united_earth_story.32`)
+- depth 8: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.35.md) (`STH_united_earth_story.35`)
+- depth 9: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.36.md) (`STH_united_earth_story.36`)
+- depth 10: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.39.md) (`STH_united_earth_story.39`)
+- depth 11: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.40.md) (`STH_united_earth_story.40`)
+- depth 12: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.43.md) (`STH_united_earth_story.43`)
+- depth 13: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.44.md) (`STH_united_earth_story.44`)
+- depth 14: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.70.md) (`STH_united_earth_story.70`) <- **this event**
 
 ## Flags set by this event
 
@@ -157,4 +157,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

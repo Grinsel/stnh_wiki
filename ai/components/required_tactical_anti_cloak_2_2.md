@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_tactical_anti_cloak_2_2`
-- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](groups/utility.small.component-set-required-tactical.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_anti_cloak_2_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_anti_cloak_2_2)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Metaphasic Sensors](../tech/tech_physics_anticloak_2.md) (`tech_physics_anticloak_2`)
+- [Metaphasic Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_2.md) (`tech_physics_anticloak_2`)
 
 ## Resources
 
@@ -54,9 +54,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Tachyon Detection Grid](required_tactical_anti_cloak_3_3.md) (`required_tactical_anti_cloak_3_3`)
-- **Upgraded from:** [Graviton Field Emitter](required_tactical_anti_cloak_1_1.md) (`required_tactical_anti_cloak_1_1`)
-- **Upgrade path from here:** Metaphasic Sensor Sweep -> [Tachyon Detection Grid](required_tactical_anti_cloak_3_3.md) (`required_tactical_anti_cloak_3_3`) -> [Quantum Beacons](required_tactical_anti_cloak_4_4.md) (`required_tactical_anti_cloak_4_4`)
+- **Upgrades to:** [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_3_3.md) (`required_tactical_anti_cloak_3_3`)
+- **Upgraded from:** [Graviton Field Emitter](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_1_1.md) (`required_tactical_anti_cloak_1_1`)
+- **Upgrade path from here:** Metaphasic Sensor Sweep -> [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_3_3.md) (`required_tactical_anti_cloak_3_3`) -> [Quantum Beacons](https://www.stnewhorizons.org/ai/components/required_tactical_anti_cloak_4_4.md) (`required_tactical_anti_cloak_4_4`)
 
 ## Same component set
 
@@ -64,4 +64,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

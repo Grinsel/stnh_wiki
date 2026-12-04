@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21518`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21518](https://www.stnewhorizons.org/tech.html?focus=tech_society_21518)
 
 ## Properties
@@ -26,17 +26,17 @@ Utilising sapients as a resource is the most efficient way to deal with the ensl
 
 All of these must be researched first:
 
-- [Institute for Slave Labour](tech_society_that_487.md) (`tech_society_that_487`)
+- [Institute for Slave Labour](https://www.stnewhorizons.org/ai/tech/tech_society_that_487.md) (`tech_society_that_487`)
 
 ## Leads to (5)
 
 Technologies that list this one as a prerequisite:
 
-- [Agony Chambers](tech_society_21634.md) (`tech_society_21634`)
-- [Alien Overseers](tech_society_12522.md) (`tech_society_12522`)
-- [Harvesting Centre](tech_society_12415.md) (`tech_society_12415`)
-- [Labour Camps](tech_society_12541.md) (`tech_society_12541`)
-- [Slave Resource Optimisation](tech_society_12517.md) (`tech_society_12517`)
+- [Agony Chambers](https://www.stnewhorizons.org/ai/tech/tech_society_21634.md) (`tech_society_21634`)
+- [Alien Overseers](https://www.stnewhorizons.org/ai/tech/tech_society_12522.md) (`tech_society_12522`)
+- [Harvesting Centre](https://www.stnewhorizons.org/ai/tech/tech_society_12415.md) (`tech_society_12415`)
+- [Labour Camps](https://www.stnewhorizons.org/ai/tech/tech_society_12541.md) (`tech_society_12541`)
+- [Slave Resource Optimisation](https://www.stnewhorizons.org/ai/tech/tech_society_12517.md) (`tech_society_12517`)
 
 ## Effects
 
@@ -61,8 +61,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Gorn Harvesting Compounds](../buildings/building_harvesting_gorn_1.md) (`building_harvesting_gorn_1`)
+- [Gorn Harvesting Compounds](https://www.stnewhorizons.org/ai/buildings/building_harvesting_gorn_1.md) (`building_harvesting_gorn_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

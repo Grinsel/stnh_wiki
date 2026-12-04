@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `undine_infester`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_infester](https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_infester)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -67,9 +67,9 @@ Buildings, districts and deposits whose modifiers add this job (`job_undine_infe
 
 ### Buildings (2)
 
-- [Undine Infestation Chamber I](../buildings/building_infestation_chamber_1.md) (`building_infestation_chamber_1`): +300 (planet modifier)
-- [Undine Infestation Chamber II](../buildings/building_infestation_chamber_2.md) (`building_infestation_chamber_2`): +1000 (planet modifier)
+- [Undine Infestation Chamber I](https://www.stnewhorizons.org/ai/buildings/building_infestation_chamber_1.md) (`building_infestation_chamber_1`): +300 (planet modifier)
+- [Undine Infestation Chamber II](https://www.stnewhorizons.org/ai/buildings/building_infestation_chamber_2.md) (`building_infestation_chamber_2`): +1000 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

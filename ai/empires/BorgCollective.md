@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BorgCollective`
-- **Listed in:** [Empires > Major Powers](index.md)
+- **Listed in:** [Empires > Major Powers](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BorgCollective](https://www.stnewhorizons.org/empires.html?tab=empires&select=BorgCollective)
 
 ## Overview
@@ -24,8 +24,8 @@ The Borg unique fusion of biology and technology originated hundreds of thousand
 
 ## Info
 
-- **Authority:** [Cybernetic Hive Mind](../authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`)
-- **Government:** [Borg Collective](../governments/gov_borg_collective.md) (`gov_borg_collective`)
+- **Authority:** [Cybernetic Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_cybernetic_consciousness.md) (`auth_cybernetic_consciousness`)
+- **Government:** [Borg Collective](https://www.stnewhorizons.org/ai/governments/gov_borg_collective.md) (`gov_borg_collective`)
 - **Origin:** Assimilators (`origin_assimilator`)
 - **Culture:** `borg_01`
 - **Homeworld:** Unimatrix 01
@@ -38,8 +38,8 @@ The Borg unique fusion of biology and technology originated hundreds of thousand
 
 ## Civics
 
-- [Assimilators](../civics/civic_assimilators.md) (`civic_assimilators`)
-- [Functional Architecture](../civics/civic_functional_architecture.md) (`civic_functional_architecture`)
+- [Assimilators](https://www.stnewhorizons.org/ai/civics/civic_assimilators.md) (`civic_assimilators`)
+- [Functional Architecture](https://www.stnewhorizons.org/ai/civics/civic_functional_architecture.md) (`civic_functional_architecture`)
 
 ## Species
 
@@ -64,11 +64,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Quick Learners](../traits/trait_quick_learners.md) (`trait_quick_learners`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
-- [We are the Borg](../traits/trait_assimilated.md) (`trait_assimilated`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
+- [We are the Borg](https://www.stnewhorizons.org/ai/traits/trait_assimilated.md) (`trait_assimilated`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Primary Leadership Node
-- **Ruler trait:** [The Borg Queen](../traits/trait_ruler_borg_queen.md) (`trait_ruler_borg_queen`)
+- **Ruler trait:** [The Borg Queen](https://www.stnewhorizons.org/ai/traits/trait_ruler_borg_queen.md) (`trait_ruler_borg_queen`)
 - **Ruler title:** `Queen`
 - **Heir title:** `Queen`
 
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

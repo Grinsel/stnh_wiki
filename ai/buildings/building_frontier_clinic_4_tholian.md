@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_frontier_clinic_4_tholian`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_4_tholian](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_4_tholian)
 
 ## Properties
@@ -24,18 +24,18 @@ Amenity Building This ultimate institute has mastered the fundamental principles
 
 All of these technologies must be researched before the building becomes available:
 
-- [Twinned Tholian Pairing](../tech/tech_society_21854.md) (`tech_society_21854`)
+- [Twinned Tholian Pairing](https://www.stnewhorizons.org/ai/tech/tech_society_21854.md) (`tech_society_21854`)
 
 ## Upgraded from
 
-- [Tholian Crystalline Integrity Institute](building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`)
+- [Tholian Crystalline Integrity Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`)
 
 ## Upgrade chain (4 levels)
 
-1. [Tholian Crystal Healing Clinic](building_frontier_clinic_1_tholian.md) (`building_frontier_clinic_1_tholian`)
-2. [Tholian Crystal Regeneration Centre](building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`)
-3. [Tholian Crystalline Integrity Institute](building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`)
-4. [Tholian Integral Vitality Institute](building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`) (this building)
+1. [Tholian Crystal Healing Clinic](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_tholian.md) (`building_frontier_clinic_1_tholian`)
+2. [Tholian Crystal Regeneration Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`)
+3. [Tholian Crystalline Integrity Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`)
+4. [Tholian Integral Vitality Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_tholian.md) (`building_frontier_clinic_4_tholian`) (this building)
 
 ## Resources
 
@@ -51,14 +51,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Doctor](../jobs/healthcare.md) (`healthcare`): +400 (planet modifier)
-- [EMH](../jobs/holo_healthcare.md) (`holo_healthcare`): +400 (triggered planet modifier, only while its condition is met)
+- [Doctor](https://www.stnewhorizons.org/ai/jobs/healthcare.md) (`healthcare`): +400 (planet modifier)
+- [EMH](https://www.stnewhorizons.org/ai/jobs/holo_healthcare.md) (`holo_healthcare`): +400 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -88,4 +88,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

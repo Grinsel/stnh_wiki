@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13551`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13551](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13551)
 
 ## Properties
@@ -26,15 +26,15 @@ The type 7-class shuttles are designed to deal with situations that demand a ves
 
 All of these must be researched first:
 
-- [Class F Shuttlecraft](tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
+- [Class F Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Danube-Class Runabout](tech_engineering_13553.md) (`tech_engineering_13553`)
-- [Delta Flyer Prototype](tech_engineering_industry_1305.md) (`tech_engineering_industry_1305`)
-- [Peregrine Assault Fighter](tech_engineering_industry_1304.md) (`tech_engineering_industry_1304`)
+- [Danube-Class Runabout](https://www.stnewhorizons.org/ai/tech/tech_engineering_13553.md) (`tech_engineering_13553`)
+- [Delta Flyer Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1305.md) (`tech_engineering_industry_1305`)
+- [Peregrine Assault Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1304.md) (`tech_engineering_industry_1304`)
 
 ## Effects
 
@@ -54,14 +54,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Type 7 Shuttlecraft Wing](../components/HANGAR_FEDERATION_3_LARGE.md) (`HANGAR_FEDERATION_3_LARGE`)
-- [Type 7 Shuttlecraft Wing](../components/HANGAR_FEDERATION_3_MEDIUM.md) (`HANGAR_FEDERATION_3_MEDIUM`)
-- [Type 7 Shuttlecraft Wing](../components/HANGAR_FEDERATION_3_SMALL.md) (`HANGAR_FEDERATION_3_SMALL`)
+- [Type 7 Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_3_LARGE.md) (`HANGAR_FEDERATION_3_LARGE`)
+- [Type 7 Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_3_MEDIUM.md) (`HANGAR_FEDERATION_3_MEDIUM`)
+- [Type 7 Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_3_SMALL.md) (`HANGAR_FEDERATION_3_SMALL`)
 
 ### Ship types (1)
 
-- [Shuttle III](../ships/fed_shuttle_type_7_shuttle.md) (`fed_shuttle_type_7_shuttle`)
+- [Shuttle III](https://www.stnewhorizons.org/ai/ships/fed_shuttle_type_7_shuttle.md) (`fed_shuttle_type_7_shuttle`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

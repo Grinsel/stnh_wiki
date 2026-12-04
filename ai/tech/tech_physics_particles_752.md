@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_752`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_752](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_752)
 
 ## Properties
@@ -26,13 +26,13 @@ A manifold charging grid could potentially increase the amount of resonance freq
 
 All of these must be researched first:
 
-- [Harmonic Resonance Charge](tech_physics_particles_750.md) (`tech_physics_particles_750`)
+- [Harmonic Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_750.md) (`tech_physics_particles_750`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Quantum Matrix Resonance Charge](tech_physics_particles_753.md) (`tech_physics_particles_753`)
+- [Quantum Matrix Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_753.md) (`tech_physics_particles_753`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Quantum Resonance Charge IV](../components/EXTRA_LARGE_QUANTUM_TETRYON_4.md) (`EXTRA_LARGE_QUANTUM_TETRYON_4`)
-- [`LARGE_QUANTUM_TETRYON_4`](../components/LARGE_QUANTUM_TETRYON_4.md)
-- [Medium Quantum Resonance Charge IV](../components/MEDIUM_QUANTUM_TETRYON_4.md) (`MEDIUM_QUANTUM_TETRYON_4`)
-- [Light Quantum Resonance Charge IV](../components/SMALL_QUANTUM_TETRYON_4.md) (`SMALL_QUANTUM_TETRYON_4`)
+- [Very Heavy Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_TETRYON_4.md) (`EXTRA_LARGE_QUANTUM_TETRYON_4`)
+- [`LARGE_QUANTUM_TETRYON_4`](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_4.md)
+- [Medium Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_4.md) (`MEDIUM_QUANTUM_TETRYON_4`)
+- [Light Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_4.md) (`SMALL_QUANTUM_TETRYON_4`)
 
 ## Faction availability
 
@@ -61,4 +61,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

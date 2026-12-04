@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_bandit_commune`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_bandit_commune](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_bandit_commune)
 
 ## Properties
@@ -33,14 +33,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Barbaric Despoilers](../civics/civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
-- [Barbaric Society](../civics/civic_barbaric_society.md) (`civic_barbaric_society`) - in: requirements
+- [Barbaric Despoilers](https://www.stnewhorizons.org/ai/civics/civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements
+- [Barbaric Society](https://www.stnewhorizons.org/ai/civics/civic_barbaric_society.md) (`civic_barbaric_society`) - in: requirements
 
 ### Authorities (2)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

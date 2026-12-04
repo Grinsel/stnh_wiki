@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_nomadic`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_nomadic](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_nomadic)
 
 ## Description
@@ -28,18 +28,18 @@ This species has a nomadic past, and its members often think nothing of relocati
 
 Cannot be combined with:
 
-- [Sedentary](trait_sedentary.md) (`trait_sedentary`)
-- [Hive-Minded](trait_hive_mind.md) (`trait_hive_mind`)
-- [Machine](trait_machine_unit.md) (`trait_machine_unit`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Hive-Minded](https://www.stnewhorizons.org/ai/traits/trait_hive_mind.md) (`trait_hive_mind`)
+- [Machine](https://www.stnewhorizons.org/ai/traits/trait_machine_unit.md) (`trait_machine_unit`)
 
 ## Pre-scripted empires with this trait (5)
 
-- [Acamarian Sovereignty](../empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - species trait
-- [Kazon Sects](../empires/KazonSects.md) (`KazonSects`) - species trait
-- [Son'a Command](../empires/SonaCommand.md) (`SonaCommand`) - species trait
-- [Talaxian Commonality](../empires/TalaxianEmpire.md) (`TalaxianEmpire`) - species trait
-- [Trabe Alliance](../empires/TrabeAlliance.md) (`TrabeAlliance`) - species trait
+- [Acamarian Sovereignty](https://www.stnewhorizons.org/ai/empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - species trait
+- [Kazon Sects](https://www.stnewhorizons.org/ai/empires/KazonSects.md) (`KazonSects`) - species trait
+- [Son'a Command](https://www.stnewhorizons.org/ai/empires/SonaCommand.md) (`SonaCommand`) - species trait
+- [Talaxian Commonality](https://www.stnewhorizons.org/ai/empires/TalaxianEmpire.md) (`TalaxianEmpire`) - species trait
+- [Trabe Alliance](https://www.stnewhorizons.org/ai/empires/TrabeAlliance.md) (`TrabeAlliance`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

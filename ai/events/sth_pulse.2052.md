@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_pulse.2052`
-- **Listed in:** [Events > sth_pulse](groups/sth-pulse.md)
+- **Listed in:** [Events > sth_pulse](https://www.stnewhorizons.org/ai/events/groups/sth-pulse.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.2052](https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.2052)
 
 ## Properties
@@ -35,12 +35,12 @@ Executed as soon as the event fires, before the player picks an option:
     - Ship class is **Military Ship**
     - **Not:** Ship class is **Science Ship**
     - **Not:** The leader exists
-  - Trigger event [sth_pulse.2053](sth_pulse.2053.md)
+  - Trigger event [sth_pulse.2053](https://www.stnewhorizons.org/ai/events/sth_pulse.2053.md)
 - **For every owned fleet:**
   - **Where:**
     - Ship class is **Science Ship**
     - **Not:** The leader exists
-  - Trigger event [sth_pulse.2054](sth_pulse.2054.md)
+  - Trigger event [sth_pulse.2054](https://www.stnewhorizons.org/ai/events/sth_pulse.2054.md)
 
 ## Triggered by On-Actions
 
@@ -52,26 +52,26 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_fix.188`](STH_fix.188.md) - via its own effects (not a specific option)
+- [`STH_fix.188`](https://www.stnewhorizons.org/ai/events/STH_fix.188.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`sth_pulse.2053`](sth_pulse.2053.md) - from the event's own effects (not a specific option)
-- [`sth_pulse.2054`](sth_pulse.2054.md) - from the event's own effects (not a specific option)
+- [`sth_pulse.2053`](https://www.stnewhorizons.org/ai/events/sth_pulse.2053.md) - from the event's own effects (not a specific option)
+- [`sth_pulse.2054`](https://www.stnewhorizons.org/ai/events/sth_pulse.2054.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_fix.188`](STH_fix.188.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_fix.188`](https://www.stnewhorizons.org/ai/events/STH_fix.188.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_fix.188`](STH_fix.188.md)
-- depth 1: [`sth_pulse.2052`](sth_pulse.2052.md) <- **this event**
-- depth 2: [`sth_pulse.2053`](sth_pulse.2053.md)
-- depth 2: [`sth_pulse.2054`](sth_pulse.2054.md)
+- depth 0: [`STH_fix.188`](https://www.stnewhorizons.org/ai/events/STH_fix.188.md)
+- depth 1: [`sth_pulse.2052`](https://www.stnewhorizons.org/ai/events/sth_pulse.2052.md) <- **this event**
+- depth 2: [`sth_pulse.2053`](https://www.stnewhorizons.org/ai/events/sth_pulse.2053.md)
+- depth 2: [`sth_pulse.2054`](https://www.stnewhorizons.org/ai/events/sth_pulse.2054.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

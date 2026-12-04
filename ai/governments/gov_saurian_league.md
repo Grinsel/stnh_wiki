@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_saurian_league`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_saurian_league](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_saurian_league)
 
 ## Properties
@@ -34,14 +34,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Connoisseur](../civics/civic_connoisseur.md) (`civic_connoisseur`) - in: requirements
+- [Connoisseur](https://www.stnewhorizons.org/ai/civics/civic_connoisseur.md) (`civic_connoisseur`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Saurian League](../empires/SaurianLeague.md) (`SaurianLeague`) - as government
+- [Saurian League](https://www.stnewhorizons.org/ai/empires/SaurianLeague.md) (`SaurianLeague`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

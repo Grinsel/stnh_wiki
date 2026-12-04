@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_tactical_rewinder`
-- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](groups/utility.small.component-set-required-tactical.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_tactical](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-tactical.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_rewinder](https://www.stnewhorizons.org/ships.html?tab=components&select=required_tactical_rewinder)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Early Temporal Mechanics](../tech/tech_physics_temporal_64.md) (`tech_physics_temporal_64`)
+- [Early Temporal Mechanics](https://www.stnewhorizons.org/ai/tech/tech_physics_temporal_64.md) (`tech_physics_temporal_64`)
 
 ## Resources
 
@@ -57,4 +57,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

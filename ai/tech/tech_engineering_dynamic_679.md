@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_dynamic_679`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_dynamic_679](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_dynamic_679)
 
 ## Properties
@@ -26,13 +26,13 @@ Advances in multiphasic technology have led to prototype multiphasic warheads. I
 
 All of these must be researched first:
 
-- [High-Yield Photon Torpedo](tech_engineering_high-yield_656.md) (`tech_engineering_high-yield_656`)
+- [High-Yield Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_high-yield_656.md) (`tech_engineering_high-yield_656`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multi-Phased Class-14 Photon Warhead](tech_engineering_14027.md) (`tech_engineering_14027`)
+- [Multi-Phased Class-14 Photon Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_14027.md) (`tech_engineering_14027`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Medium Type-12 Photon Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_8b.md) (`TORPEDO_C_PHOTON_TORPEDO_8b`)
-- [Heavy Type-12 Photon Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_8b.md) (`TORPEDO_D_PHOTON_TORPEDO_8b`)
-- [Very Heavy Type-12 Photon Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_8b.md) (`TORPEDO_E_PHOTON_TORPEDO_8b`)
+- [Medium Type-12 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_8b.md) (`TORPEDO_C_PHOTON_TORPEDO_8b`)
+- [Heavy Type-12 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_8b.md) (`TORPEDO_D_PHOTON_TORPEDO_8b`)
+- [Very Heavy Type-12 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_8b.md) (`TORPEDO_E_PHOTON_TORPEDO_8b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_plasmatic_242`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasmatic_242](https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasmatic_242)
 
 ## Properties
@@ -26,14 +26,14 @@ Containing the unstable plasma in an energy modulation field allows for the pote
 
 All of these must be researched first:
 
-- [Modulating Plasma Pulse Cannon](tech_physics_modulating_241.md) (`tech_physics_modulating_241`)
-- [Magnetic-Constraint Plasma Chamber](tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
+- [Modulating Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulating_241.md) (`tech_physics_modulating_241`)
+- [Magnetic-Constraint Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Plasma Arc Emitter](tech_physics_plasma_244.md) (`tech_physics_plasma_244`)
+- [Plasma Arc Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_244.md) (`tech_physics_plasma_244`)
 
 ## Effects
 
@@ -49,11 +49,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [`EXTRA_LARGE_ARC_PLASMA_3`](../components/EXTRA_LARGE_ARC_PLASMA_3.md)
-- [`LARGE_ARC_PLASMA_3`](../components/LARGE_ARC_PLASMA_3.md)
-- [Medium Plasma Arc Thrower III](../components/MEDIUM_ARC_PLASMA_3.md) (`MEDIUM_ARC_PLASMA_3`)
-- [Light Plasma Arc Thrower III](../components/SMALL_ARC_PLASMA_3.md) (`SMALL_ARC_PLASMA_3`)
+- [`EXTRA_LARGE_ARC_PLASMA_3`](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ARC_PLASMA_3.md)
+- [`LARGE_ARC_PLASMA_3`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_3.md)
+- [Medium Plasma Arc Thrower III](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_3.md) (`MEDIUM_ARC_PLASMA_3`)
+- [Light Plasma Arc Thrower III](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_3.md) (`SMALL_ARC_PLASMA_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

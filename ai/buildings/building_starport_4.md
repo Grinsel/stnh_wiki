@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_starport_4`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_starport_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_starport_4)
 
 ## Properties
@@ -26,13 +26,13 @@ No technology required.
 
 ## Upgraded from
 
-- [Commercial Hub](building_starport_3.md) (`building_starport_3`)
+- [Commercial Hub](https://www.stnewhorizons.org/ai/buildings/building_starport_3.md) (`building_starport_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Starport](building_starport_2.md) (`building_starport_2`)
-2. [Commercial Hub](building_starport_3.md) (`building_starport_3`)
-3. [Commercial Nexus](building_starport_4.md) (`building_starport_4`) (this building)
+1. [Starport](https://www.stnewhorizons.org/ai/buildings/building_starport_2.md) (`building_starport_2`)
+2. [Commercial Hub](https://www.stnewhorizons.org/ai/buildings/building_starport_3.md) (`building_starport_3`)
+3. [Commercial Nexus](https://www.stnewhorizons.org/ai/buildings/building_starport_4.md) (`building_starport_4`) (this building)
 
 ## Resources
 
@@ -48,13 +48,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Trader](../jobs/commerce.md) (`commerce`): +400 (triggered planet modifier, only while its condition is met)
+- [Trader](https://www.stnewhorizons.org/ai/jobs/commerce.md) (`commerce`): +400 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +20
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +20
 
 ## Modifiers
 
@@ -82,4 +82,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4038`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4038](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4038)
 
 ## Properties
@@ -165,8 +165,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `systems_visited_poi` (goal 2)
 - **Picture:** `GFX_evt_star_yellow`
 - **Source file:** `00_event_chains_3.txt`
-- **Other events referring to it (2):** [Fire of the Furnace](anomaly.4035.md) (`anomaly.4035`), [`anomaly.4036`](anomaly.4036.md)
+- **Other events referring to it (2):** [Fire of the Furnace](https://www.stnewhorizons.org/ai/events/anomaly.4035.md) (`anomaly.4035`), [`anomaly.4036`](https://www.stnewhorizons.org/ai/events/anomaly.4036.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

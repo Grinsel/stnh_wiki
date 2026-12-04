@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_SPREAD_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SPREAD_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SPREAD_ANTI_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Antimatter Spread II: 140 Gigawatts
 
 Technologies required to use this component:
 
-- [Extended Antimatter Spread](../tech/tech_physics_01908.md) (`tech_physics_01908`)
+- [Extended Antimatter Spread](https://www.stnewhorizons.org/ai/tech/tech_physics_01908.md) (`tech_physics_01908`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Red Field](LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`)
-- **Upgraded from:** [Heavy Antimatter Spread](LARGE_SPREAD_ANTI_2.md) (`LARGE_SPREAD_ANTI_2`)
-- **Upgrade path from here:** Heavy Antimatter Spread II -> [Heavy Red Field](LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`) -> [Heavy Gluon Cannon](LARGE_POSITRON_CANNON_ANTI_3.md) (`LARGE_POSITRON_CANNON_ANTI_3`)
+- **Upgrades to:** [Heavy Red Field](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`)
+- **Upgraded from:** [Heavy Antimatter Spread](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_2.md) (`LARGE_SPREAD_ANTI_2`)
+- **Upgrade path from here:** Heavy Antimatter Spread II -> [Heavy Red Field](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`) -> [Heavy Gluon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_3.md) (`LARGE_POSITRON_CANNON_ANTI_3`)
 
 ## Same component set (1)
 
 Other components in set `SPREAD_ANTI_3`:
 
-- [Medium Antimatter Spread II](MEDIUM_SPREAD_ANTI_3.md) (`MEDIUM_SPREAD_ANTI_3`) - Medium
+- [Medium Antimatter Spread II](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_3.md) (`MEDIUM_SPREAD_ANTI_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

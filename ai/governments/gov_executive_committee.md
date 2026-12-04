@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_executive_committee`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_executive_committee](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_executive_committee)
 
 ## Properties
@@ -34,15 +34,15 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Paradan Commonwealth](../empires/ParadanCommonwealth.md) (`ParadanCommonwealth`) - as government
-- [Xindi Council](../empires/XindiCouncil.md) (`XindiCouncil`) - as government
+- [Paradan Commonwealth](https://www.stnewhorizons.org/ai/empires/ParadanCommonwealth.md) (`ParadanCommonwealth`) - as government
+- [Xindi Council](https://www.stnewhorizons.org/ai/empires/XindiCouncil.md) (`XindiCouncil`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

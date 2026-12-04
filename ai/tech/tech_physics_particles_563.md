@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_563`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_563](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_563)
 
 ## Properties
@@ -26,7 +26,7 @@ This cannon utilises advanced electromagnetic fields to contain and direct super
 
 All of these must be researched first:
 
-- [Plasma Disruptor Type-4 Cannon](tech_physics_particles_559.md) (`tech_physics_particles_559`)
+- [Plasma Disruptor Type-4 Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_559.md) (`tech_physics_particles_559`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Plasma Disruptor Cannon V](../components/LARGE_PLASMA_CANNON_DISRUPTOR_5.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_5`)
-- [Medium Plasma Disruptor Cannon V](../components/MEDIUM_PLASMA_CANNON_DISRUPTOR_5.md) (`MEDIUM_PLASMA_CANNON_DISRUPTOR_5`)
-- [Light Plasma Disruptor Cannon V](../components/SMALL_PLASMA_CANNON_DISRUPTOR_5.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_5`)
+- [Heavy Plasma Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_5.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_5`)
+- [Medium Plasma Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_5.md) (`MEDIUM_PLASMA_CANNON_DISRUPTOR_5`)
+- [Light Plasma Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_CANNON_DISRUPTOR_5.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

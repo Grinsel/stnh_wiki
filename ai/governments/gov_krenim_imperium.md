@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_krenim_imperium`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_krenim_imperium](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_krenim_imperium)
 
 ## Properties
@@ -34,18 +34,18 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Masters of Time](../civics/civic_master_time.md) (`civic_master_time`) - in: requirements
+- [Masters of Time](https://www.stnewhorizons.org/ai/civics/civic_master_time.md) (`civic_master_time`) - in: requirements
 
 ### Authorities (1)
 
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Krenim Imperium](../empires/KrenimImperium.md) (`KrenimImperium`) - as government
+- [Krenim Imperium](https://www.stnewhorizons.org/ai/empires/KrenimImperium.md) (`KrenimImperium`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.2230`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2230](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2230)
 
 ## Properties
@@ -50,18 +50,18 @@ Button text key: `STH_federation_story.2230.a`
         - `factor = 6`
         - **The leader:**
           - +4 Has Total Skill
-      - Trigger event [STH_federation_story.2231](STH_federation_story.2231.md)
+      - Trigger event [STH_federation_story.2231](https://www.stnewhorizons.org/ai/events/STH_federation_story.2231.md)
     - **15:**
       - **Modifier:**
         - `factor = 0`
         - **The leader:**
           - +5 Has Total Skill
-      - Trigger event [STH_federation_story.2232](STH_federation_story.2232.md)
+      - Trigger event [STH_federation_story.2232](https://www.stnewhorizons.org/ai/events/STH_federation_story.2232.md)
 
 ### Triggers events
 
-- [A Voyage In Time](STH_federation_story.2231.md) (`STH_federation_story.2231`)
-- [A Voyage In Time](STH_federation_story.2232.md) (`STH_federation_story.2232`)
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2231.md) (`STH_federation_story.2231`)
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2232.md) (`STH_federation_story.2232`)
 
 ## Option 2 of 2: Transport after the whaling vessel has departed.
 
@@ -72,43 +72,43 @@ Button text key: `STH_federation_story.2230.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_federation_story.2231](STH_federation_story.2231.md)
+      - Trigger event [STH_federation_story.2231](https://www.stnewhorizons.org/ai/events/STH_federation_story.2231.md)
     - **10:**
       - **Modifier:**
         - `factor = 0`
         - **The leader:**
           - +5 Has Total Skill
-      - Trigger event [STH_federation_story.2232](STH_federation_story.2232.md)
+      - Trigger event [STH_federation_story.2232](https://www.stnewhorizons.org/ai/events/STH_federation_story.2232.md)
 
 ### Triggers events
 
-- [A Voyage In Time](STH_federation_story.2231.md) (`STH_federation_story.2231`)
-- [A Voyage In Time](STH_federation_story.2232.md) (`STH_federation_story.2232`)
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2231.md) (`STH_federation_story.2231`)
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2232.md) (`STH_federation_story.2232`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A Voyage In Time](STH_federation_story.2222.md) (`STH_federation_story.2222`) - via option 2 "Set a course for Greenland."
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2222.md) (`STH_federation_story.2222`) - via option 2 "Set a course for Greenland."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [A Voyage In Time](STH_federation_story.2231.md) (`STH_federation_story.2231`) - from option 1, option 2
-- [A Voyage In Time](STH_federation_story.2232.md) (`STH_federation_story.2232`) - from option 1, option 2
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2231.md) (`STH_federation_story.2231`) - from option 1, option 2
+- [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2232.md) (`STH_federation_story.2232`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [A Voyage In Time](STH_federation_story.2220.md) (`STH_federation_story.2220`); this event is at depth 3.
+Part of a chain of 14 events linked by triggering. Chain start: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2220.md) (`STH_federation_story.2220`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [A Voyage In Time](STH_federation_story.2220.md) (`STH_federation_story.2220`)
-- depth 1: [A Voyage In Time](STH_federation_story.2221.md) (`STH_federation_story.2221`)
-- depth 2: [A Voyage In Time](STH_federation_story.2222.md) (`STH_federation_story.2222`)
-- depth 3: [A Voyage In Time](STH_federation_story.2230.md) (`STH_federation_story.2230`) <- **this event**
+- depth 0: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2220.md) (`STH_federation_story.2220`)
+- depth 1: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2221.md) (`STH_federation_story.2221`)
+- depth 2: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2222.md) (`STH_federation_story.2222`)
+- depth 3: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2230.md) (`STH_federation_story.2230`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

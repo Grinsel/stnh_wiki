@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.1301`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1301](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.1301)
 
 ## Properties
@@ -55,17 +55,17 @@ The option can only be picked if:
 
 - **Randomly choose one of:**
   - **3:**
-    - Trigger event [STH_relics_flavour.1303](STH_relics_flavour.1303.md) after 21 days
+    - Trigger event [STH_relics_flavour.1303](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1303.md) after 21 days
   - **6:**
-    - Trigger event [STH_relics_flavour.1304](STH_relics_flavour.1304.md) after 21 days
+    - Trigger event [STH_relics_flavour.1304](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1304.md) after 21 days
   - **1:**
-    - Trigger event [STH_relics_flavour.1305](STH_relics_flavour.1305.md) after 21 days
+    - Trigger event [STH_relics_flavour.1305](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1305.md) after 21 days
 
 ### Triggers events
 
-- [Time Crystal Device Heist](STH_relics_flavour.1303.md) (`STH_relics_flavour.1303`)
-- [Time Crystal Device Heist](STH_relics_flavour.1304.md) (`STH_relics_flavour.1304`)
-- [Time Crystal Device Heist](STH_relics_flavour.1305.md) (`STH_relics_flavour.1305`)
+- [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1303.md) (`STH_relics_flavour.1303`)
+- [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1304.md) (`STH_relics_flavour.1304`)
+- [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1305.md) (`STH_relics_flavour.1305`)
 
 ## Option 3 of 6: Find traitors within the ranks.
 
@@ -81,17 +81,17 @@ The option can only be picked if:
 
 - **Randomly choose one of:**
   - **3:**
-    - Trigger event [STH_relics_flavour.1306](STH_relics_flavour.1306.md) after 21 days
+    - Trigger event [STH_relics_flavour.1306](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1306.md) after 21 days
   - **6:**
-    - Trigger event [STH_relics_flavour.1307](STH_relics_flavour.1307.md) after 21 days
+    - Trigger event [STH_relics_flavour.1307](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1307.md) after 21 days
   - **1:**
-    - Trigger event [STH_relics_flavour.1308](STH_relics_flavour.1308.md) after 21 days
+    - Trigger event [STH_relics_flavour.1308](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1308.md) after 21 days
 
 ### Triggers events
 
-- [Time Crystal Interrogations](STH_relics_flavour.1306.md) (`STH_relics_flavour.1306`)
-- [Time Crystal Interrogations](STH_relics_flavour.1307.md) (`STH_relics_flavour.1307`)
-- [Time Crystal Interrogations](STH_relics_flavour.1308.md) (`STH_relics_flavour.1308`)
+- [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1306.md) (`STH_relics_flavour.1306`)
+- [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1307.md) (`STH_relics_flavour.1307`)
+- [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1308.md) (`STH_relics_flavour.1308`)
 
 ## Option 4 of 6: Defeat leadership challengers in combat.
 
@@ -107,17 +107,17 @@ The option can only be picked if:
 
 - **Randomly choose one of:**
   - **7:**
-    - Trigger event [STH_relics_flavour.1309](STH_relics_flavour.1309.md) after 21 days
+    - Trigger event [STH_relics_flavour.1309](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1309.md) after 21 days
   - **12:**
-    - Trigger event [STH_relics_flavour.1310](STH_relics_flavour.1310.md) after 21 days
+    - Trigger event [STH_relics_flavour.1310](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1310.md) after 21 days
   - **1:**
-    - Trigger event [STH_relics_flavour.1311](STH_relics_flavour.1311.md) after 21 days
+    - Trigger event [STH_relics_flavour.1311](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1311.md) after 21 days
 
 ### Triggers events
 
-- [Time Crystal Combat](STH_relics_flavour.1309.md) (`STH_relics_flavour.1309`)
-- [Time Crystal Combat](STH_relics_flavour.1310.md) (`STH_relics_flavour.1310`)
-- [Time Crystal Combat](STH_relics_flavour.1311.md) (`STH_relics_flavour.1311`)
+- [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1309.md) (`STH_relics_flavour.1309`)
+- [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1310.md) (`STH_relics_flavour.1310`)
+- [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1311.md) (`STH_relics_flavour.1311`)
 
 ## Option 5 of 6: Attempt rare experiments.
 
@@ -127,17 +127,17 @@ Button text key: `STH_relics_flavour.1301.e`
 
 - **Randomly choose one of:**
   - **7:**
-    - Trigger event [STH_relics_flavour.1312](STH_relics_flavour.1312.md) after 21 days
+    - Trigger event [STH_relics_flavour.1312](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1312.md) after 21 days
   - **12:**
-    - Trigger event [STH_relics_flavour.1313](STH_relics_flavour.1313.md) after 21 days
+    - Trigger event [STH_relics_flavour.1313](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1313.md) after 21 days
   - **1:**
-    - Trigger event [STH_relics_flavour.1314](STH_relics_flavour.1314.md) after 21 days
+    - Trigger event [STH_relics_flavour.1314](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1314.md) after 21 days
 
 ### Triggers events
 
-- [Time Crystal Experiments](STH_relics_flavour.1312.md) (`STH_relics_flavour.1312`)
-- [Time Crystal Experiments](STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`)
-- [Time Crystal Experiments](STH_relics_flavour.1314.md) (`STH_relics_flavour.1314`)
+- [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1312.md) (`STH_relics_flavour.1312`)
+- [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`)
+- [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1314.md) (`STH_relics_flavour.1314`)
 
 ## Option 6 of 6: Time crystals must be nurtured, not exploited.
 
@@ -152,52 +152,52 @@ The option can only be picked if:
 ### Effects
 
 - Remove Relic: Time Crystal Device
-- Trigger event [STH_relics_flavour.1315](STH_relics_flavour.1315.md) after 21 days
+- Trigger event [STH_relics_flavour.1315](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1315.md) after 21 days
 
 ### Triggers events
 
-- [Time Crystal Nurture](STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`)
+- [Time Crystal Nurture](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`)
 
 ## Triggers (13)
 
 Events this event fires:
 
-- [Time Crystal Device Heist](STH_relics_flavour.1303.md) (`STH_relics_flavour.1303`) - from option 2
-- [Time Crystal Device Heist](STH_relics_flavour.1304.md) (`STH_relics_flavour.1304`) - from option 2
-- [Time Crystal Device Heist](STH_relics_flavour.1305.md) (`STH_relics_flavour.1305`) - from option 2
-- [Time Crystal Interrogations](STH_relics_flavour.1306.md) (`STH_relics_flavour.1306`) - from option 3
-- [Time Crystal Interrogations](STH_relics_flavour.1307.md) (`STH_relics_flavour.1307`) - from option 3
-- [Time Crystal Interrogations](STH_relics_flavour.1308.md) (`STH_relics_flavour.1308`) - from option 3
-- [Time Crystal Combat](STH_relics_flavour.1309.md) (`STH_relics_flavour.1309`) - from option 4
-- [Time Crystal Combat](STH_relics_flavour.1310.md) (`STH_relics_flavour.1310`) - from option 4
-- [Time Crystal Combat](STH_relics_flavour.1311.md) (`STH_relics_flavour.1311`) - from option 4
-- [Time Crystal Experiments](STH_relics_flavour.1312.md) (`STH_relics_flavour.1312`) - from option 5
-- [Time Crystal Experiments](STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`) - from option 5
-- [Time Crystal Experiments](STH_relics_flavour.1314.md) (`STH_relics_flavour.1314`) - from option 5
-- [Time Crystal Nurture](STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`) - from option 6
+- [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1303.md) (`STH_relics_flavour.1303`) - from option 2
+- [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1304.md) (`STH_relics_flavour.1304`) - from option 2
+- [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1305.md) (`STH_relics_flavour.1305`) - from option 2
+- [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1306.md) (`STH_relics_flavour.1306`) - from option 3
+- [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1307.md) (`STH_relics_flavour.1307`) - from option 3
+- [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1308.md) (`STH_relics_flavour.1308`) - from option 3
+- [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1309.md) (`STH_relics_flavour.1309`) - from option 4
+- [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1310.md) (`STH_relics_flavour.1310`) - from option 4
+- [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1311.md) (`STH_relics_flavour.1311`) - from option 4
+- [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1312.md) (`STH_relics_flavour.1312`) - from option 5
+- [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`) - from option 5
+- [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1314.md) (`STH_relics_flavour.1314`) - from option 5
+- [Time Crystal Nurture](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) (this event); this event is at depth 0.
+Part of a chain of 15 events linked by triggering. Chain start: [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Time Crystal Device](STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) <- **this event**
-- depth 1: [Time Crystal Device Heist](STH_relics_flavour.1303.md) (`STH_relics_flavour.1303`)
-- depth 1: [Time Crystal Device Heist](STH_relics_flavour.1304.md) (`STH_relics_flavour.1304`)
-- depth 1: [Time Crystal Device Heist](STH_relics_flavour.1305.md) (`STH_relics_flavour.1305`)
-- depth 1: [Time Crystal Interrogations](STH_relics_flavour.1306.md) (`STH_relics_flavour.1306`)
-- depth 1: [Time Crystal Interrogations](STH_relics_flavour.1307.md) (`STH_relics_flavour.1307`)
-- depth 1: [Time Crystal Interrogations](STH_relics_flavour.1308.md) (`STH_relics_flavour.1308`)
-- depth 1: [Time Crystal Combat](STH_relics_flavour.1309.md) (`STH_relics_flavour.1309`)
-- depth 1: [Time Crystal Combat](STH_relics_flavour.1310.md) (`STH_relics_flavour.1310`)
-- depth 1: [Time Crystal Combat](STH_relics_flavour.1311.md) (`STH_relics_flavour.1311`)
-- depth 1: [Time Crystal Experiments](STH_relics_flavour.1312.md) (`STH_relics_flavour.1312`)
-- depth 1: [Time Crystal Experiments](STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`)
-- depth 1: [Time Crystal Experiments](STH_relics_flavour.1314.md) (`STH_relics_flavour.1314`)
-- depth 1: [Time Crystal Nurture](STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`)
-- depth 2: [Time Crystal Device Destroyed](STH_relics_flavour.1302.md) (`STH_relics_flavour.1302`)
+- depth 0: [Time Crystal Device](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1301.md) (`STH_relics_flavour.1301`) <- **this event**
+- depth 1: [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1303.md) (`STH_relics_flavour.1303`)
+- depth 1: [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1304.md) (`STH_relics_flavour.1304`)
+- depth 1: [Time Crystal Device Heist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1305.md) (`STH_relics_flavour.1305`)
+- depth 1: [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1306.md) (`STH_relics_flavour.1306`)
+- depth 1: [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1307.md) (`STH_relics_flavour.1307`)
+- depth 1: [Time Crystal Interrogations](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1308.md) (`STH_relics_flavour.1308`)
+- depth 1: [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1309.md) (`STH_relics_flavour.1309`)
+- depth 1: [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1310.md) (`STH_relics_flavour.1310`)
+- depth 1: [Time Crystal Combat](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1311.md) (`STH_relics_flavour.1311`)
+- depth 1: [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1312.md) (`STH_relics_flavour.1312`)
+- depth 1: [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1313.md) (`STH_relics_flavour.1313`)
+- depth 1: [Time Crystal Experiments](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1314.md) (`STH_relics_flavour.1314`)
+- depth 1: [Time Crystal Nurture](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1315.md) (`STH_relics_flavour.1315`)
+- depth 2: [Time Crystal Device Destroyed](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.1302.md) (`STH_relics_flavour.1302`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_maritime_sovereignty`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_maritime_sovereignty](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_maritime_sovereignty)
 
 ## Properties
@@ -33,9 +33,9 @@ Priority when several government forms qualify (higher wins):
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Monean Maritime Sovereignty](../empires/MoneanMaritimeSovereignty.md) (`MoneanMaritimeSovereignty`) - as government
-- [Monean Maritime Sovereignty](../empires/MoneanMaritimeSovereignty_B.md) (`MoneanMaritimeSovereignty_B`) - as government
+- [Monean Maritime Sovereignty](https://www.stnewhorizons.org/ai/empires/MoneanMaritimeSovereignty.md) (`MoneanMaritimeSovereignty`) - as government
+- [Monean Maritime Sovereignty](https://www.stnewhorizons.org/ai/empires/MoneanMaritimeSovereignty_B.md) (`MoneanMaritimeSovereignty_B`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

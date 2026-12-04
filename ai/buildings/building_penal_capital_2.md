@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_penal_capital_2`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_capital_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_capital_2)
 
 ## Properties
@@ -23,17 +23,17 @@ Capitol Building Heavily armoured and secured buildings make up the headquarters
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Bureau of Penology](../tech/tech_society_new_worlds_1161.md) (`tech_society_new_worlds_1161`)
+- [Colonial Bureau of Penology](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1161.md) (`tech_society_new_worlds_1161`)
 
 ## Upgrades To
 
-- [Prison Headquarters II](building_penal_capital_3.md) (`building_penal_capital_3`)
+- [Prison Headquarters II](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_3.md) (`building_penal_capital_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Prison Headquarters I](building_penal_capital_2.md) (`building_penal_capital_2`) (this building)
-2. [Prison Headquarters II](building_penal_capital_3.md) (`building_penal_capital_3`)
-3. [Prison Headquarters III](building_penal_capital_4.md) (`building_penal_capital_4`)
+1. [Prison Headquarters I](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_2.md) (`building_penal_capital_2`) (this building)
+2. [Prison Headquarters II](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_3.md) (`building_penal_capital_3`)
+3. [Prison Headquarters III](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_4.md) (`building_penal_capital_4`)
 
 ## Resources
 
@@ -47,13 +47,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Warden](../jobs/warden.md) (`warden`): +100 (planet modifier)
+- [Warden](https://www.stnewhorizons.org/ai/jobs/warden.md) (`warden`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -83,4 +83,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

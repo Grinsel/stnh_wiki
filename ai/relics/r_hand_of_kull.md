@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_hand_of_kull`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_hand_of_kull](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_hand_of_kull)
 
 ## Description
@@ -56,4 +56,4 @@ Description: The Hand of Kull is a Klingon hand-held weapon, once wielded by the
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

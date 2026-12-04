@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.2026`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2026](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2026)
 
 ## Properties
@@ -93,18 +93,18 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Three Year Mission 1: Distress Call](STH_expedition_4.2025.md) (`STH_expedition_4.2025`) - via option 1 "Dispatch a rescue mission."
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2025.md) (`STH_expedition_4.2025`) - via option 1 "Dispatch a rescue mission."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Three Year Mission 1: Distress Call](STH_expedition_4.2025.md) (`STH_expedition_4.2025`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2025.md) (`STH_expedition_4.2025`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Three Year Mission 1: Distress Call](STH_expedition_4.2025.md) (`STH_expedition_4.2025`)
-- depth 1: [Three Year Mission 1: Distress Call](STH_expedition_4.2026.md) (`STH_expedition_4.2026`) <- **this event**
-- depth 1: [Three Year Mission 1: Distress Call](STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
+- depth 0: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2025.md) (`STH_expedition_4.2025`)
+- depth 1: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2026.md) (`STH_expedition_4.2026`) <- **this event**
+- depth 1: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2027.md) (`STH_expedition_4.2027`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

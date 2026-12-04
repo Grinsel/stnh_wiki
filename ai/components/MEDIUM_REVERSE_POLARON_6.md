@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_REVERSE_POLARON_6`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_REVERSE_POLARON_6](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_REVERSE_POLARON_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Superluminal Neutronic Beam: 90 Gigawatts
 
 Technologies required to use this component:
 
-- [Neutronic Lance](../tech/tech_physics_02026.md) (`tech_physics_02026`)
+- [Neutronic Lance](https://www.stnewhorizons.org/ai/tech/tech_physics_02026.md) (`tech_physics_02026`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Phased Polaron Beam](MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`)
+- **Upgraded from:** [Medium Phased Polaron Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_REVERSE_POLARON_5.md) (`MEDIUM_REVERSE_POLARON_5`)
 
 ## Same component set (2)
 
 Other components in set `REVERSE_POLARON_6`:
 
-- [`LARGE_REVERSE_POLARON_6`](LARGE_REVERSE_POLARON_6.md) - Large
-- [Light Superluminal Neutronic Beam](SMALL_REVERSE_POLARON_6.md) (`SMALL_REVERSE_POLARON_6`) - Small
+- [`LARGE_REVERSE_POLARON_6`](https://www.stnewhorizons.org/ai/components/LARGE_REVERSE_POLARON_6.md) - Large
+- [Light Superluminal Neutronic Beam](https://www.stnewhorizons.org/ai/components/SMALL_REVERSE_POLARON_6.md) (`SMALL_REVERSE_POLARON_6`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

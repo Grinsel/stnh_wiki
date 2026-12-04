@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_alpha_hub_1`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_alpha_hub_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_alpha_hub_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Unity Building The transference via uplink node of machine consciousness is a us
 
 All of these technologies must be researched before the building becomes available:
 
-- [Hive Cluster](../tech/tech_society_12705.md) (`tech_society_12705`)
+- [Hive Cluster](https://www.stnewhorizons.org/ai/tech/tech_society_12705.md) (`tech_society_12705`)
 
 ## Upgrades To
 
-- [Network Junction](building_alpha_hub_2.md) (`building_alpha_hub_2`)
+- [Network Junction](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_2.md) (`building_alpha_hub_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Uplink Node](building_alpha_hub_1.md) (`building_alpha_hub_1`) (this building)
-2. [Network Junction](building_alpha_hub_2.md) (`building_alpha_hub_2`)
-3. [System Conflux](building_alpha_hub_3.md) (`building_alpha_hub_3`)
-4. [Alpha Hub](building_alpha_hub_4.md) (`building_alpha_hub_4`)
+1. [Uplink Node](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_1.md) (`building_alpha_hub_1`) (this building)
+2. [Network Junction](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_2.md) (`building_alpha_hub_2`)
+3. [System Conflux](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_3.md) (`building_alpha_hub_3`)
+4. [Alpha Hub](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_4.md) (`building_alpha_hub_4`)
 
 ## Resources
 
@@ -56,16 +56,16 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Evaluator](../jobs/evaluator.md) (`evaluator`): +200 (planet modifier)
+- [Evaluator](https://www.stnewhorizons.org/ai/jobs/evaluator.md) (`evaluator`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 - **Modifies resources (1):**
-  - +5% Output of [Unity](../resources/unity.md) (`unity`) (`planet_jobs_unity_produces_mult`, planet modifier)
+  - +5% Output of [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) (`planet_jobs_unity_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

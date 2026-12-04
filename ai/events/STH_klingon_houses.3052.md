@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.3052`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3052](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3052)
 
 ## Properties
@@ -41,17 +41,17 @@ Button text key: `STH_klingon_houses.3052.a`
 
 Events that fire this event:
 
-- [`STH_klingon_houses.3050`](STH_klingon_houses.3050.md) - via its own effects (not a specific option)
+- [`STH_klingon_houses.3050`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3050.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_houses.3050`](STH_klingon_houses.3050.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_houses.3050`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3050.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_houses.3050`](STH_klingon_houses.3050.md)
-- depth 1: [Imperial War Muster](STH_klingon_houses.3052.md) (`STH_klingon_houses.3052`) <- **this event**
+- depth 0: [`STH_klingon_houses.3050`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3050.md)
+- depth 1: [Imperial War Muster](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3052.md) (`STH_klingon_houses.3052`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

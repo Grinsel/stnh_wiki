@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `utopia.2551`
-- **Listed in:** [Events > utopia](groups/utopia.md)
+- **Listed in:** [Events > utopia](https://www.stnewhorizons.org/ai/events/groups/utopia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2551](https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2551)
 
 ## Properties
@@ -209,14 +209,14 @@ Executed as soon as the event fires, before the player picks an option:
     - **Not:** Has trait **Synthetic**
   - Gain trait: **Synthetic**
   - Lose trait: **Cyborg**
-- Trigger event [observer.4](observer.4.md)
+- Trigger event [observer.4](https://www.stnewhorizons.org/ai/events/observer.4.md)
 - **For every country:**
   - **Where:**
     - Is player-controlled
     - **Not:** Is the same as The root scope
     - Has communications with The root scope
-  - Trigger event [utopia.2555](utopia.2555.md) after 5 days
-  - Trigger event [utopia.2556](utopia.2556.md) after 10 days
+  - Trigger event [utopia.2555](https://www.stnewhorizons.org/ai/events/utopia.2555.md) after 5 days
+  - Trigger event [utopia.2556](https://www.stnewhorizons.org/ai/events/utopia.2556.md) after 10 days
 - **If the following is true:**
   - **For any country where:**
     - Country type is **Unaffected Race** OR Country flag *"stnh_sleeping_giant"* is set
@@ -230,7 +230,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Has **Fanatic Spiritualist** ethic
       - Has communications with The root scope
       - **Not:** Is the same as The root scope
-    - Trigger event [utopia.2557](utopia.2557.md) after 15 days
+    - Trigger event [utopia.2557](https://www.stnewhorizons.org/ai/events/utopia.2557.md) after 15 days
 - **Otherwise:**
   - **Pick a random country:**
     - **Where:**
@@ -238,7 +238,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Has **Fanatic Spiritualist** ethic
       - Has communications with The root scope
       - **Not:** Is the same as The root scope
-    - Trigger event [utopia.2557](utopia.2557.md) after 15 days
+    - Trigger event [utopia.2557](https://www.stnewhorizons.org/ai/events/utopia.2557.md) after 15 days
 - **ROOT:**
   - Set country flag *"synth_assimilation"*
 
@@ -273,21 +273,21 @@ The option is only shown if:
 
 Events this event fires:
 
-- [Synthetic Transformation](utopia.2555.md) (`utopia.2555`) - from the event's own effects (not a specific option)
-- [Incoming Transmission](utopia.2556.md) (`utopia.2556`) - from the event's own effects (not a specific option)
-- [`utopia.2557`](utopia.2557.md) - from the event's own effects (not a specific option)
+- [Synthetic Transformation](https://www.stnewhorizons.org/ai/events/utopia.2555.md) (`utopia.2555`) - from the event's own effects (not a specific option)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/utopia.2556.md) (`utopia.2556`) - from the event's own effects (not a specific option)
+- [`utopia.2557`](https://www.stnewhorizons.org/ai/events/utopia.2557.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Synthetic Age](utopia.2551.md) (`utopia.2551`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [The Synthetic Age](https://www.stnewhorizons.org/ai/events/utopia.2551.md) (`utopia.2551`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Synthetic Age](utopia.2551.md) (`utopia.2551`) <- **this event**
-- depth 1: [Synthetic Transformation](utopia.2555.md) (`utopia.2555`)
-- depth 1: [Incoming Transmission](utopia.2556.md) (`utopia.2556`)
-- depth 1: [`utopia.2557`](utopia.2557.md)
-- depth 2: [Incoming Transmission](utopia.2558.md) (`utopia.2558`)
+- depth 0: [The Synthetic Age](https://www.stnewhorizons.org/ai/events/utopia.2551.md) (`utopia.2551`) <- **this event**
+- depth 1: [Synthetic Transformation](https://www.stnewhorizons.org/ai/events/utopia.2555.md) (`utopia.2555`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/utopia.2556.md) (`utopia.2556`)
+- depth 1: [`utopia.2557`](https://www.stnewhorizons.org/ai/events/utopia.2557.md)
+- depth 2: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/utopia.2558.md) (`utopia.2558`)
 
 ## Flags set by this event
 
@@ -295,4 +295,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

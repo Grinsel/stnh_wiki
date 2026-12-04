@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lonely_among_us.3`
-- **Listed in:** [Events > STH_lonely_among_us](groups/sth-lonely-among-us.md)
+- **Listed in:** [Events > STH_lonely_among_us](https://www.stnewhorizons.org/ai/events/groups/sth-lonely-among-us.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lonely_among_us&selectedEvent=STH_lonely_among_us.3](https://www.stnewhorizons.org/events.html?namespace=STH_lonely_among_us&selectedEvent=STH_lonely_among_us.3)
 
 ## Properties
@@ -38,11 +38,11 @@ Button text key: `STH_lonely_among_us.3.a`
 - **The owner:**
   - **Very Small Scaling Research Reward:**
     - Research Type: Physics Research
-- Trigger event [STH_lonely_among_us.4](STH_lonely_among_us.4.md) after 5 days
+- Trigger event [STH_lonely_among_us.4](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.4.md) after 5 days
 
 ### Triggers events
 
-- [Additional scan complete](STH_lonely_among_us.4.md) (`STH_lonely_among_us.4`)
+- [Additional scan complete](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.4.md) (`STH_lonely_among_us.4`)
 
 ## Option 2 of 2: Leave the area.
 
@@ -53,35 +53,35 @@ Button text key: `STH_lonely_among_us.3.b`
 - **The owner:**
   - **Very Small Scaling Research Reward:**
     - Research Type: Physics Research
-- Trigger event [STH_lonely_among_us.5](STH_lonely_among_us.5.md) after 5 days
+- Trigger event [STH_lonely_among_us.5](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.5.md) after 5 days
 
 ### Triggers events
 
-- [Belay that order!](STH_lonely_among_us.5.md) (`STH_lonely_among_us.5`)
+- [Belay that order!](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.5.md) (`STH_lonely_among_us.5`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Additional scan complete](STH_lonely_among_us.4.md) (`STH_lonely_among_us.4`) - from option 1
-- [Belay that order!](STH_lonely_among_us.5.md) (`STH_lonely_among_us.5`) - from option 2
+- [Additional scan complete](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.4.md) (`STH_lonely_among_us.4`) - from option 1
+- [Belay that order!](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.5.md) (`STH_lonely_among_us.5`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [First results of the nebula scan are in](STH_lonely_among_us.3.md) (`STH_lonely_among_us.3`) (this event); this event is at depth 0.
+Part of a chain of 9 events linked by triggering. Chain start: [First results of the nebula scan are in](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.3.md) (`STH_lonely_among_us.3`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [First results of the nebula scan are in](STH_lonely_among_us.3.md) (`STH_lonely_among_us.3`) <- **this event**
-- depth 1: [Additional scan complete](STH_lonely_among_us.4.md) (`STH_lonely_among_us.4`)
-- depth 1: [Belay that order!](STH_lonely_among_us.5.md) (`STH_lonely_among_us.5`)
-- depth 2: [Beam me to the cloud](STH_lonely_among_us.7.md) (`STH_lonely_among_us.7`)
-- depth 2: [Beam me to the cloud](STH_lonely_among_us.6.md) (`STH_lonely_among_us.6`)
-- depth 3: [Transport blocked](STH_lonely_among_us.11.md) (`STH_lonely_among_us.11`)
-- depth 3: [Energy cloud leaves](STH_lonely_among_us.8.md) (`STH_lonely_among_us.8`)
-- depth 4: [`STH_lonely_among_us.10`](STH_lonely_among_us.10.md)
-- depth 4: [`STH_lonely_among_us.9`](STH_lonely_among_us.9.md)
+- depth 0: [First results of the nebula scan are in](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.3.md) (`STH_lonely_among_us.3`) <- **this event**
+- depth 1: [Additional scan complete](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.4.md) (`STH_lonely_among_us.4`)
+- depth 1: [Belay that order!](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.5.md) (`STH_lonely_among_us.5`)
+- depth 2: [Beam me to the cloud](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.7.md) (`STH_lonely_among_us.7`)
+- depth 2: [Beam me to the cloud](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.6.md) (`STH_lonely_among_us.6`)
+- depth 3: [Transport blocked](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.11.md) (`STH_lonely_among_us.11`)
+- depth 3: [Energy cloud leaves](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.8.md) (`STH_lonely_among_us.8`)
+- depth 4: [`STH_lonely_among_us.10`](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.10.md)
+- depth 4: [`STH_lonely_among_us.9`](https://www.stnewhorizons.org/ai/events/STH_lonely_among_us.9.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

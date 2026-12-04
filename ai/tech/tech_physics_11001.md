@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11001`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11001](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11001)
 
 ## Properties
@@ -30,10 +30,10 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Quantum Theory](tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
-- [Commercial Lateral Vector Transporter](tech_physics_11006.md) (`tech_physics_11006`)
-- [Mass Scale Fabrication](tech_engineering_mass_585.md) (`tech_engineering_mass_585`)
-- [Protein Resequencer](tech_society_protein_479.md) (`tech_society_protein_479`)
+- [Advanced Quantum Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
+- [Commercial Lateral Vector Transporter](https://www.stnewhorizons.org/ai/tech/tech_physics_11006.md) (`tech_physics_11006`)
+- [Mass Scale Fabrication](https://www.stnewhorizons.org/ai/tech/tech_engineering_mass_585.md) (`tech_engineering_mass_585`)
+- [Protein Resequencer](https://www.stnewhorizons.org/ai/tech/tech_society_protein_479.md) (`tech_society_protein_479`)
 
 ## Effects
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Research Station](../ships/research_station.md) (`research_station`)
+- [Research Station](https://www.stnewhorizons.org/ai/ships/research_station.md) (`research_station`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

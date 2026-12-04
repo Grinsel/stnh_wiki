@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_story.651`
-- **Listed in:** [Events > STH_romulan_story](groups/sth-romulan-story.md)
+- **Listed in:** [Events > STH_romulan_story](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.651](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.651)
 
 ## Properties
@@ -108,40 +108,40 @@ The option is only shown if:
       - Is Fleet Idle: **yes**
   - **The fleet:**
     - Set Location: Event Target:Planet Minefield Destination
-  - Trigger event [STH_romulan_story.652](STH_romulan_story.652.md) after 3 days
+  - Trigger event [STH_romulan_story.652](https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.md) after 3 days
 
 ### Triggers events
 
-- [Minefield](STH_romulan_story.652.md) (`STH_romulan_story.652`)
+- [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.md) (`STH_romulan_story.652`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [External threats to the Empire](STH_romulan_story.650.md) (`STH_romulan_story.650`) - via option 1 "Begin the plan."
+- [External threats to the Empire](https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.md) (`STH_romulan_story.650`) - via option 1 "Begin the plan."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Minefield](STH_romulan_story.652.md) (`STH_romulan_story.652`) - from option 3
+- [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.md) (`STH_romulan_story.652`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [External threats to the Empire](STH_romulan_story.650.md) (`STH_romulan_story.650`); this event is at depth 1.
+Part of a chain of 10 events linked by triggering. Chain start: [External threats to the Empire](https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.md) (`STH_romulan_story.650`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [External threats to the Empire](STH_romulan_story.650.md) (`STH_romulan_story.650`)
-- depth 1: [Mysterious signal detected](STH_romulan_story.651.md) (`STH_romulan_story.651`) <- **this event**
-- depth 2: [Minefield](STH_romulan_story.652.md) (`STH_romulan_story.652`)
-- depth 3: [Minefield](STH_romulan_story.653.md) (`STH_romulan_story.653`)
-- depth 4: [Enemy caught in minefield](STH_romulan_story.654.md) (`STH_romulan_story.654`)
-- depth 4: [Enemy caught in minefield](STH_romulan_story.655.md) (`STH_romulan_story.655`)
-- depth 4: [Minefield](STH_romulan_story.656.md) (`STH_romulan_story.656`)
-- depth 5: [Mine diffused!](STH_romulan_story.657.md) (`STH_romulan_story.657`)
-- depth 5: [Mine explodes!](STH_romulan_story.658.md) (`STH_romulan_story.658`)
-- depth 5: [Mine explodes destroying the ship](STH_romulan_story.659.md) (`STH_romulan_story.659`)
+- depth 0: [External threats to the Empire](https://www.stnewhorizons.org/ai/events/STH_romulan_story.650.md) (`STH_romulan_story.650`)
+- depth 1: [Mysterious signal detected](https://www.stnewhorizons.org/ai/events/STH_romulan_story.651.md) (`STH_romulan_story.651`) <- **this event**
+- depth 2: [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.652.md) (`STH_romulan_story.652`)
+- depth 3: [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.653.md) (`STH_romulan_story.653`)
+- depth 4: [Enemy caught in minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.654.md) (`STH_romulan_story.654`)
+- depth 4: [Enemy caught in minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.655.md) (`STH_romulan_story.655`)
+- depth 4: [Minefield](https://www.stnewhorizons.org/ai/events/STH_romulan_story.656.md) (`STH_romulan_story.656`)
+- depth 5: [Mine diffused!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.657.md) (`STH_romulan_story.657`)
+- depth 5: [Mine explodes!](https://www.stnewhorizons.org/ai/events/STH_romulan_story.658.md) (`STH_romulan_story.658`)
+- depth 5: [Mine explodes destroying the ship](https://www.stnewhorizons.org/ai/events/STH_romulan_story.659.md) (`STH_romulan_story.659`)
 
 ## Flags set by this event
 
@@ -149,4 +149,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1321`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1321](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1321)
 
 ## Properties
@@ -26,7 +26,7 @@ These Alpha Jem'Hadar fighters are heavy armed with long-range capability and st
 
 All of these must be researched first:
 
-- [Jem'Hadar Heavy Patrol Boat](tech_engineering_industry_1320.md) (`tech_engineering_industry_1320`)
+- [Jem'Hadar Heavy Patrol Boat](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1320.md) (`tech_engineering_industry_1320`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Alpha Jem'Hadar Fighter](../components/HANGAR_DOMINION_4_LARGE.md) (`HANGAR_DOMINION_4_LARGE`)
-- [Alpha Jem'Hadar Fighter](../components/HANGAR_DOMINION_4_MEDIUM.md) (`HANGAR_DOMINION_4_MEDIUM`)
-- [Alpha Jem'Hadar Fighter](../components/HANGAR_DOMINION_4_SMALL.md) (`HANGAR_DOMINION_4_SMALL`)
+- [Alpha Jem'Hadar Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_4_LARGE.md) (`HANGAR_DOMINION_4_LARGE`)
+- [Alpha Jem'Hadar Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_4_MEDIUM.md) (`HANGAR_DOMINION_4_MEDIUM`)
+- [Alpha Jem'Hadar Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_4_SMALL.md) (`HANGAR_DOMINION_4_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PLASMA_CANNON_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PLASMA_CANNON_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PLASMA_CANNON_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Disruptor Cannon III: 16 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Disruptor Type-2 Cannon](../tech/tech_physics_plasma_234.md) (`tech_physics_plasma_234`)
+- [Plasma Disruptor Type-2 Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_234.md) (`tech_physics_plasma_234`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Plasma Disruptor Cannon IV](LARGE_PLASMA_CANNON_DISRUPTOR_4.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_4`)
-- **Upgraded from:** [Heavy Plasma Disruptor Cannon II](LARGE_PLASMA_CANNON_DISRUPTOR_2.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_2`)
+- **Upgrades to:** [Heavy Plasma Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_4.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_4`)
+- **Upgraded from:** [Heavy Plasma Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_2.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_2`)
 
 ## Same component set (2)
 
 Other components in set `PLASMA_CANNON_DISRUPTOR_3`:
 
-- [Light Plasma Disruptor Cannon III](SMALL_PLASMA_CANNON_DISRUPTOR_3.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_3`) - Small
-- [Medium Plasma Disruptor Cannon III](MEDIUM_PLASMA_CANNON_DISRUPTOR_3.md) (`MEDIUM_PLASMA_CANNON_DISRUPTOR_3`) - Medium
+- [Light Plasma Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_CANNON_DISRUPTOR_3.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_3`) - Small
+- [Medium Plasma Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_CANNON_DISRUPTOR_3.md) (`MEDIUM_PLASMA_CANNON_DISRUPTOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

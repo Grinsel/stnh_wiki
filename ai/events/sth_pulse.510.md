@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_pulse.510`
-- **Listed in:** [Events > sth_pulse](groups/sth-pulse.md)
+- **Listed in:** [Events > sth_pulse](https://www.stnewhorizons.org/ai/events/groups/sth-pulse.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.510](https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.510)
 
 ## Properties
@@ -63,7 +63,7 @@ Executed as soon as the event fires, before the player picks an option:
     - Country flag *"unimatrix_zero"* is set
     - Country flag *"borg_cooperative"* is set
 - **Then do:**
-  - Trigger event [sth_pulse.511](sth_pulse.511.md)
+  - Trigger event [sth_pulse.511](https://www.stnewhorizons.org/ai/events/sth_pulse.511.md)
 
 ## Triggered by On-Actions
 
@@ -75,17 +75,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`sth_pulse.511`](sth_pulse.511.md) - from the event's own effects (not a specific option)
+- [`sth_pulse.511`](https://www.stnewhorizons.org/ai/events/sth_pulse.511.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_pulse.510`](sth_pulse.510.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_pulse.510`](https://www.stnewhorizons.org/ai/events/sth_pulse.510.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_pulse.510`](sth_pulse.510.md) <- **this event**
-- depth 1: [`sth_pulse.511`](sth_pulse.511.md)
+- depth 0: [`sth_pulse.510`](https://www.stnewhorizons.org/ai/events/sth_pulse.510.md) <- **this event**
+- depth 1: [`sth_pulse.511`](https://www.stnewhorizons.org/ai/events/sth_pulse.511.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

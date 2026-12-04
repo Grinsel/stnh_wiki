@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_kazon_story.4`
-- **Listed in:** [Events > STH_kazon_story](groups/sth-kazon-story.md)
+- **Listed in:** [Events > STH_kazon_story](https://www.stnewhorizons.org/ai/events/groups/sth-kazon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.4](https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.4)
 
 ## Properties
@@ -32,19 +32,19 @@ Button text key: `STH_kazon_story.4.a`
 
 Events that fire this event:
 
-- [Sects Apart](STH_kazon_story.1.md) (`STH_kazon_story.1`) - via option 1 "We must do all we can to preserve the integrity of Kazon space!", option 2 "Now is not the time for Kazon to fight Kazon."
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.1.md) (`STH_kazon_story.1`) - via option 1 "We must do all we can to preserve the integrity of Kazon space!", option 2 "Now is not the time for Kazon to fight Kazon."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Sects Apart](STH_kazon_story.1.md) (`STH_kazon_story.1`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.1.md) (`STH_kazon_story.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Sects Apart](STH_kazon_story.1.md) (`STH_kazon_story.1`)
-- depth 1: [Sects Apart](STH_kazon_story.2.md) (`STH_kazon_story.2`)
-- depth 1: [Sects Apart](STH_kazon_story.3.md) (`STH_kazon_story.3`)
-- depth 1: [Sects Apart](STH_kazon_story.4.md) (`STH_kazon_story.4`) <- **this event**
+- depth 0: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.1.md) (`STH_kazon_story.1`)
+- depth 1: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) (`STH_kazon_story.2`)
+- depth 1: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) (`STH_kazon_story.3`)
+- depth 1: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.4.md) (`STH_kazon_story.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

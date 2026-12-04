@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_pc_relic_preference`
-- **Listed in:** [Traits > Species traits > Species traits habitability](index.md)
+- **Listed in:** [Traits > Species traits > Species traits habitability](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-habitability.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_pc_relic_preference](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_pc_relic_preference)
 
 ## Description
@@ -28,4 +28,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

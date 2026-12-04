@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_offworld_tsunkate`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_offworld_tsunkate](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_offworld_tsunkate)
 
 ## Properties
@@ -23,7 +23,7 @@ Branch Office A local Tsunkatse arena brings together fighters from nearby world
 
 All of these technologies must be researched before the building becomes available:
 
-- [Norcadian Franchise Authority](../tech/tech_society_12310.md) (`tech_society_12310`)
+- [Norcadian Franchise Authority](https://www.stnewhorizons.org/ai/tech/tech_society_12310.md) (`tech_society_12310`)
 
 ## Resources
 
@@ -41,14 +41,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Commodore](../jobs/commodore.md) (`commodore`): +200 (planet modifier)
+- [Commodore](https://www.stnewhorizons.org/ai/jobs/commodore.md) (`commodore`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +18
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +18
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -76,4 +76,4 @@ How strongly the AI prefers to build it:
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

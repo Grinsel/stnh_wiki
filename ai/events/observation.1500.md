@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1500`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1500](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1500)
 
 ## Properties
@@ -42,23 +42,23 @@ Executed as soon as the event fires, before the player picks an option:
     - Remember this as target *"pre_ftl_planet"*
     - **Observation Outpost Owner:**
       - Set country flag *"research_proposal_country"*
-      - Trigger event [observation.1501](observation.1501.md) (random delay up to 25 days)
+      - Trigger event [observation.1501](https://www.stnewhorizons.org/ai/events/observation.1501.md) (random delay up to 25 days)
 - Set Situation Flag: Has Ongoing Observation Event Chain
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Research Proposal](observation.1501.md) (`observation.1501`) - from the event's own effects (not a specific option)
+- [Research Proposal](https://www.stnewhorizons.org/ai/events/observation.1501.md) (`observation.1501`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`observation.1500`](observation.1500.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`observation.1500`](https://www.stnewhorizons.org/ai/events/observation.1500.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.1500`](observation.1500.md) <- **this event**
-- depth 1: [Research Proposal](observation.1501.md) (`observation.1501`)
+- depth 0: [`observation.1500`](https://www.stnewhorizons.org/ai/events/observation.1500.md) <- **this event**
+- depth 1: [Research Proposal](https://www.stnewhorizons.org/ai/events/observation.1501.md) (`observation.1501`)
 
 ## Flags set by this event
 
@@ -66,4 +66,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

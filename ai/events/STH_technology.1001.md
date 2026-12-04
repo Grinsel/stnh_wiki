@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1001`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1001](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1001)
 
 ## Properties
@@ -92,7 +92,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1001](STH_technology.1001.md) after 180 days
+  - Trigger event [STH_technology.1001](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) after 180 days
 
 ### AI weight
 
@@ -102,30 +102,30 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Shield Technology Breakthrough](STH_technology.1001.md) (`STH_technology.1001`)
+- [Shield Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) (`STH_technology.1001`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_technology.9`](STH_technology.9.md) - via its own effects (not a specific option)
-- [Shield Technology Breakthrough](STH_technology.1001.md) (`STH_technology.1001`) - via option 4 "Ask again in six months."
+- [`STH_technology.9`](https://www.stnewhorizons.org/ai/events/STH_technology.9.md) - via its own effects (not a specific option)
+- [Shield Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) (`STH_technology.1001`) - via option 4 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Shield Technology Breakthrough](STH_technology.1001.md) (`STH_technology.1001`) - from option 4
+- [Shield Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) (`STH_technology.1001`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_technology.9`](STH_technology.9.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_technology.9`](https://www.stnewhorizons.org/ai/events/STH_technology.9.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.9`](STH_technology.9.md)
-- depth 1: [Shield Technology Breakthrough](STH_technology.1001.md) (`STH_technology.1001`) <- **this event**
+- depth 0: [`STH_technology.9`](https://www.stnewhorizons.org/ai/events/STH_technology.9.md)
+- depth 1: [Shield Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) (`STH_technology.1001`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

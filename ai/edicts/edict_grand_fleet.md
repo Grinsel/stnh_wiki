@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_grand_fleet`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_grand_fleet](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_grand_fleet)
 
 ## Properties
@@ -21,7 +21,7 @@ Our galactic ambitions require that the construction of A Grand Fleet must be ou
 
 Technologies that must be researched before this edict is available:
 
-- [Sovereignty](../tech/tech_society_02337.md) (`tech_society_02337`)
+- [Sovereignty](https://www.stnewhorizons.org/ai/tech/tech_society_02337.md) (`tech_society_02337`)
 
 ## Resources
 
@@ -62,16 +62,16 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [An Enduring Dominion](../traditions/tr_victory_4.md) (`tr_victory_4`) - in: potential
+- [An Enduring Dominion](https://www.stnewhorizons.org/ai/traditions/tr_victory_4.md) (`tr_victory_4`) - in: potential
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ### Technologies (1)
 
-- [Sovereignty](../tech/tech_society_02337.md) (`tech_society_02337`) - in: potential
+- [Sovereignty](https://www.stnewhorizons.org/ai/tech/tech_society_02337.md) (`tech_society_02337`) - in: potential
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

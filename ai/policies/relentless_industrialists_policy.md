@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `relentless_industrialists_policy`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=relentless_industrialists_policy](https://www.stnewhorizons.org/governments.html?tab=policies&select=relentless_industrialists_policy)
 
 ## Properties
@@ -85,4 +85,4 @@ How strongly the AI prefers this option (not shown on the interactive page):
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

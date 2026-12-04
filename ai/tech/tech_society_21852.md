@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21852`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21852](https://www.stnewhorizons.org/tech.html?focus=tech_society_21852)
 
 ## Properties
@@ -26,13 +26,13 @@ Stimulating the crystalline regrowth within a Tholian requires unique resonance 
 
 All of these must be researched first:
 
-- [Modular Habitation Dome](tech_society_12544.md) (`tech_society_12544`)
+- [Modular Habitation Dome](https://www.stnewhorizons.org/ai/tech/tech_society_12544.md) (`tech_society_12544`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Quasicrystal Formation Study](tech_society_new_worlds_1190.md) (`tech_society_new_worlds_1190`)
+- [Quasicrystal Formation Study](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1190.md) (`tech_society_new_worlds_1190`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Tholian Crystal Regeneration Centre](../buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`)
+- [Tholian Crystal Regeneration Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_tholian.md) (`building_frontier_clinic_2_tholian`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

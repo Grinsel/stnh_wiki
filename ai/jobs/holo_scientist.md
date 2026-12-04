@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `holo_scientist`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=holo_scientist](https://www.stnewhorizons.org/economy.html?tab=jobs&select=holo_scientist)
 
 ## Info
@@ -30,7 +30,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +11, [Physics Research](../resources/physics_research.md) (`physics_research`) +11, [Society Research](../resources/society_research.md) (`society_research`) +11
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +11, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +11, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +11
 
 ## Possible (pre-triggers)
 
@@ -62,4 +62,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12821`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12821](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12821)
 
 ## Properties
@@ -26,15 +26,15 @@ State-of-the-art orbital construction techniques result in starships of unrivale
 
 All of these must be researched first:
 
-- [Cruiser Blueprints](tech_engineering_cruiser_542.md) (`tech_engineering_cruiser_542`)
-- [Large Scale Space Manufacturing](tech_starbase_3.md) (`tech_starbase_3`)
+- [Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_cruiser_542.md) (`tech_engineering_cruiser_542`)
+- [Large Scale Space Manufacturing](https://www.stnewhorizons.org/ai/tech/tech_starbase_3.md) (`tech_starbase_3`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Battlecruiser Blueprints](tech_engineering_battlecruiser_543.md) (`tech_engineering_battlecruiser_543`)
-- [Civilian Fleet](tech_engineering_industry_1201.md) (`tech_engineering_industry_1201`)
+- [Battlecruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_battlecruiser_543.md) (`tech_engineering_battlecruiser_543`)
+- [Civilian Fleet](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1201.md) (`tech_engineering_industry_1201`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

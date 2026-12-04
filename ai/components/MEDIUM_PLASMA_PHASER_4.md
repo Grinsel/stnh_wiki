@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PLASMA_PHASER_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_PHASER_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_PHASER_4)
 
 ## Properties
@@ -36,7 +36,7 @@ Medium Coherent Phaser III: 140 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Phaser](../tech/tech_physics_01666.md) (`tech_physics_01666`)
+- [Plasma Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01666.md) (`tech_physics_01666`)
 
 ## Resources
 
@@ -55,14 +55,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Co-Variant Hull-Breacher Phasers III](MEDIUM_PLASMA_PHASER_3.md) (`MEDIUM_PLASMA_PHASER_3`)
+- **Upgraded from:** [Medium Co-Variant Hull-Breacher Phasers III](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_PHASER_3.md) (`MEDIUM_PLASMA_PHASER_3`)
 
 ## Same component set (1)
 
 Other components in set `PLASMA_PHASER_4`:
 
-- [Heavy Co-Variant Hull-Breacher Phasers IV](LARGE_PLASMA_PHASER_4.md) (`LARGE_PLASMA_PHASER_4`) - Large
+- [Heavy Co-Variant Hull-Breacher Phasers IV](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_PHASER_4.md) (`LARGE_PLASMA_PHASER_4`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

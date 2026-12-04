@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_storm_resistant_production`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_storm_resistant_production](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_storm_resistant_production)
 
 ## Properties
@@ -38,4 +38,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.22`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.22](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.22)
 
 ## Properties
@@ -65,39 +65,39 @@ Button text key: `STH_espionage_mechanic.22.a`
 - Apply opinion modifier *"opinion_espionaged"* towards The source
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_espionage_mechanic.23](STH_espionage_mechanic.23.md)
+    - Trigger event [STH_espionage_mechanic.23](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.23.md)
   - Sth Register Espionage Detection: **yes**
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.23.md) (`STH_espionage_mechanic.23`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.23.md) (`STH_espionage_mechanic.23`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.8.md) (`STH_espionage_mechanic.8`) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.8.md) (`STH_espionage_mechanic.8`) - via option 1 "Low-intensity operations.", option 2 "Medium-intensity operations.", option 3 "High-intensity operations."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.23.md) (`STH_espionage_mechanic.23`) - from option 1
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.23.md) (`STH_espionage_mechanic.23`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 6.
+Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
-- depth 2: [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
-- depth 3: [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
-- depth 4: [Intelligence Oversight Committee](STH_espionage_mechanic.7.md) (`STH_espionage_mechanic.7`)
-- depth 5: [Intelligence Oversight Committee](STH_espionage_mechanic.8.md) (`STH_espionage_mechanic.8`)
-- depth 6: [Sabotage Attempt Prevented](STH_espionage_mechanic.22.md) (`STH_espionage_mechanic.22`) <- **this event**
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
+- depth 2: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- depth 3: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
+- depth 4: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.7.md) (`STH_espionage_mechanic.7`)
+- depth 5: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.8.md) (`STH_espionage_mechanic.8`)
+- depth 6: [Sabotage Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.22.md) (`STH_espionage_mechanic.22`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

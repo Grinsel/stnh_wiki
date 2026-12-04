@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.3020`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3020](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3020)
 
 ## Properties
@@ -88,17 +88,17 @@ The option can only be picked if:
 - Medium Fixed Unity Cost: **yes**
 - **Randomly choose one of:**
   - **15:**
-    - Trigger event [STH_klingon_houses.3021](STH_klingon_houses.3021.md) after 2 days
+    - Trigger event [STH_klingon_houses.3021](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3021.md) after 2 days
   - **15:**
-    - Trigger event [STH_klingon_houses.3022](STH_klingon_houses.3022.md) after 2 days
+    - Trigger event [STH_klingon_houses.3022](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3022.md) after 2 days
   - **70:**
-    - Trigger event [STH_klingon_houses.3023](STH_klingon_houses.3023.md) after 2 days
+    - Trigger event [STH_klingon_houses.3023](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3023.md) after 2 days
 
 ### Triggers events
 
-- [Ritual Combat](STH_klingon_houses.3021.md) (`STH_klingon_houses.3021`)
-- [Ritual Combat](STH_klingon_houses.3022.md) (`STH_klingon_houses.3022`)
-- [Combat ends in statemate](STH_klingon_houses.3023.md) (`STH_klingon_houses.3023`)
+- [Ritual Combat](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3021.md) (`STH_klingon_houses.3021`)
+- [Ritual Combat](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3022.md) (`STH_klingon_houses.3022`)
+- [Combat ends in statemate](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3023.md) (`STH_klingon_houses.3023`)
 
 ### Flags set
 
@@ -181,27 +181,27 @@ Button text key: `STH_klingon_houses.3020.c`
 
 Events that fire this event:
 
-- [`STH_klingon_houses.3000`](STH_klingon_houses.3000.md) - via its own effects (not a specific option)
+- [`STH_klingon_houses.3000`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Ritual Combat](STH_klingon_houses.3021.md) (`STH_klingon_houses.3021`) - from option 1
-- [Ritual Combat](STH_klingon_houses.3022.md) (`STH_klingon_houses.3022`) - from option 1
-- [Combat ends in statemate](STH_klingon_houses.3023.md) (`STH_klingon_houses.3023`) - from option 1
+- [Ritual Combat](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3021.md) (`STH_klingon_houses.3021`) - from option 1
+- [Ritual Combat](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3022.md) (`STH_klingon_houses.3022`) - from option 1
+- [Combat ends in statemate](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3023.md) (`STH_klingon_houses.3023`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 4.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
-- depth 2: [Klingon House Politics](STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`)
-- depth 3: [`STH_klingon_houses.3000`](STH_klingon_houses.3000.md)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3020.md) (`STH_klingon_houses.3020`) <- **this event**
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
+- depth 2: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`)
+- depth 3: [`STH_klingon_houses.3000`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.md)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3020.md) (`STH_klingon_houses.3020`) <- **this event**
 
 ## Flags set by this event
 
@@ -209,4 +209,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

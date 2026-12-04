@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_dilithium_mining_facility`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_dilithium_mining_facility](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_dilithium_mining_facility)
 
 ## Properties
@@ -23,7 +23,7 @@ Overlord Building Dilithium that is harvested on this world is distributed onwar
 
 All of these technologies must be researched before the building becomes available:
 
-- [Refining Techniques](../tech/tech_refining_techniques.md) (`tech_refining_techniques`)
+- [Refining Techniques](https://www.stnewhorizons.org/ai/tech/tech_refining_techniques.md) (`tech_refining_techniques`)
 
 ## Resources
 
@@ -41,8 +41,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`) +15
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Dilithium](https://www.stnewhorizons.org/ai/resources/sr_dilithium.md) (`sr_dilithium`) +15
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -66,4 +66,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

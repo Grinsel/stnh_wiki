@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_undine_bio_packet`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_undine_bio_packet](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_undine_bio_packet)
 
 ## Description
@@ -45,7 +45,7 @@ Description: A bio storage device detailing lost knowledge that was taken from t
 - *Activating this relic will grant research bonus and the potential to lock ancient secrets.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 2000 days
-- Trigger event [STH_undine_story.35](../events/STH_undine_story.35.md)
+- Trigger event [STH_undine_story.35](https://www.stnewhorizons.org/ai/events/STH_undine_story.35.md)
 
 ## Possible (conditions to activate)
 
@@ -57,4 +57,4 @@ Description: A bio storage device detailing lost knowledge that was taken from t
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

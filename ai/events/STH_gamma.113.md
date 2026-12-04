@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.113`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.113](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.113)
 
 ## Properties
@@ -60,18 +60,18 @@ Button text key: `STH_gamma.113.a`
         - `factor = 2`
         - **The leader:**
           - Has Total Skill: at least 4
-      - Trigger event [STH_gamma.114](STH_gamma.114.md) after 5 days
+      - Trigger event [STH_gamma.114](https://www.stnewhorizons.org/ai/events/STH_gamma.114.md) after 5 days
     - **50:**
       - **Modifier:**
         - `factor = 2`
         - **The leader:**
           - Has Total Skill: at least 4
-      - Trigger event [STH_gamma.115](STH_gamma.115.md) after 5 days
+      - Trigger event [STH_gamma.115](https://www.stnewhorizons.org/ai/events/STH_gamma.115.md) after 5 days
 
 ### Triggers events
 
-- [Away team rescued](STH_gamma.114.md) (`STH_gamma.114`)
-- [Mission a disaster](STH_gamma.115.md) (`STH_gamma.115`)
+- [Away team rescued](https://www.stnewhorizons.org/ai/events/STH_gamma.114.md) (`STH_gamma.114`)
+- [Mission a disaster](https://www.stnewhorizons.org/ai/events/STH_gamma.115.md) (`STH_gamma.115`)
 
 ## Option 2 of 2: Abandon the team.
 
@@ -93,38 +93,38 @@ Button text key: `STH_gamma.113.b`
   - **The fleet:**
     - Fleet flag *"gamma_mission_3"* is set
 - **Then do:**
-  - Trigger event [STH_gamma.400](STH_gamma.400.md) after 360 days (random delay up to 30 days)
+  - Trigger event [STH_gamma.400](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) after 360 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Primitive Culture Found](STH_gamma.111.md) (`STH_gamma.111`) - via option 2 "Send an away team."
+- [Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_gamma.111.md) (`STH_gamma.111`) - via option 2 "Send an away team."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Away team rescued](STH_gamma.114.md) (`STH_gamma.114`) - from option 1
-- [Mission a disaster](STH_gamma.115.md) (`STH_gamma.115`) - from option 1
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`) - from option 2
+- [Away team rescued](https://www.stnewhorizons.org/ai/events/STH_gamma.114.md) (`STH_gamma.114`) - from option 1
+- [Mission a disaster](https://www.stnewhorizons.org/ai/events/STH_gamma.115.md) (`STH_gamma.115`) - from option 1
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 4.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`)
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 2: [Gamma Quadrant... Intresting Planet on sensors](STH_gamma.110.md) (`STH_gamma.110`)
-- depth 3: [Primitive Culture Found](STH_gamma.111.md) (`STH_gamma.111`)
-- depth 4: [Away team captured!](STH_gamma.113.md) (`STH_gamma.113`) <- **this event**
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`)
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 2: [Gamma Quadrant... Intresting Planet on sensors](https://www.stnewhorizons.org/ai/events/STH_gamma.110.md) (`STH_gamma.110`)
+- depth 3: [Primitive Culture Found](https://www.stnewhorizons.org/ai/events/STH_gamma.111.md) (`STH_gamma.111`)
+- depth 4: [Away team captured!](https://www.stnewhorizons.org/ai/events/STH_gamma.113.md) (`STH_gamma.113`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

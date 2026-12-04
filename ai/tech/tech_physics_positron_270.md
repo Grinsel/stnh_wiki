@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_positron_270`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_positron_270](https://www.stnewhorizons.org/tech.html?focus=tech_physics_positron_270)
 
 ## Properties
@@ -26,13 +26,13 @@ Phase inverting electrons in the antimatter intermix-chamber has allowed for the
 
 All of these must be researched first:
 
-- [Antiproton Pylon](tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
+- [Antiproton Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Muon Blaster Cannon](tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
+- [Muon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-positronic_272.md) (`tech_physics_anti-positronic_272`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Heavy Positron Cannon](../components/LARGE_POSITRON_CANNON_ANTI_1.md) (`LARGE_POSITRON_CANNON_ANTI_1`)
-- [Medium Positron Cannon](../components/MEDIUM_POSITRON_CANNON_ANTI_1.md) (`MEDIUM_POSITRON_CANNON_ANTI_1`)
+- [Heavy Positron Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_1.md) (`LARGE_POSITRON_CANNON_ANTI_1`)
+- [Medium Positron Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_1.md) (`MEDIUM_POSITRON_CANNON_ANTI_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

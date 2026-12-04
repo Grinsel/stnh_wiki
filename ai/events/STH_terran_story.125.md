@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terran_story.125`
-- **Listed in:** [Events > STH_terran_story](groups/sth-terran-story.md)
+- **Listed in:** [Events > STH_terran_story](https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.125](https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.125)
 
 ## Properties
@@ -68,34 +68,34 @@ Button text key: `STH_terran_story.125.a`
 
 ### Effects
 
-- Trigger event [STH_MirrorUniverse_event.5](STH_MirrorUniverse_event.5.md) after 365 days (random delay up to 365 days)
+- Trigger event [STH_MirrorUniverse_event.5](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) after 365 days (random delay up to 365 days)
 
 ### Triggers events
 
-- [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
+- [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Mutiny!](STH_terran_story.116.md) (`STH_terran_story.116`) - via option 1 "Send in the MACO's.", option 2 "Disable the Avenger."
+- [Mutiny!](https://www.stnewhorizons.org/ai/events/STH_terran_story.116.md) (`STH_terran_story.116`) - via option 1 "Send in the MACO's.", option 2 "Disable the Avenger."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`) - from option 1
+- [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
+Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
-- depth 1: [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
-- depth 2: [Last Hope](STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
-- depth 3: [The NX No More](STH_terran_story.125.md) (`STH_terran_story.125`) <- **this event**
+- depth 0: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
+- depth 1: [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
+- depth 2: [Last Hope](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.5.md) (`STH_MirrorUniverse_event.5`)
+- depth 3: [The NX No More](https://www.stnewhorizons.org/ai/events/STH_terran_story.125.md) (`STH_terran_story.125`) <- **this event**
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

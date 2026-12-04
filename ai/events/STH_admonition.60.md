@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.60`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.60](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.60)
 
 ## Properties
@@ -118,26 +118,26 @@ Button text key: `sth_understood`
 
 ### Effects
 
-- Trigger event [STH_admonition.61](STH_admonition.61.md) after 1 days
+- Trigger event [STH_admonition.61](https://www.stnewhorizons.org/ai/events/STH_admonition.61.md) after 1 days
 
 ### Triggers events
 
-- [Incoming Message](STH_admonition.61.md) (`STH_admonition.61`)
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_admonition.61.md) (`STH_admonition.61`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Message](STH_admonition.61.md) (`STH_admonition.61`) - from option 1
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_admonition.61.md) (`STH_admonition.61`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Ferengi Pirates Sighted near Borg Cube](STH_admonition.60.md) (`STH_admonition.60`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Ferengi Pirates Sighted near Borg Cube](https://www.stnewhorizons.org/ai/events/STH_admonition.60.md) (`STH_admonition.60`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ferengi Pirates Sighted near Borg Cube](STH_admonition.60.md) (`STH_admonition.60`) <- **this event**
-- depth 1: [Incoming Message](STH_admonition.61.md) (`STH_admonition.61`)
+- depth 0: [Ferengi Pirates Sighted near Borg Cube](https://www.stnewhorizons.org/ai/events/STH_admonition.60.md) (`STH_admonition.60`) <- **this event**
+- depth 1: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_admonition.61.md) (`STH_admonition.61`)
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

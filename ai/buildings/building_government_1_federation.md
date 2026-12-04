@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_government_1_federation`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_government_1_federation](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_government_1_federation)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility Every Federation Member sends their ambassadors to the embas
 
 All of these technologies must be researched before the building becomes available:
 
-- [The Prime Directive](../tech/tech_society_the_372.md) (`tech_society_the_372`)
+- [The Prime Directive](https://www.stnewhorizons.org/ai/tech/tech_society_the_372.md) (`tech_society_the_372`)
 
 ## Resources
 
@@ -38,14 +38,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Ambassador](../jobs/ambassador.md) (`ambassador`): +100 (triggered planet modifier, only while its condition is met)
+- [Ambassador](https://www.stnewhorizons.org/ai/jobs/ambassador.md) (`ambassador`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +0.02 Output of [Influence](../resources/influence.md) (`influence`) (`country_influence_produces_add`, country modifier)
+  - +0.02 Output of [Influence](https://www.stnewhorizons.org/ai/resources/influence.md) (`influence`) (`country_influence_produces_add`, country modifier)
 
 ## Modifiers
 
@@ -94,4 +94,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

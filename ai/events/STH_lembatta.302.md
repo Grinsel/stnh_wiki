@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.302`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.302](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.302)
 
 ## Properties
@@ -92,11 +92,11 @@ The option is only shown if:
     - Has Carrier Flag: Lembatta Outer Buoy
   - Add deposit: **Joint Acheron Observatory**
 - ***Behind the scenes:***
-  - Trigger event [STH_lembatta.164](STH_lembatta.164.md) after 1 days
+  - Trigger event [STH_lembatta.164](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) after 1 days
 
 ### Triggers events
 
-- [Opportunity: Establish the Lembatta Accord Field Office](STH_lembatta.164.md) (`STH_lembatta.164`)
+- [Opportunity: Establish the Lembatta Accord Field Office](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) (`STH_lembatta.164`)
 
 ### Flags set
 
@@ -148,11 +148,11 @@ The option is only shown if:
   - Who: Event Target:Lembatta Renao Country
   - `amount = 20`
 - ***Behind the scenes:***
-  - Trigger event [STH_lembatta.164](STH_lembatta.164.md) after 1 days
+  - Trigger event [STH_lembatta.164](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) after 1 days
 
 ### Triggers events
 
-- [Opportunity: Establish the Lembatta Accord Field Office](STH_lembatta.164.md) (`STH_lembatta.164`)
+- [Opportunity: Establish the Lembatta Accord Field Office](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) (`STH_lembatta.164`)
 
 ### Flags set
 
@@ -185,11 +185,11 @@ The option is only shown if:
   - Who: Event Target:Lembatta Renao Country
   - `amount = 20`
 - ***Behind the scenes:***
-  - Trigger event [STH_lembatta.164](STH_lembatta.164.md) after 1 days
+  - Trigger event [STH_lembatta.164](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) after 1 days
 
 ### Triggers events
 
-- [Opportunity: Establish the Lembatta Accord Field Office](STH_lembatta.164.md) (`STH_lembatta.164`)
+- [Opportunity: Establish the Lembatta Accord Field Office](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) (`STH_lembatta.164`)
 
 ### Flags set
 
@@ -221,11 +221,11 @@ The option is only shown if:
   - Who: Event Target:Lembatta Renao Country
   - `amount = 5`
 - ***Behind the scenes:***
-  - Trigger event [STH_lembatta.164](STH_lembatta.164.md) after 1 days
+  - Trigger event [STH_lembatta.164](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) after 1 days
 
 ### Triggers events
 
-- [Opportunity: Establish the Lembatta Accord Field Office](STH_lembatta.164.md) (`STH_lembatta.164`)
+- [Opportunity: Establish the Lembatta Accord Field Office](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) (`STH_lembatta.164`)
 
 ### Flags set
 
@@ -254,11 +254,11 @@ The option is only shown if:
   - Who: Event Target:Lembatta Renao Country
   - `amount = 10`
 - ***Behind the scenes:***
-  - Trigger event [STH_lembatta.164](STH_lembatta.164.md) after 1 days
+  - Trigger event [STH_lembatta.164](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) after 1 days
 
 ### Triggers events
 
-- [Opportunity: Establish the Lembatta Accord Field Office](STH_lembatta.164.md) (`STH_lembatta.164`)
+- [Opportunity: Establish the Lembatta Accord Field Office](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) (`STH_lembatta.164`)
 
 ### Flags set
 
@@ -268,31 +268,31 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [The Renao Delegation](STH_lembatta.301.md) (`STH_lembatta.301`) - via option 1 "Form a joint scientific stewardship charter.", option 2 "Establish a cultural and humanitarian partnership.", option 3 "Establish a tightly supervised security charter.", option 4 "Continue the provisional stewardship arrangement."
+- [The Renao Delegation](https://www.stnewhorizons.org/ai/events/STH_lembatta.301.md) (`STH_lembatta.301`) - via option 1 "Form a joint scientific stewardship charter.", option 2 "Establish a cultural and humanitarian partnership.", option 3 "Establish a tightly supervised security charter.", option 4 "Continue the provisional stewardship arrangement."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Opportunity: Establish the Lembatta Accord Field Office](STH_lembatta.164.md) (`STH_lembatta.164`) - from option 1, option 2, option 3, option 4, option 5
+- [Opportunity: Establish the Lembatta Accord Field Office](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) (`STH_lembatta.164`) - from option 1, option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [The Citadel Node](STH_lembatta.106.md) (`STH_lembatta.106`); this event is at depth 4.
+Part of a chain of 11 events linked by triggering. Chain start: [The Citadel Node](https://www.stnewhorizons.org/ai/events/STH_lembatta.106.md) (`STH_lembatta.106`); this event is at depth 4.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Citadel Node](STH_lembatta.106.md) (`STH_lembatta.106`)
-- depth 1: [The Judgment of Lembatta](STH_lembatta.200.md) (`STH_lembatta.200`)
-- depth 2: [`STH_lembatta.205`](STH_lembatta.205.md)
-- depth 2: [The Renao Emerge](STH_lembatta.210.md) (`STH_lembatta.210`)
-- depth 2: [A Cautious Opening](STH_lembatta.220.md) (`STH_lembatta.220`)
-- depth 2: [War in the Red Lanes](STH_lembatta.230.md) (`STH_lembatta.230`)
-- depth 2: [Resistance on Onferin](STH_lembatta.240.md) (`STH_lembatta.240`)
-- depth 2: [The Acheron Record](STH_lembatta.300.md) (`STH_lembatta.300`)
-- depth 3: [The Renao Delegation](STH_lembatta.301.md) (`STH_lembatta.301`)
-- depth 4: [The Lembatta Accord](STH_lembatta.302.md) (`STH_lembatta.302`) <- **this event**
-- depth 5: [Opportunity: Establish the Lembatta Accord Field Office](STH_lembatta.164.md) (`STH_lembatta.164`)
+- depth 0: [The Citadel Node](https://www.stnewhorizons.org/ai/events/STH_lembatta.106.md) (`STH_lembatta.106`)
+- depth 1: [The Judgment of Lembatta](https://www.stnewhorizons.org/ai/events/STH_lembatta.200.md) (`STH_lembatta.200`)
+- depth 2: [`STH_lembatta.205`](https://www.stnewhorizons.org/ai/events/STH_lembatta.205.md)
+- depth 2: [The Renao Emerge](https://www.stnewhorizons.org/ai/events/STH_lembatta.210.md) (`STH_lembatta.210`)
+- depth 2: [A Cautious Opening](https://www.stnewhorizons.org/ai/events/STH_lembatta.220.md) (`STH_lembatta.220`)
+- depth 2: [War in the Red Lanes](https://www.stnewhorizons.org/ai/events/STH_lembatta.230.md) (`STH_lembatta.230`)
+- depth 2: [Resistance on Onferin](https://www.stnewhorizons.org/ai/events/STH_lembatta.240.md) (`STH_lembatta.240`)
+- depth 2: [The Acheron Record](https://www.stnewhorizons.org/ai/events/STH_lembatta.300.md) (`STH_lembatta.300`)
+- depth 3: [The Renao Delegation](https://www.stnewhorizons.org/ai/events/STH_lembatta.301.md) (`STH_lembatta.301`)
+- depth 4: [The Lembatta Accord](https://www.stnewhorizons.org/ai/events/STH_lembatta.302.md) (`STH_lembatta.302`) <- **this event**
+- depth 5: [Opportunity: Establish the Lembatta Accord Field Office](https://www.stnewhorizons.org/ai/events/STH_lembatta.164.md) (`STH_lembatta.164`)
 
 ## Flags set by this event
 
@@ -300,4 +300,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

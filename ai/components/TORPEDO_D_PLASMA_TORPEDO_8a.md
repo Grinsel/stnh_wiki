@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_PLASMA_TORPEDO_8a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_8a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_8a)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Phased Torpedo VIII: 4420 IsotonsHeavy Phaser: 13 Isotons
 
 Technologies required to use this component:
 
-- [Multi-Phased Plasma Torpedo](../tech/tech_engineering_rocketry_1647.md) (`tech_engineering_rocketry_1647`)
+- [Multi-Phased Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1647.md) (`tech_engineering_rocketry_1647`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Phased Torpedo VII](TORPEDO_D_PLASMA_TORPEDO_7a.md) (`TORPEDO_D_PLASMA_TORPEDO_7a`)
+- **Upgraded from:** [Heavy Phased Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_7a.md) (`TORPEDO_D_PLASMA_TORPEDO_7a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

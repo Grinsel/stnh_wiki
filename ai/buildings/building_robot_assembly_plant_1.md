@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_robot_assembly_plant_1`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_robot_assembly_plant_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_robot_assembly_plant_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Population Assembly The creation of new Automated Personnel Units is a challengi
 
 All of these technologies must be researched before the building becomes available:
 
-- [Chromodynamic Power Battery](../tech/tech_society_12735.md) (`tech_society_12735`)
+- [Chromodynamic Power Battery](https://www.stnewhorizons.org/ai/tech/tech_society_12735.md) (`tech_society_12735`)
 
 ## Upgrades To
 
-- [APU Construction Platform](building_robot_assembly_plant_2.md) (`building_robot_assembly_plant_2`)
+- [APU Construction Platform](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_2.md) (`building_robot_assembly_plant_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Assembly Yard](building_robot_assembly_plant_1.md) (`building_robot_assembly_plant_1`) (this building)
-2. [APU Construction Platform](building_robot_assembly_plant_2.md) (`building_robot_assembly_plant_2`)
-3. [Robot Assembly Plant](building_robot_assembly_plant_3.md) (`building_robot_assembly_plant_3`)
-4. [Main Assembly Complex](building_robot_assembly_plant_4.md) (`building_robot_assembly_plant_4`)
+1. [Assembly Yard](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_1.md) (`building_robot_assembly_plant_1`) (this building)
+2. [APU Construction Platform](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_2.md) (`building_robot_assembly_plant_2`)
+3. [Robot Assembly Plant](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_3.md) (`building_robot_assembly_plant_3`)
+4. [Main Assembly Complex](https://www.stnewhorizons.org/ai/buildings/building_robot_assembly_plant_4.md) (`building_robot_assembly_plant_4`)
 
 ## Resources
 
@@ -52,13 +52,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Replicator](../jobs/replicator.md) (`replicator`): +100 (planet modifier)
+- [Replicator](https://www.stnewhorizons.org/ai/jobs/replicator.md) (`replicator`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

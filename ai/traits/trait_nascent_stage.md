@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_nascent_stage`
-- **Listed in:** [Traits > Species traits > Biogenesis species traits](index.md)
+- **Listed in:** [Traits > Species traits > Biogenesis species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.biogenesis-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_nascent_stage](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_nascent_stage)
 
 ## Description
@@ -27,4 +27,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

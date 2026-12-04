@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01626`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01626](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01626)
 
 ## Properties
@@ -26,20 +26,20 @@ The phaser beam can be modulated to oscillate slightly, aiming to introduce a di
 
 All of these must be researched first:
 
-- [Phaser Coil](tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
-- [Secondary Plasmadyne Relay](tech_physics_01503.md) (`tech_physics_01503`)
+- [Phaser Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
+- [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_01503.md) (`tech_physics_01503`)
 
 ## Leads to (7)
 
 Technologies that list this one as a prerequisite:
 
-- [Auto-Phaser Interlock](tech_physics_01665.md) (`tech_physics_01665`)
-- [Co-Efficient Phaser Array](tech_physics_particles_412.md) (`tech_physics_particles_412`)
-- [Co-Variant Pulse](tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
-- [Compressed Phase Disruptor](tech_physics_pulse_177.md) (`tech_physics_pulse_177`)
-- [Compressed Phased Plasma Beam](tech_physics_auto-phaser_173.md) (`tech_physics_auto-phaser_173`)
-- [Phaser Cannon](tech_physics_particles_407.md) (`tech_physics_particles_407`)
-- [Regenerative Phaser Weaponry](tech_physics_regenerative_161.md) (`tech_physics_regenerative_161`)
+- [Auto-Phaser Interlock](https://www.stnewhorizons.org/ai/tech/tech_physics_01665.md) (`tech_physics_01665`)
+- [Co-Efficient Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_412.md) (`tech_physics_particles_412`)
+- [Co-Variant Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
+- [Compressed Phase Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_pulse_177.md) (`tech_physics_pulse_177`)
+- [Compressed Phased Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_auto-phaser_173.md) (`tech_physics_auto-phaser_173`)
+- [Phaser Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_407.md) (`tech_physics_particles_407`)
+- [Regenerative Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_regenerative_161.md) (`tech_physics_regenerative_161`)
 
 ## Effects
 
@@ -55,8 +55,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Dedicated Phaser III Turret](../components/POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`)
+- [Dedicated Phaser III Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

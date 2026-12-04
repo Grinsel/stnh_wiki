@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_flavour.17`
-- **Listed in:** [Events > STH_cardassian_flavour](groups/sth-cardassian-flavour.md)
+- **Listed in:** [Events > STH_cardassian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.17](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.17)
 
 ## Properties
@@ -56,43 +56,43 @@ Button text key: `STH_cardassian_flavour.17.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_cardassian_flavour.18](STH_cardassian_flavour.18.md) after 1 days
+      - Trigger event [STH_cardassian_flavour.18](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.18.md) after 1 days
     - **50:**
-      - Trigger event [STH_cardassian_flavour.19](STH_cardassian_flavour.19.md) after 1 days
+      - Trigger event [STH_cardassian_flavour.19](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.19.md) after 1 days
 
 ### Triggers events
 
-- [Obsidian Lockbox](STH_cardassian_flavour.18.md) (`STH_cardassian_flavour.18`)
-- [Obsidian Lockbox](STH_cardassian_flavour.19.md) (`STH_cardassian_flavour.19`)
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.18.md) (`STH_cardassian_flavour.18`)
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.19.md) (`STH_cardassian_flavour.19`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_cardassian_flavour.25`](STH_cardassian_flavour.25.md) - via its own effects (not a specific option)
+- [`STH_cardassian_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.25.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Obsidian Lockbox](STH_cardassian_flavour.18.md) (`STH_cardassian_flavour.18`) - from option 1
-- [Obsidian Lockbox](STH_cardassian_flavour.19.md) (`STH_cardassian_flavour.19`) - from option 1
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.18.md) (`STH_cardassian_flavour.18`) - from option 1
+- [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.19.md) (`STH_cardassian_flavour.19`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [`STH_cardassian_flavour.25`](STH_cardassian_flavour.25.md); this event is at depth 1.
+Part of a chain of 9 events linked by triggering. Chain start: [`STH_cardassian_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.25.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_cardassian_flavour.25`](STH_cardassian_flavour.25.md)
-- depth 1: [A Strange Discovery](STH_cardassian_flavour.17.md) (`STH_cardassian_flavour.17`) <- **this event**
-- depth 1: [An odd Report](STH_cardassian_flavour.20.md) (`STH_cardassian_flavour.20`)
-- depth 2: [Obsidian Lockbox](STH_cardassian_flavour.18.md) (`STH_cardassian_flavour.18`)
-- depth 2: [Obsidian Lockbox](STH_cardassian_flavour.19.md) (`STH_cardassian_flavour.19`)
-- depth 2: [Authorisation Accepted](STH_cardassian_flavour.21.md) (`STH_cardassian_flavour.21`)
-- depth 2: [Authorisation Accepted](STH_cardassian_flavour.22.md) (`STH_cardassian_flavour.22`)
-- depth 2: [Authorisation Denied](STH_cardassian_flavour.23.md) (`STH_cardassian_flavour.23`)
-- depth 2: [Authorisation Denied](STH_cardassian_flavour.24.md) (`STH_cardassian_flavour.24`)
+- depth 0: [`STH_cardassian_flavour.25`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.25.md)
+- depth 1: [A Strange Discovery](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.17.md) (`STH_cardassian_flavour.17`) <- **this event**
+- depth 1: [An odd Report](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.20.md) (`STH_cardassian_flavour.20`)
+- depth 2: [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.18.md) (`STH_cardassian_flavour.18`)
+- depth 2: [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.19.md) (`STH_cardassian_flavour.19`)
+- depth 2: [Authorisation Accepted](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.21.md) (`STH_cardassian_flavour.21`)
+- depth 2: [Authorisation Accepted](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.22.md) (`STH_cardassian_flavour.22`)
+- depth 2: [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.23.md) (`STH_cardassian_flavour.23`)
+- depth 2: [Authorisation Denied](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.24.md) (`STH_cardassian_flavour.24`)
 
 ## Flags set by this event
 
@@ -100,4 +100,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

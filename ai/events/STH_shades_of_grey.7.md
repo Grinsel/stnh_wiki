@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shades_of_grey.7`
-- **Listed in:** [Events > STH_shades_of_grey](groups/sth-shades-of-grey.md)
+- **Listed in:** [Events > STH_shades_of_grey](https://www.stnewhorizons.org/ai/events/groups/sth-shades-of-grey.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shades_of_grey&selectedEvent=STH_shades_of_grey.7](https://www.stnewhorizons.org/events.html?namespace=STH_shades_of_grey&selectedEvent=STH_shades_of_grey.7)
 
 ## Properties
@@ -49,24 +49,24 @@ Button text key: `STH_shades_of_grey.7.a`
 
 Events that fire this event:
 
-- [`STH_shades_of_grey.5`](STH_shades_of_grey.5.md) - via its own effects (not a specific option)
+- [`STH_shades_of_grey.5`](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.5.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [Several Members of the survey team fall ill](STH_shades_of_grey.1.md) (`STH_shades_of_grey.1`); this event is at depth 2.
+Part of a chain of 9 events linked by triggering. Chain start: [Several Members of the survey team fall ill](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.1.md) (`STH_shades_of_grey.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Several Members of the survey team fall ill](STH_shades_of_grey.1.md) (`STH_shades_of_grey.1`)
-- depth 1: [`STH_shades_of_grey.2`](STH_shades_of_grey.2.md)
-- depth 1: [`STH_shades_of_grey.5`](STH_shades_of_grey.5.md)
-- depth 1: [Several Members of the survey team fall ill](STH_shades_of_grey.8.md) (`STH_shades_of_grey.8`)
-- depth 2: [Members of the survey team recovering](STH_shades_of_grey.3.md) (`STH_shades_of_grey.3`)
-- depth 2: [We ran out of time](STH_shades_of_grey.4.md) (`STH_shades_of_grey.4`)
-- depth 2: [Our leader awakens](STH_shades_of_grey.6.md) (`STH_shades_of_grey.6`)
-- depth 2: [Most members of the survey team lost](STH_shades_of_grey.7.md) (`STH_shades_of_grey.7`) <- **this event**
-- depth 2: [`STH_shades_of_grey.9`](STH_shades_of_grey.9.md)
+- depth 0: [Several Members of the survey team fall ill](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.1.md) (`STH_shades_of_grey.1`)
+- depth 1: [`STH_shades_of_grey.2`](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.2.md)
+- depth 1: [`STH_shades_of_grey.5`](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.5.md)
+- depth 1: [Several Members of the survey team fall ill](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.8.md) (`STH_shades_of_grey.8`)
+- depth 2: [Members of the survey team recovering](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.3.md) (`STH_shades_of_grey.3`)
+- depth 2: [We ran out of time](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.4.md) (`STH_shades_of_grey.4`)
+- depth 2: [Our leader awakens](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.6.md) (`STH_shades_of_grey.6`)
+- depth 2: [Most members of the survey team lost](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.7.md) (`STH_shades_of_grey.7`) <- **this event**
+- depth 2: [`STH_shades_of_grey.9`](https://www.stnewhorizons.org/ai/events/STH_shades_of_grey.9.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

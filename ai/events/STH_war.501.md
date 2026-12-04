@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.501`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.501](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.501)
 
 ## Properties
@@ -110,7 +110,7 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"war_sos_help_1"* is set
-  - Trigger event [STH_war.502](STH_war.502.md) after 2 days
+  - Trigger event [STH_war.502](https://www.stnewhorizons.org/ai/events/STH_war.502.md) after 2 days
   - Set country flag *"war_sos_help_country"* (30 days)
   - Remember this as target *"war_sos_help_country"*
 
@@ -126,7 +126,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A call for help](STH_war.502.md) (`STH_war.502`)
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`)
 
 ### Flags set
 
@@ -148,7 +148,7 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"war_sos_help_2"* is set
-  - Trigger event [STH_war.502](STH_war.502.md) after 2 days
+  - Trigger event [STH_war.502](https://www.stnewhorizons.org/ai/events/STH_war.502.md) after 2 days
   - Set country flag *"war_sos_help_country"* (30 days)
   - Remember this as target *"war_sos_help_country"*
 
@@ -164,7 +164,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A call for help](STH_war.502.md) (`STH_war.502`)
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`)
 
 ### Flags set
 
@@ -186,7 +186,7 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"war_sos_help_3"* is set
-  - Trigger event [STH_war.502](STH_war.502.md) after 2 days
+  - Trigger event [STH_war.502](https://www.stnewhorizons.org/ai/events/STH_war.502.md) after 2 days
   - Set country flag *"war_sos_help_country"* (30 days)
   - Remember this as target *"war_sos_help_country"*
 
@@ -202,7 +202,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A call for help](STH_war.502.md) (`STH_war.502`)
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`)
 
 ### Flags set
 
@@ -224,7 +224,7 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"war_sos_help_4"* is set
-  - Trigger event [STH_war.502](STH_war.502.md) after 2 days
+  - Trigger event [STH_war.502](https://www.stnewhorizons.org/ai/events/STH_war.502.md) after 2 days
   - Set country flag *"war_sos_help_country"* (30 days)
   - Remember this as target *"war_sos_help_country"*
 
@@ -240,7 +240,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A call for help](STH_war.502.md) (`STH_war.502`)
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`)
 
 ### Flags set
 
@@ -254,26 +254,26 @@ Button text key: `STH_war.501.e`
 
 Events that fire this event:
 
-- [`STH_war.500`](STH_war.500.md) - via its own effects (not a specific option)
+- [`STH_war.500`](https://www.stnewhorizons.org/ai/events/STH_war.500.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A call for help](STH_war.502.md) (`STH_war.502`) - from option 1, option 2, option 3, option 4
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.500`](STH_war.500.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.500`](https://www.stnewhorizons.org/ai/events/STH_war.500.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_war.500`](STH_war.500.md)
-- depth 1: [A call for help](STH_war.501.md) (`STH_war.501`) <- **this event**
-- depth 2: [A call for help](STH_war.502.md) (`STH_war.502`)
-- depth 3: [Aid in our darkest hour](STH_war.503.md) (`STH_war.503`)
-- depth 3: [Abandoned by our neighbours](STH_war.504.md) (`STH_war.504`)
-- depth 3: [\[war_sos_help_country.GetName\] joins the war against us](STH_war.505.md) (`STH_war.505`)
+- depth 0: [`STH_war.500`](https://www.stnewhorizons.org/ai/events/STH_war.500.md)
+- depth 1: [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.501.md) (`STH_war.501`) <- **this event**
+- depth 2: [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`)
+- depth 3: [Aid in our darkest hour](https://www.stnewhorizons.org/ai/events/STH_war.503.md) (`STH_war.503`)
+- depth 3: [Abandoned by our neighbours](https://www.stnewhorizons.org/ai/events/STH_war.504.md) (`STH_war.504`)
+- depth 3: [\[war_sos_help_country.GetName\] joins the war against us](https://www.stnewhorizons.org/ai/events/STH_war.505.md) (`STH_war.505`)
 
 ## Flags set by this event
 
@@ -281,4 +281,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

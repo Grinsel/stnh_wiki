@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13042`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13042](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13042)
 
 ## Properties
@@ -26,14 +26,14 @@ Automation of construction allows for a massive amount of industrial output with
 
 All of these must be researched first:
 
-- [X-Seed Megastructure](tech_engineering_materials_1441.md) (`tech_engineering_materials_1441`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [X-Seed Megastructure](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1441.md) (`tech_engineering_materials_1441`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Anti-Gravity Engineering](tech_engineering_22641.md) (`tech_engineering_22641`)
+- [Anti-Gravity Engineering](https://www.stnewhorizons.org/ai/tech/tech_engineering_22641.md) (`tech_engineering_22641`)
 
 ## Effects
 
@@ -54,11 +54,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (4)
 
-- [Supply Acquisition Site III](../buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`)
-- [Civilian-Grade Nano-Chambers Replicator](../buildings/building_factory_3.md) (`building_factory_3`)
-- [Distillery III](../buildings/building_factory_distillery_3.md) (`building_factory_distillery_3`)
-- [Alloy Forge Complex](../buildings/building_foundry_3.md) (`building_foundry_3`)
+- [Supply Acquisition Site III](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_3.md) (`building_acquisition_plant_3`)
+- [Civilian-Grade Nano-Chambers Replicator](https://www.stnewhorizons.org/ai/buildings/building_factory_3.md) (`building_factory_3`)
+- [Distillery III](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_3.md) (`building_factory_distillery_3`)
+- [Alloy Forge Complex](https://www.stnewhorizons.org/ai/buildings/building_foundry_3.md) (`building_foundry_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

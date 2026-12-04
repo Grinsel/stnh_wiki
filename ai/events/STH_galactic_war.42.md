@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.42`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.42](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.42)
 
 ## Properties
@@ -43,11 +43,11 @@ Button text key: `theFederation.152.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_galactic_war.47](STH_galactic_war.47.md)
+  - Trigger event [STH_galactic_war.47](https://www.stnewhorizons.org/ai/events/STH_galactic_war.47.md)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set
-  - Trigger event [STH_galactic_war.135](STH_galactic_war.135.md) after 2 days
+  - Trigger event [STH_galactic_war.135](https://www.stnewhorizons.org/ai/events/STH_galactic_war.135.md) after 2 days
 
 ### AI weight
 
@@ -58,8 +58,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_galactic_war.47`](STH_galactic_war.47.md)
-- [DMZ Created](STH_galactic_war.135.md) (`STH_galactic_war.135`)
+- [`STH_galactic_war.47`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.47.md)
+- [DMZ Created](https://www.stnewhorizons.org/ai/events/STH_galactic_war.135.md) (`STH_galactic_war.135`)
 
 ## Option 2 of 2: Reject the proposal.
 
@@ -69,7 +69,7 @@ Button text key: `theFederation.152.b`
 
 - ***Behind the scenes:***
   - **Target "car country":**
-    - Trigger event [STH_galactic_war.46](STH_galactic_war.46.md)
+    - Trigger event [STH_galactic_war.46](https://www.stnewhorizons.org/ai/events/STH_galactic_war.46.md)
 
 ### AI weight
 
@@ -79,33 +79,33 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](STH_galactic_war.46.md) (`STH_galactic_war.46`)
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/STH_galactic_war.46.md) (`STH_galactic_war.46`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Time to set up a demilitarized zone](STH_galactic_war.40.md) (`STH_galactic_war.40`) - via option 1 "Set up a zone for 5 years."
+- [Time to set up a demilitarized zone](https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.md) (`STH_galactic_war.40`) - via option 1 "Set up a zone for 5 years."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](STH_galactic_war.46.md) (`STH_galactic_war.46`) - from option 2
-- [`STH_galactic_war.47`](STH_galactic_war.47.md) - from option 1
-- [DMZ Created](STH_galactic_war.135.md) (`STH_galactic_war.135`) - from option 1
+- [\[Root.GetName\] - \[From.GetName\] Neutral Zone Rejected](https://www.stnewhorizons.org/ai/events/STH_galactic_war.46.md) (`STH_galactic_war.46`) - from option 2
+- [`STH_galactic_war.47`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.47.md) - from option 1
+- [DMZ Created](https://www.stnewhorizons.org/ai/events/STH_galactic_war.135.md) (`STH_galactic_war.135`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 3.
+Part of a chain of 16 events linked by triggering. Chain start: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The final straw](STH_galactic_war.26.md) (`STH_galactic_war.26`)
-- depth 1: [A declaration of War](STH_galactic_war.27.md) (`STH_galactic_war.27`)
-- depth 2: [Time to set up a demilitarized zone](STH_galactic_war.40.md) (`STH_galactic_war.40`)
-- depth 3: [Proposed DMZ](STH_galactic_war.42.md) (`STH_galactic_war.42`) <- **this event**
+- depth 0: [The final straw](https://www.stnewhorizons.org/ai/events/STH_galactic_war.26.md) (`STH_galactic_war.26`)
+- depth 1: [A declaration of War](https://www.stnewhorizons.org/ai/events/STH_galactic_war.27.md) (`STH_galactic_war.27`)
+- depth 2: [Time to set up a demilitarized zone](https://www.stnewhorizons.org/ai/events/STH_galactic_war.40.md) (`STH_galactic_war.40`)
+- depth 3: [Proposed DMZ](https://www.stnewhorizons.org/ai/events/STH_galactic_war.42.md) (`STH_galactic_war.42`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

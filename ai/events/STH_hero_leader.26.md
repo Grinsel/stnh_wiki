@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_leader.26`
-- **Listed in:** [Events > STH_hero_leader](groups/sth-hero-leader.md)
+- **Listed in:** [Events > STH_hero_leader](https://www.stnewhorizons.org/ai/events/groups/sth-hero-leader.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&selectedEvent=STH_hero_leader.26](https://www.stnewhorizons.org/events.html?namespace=STH_hero_leader&selectedEvent=STH_hero_leader.26)
 
 ## Properties
@@ -97,19 +97,19 @@ Button text key: `sth_heroic_admiral`
 
 Events that fire this event:
 
-- [`STH_hero_leader.15`](STH_hero_leader.15.md) - via its own effects (not a specific option)
+- [`STH_hero_leader.15`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.15.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_hero_leader.14`](STH_hero_leader.14.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_hero_leader.14`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.14.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_leader.14`](STH_hero_leader.14.md)
-- depth 1: [`STH_hero_leader.15`](STH_hero_leader.15.md)
-- depth 2: [Career decision to be made](STH_hero_leader.26.md) (`STH_hero_leader.26`) <- **this event**
-- depth 2: [Career decision to be made](STH_hero_leader.27.md) (`STH_hero_leader.27`)
-- depth 2: [Career decision to be made](STH_hero_leader.28.md) (`STH_hero_leader.28`)
+- depth 0: [`STH_hero_leader.14`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.14.md)
+- depth 1: [`STH_hero_leader.15`](https://www.stnewhorizons.org/ai/events/STH_hero_leader.15.md)
+- depth 2: [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_hero_leader.26.md) (`STH_hero_leader.26`) <- **this event**
+- depth 2: [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_hero_leader.27.md) (`STH_hero_leader.27`)
+- depth 2: [Career decision to be made](https://www.stnewhorizons.org/ai/events/STH_hero_leader.28.md) (`STH_hero_leader.28`)
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

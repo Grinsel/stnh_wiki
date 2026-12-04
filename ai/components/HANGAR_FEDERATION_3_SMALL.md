@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_FEDERATION_3_SMALL`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_3_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_3_SMALL)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Type 7 Shuttlecraft](../tech/tech_engineering_13551.md) (`tech_engineering_13551`)
+- [Type 7 Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_13551.md) (`tech_engineering_13551`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [SC-Type Shuttlecraft Wing](HANGAR_FEDERATION_5_SMALL.md) (`HANGAR_FEDERATION_5_SMALL`)
-- **Upgraded from:** [Class F Shuttlecraft Wing](HANGAR_FEDERATION_2_SMALL.md) (`HANGAR_FEDERATION_2_SMALL`)
+- **Upgrades to:** [SC-Type Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_5_SMALL.md) (`HANGAR_FEDERATION_5_SMALL`)
+- **Upgraded from:** [Class F Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_2_SMALL.md) (`HANGAR_FEDERATION_2_SMALL`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

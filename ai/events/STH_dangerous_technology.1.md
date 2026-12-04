@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dangerous_technology.1`
-- **Listed in:** [Events > STH_dangerous_technology](groups/sth-dangerous-technology.md)
+- **Listed in:** [Events > STH_dangerous_technology](https://www.stnewhorizons.org/ai/events/groups/sth-dangerous-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.1](https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.1)
 
 ## Properties
@@ -138,7 +138,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_omegaUnstable`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (1):** [Omega Investigation](STH_dangerous_technology.2.md) (`STH_dangerous_technology.2`)
+- **Other events referring to it (1):** [Omega Investigation](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.2.md) (`STH_dangerous_technology.2`)
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_MINING_LASER`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MINING_LASER](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MINING_LASER)
 
 ## Properties
@@ -36,8 +36,8 @@ None (no technology required).
 
 Other components in set `MINING_DRONE_LASER_1`:
 
-- [Medium Cutting Laser](MEDIUM_MINING_LASER.md) (`MEDIUM_MINING_LASER`) - Medium
+- [Medium Cutting Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_MINING_LASER.md) (`MEDIUM_MINING_LASER`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.8`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.8](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.8)
 
 ## Properties
@@ -67,11 +67,11 @@ The option can only be picked if:
   - **Randomly choose one of:**
     - **50:**
     - **50:**
-      - Trigger event [STH_federation_flavour.9](STH_federation_flavour.9.md) after 4 days
+      - Trigger event [STH_federation_flavour.9](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) after 4 days
 
 ### Triggers events
 
-- [Urgent Message from \[objecting_country.GetName\] Ambassador](STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
+- [Urgent Message from \[objecting_country.GetName\] Ambassador](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
 
 ## Option 2 of 3: Our deal is final Ferengi.
 
@@ -95,11 +95,11 @@ The option can only be picked if:
   - **Randomly choose one of:**
     - **80:**
     - **20:**
-      - Trigger event [STH_federation_flavour.9](STH_federation_flavour.9.md) after 4 days
+      - Trigger event [STH_federation_flavour.9](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) after 4 days
 
 ### Triggers events
 
-- [Urgent Message from \[objecting_country.GetName\] Ambassador](STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
+- [Urgent Message from \[objecting_country.GetName\] Ambassador](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
 
 ## Option 3 of 3: The dress code is non-negotiable.
 
@@ -118,24 +118,24 @@ Button text key: `STH_federation_flavour.5.c`
 
 Events that fire this event:
 
-- [Klingon House Markings](STH_federation_flavour.7.md) (`STH_federation_flavour.7`) - via option 1 "Agree to meet with the Nagus."
+- [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) (`STH_federation_flavour.7`) - via option 1 "Agree to meet with the Nagus."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Urgent Message from \[objecting_country.GetName\] Ambassador](STH_federation_flavour.9.md) (`STH_federation_flavour.9`) - from option 1, option 2
+- [Urgent Message from \[objecting_country.GetName\] Ambassador](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) (`STH_federation_flavour.9`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](STH_federation_flavour.7.md) (`STH_federation_flavour.7`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) (`STH_federation_flavour.7`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Klingon House Markings](STH_federation_flavour.7.md) (`STH_federation_flavour.7`)
-- depth 1: [Message from the Nagus](STH_federation_flavour.8.md) (`STH_federation_flavour.8`) <- **this event**
-- depth 2: [Urgent Message from \[objecting_country.GetName\] Ambassador](STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
+- depth 0: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) (`STH_federation_flavour.7`)
+- depth 1: [Message from the Nagus](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) (`STH_federation_flavour.8`) <- **this event**
+- depth 2: [Urgent Message from \[objecting_country.GetName\] Ambassador](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) (`STH_federation_flavour.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

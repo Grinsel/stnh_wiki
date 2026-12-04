@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.80`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.80](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.80)
 
 ## Properties
@@ -57,7 +57,7 @@ Button text key: `STH_occupation_situation.80.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_occupation_situation.81](STH_occupation_situation.81.md) after 120 days (random delay up to 30 days)
+  - Trigger event [STH_occupation_situation.81](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.md) after 120 days (random delay up to 30 days)
 
 ### AI weight
 
@@ -68,7 +68,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Bajoran Resistance](STH_occupation_situation.81.md) (`STH_occupation_situation.81`)
+- [Bajoran Resistance](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.md) (`STH_occupation_situation.81`)
 
 ## Option 2 of 2: This is not worthy of attention.
 
@@ -82,35 +82,35 @@ Button text key: `STH_occupation_situation.80.b`
       - **The planet:**
         - Has Carrier Flag: Planet Bajor
     - Apply modifier **"Heavily Armed Bajoran Resistance Cells"** for -1 days
-  - Trigger event [STH_occupation_situation.82](STH_occupation_situation.82.md) after 250 days (random delay up to 60 days)
+  - Trigger event [STH_occupation_situation.82](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) after 250 days (random delay up to 60 days)
 
 ### Triggers events
 
-- [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A further oppertunity](STH_occupation_situation.79.md) (`STH_occupation_situation.79`) - via option 1 "Excellent."
+- [A further oppertunity](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.79.md) (`STH_occupation_situation.79`) - via option 1 "Excellent."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Bajoran Resistance](STH_occupation_situation.81.md) (`STH_occupation_situation.81`) - from option 1
-- [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`) - from option 2
+- [Bajoran Resistance](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.81.md) (`STH_occupation_situation.81`) - from option 1
+- [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran population pacified](STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
-- depth 2: [Subspace Interferences](STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
-- depth 3: [Subspace Interferences](STH_occupation_situation.80.md) (`STH_occupation_situation.80`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran population pacified](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.130.md) (`STH_occupation_situation.130`)
+- depth 2: [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.82.md) (`STH_occupation_situation.82`)
+- depth 3: [Subspace Interferences](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.80.md) (`STH_occupation_situation.80`) <- **this event**
 
 ## Flags set by this event
 
@@ -118,4 +118,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

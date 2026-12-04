@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.211`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.211](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.211)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:mercenary_enclave_system`
-- **Based on event:** [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) (inherits its definition)
+- **Based on event:** [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) (inherits its definition)
 - **Picture:** `mercenary_enclave_room` ([image](https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -100,11 +100,11 @@ The option is only shown if:
   - Offer Hire Mercenary Fleet: **yes**
   - Offer Prolong Fleet Contract: **yes**
   - ***Behind the scenes:***
-    - Trigger event [enclave.210](enclave.210.md)
+    - Trigger event [enclave.210](https://www.stnewhorizons.org/ai/events/enclave.210.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.210.md) (`enclave.210`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.210.md) (`enclave.210`)
 
 ## Option 2 of 10: We wish to manage our rented fleet.
 
@@ -130,11 +130,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.215](enclave.215.md)
+  - Trigger event [enclave.215](https://www.stnewhorizons.org/ai/events/enclave.215.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.215.md) (`enclave.215`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.215.md) (`enclave.215`)
 
 ## Option 3 of 10: We are interested in setting up Mercenary Garrisons.
 
@@ -167,11 +167,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.220](enclave.220.md)
+  - Trigger event [enclave.220](https://www.stnewhorizons.org/ai/events/enclave.220.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.220.md) (`enclave.220`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.220.md) (`enclave.220`)
 
 ## Option 4 of 10: We are looking for tactical insight into formidable foes.
 
@@ -210,11 +210,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.240](enclave.240.md)
+  - Trigger event [enclave.240](https://www.stnewhorizons.org/ai/events/enclave.240.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.240.md) (`enclave.240`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.240.md) (`enclave.240`)
 
 ## Option 5 of 10: We wish to hire ground troops.
 
@@ -242,11 +242,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.270](enclave.270.md)
+  - Trigger event [enclave.270](https://www.stnewhorizons.org/ai/events/enclave.270.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.270.md) (`enclave.270`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.270.md) (`enclave.270`)
 
 ## Option 6 of 10: What logistical solutions can you offer?
 
@@ -279,11 +279,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.2030](enclave.2030.md)
+  - Trigger event [enclave.2030](https://www.stnewhorizons.org/ai/events/enclave.2030.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`)
 
 ## Option 7 of 10: As your Patron, we want to review our options.
 
@@ -305,11 +305,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.280](enclave.280.md)
+  - Trigger event [enclave.280](https://www.stnewhorizons.org/ai/events/enclave.280.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.280.md) (`enclave.280`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.280.md) (`enclave.280`)
 
 ## Option 8 of 10: Goodbye.
 
@@ -396,33 +396,33 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.210.md) (`enclave.210`) - via option 2 "It's a deal!"
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.210.md) (`enclave.210`) - via option 2 "It's a deal!"
 
 ## Triggers (7)
 
 Events this event fires:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.210.md) (`enclave.210`) - from option 1
-- [\[mercenary_enclave_country.GetName\]](enclave.215.md) (`enclave.215`) - from option 2
-- [\[mercenary_enclave_country.GetName\]](enclave.220.md) (`enclave.220`) - from option 3
-- [\[mercenary_enclave_country.GetName\]](enclave.240.md) (`enclave.240`) - from option 4
-- [\[mercenary_enclave_country.GetName\]](enclave.270.md) (`enclave.270`) - from option 5
-- [\[mercenary_enclave_country.GetName\]](enclave.280.md) (`enclave.280`) - from option 7
-- [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`) - from option 6
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.210.md) (`enclave.210`) - from option 1
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.215.md) (`enclave.215`) - from option 2
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.220.md) (`enclave.220`) - from option 3
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.240.md) (`enclave.240`) - from option 4
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.270.md) (`enclave.270`) - from option 5
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.280.md) (`enclave.280`) - from option 7
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`) - from option 6
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 5.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`)
-- depth 2: [`enclave.21`](enclave.21.md)
-- depth 3: [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.2030.md) (`enclave.2030`)
-- depth 5: [\[mercenary_enclave_country.GetName\]](enclave.211.md) (`enclave.211`) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`)
+- depth 2: [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
+- depth 3: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.2030.md) (`enclave.2030`)
+- depth 5: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.211.md) (`enclave.211`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

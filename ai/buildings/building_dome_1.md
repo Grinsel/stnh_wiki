@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_dome_1`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_dome_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_dome_1)
 
 ## Properties
@@ -39,7 +39,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -3, [Water-Ice](../resources/sr_water.md) (`sr_water`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3, [Water-Ice](https://www.stnewhorizons.org/ai/resources/sr_water.md) (`sr_water`) -2
 
 ## Modifiers
 
@@ -74,4 +74,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

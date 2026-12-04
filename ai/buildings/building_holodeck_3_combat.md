@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_holodeck_3_combat`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_3_combat](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_holodeck_3_combat)
 
 ## Properties
@@ -24,22 +24,22 @@ Amenity Building This massive, self-contained facility is a monument to combat a
 
 All of these technologies must be researched before the building becomes available:
 
-- [Holodeck](../tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
 
 ## Upgrades To
 
-- [The Blood Dome](building_holodeck_4_combat.md) (`building_holodeck_4_combat`)
+- [The Blood Dome](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_combat.md) (`building_holodeck_4_combat`)
 
 ## Upgraded from
 
-- [Gladiatorial Pit](building_holodeck_2_combat.md) (`building_holodeck_2_combat`)
+- [Gladiatorial Pit](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_combat.md) (`building_holodeck_2_combat`)
 
 ## Upgrade chain (4 levels)
 
-1. [Combat Arena](building_holodeck_1_combat.md) (`building_holodeck_1_combat`)
-2. [Gladiatorial Pit](building_holodeck_2_combat.md) (`building_holodeck_2_combat`)
-3. [The Colosseum](building_holodeck_3_combat.md) (`building_holodeck_3_combat`) (this building)
-4. [The Blood Dome](building_holodeck_4_combat.md) (`building_holodeck_4_combat`)
+1. [Combat Arena](https://www.stnewhorizons.org/ai/buildings/building_holodeck_1_combat.md) (`building_holodeck_1_combat`)
+2. [Gladiatorial Pit](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_combat.md) (`building_holodeck_2_combat`)
+3. [The Colosseum](https://www.stnewhorizons.org/ai/buildings/building_holodeck_3_combat.md) (`building_holodeck_3_combat`) (this building)
+4. [The Blood Dome](https://www.stnewhorizons.org/ai/buildings/building_holodeck_4_combat.md) (`building_holodeck_4_combat`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Entertainer](../jobs/entertainer.md) (`entertainer`): +300 (planet modifier)
+- [Entertainer](https://www.stnewhorizons.org/ai/jobs/entertainer.md) (`entertainer`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -84,4 +84,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

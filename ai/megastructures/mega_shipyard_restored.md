@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `mega_shipyard_restored`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=mega_shipyard_restored](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=mega_shipyard_restored)
 
 ## Stats
@@ -56,4 +56,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.148`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.148](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.148)
 
 ## Properties
@@ -53,17 +53,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [No emergency detected](STH_militaryship.142.md) (`STH_militaryship.142`) - via option 5 "Punish the head scientist for wasting time and resources."
+- [No emergency detected](https://www.stnewhorizons.org/ai/events/STH_militaryship.142.md) (`STH_militaryship.142`) - via option 5 "Punish the head scientist for wasting time and resources."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [No emergency detected](STH_militaryship.142.md) (`STH_militaryship.142`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [No emergency detected](https://www.stnewhorizons.org/ai/events/STH_militaryship.142.md) (`STH_militaryship.142`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [No emergency detected](STH_militaryship.142.md) (`STH_militaryship.142`)
-- depth 1: [This kind of behaviour is not tolerated](STH_militaryship.148.md) (`STH_militaryship.148`) <- **this event**
+- depth 0: [No emergency detected](https://www.stnewhorizons.org/ai/events/STH_militaryship.142.md) (`STH_militaryship.142`)
+- depth 1: [This kind of behaviour is not tolerated](https://www.stnewhorizons.org/ai/events/STH_militaryship.148.md) (`STH_militaryship.148`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

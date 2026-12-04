@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02336`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02336](https://www.stnewhorizons.org/tech.html?focus=tech_society_02336)
 
 ## Properties
@@ -37,42 +37,42 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +0.13 Ship Weapons Damage (`ship_weapon_damage` = `0.125`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-3 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
-  - [Type-4 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
-  - [Type-5 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
+  - [Type-3 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
+  - [Type-4 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
+  - [Type-5 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
 - -1% Evasion Chance (`ship_evasion_mult` = `-0.01`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-3 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
-  - [Type-4 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
-  - [Type-5 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
+  - [Type-3 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
+  - [Type-4 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
+  - [Type-5 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
 - +0.15 Ship Weapons Damage (`ship_weapon_damage` = `0.15`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-6 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
-  - [Type-7 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
-  - [Type-8 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
+  - [Type-6 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
+  - [Type-7 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
+  - [Type-8 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
 - -2% Evasion Chance (`ship_evasion_mult` = `-0.02`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-6 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
-  - [Type-7 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
-  - [Type-8 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
+  - [Type-6 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
+  - [Type-7 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
+  - [Type-8 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
 - +0.17 Ship Weapons Damage (`ship_weapon_damage` = `0.175`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-9 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
-  - [Type-10 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
-  - [Type-12 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
+  - [Type-9 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
+  - [Type-10 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
+  - [Type-12 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
 - -3% Evasion Chance (`ship_evasion_mult` = `-0.03`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-9 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
-  - [Type-10 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
-  - [Type-12 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
+  - [Type-9 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
+  - [Type-10 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
+  - [Type-12 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
 
 ### Ships
 
 - +1 Detection Strength (`ship_cloaking_detection_add` = `1`) - carried by each of these 9 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 9 times this value):
-  - [Type-3 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
-  - [Type-4 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
-  - [Type-5 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
-  - [Type-6 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
-  - [Type-7 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
-  - [Type-8 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
-  - [Type-9 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
-  - [Type-10 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
-  - [Type-12 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
+  - [Type-3 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
+  - [Type-4 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
+  - [Type-5 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
+  - [Type-6 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
+  - [Type-7 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
+  - [Type-8 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
+  - [Type-9 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
+  - [Type-10 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
+  - [Type-12 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
 
 ## Unlocks
 
@@ -86,15 +86,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (9)
 
-- [Type-3 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
-- [Type-4 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
-- [Type-5 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
-- [Type-6 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
-- [Type-7 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
-- [Type-8 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
-- [Type-9 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
-- [Type-10 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
-- [Type-12 Order of the Bat'leth](../components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
+- [Type-3 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_C.md) (`REQUIRED_CREW_KDF_2_C`)
+- [Type-4 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_D.md) (`REQUIRED_CREW_KDF_2_D`)
+- [Type-5 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_E.md) (`REQUIRED_CREW_KDF_2_E`)
+- [Type-6 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_F.md) (`REQUIRED_CREW_KDF_2_F`)
+- [Type-7 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_G.md) (`REQUIRED_CREW_KDF_2_G`)
+- [Type-8 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_H.md) (`REQUIRED_CREW_KDF_2_H`)
+- [Type-9 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_I.md) (`REQUIRED_CREW_KDF_2_I`)
+- [Type-10 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
+- [Type-12 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_K.md) (`REQUIRED_CREW_KDF_2_K`)
 
 ## Faction availability
 
@@ -104,4 +104,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

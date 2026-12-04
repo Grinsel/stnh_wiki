@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `commerce_machine`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=commerce_machine](https://www.stnewhorizons.org/economy.html?tab=jobs&select=commerce_machine)
 
 ## Info
@@ -31,7 +31,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`) +5
+- **Produces:** [Dilithium](https://www.stnewhorizons.org/ai/resources/sr_dilithium.md) (`sr_dilithium`) +5
 
 ## Possible (pre-triggers)
 
@@ -61,10 +61,10 @@ Buildings, districts and deposits whose modifiers add this job (`job_commerce_ma
 
 ### Buildings (3)
 
-- [Fabrication Complex I](../buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`): +100 (planet modifier)
-- [Fabrication Complex II](../buildings/building_machine_fabrication_2.md) (`building_machine_fabrication_2`): +200 (planet modifier)
-- [Fabrication Complex III](../buildings/building_machine_fabrication_3.md) (`building_machine_fabrication_3`): +300 (planet modifier)
+- [Fabrication Complex I](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`): +100 (planet modifier)
+- [Fabrication Complex II](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_2.md) (`building_machine_fabrication_2`): +200 (planet modifier)
+- [Fabrication Complex III](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_3.md) (`building_machine_fabrication_3`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

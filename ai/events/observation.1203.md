@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1203`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1203](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1203)
 
 ## Properties
@@ -46,30 +46,30 @@ Button text key: `observation.1203.a`
     - **Weighted Random Owned Pop Group:**
       - Kill Single Pop: **yes**
 - ***Behind the scenes:***
-  - Trigger event [observation.1204](observation.1204.md) after 900 days (random delay up to 1800 days)
+  - Trigger event [observation.1204](https://www.stnewhorizons.org/ai/events/observation.1204.md) after 900 days (random delay up to 1800 days)
 
 ### Triggers events
 
-- [`observation.1204`](observation.1204.md)
+- [`observation.1204`](https://www.stnewhorizons.org/ai/events/observation.1204.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`observation.1204`](observation.1204.md) - from option 1
+- [`observation.1204`](https://www.stnewhorizons.org/ai/events/observation.1204.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`observation.1200`](observation.1200.md); this event is at depth 3.
+Part of a chain of 5 events linked by triggering. Chain start: [`observation.1200`](https://www.stnewhorizons.org/ai/events/observation.1200.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.1200`](observation.1200.md)
-- depth 1: [\[pre_ftl_planet.GetName\]: Implant Malfunctions](observation.1201.md) (`observation.1201`)
-- depth 2: [`observation.1204`](observation.1204.md)
-- depth 3: [\[pre_ftl_planet.GetName\]: Implants Embraced](observation.1205.md) (`observation.1205`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Implants Not Removed](observation.1203.md) (`observation.1203`) <- **this event**
+- depth 0: [`observation.1200`](https://www.stnewhorizons.org/ai/events/observation.1200.md)
+- depth 1: [\[pre_ftl_planet.GetName\]: Implant Malfunctions](https://www.stnewhorizons.org/ai/events/observation.1201.md) (`observation.1201`)
+- depth 2: [`observation.1204`](https://www.stnewhorizons.org/ai/events/observation.1204.md)
+- depth 3: [\[pre_ftl_planet.GetName\]: Implants Embraced](https://www.stnewhorizons.org/ai/events/observation.1205.md) (`observation.1205`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Implants Not Removed](https://www.stnewhorizons.org/ai/events/observation.1203.md) (`observation.1203`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

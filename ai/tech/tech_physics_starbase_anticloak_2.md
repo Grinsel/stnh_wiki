@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_starbase_anticloak_2`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_starbase_anticloak_2](https://www.stnewhorizons.org/tech.html?focus=tech_physics_starbase_anticloak_2)
 
 ## Properties
@@ -26,7 +26,7 @@ A tachyon was a subatomic particle that naturally exists at faster-than-light ve
 
 All of these must be researched first:
 
-- [Starbase Graviton Scanner](tech_physics_starbase_anticloak_1.md) (`tech_physics_starbase_anticloak_1`)
+- [Starbase Graviton Scanner](https://www.stnewhorizons.org/ai/tech/tech_physics_starbase_anticloak_1.md) (`tech_physics_starbase_anticloak_1`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

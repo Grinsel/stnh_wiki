@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_durable`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_durable](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_durable)
 
 ## Description
@@ -26,8 +26,8 @@ Protected by exoskeletons of chrome-plated titanium, these heavy-duty machines w
 
 Cannot be combined with:
 
-- [Chromodynamic Reactor](trait_robot_high_maintenance.md) (`trait_robot_high_maintenance`)
+- [Chromodynamic Reactor](https://www.stnewhorizons.org/ai/traits/trait_robot_high_maintenance.md) (`trait_robot_high_maintenance`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

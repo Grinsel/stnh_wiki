@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_16003`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_16003](https://www.stnewhorizons.org/tech.html?focus=tech_society_16003)
 
 ## Properties
@@ -26,14 +26,14 @@ Increased population sizes requires advances in the production efforts to double
 
 All of these must be researched first:
 
-- [Planetary Scale Construction](tech_engineering_22106.md) (`tech_engineering_22106`)
-- [Advanced Industrialisation](tech_society_16002.md) (`tech_society_16002`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22106.md) (`tech_engineering_22106`)
+- [Advanced Industrialisation](https://www.stnewhorizons.org/ai/tech/tech_society_16002.md) (`tech_society_16002`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Research Production](tech_society_16004.md) (`tech_society_16004`)
+- [Advanced Research Production](https://www.stnewhorizons.org/ai/tech/tech_society_16004.md) (`tech_society_16004`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.2106`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2106](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2106)
 
 ## Properties
@@ -29,12 +29,12 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - Current Situation Approach: Watch and Learn
 - **Then do:**
-  - Trigger event [preftl.2135](preftl.2135.md)
+  - Trigger event [preftl.2135](https://www.stnewhorizons.org/ai/events/preftl.2135.md)
 - **If the following is true:**
   - Current Situation Approach: Promote Singularity
 - **Then do:**
-  - Trigger event [preftl.2145](preftl.2145.md)
+  - Trigger event [preftl.2145](https://www.stnewhorizons.org/ai/events/preftl.2145.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

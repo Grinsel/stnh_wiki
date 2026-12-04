@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `colony_mod.100`
-- **Listed in:** [Events > colony_mod](groups/colony-mod.md)
+- **Listed in:** [Events > colony_mod](https://www.stnewhorizons.org/ai/events/groups/colony-mod.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=colony_mod&selectedEvent=colony_mod.100](https://www.stnewhorizons.org/events.html?namespace=colony_mod&selectedEvent=colony_mod.100)
 
 ## Properties
@@ -71,4 +71,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

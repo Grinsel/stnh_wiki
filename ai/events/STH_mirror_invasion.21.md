@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mirror_invasion.21`
-- **Listed in:** [Events > STH_mirror_invasion](groups/sth-mirror-invasion.md)
+- **Listed in:** [Events > STH_mirror_invasion](https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.21](https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.21)
 
 ## Properties
@@ -133,42 +133,42 @@ Button text key: `STH_mirror_invasion.21.c`
         - The overlord exists
         - Is the same as The root scope
         - Is the same as Target "terran empire vanguard"
-    - Trigger event [STH_mirror_invasion.22](STH_mirror_invasion.22.md) after 7 days (random delay up to 3 days)
+    - Trigger event [STH_mirror_invasion.22](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.22.md) after 7 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [Broken Mirror](STH_mirror_invasion.22.md) (`STH_mirror_invasion.22`)
+- [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.22.md) (`STH_mirror_invasion.22`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Broken Mirror](STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`) - via option 1 "On screen."
+- [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`) - via option 1 "On screen."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Broken Mirror](STH_mirror_invasion.22.md) (`STH_mirror_invasion.22`) - from option 3
+- [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.22.md) (`STH_mirror_invasion.22`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [Unusual Radiation Surge](STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
-- depth 10: [Broken Mirror](STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`)
-- depth 11: [Broken Mirror](STH_mirror_invasion.21.md) (`STH_mirror_invasion.21`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [Unusual Radiation Surge](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.1000.md) (`STH_mirror_invasion.1000`)
+- depth 10: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.20.md) (`STH_mirror_invasion.20`)
+- depth 11: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.21.md) (`STH_mirror_invasion.21`) <- **this event**
 
 ## Flags set by this event
 
@@ -176,4 +176,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

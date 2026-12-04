@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_BIO_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BIO_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BIO_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Focused Bio-Pulse Weapon: 8.2 Gigawatts
 
 Technologies required to use this component:
 
-- [Bio-Pulse Beam Weapon](../tech/tech_physics_01946.md) (`tech_physics_01946`)
+- [Bio-Pulse Beam Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01946.md) (`tech_physics_01946`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Bio-Proton Beam](LARGE_BIO_ANTI_3.md) (`LARGE_BIO_ANTI_3`)
-- **Upgraded from:** [Heavy Bio-Pulse Weapon](LARGE_BIO_ANTI_1.md) (`LARGE_BIO_ANTI_1`)
-- **Upgrade path from here:** Heavy Focused Bio-Pulse Weapon -> [Heavy Bio-Proton Beam](LARGE_BIO_ANTI_3.md) (`LARGE_BIO_ANTI_3`) -> [Heavy Bio-Antiproton Beam](LARGE_BIO_ANTI_4.md) (`LARGE_BIO_ANTI_4`) -> [Heavy Fluidic Antiproton Weapon](LARGE_BIO_ANTI_5.md) (`LARGE_BIO_ANTI_5`) -> [Heavy Extradimensional Antiproton Weapon](LARGE_BIO_ANTI_6.md) (`LARGE_BIO_ANTI_6`)
+- **Upgrades to:** [Heavy Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_3.md) (`LARGE_BIO_ANTI_3`)
+- **Upgraded from:** [Heavy Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_1.md) (`LARGE_BIO_ANTI_1`)
+- **Upgrade path from here:** Heavy Focused Bio-Pulse Weapon -> [Heavy Bio-Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_3.md) (`LARGE_BIO_ANTI_3`) -> [Heavy Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_4.md) (`LARGE_BIO_ANTI_4`) -> [Heavy Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_5.md) (`LARGE_BIO_ANTI_5`) -> [Heavy Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_6.md) (`LARGE_BIO_ANTI_6`)
 
 ## Same component set (2)
 
 Other components in set `BIO_ANTI_2`:
 
-- [Light Focused Bio-Pulse Weapon](SMALL_BIO_ANTI_2.md) (`SMALL_BIO_ANTI_2`) - Small
-- [Medium Focused Bio-Pulse Weapon](MEDIUM_BIO_ANTI_2.md) (`MEDIUM_BIO_ANTI_2`) - Medium
+- [Light Focused Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_2.md) (`SMALL_BIO_ANTI_2`) - Small
+- [Medium Focused Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_2.md) (`MEDIUM_BIO_ANTI_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_ancientCapsule_category`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_ancientCapsule_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_ancientCapsule_category)
 
 ## Description
@@ -20,9 +20,9 @@ While studying \[Root.GetName\] sensors have been detected what appears to be an
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Ancient Capsule](../events/STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`) (weight: 20 = 87% of the total weight 23) - leads to: [Investigate the Capsule](../events/STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`)
-- [Ancient Capsule](../events/STH_ancient_capsule.90.md) (`STH_ancient_capsule.90`) (weight: 2 = 8.7% of the total weight 23)
-- [Ancient Capsule](../events/STH_ancient_capsule.91.md) (`STH_ancient_capsule.91`) (weight: 1 = 4.3% of the total weight 23)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`) (weight: 20 = 87% of the total weight 23) - leads to: [Investigate the Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.90.md) (`STH_ancient_capsule.90`) (weight: 2 = 8.7% of the total weight 23)
+- [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.91.md) (`STH_ancient_capsule.91`) (weight: 1 = 4.3% of the total weight 23)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -48,4 +48,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

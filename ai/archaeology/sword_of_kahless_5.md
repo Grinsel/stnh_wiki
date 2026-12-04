@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `sword_of_kahless_5`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sword_of_kahless_5](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sword_of_kahless_5)
 
 ## Description
@@ -20,8 +20,8 @@ Evidence suggests that the Hur'q hid a treasure trove of stolen artefacts here. 
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [The Sword of Kahless](../events/STH_klingon_story.51.md) (`STH_klingon_story.51`) (difficulty 1, icon `sth_GFX_archaeology_klingon`)
-- Stage 2: event [The Sword of Kahless](../events/STH_klingon_story.52.md) (`STH_klingon_story.52`) (difficulty 1, icon `sth_GFX_archaeology_klingon`) - leads to: [The Sword of Kahless](../events/STH_klingon_story.60.md) (`STH_klingon_story.60`), [The Sword of Kahless](../events/STH_klingon_story.61.md) (`STH_klingon_story.61`), [The Sword of Kahless](../events/STH_klingon_story.62.md) (`STH_klingon_story.62`), [The Sword of Kahless](../events/STH_klingon_story.63.md) (`STH_klingon_story.63`), [The Sword of Kahless](../events/STH_klingon_story.64.md) (`STH_klingon_story.64`)
+- Stage 1: event [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.51.md) (`STH_klingon_story.51`) (difficulty 1, icon `sth_GFX_archaeology_klingon`)
+- Stage 2: event [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`) (difficulty 1, icon `sth_GFX_archaeology_klingon`) - leads to: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.60.md) (`STH_klingon_story.60`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.61.md) (`STH_klingon_story.61`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.62.md) (`STH_klingon_story.62`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.md) (`STH_klingon_story.63`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.64.md) (`STH_klingon_story.64`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -48,4 +48,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

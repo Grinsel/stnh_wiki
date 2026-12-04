@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12356`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12356](https://www.stnewhorizons.org/tech.html?focus=tech_society_12356)
 
 ## Properties
@@ -26,7 +26,7 @@ Each alcove operates as part of a large matrix, allowing for the shifting of ene
 
 All of these must be researched first:
 
-- [Alcove Array](tech_society_12346.md) (`tech_society_12346`)
+- [Alcove Array](https://www.stnewhorizons.org/ai/tech/tech_society_12346.md) (`tech_society_12346`)
 
 ## Leads to
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (2)
 
-- [Early Warning Protocol](../edicts/edict_early_warning_machine.md) (`edict_early_warning_machine`)
-- [Combat Prioritisation](../edicts/edict_war_drone_campaign_machine.md) (`edict_war_drone_campaign_machine`)
+- [Early Warning Protocol](https://www.stnewhorizons.org/ai/edicts/edict_early_warning_machine.md) (`edict_early_warning_machine`)
+- [Combat Prioritisation](https://www.stnewhorizons.org/ai/edicts/edict_war_drone_campaign_machine.md) (`edict_war_drone_campaign_machine`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

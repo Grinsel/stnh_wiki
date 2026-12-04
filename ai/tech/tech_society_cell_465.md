@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_cell_465`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_cell_465](https://www.stnewhorizons.org/tech.html?focus=tech_society_cell_465)
 
 ## Properties
@@ -26,7 +26,7 @@ Regimens of periodic cell revitalisation treatments keep the leader class spry a
 
 All of these must be researched first:
 
-- [Radical Longevity Treatments](tech_society_radical_453.md) (`tech_society_radical_453`)
+- [Radical Longevity Treatments](https://www.stnewhorizons.org/ai/tech/tech_society_radical_453.md) (`tech_society_radical_453`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

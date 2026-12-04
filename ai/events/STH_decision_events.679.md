@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_decision_events.679`
-- **Listed in:** [Events > STH_decision_events](groups/sth-decision-events.md)
+- **Listed in:** [Events > STH_decision_events](https://www.stnewhorizons.org/ai/events/groups/sth-decision-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_decision_events&selectedEvent=STH_decision_events.679](https://www.stnewhorizons.org/events.html?namespace=STH_decision_events&selectedEvent=STH_decision_events.679)
 
 ## Properties
@@ -60,4 +60,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

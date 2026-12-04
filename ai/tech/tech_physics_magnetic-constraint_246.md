@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_magnetic-constraint_246`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_magnetic-constraint_246](https://www.stnewhorizons.org/tech.html?focus=tech_physics_magnetic-constraint_246)
 
 ## Properties
@@ -26,21 +26,21 @@ Attempts to increase the range of plasma based weaponry often come up with the s
 
 All of these must be researched first:
 
-- [Modulating Plasma Pulse Cannon](tech_physics_modulating_241.md) (`tech_physics_modulating_241`)
-- [Tallonian Crystal Mining](tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
+- [Modulating Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulating_241.md) (`tech_physics_modulating_241`)
+- [Tallonian Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
 
 ## Leads to (8)
 
 Technologies that list this one as a prerequisite:
 
-- [Coherent Pulsar Cannon](tech_physics_plasma_250.md) (`tech_physics_plasma_250`)
-- [Forced Plasma Beam](tech_physics_forced_247.md) (`tech_physics_forced_247`)
-- [Paralithium-Powered Disruptor Pistol](tech_physics_11822.md) (`tech_physics_11822`)
-- [Plasma Thrower](tech_physics_plasmatic_242.md) (`tech_physics_plasmatic_242`)
-- [Plasma Wave](tech_physics_plasma_251.md) (`tech_physics_plasma_251`)
-- [Plasma Weaponry Breakthrough](tech_specialization_plasma_cannon.md) (`tech_specialization_plasma_cannon`)
-- [Platform-Mounted Heavy Plasma Cannon](tech_physics_01832.md) (`tech_physics_01832`)
-- [Reinforced Plasma Chamber](tech_physics_01807.md) (`tech_physics_01807`)
+- [Coherent Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_250.md) (`tech_physics_plasma_250`)
+- [Forced Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_forced_247.md) (`tech_physics_forced_247`)
+- [Paralithium-Powered Disruptor Pistol](https://www.stnewhorizons.org/ai/tech/tech_physics_11822.md) (`tech_physics_11822`)
+- [Plasma Thrower](https://www.stnewhorizons.org/ai/tech/tech_physics_plasmatic_242.md) (`tech_physics_plasmatic_242`)
+- [Plasma Wave](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_251.md) (`tech_physics_plasma_251`)
+- [Plasma Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_plasma_cannon.md) (`tech_specialization_plasma_cannon`)
+- [Platform-Mounted Heavy Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01832.md) (`tech_physics_01832`)
+- [Reinforced Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_01807.md) (`tech_physics_01807`)
 
 ## Effects
 
@@ -56,10 +56,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Medium Plasma Pulse Cannon](../components/MEDIUM_PULSAR_PLASMA_1.md) (`MEDIUM_PULSAR_PLASMA_1`)
-- [Dedicated Plasma Turret](../components/POINT_DEFENCE_TURRET_PLASMA_2.md) (`POINT_DEFENCE_TURRET_PLASMA_2`)
-- [Light Plasma Pulse Cannon](../components/SMALL_PULSAR_PLASMA_1.md) (`SMALL_PULSAR_PLASMA_1`)
+- [Medium Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_1.md) (`MEDIUM_PULSAR_PLASMA_1`)
+- [Dedicated Plasma Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_PLASMA_2.md) (`POINT_DEFENCE_TURRET_PLASMA_2`)
+- [Light Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_1.md) (`SMALL_PULSAR_PLASMA_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

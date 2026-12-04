@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.17`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.17](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.17)
 
 ## Properties
@@ -48,21 +48,21 @@ Button text key: `STH_federation_story.17.b`
 
 Events that fire this event:
 
-- [Augmented Realities](STH_federation_story.14.md) (`STH_federation_story.14`) - via option 2 "Become Augment Khanate."
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.14.md) (`STH_federation_story.14`) - via option 2 "Become Augment Khanate."
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 6.
+Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`)
-- depth 1: [Augmented Realities](STH_federation_story.2.md) (`STH_federation_story.2`)
-- depth 2: [Augmented Realities](STH_federation_story.3.md) (`STH_federation_story.3`)
-- depth 3: [Augmented Realities](STH_federation_story.8.md) (`STH_federation_story.8`)
-- depth 4: [Augmented Realities](STH_federation_story.9.md) (`STH_federation_story.9`)
-- depth 5: [Augmented Realities](STH_federation_story.14.md) (`STH_federation_story.14`)
-- depth 6: [Augmented Realities](STH_federation_story.17.md) (`STH_federation_story.17`) <- **this event**
+- depth 0: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`)
+- depth 1: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.2.md) (`STH_federation_story.2`)
+- depth 2: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.3.md) (`STH_federation_story.3`)
+- depth 3: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.8.md) (`STH_federation_story.8`)
+- depth 4: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.9.md) (`STH_federation_story.9`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.14.md) (`STH_federation_story.14`)
+- depth 6: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.17.md) (`STH_federation_story.17`) <- **this event**
 
 ## Flags set by this event
 
@@ -70,4 +70,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

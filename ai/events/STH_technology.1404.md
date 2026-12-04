@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1404`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1404](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1404)
 
 ## Properties
@@ -102,7 +102,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1404](STH_technology.1404.md) after 180 days
+  - Trigger event [STH_technology.1404](https://www.stnewhorizons.org/ai/events/STH_technology.1404.md) after 180 days
 
 ### AI weight
 
@@ -112,20 +112,20 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Battleship Prototype](STH_technology.1404.md) (`STH_technology.1404`)
+- [Battleship Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1404.md) (`STH_technology.1404`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Battleship Prototype](STH_technology.1404.md) (`STH_technology.1404`) - via option 5 "Ask again in six months."
+- [Battleship Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1404.md) (`STH_technology.1404`) - via option 5 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Battleship Prototype](STH_technology.1404.md) (`STH_technology.1404`) - from option 5
+- [Battleship Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1404.md) (`STH_technology.1404`) - from option 5
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

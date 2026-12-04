@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.13`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.13](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.13)
 
 ## Properties
@@ -58,14 +58,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_admonition.14](STH_admonition.14.md) after 4 days
+      - Trigger event [STH_admonition.14](https://www.stnewhorizons.org/ai/events/STH_admonition.14.md) after 4 days
     - **40:**
-      - Trigger event [STH_admonition.17](STH_admonition.17.md) after 4 days
+      - Trigger event [STH_admonition.17](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) after 4 days
 
 ### Triggers events
 
-- [Zhat Vash - Mission Successful](STH_admonition.14.md) (`STH_admonition.14`)
-- [Zhat Vash - Mission Failure](STH_admonition.17.md) (`STH_admonition.17`)
+- [Zhat Vash - Mission Successful](https://www.stnewhorizons.org/ai/events/STH_admonition.14.md) (`STH_admonition.14`)
+- [Zhat Vash - Mission Failure](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) (`STH_admonition.17`)
 
 ## Option 2 of 4: Send an operative.
 
@@ -84,14 +84,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_admonition.14](STH_admonition.14.md) after 4 days
+      - Trigger event [STH_admonition.14](https://www.stnewhorizons.org/ai/events/STH_admonition.14.md) after 4 days
     - **20:**
-      - Trigger event [STH_admonition.17](STH_admonition.17.md) after 4 days
+      - Trigger event [STH_admonition.17](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) after 4 days
 
 ### Triggers events
 
-- [Zhat Vash - Mission Successful](STH_admonition.14.md) (`STH_admonition.14`)
-- [Zhat Vash - Mission Failure](STH_admonition.17.md) (`STH_admonition.17`)
+- [Zhat Vash - Mission Successful](https://www.stnewhorizons.org/ai/events/STH_admonition.14.md) (`STH_admonition.14`)
+- [Zhat Vash - Mission Failure](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) (`STH_admonition.17`)
 
 ## Option 3 of 4: Send an operative.
 
@@ -110,14 +110,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_admonition.14](STH_admonition.14.md) after 4 days
+      - Trigger event [STH_admonition.14](https://www.stnewhorizons.org/ai/events/STH_admonition.14.md) after 4 days
     - **90:**
-      - Trigger event [STH_admonition.17](STH_admonition.17.md) after 4 days
+      - Trigger event [STH_admonition.17](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) after 4 days
 
 ### Triggers events
 
-- [Zhat Vash - Mission Successful](STH_admonition.14.md) (`STH_admonition.14`)
-- [Zhat Vash - Mission Failure](STH_admonition.17.md) (`STH_admonition.17`)
+- [Zhat Vash - Mission Successful](https://www.stnewhorizons.org/ai/events/STH_admonition.14.md) (`STH_admonition.14`)
+- [Zhat Vash - Mission Failure](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) (`STH_admonition.17`)
 
 ## Option 4 of 4: Cancel the mission.
 
@@ -135,29 +135,29 @@ Button text key: `STH_admonition.13.d`
 
 Events that fire this event:
 
-- [Zhat Vash - Intelligence Report](STH_admonition.11.md) (`STH_admonition.11`) - via option 1 "Begin the investigation."
+- [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.11.md) (`STH_admonition.11`) - via option 1 "Begin the investigation."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Zhat Vash - Mission Successful](STH_admonition.14.md) (`STH_admonition.14`) - from option 1, option 2, option 3
-- [Zhat Vash - Mission Failure](STH_admonition.17.md) (`STH_admonition.17`) - from option 1, option 2, option 3
+- [Zhat Vash - Mission Successful](https://www.stnewhorizons.org/ai/events/STH_admonition.14.md) (`STH_admonition.14`) - from option 1, option 2, option 3
+- [Zhat Vash - Mission Failure](https://www.stnewhorizons.org/ai/events/STH_admonition.17.md) (`STH_admonition.17`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](STH_admonition.1.md); this event is at depth 7.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_admonition.1`](STH_admonition.1.md)
-- depth 1: [The Admonition](STH_admonition.2.md) (`STH_admonition.2`)
-- depth 2: [The Admonition](STH_admonition.3.md) (`STH_admonition.3`)
-- depth 3: [The Admonition](STH_admonition.4.md) (`STH_admonition.4`)
-- depth 4: [Zhat Vash - Intelligence Report](STH_admonition.20.md) (`STH_admonition.20`)
-- depth 5: [`STH_admonition.10`](STH_admonition.10.md)
-- depth 6: [Zhat Vash - Intelligence Report](STH_admonition.11.md) (`STH_admonition.11`)
-- depth 7: [Zhat Vash - Intelligence Report](STH_admonition.13.md) (`STH_admonition.13`) <- **this event**
+- depth 0: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md)
+- depth 1: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.2.md) (`STH_admonition.2`)
+- depth 2: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) (`STH_admonition.3`)
+- depth 3: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`)
+- depth 4: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.20.md) (`STH_admonition.20`)
+- depth 5: [`STH_admonition.10`](https://www.stnewhorizons.org/ai/events/STH_admonition.10.md)
+- depth 6: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.11.md) (`STH_admonition.11`)
+- depth 7: [Zhat Vash - Intelligence Report](https://www.stnewhorizons.org/ai/events/STH_admonition.13.md) (`STH_admonition.13`) <- **this event**
 
 ## Flags set by this event
 
@@ -165,4 +165,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_self-replicating_706`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_self-replicating_706](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_self-replicating_706)
 
 ## Properties
@@ -26,13 +26,13 @@ Our researchers have developed a new mine capable of replicating itself. Replica
 
 All of these must be researched first:
 
-- [Advanced Warhead Technologies](tech_advanced_warheads.md) (`tech_advanced_warheads`)
+- [Advanced Warhead Technologies](https://www.stnewhorizons.org/ai/tech/tech_advanced_warheads.md) (`tech_advanced_warheads`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Transphasic Torpedo](tech_engineering_transphasic_701.md) (`tech_engineering_transphasic_701`)
+- [Transphasic Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_transphasic_701.md) (`tech_engineering_transphasic_701`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

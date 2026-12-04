@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `tngTerranEmpire`
-- **Listed in:** [Empires > Alternate Timeline](index.md)
+- **Listed in:** [Empires > Alternate Timeline](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=tngTerranEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=tngTerranEmpire)
 
 ## Overview
@@ -26,8 +26,8 @@ The mighty Terran Empire, whose name sparked fear in all who heard it, has falle
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Despotic Empire](../governments/gov_despotic_empire.md) (`gov_despotic_empire`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Despotic Empire](https://www.stnewhorizons.org/ai/governments/gov_despotic_empire.md) (`gov_despotic_empire`)
 - **Origin:** Mirror, Mirror (`origin_terran`)
 - **Ship Prefix:** ISS
 - **Culture:** `terran`
@@ -43,8 +43,8 @@ The mighty Terran Empire, whose name sparked fear in all who heard it, has falle
 
 ## Civics
 
-- [Relentless Conquest](../civics/civic_relentless_conquest.md) (`civic_relentless_conquest`)
-- [The Strongest Survives](../civics/civic_the_strongest_survives.md) (`civic_the_strongest_survives`)
+- [Relentless Conquest](https://www.stnewhorizons.org/ai/civics/civic_relentless_conquest.md) (`civic_relentless_conquest`)
+- [The Strongest Survives](https://www.stnewhorizons.org/ai/civics/civic_the_strongest_survives.md) (`civic_the_strongest_survives`)
 
 ## Species
 
@@ -69,9 +69,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -98,4 +98,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_the_android_category`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_android_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_android_category)
 
 ## Description
@@ -20,9 +20,9 @@ Scans of the surface suggest this world was once inhabited.
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [The Android](../events/STH_theAndroid_event.1.md) (`STH_theAndroid_event.1`) (weight: 20 = 87% of the total weight 23) - leads to: [The Android](../events/STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`), [The Android](../events/STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`), [The Android](../events/STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`), [The Android](../events/STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
-- [Abandoned colony](../events/STH_theAndroid_event.1000.md) (`STH_theAndroid_event.1000`) (weight: 2 = 8.7% of the total weight 23)
-- [Abandoned colony](../events/STH_theAndroid_event.1000.md) (`STH_theAndroid_event.1000`) (weight: 1 = 4.3% of the total weight 23)
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1.md) (`STH_theAndroid_event.1`) (weight: 20 = 87% of the total weight 23) - leads to: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`), [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`), [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`), [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
+- [Abandoned colony](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1000.md) (`STH_theAndroid_event.1000`) (weight: 2 = 8.7% of the total weight 23)
+- [Abandoned colony](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1000.md) (`STH_theAndroid_event.1000`) (weight: 1 = 4.3% of the total weight 23)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -40,4 +40,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

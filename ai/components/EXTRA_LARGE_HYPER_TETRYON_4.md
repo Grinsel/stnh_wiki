@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_HYPER_TETRYON_4`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_HYPER_TETRYON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_HYPER_TETRYON_4)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [White-Hole Blaster](../tech/tech_physics_particles_760.md) (`tech_physics_particles_760`)
+- [White-Hole Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_760.md) (`tech_physics_particles_760`)
 
 ## Resources
 
@@ -65,10 +65,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Hyper-Thermic Charge V](EXTRA_LARGE_HYPER_TETRYON_5.md) (`EXTRA_LARGE_HYPER_TETRYON_5`)
-- **Upgraded from:** [Very Heavy Hyper-Thermic Charge III](EXTRA_LARGE_HYPER_TETRYON_3.md) (`EXTRA_LARGE_HYPER_TETRYON_3`)
-- **Upgrade path from here:** Very Heavy Hyper-Thermic Charge IV -> [Very Heavy Hyper-Thermic Charge V](EXTRA_LARGE_HYPER_TETRYON_5.md) (`EXTRA_LARGE_HYPER_TETRYON_5`) -> [Very Heavy Hyper-Thermic Charge VI](EXTRA_LARGE_HYPER_TETRYON_6.md) (`EXTRA_LARGE_HYPER_TETRYON_6`)
+- **Upgrades to:** [Very Heavy Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_HYPER_TETRYON_5.md) (`EXTRA_LARGE_HYPER_TETRYON_5`)
+- **Upgraded from:** [Very Heavy Hyper-Thermic Charge III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_HYPER_TETRYON_3.md) (`EXTRA_LARGE_HYPER_TETRYON_3`)
+- **Upgrade path from here:** Very Heavy Hyper-Thermic Charge IV -> [Very Heavy Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_HYPER_TETRYON_5.md) (`EXTRA_LARGE_HYPER_TETRYON_5`) -> [Very Heavy Hyper-Thermic Charge VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_HYPER_TETRYON_6.md) (`EXTRA_LARGE_HYPER_TETRYON_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

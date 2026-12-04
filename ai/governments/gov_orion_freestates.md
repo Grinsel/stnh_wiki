@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_orion_freestates`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_orion_freestates](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_orion_freestates)
 
 ## Properties
@@ -35,17 +35,17 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (3)
 
-- [Bandits](../civics/civic_bandits.md) (`civic_bandits`) - in: requirements
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`) - in: requirements
-- [Slave Bazaars](../civics/civic_megacorp_slave_bazaars.md) (`civic_megacorp_slave_bazaars`) - in: requirements
+- [Bandits](https://www.stnewhorizons.org/ai/civics/civic_bandits.md) (`civic_bandits`) - in: requirements
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`) - in: requirements
+- [Slave Bazaars](https://www.stnewhorizons.org/ai/civics/civic_megacorp_slave_bazaars.md) (`civic_megacorp_slave_bazaars`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Orion Trade Union](../empires/OrionFreeStates.md) (`OrionFreeStates`) - as government
-- [Orion Trade Union](../empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - as government
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates.md) (`OrionFreeStates`) - as government
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

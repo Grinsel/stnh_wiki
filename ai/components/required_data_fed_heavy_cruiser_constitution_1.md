@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_heavy_cruiser_constitution_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_heavy_cruiser_constitution_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_heavy_cruiser_constitution_1)
 
 ## Properties
@@ -70,17 +70,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Constitution Second Stage Overhaul](required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`)
-- **Upgrade path from here:** Constitution-Class Heavy Cruiser -> [Constitution Second Stage Overhaul](required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`) -> [Constitution-Class Advanced Flagship](required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`)
+- **Upgrades to:** [Constitution Second Stage Overhaul](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`)
+- **Upgrade path from here:** Constitution-Class Heavy Cruiser -> [Constitution Second Stage Overhaul](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`) -> [Constitution-Class Advanced Flagship](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`)
 
 ## Same component set (3)
 
 Other components in set `required_data_fed_heavy_cruiser_constitution`:
 
-- [Constitution Second Stage Overhaul](required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`) - Small
-- [Constitution-Class Advanced Flagship](required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`) - Small
-- [Sombra-Class Heavy Cruiser](required_data_fed_heavy_cruiser_sombra_1.md) (`required_data_fed_heavy_cruiser_sombra_1`) - Small
+- [Constitution Second Stage Overhaul](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_2.md) (`required_data_fed_heavy_cruiser_constitution_2`) - Small
+- [Constitution-Class Advanced Flagship](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`) - Small
+- [Sombra-Class Heavy Cruiser](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_sombra_1.md) (`required_data_fed_heavy_cruiser_sombra_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

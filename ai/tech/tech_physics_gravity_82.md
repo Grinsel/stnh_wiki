@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_gravity_82`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_gravity_82](https://www.stnewhorizons.org/tech.html?focus=tech_physics_gravity_82)
 
 ## Properties
@@ -26,25 +26,25 @@ Gravity is one of the fundamental forces in our universe. Understanding and mast
 
 All of these must be researched first:
 
-- [Artificial Gravity](tech_artificial_gravity.md) (`tech_artificial_gravity`)
+- [Artificial Gravity](https://www.stnewhorizons.org/ai/tech/tech_artificial_gravity.md) (`tech_artificial_gravity`)
 
 ## Leads to (13)
 
 Technologies that list this one as a prerequisite:
 
-- [Attenuated Graviton Beam](tech_physics_tractor_122.md) (`tech_physics_tractor_122`)
-- [Early Masking Technology](tech_physics_early_96.md) (`tech_physics_early_96`)
-- [Early Masking Technology](tech_physics_early_96b.md) (`tech_physics_early_96b`)
-- [Gravimetric Field Displacement](tech_physics_gravimetric_65.md) (`tech_physics_gravimetric_65`)
-- [Gravimetric Torpedo](tech_engineering_gravimetric_697.md) (`tech_engineering_gravimetric_697`)
-- [Holographic Chameleon Projection](tech_physics_11285.md) (`tech_physics_11285`)
-- [Holographic Chameleon Projection](tech_physics_11285b.md) (`tech_physics_11285b`)
-- [Holographic Projection Grid](tech_physics_20292.md) (`tech_physics_20292`)
-- [Holographic Projection Grid](tech_physics_20292b.md) (`tech_physics_20292b`)
-- [Invisibility Barrier](tech_physics_11282.md) (`tech_physics_11282`)
-- [Invisibility Barrier](tech_physics_11282b.md) (`tech_physics_11282b`)
-- [Long-Term Space Habitation](tech_society_long-term_401.md) (`tech_society_long-term_401`)
-- [Secondary Plasmadyne Relay](tech_physics_01503.md) (`tech_physics_01503`)
+- [Attenuated Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_tractor_122.md) (`tech_physics_tractor_122`)
+- [Early Masking Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_early_96.md) (`tech_physics_early_96`)
+- [Early Masking Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_early_96b.md) (`tech_physics_early_96b`)
+- [Gravimetric Field Displacement](https://www.stnewhorizons.org/ai/tech/tech_physics_gravimetric_65.md) (`tech_physics_gravimetric_65`)
+- [Gravimetric Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_gravimetric_697.md) (`tech_engineering_gravimetric_697`)
+- [Holographic Chameleon Projection](https://www.stnewhorizons.org/ai/tech/tech_physics_11285.md) (`tech_physics_11285`)
+- [Holographic Chameleon Projection](https://www.stnewhorizons.org/ai/tech/tech_physics_11285b.md) (`tech_physics_11285b`)
+- [Holographic Projection Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_20292.md) (`tech_physics_20292`)
+- [Holographic Projection Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_20292b.md) (`tech_physics_20292b`)
+- [Invisibility Barrier](https://www.stnewhorizons.org/ai/tech/tech_physics_11282.md) (`tech_physics_11282`)
+- [Invisibility Barrier](https://www.stnewhorizons.org/ai/tech/tech_physics_11282b.md) (`tech_physics_11282b`)
+- [Long-Term Space Habitation](https://www.stnewhorizons.org/ai/tech/tech_society_long-term_401.md) (`tech_society_long-term_401`)
+- [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_01503.md) (`tech_physics_01503`)
 
 ## Effects (7)
 
@@ -52,17 +52,17 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +1% Armor Hit Points (`ship_armor_mult` = `0.01`; via component [Engineering Station](../components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`))
-- +1% Ship Hull Points (`ship_hull_mult` = `0.01`; via component [Engineering Station](../components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`))
-- +1% Shield Hit Points (`ship_shield_mult` = `0.01`; via component [Engineering Station](../components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`))
-- +1 Evasion Chance (`ship_evasion_add` = `1`; via component [Science Station](../components/utility_large_science_station_1.md) (`utility_large_science_station_1`))
+- +1% Armor Hit Points (`ship_armor_mult` = `0.01`; via component [Engineering Station](https://www.stnewhorizons.org/ai/components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`))
+- +1% Ship Hull Points (`ship_hull_mult` = `0.01`; via component [Engineering Station](https://www.stnewhorizons.org/ai/components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`))
+- +1% Shield Hit Points (`ship_shield_mult` = `0.01`; via component [Engineering Station](https://www.stnewhorizons.org/ai/components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`))
+- +1 Evasion Chance (`ship_evasion_add` = `1`; via component [Science Station](https://www.stnewhorizons.org/ai/components/utility_large_science_station_1.md) (`utility_large_science_station_1`))
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Science Station](../components/utility_large_science_station_1.md) (`utility_large_science_station_1`)
-  - [Inertial Damper](../components/utility_large_damper_1.md) (`utility_large_damper_1`)
+  - [Science Station](https://www.stnewhorizons.org/ai/components/utility_large_science_station_1.md) (`utility_large_science_station_1`)
+  - [Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_1.md) (`utility_large_damper_1`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Science Station](../components/utility_large_science_station_1.md) (`utility_large_science_station_1`)
-  - [Inertial Damper](../components/utility_large_damper_1.md) (`utility_large_damper_1`)
-- +2 Evasion Chance (`ship_evasion_add` = `2`; via component [Inertial Damper](../components/utility_large_damper_1.md) (`utility_large_damper_1`))
+  - [Science Station](https://www.stnewhorizons.org/ai/components/utility_large_science_station_1.md) (`utility_large_science_station_1`)
+  - [Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_1.md) (`utility_large_damper_1`)
+- +2 Evasion Chance (`ship_evasion_add` = `2`; via component [Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_1.md) (`utility_large_damper_1`))
 
 ## Unlocks
 
@@ -74,10 +74,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Inertial Damper](../components/utility_large_damper_1.md) (`utility_large_damper_1`)
-- [Science Station](../components/utility_large_science_station_1.md) (`utility_large_science_station_1`)
-- [Engineering Station](../components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`)
+- [Inertial Damper](https://www.stnewhorizons.org/ai/components/utility_large_damper_1.md) (`utility_large_damper_1`)
+- [Science Station](https://www.stnewhorizons.org/ai/components/utility_large_science_station_1.md) (`utility_large_science_station_1`)
+- [Engineering Station](https://www.stnewhorizons.org/ai/components/utility_small_engineering_station_1.md) (`utility_small_engineering_station_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.96`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.96](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.96)
 
 ## Properties
@@ -46,7 +46,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - Set global flag *"ongoing_market_nomination"*
 - Set country flag *"market_nomination_eligible"*
-- Trigger event [action.98](action.98.md) after 1800 days
+- Trigger event [action.98](https://www.stnewhorizons.org/ai/events/action.98.md) after 1800 days
 - **Begin event chain:**
   - Event Chain: Market Founding Chain
   - **Target:** this
@@ -59,7 +59,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Begin event chain:**
     - Event Chain: Market Founding Chain
     - **Target:** this
-  - Trigger event [action.97](action.97.md)
+  - Trigger event [action.97](https://www.stnewhorizons.org/ai/events/action.97.md)
 
 ## Options (2)
 
@@ -100,21 +100,21 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [Birth of the Galactic Market](action.97.md) (`action.97`) - from the event's own effects (not a specific option)
-- [`action.98`](action.98.md) - from the event's own effects (not a specific option)
+- [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.97.md) (`action.97`) - from the event's own effects (not a specific option)
+- [`action.98`](https://www.stnewhorizons.org/ai/events/action.98.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Birth of the Galactic Market](action.96.md) (`action.96`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.96.md) (`action.96`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Birth of the Galactic Market](action.96.md) (`action.96`) <- **this event**
-- depth 1: [Birth of the Galactic Market](action.97.md) (`action.97`)
-- depth 1: [`action.98`](action.98.md)
-- depth 2: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](action.99.md) (`action.99`)
-- depth 3: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](action.104.md) (`action.104`)
-- depth 4: [Galactic Market: Established](action.101.md) (`action.101`)
+- depth 0: [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.96.md) (`action.96`) <- **this event**
+- depth 1: [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.97.md) (`action.97`)
+- depth 1: [`action.98`](https://www.stnewhorizons.org/ai/events/action.98.md)
+- depth 2: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](https://www.stnewhorizons.org/ai/events/action.99.md) (`action.99`)
+- depth 3: [Galactic Market: Established in \[market_founder_planet.GetStarName\]](https://www.stnewhorizons.org/ai/events/action.104.md) (`action.104`)
+- depth 4: [Galactic Market: Established](https://www.stnewhorizons.org/ai/events/action.101.md) (`action.101`)
 
 ## Situation log event chains
 
@@ -125,7 +125,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `GFX_evt_financial_instruments`
 - **Source file:** `00_event_chains_3.txt`
-- **Other events referring to it (2):** [Birth of the Galactic Market](action.97.md) (`action.97`), [`action.98`](action.98.md)
+- **Other events referring to it (2):** [Birth of the Galactic Market](https://www.stnewhorizons.org/ai/events/action.97.md) (`action.97`), [`action.98`](https://www.stnewhorizons.org/ai/events/action.98.md)
 
 ## Flags set by this event
 
@@ -133,4 +133,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_traditional`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_traditional](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_traditional)
 
 ## Description
@@ -26,12 +26,12 @@ Certain aspects of this species' cognition make it predisposed toward historical
 
 Cannot be combined with:
 
-- [Quarrelsome](trait_quarrelsome.md) (`trait_quarrelsome`)
+- [Quarrelsome](https://www.stnewhorizons.org/ai/traits/trait_quarrelsome.md) (`trait_quarrelsome`)
 
 ## Pre-scripted empires with this trait (1)
 
-- [Acamarian Sovereignty](../empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - species trait
+- [Acamarian Sovereignty](https://www.stnewhorizons.org/ai/empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

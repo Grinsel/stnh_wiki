@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_undine_tracking_3`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_undine_tracking_3](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_undine_tracking_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Advanced Telepathic Tracing Node](../tech/tech_undine_tracking_3.md) (`tech_undine_tracking_3`)
+- [Advanced Telepathic Tracing Node](https://www.stnewhorizons.org/ai/tech/tech_undine_tracking_3.md) (`tech_undine_tracking_3`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Improved Telepathic Tracing Node](utility_large_undine_tracking_2.md) (`utility_large_undine_tracking_2`)
+- **Upgraded from:** [Improved Telepathic Tracing Node](https://www.stnewhorizons.org/ai/components/utility_large_undine_tracking_2.md) (`utility_large_undine_tracking_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

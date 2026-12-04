@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `FLAK_BATTERY_2`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=FLAK_BATTERY_2](https://www.stnewhorizons.org/ships.html?tab=components&select=FLAK_BATTERY_2)
 
 ## Properties
@@ -29,8 +29,8 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Flak Battery](FLAK_BATTERY_1.md) (`FLAK_BATTERY_1`)
+- **Upgraded from:** [Flak Battery](https://www.stnewhorizons.org/ai/components/FLAK_BATTERY_1.md) (`FLAK_BATTERY_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

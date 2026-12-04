@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KlingonEmpire`
-- **Listed in:** [Empires > Major Powers](index.md)
+- **Listed in:** [Empires > Major Powers](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KlingonEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=KlingonEmpire)
 
 ## Overview
@@ -28,8 +28,8 @@ The aggressiveness of the Klingon people generally leads to poor relations with 
 
 ## Info
 
-- **Authority:** [Klingon High Council](../authorities/auth_kdf_high_council.md) (`auth_kdf_high_council`)
-- **Government:** [High Council](../governments/gov_high_council.md) (`gov_high_council`)
+- **Authority:** [Klingon High Council](https://www.stnewhorizons.org/ai/authorities/auth_kdf_high_council.md) (`auth_kdf_high_council`)
+- **Government:** [High Council](https://www.stnewhorizons.org/ai/governments/gov_high_council.md) (`gov_high_council`)
 - **Origin:** Way of the Warrior (`origin_klingon`)
 - **Ship Prefix:** IKS
 - **Culture:** `klingon`
@@ -45,8 +45,8 @@ The aggressiveness of the Klingon people generally leads to poor relations with 
 
 ## Civics
 
-- [Warriors of Kahless](../civics/civic_warrior_kahless.md) (`civic_warrior_kahless`)
-- [Great Houses](../civics/civic_great_houses.md) (`civic_great_houses`)
+- [Warriors of Kahless](https://www.stnewhorizons.org/ai/civics/civic_warrior_kahless.md) (`civic_warrior_kahless`)
+- [Great Houses](https://www.stnewhorizons.org/ai/civics/civic_great_houses.md) (`civic_great_houses`)
 
 ## Species
 
@@ -71,11 +71,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Trained Warriors](../traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
-- [Brak'lul](../traits/trait_brakul.md) (`trait_brakul`)
-- [Essentialist](../traits/trait_essentialist.md) (`trait_essentialist`)
-- [Narrowminded](../traits/trait_narrowminded.md) (`trait_narrowminded`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Trained Warriors](https://www.stnewhorizons.org/ai/traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
+- [Brak'lul](https://www.stnewhorizons.org/ai/traits/trait_brakul.md) (`trait_brakul`)
+- [Essentialist](https://www.stnewhorizons.org/ai/traits/trait_essentialist.md) (`trait_essentialist`)
+- [Narrowminded](https://www.stnewhorizons.org/ai/traits/trait_narrowminded.md) (`trait_narrowminded`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -92,7 +92,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Duras
-- **Ruler trait:** [Warlike](../traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
+- **Ruler trait:** [Warlike](https://www.stnewhorizons.org/ai/traits/trait_ruler_warlike.md) (`trait_ruler_warlike`)
 - **Ruler title:** `Chancellor`
 
 ## Galaxy maps
@@ -115,4 +115,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

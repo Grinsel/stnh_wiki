@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_space_seed_event.1`
-- **Listed in:** [Events > STH_space_seed_event](groups/sth-space-seed-event.md)
+- **Listed in:** [Events > STH_space_seed_event](https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.1)
 
 ## Properties
@@ -37,11 +37,11 @@ Button text key: `STH_space_seed_event.1.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_space_seed_event.2](STH_space_seed_event.2.md) after 2 days
+  - Trigger event [STH_space_seed_event.2](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) after 2 days
 
 ### Triggers events
 
-- [Unknown Vessel](STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
 
 ## Option 2 of 2: Come alongside of the vessel.
 
@@ -52,62 +52,62 @@ Button text key: `STH_space_seed_event.1.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **75:**
-      - Trigger event [STH_space_seed_event.3](STH_space_seed_event.3.md) after 1 days
+      - Trigger event [STH_space_seed_event.3](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) after 1 days
     - **25:**
-      - Trigger event [STH_space_seed_event.6](STH_space_seed_event.6.md) after 1 days
+      - Trigger event [STH_space_seed_event.6](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.md) after 1 days
 
 ### Triggers events
 
-- [Space Seed](STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
-- [Unknown Vessel](STH_space_seed_event.6.md) (`STH_space_seed_event.6`)
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.md) (`STH_space_seed_event.6`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Unknown Vessel](STH_space_seed_event.2.md) (`STH_space_seed_event.2`) - from option 1
-- [Space Seed](STH_space_seed_event.3.md) (`STH_space_seed_event.3`) - from option 2
-- [Unknown Vessel](STH_space_seed_event.6.md) (`STH_space_seed_event.6`) - from option 2
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) (`STH_space_seed_event.2`) - from option 1
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) (`STH_space_seed_event.3`) - from option 2
+- [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.md) (`STH_space_seed_event.6`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`) (this event); this event is at depth 0.
+Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`) <- **this event**
-- depth 1: [Unknown Vessel](STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
-- depth 1: [Space Seed](STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
-- depth 1: [Unknown Vessel](STH_space_seed_event.6.md) (`STH_space_seed_event.6`)
-- depth 2: [Space Seed](STH_space_seed_event.5.md) (`STH_space_seed_event.5`)
-- depth 3: [Space Seed](STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
-- depth 3: [Space Seed](STH_space_seed_event.8.md) (`STH_space_seed_event.8`)
-- depth 4: [Space Seed](STH_space_seed_event.71.md) (`STH_space_seed_event.71`)
-- depth 5: [Space Seed](STH_space_seed_event.72.md) (`STH_space_seed_event.72`)
-- depth 6: [Space Seed](STH_space_seed_event.73.md) (`STH_space_seed_event.73`)
-- depth 7: [Space Seed](STH_space_seed_event.10.md) (`STH_space_seed_event.10`)
-- depth 7: [Space Seed](STH_space_seed_event.9.md) (`STH_space_seed_event.9`)
-- depth 8: [Space Seed](STH_space_seed_event.101.md) (`STH_space_seed_event.101`)
-- depth 9: [Space Seed](STH_space_seed_event.11.md) (`STH_space_seed_event.11`)
-- depth 9: [Space Seed](STH_space_seed_event.12.md) (`STH_space_seed_event.12`)
-- depth 9: [Space Seed](STH_space_seed_event.13.md) (`STH_space_seed_event.13`)
-- depth 10: [`STH_space_seed_event.14`](STH_space_seed_event.14.md)
-- depth 10: [`STH_space_seed_event.15`](STH_space_seed_event.15.md)
-- depth 10: [`STH_space_seed_event.16`](STH_space_seed_event.16.md)
-- depth 10: [`STH_space_seed_event.17`](STH_space_seed_event.17.md)
-- depth 2: [Unknown Vessel](STH_space_seed_event.1000.md) (`STH_space_seed_event.1000`)
-- depth 2: [Unknown Vessel](STH_space_seed_event.2000.md) (`STH_space_seed_event.2000`)
-- depth 2: [Unknown Vessel](STH_space_seed_event.3000.md) (`STH_space_seed_event.3000`)
-- depth 2: [Unknown Vessel](STH_space_seed_event.4000.md) (`STH_space_seed_event.4000`)
-- depth 2: [Unknown Vessel](STH_space_seed_event.5000.md) (`STH_space_seed_event.5000`)
-- depth 3: [Unknown Vessel](STH_space_seed_event.1001.md) (`STH_space_seed_event.1001`)
-- depth 3: [Unknown Vessel](STH_space_seed_event.2001.md) (`STH_space_seed_event.2001`)
-- depth 3: [Unknown Vessel](STH_space_seed_event.3001.md) (`STH_space_seed_event.3001`)
-- depth 3: [Unknown Vessel](STH_space_seed_event.4001.md) (`STH_space_seed_event.4001`)
-- depth 3: [Unknown Vessel](STH_space_seed_event.5001.md) (`STH_space_seed_event.5001`)
-- depth 4: [SS J. Bartlet](STH_space_seed_event.1002.md) (`STH_space_seed_event.1002`)
-- depth 4: [SS L. McGarry](STH_space_seed_event.2002.md) (`STH_space_seed_event.2002`)
+- depth 0: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`) <- **this event**
+- depth 1: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2.md) (`STH_space_seed_event.2`)
+- depth 1: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
+- depth 1: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.6.md) (`STH_space_seed_event.6`)
+- depth 2: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.5.md) (`STH_space_seed_event.5`)
+- depth 3: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
+- depth 3: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.8.md) (`STH_space_seed_event.8`)
+- depth 4: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.71.md) (`STH_space_seed_event.71`)
+- depth 5: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.72.md) (`STH_space_seed_event.72`)
+- depth 6: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.73.md) (`STH_space_seed_event.73`)
+- depth 7: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.10.md) (`STH_space_seed_event.10`)
+- depth 7: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.9.md) (`STH_space_seed_event.9`)
+- depth 8: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.101.md) (`STH_space_seed_event.101`)
+- depth 9: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.11.md) (`STH_space_seed_event.11`)
+- depth 9: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.12.md) (`STH_space_seed_event.12`)
+- depth 9: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.13.md) (`STH_space_seed_event.13`)
+- depth 10: [`STH_space_seed_event.14`](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.14.md)
+- depth 10: [`STH_space_seed_event.15`](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.15.md)
+- depth 10: [`STH_space_seed_event.16`](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.16.md)
+- depth 10: [`STH_space_seed_event.17`](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.17.md)
+- depth 2: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1000.md) (`STH_space_seed_event.1000`)
+- depth 2: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2000.md) (`STH_space_seed_event.2000`)
+- depth 2: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3000.md) (`STH_space_seed_event.3000`)
+- depth 2: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.4000.md) (`STH_space_seed_event.4000`)
+- depth 2: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.5000.md) (`STH_space_seed_event.5000`)
+- depth 3: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1001.md) (`STH_space_seed_event.1001`)
+- depth 3: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2001.md) (`STH_space_seed_event.2001`)
+- depth 3: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3001.md) (`STH_space_seed_event.3001`)
+- depth 3: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.4001.md) (`STH_space_seed_event.4001`)
+- depth 3: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.5001.md) (`STH_space_seed_event.5001`)
+- depth 4: [SS J. Bartlet](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1002.md) (`STH_space_seed_event.1002`)
+- depth 4: [SS L. McGarry](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.2002.md) (`STH_space_seed_event.2002`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

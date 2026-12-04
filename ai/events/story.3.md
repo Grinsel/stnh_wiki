@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.3`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.3](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.3)
 
 ## Properties
@@ -96,23 +96,23 @@ Button text key: `INTERESTING`
 
 Events that fire this event:
 
-- [Weapons Target Range](anomaly.50.md) (`anomaly.50`) - via its own effects (not a specific option)
-- [What Music They Make](anomaly.145.md) (`anomaly.145`) - via option 1 "Fascinating."
-- [Wooden Hegemony](anomaly.3055.md) (`anomaly.3055`) - via its own effects (not a specific option)
-- [Life Finds a Way](anomaly.4000.md) (`anomaly.4000`) - via option 1 "Excellent."
-- [The Rulers of the Water Plains](anomaly.4100.md) (`anomaly.4100`) - via its own effects (not a specific option)
-- [Lurking in the Dark](anomaly.4115.md) (`anomaly.4115`) - via its own effects (not a specific option)
+- [Weapons Target Range](https://www.stnewhorizons.org/ai/events/anomaly.50.md) (`anomaly.50`) - via its own effects (not a specific option)
+- [What Music They Make](https://www.stnewhorizons.org/ai/events/anomaly.145.md) (`anomaly.145`) - via option 1 "Fascinating."
+- [Wooden Hegemony](https://www.stnewhorizons.org/ai/events/anomaly.3055.md) (`anomaly.3055`) - via its own effects (not a specific option)
+- [Life Finds a Way](https://www.stnewhorizons.org/ai/events/anomaly.4000.md) (`anomaly.4000`) - via option 1 "Excellent."
+- [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4100.md) (`anomaly.4100`) - via its own effects (not a specific option)
+- [Lurking in the Dark](https://www.stnewhorizons.org/ai/events/anomaly.4115.md) (`anomaly.4115`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Life Finds a Way](anomaly.4000.md) (`anomaly.4000`)
-- depth 3: [Contact Report: Planetary Animalia](story.3.md) (`story.3`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Life Finds a Way](https://www.stnewhorizons.org/ai/events/anomaly.4000.md) (`anomaly.4000`)
+- depth 3: [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`) <- **this event**
 
 ## Flags set by this event
 
@@ -120,4 +120,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

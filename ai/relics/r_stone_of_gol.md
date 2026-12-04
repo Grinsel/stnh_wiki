@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_stone_of_gol`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_stone_of_gol](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_stone_of_gol)
 
 ## Description
@@ -58,4 +58,4 @@ It became useless to the Vulcans long ago as they began to follow the teachings 
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

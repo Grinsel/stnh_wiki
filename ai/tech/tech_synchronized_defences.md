@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_synchronized_defences`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_synchronized_defences](https://www.stnewhorizons.org/tech.html?focus=tech_synchronized_defences)
 
 ## Properties
@@ -26,15 +26,15 @@ Aligning defensive and offensive weapon execution paradigms allows for increased
 
 All of these must be researched first:
 
-- [Spintronics Computers](tech_basic_science_lab_1.md) (`tech_basic_science_lab_1`)
-- [Duranium Plating](tech_engineering_22101.md) (`tech_engineering_22101`)
+- [Spintronics Computers](https://www.stnewhorizons.org/ai/tech/tech_basic_science_lab_1.md) (`tech_basic_science_lab_1`)
+- [Duranium Plating](https://www.stnewhorizons.org/ai/tech/tech_engineering_22101.md) (`tech_engineering_22101`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Modular Space Engineering](tech_engineering_12887.md) (`tech_engineering_12887`)
-- [ODN Relays](tech_physics_computing_10.md) (`tech_physics_computing_10`)
+- [Modular Space Engineering](https://www.stnewhorizons.org/ai/tech/tech_engineering_12887.md) (`tech_engineering_12887`)
+- [ODN Relays](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_10.md) (`tech_physics_computing_10`)
 
 ## Effects
 
@@ -55,4 +55,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `kdf_bop_brel`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=kdf_bop_brel](https://www.stnewhorizons.org/ships.html?tab=ships&select=kdf_bop_brel)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Next Generation Rapid Deployment Gunboat](../tech/tech_engineering_03607.md) (`tech_engineering_03607`)
+- [Next Generation Rapid Deployment Gunboat](https://www.stnewhorizons.org/ai/tech/tech_engineering_03607.md) (`tech_engineering_03607`)
 
 ## Resources
 
@@ -63,4 +63,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

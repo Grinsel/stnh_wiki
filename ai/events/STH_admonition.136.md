@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.136`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.136](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.136)
 
 ## Properties
@@ -298,11 +298,11 @@ Button text key: `STH_admonition.136.a`
         - **Every Fleet In System:**
           - Destroy Fleet: This
     - Destroy country: yes
-- Trigger event [STH_admonition.137](STH_admonition.137.md) after 3 days
+- Trigger event [STH_admonition.137](https://www.stnewhorizons.org/ai/events/STH_admonition.137.md) after 3 days
 
 ### Triggers events
 
-- [Romulan star goes Supernova](STH_admonition.137.md) (`STH_admonition.137`)
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.137.md) (`STH_admonition.137`)
 
 ### Flags set
 
@@ -312,23 +312,23 @@ Button text key: `STH_admonition.136.a`
 
 Events that fire this event:
 
-- [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`) - via option 2 "They must accept there is nothing to fear."
-- [Romulan Sun Supernova](STH_admonition.122.md) (`STH_admonition.122`) - via option 6 "We must accept our fate.", option 7 "Launch the attack."
+- [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`) - via option 2 "They must accept there is nothing to fear."
+- [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.122.md) (`STH_admonition.122`) - via option 6 "We must accept our fate.", option 7 "Launch the attack."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Romulan star goes Supernova](STH_admonition.137.md) (`STH_admonition.137`) - from option 1
+- [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.137.md) (`STH_admonition.137`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 1.
+Part of a chain of 35 events linked by triggering. Chain start: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Solar flare causes system wide damage](STH_admonition.103.md) (`STH_admonition.103`)
-- depth 1: [Romulan star goes Supernova](STH_admonition.136.md) (`STH_admonition.136`) <- **this event**
+- depth 0: [Solar flare causes system wide damage](https://www.stnewhorizons.org/ai/events/STH_admonition.103.md) (`STH_admonition.103`)
+- depth 1: [Romulan star goes Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.136.md) (`STH_admonition.136`) <- **this event**
 
 ## Flags set by this event
 
@@ -336,4 +336,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

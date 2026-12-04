@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tomed.31`
-- **Listed in:** [Events > STH_tomed](groups/sth-tomed.md)
+- **Listed in:** [Events > STH_tomed](https://www.stnewhorizons.org/ai/events/groups/sth-tomed.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.31](https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.31)
 
 ## Properties
@@ -63,7 +63,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"romulan_star_empire"* is set
     - Set country flag *"romulan_tomed_algeron_ufp_cloak_banned_reparations"*
-    - Trigger event [STH_tomed.32](STH_tomed.32.md) after 1 days
+    - Trigger event [STH_tomed.32](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) after 1 days
 
 ### AI weight
 
@@ -73,7 +73,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Treaty of Algeron](STH_tomed.32.md) (`STH_tomed.32`)
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) (`STH_tomed.32`)
 
 ### Flags set
 
@@ -99,7 +99,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"romulan_star_empire"* is set
     - Set country flag *"romulan_tomed_algeron_ufp_cloak_banned"*
-    - Trigger event [STH_tomed.32](STH_tomed.32.md) after 1 days
+    - Trigger event [STH_tomed.32](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) after 1 days
 
 ### AI weight
 
@@ -110,7 +110,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Treaty of Algeron](STH_tomed.32.md) (`STH_tomed.32`)
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) (`STH_tomed.32`)
 
 ### Flags set
 
@@ -144,7 +144,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"romulan_star_empire"* is set
     - Set country flag *"romulans_tomed_algeron_cloak_rejectcloak_reparations"*
-    - Trigger event [STH_tomed.32](STH_tomed.32.md) after 1 days
+    - Trigger event [STH_tomed.32](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) after 1 days
 
 ### AI weight
 
@@ -155,7 +155,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Treaty of Algeron](STH_tomed.32.md) (`STH_tomed.32`)
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) (`STH_tomed.32`)
 
 ### Flags set
 
@@ -179,7 +179,7 @@ The option is only shown if:
     - **Where:**
       - Country flag *"romulan_star_empire"* is set
     - Set country flag *"romulan_tomed_algeron_ufp_reparations_only"*
-    - Trigger event [STH_tomed.32](STH_tomed.32.md) after 1 days
+    - Trigger event [STH_tomed.32](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) after 1 days
 
 ### AI weight
 
@@ -190,7 +190,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Treaty of Algeron](STH_tomed.32.md) (`STH_tomed.32`)
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) (`STH_tomed.32`)
 
 ### Flags set
 
@@ -214,11 +214,11 @@ Button text key: `STH_tomed.31.e`
     - **Where:**
       - Country flag *"romulan_star_empire"* is set
     - Set country flag *"romulan_tomed_algeron_accept_all"*
-    - Trigger event [STH_tomed.32](STH_tomed.32.md) after 1 days
+    - Trigger event [STH_tomed.32](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) after 1 days
 
 ### Triggers events
 
-- [The Treaty of Algeron](STH_tomed.32.md) (`STH_tomed.32`)
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) (`STH_tomed.32`)
 
 ### Flags set
 
@@ -228,35 +228,35 @@ Button text key: `STH_tomed.31.e`
 
 Events that fire this event:
 
-- [The Treaty of Algeron](STH_tomed.30.md) (`STH_tomed.30`) - via option 1 "Agree and withdraw our forces.", option 2 "Agree, but insist on a cloaking ban."
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.30.md) (`STH_tomed.30`) - via option 1 "Agree and withdraw our forces.", option 2 "Agree, but insist on a cloaking ban."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Treaty of Algeron](STH_tomed.32.md) (`STH_tomed.32`) - from option 1, option 2, option 3, option 4, option 5
+- [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) (`STH_tomed.32`) - from option 1, option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 14.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 14.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`)
-- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.151.md) (`theFederation.151`)
-- depth 12: [The Treaty of Algeron](STH_tomed.34.md) (`STH_tomed.34`)
-- depth 13: [The Treaty of Algeron](STH_tomed.32.md) (`STH_tomed.32`)
-- depth 14: [The Treaty of Algeron](STH_tomed.31.md) (`STH_tomed.31`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`)
+- depth 11: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.151.md) (`theFederation.151`)
+- depth 12: [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.34.md) (`STH_tomed.34`)
+- depth 13: [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.32.md) (`STH_tomed.32`)
+- depth 14: [The Treaty of Algeron](https://www.stnewhorizons.org/ai/events/STH_tomed.31.md) (`STH_tomed.31`) <- **this event**
 
 ## Flags set by this event
 
@@ -264,4 +264,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

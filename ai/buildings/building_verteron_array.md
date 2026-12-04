@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_verteron_array`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_verteron_array](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_verteron_array)
 
 ## Properties
@@ -24,7 +24,7 @@ Resource Building The highly advanced and specialised Verteron Array can be used
 
 All of these technologies must be researched before the building becomes available:
 
-- [The Mars Initiative](../tech/tech_society_mars_503.md) (`tech_society_mars_503`)
+- [The Mars Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_mars_503.md) (`tech_society_mars_503`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Terraformer](../jobs/terraformer.md) (`terraformer`): +100 (planet modifier)
+- [Terraformer](https://www.stnewhorizons.org/ai/jobs/terraformer.md) (`terraformer`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -69,4 +69,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

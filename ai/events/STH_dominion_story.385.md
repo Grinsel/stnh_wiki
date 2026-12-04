@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.385`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.385](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.385)
 
 ## Properties
@@ -34,11 +34,11 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - **The owner:**
-  - Trigger event [STH_dominion_story.386](STH_dominion_story.386.md) after 5 days
+  - Trigger event [STH_dominion_story.386](https://www.stnewhorizons.org/ai/events/STH_dominion_story.386.md) after 5 days
   - **Target "united federation of planets":**
-    - Trigger event [STH_dominion_story.386](STH_dominion_story.386.md) after 3 days
+    - Trigger event [STH_dominion_story.386](https://www.stnewhorizons.org/ai/events/STH_dominion_story.386.md) after 3 days
 - **FROM:**
-  - Trigger event [STH_dominion_story.387](STH_dominion_story.387.md) after 2 days
+  - Trigger event [STH_dominion_story.387](https://www.stnewhorizons.org/ai/events/STH_dominion_story.387.md) after 2 days
   - **If the following is true:**
     - Has Special Project: Remove the Mines
   - **Then do:**
@@ -54,19 +54,19 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events this event fires:
 
-- [Victory at the Battle of Bajor](STH_dominion_story.386.md) (`STH_dominion_story.386`) - from the event's own effects (not a specific option)
-- [Defeat at the Battle of Bajor](STH_dominion_story.387.md) (`STH_dominion_story.387`) - from the event's own effects (not a specific option)
+- [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.386.md) (`STH_dominion_story.386`) - from the event's own effects (not a specific option)
+- [Defeat at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.387.md) (`STH_dominion_story.387`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_dominion_story.385`](STH_dominion_story.385.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_dominion_story.385`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.385.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_story.385`](STH_dominion_story.385.md) <- **this event**
-- depth 1: [Victory at the Battle of Bajor](STH_dominion_story.386.md) (`STH_dominion_story.386`)
-- depth 1: [Defeat at the Battle of Bajor](STH_dominion_story.387.md) (`STH_dominion_story.387`)
+- depth 0: [`STH_dominion_story.385`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.385.md) <- **this event**
+- depth 1: [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.386.md) (`STH_dominion_story.386`)
+- depth 1: [Defeat at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.387.md) (`STH_dominion_story.387`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

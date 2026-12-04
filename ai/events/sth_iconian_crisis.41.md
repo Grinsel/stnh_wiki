@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_iconian_crisis.41`
-- **Listed in:** [Events > sth_iconian_crisis](groups/sth-iconian-crisis.md)
+- **Listed in:** [Events > sth_iconian_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-iconian-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.41](https://www.stnewhorizons.org/events.html?namespace=sth_iconian_crisis&selectedEvent=sth_iconian_crisis.41)
 
 ## Properties
@@ -55,11 +55,11 @@ Button text key: `sth_iconian_crisis.41.a`
     - **If the following is true:**
       - Owned planets: fewer than 2
     - **Then do:**
-      - Trigger event [sth_iconian_crisis.42](sth_iconian_crisis.42.md) after 10 days
+      - Trigger event [sth_iconian_crisis.42](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.md) after 10 days
 
 ### Triggers events
 
-- [`sth_iconian_crisis.42`](sth_iconian_crisis.42.md)
+- [`sth_iconian_crisis.42`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.md)
 
 ## Triggered by On-Actions
 
@@ -71,17 +71,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`sth_iconian_crisis.42`](sth_iconian_crisis.42.md) - from option 1
+- [`sth_iconian_crisis.42`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [\[Root.GetName\] has been reclaimed](sth_iconian_crisis.41.md) (`sth_iconian_crisis.41`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [\[Root.GetName\] has been reclaimed](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.md) (`sth_iconian_crisis.41`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[Root.GetName\] has been reclaimed](sth_iconian_crisis.41.md) (`sth_iconian_crisis.41`) <- **this event**
-- depth 1: [`sth_iconian_crisis.42`](sth_iconian_crisis.42.md)
-- depth 2: [Iconian Empire Defeated](sth_iconian_crisis.43.md) (`sth_iconian_crisis.43`)
+- depth 0: [\[Root.GetName\] has been reclaimed](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.41.md) (`sth_iconian_crisis.41`) <- **this event**
+- depth 1: [`sth_iconian_crisis.42`](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.42.md)
+- depth 2: [Iconian Empire Defeated](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.43.md) (`sth_iconian_crisis.43`)
 
 ## Situation log event chains
 
@@ -93,8 +93,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `iconian_num_invaded_planets` (goal )
 - **Picture:** `sth_GFX_evt_iconianProbe`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (2):** [\[FromFrom.GetName\] has fallen](sth_iconian_crisis.40.md) (`sth_iconian_crisis.40`), [Iconian Empire Defeated](sth_iconian_crisis.43.md) (`sth_iconian_crisis.43`)
+- **Other events referring to it (2):** [\[FromFrom.GetName\] has fallen](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.40.md) (`sth_iconian_crisis.40`), [Iconian Empire Defeated](https://www.stnewhorizons.org/ai/events/sth_iconian_crisis.43.md) (`sth_iconian_crisis.43`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

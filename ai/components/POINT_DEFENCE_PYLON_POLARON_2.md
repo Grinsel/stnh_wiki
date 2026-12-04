@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_PYLON_POLARON_2`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_POLARON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_POLARON_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Polaron Pylon Turret II: 240 Megawatts
 
 Technologies required to use this component:
 
-- [Polaron Pylon](../tech/tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
+- [Polaron Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_301.md) (`tech_physics_polaron_301`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Polaron Pylon Turret III](POINT_DEFENCE_PYLON_POLARON_3.md) (`POINT_DEFENCE_PYLON_POLARON_3`)
-- **Upgraded from:** [Polaron Beam Turret](POINT_DEFENCE_REVERSE_POLARON_1.md) (`POINT_DEFENCE_REVERSE_POLARON_1`)
-- **Upgrade path from here:** Polaron Pylon Turret II -> [Polaron Pylon Turret III](POINT_DEFENCE_PYLON_POLARON_3.md) (`POINT_DEFENCE_PYLON_POLARON_3`) -> [Polaron Pylon Turret IV](POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`)
+- **Upgrades to:** [Polaron Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_3.md) (`POINT_DEFENCE_PYLON_POLARON_3`)
+- **Upgraded from:** [Polaron Beam Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_REVERSE_POLARON_1.md) (`POINT_DEFENCE_REVERSE_POLARON_1`)
+- **Upgrade path from here:** Polaron Pylon Turret II -> [Polaron Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_3.md) (`POINT_DEFENCE_PYLON_POLARON_3`) -> [Polaron Pylon Turret IV](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`)
 
 ## Same component set (2)
 
 Other components in set `PYLON_POLARON_2`:
 
-- [Heavy Stabilized Polaron Emitter II](LARGE_PYLON_POLARON_2.md) (`LARGE_PYLON_POLARON_2`) - Large
-- [Medium Stabilized Polaron Emitter II](MEDIUM_PYLON_POLARON_2.md) (`MEDIUM_PYLON_POLARON_2`) - Medium
+- [Heavy Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/LARGE_PYLON_POLARON_2.md) (`LARGE_PYLON_POLARON_2`) - Large
+- [Medium Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/MEDIUM_PYLON_POLARON_2.md) (`MEDIUM_PYLON_POLARON_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

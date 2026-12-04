@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_12910`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12910](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_12910)
 
 ## Properties
@@ -26,7 +26,7 @@ Utilising advances in boronite production and the stabilisation of Omega particl
 
 All of these must be researched first:
 
-- [Omega](tech_engineering_12902.md) (`tech_engineering_12902`)
+- [Omega](https://www.stnewhorizons.org/ai/tech/tech_engineering_12902.md) (`tech_engineering_12902`)
 
 ## Leads to
 
@@ -38,9 +38,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.20 Ship Weapons Damage (`ship_weapon_damage` = `0.2`; via component [Omega Pyramid](../components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`))
-- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Omega Pyramid](../components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`))
-- +0.15 Daily Armor Regen (`ship_armor_regen_add_static` = `0.15`; via component [Omega Pyramid](../components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`))
+- +0.20 Ship Weapons Damage (`ship_weapon_damage` = `0.2`; via component [Omega Pyramid](https://www.stnewhorizons.org/ai/components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`))
+- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Omega Pyramid](https://www.stnewhorizons.org/ai/components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`))
+- +0.15 Daily Armor Regen (`ship_armor_regen_add_static` = `0.15`; via component [Omega Pyramid](https://www.stnewhorizons.org/ai/components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`))
 
 ## Unlocks
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Omega Pyramid](../components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`)
+- [Omega Pyramid](https://www.stnewhorizons.org/ai/components/required_data_borg_pyramid_2.md) (`required_data_borg_pyramid_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

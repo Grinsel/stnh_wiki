@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01531`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01531](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01531)
 
 ## Properties
@@ -26,7 +26,7 @@ Scattering a field across subspace in a region can result in massively broad pat
 
 All of these must be researched first:
 
-- [FTL Scattershot Pattern](tech_physics_01528.md) (`tech_physics_01528`)
+- [FTL Scattershot Pattern](https://www.stnewhorizons.org/ai/tech/tech_physics_01528.md) (`tech_physics_01528`)
 
 ## Leads to
 
@@ -38,8 +38,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Subspace Scatter Pattern](../components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Subspace Scatter Pattern](../components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Subspace Scatter Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Subspace Scatter Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`))
 
 ## Unlocks
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Subspace Scatter Pattern](../components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`)
+- [Subspace Scatter Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

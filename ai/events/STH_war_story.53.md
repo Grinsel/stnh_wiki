@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.53`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.53](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.53)
 
 ## Properties
@@ -114,37 +114,37 @@ Button text key: `STH_war_story.53.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_war_story.128](STH_war_story.128.md) after 2 days
+  - Trigger event [STH_war_story.128](https://www.stnewhorizons.org/ai/events/STH_war_story.128.md) after 2 days
 
 ### Triggers events
 
-- [Cheron Held in Reserve](STH_war_story.128.md) (`STH_war_story.128`)
+- [Cheron Held in Reserve](https://www.stnewhorizons.org/ai/events/STH_war_story.128.md) (`STH_war_story.128`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_war_story.112`](STH_war_story.112.md) - via its own effects (not a specific option)
+- [`STH_war_story.112`](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Cheron Held in Reserve](STH_war_story.128.md) (`STH_war_story.128`) - from option 2
+- [Cheron Held in Reserve](https://www.stnewhorizons.org/ai/events/STH_war_story.128.md) (`STH_war_story.128`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 5.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [Federation War Council](STH_war_story.110.md) (`STH_war_story.110`)
-- depth 4: [`STH_war_story.112`](STH_war_story.112.md)
-- depth 5: [Battle of \[planet_cheron.GetName\]](STH_war_story.53.md) (`STH_war_story.53`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [Federation War Council](https://www.stnewhorizons.org/ai/events/STH_war_story.110.md) (`STH_war_story.110`)
+- depth 4: [`STH_war_story.112`](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md)
+- depth 5: [Battle of \[planet_cheron.GetName\]](https://www.stnewhorizons.org/ai/events/STH_war_story.53.md) (`STH_war_story.53`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

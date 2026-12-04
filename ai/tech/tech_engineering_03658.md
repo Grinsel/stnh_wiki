@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03658`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03658](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03658)
 
 ## Properties
@@ -26,14 +26,14 @@ Incorporating the latest technologies into a second-generation Starbird should n
 
 All of these must be researched first:
 
-- [Advanced Interceptor Prototype](tech_engineering_03657.md) (`tech_engineering_03657`)
+- [Advanced Interceptor Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03657.md) (`tech_engineering_03657`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Praetor Class Battleship](tech_engineering_praetor_class.md) (`tech_engineering_praetor_class`)
-- [Romulus Historical Society](tech_romulan_society.md) (`tech_romulan_society`)
+- [Praetor Class Battleship](https://www.stnewhorizons.org/ai/tech/tech_engineering_praetor_class.md) (`tech_engineering_praetor_class`)
+- [Romulus Historical Society](https://www.stnewhorizons.org/ai/tech/tech_romulan_society.md) (`tech_romulan_society`)
 
 ## Effects
 
@@ -58,10 +58,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (3)
 
-- [Battleship Ib](../ships/rom_battleship_gallant.md) (`rom_battleship_gallant`)
-- [Bird-of-Prey II](../ships/rom_bop_stanet.md) (`rom_bop_stanet`)
-- [Starbird II](../ships/rom_starbird_debrune.md) (`rom_starbird_debrune`)
+- [Battleship Ib](https://www.stnewhorizons.org/ai/ships/rom_battleship_gallant.md) (`rom_battleship_gallant`)
+- [Bird-of-Prey II](https://www.stnewhorizons.org/ai/ships/rom_bop_stanet.md) (`rom_bop_stanet`)
+- [Starbird II](https://www.stnewhorizons.org/ai/ships/rom_starbird_debrune.md) (`rom_starbird_debrune`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

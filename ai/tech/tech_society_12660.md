@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12660`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12660](https://www.stnewhorizons.org/tech.html?focus=tech_society_12660)
 
 ## Properties
@@ -26,13 +26,13 @@ Subroutines which allow for the setting of key policies within the hive.
 
 All of these must be researched first:
 
-- [Hive Confluence](tech_society_12740.md) (`tech_society_12740`)
+- [Hive Confluence](https://www.stnewhorizons.org/ai/tech/tech_society_12740.md) (`tech_society_12740`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Unity of Purpose](tech_society_12742.md) (`tech_society_12742`)
+- [Unity of Purpose](https://www.stnewhorizons.org/ai/tech/tech_society_12742.md) (`tech_society_12742`)
 
 ## Effects
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Starbase Reinforcement](../edicts/edict_fortress_proclamation_machine.md) (`edict_fortress_proclamation_machine`)
+- [Starbase Reinforcement](https://www.stnewhorizons.org/ai/edicts/edict_fortress_proclamation_machine.md) (`edict_fortress_proclamation_machine`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

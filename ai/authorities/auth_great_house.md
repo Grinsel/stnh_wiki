@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_great_house`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_great_house](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_great_house)
 
 ## Properties
@@ -25,8 +25,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Great House](../governments/gov_great_house.md) (`gov_great_house`) - in: requirements
+- [Great House](https://www.stnewhorizons.org/ai/governments/gov_great_house.md) (`gov_great_house`) - in: requirements
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

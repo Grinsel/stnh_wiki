@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.150`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.150](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.150)
 
 ## Properties
@@ -41,7 +41,7 @@ Button text key: `STH_admonition.150.a`
   - +100 Add Experience
   - Remember this globally as target *"admonition_scientist_exile"*
   - Exile leader as: admonition_scientist_exile
-- Trigger event [STH_admonition.152](STH_admonition.152.md) after 7 days (random delay up to 5 days)
+- Trigger event [STH_admonition.152](https://www.stnewhorizons.org/ai/events/STH_admonition.152.md) after 7 days (random delay up to 5 days)
 - Apply modifier **"Ban on all synthetic tech"** for 3600 days
 
 ### AI weight
@@ -52,7 +52,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Synthetics Expert Resigns](STH_admonition.152.md) (`STH_admonition.152`)
+- [Synthetics Expert Resigns](https://www.stnewhorizons.org/ai/events/STH_admonition.152.md) (`STH_admonition.152`)
 
 ### Flags set
 
@@ -88,12 +88,12 @@ The option can only be picked if:
   - +200 Add Experience
   - Remember this globally as target *"admonition_scientist_exile"*
   - Exile leader as: admonition_scientist_exile
-- Trigger event [STH_admonition.152](STH_admonition.152.md) after 7 days (random delay up to 5 days)
+- Trigger event [STH_admonition.152](https://www.stnewhorizons.org/ai/events/STH_admonition.152.md) after 7 days (random delay up to 5 days)
 - Apply modifier **"Fear of AI"** for 3600 days
 
 ### Triggers events
 
-- [Synthetics Expert Resigns](STH_admonition.152.md) (`STH_admonition.152`)
+- [Synthetics Expert Resigns](https://www.stnewhorizons.org/ai/events/STH_admonition.152.md) (`STH_admonition.152`)
 
 ### Flags set
 
@@ -103,29 +103,29 @@ The option can only be picked if:
 
 Events that fire this event:
 
-- [Children of \[romulan_nova_rescue_planet.GetName\]](STH_admonition.129.md) (`STH_admonition.129`) - via option 1 "We will survive."
-- [Aid rendered to \[romulan_nova_rescue_planet.GetName\]](STH_admonition.145.md) (`STH_admonition.145`) - via option 1 "Good News."
-- [Aid rendered to \[romulan_nova_rescue_planet.GetName\]](STH_admonition.146.md) (`STH_admonition.146`) - via option 1 "Good News."
+- [Children of \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.129.md) (`STH_admonition.129`) - via option 1 "We will survive."
+- [Aid rendered to \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.145.md) (`STH_admonition.145`) - via option 1 "Good News."
+- [Aid rendered to \[romulan_nova_rescue_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_admonition.146.md) (`STH_admonition.146`) - via option 1 "Good News."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Synthetics Expert Resigns](STH_admonition.152.md) (`STH_admonition.152`) - from option 1, option 2
+- [Synthetics Expert Resigns](https://www.stnewhorizons.org/ai/events/STH_admonition.152.md) (`STH_admonition.152`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 6.
+Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`)
-- depth 1: [Romulan Sun Supernova](STH_admonition.108.md) (`STH_admonition.108`)
-- depth 2: [`STH_admonition.112`](STH_admonition.112.md)
-- depth 3: [Romulan Sun Supernova](STH_admonition.113.md) (`STH_admonition.113`)
-- depth 4: [Supernova Refugee Crisis](STH_admonition.155.md) (`STH_admonition.155`)
-- depth 5: [Synthetics Expert Resigns](STH_admonition.152.md) (`STH_admonition.152`)
-- depth 6: [Children of \[romulan_nova_rescue_planet.GetName\] Aftermath](STH_admonition.150.md) (`STH_admonition.150`) <- **this event**
+- depth 0: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`)
+- depth 1: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.108.md) (`STH_admonition.108`)
+- depth 2: [`STH_admonition.112`](https://www.stnewhorizons.org/ai/events/STH_admonition.112.md)
+- depth 3: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.113.md) (`STH_admonition.113`)
+- depth 4: [Supernova Refugee Crisis](https://www.stnewhorizons.org/ai/events/STH_admonition.155.md) (`STH_admonition.155`)
+- depth 5: [Synthetics Expert Resigns](https://www.stnewhorizons.org/ai/events/STH_admonition.152.md) (`STH_admonition.152`)
+- depth 6: [Children of \[romulan_nova_rescue_planet.GetName\] Aftermath](https://www.stnewhorizons.org/ai/events/STH_admonition.150.md) (`STH_admonition.150`) <- **this event**
 
 ## Flags set by this event
 
@@ -133,4 +133,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

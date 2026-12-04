@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `mega.9101`
-- **Listed in:** [Events > mega](groups/mega.md)
+- **Listed in:** [Events > mega](https://www.stnewhorizons.org/ai/events/groups/mega.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=mega&selectedEvent=mega.9101](https://www.stnewhorizons.org/events.html?namespace=mega&selectedEvent=mega.9101)
 
 ## Properties
@@ -33,4 +33,4 @@ Button text key: `mega.1000.a.mater`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

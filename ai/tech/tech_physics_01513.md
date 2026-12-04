@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01513`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01513](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01513)
 
 ## Properties
@@ -36,8 +36,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Main Plasmadyne Relay](../components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Main Plasmadyne Relay](../components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Main Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Main Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`))
 
 ## Unlocks
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Main Plasmadyne Relay](../components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`)
+- [Main Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_2.md) (`utility_medium_plasmadyne_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

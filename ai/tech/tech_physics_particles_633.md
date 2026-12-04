@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_633`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_633](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_633)
 
 ## Properties
@@ -26,13 +26,13 @@ Controlling the phase of the plasma pulse allows us to create an electromagnetic
 
 All of these must be researched first:
 
-- [Compressed Plasma Tri-Cannon](tech_physics_compressed_261.md) (`tech_physics_compressed_261`)
+- [Compressed Plasma Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_compressed_261.md) (`tech_physics_compressed_261`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Compressed Plasma Autocannon Grid](tech_physics_particles_635.md) (`tech_physics_particles_635`)
+- [Compressed Plasma Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_635.md) (`tech_physics_particles_635`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Compressed Plasma Cannon III](../components/LARGE_COMPRESSED_PLASMA_3.md) (`LARGE_COMPRESSED_PLASMA_3`)
-- [Medium Compressed Plasma Cannon III](../components/MEDIUM_COMPRESSED_PLASMA_3.md) (`MEDIUM_COMPRESSED_PLASMA_3`)
-- [Light Compressed Plasma Cannon III](../components/SMALL_COMPRESSED_PLASMA_3.md) (`SMALL_COMPRESSED_PLASMA_3`)
+- [Heavy Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_3.md) (`LARGE_COMPRESSED_PLASMA_3`)
+- [Medium Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_3.md) (`MEDIUM_COMPRESSED_PLASMA_3`)
+- [Light Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_COMPRESSED_PLASMA_3.md) (`SMALL_COMPRESSED_PLASMA_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

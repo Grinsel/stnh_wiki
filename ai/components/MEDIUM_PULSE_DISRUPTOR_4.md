@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PULSE_DISRUPTOR_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSE_DISRUPTOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PULSE_DISRUPTOR_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Pulse Disruptor Cannon IV: 24 Gigawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Disruptor Matrix](../tech/tech_physics_particles_558.md) (`tech_physics_particles_558`)
+- [Tetryonic Disruptor Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_558.md) (`tech_physics_particles_558`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Pulse Disruptor Cannon III](MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`)
+- **Upgraded from:** [Medium Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`)
 
 ## Same component set (2)
 
 Other components in set `PULSE_DISRUPTOR_4`:
 
-- [Heavy Pulse Disruptor Cannon IV](LARGE_PULSE_DISRUPTOR_4.md) (`LARGE_PULSE_DISRUPTOR_4`) - Large
-- [Light Pulse Disruptor Cannon IV](SMALL_PULSE_DISRUPTOR_4.md) (`SMALL_PULSE_DISRUPTOR_4`) - Small
+- [Heavy Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_4.md) (`LARGE_PULSE_DISRUPTOR_4`) - Large
+- [Light Pulse Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_4.md) (`SMALL_PULSE_DISRUPTOR_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

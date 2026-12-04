@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_PHOTON_TORPEDO_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_PHOTON_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_PHOTON_TORPEDO_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Photonic Torpedo: 10 Isotons
 
 Technologies required to use this component:
 
-- [Anti-Matter Weaponry](../tech/tech_engineering_anti-matter_652.md) (`tech_engineering_anti-matter_652`)
+- [Anti-Matter Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_anti-matter_652.md) (`tech_engineering_anti-matter_652`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Miniaturised Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_3.md) (`TORPEDO_A_PHOTON_TORPEDO_3`)
-- **Upgraded from:** [Miniaturised Basic Photonic Torpedo](TORPEDO_A_PHOTON_TORPEDO_1.md) (`TORPEDO_A_PHOTON_TORPEDO_1`)
-- **Upgrade path from here:** Miniaturised Photonic Torpedo -> [Miniaturised Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_3.md) (`TORPEDO_A_PHOTON_TORPEDO_3`) -> [Miniaturised Type-4 Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_4.md) (`TORPEDO_A_PHOTON_TORPEDO_4`) -> [Miniaturised Type-6 Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_5.md) (`TORPEDO_A_PHOTON_TORPEDO_5`) -> [Miniaturised Type-8 Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_6.md) (`TORPEDO_A_PHOTON_TORPEDO_6`) -> [Miniaturised Rapid Mk. X Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_7a.md) (`TORPEDO_A_PHOTON_TORPEDO_7a`) -> [Miniaturised Rapid Mk. XII Photon Torpedo](TORPEDO_A_PHOTON_TORPEDO_8a.md) (`TORPEDO_A_PHOTON_TORPEDO_8a`)
+- **Upgrades to:** [Miniaturised Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_3.md) (`TORPEDO_A_PHOTON_TORPEDO_3`)
+- **Upgraded from:** [Miniaturised Basic Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_1.md) (`TORPEDO_A_PHOTON_TORPEDO_1`)
+- **Upgrade path from here:** Miniaturised Photonic Torpedo -> [Miniaturised Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_3.md) (`TORPEDO_A_PHOTON_TORPEDO_3`) -> [Miniaturised Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_4.md) (`TORPEDO_A_PHOTON_TORPEDO_4`) -> [Miniaturised Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_5.md) (`TORPEDO_A_PHOTON_TORPEDO_5`) -> [Miniaturised Type-8 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_6.md) (`TORPEDO_A_PHOTON_TORPEDO_6`) -> [Miniaturised Rapid Mk. X Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_7a.md) (`TORPEDO_A_PHOTON_TORPEDO_7a`) -> [Miniaturised Rapid Mk. XII Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_8a.md) (`TORPEDO_A_PHOTON_TORPEDO_8a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

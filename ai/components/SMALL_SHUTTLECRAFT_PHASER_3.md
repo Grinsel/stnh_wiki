@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_SHUTTLECRAFT_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SHUTTLECRAFT_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SHUTTLECRAFT_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Coherent Phaser III: 34 Gigawatts
 
 Technologies required to use this component:
 
-- [Quad-Interlinked Phaser Blaster](../tech/tech_physics_quad-interlinked_162.md) (`tech_physics_quad-interlinked_162`)
+- [Quad-Interlinked Phaser Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_quad-interlinked_162.md) (`tech_physics_quad-interlinked_162`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Coherent Phaser II](SMALL_SHUTTLECRAFT_PHASER_2.md) (`SMALL_SHUTTLECRAFT_PHASER_2`)
+- **Upgraded from:** [Light Coherent Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_SHUTTLECRAFT_PHASER_2.md) (`SMALL_SHUTTLECRAFT_PHASER_2`)
 
 ## Same component set (2)
 
 Other components in set `SHUTTLECRAFT_PHASER_3`:
 
-- [Heavy Coherent Phaser III](LARGE_SHUTTLECRAFT_PHASER_3.md) (`LARGE_SHUTTLECRAFT_PHASER_3`) - Large
-- [Medium Coherent Phaser III](MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`) - Medium
+- [Heavy Coherent Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_3.md) (`LARGE_SHUTTLECRAFT_PHASER_3`) - Large
+- [Medium Coherent Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

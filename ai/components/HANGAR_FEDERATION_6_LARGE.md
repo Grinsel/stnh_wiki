@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_FEDERATION_6_LARGE`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_6_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_6_LARGE)
 
 ## Properties
@@ -46,7 +46,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Aquarius-Class Auxiliary Craft](../tech/tech_starfleet_aquarius.md) (`tech_starfleet_aquarius`)
+- [Aquarius-Class Auxiliary Craft](https://www.stnewhorizons.org/ai/tech/tech_starfleet_aquarius.md) (`tech_starfleet_aquarius`)
 
 ## Resources
 
@@ -63,4 +63,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

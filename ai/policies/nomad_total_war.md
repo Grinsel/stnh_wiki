@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `nomad_total_war`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=nomad_total_war](https://www.stnewhorizons.org/governments.html?tab=policies&select=nomad_total_war)
 
 ## Properties
@@ -99,8 +99,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Ascension perks (1)
 
-- [The Weak will Perish](../ascension_perks/ap_become_the_crisis.md) (`ap_become_the_crisis`) - in: policy options
+- [The Weak will Perish](https://www.stnewhorizons.org/ai/ascension_perks/ap_become_the_crisis.md) (`ap_become_the_crisis`) - in: policy options
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

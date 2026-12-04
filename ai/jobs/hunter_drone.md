@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `hunter_drone`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=hunter_drone](https://www.stnewhorizons.org/economy.html?tab=jobs&select=hunter_drone)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +5, [Society Research](../resources/society_research.md) (`society_research`) +-4
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +5, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +-4
 
 ## Possible (pre-triggers)
 
@@ -51,4 +51,4 @@ Further conditions for a pop to work this job (`possible`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

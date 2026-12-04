@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12283`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12283](https://www.stnewhorizons.org/tech.html?focus=tech_society_12283)
 
 ## Properties
@@ -26,14 +26,14 @@ No longer confined to a singular world, the bureaucracy that comes with being a 
 
 All of these must be researched first:
 
-- [Regional Administration](tech_society_statecraft_911.md) (`tech_society_statecraft_911`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Regional Administration](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_911.md) (`tech_society_statecraft_911`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Colonial Bureaucracy](tech_society_statecraft_918.md) (`tech_society_statecraft_918`)
+- [Colonial Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_918.md) (`tech_society_statecraft_918`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_tribute_humanity`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_tribute_humanity](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_tribute_humanity)
 
 ## Properties
@@ -24,7 +24,7 @@ Unity Building A site that is dedicated to spreading the message and glory of Hu
 
 All of these technologies must be researched before the building becomes available:
 
-- [Bureau of Colonial Affairs](../tech/tech_society_12666.md) (`tech_society_12666`)
+- [Bureau of Colonial Affairs](https://www.stnewhorizons.org/ai/tech/tech_society_12666.md) (`tech_society_12666`)
 
 ## Resources
 
@@ -45,15 +45,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Artist](../jobs/culture_worker.md) (`culture_worker`): +200 (planet modifier)
-- [Admiral](../jobs/admiral.md) (`admiral`): +200 (planet modifier)
+- [Artist](https://www.stnewhorizons.org/ai/jobs/culture_worker.md) (`culture_worker`): +200 (planet modifier)
+- [Admiral](https://www.stnewhorizons.org/ai/jobs/admiral.md) (`admiral`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Influence](../resources/influence.md) (`influence`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Influence](https://www.stnewhorizons.org/ai/resources/influence.md) (`influence`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -75,4 +75,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

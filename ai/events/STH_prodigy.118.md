@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.118`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.118](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.118)
 
 ## Properties
@@ -40,34 +40,34 @@ Button text key: `STH_prodigy.118.a`
 
 ### Effects
 
-- Trigger event [STH_prodigy.119](STH_prodigy.119.md)
+- Trigger event [STH_prodigy.119](https://www.stnewhorizons.org/ai/events/STH_prodigy.119.md)
 
 ### Triggers events
 
-- [Supernova Part II](STH_prodigy.119.md) (`STH_prodigy.119`)
+- [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.119.md) (`STH_prodigy.119`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Supernova Part II](STH_prodigy.117.md) (`STH_prodigy.117`) - via option 1 "Go Fast!", option 2 "Go Fast!"
+- [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md) (`STH_prodigy.117`) - via option 1 "Go Fast!", option 2 "Go Fast!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Supernova Part II](STH_prodigy.119.md) (`STH_prodigy.119`) - from option 1
+- [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.119.md) (`STH_prodigy.119`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`); this event is at depth 2.
+Part of a chain of 19 events linked by triggering. Chain start: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Supernova](STH_prodigy.101.md) (`STH_prodigy.101`)
-- depth 1: [Supernova Part II](STH_prodigy.117.md) (`STH_prodigy.117`)
-- depth 2: [Supernova Part II](STH_prodigy.118.md) (`STH_prodigy.118`) <- **this event**
+- depth 0: [Supernova](https://www.stnewhorizons.org/ai/events/STH_prodigy.101.md) (`STH_prodigy.101`)
+- depth 1: [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.117.md) (`STH_prodigy.117`)
+- depth 2: [Supernova Part II](https://www.stnewhorizons.org/ai/events/STH_prodigy.118.md) (`STH_prodigy.118`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

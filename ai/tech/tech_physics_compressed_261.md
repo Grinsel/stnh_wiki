@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_compressed_261`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_compressed_261](https://www.stnewhorizons.org/tech.html?focus=tech_physics_compressed_261)
 
 ## Properties
@@ -26,13 +26,13 @@ As component miniaturisation advances, the benefit of changing to dual barrels h
 
 All of these must be researched first:
 
-- [Compressed Plasma Cannon](tech_physics_compressed_257.md) (`tech_physics_compressed_257`)
+- [Compressed Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_compressed_257.md) (`tech_physics_compressed_257`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Compressed Plasma Hyper-Cannon](tech_physics_particles_633.md) (`tech_physics_particles_633`)
+- [Compressed Plasma Hyper-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_633.md) (`tech_physics_particles_633`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Compressed Plasma Cannon II](../components/LARGE_COMPRESSED_PLASMA_2.md) (`LARGE_COMPRESSED_PLASMA_2`)
-- [Medium Compressed Plasma Cannon II](../components/MEDIUM_COMPRESSED_PLASMA_2.md) (`MEDIUM_COMPRESSED_PLASMA_2`)
-- [Light Compressed Plasma Cannon II](../components/SMALL_COMPRESSED_PLASMA_2.md) (`SMALL_COMPRESSED_PLASMA_2`)
+- [Heavy Compressed Plasma Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_2.md) (`LARGE_COMPRESSED_PLASMA_2`)
+- [Medium Compressed Plasma Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_2.md) (`MEDIUM_COMPRESSED_PLASMA_2`)
+- [Light Compressed Plasma Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_COMPRESSED_PLASMA_2.md) (`SMALL_COMPRESSED_PLASMA_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

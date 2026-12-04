@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.16`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.16](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.16)
 
 ## Properties
@@ -96,16 +96,16 @@ Button text key: `STH_gomtuu.16.c`
 
 Events that fire this event:
 
-- [`STH_gomtuu.15`](STH_gomtuu.15.md) - via its own effects (not a specific option)
+- [`STH_gomtuu.15`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.15.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_gomtuu.15`](STH_gomtuu.15.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_gomtuu.15`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.15.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_gomtuu.15`](STH_gomtuu.15.md)
-- depth 1: [Gomtuu Defeated](STH_gomtuu.16.md) (`STH_gomtuu.16`) <- **this event**
+- depth 0: [`STH_gomtuu.15`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.15.md)
+- depth 1: [Gomtuu Defeated](https://www.stnewhorizons.org/ai/events/STH_gomtuu.16.md) (`STH_gomtuu.16`) <- **this event**
 
 ## Flags set by this event
 
@@ -113,4 +113,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

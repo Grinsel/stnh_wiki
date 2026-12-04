@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_461`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_461](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_461)
 
 ## Properties
@@ -26,13 +26,13 @@ We can now experiment with creating a tunneling beam matrix. Cavities lined with
 
 All of these must be researched first:
 
-- [Tunneling Phaser Array](tech_physics_coherent_193.md) (`tech_physics_coherent_193`)
+- [Tunneling Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_coherent_193.md) (`tech_physics_coherent_193`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Modulated Regenerative Phaser Grid](tech_physics_particles_465.md) (`tech_physics_particles_465`)
+- [Modulated Regenerative Phaser Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_465.md) (`tech_physics_particles_465`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Tunneling Phaser IV](../components/LARGE_TUNNELING_PHASER_4.md) (`LARGE_TUNNELING_PHASER_4`)
-- [Medium Tunneling Phaser IV](../components/MEDIUM_TUNNELING_PHASER_4.md) (`MEDIUM_TUNNELING_PHASER_4`)
-- [Light Tunneling Phaser IV](../components/SMALL_TUNNELING_PHASER_4.md) (`SMALL_TUNNELING_PHASER_4`)
+- [Heavy Tunneling Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_TUNNELING_PHASER_4.md) (`LARGE_TUNNELING_PHASER_4`)
+- [Medium Tunneling Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_TUNNELING_PHASER_4.md) (`MEDIUM_TUNNELING_PHASER_4`)
+- [Light Tunneling Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_TUNNELING_PHASER_4.md) (`SMALL_TUNNELING_PHASER_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

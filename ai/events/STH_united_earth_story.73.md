@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.73`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.73](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.73)
 
 ## Properties
@@ -37,11 +37,11 @@ Button text key: `STH_united_earth_story.73.a`
 
 - ***Behind the scenes:***
   - Set country flag *"expanseHatcheryDestroyed"*
-  - Trigger event [STH_united_earth_story.74](STH_united_earth_story.74.md)
+  - Trigger event [STH_united_earth_story.74](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.74.md)
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.74.md) (`STH_united_earth_story.74`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.74.md) (`STH_united_earth_story.74`)
 
 ### Flags set
 
@@ -61,7 +61,7 @@ The option is only shown if:
 
 - Small Fixed Energy Cost: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_united_earth_story.75](STH_united_earth_story.75.md)
+  - Trigger event [STH_united_earth_story.75](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.75.md)
 
 ### AI weight
 
@@ -73,43 +73,43 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Expanse](STH_united_earth_story.75.md) (`STH_united_earth_story.75`)
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.75.md) (`STH_united_earth_story.75`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Expanse](STH_united_earth_story.70.md) (`STH_united_earth_story.70`) - via option 3 "Investigate the wreckage."
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.70.md) (`STH_united_earth_story.70`) - via option 3 "Investigate the wreckage."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Expanse](STH_united_earth_story.74.md) (`STH_united_earth_story.74`) - from option 1
-- [The Expanse](STH_united_earth_story.75.md) (`STH_united_earth_story.75`) - from option 2
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.74.md) (`STH_united_earth_story.74`) - from option 1
+- [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.75.md) (`STH_united_earth_story.75`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](STH_united_earth_story.10.md); this event is at depth 15.
+Part of a chain of 43 events linked by triggering. Chain start: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md); this event is at depth 15.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_united_earth_story.10`](STH_united_earth_story.10.md)
-- depth 1: [Alien Probe](STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
-- depth 2: [The Expanse](STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
-- depth 3: [The Expanse](STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
-- depth 4: [The Expanse](STH_united_earth_story.17.md) (`STH_united_earth_story.17`)
-- depth 5: [The Expanse](STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
-- depth 6: [The Expanse](STH_united_earth_story.31.md) (`STH_united_earth_story.31`)
-- depth 7: [The Expanse](STH_united_earth_story.32.md) (`STH_united_earth_story.32`)
-- depth 8: [The Expanse](STH_united_earth_story.35.md) (`STH_united_earth_story.35`)
-- depth 9: [The Expanse](STH_united_earth_story.36.md) (`STH_united_earth_story.36`)
-- depth 10: [The Expanse](STH_united_earth_story.39.md) (`STH_united_earth_story.39`)
-- depth 11: [The Expanse](STH_united_earth_story.40.md) (`STH_united_earth_story.40`)
-- depth 12: [The Expanse](STH_united_earth_story.43.md) (`STH_united_earth_story.43`)
-- depth 13: [The Expanse](STH_united_earth_story.44.md) (`STH_united_earth_story.44`)
-- depth 14: [The Expanse](STH_united_earth_story.70.md) (`STH_united_earth_story.70`)
-- depth 15: [The Expanse](STH_united_earth_story.73.md) (`STH_united_earth_story.73`) <- **this event**
+- depth 0: [`STH_united_earth_story.10`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.10.md)
+- depth 1: [Alien Probe](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.14.md) (`STH_united_earth_story.14`)
+- depth 2: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.15.md) (`STH_united_earth_story.15`)
+- depth 3: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.16.md) (`STH_united_earth_story.16`)
+- depth 4: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.17.md) (`STH_united_earth_story.17`)
+- depth 5: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.30.md) (`STH_united_earth_story.30`)
+- depth 6: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.31.md) (`STH_united_earth_story.31`)
+- depth 7: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.32.md) (`STH_united_earth_story.32`)
+- depth 8: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.35.md) (`STH_united_earth_story.35`)
+- depth 9: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.36.md) (`STH_united_earth_story.36`)
+- depth 10: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.39.md) (`STH_united_earth_story.39`)
+- depth 11: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.40.md) (`STH_united_earth_story.40`)
+- depth 12: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.43.md) (`STH_united_earth_story.43`)
+- depth 13: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.44.md) (`STH_united_earth_story.44`)
+- depth 14: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.70.md) (`STH_united_earth_story.70`)
+- depth 15: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.73.md) (`STH_united_earth_story.73`) <- **this event**
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

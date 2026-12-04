@@ -4,158 +4,158 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [The Hundred](../STH_dominion_story.1.md) - `STH_dominion_story.1` - Country event, 2 options, triggered only, fires once
-- [The Hundred](../STH_dominion_story.2.md) - `STH_dominion_story.2` - Country event, 2 options, triggered only
-- [Anomalous Substance](../STH_dominion_story.100.md) - `STH_dominion_story.100` - Ship event, 1 option, triggered only
-- [Anomalous Substance](../STH_dominion_story.101.md) - `STH_dominion_story.101` - Ship event, 2 options, triggered only
-- [Anomalous Substance](../STH_dominion_story.102.md) - `STH_dominion_story.102` - Ship event, 5 options, triggered only
-- [Anomalous Substance](../STH_dominion_story.105.md) - `STH_dominion_story.105` - Ship event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.110.md) - `STH_dominion_story.110` - Country event, 2 options, triggered only
-- [The Changeling](../STH_dominion_story.111.md) - `STH_dominion_story.111` - Country event, 2 options, triggered only
-- [The Changeling](../STH_dominion_story.113.md) - `STH_dominion_story.113` - Country event, 2 options, triggered only
-- [The Changeling](../STH_dominion_story.114.md) - `STH_dominion_story.114` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.120.md) - `STH_dominion_story.120` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.121.md) - `STH_dominion_story.121` - Country event, 2 options, triggered only
-- [The Changeling](../STH_dominion_story.130.md) - `STH_dominion_story.130` - Country event, 4 options, triggered only
-- [The Changeling](../STH_dominion_story.131.md) - `STH_dominion_story.131` - Country event, 3 options, triggered only
-- [The Changeling](../STH_dominion_story.132.md) - `STH_dominion_story.132` - Country event, 3 options, triggered only
-- [The Changeling](../STH_dominion_story.133.md) - `STH_dominion_story.133` - Country event, 3 options, triggered only
-- [The Changeling](../STH_dominion_story.134.md) - `STH_dominion_story.134` - Country event, 2 options, triggered only
-- [The Changeling](../STH_dominion_story.135.md) - `STH_dominion_story.135` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.136.md) - `STH_dominion_story.136` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.137.md) - `STH_dominion_story.137` - Country event, 3 options, triggered only
-- [The Changeling](../STH_dominion_story.138.md) - `STH_dominion_story.138` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.139.md) - `STH_dominion_story.139` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.140.md) - `STH_dominion_story.140` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.150.md) - `STH_dominion_story.150` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.151.md) - `STH_dominion_story.151` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.152.md) - `STH_dominion_story.152` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.153.md) - `STH_dominion_story.153` - Country event, 1 option, triggered only
-- [The Changeling](../STH_dominion_story.154.md) - `STH_dominion_story.154` - Country event, 1 option, triggered only
-- [\[From.GetName\]](../STH_dominion_story.160.md) - `STH_dominion_story.160` - Country event, 1 option, triggered only
-- [STH_dominion_story.200](../STH_dominion_story.200.md) - `STH_dominion_story.200` - Fleet event, 0 options, hidden, triggered only
-- [Incursion into the Gamma Quadrant](../STH_dominion_story.201.md) - `STH_dominion_story.201` - Country event, 3 options, triggered only
-- [Review Incursion Policy](../STH_dominion_story.202.md) - `STH_dominion_story.202` - Country event, 2 options, triggered only
-- [STH_dominion_story.203](../STH_dominion_story.203.md) - `STH_dominion_story.203` - Fleet event, 0 options, hidden, triggered only
-- [Vessel damaged whilst in the Gamma Quadrant](../STH_dominion_story.204.md) - `STH_dominion_story.204` - Country event, 2 options, triggered only
-- [Enemy Ship Ambushed](../STH_dominion_story.205.md) - `STH_dominion_story.205` - Country event, 2 options, triggered only
-- [Vessel damaged whilst in the Gamma Quadrant](../STH_dominion_story.206.md) - `STH_dominion_story.206` - Country event, 2 options, triggered only
-- [Enemy Ship Ambushed](../STH_dominion_story.207.md) - `STH_dominion_story.207` - Country event, 2 options, triggered only
-- [Vessel destroyed whilst on patrol in the Gamma Quadrant](../STH_dominion_story.208.md) - `STH_dominion_story.208` - Country event, 2 options, triggered only
-- [Enemy Ship Destroyed](../STH_dominion_story.209.md) - `STH_dominion_story.209` - Country event, 2 options, triggered only
-- [Numerous ships missing or damaged in the Gamma Quadrant](../STH_dominion_story.210.md) - `STH_dominion_story.210` - Country event, 1 option, triggered only
-- [The Dominion behind the attacks](../STH_dominion_story.211.md) - `STH_dominion_story.211` - Country event, 3 options, triggered only
-- [Unable to uncover the attackers](../STH_dominion_story.212.md) - `STH_dominion_story.212` - Country event, 1 option, triggered only
-- [Our attacks discovered](../STH_dominion_story.213.md) - `STH_dominion_story.213` - Country event, 1 option, triggered only
-- [Angry response from Alpha Quadrant](../STH_dominion_story.214.md) - `STH_dominion_story.214` - Country event, 1 option, triggered only
-- [Cautious response from Alpha Quadrant Race](../STH_dominion_story.215.md) - `STH_dominion_story.215` - Country event, 1 option, triggered only
-- [Offer for a truce received](../STH_dominion_story.216.md) - `STH_dominion_story.216` - Country event, 2 options, triggered only
-- [Truce accepted](../STH_dominion_story.217.md) - `STH_dominion_story.217` - Country event, 1 option, triggered only
-- [Truce rejected](../STH_dominion_story.218.md) - `STH_dominion_story.218` - Country event, 1 option, triggered only
-- [Truce rejected](../STH_dominion_story.219.md) - `STH_dominion_story.219` - Country event, 1 option, triggered only
-- [STH_dominion_story.220](../STH_dominion_story.220.md) - `STH_dominion_story.220` - Fleet event, 0 options, hidden, triggered only
-- [STH_dominion_story.221](../STH_dominion_story.221.md) - `STH_dominion_story.221` - Fleet event, 0 options, hidden, triggered only
-- [Truce broken!](../STH_dominion_story.223.md) - `STH_dominion_story.223` - Country event, 1 option, triggered only
-- [Contact from the Cardassian Union](../STH_dominion_story.224.md) - `STH_dominion_story.224` - Country event, 2 options, triggered only, fires once
-- [Contact from The Dominion](../STH_dominion_story.225.md) - `STH_dominion_story.225` - Country event, 2 options, triggered only, fires once
-- [Acceptance from the Cardassians](../STH_dominion_story.226.md) - `STH_dominion_story.226` - Country event, 1 option, triggered only
-- [Rejection from the Cardassians](../STH_dominion_story.227.md) - `STH_dominion_story.227` - Country event, 1 option, triggered only
-- [Tal Shiar Report](../STH_dominion_story.230.md) - `STH_dominion_story.230` - Country event, 3 options, triggered only
-- [Support from the Romulans](../STH_dominion_story.231.md) - `STH_dominion_story.231` - Country event, 2 options, triggered only, fires once
-- [Encroaching Threat from the Solids](../STH_dominion_story.232.md) - `STH_dominion_story.232` - Country event, 2 options, triggered only, fires once
-- [New data from the Gamma Quadrant](../STH_dominion_story.233.md) - `STH_dominion_story.233` - Country event, 2 options, triggered only
-- [No sign of the Alpha Quadrant](../STH_dominion_story.234.md) - `STH_dominion_story.234` - Country event, 1 option, triggered only
-- [The trap has been sprung](../STH_dominion_story.235.md) - `STH_dominion_story.235` - Country event, 1 option, triggered only
-- [Inbound Science Report](../STH_dominion_story.236.md) - `STH_dominion_story.236` - Ship event, 1 option, triggered only, fires once
-- [Mission Incomplete](../STH_dominion_story.238.md) - `STH_dominion_story.238` - Country event, 1 option, triggered only
-- [Cowards](../STH_dominion_story.239.md) - `STH_dominion_story.239` - Country event, 1 option, triggered only
-- [The Jem'Hadar](../STH_dominion_story.240.md) - `STH_dominion_story.240` - Country event, 5 options, triggered only, fires once
-- [Science Team Fail to Escape](../STH_dominion_story.241.md) - `STH_dominion_story.241` - Country event, 1 option, triggered only
-- [Science Team Fail to Escape](../STH_dominion_story.242.md) - `STH_dominion_story.242` - Country event, 1 option, triggered only
-- [The Search](../STH_dominion_story.243.md) - `STH_dominion_story.243` - Ship event, 2 options, triggered only, fires once
-- [Jem'Hadar Ambushed Defeated](../STH_dominion_story.244.md) - `STH_dominion_story.244` - Country event, 2 options, triggered only, fires once
-- [The Search](../STH_dominion_story.245.md) - `STH_dominion_story.245` - Country event, 1 option, triggered only, fires once
-- [The Search](../STH_dominion_story.246.md) - `STH_dominion_story.246` - Fleet event, 1 option, triggered only, fires once
-- [Ambush](../STH_dominion_story.247.md) - `STH_dominion_story.247` - Country event, 1 option, triggered only
-- [The Search](../STH_dominion_story.248.md) - `STH_dominion_story.248` - Country event, 1 option, triggered only, fires once
-- [Ambush](../STH_dominion_story.249.md) - `STH_dominion_story.249` - Country event, 1 option, triggered only
-- [STH_dominion_story.299](../STH_dominion_story.299.md) - `STH_dominion_story.299` - Country event, 0 options, hidden, triggered only, fires once
-- [STH_dominion_story.300](../STH_dominion_story.300.md) - `STH_dominion_story.300` - Country event, 0 options, hidden, triggered only, fires once
-- [Apocalypse Rising](../STH_dominion_story.301.md) - `STH_dominion_story.301` - Country event, 6 options, triggered only
-- [Apocalypse Rising](../STH_dominion_story.302.md) - `STH_dominion_story.302` - Country event, 6 options, triggered only
-- [\[quadrant_invasion_gatekeeper.GetName\] joins the Dominion](../STH_dominion_story.303.md) - `STH_dominion_story.303` - Country event, 1 option, triggered only
-- [\[dominion_recruit.GetName\] has joined the Dominion](../STH_dominion_story.304.md) - `STH_dominion_story.304` - Country event, 1 option, triggered only
-- [Passage through the wormhole granted](../STH_dominion_story.305.md) - `STH_dominion_story.305` - Country event, 1 option, triggered only
-- [A Time to Stand](../STH_dominion_story.306.md) - `STH_dominion_story.306` - Country event, 3 options, triggered only
-- [A Time to Stand](../STH_dominion_story.307.md) - `STH_dominion_story.307` - Country event, 1 option, triggered only
-- [A Sacrifice of Angels](../STH_dominion_story.308.md) - `STH_dominion_story.308` - Country event, 1 option, triggered only, fires once
-- [A Sacrifice of Angels](../STH_dominion_story.309.md) - `STH_dominion_story.309` - Country event, 1 option, triggered only
-- [Favour the bold](../STH_dominion_story.310.md) - `STH_dominion_story.310` - Country event, 1 option, triggered only
-- [Favour the bold](../STH_dominion_story.311.md) - `STH_dominion_story.311` - Country event, 1 option, triggered only
-- [Rocks and Shoals](../STH_dominion_story.312.md) - `STH_dominion_story.312` - Country event, 7 options, triggered only
-- [A Time to Stand](../STH_dominion_story.313.md) - `STH_dominion_story.313` - Country event, 3 options, triggered only
-- [Cardassian revenge](../STH_dominion_story.314.md) - `STH_dominion_story.314` - Country event, 1 option, triggered only
-- [New particpants in the Dominion War](../STH_dominion_story.315.md) - `STH_dominion_story.315` - Country event, 1 option, triggered only
-- [Dominion War](../STH_dominion_story.316.md) - `STH_dominion_story.316` - Country event, 1 option, triggered only
-- [Betrayed!](../STH_dominion_story.317.md) - `STH_dominion_story.317` - Country event, 1 option, triggered only
-- [STH_dominion_story.318](../STH_dominion_story.318.md) - `STH_dominion_story.318` - Country event, 0 options, hidden, triggered only, fires once
-- [STH_dominion_story.319](../STH_dominion_story.319.md) - `STH_dominion_story.319` - Country event, 0 options, hidden, triggered only, fires once
-- [Dominion War Won](../STH_dominion_story.320.md) - `STH_dominion_story.320` - Country event, 1 option, triggered only
-- [Dominion War Lost](../STH_dominion_story.321.md) - `STH_dominion_story.321` - Country event, 1 option, triggered only
-- [A Time to Stand](../STH_dominion_story.322.md) - `STH_dominion_story.322` - Country event, 3 options, triggered only
-- [STH_dominion_story.323](../STH_dominion_story.323.md) - `STH_dominion_story.323` - Country event, 0 options, hidden, triggered only
-- [Mine the Wormhole?](../STH_dominion_story.324.md) - `STH_dominion_story.324` - Country event, 3 options, triggered only
-- [Message from the Klingons](../STH_dominion_story.325.md) - `STH_dominion_story.325` - Country event, 1 option, triggered only, fires once
-- [Message from the Federation](../STH_dominion_story.326.md) - `STH_dominion_story.326` - Country event, 1 option, triggered only
-- [STH_dominion_story.327](../STH_dominion_story.327.md) - `STH_dominion_story.327` - Country event, 0 options, hidden, triggered only
-- [STH_dominion_story.349](../STH_dominion_story.349.md) - `STH_dominion_story.349` - Country event, 0 options, hidden, triggered only, fires once
-- [Freedom for Cardassia](../STH_dominion_story.350.md) - `STH_dominion_story.350` - Country event, 2 options, triggered only, fires once
-- [Time for a free Cardassia](../STH_dominion_story.351.md) - `STH_dominion_story.351` - Country event, 1 option, triggered only
-- [Cardassians demand independence](../STH_dominion_story.352.md) - `STH_dominion_story.352` - Country event, 2 options, triggered only
-- [STH_dominion_story.354](../STH_dominion_story.354.md) - `STH_dominion_story.354` - Country event, 0 options, hidden, triggered only
-- [STH_dominion_story.355](../STH_dominion_story.355.md) - `STH_dominion_story.355` - Country event, 0 options, hidden, triggered only, fires once
-- [A free Cardassia](../STH_dominion_story.356.md) - `STH_dominion_story.356` - Country event, 1 option, triggered only
-- [Abandon Cardassia](../STH_dominion_story.357.md) - `STH_dominion_story.357` - Country event, 1 option, triggered only
-- [Alpha Quadrant Expansion](../STH_dominion_story.360.md) - `STH_dominion_story.360` - Country event, 1 option, triggered only
-- [The Dogs of War](../STH_dominion_story.361.md) - `STH_dominion_story.361` - Country event, 2 options, triggered only
-- [The Dogs of War](../STH_dominion_story.362.md) - `STH_dominion_story.362` - Country event, 1 option, triggered only
-- [The Dogs of War](../STH_dominion_story.363.md) - `STH_dominion_story.363` - Country event, 2 options, triggered only
-- [The Dogs of War](../STH_dominion_story.364.md) - `STH_dominion_story.364` - Country event, 1 option, triggered only
-- [The Dogs of War](../STH_dominion_story.365.md) - `STH_dominion_story.365` - Country event, 2 options, triggered only
-- [For Cardassia!](../STH_dominion_story.370.md) - `STH_dominion_story.370` - Country event, 2 options, triggered only, fires once
-- [STH_dominion_story.371](../STH_dominion_story.371.md) - `STH_dominion_story.371` - Country event, 0 options, hidden, triggered only
-- [Cardassia Turns on he Dominion](../STH_dominion_story.372.md) - `STH_dominion_story.372` - Country event, 2 options, triggered only
-- [STH_dominion_story.373](../STH_dominion_story.373.md) - `STH_dominion_story.373` - Country event, 0 options, hidden, triggered only
-- [STH_dominion_story.375](../STH_dominion_story.375.md) - `STH_dominion_story.375` - Ship event, 0 options, hidden, triggered only
-- [What you leave behind](../STH_dominion_story.376.md) - `STH_dominion_story.376` - Country event, 2 options, triggered only
-- [Cardassian Rebellion!](../STH_dominion_story.377.md) - `STH_dominion_story.377` - Country event, 1 option, triggered only
-- [Cardassia Reject our request](../STH_dominion_story.378.md) - `STH_dominion_story.378` - Country event, 1 option, triggered only
-- [STH_dominion_story.379](../STH_dominion_story.379.md) - `STH_dominion_story.379` - Country event, 0 options, hidden, triggered only
-- [STH_dominion_story.380](../STH_dominion_story.380.md) - `STH_dominion_story.380` - Ship event, 0 options, hidden, triggered only
-- [Defeat at the Battle of Bajor](../STH_dominion_story.381.md) - `STH_dominion_story.381` - Country event, 1 option, triggered only
-- [Victory at the Battle of Bajor](../STH_dominion_story.382.md) - `STH_dominion_story.382` - Country event, 4 options, triggered only
-- [Minefield Removed](../STH_dominion_story.383.md) - `STH_dominion_story.383` - Ship event, 1 option, triggered only
-- [Minefield Removed](../STH_dominion_story.384.md) - `STH_dominion_story.384` - Country event, 1 option, triggered only
-- [STH_dominion_story.385](../STH_dominion_story.385.md) - `STH_dominion_story.385` - Ship event, 0 options, hidden, triggered only
-- [Victory at the Battle of Bajor](../STH_dominion_story.386.md) - `STH_dominion_story.386` - Country event, 1 option, triggered only
-- [Defeat at the Battle of Bajor](../STH_dominion_story.387.md) - `STH_dominion_story.387` - Country event, 1 option, triggered only
-- [A second class Cardassia?](../STH_dominion_story.390.md) - `STH_dominion_story.390` - Country event, 2 options, triggered only, fires once
-- [Cardassia United against the Dominion](../STH_dominion_story.391.md) - `STH_dominion_story.391` - Country event, 1 option, triggered only
-- [Cardassia Rebels against the Dominion](../STH_dominion_story.392.md) - `STH_dominion_story.392` - Country event, 1 option, triggered only
-- [Planetary Survey Mission](../STH_dominion_story.400.md) - `STH_dominion_story.400` - Country event, 2 options, triggered only
-- [STH_dominion_story.401](../STH_dominion_story.401.md) - `STH_dominion_story.401` - Ship event, 0 options, hidden, triggered only
-- [Science team fail to check in](../STH_dominion_story.402.md) - `STH_dominion_story.402` - Country event, 1 option, triggered only
-- [Incoming Message!](../STH_dominion_story.403.md) - `STH_dominion_story.403` - Country event, 2 options, triggered only
-- [STH_dominion_story.404](../STH_dominion_story.404.md) - `STH_dominion_story.404` - Ship event, 0 options, hidden, triggered only
-- [The Jem'Hadar](../STH_dominion_story.405.md) - `STH_dominion_story.405` - Country event, 1 option, triggered only
-- [The Jem'Hadar](../STH_dominion_story.406.md) - `STH_dominion_story.406` - Country event, 1 option, triggered only
-- [STH_dominion_story.407](../STH_dominion_story.407.md) - `STH_dominion_story.407` - Country event, 0 options, hidden, triggered only
-- [STH_dominion_story.408](../STH_dominion_story.408.md) - `STH_dominion_story.408` - Country event, 0 options, hidden, triggered only
-- [\[FromFrom.GetName\] Destroyed in Suicide Attack!](../STH_dominion_story.409.md) - `STH_dominion_story.409` - Country event, 1 option, triggered only, fires once
-- [Victory against the Jem'Hadar](../STH_dominion_story.410.md) - `STH_dominion_story.410` - Country event, 1 option, triggered only, fires once
-- [Defeat against the Jem'Hadar](../STH_dominion_story.411.md) - `STH_dominion_story.411` - Country event, 1 option, triggered only, fires once
-- [STH_dominion_story.3181](../STH_dominion_story.3181.md) - `STH_dominion_story.3181` - Country event, 0 options, hidden, triggered only
-- [STH_dominion_story.3191](../STH_dominion_story.3191.md) - `STH_dominion_story.3191` - Country event, 0 options, hidden, triggered only
-- [STH_dominion_story.3551](../STH_dominion_story.3551.md) - `STH_dominion_story.3551` - Country event, 0 options, hidden, triggered only
+- [The Hundred](https://www.stnewhorizons.org/ai/events/STH_dominion_story.1.md) - `STH_dominion_story.1` - Country event, 2 options, triggered only, fires once
+- [The Hundred](https://www.stnewhorizons.org/ai/events/STH_dominion_story.2.md) - `STH_dominion_story.2` - Country event, 2 options, triggered only
+- [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.100.md) - `STH_dominion_story.100` - Ship event, 1 option, triggered only
+- [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.101.md) - `STH_dominion_story.101` - Ship event, 2 options, triggered only
+- [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.md) - `STH_dominion_story.102` - Ship event, 5 options, triggered only
+- [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.105.md) - `STH_dominion_story.105` - Ship event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.md) - `STH_dominion_story.110` - Country event, 2 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.111.md) - `STH_dominion_story.111` - Country event, 2 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.113.md) - `STH_dominion_story.113` - Country event, 2 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.114.md) - `STH_dominion_story.114` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.md) - `STH_dominion_story.120` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.121.md) - `STH_dominion_story.121` - Country event, 2 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.md) - `STH_dominion_story.130` - Country event, 4 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.131.md) - `STH_dominion_story.131` - Country event, 3 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.132.md) - `STH_dominion_story.132` - Country event, 3 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.133.md) - `STH_dominion_story.133` - Country event, 3 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.134.md) - `STH_dominion_story.134` - Country event, 2 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.135.md) - `STH_dominion_story.135` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.136.md) - `STH_dominion_story.136` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.137.md) - `STH_dominion_story.137` - Country event, 3 options, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.138.md) - `STH_dominion_story.138` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.139.md) - `STH_dominion_story.139` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.md) - `STH_dominion_story.140` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.150.md) - `STH_dominion_story.150` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.151.md) - `STH_dominion_story.151` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.152.md) - `STH_dominion_story.152` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.153.md) - `STH_dominion_story.153` - Country event, 1 option, triggered only
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.154.md) - `STH_dominion_story.154` - Country event, 1 option, triggered only
+- [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_dominion_story.160.md) - `STH_dominion_story.160` - Country event, 1 option, triggered only
+- [STH_dominion_story.200](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md) - `STH_dominion_story.200` - Fleet event, 0 options, hidden, triggered only
+- [Incursion into the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.md) - `STH_dominion_story.201` - Country event, 3 options, triggered only
+- [Review Incursion Policy](https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.md) - `STH_dominion_story.202` - Country event, 2 options, triggered only
+- [STH_dominion_story.203](https://www.stnewhorizons.org/ai/events/STH_dominion_story.203.md) - `STH_dominion_story.203` - Fleet event, 0 options, hidden, triggered only
+- [Vessel damaged whilst in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.204.md) - `STH_dominion_story.204` - Country event, 2 options, triggered only
+- [Enemy Ship Ambushed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.205.md) - `STH_dominion_story.205` - Country event, 2 options, triggered only
+- [Vessel damaged whilst in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.206.md) - `STH_dominion_story.206` - Country event, 2 options, triggered only
+- [Enemy Ship Ambushed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.207.md) - `STH_dominion_story.207` - Country event, 2 options, triggered only
+- [Vessel destroyed whilst on patrol in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.208.md) - `STH_dominion_story.208` - Country event, 2 options, triggered only
+- [Enemy Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.209.md) - `STH_dominion_story.209` - Country event, 2 options, triggered only
+- [Numerous ships missing or damaged in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.210.md) - `STH_dominion_story.210` - Country event, 1 option, triggered only
+- [The Dominion behind the attacks](https://www.stnewhorizons.org/ai/events/STH_dominion_story.211.md) - `STH_dominion_story.211` - Country event, 3 options, triggered only
+- [Unable to uncover the attackers](https://www.stnewhorizons.org/ai/events/STH_dominion_story.212.md) - `STH_dominion_story.212` - Country event, 1 option, triggered only
+- [Our attacks discovered](https://www.stnewhorizons.org/ai/events/STH_dominion_story.213.md) - `STH_dominion_story.213` - Country event, 1 option, triggered only
+- [Angry response from Alpha Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.214.md) - `STH_dominion_story.214` - Country event, 1 option, triggered only
+- [Cautious response from Alpha Quadrant Race](https://www.stnewhorizons.org/ai/events/STH_dominion_story.215.md) - `STH_dominion_story.215` - Country event, 1 option, triggered only
+- [Offer for a truce received](https://www.stnewhorizons.org/ai/events/STH_dominion_story.216.md) - `STH_dominion_story.216` - Country event, 2 options, triggered only
+- [Truce accepted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.217.md) - `STH_dominion_story.217` - Country event, 1 option, triggered only
+- [Truce rejected](https://www.stnewhorizons.org/ai/events/STH_dominion_story.218.md) - `STH_dominion_story.218` - Country event, 1 option, triggered only
+- [Truce rejected](https://www.stnewhorizons.org/ai/events/STH_dominion_story.219.md) - `STH_dominion_story.219` - Country event, 1 option, triggered only
+- [STH_dominion_story.220](https://www.stnewhorizons.org/ai/events/STH_dominion_story.220.md) - `STH_dominion_story.220` - Fleet event, 0 options, hidden, triggered only
+- [STH_dominion_story.221](https://www.stnewhorizons.org/ai/events/STH_dominion_story.221.md) - `STH_dominion_story.221` - Fleet event, 0 options, hidden, triggered only
+- [Truce broken!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.223.md) - `STH_dominion_story.223` - Country event, 1 option, triggered only
+- [Contact from the Cardassian Union](https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.md) - `STH_dominion_story.224` - Country event, 2 options, triggered only, fires once
+- [Contact from The Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.md) - `STH_dominion_story.225` - Country event, 2 options, triggered only, fires once
+- [Acceptance from the Cardassians](https://www.stnewhorizons.org/ai/events/STH_dominion_story.226.md) - `STH_dominion_story.226` - Country event, 1 option, triggered only
+- [Rejection from the Cardassians](https://www.stnewhorizons.org/ai/events/STH_dominion_story.227.md) - `STH_dominion_story.227` - Country event, 1 option, triggered only
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) - `STH_dominion_story.230` - Country event, 3 options, triggered only
+- [Support from the Romulans](https://www.stnewhorizons.org/ai/events/STH_dominion_story.231.md) - `STH_dominion_story.231` - Country event, 2 options, triggered only, fires once
+- [Encroaching Threat from the Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.md) - `STH_dominion_story.232` - Country event, 2 options, triggered only, fires once
+- [New data from the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.233.md) - `STH_dominion_story.233` - Country event, 2 options, triggered only
+- [No sign of the Alpha Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.234.md) - `STH_dominion_story.234` - Country event, 1 option, triggered only
+- [The trap has been sprung](https://www.stnewhorizons.org/ai/events/STH_dominion_story.235.md) - `STH_dominion_story.235` - Country event, 1 option, triggered only
+- [Inbound Science Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.236.md) - `STH_dominion_story.236` - Ship event, 1 option, triggered only, fires once
+- [Mission Incomplete](https://www.stnewhorizons.org/ai/events/STH_dominion_story.238.md) - `STH_dominion_story.238` - Country event, 1 option, triggered only
+- [Cowards](https://www.stnewhorizons.org/ai/events/STH_dominion_story.239.md) - `STH_dominion_story.239` - Country event, 1 option, triggered only
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.240.md) - `STH_dominion_story.240` - Country event, 5 options, triggered only, fires once
+- [Science Team Fail to Escape](https://www.stnewhorizons.org/ai/events/STH_dominion_story.241.md) - `STH_dominion_story.241` - Country event, 1 option, triggered only
+- [Science Team Fail to Escape](https://www.stnewhorizons.org/ai/events/STH_dominion_story.242.md) - `STH_dominion_story.242` - Country event, 1 option, triggered only
+- [The Search](https://www.stnewhorizons.org/ai/events/STH_dominion_story.243.md) - `STH_dominion_story.243` - Ship event, 2 options, triggered only, fires once
+- [Jem'Hadar Ambushed Defeated](https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.md) - `STH_dominion_story.244` - Country event, 2 options, triggered only, fires once
+- [The Search](https://www.stnewhorizons.org/ai/events/STH_dominion_story.245.md) - `STH_dominion_story.245` - Country event, 1 option, triggered only, fires once
+- [The Search](https://www.stnewhorizons.org/ai/events/STH_dominion_story.246.md) - `STH_dominion_story.246` - Fleet event, 1 option, triggered only, fires once
+- [Ambush](https://www.stnewhorizons.org/ai/events/STH_dominion_story.247.md) - `STH_dominion_story.247` - Country event, 1 option, triggered only
+- [The Search](https://www.stnewhorizons.org/ai/events/STH_dominion_story.248.md) - `STH_dominion_story.248` - Country event, 1 option, triggered only, fires once
+- [Ambush](https://www.stnewhorizons.org/ai/events/STH_dominion_story.249.md) - `STH_dominion_story.249` - Country event, 1 option, triggered only
+- [STH_dominion_story.299](https://www.stnewhorizons.org/ai/events/STH_dominion_story.299.md) - `STH_dominion_story.299` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_dominion_story.300](https://www.stnewhorizons.org/ai/events/STH_dominion_story.300.md) - `STH_dominion_story.300` - Country event, 0 options, hidden, triggered only, fires once
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.301.md) - `STH_dominion_story.301` - Country event, 6 options, triggered only
+- [Apocalypse Rising](https://www.stnewhorizons.org/ai/events/STH_dominion_story.302.md) - `STH_dominion_story.302` - Country event, 6 options, triggered only
+- [\[quadrant_invasion_gatekeeper.GetName\] joins the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.303.md) - `STH_dominion_story.303` - Country event, 1 option, triggered only
+- [\[dominion_recruit.GetName\] has joined the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.304.md) - `STH_dominion_story.304` - Country event, 1 option, triggered only
+- [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) - `STH_dominion_story.305` - Country event, 1 option, triggered only
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.md) - `STH_dominion_story.306` - Country event, 3 options, triggered only
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.307.md) - `STH_dominion_story.307` - Country event, 1 option, triggered only
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.308.md) - `STH_dominion_story.308` - Country event, 1 option, triggered only, fires once
+- [A Sacrifice of Angels](https://www.stnewhorizons.org/ai/events/STH_dominion_story.309.md) - `STH_dominion_story.309` - Country event, 1 option, triggered only
+- [Favour the bold](https://www.stnewhorizons.org/ai/events/STH_dominion_story.310.md) - `STH_dominion_story.310` - Country event, 1 option, triggered only
+- [Favour the bold](https://www.stnewhorizons.org/ai/events/STH_dominion_story.311.md) - `STH_dominion_story.311` - Country event, 1 option, triggered only
+- [Rocks and Shoals](https://www.stnewhorizons.org/ai/events/STH_dominion_story.312.md) - `STH_dominion_story.312` - Country event, 7 options, triggered only
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.313.md) - `STH_dominion_story.313` - Country event, 3 options, triggered only
+- [Cardassian revenge](https://www.stnewhorizons.org/ai/events/STH_dominion_story.314.md) - `STH_dominion_story.314` - Country event, 1 option, triggered only
+- [New particpants in the Dominion War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.315.md) - `STH_dominion_story.315` - Country event, 1 option, triggered only
+- [Dominion War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.316.md) - `STH_dominion_story.316` - Country event, 1 option, triggered only
+- [Betrayed!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.317.md) - `STH_dominion_story.317` - Country event, 1 option, triggered only
+- [STH_dominion_story.318](https://www.stnewhorizons.org/ai/events/STH_dominion_story.318.md) - `STH_dominion_story.318` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_dominion_story.319](https://www.stnewhorizons.org/ai/events/STH_dominion_story.319.md) - `STH_dominion_story.319` - Country event, 0 options, hidden, triggered only, fires once
+- [Dominion War Won](https://www.stnewhorizons.org/ai/events/STH_dominion_story.320.md) - `STH_dominion_story.320` - Country event, 1 option, triggered only
+- [Dominion War Lost](https://www.stnewhorizons.org/ai/events/STH_dominion_story.321.md) - `STH_dominion_story.321` - Country event, 1 option, triggered only
+- [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.322.md) - `STH_dominion_story.322` - Country event, 3 options, triggered only
+- [STH_dominion_story.323](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md) - `STH_dominion_story.323` - Country event, 0 options, hidden, triggered only
+- [Mine the Wormhole?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.324.md) - `STH_dominion_story.324` - Country event, 3 options, triggered only
+- [Message from the Klingons](https://www.stnewhorizons.org/ai/events/STH_dominion_story.325.md) - `STH_dominion_story.325` - Country event, 1 option, triggered only, fires once
+- [Message from the Federation](https://www.stnewhorizons.org/ai/events/STH_dominion_story.326.md) - `STH_dominion_story.326` - Country event, 1 option, triggered only
+- [STH_dominion_story.327](https://www.stnewhorizons.org/ai/events/STH_dominion_story.327.md) - `STH_dominion_story.327` - Country event, 0 options, hidden, triggered only
+- [STH_dominion_story.349](https://www.stnewhorizons.org/ai/events/STH_dominion_story.349.md) - `STH_dominion_story.349` - Country event, 0 options, hidden, triggered only, fires once
+- [Freedom for Cardassia](https://www.stnewhorizons.org/ai/events/STH_dominion_story.350.md) - `STH_dominion_story.350` - Country event, 2 options, triggered only, fires once
+- [Time for a free Cardassia](https://www.stnewhorizons.org/ai/events/STH_dominion_story.351.md) - `STH_dominion_story.351` - Country event, 1 option, triggered only
+- [Cardassians demand independence](https://www.stnewhorizons.org/ai/events/STH_dominion_story.352.md) - `STH_dominion_story.352` - Country event, 2 options, triggered only
+- [STH_dominion_story.354](https://www.stnewhorizons.org/ai/events/STH_dominion_story.354.md) - `STH_dominion_story.354` - Country event, 0 options, hidden, triggered only
+- [STH_dominion_story.355](https://www.stnewhorizons.org/ai/events/STH_dominion_story.355.md) - `STH_dominion_story.355` - Country event, 0 options, hidden, triggered only, fires once
+- [A free Cardassia](https://www.stnewhorizons.org/ai/events/STH_dominion_story.356.md) - `STH_dominion_story.356` - Country event, 1 option, triggered only
+- [Abandon Cardassia](https://www.stnewhorizons.org/ai/events/STH_dominion_story.357.md) - `STH_dominion_story.357` - Country event, 1 option, triggered only
+- [Alpha Quadrant Expansion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.360.md) - `STH_dominion_story.360` - Country event, 1 option, triggered only
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.361.md) - `STH_dominion_story.361` - Country event, 2 options, triggered only
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.362.md) - `STH_dominion_story.362` - Country event, 1 option, triggered only
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.363.md) - `STH_dominion_story.363` - Country event, 2 options, triggered only
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.364.md) - `STH_dominion_story.364` - Country event, 1 option, triggered only
+- [The Dogs of War](https://www.stnewhorizons.org/ai/events/STH_dominion_story.365.md) - `STH_dominion_story.365` - Country event, 2 options, triggered only
+- [For Cardassia!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.370.md) - `STH_dominion_story.370` - Country event, 2 options, triggered only, fires once
+- [STH_dominion_story.371](https://www.stnewhorizons.org/ai/events/STH_dominion_story.371.md) - `STH_dominion_story.371` - Country event, 0 options, hidden, triggered only
+- [Cardassia Turns on he Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.372.md) - `STH_dominion_story.372` - Country event, 2 options, triggered only
+- [STH_dominion_story.373](https://www.stnewhorizons.org/ai/events/STH_dominion_story.373.md) - `STH_dominion_story.373` - Country event, 0 options, hidden, triggered only
+- [STH_dominion_story.375](https://www.stnewhorizons.org/ai/events/STH_dominion_story.375.md) - `STH_dominion_story.375` - Ship event, 0 options, hidden, triggered only
+- [What you leave behind](https://www.stnewhorizons.org/ai/events/STH_dominion_story.376.md) - `STH_dominion_story.376` - Country event, 2 options, triggered only
+- [Cardassian Rebellion!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.377.md) - `STH_dominion_story.377` - Country event, 1 option, triggered only
+- [Cardassia Reject our request](https://www.stnewhorizons.org/ai/events/STH_dominion_story.378.md) - `STH_dominion_story.378` - Country event, 1 option, triggered only
+- [STH_dominion_story.379](https://www.stnewhorizons.org/ai/events/STH_dominion_story.379.md) - `STH_dominion_story.379` - Country event, 0 options, hidden, triggered only
+- [STH_dominion_story.380](https://www.stnewhorizons.org/ai/events/STH_dominion_story.380.md) - `STH_dominion_story.380` - Ship event, 0 options, hidden, triggered only
+- [Defeat at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.381.md) - `STH_dominion_story.381` - Country event, 1 option, triggered only
+- [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.382.md) - `STH_dominion_story.382` - Country event, 4 options, triggered only
+- [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.383.md) - `STH_dominion_story.383` - Ship event, 1 option, triggered only
+- [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.384.md) - `STH_dominion_story.384` - Country event, 1 option, triggered only
+- [STH_dominion_story.385](https://www.stnewhorizons.org/ai/events/STH_dominion_story.385.md) - `STH_dominion_story.385` - Ship event, 0 options, hidden, triggered only
+- [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.386.md) - `STH_dominion_story.386` - Country event, 1 option, triggered only
+- [Defeat at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.387.md) - `STH_dominion_story.387` - Country event, 1 option, triggered only
+- [A second class Cardassia?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.390.md) - `STH_dominion_story.390` - Country event, 2 options, triggered only, fires once
+- [Cardassia United against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.391.md) - `STH_dominion_story.391` - Country event, 1 option, triggered only
+- [Cardassia Rebels against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.392.md) - `STH_dominion_story.392` - Country event, 1 option, triggered only
+- [Planetary Survey Mission](https://www.stnewhorizons.org/ai/events/STH_dominion_story.400.md) - `STH_dominion_story.400` - Country event, 2 options, triggered only
+- [STH_dominion_story.401](https://www.stnewhorizons.org/ai/events/STH_dominion_story.401.md) - `STH_dominion_story.401` - Ship event, 0 options, hidden, triggered only
+- [Science team fail to check in](https://www.stnewhorizons.org/ai/events/STH_dominion_story.402.md) - `STH_dominion_story.402` - Country event, 1 option, triggered only
+- [Incoming Message!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.403.md) - `STH_dominion_story.403` - Country event, 2 options, triggered only
+- [STH_dominion_story.404](https://www.stnewhorizons.org/ai/events/STH_dominion_story.404.md) - `STH_dominion_story.404` - Ship event, 0 options, hidden, triggered only
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.405.md) - `STH_dominion_story.405` - Country event, 1 option, triggered only
+- [The Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.406.md) - `STH_dominion_story.406` - Country event, 1 option, triggered only
+- [STH_dominion_story.407](https://www.stnewhorizons.org/ai/events/STH_dominion_story.407.md) - `STH_dominion_story.407` - Country event, 0 options, hidden, triggered only
+- [STH_dominion_story.408](https://www.stnewhorizons.org/ai/events/STH_dominion_story.408.md) - `STH_dominion_story.408` - Country event, 0 options, hidden, triggered only
+- [\[FromFrom.GetName\] Destroyed in Suicide Attack!](https://www.stnewhorizons.org/ai/events/STH_dominion_story.409.md) - `STH_dominion_story.409` - Country event, 1 option, triggered only, fires once
+- [Victory against the Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.410.md) - `STH_dominion_story.410` - Country event, 1 option, triggered only, fires once
+- [Defeat against the Jem'Hadar](https://www.stnewhorizons.org/ai/events/STH_dominion_story.411.md) - `STH_dominion_story.411` - Country event, 1 option, triggered only, fires once
+- [STH_dominion_story.3181](https://www.stnewhorizons.org/ai/events/STH_dominion_story.3181.md) - `STH_dominion_story.3181` - Country event, 0 options, hidden, triggered only
+- [STH_dominion_story.3191](https://www.stnewhorizons.org/ai/events/STH_dominion_story.3191.md) - `STH_dominion_story.3191` - Country event, 0 options, hidden, triggered only
+- [STH_dominion_story.3551](https://www.stnewhorizons.org/ai/events/STH_dominion_story.3551.md) - `STH_dominion_story.3551` - Country event, 0 options, hidden, triggered only

@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_executive_vigor`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_executive_vigor](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_executive_vigor)
 
 ## Properties
@@ -41,8 +41,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`) - in: potential
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`) - in: potential
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

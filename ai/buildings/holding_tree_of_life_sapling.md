@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_tree_of_life_sapling`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_tree_of_life_sapling](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_tree_of_life_sapling)
 
 ## Properties
@@ -35,14 +35,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Overlord Arborist](../jobs/overlord_arborist.md) (`overlord_arborist`): +1 (triggered planet modifier, only while its condition is met)
+- [Overlord Arborist](https://www.stnewhorizons.org/ai/jobs/overlord_arborist.md) (`overlord_arborist`): +1 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +1 Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_add`, planet modifier)
+  - +1 Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_add`, planet modifier)
 
 ## Modifiers
 
@@ -75,4 +75,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

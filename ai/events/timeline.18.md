@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `timeline.18`
-- **Listed in:** [Events > timeline](groups/timeline.md)
+- **Listed in:** [Events > timeline](https://www.stnewhorizons.org/ai/events/groups/timeline.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=timeline&selectedEvent=timeline.18](https://www.stnewhorizons.org/events.html?namespace=timeline&selectedEvent=timeline.18)
 
 ## Properties
@@ -70,4 +70,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

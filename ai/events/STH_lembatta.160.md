@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.160`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.160](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.160)
 
 ## Properties
@@ -28,17 +28,17 @@ Executed as soon as the event fires, before the player picks an option:
   - Country flag *"lembatta_site_outer_buoy_complete"* is set
   - **Not:** Country flag *"lembatta_acheron_observatory_unlocked"* is set
 - **Then do:**
-  - Trigger event [STH_lembatta.161](STH_lembatta.161.md) after 1 days
+  - Trigger event [STH_lembatta.161](https://www.stnewhorizons.org/ai/events/STH_lembatta.161.md) after 1 days
 - **If the following is true:**
   - Country flag *"lembatta_site_veil_relay_complete"* is set
   - **Not:** Country flag *"lembatta_veil_relay_operation_unlocked"* is set
 - **Then do:**
-  - Trigger event [STH_lembatta.162](STH_lembatta.162.md) after 1 days
+  - Trigger event [STH_lembatta.162](https://www.stnewhorizons.org/ai/events/STH_lembatta.162.md) after 1 days
 - **If the following is true:**
   - Country flag *"lembatta_site_quarantine_world_complete"* is set
   - **Not:** Country flag *"lembatta_havenfall_monitor_unlocked"* is set
 - **Then do:**
-  - Trigger event [STH_lembatta.163](STH_lembatta.163.md) after 1 days
+  - Trigger event [STH_lembatta.163](https://www.stnewhorizons.org/ai/events/STH_lembatta.163.md) after 1 days
 
 ## Options (9)
 
@@ -176,20 +176,20 @@ Button text key: `sth_understood`
 
 Events this event fires:
 
-- [Opportunity: Acheron Relay Observatory](STH_lembatta.161.md) (`STH_lembatta.161`) - from the event's own effects (not a specific option)
-- [Opportunity: Stabilize the Veil Relay](STH_lembatta.162.md) (`STH_lembatta.162`) - from the event's own effects (not a specific option)
-- [Opportunity: Establish a Havenfall Monitor](STH_lembatta.163.md) (`STH_lembatta.163`) - from the event's own effects (not a specific option)
+- [Opportunity: Acheron Relay Observatory](https://www.stnewhorizons.org/ai/events/STH_lembatta.161.md) (`STH_lembatta.161`) - from the event's own effects (not a specific option)
+- [Opportunity: Stabilize the Veil Relay](https://www.stnewhorizons.org/ai/events/STH_lembatta.162.md) (`STH_lembatta.162`) - from the event's own effects (not a specific option)
+- [Opportunity: Establish a Havenfall Monitor](https://www.stnewhorizons.org/ai/events/STH_lembatta.163.md) (`STH_lembatta.163`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`); this event is at depth 2.
+Part of a chain of 14 events linked by triggering. Chain start: [The Beacon Speaks](https://www.stnewhorizons.org/ai/events/STH_lembatta.101.md) (`STH_lembatta.101`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`)
-- depth 1: [Opportunity: Acheron Relay Observatory](STH_lembatta.161.md) (`STH_lembatta.161`)
-- depth 2: [Lembatta Expedition Log](STH_lembatta.160.md) (`STH_lembatta.160`) <- **this event**
+- depth 0: [The Beacon Speaks](https://www.stnewhorizons.org/ai/events/STH_lembatta.101.md) (`STH_lembatta.101`)
+- depth 1: [Opportunity: Acheron Relay Observatory](https://www.stnewhorizons.org/ai/events/STH_lembatta.161.md) (`STH_lembatta.161`)
+- depth 2: [Lembatta Expedition Log](https://www.stnewhorizons.org/ai/events/STH_lembatta.160.md) (`STH_lembatta.160`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

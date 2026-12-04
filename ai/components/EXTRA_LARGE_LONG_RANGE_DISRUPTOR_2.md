@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_LONG_RANGE_DISRUPTOR_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy System-5 Disruptor: 1550 Gigawatts
 
 Technologies required to use this component:
 
-- [Focused System-5 Disruptor](../tech/tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
+- [Focused System-5 Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_system-5_217.md) (`tech_physics_system-5_217`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Sub-Atomic System-6 Disruptor](EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4`)
-- **Upgraded from:** [Very Heavy Disruptor Cannon](EXTRA_LARGE_BASIC_DISRUPTOR_1.md) (`EXTRA_LARGE_BASIC_DISRUPTOR_1`)
+- **Upgrades to:** [Very Heavy Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4.md) (`EXTRA_LARGE_LONG_RANGE_DISRUPTOR_4`)
+- **Upgraded from:** [Very Heavy Disruptor Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BASIC_DISRUPTOR_1.md) (`EXTRA_LARGE_BASIC_DISRUPTOR_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

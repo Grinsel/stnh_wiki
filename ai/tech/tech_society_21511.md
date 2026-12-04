@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21511`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21511](https://www.stnewhorizons.org/tech.html?focus=tech_society_21511)
 
 ## Properties
@@ -26,15 +26,15 @@ A neutral ground where citizens of numerous races are allowed to speak, trade an
 
 All of these must be researched first:
 
-- [Diplomatic Corps](tech_society_diplomatic_432.md) (`tech_society_diplomatic_432`)
-- [Galactic Ambitions](tech_society_galactic_364.md) (`tech_society_galactic_364`)
+- [Diplomatic Corps](https://www.stnewhorizons.org/ai/tech/tech_society_diplomatic_432.md) (`tech_society_diplomatic_432`)
+- [Galactic Ambitions](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_364.md) (`tech_society_galactic_364`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [New Frontiers](tech_society_21656.md) (`tech_society_21656`)
-- [Xeno Relations](tech_society_biology_1008.md) (`tech_society_biology_1008`)
+- [New Frontiers](https://www.stnewhorizons.org/ai/tech/tech_society_21656.md) (`tech_society_21656`)
+- [Xeno Relations](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1008.md) (`tech_society_biology_1008`)
 
 ## Effects
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Embassy Centre](../buildings/building_embassy_capital_2.md) (`building_embassy_capital_2`)
+- [Embassy Centre](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_2.md) (`building_embassy_capital_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1481`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1481](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1481)
 
 ## Properties
@@ -26,7 +26,7 @@ Personal shields have long been desired by personnel exposed to hazards. It is n
 
 All of these must be researched first:
 
-- [Personal Vacuum-Resistant Energy Suit](tech_engineering_personal_627.md) (`tech_engineering_personal_627`)
+- [Personal Vacuum-Resistant Energy Suit](https://www.stnewhorizons.org/ai/tech/tech_engineering_personal_627.md) (`tech_engineering_personal_627`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

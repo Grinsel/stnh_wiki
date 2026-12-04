@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_parasitic_overmind`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_parasitic_overmind](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_parasitic_overmind)
 
 ## Properties
@@ -33,8 +33,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Cordyceptic Drones](../civics/civic_hive_cordyceptic_drones.md) (`civic_hive_cordyceptic_drones`) - in: requirements
+- [Cordyceptic Drones](https://www.stnewhorizons.org/ai/civics/civic_hive_cordyceptic_drones.md) (`civic_hive_cordyceptic_drones`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.14`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.14](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.14)
 
 ## Properties
@@ -58,7 +58,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Where:**
       - Has communications with The root scope
       - **Not:** Is the same as The root scope
-    - Trigger event [STH_federation_story.16](STH_federation_story.16.md)
+    - Trigger event [STH_federation_story.16](https://www.stnewhorizons.org/ai/events/STH_federation_story.16.md)
 - **If the following is true:**
   - Galaxy Size: Lore Milky Way Galaxy Approx 3K+ Lore Star Systems 95+ Empires Star Charts Lore-Rich Static Galaxy The New Horizons Star Charts Map: The entire 4 Quadrants as shown in the official ST Star Charts inside one epic map.
 - **Then do:**
@@ -139,7 +139,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Is AI-controlled
           - **Then do:**
             - Apply modifier **"AI Bonuses"** for -1 days
-          - Trigger event [STH_augment.1](STH_augment.1.md) after 1 days
+          - Trigger event [STH_augment.1](https://www.stnewhorizons.org/ai/events/STH_augment.1.md) after 1 days
         - **Last Created Species:**
           - Remember this as target *"humanAugmentSpecies"*
           - **Rename Species:**
@@ -187,11 +187,11 @@ Button text key: `STH_federation_story.14.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.17](STH_federation_story.17.md)
+  - Trigger event [STH_federation_story.17](https://www.stnewhorizons.org/ai/events/STH_federation_story.17.md)
 
 ### Triggers events
 
-- [Augmented Realities](STH_federation_story.17.md) (`STH_federation_story.17`)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.17.md) (`STH_federation_story.17`)
 
 ## After Effects
 
@@ -204,29 +204,29 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Augmented Realities](STH_federation_story.9.md) (`STH_federation_story.9`) - via its own effects (not a specific option)
-- [Augmented Realities](STH_federation_story.13.md) (`STH_federation_story.13`) - via its own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.9.md) (`STH_federation_story.9`) - via its own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.13.md) (`STH_federation_story.13`) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_augment.1`](STH_augment.1.md) - from the event's own effects (not a specific option)
-- [Incoming Intelligence](STH_federation_story.16.md) (`STH_federation_story.16`) - from the event's own effects (not a specific option)
-- [Augmented Realities](STH_federation_story.17.md) (`STH_federation_story.17`) - from option 2
+- [`STH_augment.1`](https://www.stnewhorizons.org/ai/events/STH_augment.1.md) - from the event's own effects (not a specific option)
+- [Incoming Intelligence](https://www.stnewhorizons.org/ai/events/STH_federation_story.16.md) (`STH_federation_story.16`) - from the event's own effects (not a specific option)
+- [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.17.md) (`STH_federation_story.17`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 5.
+Part of a chain of 15 events linked by triggering. Chain start: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unusual Activity](STH_federation_story.1.md) (`STH_federation_story.1`)
-- depth 1: [Augmented Realities](STH_federation_story.2.md) (`STH_federation_story.2`)
-- depth 2: [Augmented Realities](STH_federation_story.3.md) (`STH_federation_story.3`)
-- depth 3: [Augmented Realities](STH_federation_story.8.md) (`STH_federation_story.8`)
-- depth 4: [Augmented Realities](STH_federation_story.9.md) (`STH_federation_story.9`)
-- depth 5: [Augmented Realities](STH_federation_story.14.md) (`STH_federation_story.14`) <- **this event**
+- depth 0: [Unusual Activity](https://www.stnewhorizons.org/ai/events/STH_federation_story.1.md) (`STH_federation_story.1`)
+- depth 1: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.2.md) (`STH_federation_story.2`)
+- depth 2: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.3.md) (`STH_federation_story.3`)
+- depth 3: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.8.md) (`STH_federation_story.8`)
+- depth 4: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.9.md) (`STH_federation_story.9`)
+- depth 5: [Augmented Realities](https://www.stnewhorizons.org/ai/events/STH_federation_story.14.md) (`STH_federation_story.14`) <- **this event**
 
 ## Flags set by this event
 
@@ -234,4 +234,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

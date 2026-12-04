@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.192`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.192](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.192)
 
 ## Properties
@@ -69,16 +69,16 @@ Button text key: `STH_dominion_flavour.1102.a`
 
 Events that fire this event:
 
-- [Undine Agent Found](STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`) - via its own effects (not a specific option)
+- [Undine Agent Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Undine Agent Found](STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Undine Agent Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Undine Agent Found](STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`)
-- depth 1: [Infiltrator Found](STH_espionage_mechanic.192.md) (`STH_espionage_mechanic.192`) <- **this event**
+- depth 0: [Undine Agent Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.190.md) (`STH_espionage_mechanic.190`)
+- depth 1: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.192.md) (`STH_espionage_mechanic.192`) <- **this event**
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13521`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13521](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13521)
 
 ## Properties
@@ -26,14 +26,14 @@ To combat the warships of other races the Federation requires a new starship des
 
 All of these must be researched first:
 
-- [Heavy Escort Blueprints](tech_engineering_03520.md) (`tech_engineering_03520`)
+- [Heavy Escort Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03520.md) (`tech_engineering_03520`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Future-Tech Starship Design](tech_engineering_03599.md) (`tech_engineering_03599`)
-- [Streamlined Hull Design](tech_engineering_13522.md) (`tech_engineering_13522`)
+- [Future-Tech Starship Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03599.md) (`tech_engineering_03599`)
+- [Streamlined Hull Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_13522.md) (`tech_engineering_13522`)
 
 ## Effects
 
@@ -60,9 +60,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Multi-Mission-Ship VI](../ships/fed_mmv_akira.md) (`fed_mmv_akira`)
-- [Multi-Mission-Ship VII](../ships/fed_mmv_norway.md) (`fed_mmv_norway`)
+- [Multi-Mission-Ship VI](https://www.stnewhorizons.org/ai/ships/fed_mmv_akira.md) (`fed_mmv_akira`)
+- [Multi-Mission-Ship VII](https://www.stnewhorizons.org/ai/ships/fed_mmv_norway.md) (`fed_mmv_norway`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

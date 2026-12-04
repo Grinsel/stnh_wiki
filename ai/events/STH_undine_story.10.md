@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.10`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.10](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.10)
 
 ## Properties
@@ -67,21 +67,21 @@ Button text key: `STH_undine_story.10.a`
 
 Events that fire this event:
 
-- [Lifeforms eradicated](STH_undine_story.4.md) (`STH_undine_story.4`) - via option 1 "Examine the remains."
-- [`STH_undine_story.3000`](STH_undine_story.3000.md) - via its own effects (not a specific option)
+- [Lifeforms eradicated](https://www.stnewhorizons.org/ai/events/STH_undine_story.4.md) (`STH_undine_story.4`) - via option 1 "Examine the remains."
+- [`STH_undine_story.3000`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3000.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_undine_story.1`](STH_undine_story.1.md); this event is at depth 3.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_undine_story.1`](https://www.stnewhorizons.org/ai/events/STH_undine_story.1.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_story.1`](STH_undine_story.1.md)
-- depth 1: [Parasitic Lifeforms detected](STH_undine_story.2.md) (`STH_undine_story.2`)
-- depth 2: [Lifeforms eradicated](STH_undine_story.4.md) (`STH_undine_story.4`)
-- depth 3: [New bio-sculpting method found](STH_undine_story.10.md) (`STH_undine_story.10`) <- **this event**
-- depth 3: [`STH_undine_story.3`](STH_undine_story.3.md)
-- depth 4: [`STH_undine_story.3000`](STH_undine_story.3000.md)
+- depth 0: [`STH_undine_story.1`](https://www.stnewhorizons.org/ai/events/STH_undine_story.1.md)
+- depth 1: [Parasitic Lifeforms detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2.md) (`STH_undine_story.2`)
+- depth 2: [Lifeforms eradicated](https://www.stnewhorizons.org/ai/events/STH_undine_story.4.md) (`STH_undine_story.4`)
+- depth 3: [New bio-sculpting method found](https://www.stnewhorizons.org/ai/events/STH_undine_story.10.md) (`STH_undine_story.10`) <- **this event**
+- depth 3: [`STH_undine_story.3`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3.md)
+- depth 4: [`STH_undine_story.3000`](https://www.stnewhorizons.org/ai/events/STH_undine_story.3000.md)
 
 ## Situation log event chains
 
@@ -100,4 +100,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

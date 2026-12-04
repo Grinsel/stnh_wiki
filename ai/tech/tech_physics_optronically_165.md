@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_optronically_165`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_optronically_165](https://www.stnewhorizons.org/tech.html?focus=tech_physics_optronically_165)
 
 ## Properties
@@ -26,7 +26,7 @@ The development of more complex optronic targeting sensors had previously stalle
 
 All of these must be researched first:
 
-- [Phaser Lance](tech_physics_01661.md) (`tech_physics_01661`)
+- [Phaser Lance](https://www.stnewhorizons.org/ai/tech/tech_physics_01661.md) (`tech_physics_01661`)
 
 ## Leads to
 
@@ -46,13 +46,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Phaser Lance](../components/EXTRA_LARGE_PULSE_PHASER_5.md) (`EXTRA_LARGE_PULSE_PHASER_5`)
-- [Heavy Phaser Cannon III](../components/LARGE_CANNON_PHASER_3.md) (`LARGE_CANNON_PHASER_3`)
-- [`LARGE_PULSE_PHASER_5`](../components/LARGE_PULSE_PHASER_5.md)
-- [Medium Phaser Autocannon III](../components/MEDIUM_AUTO_CANNON_PHASER_3.md) (`MEDIUM_AUTO_CANNON_PHASER_3`)
-- [`MEDIUM_PULSE_PHASER_5`](../components/MEDIUM_PULSE_PHASER_5.md)
-- [Light Pulse Phaser V](../components/SMALL_PULSE_PHASER_5.md) (`SMALL_PULSE_PHASER_5`)
+- [Very Heavy Phaser Lance](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_5.md) (`EXTRA_LARGE_PULSE_PHASER_5`)
+- [Heavy Phaser Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_CANNON_PHASER_3.md) (`LARGE_CANNON_PHASER_3`)
+- [`LARGE_PULSE_PHASER_5`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_5.md)
+- [Medium Phaser Autocannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_AUTO_CANNON_PHASER_3.md) (`MEDIUM_AUTO_CANNON_PHASER_3`)
+- [`MEDIUM_PULSE_PHASER_5`](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_5.md)
+- [Light Pulse Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_PHASER_5.md) (`SMALL_PULSE_PHASER_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

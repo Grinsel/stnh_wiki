@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_story.11`
-- **Listed in:** [Events > STH_maquis_story](groups/sth-maquis-story.md)
+- **Listed in:** [Events > STH_maquis_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&selectedEvent=STH_maquis_story.11](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_story&selectedEvent=STH_maquis_story.11)
 
 ## Properties
@@ -38,18 +38,18 @@ Button text key: `STH_maquis_story.11.a`
 
 Events that fire this event:
 
-- [\[FromFromFromFrom.GetName\]](STH_maquis_story.2.md) (`STH_maquis_story.2`) - via option 2 "Offer political support."
+- [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.2.md) (`STH_maquis_story.2`) - via option 2 "Offer political support."
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [`STH_maquis_story.1`](STH_maquis_story.1.md); this event is at depth 2.
+Part of a chain of 15 events linked by triggering. Chain start: [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_story.1`](STH_maquis_story.1.md)
-- depth 1: [\[FromFromFromFrom.GetName\]](STH_maquis_story.2.md) (`STH_maquis_story.2`)
-- depth 2: [\[FromFromFromFrom.GetName\]](STH_maquis_story.11.md) (`STH_maquis_story.11`) <- **this event**
+- depth 0: [`STH_maquis_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_story.1.md)
+- depth 1: [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.2.md) (`STH_maquis_story.2`)
+- depth 2: [\[FromFromFromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_story.11.md) (`STH_maquis_story.11`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

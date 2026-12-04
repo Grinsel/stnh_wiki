@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_dystopian_society`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_dystopian_society](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_dystopian_society)
 
 ## Properties
@@ -66,15 +66,15 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (5)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
-- [Environmentalist](civic_environmentalist.md) (`civic_environmentalist`) - in: requirements
-- [Free Haven](civic_free_haven.md) (`civic_free_haven`) - in: requirements
-- [Pleasure Seekers](civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
-- [Warrior Culture](civic_warrior_culture.md) (`civic_warrior_culture`) - in: requirements
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Environmentalist](https://www.stnewhorizons.org/ai/civics/civic_environmentalist.md) (`civic_environmentalist`) - in: requirements
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) (`civic_free_haven`) - in: requirements
+- [Pleasure Seekers](https://www.stnewhorizons.org/ai/civics/civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -82,12 +82,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Civil Education](civic_civil_education.md) (`civic_civil_education`) - in: requirements
+- [Civil Education](https://www.stnewhorizons.org/ai/civics/civic_civil_education.md) (`civic_civil_education`) - in: requirements
 
 ### Councilors (1)
 
-- [Primary Overseer](../councilors/councilor_dystopian_society.md) (`councilor_dystopian_society`) - in: civic
+- [Primary Overseer](https://www.stnewhorizons.org/ai/councilors/councilor_dystopian_society.md) (`councilor_dystopian_society`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

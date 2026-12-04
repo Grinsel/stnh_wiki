@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_marines_2`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_marines_2](https://www.stnewhorizons.org/tech.html?focus=tech_society_marines_2)
 
 ## Properties
@@ -26,8 +26,8 @@ Advanced training methods allow for greater ship boarding and crew to crew fight
 
 All of these must be researched first:
 
-- [Fluid Fleet Templates](tech_society_fluid_413.md) (`tech_society_fluid_413`)
-- [Marine Detachment](tech_society_marines_1.md) (`tech_society_marines_1`)
+- [Fluid Fleet Templates](https://www.stnewhorizons.org/ai/tech/tech_society_fluid_413.md) (`tech_society_fluid_413`)
+- [Marine Detachment](https://www.stnewhorizons.org/ai/tech/tech_society_marines_1.md) (`tech_society_marines_1`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Boarding Party Detachment II](../components/required_aura_cruiser_marines_2.md) (`required_aura_cruiser_marines_2`)
+- [Boarding Party Detachment II](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_marines_2.md) (`required_aura_cruiser_marines_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

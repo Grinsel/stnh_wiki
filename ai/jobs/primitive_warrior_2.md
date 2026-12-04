@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_warrior_2`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_warrior_2](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_warrior_2)
 
 ## Info
@@ -47,8 +47,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_w
 
 ### Buildings (1)
 
-- [Regional Capitals](../buildings/building_primitive_capital.md) (`building_primitive_capital`): +200 (planet modifier)
+- [Regional Capitals](https://www.stnewhorizons.org/ai/buildings/building_primitive_capital.md) (`building_primitive_capital`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

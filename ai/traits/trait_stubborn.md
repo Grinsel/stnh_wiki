@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_stubborn`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_stubborn](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_stubborn)
 
 ## Description
@@ -28,10 +28,10 @@ None.
 
 ## Pre-scripted empires with this trait (3)
 
-- [Malon Sanctity](../empires/MalonSanctity.md) (`MalonSanctity`) - species trait
-- [Malon Sanctity](../empires/MalonSanctity_B.md) (`MalonSanctity_B`) - species trait
-- [Talarian Republic](../empires/TalarianRepublic.md) (`TalarianRepublic`) - species trait
+- [Malon Sanctity](https://www.stnewhorizons.org/ai/empires/MalonSanctity.md) (`MalonSanctity`) - species trait
+- [Malon Sanctity](https://www.stnewhorizons.org/ai/empires/MalonSanctity_B.md) (`MalonSanctity_B`) - species trait
+- [Talarian Republic](https://www.stnewhorizons.org/ai/empires/TalarianRepublic.md) (`TalarianRepublic`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_spirit_exploration`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_spirit_exploration](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_spirit_exploration)
 
 ## Properties
@@ -38,16 +38,16 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (2)
 
-- [Head of Starfleet Security](../councilors/councilor_starfleet_security.md) (`councilor_starfleet_security`) - in: civic, requirements
-- [Senior Ambassador](../councilors/councilor_chief_ambassador.md) (`councilor_chief_ambassador`) - in: requirements
+- [Head of Starfleet Security](https://www.stnewhorizons.org/ai/councilors/councilor_starfleet_security.md) (`councilor_starfleet_security`) - in: civic, requirements
+- [Senior Ambassador](https://www.stnewhorizons.org/ai/councilors/councilor_chief_ambassador.md) (`councilor_chief_ambassador`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [United Earth](../empires/UnitedEarth.md) (`UnitedEarth`) - as civic
-- [United Federation of Planets (2300s)](../empires/tngUnitedFederationofPlanets.md) (`tngUnitedFederationofPlanets`) - as civic
+- [United Earth](https://www.stnewhorizons.org/ai/empires/UnitedEarth.md) (`UnitedEarth`) - as civic
+- [United Federation of Planets (2300s)](https://www.stnewhorizons.org/ai/empires/tngUnitedFederationofPlanets.md) (`tngUnitedFederationofPlanets`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

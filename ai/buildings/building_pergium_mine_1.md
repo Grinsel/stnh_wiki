@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_pergium_mine_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_pergium_mine_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_pergium_mine_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Resource Building Pergium is a radioactive element that is used as a source of e
 
 All of these technologies must be researched before the building becomes available:
 
-- [Pergium Refining](../tech/tech_engineering_pergium_592.md) (`tech_engineering_pergium_592`)
+- [Pergium Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_pergium_592.md) (`tech_engineering_pergium_592`)
 
 ## Resources
 
@@ -42,16 +42,16 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Mining Drone](../jobs/mining_drone.md) (`mining_drone`): +100 (triggered planet modifier, only while its condition is met)
+- [Mining Drone](https://www.stnewhorizons.org/ai/jobs/mining_drone.md) (`mining_drone`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Pergium](../resources/sr_pergium.md) (`sr_pergium`) +4
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Pergium](https://www.stnewhorizons.org/ai/resources/sr_pergium.md) (`sr_pergium`) +4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 - **Modifies resources (1):**
-  - -10% Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
+  - -10% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -78,4 +78,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

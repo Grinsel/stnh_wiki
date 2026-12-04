@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.52`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.52](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.52)
 
 ## Properties
@@ -48,7 +48,7 @@ Button text key: `STH_admonition.52.a`
 - **Add Stored Research:**
   - Type: Physics
   - `amount = 200`
-- Trigger event [STH_admonition.53](STH_admonition.53.md) after 80 days (random delay up to 30 days)
+- Trigger event [STH_admonition.53](https://www.stnewhorizons.org/ai/events/STH_admonition.53.md) after 80 days (random delay up to 30 days)
 
 ### AI weight
 
@@ -58,7 +58,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Borg Reclamation Project](STH_admonition.53.md) (`STH_admonition.53`)
+- [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_admonition.53.md) (`STH_admonition.53`)
 
 ## Option 2 of 3: The risk is too great - abandon the Cube.
 
@@ -95,7 +95,7 @@ Button text key: `STH_admonition.52.b`
     - Is a normal country
     - Has communications with Target "romulan star empire"
     - **Not:** Is the same as Target "romulan star empire"
-  - Trigger event [STH_admonition.54](STH_admonition.54.md)
+  - Trigger event [STH_admonition.54](https://www.stnewhorizons.org/ai/events/STH_admonition.54.md)
 
 ### AI weight
 
@@ -105,7 +105,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Borg Cube claimed by Romulus](STH_admonition.54.md) (`STH_admonition.54`)
+- [Borg Cube claimed by Romulus](https://www.stnewhorizons.org/ai/events/STH_admonition.54.md) (`STH_admonition.54`)
 
 ### Flags set
 
@@ -127,13 +127,13 @@ Button text key: `STH_admonition.52.c`
       - Ship flag *"romulan_borg_artifact_ship"* is set
     - Destroy Ship: THIS
 - Set global flag *"the_borg_artifact_ship_destroyed"*
-- Trigger event [STH_admonition.55](STH_admonition.55.md) after 60 days (random delay up to 30 days)
+- Trigger event [STH_admonition.55](https://www.stnewhorizons.org/ai/events/STH_admonition.55.md) after 60 days (random delay up to 30 days)
 - **For every country:**
   - **Where:**
     - Is a normal country
     - Has communications with Target "romulan star empire"
     - **Not:** Is the same as Target "romulan star empire"
-  - Trigger event [STH_admonition.55](STH_admonition.55.md)
+  - Trigger event [STH_admonition.55](https://www.stnewhorizons.org/ai/events/STH_admonition.55.md)
 
 ### AI weight
 
@@ -143,7 +143,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Borg Artifact destroyed](STH_admonition.55.md) (`STH_admonition.55`)
+- [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.55.md) (`STH_admonition.55`)
 
 ### Flags set
 
@@ -153,26 +153,26 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`) - via option 2 "Send in a team."
-- [Ferengi Pirates destroyed](STH_admonition.63.md) (`STH_admonition.63`) - via option 1 "Understood."
+- [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`) - via option 2 "Send in a team."
+- [Ferengi Pirates destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.63.md) (`STH_admonition.63`) - via option 1 "Understood."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Borg Reclamation Project](STH_admonition.53.md) (`STH_admonition.53`) - from option 1
-- [Borg Cube claimed by Romulus](STH_admonition.54.md) (`STH_admonition.54`) - from option 2
-- [Borg Artifact destroyed](STH_admonition.55.md) (`STH_admonition.55`) - from option 3
+- [The Borg Reclamation Project](https://www.stnewhorizons.org/ai/events/STH_admonition.53.md) (`STH_admonition.53`) - from option 1
+- [Borg Cube claimed by Romulus](https://www.stnewhorizons.org/ai/events/STH_admonition.54.md) (`STH_admonition.54`) - from option 2
+- [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.55.md) (`STH_admonition.55`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 2.
+Part of a chain of 20 events linked by triggering. Chain start: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube detected in the Terix System](STH_admonition.50.md) (`STH_admonition.50`)
-- depth 1: [Borg Cube found heavily damaged](STH_admonition.51.md) (`STH_admonition.51`)
-- depth 2: [We now control the Borg Artifact](STH_admonition.52.md) (`STH_admonition.52`) <- **this event**
+- depth 0: [Borg Cube detected in the Terix System](https://www.stnewhorizons.org/ai/events/STH_admonition.50.md) (`STH_admonition.50`)
+- depth 1: [Borg Cube found heavily damaged](https://www.stnewhorizons.org/ai/events/STH_admonition.51.md) (`STH_admonition.51`)
+- depth 2: [We now control the Borg Artifact](https://www.stnewhorizons.org/ai/events/STH_admonition.52.md) (`STH_admonition.52`) <- **this event**
 
 ## Flags set by this event
 
@@ -180,4 +180,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

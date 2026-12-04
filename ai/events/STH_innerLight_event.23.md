@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_innerLight_event.23`
-- **Listed in:** [Events > STH_innerLight_event](groups/sth-innerlight-event.md)
+- **Listed in:** [Events > STH_innerLight_event](https://www.stnewhorizons.org/ai/events/groups/sth-innerlight-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_innerLight_event&selectedEvent=STH_innerLight_event.23](https://www.stnewhorizons.org/events.html?namespace=STH_innerLight_event&selectedEvent=STH_innerLight_event.23)
 
 ## Properties
@@ -55,18 +55,18 @@ Button text key: `STH_innerLight_event.23.a`
 
 Events that fire this event:
 
-- [Inner Light](STH_innerLight_event.3.md) (`STH_innerLight_event.3`) - via option 1 "Full power to weapons.", option 2 "Fire to disable."
+- [Inner Light](https://www.stnewhorizons.org/ai/events/STH_innerLight_event.3.md) (`STH_innerLight_event.3`) - via option 1 "Full power to weapons.", option 2 "Fire to disable."
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [Inner Light](STH_innerLight_event.1.md) (`STH_innerLight_event.1`); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [Inner Light](https://www.stnewhorizons.org/ai/events/STH_innerLight_event.1.md) (`STH_innerLight_event.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Inner Light](STH_innerLight_event.1.md) (`STH_innerLight_event.1`)
-- depth 1: [Inner Light](STH_innerLight_event.3.md) (`STH_innerLight_event.3`)
-- depth 2: [Inner Light](STH_innerLight_event.23.md) (`STH_innerLight_event.23`) <- **this event**
+- depth 0: [Inner Light](https://www.stnewhorizons.org/ai/events/STH_innerLight_event.1.md) (`STH_innerLight_event.1`)
+- depth 1: [Inner Light](https://www.stnewhorizons.org/ai/events/STH_innerLight_event.3.md) (`STH_innerLight_event.3`)
+- depth 2: [Inner Light](https://www.stnewhorizons.org/ai/events/STH_innerLight_event.23.md) (`STH_innerLight_event.23`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

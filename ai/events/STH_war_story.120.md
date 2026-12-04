@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.120`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.120](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.120)
 
 ## Properties
@@ -61,11 +61,11 @@ Button text key: `STH_war_story.120.a`
 ### Effects
 
 - Set country flag *"cheron_romulan_commit"*
-- Trigger event [STH_war_story.124](STH_war_story.124.md) after 1 days
+- Trigger event [STH_war_story.124](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md) after 1 days
 
 ### Triggers events
 
-- [`STH_war_story.124`](STH_war_story.124.md)
+- [`STH_war_story.124`](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md)
 
 ### Flags set
 
@@ -78,11 +78,11 @@ Button text key: `STH_war_story.120.b`
 ### Effects
 
 - Set country flag *"cheron_romulan_trap"*
-- Trigger event [STH_war_story.124](STH_war_story.124.md) after 1 days
+- Trigger event [STH_war_story.124](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md) after 1 days
 
 ### Triggers events
 
-- [`STH_war_story.124`](STH_war_story.124.md)
+- [`STH_war_story.124`](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md)
 
 ### Flags set
 
@@ -95,11 +95,11 @@ Button text key: `STH_war_story.120.c`
 ### Effects
 
 - Set country flag *"cheron_romulan_feint"*
-- Trigger event [STH_war_story.124](STH_war_story.124.md) after 1 days
+- Trigger event [STH_war_story.124](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md) after 1 days
 
 ### Triggers events
 
-- [`STH_war_story.124`](STH_war_story.124.md)
+- [`STH_war_story.124`](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md)
 
 ### Flags set
 
@@ -109,25 +109,25 @@ Button text key: `STH_war_story.120.c`
 
 Events that fire this event:
 
-- [Message from Earth](STH_war_story.52.md) (`STH_war_story.52`) - via option 1 "War is declared."
+- [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.52.md) (`STH_war_story.52`) - via option 1 "War is declared."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_war_story.124`](STH_war_story.124.md) - from option 1, option 2, option 3
+- [`STH_war_story.124`](https://www.stnewhorizons.org/ai/events/STH_war_story.124.md) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 4.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [Message from Earth](STH_war_story.52.md) (`STH_war_story.52`)
-- depth 4: [Romulan Operational Briefing](STH_war_story.120.md) (`STH_war_story.120`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.52.md) (`STH_war_story.52`)
+- depth 4: [Romulan Operational Briefing](https://www.stnewhorizons.org/ai/events/STH_war_story.120.md) (`STH_war_story.120`) <- **this event**
 
 ## Flags set by this event
 
@@ -135,4 +135,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

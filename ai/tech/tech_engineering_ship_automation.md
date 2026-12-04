@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_ship_automation`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_ship_automation](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_ship_automation)
 
 ## Properties
@@ -36,10 +36,10 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.05 Daily Armor Regen (`ship_armor_regen_add_perc` = `0.05`; via component [Starship Automation Unit](../components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
-- +0.05 Daily Hull Regen (`ship_hull_regen_add_perc` = `0.05`; via component [Starship Automation Unit](../components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
-- +15% Armor Hit Points (`ship_armor_mult` = `0.15`; via component [Starship Automation Unit](../components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
-- +5% Ship Hull Points (`ship_hull_mult` = `0.05`; via component [Starship Automation Unit](../components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
+- +0.05 Daily Armor Regen (`ship_armor_regen_add_perc` = `0.05`; via component [Starship Automation Unit](https://www.stnewhorizons.org/ai/components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
+- +0.05 Daily Hull Regen (`ship_hull_regen_add_perc` = `0.05`; via component [Starship Automation Unit](https://www.stnewhorizons.org/ai/components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
+- +15% Armor Hit Points (`ship_armor_mult` = `0.15`; via component [Starship Automation Unit](https://www.stnewhorizons.org/ai/components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
+- +5% Ship Hull Points (`ship_hull_mult` = `0.05`; via component [Starship Automation Unit](https://www.stnewhorizons.org/ai/components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`))
 
 ## Unlocks
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Starship Automation Unit](../components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`)
+- [Starship Automation Unit](https://www.stnewhorizons.org/ai/components/utility_small_auto_facility_1.md) (`utility_small_auto_facility_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

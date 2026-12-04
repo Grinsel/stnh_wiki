@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath.213`
-- **Listed in:** [Events > STH_abronath](groups/sth-abronath.md)
+- **Listed in:** [Events > STH_abronath](https://www.stnewhorizons.org/ai/events/groups/sth-abronath.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.213](https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.213)
 
 ## Properties
@@ -58,7 +58,7 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"r_abronath_sellor"* is set
-  - Trigger event [STH_abronath.214](STH_abronath.214.md)
+  - Trigger event [STH_abronath.214](https://www.stnewhorizons.org/ai/events/STH_abronath.214.md)
 - Set country flag *"r_abronath_buy"* (10 days)
 
 ### AI weight
@@ -71,7 +71,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[r_abronath_buy.GetName\] agree to purchase section](STH_abronath.214.md) (`STH_abronath.214`)
+- [\[r_abronath_buy.GetName\] agree to purchase section](https://www.stnewhorizons.org/ai/events/STH_abronath.214.md) (`STH_abronath.214`)
 
 ### Flags set
 
@@ -86,7 +86,7 @@ Button text key: `STH_abronath.213.b`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"r_abronath_sellor"* is set
-  - Trigger event [STH_abronath.215](STH_abronath.215.md)
+  - Trigger event [STH_abronath.215](https://www.stnewhorizons.org/ai/events/STH_abronath.215.md)
 - Set country flag *"r_abronath_buy"* (10 days)
 
 ### AI weight
@@ -105,7 +105,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[r_abronath_reject.GetName\] decline to purchase](STH_abronath.215.md) (`STH_abronath.215`)
+- [\[r_abronath_reject.GetName\] decline to purchase](https://www.stnewhorizons.org/ai/events/STH_abronath.215.md) (`STH_abronath.215`)
 
 ### Flags set
 
@@ -115,30 +115,30 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [The Abronath](STH_abronath.212.md) (`STH_abronath.212`) - via option 1 "Sell Part 1 to \[r_abronath_2_country.GetName\].", option 2 "Sell Part 1 to \[r_abronath_3_country.GetName\].", option 3 "Sell Part 2 to \[r_abronath_1_country.GetName\].", option 4 "Sell Part 2 to \[r_abronath_3_country.GetName\].", option 5 "Sell Part 3 to \[r_abronath_1_country.GetName\].", option 6 "Sell Part 3 to \[r_abronath_2_country.GetName\].", option 7 "Sell Part 1 to \[r_abronath_4_country.GetName\].", option 8 "Sell Part 1 to \[r_abronath_5_country.GetName\].", option 9 "Sell Part 2 to \[r_abronath_4_country.GetName\].", option 10 "Sell Part 2 to \[r_abronath_5_country.GetName\].", option 11 "Sell Part 3 to \[r_abronath_4_country.GetName\].", option 12 "Sell Part 3 to \[r_abronath_5_country.GetName\]."
+- [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.212.md) (`STH_abronath.212`) - via option 1 "Sell Part 1 to \[r_abronath_2_country.GetName\].", option 2 "Sell Part 1 to \[r_abronath_3_country.GetName\].", option 3 "Sell Part 2 to \[r_abronath_1_country.GetName\].", option 4 "Sell Part 2 to \[r_abronath_3_country.GetName\].", option 5 "Sell Part 3 to \[r_abronath_1_country.GetName\].", option 6 "Sell Part 3 to \[r_abronath_2_country.GetName\].", option 7 "Sell Part 1 to \[r_abronath_4_country.GetName\].", option 8 "Sell Part 1 to \[r_abronath_5_country.GetName\].", option 9 "Sell Part 2 to \[r_abronath_4_country.GetName\].", option 10 "Sell Part 2 to \[r_abronath_5_country.GetName\].", option 11 "Sell Part 3 to \[r_abronath_4_country.GetName\].", option 12 "Sell Part 3 to \[r_abronath_5_country.GetName\]."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [\[r_abronath_buy.GetName\] agree to purchase section](STH_abronath.214.md) (`STH_abronath.214`) - from option 1
-- [\[r_abronath_reject.GetName\] decline to purchase](STH_abronath.215.md) (`STH_abronath.215`) - from option 2
+- [\[r_abronath_buy.GetName\] agree to purchase section](https://www.stnewhorizons.org/ai/events/STH_abronath.214.md) (`STH_abronath.214`) - from option 1
+- [\[r_abronath_reject.GetName\] decline to purchase](https://www.stnewhorizons.org/ai/events/STH_abronath.215.md) (`STH_abronath.215`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [The Abronath](STH_abronath.211.md) (`STH_abronath.211`); this event is at depth 2.
+Part of a chain of 9 events linked by triggering. Chain start: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.211.md) (`STH_abronath.211`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Abronath](STH_abronath.211.md) (`STH_abronath.211`)
-- depth 1: [The Abronath](STH_abronath.212.md) (`STH_abronath.212`)
-- depth 1: [The Abronath](STH_abronath.216.md) (`STH_abronath.216`)
-- depth 2: [Purchase a section of the Abronath](STH_abronath.213.md) (`STH_abronath.213`) <- **this event**
-- depth 2: [A bid for a section of Abronath](STH_abronath.217.md) (`STH_abronath.217`)
-- depth 3: [\[r_abronath_buy.GetName\] agree to purchase section](STH_abronath.214.md) (`STH_abronath.214`)
-- depth 3: [\[r_abronath_reject.GetName\] decline to purchase](STH_abronath.215.md) (`STH_abronath.215`)
-- depth 3: [Purchase complete](STH_abronath.218.md) (`STH_abronath.218`)
-- depth 3: [Offer rejected](STH_abronath.219.md) (`STH_abronath.219`)
+- depth 0: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.211.md) (`STH_abronath.211`)
+- depth 1: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.212.md) (`STH_abronath.212`)
+- depth 1: [The Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.216.md) (`STH_abronath.216`)
+- depth 2: [Purchase a section of the Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.213.md) (`STH_abronath.213`) <- **this event**
+- depth 2: [A bid for a section of Abronath](https://www.stnewhorizons.org/ai/events/STH_abronath.217.md) (`STH_abronath.217`)
+- depth 3: [\[r_abronath_buy.GetName\] agree to purchase section](https://www.stnewhorizons.org/ai/events/STH_abronath.214.md) (`STH_abronath.214`)
+- depth 3: [\[r_abronath_reject.GetName\] decline to purchase](https://www.stnewhorizons.org/ai/events/STH_abronath.215.md) (`STH_abronath.215`)
+- depth 3: [Purchase complete](https://www.stnewhorizons.org/ai/events/STH_abronath.218.md) (`STH_abronath.218`)
+- depth 3: [Offer rejected](https://www.stnewhorizons.org/ai/events/STH_abronath.219.md) (`STH_abronath.219`)
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

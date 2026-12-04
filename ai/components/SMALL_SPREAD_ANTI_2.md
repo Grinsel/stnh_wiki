@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_SPREAD_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SPREAD_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SPREAD_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Antimatter Spread: 3.5 Gigawatts
 
 Technologies required to use this component:
 
-- [Antimatter Spread](../tech/tech_physics_anti-matter_274.md) (`tech_physics_anti-matter_274`)
+- [Antimatter Spread](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-matter_274.md) (`tech_physics_anti-matter_274`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Antimatter Gun](SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`)
-- **Upgraded from:** [Light Anti-Proton Beam](SMALL_SPREAD_ANTI_1.md) (`SMALL_SPREAD_ANTI_1`)
-- **Upgrade path from here:** Light Antimatter Spread -> [Light Antimatter Gun](SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`) -> [Light Antimatter Gauss Cannon II](SMALL_RAILGUN_ANTI_2.md) (`SMALL_RAILGUN_ANTI_2`) -> [Light Antimatter Railgun III](SMALL_RAILGUN_ANTI_3.md) (`SMALL_RAILGUN_ANTI_3`)
+- **Upgrades to:** [Light Antimatter Gun](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`)
+- **Upgraded from:** [Light Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/SMALL_SPREAD_ANTI_1.md) (`SMALL_SPREAD_ANTI_1`)
+- **Upgrade path from here:** Light Antimatter Spread -> [Light Antimatter Gun](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_1.md) (`SMALL_RAILGUN_ANTI_1`) -> [Light Antimatter Gauss Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_2.md) (`SMALL_RAILGUN_ANTI_2`) -> [Light Antimatter Railgun III](https://www.stnewhorizons.org/ai/components/SMALL_RAILGUN_ANTI_3.md) (`SMALL_RAILGUN_ANTI_3`)
 
 ## Same component set (2)
 
 Other components in set `SPREAD_ANTI_2`:
 
-- [Heavy Antimatter Spread](LARGE_SPREAD_ANTI_2.md) (`LARGE_SPREAD_ANTI_2`) - Large
-- [Medium Antimatter Spread](MEDIUM_SPREAD_ANTI_2.md) (`MEDIUM_SPREAD_ANTI_2`) - Medium
+- [Heavy Antimatter Spread](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_2.md) (`LARGE_SPREAD_ANTI_2`) - Large
+- [Medium Antimatter Spread](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_2.md) (`MEDIUM_SPREAD_ANTI_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

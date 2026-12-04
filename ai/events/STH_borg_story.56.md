@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.56`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.56](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.56)
 
 ## Properties
@@ -55,41 +55,41 @@ Button text key: `BORG_UNDERSTOOD`
       - **Target "borg target invasion":**
         - **Not:** Country flag *"previous_borg_victim"* is set
     - **Then do:**
-      - Trigger event [STH_borg_story.116](STH_borg_story.116.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_borg_story.116](https://www.stnewhorizons.org/ai/events/STH_borg_story.116.md) after 180 days (random delay up to 20 days)
     - **Otherwise:**
-      - Trigger event [STH_borg_story.117](STH_borg_story.117.md) after 360 days
+      - Trigger event [STH_borg_story.117](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) after 360 days
 
 ### Triggers events
 
-- [Activity Near \[borg_target_invasion.GetName\] Border](STH_borg_story.116.md) (`STH_borg_story.116`)
-- [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`)
+- [Activity Near \[borg_target_invasion.GetName\] Border](https://www.stnewhorizons.org/ai/events/STH_borg_story.116.md) (`STH_borg_story.116`)
+- [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`) - via option 1 "Commence Construction."
+- [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`) - via option 1 "Commence Construction."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Activity Near \[borg_target_invasion.GetName\] Border](STH_borg_story.116.md) (`STH_borg_story.116`) - from option 1
-- [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`) - from option 1
+- [Activity Near \[borg_target_invasion.GetName\] Border](https://www.stnewhorizons.org/ai/events/STH_borg_story.116.md) (`STH_borg_story.116`) - from option 1
+- [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 5.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
-- depth 3: [`STH_borg_story.51`](STH_borg_story.51.md)
-- depth 4: [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`)
-- depth 5: [Assimilation Cube Ready](STH_borg_story.56.md) (`STH_borg_story.56`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
+- depth 3: [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
+- depth 4: [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`)
+- depth 5: [Assimilation Cube Ready](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) (`STH_borg_story.56`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

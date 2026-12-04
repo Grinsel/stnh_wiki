@@ -1,6 +1,6 @@
 # A Successful Heist! (part 3 of 5)
 
-Continuation of [A Successful Heist!](STH_relic_hunters.759.md). Parts: [1](STH_relic_hunters.759.md) | [2](STH_relic_hunters.759.part-2.md) | [3](STH_relic_hunters.759.part-3.md) | [4](STH_relic_hunters.759.part-4.md) | [5](STH_relic_hunters.759.part-5.md)
+Continuation of [A Successful Heist!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) | [2](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-5.md)
 
 ## Option 1 of 1: Time to share the spoils! (continued)
 
@@ -17,11 +17,11 @@ Continuation of [A Successful Heist!](STH_relic_hunters.759.md). Parts: [1](STH_
       - Country flag *"STH_relic_hunters_team_detected"* is set
     - **Then do:**
       - **Target "STH relic hunters mark country":**
-        - Trigger event [STH_relic_hunters.7002](STH_relic_hunters.7002.md)
+        - Trigger event [STH_relic_hunters.7002](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7002.md)
     - **Otherwise:**
       - **Target "STH relic hunters mark country":**
-        - Trigger event [STH_relic_hunters.7001](STH_relic_hunters.7001.md)
-        - Trigger event [STH_relic_hunters.7003](STH_relic_hunters.7003.md) after 720 days
+        - Trigger event [STH_relic_hunters.7001](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7001.md)
+        - Trigger event [STH_relic_hunters.7003](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7003.md) after 720 days
   - **Target "STH relic hunters mark country":**
     - **If the following is true:**
       - **Resource Stockpile Compare:**
@@ -872,8 +872,8 @@ Continuation of [A Successful Heist!](STH_relic_hunters.759.md). Parts: [1](STH_
 - **Otherwise, if:**
   - Country flag *"STH_relic_hunters_team_rewards_secret_vault"* is set
 
-Parts: [1](STH_relic_hunters.759.md) | [2](STH_relic_hunters.759.part-2.md) | [3](STH_relic_hunters.759.part-3.md) | [4](STH_relic_hunters.759.part-4.md) | [5](STH_relic_hunters.759.part-5.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) | [2](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.part-5.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

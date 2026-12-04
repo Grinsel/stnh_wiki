@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11018`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11018](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11018)
 
 ## Properties
@@ -26,14 +26,14 @@ The quality of holographic communication is now suitable for use in long-range t
 
 All of these must be researched first:
 
-- [Commercial Lateral Vector Transporter](tech_physics_11006.md) (`tech_physics_11006`)
-- [Digital Entertainment](tech_physics_11017.md) (`tech_physics_11017`)
+- [Commercial Lateral Vector Transporter](https://www.stnewhorizons.org/ai/tech/tech_physics_11006.md) (`tech_physics_11006`)
+- [Digital Entertainment](https://www.stnewhorizons.org/ai/tech/tech_physics_11017.md) (`tech_physics_11017`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Holographic Training Simulator](tech_physics_01045.md) (`tech_physics_01045`)
+- [Holographic Training Simulator](https://www.stnewhorizons.org/ai/tech/tech_physics_01045.md) (`tech_physics_01045`)
 
 ## Effects
 
@@ -54,11 +54,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (4)
 
-- [Holo-Theatre](../buildings/building_holodeck_2.md) (`building_holodeck_2`)
-- [Gladiatorial Pit](../buildings/building_holodeck_2_combat.md) (`building_holodeck_2_combat`)
-- [Jem'Hadar Gladiatorium](../buildings/building_holodeck_2_jemhadar.md) (`building_holodeck_2_jemhadar`)
-- [Tsunkatse Colosseum](../buildings/building_holodeck_2_tsunkate.md) (`building_holodeck_2_tsunkate`)
+- [Holo-Theatre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2.md) (`building_holodeck_2`)
+- [Gladiatorial Pit](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_combat.md) (`building_holodeck_2_combat`)
+- [Jem'Hadar Gladiatorium](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_jemhadar.md) (`building_holodeck_2_jemhadar`)
+- [Tsunkatse Colosseum](https://www.stnewhorizons.org/ai/buildings/building_holodeck_2_tsunkate.md) (`building_holodeck_2_tsunkate`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

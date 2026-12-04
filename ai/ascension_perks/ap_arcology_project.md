@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_arcology_project`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_arcology_project](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_arcology_project)
 
 ## Properties
@@ -34,7 +34,7 @@ Conditions for this perk to be shown at all (potential):
 
 Technologies that must be researched first:
 
-- [Anti-Gravity Engineering](../tech/tech_housing_2.md) (`tech_housing_2`)
+- [Anti-Gravity Engineering](https://www.stnewhorizons.org/ai/tech/tech_housing_2.md) (`tech_housing_2`)
 
 ## Required ascension perks
 
@@ -63,13 +63,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Agrarian Idyll](../civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: potential
-- [Rogue Servitor](../civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: potential
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: potential
+- [Rogue Servitor](https://www.stnewhorizons.org/ai/civics/civic_machine_servitor.md) (`civic_machine_servitor`) - in: potential
 
 ### Technologies (1)
 
-- [Anti-Gravity Engineering](../tech/tech_housing_2.md) (`tech_housing_2`) - in: requirements
+- [Anti-Gravity Engineering](https://www.stnewhorizons.org/ai/tech/tech_housing_2.md) (`tech_housing_2`) - in: requirements
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_1.24`
-- **Listed in:** [Events > STH_expedition_1](groups/sth-expedition-1.md)
+- **Listed in:** [Events > STH_expedition_1](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.24](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.24)
 
 ## Properties
@@ -78,20 +78,20 @@ Button text key: `STH_expedition.24.a`
 
 Events that fire this event:
 
-- [`STH_expedition_1.6`](STH_expedition_1.6.md) - via its own effects (not a specific option)
-- [`STH_expedition_1.7`](STH_expedition_1.7.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.6`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.6.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.7`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.7.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](STH_expedition_1.1.md); this event is at depth 3.
+Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_1.1`](STH_expedition_1.1.md)
-- depth 1: [Three Year Mission 1: A derelict ship discovered](STH_expedition.500.md) (`STH_expedition.500`)
-- depth 2: [`STH_expedition_1.6`](STH_expedition_1.6.md)
-- depth 3: [Three Year Mission 1: A Mission from Home](STH_expedition_1.24.md) (`STH_expedition_1.24`) <- **this event**
+- depth 0: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md)
+- depth 1: [Three Year Mission 1: A derelict ship discovered](https://www.stnewhorizons.org/ai/events/STH_expedition.500.md) (`STH_expedition.500`)
+- depth 2: [`STH_expedition_1.6`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.6.md)
+- depth 3: [Three Year Mission 1: A Mission from Home](https://www.stnewhorizons.org/ai/events/STH_expedition_1.24.md) (`STH_expedition_1.24`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BIO_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BIO_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BIO_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Bio-Pulse Weapon: 200 Gigawatts
 
 Technologies required to use this component:
 
-- [Bio-Pulse Weapon](../tech/tech_physics_01945.md) (`tech_physics_01945`)
+- [Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01945.md) (`tech_physics_01945`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Bio-Pulse Weapon II](STARBASE_BIO_ANTI_2.md) (`STARBASE_BIO_ANTI_2`)
-- **Upgrade path from here:** Mounted Bio-Pulse Weapon -> [Mounted Bio-Pulse Weapon II](STARBASE_BIO_ANTI_2.md) (`STARBASE_BIO_ANTI_2`) -> [Mounted Bio-Pulse Weapon III](STARBASE_BIO_ANTI_3.md) (`STARBASE_BIO_ANTI_3`) -> [Mounted Bio-Pulse Weapon IV](STARBASE_BIO_ANTI_4.md) (`STARBASE_BIO_ANTI_4`) -> [Mounted Bio-Pulse Weapon V](STARBASE_BIO_ANTI_5.md) (`STARBASE_BIO_ANTI_5`)
+- **Upgrades to:** [Mounted Bio-Pulse Weapon II](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_2.md) (`STARBASE_BIO_ANTI_2`)
+- **Upgrade path from here:** Mounted Bio-Pulse Weapon -> [Mounted Bio-Pulse Weapon II](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_2.md) (`STARBASE_BIO_ANTI_2`) -> [Mounted Bio-Pulse Weapon III](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_3.md) (`STARBASE_BIO_ANTI_3`) -> [Mounted Bio-Pulse Weapon IV](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_4.md) (`STARBASE_BIO_ANTI_4`) -> [Mounted Bio-Pulse Weapon V](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_5.md) (`STARBASE_BIO_ANTI_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

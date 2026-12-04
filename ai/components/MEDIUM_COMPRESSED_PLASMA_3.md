@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_COMPRESSED_PLASMA_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_COMPRESSED_PLASMA_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_COMPRESSED_PLASMA_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Compressed Plasma Cannon III: 16 Gigawatts
 
 Technologies required to use this component:
 
-- [Compressed Plasma Hyper-Cannon](../tech/tech_physics_particles_633.md) (`tech_physics_particles_633`)
+- [Compressed Plasma Hyper-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_633.md) (`tech_physics_particles_633`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Compressed Plasma Cannon IV](MEDIUM_COMPRESSED_PLASMA_4.md) (`MEDIUM_COMPRESSED_PLASMA_4`)
-- **Upgraded from:** [Medium Compressed Plasma Cannon II](MEDIUM_COMPRESSED_PLASMA_2.md) (`MEDIUM_COMPRESSED_PLASMA_2`)
+- **Upgrades to:** [Medium Compressed Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_4.md) (`MEDIUM_COMPRESSED_PLASMA_4`)
+- **Upgraded from:** [Medium Compressed Plasma Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_COMPRESSED_PLASMA_2.md) (`MEDIUM_COMPRESSED_PLASMA_2`)
 
 ## Same component set (2)
 
 Other components in set `COMPRESSED_PLASMA_3`:
 
-- [Heavy Compressed Plasma Cannon III](LARGE_COMPRESSED_PLASMA_3.md) (`LARGE_COMPRESSED_PLASMA_3`) - Large
-- [Light Compressed Plasma Cannon III](SMALL_COMPRESSED_PLASMA_3.md) (`SMALL_COMPRESSED_PLASMA_3`) - Small
+- [Heavy Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_COMPRESSED_PLASMA_3.md) (`LARGE_COMPRESSED_PLASMA_3`) - Large
+- [Light Compressed Plasma Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_COMPRESSED_PLASMA_3.md) (`SMALL_COMPRESSED_PLASMA_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

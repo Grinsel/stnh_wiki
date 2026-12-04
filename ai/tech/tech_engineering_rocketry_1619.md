@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1619`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1619](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1619)
 
 ## Properties
@@ -26,13 +26,13 @@ New antimatter containment technology might allow an interlacing pattern of EM b
 
 All of these must be researched first:
 
-- [Type-3 Photon Torpedo](tech_engineering_rocketry_1618.md) (`tech_engineering_rocketry_1618`)
+- [Type-3 Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1618.md) (`tech_engineering_rocketry_1618`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Type-5 Photon Torpedo](tech_engineering_type-8_668.md) (`tech_engineering_type-8_668`)
+- [Type-5 Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_type-8_668.md) (`tech_engineering_type-8_668`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Type-6 Photon Torpedo](../components/TORPEDO_A_PHOTON_TORPEDO_5.md) (`TORPEDO_A_PHOTON_TORPEDO_5`)
-- [Light Type-6 Photon Torpedo](../components/TORPEDO_B_PHOTON_TORPEDO_5.md) (`TORPEDO_B_PHOTON_TORPEDO_5`)
-- [Medium Type-6 Photon Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_5.md) (`TORPEDO_C_PHOTON_TORPEDO_5`)
-- [Heavy Type-6 Photon Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_5.md) (`TORPEDO_D_PHOTON_TORPEDO_5`)
-- [Very Heavy Type-6 Photon Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_5.md) (`TORPEDO_E_PHOTON_TORPEDO_5`)
+- [Miniaturised Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_5.md) (`TORPEDO_A_PHOTON_TORPEDO_5`)
+- [Light Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_5.md) (`TORPEDO_B_PHOTON_TORPEDO_5`)
+- [Medium Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_5.md) (`TORPEDO_C_PHOTON_TORPEDO_5`)
+- [Heavy Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_5.md) (`TORPEDO_D_PHOTON_TORPEDO_5`)
+- [Very Heavy Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_5.md) (`TORPEDO_E_PHOTON_TORPEDO_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

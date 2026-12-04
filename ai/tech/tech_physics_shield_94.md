@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_shield_94`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_shield_94](https://www.stnewhorizons.org/tech.html?focus=tech_physics_shield_94)
 
 ## Properties
@@ -26,7 +26,7 @@ The basic mechanics of ship shields are complex, but they can be adjusted and im
 
 All of these must be researched first:
 
-- [Multiphasic Shielding](tech_physics_multiphasic_86.md) (`tech_physics_multiphasic_86`)
+- [Multiphasic Shielding](https://www.stnewhorizons.org/ai/tech/tech_physics_multiphasic_86.md) (`tech_physics_multiphasic_86`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

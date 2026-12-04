@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_flavour.15`
-- **Listed in:** [Events > STH_cardassian_flavour](groups/sth-cardassian-flavour.md)
+- **Listed in:** [Events > STH_cardassian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.15](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.15)
 
 ## Properties
@@ -54,22 +54,22 @@ Button text key: `STH_cardassian_flavour.15.a`
 
 Events that fire this event:
 
-- [Obsidian Order Investigation](STH_cardassian_flavour.14.md) (`STH_cardassian_flavour.14`) - via option 1 "This is preposterous!"
+- [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.14.md) (`STH_cardassian_flavour.14`) - via option 1 "This is preposterous!"
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Obsidian Order Investigation](STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`); this event is at depth 3.
+Part of a chain of 7 events linked by triggering. Chain start: [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Obsidian Order Investigation](STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`)
-- depth 1: [Obsidian Order Trial](STH_cardassian_flavour.12.md) (`STH_cardassian_flavour.12`)
-- depth 1: [Obsidian Order Trial](STH_cardassian_flavour.13.md) (`STH_cardassian_flavour.13`)
-- depth 1: [`STH_cardassian_flavour.10`](STH_cardassian_flavour.10.md)
-- depth 2: [Obsidian Order Investigation](STH_cardassian_flavour.14.md) (`STH_cardassian_flavour.14`)
-- depth 3: [Obsidian Order Trial](STH_cardassian_flavour.15.md) (`STH_cardassian_flavour.15`) <- **this event**
-- depth 3: [Obsidian Order Trial](STH_cardassian_flavour.16.md) (`STH_cardassian_flavour.16`)
+- depth 0: [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`)
+- depth 1: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.12.md) (`STH_cardassian_flavour.12`)
+- depth 1: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.13.md) (`STH_cardassian_flavour.13`)
+- depth 1: [`STH_cardassian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.10.md)
+- depth 2: [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.14.md) (`STH_cardassian_flavour.14`)
+- depth 3: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.15.md) (`STH_cardassian_flavour.15`) <- **this event**
+- depth 3: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.16.md) (`STH_cardassian_flavour.16`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

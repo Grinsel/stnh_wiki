@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lonely_among_us.15`
-- **Listed in:** [Events > STH_lonely_among_us](groups/sth-lonely-among-us.md)
+- **Listed in:** [Events > STH_lonely_among_us](https://www.stnewhorizons.org/ai/events/groups/sth-lonely-among-us.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lonely_among_us&selectedEvent=STH_lonely_among_us.15](https://www.stnewhorizons.org/events.html?namespace=STH_lonely_among_us&selectedEvent=STH_lonely_among_us.15)
 
 ## Properties
@@ -34,4 +34,4 @@ Button text key: `STH_lonely_among_us.15.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

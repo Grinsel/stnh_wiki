@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_corporate_monument_4`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_corporate_monument_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_corporate_monument_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Unity Building The headquarters of the most wealthy and vast monopolies are situ
 
 All of these technologies must be researched before the building becomes available:
 
-- [Local Subspace-Radio Forum](../tech/tech_society_new_worlds_1166.md) (`tech_society_new_worlds_1166`)
+- [Local Subspace-Radio Forum](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1166.md) (`tech_society_new_worlds_1166`)
 
 ## Upgraded from
 
-- [Corporate Forum](building_corporate_monument_3.md) (`building_corporate_monument_3`)
+- [Corporate Forum](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_3.md) (`building_corporate_monument_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Corporate Monument](building_corporate_monument_1.md) (`building_corporate_monument_1`)
-2. [Corporate Site](building_corporate_monument_2.md) (`building_corporate_monument_2`)
-3. [Corporate Forum](building_corporate_monument_3.md) (`building_corporate_monument_3`)
-4. [Corporate Nexus](building_corporate_monument_4.md) (`building_corporate_monument_4`) (this building)
+1. [Corporate Monument](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_1.md) (`building_corporate_monument_1`)
+2. [Corporate Site](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_2.md) (`building_corporate_monument_2`)
+3. [Corporate Forum](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_3.md) (`building_corporate_monument_3`)
+4. [Corporate Nexus](https://www.stnewhorizons.org/ai/buildings/building_corporate_monument_4.md) (`building_corporate_monument_4`) (this building)
 
 ## Resources
 
@@ -56,14 +56,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Manager](../jobs/manager.md) (`manager`): +500 (planet modifier)
+- [Manager](https://www.stnewhorizons.org/ai/jobs/manager.md) (`manager`): +500 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -86,4 +86,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_KDF_1_J`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 1 of 3)](groups/utility.small.component-set-required-crew.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_KDF_1_J](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_KDF_1_J)
 
 ## Properties
@@ -52,7 +52,7 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-10 Order of the Bat'leth](REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
+- **Upgrades to:** [Type-10 Order of the Bat'leth](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_KDF_2_J.md) (`REQUIRED_CREW_KDF_2_J`)
 
 ## Same component set
 
@@ -60,4 +60,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

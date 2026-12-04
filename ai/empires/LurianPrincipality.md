@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `LurianPrincipality`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=LurianPrincipality](https://www.stnewhorizons.org/empires.html?tab=empires&select=LurianPrincipality)
 
 ## Overview
@@ -24,8 +24,8 @@ The Lurians are a species from the planet Luria and are rarely seen outside of t
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [The High Courts of Lur](../governments/gov_lurian_court.md) (`gov_lurian_court`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [The High Courts of Lur](https://www.stnewhorizons.org/ai/governments/gov_lurian_court.md) (`gov_lurian_court`)
 - **Origin:** Who Mourns for Morn (`origin_lurian`)
 - **Ship Prefix:** HMLS
 - **Culture:** `generic_02`
@@ -41,8 +41,8 @@ The Lurians are a species from the planet Luria and are rarely seen outside of t
 
 ## Civics
 
-- [The Gift of Gab](../civics/civic_gift_of_gab.md) (`civic_gift_of_gab`)
-- [Feudal Society](../civics/civic_feudal_realm.md) (`civic_feudal_realm`)
+- [The Gift of Gab](https://www.stnewhorizons.org/ai/civics/civic_gift_of_gab.md) (`civic_gift_of_gab`)
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) (`civic_feudal_realm`)
 
 ## Species
 
@@ -68,12 +68,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Two Stomachs](../traits/trait_two_stomach.md) (`trait_two_stomach`)
-- [Greedy](../traits/trait_wasteful.md) (`trait_wasteful`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Two Stomachs](https://www.stnewhorizons.org/ai/traits/trait_two_stomach.md) (`trait_two_stomach`)
+- [Greedy](https://www.stnewhorizons.org/ai/traits/trait_wasteful.md) (`trait_wasteful`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -90,7 +90,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Morn
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** Councillor (`PRESCRIPTED_ruler_title_male_LurianPrincipality`)
 
 ## Galaxy maps
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

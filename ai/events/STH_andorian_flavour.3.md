@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andorian_flavour.3`
-- **Listed in:** [Events > STH_andorian_flavour](groups/sth-andorian-flavour.md)
+- **Listed in:** [Events > STH_andorian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.3](https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.3)
 
 ## Properties
@@ -49,21 +49,21 @@ Button text key: `STH_andorian_flavour.3.a`
 
 Events that fire this event:
 
-- [Ushaan](STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`) - via option 1 "Acknowledged."
+- [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`) - via option 1 "Acknowledged."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Ushaan](STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ushaan](STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`)
-- depth 1: [`STH_andorian_flavour.0`](STH_andorian_flavour.0.md)
-- depth 1: [Ushaan](STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`)
-- depth 1: [Ushaan](STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`) <- **this event**
-- depth 1: [Ushaan](STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`)
-- depth 1: [Ushaan](STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`)
+- depth 0: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.1.md) (`STH_andorian_flavour.1`)
+- depth 1: [`STH_andorian_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.0.md)
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.2.md) (`STH_andorian_flavour.2`)
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.3.md) (`STH_andorian_flavour.3`) <- **this event**
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.4.md) (`STH_andorian_flavour.4`)
+- depth 1: [Ushaan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.5.md) (`STH_andorian_flavour.5`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

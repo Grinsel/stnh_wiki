@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.56`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.56](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.56)
 
 ## Properties
@@ -82,12 +82,12 @@ The option is only shown if:
 
 - **Target "united human remnant":**
   - Tiny Fixed Energy Reward: **yes**
-  - Trigger event [STH_united_earth_story.57](STH_united_earth_story.57.md) after 2 days
+  - Trigger event [STH_united_earth_story.57](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.md) after 2 days
 - Tiny Fixed Energy Cost: **yes**
 
 ### Triggers events
 
-- [Generous Donations](STH_united_earth_story.57.md) (`STH_united_earth_story.57`)
+- [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.md) (`STH_united_earth_story.57`)
 
 ## Option 3 of 4: Donate 50 minerals.
 
@@ -110,12 +110,12 @@ The option is only shown if:
 
 - **Target "united human remnant":**
   - Tiny Fixed Minerals Reward: **yes**
-  - Trigger event [STH_united_earth_story.58](STH_united_earth_story.58.md) after 2 days
+  - Trigger event [STH_united_earth_story.58](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.md) after 2 days
 - Small Fixed Minerals Cost: **yes**
 
 ### Triggers events
 
-- [Generous Donations](STH_united_earth_story.58.md) (`STH_united_earth_story.58`)
+- [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.md) (`STH_united_earth_story.58`)
 
 ## Option 4 of 4: Donate 50 energy and minerals.
 
@@ -141,32 +141,32 @@ The option is only shown if:
 
 - **Target "united human remnant":**
   - Gain Energy Credits +50, Minerals +50
-  - Trigger event [STH_united_earth_story.59](STH_united_earth_story.59.md) after 2 days
+  - Trigger event [STH_united_earth_story.59](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.md) after 2 days
 - Gain Energy Credits -50, Minerals -50
 
 ### Triggers events
 
-- [Generous Donations](STH_united_earth_story.59.md) (`STH_united_earth_story.59`)
+- [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.md) (`STH_united_earth_story.59`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Generous Donations](STH_united_earth_story.57.md) (`STH_united_earth_story.57`) - from option 2
-- [Generous Donations](STH_united_earth_story.58.md) (`STH_united_earth_story.58`) - from option 3
-- [Generous Donations](STH_united_earth_story.59.md) (`STH_united_earth_story.59`) - from option 4
+- [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.md) (`STH_united_earth_story.57`) - from option 2
+- [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.md) (`STH_united_earth_story.58`) - from option 3
+- [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.md) (`STH_united_earth_story.59`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Earth, Destroyed !](STH_united_earth_story.56.md) (`STH_united_earth_story.56`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Earth, Destroyed !](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.md) (`STH_united_earth_story.56`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Earth, Destroyed !](STH_united_earth_story.56.md) (`STH_united_earth_story.56`) <- **this event**
-- depth 1: [Generous Donations](STH_united_earth_story.57.md) (`STH_united_earth_story.57`)
-- depth 1: [Generous Donations](STH_united_earth_story.58.md) (`STH_united_earth_story.58`)
-- depth 1: [Generous Donations](STH_united_earth_story.59.md) (`STH_united_earth_story.59`)
+- depth 0: [Earth, Destroyed !](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.56.md) (`STH_united_earth_story.56`) <- **this event**
+- depth 1: [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.57.md) (`STH_united_earth_story.57`)
+- depth 1: [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.58.md) (`STH_united_earth_story.58`)
+- depth 1: [Generous Donations](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.59.md) (`STH_united_earth_story.59`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

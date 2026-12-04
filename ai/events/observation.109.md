@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.109`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.109](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.109)
 
 ## Properties
@@ -64,11 +64,11 @@ Button text key: `observation.109.a`
   - Set country flag *"extracted_holy_savior"*
   - *@event_target = true*
   - `pre_ftl_country = true`
-  - Trigger event [observation.110](observation.110.md) after 20 days (random delay up to 10 days)
+  - Trigger event [observation.110](https://www.stnewhorizons.org/ai/events/observation.110.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Incoming Transmission](observation.110.md) (`observation.110`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.110.md) (`observation.110`)
 
 ### Flags set
 
@@ -85,25 +85,25 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Successful Extraction](observation.106.md) (`observation.106`) - via option 1 "At least one problem has been dealt with."
+- [Successful Extraction](https://www.stnewhorizons.org/ai/events/observation.106.md) (`observation.106`) - via option 1 "At least one problem has been dealt with."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Transmission](observation.110.md) (`observation.110`) - from option 1
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.110.md) (`observation.110`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](preftl.0.md); this event is at depth 4.
+Part of a chain of 30 events linked by triggering. Chain start: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl.0`](preftl.0.md)
-- depth 1: [`preftl.1099`](preftl.1099.md)
-- depth 2: [Incoming Transmission](observation.111.md) (`observation.111`)
-- depth 3: [Incoming Transmission](observation.110.md) (`observation.110`)
-- depth 4: [Missile Strikes Observation Post!](observation.109.md) (`observation.109`) <- **this event**
+- depth 0: [`preftl.0`](https://www.stnewhorizons.org/ai/events/preftl.0.md)
+- depth 1: [`preftl.1099`](https://www.stnewhorizons.org/ai/events/preftl.1099.md)
+- depth 2: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.111.md) (`observation.111`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.110.md) (`observation.110`)
+- depth 4: [Missile Strikes Observation Post!](https://www.stnewhorizons.org/ai/events/observation.109.md) (`observation.109`) <- **this event**
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

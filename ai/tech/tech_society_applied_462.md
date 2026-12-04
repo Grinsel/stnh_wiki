@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_applied_462`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_applied_462](https://www.stnewhorizons.org/tech.html?focus=tech_society_applied_462)
 
 ## Properties
@@ -26,7 +26,7 @@ Our computers are becoming so sophisticated that we are now able to predict cert
 
 All of these must be researched first:
 
-- [Transcendence](tech_society_biology_1065.md) (`tech_society_biology_1065`)
+- [Transcendence](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1065.md) (`tech_society_biology_1065`)
 
 ## Leads to
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Precog Chamber](../components/required_tactical_precog.md) (`required_tactical_precog`)
+- [Precog Chamber](https://www.stnewhorizons.org/ai/components/required_tactical_precog.md) (`required_tactical_precog`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

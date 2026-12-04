@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.57`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.57](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.57)
 
 ## Properties
@@ -35,22 +35,22 @@ Executed as soon as the event fires, before the player picks an option:
     - Remember this as target *"sth_borg_artifact_leader_assimilated"*
     - Exile leader as: sth_borg_artifact_leader_assimilated_1
 - **The owner:**
-  - Trigger event [STH_admonition.56](STH_admonition.56.md)
+  - Trigger event [STH_admonition.56](https://www.stnewhorizons.org/ai/events/STH_admonition.56.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Borg Ship Active!](STH_admonition.56.md) (`STH_admonition.56`) - from the event's own effects (not a specific option)
+- [Borg Ship Active!](https://www.stnewhorizons.org/ai/events/STH_admonition.56.md) (`STH_admonition.56`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_admonition.57`](STH_admonition.57.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_admonition.57`](https://www.stnewhorizons.org/ai/events/STH_admonition.57.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_admonition.57`](STH_admonition.57.md) <- **this event**
-- depth 1: [Borg Ship Active!](STH_admonition.56.md) (`STH_admonition.56`)
+- depth 0: [`STH_admonition.57`](https://www.stnewhorizons.org/ai/events/STH_admonition.57.md) <- **this event**
+- depth 1: [Borg Ship Active!](https://www.stnewhorizons.org/ai/events/STH_admonition.56.md) (`STH_admonition.56`)
 
 ## Flags set by this event
 
@@ -58,4 +58,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

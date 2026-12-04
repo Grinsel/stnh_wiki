@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.57`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.57](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.57)
 
 ## Properties
@@ -39,40 +39,40 @@ Button text key: `STH_borg_story.57.a`
   - **Where:**
     - Is Neighbor Of: Event Target:Borg Target Invasion
     - **Not:** Country flag *"the_borg_collective"* is set
-  - Trigger event [STH_borg_story.58](STH_borg_story.58.md)
+  - Trigger event [STH_borg_story.58](https://www.stnewhorizons.org/ai/events/STH_borg_story.58.md)
 
 ### Triggers events
 
-- [Borg Attacking \[borg_planet_target.GetName\]](STH_borg_story.58.md) (`STH_borg_story.58`)
+- [Borg Attacking \[borg_planet_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.58.md) (`STH_borg_story.58`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[borg_target_invasion.GetName\] Defense Perimeter Breached](STH_borg_story.53.md) (`STH_borg_story.53`) - via its own effects (not a specific option)
+- [\[borg_target_invasion.GetName\] Defense Perimeter Breached](https://www.stnewhorizons.org/ai/events/STH_borg_story.53.md) (`STH_borg_story.53`) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Borg Attacking \[borg_planet_target.GetName\]](STH_borg_story.58.md) (`STH_borg_story.58`) - from option 1
+- [Borg Attacking \[borg_planet_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.58.md) (`STH_borg_story.58`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 8.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
-- depth 3: [`STH_borg_story.51`](STH_borg_story.51.md)
-- depth 4: [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`)
-- depth 5: [Assimilation Cube Ready](STH_borg_story.56.md) (`STH_borg_story.56`)
-- depth 6: [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`)
-- depth 7: [\[borg_target_invasion.GetName\] Defense Perimeter Breached](STH_borg_story.53.md) (`STH_borg_story.53`)
-- depth 8: [Borg Cube on Direct Course for \[Root.capital_scope.GetName\]](STH_borg_story.57.md) (`STH_borg_story.57`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
+- depth 3: [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
+- depth 4: [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`)
+- depth 5: [Assimilation Cube Ready](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) (`STH_borg_story.56`)
+- depth 6: [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`)
+- depth 7: [\[borg_target_invasion.GetName\] Defense Perimeter Breached](https://www.stnewhorizons.org/ai/events/STH_borg_story.53.md) (`STH_borg_story.53`)
+- depth 8: [Borg Cube on Direct Course for \[Root.capital_scope.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.57.md) (`STH_borg_story.57`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

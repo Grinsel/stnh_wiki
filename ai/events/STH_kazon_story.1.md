@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_kazon_story.1`
-- **Listed in:** [Events > STH_kazon_story](groups/sth-kazon-story.md)
+- **Listed in:** [Events > STH_kazon_story](https://www.stnewhorizons.org/ai/events/groups/sth-kazon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.1](https://www.stnewhorizons.org/events.html?namespace=STH_kazon_story&selectedEvent=STH_kazon_story.1)
 
 ## Properties
@@ -73,17 +73,17 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **25:**
-      - Trigger event [STH_kazon_story.2](STH_kazon_story.2.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.2](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) after 180 days (random delay up to 20 days)
     - **25:**
-      - Trigger event [STH_kazon_story.3](STH_kazon_story.3.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.3](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) after 180 days (random delay up to 20 days)
     - **50:**
-      - Trigger event [STH_kazon_story.4](STH_kazon_story.4.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.4](https://www.stnewhorizons.org/ai/events/STH_kazon_story.4.md) after 180 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Sects Apart](STH_kazon_story.2.md) (`STH_kazon_story.2`)
-- [Sects Apart](STH_kazon_story.3.md) (`STH_kazon_story.3`)
-- [Sects Apart](STH_kazon_story.4.md) (`STH_kazon_story.4`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) (`STH_kazon_story.2`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) (`STH_kazon_story.3`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.4.md) (`STH_kazon_story.4`)
 
 ## Option 2 of 3: Now is not the time for Kazon to fight Kazon.
 
@@ -103,17 +103,17 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **33:**
-      - Trigger event [STH_kazon_story.2](STH_kazon_story.2.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.2](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) after 180 days (random delay up to 20 days)
     - **33:**
-      - Trigger event [STH_kazon_story.3](STH_kazon_story.3.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.3](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) after 180 days (random delay up to 20 days)
     - **33:**
-      - Trigger event [STH_kazon_story.4](STH_kazon_story.4.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.4](https://www.stnewhorizons.org/ai/events/STH_kazon_story.4.md) after 180 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Sects Apart](STH_kazon_story.2.md) (`STH_kazon_story.2`)
-- [Sects Apart](STH_kazon_story.3.md) (`STH_kazon_story.3`)
-- [Sects Apart](STH_kazon_story.4.md) (`STH_kazon_story.4`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) (`STH_kazon_story.2`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) (`STH_kazon_story.3`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.4.md) (`STH_kazon_story.4`)
 
 ## Option 3 of 3: Let them try!
 
@@ -124,14 +124,14 @@ Button text key: `STH_kazon_story.1.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_kazon_story.2](STH_kazon_story.2.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.2](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) after 180 days (random delay up to 20 days)
     - **50:**
-      - Trigger event [STH_kazon_story.3](STH_kazon_story.3.md) after 180 days (random delay up to 20 days)
+      - Trigger event [STH_kazon_story.3](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) after 180 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Sects Apart](STH_kazon_story.2.md) (`STH_kazon_story.2`)
-- [Sects Apart](STH_kazon_story.3.md) (`STH_kazon_story.3`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) (`STH_kazon_story.2`)
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) (`STH_kazon_story.3`)
 
 ## Triggered by On-Actions
 
@@ -143,20 +143,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Sects Apart](STH_kazon_story.2.md) (`STH_kazon_story.2`) - from option 1, option 2, option 3
-- [Sects Apart](STH_kazon_story.3.md) (`STH_kazon_story.3`) - from option 1, option 2, option 3
-- [Sects Apart](STH_kazon_story.4.md) (`STH_kazon_story.4`) - from option 1, option 2
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) (`STH_kazon_story.2`) - from option 1, option 2, option 3
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) (`STH_kazon_story.3`) - from option 1, option 2, option 3
+- [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.4.md) (`STH_kazon_story.4`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Sects Apart](STH_kazon_story.1.md) (`STH_kazon_story.1`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.1.md) (`STH_kazon_story.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Sects Apart](STH_kazon_story.1.md) (`STH_kazon_story.1`) <- **this event**
-- depth 1: [Sects Apart](STH_kazon_story.2.md) (`STH_kazon_story.2`)
-- depth 1: [Sects Apart](STH_kazon_story.3.md) (`STH_kazon_story.3`)
-- depth 1: [Sects Apart](STH_kazon_story.4.md) (`STH_kazon_story.4`)
+- depth 0: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.1.md) (`STH_kazon_story.1`) <- **this event**
+- depth 1: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.2.md) (`STH_kazon_story.2`)
+- depth 1: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.3.md) (`STH_kazon_story.3`)
+- depth 1: [Sects Apart](https://www.stnewhorizons.org/ai/events/STH_kazon_story.4.md) (`STH_kazon_story.4`)
 
 ## Flags set by this event
 
@@ -164,4 +164,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

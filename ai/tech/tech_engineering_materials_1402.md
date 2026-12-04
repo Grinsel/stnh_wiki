@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1402`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1402](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1402)
 
 ## Properties
@@ -26,14 +26,14 @@ Aperiodic tiling quasi-crystals have been involved in research and development f
 
 All of these must be researched first:
 
-- [Particle Impeller Mining](tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
+- [Particle Impeller Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Matter Recombinations](tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
-- [Power Drilling](tech_engineering_power_594.md) (`tech_engineering_power_594`)
+- [Matter Recombinations](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
+- [Power Drilling](https://www.stnewhorizons.org/ai/tech/tech_engineering_power_594.md) (`tech_engineering_power_594`)
 
 ## Effects
 
@@ -54,9 +54,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Particle Impeller Mining Network](../buildings/building_mining_network_4.md) (`building_mining_network_4`)
-- [Impeller Orbital Mining Network](../buildings/space_building_mining_network_3.md) (`space_building_mining_network_3`)
+- [Particle Impeller Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_4.md) (`building_mining_network_4`)
+- [Impeller Orbital Mining Network](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_3.md) (`space_building_mining_network_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

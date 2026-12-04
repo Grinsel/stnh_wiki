@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.3005`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.3005](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.3005)
 
 ## Properties
@@ -118,11 +118,11 @@ Button text key: `EXCELLENT`
             - **Target:** root
             - Value: more than 1.7
         - **Then do:**
-          - Trigger event [operation.3010](operation.3010.md) after 1 days
+          - Trigger event [operation.3010](https://www.stnewhorizons.org/ai/events/operation.3010.md) after 1 days
         - **Otherwise:**
           - **The source -> Target:**
             - Remember this as target *"hostile_infiltration_country"*
-          - Trigger event [espionage.1070](espionage.1070.md) after 1 days
+          - Trigger event [espionage.1070](https://www.stnewhorizons.org/ai/events/espionage.1070.md) after 1 days
           - Remove country flag *"smear_campaign_espionage"*
           - *@root = true*
       - `smear_campaign_insulted = true`
@@ -132,11 +132,11 @@ Button text key: `EXCELLENT`
             - **Target:** root
             - Value: more than 1.5
         - **Then do:**
-          - Trigger event [operation.3011](operation.3011.md) after 1 days
+          - Trigger event [operation.3011](https://www.stnewhorizons.org/ai/events/operation.3011.md) after 1 days
         - **Otherwise:**
           - **The source -> Target:**
             - Remember this as target *"scandalous_insult_country"*
-          - Trigger event [envoy_events.100](envoy_events.100.md) after 1 days
+          - Trigger event [envoy_events.100](https://www.stnewhorizons.org/ai/events/envoy_events.100.md) after 1 days
           - Remove country flag *"smear_campaign_insulted"*
           - *@root = true*
       - `smear_campaign_deceived = true`
@@ -146,18 +146,18 @@ Button text key: `EXCELLENT`
             - **Target:** root
             - Value: more than 1.6
         - **Then do:**
-          - Trigger event [operation.3012](operation.3012.md) after 1 days
+          - Trigger event [operation.3012](https://www.stnewhorizons.org/ai/events/operation.3012.md) after 1 days
         - **Otherwise:**
           - **If the following is true:**
             - Has Active Spynetwork: **yes**
           - **Then do:**
             - **The source -> Target:**
               - Remember this as target *"insidious_plot_country"*
-            - Trigger event [espionage.1080](espionage.1080.md) after 1 days
+            - Trigger event [espionage.1080](https://www.stnewhorizons.org/ai/events/espionage.1080.md) after 1 days
           - **Otherwise:**
             - **The source -> Target:**
               - Remember this as target *"hostile_infiltration_country"*
-            - Trigger event [espionage.1070](espionage.1070.md) after 1 days
+            - Trigger event [espionage.1070](https://www.stnewhorizons.org/ai/events/espionage.1070.md) after 1 days
             - Remove country flag *"smear_campaign_deceived"*
             - *@root = true*
   - **If the following is true:**
@@ -171,12 +171,12 @@ Button text key: `EXCELLENT`
 
 ### Triggers events
 
-- [Scandalous Insult](envoy_events.100.md) (`envoy_events.100`)
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- [`espionage.1080`](espionage.1080.md)
-- [Smear Campaign Detected](operation.3010.md) (`operation.3010`)
-- [Smear Campaign Detected](operation.3011.md) (`operation.3011`)
-- [Smear Campaign Detected](operation.3012.md) (`operation.3012`)
+- [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.100.md) (`envoy_events.100`)
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md)
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3010.md) (`operation.3010`)
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3011.md) (`operation.3011`)
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3012.md) (`operation.3012`)
 
 ### Flags set
 
@@ -186,39 +186,39 @@ Button text key: `EXCELLENT`
 
 Events this event fires:
 
-- [Scandalous Insult](envoy_events.100.md) (`envoy_events.100`) - from option 1
-- [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`) - from option 1
-- [`espionage.1080`](espionage.1080.md) - from option 1
-- [Smear Campaign Detected](operation.3010.md) (`operation.3010`) - from option 1
-- [Smear Campaign Detected](operation.3011.md) (`operation.3011`) - from option 1
-- [Smear Campaign Detected](operation.3012.md) (`operation.3012`) - from option 1
+- [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.100.md) (`envoy_events.100`) - from option 1
+- [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`) - from option 1
+- [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md) - from option 1
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3010.md) (`operation.3010`) - from option 1
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3011.md) (`operation.3011`) - from option 1
+- [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3012.md) (`operation.3012`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`) (this event); this event is at depth 0.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`) <- **this event**
-- depth 1: [Scandalous Insult](envoy_events.100.md) (`envoy_events.100`)
-- depth 1: [Hostile Infiltration Detected](espionage.1070.md) (`espionage.1070`)
-- depth 1: [`espionage.1080`](espionage.1080.md)
-- depth 1: [Smear Campaign Detected](operation.3010.md) (`operation.3010`)
-- depth 1: [Smear Campaign Detected](operation.3011.md) (`operation.3011`)
-- depth 1: [Smear Campaign Detected](operation.3012.md) (`operation.3012`)
-- depth 2: [Scandalous Insult](envoy_events.101.md) (`envoy_events.101`)
-- depth 2: [No Longer Covert](espionage.1071.md) (`espionage.1071`)
-- depth 2: [Allegations of Espionage](espionage.1072.md) (`espionage.1072`)
-- depth 2: [Extorted for Espionage](espionage.1073.md) (`espionage.1073`)
-- depth 2: [Insidious Plot Uncovered](espionage.1081.md) (`espionage.1081`)
-- depth 2: [Suspect Plot Uncovered](espionage.1082.md) (`espionage.1082`)
-- depth 2: [Smear Campaign Exposed](operation.3020.md) (`operation.3020`)
-- depth 2: [Implicated in a Plot](espionage.1085.md) (`espionage.1085`)
-- depth 2: [Snuffed Out](operation.5035.md) (`operation.5035`)
-- depth 2: [Operative Defects](operation.5045.md) (`operation.5045`)
-- depth 2: [Grisly Countermeasures](operation.5050.md) (`operation.5050`)
-- depth 3: [Successful Cover-Up](operation.5036.md) (`operation.5036`)
-- depth 3: [Operation Exposed](operation.5037.md) (`operation.5037`)
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`) <- **this event**
+- depth 1: [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.100.md) (`envoy_events.100`)
+- depth 1: [Hostile Infiltration Detected](https://www.stnewhorizons.org/ai/events/espionage.1070.md) (`espionage.1070`)
+- depth 1: [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md)
+- depth 1: [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3010.md) (`operation.3010`)
+- depth 1: [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3011.md) (`operation.3011`)
+- depth 1: [Smear Campaign Detected](https://www.stnewhorizons.org/ai/events/operation.3012.md) (`operation.3012`)
+- depth 2: [Scandalous Insult](https://www.stnewhorizons.org/ai/events/envoy_events.101.md) (`envoy_events.101`)
+- depth 2: [No Longer Covert](https://www.stnewhorizons.org/ai/events/espionage.1071.md) (`espionage.1071`)
+- depth 2: [Allegations of Espionage](https://www.stnewhorizons.org/ai/events/espionage.1072.md) (`espionage.1072`)
+- depth 2: [Extorted for Espionage](https://www.stnewhorizons.org/ai/events/espionage.1073.md) (`espionage.1073`)
+- depth 2: [Insidious Plot Uncovered](https://www.stnewhorizons.org/ai/events/espionage.1081.md) (`espionage.1081`)
+- depth 2: [Suspect Plot Uncovered](https://www.stnewhorizons.org/ai/events/espionage.1082.md) (`espionage.1082`)
+- depth 2: [Smear Campaign Exposed](https://www.stnewhorizons.org/ai/events/operation.3020.md) (`operation.3020`)
+- depth 2: [Implicated in a Plot](https://www.stnewhorizons.org/ai/events/espionage.1085.md) (`espionage.1085`)
+- depth 2: [Snuffed Out](https://www.stnewhorizons.org/ai/events/operation.5035.md) (`operation.5035`)
+- depth 2: [Operative Defects](https://www.stnewhorizons.org/ai/events/operation.5045.md) (`operation.5045`)
+- depth 2: [Grisly Countermeasures](https://www.stnewhorizons.org/ai/events/operation.5050.md) (`operation.5050`)
+- depth 3: [Successful Cover-Up](https://www.stnewhorizons.org/ai/events/operation.5036.md) (`operation.5036`)
+- depth 3: [Operation Exposed](https://www.stnewhorizons.org/ai/events/operation.5037.md) (`operation.5037`)
 
 ## Flags set by this event
 
@@ -226,4 +226,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

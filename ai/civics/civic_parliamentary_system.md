@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_parliamentary_system`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_parliamentary_system](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_parliamentary_system)
 
 ## Properties
@@ -54,8 +54,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (2)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ## Referenced by (4)
 
@@ -63,23 +63,23 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (3)
 
-- [Crowdsourcing](civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
-- [Decentralized R&D](civic_corporate_crowdsourcing.md) (`civic_corporate_crowdsourcing`) - in: requirements
-- [Secret Societies](civic_secret_societies.md) (`civic_secret_societies`) - in: requirements
+- [Crowdsourcing](https://www.stnewhorizons.org/ai/civics/civic_crowdsourcing.md) (`civic_crowdsourcing`) - in: requirements
+- [Decentralized R&D](https://www.stnewhorizons.org/ai/civics/civic_corporate_crowdsourcing.md) (`civic_corporate_crowdsourcing`) - in: requirements
+- [Secret Societies](https://www.stnewhorizons.org/ai/civics/civic_secret_societies.md) (`civic_secret_societies`) - in: requirements
 
 ### Councilors (1)
 
-- [Speaker of Parliament](../councilors/councilor_parliamentary_system.md) (`councilor_parliamentary_system`) - in: civic
+- [Speaker of Parliament](https://www.stnewhorizons.org/ai/councilors/councilor_parliamentary_system.md) (`councilor_parliamentary_system`) - in: civic
 
 ## Empires starting with this (4)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Acamarian Sovereignty](../empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - as civic
-- [Lissepian Parliaments](../empires/LissepianParliaments.md) (`LissepianParliaments`) - as civic
-- [Nyberrite Alliance](../empires/NyberriteAlliance.md) (`NyberriteAlliance`) - as civic
-- [United Congress of Banea](../empires/UnitedCongressOfBanea.md) (`UnitedCongressOfBanea`) - as civic
+- [Acamarian Sovereignty](https://www.stnewhorizons.org/ai/empires/AcamarianSovereignty.md) (`AcamarianSovereignty`) - as civic
+- [Lissepian Parliaments](https://www.stnewhorizons.org/ai/empires/LissepianParliaments.md) (`LissepianParliaments`) - as civic
+- [Nyberrite Alliance](https://www.stnewhorizons.org/ai/empires/NyberriteAlliance.md) (`NyberriteAlliance`) - as civic
+- [United Congress of Banea](https://www.stnewhorizons.org/ai/empires/UnitedCongressOfBanea.md) (`UnitedCongressOfBanea`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

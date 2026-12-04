@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PHASE_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASE_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASE_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Photonic Disruptor: 7.2 Gigawatts
 
 Technologies required to use this component:
 
-- [Photonic Disruptor](../tech/tech_physics_particles_532.md) (`tech_physics_particles_532`)
+- [Photonic Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_532.md) (`tech_physics_particles_532`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Harmonics Disruptor](SMALL_PHASE_DISRUPTOR_2.md) (`SMALL_PHASE_DISRUPTOR_2`)
+- **Upgraded from:** [Light Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_PHASE_DISRUPTOR_2.md) (`SMALL_PHASE_DISRUPTOR_2`)
 
 ## Same component set (2)
 
 Other components in set `PHASE_DISRUPTOR_3`:
 
-- [Heavy Photonic Disruptor](LARGE_PHASE_DISRUPTOR_3.md) (`LARGE_PHASE_DISRUPTOR_3`) - Large
-- [Medium Photonic Disruptor](MEDIUM_PHASE_DISRUPTOR_3.md) (`MEDIUM_PHASE_DISRUPTOR_3`) - Medium
+- [Heavy Photonic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_PHASE_DISRUPTOR_3.md) (`LARGE_PHASE_DISRUPTOR_3`) - Large
+- [Medium Photonic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_3.md) (`MEDIUM_PHASE_DISRUPTOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

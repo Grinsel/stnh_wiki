@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `nhTest.6000`
-- **Listed in:** [Events > nhTest](groups/nhtest.md)
+- **Listed in:** [Events > nhTest](https://www.stnewhorizons.org/ai/events/groups/nhtest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.6000](https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.6000)
 
 ## Properties
@@ -32,27 +32,27 @@ Button text key: `Go`
 
 - **Repeat while:**
   - `count = 10`
-  - Trigger event [nhTest.6001](nhTest.6001.md)
+  - Trigger event [nhTest.6001](https://www.stnewhorizons.org/ai/events/nhTest.6001.md)
 
 ### Triggers events
 
-- [`nhTest.6001`](nhTest.6001.md)
+- [`nhTest.6001`](https://www.stnewhorizons.org/ai/events/nhTest.6001.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`nhTest.6001`](nhTest.6001.md) - from option 1
+- [`nhTest.6001`](https://www.stnewhorizons.org/ai/events/nhTest.6001.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Random List Test](nhTest.6000.md) (`nhTest.6000`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Random List Test](https://www.stnewhorizons.org/ai/events/nhTest.6000.md) (`nhTest.6000`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Random List Test](nhTest.6000.md) (`nhTest.6000`) <- **this event**
-- depth 1: [`nhTest.6001`](nhTest.6001.md)
+- depth 0: [Random List Test](https://www.stnewhorizons.org/ai/events/nhTest.6000.md) (`nhTest.6000`) <- **this event**
+- depth 1: [`nhTest.6001`](https://www.stnewhorizons.org/ai/events/nhTest.6001.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

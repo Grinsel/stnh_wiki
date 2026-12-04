@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_mmv_akira_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_mmv_akira_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_mmv_akira_1)
 
 ## Properties
@@ -71,17 +71,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Thunderchild-Class Refit](required_data_fed_mmv_akira_2.md) (`required_data_fed_mmv_akira_2`)
-- **Upgrade path from here:** Akira-Class Heavy Long-Range Striker -> [Thunderchild-Class Refit](required_data_fed_mmv_akira_2.md) (`required_data_fed_mmv_akira_2`) -> [Proteus-Class Refit](required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`)
+- **Upgrades to:** [Thunderchild-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_2.md) (`required_data_fed_mmv_akira_2`)
+- **Upgrade path from here:** Akira-Class Heavy Long-Range Striker -> [Thunderchild-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_2.md) (`required_data_fed_mmv_akira_2`) -> [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`)
 
 ## Same component set (3)
 
 Other components in set `required_data_fed_mmv_akira`:
 
-- [Alita-Class](required_data_fed_mmv_akira_4.md) (`required_data_fed_mmv_akira_4`) - Small
-- [Proteus-Class Refit](required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`) - Small
-- [Thunderchild-Class Refit](required_data_fed_mmv_akira_2.md) (`required_data_fed_mmv_akira_2`) - Small
+- [Alita-Class](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_4.md) (`required_data_fed_mmv_akira_4`) - Small
+- [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`) - Small
+- [Thunderchild-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_2.md) (`required_data_fed_mmv_akira_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

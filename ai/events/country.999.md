@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.999`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.999](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.999)
 
 ## Properties
@@ -262,4 +262,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

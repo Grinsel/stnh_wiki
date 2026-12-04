@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.2001`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.2001](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.2001)
 
 ## Properties
@@ -47,7 +47,7 @@ The option can only be picked if:
 
 - Gain Influence -400, Energy Credits -3500, Trained Officers -300
 - Set country flag *"garidian_republic_expansion_allowed"*
-- Trigger event [STH_romulan_flavour.2002](STH_romulan_flavour.2002.md) after 1 days
+- Trigger event [STH_romulan_flavour.2002](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.md) after 1 days
 
 ### AI weight
 
@@ -57,7 +57,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_romulan_flavour.2002`](STH_romulan_flavour.2002.md)
+- [`STH_romulan_flavour.2002`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.md)
 
 ### Flags set
 
@@ -99,23 +99,23 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_romulan_flavour.2000`](STH_romulan_flavour.2000.md) - via its own effects (not a specific option)
+- [`STH_romulan_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2000.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_romulan_flavour.2002`](STH_romulan_flavour.2002.md) - from option 1
+- [`STH_romulan_flavour.2002`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_romulan_flavour.2000`](STH_romulan_flavour.2000.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_romulan_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_romulan_flavour.2000`](STH_romulan_flavour.2000.md)
-- depth 1: [The Garidian expansion](STH_romulan_flavour.2001.md) (`STH_romulan_flavour.2001`) <- **this event**
-- depth 2: [`STH_romulan_flavour.2002`](STH_romulan_flavour.2002.md)
+- depth 0: [`STH_romulan_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2000.md)
+- depth 1: [The Garidian expansion](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2001.md) (`STH_romulan_flavour.2001`) <- **this event**
+- depth 2: [`STH_romulan_flavour.2002`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2002.md)
 
 ## Flags set by this event
 
@@ -123,4 +123,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

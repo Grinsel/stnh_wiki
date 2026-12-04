@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_holy_tribunal`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_holy_tribunal](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_holy_tribunal)
 
 ## Properties
@@ -37,15 +37,15 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (3)
 
-- [Corporate Dominion](../civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: requirements
-- [Death Cult](../civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements
-- [Exalted Priesthood](../civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: requirements
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
 
 ### Authorities (2)
 
-- [Klingon High Council](../authorities/auth_kdf_high_council.md) (`auth_kdf_high_council`) - in: requirements
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Klingon High Council](https://www.stnewhorizons.org/ai/authorities/auth_kdf_high_council.md) (`auth_kdf_high_council`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

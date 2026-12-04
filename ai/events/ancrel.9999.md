@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `ancrel.9999`
-- **Listed in:** [Events > ancrel](groups/ancrel.md)
+- **Listed in:** [Events > ancrel](https://www.stnewhorizons.org/ai/events/groups/ancrel.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=ancrel&selectedEvent=ancrel.9999](https://www.stnewhorizons.org/events.html?namespace=ancrel&selectedEvent=ancrel.9999)
 
 ## Properties
@@ -68,4 +68,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

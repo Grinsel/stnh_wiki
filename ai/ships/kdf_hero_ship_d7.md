@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `kdf_hero_ship_d7`
-- **Listed in:** [Ship types > Science](groups/science.md)
+- **Listed in:** [Ship types > Science](https://www.stnewhorizons.org/ai/ships/groups/science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=kdf_hero_ship_d7](https://www.stnewhorizons.org/ships.html?tab=ships&select=kdf_hero_ship_d7)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Battlecruiser Blueprints](../tech/tech_engineering_03605.md) (`tech_engineering_03605`)
+- [Battlecruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03605.md) (`tech_engineering_03605`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

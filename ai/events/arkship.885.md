@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.885`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.885](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.885)
 
 ## Properties
@@ -35,17 +35,17 @@ Button text key: `arkship.885.a`
 
 Events that fire this event:
 
-- [`arkship.880`](arkship.880.md) - via its own effects (not a specific option)
+- [`arkship.880`](https://www.stnewhorizons.org/ai/events/arkship.880.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`arkship.880`](arkship.880.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`arkship.880`](https://www.stnewhorizons.org/ai/events/arkship.880.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`arkship.880`](arkship.880.md)
-- depth 1: [Crossing the Breach](arkship.885.md) (`arkship.885`) <- **this event**
+- depth 0: [`arkship.880`](https://www.stnewhorizons.org/ai/events/arkship.880.md)
+- depth 1: [Crossing the Breach](https://www.stnewhorizons.org/ai/events/arkship.885.md) (`arkship.885`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

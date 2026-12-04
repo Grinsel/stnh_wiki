@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_435`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_435](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_435)
 
 ## Properties
@@ -26,13 +26,13 @@ Most phasers fire a continuous beam of nadion particles. Studies of how assault 
 
 All of these must be researched first:
 
-- [Compressed Phase Disruptor](tech_physics_pulse_177.md) (`tech_physics_pulse_177`)
+- [Compressed Phase Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_pulse_177.md) (`tech_physics_pulse_177`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Next Generation Phaser Tech](tech_physics_particles_14010.md) (`tech_physics_particles_14010`)
+- [Next Generation Phaser Tech](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14010.md) (`tech_physics_particles_14010`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Medium Compression Wave Assault Phaser](../components/MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`)
-- [Light Compression Wave Assault Phaser](../components/SMALL_ASSAULT_PHASER_3.md) (`SMALL_ASSAULT_PHASER_3`)
+- [Medium Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ASSAULT_PHASER_3.md) (`MEDIUM_ASSAULT_PHASER_3`)
+- [Light Compression Wave Assault Phaser](https://www.stnewhorizons.org/ai/components/SMALL_ASSAULT_PHASER_3.md) (`SMALL_ASSAULT_PHASER_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.59`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.59](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.59)
 
 ## Properties
@@ -39,13 +39,13 @@ Button text key: `STH_undine_story.59.a`
 
 - Set country flag *"undine_invasion_war"*
 - ***Behind the scenes:***
-  - Trigger event [STH_undine_story.70](STH_undine_story.70.md) after 30 days (random delay up to 10 days)
-  - Trigger event [STH_fix.29](STH_fix.29.md) after 6 days
+  - Trigger event [STH_undine_story.70](https://www.stnewhorizons.org/ai/events/STH_undine_story.70.md) after 30 days (random delay up to 10 days)
+  - Trigger event [STH_fix.29](https://www.stnewhorizons.org/ai/events/STH_fix.29.md) after 6 days
 
 ### Triggers events
 
-- [`STH_fix.29`](STH_fix.29.md)
-- [The Purge](STH_undine_story.70.md) (`STH_undine_story.70`)
+- [`STH_fix.29`](https://www.stnewhorizons.org/ai/events/STH_fix.29.md)
+- [The Purge](https://www.stnewhorizons.org/ai/events/STH_undine_story.70.md) (`STH_undine_story.70`)
 
 ### Flags set
 
@@ -59,11 +59,11 @@ Button text key: `STH_undine_story.59.b`
 
 - Set country flag *"undine_invasion_peace"*
 - ***Behind the scenes:***
-  - Trigger event [STH_undine_story.60](STH_undine_story.60.md) after 400 days (random delay up to 50 days)
+  - Trigger event [STH_undine_story.60](https://www.stnewhorizons.org/ai/events/STH_undine_story.60.md) after 400 days (random delay up to 50 days)
 
 ### Triggers events
 
-- [Message from the Psi Commune](STH_undine_story.60.md) (`STH_undine_story.60`)
+- [Message from the Psi Commune](https://www.stnewhorizons.org/ai/events/STH_undine_story.60.md) (`STH_undine_story.60`)
 
 ### Flags set
 
@@ -73,26 +73,26 @@ Button text key: `STH_undine_story.59.b`
 
 Events that fire this event:
 
-- [The Weak Shall Perish](STH_undine_story.58.md) (`STH_undine_story.58`) - via option 1 "The Weak Shall Perish"
+- [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.58.md) (`STH_undine_story.58`) - via option 1 "The Weak Shall Perish"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_fix.29`](STH_fix.29.md) - from option 1
-- [Message from the Psi Commune](STH_undine_story.60.md) (`STH_undine_story.60`) - from option 2
-- [The Purge](STH_undine_story.70.md) (`STH_undine_story.70`) - from option 1
+- [`STH_fix.29`](https://www.stnewhorizons.org/ai/events/STH_fix.29.md) - from option 1
+- [Message from the Psi Commune](https://www.stnewhorizons.org/ai/events/STH_undine_story.60.md) (`STH_undine_story.60`) - from option 2
+- [The Purge](https://www.stnewhorizons.org/ai/events/STH_undine_story.70.md) (`STH_undine_story.70`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 3.
+Part of a chain of 15 events linked by triggering. Chain start: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Encounter in \[From.From.From.GetName\]](STH_onaction.11.md) (`STH_onaction.11`)
-- depth 1: [Incoming Transmission](STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
-- depth 2: [`STH_fix.29`](STH_fix.29.md)
-- depth 3: [The Weak Shall Perish](STH_undine_story.59.md) (`STH_undine_story.59`) <- **this event**
+- depth 0: [Encounter in \[From.From.From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_onaction.11.md) (`STH_onaction.11`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_undine_crisis.101.md) (`STH_undine_crisis.101`)
+- depth 2: [`STH_fix.29`](https://www.stnewhorizons.org/ai/events/STH_fix.29.md)
+- depth 3: [The Weak Shall Perish](https://www.stnewhorizons.org/ai/events/STH_undine_story.59.md) (`STH_undine_story.59`) <- **this event**
 
 ## Flags set by this event
 
@@ -100,4 +100,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

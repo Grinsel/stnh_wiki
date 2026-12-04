@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_city_ship_capital_5`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_city_ship_capital_5](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_city_ship_capital_5)
 
 ## Properties
@@ -25,21 +25,21 @@ No technology required.
 
 ## Upgraded from
 
-- [City Ship Administration Complex](building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
+- [City Ship Administration Complex](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
 
 ## Upgrade chain (5 levels)
 
-1. [City Ship Main Bridge](building_city_ship_capital_1.md) (`building_city_ship_capital_1`)
-2. [City Ship Operations Post](building_city_ship_capital_2.md) (`building_city_ship_capital_2`)
-3. [City Ship Command Centre](building_city_ship_capital_3.md) (`building_city_ship_capital_3`)
-4. [City Ship Administration Complex](building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
-5. [Citadel of Elders](building_city_ship_capital_5.md) (`building_city_ship_capital_5`) (this building)
+1. [City Ship Main Bridge](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_1.md) (`building_city_ship_capital_1`)
+2. [City Ship Operations Post](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_2.md) (`building_city_ship_capital_2`)
+3. [City Ship Command Centre](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_3.md) (`building_city_ship_capital_3`)
+4. [City Ship Administration Complex](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_4.md) (`building_city_ship_capital_4`)
+5. [Citadel of Elders](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_5.md) (`building_city_ship_capital_5`) (this building)
 
 ## Jobs provided (1)
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Administrator](../jobs/administrator.md) (`administrator`): +600 (planet modifier)
+- [Administrator](https://www.stnewhorizons.org/ai/jobs/administrator.md) (`administrator`): +600 (planet modifier)
 
 ## Modifiers
 
@@ -60,4 +60,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

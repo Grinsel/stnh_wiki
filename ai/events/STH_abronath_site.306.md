@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath_site.306`
-- **Listed in:** [Events > STH_abronath_site](groups/sth-abronath-site.md)
+- **Listed in:** [Events > STH_abronath_site](https://www.stnewhorizons.org/ai/events/groups/sth-abronath-site.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.306](https://www.stnewhorizons.org/events.html?namespace=STH_abronath_site&selectedEvent=STH_abronath_site.306)
 
 ## Properties
@@ -39,19 +39,19 @@ Button text key: `STH_abronath_site.306.a`
 
 Events that fire this event:
 
-- [Broken Spire](STH_abronath_site.305.md) (`STH_abronath_site.305`) - via option 1 "Interesting."
+- [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.305.md) (`STH_abronath_site.305`) - via option 1 "Interesting."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Broken Spire](STH_abronath_site.305.md) (`STH_abronath_site.305`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.305.md) (`STH_abronath_site.305`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Broken Spire](STH_abronath_site.305.md) (`STH_abronath_site.305`)
-- depth 1: [Re-engineering the Engineering](STH_abronath_site.306.md) (`STH_abronath_site.306`) <- **this event**
-- depth 1: [Re-engineering the Engineering](STH_abronath_site.307.md) (`STH_abronath_site.307`)
-- depth 1: [Re-engineering the Engineering](STH_abronath_site.308.md) (`STH_abronath_site.308`)
+- depth 0: [Broken Spire](https://www.stnewhorizons.org/ai/events/STH_abronath_site.305.md) (`STH_abronath_site.305`)
+- depth 1: [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.306.md) (`STH_abronath_site.306`) <- **this event**
+- depth 1: [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.307.md) (`STH_abronath_site.307`)
+- depth 1: [Re-engineering the Engineering](https://www.stnewhorizons.org/ai/events/STH_abronath_site.308.md) (`STH_abronath_site.308`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

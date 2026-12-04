@@ -1,360 +1,275 @@
-# Ship components > Utility > Small > Component set required_defense (part 1 of 2)
+# Ship components > Utility > Small > Component set required_defense (part 1 of 3)
 
-352 entries.
+267 entries.
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [Ship components > Utility > Small > Component set required_defense](utility.small.component-set-required-defense.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+Up: [Ship components > Utility > Small > Component set required_defense](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.md) | [Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Type-1 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_A.md) - `REQUIRED_DEFENSE_ARMOR_7_A` - Utility, Small, Tech: 1
-- [Type-1 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_A.md) - `REQUIRED_DEFENSE_ARMOR_6_A` - Utility, Small, Tech: 1
-- [Type-1 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_A.md) - `REQUIRED_DEFENSE_BORG_1_A` - Utility, Small, Tech: 1
-- [Type-1 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_A.md) - `REQUIRED_DEFENSE_SHIELD_1_A` - Utility, Small, Tech: 1
-- [Type-1 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_A.md) - `REQUIRED_DEFENSE_SHIELD_A_7_A` - Utility, Small, Tech: 1
-- [Type-1 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_A.md) - `REQUIRED_DEFENSE_SHIELD_A_8_A` - Utility, Small, Tech: 1
-- [Type-1 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_A.md) - `REQUIRED_DEFENSE_SHIELD_A_2_A` - Utility, Small, Tech: 1
-- [Type-1 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_A.md) - `REQUIRED_DEFENSE_SHIELD_A_3_A` - Utility, Small, Tech: 1
-- [Type-1 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_A.md) - `REQUIRED_DEFENSE_SHIELD_A_4_A` - Utility, Small, Tech: 1
-- [Type-1 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_A.md) - `REQUIRED_DEFENSE_SHIELD_A_5_A` - Utility, Small, Tech: 1
-- [Type-1 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_A.md) - `REQUIRED_DEFENSE_SHIELD_A_6_A` - Utility, Small, Tech: 1
-- [Type-1 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_A.md) - `REQUIRED_DEFENSE_BORG_4_A` - Utility, Small, Tech: 1
-- [Type-1 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_A.md) - `REQUIRED_DEFENSE_ARMOR_1_A` - Utility, Small
-- [Type-1 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_A.md) - `REQUIRED_DEFENSE_ARMOR_5_A` - Utility, Small, Tech: 1
-- [Type-1 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_A.md) - `REQUIRED_DEFENSE_BORG_6_A` - Utility, Small, Tech: 1
-- [Type-1 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_A.md) - `REQUIRED_DEFENSE_BORG_3_A` - Utility, Small, Tech: 1
-- [Type-1 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_A.md) - `REQUIRED_DEFENSE_BORG_7_A` - Utility, Small, Tech: 1
-- [Type-1 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_A.md) - `REQUIRED_DEFENSE_BORG_8_A` - Utility, Small, Tech: 1
-- [Type-1 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_A.md) - `REQUIRED_DEFENSE_BORG_2_A` - Utility, Small, Tech: 1
-- [Type-1 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_A.md) - `REQUIRED_DEFENSE_SHIELD_B_8_A` - Utility, Small, Tech: 1
-- [Type-1 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_A.md) - `REQUIRED_DEFENSE_ARMOR_2_A` - Utility, Small, Tech: 1
-- [Type-1 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_A.md) - `REQUIRED_DEFENSE_ARMOR_3_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_A.md) - `REQUIRED_DEFENSE_BIO_1_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_A.md) - `REQUIRED_DEFENSE_BIO_2_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_A.md) - `REQUIRED_DEFENSE_BIO_3_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_A.md) - `REQUIRED_DEFENSE_BIO_4_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_A.md) - `REQUIRED_DEFENSE_BIO_9_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_A.md) - `REQUIRED_DEFENSE_BIO_5_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_A.md) - `REQUIRED_DEFENSE_BIO_6_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_A.md) - `REQUIRED_DEFENSE_BIO_7_A` - Utility, Small, Tech: 1
-- [Type-1 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_A.md) - `REQUIRED_DEFENSE_BIO_8_A` - Utility, Small, Tech: 1
-- [Type-1 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_A.md) - `REQUIRED_DEFENSE_BORG_9_A` - Utility, Small, Tech: 1
-- [Type-1 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_A.md) - `REQUIRED_DEFENSE_SHIELD_B_2_A` - Utility, Small, Tech: 1
-- [Type-1 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_A.md) - `REQUIRED_DEFENSE_SHIELD_B_3_A` - Utility, Small, Tech: 1
-- [Type-1 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_A.md) - `REQUIRED_DEFENSE_SHIELD_B_4_A` - Utility, Small, Tech: 1
-- [Type-1 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_A.md) - `REQUIRED_DEFENSE_SHIELD_B_5_A` - Utility, Small, Tech: 1
-- [Type-1 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_A.md) - `REQUIRED_DEFENSE_SHIELD_B_6_A` - Utility, Small, Tech: 1
-- [Type-1 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_A.md) - `REQUIRED_DEFENSE_ARMOR_4_A` - Utility, Small, Tech: 1
-- [Type-1 Triaxilating Force Field](../REQUIRED_DEFENSE_BORG_5_A.md) - `REQUIRED_DEFENSE_BORG_5_A` - Utility, Small, Tech: 1
-- [Type-1 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_A.md) - `REQUIRED_DEFENSE_SHIELD_B_7_A` - Utility, Small, Tech: 1
-- [Type-10 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_J.md) - `REQUIRED_DEFENSE_ARMOR_7_J` - Utility, Small, Tech: 1
-- [Type-10 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_J.md) - `REQUIRED_DEFENSE_ARMOR_6_J` - Utility, Small, Tech: 1
-- [Type-10 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_J.md) - `REQUIRED_DEFENSE_BORG_1_J` - Utility, Small, Tech: 1
-- [Type-10 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_J.md) - `REQUIRED_DEFENSE_SHIELD_1_J` - Utility, Small, Tech: 1
-- [Type-10 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_J.md) - `REQUIRED_DEFENSE_SHIELD_A_7_J` - Utility, Small, Tech: 1
-- [Type-10 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_J.md) - `REQUIRED_DEFENSE_SHIELD_A_8_J` - Utility, Small, Tech: 1
-- [Type-10 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_J.md) - `REQUIRED_DEFENSE_SHIELD_A_2_J` - Utility, Small, Tech: 1
-- [Type-10 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_J.md) - `REQUIRED_DEFENSE_SHIELD_A_3_J` - Utility, Small, Tech: 1
-- [Type-10 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_J.md) - `REQUIRED_DEFENSE_SHIELD_A_4_J` - Utility, Small, Tech: 1
-- [Type-10 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_J.md) - `REQUIRED_DEFENSE_SHIELD_A_5_J` - Utility, Small, Tech: 1
-- [Type-10 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_J.md) - `REQUIRED_DEFENSE_SHIELD_A_6_J` - Utility, Small, Tech: 1
-- [Type-10 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_J.md) - `REQUIRED_DEFENSE_BORG_4_J` - Utility, Small, Tech: 1
-- [Type-10 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_J.md) - `REQUIRED_DEFENSE_ARMOR_1_J` - Utility, Small
-- [Type-10 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_J.md) - `REQUIRED_DEFENSE_ARMOR_5_J` - Utility, Small, Tech: 1
-- [Type-10 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_J.md) - `REQUIRED_DEFENSE_BORG_6_J` - Utility, Small, Tech: 1
-- [Type-10 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_J.md) - `REQUIRED_DEFENSE_BORG_3_J` - Utility, Small, Tech: 1
-- [Type-10 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_J.md) - `REQUIRED_DEFENSE_BORG_7_J` - Utility, Small, Tech: 1
-- [Type-10 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_J.md) - `REQUIRED_DEFENSE_BORG_8_J` - Utility, Small, Tech: 1
-- [Type-10 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_J.md) - `REQUIRED_DEFENSE_BORG_2_J` - Utility, Small, Tech: 1
-- [Type-10 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_J.md) - `REQUIRED_DEFENSE_SHIELD_B_8_J` - Utility, Small, Tech: 1
-- [Type-10 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_J.md) - `REQUIRED_DEFENSE_ARMOR_2_J` - Utility, Small, Tech: 1
-- [Type-10 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_J.md) - `REQUIRED_DEFENSE_ARMOR_3_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_J.md) - `REQUIRED_DEFENSE_BIO_1_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_J.md) - `REQUIRED_DEFENSE_BIO_2_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_J.md) - `REQUIRED_DEFENSE_BIO_3_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_J.md) - `REQUIRED_DEFENSE_BIO_4_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_J.md) - `REQUIRED_DEFENSE_BIO_9_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_J.md) - `REQUIRED_DEFENSE_BIO_5_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_J.md) - `REQUIRED_DEFENSE_BIO_6_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_J.md) - `REQUIRED_DEFENSE_BIO_7_J` - Utility, Small, Tech: 1
-- [Type-10 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_J.md) - `REQUIRED_DEFENSE_BIO_8_J` - Utility, Small, Tech: 1
-- [Type-10 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_J.md) - `REQUIRED_DEFENSE_BORG_9_J` - Utility, Small, Tech: 1
-- [Type-10 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_J.md) - `REQUIRED_DEFENSE_SHIELD_B_2_J` - Utility, Small, Tech: 1
-- [Type-10 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_J.md) - `REQUIRED_DEFENSE_SHIELD_B_3_J` - Utility, Small, Tech: 1
-- [Type-10 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_J.md) - `REQUIRED_DEFENSE_SHIELD_B_4_J` - Utility, Small, Tech: 1
-- [Type-10 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_J.md) - `REQUIRED_DEFENSE_SHIELD_B_5_J` - Utility, Small, Tech: 1
-- [Type-10 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_J.md) - `REQUIRED_DEFENSE_SHIELD_B_6_J` - Utility, Small, Tech: 1
-- [Type-10 Temporal Shields v1a](../REQUIRED_DEFENSE_SHIELD_A_9_J.md) - `REQUIRED_DEFENSE_SHIELD_A_9_J` - Utility, Small, Tech: 1
-- [Type-10 Temporal Shields v1b](../REQUIRED_DEFENSE_SHIELD_B_9_J.md) - `REQUIRED_DEFENSE_SHIELD_B_9_J` - Utility, Small, Tech: 1
-- [Type-10 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_J.md) - `REQUIRED_DEFENSE_ARMOR_4_J` - Utility, Small, Tech: 1
-- [Type-10 Triaxilating Force Field](../REQUIRED_DEFENSE_BORG_5_J.md) - `REQUIRED_DEFENSE_BORG_5_J` - Utility, Small, Tech: 1
-- [Type-10 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_J.md) - `REQUIRED_DEFENSE_SHIELD_B_7_J` - Utility, Small, Tech: 1
-- [Type-12 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_K.md) - `REQUIRED_DEFENSE_ARMOR_7_K` - Utility, Small, Tech: 1
-- [Type-12 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_K.md) - `REQUIRED_DEFENSE_ARMOR_6_K` - Utility, Small, Tech: 1
-- [Type-12 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_K.md) - `REQUIRED_DEFENSE_BORG_1_K` - Utility, Small, Tech: 1
-- [Type-12 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_K.md) - `REQUIRED_DEFENSE_SHIELD_1_K` - Utility, Small, Tech: 1
-- [Type-12 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_K.md) - `REQUIRED_DEFENSE_SHIELD_A_7_K` - Utility, Small, Tech: 1
-- [Type-12 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_K.md) - `REQUIRED_DEFENSE_SHIELD_A_8_K` - Utility, Small, Tech: 1
-- [Type-12 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_K.md) - `REQUIRED_DEFENSE_SHIELD_A_2_K` - Utility, Small, Tech: 1
-- [Type-12 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_K.md) - `REQUIRED_DEFENSE_SHIELD_A_3_K` - Utility, Small, Tech: 1
-- [Type-12 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_K.md) - `REQUIRED_DEFENSE_SHIELD_A_4_K` - Utility, Small, Tech: 1
-- [Type-12 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_K.md) - `REQUIRED_DEFENSE_SHIELD_A_5_K` - Utility, Small, Tech: 1
-- [Type-12 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_K.md) - `REQUIRED_DEFENSE_SHIELD_A_6_K` - Utility, Small, Tech: 1
-- [Type-12 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_K.md) - `REQUIRED_DEFENSE_BORG_4_K` - Utility, Small, Tech: 1
-- [Type-12 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_K.md) - `REQUIRED_DEFENSE_ARMOR_1_K` - Utility, Small
-- [Type-12 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_K.md) - `REQUIRED_DEFENSE_ARMOR_5_K` - Utility, Small, Tech: 1
-- [Type-12 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_K.md) - `REQUIRED_DEFENSE_BORG_6_K` - Utility, Small, Tech: 1
-- [Type-12 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_K.md) - `REQUIRED_DEFENSE_BORG_3_K` - Utility, Small, Tech: 1
-- [Type-12 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_K.md) - `REQUIRED_DEFENSE_BORG_7_K` - Utility, Small, Tech: 1
-- [Type-12 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_K.md) - `REQUIRED_DEFENSE_BORG_8_K` - Utility, Small, Tech: 1
-- [Type-12 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_K.md) - `REQUIRED_DEFENSE_BORG_2_K` - Utility, Small, Tech: 1
-- [Type-12 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_K.md) - `REQUIRED_DEFENSE_SHIELD_B_8_K` - Utility, Small, Tech: 1
-- [Type-12 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_K.md) - `REQUIRED_DEFENSE_ARMOR_2_K` - Utility, Small, Tech: 1
-- [Type-12 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_K.md) - `REQUIRED_DEFENSE_ARMOR_3_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_K.md) - `REQUIRED_DEFENSE_BIO_1_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_K.md) - `REQUIRED_DEFENSE_BIO_2_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_K.md) - `REQUIRED_DEFENSE_BIO_3_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_K.md) - `REQUIRED_DEFENSE_BIO_4_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_K.md) - `REQUIRED_DEFENSE_BIO_9_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_K.md) - `REQUIRED_DEFENSE_BIO_5_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_K.md) - `REQUIRED_DEFENSE_BIO_6_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_K.md) - `REQUIRED_DEFENSE_BIO_7_K` - Utility, Small, Tech: 1
-- [Type-12 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_K.md) - `REQUIRED_DEFENSE_BIO_8_K` - Utility, Small, Tech: 1
-- [Type-12 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_K.md) - `REQUIRED_DEFENSE_BORG_9_K` - Utility, Small, Tech: 1
-- [Type-12 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_K.md) - `REQUIRED_DEFENSE_SHIELD_B_2_K` - Utility, Small, Tech: 1
-- [Type-12 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_K.md) - `REQUIRED_DEFENSE_SHIELD_B_3_K` - Utility, Small, Tech: 1
-- [Type-12 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_K.md) - `REQUIRED_DEFENSE_SHIELD_B_4_K` - Utility, Small, Tech: 1
-- [Type-12 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_K.md) - `REQUIRED_DEFENSE_SHIELD_B_5_K` - Utility, Small, Tech: 1
-- [Type-12 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_K.md) - `REQUIRED_DEFENSE_SHIELD_B_6_K` - Utility, Small, Tech: 1
-- [Type-12 Temporal Shields v1a](../REQUIRED_DEFENSE_SHIELD_A_9_K.md) - `REQUIRED_DEFENSE_SHIELD_A_9_K` - Utility, Small, Tech: 1
-- [Type-12 Temporal Shields v1b](../REQUIRED_DEFENSE_SHIELD_B_9_K.md) - `REQUIRED_DEFENSE_SHIELD_B_9_K` - Utility, Small, Tech: 1
-- [Type-12 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_K.md) - `REQUIRED_DEFENSE_ARMOR_4_K` - Utility, Small, Tech: 1
-- [Type-12 Triaxilating Force Field](../REQUIRED_DEFENSE_BORG_5_K.md) - `REQUIRED_DEFENSE_BORG_5_K` - Utility, Small, Tech: 1
-- [Type-12 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_K.md) - `REQUIRED_DEFENSE_SHIELD_B_7_K` - Utility, Small, Tech: 1
-- [Type-14 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_L.md) - `REQUIRED_DEFENSE_ARMOR_7_L` - Utility, Small, Tech: 1
-- [Type-14 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_L.md) - `REQUIRED_DEFENSE_ARMOR_6_L` - Utility, Small, Tech: 1
-- [Type-14 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_L.md) - `REQUIRED_DEFENSE_BORG_1_L` - Utility, Small, Tech: 1
-- [Type-14 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_L.md) - `REQUIRED_DEFENSE_SHIELD_1_L` - Utility, Small, Tech: 1
-- [Type-14 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_L.md) - `REQUIRED_DEFENSE_SHIELD_A_7_L` - Utility, Small, Tech: 1
-- [Type-14 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_L.md) - `REQUIRED_DEFENSE_SHIELD_A_8_L` - Utility, Small, Tech: 1
-- [Type-14 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_L.md) - `REQUIRED_DEFENSE_SHIELD_A_2_L` - Utility, Small, Tech: 1
-- [Type-14 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_L.md) - `REQUIRED_DEFENSE_SHIELD_A_3_L` - Utility, Small, Tech: 1
-- [Type-14 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_L.md) - `REQUIRED_DEFENSE_SHIELD_A_4_L` - Utility, Small, Tech: 1
-- [Type-14 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_L.md) - `REQUIRED_DEFENSE_SHIELD_A_5_L` - Utility, Small, Tech: 1
-- [Type-14 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_L.md) - `REQUIRED_DEFENSE_SHIELD_A_6_L` - Utility, Small, Tech: 1
-- [Type-14 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_L.md) - `REQUIRED_DEFENSE_BORG_4_L` - Utility, Small, Tech: 1
-- [Type-14 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_L.md) - `REQUIRED_DEFENSE_ARMOR_1_L` - Utility, Small
-- [Type-14 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_L.md) - `REQUIRED_DEFENSE_ARMOR_5_L` - Utility, Small, Tech: 1
-- [Type-14 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_L.md) - `REQUIRED_DEFENSE_BORG_6_L` - Utility, Small, Tech: 1
-- [Type-14 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_L.md) - `REQUIRED_DEFENSE_BORG_3_L` - Utility, Small, Tech: 1
-- [Type-14 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_L.md) - `REQUIRED_DEFENSE_BORG_7_L` - Utility, Small, Tech: 1
-- [Type-14 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_L.md) - `REQUIRED_DEFENSE_BORG_8_L` - Utility, Small, Tech: 1
-- [Type-14 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_L.md) - `REQUIRED_DEFENSE_BORG_2_L` - Utility, Small, Tech: 1
-- [Type-14 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_L.md) - `REQUIRED_DEFENSE_SHIELD_B_8_L` - Utility, Small, Tech: 1
-- [Type-14 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_L.md) - `REQUIRED_DEFENSE_ARMOR_2_L` - Utility, Small, Tech: 1
-- [Type-14 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_L.md) - `REQUIRED_DEFENSE_ARMOR_3_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_L.md) - `REQUIRED_DEFENSE_BIO_1_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_L.md) - `REQUIRED_DEFENSE_BIO_2_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_L.md) - `REQUIRED_DEFENSE_BIO_3_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_L.md) - `REQUIRED_DEFENSE_BIO_4_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_L.md) - `REQUIRED_DEFENSE_BIO_9_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_L.md) - `REQUIRED_DEFENSE_BIO_5_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_L.md) - `REQUIRED_DEFENSE_BIO_6_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_L.md) - `REQUIRED_DEFENSE_BIO_7_L` - Utility, Small, Tech: 1
-- [Type-14 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_L.md) - `REQUIRED_DEFENSE_BIO_8_L` - Utility, Small, Tech: 1
-- [Type-14 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_L.md) - `REQUIRED_DEFENSE_BORG_9_L` - Utility, Small, Tech: 1
-- [Type-14 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_L.md) - `REQUIRED_DEFENSE_SHIELD_B_2_L` - Utility, Small, Tech: 1
-- [Type-14 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_L.md) - `REQUIRED_DEFENSE_SHIELD_B_3_L` - Utility, Small, Tech: 1
-- [Type-14 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_L.md) - `REQUIRED_DEFENSE_SHIELD_B_4_L` - Utility, Small, Tech: 1
-- [Type-14 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_L.md) - `REQUIRED_DEFENSE_SHIELD_B_5_L` - Utility, Small, Tech: 1
-- [Type-14 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_L.md) - `REQUIRED_DEFENSE_SHIELD_B_6_L` - Utility, Small, Tech: 1
-- [Type-14 Temporal Shields v1a](../REQUIRED_DEFENSE_SHIELD_A_9_L.md) - `REQUIRED_DEFENSE_SHIELD_A_9_L` - Utility, Small, Tech: 1
-- [Type-14 Temporal Shields v1b](../REQUIRED_DEFENSE_SHIELD_B_9_L.md) - `REQUIRED_DEFENSE_SHIELD_B_9_L` - Utility, Small, Tech: 1
-- [Type-14 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_L.md) - `REQUIRED_DEFENSE_ARMOR_4_L` - Utility, Small, Tech: 1
-- [Type-14 Triaxilating Force Field](../REQUIRED_DEFENSE_BORG_5_L.md) - `REQUIRED_DEFENSE_BORG_5_L` - Utility, Small, Tech: 1
-- [Type-14 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_L.md) - `REQUIRED_DEFENSE_SHIELD_B_7_L` - Utility, Small, Tech: 1
-- [Type-16 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_M.md) - `REQUIRED_DEFENSE_ARMOR_7_M` - Utility, Small, Tech: 1
-- [Type-16 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_M.md) - `REQUIRED_DEFENSE_ARMOR_6_M` - Utility, Small, Tech: 1
-- [Type-16 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_M.md) - `REQUIRED_DEFENSE_BORG_1_M` - Utility, Small, Tech: 1
-- [Type-16 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_M.md) - `REQUIRED_DEFENSE_SHIELD_1_M` - Utility, Small, Tech: 1
-- [Type-16 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_M.md) - `REQUIRED_DEFENSE_SHIELD_A_7_M` - Utility, Small, Tech: 1
-- [Type-16 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_M.md) - `REQUIRED_DEFENSE_SHIELD_A_8_M` - Utility, Small, Tech: 1
-- [Type-16 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_M.md) - `REQUIRED_DEFENSE_SHIELD_A_2_M` - Utility, Small, Tech: 1
-- [Type-16 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_M.md) - `REQUIRED_DEFENSE_SHIELD_A_3_M` - Utility, Small, Tech: 1
-- [Type-16 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_M.md) - `REQUIRED_DEFENSE_SHIELD_A_4_M` - Utility, Small, Tech: 1
-- [Type-16 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_M.md) - `REQUIRED_DEFENSE_SHIELD_A_5_M` - Utility, Small, Tech: 1
-- [Type-16 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_M.md) - `REQUIRED_DEFENSE_SHIELD_A_6_M` - Utility, Small, Tech: 1
-- [Type-16 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_M.md) - `REQUIRED_DEFENSE_BORG_4_M` - Utility, Small, Tech: 1
-- [Type-16 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_M.md) - `REQUIRED_DEFENSE_ARMOR_1_M` - Utility, Small
-- [Type-16 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_M.md) - `REQUIRED_DEFENSE_ARMOR_5_M` - Utility, Small, Tech: 1
-- [Type-16 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_M.md) - `REQUIRED_DEFENSE_BORG_6_M` - Utility, Small, Tech: 1
-- [Type-16 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_M.md) - `REQUIRED_DEFENSE_BORG_3_M` - Utility, Small, Tech: 1
-- [Type-16 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_M.md) - `REQUIRED_DEFENSE_BORG_7_M` - Utility, Small, Tech: 1
-- [Type-16 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_M.md) - `REQUIRED_DEFENSE_BORG_8_M` - Utility, Small, Tech: 1
-- [Type-16 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_M.md) - `REQUIRED_DEFENSE_BORG_2_M` - Utility, Small, Tech: 1
-- [Type-16 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_M.md) - `REQUIRED_DEFENSE_SHIELD_B_8_M` - Utility, Small, Tech: 1
-- [Type-16 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_M.md) - `REQUIRED_DEFENSE_ARMOR_2_M` - Utility, Small, Tech: 1
-- [Type-16 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_M.md) - `REQUIRED_DEFENSE_ARMOR_3_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_M.md) - `REQUIRED_DEFENSE_BIO_1_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_M.md) - `REQUIRED_DEFENSE_BIO_2_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_M.md) - `REQUIRED_DEFENSE_BIO_3_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_M.md) - `REQUIRED_DEFENSE_BIO_4_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_M.md) - `REQUIRED_DEFENSE_BIO_9_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_M.md) - `REQUIRED_DEFENSE_BIO_5_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_M.md) - `REQUIRED_DEFENSE_BIO_6_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_M.md) - `REQUIRED_DEFENSE_BIO_7_M` - Utility, Small, Tech: 1
-- [Type-16 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_M.md) - `REQUIRED_DEFENSE_BIO_8_M` - Utility, Small, Tech: 1
-- [Type-16 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_M.md) - `REQUIRED_DEFENSE_BORG_9_M` - Utility, Small, Tech: 1
-- [Type-16 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_M.md) - `REQUIRED_DEFENSE_SHIELD_B_2_M` - Utility, Small, Tech: 1
-- [Type-16 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_M.md) - `REQUIRED_DEFENSE_SHIELD_B_3_M` - Utility, Small, Tech: 1
-- [Type-16 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_M.md) - `REQUIRED_DEFENSE_SHIELD_B_4_M` - Utility, Small, Tech: 1
-- [Type-16 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_M.md) - `REQUIRED_DEFENSE_SHIELD_B_5_M` - Utility, Small, Tech: 1
-- [Type-16 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_M.md) - `REQUIRED_DEFENSE_SHIELD_B_6_M` - Utility, Small, Tech: 1
-- [Type-16 Temporal Shields v1a](../REQUIRED_DEFENSE_SHIELD_A_9_M.md) - `REQUIRED_DEFENSE_SHIELD_A_9_M` - Utility, Small, Tech: 1
-- [Type-16 Temporal Shields v1b](../REQUIRED_DEFENSE_SHIELD_B_9_M.md) - `REQUIRED_DEFENSE_SHIELD_B_9_M` - Utility, Small, Tech: 1
-- [Type-16 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_M.md) - `REQUIRED_DEFENSE_ARMOR_4_M` - Utility, Small, Tech: 1
-- [Type-16 Triaxilating Force Field](../REQUIRED_DEFENSE_BORG_5_M.md) - `REQUIRED_DEFENSE_BORG_5_M` - Utility, Small, Tech: 1
-- [Type-16 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_M.md) - `REQUIRED_DEFENSE_SHIELD_B_7_M` - Utility, Small, Tech: 1
-- [Type-18 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_N.md) - `REQUIRED_DEFENSE_ARMOR_7_N` - Utility, Small, Tech: 1
-- [Type-18 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_N.md) - `REQUIRED_DEFENSE_ARMOR_6_N` - Utility, Small, Tech: 1
-- [Type-18 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_N.md) - `REQUIRED_DEFENSE_BORG_1_N` - Utility, Small, Tech: 1
-- [Type-18 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_N.md) - `REQUIRED_DEFENSE_SHIELD_1_N` - Utility, Small, Tech: 1
-- [Type-18 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_N.md) - `REQUIRED_DEFENSE_SHIELD_A_7_N` - Utility, Small, Tech: 1
-- [Type-18 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_N.md) - `REQUIRED_DEFENSE_SHIELD_A_8_N` - Utility, Small, Tech: 1
-- [Type-18 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_N.md) - `REQUIRED_DEFENSE_SHIELD_A_2_N` - Utility, Small, Tech: 1
-- [Type-18 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_N.md) - `REQUIRED_DEFENSE_SHIELD_A_3_N` - Utility, Small, Tech: 1
-- [Type-18 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_N.md) - `REQUIRED_DEFENSE_SHIELD_A_4_N` - Utility, Small, Tech: 1
-- [Type-18 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_N.md) - `REQUIRED_DEFENSE_SHIELD_A_5_N` - Utility, Small, Tech: 1
-- [Type-18 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_N.md) - `REQUIRED_DEFENSE_SHIELD_A_6_N` - Utility, Small, Tech: 1
-- [Type-18 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_N.md) - `REQUIRED_DEFENSE_BORG_4_N` - Utility, Small, Tech: 1
-- [Type-18 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_N.md) - `REQUIRED_DEFENSE_ARMOR_1_N` - Utility, Small
-- [Type-18 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_N.md) - `REQUIRED_DEFENSE_ARMOR_5_N` - Utility, Small, Tech: 1
-- [Type-18 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_N.md) - `REQUIRED_DEFENSE_BORG_6_N` - Utility, Small, Tech: 1
-- [Type-18 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_N.md) - `REQUIRED_DEFENSE_BORG_3_N` - Utility, Small, Tech: 1
-- [Type-18 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_N.md) - `REQUIRED_DEFENSE_BORG_7_N` - Utility, Small, Tech: 1
-- [Type-18 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_N.md) - `REQUIRED_DEFENSE_BORG_8_N` - Utility, Small, Tech: 1
-- [Type-18 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_N.md) - `REQUIRED_DEFENSE_BORG_2_N` - Utility, Small, Tech: 1
-- [Type-18 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_N.md) - `REQUIRED_DEFENSE_SHIELD_B_8_N` - Utility, Small, Tech: 1
-- [Type-18 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_N.md) - `REQUIRED_DEFENSE_ARMOR_2_N` - Utility, Small, Tech: 1
-- [Type-18 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_N.md) - `REQUIRED_DEFENSE_ARMOR_3_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_N.md) - `REQUIRED_DEFENSE_BIO_1_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_N.md) - `REQUIRED_DEFENSE_BIO_2_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_N.md) - `REQUIRED_DEFENSE_BIO_3_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_N.md) - `REQUIRED_DEFENSE_BIO_4_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_N.md) - `REQUIRED_DEFENSE_BIO_9_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_N.md) - `REQUIRED_DEFENSE_BIO_5_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_N.md) - `REQUIRED_DEFENSE_BIO_6_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_N.md) - `REQUIRED_DEFENSE_BIO_7_N` - Utility, Small, Tech: 1
-- [Type-18 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_N.md) - `REQUIRED_DEFENSE_BIO_8_N` - Utility, Small, Tech: 1
-- [Type-18 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_N.md) - `REQUIRED_DEFENSE_BORG_9_N` - Utility, Small, Tech: 1
-- [Type-18 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_N.md) - `REQUIRED_DEFENSE_SHIELD_B_2_N` - Utility, Small, Tech: 1
-- [Type-18 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_N.md) - `REQUIRED_DEFENSE_SHIELD_B_3_N` - Utility, Small, Tech: 1
-- [Type-18 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_N.md) - `REQUIRED_DEFENSE_SHIELD_B_4_N` - Utility, Small, Tech: 1
-- [Type-18 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_N.md) - `REQUIRED_DEFENSE_SHIELD_B_5_N` - Utility, Small, Tech: 1
-- [Type-18 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_N.md) - `REQUIRED_DEFENSE_SHIELD_B_6_N` - Utility, Small, Tech: 1
-- [Type-18 Temporal Shields v1a](../REQUIRED_DEFENSE_SHIELD_A_9_N.md) - `REQUIRED_DEFENSE_SHIELD_A_9_N` - Utility, Small, Tech: 1
-- [Type-18 Temporal Shields v1b](../REQUIRED_DEFENSE_SHIELD_B_9_N.md) - `REQUIRED_DEFENSE_SHIELD_B_9_N` - Utility, Small, Tech: 1
-- [Type-18 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_N.md) - `REQUIRED_DEFENSE_ARMOR_4_N` - Utility, Small, Tech: 1
-- [Type-18 Triaxilating Force Field](../REQUIRED_DEFENSE_BORG_5_N.md) - `REQUIRED_DEFENSE_BORG_5_N` - Utility, Small, Tech: 1
-- [Type-18 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_N.md) - `REQUIRED_DEFENSE_SHIELD_B_7_N` - Utility, Small, Tech: 1
-- [Type-2 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_B.md) - `REQUIRED_DEFENSE_ARMOR_7_B` - Utility, Small, Tech: 1
-- [Type-2 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_B.md) - `REQUIRED_DEFENSE_ARMOR_6_B` - Utility, Small, Tech: 1
-- [Type-2 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_B.md) - `REQUIRED_DEFENSE_BORG_1_B` - Utility, Small, Tech: 1
-- [Type-2 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_B.md) - `REQUIRED_DEFENSE_SHIELD_1_B` - Utility, Small, Tech: 1
-- [Type-2 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_B.md) - `REQUIRED_DEFENSE_SHIELD_A_7_B` - Utility, Small, Tech: 1
-- [Type-2 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_B.md) - `REQUIRED_DEFENSE_SHIELD_A_8_B` - Utility, Small, Tech: 1
-- [Type-2 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_B.md) - `REQUIRED_DEFENSE_SHIELD_A_2_B` - Utility, Small, Tech: 1
-- [Type-2 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_B.md) - `REQUIRED_DEFENSE_SHIELD_A_3_B` - Utility, Small, Tech: 1
-- [Type-2 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_B.md) - `REQUIRED_DEFENSE_SHIELD_A_4_B` - Utility, Small, Tech: 1
-- [Type-2 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_B.md) - `REQUIRED_DEFENSE_SHIELD_A_5_B` - Utility, Small, Tech: 1
-- [Type-2 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_B.md) - `REQUIRED_DEFENSE_SHIELD_A_6_B` - Utility, Small, Tech: 1
-- [Type-2 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_B.md) - `REQUIRED_DEFENSE_ARMOR_1_B` - Utility, Small
-- [Type-2 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_B.md) - `REQUIRED_DEFENSE_ARMOR_5_B` - Utility, Small, Tech: 1
-- [Type-2 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_B.md) - `REQUIRED_DEFENSE_SHIELD_B_8_B` - Utility, Small, Tech: 1
-- [Type-2 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_B.md) - `REQUIRED_DEFENSE_ARMOR_2_B` - Utility, Small, Tech: 1
-- [Type-2 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_B.md) - `REQUIRED_DEFENSE_ARMOR_3_B` - Utility, Small, Tech: 1
-- [Type-2 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_B.md) - `REQUIRED_DEFENSE_BIO_1_B` - Utility, Small, Tech: 1
-- [Type-2 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_B.md) - `REQUIRED_DEFENSE_SHIELD_B_2_B` - Utility, Small, Tech: 1
-- [Type-2 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_B.md) - `REQUIRED_DEFENSE_SHIELD_B_3_B` - Utility, Small, Tech: 1
-- [Type-2 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_B.md) - `REQUIRED_DEFENSE_SHIELD_B_4_B` - Utility, Small, Tech: 1
-- [Type-2 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_B.md) - `REQUIRED_DEFENSE_SHIELD_B_5_B` - Utility, Small, Tech: 1
-- [Type-2 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_B.md) - `REQUIRED_DEFENSE_SHIELD_B_6_B` - Utility, Small, Tech: 1
-- [Type-2 Temporal Shields v1a](../REQUIRED_DEFENSE_SHIELD_A_9_B.md) - `REQUIRED_DEFENSE_SHIELD_A_9_B` - Utility, Small, Tech: 1
-- [Type-2 Temporal Shields v1b](../REQUIRED_DEFENSE_SHIELD_B_9_B.md) - `REQUIRED_DEFENSE_SHIELD_B_9_B` - Utility, Small, Tech: 1
-- [Type-2 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_B.md) - `REQUIRED_DEFENSE_ARMOR_4_B` - Utility, Small, Tech: 1
-- [Type-2 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_B.md) - `REQUIRED_DEFENSE_SHIELD_B_7_B` - Utility, Small, Tech: 1
-- [Type-20 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_O.md) - `REQUIRED_DEFENSE_ARMOR_7_O` - Utility, Small, Tech: 1
-- [Type-20 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_O.md) - `REQUIRED_DEFENSE_ARMOR_6_O` - Utility, Small, Tech: 1
-- [Type-20 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_O.md) - `REQUIRED_DEFENSE_BORG_1_O` - Utility, Small, Tech: 1
-- [Type-20 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_O.md) - `REQUIRED_DEFENSE_SHIELD_1_O` - Utility, Small, Tech: 1
-- [Type-20 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_O.md) - `REQUIRED_DEFENSE_SHIELD_A_7_O` - Utility, Small, Tech: 1
-- [Type-20 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_O.md) - `REQUIRED_DEFENSE_SHIELD_A_8_O` - Utility, Small, Tech: 1
-- [Type-20 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_O.md) - `REQUIRED_DEFENSE_SHIELD_A_2_O` - Utility, Small, Tech: 1
-- [Type-20 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_O.md) - `REQUIRED_DEFENSE_SHIELD_A_3_O` - Utility, Small, Tech: 1
-- [Type-20 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_O.md) - `REQUIRED_DEFENSE_SHIELD_A_4_O` - Utility, Small, Tech: 1
-- [Type-20 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_O.md) - `REQUIRED_DEFENSE_SHIELD_A_5_O` - Utility, Small, Tech: 1
-- [Type-20 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_O.md) - `REQUIRED_DEFENSE_SHIELD_A_6_O` - Utility, Small, Tech: 1
-- [Type-20 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_O.md) - `REQUIRED_DEFENSE_BORG_4_O` - Utility, Small, Tech: 1
-- [Type-20 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_O.md) - `REQUIRED_DEFENSE_ARMOR_1_O` - Utility, Small
-- [Type-20 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_O.md) - `REQUIRED_DEFENSE_ARMOR_5_O` - Utility, Small, Tech: 1
-- [Type-20 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_O.md) - `REQUIRED_DEFENSE_BORG_6_O` - Utility, Small, Tech: 1
-- [Type-20 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_O.md) - `REQUIRED_DEFENSE_BORG_3_O` - Utility, Small, Tech: 1
-- [Type-20 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_O.md) - `REQUIRED_DEFENSE_BORG_7_O` - Utility, Small, Tech: 1
-- [Type-20 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_O.md) - `REQUIRED_DEFENSE_BORG_8_O` - Utility, Small, Tech: 1
-- [Type-20 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_O.md) - `REQUIRED_DEFENSE_BORG_2_O` - Utility, Small, Tech: 1
-- [Type-20 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_O.md) - `REQUIRED_DEFENSE_SHIELD_B_8_O` - Utility, Small, Tech: 1
-- [Type-20 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_O.md) - `REQUIRED_DEFENSE_ARMOR_2_O` - Utility, Small, Tech: 1
-- [Type-20 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_O.md) - `REQUIRED_DEFENSE_ARMOR_3_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_O.md) - `REQUIRED_DEFENSE_BIO_1_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_O.md) - `REQUIRED_DEFENSE_BIO_2_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_O.md) - `REQUIRED_DEFENSE_BIO_3_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_O.md) - `REQUIRED_DEFENSE_BIO_4_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_O.md) - `REQUIRED_DEFENSE_BIO_9_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_O.md) - `REQUIRED_DEFENSE_BIO_5_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_O.md) - `REQUIRED_DEFENSE_BIO_6_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_O.md) - `REQUIRED_DEFENSE_BIO_7_O` - Utility, Small, Tech: 1
-- [Type-20 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_O.md) - `REQUIRED_DEFENSE_BIO_8_O` - Utility, Small, Tech: 1
-- [Type-20 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_O.md) - `REQUIRED_DEFENSE_BORG_9_O` - Utility, Small, Tech: 1
-- [Type-20 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_O.md) - `REQUIRED_DEFENSE_SHIELD_B_2_O` - Utility, Small, Tech: 1
-- [Type-20 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_O.md) - `REQUIRED_DEFENSE_SHIELD_B_3_O` - Utility, Small, Tech: 1
-- [Type-20 Regenerative Shields IV](../REQUIRED_DEFENSE_SHIELD_B_4_O.md) - `REQUIRED_DEFENSE_SHIELD_B_4_O` - Utility, Small, Tech: 1
-- [Type-20 Regenerative Shields V](../REQUIRED_DEFENSE_SHIELD_B_5_O.md) - `REQUIRED_DEFENSE_SHIELD_B_5_O` - Utility, Small, Tech: 1
-- [Type-20 Regenerative Shields VI](../REQUIRED_DEFENSE_SHIELD_B_6_O.md) - `REQUIRED_DEFENSE_SHIELD_B_6_O` - Utility, Small, Tech: 1
-- [Type-20 Temporal Shields v1a](../REQUIRED_DEFENSE_SHIELD_A_9_O.md) - `REQUIRED_DEFENSE_SHIELD_A_9_O` - Utility, Small, Tech: 1
-- [Type-20 Temporal Shields v1b](../REQUIRED_DEFENSE_SHIELD_B_9_O.md) - `REQUIRED_DEFENSE_SHIELD_B_9_O` - Utility, Small, Tech: 1
-- [Type-20 Trellium-D Plating](../REQUIRED_DEFENSE_ARMOR_4_O.md) - `REQUIRED_DEFENSE_ARMOR_4_O` - Utility, Small, Tech: 1
-- [Type-20 Triaxilating Force Field](../REQUIRED_DEFENSE_BORG_5_O.md) - `REQUIRED_DEFENSE_BORG_5_O` - Utility, Small, Tech: 1
-- [Type-20 Unimatrix Regenerative Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_B_7_O.md) - `REQUIRED_DEFENSE_SHIELD_B_7_O` - Utility, Small, Tech: 1
-- [Type-3 Ablative Generator](../REQUIRED_DEFENSE_ARMOR_7_C.md) - `REQUIRED_DEFENSE_ARMOR_7_C` - Utility, Small, Tech: 1
-- [Type-3 Ablative Plating](../REQUIRED_DEFENSE_ARMOR_6_C.md) - `REQUIRED_DEFENSE_ARMOR_6_C` - Utility, Small, Tech: 1
-- [Type-3 Adaptive Deflector Field](../REQUIRED_DEFENSE_BORG_1_C.md) - `REQUIRED_DEFENSE_BORG_1_C` - Utility, Small, Tech: 1
-- [Type-3 Basic Shields](../REQUIRED_DEFENSE_SHIELD_1_C.md) - `REQUIRED_DEFENSE_SHIELD_1_C` - Utility, Small, Tech: 1
-- [Type-3 Chromodynamic Covariant Mk. VII Shields](../REQUIRED_DEFENSE_SHIELD_A_7_C.md) - `REQUIRED_DEFENSE_SHIELD_A_7_C` - Utility, Small, Tech: 1
-- [Type-3 Chromodynamic Covariant Mk. VIII Shields](../REQUIRED_DEFENSE_SHIELD_A_8_C.md) - `REQUIRED_DEFENSE_SHIELD_A_8_C` - Utility, Small, Tech: 1
-- [Type-3 Covariant Shields II](../REQUIRED_DEFENSE_SHIELD_A_2_C.md) - `REQUIRED_DEFENSE_SHIELD_A_2_C` - Utility, Small, Tech: 1
-- [Type-3 Covariant Shields III](../REQUIRED_DEFENSE_SHIELD_A_3_C.md) - `REQUIRED_DEFENSE_SHIELD_A_3_C` - Utility, Small, Tech: 1
-- [Type-3 Covariant Shields IV](../REQUIRED_DEFENSE_SHIELD_A_4_C.md) - `REQUIRED_DEFENSE_SHIELD_A_4_C` - Utility, Small, Tech: 1
-- [Type-3 Covariant Shields V](../REQUIRED_DEFENSE_SHIELD_A_5_C.md) - `REQUIRED_DEFENSE_SHIELD_A_5_C` - Utility, Small, Tech: 1
-- [Type-3 Covariant Shields VI](../REQUIRED_DEFENSE_SHIELD_A_6_C.md) - `REQUIRED_DEFENSE_SHIELD_A_6_C` - Utility, Small, Tech: 1
-- [Type-3 Dispersion Force Field](../REQUIRED_DEFENSE_BORG_4_C.md) - `REQUIRED_DEFENSE_BORG_4_C` - Utility, Small, Tech: 1
-- [Type-3 Electromagnetic Deflector](../REQUIRED_DEFENSE_ARMOR_1_C.md) - `REQUIRED_DEFENSE_ARMOR_1_C` - Utility, Small
-- [Type-3 Heavy Trellium Plating](../REQUIRED_DEFENSE_ARMOR_5_C.md) - `REQUIRED_DEFENSE_ARMOR_5_C` - Utility, Small, Tech: 1
-- [Type-3 Hyper-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_6_C.md) - `REQUIRED_DEFENSE_BORG_6_C` - Utility, Small, Tech: 1
-- [Type-3 Multi-Regenerative Force Field](../REQUIRED_DEFENSE_BORG_3_C.md) - `REQUIRED_DEFENSE_BORG_3_C` - Utility, Small, Tech: 1
-- [Type-3 Multi-Triaxilated Force Field](../REQUIRED_DEFENSE_BORG_7_C.md) - `REQUIRED_DEFENSE_BORG_7_C` - Utility, Small, Tech: 1
-- [Type-3 Neural-Coordinated Triaxilating Field](../REQUIRED_DEFENSE_BORG_8_C.md) - `REQUIRED_DEFENSE_BORG_8_C` - Utility, Small, Tech: 1
-- [Type-3 Neuro-Electric Force Field](../REQUIRED_DEFENSE_BORG_2_C.md) - `REQUIRED_DEFENSE_BORG_2_C` - Utility, Small, Tech: 1
-- [Type-3 Paratrinic Shields](../REQUIRED_DEFENSE_SHIELD_B_8_C.md) - `REQUIRED_DEFENSE_SHIELD_B_8_C` - Utility, Small, Tech: 1
-- [Type-3 Polarised Hull Plating](../REQUIRED_DEFENSE_ARMOR_2_C.md) - `REQUIRED_DEFENSE_ARMOR_2_C` - Utility, Small, Tech: 1
-- [Type-3 Polarised Hull Plating Relay](../REQUIRED_DEFENSE_ARMOR_3_C.md) - `REQUIRED_DEFENSE_ARMOR_3_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field](../REQUIRED_DEFENSE_BIO_1_C.md) - `REQUIRED_DEFENSE_BIO_1_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field II](../REQUIRED_DEFENSE_BIO_2_C.md) - `REQUIRED_DEFENSE_BIO_2_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field III](../REQUIRED_DEFENSE_BIO_3_C.md) - `REQUIRED_DEFENSE_BIO_3_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field IV](../REQUIRED_DEFENSE_BIO_4_C.md) - `REQUIRED_DEFENSE_BIO_4_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field IX](../REQUIRED_DEFENSE_BIO_9_C.md) - `REQUIRED_DEFENSE_BIO_9_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field V](../REQUIRED_DEFENSE_BIO_5_C.md) - `REQUIRED_DEFENSE_BIO_5_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field VI](../REQUIRED_DEFENSE_BIO_6_C.md) - `REQUIRED_DEFENSE_BIO_6_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field VII](../REQUIRED_DEFENSE_BIO_7_C.md) - `REQUIRED_DEFENSE_BIO_7_C` - Utility, Small, Tech: 1
-- [Type-3 Psi Energy Field VIII](../REQUIRED_DEFENSE_BIO_8_C.md) - `REQUIRED_DEFENSE_BIO_8_C` - Utility, Small, Tech: 1
-- [Type-3 Quantum-Triaxilating Field](../REQUIRED_DEFENSE_BORG_9_C.md) - `REQUIRED_DEFENSE_BORG_9_C` - Utility, Small, Tech: 1
-- [Type-3 Regenerative Shields II](../REQUIRED_DEFENSE_SHIELD_B_2_C.md) - `REQUIRED_DEFENSE_SHIELD_B_2_C` - Utility, Small, Tech: 1
-- [Type-3 Regenerative Shields III](../REQUIRED_DEFENSE_SHIELD_B_3_C.md) - `REQUIRED_DEFENSE_SHIELD_B_3_C` - Utility, Small, Tech: 1
+- [Type-1 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_A.md) - `REQUIRED_DEFENSE_ARMOR_7_A` - Utility, Small, Tech: 1
+- [Type-1 Ablative Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_6_A.md) - `REQUIRED_DEFENSE_ARMOR_6_A` - Utility, Small, Tech: 1
+- [Type-1 Adaptive Deflector Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_1_A.md) - `REQUIRED_DEFENSE_BORG_1_A` - Utility, Small, Tech: 1
+- [Type-1 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_A.md) - `REQUIRED_DEFENSE_SHIELD_1_A` - Utility, Small, Tech: 1
+- [Type-1 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_A.md) - `REQUIRED_DEFENSE_SHIELD_A_7_A` - Utility, Small, Tech: 1
+- [Type-1 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_A.md) - `REQUIRED_DEFENSE_SHIELD_A_8_A` - Utility, Small, Tech: 1
+- [Type-1 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_A.md) - `REQUIRED_DEFENSE_SHIELD_A_2_A` - Utility, Small, Tech: 1
+- [Type-1 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_A.md) - `REQUIRED_DEFENSE_SHIELD_A_3_A` - Utility, Small, Tech: 1
+- [Type-1 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_A.md) - `REQUIRED_DEFENSE_SHIELD_A_4_A` - Utility, Small, Tech: 1
+- [Type-1 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_A.md) - `REQUIRED_DEFENSE_SHIELD_A_5_A` - Utility, Small, Tech: 1
+- [Type-1 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_A.md) - `REQUIRED_DEFENSE_SHIELD_A_6_A` - Utility, Small, Tech: 1
+- [Type-1 Dispersion Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_4_A.md) - `REQUIRED_DEFENSE_BORG_4_A` - Utility, Small, Tech: 1
+- [Type-1 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_A.md) - `REQUIRED_DEFENSE_ARMOR_1_A` - Utility, Small
+- [Type-1 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_A.md) - `REQUIRED_DEFENSE_ARMOR_5_A` - Utility, Small, Tech: 1
+- [Type-1 Hyper-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_6_A.md) - `REQUIRED_DEFENSE_BORG_6_A` - Utility, Small, Tech: 1
+- [Type-1 Multi-Regenerative Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_3_A.md) - `REQUIRED_DEFENSE_BORG_3_A` - Utility, Small, Tech: 1
+- [Type-1 Multi-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_7_A.md) - `REQUIRED_DEFENSE_BORG_7_A` - Utility, Small, Tech: 1
+- [Type-1 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_A.md) - `REQUIRED_DEFENSE_BORG_8_A` - Utility, Small, Tech: 1
+- [Type-1 Neuro-Electric Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_2_A.md) - `REQUIRED_DEFENSE_BORG_2_A` - Utility, Small, Tech: 1
+- [Type-1 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_A.md) - `REQUIRED_DEFENSE_SHIELD_B_8_A` - Utility, Small, Tech: 1
+- [Type-1 Polarised Hull Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_2_A.md) - `REQUIRED_DEFENSE_ARMOR_2_A` - Utility, Small, Tech: 1
+- [Type-1 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_A.md) - `REQUIRED_DEFENSE_ARMOR_3_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_1_A.md) - `REQUIRED_DEFENSE_BIO_1_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_2_A.md) - `REQUIRED_DEFENSE_BIO_2_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_3_A.md) - `REQUIRED_DEFENSE_BIO_3_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_4_A.md) - `REQUIRED_DEFENSE_BIO_4_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_A.md) - `REQUIRED_DEFENSE_BIO_9_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_5_A.md) - `REQUIRED_DEFENSE_BIO_5_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_A.md) - `REQUIRED_DEFENSE_BIO_6_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field VII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_7_A.md) - `REQUIRED_DEFENSE_BIO_7_A` - Utility, Small, Tech: 1
+- [Type-1 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_A.md) - `REQUIRED_DEFENSE_BIO_8_A` - Utility, Small, Tech: 1
+- [Type-1 Quantum-Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_9_A.md) - `REQUIRED_DEFENSE_BORG_9_A` - Utility, Small, Tech: 1
+- [Type-1 Regenerative Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_2_A.md) - `REQUIRED_DEFENSE_SHIELD_B_2_A` - Utility, Small, Tech: 1
+- [Type-1 Regenerative Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_3_A.md) - `REQUIRED_DEFENSE_SHIELD_B_3_A` - Utility, Small, Tech: 1
+- [Type-1 Regenerative Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_4_A.md) - `REQUIRED_DEFENSE_SHIELD_B_4_A` - Utility, Small, Tech: 1
+- [Type-1 Regenerative Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_5_A.md) - `REQUIRED_DEFENSE_SHIELD_B_5_A` - Utility, Small, Tech: 1
+- [Type-1 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_A.md) - `REQUIRED_DEFENSE_SHIELD_B_6_A` - Utility, Small, Tech: 1
+- [Type-1 Trellium-D Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_4_A.md) - `REQUIRED_DEFENSE_ARMOR_4_A` - Utility, Small, Tech: 1
+- [Type-1 Triaxilating Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_5_A.md) - `REQUIRED_DEFENSE_BORG_5_A` - Utility, Small, Tech: 1
+- [Type-1 Unimatrix Regenerative Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_7_A.md) - `REQUIRED_DEFENSE_SHIELD_B_7_A` - Utility, Small, Tech: 1
+- [Type-10 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_J.md) - `REQUIRED_DEFENSE_ARMOR_7_J` - Utility, Small, Tech: 1
+- [Type-10 Ablative Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_6_J.md) - `REQUIRED_DEFENSE_ARMOR_6_J` - Utility, Small, Tech: 1
+- [Type-10 Adaptive Deflector Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_1_J.md) - `REQUIRED_DEFENSE_BORG_1_J` - Utility, Small, Tech: 1
+- [Type-10 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_J.md) - `REQUIRED_DEFENSE_SHIELD_1_J` - Utility, Small, Tech: 1
+- [Type-10 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_J.md) - `REQUIRED_DEFENSE_SHIELD_A_7_J` - Utility, Small, Tech: 1
+- [Type-10 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_J.md) - `REQUIRED_DEFENSE_SHIELD_A_8_J` - Utility, Small, Tech: 1
+- [Type-10 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_J.md) - `REQUIRED_DEFENSE_SHIELD_A_2_J` - Utility, Small, Tech: 1
+- [Type-10 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_J.md) - `REQUIRED_DEFENSE_SHIELD_A_3_J` - Utility, Small, Tech: 1
+- [Type-10 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_J.md) - `REQUIRED_DEFENSE_SHIELD_A_4_J` - Utility, Small, Tech: 1
+- [Type-10 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_J.md) - `REQUIRED_DEFENSE_SHIELD_A_5_J` - Utility, Small, Tech: 1
+- [Type-10 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_J.md) - `REQUIRED_DEFENSE_SHIELD_A_6_J` - Utility, Small, Tech: 1
+- [Type-10 Dispersion Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_4_J.md) - `REQUIRED_DEFENSE_BORG_4_J` - Utility, Small, Tech: 1
+- [Type-10 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_J.md) - `REQUIRED_DEFENSE_ARMOR_1_J` - Utility, Small
+- [Type-10 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_J.md) - `REQUIRED_DEFENSE_ARMOR_5_J` - Utility, Small, Tech: 1
+- [Type-10 Hyper-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_6_J.md) - `REQUIRED_DEFENSE_BORG_6_J` - Utility, Small, Tech: 1
+- [Type-10 Multi-Regenerative Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_3_J.md) - `REQUIRED_DEFENSE_BORG_3_J` - Utility, Small, Tech: 1
+- [Type-10 Multi-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_7_J.md) - `REQUIRED_DEFENSE_BORG_7_J` - Utility, Small, Tech: 1
+- [Type-10 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_J.md) - `REQUIRED_DEFENSE_BORG_8_J` - Utility, Small, Tech: 1
+- [Type-10 Neuro-Electric Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_2_J.md) - `REQUIRED_DEFENSE_BORG_2_J` - Utility, Small, Tech: 1
+- [Type-10 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_J.md) - `REQUIRED_DEFENSE_SHIELD_B_8_J` - Utility, Small, Tech: 1
+- [Type-10 Polarised Hull Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_2_J.md) - `REQUIRED_DEFENSE_ARMOR_2_J` - Utility, Small, Tech: 1
+- [Type-10 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_J.md) - `REQUIRED_DEFENSE_ARMOR_3_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_1_J.md) - `REQUIRED_DEFENSE_BIO_1_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_2_J.md) - `REQUIRED_DEFENSE_BIO_2_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_3_J.md) - `REQUIRED_DEFENSE_BIO_3_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_4_J.md) - `REQUIRED_DEFENSE_BIO_4_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_J.md) - `REQUIRED_DEFENSE_BIO_9_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_5_J.md) - `REQUIRED_DEFENSE_BIO_5_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_J.md) - `REQUIRED_DEFENSE_BIO_6_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field VII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_7_J.md) - `REQUIRED_DEFENSE_BIO_7_J` - Utility, Small, Tech: 1
+- [Type-10 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_J.md) - `REQUIRED_DEFENSE_BIO_8_J` - Utility, Small, Tech: 1
+- [Type-10 Quantum-Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_9_J.md) - `REQUIRED_DEFENSE_BORG_9_J` - Utility, Small, Tech: 1
+- [Type-10 Regenerative Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_2_J.md) - `REQUIRED_DEFENSE_SHIELD_B_2_J` - Utility, Small, Tech: 1
+- [Type-10 Regenerative Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_3_J.md) - `REQUIRED_DEFENSE_SHIELD_B_3_J` - Utility, Small, Tech: 1
+- [Type-10 Regenerative Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_4_J.md) - `REQUIRED_DEFENSE_SHIELD_B_4_J` - Utility, Small, Tech: 1
+- [Type-10 Regenerative Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_5_J.md) - `REQUIRED_DEFENSE_SHIELD_B_5_J` - Utility, Small, Tech: 1
+- [Type-10 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_J.md) - `REQUIRED_DEFENSE_SHIELD_B_6_J` - Utility, Small, Tech: 1
+- [Type-10 Temporal Shields v1a](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_9_J.md) - `REQUIRED_DEFENSE_SHIELD_A_9_J` - Utility, Small, Tech: 1
+- [Type-10 Temporal Shields v1b](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_9_J.md) - `REQUIRED_DEFENSE_SHIELD_B_9_J` - Utility, Small, Tech: 1
+- [Type-10 Trellium-D Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_4_J.md) - `REQUIRED_DEFENSE_ARMOR_4_J` - Utility, Small, Tech: 1
+- [Type-10 Triaxilating Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_5_J.md) - `REQUIRED_DEFENSE_BORG_5_J` - Utility, Small, Tech: 1
+- [Type-10 Unimatrix Regenerative Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_7_J.md) - `REQUIRED_DEFENSE_SHIELD_B_7_J` - Utility, Small, Tech: 1
+- [Type-12 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_K.md) - `REQUIRED_DEFENSE_ARMOR_7_K` - Utility, Small, Tech: 1
+- [Type-12 Ablative Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_6_K.md) - `REQUIRED_DEFENSE_ARMOR_6_K` - Utility, Small, Tech: 1
+- [Type-12 Adaptive Deflector Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_1_K.md) - `REQUIRED_DEFENSE_BORG_1_K` - Utility, Small, Tech: 1
+- [Type-12 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_K.md) - `REQUIRED_DEFENSE_SHIELD_1_K` - Utility, Small, Tech: 1
+- [Type-12 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_K.md) - `REQUIRED_DEFENSE_SHIELD_A_7_K` - Utility, Small, Tech: 1
+- [Type-12 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_K.md) - `REQUIRED_DEFENSE_SHIELD_A_8_K` - Utility, Small, Tech: 1
+- [Type-12 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_K.md) - `REQUIRED_DEFENSE_SHIELD_A_2_K` - Utility, Small, Tech: 1
+- [Type-12 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_K.md) - `REQUIRED_DEFENSE_SHIELD_A_3_K` - Utility, Small, Tech: 1
+- [Type-12 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_K.md) - `REQUIRED_DEFENSE_SHIELD_A_4_K` - Utility, Small, Tech: 1
+- [Type-12 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_K.md) - `REQUIRED_DEFENSE_SHIELD_A_5_K` - Utility, Small, Tech: 1
+- [Type-12 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_K.md) - `REQUIRED_DEFENSE_SHIELD_A_6_K` - Utility, Small, Tech: 1
+- [Type-12 Dispersion Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_4_K.md) - `REQUIRED_DEFENSE_BORG_4_K` - Utility, Small, Tech: 1
+- [Type-12 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_K.md) - `REQUIRED_DEFENSE_ARMOR_1_K` - Utility, Small
+- [Type-12 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_K.md) - `REQUIRED_DEFENSE_ARMOR_5_K` - Utility, Small, Tech: 1
+- [Type-12 Hyper-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_6_K.md) - `REQUIRED_DEFENSE_BORG_6_K` - Utility, Small, Tech: 1
+- [Type-12 Multi-Regenerative Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_3_K.md) - `REQUIRED_DEFENSE_BORG_3_K` - Utility, Small, Tech: 1
+- [Type-12 Multi-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_7_K.md) - `REQUIRED_DEFENSE_BORG_7_K` - Utility, Small, Tech: 1
+- [Type-12 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_K.md) - `REQUIRED_DEFENSE_BORG_8_K` - Utility, Small, Tech: 1
+- [Type-12 Neuro-Electric Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_2_K.md) - `REQUIRED_DEFENSE_BORG_2_K` - Utility, Small, Tech: 1
+- [Type-12 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_K.md) - `REQUIRED_DEFENSE_SHIELD_B_8_K` - Utility, Small, Tech: 1
+- [Type-12 Polarised Hull Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_2_K.md) - `REQUIRED_DEFENSE_ARMOR_2_K` - Utility, Small, Tech: 1
+- [Type-12 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_K.md) - `REQUIRED_DEFENSE_ARMOR_3_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_1_K.md) - `REQUIRED_DEFENSE_BIO_1_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_2_K.md) - `REQUIRED_DEFENSE_BIO_2_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_3_K.md) - `REQUIRED_DEFENSE_BIO_3_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_4_K.md) - `REQUIRED_DEFENSE_BIO_4_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_K.md) - `REQUIRED_DEFENSE_BIO_9_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_5_K.md) - `REQUIRED_DEFENSE_BIO_5_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_K.md) - `REQUIRED_DEFENSE_BIO_6_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field VII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_7_K.md) - `REQUIRED_DEFENSE_BIO_7_K` - Utility, Small, Tech: 1
+- [Type-12 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_K.md) - `REQUIRED_DEFENSE_BIO_8_K` - Utility, Small, Tech: 1
+- [Type-12 Quantum-Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_9_K.md) - `REQUIRED_DEFENSE_BORG_9_K` - Utility, Small, Tech: 1
+- [Type-12 Regenerative Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_2_K.md) - `REQUIRED_DEFENSE_SHIELD_B_2_K` - Utility, Small, Tech: 1
+- [Type-12 Regenerative Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_3_K.md) - `REQUIRED_DEFENSE_SHIELD_B_3_K` - Utility, Small, Tech: 1
+- [Type-12 Regenerative Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_4_K.md) - `REQUIRED_DEFENSE_SHIELD_B_4_K` - Utility, Small, Tech: 1
+- [Type-12 Regenerative Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_5_K.md) - `REQUIRED_DEFENSE_SHIELD_B_5_K` - Utility, Small, Tech: 1
+- [Type-12 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_K.md) - `REQUIRED_DEFENSE_SHIELD_B_6_K` - Utility, Small, Tech: 1
+- [Type-12 Temporal Shields v1a](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_9_K.md) - `REQUIRED_DEFENSE_SHIELD_A_9_K` - Utility, Small, Tech: 1
+- [Type-12 Temporal Shields v1b](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_9_K.md) - `REQUIRED_DEFENSE_SHIELD_B_9_K` - Utility, Small, Tech: 1
+- [Type-12 Trellium-D Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_4_K.md) - `REQUIRED_DEFENSE_ARMOR_4_K` - Utility, Small, Tech: 1
+- [Type-12 Triaxilating Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_5_K.md) - `REQUIRED_DEFENSE_BORG_5_K` - Utility, Small, Tech: 1
+- [Type-12 Unimatrix Regenerative Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_7_K.md) - `REQUIRED_DEFENSE_SHIELD_B_7_K` - Utility, Small, Tech: 1
+- [Type-14 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_L.md) - `REQUIRED_DEFENSE_ARMOR_7_L` - Utility, Small, Tech: 1
+- [Type-14 Ablative Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_6_L.md) - `REQUIRED_DEFENSE_ARMOR_6_L` - Utility, Small, Tech: 1
+- [Type-14 Adaptive Deflector Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_1_L.md) - `REQUIRED_DEFENSE_BORG_1_L` - Utility, Small, Tech: 1
+- [Type-14 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_L.md) - `REQUIRED_DEFENSE_SHIELD_1_L` - Utility, Small, Tech: 1
+- [Type-14 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_L.md) - `REQUIRED_DEFENSE_SHIELD_A_7_L` - Utility, Small, Tech: 1
+- [Type-14 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_L.md) - `REQUIRED_DEFENSE_SHIELD_A_8_L` - Utility, Small, Tech: 1
+- [Type-14 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_L.md) - `REQUIRED_DEFENSE_SHIELD_A_2_L` - Utility, Small, Tech: 1
+- [Type-14 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_L.md) - `REQUIRED_DEFENSE_SHIELD_A_3_L` - Utility, Small, Tech: 1
+- [Type-14 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_L.md) - `REQUIRED_DEFENSE_SHIELD_A_4_L` - Utility, Small, Tech: 1
+- [Type-14 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_L.md) - `REQUIRED_DEFENSE_SHIELD_A_5_L` - Utility, Small, Tech: 1
+- [Type-14 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_L.md) - `REQUIRED_DEFENSE_SHIELD_A_6_L` - Utility, Small, Tech: 1
+- [Type-14 Dispersion Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_4_L.md) - `REQUIRED_DEFENSE_BORG_4_L` - Utility, Small, Tech: 1
+- [Type-14 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_L.md) - `REQUIRED_DEFENSE_ARMOR_1_L` - Utility, Small
+- [Type-14 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_L.md) - `REQUIRED_DEFENSE_ARMOR_5_L` - Utility, Small, Tech: 1
+- [Type-14 Hyper-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_6_L.md) - `REQUIRED_DEFENSE_BORG_6_L` - Utility, Small, Tech: 1
+- [Type-14 Multi-Regenerative Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_3_L.md) - `REQUIRED_DEFENSE_BORG_3_L` - Utility, Small, Tech: 1
+- [Type-14 Multi-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_7_L.md) - `REQUIRED_DEFENSE_BORG_7_L` - Utility, Small, Tech: 1
+- [Type-14 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_L.md) - `REQUIRED_DEFENSE_BORG_8_L` - Utility, Small, Tech: 1
+- [Type-14 Neuro-Electric Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_2_L.md) - `REQUIRED_DEFENSE_BORG_2_L` - Utility, Small, Tech: 1
+- [Type-14 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_L.md) - `REQUIRED_DEFENSE_SHIELD_B_8_L` - Utility, Small, Tech: 1
+- [Type-14 Polarised Hull Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_2_L.md) - `REQUIRED_DEFENSE_ARMOR_2_L` - Utility, Small, Tech: 1
+- [Type-14 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_L.md) - `REQUIRED_DEFENSE_ARMOR_3_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_1_L.md) - `REQUIRED_DEFENSE_BIO_1_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_2_L.md) - `REQUIRED_DEFENSE_BIO_2_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_3_L.md) - `REQUIRED_DEFENSE_BIO_3_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_4_L.md) - `REQUIRED_DEFENSE_BIO_4_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_L.md) - `REQUIRED_DEFENSE_BIO_9_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_5_L.md) - `REQUIRED_DEFENSE_BIO_5_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_L.md) - `REQUIRED_DEFENSE_BIO_6_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field VII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_7_L.md) - `REQUIRED_DEFENSE_BIO_7_L` - Utility, Small, Tech: 1
+- [Type-14 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_L.md) - `REQUIRED_DEFENSE_BIO_8_L` - Utility, Small, Tech: 1
+- [Type-14 Quantum-Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_9_L.md) - `REQUIRED_DEFENSE_BORG_9_L` - Utility, Small, Tech: 1
+- [Type-14 Regenerative Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_2_L.md) - `REQUIRED_DEFENSE_SHIELD_B_2_L` - Utility, Small, Tech: 1
+- [Type-14 Regenerative Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_3_L.md) - `REQUIRED_DEFENSE_SHIELD_B_3_L` - Utility, Small, Tech: 1
+- [Type-14 Regenerative Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_4_L.md) - `REQUIRED_DEFENSE_SHIELD_B_4_L` - Utility, Small, Tech: 1
+- [Type-14 Regenerative Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_5_L.md) - `REQUIRED_DEFENSE_SHIELD_B_5_L` - Utility, Small, Tech: 1
+- [Type-14 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_L.md) - `REQUIRED_DEFENSE_SHIELD_B_6_L` - Utility, Small, Tech: 1
+- [Type-14 Temporal Shields v1a](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_9_L.md) - `REQUIRED_DEFENSE_SHIELD_A_9_L` - Utility, Small, Tech: 1
+- [Type-14 Temporal Shields v1b](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_9_L.md) - `REQUIRED_DEFENSE_SHIELD_B_9_L` - Utility, Small, Tech: 1
+- [Type-14 Trellium-D Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_4_L.md) - `REQUIRED_DEFENSE_ARMOR_4_L` - Utility, Small, Tech: 1
+- [Type-14 Triaxilating Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_5_L.md) - `REQUIRED_DEFENSE_BORG_5_L` - Utility, Small, Tech: 1
+- [Type-14 Unimatrix Regenerative Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_7_L.md) - `REQUIRED_DEFENSE_SHIELD_B_7_L` - Utility, Small, Tech: 1
+- [Type-16 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_M.md) - `REQUIRED_DEFENSE_ARMOR_7_M` - Utility, Small, Tech: 1
+- [Type-16 Ablative Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_6_M.md) - `REQUIRED_DEFENSE_ARMOR_6_M` - Utility, Small, Tech: 1
+- [Type-16 Adaptive Deflector Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_1_M.md) - `REQUIRED_DEFENSE_BORG_1_M` - Utility, Small, Tech: 1
+- [Type-16 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_M.md) - `REQUIRED_DEFENSE_SHIELD_1_M` - Utility, Small, Tech: 1
+- [Type-16 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_M.md) - `REQUIRED_DEFENSE_SHIELD_A_7_M` - Utility, Small, Tech: 1
+- [Type-16 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_M.md) - `REQUIRED_DEFENSE_SHIELD_A_8_M` - Utility, Small, Tech: 1
+- [Type-16 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_M.md) - `REQUIRED_DEFENSE_SHIELD_A_2_M` - Utility, Small, Tech: 1
+- [Type-16 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_M.md) - `REQUIRED_DEFENSE_SHIELD_A_3_M` - Utility, Small, Tech: 1
+- [Type-16 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_M.md) - `REQUIRED_DEFENSE_SHIELD_A_4_M` - Utility, Small, Tech: 1
+- [Type-16 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_M.md) - `REQUIRED_DEFENSE_SHIELD_A_5_M` - Utility, Small, Tech: 1
+- [Type-16 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_M.md) - `REQUIRED_DEFENSE_SHIELD_A_6_M` - Utility, Small, Tech: 1
+- [Type-16 Dispersion Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_4_M.md) - `REQUIRED_DEFENSE_BORG_4_M` - Utility, Small, Tech: 1
+- [Type-16 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_M.md) - `REQUIRED_DEFENSE_ARMOR_1_M` - Utility, Small
+- [Type-16 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_M.md) - `REQUIRED_DEFENSE_ARMOR_5_M` - Utility, Small, Tech: 1
+- [Type-16 Hyper-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_6_M.md) - `REQUIRED_DEFENSE_BORG_6_M` - Utility, Small, Tech: 1
+- [Type-16 Multi-Regenerative Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_3_M.md) - `REQUIRED_DEFENSE_BORG_3_M` - Utility, Small, Tech: 1
+- [Type-16 Multi-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_7_M.md) - `REQUIRED_DEFENSE_BORG_7_M` - Utility, Small, Tech: 1
+- [Type-16 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_M.md) - `REQUIRED_DEFENSE_BORG_8_M` - Utility, Small, Tech: 1
+- [Type-16 Neuro-Electric Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_2_M.md) - `REQUIRED_DEFENSE_BORG_2_M` - Utility, Small, Tech: 1
+- [Type-16 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_M.md) - `REQUIRED_DEFENSE_SHIELD_B_8_M` - Utility, Small, Tech: 1
+- [Type-16 Polarised Hull Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_2_M.md) - `REQUIRED_DEFENSE_ARMOR_2_M` - Utility, Small, Tech: 1
+- [Type-16 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_M.md) - `REQUIRED_DEFENSE_ARMOR_3_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_1_M.md) - `REQUIRED_DEFENSE_BIO_1_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_2_M.md) - `REQUIRED_DEFENSE_BIO_2_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_3_M.md) - `REQUIRED_DEFENSE_BIO_3_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_4_M.md) - `REQUIRED_DEFENSE_BIO_4_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_M.md) - `REQUIRED_DEFENSE_BIO_9_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_5_M.md) - `REQUIRED_DEFENSE_BIO_5_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_M.md) - `REQUIRED_DEFENSE_BIO_6_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field VII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_7_M.md) - `REQUIRED_DEFENSE_BIO_7_M` - Utility, Small, Tech: 1
+- [Type-16 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_M.md) - `REQUIRED_DEFENSE_BIO_8_M` - Utility, Small, Tech: 1
+- [Type-16 Quantum-Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_9_M.md) - `REQUIRED_DEFENSE_BORG_9_M` - Utility, Small, Tech: 1
+- [Type-16 Regenerative Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_2_M.md) - `REQUIRED_DEFENSE_SHIELD_B_2_M` - Utility, Small, Tech: 1
+- [Type-16 Regenerative Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_3_M.md) - `REQUIRED_DEFENSE_SHIELD_B_3_M` - Utility, Small, Tech: 1
+- [Type-16 Regenerative Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_4_M.md) - `REQUIRED_DEFENSE_SHIELD_B_4_M` - Utility, Small, Tech: 1
+- [Type-16 Regenerative Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_5_M.md) - `REQUIRED_DEFENSE_SHIELD_B_5_M` - Utility, Small, Tech: 1
+- [Type-16 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_M.md) - `REQUIRED_DEFENSE_SHIELD_B_6_M` - Utility, Small, Tech: 1
+- [Type-16 Temporal Shields v1a](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_9_M.md) - `REQUIRED_DEFENSE_SHIELD_A_9_M` - Utility, Small, Tech: 1
+- [Type-16 Temporal Shields v1b](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_9_M.md) - `REQUIRED_DEFENSE_SHIELD_B_9_M` - Utility, Small, Tech: 1
+- [Type-16 Trellium-D Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_4_M.md) - `REQUIRED_DEFENSE_ARMOR_4_M` - Utility, Small, Tech: 1
+- [Type-16 Triaxilating Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_5_M.md) - `REQUIRED_DEFENSE_BORG_5_M` - Utility, Small, Tech: 1
+- [Type-16 Unimatrix Regenerative Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_7_M.md) - `REQUIRED_DEFENSE_SHIELD_B_7_M` - Utility, Small, Tech: 1
+- [Type-18 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_N.md) - `REQUIRED_DEFENSE_ARMOR_7_N` - Utility, Small, Tech: 1
+- [Type-18 Ablative Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_6_N.md) - `REQUIRED_DEFENSE_ARMOR_6_N` - Utility, Small, Tech: 1
+- [Type-18 Adaptive Deflector Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_1_N.md) - `REQUIRED_DEFENSE_BORG_1_N` - Utility, Small, Tech: 1
+- [Type-18 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_N.md) - `REQUIRED_DEFENSE_SHIELD_1_N` - Utility, Small, Tech: 1
+- [Type-18 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_N.md) - `REQUIRED_DEFENSE_SHIELD_A_7_N` - Utility, Small, Tech: 1
+- [Type-18 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_N.md) - `REQUIRED_DEFENSE_SHIELD_A_8_N` - Utility, Small, Tech: 1
+- [Type-18 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_N.md) - `REQUIRED_DEFENSE_SHIELD_A_2_N` - Utility, Small, Tech: 1
+- [Type-18 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_N.md) - `REQUIRED_DEFENSE_SHIELD_A_3_N` - Utility, Small, Tech: 1
+- [Type-18 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_N.md) - `REQUIRED_DEFENSE_SHIELD_A_4_N` - Utility, Small, Tech: 1
+- [Type-18 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_N.md) - `REQUIRED_DEFENSE_SHIELD_A_5_N` - Utility, Small, Tech: 1
+- [Type-18 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_N.md) - `REQUIRED_DEFENSE_SHIELD_A_6_N` - Utility, Small, Tech: 1
+- [Type-18 Dispersion Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_4_N.md) - `REQUIRED_DEFENSE_BORG_4_N` - Utility, Small, Tech: 1
+- [Type-18 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_N.md) - `REQUIRED_DEFENSE_ARMOR_1_N` - Utility, Small
+- [Type-18 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_N.md) - `REQUIRED_DEFENSE_ARMOR_5_N` - Utility, Small, Tech: 1
+- [Type-18 Hyper-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_6_N.md) - `REQUIRED_DEFENSE_BORG_6_N` - Utility, Small, Tech: 1
+- [Type-18 Multi-Regenerative Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_3_N.md) - `REQUIRED_DEFENSE_BORG_3_N` - Utility, Small, Tech: 1
+- [Type-18 Multi-Triaxilated Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_7_N.md) - `REQUIRED_DEFENSE_BORG_7_N` - Utility, Small, Tech: 1
+- [Type-18 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_N.md) - `REQUIRED_DEFENSE_BORG_8_N` - Utility, Small, Tech: 1
+- [Type-18 Neuro-Electric Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_2_N.md) - `REQUIRED_DEFENSE_BORG_2_N` - Utility, Small, Tech: 1
+- [Type-18 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_N.md) - `REQUIRED_DEFENSE_SHIELD_B_8_N` - Utility, Small, Tech: 1
+- [Type-18 Polarised Hull Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_2_N.md) - `REQUIRED_DEFENSE_ARMOR_2_N` - Utility, Small, Tech: 1
+- [Type-18 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_N.md) - `REQUIRED_DEFENSE_ARMOR_3_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_1_N.md) - `REQUIRED_DEFENSE_BIO_1_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_2_N.md) - `REQUIRED_DEFENSE_BIO_2_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_3_N.md) - `REQUIRED_DEFENSE_BIO_3_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_4_N.md) - `REQUIRED_DEFENSE_BIO_4_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_N.md) - `REQUIRED_DEFENSE_BIO_9_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_5_N.md) - `REQUIRED_DEFENSE_BIO_5_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_N.md) - `REQUIRED_DEFENSE_BIO_6_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field VII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_7_N.md) - `REQUIRED_DEFENSE_BIO_7_N` - Utility, Small, Tech: 1
+- [Type-18 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_N.md) - `REQUIRED_DEFENSE_BIO_8_N` - Utility, Small, Tech: 1
+- [Type-18 Quantum-Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_9_N.md) - `REQUIRED_DEFENSE_BORG_9_N` - Utility, Small, Tech: 1
+- [Type-18 Regenerative Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_2_N.md) - `REQUIRED_DEFENSE_SHIELD_B_2_N` - Utility, Small, Tech: 1
+- [Type-18 Regenerative Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_3_N.md) - `REQUIRED_DEFENSE_SHIELD_B_3_N` - Utility, Small, Tech: 1
+- [Type-18 Regenerative Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_4_N.md) - `REQUIRED_DEFENSE_SHIELD_B_4_N` - Utility, Small, Tech: 1
+- [Type-18 Regenerative Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_5_N.md) - `REQUIRED_DEFENSE_SHIELD_B_5_N` - Utility, Small, Tech: 1
+- [Type-18 Regenerative Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_6_N.md) - `REQUIRED_DEFENSE_SHIELD_B_6_N` - Utility, Small, Tech: 1
+- [Type-18 Temporal Shields v1a](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_9_N.md) - `REQUIRED_DEFENSE_SHIELD_A_9_N` - Utility, Small, Tech: 1
+- [Type-18 Temporal Shields v1b](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_9_N.md) - `REQUIRED_DEFENSE_SHIELD_B_9_N` - Utility, Small, Tech: 1
+- [Type-18 Trellium-D Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_4_N.md) - `REQUIRED_DEFENSE_ARMOR_4_N` - Utility, Small, Tech: 1
+- [Type-18 Triaxilating Force Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_5_N.md) - `REQUIRED_DEFENSE_BORG_5_N` - Utility, Small, Tech: 1
+- [Type-18 Unimatrix Regenerative Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_7_N.md) - `REQUIRED_DEFENSE_SHIELD_B_7_N` - Utility, Small, Tech: 1
+- [Type-2 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_B.md) - `REQUIRED_DEFENSE_ARMOR_7_B` - Utility, Small, Tech: 1
+- [Type-2 Ablative Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_6_B.md) - `REQUIRED_DEFENSE_ARMOR_6_B` - Utility, Small, Tech: 1
+- [Type-2 Adaptive Deflector Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_1_B.md) - `REQUIRED_DEFENSE_BORG_1_B` - Utility, Small, Tech: 1
+- [Type-2 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_B.md) - `REQUIRED_DEFENSE_SHIELD_1_B` - Utility, Small, Tech: 1
+- [Type-2 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_B.md) - `REQUIRED_DEFENSE_SHIELD_A_7_B` - Utility, Small, Tech: 1
+- [Type-2 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_B.md) - `REQUIRED_DEFENSE_SHIELD_A_8_B` - Utility, Small, Tech: 1
+- [Type-2 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_B.md) - `REQUIRED_DEFENSE_SHIELD_A_2_B` - Utility, Small, Tech: 1
+- [Type-2 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_B.md) - `REQUIRED_DEFENSE_SHIELD_A_3_B` - Utility, Small, Tech: 1
+- [Type-2 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_B.md) - `REQUIRED_DEFENSE_SHIELD_A_4_B` - Utility, Small, Tech: 1
+- [Type-2 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_B.md) - `REQUIRED_DEFENSE_SHIELD_A_5_B` - Utility, Small, Tech: 1
+- [Type-2 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_B.md) - `REQUIRED_DEFENSE_SHIELD_A_6_B` - Utility, Small, Tech: 1
+- [Type-2 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_B.md) - `REQUIRED_DEFENSE_ARMOR_1_B` - Utility, Small
+- [Type-2 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_B.md) - `REQUIRED_DEFENSE_ARMOR_5_B` - Utility, Small, Tech: 1
+- [Type-2 Paratrinic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_B_8_B.md) - `REQUIRED_DEFENSE_SHIELD_B_8_B` - Utility, Small, Tech: 1
+- [Type-2 Polarised Hull Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_2_B.md) - `REQUIRED_DEFENSE_ARMOR_2_B` - Utility, Small, Tech: 1
+- [Type-2 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_B.md) - `REQUIRED_DEFENSE_ARMOR_3_B` - Utility, Small, Tech: 1
+- [Type-2 Psi Energy Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_1_B.md) - `REQUIRED_DEFENSE_BIO_1_B` - Utility, Small, Tech: 1

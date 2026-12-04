@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.319`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.319](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.319)
 
 ## Properties
@@ -57,17 +57,17 @@ Button text key: `STH_lembatta.319.a`
 
 Events that fire this event:
 
-- [The Horizon Signal](STH_lembatta.310.md) (`STH_lembatta.310`) - via its own effects (not a specific option)
+- [The Horizon Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.310.md) (`STH_lembatta.310`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Horizon Signal](STH_lembatta.310.md) (`STH_lembatta.310`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Horizon Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.310.md) (`STH_lembatta.310`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Horizon Signal](STH_lembatta.310.md) (`STH_lembatta.310`)
-- depth 1: [Accord Patrol Requested](STH_lembatta.319.md) (`STH_lembatta.319`) <- **this event**
+- depth 0: [The Horizon Signal](https://www.stnewhorizons.org/ai/events/STH_lembatta.310.md) (`STH_lembatta.310`)
+- depth 1: [Accord Patrol Requested](https://www.stnewhorizons.org/ai/events/STH_lembatta.319.md) (`STH_lembatta.319`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

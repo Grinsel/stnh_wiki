@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.78`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.78](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.78)
 
 ## Properties
@@ -69,12 +69,12 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_caretaker.79](STH_caretaker.79.md) after 5 days
+  - Trigger event [STH_caretaker.79](https://www.stnewhorizons.org/ai/events/STH_caretaker.79.md) after 5 days
 - Set country flag *"VOY_crew_science_dead"*
 
 ### Triggers events
 
-- [Science Officer's death](STH_caretaker.79.md) (`STH_caretaker.79`)
+- [Science Officer's death](https://www.stnewhorizons.org/ai/events/STH_caretaker.79.md) (`STH_caretaker.79`)
 
 ### Flags set
 
@@ -93,12 +93,12 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_caretaker.80](STH_caretaker.80.md) after 5 days
+  - Trigger event [STH_caretaker.80](https://www.stnewhorizons.org/ai/events/STH_caretaker.80.md) after 5 days
 - Set country flag *"VOY_crew_security_dead"*
 
 ### Triggers events
 
-- [Security Officer's death](STH_caretaker.80.md) (`STH_caretaker.80`)
+- [Security Officer's death](https://www.stnewhorizons.org/ai/events/STH_caretaker.80.md) (`STH_caretaker.80`)
 
 ### Flags set
 
@@ -108,36 +108,36 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [North West Passage](STH_caretaker.77.md) (`STH_caretaker.77`) - via option 1 "Beam the away team back."
+- [North West Passage](https://www.stnewhorizons.org/ai/events/STH_caretaker.77.md) (`STH_caretaker.77`) - via option 1 "Beam the away team back."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Science Officer's death](STH_caretaker.79.md) (`STH_caretaker.79`) - from option 2
-- [Security Officer's death](STH_caretaker.80.md) (`STH_caretaker.80`) - from option 3
+- [Science Officer's death](https://www.stnewhorizons.org/ai/events/STH_caretaker.79.md) (`STH_caretaker.79`) - from option 2
+- [Security Officer's death](https://www.stnewhorizons.org/ai/events/STH_caretaker.80.md) (`STH_caretaker.80`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 14.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 14.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [Aunt Adah's Farm](STH_caretaker.11.md) (`STH_caretaker.11`)
-- depth 3: [An intervention](STH_caretaker.13.md) (`STH_caretaker.13`)
-- depth 4: [A debt that can never be repaid](STH_caretaker.14.md) (`STH_caretaker.14`)
-- depth 5: [`STH_caretaker.15`](STH_caretaker.15.md)
-- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](STH_caretaker.16.md) (`STH_caretaker.16`)
-- depth 7: [`STH_caretaker.17`](STH_caretaker.17.md)
-- depth 8: [The adventure continues](STH_caretaker.18.md) (`STH_caretaker.18`)
-- depth 9: [Basics](STH_caretaker.40.md) (`STH_caretaker.40`)
-- depth 10: [The next adventure awaits](STH_caretaker.73.md) (`STH_caretaker.73`)
-- depth 11: [North West Passage](STH_caretaker.74.md) (`STH_caretaker.74`)
-- depth 12: [A Derelict Ship](STH_caretaker.75.md) (`STH_caretaker.75`)
-- depth 13: [North West Passage](STH_caretaker.77.md) (`STH_caretaker.77`)
-- depth 14: [North West Passage](STH_caretaker.78.md) (`STH_caretaker.78`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [Aunt Adah's Farm](https://www.stnewhorizons.org/ai/events/STH_caretaker.11.md) (`STH_caretaker.11`)
+- depth 3: [An intervention](https://www.stnewhorizons.org/ai/events/STH_caretaker.13.md) (`STH_caretaker.13`)
+- depth 4: [A debt that can never be repaid](https://www.stnewhorizons.org/ai/events/STH_caretaker.14.md) (`STH_caretaker.14`)
+- depth 5: [`STH_caretaker.15`](https://www.stnewhorizons.org/ai/events/STH_caretaker.15.md)
+- depth 6: [Incoming Transmission from \[delta_quadrant_hostile_1.GetSpeciesName\].](https://www.stnewhorizons.org/ai/events/STH_caretaker.16.md) (`STH_caretaker.16`)
+- depth 7: [`STH_caretaker.17`](https://www.stnewhorizons.org/ai/events/STH_caretaker.17.md)
+- depth 8: [The adventure continues](https://www.stnewhorizons.org/ai/events/STH_caretaker.18.md) (`STH_caretaker.18`)
+- depth 9: [Basics](https://www.stnewhorizons.org/ai/events/STH_caretaker.40.md) (`STH_caretaker.40`)
+- depth 10: [The next adventure awaits](https://www.stnewhorizons.org/ai/events/STH_caretaker.73.md) (`STH_caretaker.73`)
+- depth 11: [North West Passage](https://www.stnewhorizons.org/ai/events/STH_caretaker.74.md) (`STH_caretaker.74`)
+- depth 12: [A Derelict Ship](https://www.stnewhorizons.org/ai/events/STH_caretaker.75.md) (`STH_caretaker.75`)
+- depth 13: [North West Passage](https://www.stnewhorizons.org/ai/events/STH_caretaker.77.md) (`STH_caretaker.77`)
+- depth 14: [North West Passage](https://www.stnewhorizons.org/ai/events/STH_caretaker.78.md) (`STH_caretaker.78`) <- **this event**
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

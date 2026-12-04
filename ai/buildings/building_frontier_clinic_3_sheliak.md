@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_frontier_clinic_3_sheliak`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_3_sheliak](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_frontier_clinic_3_sheliak)
 
 ## Properties
@@ -24,22 +24,22 @@ Amenity Building This institute has refined hyperonic radiation application to a
 
 All of these technologies must be researched before the building becomes available:
 
-- [Silicon-Based Ecological Study](../tech/tech_society_new_worlds_1191.md) (`tech_society_new_worlds_1191`)
+- [Silicon-Based Ecological Study](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1191.md) (`tech_society_new_worlds_1191`)
 
 ## Upgrades To
 
-- [Sheliak Prime Regeneration Nexus](building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`)
+- [Sheliak Prime Regeneration Nexus](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`)
 
 ## Upgraded from
 
-- [Sheliak Regenerative Centre](building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`)
+- [Sheliak Regenerative Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`)
 
 ## Upgrade chain (4 levels)
 
-1. [Sheliak Medical Centre](building_frontier_clinic_1_sheliak.md) (`building_frontier_clinic_1_sheliak`)
-2. [Sheliak Regenerative Centre](building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`)
-3. [Sheliak Institute of Cellular Reconstruction](building_frontier_clinic_3_sheliak.md) (`building_frontier_clinic_3_sheliak`) (this building)
-4. [Sheliak Prime Regeneration Nexus](building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`)
+1. [Sheliak Medical Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_1_sheliak.md) (`building_frontier_clinic_1_sheliak`)
+2. [Sheliak Regenerative Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_sheliak.md) (`building_frontier_clinic_2_sheliak`)
+3. [Sheliak Institute of Cellular Reconstruction](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_sheliak.md) (`building_frontier_clinic_3_sheliak`) (this building)
+4. [Sheliak Prime Regeneration Nexus](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_4_sheliak.md) (`building_frontier_clinic_4_sheliak`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Doctor](../jobs/healthcare.md) (`healthcare`): +300 (planet modifier)
+- [Doctor](https://www.stnewhorizons.org/ai/jobs/healthcare.md) (`healthcare`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 
 ## Modifiers
 
@@ -84,4 +84,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

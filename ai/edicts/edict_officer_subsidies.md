@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_officer_subsidies`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_officer_subsidies](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_officer_subsidies)
 
 ## Properties
@@ -23,7 +23,7 @@ Noting the need for additional officers, allows for the fast tracking of more of
 
 Technologies that must be researched before this edict is available:
 
-- [Planetary Unification](../tech/tech_society_planetary_367.md) (`tech_society_planetary_367`)
+- [Planetary Unification](https://www.stnewhorizons.org/ai/tech/tech_society_planetary_367.md) (`tech_society_planetary_367`)
 
 ## Resources
 
@@ -66,9 +66,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (2)
 
-- [Trained Officers](../resources/sr_crew.md) (`sr_crew`) - in: AI weight
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) - in: AI weight
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

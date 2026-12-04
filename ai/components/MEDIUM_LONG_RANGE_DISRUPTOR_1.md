@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_LONG_RANGE_DISRUPTOR_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_LONG_RANGE_DISRUPTOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_LONG_RANGE_DISRUPTOR_1)
 
 ## Properties
@@ -32,7 +32,7 @@ Medium Assault Phaser: 39 Gigawatts
 
 Technologies required to use this component:
 
-- [Assault Disruptor](../tech/tech_physics_type-1_215.md) (`tech_physics_type-1_215`)
+- [Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_type-1_215.md) (`tech_physics_type-1_215`)
 
 ## Resources
 
@@ -51,15 +51,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Focused Assault Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_2.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_2`)
-- **Upgrade path from here:** Medium Assault Disruptor -> [Medium Focused Assault Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_2.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_2`) -> [Medium Sub-Atomic Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_3.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_3`) -> [Medium Sub-Atomic System-6 Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`)
+- **Upgrades to:** [Medium Focused Assault Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_2.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_2`)
+- **Upgrade path from here:** Medium Assault Disruptor -> [Medium Focused Assault Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_2.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_2`) -> [Medium Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_3.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_3`) -> [Medium Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`)
 
 ## Same component set (1)
 
 Other components in set `LONG_RANGE_DISRUPTOR_1`:
 
-- [Heavy Assault Disruptor](LARGE_LONG_RANGE_DISRUPTOR_1.md) (`LARGE_LONG_RANGE_DISRUPTOR_1`) - Large
+- [Heavy Assault Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_1.md) (`LARGE_LONG_RANGE_DISRUPTOR_1`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

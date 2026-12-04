@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.255`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.255](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.255)
 
 ## Properties
@@ -42,31 +42,31 @@ Button text key: `STH_borg_story.255.a`
 - ***Behind the scenes:***
   - **The fleet:**
     - Set Event Locked: **yes**
-  - Trigger event [STH_borg_story.256](STH_borg_story.256.md) after 1 days
+  - Trigger event [STH_borg_story.256](https://www.stnewhorizons.org/ai/events/STH_borg_story.256.md) after 1 days
 
 ### Triggers events
 
-- [Vessel Resisting](STH_borg_story.256.md) (`STH_borg_story.256`)
+- [Vessel Resisting](https://www.stnewhorizons.org/ai/events/STH_borg_story.256.md) (`STH_borg_story.256`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Vessel Resisting](STH_borg_story.256.md) (`STH_borg_story.256`) - from option 1
+- [Vessel Resisting](https://www.stnewhorizons.org/ai/events/STH_borg_story.256.md) (`STH_borg_story.256`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Vessel Intercepted](STH_borg_story.255.md) (`STH_borg_story.255`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Vessel Intercepted](https://www.stnewhorizons.org/ai/events/STH_borg_story.255.md) (`STH_borg_story.255`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Vessel Intercepted](STH_borg_story.255.md) (`STH_borg_story.255`) <- **this event**
-- depth 1: [Vessel Resisting](STH_borg_story.256.md) (`STH_borg_story.256`)
-- depth 2: [Operation Failed](STH_borg_story.257.md) (`STH_borg_story.257`)
-- depth 2: [Target Boarded Our Vessel](STH_borg_story.258.md) (`STH_borg_story.258`)
-- depth 3: [Advanced Drone Attacking](STH_borg_story.259.md) (`STH_borg_story.259`)
-- depth 3: [Operation Concluded](STH_borg_story.260.md) (`STH_borg_story.260`)
+- depth 0: [Vessel Intercepted](https://www.stnewhorizons.org/ai/events/STH_borg_story.255.md) (`STH_borg_story.255`) <- **this event**
+- depth 1: [Vessel Resisting](https://www.stnewhorizons.org/ai/events/STH_borg_story.256.md) (`STH_borg_story.256`)
+- depth 2: [Operation Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.257.md) (`STH_borg_story.257`)
+- depth 2: [Target Boarded Our Vessel](https://www.stnewhorizons.org/ai/events/STH_borg_story.258.md) (`STH_borg_story.258`)
+- depth 3: [Advanced Drone Attacking](https://www.stnewhorizons.org/ai/events/STH_borg_story.259.md) (`STH_borg_story.259`)
+- depth 3: [Operation Concluded](https://www.stnewhorizons.org/ai/events/STH_borg_story.260.md) (`STH_borg_story.260`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -4,146 +4,146 @@
 
 Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
 
-Up: [Technologies > Physics](physics.md) | [Technologies index](../index.md) | [All areas](../../index.md)
+Up: [Technologies > Physics](https://www.stnewhorizons.org/ai/tech/groups/physics.md) | [Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [AI Core](../tech_automated_units.md) - `tech_automated_units` - tier 0, cost 0
-- [Automated Exploration Protocols](../tech_automated_exploring.md) - `tech_automated_exploring` - tier 0, cost 0
-- [Digital Entertainment](../tech_physics_11017.md) - `tech_physics_11017` - tier 0, cost 0
-- [Interlink Alcove](../tech_interlink_alcove.md) - `tech_interlink_alcove` - tier 0, cost 0
-- [Neural Core](../tech_physics_11035.md) - `tech_physics_11035` - tier 0, cost 0
-- [Optical Sensors](../tech_optical_sensor.md) - `tech_optical_sensor` - tier 0, cost 0
-- [Planetary Computer Networking](../tech_physics_20040.md) - `tech_physics_20040` - tier 0, cost 0
-- [Relativistic Mechanics](../tech_physics_11001.md) - `tech_physics_11001` - tier 0, cost 0
-- [Research Automation](../tech_physics_automation.md) - `tech_physics_automation` - tier 0, cost 0
-- [Spintronics Computers](../tech_basic_science_lab_1.md) - `tech_basic_science_lab_1` - tier 0, cost 0
-- [Synthetic Thought Patterns](../tech_physics_01080.md) - `tech_physics_01080` - tier 0, cost 0
-- [The Drednok](../tech_physics_drednok.md) - `tech_physics_drednok` - tier 0, cost 0
-- [Commercial Lateral Vector Transporter](../tech_physics_11006.md) - `tech_physics_11006` - tier 1, cost 550
-- [Decryption Protocols](../tech_espionage_decrypt_1.md) - `tech_espionage_decrypt_1` - tier 1, cost 550
-- [Emergency Production Protocols](../tech_physics_11098.md) - `tech_physics_11098` - tier 1, cost 550, rare
-- [Encryption Protocols](../tech_espionage_encrypt_1.md) - `tech_espionage_encrypt_1` - tier 1, cost 550
-- [Energised Neural Core](../tech_physics_11036.md) - `tech_physics_11036` - tier 1, cost 550
-- [Ground Combat Node Superiority](../tech_physics_11105.md) - `tech_physics_11105` - tier 1, cost 550
-- [Hive-Slaved Plexus](../tech_physics_computing_72.md) - `tech_physics_computing_72` - tier 1, cost 550
-- [Legacy Unlock](../tech_legacy_unlock.md) - `tech_legacy_unlock` - tier 1, cost 550, rare
-- [Main Plexus](../tech_physics_11043.md) - `tech_physics_11043` - tier 1, cost 550
-- [Mass Scale Fabrication](../tech_engineering_mass_585.md) - `tech_engineering_mass_585` - tier 1, cost 550
-- [Optical Computers](../tech_physics_optical_2.md) - `tech_physics_optical_2` - tier 1, cost 550
-- [Protein Resequencer](../tech_society_protein_479.md) - `tech_society_protein_479` - tier 1, cost 550
-- [Subspace Differential Sensors](../tech_physics_subspace_34.md) - `tech_physics_subspace_34` - tier 1, cost 550
-- [Synchronised Defences](../tech_synchronized_defences.md) - `tech_synchronized_defences` - tier 1, cost 550
-- [Telepathic Tracing Node](../tech_undine_tracking_1.md) - `tech_undine_tracking_1` - tier 1, cost 550
-- [Weather Forecasting](../tech_physics_storm_prediction_1.md) - `tech_physics_storm_prediction_1` - tier 1, cost 0
-- [Wormhole Stabilization](../tech_wormhole_stabilization.md) - `tech_wormhole_stabilization` - tier 1, cost 550, rare
-- [Advanced Quantum Theory](../tech_physics_advanced_19.md) - `tech_physics_advanced_19` - tier 2, cost 1,500
-- [Automated Exploration Protocols](../tech_automated_exploring_borg.md) - `tech_automated_exploring_borg` - tier 2, cost 1,500, rare
-- [Autonomous Agents](../tech_physics_01078.md) - `tech_physics_01078` - tier 2, cost 1,500
-- [Early Holographic Communication](../tech_physics_11018.md) - `tech_physics_11018` - tier 2, cost 1,500
-- [Graviton Field Emitting Pylons](../tech_physics_anticloak_1.md) - `tech_physics_anticloak_1` - tier 2, cost 1,500
-- [ODN Relays](../tech_physics_computing_10.md) - `tech_physics_computing_10` - tier 2, cost 1,500
-- [Science Centre Complex](../tech_society_science_455.md) - `tech_society_science_455` - tier 2, cost 1,500
-- [Stellar Cartography Lab](../tech_physics_stellar_35.md) - `tech_physics_stellar_35` - tier 2, cost 1,500
-- [Sub-Quantum Teleportation](../tech_physics_01038.md) - `tech_physics_01038` - tier 2, cost 1,500, dangerous
-- [Virtual Intelligence](../tech_physics_administrative_3.md) - `tech_physics_administrative_3` - tier 2, cost 1,500
-- [Astrometrics](../tech_astrometrics_labs.md) - `tech_astrometrics_labs` - tier 3, cost 3,200
-- [Central AI Core](../tech_physics_11044.md) - `tech_physics_11044` - tier 3, cost 3,200
-- [Central Plexus](../tech_physics_computing_23.md) - `tech_physics_computing_23` - tier 3, cost 3,200
-- [Cybernetic Enhancements](../tech_physics_11063.md) - `tech_physics_11063` - tier 3, cost 3,200, rare
-- [Duotronic Computers](../tech_physics_duotronic_4.md) - `tech_physics_duotronic_4` - tier 3, cost 3,200
-- [Gorn Mk. II Optical Jammer](../tech_physics_20100.md) - `tech_physics_20100` - tier 3, cost 3,200
-- [Holographic Training Simulator](../tech_physics_01045.md) - `tech_physics_01045` - tier 3, cost 3,200
-- [Improved Telepathic Tracing Node](../tech_undine_tracking_2.md) - `tech_undine_tracking_2` - tier 3, cost 3,200
-- [Lateral Vector Transporter](../tech_physics_transporters_23.md) - `tech_physics_transporters_23` - tier 3, cost 3,200, rare
-- [Listening Post](../tech_physics_computing_29.md) - `tech_physics_computing_29` - tier 3, cost 3,200
-- [Matter Synthesis](../tech_physics_11014.md) - `tech_physics_11014` - tier 3, cost 3,200
-- [Organic Computational Node](../tech_physics_11037.md) - `tech_physics_11037` - tier 3, cost 3,200
-- [Research Patterns](../tech_society_biology_1049.md) - `tech_society_biology_1049` - tier 3, cost 3,200
-- [Starbase Graviton Scanner](../tech_physics_starbase_anticloak_1.md) - `tech_physics_starbase_anticloak_1` - tier 3, cost 3,200
-- [Threat Assessment Algorithm](../tech_physics_20061.md) - `tech_physics_20061` - tier 3, cost 3,200, dangerous
-- [Weather Forecasting II](../tech_physics_storm_prediction_2.md) - `tech_physics_storm_prediction_2` - tier 3, cost 0, rare
-- [Applied Quantum Physics](../tech_physics_applied_20.md) - `tech_physics_applied_20` - tier 4, cost 5,500
-- [Bio Field I](../tech_undine_aura_1.md) - `tech_undine_aura_1` - tier 4, cost 5,500
-- [Field Research Corp](../tech_physics_computing_67.md) - `tech_physics_computing_67` - tier 4, cost 5,500, rare
-- [Gravimetric Signal Jammer](../tech_physics_computing_60.md) - `tech_physics_computing_60` - tier 4, cost 5,500
-- [M5 Multitronic Computer Experiment](../tech_physics_computing_17.md) - `tech_physics_computing_17` - tier 4, cost 5,500, dangerous
-- [Metaphasic Sensors](../tech_physics_anticloak_2.md) - `tech_physics_anticloak_2` - tier 4, cost 5,500
-- [Multitronic Computers](../tech_physics_multitronic_11.md) - `tech_physics_multitronic_11` - tier 4, cost 5,500
-- [Self-Adapting Anti-Viral Software](../tech_physics_computing_68.md) - `tech_physics_computing_68` - tier 4, cost 5,500, rare
-- [Self-Aware Algorithm](../tech_physics_20031.md) - `tech_physics_20031` - tier 4, cost 5,500
-- [Synthetic Emotion Chips](../tech_physics_01079.md) - `tech_physics_01079` - tier 4, cost 5,500, rare
-- [Temporal Sensors](../tech_physics_99999.md) - `tech_physics_99999` - tier 4, cost 8,000, dangerous
-- [Basic AI](../tech_physics_basic_5.md) - `tech_physics_basic_5` - tier 5, cost 8,400, rare
-- [Basic Holographic Design](../tech_physics_holo_1.md) - `tech_physics_holo_1` - tier 5, cost 8,400, rare
-- [Bio FIeld II](../tech_undine_aura_2.md) - `tech_undine_aura_2` - tier 5, cost 8,400
-- [Bio-Pulse Computational Node](../tech_physics_11038.md) - `tech_physics_11038` - tier 5, cost 8,400
-- [Cloaking Field Disruption Wave](../tech_physics_undine_anticloak_1.md) - `tech_physics_undine_anticloak_1` - tier 5, cost 3,200
-- [Gorn Mk. III Gravimetric Jammer](../tech_physics_20101.md) - `tech_physics_20101` - tier 5, cost 8,400
-- [Gravitic Sensors](../tech_sensors_2.md) - `tech_sensors_2` - tier 5, cost 8,400
-- [High Capacity AI Node](../tech_physics_11045.md) - `tech_physics_11045` - tier 5, cost 8,400
-- [Holomatrix Research](../tech_physics_holomatrix.md) - `tech_physics_holomatrix` - tier 5, cost 8,400
-- [Improved Decryption Protocols](../tech_espionage_decrypt_2.md) - `tech_espionage_decrypt_2` - tier 5, cost 8,400
-- [Improved Encryption Protocols](../tech_espionage_encrypt_2.md) - `tech_espionage_encrypt_2` - tier 5, cost 8,400
-- [Neural Intramolecular Processors](../tech_physics_computing_24.md) - `tech_physics_computing_24` - tier 5, cost 8,400
-- [Self-Evolving Logic](../tech_physics_11095.md) - `tech_physics_11095` - tier 5, cost 8,400
-- [Space Combat Node Superiority](../tech_physics_11104.md) - `tech_physics_11104` - tier 5, cost 8,400
-- [Starbase Cloaking Adaption](../tech_physics_starbase_borg_anticloak_1.md) - `tech_physics_starbase_borg_anticloak_1` - tier 5, cost 3,200
-- [Virtual Research Assistant](../tech_physics_computing_13.md) - `tech_physics_computing_13` - tier 5, cost 8,400
-- [Enhanced Pattern Buffers](../tech_physics_computing_31.md) - `tech_physics_computing_31` - tier 6, cost 12,000
-- [Holographic Design](../tech_physics_holo_2.md) - `tech_physics_holo_2` - tier 6, cost 12,000, rare
-- [Introspective Prioritisation](../tech_physics_11054.md) - `tech_physics_11054` - tier 6, cost 12,000
-- [Isolinear Computers](../tech_physics_isolinear_6.md) - `tech_physics_isolinear_6` - tier 6, cost 12,000
-- [Nutrient Replicators](../tech_physics_computing_36.md) - `tech_physics_computing_36` - tier 6, cost 12,000
-- [Space-Time Theory](../tech_physics_space-time_21.md) - `tech_physics_space-time_21` - tier 6, cost 12,000
-- [Subspace Differential Calculations](../tech_physics_11096.md) - `tech_physics_11096` - tier 6, cost 12,000
-- [Subspace Relay Network](../tech_physics_computing_39.md) - `tech_physics_computing_39` - tier 6, cost 12,000, rare
-- [Verteron Overload Jammer](../tech_physics_computing_70.md) - `tech_physics_computing_70` - tier 6, cost 12,000, rare
-- [Advanced Holo Design](../tech_physics_holo_3.md) - `tech_physics_holo_3` - tier 7, cost 16,300, rare
-- [Advanced Telepathic Tracing Node](../tech_undine_tracking_3.md) - `tech_undine_tracking_3` - tier 7, cost 16,300
-- [Distributed AI Network](../tech_physics_11046.md) - `tech_physics_11046` - tier 7, cost 16,300
-- [Exo-Comps](../tech_physics_exo-comps_17.md) - `tech_physics_exo-comps_17` - tier 7, cost 16,300, rare
-- [Gorn Mk. IV Subspace Jammer](../tech_physics_20102.md) - `tech_physics_20102` - tier 7, cost 16,300
-- [Holodeck](../tech_physics_holodeck_26.md) - `tech_physics_holodeck_26` - tier 7, cost 16,300
-- [Industrial Replicator](../tech_physics_replicators_24.md) - `tech_physics_replicators_24` - tier 7, cost 16,300, rare
-- [Nano-Processors Laced Hull Frame](../tech_physics_computing_73.md) - `tech_physics_computing_73` - tier 7, cost 16,300
-- [Neural Linked Bioprocessor](../tech_physics_11039.md) - `tech_physics_11039` - tier 7, cost 16,300
-- [Positronic Processing Chips](../tech_physics_positronic_13.md) - `tech_physics_positronic_13` - tier 7, cost 16,300, rare
-- [Research Drone Academic Optimization](../tech_physics_11103.md) - `tech_physics_11103` - tier 7, cost 16,300
-- [Self Aware AI](../tech_physics_self_7.md) - `tech_physics_self_7` - tier 7, cost 16,300, rare
-- [Subspace Radio Telescope Array](../tech_physics_computing_33.md) - `tech_physics_computing_33` - tier 7, cost 16,300, rare
-- [Tachyon Detection Grid](../tech_sensors_3.md) - `tech_sensors_3` - tier 7, cost 16,300
-- [Android Assembly](../tech_engineering_buildable_599.md) - `tech_engineering_buildable_599` - tier 8, cost 21,400, rare
-- [Combat Algorithms](../tech_physics_01081.md) - `tech_physics_01081` - tier 8, cost 21,400
-- [Entangled AI Network](../tech_physics_11047.md) - `tech_physics_11047` - tier 8, cost 21,400
-- [Gigaquad Data Crystal](../tech_physics_20035.md) - `tech_physics_20035` - tier 8, cost 21,400
-- [Holographic Astrometrics Lab](../tech_physics_astrometrics_40.md) - `tech_physics_astrometrics_40` - tier 8, cost 21,400, rare
-- [Holographic Expertise](../tech_physics_holo_4.md) - `tech_physics_holo_4` - tier 8, cost 21,400, rare
-- [Multi-Dimensional Analysis](../tech_physics_20005.md) - `tech_physics_20005` - tier 8, cost 21,400
-- [Neural Integrated Bioprocessor](../tech_physics_11040.md) - `tech_physics_11040` - tier 8, cost 21,400
-- [Organic Circuitry](../tech_physics_organic_18.md) - `tech_physics_organic_18` - tier 8, cost 21,400
-- [Self-refining Assembly Algorithms](../tech_physics_self-refining_25.md) - `tech_physics_self-refining_25` - tier 8, cost 21,400, rare
-- [Starbase Tachyon Scanner](../tech_physics_starbase_anticloak_2.md) - `tech_physics_starbase_anticloak_2` - tier 8, cost 21,400
-- [Tachyon Detection Grid](../tech_physics_anticloak_3.md) - `tech_physics_anticloak_3` - tier 8, cost 21,400
-- [Trans-Spectral Sensor Array](../tech_physics_trans-spectral_42.md) - `tech_physics_trans-spectral_42` - tier 8, cost 21,400, rare
-- [Vinculum](../tech_physics_computing_25.md) - `tech_physics_computing_25` - tier 8, cost 21,400
-- [Advanced Decryption Protocols](../tech_espionage_decrypt_3.md) - `tech_espionage_decrypt_3` - tier 9, cost 27,200
-- [Advanced Encryption Protocols](../tech_espionage_encrypt_3.md) - `tech_espionage_encrypt_3` - tier 9, cost 27,200
-- [Cetacean Operation Centres](../tech_physics_cetacean.md) - `tech_physics_cetacean` - tier 9, cost 27,200
-- [Holographic Sales Person](../tech_physics_holographic_29.md) - `tech_physics_holographic_29` - tier 9, cost 27,200, rare
-- [Holographic Ship Projector](../tech_physics_holographic_27.md) - `tech_physics_holographic_27` - tier 9, cost 27,200, rare
-- [Independent Integrated Holomatrix](../tech_physics_01048.md) - `tech_physics_01048` - tier 9, cost 27,200, rare
-- [Local Node Resource Processing Algorithms](../tech_physics_11102.md) - `tech_physics_11102` - tier 9, cost 27,200
-- [Multiphasic Sensor Algorithms](../tech_physics_11097.md) - `tech_physics_11097` - tier 9, cost 27,200, rare
-- [Subspace Plaxan Sensors](../tech_physics_20037.md) - `tech_physics_20037` - tier 9, cost 27,200, rare
-- [Bio Energy AI Node](../tech_physics_11041.md) - `tech_physics_11041` - tier 10, cost 33,800
-- [Direct Synaptic Connection](../tech_physics_computing_9.md) - `tech_physics_computing_9` - tier 10, cost 33,800, rare
-- [Full Entanglement Crew AI Network](../tech_physics_11048.md) - `tech_physics_11048` - tier 10, cost 33,800
-- [Gorn Mk. V Holographic Spoofing Jammer](../tech_physics_20103.md) - `tech_physics_20103` - tier 10, cost 33,800
-- [Hive-Distributed Thought Patterns](../tech_physics_11101.md) - `tech_physics_11101` - tier 10, cost 33,800
-- [Holographic Revolution](../tech_physics_holo_5.md) - `tech_physics_holo_5` - tier 10, cost 33,800, rare
-- [Interlinked Vinculum](../tech_physics_computing_26.md) - `tech_physics_computing_26` - tier 10, cost 33,800
-- [Multiphasic Sensors](../tech_physics_multiphasic_43.md) - `tech_physics_multiphasic_43` - tier 10, cost 33,800, rare
-- [Unified Field Theory](../tech_physics_unified_22.md) - `tech_physics_unified_22` - tier 10, cost 33,800, rare
-- [Xindi Hive Mind Interface](../tech_physics_computing_17024.md) - `tech_physics_computing_17024` - tier 10, cost 33,800, rare
-- [Omicron Radiation Manipulation](../tech_physics_omicron_28.md) - `tech_physics_omicron_28` - tier 11, cost 41,200, rare
-- [Quantum Beacons](../tech_physics_anticloak_4.md) - `tech_physics_anticloak_4` - tier 11, cost 41,200, rare
-- [Truly Sentient AI](../tech_physics_truly_8.md) - `tech_physics_truly_8` - tier 11, cost 41,200, dangerous
+- [AI Core](https://www.stnewhorizons.org/ai/tech/tech_automated_units.md) - `tech_automated_units` - tier 0, cost 0
+- [Automated Exploration Protocols](https://www.stnewhorizons.org/ai/tech/tech_automated_exploring.md) - `tech_automated_exploring` - tier 0, cost 0
+- [Digital Entertainment](https://www.stnewhorizons.org/ai/tech/tech_physics_11017.md) - `tech_physics_11017` - tier 0, cost 0
+- [Interlink Alcove](https://www.stnewhorizons.org/ai/tech/tech_interlink_alcove.md) - `tech_interlink_alcove` - tier 0, cost 0
+- [Neural Core](https://www.stnewhorizons.org/ai/tech/tech_physics_11035.md) - `tech_physics_11035` - tier 0, cost 0
+- [Optical Sensors](https://www.stnewhorizons.org/ai/tech/tech_optical_sensor.md) - `tech_optical_sensor` - tier 0, cost 0
+- [Planetary Computer Networking](https://www.stnewhorizons.org/ai/tech/tech_physics_20040.md) - `tech_physics_20040` - tier 0, cost 0
+- [Relativistic Mechanics](https://www.stnewhorizons.org/ai/tech/tech_physics_11001.md) - `tech_physics_11001` - tier 0, cost 0
+- [Research Automation](https://www.stnewhorizons.org/ai/tech/tech_physics_automation.md) - `tech_physics_automation` - tier 0, cost 0
+- [Spintronics Computers](https://www.stnewhorizons.org/ai/tech/tech_basic_science_lab_1.md) - `tech_basic_science_lab_1` - tier 0, cost 0
+- [Synthetic Thought Patterns](https://www.stnewhorizons.org/ai/tech/tech_physics_01080.md) - `tech_physics_01080` - tier 0, cost 0
+- [The Drednok](https://www.stnewhorizons.org/ai/tech/tech_physics_drednok.md) - `tech_physics_drednok` - tier 0, cost 0
+- [Commercial Lateral Vector Transporter](https://www.stnewhorizons.org/ai/tech/tech_physics_11006.md) - `tech_physics_11006` - tier 1, cost 550
+- [Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_1.md) - `tech_espionage_decrypt_1` - tier 1, cost 550
+- [Emergency Production Protocols](https://www.stnewhorizons.org/ai/tech/tech_physics_11098.md) - `tech_physics_11098` - tier 1, cost 550, rare
+- [Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_1.md) - `tech_espionage_encrypt_1` - tier 1, cost 550
+- [Energised Neural Core](https://www.stnewhorizons.org/ai/tech/tech_physics_11036.md) - `tech_physics_11036` - tier 1, cost 550
+- [Ground Combat Node Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_11105.md) - `tech_physics_11105` - tier 1, cost 550
+- [Hive-Slaved Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_72.md) - `tech_physics_computing_72` - tier 1, cost 550
+- [Legacy Unlock](https://www.stnewhorizons.org/ai/tech/tech_legacy_unlock.md) - `tech_legacy_unlock` - tier 1, cost 550, rare
+- [Main Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_11043.md) - `tech_physics_11043` - tier 1, cost 550
+- [Mass Scale Fabrication](https://www.stnewhorizons.org/ai/tech/tech_engineering_mass_585.md) - `tech_engineering_mass_585` - tier 1, cost 550
+- [Optical Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_optical_2.md) - `tech_physics_optical_2` - tier 1, cost 550
+- [Protein Resequencer](https://www.stnewhorizons.org/ai/tech/tech_society_protein_479.md) - `tech_society_protein_479` - tier 1, cost 550
+- [Subspace Differential Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_subspace_34.md) - `tech_physics_subspace_34` - tier 1, cost 550
+- [Synchronised Defences](https://www.stnewhorizons.org/ai/tech/tech_synchronized_defences.md) - `tech_synchronized_defences` - tier 1, cost 550
+- [Telepathic Tracing Node](https://www.stnewhorizons.org/ai/tech/tech_undine_tracking_1.md) - `tech_undine_tracking_1` - tier 1, cost 550
+- [Weather Forecasting](https://www.stnewhorizons.org/ai/tech/tech_physics_storm_prediction_1.md) - `tech_physics_storm_prediction_1` - tier 1, cost 0
+- [Wormhole Stabilization](https://www.stnewhorizons.org/ai/tech/tech_wormhole_stabilization.md) - `tech_wormhole_stabilization` - tier 1, cost 550, rare
+- [Advanced Quantum Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_19.md) - `tech_physics_advanced_19` - tier 2, cost 1,500
+- [Automated Exploration Protocols](https://www.stnewhorizons.org/ai/tech/tech_automated_exploring_borg.md) - `tech_automated_exploring_borg` - tier 2, cost 1,500, rare
+- [Autonomous Agents](https://www.stnewhorizons.org/ai/tech/tech_physics_01078.md) - `tech_physics_01078` - tier 2, cost 1,500
+- [Early Holographic Communication](https://www.stnewhorizons.org/ai/tech/tech_physics_11018.md) - `tech_physics_11018` - tier 2, cost 1,500
+- [Graviton Field Emitting Pylons](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_1.md) - `tech_physics_anticloak_1` - tier 2, cost 1,500
+- [ODN Relays](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_10.md) - `tech_physics_computing_10` - tier 2, cost 1,500
+- [Science Centre Complex](https://www.stnewhorizons.org/ai/tech/tech_society_science_455.md) - `tech_society_science_455` - tier 2, cost 1,500
+- [Stellar Cartography Lab](https://www.stnewhorizons.org/ai/tech/tech_physics_stellar_35.md) - `tech_physics_stellar_35` - tier 2, cost 1,500
+- [Sub-Quantum Teleportation](https://www.stnewhorizons.org/ai/tech/tech_physics_01038.md) - `tech_physics_01038` - tier 2, cost 1,500, dangerous
+- [Virtual Intelligence](https://www.stnewhorizons.org/ai/tech/tech_physics_administrative_3.md) - `tech_physics_administrative_3` - tier 2, cost 1,500
+- [Astrometrics](https://www.stnewhorizons.org/ai/tech/tech_astrometrics_labs.md) - `tech_astrometrics_labs` - tier 3, cost 3,200
+- [Central AI Core](https://www.stnewhorizons.org/ai/tech/tech_physics_11044.md) - `tech_physics_11044` - tier 3, cost 3,200
+- [Central Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_23.md) - `tech_physics_computing_23` - tier 3, cost 3,200
+- [Cybernetic Enhancements](https://www.stnewhorizons.org/ai/tech/tech_physics_11063.md) - `tech_physics_11063` - tier 3, cost 3,200, rare
+- [Duotronic Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_duotronic_4.md) - `tech_physics_duotronic_4` - tier 3, cost 3,200
+- [Gorn Mk. II Optical Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20100.md) - `tech_physics_20100` - tier 3, cost 3,200
+- [Holographic Training Simulator](https://www.stnewhorizons.org/ai/tech/tech_physics_01045.md) - `tech_physics_01045` - tier 3, cost 3,200
+- [Improved Telepathic Tracing Node](https://www.stnewhorizons.org/ai/tech/tech_undine_tracking_2.md) - `tech_undine_tracking_2` - tier 3, cost 3,200
+- [Lateral Vector Transporter](https://www.stnewhorizons.org/ai/tech/tech_physics_transporters_23.md) - `tech_physics_transporters_23` - tier 3, cost 3,200, rare
+- [Listening Post](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_29.md) - `tech_physics_computing_29` - tier 3, cost 3,200
+- [Matter Synthesis](https://www.stnewhorizons.org/ai/tech/tech_physics_11014.md) - `tech_physics_11014` - tier 3, cost 3,200
+- [Organic Computational Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11037.md) - `tech_physics_11037` - tier 3, cost 3,200
+- [Research Patterns](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1049.md) - `tech_society_biology_1049` - tier 3, cost 3,200
+- [Starbase Graviton Scanner](https://www.stnewhorizons.org/ai/tech/tech_physics_starbase_anticloak_1.md) - `tech_physics_starbase_anticloak_1` - tier 3, cost 3,200
+- [Threat Assessment Algorithm](https://www.stnewhorizons.org/ai/tech/tech_physics_20061.md) - `tech_physics_20061` - tier 3, cost 3,200, dangerous
+- [Weather Forecasting II](https://www.stnewhorizons.org/ai/tech/tech_physics_storm_prediction_2.md) - `tech_physics_storm_prediction_2` - tier 3, cost 0, rare
+- [Applied Quantum Physics](https://www.stnewhorizons.org/ai/tech/tech_physics_applied_20.md) - `tech_physics_applied_20` - tier 4, cost 5,500
+- [Bio Field I](https://www.stnewhorizons.org/ai/tech/tech_undine_aura_1.md) - `tech_undine_aura_1` - tier 4, cost 5,500
+- [Field Research Corp](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_67.md) - `tech_physics_computing_67` - tier 4, cost 5,500, rare
+- [Gravimetric Signal Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_60.md) - `tech_physics_computing_60` - tier 4, cost 5,500
+- [M5 Multitronic Computer Experiment](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_17.md) - `tech_physics_computing_17` - tier 4, cost 5,500, dangerous
+- [Metaphasic Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_2.md) - `tech_physics_anticloak_2` - tier 4, cost 5,500
+- [Multitronic Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_multitronic_11.md) - `tech_physics_multitronic_11` - tier 4, cost 5,500
+- [Self-Adapting Anti-Viral Software](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_68.md) - `tech_physics_computing_68` - tier 4, cost 5,500, rare
+- [Self-Aware Algorithm](https://www.stnewhorizons.org/ai/tech/tech_physics_20031.md) - `tech_physics_20031` - tier 4, cost 5,500
+- [Synthetic Emotion Chips](https://www.stnewhorizons.org/ai/tech/tech_physics_01079.md) - `tech_physics_01079` - tier 4, cost 5,500, rare
+- [Temporal Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_99999.md) - `tech_physics_99999` - tier 4, cost 8,000, dangerous
+- [Basic AI](https://www.stnewhorizons.org/ai/tech/tech_physics_basic_5.md) - `tech_physics_basic_5` - tier 5, cost 8,400, rare
+- [Basic Holographic Design](https://www.stnewhorizons.org/ai/tech/tech_physics_holo_1.md) - `tech_physics_holo_1` - tier 5, cost 8,400, rare
+- [Bio FIeld II](https://www.stnewhorizons.org/ai/tech/tech_undine_aura_2.md) - `tech_undine_aura_2` - tier 5, cost 8,400
+- [Bio-Pulse Computational Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11038.md) - `tech_physics_11038` - tier 5, cost 8,400
+- [Cloaking Field Disruption Wave](https://www.stnewhorizons.org/ai/tech/tech_physics_undine_anticloak_1.md) - `tech_physics_undine_anticloak_1` - tier 5, cost 3,200
+- [Gorn Mk. III Gravimetric Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20101.md) - `tech_physics_20101` - tier 5, cost 8,400
+- [Gravitic Sensors](https://www.stnewhorizons.org/ai/tech/tech_sensors_2.md) - `tech_sensors_2` - tier 5, cost 8,400
+- [High Capacity AI Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11045.md) - `tech_physics_11045` - tier 5, cost 8,400
+- [Holomatrix Research](https://www.stnewhorizons.org/ai/tech/tech_physics_holomatrix.md) - `tech_physics_holomatrix` - tier 5, cost 8,400
+- [Improved Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_2.md) - `tech_espionage_decrypt_2` - tier 5, cost 8,400
+- [Improved Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_2.md) - `tech_espionage_encrypt_2` - tier 5, cost 8,400
+- [Neural Intramolecular Processors](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_24.md) - `tech_physics_computing_24` - tier 5, cost 8,400
+- [Self-Evolving Logic](https://www.stnewhorizons.org/ai/tech/tech_physics_11095.md) - `tech_physics_11095` - tier 5, cost 8,400
+- [Space Combat Node Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_11104.md) - `tech_physics_11104` - tier 5, cost 8,400
+- [Starbase Cloaking Adaption](https://www.stnewhorizons.org/ai/tech/tech_physics_starbase_borg_anticloak_1.md) - `tech_physics_starbase_borg_anticloak_1` - tier 5, cost 3,200
+- [Virtual Research Assistant](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_13.md) - `tech_physics_computing_13` - tier 5, cost 8,400
+- [Enhanced Pattern Buffers](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_31.md) - `tech_physics_computing_31` - tier 6, cost 12,000
+- [Holographic Design](https://www.stnewhorizons.org/ai/tech/tech_physics_holo_2.md) - `tech_physics_holo_2` - tier 6, cost 12,000, rare
+- [Introspective Prioritisation](https://www.stnewhorizons.org/ai/tech/tech_physics_11054.md) - `tech_physics_11054` - tier 6, cost 12,000
+- [Isolinear Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_isolinear_6.md) - `tech_physics_isolinear_6` - tier 6, cost 12,000
+- [Nutrient Replicators](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_36.md) - `tech_physics_computing_36` - tier 6, cost 12,000
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) - `tech_physics_space-time_21` - tier 6, cost 12,000
+- [Subspace Differential Calculations](https://www.stnewhorizons.org/ai/tech/tech_physics_11096.md) - `tech_physics_11096` - tier 6, cost 12,000
+- [Subspace Relay Network](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_39.md) - `tech_physics_computing_39` - tier 6, cost 12,000, rare
+- [Verteron Overload Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_70.md) - `tech_physics_computing_70` - tier 6, cost 12,000, rare
+- [Advanced Holo Design](https://www.stnewhorizons.org/ai/tech/tech_physics_holo_3.md) - `tech_physics_holo_3` - tier 7, cost 16,300, rare
+- [Advanced Telepathic Tracing Node](https://www.stnewhorizons.org/ai/tech/tech_undine_tracking_3.md) - `tech_undine_tracking_3` - tier 7, cost 16,300
+- [Distributed AI Network](https://www.stnewhorizons.org/ai/tech/tech_physics_11046.md) - `tech_physics_11046` - tier 7, cost 16,300
+- [Exo-Comps](https://www.stnewhorizons.org/ai/tech/tech_physics_exo-comps_17.md) - `tech_physics_exo-comps_17` - tier 7, cost 16,300, rare
+- [Gorn Mk. IV Subspace Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20102.md) - `tech_physics_20102` - tier 7, cost 16,300
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) - `tech_physics_holodeck_26` - tier 7, cost 16,300
+- [Industrial Replicator](https://www.stnewhorizons.org/ai/tech/tech_physics_replicators_24.md) - `tech_physics_replicators_24` - tier 7, cost 16,300, rare
+- [Nano-Processors Laced Hull Frame](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_73.md) - `tech_physics_computing_73` - tier 7, cost 16,300
+- [Neural Linked Bioprocessor](https://www.stnewhorizons.org/ai/tech/tech_physics_11039.md) - `tech_physics_11039` - tier 7, cost 16,300
+- [Positronic Processing Chips](https://www.stnewhorizons.org/ai/tech/tech_physics_positronic_13.md) - `tech_physics_positronic_13` - tier 7, cost 16,300, rare
+- [Research Drone Academic Optimization](https://www.stnewhorizons.org/ai/tech/tech_physics_11103.md) - `tech_physics_11103` - tier 7, cost 16,300
+- [Self Aware AI](https://www.stnewhorizons.org/ai/tech/tech_physics_self_7.md) - `tech_physics_self_7` - tier 7, cost 16,300, rare
+- [Subspace Radio Telescope Array](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_33.md) - `tech_physics_computing_33` - tier 7, cost 16,300, rare
+- [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/tech/tech_sensors_3.md) - `tech_sensors_3` - tier 7, cost 16,300
+- [Android Assembly](https://www.stnewhorizons.org/ai/tech/tech_engineering_buildable_599.md) - `tech_engineering_buildable_599` - tier 8, cost 21,400, rare
+- [Combat Algorithms](https://www.stnewhorizons.org/ai/tech/tech_physics_01081.md) - `tech_physics_01081` - tier 8, cost 21,400
+- [Entangled AI Network](https://www.stnewhorizons.org/ai/tech/tech_physics_11047.md) - `tech_physics_11047` - tier 8, cost 21,400
+- [Gigaquad Data Crystal](https://www.stnewhorizons.org/ai/tech/tech_physics_20035.md) - `tech_physics_20035` - tier 8, cost 21,400
+- [Holographic Astrometrics Lab](https://www.stnewhorizons.org/ai/tech/tech_physics_astrometrics_40.md) - `tech_physics_astrometrics_40` - tier 8, cost 21,400, rare
+- [Holographic Expertise](https://www.stnewhorizons.org/ai/tech/tech_physics_holo_4.md) - `tech_physics_holo_4` - tier 8, cost 21,400, rare
+- [Multi-Dimensional Analysis](https://www.stnewhorizons.org/ai/tech/tech_physics_20005.md) - `tech_physics_20005` - tier 8, cost 21,400
+- [Neural Integrated Bioprocessor](https://www.stnewhorizons.org/ai/tech/tech_physics_11040.md) - `tech_physics_11040` - tier 8, cost 21,400
+- [Organic Circuitry](https://www.stnewhorizons.org/ai/tech/tech_physics_organic_18.md) - `tech_physics_organic_18` - tier 8, cost 21,400
+- [Self-refining Assembly Algorithms](https://www.stnewhorizons.org/ai/tech/tech_physics_self-refining_25.md) - `tech_physics_self-refining_25` - tier 8, cost 21,400, rare
+- [Starbase Tachyon Scanner](https://www.stnewhorizons.org/ai/tech/tech_physics_starbase_anticloak_2.md) - `tech_physics_starbase_anticloak_2` - tier 8, cost 21,400
+- [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_3.md) - `tech_physics_anticloak_3` - tier 8, cost 21,400
+- [Trans-Spectral Sensor Array](https://www.stnewhorizons.org/ai/tech/tech_physics_trans-spectral_42.md) - `tech_physics_trans-spectral_42` - tier 8, cost 21,400, rare
+- [Vinculum](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_25.md) - `tech_physics_computing_25` - tier 8, cost 21,400
+- [Advanced Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_3.md) - `tech_espionage_decrypt_3` - tier 9, cost 27,200
+- [Advanced Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_3.md) - `tech_espionage_encrypt_3` - tier 9, cost 27,200
+- [Cetacean Operation Centres](https://www.stnewhorizons.org/ai/tech/tech_physics_cetacean.md) - `tech_physics_cetacean` - tier 9, cost 27,200
+- [Holographic Sales Person](https://www.stnewhorizons.org/ai/tech/tech_physics_holographic_29.md) - `tech_physics_holographic_29` - tier 9, cost 27,200, rare
+- [Holographic Ship Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_holographic_27.md) - `tech_physics_holographic_27` - tier 9, cost 27,200, rare
+- [Independent Integrated Holomatrix](https://www.stnewhorizons.org/ai/tech/tech_physics_01048.md) - `tech_physics_01048` - tier 9, cost 27,200, rare
+- [Local Node Resource Processing Algorithms](https://www.stnewhorizons.org/ai/tech/tech_physics_11102.md) - `tech_physics_11102` - tier 9, cost 27,200
+- [Multiphasic Sensor Algorithms](https://www.stnewhorizons.org/ai/tech/tech_physics_11097.md) - `tech_physics_11097` - tier 9, cost 27,200, rare
+- [Subspace Plaxan Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_20037.md) - `tech_physics_20037` - tier 9, cost 27,200, rare
+- [Bio Energy AI Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11041.md) - `tech_physics_11041` - tier 10, cost 33,800
+- [Direct Synaptic Connection](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_9.md) - `tech_physics_computing_9` - tier 10, cost 33,800, rare
+- [Full Entanglement Crew AI Network](https://www.stnewhorizons.org/ai/tech/tech_physics_11048.md) - `tech_physics_11048` - tier 10, cost 33,800
+- [Gorn Mk. V Holographic Spoofing Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_20103.md) - `tech_physics_20103` - tier 10, cost 33,800
+- [Hive-Distributed Thought Patterns](https://www.stnewhorizons.org/ai/tech/tech_physics_11101.md) - `tech_physics_11101` - tier 10, cost 33,800
+- [Holographic Revolution](https://www.stnewhorizons.org/ai/tech/tech_physics_holo_5.md) - `tech_physics_holo_5` - tier 10, cost 33,800, rare
+- [Interlinked Vinculum](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_26.md) - `tech_physics_computing_26` - tier 10, cost 33,800
+- [Multiphasic Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_multiphasic_43.md) - `tech_physics_multiphasic_43` - tier 10, cost 33,800, rare
+- [Unified Field Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_unified_22.md) - `tech_physics_unified_22` - tier 10, cost 33,800, rare
+- [Xindi Hive Mind Interface](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_17024.md) - `tech_physics_computing_17024` - tier 10, cost 33,800, rare
+- [Omicron Radiation Manipulation](https://www.stnewhorizons.org/ai/tech/tech_physics_omicron_28.md) - `tech_physics_omicron_28` - tier 11, cost 41,200, rare
+- [Quantum Beacons](https://www.stnewhorizons.org/ai/tech/tech_physics_anticloak_4.md) - `tech_physics_anticloak_4` - tier 11, cost 41,200, rare
+- [Truly Sentient AI](https://www.stnewhorizons.org/ai/tech/tech_physics_truly_8.md) - `tech_physics_truly_8` - tier 11, cost 41,200, dangerous

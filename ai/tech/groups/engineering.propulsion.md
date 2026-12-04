@@ -4,109 +4,109 @@
 
 Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
 
-Up: [Technologies > Engineering](engineering.md) | [Technologies index](../index.md) | [All areas](../../index.md)
+Up: [Technologies > Engineering](https://www.stnewhorizons.org/ai/tech/groups/engineering.md) | [Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Early Photonic Torpedo](../tech_early_photonic.md) - `tech_early_photonic` - tier 0, cost 0
-- [Early Polaron Torpedo](../tech_polaron_torp_start.md) - `tech_polaron_torp_start` - tier 0, cost 0
-- [Early Temporal Warhead](../tech_engineering_rocketry_1673.md) - `tech_engineering_rocketry_1673` - tier 0, cost 0
-- [Fusion Warhead](../tech_fusion_torpedo.md) - `tech_fusion_torpedo` - tier 0, cost 0
-- [Magnetometric Charge](../tech_engineering_rocketry_746.md) - `tech_engineering_rocketry_746` - tier 0, cost 0
-- [Nuclear Torpedo](../tech_nuclear_torpedo.md) - `tech_nuclear_torpedo` - tier 0, cost 0
-- [Offworld Construction](../tech_engineering_12200.md) - `tech_engineering_12200` - tier 0, cost 0
-- [Principles of Antimatter Warhead Weaponry](../tech_engineering_12201.md) - `tech_engineering_12201` - tier 0, cost 0
-- [Principles of Plasma Warhead Weaponry](../tech_engineering_12202.md) - `tech_engineering_12202` - tier 0, cost 0
-- [Resonance Torpedo](../tech_engineering_rocketry_1681.md) - `tech_engineering_rocketry_1681` - tier 0, cost 0
-- [Advanced Space Ballistics](../tech_engineering_advanced_649.md) - `tech_engineering_advanced_649` - tier 1, cost 550
-- [Advanced Thermonuclear Warfare](../tech_engineering_global_650.md) - `tech_engineering_global_650` - tier 1, cost 550
-- [Kemocite Refining](../tech_engineering_mineral_588.md) - `tech_engineering_mineral_588` - tier 1, cost 550
-- [Anti-Matter Weaponry](../tech_engineering_anti-matter_652.md) - `tech_engineering_anti-matter_652` - tier 2, cost 1,500
-- [Compact Spatial Charge](../tech_engineering_03224.md) - `tech_engineering_03224` - tier 2, cost 1,500
-- [Dicobalt Charge](../tech_engineering_tricobalt_695.md) - `tech_engineering_tricobalt_695` - tier 2, cost 1,500
-- [Fusion Missile Battery](../tech_engineering_rocketry_1638.md) - `tech_engineering_rocketry_1638` - tier 2, cost 1,500
-- [Harmonic Resonance Torpedo](../tech_engineering_rocketry_1682.md) - `tech_engineering_rocketry_1682` - tier 2, cost 1,500
-- [High Yield Fusion Explosives](../tech_engineering_nuclear_702.md) - `tech_engineering_nuclear_702` - tier 2, cost 1,500
-- [Kemocite Torpedo](../tech_engineering_03211.md) - `tech_engineering_03211` - tier 2, cost 1,500
-- [Magnetometric Guided Charge](../tech_physics_particles_702.md) - `tech_physics_particles_702` - tier 2, cost 1,500
-- [Perfected Spatial Torpedo](../tech_engineering_rocketry_1688.md) - `tech_engineering_rocketry_1688` - tier 2, cost 1,500
-- [Plasma Torpedo](../tech_engineering_plasma_682.md) - `tech_engineering_plasma_682` - tier 2, cost 1,500
-- [Polaron Torpedo](../tech_engineering_rocketry_1664.md) - `tech_engineering_rocketry_1664` - tier 2, cost 1,500
-- [Pulse Wave Torpedo](../tech_engineering_rocketry_1602.md) - `tech_engineering_rocketry_1602` - tier 2, cost 1,500
-- [Temporal Weaponry](../tech_engineering_rocketry_1674.md) - `tech_engineering_rocketry_1674` - tier 2, cost 1,500, dangerous
-- [Calabi-Yau Manifold Torpedo](../tech_engineering_rocketry_1683.md) - `tech_engineering_rocketry_1683` - tier 3, cost 3,200
-- [Hydrogen Nova Missile Battery](../tech_engineering_rocketry_1639.md) - `tech_engineering_rocketry_1639` - tier 3, cost 3,200
-- [Interspatial Guided Charge](../tech_physics_particles_704.md) - `tech_physics_particles_704` - tier 3, cost 3,200
-- [Mine Sweeper](../tech_engineering_rocketry_1612.md) - `tech_engineering_rocketry_1612` - tier 3, cost 3,200, rare
-- [Muon Enriched Polaron Torpedo](../tech_engineering_rocketry_1665.md) - `tech_engineering_rocketry_1665` - tier 3, cost 3,200
-- [Photon Torpedo](../tech_engineering_photon_653.md) - `tech_engineering_photon_653` - tier 3, cost 3,200
-- [Sheathed Plasma Torpedo](../tech_engineering_rocketry_1690.md) - `tech_engineering_rocketry_1690` - tier 3, cost 3,200
-- [Starbase Torpedo Pylon](../tech_engineering_photon_654.md) - `tech_engineering_photon_654` - tier 3, cost 3,200
-- [Temporal Warheads](../tech_engineering_rocketry_1675.md) - `tech_engineering_rocketry_1675` - tier 3, cost 3,200, dangerous
-- [Deep Strike Advanced Torpedoes](../tech_engineering_deep_655.md) - `tech_engineering_deep_655` - tier 4, cost 5,500, rare
-- [Pion Torpedo](../tech_engineering_pion_684.md) - `tech_engineering_pion_684` - tier 4, cost 5,500
-- [Sarium Torpedo](../tech_engineering_22813.md) - `tech_engineering_22813` - tier 4, cost 5,500
-- [Tricobalt Explosives](../tech_engineering_tricolbat_705.md) - `tech_engineering_tricolbat_705` - tier 4, cost 5,500
-- [Type-3 Photon Torpedo](../tech_engineering_rocketry_1618.md) - `tech_engineering_rocketry_1618` - tier 4, cost 5,500
-- [Advanced Plasma Explosive Weaponry](../tech_specialization_plasma_torp.md) - `tech_specialization_plasma_torp` - tier 5, cost 8,400
-- [Chronometric Shifted Polaron Torpedo](../tech_engineering_rocketry_1666.md) - `tech_engineering_rocketry_1666` - tier 5, cost 8,400
-- [Enriched Plasma Torpedo](../tech_engineering_enriched_692.md) - `tech_engineering_enriched_692` - tier 5, cost 8,400, rare
-- [Exotic Matter Bombardment](../tech_engineering_rocketry_1604.md) - `tech_engineering_rocketry_1604` - tier 5, cost 8,400
-- [Gravimetric Torpedo](../tech_engineering_gravimetric_697.md) - `tech_engineering_gravimetric_697` - tier 5, cost 8,400
-- [Hyper-Harmonics Torpedo](../tech_engineering_rocketry_1684.md) - `tech_engineering_rocketry_1684` - tier 5, cost 8,400
-- [Hyper-Interspatial Guided Charge](../tech_physics_particles_706.md) - `tech_physics_particles_706` - tier 5, cost 8,400
-- [Kaon Torpedo](../tech_engineering_kaon_686.md) - `tech_engineering_kaon_686` - tier 5, cost 8,400
-- [Phased Plasma Torpedo](../tech_engineering_phased_691.md) - `tech_engineering_phased_691` - tier 5, cost 8,400, rare
-- [Type-4 Photon Torpedo](../tech_engineering_rocketry_1619.md) - `tech_engineering_rocketry_1619` - tier 5, cost 8,400
-- [Variance Temporal Warhead](../tech_engineering_rocketry_1676.md) - `tech_engineering_rocketry_1676` - tier 5, cost 8,400, dangerous
-- [Anicium Torpedo](../tech_engineering_03212.md) - `tech_engineering_03212` - tier 6, cost 12,000
-- [Anti-Matter Bombardment](../tech_engineering_rocketry_1613.md) - `tech_engineering_rocketry_1613` - tier 6, cost 12,000, dangerous
-- [Charged Plasma Torpedo](../tech_engineering_charged_689.md) - `tech_engineering_charged_689` - tier 6, cost 12,000
-- [Radon Plasma Warhead](../tech_engineering_radon_690.md) - `tech_engineering_radon_690` - tier 6, cost 12,000
-- [Thermokinetic Warhead](../tech_engineering_03225.md) - `tech_engineering_03225` - tier 6, cost 12,000
-- [Tricobalt Warhead](../tech_engineering_tricobalt_696.md) - `tech_engineering_tricobalt_696` - tier 6, cost 12,000
-- [Type-5 Photon Torpedo](../tech_engineering_type-8_668.md) - `tech_engineering_type-8_668` - tier 6, cost 12,000
-- [Advanced Photon Warhead Technology](../tech_specialization_torpedo.md) - `tech_specialization_torpedo` - tier 7, cost 16,300
-- [Advanced Polaron Warhead Technology](../tech_specialization_polaron_torpedo.md) - `tech_specialization_polaron_torpedo` - tier 7, cost 16,300
-- [Advanced Warhead Technologies](../tech_advanced_warheads.md) - `tech_advanced_warheads` - tier 7, cost 16,300, rare
-- [Armor Penetration Quantum Torpedo](../tech_engineering_armor_670.md) - `tech_engineering_armor_670` - tier 7, cost 16,300, rare
-- [Chroniton Torpedo](../tech_engineering_rocketry_1678.md) - `tech_engineering_rocketry_1678` - tier 7, cost 16,300, dangerous
-- [Directed Concussive Charge](../tech_engineering_03226.md) - `tech_engineering_03226` - tier 7, cost 16,300
-- [Gravity-Shear Torpedo](../tech_engineering_gravity-sheer_698.md) - `tech_engineering_gravity-sheer_698` - tier 7, cost 16,300
-- [Heavy Polaron Torpedo](../tech_engineering_heavy_674.md) - `tech_engineering_heavy_674` - tier 7, cost 16,300, rare
-- [High-Yield Photon Torpedo](../tech_engineering_high-yield_656.md) - `tech_engineering_high-yield_656` - tier 7, cost 16,300, rare
-- [Neural Interlink Guided Charge](../tech_physics_particles_708.md) - `tech_physics_particles_708` - tier 7, cost 16,300
-- [Noble Gas Plasma Torpedo](../tech_engineering_noble_688.md) - `tech_engineering_noble_688` - tier 7, cost 16,300
-- [Polarity-Charged Plasma Torpedo](../tech_engineering_rocketry_1645.md) - `tech_engineering_rocketry_1645` - tier 7, cost 16,300
-- [Quantum Torpedo](../tech_specialization_quantum_torpedo.md) - `tech_specialization_quantum_torpedo` - tier 7, cost 16,300
-- [Rapid Fire Photon Torpedo](../tech_engineering_rapid_657.md) - `tech_engineering_rapid_657` - tier 7, cost 16,300, rare
-- [Rapid Polaron Torpedo Launcher](../tech_engineering_rapid_675.md) - `tech_engineering_rapid_675` - tier 7, cost 16,300, rare
-- [Shield Damage Quantum Torpedo](../tech_engineering_shield_671.md) - `tech_engineering_shield_671` - tier 7, cost 16,300, rare
-- [Temporal Flux Warhead](../tech_engineering_rocketry_1677.md) - `tech_engineering_rocketry_1677` - tier 7, cost 16,300, dangerous
-- [Bilitrium Torpedo](../tech_engineering_03213.md) - `tech_engineering_03213` - tier 8, cost 21,400
-- [InterPhased Plasma Torpedo](../tech_engineering_interphased_693.md) - `tech_engineering_interphased_693` - tier 8, cost 21,400
-- [Self-Replicating Mines](../tech_engineering_self-replicating_706.md) - `tech_engineering_self-replicating_706` - tier 8, cost 21,400, rare
-- [Tricobalt Torpedo](../tech_engineering_rocketry_1657.md) - `tech_engineering_rocketry_1657` - tier 8, cost 21,400
-- [Warp Plasma Torpedo](../tech_engineering_warp_694.md) - `tech_engineering_warp_694` - tier 8, cost 21,400
-- [Interlacing Fields Quantum Torpedo](../tech_engineering_interlacing_677.md) - `tech_engineering_interlacing_677` - tier 9, cost 27,200
-- [Intersecting Geometries Quantum Torpedo](../tech_engineering_intersecting_676.md) - `tech_engineering_intersecting_676` - tier 9, cost 27,200
-- [Multi-Phased Plasma Torpedo](../tech_engineering_rocketry_1647.md) - `tech_engineering_rocketry_1647` - tier 9, cost 27,200
-- [Quasi-Interacting Heavy Polaron Torpedo](../tech_engineering_quasi-interacting_680.md) - `tech_engineering_quasi-interacting_680` - tier 9, cost 27,200
-- [Rapid Fire Photon Mk. XXV Torpedo](../tech_engineering_improved_678.md) - `tech_engineering_improved_678` - tier 9, cost 27,200
-- [Rapid Ti-polaron decay Torpedo](../tech_engineering_rapid_681.md) - `tech_engineering_rapid_681` - tier 9, cost 27,200
-- [Static Warp Plasma Torpedo](../tech_engineering_rocketry_1651.md) - `tech_engineering_rocketry_1651` - tier 9, cost 27,200
-- [Transphasic Torpedo](../tech_engineering_transphasic_701.md) - `tech_engineering_transphasic_701` - tier 9, cost 27,200, rare
-- [Triaxiliation-Modified Guided Charge](../tech_physics_particles_710.md) - `tech_physics_particles_710` - tier 9, cost 27,200
-- [Variable-Yield Class-12 Photon Warhead](../tech_engineering_dynamic_679.md) - `tech_engineering_dynamic_679` - tier 9, cost 27,200
-- [Gravity-Maelstrom Torpedo](../tech_engineering_rocketry_1611.md) - `tech_engineering_rocketry_1611` - tier 10, cost 33,800
-- [Nucleonic Charge](../tech_engineering_03227.md) - `tech_engineering_03227` - tier 10, cost 33,800
-- [Parametric Chroniton Torpedo](../tech_engineering_temporal_699.md) - `tech_engineering_temporal_699` - tier 10, cost 33,800, dangerous
-- [Tricobalt Railgun](../tech_engineering_rocketry_1672.md) - `tech_engineering_rocketry_1672` - tier 10, cost 33,800
-- [Trilithium Torpedo](../tech_engineering_03214.md) - `tech_engineering_03214` - tier 10, cost 33,800
-- [Variable-Yield Prefire Chamber](../tech_engineering_rocketry_1614.md) - `tech_engineering_rocketry_1614` - tier 10, cost 33,800, rare
-- [Decalithium Torpedo](../tech_engineering_14031.md) - `tech_engineering_14031` - tier 11, cost 41,200, rare
-- [Decalithium-Modified Guided Charge](../tech_engineering_14030.md) - `tech_engineering_14030` - tier 11, cost 41,200, rare
-- [Experimental Fields Quantum Torpedo](../tech_engineering_14029.md) - `tech_engineering_14029` - tier 11, cost 41,200, rare
-- [Experimental Vector Quantum Torpedo](../tech_engineering_14028.md) - `tech_engineering_14028` - tier 11, cost 41,200, rare
-- [Multi-Phased Class-14 Photon Warhead](../tech_engineering_14027.md) - `tech_engineering_14027` - tier 11, cost 41,200, rare
-- [Next Generation Transwarp Torpedo](../tech_engineering_rocketry_14001.md) - `tech_engineering_rocketry_14001` - tier 11, cost 41,200, rare
-- [Rapid Fire Photon Mk. XXX Torpedo](../tech_engineering_14026.md) - `tech_engineering_14026` - tier 11, cost 41,200, rare
-- [Red Matter Charge](../tech_engineering_14003.md) - `tech_engineering_14003` - tier 11, cost 41,200, rare
+- [Early Photonic Torpedo](https://www.stnewhorizons.org/ai/tech/tech_early_photonic.md) - `tech_early_photonic` - tier 0, cost 0
+- [Early Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_polaron_torp_start.md) - `tech_polaron_torp_start` - tier 0, cost 0
+- [Early Temporal Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1673.md) - `tech_engineering_rocketry_1673` - tier 0, cost 0
+- [Fusion Warhead](https://www.stnewhorizons.org/ai/tech/tech_fusion_torpedo.md) - `tech_fusion_torpedo` - tier 0, cost 0
+- [Magnetometric Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_746.md) - `tech_engineering_rocketry_746` - tier 0, cost 0
+- [Nuclear Torpedo](https://www.stnewhorizons.org/ai/tech/tech_nuclear_torpedo.md) - `tech_nuclear_torpedo` - tier 0, cost 0
+- [Offworld Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12200.md) - `tech_engineering_12200` - tier 0, cost 0
+- [Principles of Antimatter Warhead Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_12201.md) - `tech_engineering_12201` - tier 0, cost 0
+- [Principles of Plasma Warhead Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_12202.md) - `tech_engineering_12202` - tier 0, cost 0
+- [Resonance Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1681.md) - `tech_engineering_rocketry_1681` - tier 0, cost 0
+- [Advanced Space Ballistics](https://www.stnewhorizons.org/ai/tech/tech_engineering_advanced_649.md) - `tech_engineering_advanced_649` - tier 1, cost 550
+- [Advanced Thermonuclear Warfare](https://www.stnewhorizons.org/ai/tech/tech_engineering_global_650.md) - `tech_engineering_global_650` - tier 1, cost 550
+- [Kemocite Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_588.md) - `tech_engineering_mineral_588` - tier 1, cost 550
+- [Anti-Matter Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_anti-matter_652.md) - `tech_engineering_anti-matter_652` - tier 2, cost 1,500
+- [Compact Spatial Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03224.md) - `tech_engineering_03224` - tier 2, cost 1,500
+- [Dicobalt Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricobalt_695.md) - `tech_engineering_tricobalt_695` - tier 2, cost 1,500
+- [Fusion Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1638.md) - `tech_engineering_rocketry_1638` - tier 2, cost 1,500
+- [Harmonic Resonance Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1682.md) - `tech_engineering_rocketry_1682` - tier 2, cost 1,500
+- [High Yield Fusion Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_nuclear_702.md) - `tech_engineering_nuclear_702` - tier 2, cost 1,500
+- [Kemocite Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03211.md) - `tech_engineering_03211` - tier 2, cost 1,500
+- [Magnetometric Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_702.md) - `tech_physics_particles_702` - tier 2, cost 1,500
+- [Perfected Spatial Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1688.md) - `tech_engineering_rocketry_1688` - tier 2, cost 1,500
+- [Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_plasma_682.md) - `tech_engineering_plasma_682` - tier 2, cost 1,500
+- [Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1664.md) - `tech_engineering_rocketry_1664` - tier 2, cost 1,500
+- [Pulse Wave Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1602.md) - `tech_engineering_rocketry_1602` - tier 2, cost 1,500
+- [Temporal Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1674.md) - `tech_engineering_rocketry_1674` - tier 2, cost 1,500, dangerous
+- [Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1683.md) - `tech_engineering_rocketry_1683` - tier 3, cost 3,200
+- [Hydrogen Nova Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1639.md) - `tech_engineering_rocketry_1639` - tier 3, cost 3,200
+- [Interspatial Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_704.md) - `tech_physics_particles_704` - tier 3, cost 3,200
+- [Mine Sweeper](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1612.md) - `tech_engineering_rocketry_1612` - tier 3, cost 3,200, rare
+- [Muon Enriched Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1665.md) - `tech_engineering_rocketry_1665` - tier 3, cost 3,200
+- [Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_photon_653.md) - `tech_engineering_photon_653` - tier 3, cost 3,200
+- [Sheathed Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1690.md) - `tech_engineering_rocketry_1690` - tier 3, cost 3,200
+- [Starbase Torpedo Pylon](https://www.stnewhorizons.org/ai/tech/tech_engineering_photon_654.md) - `tech_engineering_photon_654` - tier 3, cost 3,200
+- [Temporal Warheads](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1675.md) - `tech_engineering_rocketry_1675` - tier 3, cost 3,200, dangerous
+- [Deep Strike Advanced Torpedoes](https://www.stnewhorizons.org/ai/tech/tech_engineering_deep_655.md) - `tech_engineering_deep_655` - tier 4, cost 5,500, rare
+- [Pion Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_pion_684.md) - `tech_engineering_pion_684` - tier 4, cost 5,500
+- [Sarium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_22813.md) - `tech_engineering_22813` - tier 4, cost 5,500
+- [Tricobalt Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricolbat_705.md) - `tech_engineering_tricolbat_705` - tier 4, cost 5,500
+- [Type-3 Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1618.md) - `tech_engineering_rocketry_1618` - tier 4, cost 5,500
+- [Advanced Plasma Explosive Weaponry](https://www.stnewhorizons.org/ai/tech/tech_specialization_plasma_torp.md) - `tech_specialization_plasma_torp` - tier 5, cost 8,400
+- [Chronometric Shifted Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1666.md) - `tech_engineering_rocketry_1666` - tier 5, cost 8,400
+- [Enriched Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_enriched_692.md) - `tech_engineering_enriched_692` - tier 5, cost 8,400, rare
+- [Exotic Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1604.md) - `tech_engineering_rocketry_1604` - tier 5, cost 8,400
+- [Gravimetric Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_gravimetric_697.md) - `tech_engineering_gravimetric_697` - tier 5, cost 8,400
+- [Hyper-Harmonics Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1684.md) - `tech_engineering_rocketry_1684` - tier 5, cost 8,400
+- [Hyper-Interspatial Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_706.md) - `tech_physics_particles_706` - tier 5, cost 8,400
+- [Kaon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_kaon_686.md) - `tech_engineering_kaon_686` - tier 5, cost 8,400
+- [Phased Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_phased_691.md) - `tech_engineering_phased_691` - tier 5, cost 8,400, rare
+- [Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1619.md) - `tech_engineering_rocketry_1619` - tier 5, cost 8,400
+- [Variance Temporal Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1676.md) - `tech_engineering_rocketry_1676` - tier 5, cost 8,400, dangerous
+- [Anicium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03212.md) - `tech_engineering_03212` - tier 6, cost 12,000
+- [Anti-Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1613.md) - `tech_engineering_rocketry_1613` - tier 6, cost 12,000, dangerous
+- [Charged Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_charged_689.md) - `tech_engineering_charged_689` - tier 6, cost 12,000
+- [Radon Plasma Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_radon_690.md) - `tech_engineering_radon_690` - tier 6, cost 12,000
+- [Thermokinetic Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_03225.md) - `tech_engineering_03225` - tier 6, cost 12,000
+- [Tricobalt Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricobalt_696.md) - `tech_engineering_tricobalt_696` - tier 6, cost 12,000
+- [Type-5 Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_type-8_668.md) - `tech_engineering_type-8_668` - tier 6, cost 12,000
+- [Advanced Photon Warhead Technology](https://www.stnewhorizons.org/ai/tech/tech_specialization_torpedo.md) - `tech_specialization_torpedo` - tier 7, cost 16,300
+- [Advanced Polaron Warhead Technology](https://www.stnewhorizons.org/ai/tech/tech_specialization_polaron_torpedo.md) - `tech_specialization_polaron_torpedo` - tier 7, cost 16,300
+- [Advanced Warhead Technologies](https://www.stnewhorizons.org/ai/tech/tech_advanced_warheads.md) - `tech_advanced_warheads` - tier 7, cost 16,300, rare
+- [Armor Penetration Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_armor_670.md) - `tech_engineering_armor_670` - tier 7, cost 16,300, rare
+- [Chroniton Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1678.md) - `tech_engineering_rocketry_1678` - tier 7, cost 16,300, dangerous
+- [Directed Concussive Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03226.md) - `tech_engineering_03226` - tier 7, cost 16,300
+- [Gravity-Shear Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_gravity-sheer_698.md) - `tech_engineering_gravity-sheer_698` - tier 7, cost 16,300
+- [Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_heavy_674.md) - `tech_engineering_heavy_674` - tier 7, cost 16,300, rare
+- [High-Yield Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_high-yield_656.md) - `tech_engineering_high-yield_656` - tier 7, cost 16,300, rare
+- [Neural Interlink Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_708.md) - `tech_physics_particles_708` - tier 7, cost 16,300
+- [Noble Gas Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_noble_688.md) - `tech_engineering_noble_688` - tier 7, cost 16,300
+- [Polarity-Charged Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1645.md) - `tech_engineering_rocketry_1645` - tier 7, cost 16,300
+- [Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_specialization_quantum_torpedo.md) - `tech_specialization_quantum_torpedo` - tier 7, cost 16,300
+- [Rapid Fire Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rapid_657.md) - `tech_engineering_rapid_657` - tier 7, cost 16,300, rare
+- [Rapid Polaron Torpedo Launcher](https://www.stnewhorizons.org/ai/tech/tech_engineering_rapid_675.md) - `tech_engineering_rapid_675` - tier 7, cost 16,300, rare
+- [Shield Damage Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_shield_671.md) - `tech_engineering_shield_671` - tier 7, cost 16,300, rare
+- [Temporal Flux Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1677.md) - `tech_engineering_rocketry_1677` - tier 7, cost 16,300, dangerous
+- [Bilitrium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03213.md) - `tech_engineering_03213` - tier 8, cost 21,400
+- [InterPhased Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_interphased_693.md) - `tech_engineering_interphased_693` - tier 8, cost 21,400
+- [Self-Replicating Mines](https://www.stnewhorizons.org/ai/tech/tech_engineering_self-replicating_706.md) - `tech_engineering_self-replicating_706` - tier 8, cost 21,400, rare
+- [Tricobalt Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1657.md) - `tech_engineering_rocketry_1657` - tier 8, cost 21,400
+- [Warp Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_warp_694.md) - `tech_engineering_warp_694` - tier 8, cost 21,400
+- [Interlacing Fields Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_interlacing_677.md) - `tech_engineering_interlacing_677` - tier 9, cost 27,200
+- [Intersecting Geometries Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_intersecting_676.md) - `tech_engineering_intersecting_676` - tier 9, cost 27,200
+- [Multi-Phased Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1647.md) - `tech_engineering_rocketry_1647` - tier 9, cost 27,200
+- [Quasi-Interacting Heavy Polaron Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_quasi-interacting_680.md) - `tech_engineering_quasi-interacting_680` - tier 9, cost 27,200
+- [Rapid Fire Photon Mk. XXV Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_improved_678.md) - `tech_engineering_improved_678` - tier 9, cost 27,200
+- [Rapid Ti-polaron decay Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rapid_681.md) - `tech_engineering_rapid_681` - tier 9, cost 27,200
+- [Static Warp Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1651.md) - `tech_engineering_rocketry_1651` - tier 9, cost 27,200
+- [Transphasic Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_transphasic_701.md) - `tech_engineering_transphasic_701` - tier 9, cost 27,200, rare
+- [Triaxiliation-Modified Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_710.md) - `tech_physics_particles_710` - tier 9, cost 27,200
+- [Variable-Yield Class-12 Photon Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_dynamic_679.md) - `tech_engineering_dynamic_679` - tier 9, cost 27,200
+- [Gravity-Maelstrom Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1611.md) - `tech_engineering_rocketry_1611` - tier 10, cost 33,800
+- [Nucleonic Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_03227.md) - `tech_engineering_03227` - tier 10, cost 33,800
+- [Parametric Chroniton Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_temporal_699.md) - `tech_engineering_temporal_699` - tier 10, cost 33,800, dangerous
+- [Tricobalt Railgun](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1672.md) - `tech_engineering_rocketry_1672` - tier 10, cost 33,800
+- [Trilithium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03214.md) - `tech_engineering_03214` - tier 10, cost 33,800
+- [Variable-Yield Prefire Chamber](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1614.md) - `tech_engineering_rocketry_1614` - tier 10, cost 33,800, rare
+- [Decalithium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14031.md) - `tech_engineering_14031` - tier 11, cost 41,200, rare
+- [Decalithium-Modified Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_14030.md) - `tech_engineering_14030` - tier 11, cost 41,200, rare
+- [Experimental Fields Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14029.md) - `tech_engineering_14029` - tier 11, cost 41,200, rare
+- [Experimental Vector Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14028.md) - `tech_engineering_14028` - tier 11, cost 41,200, rare
+- [Multi-Phased Class-14 Photon Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_14027.md) - `tech_engineering_14027` - tier 11, cost 41,200, rare
+- [Next Generation Transwarp Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_14001.md) - `tech_engineering_rocketry_14001` - tier 11, cost 41,200, rare
+- [Rapid Fire Photon Mk. XXX Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14026.md) - `tech_engineering_14026` - tier 11, cost 41,200, rare
+- [Red Matter Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_14003.md) - `tech_engineering_14003` - tier 11, cost 41,200, rare

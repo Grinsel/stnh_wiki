@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12538`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12538](https://www.stnewhorizons.org/tech.html?focus=tech_society_12538)
 
 ## Properties
@@ -26,13 +26,13 @@ Some genetic markers are shared between the alien species that exist in the gala
 
 All of these must be researched first:
 
-- [Heuristic Evolutionary Models](tech_society_heuristic_450.md) (`tech_society_heuristic_450`)
+- [Heuristic Evolutionary Models](https://www.stnewhorizons.org/ai/tech/tech_society_heuristic_450.md) (`tech_society_heuristic_450`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Cross-Breeding](tech_cross_breeding.md) (`tech_cross_breeding`)
+- [Cross-Breeding](https://www.stnewhorizons.org/ai/tech/tech_cross_breeding.md) (`tech_cross_breeding`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

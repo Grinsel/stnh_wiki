@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.3018`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3018](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3018)
 
 ## Properties
@@ -75,20 +75,20 @@ Button text key: `STH_klingon_houses.3012.a`
 
 Events that fire this event:
 
-- [Klingon House Politics](STH_klingon_houses.3016.md) (`STH_klingon_houses.3016`) - via option 1 "We shall attempt a discussion with both sides."
+- [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3016.md) (`STH_klingon_houses.3016`) - via option 1 "We shall attempt a discussion with both sides."
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 5.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
-- depth 2: [Klingon House Politics](STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`)
-- depth 3: [`STH_klingon_houses.3000`](STH_klingon_houses.3000.md)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3016.md) (`STH_klingon_houses.3016`)
-- depth 5: [House Conflict Remains](STH_klingon_houses.3018.md) (`STH_klingon_houses.3018`) <- **this event**
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
+- depth 2: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`)
+- depth 3: [`STH_klingon_houses.3000`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.md)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3016.md) (`STH_klingon_houses.3016`)
+- depth 5: [House Conflict Remains](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3018.md) (`STH_klingon_houses.3018`) <- **this event**
 
 ## Flags set by this event
 
@@ -96,4 +96,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

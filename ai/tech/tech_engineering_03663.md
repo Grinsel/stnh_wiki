@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03663`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03663](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03663)
 
 ## Properties
@@ -26,14 +26,14 @@ The designs of the Reman slaves offer a sturdier, yet still frightening, amount 
 
 All of these must be researched first:
 
-- [The D'Deridex Project](tech_engineering_03662.md) (`tech_engineering_03662`)
-- [Reman Indoctrination](tech_society_21652.md) (`tech_society_21652`)
+- [The D'Deridex Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03662.md) (`tech_engineering_03662`)
+- [Reman Indoctrination](https://www.stnewhorizons.org/ai/tech/tech_society_21652.md) (`tech_society_21652`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Sword and the Scimitar](tech_engineering_03664.md) (`tech_engineering_03664`)
+- [The Sword and the Scimitar](https://www.stnewhorizons.org/ai/tech/tech_engineering_03664.md) (`tech_engineering_03664`)
 
 ## Effects
 
@@ -66,17 +66,17 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Holo Projection Module](../components/required_tactical_snakehead.md) (`required_tactical_snakehead`)
+- [Holo Projection Module](https://www.stnewhorizons.org/ai/components/required_tactical_snakehead.md) (`required_tactical_snakehead`)
 
 ### Ship types (6)
 
-- [Bird-of-Prey IV](../ships/rom_bop_arhael.md) (`rom_bop_arhael`)
-- [Stealth Explorer III](../ships/rom_hero_ship_tulwas.md) (`rom_hero_ship_tulwas`)
-- [Shrike Cruiser III](../ships/rom_shrike_cruiser_khanakh.md) (`rom_shrike_cruiser_khanakh`)
-- [Shuttle II](../ships/rom_shuttle_snakehead.md) (`rom_shuttle_snakehead`)
-- [Starbird IV](../ships/rom_starbird_kaskara.md) (`rom_starbird_kaskara`)
-- [Warbird V](../ships/rom_warbird_valdore.md) (`rom_warbird_valdore`)
+- [Bird-of-Prey IV](https://www.stnewhorizons.org/ai/ships/rom_bop_arhael.md) (`rom_bop_arhael`)
+- [Stealth Explorer III](https://www.stnewhorizons.org/ai/ships/rom_hero_ship_tulwas.md) (`rom_hero_ship_tulwas`)
+- [Shrike Cruiser III](https://www.stnewhorizons.org/ai/ships/rom_shrike_cruiser_khanakh.md) (`rom_shrike_cruiser_khanakh`)
+- [Shuttle II](https://www.stnewhorizons.org/ai/ships/rom_shuttle_snakehead.md) (`rom_shuttle_snakehead`)
+- [Starbird IV](https://www.stnewhorizons.org/ai/ships/rom_starbird_kaskara.md) (`rom_starbird_kaskara`)
+- [Warbird V](https://www.stnewhorizons.org/ai/ships/rom_warbird_valdore.md) (`rom_warbird_valdore`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

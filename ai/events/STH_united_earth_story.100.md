@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.100`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.100](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.100)
 
 ## Properties
@@ -149,21 +149,21 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`STH_united_earth_story.1001`](STH_united_earth_story.1001.md) - via its own effects (not a specific option)
+- [`STH_united_earth_story.1001`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1001.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_united_earth_story.1001`](STH_united_earth_story.1001.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_united_earth_story.1001`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1001.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_united_earth_story.1001`](STH_united_earth_story.1001.md)
-- depth 1: [\[From.GetName\]](STH_united_earth_story.100.md) (`STH_united_earth_story.100`) <- **this event**
-- depth 1: [\[From.GetName\]](STH_united_earth_story.101.md) (`STH_united_earth_story.101`)
-- depth 1: [\[From.GetName\]](STH_united_earth_story.102.md) (`STH_united_earth_story.102`)
-- depth 1: [\[From.GetName\]](STH_united_earth_story.103.md) (`STH_united_earth_story.103`)
-- depth 1: [\[From.GetName\]](STH_united_earth_story.104.md) (`STH_united_earth_story.104`)
-- depth 1: [\[From.GetName\]](STH_united_earth_story.105.md) (`STH_united_earth_story.105`)
+- depth 0: [`STH_united_earth_story.1001`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1001.md)
+- depth 1: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.100.md) (`STH_united_earth_story.100`) <- **this event**
+- depth 1: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.101.md) (`STH_united_earth_story.101`)
+- depth 1: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.102.md) (`STH_united_earth_story.102`)
+- depth 1: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.103.md) (`STH_united_earth_story.103`)
+- depth 1: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.104.md) (`STH_united_earth_story.104`)
+- depth 1: [\[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.105.md) (`STH_united_earth_story.105`)
 
 ## Flags set by this event
 
@@ -171,4 +171,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

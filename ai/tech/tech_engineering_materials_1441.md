@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1441`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1441](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1441)
 
 ## Properties
@@ -26,13 +26,13 @@ A massive mountain-sized arcology has been a dream of many architects; however, 
 
 All of these must be researched first:
 
-- [Bionic Architecture Cityscape](tech_engineering_materials_1442.md) (`tech_engineering_materials_1442`)
+- [Bionic Architecture Cityscape](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1442.md) (`tech_engineering_materials_1442`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Automated Mega Factories](tech_engineering_13042.md) (`tech_engineering_13042`)
+- [Automated Mega Factories](https://www.stnewhorizons.org/ai/tech/tech_engineering_13042.md) (`tech_engineering_13042`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

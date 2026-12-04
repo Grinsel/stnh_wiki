@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.111`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.111](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.111)
 
 ## Properties
@@ -70,7 +70,7 @@ The option is only shown if:
       - **Not:** Is the same as The root scope
   - **Then do:**
     - **Target "coalitionOutreachDefendingLeader":**
-      - Trigger event [STH_policy.119](STH_policy.119.md) after 5 days
+      - Trigger event [STH_policy.119](https://www.stnewhorizons.org/ai/events/STH_policy.119.md) after 5 days
   - Remove country flag *"coalition_outreach_counter_aid"*
   - Remove country flag *"coalition_outreach_counter_reforms"*
   - **The federation:**
@@ -95,7 +95,7 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 25`
-    - Trigger event [STH_policy.112](STH_policy.112.md) after 5 days
+    - Trigger event [STH_policy.112](https://www.stnewhorizons.org/ai/events/STH_policy.112.md) after 5 days
 
 ### AI weight
 
@@ -122,8 +122,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Coalition Defection Secured](STH_policy.112.md) (`STH_policy.112`)
-- [A Coalition Member Defects](STH_policy.119.md) (`STH_policy.119`)
+- [Coalition Defection Secured](https://www.stnewhorizons.org/ai/events/STH_policy.112.md) (`STH_policy.112`)
+- [A Coalition Member Defects](https://www.stnewhorizons.org/ai/events/STH_policy.119.md) (`STH_policy.119`)
 
 ## Option 2 of 3: Leave and Align With Them.
 
@@ -149,7 +149,7 @@ The option is only shown if:
       - **Not:** Is the same as The root scope
   - **Then do:**
     - **Target "coalitionOutreachDefendingLeader":**
-      - Trigger event [STH_policy.119](STH_policy.119.md) after 5 days
+      - Trigger event [STH_policy.119](https://www.stnewhorizons.org/ai/events/STH_policy.119.md) after 5 days
   - Remove country flag *"coalition_outreach_counter_aid"*
   - Remove country flag *"coalition_outreach_counter_reforms"*
   - **The federation:**
@@ -174,7 +174,7 @@ The option is only shown if:
     - **Add Trust:**
       - Who: Root
       - `amount = 25`
-    - Trigger event [STH_policy.113](STH_policy.113.md) after 5 days
+    - Trigger event [STH_policy.113](https://www.stnewhorizons.org/ai/events/STH_policy.113.md) after 5 days
 
 ### AI weight
 
@@ -200,8 +200,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A New Bloc Begins](STH_policy.113.md) (`STH_policy.113`)
-- [A Coalition Member Defects](STH_policy.119.md) (`STH_policy.119`)
+- [A New Bloc Begins](https://www.stnewhorizons.org/ai/events/STH_policy.113.md) (`STH_policy.113`)
+- [A Coalition Member Defects](https://www.stnewhorizons.org/ai/events/STH_policy.119.md) (`STH_policy.119`)
 
 ## Option 3 of 3: Remain With Our Current Partners.
 
@@ -217,7 +217,7 @@ Button text key: `STH_policy.111.c`
       - **Not:** Is the same as The root scope
   - **Then do:**
     - **Target "coalitionOutreachDefendingLeader":**
-      - Trigger event [STH_policy.118](STH_policy.118.md) after 5 days
+      - Trigger event [STH_policy.118](https://www.stnewhorizons.org/ai/events/STH_policy.118.md) after 5 days
   - Remove country flag *"coalition_outreach_counter_aid"*
   - Remove country flag *"coalition_outreach_counter_reforms"*
   - Apply opinion modifier *"opinion_failed_conference"* towards The source
@@ -229,7 +229,7 @@ Button text key: `STH_policy.111.c`
     - **Add Trust:**
       - Who: Root
       - `amount = -25`
-    - Trigger event [STH_policy.114](STH_policy.114.md) after 5 days
+    - Trigger event [STH_policy.114](https://www.stnewhorizons.org/ai/events/STH_policy.114.md) after 5 days
 
 ### AI weight
 
@@ -253,44 +253,44 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Coalition Approach Rejected](STH_policy.114.md) (`STH_policy.114`)
-- [Our Member Remains](STH_policy.118.md) (`STH_policy.118`)
+- [Coalition Approach Rejected](https://www.stnewhorizons.org/ai/events/STH_policy.114.md) (`STH_policy.114`)
+- [Our Member Remains](https://www.stnewhorizons.org/ai/events/STH_policy.118.md) (`STH_policy.118`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_policy.115`](STH_policy.115.md) - via its own effects (not a specific option)
+- [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md) - via its own effects (not a specific option)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Coalition Defection Secured](STH_policy.112.md) (`STH_policy.112`) - from option 1
-- [A New Bloc Begins](STH_policy.113.md) (`STH_policy.113`) - from option 2
-- [Coalition Approach Rejected](STH_policy.114.md) (`STH_policy.114`) - from option 3
-- [Our Member Remains](STH_policy.118.md) (`STH_policy.118`) - from option 3
-- [A Coalition Member Defects](STH_policy.119.md) (`STH_policy.119`) - from option 1, option 2
+- [Coalition Defection Secured](https://www.stnewhorizons.org/ai/events/STH_policy.112.md) (`STH_policy.112`) - from option 1
+- [A New Bloc Begins](https://www.stnewhorizons.org/ai/events/STH_policy.113.md) (`STH_policy.113`) - from option 2
+- [Coalition Approach Rejected](https://www.stnewhorizons.org/ai/events/STH_policy.114.md) (`STH_policy.114`) - from option 3
+- [Our Member Remains](https://www.stnewhorizons.org/ai/events/STH_policy.118.md) (`STH_policy.118`) - from option 3
+- [A Coalition Member Defects](https://www.stnewhorizons.org/ai/events/STH_policy.119.md) (`STH_policy.119`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`)
-- depth 10: [`STH_policy.115`](STH_policy.115.md)
-- depth 11: [A Quiet Political Offer](STH_policy.111.md) (`STH_policy.111`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`)
+- depth 10: [`STH_policy.115`](https://www.stnewhorizons.org/ai/events/STH_policy.115.md)
+- depth 11: [A Quiet Political Offer](https://www.stnewhorizons.org/ai/events/STH_policy.111.md) (`STH_policy.111`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

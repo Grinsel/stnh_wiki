@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_KANG_DISRUPTOR_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_KANG_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_KANG_DISRUPTOR_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tetryonic Disruptor II: 840 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Pulse Disruptor](../tech/tech_physics_particles_503.md) (`tech_physics_particles_503`)
+- [Tetryonic Pulse Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_503.md) (`tech_physics_particles_503`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Bach'Hich Disruptor III](SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`)
-- **Upgraded from:** [Light Tetryonic Disruptor](SMALL_KANG_DISRUPTOR_1.md) (`SMALL_KANG_DISRUPTOR_1`)
-- **Upgrade path from here:** Light Tetryonic Disruptor II -> [Light Bach'Hich Disruptor III](SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`) -> [Light Gravimetric Disruptor IV](SMALL_KANG_DISRUPTOR_4.md) (`SMALL_KANG_DISRUPTOR_4`) -> [Light Gravimetric Disruptor V](SMALL_KANG_DISRUPTOR_5.md) (`SMALL_KANG_DISRUPTOR_5`) -> [Light Crescent-Wave Disruptor VI](SMALL_KANG_DISRUPTOR_6.md) (`SMALL_KANG_DISRUPTOR_6`)
+- **Upgrades to:** [Light Bach'Hich Disruptor III](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`)
+- **Upgraded from:** [Light Tetryonic Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_1.md) (`SMALL_KANG_DISRUPTOR_1`)
+- **Upgrade path from here:** Light Tetryonic Disruptor II -> [Light Bach'Hich Disruptor III](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`) -> [Light Gravimetric Disruptor IV](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_4.md) (`SMALL_KANG_DISRUPTOR_4`) -> [Light Gravimetric Disruptor V](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_5.md) (`SMALL_KANG_DISRUPTOR_5`) -> [Light Crescent-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_6.md) (`SMALL_KANG_DISRUPTOR_6`)
 
 ## Same component set (2)
 
 Other components in set `KANG_DISRUPTOR_2`:
 
-- [`LARGE_KANG_DISRUPTOR_2`](LARGE_KANG_DISRUPTOR_2.md) - Large
-- [Medium Tetryonic Disruptor II](MEDIUM_KANG_DISRUPTOR_2.md) (`MEDIUM_KANG_DISRUPTOR_2`) - Medium
+- [`LARGE_KANG_DISRUPTOR_2`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_2.md) - Large
+- [Medium Tetryonic Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_2.md) (`MEDIUM_KANG_DISRUPTOR_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.2010`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.2010](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.2010)
 
 ## Properties
@@ -177,4 +177,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

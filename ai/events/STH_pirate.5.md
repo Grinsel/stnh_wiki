@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.5`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.5](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.5)
 
 ## Properties
@@ -39,4 +39,4 @@ Button text key: `STH_pirate.3.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_1.27`
-- **Listed in:** [Events > STH_expedition_1](groups/sth-expedition-1.md)
+- **Listed in:** [Events > STH_expedition_1](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.27](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.27)
 
 ## Properties
@@ -51,18 +51,18 @@ Button text key: `STH_expedition.27.a`
 
 Events that fire this event:
 
-- [Three Year Mission 1: Distress Call](STH_expedition_1.25.md) (`STH_expedition_1.25`) - via option 2 "We cannot spare the ships.", option 3 "This does not concern us."
+- [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.25.md) (`STH_expedition_1.25`) - via option 2 "We cannot spare the ships.", option 3 "This does not concern us."
 
 ## Event Chain
 
-Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](STH_expedition_1.1.md); this event is at depth 2.
+Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_1.1`](STH_expedition_1.1.md)
-- depth 1: [Three Year Mission 1: Distress Call](STH_expedition_1.25.md) (`STH_expedition_1.25`)
-- depth 2: [Three Year Mission 1: Distress Call](STH_expedition_1.27.md) (`STH_expedition_1.27`) <- **this event**
+- depth 0: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md)
+- depth 1: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.25.md) (`STH_expedition_1.25`)
+- depth 2: [Three Year Mission 1: Distress Call](https://www.stnewhorizons.org/ai/events/STH_expedition_1.27.md) (`STH_expedition_1.27`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

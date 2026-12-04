@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_BIO_ANTI_5`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BIO_ANTI_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BIO_ANTI_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Fluidic Antiproton Weapon: 100 Gigawatts
 
 Technologies required to use this component:
 
-- [Fluidic Antiproton Weapon](../tech/tech_physics_01949.md) (`tech_physics_01949`)
+- [Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01949.md) (`tech_physics_01949`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Extradimensional Antiproton Weapon](LARGE_BIO_ANTI_6.md) (`LARGE_BIO_ANTI_6`)
-- **Upgraded from:** [Heavy Bio-Antiproton Beam](LARGE_BIO_ANTI_4.md) (`LARGE_BIO_ANTI_4`)
+- **Upgrades to:** [Heavy Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_6.md) (`LARGE_BIO_ANTI_6`)
+- **Upgraded from:** [Heavy Bio-Antiproton Beam](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_4.md) (`LARGE_BIO_ANTI_4`)
 
 ## Same component set (2)
 
 Other components in set `BIO_ANTI_5`:
 
-- [Light Fluidic Antiproton Weapon](SMALL_BIO_ANTI_5.md) (`SMALL_BIO_ANTI_5`) - Small
-- [Medium Fluidic Antiproton Weapon](MEDIUM_BIO_ANTI_5.md) (`MEDIUM_BIO_ANTI_5`) - Medium
+- [Light Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_5.md) (`SMALL_BIO_ANTI_5`) - Small
+- [Medium Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_5.md) (`MEDIUM_BIO_ANTI_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

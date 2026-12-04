@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fircon.1256`
-- **Listed in:** [Events > fircon](groups/fircon.md)
+- **Listed in:** [Events > fircon](https://www.stnewhorizons.org/ai/events/groups/fircon.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1256](https://www.stnewhorizons.org/events.html?namespace=fircon&selectedEvent=fircon.1256)
 
 ## Properties
@@ -67,33 +67,33 @@ Button text key: `fircon.1256.b`
   - OUTPOST: Event Target:Pre Ftl Planet.Observation Outpost
 - Tiny Fixed Food Reward: **yes**
 - ***Behind the scenes:***
-  - Trigger event [fircon.1257](fircon.1257.md) after 360 days
+  - Trigger event [fircon.1257](https://www.stnewhorizons.org/ai/events/fircon.1257.md) after 360 days
 
 ### Triggers events
 
-- [Tractable and Fertile: Samples Studied](fircon.1257.md) (`fircon.1257`)
+- [Tractable and Fertile: Samples Studied](https://www.stnewhorizons.org/ai/events/fircon.1257.md) (`fircon.1257`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`fircon.1255`](fircon.1255.md) - via its own effects (not a specific option)
+- [`fircon.1255`](https://www.stnewhorizons.org/ai/events/fircon.1255.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Tractable and Fertile: Samples Studied](fircon.1257.md) (`fircon.1257`) - from option 2
+- [Tractable and Fertile: Samples Studied](https://www.stnewhorizons.org/ai/events/fircon.1257.md) (`fircon.1257`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`fircon.1255`](fircon.1255.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`fircon.1255`](https://www.stnewhorizons.org/ai/events/fircon.1255.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`fircon.1255`](fircon.1255.md)
-- depth 1: [Tractable and Fertile](fircon.1256.md) (`fircon.1256`) <- **this event**
-- depth 2: [Tractable and Fertile: Samples Studied](fircon.1257.md) (`fircon.1257`)
+- depth 0: [`fircon.1255`](https://www.stnewhorizons.org/ai/events/fircon.1255.md)
+- depth 1: [Tractable and Fertile](https://www.stnewhorizons.org/ai/events/fircon.1256.md) (`fircon.1256`) <- **this event**
+- depth 2: [Tractable and Fertile: Samples Studied](https://www.stnewhorizons.org/ai/events/fircon.1257.md) (`fircon.1257`)
 
 ## Flags set by this event
 
@@ -101,4 +101,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

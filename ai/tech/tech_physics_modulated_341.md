@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_modulated_341`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulated_341](https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulated_341)
 
 ## Properties
@@ -26,13 +26,13 @@ Prototype modulated tetryonic cannons have included a number of backup and redun
 
 All of these must be researched first:
 
-- [Modulated Tetryonic Cannon](tech_physics_modulated_337.md) (`tech_physics_modulated_337`)
+- [Modulated Tetryonic Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_337.md) (`tech_physics_modulated_337`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Modulated Tetryonic Tri-Cannon](tech_physics_particles_880.md) (`tech_physics_particles_880`)
+- [Modulated Tetryonic Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_880.md) (`tech_physics_particles_880`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Modulated Tetryonic Cannon II](../components/LARGE_MODULATED_TETRYON_2.md) (`LARGE_MODULATED_TETRYON_2`)
-- [Medium Modulated Tetryonic Cannon II](../components/MEDIUM_MODULATED_TETRYON_2.md) (`MEDIUM_MODULATED_TETRYON_2`)
-- [Light Modulated Tetryonic Cannon II](../components/SMALL_MODULATED_TETRYON_2.md) (`SMALL_MODULATED_TETRYON_2`)
+- [Heavy Modulated Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_TETRYON_2.md) (`LARGE_MODULATED_TETRYON_2`)
+- [Medium Modulated Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_TETRYON_2.md) (`MEDIUM_MODULATED_TETRYON_2`)
+- [Light Modulated Tetryonic Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_TETRYON_2.md) (`SMALL_MODULATED_TETRYON_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

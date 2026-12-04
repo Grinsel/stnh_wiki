@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02489`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02489](https://www.stnewhorizons.org/tech.html?focus=tech_society_02489)
 
 ## Properties
@@ -26,8 +26,8 @@ History has taught that delicious species are often hunted to extinction. Biolog
 
 All of these must be researched first:
 
-- [Xenology](tech_alien_life_studies.md) (`tech_alien_life_studies`)
-- [Adaptive Linguacode Translator](tech_society_adapting_429.md) (`tech_society_adapting_429`)
+- [Xenology](https://www.stnewhorizons.org/ai/tech/tech_alien_life_studies.md) (`tech_alien_life_studies`)
+- [Adaptive Linguacode Translator](https://www.stnewhorizons.org/ai/tech/tech_society_adapting_429.md) (`tech_society_adapting_429`)
 
 ## Leads to
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Kelpien Breeding Ground](../buildings/building_kelpien_breeding_ground.md) (`building_kelpien_breeding_ground`)
+- [Kelpien Breeding Ground](https://www.stnewhorizons.org/ai/buildings/building_kelpien_breeding_ground.md) (`building_kelpien_breeding_ground`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

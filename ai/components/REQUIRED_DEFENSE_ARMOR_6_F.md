@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_ARMOR_6_F`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 2)](groups/utility.small.component-set-required-defense.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_ARMOR_6_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_ARMOR_6_F)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Ablative Armor](../tech/tech_engineering_22662.md) (`tech_engineering_22662`)
+- [Ablative Armor](https://www.stnewhorizons.org/ai/tech/tech_engineering_22662.md) (`tech_engineering_22662`)
 
 ## Resources
 
@@ -54,8 +54,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-6 Ablative Generator](REQUIRED_DEFENSE_ARMOR_7_F.md) (`REQUIRED_DEFENSE_ARMOR_7_F`)
-- **Upgraded from:** [Type-6 Heavy Trellium Plating](REQUIRED_DEFENSE_ARMOR_5_F.md) (`REQUIRED_DEFENSE_ARMOR_5_F`)
+- **Upgrades to:** [Type-6 Ablative Generator](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_7_F.md) (`REQUIRED_DEFENSE_ARMOR_7_F`)
+- **Upgraded from:** [Type-6 Heavy Trellium Plating](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_5_F.md) (`REQUIRED_DEFENSE_ARMOR_5_F`)
 
 ## Same component set
 
@@ -63,4 +63,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

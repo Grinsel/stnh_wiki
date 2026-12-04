@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_PYLON_POLARON_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PYLON_POLARON_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_PYLON_POLARON_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Polaron Pylon Turret IV: 2.5 Gigawatts
 
 Technologies required to use this component:
 
-- [Polaron Modulator Grid](../tech/tech_physics_polaron_303.md) (`tech_physics_polaron_303`)
+- [Polaron Modulator Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_303.md) (`tech_physics_polaron_303`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Stabilized Polaron Emitter III](LARGE_PYLON_POLARON_3.md) (`LARGE_PYLON_POLARON_3`)
+- **Upgraded from:** [Heavy Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/LARGE_PYLON_POLARON_3.md) (`LARGE_PYLON_POLARON_3`)
 
 ## Same component set (2)
 
 Other components in set `PYLON_POLARON_4`:
 
-- [Medium Stabilized Polaron Emitter IV](MEDIUM_PYLON_POLARON_4.md) (`MEDIUM_PYLON_POLARON_4`) - Medium
-- [Polaron Pylon Turret IV](POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`) - Point Defence
+- [Medium Stabilized Polaron Emitter IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PYLON_POLARON_4.md) (`MEDIUM_PYLON_POLARON_4`) - Medium
+- [Polaron Pylon Turret IV](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

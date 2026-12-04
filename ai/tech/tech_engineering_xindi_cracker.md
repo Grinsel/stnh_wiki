@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_xindi_cracker`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_xindi_cracker](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_xindi_cracker)
 
 ## Properties
@@ -56,12 +56,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Xindi Super Weapon](../components/PLANET_KILLER_XINDI_CRACKER.md) (`PLANET_KILLER_XINDI_CRACKER`)
+- [Xindi Super Weapon](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_XINDI_CRACKER.md) (`PLANET_KILLER_XINDI_CRACKER`)
 
 ### Ship types (1)
 
-- [Planet Destroyer](../ships/xindi_planet_killer_degra.md) (`xindi_planet_killer_degra`)
+- [Planet Destroyer](https://www.stnewhorizons.org/ai/ships/xindi_planet_killer_degra.md) (`xindi_planet_killer_degra`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

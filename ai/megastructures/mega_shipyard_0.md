@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `mega_shipyard_0`
-- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](index.md)
+- **Listed in:** [Megastructures > Vanilla megastructures (hidden by default on the wiki page)](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=mega_shipyard_0](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=mega_shipyard_0)
 
 ## Description
@@ -76,7 +76,7 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`mega_shipyard_N`, usually the construction stages in order): **this entry** (`mega_shipyard_0`) -> [Mega Shipyard Framework](mega_shipyard_1.md) (`mega_shipyard_1`) -> [Mega Shipyard Core](mega_shipyard_2.md) (`mega_shipyard_2`) -> [Mega Shipyard](mega_shipyard_3.md) (`mega_shipyard_3`)
+- Same series (`mega_shipyard_N`, usually the construction stages in order): **this entry** (`mega_shipyard_0`) -> [Mega Shipyard Framework](https://www.stnewhorizons.org/ai/megastructures/mega_shipyard_1.md) (`mega_shipyard_1`) -> [Mega Shipyard Core](https://www.stnewhorizons.org/ai/megastructures/mega_shipyard_2.md) (`mega_shipyard_2`) -> [Mega Shipyard](https://www.stnewhorizons.org/ai/megastructures/mega_shipyard_3.md) (`mega_shipyard_3`)
 
 ## Flags set
 
@@ -86,4 +86,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

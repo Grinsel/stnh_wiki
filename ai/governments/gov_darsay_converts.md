@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_darsay_converts`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_darsay_converts](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_darsay_converts)
 
 ## Properties
@@ -34,13 +34,13 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Korgano](../civics/civic_korgano.md) (`civic_korgano`) - in: requirements
-- [Masaka](../civics/civic_masaka.md) (`civic_masaka`) - in: requirements
+- [Korgano](https://www.stnewhorizons.org/ai/civics/civic_korgano.md) (`civic_korgano`) - in: requirements
+- [Masaka](https://www.stnewhorizons.org/ai/civics/civic_masaka.md) (`civic_masaka`) - in: requirements
 
 ### Authorities (1)
 
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

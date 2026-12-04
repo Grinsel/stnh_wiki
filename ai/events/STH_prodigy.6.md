@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.6`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.6](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.6)
 
 ## Properties
@@ -77,9 +77,9 @@ Button text key: `STH_prodigy.6.c`
       - **Modifier:**
         - `factor = 10000`
         - Global flag *"STH_canon_mode_on"* is set
-      - Trigger event [STH_prodigy.7](STH_prodigy.7.md) after 5 days (random delay up to 2 days)
+      - Trigger event [STH_prodigy.7](https://www.stnewhorizons.org/ai/events/STH_prodigy.7.md) after 5 days (random delay up to 2 days)
     - **30:**
-      - Trigger event [STH_prodigy.8](STH_prodigy.8.md) after 5 days (random delay up to 2 days)
+      - Trigger event [STH_prodigy.8](https://www.stnewhorizons.org/ai/events/STH_prodigy.8.md) after 5 days (random delay up to 2 days)
 
 ### AI weight
 
@@ -89,8 +89,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Protostar Escapes to far off Asteroid](STH_prodigy.7.md) (`STH_prodigy.7`)
-- [Protostar Explodes](STH_prodigy.8.md) (`STH_prodigy.8`)
+- [Protostar Escapes to far off Asteroid](https://www.stnewhorizons.org/ai/events/STH_prodigy.7.md) (`STH_prodigy.7`)
+- [Protostar Explodes](https://www.stnewhorizons.org/ai/events/STH_prodigy.8.md) (`STH_prodigy.8`)
 
 ## Option 4 of 4: Accept their fate.
 
@@ -103,38 +103,38 @@ Button text key: `STH_prodigy.6.d`
   - **Kill leader:**
     - Show Notification: **yes**
 - ***Behind the scenes:***
-  - Trigger event [STH_prodigy.9](STH_prodigy.9.md) after 5 days (random delay up to 2 days)
+  - Trigger event [STH_prodigy.9](https://www.stnewhorizons.org/ai/events/STH_prodigy.9.md) after 5 days (random delay up to 2 days)
 
 ### Triggers events
 
-- [Protostar sent back to \[Root.GetName\]](STH_prodigy.9.md) (`STH_prodigy.9`)
+- [Protostar sent back to \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_prodigy.9.md) (`STH_prodigy.9`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Protostar crashes on Solum](STH_prodigy.5.md) (`STH_prodigy.5`) - via option 1 "Where are we?"
+- [Protostar crashes on Solum](https://www.stnewhorizons.org/ai/events/STH_prodigy.5.md) (`STH_prodigy.5`) - via option 1 "Where are we?"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Protostar Escapes to far off Asteroid](STH_prodigy.7.md) (`STH_prodigy.7`) - from option 3
-- [Protostar Explodes](STH_prodigy.8.md) (`STH_prodigy.8`) - from option 3
-- [Protostar sent back to \[Root.GetName\]](STH_prodigy.9.md) (`STH_prodigy.9`) - from option 4
+- [Protostar Escapes to far off Asteroid](https://www.stnewhorizons.org/ai/events/STH_prodigy.7.md) (`STH_prodigy.7`) - from option 3
+- [Protostar Explodes](https://www.stnewhorizons.org/ai/events/STH_prodigy.8.md) (`STH_prodigy.8`) - from option 3
+- [Protostar sent back to \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_prodigy.9.md) (`STH_prodigy.9`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 4.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [The Protostar arrives](STH_prodigy.10.md) (`STH_prodigy.10`)
-- depth 3: [Protostar sent back to \[Root.GetName\]](STH_prodigy.9.md) (`STH_prodigy.9`)
-- depth 4: [Message from the Vau N'Akat](STH_prodigy.6.md) (`STH_prodigy.6`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [The Protostar arrives](https://www.stnewhorizons.org/ai/events/STH_prodigy.10.md) (`STH_prodigy.10`)
+- depth 3: [Protostar sent back to \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_prodigy.9.md) (`STH_prodigy.9`)
+- depth 4: [Message from the Vau N'Akat](https://www.stnewhorizons.org/ai/events/STH_prodigy.6.md) (`STH_prodigy.6`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

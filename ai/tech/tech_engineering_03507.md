@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03507`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03507](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03507)
 
 ## Properties
@@ -26,14 +26,14 @@ As technologies progress and new hull materials become available, our vessels ne
 
 All of these must be researched first:
 
-- [Multi-Mission Cruiser Blueprints](tech_engineering_03506.md) (`tech_engineering_03506`)
-- [Advanced Field Manipulations](tech_physics_advanced_84.md) (`tech_physics_advanced_84`)
+- [Multi-Mission Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03506.md) (`tech_engineering_03506`)
+- [Advanced Field Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_84.md) (`tech_physics_advanced_84`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multi-Mission Cruiser Advanced Prototype](tech_engineering_03508.md) (`tech_engineering_03508`)
+- [Multi-Mission Cruiser Advanced Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03508.md) (`tech_engineering_03508`)
 
 ## Effects
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Light Cruiser II](../ships/fed_light_cruiser_bonaventure.md) (`fed_light_cruiser_bonaventure`)
+- [Light Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_bonaventure.md) (`fed_light_cruiser_bonaventure`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

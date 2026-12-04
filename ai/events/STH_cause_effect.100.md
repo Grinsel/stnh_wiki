@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.100`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.100](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.100)
 
 ## Properties
@@ -33,25 +33,25 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.1](STH_cause_effect.1.md) after 30 days (random delay up to 10 days)
+  - Trigger event [STH_cause_effect.1](https://www.stnewhorizons.org/ai/events/STH_cause_effect.1.md) after 30 days (random delay up to 10 days)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Cause and Effect](STH_cause_effect.1.md) (`STH_cause_effect.1`) - from the event's own effects (not a specific option)
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.1.md) (`STH_cause_effect.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_cause_effect.100`](STH_cause_effect.100.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_cause_effect.100`](https://www.stnewhorizons.org/ai/events/STH_cause_effect.100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_cause_effect.100`](STH_cause_effect.100.md) <- **this event**
-- depth 1: [Cause and Effect](STH_cause_effect.1.md) (`STH_cause_effect.1`)
-- depth 2: [Cause and Effect](STH_cause_effect.2.md) (`STH_cause_effect.2`)
-- depth 2: [Cause and Effect](STH_cause_effect.3.md) (`STH_cause_effect.3`)
+- depth 0: [`STH_cause_effect.100`](https://www.stnewhorizons.org/ai/events/STH_cause_effect.100.md) <- **this event**
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.1.md) (`STH_cause_effect.1`)
+- depth 2: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.2.md) (`STH_cause_effect.2`)
+- depth 2: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.3.md) (`STH_cause_effect.3`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

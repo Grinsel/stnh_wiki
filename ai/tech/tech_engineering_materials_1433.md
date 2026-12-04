@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1433`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1433](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1433)
 
 ## Properties
@@ -26,13 +26,13 @@ The creation of dilithium via synthetic means might be possible with this new en
 
 All of these must be researched first:
 
-- [Refining Techniques](tech_refining_techniques.md) (`tech_refining_techniques`)
+- [Refining Techniques](https://www.stnewhorizons.org/ai/tech/tech_refining_techniques.md) (`tech_refining_techniques`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Dilithium Crystals Reamplification](tech_engineering_13027.md) (`tech_engineering_13027`)
+- [Dilithium Crystals Reamplification](https://www.stnewhorizons.org/ai/tech/tech_engineering_13027.md) (`tech_engineering_13027`)
 
 ## Effects
 
@@ -56,12 +56,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Primitive Synthetic Dilithium Manufactury](../buildings/building_crystal_plant_1.md) (`building_crystal_plant_1`)
+- [Primitive Synthetic Dilithium Manufactury](https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_1.md) (`building_crystal_plant_1`)
 
 ### Resources (1)
 
-- [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`)
+- [Dilithium](https://www.stnewhorizons.org/ai/resources/sr_dilithium.md) (`sr_dilithium`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

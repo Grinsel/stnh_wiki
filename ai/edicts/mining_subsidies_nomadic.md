@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `mining_subsidies_nomadic`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=mining_subsidies_nomadic](https://www.stnewhorizons.org/governments.html?tab=edicts&select=mining_subsidies_nomadic)
 
 ## Properties
@@ -23,7 +23,7 @@ This Edict is a focused administrative effort to reprioritize and re-evaluate pr
 
 Technologies that must be researched before this edict is available:
 
-- [Gouge Mining](../tech/tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
+- [Gouge Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
 
 ## Resources
 
@@ -65,8 +65,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly_failure.2670`
-- **Listed in:** [Events > anomaly_failure](groups/anomaly-failure.md)
+- **Listed in:** [Events > anomaly_failure](https://www.stnewhorizons.org/ai/events/groups/anomaly-failure.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.2670](https://www.stnewhorizons.org/events.html?namespace=anomaly_failure&selectedEvent=anomaly_failure.2670)
 
 ## Properties
@@ -77,4 +77,4 @@ Button text key: `anomaly_failure.2670.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

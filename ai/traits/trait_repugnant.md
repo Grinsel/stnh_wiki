@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_repugnant`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_repugnant](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_repugnant)
 
 ## Description
@@ -27,22 +27,22 @@ The physical appearance and customs of this species are considered offensive to 
 
 Cannot be combined with:
 
-- [Charismatic](trait_charismatic.md) (`trait_charismatic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
 
 ## Pre-scripted empires with this trait (11)
 
-- [Gorn Hegemony](../empires/GornEmpire.md) (`GornEmpire`) - species trait
-- [Hur'Q Stagnancy](../empires/HurQStagnancy.md) (`HurQStagnancy`) - species trait
-- [Husnock Ascendency](../empires/HusnockAscendency.md) (`HusnockAscendency`) - species trait
-- [Hydran Kingdom](../empires/HydranKingdom.md) (`HydranKingdom`) - species trait
-- [Nausicaan Tribes](../empires/NausicaanTribes.md) (`NausicaanTribes`) - species trait
-- [Pakled Clan Groups](../empires/PakledGroupings.md) (`PakledGroupings`) - species trait
-- [Sheliak Corporate](../empires/SheliakCorporate.md) (`SheliakCorporate`) - species trait
-- [Suliban Cabal](../empires/SulibanCabal.md) (`SulibanCabal`) - species trait
-- [Vidiian Sodality](../empires/VidiianSodality.md) (`VidiianSodality`) - species trait
-- [Yridian League](../empires/YridianLeague.md) (`YridianLeague`) - species trait
-- [Yridian League](../empires/YridianLeague_B.md) (`YridianLeague_B`) - species trait
+- [Gorn Hegemony](https://www.stnewhorizons.org/ai/empires/GornEmpire.md) (`GornEmpire`) - species trait
+- [Hur'Q Stagnancy](https://www.stnewhorizons.org/ai/empires/HurQStagnancy.md) (`HurQStagnancy`) - species trait
+- [Husnock Ascendency](https://www.stnewhorizons.org/ai/empires/HusnockAscendency.md) (`HusnockAscendency`) - species trait
+- [Hydran Kingdom](https://www.stnewhorizons.org/ai/empires/HydranKingdom.md) (`HydranKingdom`) - species trait
+- [Nausicaan Tribes](https://www.stnewhorizons.org/ai/empires/NausicaanTribes.md) (`NausicaanTribes`) - species trait
+- [Pakled Clan Groups](https://www.stnewhorizons.org/ai/empires/PakledGroupings.md) (`PakledGroupings`) - species trait
+- [Sheliak Corporate](https://www.stnewhorizons.org/ai/empires/SheliakCorporate.md) (`SheliakCorporate`) - species trait
+- [Suliban Cabal](https://www.stnewhorizons.org/ai/empires/SulibanCabal.md) (`SulibanCabal`) - species trait
+- [Vidiian Sodality](https://www.stnewhorizons.org/ai/empires/VidiianSodality.md) (`VidiianSodality`) - species trait
+- [Yridian League](https://www.stnewhorizons.org/ai/empires/YridianLeague.md) (`YridianLeague`) - species trait
+- [Yridian League](https://www.stnewhorizons.org/ai/empires/YridianLeague_B.md) (`YridianLeague_B`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_logic_engines`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_logic_engines](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_logic_engines)
 
 ## Description
@@ -30,8 +30,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [Cravic Imperative](../empires/CravicImperative.md) (`CravicImperative`) - species trait
+- [Cravic Imperative](https://www.stnewhorizons.org/ai/empires/CravicImperative.md) (`CravicImperative`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_02920`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02920](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02920)
 
 ## Properties
@@ -26,7 +26,7 @@ The continued expansion of our starbases across the stars requires abundant reso
 
 All of these must be researched first:
 
-- [Outer Solar Defense Perimeter](tech_engineering_spaceport_562.md) (`tech_engineering_spaceport_562`)
+- [Outer Solar Defense Perimeter](https://www.stnewhorizons.org/ai/tech/tech_engineering_spaceport_562.md) (`tech_engineering_spaceport_562`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_POLARIZED_TORPEDO_5`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_POLARIZED_TORPEDO_5](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_POLARIZED_TORPEDO_5)
 
 ## Properties
@@ -32,7 +32,7 @@ Medium Trilithium Torpedo: 1140 IsotonsMedium Tunneling Phaser: 50 IsotonsMedium
 
 Technologies required to use this component:
 
-- [Trilithium Torpedo](../tech/tech_engineering_03214.md) (`tech_engineering_03214`)
+- [Trilithium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03214.md) (`tech_engineering_03214`)
 
 ## Resources
 
@@ -50,8 +50,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Bilitrium Torpedo](TORPEDO_C_POLARIZED_TORPEDO_4.md) (`TORPEDO_C_POLARIZED_TORPEDO_4`)
+- **Upgraded from:** [Medium Bilitrium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_POLARIZED_TORPEDO_4.md) (`TORPEDO_C_POLARIZED_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

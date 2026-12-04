@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_ANDORIAN_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANDORIAN_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANDORIAN_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Andorian Phaser Turret: 18 Megawatts
 
 Technologies required to use this component:
 
-- [Co-Efficient Phasers](../tech/tech_andorian_phaser_1.md) (`tech_andorian_phaser_1`)
+- [Co-Efficient Phasers](https://www.stnewhorizons.org/ai/tech/tech_andorian_phaser_1.md) (`tech_andorian_phaser_1`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Andorian Phaser II](SMALL_ANDORIAN_PHASER_2.md) (`SMALL_ANDORIAN_PHASER_2`)
-- **Upgrade path from here:** Light Andorian Phaser -> [Light Andorian Phaser II](SMALL_ANDORIAN_PHASER_2.md) (`SMALL_ANDORIAN_PHASER_2`) -> [Light Andorian Phaser III](SMALL_ANDORIAN_PHASER_3.md) (`SMALL_ANDORIAN_PHASER_3`) -> [Light Andorian Phaser IV](SMALL_ANDORIAN_PHASER_4.md) (`SMALL_ANDORIAN_PHASER_4`) -> [Light Andorian Phaser V](SMALL_ANDORIAN_PHASER_5.md) (`SMALL_ANDORIAN_PHASER_5`) -> [Light Andorian Phaser VI](SMALL_ANDORIAN_PHASER_6.md) (`SMALL_ANDORIAN_PHASER_6`)
+- **Upgrades to:** [Light Andorian Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_2.md) (`SMALL_ANDORIAN_PHASER_2`)
+- **Upgrade path from here:** Light Andorian Phaser -> [Light Andorian Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_2.md) (`SMALL_ANDORIAN_PHASER_2`) -> [Light Andorian Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_3.md) (`SMALL_ANDORIAN_PHASER_3`) -> [Light Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_4.md) (`SMALL_ANDORIAN_PHASER_4`) -> [Light Andorian Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_5.md) (`SMALL_ANDORIAN_PHASER_5`) -> [Light Andorian Phaser VI](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_6.md) (`SMALL_ANDORIAN_PHASER_6`)
 
 ## Same component set (3)
 
 Other components in set `ANDORIAN_PHASER_1`:
 
-- [Andorian Phaser Turret](POINT_DEFENCE_ANDORIAN_PHASER_1.md) (`POINT_DEFENCE_ANDORIAN_PHASER_1`) - Point Defence
-- [Heavy Andorian Phaser](LARGE_ANDORIAN_PHASER_1.md) (`LARGE_ANDORIAN_PHASER_1`) - Large
-- [Medium Andorian Phaser](MEDIUM_ANDORIAN_PHASER_1.md) (`MEDIUM_ANDORIAN_PHASER_1`) - Medium
+- [Andorian Phaser Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_ANDORIAN_PHASER_1.md) (`POINT_DEFENCE_ANDORIAN_PHASER_1`) - Point Defence
+- [Heavy Andorian Phaser](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_1.md) (`LARGE_ANDORIAN_PHASER_1`) - Large
+- [Medium Andorian Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_1.md) (`MEDIUM_ANDORIAN_PHASER_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

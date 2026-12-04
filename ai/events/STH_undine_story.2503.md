@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.2503`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2503](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2503)
 
 ## Properties
@@ -34,18 +34,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Fluidic Parasites detected](STH_undine_story.2501.md) (`STH_undine_story.2501`) - via its own effects (not a specific option)
+- [Fluidic Parasites detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2501.md) (`STH_undine_story.2501`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_story.2500`](STH_undine_story.2500.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_story.2500`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_story.2500`](STH_undine_story.2500.md)
-- depth 1: [Fluidic Parasites detected](STH_undine_story.2501.md) (`STH_undine_story.2501`)
-- depth 2: [`STH_undine_story.2503`](STH_undine_story.2503.md) <- **this event**
+- depth 0: [`STH_undine_story.2500`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.md)
+- depth 1: [Fluidic Parasites detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2501.md) (`STH_undine_story.2501`)
+- depth 2: [`STH_undine_story.2503`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

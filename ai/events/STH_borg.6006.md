@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.6006`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6006](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.6006)
 
 ## Properties
@@ -47,23 +47,23 @@ Button text key: `STH_borg.6006.a`
 
 Events that fire this event:
 
-- [Borg presence detected on our ship](STH_borg.6201.md) (`STH_borg.6201`) - via option 1 "Initiate the self destruct sequence."
+- [Borg presence detected on our ship](https://www.stnewhorizons.org/ai/events/STH_borg.6201.md) (`STH_borg.6201`) - via option 1 "Initiate the self destruct sequence."
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [`STH_borg.6200`](STH_borg.6200.md); this event is at depth 2.
+Part of a chain of 8 events linked by triggering. Chain start: [`STH_borg.6200`](https://www.stnewhorizons.org/ai/events/STH_borg.6200.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.6200`](STH_borg.6200.md)
-- depth 1: [Borg presence detected on our ship](STH_borg.6201.md) (`STH_borg.6201`)
-- depth 2: [Assimilation target destroyed](STH_borg.6006.md) (`STH_borg.6006`) <- **this event**
-- depth 2: [Assimilation Protocol Engaged](STH_borg.6203.md) (`STH_borg.6203`)
-- depth 2: [Ship repelled Borg invasion](STH_borg.6206.md) (`STH_borg.6206`)
-- depth 2: [Assimilation target lost](STH_borg.6207.md) (`STH_borg.6207`)
-- depth 2: [`STH_borg.6208`](STH_borg.6208.md)
-- depth 3: [Ship lost to the Borg Collective](STH_borg.6205.md) (`STH_borg.6205`)
+- depth 0: [`STH_borg.6200`](https://www.stnewhorizons.org/ai/events/STH_borg.6200.md)
+- depth 1: [Borg presence detected on our ship](https://www.stnewhorizons.org/ai/events/STH_borg.6201.md) (`STH_borg.6201`)
+- depth 2: [Assimilation target destroyed](https://www.stnewhorizons.org/ai/events/STH_borg.6006.md) (`STH_borg.6006`) <- **this event**
+- depth 2: [Assimilation Protocol Engaged](https://www.stnewhorizons.org/ai/events/STH_borg.6203.md) (`STH_borg.6203`)
+- depth 2: [Ship repelled Borg invasion](https://www.stnewhorizons.org/ai/events/STH_borg.6206.md) (`STH_borg.6206`)
+- depth 2: [Assimilation target lost](https://www.stnewhorizons.org/ai/events/STH_borg.6207.md) (`STH_borg.6207`)
+- depth 2: [`STH_borg.6208`](https://www.stnewhorizons.org/ai/events/STH_borg.6208.md)
+- depth 3: [Ship lost to the Borg Collective](https://www.stnewhorizons.org/ai/events/STH_borg.6205.md) (`STH_borg.6205`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

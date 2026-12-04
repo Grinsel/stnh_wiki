@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_storm_protection_2`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_storm_protection_2](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_storm_protection_2)
 
 ## Properties
@@ -26,7 +26,7 @@ Advancements in the practice of altering weather to prevent or cause damaging we
 
 All of these must be researched first:
 
-- [Cosmic Storm Defense](tech_engineering_storm_protection.md) (`tech_engineering_storm_protection`)
+- [Cosmic Storm Defense](https://www.stnewhorizons.org/ai/tech/tech_engineering_storm_protection.md) (`tech_engineering_storm_protection`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

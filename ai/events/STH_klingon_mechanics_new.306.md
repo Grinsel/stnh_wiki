@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.306`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.306](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.306)
 
 ## Properties
@@ -50,39 +50,39 @@ Button text key: `STH_klingon_mechanics_new.306.a`
       - **Pick a random country:**
         - **Where:**
           - Country flag *"klingon_empire"* is set
-        - Trigger event [STH_klingon_mechanics_new.309](STH_klingon_mechanics_new.309.md) after 1 days
+        - Trigger event [STH_klingon_mechanics_new.309](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.309.md) after 1 days
         - Apply opinion modifier *"opinion_house_dishonourable_action"* towards The root scope
 
 ### Triggers events
 
-- [Great House willing to betray us](STH_klingon_mechanics_new.309.md) (`STH_klingon_mechanics_new.309`)
+- [Great House willing to betray us](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.309.md) (`STH_klingon_mechanics_new.309`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Incoming Message](STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`) - via option 6 "Convince them to betray the Empire."
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`) - via option 6 "Convince them to betray the Empire."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Great House willing to betray us](STH_klingon_mechanics_new.309.md) (`STH_klingon_mechanics_new.309`) - from option 1
+- [Great House willing to betray us](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.309.md) (`STH_klingon_mechanics_new.309`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 6.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
-- depth 2: [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
-- depth 3: [The \[Root.GetName\]](STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`)
-- depth 4: [`STH_klingon_mechanics_new.90`](STH_klingon_mechanics_new.90.md)
-- depth 5: [Incoming Message](STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`)
-- depth 6: [House Turns on the Empire](STH_klingon_mechanics_new.306.md) (`STH_klingon_mechanics_new.306`) <- **this event**
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
+- depth 2: [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
+- depth 3: [The \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`)
+- depth 4: [`STH_klingon_mechanics_new.90`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.md)
+- depth 5: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`)
+- depth 6: [House Turns on the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.306.md) (`STH_klingon_mechanics_new.306`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

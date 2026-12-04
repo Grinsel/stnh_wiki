@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.750`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.750](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.750)
 
 ## Properties
@@ -54,22 +54,22 @@ Button text key: `STH_relic_hunters.750.takealook`
   - Set variable *"STH_relic_hunters_team_appraisal"* = \[object Object\]
   - Set variable *"STH_relic_hunters_team_detection"* = \[object Object\]
 - **Then do:**
-  - Trigger event [STH_relic_hunters.751](STH_relic_hunters.751.md)
+  - Trigger event [STH_relic_hunters.751](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.md)
 - **Otherwise, if:**
   - Set variable *"STH_relic_hunters_team_appraisal"* = \[object Object\]
   - Set variable *"STH_relic_hunters_team_detection"* = \[object Object\]
 - **Then do:**
-  - Trigger event [STH_relic_hunters.752](STH_relic_hunters.752.md)
+  - Trigger event [STH_relic_hunters.752](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.752.md)
 - **Otherwise, if:**
   - Set variable *"STH_relic_hunters_team_appraisal"* = \[object Object\]
   - Set variable *"STH_relic_hunters_team_detection"* = \[object Object\]
 - **Then do:**
-  - Trigger event [STH_relic_hunters.753](STH_relic_hunters.753.md)
+  - Trigger event [STH_relic_hunters.753](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.753.md)
 - **Otherwise, if:**
   - Set variable *"STH_relic_hunters_team_appraisal"* = \[object Object\]
   - Set variable *"STH_relic_hunters_team_detection"* = \[object Object\]
 - **Then do:**
-  - Trigger event [STH_relic_hunters.754](STH_relic_hunters.754.md)
+  - Trigger event [STH_relic_hunters.754](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.754.md)
 
 Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):
 
@@ -138,47 +138,47 @@ else_if = {
 
 ### Triggers events
 
-- [It's a fake!](STH_relic_hunters.751.md) (`STH_relic_hunters.751`)
-- [It's a fake!](STH_relic_hunters.752.md) (`STH_relic_hunters.752`)
-- [They are tracking us!](STH_relic_hunters.753.md) (`STH_relic_hunters.753`)
-- [Escape!](STH_relic_hunters.754.md) (`STH_relic_hunters.754`)
+- [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.md) (`STH_relic_hunters.751`)
+- [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.752.md) (`STH_relic_hunters.752`)
+- [They are tracking us!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.753.md) (`STH_relic_hunters.753`)
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.754.md) (`STH_relic_hunters.754`)
 
 ## Triggered By (5)
 
 Events that fire this event:
 
-- [Success!](STH_relic_hunters.740.md) (`STH_relic_hunters.740`) - via option 1 "Onwards!"
-- [Success!](STH_relic_hunters.742.md) (`STH_relic_hunters.742`) - via option 1 "Onwards!"
-- [Success!](STH_relic_hunters.744.md) (`STH_relic_hunters.744`) - via option 1 "Onwards!"
-- [Success!](STH_relic_hunters.746.md) (`STH_relic_hunters.746`) - via option 1 "Onwards!"
-- [Success!](STH_relic_hunters.748.md) (`STH_relic_hunters.748`) - via option 1 "Onwards!"
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.740.md) (`STH_relic_hunters.740`) - via option 1 "Onwards!"
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.742.md) (`STH_relic_hunters.742`) - via option 1 "Onwards!"
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.744.md) (`STH_relic_hunters.744`) - via option 1 "Onwards!"
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.746.md) (`STH_relic_hunters.746`) - via option 1 "Onwards!"
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.748.md) (`STH_relic_hunters.748`) - via option 1 "Onwards!"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [It's a fake!](STH_relic_hunters.751.md) (`STH_relic_hunters.751`) - from option 1
-- [It's a fake!](STH_relic_hunters.752.md) (`STH_relic_hunters.752`) - from option 1
-- [They are tracking us!](STH_relic_hunters.753.md) (`STH_relic_hunters.753`) - from option 1
-- [Escape!](STH_relic_hunters.754.md) (`STH_relic_hunters.754`) - from option 1
+- [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.md) (`STH_relic_hunters.751`) - from option 1
+- [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.752.md) (`STH_relic_hunters.752`) - from option 1
+- [They are tracking us!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.753.md) (`STH_relic_hunters.753`) - from option 1
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.754.md) (`STH_relic_hunters.754`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 9.
+Part of a chain of 62 events linked by triggering. Chain start: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Select an Empire](STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
-- depth 1: [Select a group of specialists](STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
-- depth 2: [Select an Amount of Support](STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
-- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
-- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
-- depth 5: [Failure!](STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
-- depth 6: [Attemted theft stopped!](STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
-- depth 7: [Failure!](STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
-- depth 8: [It's a fake!](STH_relic_hunters.751.md) (`STH_relic_hunters.751`)
-- depth 9: [Execution Phase Successful!](STH_relic_hunters.750.md) (`STH_relic_hunters.750`) <- **this event**
+- depth 0: [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) (`STH_relic_hunters.700`)
+- depth 1: [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) (`STH_relic_hunters.701`)
+- depth 2: [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) (`STH_relic_hunters.702`)
+- depth 3: [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) (`STH_relic_hunters.703`)
+- depth 4: [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) (`STH_relic_hunters.705`)
+- depth 5: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.712.md) (`STH_relic_hunters.712`)
+- depth 6: [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) (`STH_relic_hunters.7000`)
+- depth 7: [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.md) (`STH_relic_hunters.756`)
+- depth 8: [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.md) (`STH_relic_hunters.751`)
+- depth 9: [Execution Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.750.md) (`STH_relic_hunters.750`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

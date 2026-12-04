@@ -4,133 +4,133 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Strange Readings](../STH_galactic_features.1.md) - `STH_galactic_features.1` - Country event, 1 option, triggered only
-- [Strange Readings](../STH_galactic_features.2.md) - `STH_galactic_features.2` - Country event, 1 option, triggered only
-- [STH_galactic_features.3](../STH_galactic_features.3.md) - `STH_galactic_features.3` - Country event, 0 options, hidden, triggered only
-- [Planet Eater](../STH_galactic_features.4.md) - `STH_galactic_features.4` - Country event, 2 options, triggered only
-- [Planet Eater](../STH_galactic_features.5.md) - `STH_galactic_features.5` - Country event, 2 options, triggered only
-- [Planet Eater](../STH_galactic_features.6.md) - `STH_galactic_features.6` - Country event, 2 options, triggered only
-- [Doomsday Averted](../STH_galactic_features.7.md) - `STH_galactic_features.7` - Country event, 1 option, triggered only
-- [Strange Readings](../STH_galactic_features.8.md) - `STH_galactic_features.8` - Country event, 1 option, triggered only
-- [Doomsday Machine](../STH_galactic_features.10.md) - `STH_galactic_features.10` - Country event, 1 option, triggered only
-- [STH_galactic_features.30](../STH_galactic_features.30.md) - `STH_galactic_features.30` - Fleet event, 0 options, hidden, triggered only
-- [STH_galactic_features.100](../STH_galactic_features.100.md) - `STH_galactic_features.100` - Ship event, 0 options, hidden, triggered only, fires once
-- [Starship Lost](../STH_galactic_features.102.md) - `STH_galactic_features.102` - Country event, 1 option, triggered only
-- [STH_galactic_features.103](../STH_galactic_features.103.md) - `STH_galactic_features.103` - Country event, 0 options, hidden, triggered only
-- [The Swarm](../STH_galactic_features.105.md) - `STH_galactic_features.105` - Country event, 1 option, triggered only, fires once
-- [STH_galactic_features.106](../STH_galactic_features.106.md) - `STH_galactic_features.106` - Fleet event, 0 options, hidden, triggered only
-- [STH_galactic_features.107](../STH_galactic_features.107.md) - `STH_galactic_features.107` - Country event, 0 options, hidden, triggered only
-- [The Swarm](../STH_galactic_features.108.md) - `STH_galactic_features.108` - Country event, 1 option, triggered only
-- [The Swarm](../STH_galactic_features.109.md) - `STH_galactic_features.109` - Country event, 1 option, triggered only
-- [The Swarm](../STH_galactic_features.110.md) - `STH_galactic_features.110` - Country event, 1 option, triggered only
-- [Sabotaging the Swarm](../STH_galactic_features.111.md) - `STH_galactic_features.111` - Country event, 1 option, triggered only, fires once
-- [STH_galactic_features.112](../STH_galactic_features.112.md) - `STH_galactic_features.112` - Ship event, 0 options, hidden, triggered only, fires once
-- [Unusual Asteroid](../STH_galactic_features.1000.md) - `STH_galactic_features.1000` - Country event, 1 option, triggered only, fires once
-- [D'Arsay Array](../STH_galactic_features.1001.md) - `STH_galactic_features.1001` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1002.md) - `STH_galactic_features.1002` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1003.md) - `STH_galactic_features.1003` - Ship event, 2 options, triggered only
-- [D'Arsay Array](../STH_galactic_features.1004.md) - `STH_galactic_features.1004` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1005.md) - `STH_galactic_features.1005` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1006.md) - `STH_galactic_features.1006` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1011.md) - `STH_galactic_features.1011` - Ship event, 2 options, triggered only
-- [D'Arsay Array](../STH_galactic_features.1012.md) - `STH_galactic_features.1012` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1013.md) - `STH_galactic_features.1013` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1014.md) - `STH_galactic_features.1014` - Ship event, 1 option, triggered only
-- [D'Arsay Array](../STH_galactic_features.1015.md) - `STH_galactic_features.1015` - Country event, 3 options, triggered only
-- [D'Arsay Array](../STH_galactic_features.1016.md) - `STH_galactic_features.1016` - Country event, 2 options, triggered only
-- [D'Arsay Array](../STH_galactic_features.1020.md) - `STH_galactic_features.1020` - Ship event, 1 option, triggered only
-- [The Unending Cycle](../STH_galactic_features.1030.md) - `STH_galactic_features.1030` - Country event, 2 options, triggered only
-- [D'Arsay Research Report: Anthropological Summary](../STH_galactic_features.1040.md) - `STH_galactic_features.1040` - Country event, 1 option, triggered only, fires once
-- [D'Arsay Research Report: Language](../STH_galactic_features.1041.md) - `STH_galactic_features.1041` - Country event, 1 option, triggered only, fires once
-- [D'Arsay Research Report: Physiology](../STH_galactic_features.1042.md) - `STH_galactic_features.1042` - Country event, 1 option, triggered only, fires once
-- [Rubicun Guardian](../STH_galactic_features.1500.md) - `STH_galactic_features.1500` - Country event, 2 options, triggered only
-- [Rubicun Guardian](../STH_galactic_features.1510.md) - `STH_galactic_features.1510` - Country event, 4 options, triggered only
-- [STH_galactic_features.1520](../STH_galactic_features.1520.md) - `STH_galactic_features.1520` - Ship event, 0 options, hidden, triggered only
-- [Rubicun Guardian](../STH_galactic_features.1521.md) - `STH_galactic_features.1521` - Country event, 2 options, triggered only
-- [Rubicun Guardian](../STH_galactic_features.1525.md) - `STH_galactic_features.1525` - Country event, 2 options, triggered only
-- [Extensive Deposits](../STH_galactic_features.2000.md) - `STH_galactic_features.2000` - Ship event, 1 option, triggered only
-- [Deposits Exploited](../STH_galactic_features.2001.md) - `STH_galactic_features.2001` - Country event, 1 option, triggered only
-- [Deposits Exploited](../STH_galactic_features.2002.md) - `STH_galactic_features.2002` - Country event, 1 option, triggered only
-- [Deposits Exploited](../STH_galactic_features.2003.md) - `STH_galactic_features.2003` - Country event, 1 option, triggered only
-- [Deposits Exploited](../STH_galactic_features.2004.md) - `STH_galactic_features.2004` - Country event, 1 option, triggered only
-- [Mining Disaster](../STH_galactic_features.2005.md) - `STH_galactic_features.2005` - Country event, 1 option, triggered only
-- [Devil in the Dark](../STH_galactic_features.2006.md) - `STH_galactic_features.2006` - Country event, 3 options, triggered only
-- [Devil in the Dark](../STH_galactic_features.2010.md) - `STH_galactic_features.2010` - Country event, 3 options, triggered only
-- [Devil in the Dark](../STH_galactic_features.2011.md) - `STH_galactic_features.2011` - Country event, 1 option, triggered only
-- [Devil in the Dark](../STH_galactic_features.2020.md) - `STH_galactic_features.2020` - Country event, 1 option, triggered only
-- [Devil in the Dark](../STH_galactic_features.2021.md) - `STH_galactic_features.2021` - Country event, 1 option, triggered only
-- [Refugee Transports in Danger](../STH_galactic_features.3001.md) - `STH_galactic_features.3001` - Country event, 2 options, triggered only, fires once
-- [Transports destroyed](../STH_galactic_features.3002.md) - `STH_galactic_features.3002` - Country event, 1 option, triggered only
-- [STH_galactic_features.3003](../STH_galactic_features.3003.md) - `STH_galactic_features.3003` - Ship event, 0 options, hidden, triggered only
-- [Ship destroyed by the Nexus](../STH_galactic_features.3004.md) - `STH_galactic_features.3004` - Country event, 1 option, triggered only
-- [Research gained](../STH_galactic_features.3005.md) - `STH_galactic_features.3005` - Country event, 1 option, triggered only
-- [Entering the Nexus](../STH_galactic_features.3006.md) - `STH_galactic_features.3006` - Country event, 2 options, triggered only
-- [Ship destroyed by the Nexus](../STH_galactic_features.3007.md) - `STH_galactic_features.3007` - Country event, 1 option, triggered only
-- [El-Aurians Rescued](../STH_galactic_features.3008.md) - `STH_galactic_features.3008` - Country event, 3 options, triggered only
-- [Leaving the Nexus](../STH_galactic_features.3009.md) - `STH_galactic_features.3009` - Country event, 1 option, triggered only
-- [\[lost_leader.GetName\] lost to the Nexus](../STH_galactic_features.3010.md) - `STH_galactic_features.3010` - Country event, 1 option, triggered only
-- [Ship damaged within the Nexus](../STH_galactic_features.3011.md) - `STH_galactic_features.3011` - Country event, 1 option, triggered only
-- [Into the Nexus](../STH_galactic_features.3012.md) - `STH_galactic_features.3012` - Country event, 3 options, triggered only
-- [Rescue attempt failed](../STH_galactic_features.3013.md) - `STH_galactic_features.3013` - Country event, 1 option, triggered only
-- [Transport ships destroyed](../STH_galactic_features.3014.md) - `STH_galactic_features.3014` - Country event, 1 option, triggered only
-- [Energy ribbon in space](../STH_galactic_features.3015.md) - `STH_galactic_features.3015` - Country event, 3 options, triggered only
-- [STH_galactic_features.3016](../STH_galactic_features.3016.md) - `STH_galactic_features.3016` - Ship event, 0 options, hidden, triggered only
-- [Star Explodes Unexpectedly](../STH_galactic_features.3017.md) - `STH_galactic_features.3017` - Country event, 1 option, triggered only, fires once
-- [Another Star Explodes](../STH_galactic_features.3018.md) - `STH_galactic_features.3018` - Country event, 1 option, triggered only, fires once
-- [STH_galactic_features.3019](../STH_galactic_features.3019.md) - `STH_galactic_features.3019` - Ship event, 0 options, hidden, triggered only, fires once
-- [Observatory Under Attack](../STH_galactic_features.3020.md) - `STH_galactic_features.3020` - Country event, 1 option, triggered only, fires once
-- [Time is the fire in which we burn](../STH_galactic_features.3021.md) - `STH_galactic_features.3021` - Country event, 2 options, triggered only, fires once
-- [The Doctor Escapes](../STH_galactic_features.3022.md) - `STH_galactic_features.3022` - Country event, 1 option, triggered only, fires once
-- [Crew Member Wounded](../STH_galactic_features.3023.md) - `STH_galactic_features.3023` - Country event, 1 option, triggered only, fires once
-- [\[amargosa_ship_leader.GetName\] Killed](../STH_galactic_features.3024.md) - `STH_galactic_features.3024` - Country event, 1 option, triggered only, fires once
-- [Star Explodes](../STH_galactic_features.3025.md) - `STH_galactic_features.3025` - Country event, 1 option, triggered only, fires once
-- [An Appointment with Eternity](../STH_galactic_features.3026.md) - `STH_galactic_features.3026` - Country event, 4 options, triggered only, fires once
-- [STH_galactic_features.3027](../STH_galactic_features.3027.md) - `STH_galactic_features.3027` - Country event, 0 options, hidden, triggered only
-- [Failed to Reach Soran in Time](../STH_galactic_features.3028.md) - `STH_galactic_features.3028` - Country event, 1 option, triggered only
-- [Wrong Choice of Planet](../STH_galactic_features.3029.md) - `STH_galactic_features.3029` - Country event, 4 options, triggered only, fires once
-- [STH_galactic_features.3030](../STH_galactic_features.3030.md) - `STH_galactic_features.3030` - Ship event, 0 options, hidden, triggered only, fires once
-- [It's like a predator; it's stalking you](../STH_galactic_features.3031.md) - `STH_galactic_features.3031` - Country event, 1 option, triggered only
-- [Time is going to hunt you down... and make the kill](../STH_galactic_features.3032.md) - `STH_galactic_features.3032` - Country event, 1 option, triggered only
-- [Duras Sisters Defeated](../STH_galactic_features.3033.md) - `STH_galactic_features.3033` - Country event, 2 options, triggered only
-- [Duras Sisters Victorious](../STH_galactic_features.3035.md) - `STH_galactic_features.3035` - Country event, 1 option, triggered only, fires once
-- [Time is the fire in which we burn](../STH_galactic_features.3036.md) - `STH_galactic_features.3036` - Country event, 1 option, triggered only
-- [So many things unfinished in our lives](../STH_galactic_features.3037.md) - `STH_galactic_features.3037` - Country event, 1 option, triggered only
-- [Time has no meaning there](../STH_galactic_features.3038.md) - `STH_galactic_features.3038` - Country event, 3 options, triggered only
-- [Time has no meaning there](../STH_galactic_features.3039.md) - `STH_galactic_features.3039` - Country event, 3 options, triggered only
-- [You could stay forever...](../STH_galactic_features.3040.md) - `STH_galactic_features.3040` - Country event, 2 options, triggered only
-- [Who am I to argue with history?](../STH_galactic_features.3041.md) - `STH_galactic_features.3041` - Country event, 2 options, triggered only
-- [Sometimes it takes courage to try](../STH_galactic_features.3042.md) - `STH_galactic_features.3042` - Country event, 2 options, triggered only
-- [Never let them take you off the bridge of that ship](../STH_galactic_features.3043.md) - `STH_galactic_features.3043` - Country event, 2 options, triggered only
-- [Never let them take you off the bridge of that ship](../STH_galactic_features.3044.md) - `STH_galactic_features.3044` - Country event, 2 options, triggered only
-- [History Repeats itself](../STH_galactic_features.3045.md) - `STH_galactic_features.3045` - Country event, 1 option, triggered only
-- [Crash Landing](../STH_galactic_features.3046.md) - `STH_galactic_features.3046` - Country event, 1 option, triggered only
-- [Distress Call from Observatory](../STH_galactic_features.3047.md) - `STH_galactic_features.3047` - Country event, 2 options, triggered only, fires once
-- [Shore Leave](../STH_galactic_features.3050.md) - `STH_galactic_features.3050` - Country event, 2 options, triggered only
-- [Shore Leave](../STH_galactic_features.3051.md) - `STH_galactic_features.3051` - Fleet event, 1 option, triggered only
-- [Shore Leave](../STH_galactic_features.3052.md) - `STH_galactic_features.3052` - Fleet event, 1 option, triggered only
-- [STH_galactic_features.3053](../STH_galactic_features.3053.md) - `STH_galactic_features.3053` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_features.3054](../STH_galactic_features.3054.md) - `STH_galactic_features.3054` - Country event, 0 options, hidden, triggered only
-- [Shore Leave](../STH_galactic_features.3056.md) - `STH_galactic_features.3056` - Country event, 2 options, triggered only
-- [Wild Mugato!](../STH_galactic_features.3100.md) - `STH_galactic_features.3100` - Country event, 3 options, triggered only, fires once
-- [Leader injured by Mugato](../STH_galactic_features.3101.md) - `STH_galactic_features.3101` - Ship event, 2 options, triggered only, fires once
-- [Leader killed by Mugato](../STH_galactic_features.3102.md) - `STH_galactic_features.3102` - Ship event, 2 options, triggered only, fires once
-- [Mugato rounded up](../STH_galactic_features.3103.md) - `STH_galactic_features.3103` - Ship event, 3 options, triggered only, fires once
-- [Smuggler Ring Found](../STH_galactic_features.3104.md) - `STH_galactic_features.3104` - Ship event, 1 option, triggered only, fires once
-- [Smugglers Captured](../STH_galactic_features.3105.md) - `STH_galactic_features.3105` - Ship event, 3 options, triggered only, fires once
-- [Reinforcements arrive for the Smugglers](../STH_galactic_features.3106.md) - `STH_galactic_features.3106` - Ship event, 1 option, triggered only, fires once
-- [Smugglers Defeated](../STH_galactic_features.3107.md) - `STH_galactic_features.3107` - Country event, 3 options, triggered only, fires once
-- [Army successfully Capture Mugato](../STH_galactic_features.3108.md) - `STH_galactic_features.3108` - Ship event, 3 options, triggered only, fires once
-- [Command Level Social](../STH_galactic_features.3200.md) - `STH_galactic_features.3200` - Country event, 2 options, triggered only
-- [Command Level Social](../STH_galactic_features.3201.md) - `STH_galactic_features.3201` - Ship event, 2 options, triggered only, fires once
-- [Entry Refused](../STH_galactic_features.3202.md) - `STH_galactic_features.3202` - Ship event, 1 option, triggered only, fires once
-- [Time to Party](../STH_galactic_features.3203.md) - `STH_galactic_features.3203` - Ship event, 1 option, triggered only, fires once
-- [Entry Refused](../STH_galactic_features.3204.md) - `STH_galactic_features.3204` - Ship event, 2 options, triggered only, fires once
-- [A good night after all](../STH_galactic_features.3205.md) - `STH_galactic_features.3205` - Ship event, 1 option, triggered only, fires once
-- [A disappointing night](../STH_galactic_features.3206.md) - `STH_galactic_features.3206` - Ship event, 1 option, triggered only, fires once
-- [Time to Party](../STH_galactic_features.3207.md) - `STH_galactic_features.3207` - Ship event, 1 option, triggered only, fires once
-- [A celebration to remember](../STH_galactic_features.3210.md) - `STH_galactic_features.3210` - Country event, 1 option, triggered only, fires once
-- [An opportunity missed](../STH_galactic_features.3211.md) - `STH_galactic_features.3211` - Country event, 1 option, triggered only
-- [STH_galactic_features.3212](../STH_galactic_features.3212.md) - `STH_galactic_features.3212` - Country event, 0 options, hidden, triggered only
-- [STH_galactic_features.3213](../STH_galactic_features.3213.md) - `STH_galactic_features.3213` - Country event, 0 options, hidden, triggered only
+- [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1.md) - `STH_galactic_features.1` - Country event, 1 option, triggered only
+- [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2.md) - `STH_galactic_features.2` - Country event, 1 option, triggered only
+- [STH_galactic_features.3](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3.md) - `STH_galactic_features.3` - Country event, 0 options, hidden, triggered only
+- [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.4.md) - `STH_galactic_features.4` - Country event, 2 options, triggered only
+- [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.5.md) - `STH_galactic_features.5` - Country event, 2 options, triggered only
+- [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.6.md) - `STH_galactic_features.6` - Country event, 2 options, triggered only
+- [Doomsday Averted](https://www.stnewhorizons.org/ai/events/STH_galactic_features.7.md) - `STH_galactic_features.7` - Country event, 1 option, triggered only
+- [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.8.md) - `STH_galactic_features.8` - Country event, 1 option, triggered only
+- [Doomsday Machine](https://www.stnewhorizons.org/ai/events/STH_galactic_features.10.md) - `STH_galactic_features.10` - Country event, 1 option, triggered only
+- [STH_galactic_features.30](https://www.stnewhorizons.org/ai/events/STH_galactic_features.30.md) - `STH_galactic_features.30` - Fleet event, 0 options, hidden, triggered only
+- [STH_galactic_features.100](https://www.stnewhorizons.org/ai/events/STH_galactic_features.100.md) - `STH_galactic_features.100` - Ship event, 0 options, hidden, triggered only, fires once
+- [Starship Lost](https://www.stnewhorizons.org/ai/events/STH_galactic_features.102.md) - `STH_galactic_features.102` - Country event, 1 option, triggered only
+- [STH_galactic_features.103](https://www.stnewhorizons.org/ai/events/STH_galactic_features.103.md) - `STH_galactic_features.103` - Country event, 0 options, hidden, triggered only
+- [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.105.md) - `STH_galactic_features.105` - Country event, 1 option, triggered only, fires once
+- [STH_galactic_features.106](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md) - `STH_galactic_features.106` - Fleet event, 0 options, hidden, triggered only
+- [STH_galactic_features.107](https://www.stnewhorizons.org/ai/events/STH_galactic_features.107.md) - `STH_galactic_features.107` - Country event, 0 options, hidden, triggered only
+- [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.108.md) - `STH_galactic_features.108` - Country event, 1 option, triggered only
+- [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.109.md) - `STH_galactic_features.109` - Country event, 1 option, triggered only
+- [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.110.md) - `STH_galactic_features.110` - Country event, 1 option, triggered only
+- [Sabotaging the Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.111.md) - `STH_galactic_features.111` - Country event, 1 option, triggered only, fires once
+- [STH_galactic_features.112](https://www.stnewhorizons.org/ai/events/STH_galactic_features.112.md) - `STH_galactic_features.112` - Ship event, 0 options, hidden, triggered only, fires once
+- [Unusual Asteroid](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1000.md) - `STH_galactic_features.1000` - Country event, 1 option, triggered only, fires once
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1001.md) - `STH_galactic_features.1001` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1002.md) - `STH_galactic_features.1002` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1003.md) - `STH_galactic_features.1003` - Ship event, 2 options, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1004.md) - `STH_galactic_features.1004` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1005.md) - `STH_galactic_features.1005` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1006.md) - `STH_galactic_features.1006` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1011.md) - `STH_galactic_features.1011` - Ship event, 2 options, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1012.md) - `STH_galactic_features.1012` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1013.md) - `STH_galactic_features.1013` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1014.md) - `STH_galactic_features.1014` - Ship event, 1 option, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1015.md) - `STH_galactic_features.1015` - Country event, 3 options, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1016.md) - `STH_galactic_features.1016` - Country event, 2 options, triggered only
+- [D'Arsay Array](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1020.md) - `STH_galactic_features.1020` - Ship event, 1 option, triggered only
+- [The Unending Cycle](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1030.md) - `STH_galactic_features.1030` - Country event, 2 options, triggered only
+- [D'Arsay Research Report: Anthropological Summary](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1040.md) - `STH_galactic_features.1040` - Country event, 1 option, triggered only, fires once
+- [D'Arsay Research Report: Language](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1041.md) - `STH_galactic_features.1041` - Country event, 1 option, triggered only, fires once
+- [D'Arsay Research Report: Physiology](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1042.md) - `STH_galactic_features.1042` - Country event, 1 option, triggered only, fires once
+- [Rubicun Guardian](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1500.md) - `STH_galactic_features.1500` - Country event, 2 options, triggered only
+- [Rubicun Guardian](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1510.md) - `STH_galactic_features.1510` - Country event, 4 options, triggered only
+- [STH_galactic_features.1520](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1520.md) - `STH_galactic_features.1520` - Ship event, 0 options, hidden, triggered only
+- [Rubicun Guardian](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1521.md) - `STH_galactic_features.1521` - Country event, 2 options, triggered only
+- [Rubicun Guardian](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1525.md) - `STH_galactic_features.1525` - Country event, 2 options, triggered only
+- [Extensive Deposits](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2000.md) - `STH_galactic_features.2000` - Ship event, 1 option, triggered only
+- [Deposits Exploited](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2001.md) - `STH_galactic_features.2001` - Country event, 1 option, triggered only
+- [Deposits Exploited](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2002.md) - `STH_galactic_features.2002` - Country event, 1 option, triggered only
+- [Deposits Exploited](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2003.md) - `STH_galactic_features.2003` - Country event, 1 option, triggered only
+- [Deposits Exploited](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2004.md) - `STH_galactic_features.2004` - Country event, 1 option, triggered only
+- [Mining Disaster](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2005.md) - `STH_galactic_features.2005` - Country event, 1 option, triggered only
+- [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2006.md) - `STH_galactic_features.2006` - Country event, 3 options, triggered only
+- [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2010.md) - `STH_galactic_features.2010` - Country event, 3 options, triggered only
+- [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2011.md) - `STH_galactic_features.2011` - Country event, 1 option, triggered only
+- [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2020.md) - `STH_galactic_features.2020` - Country event, 1 option, triggered only
+- [Devil in the Dark](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2021.md) - `STH_galactic_features.2021` - Country event, 1 option, triggered only
+- [Refugee Transports in Danger](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3001.md) - `STH_galactic_features.3001` - Country event, 2 options, triggered only, fires once
+- [Transports destroyed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3002.md) - `STH_galactic_features.3002` - Country event, 1 option, triggered only
+- [STH_galactic_features.3003](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3003.md) - `STH_galactic_features.3003` - Ship event, 0 options, hidden, triggered only
+- [Ship destroyed by the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3004.md) - `STH_galactic_features.3004` - Country event, 1 option, triggered only
+- [Research gained](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3005.md) - `STH_galactic_features.3005` - Country event, 1 option, triggered only
+- [Entering the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3006.md) - `STH_galactic_features.3006` - Country event, 2 options, triggered only
+- [Ship destroyed by the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3007.md) - `STH_galactic_features.3007` - Country event, 1 option, triggered only
+- [El-Aurians Rescued](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3008.md) - `STH_galactic_features.3008` - Country event, 3 options, triggered only
+- [Leaving the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3009.md) - `STH_galactic_features.3009` - Country event, 1 option, triggered only
+- [\[lost_leader.GetName\] lost to the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3010.md) - `STH_galactic_features.3010` - Country event, 1 option, triggered only
+- [Ship damaged within the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3011.md) - `STH_galactic_features.3011` - Country event, 1 option, triggered only
+- [Into the Nexus](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3012.md) - `STH_galactic_features.3012` - Country event, 3 options, triggered only
+- [Rescue attempt failed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3013.md) - `STH_galactic_features.3013` - Country event, 1 option, triggered only
+- [Transport ships destroyed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3014.md) - `STH_galactic_features.3014` - Country event, 1 option, triggered only
+- [Energy ribbon in space](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3015.md) - `STH_galactic_features.3015` - Country event, 3 options, triggered only
+- [STH_galactic_features.3016](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3016.md) - `STH_galactic_features.3016` - Ship event, 0 options, hidden, triggered only
+- [Star Explodes Unexpectedly](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) - `STH_galactic_features.3017` - Country event, 1 option, triggered only, fires once
+- [Another Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.md) - `STH_galactic_features.3018` - Country event, 1 option, triggered only, fires once
+- [STH_galactic_features.3019](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3019.md) - `STH_galactic_features.3019` - Ship event, 0 options, hidden, triggered only, fires once
+- [Observatory Under Attack](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.md) - `STH_galactic_features.3020` - Country event, 1 option, triggered only, fires once
+- [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.md) - `STH_galactic_features.3021` - Country event, 2 options, triggered only, fires once
+- [The Doctor Escapes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.md) - `STH_galactic_features.3022` - Country event, 1 option, triggered only, fires once
+- [Crew Member Wounded](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.md) - `STH_galactic_features.3023` - Country event, 1 option, triggered only, fires once
+- [\[amargosa_ship_leader.GetName\] Killed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.md) - `STH_galactic_features.3024` - Country event, 1 option, triggered only, fires once
+- [Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) - `STH_galactic_features.3025` - Country event, 1 option, triggered only, fires once
+- [An Appointment with Eternity](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.md) - `STH_galactic_features.3026` - Country event, 4 options, triggered only, fires once
+- [STH_galactic_features.3027](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3027.md) - `STH_galactic_features.3027` - Country event, 0 options, hidden, triggered only
+- [Failed to Reach Soran in Time](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3028.md) - `STH_galactic_features.3028` - Country event, 1 option, triggered only
+- [Wrong Choice of Planet](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3029.md) - `STH_galactic_features.3029` - Country event, 4 options, triggered only, fires once
+- [STH_galactic_features.3030](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3030.md) - `STH_galactic_features.3030` - Ship event, 0 options, hidden, triggered only, fires once
+- [It's like a predator; it's stalking you](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3031.md) - `STH_galactic_features.3031` - Country event, 1 option, triggered only
+- [Time is going to hunt you down... and make the kill](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3032.md) - `STH_galactic_features.3032` - Country event, 1 option, triggered only
+- [Duras Sisters Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.md) - `STH_galactic_features.3033` - Country event, 2 options, triggered only
+- [Duras Sisters Victorious](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3035.md) - `STH_galactic_features.3035` - Country event, 1 option, triggered only, fires once
+- [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.md) - `STH_galactic_features.3036` - Country event, 1 option, triggered only
+- [So many things unfinished in our lives](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3037.md) - `STH_galactic_features.3037` - Country event, 1 option, triggered only
+- [Time has no meaning there](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3038.md) - `STH_galactic_features.3038` - Country event, 3 options, triggered only
+- [Time has no meaning there](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3039.md) - `STH_galactic_features.3039` - Country event, 3 options, triggered only
+- [You could stay forever...](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md) - `STH_galactic_features.3040` - Country event, 2 options, triggered only
+- [Who am I to argue with history?](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3041.md) - `STH_galactic_features.3041` - Country event, 2 options, triggered only
+- [Sometimes it takes courage to try](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3042.md) - `STH_galactic_features.3042` - Country event, 2 options, triggered only
+- [Never let them take you off the bridge of that ship](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3043.md) - `STH_galactic_features.3043` - Country event, 2 options, triggered only
+- [Never let them take you off the bridge of that ship](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3044.md) - `STH_galactic_features.3044` - Country event, 2 options, triggered only
+- [History Repeats itself](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3045.md) - `STH_galactic_features.3045` - Country event, 1 option, triggered only
+- [Crash Landing](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3046.md) - `STH_galactic_features.3046` - Country event, 1 option, triggered only
+- [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) - `STH_galactic_features.3047` - Country event, 2 options, triggered only, fires once
+- [Shore Leave](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3050.md) - `STH_galactic_features.3050` - Country event, 2 options, triggered only
+- [Shore Leave](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3051.md) - `STH_galactic_features.3051` - Fleet event, 1 option, triggered only
+- [Shore Leave](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3052.md) - `STH_galactic_features.3052` - Fleet event, 1 option, triggered only
+- [STH_galactic_features.3053](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3053.md) - `STH_galactic_features.3053` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_features.3054](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3054.md) - `STH_galactic_features.3054` - Country event, 0 options, hidden, triggered only
+- [Shore Leave](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3056.md) - `STH_galactic_features.3056` - Country event, 2 options, triggered only
+- [Wild Mugato!](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3100.md) - `STH_galactic_features.3100` - Country event, 3 options, triggered only, fires once
+- [Leader injured by Mugato](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3101.md) - `STH_galactic_features.3101` - Ship event, 2 options, triggered only, fires once
+- [Leader killed by Mugato](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3102.md) - `STH_galactic_features.3102` - Ship event, 2 options, triggered only, fires once
+- [Mugato rounded up](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3103.md) - `STH_galactic_features.3103` - Ship event, 3 options, triggered only, fires once
+- [Smuggler Ring Found](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3104.md) - `STH_galactic_features.3104` - Ship event, 1 option, triggered only, fires once
+- [Smugglers Captured](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3105.md) - `STH_galactic_features.3105` - Ship event, 3 options, triggered only, fires once
+- [Reinforcements arrive for the Smugglers](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3106.md) - `STH_galactic_features.3106` - Ship event, 1 option, triggered only, fires once
+- [Smugglers Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3107.md) - `STH_galactic_features.3107` - Country event, 3 options, triggered only, fires once
+- [Army successfully Capture Mugato](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3108.md) - `STH_galactic_features.3108` - Ship event, 3 options, triggered only, fires once
+- [Command Level Social](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3200.md) - `STH_galactic_features.3200` - Country event, 2 options, triggered only
+- [Command Level Social](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3201.md) - `STH_galactic_features.3201` - Ship event, 2 options, triggered only, fires once
+- [Entry Refused](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3202.md) - `STH_galactic_features.3202` - Ship event, 1 option, triggered only, fires once
+- [Time to Party](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3203.md) - `STH_galactic_features.3203` - Ship event, 1 option, triggered only, fires once
+- [Entry Refused](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3204.md) - `STH_galactic_features.3204` - Ship event, 2 options, triggered only, fires once
+- [A good night after all](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3205.md) - `STH_galactic_features.3205` - Ship event, 1 option, triggered only, fires once
+- [A disappointing night](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3206.md) - `STH_galactic_features.3206` - Ship event, 1 option, triggered only, fires once
+- [Time to Party](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3207.md) - `STH_galactic_features.3207` - Ship event, 1 option, triggered only, fires once
+- [A celebration to remember](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3210.md) - `STH_galactic_features.3210` - Country event, 1 option, triggered only, fires once
+- [An opportunity missed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3211.md) - `STH_galactic_features.3211` - Country event, 1 option, triggered only
+- [STH_galactic_features.3212](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3212.md) - `STH_galactic_features.3212` - Country event, 0 options, hidden, triggered only
+- [STH_galactic_features.3213](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3213.md) - `STH_galactic_features.3213` - Country event, 0 options, hidden, triggered only

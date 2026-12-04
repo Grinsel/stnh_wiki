@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_PULSE_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_PULSE_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_PULSE_PHASER_1)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Quantum Resonance Charge: 360 Megawatts
 
 Technologies required to use this component:
 
-- [Pulse Cannons](../tech/tech_phaser_cannon_1.md) (`tech_phaser_cannon_1`)
+- [Pulse Cannons](https://www.stnewhorizons.org/ai/tech/tech_phaser_cannon_1.md) (`tech_phaser_cannon_1`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Phaser Cannon](EXTRA_LARGE_PULSE_PHASER_2.md) (`EXTRA_LARGE_PULSE_PHASER_2`)
-- **Upgrade path from here:** Very Heavy Pulse Cannon -> [Very Heavy Phaser Cannon](EXTRA_LARGE_PULSE_PHASER_2.md) (`EXTRA_LARGE_PULSE_PHASER_2`) -> [Very Heavy Pulse Phaser Cannon](EXTRA_LARGE_PULSE_PHASER_3.md) (`EXTRA_LARGE_PULSE_PHASER_3`) -> [Very Heavy Spinal Phase Cannon](EXTRA_LARGE_PULSE_PHASER_4.md) (`EXTRA_LARGE_PULSE_PHASER_4`) -> [Very Heavy Phaser Lance](EXTRA_LARGE_PULSE_PHASER_5.md) (`EXTRA_LARGE_PULSE_PHASER_5`)
+- **Upgrades to:** [Very Heavy Phaser Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_2.md) (`EXTRA_LARGE_PULSE_PHASER_2`)
+- **Upgrade path from here:** Very Heavy Pulse Cannon -> [Very Heavy Phaser Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_2.md) (`EXTRA_LARGE_PULSE_PHASER_2`) -> [Very Heavy Pulse Phaser Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_3.md) (`EXTRA_LARGE_PULSE_PHASER_3`) -> [Very Heavy Spinal Phase Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_4.md) (`EXTRA_LARGE_PULSE_PHASER_4`) -> [Very Heavy Phaser Lance](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_5.md) (`EXTRA_LARGE_PULSE_PHASER_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

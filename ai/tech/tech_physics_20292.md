@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_20292`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_20292](https://www.stnewhorizons.org/tech.html?focus=tech_physics_20292)
 
 ## Properties
@@ -26,13 +26,13 @@ The projection of hard light holograms across a vast area requires new technolog
 
 All of these must be researched first:
 
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Interphase Cloaking](tech_physics_interphase_98.md) (`tech_physics_interphase_98`)
+- [Interphase Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_interphase_98.md) (`tech_physics_interphase_98`)
 
 ## Effects
 
@@ -48,9 +48,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Holographic Camouflage](../components/required_science_fed_cloak_1.md) (`required_science_fed_cloak_1`)
-- [Holographic Camouflage](../components/required_tactical_fed_cloak_1.md) (`required_tactical_fed_cloak_1`)
+- [Holographic Camouflage](https://www.stnewhorizons.org/ai/components/required_science_fed_cloak_1.md) (`required_science_fed_cloak_1`)
+- [Holographic Camouflage](https://www.stnewhorizons.org/ai/components/required_tactical_fed_cloak_1.md) (`required_tactical_fed_cloak_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

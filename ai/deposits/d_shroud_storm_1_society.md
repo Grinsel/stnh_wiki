@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_shroud_storm_1_society`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_shroud_storm_1_society](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_shroud_storm_1_society)
 
 ## Info
@@ -22,7 +22,7 @@ A passing cosmic storm has spread parasites among our livestock. Phasing between
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +10% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
+  - +10% Output of [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -38,4 +38,4 @@ Conditions for the deposit to be possible on a planet (`potential`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

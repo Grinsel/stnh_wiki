@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_ARMOR_2_F`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 2)](groups/utility.small.component-set-required-defense.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_ARMOR_2_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_ARMOR_2_F)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Polarised Hull Plating](../tech/tech_engineering_polarized_603.md) (`tech_engineering_polarized_603`)
+- [Polarised Hull Plating](https://www.stnewhorizons.org/ai/tech/tech_engineering_polarized_603.md) (`tech_engineering_polarized_603`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-6 Polarised Hull Plating Relay](REQUIRED_DEFENSE_ARMOR_3_F.md) (`REQUIRED_DEFENSE_ARMOR_3_F`)
-- **Upgraded from:** [Type-6 Electromagnetic Deflector](REQUIRED_DEFENSE_ARMOR_1_F.md) (`REQUIRED_DEFENSE_ARMOR_1_F`)
-- **Upgrade path from here:** Type-6 Polarised Hull Plating -> [Type-6 Polarised Hull Plating Relay](REQUIRED_DEFENSE_ARMOR_3_F.md) (`REQUIRED_DEFENSE_ARMOR_3_F`) -> [Type-6 Basic Shields](REQUIRED_DEFENSE_SHIELD_1_F.md) (`REQUIRED_DEFENSE_SHIELD_1_F`) -> [Type-6 Covariant Shields II](REQUIRED_DEFENSE_SHIELD_A_2_F.md) (`REQUIRED_DEFENSE_SHIELD_A_2_F`) -> [Type-6 Covariant Shields III](REQUIRED_DEFENSE_SHIELD_A_3_F.md) (`REQUIRED_DEFENSE_SHIELD_A_3_F`) -> [Type-6 Covariant Shields IV](REQUIRED_DEFENSE_SHIELD_A_4_F.md) (`REQUIRED_DEFENSE_SHIELD_A_4_F`) -> [Type-6 Covariant Shields V](REQUIRED_DEFENSE_SHIELD_A_5_F.md) (`REQUIRED_DEFENSE_SHIELD_A_5_F`) -> [Type-6 Covariant Shields VI](REQUIRED_DEFENSE_SHIELD_A_6_F.md) (`REQUIRED_DEFENSE_SHIELD_A_6_F`) -> [Type-6 Chromodynamic Covariant Mk. VII Shields](REQUIRED_DEFENSE_SHIELD_A_7_F.md) (`REQUIRED_DEFENSE_SHIELD_A_7_F`) -> [Type-6 Chromodynamic Covariant Mk. VIII Shields](REQUIRED_DEFENSE_SHIELD_A_8_F.md) (`REQUIRED_DEFENSE_SHIELD_A_8_F`) -> [Type-6 Temporal Shields v1a](REQUIRED_DEFENSE_SHIELD_A_9_F.md) (`REQUIRED_DEFENSE_SHIELD_A_9_F`)
+- **Upgrades to:** [Type-6 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_F.md) (`REQUIRED_DEFENSE_ARMOR_3_F`)
+- **Upgraded from:** [Type-6 Electromagnetic Deflector](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_1_F.md) (`REQUIRED_DEFENSE_ARMOR_1_F`)
+- **Upgrade path from here:** Type-6 Polarised Hull Plating -> [Type-6 Polarised Hull Plating Relay](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_ARMOR_3_F.md) (`REQUIRED_DEFENSE_ARMOR_3_F`) -> [Type-6 Basic Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_1_F.md) (`REQUIRED_DEFENSE_SHIELD_1_F`) -> [Type-6 Covariant Shields II](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_2_F.md) (`REQUIRED_DEFENSE_SHIELD_A_2_F`) -> [Type-6 Covariant Shields III](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_3_F.md) (`REQUIRED_DEFENSE_SHIELD_A_3_F`) -> [Type-6 Covariant Shields IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_4_F.md) (`REQUIRED_DEFENSE_SHIELD_A_4_F`) -> [Type-6 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_F.md) (`REQUIRED_DEFENSE_SHIELD_A_5_F`) -> [Type-6 Covariant Shields VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_6_F.md) (`REQUIRED_DEFENSE_SHIELD_A_6_F`) -> [Type-6 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_F.md) (`REQUIRED_DEFENSE_SHIELD_A_7_F`) -> [Type-6 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_F.md) (`REQUIRED_DEFENSE_SHIELD_A_8_F`) -> [Type-6 Temporal Shields v1a](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_9_F.md) (`REQUIRED_DEFENSE_SHIELD_A_9_F`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1191`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1191](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1191)
 
 ## Properties
@@ -26,13 +26,13 @@ Deep studies of our silicon nature as well as naturally forming silicon structur
 
 All of these must be researched first:
 
-- [Desert Sculpting](tech_society_sheliak_517.md) (`tech_society_sheliak_517`)
+- [Desert Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_sheliak_517.md) (`tech_society_sheliak_517`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Desert Sculpting](tech_society_21875.md) (`tech_society_21875`)
+- [Advanced Desert Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_21875.md) (`tech_society_21875`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Sheliak Institute of Cellular Reconstruction](../buildings/building_frontier_clinic_3_sheliak.md) (`building_frontier_clinic_3_sheliak`)
+- [Sheliak Institute of Cellular Reconstruction](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_sheliak.md) (`building_frontier_clinic_3_sheliak`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

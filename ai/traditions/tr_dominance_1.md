@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_dominance_1`
-- **Listed in:** [Traditions > Dominance Traditions](index.md)
+- **Listed in:** [Traditions > Dominance Traditions](https://www.stnewhorizons.org/ai/traditions/groups/dominance-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_dominance_1](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_dominance_1)
 
 ## Properties
@@ -26,17 +26,17 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Faith in the Fluid](tr_dominance_2.md) (`tr_dominance_2`)
+- [Faith in the Fluid](https://www.stnewhorizons.org/ai/traditions/tr_dominance_2.md) (`tr_dominance_2`)
 
 The whole tree:
 
-- Adoption bonus: [Dominance Traditions](tr_dominance_adopt.md) (`tr_dominance_adopt`)
-- Level 1: [A Single Voice](tr_dominance_1.md) (`tr_dominance_1`)
-- Level 1: [Supreme Biology](tr_dominance_3.md) (`tr_dominance_3`)
-- Level 2: [Faith in the Fluid](tr_dominance_2.md) (`tr_dominance_2`) - after A Single Voice
-- Level 2: [Dominating Force](tr_dominance_4.md) (`tr_dominance_4`) - after Supreme Biology
-- Level 2: [Perfecting the Perfect](tr_dominance_5.md) (`tr_dominance_5`) - after Supreme Biology
-- Completion bonus: [Dominance Traditions Finished](tr_dominance_finish.md) (`tr_dominance_finish`)
+- Adoption bonus: [Dominance Traditions](https://www.stnewhorizons.org/ai/traditions/tr_dominance_adopt.md) (`tr_dominance_adopt`)
+- Level 1: [A Single Voice](https://www.stnewhorizons.org/ai/traditions/tr_dominance_1.md) (`tr_dominance_1`)
+- Level 1: [Supreme Biology](https://www.stnewhorizons.org/ai/traditions/tr_dominance_3.md) (`tr_dominance_3`)
+- Level 2: [Faith in the Fluid](https://www.stnewhorizons.org/ai/traditions/tr_dominance_2.md) (`tr_dominance_2`) - after A Single Voice
+- Level 2: [Dominating Force](https://www.stnewhorizons.org/ai/traditions/tr_dominance_4.md) (`tr_dominance_4`) - after Supreme Biology
+- Level 2: [Perfecting the Perfect](https://www.stnewhorizons.org/ai/traditions/tr_dominance_5.md) (`tr_dominance_5`) - after Supreme Biology
+- Completion bonus: [Dominance Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_dominance_finish.md) (`tr_dominance_finish`)
 
 ## AI weight
 
@@ -50,8 +50,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (1)
 
-- [Faith in the Fluid](tr_dominance_2.md) (`tr_dominance_2`) - in: requirements
+- [Faith in the Fluid](https://www.stnewhorizons.org/ai/traditions/tr_dominance_2.md) (`tr_dominance_2`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

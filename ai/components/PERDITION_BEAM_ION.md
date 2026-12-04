@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PERDITION_BEAM_ION`
-- **Listed in:** [Ship components > Weapon > Titanic](groups/weapon.titanic.md)
+- **Listed in:** [Ship components > Weapon > Titanic](https://www.stnewhorizons.org/ai/components/groups/weapon.titanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PERDITION_BEAM_ION](https://www.stnewhorizons.org/ships.html?tab=components&select=PERDITION_BEAM_ION)
 
 ## Properties
@@ -22,7 +22,7 @@ A massive array of linked energy amplification conduits that fires a beam of unp
 
 Technologies required to use this component:
 
-- [Titans](../tech/tech_titans.md) (`tech_titans`)
+- [Titans](https://www.stnewhorizons.org/ai/tech/tech_titans.md) (`tech_titans`)
 
 ## Resources
 
@@ -42,8 +42,8 @@ Technologies required to use this component:
 
 Other components in set `PERDITION_BEAM`:
 
-- [Perdition Beam](PERDITION_BEAM_TITAN.md) (`PERDITION_BEAM_TITAN`) - Titanic
+- [Perdition Beam](https://www.stnewhorizons.org/ai/components/PERDITION_BEAM_TITAN.md) (`PERDITION_BEAM_TITAN`) - Titanic
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

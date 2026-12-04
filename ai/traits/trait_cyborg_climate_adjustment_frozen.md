@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_climate_adjustment_frozen`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_climate_adjustment_frozen](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_climate_adjustment_frozen)
 
 ## Info
@@ -30,9 +30,9 @@
 
 Cannot be combined with:
 
-- [Wet Climate Mods](trait_cyborg_climate_adjustment_wet.md) (`trait_cyborg_climate_adjustment_wet`)
-- [Dry Climate Mods](trait_cyborg_climate_adjustment_dry.md) (`trait_cyborg_climate_adjustment_dry`)
+- [Wet Climate Mods](https://www.stnewhorizons.org/ai/traits/trait_cyborg_climate_adjustment_wet.md) (`trait_cyborg_climate_adjustment_wet`)
+- [Dry Climate Mods](https://www.stnewhorizons.org/ai/traits/trait_cyborg_climate_adjustment_dry.md) (`trait_cyborg_climate_adjustment_dry`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

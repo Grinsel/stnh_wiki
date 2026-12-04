@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_A_5_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_A_5_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_A_5_L)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Paricium Hull](../tech/tech_engineering_magnesite_611.md) (`tech_engineering_magnesite_611`)
+- [Paricium Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_magnesite_611.md) (`tech_engineering_magnesite_611`)
 
 ## Resources
 
@@ -56,9 +56,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Magnesite-Paricium Hull](REQUIRED_HULL_A_6_L.md) (`REQUIRED_HULL_A_6_L`)
-- **Upgraded from:** [Type-14 Electro-Ceramic Hull](REQUIRED_HULL_A_4_L.md) (`REQUIRED_HULL_A_4_L`)
-- **Upgrade path from here:** Type-14 Paricium Hull -> [Type-14 Magnesite-Paricium Hull](REQUIRED_HULL_A_6_L.md) (`REQUIRED_HULL_A_6_L`) -> [Type-14 Magnesite-Monotanium Hull](REQUIRED_HULL_A_7_L.md) (`REQUIRED_HULL_A_7_L`) -> [Type-14 Light Magnesite-Tritanium Hull](REQUIRED_HULL_A_8_L.md) (`REQUIRED_HULL_A_8_L`) -> [Type-14 Light Trititanium-Victurium Hull](REQUIRED_HULL_A_9_L.md) (`REQUIRED_HULL_A_9_L`)
+- **Upgrades to:** [Type-14 Magnesite-Paricium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_6_L.md) (`REQUIRED_HULL_A_6_L`)
+- **Upgraded from:** [Type-14 Electro-Ceramic Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_4_L.md) (`REQUIRED_HULL_A_4_L`)
+- **Upgrade path from here:** Type-14 Paricium Hull -> [Type-14 Magnesite-Paricium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_6_L.md) (`REQUIRED_HULL_A_6_L`) -> [Type-14 Magnesite-Monotanium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_7_L.md) (`REQUIRED_HULL_A_7_L`) -> [Type-14 Light Magnesite-Tritanium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_8_L.md) (`REQUIRED_HULL_A_8_L`) -> [Type-14 Light Trititanium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_9_L.md) (`REQUIRED_HULL_A_9_L`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

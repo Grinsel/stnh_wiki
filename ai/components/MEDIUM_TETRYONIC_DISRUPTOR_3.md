@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_TETRYONIC_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_TETRYONIC_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_TETRYONIC_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tetryonic Disruptor Cannon III: 16 Gigawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Type-2 Disruptor Cannon](../tech/tech_physics_tetryonic_232.md) (`tech_physics_tetryonic_232`)
+- [Tetryonic Type-2 Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_232.md) (`tech_physics_tetryonic_232`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Tetryonic Disruptor Cannon IV](MEDIUM_TETRYONIC_DISRUPTOR_4.md) (`MEDIUM_TETRYONIC_DISRUPTOR_4`)
-- **Upgraded from:** [Medium Tetryonic Disruptor Cannon II](MEDIUM_TETRYONIC_DISRUPTOR_2.md) (`MEDIUM_TETRYONIC_DISRUPTOR_2`)
+- **Upgrades to:** [Medium Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_4.md) (`MEDIUM_TETRYONIC_DISRUPTOR_4`)
+- **Upgraded from:** [Medium Tetryonic Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_2.md) (`MEDIUM_TETRYONIC_DISRUPTOR_2`)
 
 ## Same component set (2)
 
 Other components in set `TETRYONIC_DISRUPTOR_3`:
 
-- [Heavy Tetryonic Disruptor Cannon III](LARGE_TETRYONIC_DISRUPTOR_3.md) (`LARGE_TETRYONIC_DISRUPTOR_3`) - Large
-- [Light Tetryonic Disruptor Cannon III](SMALL_TETRYONIC_DISRUPTOR_3.md) (`SMALL_TETRYONIC_DISRUPTOR_3`) - Small
+- [Heavy Tetryonic Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_3.md) (`LARGE_TETRYONIC_DISRUPTOR_3`) - Large
+- [Light Tetryonic Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_TETRYONIC_DISRUPTOR_3.md) (`SMALL_TETRYONIC_DISRUPTOR_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

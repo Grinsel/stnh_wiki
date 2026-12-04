@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_holographic_414`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_holographic_414](https://www.stnewhorizons.org/tech.html?focus=tech_society_holographic_414)
 
 ## Properties
@@ -26,13 +26,13 @@ With our fleet growing to ever-expanding numbers and our continued advances in t
 
 All of these must be researched first:
 
-- [Occupation Doctrine](tech_society_12381.md) (`tech_society_12381`)
+- [Occupation Doctrine](https://www.stnewhorizons.org/ai/tech/tech_society_12381.md) (`tech_society_12381`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Global Defense Grid](tech_society_12357.md) (`tech_society_12357`)
+- [Global Defense Grid](https://www.stnewhorizons.org/ai/tech/tech_society_12357.md) (`tech_society_12357`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

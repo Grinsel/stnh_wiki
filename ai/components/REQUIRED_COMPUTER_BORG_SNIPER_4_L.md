@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_BORG_SNIPER_4_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_SNIPER_4_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_SNIPER_4_L)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Neural Intramolecular Processors](../tech/tech_physics_computing_24.md) (`tech_physics_computing_24`)
+- [Neural Intramolecular Processors](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_24.md) (`tech_physics_computing_24`)
 
 ## Resources
 
@@ -58,9 +58,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Interlinked Computational Array V](REQUIRED_COMPUTER_BORG_SNIPER_5_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_5_L`)
-- **Upgraded from:** [Type-14 Interlinked Computational Array III](REQUIRED_COMPUTER_BORG_SNIPER_3_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_3_L`)
-- **Upgrade path from here:** Type-14 Interlinked Computational Array IV -> [Type-14 Interlinked Computational Array V](REQUIRED_COMPUTER_BORG_SNIPER_5_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_5_L`) -> [Type-14 Vinculum Basic](REQUIRED_COMPUTER_BORG_SNIPER_6_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_6_L`) -> [Type-14 Interlinked Vinculum](REQUIRED_COMPUTER_BORG_SNIPER_7_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_7_L`)
+- **Upgrades to:** [Type-14 Interlinked Computational Array V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_5_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_5_L`)
+- **Upgraded from:** [Type-14 Interlinked Computational Array III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_3_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_3_L`)
+- **Upgrade path from here:** Type-14 Interlinked Computational Array IV -> [Type-14 Interlinked Computational Array V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_5_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_5_L`) -> [Type-14 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_6_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_6_L`) -> [Type-14 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SNIPER_7_L.md) (`REQUIRED_COMPUTER_BORG_SNIPER_7_L`)
 
 ## Same component set
 
@@ -68,4 +68,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

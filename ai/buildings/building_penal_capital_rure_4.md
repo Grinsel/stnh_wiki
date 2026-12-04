@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_penal_capital_rure_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_capital_rure_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_capital_rure_4)
 
 ## Properties
@@ -24,17 +24,17 @@ Capitol Building Rura Penthe's hardened command citadel controls every prison se
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgraded from
 
-- [Rura Penthe Penal Complex](building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
+- [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Rura Penthe Penal HQ](building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`)
-2. [Rura Penthe Penal Complex](building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
-3. [Rura Penthe Penal Citadel](building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`) (this building)
+1. [Rura Penthe Penal HQ](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`)
+2. [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
+3. [Rura Penthe Penal Citadel](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`) (this building)
 
 ## Resources
 
@@ -50,18 +50,18 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +300 (planet modifier)
-- [Warden](../jobs/warden.md) (`warden`): +300 (planet modifier)
-- [Factory Worker](../jobs/foundry.md) (`foundry`): +800 (planet modifier)
-- [Artisan](../jobs/artisan.md) (`artisan`): +800 (planet modifier)
-- [Soldier](../jobs/soldier.md) (`soldier`): +2400 (planet modifier)
-- [Miner](../jobs/miner.md) (`miner`): +2400 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +300 (planet modifier)
+- [Warden](https://www.stnewhorizons.org/ai/jobs/warden.md) (`warden`): +300 (planet modifier)
+- [Factory Worker](https://www.stnewhorizons.org/ai/jobs/foundry.md) (`foundry`): +800 (planet modifier)
+- [Artisan](https://www.stnewhorizons.org/ai/jobs/artisan.md) (`artisan`): +800 (planet modifier)
+- [Soldier](https://www.stnewhorizons.org/ai/jobs/soldier.md) (`soldier`): +2400 (planet modifier)
+- [Miner](https://www.stnewhorizons.org/ai/jobs/miner.md) (`miner`): +2400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -98,4 +98,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

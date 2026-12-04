@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21937`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21937](https://www.stnewhorizons.org/tech.html?focus=tech_society_21937)
 
 ## Properties
@@ -26,13 +26,13 @@ Shifting between fluidic space and this darkened dimension requires substantial 
 
 All of these must be researched first:
 
-- [Hatching Chamber](tech_society_21936.md) (`tech_society_21936`)
+- [Hatching Chamber](https://www.stnewhorizons.org/ai/tech/tech_society_21936.md) (`tech_society_21936`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hatching Complex](tech_society_21938.md) (`tech_society_21938`)
+- [Hatching Complex](https://www.stnewhorizons.org/ai/tech/tech_society_21938.md) (`tech_society_21938`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

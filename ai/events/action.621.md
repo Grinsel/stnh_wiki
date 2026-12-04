@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.621`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.621](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.621)
 
 ## Properties
@@ -34,17 +34,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`action.620`](action.620.md) - via its own effects (not a specific option)
+- [`action.620`](https://www.stnewhorizons.org/ai/events/action.620.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`action.620`](action.620.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`action.620`](https://www.stnewhorizons.org/ai/events/action.620.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`action.620`](action.620.md)
-- depth 1: [`action.621`](action.621.md) <- **this event**
+- depth 0: [`action.620`](https://www.stnewhorizons.org/ai/events/action.620.md)
+- depth 1: [`action.621`](https://www.stnewhorizons.org/ai/events/action.621.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_proton_286`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_proton_286](https://www.stnewhorizons.org/tech.html?focus=tech_physics_proton_286)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Tunneling Proton Beam Bank](tech_physics_proton_288.md) (`tech_physics_proton_288`)
+- [Tunneling Proton Beam Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_288.md) (`tech_physics_proton_288`)
 
 ## Effects
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Tunneling Proton Beam](../components/LARGE_PROTON_ANTI_1.md) (`LARGE_PROTON_ANTI_1`)
-- [Medium Tunneling Proton Beam](../components/MEDIUM_PROTON_ANTI_1.md) (`MEDIUM_PROTON_ANTI_1`)
-- [Light Tunneling Proton Beam](../components/SMALL_PROTON_ANTI_1.md) (`SMALL_PROTON_ANTI_1`)
+- [Heavy Tunneling Proton Beam](https://www.stnewhorizons.org/ai/components/LARGE_PROTON_ANTI_1.md) (`LARGE_PROTON_ANTI_1`)
+- [Medium Tunneling Proton Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_PROTON_ANTI_1.md) (`MEDIUM_PROTON_ANTI_1`)
+- [Light Tunneling Proton Beam](https://www.stnewhorizons.org/ai/components/SMALL_PROTON_ANTI_1.md) (`SMALL_PROTON_ANTI_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

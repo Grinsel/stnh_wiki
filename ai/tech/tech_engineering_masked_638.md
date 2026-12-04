@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_masked_638`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_masked_638](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_masked_638)
 
 ## Properties
@@ -26,13 +26,13 @@ Arrays of small, multi-vectored exhaust ports are being developed. If designed c
 
 All of these must be researched first:
 
-- [Cooled Impulse Capacitance Cell](tech_engineering_low_636.md) (`tech_engineering_low_636`)
+- [Cooled Impulse Capacitance Cell](https://www.stnewhorizons.org/ai/tech/tech_engineering_low_636.md) (`tech_engineering_low_636`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Paragravitic Drive](tech_engineering_materials_1505.md) (`tech_engineering_materials_1505`)
+- [Paragravitic Drive](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1505.md) (`tech_engineering_materials_1505`)
 
 ## Effects (1)
 
@@ -41,21 +41,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 15 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 15 times this value):
-  - [Type-1 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_A.md) (`REQUIRED_THRUSTER_B_6_A`)
-  - [Type-2 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_B.md) (`REQUIRED_THRUSTER_B_6_B`)
-  - [Type-3 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_C.md) (`REQUIRED_THRUSTER_B_6_C`)
-  - [Type-4 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_D.md) (`REQUIRED_THRUSTER_B_6_D`)
-  - [Type-5 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_E.md) (`REQUIRED_THRUSTER_B_6_E`)
-  - [Type-6 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_F.md) (`REQUIRED_THRUSTER_B_6_F`)
-  - [Type-7 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_G.md) (`REQUIRED_THRUSTER_B_6_G`)
-  - [Type-8 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_H.md) (`REQUIRED_THRUSTER_B_6_H`)
-  - [Type-9 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_I.md) (`REQUIRED_THRUSTER_B_6_I`)
-  - [Type-10 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_J.md) (`REQUIRED_THRUSTER_B_6_J`)
-  - [Type-12 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_K.md) (`REQUIRED_THRUSTER_B_6_K`)
-  - [Type-14 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_L.md) (`REQUIRED_THRUSTER_B_6_L`)
-  - [Type-16 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_M.md) (`REQUIRED_THRUSTER_B_6_M`)
-  - [Type-18 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_N.md) (`REQUIRED_THRUSTER_B_6_N`)
-  - [Type-20 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_O.md) (`REQUIRED_THRUSTER_B_6_O`)
+  - [Type-1 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_A.md) (`REQUIRED_THRUSTER_B_6_A`)
+  - [Type-2 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_B.md) (`REQUIRED_THRUSTER_B_6_B`)
+  - [Type-3 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_C.md) (`REQUIRED_THRUSTER_B_6_C`)
+  - [Type-4 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_D.md) (`REQUIRED_THRUSTER_B_6_D`)
+  - [Type-5 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_E.md) (`REQUIRED_THRUSTER_B_6_E`)
+  - [Type-6 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_F.md) (`REQUIRED_THRUSTER_B_6_F`)
+  - [Type-7 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_G.md) (`REQUIRED_THRUSTER_B_6_G`)
+  - [Type-8 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_H.md) (`REQUIRED_THRUSTER_B_6_H`)
+  - [Type-9 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_I.md) (`REQUIRED_THRUSTER_B_6_I`)
+  - [Type-10 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_J.md) (`REQUIRED_THRUSTER_B_6_J`)
+  - [Type-12 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_K.md) (`REQUIRED_THRUSTER_B_6_K`)
+  - [Type-14 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_L.md) (`REQUIRED_THRUSTER_B_6_L`)
+  - [Type-16 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_M.md) (`REQUIRED_THRUSTER_B_6_M`)
+  - [Type-18 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_N.md) (`REQUIRED_THRUSTER_B_6_N`)
+  - [Type-20 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_O.md) (`REQUIRED_THRUSTER_B_6_O`)
 
 ## Unlocks
 
@@ -69,22 +69,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_A.md) (`REQUIRED_THRUSTER_B_6_A`)
-- [Type-2 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_B.md) (`REQUIRED_THRUSTER_B_6_B`)
-- [Type-3 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_C.md) (`REQUIRED_THRUSTER_B_6_C`)
-- [Type-4 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_D.md) (`REQUIRED_THRUSTER_B_6_D`)
-- [Type-5 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_E.md) (`REQUIRED_THRUSTER_B_6_E`)
-- [Type-6 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_F.md) (`REQUIRED_THRUSTER_B_6_F`)
-- [Type-7 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_G.md) (`REQUIRED_THRUSTER_B_6_G`)
-- [Type-8 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_H.md) (`REQUIRED_THRUSTER_B_6_H`)
-- [Type-9 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_I.md) (`REQUIRED_THRUSTER_B_6_I`)
-- [Type-10 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_J.md) (`REQUIRED_THRUSTER_B_6_J`)
-- [Type-12 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_K.md) (`REQUIRED_THRUSTER_B_6_K`)
-- [Type-14 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_L.md) (`REQUIRED_THRUSTER_B_6_L`)
-- [Type-16 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_M.md) (`REQUIRED_THRUSTER_B_6_M`)
-- [Type-18 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_N.md) (`REQUIRED_THRUSTER_B_6_N`)
-- [Type-20 Masked Mk. VI Stealth Thrusters](../components/REQUIRED_THRUSTER_B_6_O.md) (`REQUIRED_THRUSTER_B_6_O`)
+- [Type-1 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_A.md) (`REQUIRED_THRUSTER_B_6_A`)
+- [Type-2 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_B.md) (`REQUIRED_THRUSTER_B_6_B`)
+- [Type-3 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_C.md) (`REQUIRED_THRUSTER_B_6_C`)
+- [Type-4 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_D.md) (`REQUIRED_THRUSTER_B_6_D`)
+- [Type-5 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_E.md) (`REQUIRED_THRUSTER_B_6_E`)
+- [Type-6 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_F.md) (`REQUIRED_THRUSTER_B_6_F`)
+- [Type-7 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_G.md) (`REQUIRED_THRUSTER_B_6_G`)
+- [Type-8 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_H.md) (`REQUIRED_THRUSTER_B_6_H`)
+- [Type-9 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_I.md) (`REQUIRED_THRUSTER_B_6_I`)
+- [Type-10 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_J.md) (`REQUIRED_THRUSTER_B_6_J`)
+- [Type-12 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_K.md) (`REQUIRED_THRUSTER_B_6_K`)
+- [Type-14 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_L.md) (`REQUIRED_THRUSTER_B_6_L`)
+- [Type-16 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_M.md) (`REQUIRED_THRUSTER_B_6_M`)
+- [Type-18 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_N.md) (`REQUIRED_THRUSTER_B_6_N`)
+- [Type-20 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_O.md) (`REQUIRED_THRUSTER_B_6_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1403`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1403](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1403)
 
 ## Properties
@@ -26,14 +26,14 @@ The discovery of subspace led to drastic changes in our understanding of atomic 
 
 All of these must be researched first:
 
-- [Gouge Mining](tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
+- [Gouge Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Pseudo Crystal Mining](tech_engineering_13038.md) (`tech_engineering_13038`)
-- [Stratified Mining Complex](tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
+- [Pseudo Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_13038.md) (`tech_engineering_13038`)
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/tech/tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

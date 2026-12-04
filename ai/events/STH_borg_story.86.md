@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.86`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.86](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.86)
 
 ## Properties
@@ -31,7 +31,7 @@ Button text key: `STH_borg_story.86.a`
 ### Effects
 
 - Set country flag *"first_contact_ship_destroyed"*
-- Trigger event [STH_borg_story.89](STH_borg_story.89.md)
+- Trigger event [STH_borg_story.89](https://www.stnewhorizons.org/ai/events/STH_borg_story.89.md)
 - **Pick a random owned ship:**
   - **Where:**
     - Ship flag *"sth_first_contact_ship"* is set
@@ -39,7 +39,7 @@ Button text key: `STH_borg_story.86.a`
 
 ### Triggers events
 
-- [The flight of the Phoenix](STH_borg_story.89.md) (`STH_borg_story.89`)
+- [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.89.md) (`STH_borg_story.89`)
 
 ### Flags set
 
@@ -49,30 +49,30 @@ Button text key: `STH_borg_story.86.a`
 
 Events that fire this event:
 
-- [The outer hull](STH_borg_story.83.md) (`STH_borg_story.83`) - via option 2 "Attempt to fire on the dish."
+- [The outer hull](https://www.stnewhorizons.org/ai/events/STH_borg_story.83.md) (`STH_borg_story.83`) - via option 2 "Attempt to fire on the dish."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The flight of the Phoenix](STH_borg_story.89.md) (`STH_borg_story.89`) - from option 1
+- [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.89.md) (`STH_borg_story.89`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 9.
+Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`)
-- depth 1: [They went back and assimilated Earth](STH_borg_story.73.md) (`STH_borg_story.73`)
-- depth 2: [Borg Invasion successful](STH_borg_story.112.md) (`STH_borg_story.112`)
-- depth 3: [First Contact Failed](STH_borg_story.107.md) (`STH_borg_story.107`)
-- depth 4: [`STH_borg_story.102`](STH_borg_story.102.md)
-- depth 5: [This far, no further!](STH_borg_story.95.md) (`STH_borg_story.95`)
-- depth 6: [Warp speed achieved](STH_borg_story.91.md) (`STH_borg_story.91`)
-- depth 7: [The flight of the Phoenix](STH_borg_story.90.md) (`STH_borg_story.90`)
-- depth 8: [The flight of the Phoenix](STH_borg_story.89.md) (`STH_borg_story.89`)
-- depth 9: [Starship destroyed](STH_borg_story.86.md) (`STH_borg_story.86`) <- **this event**
+- depth 0: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`)
+- depth 1: [They went back and assimilated Earth](https://www.stnewhorizons.org/ai/events/STH_borg_story.73.md) (`STH_borg_story.73`)
+- depth 2: [Borg Invasion successful](https://www.stnewhorizons.org/ai/events/STH_borg_story.112.md) (`STH_borg_story.112`)
+- depth 3: [First Contact Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.107.md) (`STH_borg_story.107`)
+- depth 4: [`STH_borg_story.102`](https://www.stnewhorizons.org/ai/events/STH_borg_story.102.md)
+- depth 5: [This far, no further!](https://www.stnewhorizons.org/ai/events/STH_borg_story.95.md) (`STH_borg_story.95`)
+- depth 6: [Warp speed achieved](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) (`STH_borg_story.91`)
+- depth 7: [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.90.md) (`STH_borg_story.90`)
+- depth 8: [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.89.md) (`STH_borg_story.89`)
+- depth 9: [Starship destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.86.md) (`STH_borg_story.86`) <- **this event**
 
 ## Flags set by this event
 
@@ -80,4 +80,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

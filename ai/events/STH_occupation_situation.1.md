@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.1`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.1](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.1)
 
 ## Properties
@@ -72,7 +72,7 @@ Button text key: `STH_occupation_situation.1.a`
 
 ### Effects
 
-- Trigger event [STH_occupation_situation.4](STH_occupation_situation.4.md) after 100 days (random delay up to 30 days)
+- Trigger event [STH_occupation_situation.4](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.md) after 100 days (random delay up to 30 days)
 - **Pick a random owned planet:**
   - **Where:**
     - **The planet:**
@@ -81,7 +81,7 @@ Button text key: `STH_occupation_situation.1.a`
 
 ### Triggers events
 
-- [Resources low on Cardassia](STH_occupation_situation.4.md) (`STH_occupation_situation.4`)
+- [Resources low on Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.md) (`STH_occupation_situation.4`)
 
 ## Triggered by On-Actions
 
@@ -93,19 +93,19 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Resources low on Cardassia](STH_occupation_situation.4.md) (`STH_occupation_situation.4`) - from option 1
+- [Resources low on Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.md) (`STH_occupation_situation.4`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Starvation strikes Cardassia Prime](STH_occupation_situation.1.md) (`STH_occupation_situation.1`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Starvation strikes Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1.md) (`STH_occupation_situation.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Starvation strikes Cardassia Prime](STH_occupation_situation.1.md) (`STH_occupation_situation.1`) <- **this event**
-- depth 1: [Resources low on Cardassia](STH_occupation_situation.4.md) (`STH_occupation_situation.4`)
-- depth 2: [Cardassia wishes to annex Bajor](STH_occupation_situation.10.md) (`STH_occupation_situation.10`)
-- depth 2: [Invitation to join Cardassia](STH_occupation_situation.5.md) (`STH_occupation_situation.5`)
+- depth 0: [Starvation strikes Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1.md) (`STH_occupation_situation.1`) <- **this event**
+- depth 1: [Resources low on Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.md) (`STH_occupation_situation.4`)
+- depth 2: [Cardassia wishes to annex Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.md) (`STH_occupation_situation.10`)
+- depth 2: [Invitation to join Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.md) (`STH_occupation_situation.5`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_1.21`
-- **Listed in:** [Events > STH_expedition_1](groups/sth-expedition-1.md)
+- **Listed in:** [Events > STH_expedition_1](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.21](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.21)
 
 ## Properties
@@ -71,7 +71,7 @@ Button text key: `STH_expedition.21.a`
         - `factor = 2`
         - **Target "sth expedition fleet 1":**
           - Num Ships: more than 3
-      - Trigger event [STH_expedition_1.22](STH_expedition_1.22.md)
+      - Trigger event [STH_expedition_1.22](https://www.stnewhorizons.org/ai/events/STH_expedition_1.22.md)
     - **25:**
       - **Modifier:**
         - `factor = 1.2`
@@ -89,7 +89,7 @@ Button text key: `STH_expedition.21.a`
         - `factor = 2`
         - **Target "sth expedition ship 1":**
           - Ship class is **Science Ship**
-      - Trigger event [STH_expedition_1.23](STH_expedition_1.23.md)
+      - Trigger event [STH_expedition_1.23](https://www.stnewhorizons.org/ai/events/STH_expedition_1.23.md)
     - **25:**
       - **Modifier:**
         - `factor = 2`
@@ -107,13 +107,13 @@ Button text key: `STH_expedition.21.a`
         - `factor = 1.5`
         - **Target "sth expedition ship 1":**
           - Has Component: Escape Pods OR Has Component: Escape Pods OR Has Component: Escape Pods
-      - Trigger event [STH_expedition_1.1002](STH_expedition_1.1002.md)
+      - Trigger event [STH_expedition_1.1002](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1002.md)
 
 ### Triggers events
 
-- [Three Year Mission 1: Victory](STH_expedition_1.22.md) (`STH_expedition_1.22`)
-- [Three Year Mission 1: Defeat](STH_expedition_1.23.md) (`STH_expedition_1.23`)
-- [Ship Destroyed, escape pods found!](STH_expedition_1.1002.md) (`STH_expedition_1.1002`)
+- [Three Year Mission 1: Victory](https://www.stnewhorizons.org/ai/events/STH_expedition_1.22.md) (`STH_expedition_1.22`)
+- [Three Year Mission 1: Defeat](https://www.stnewhorizons.org/ai/events/STH_expedition_1.23.md) (`STH_expedition_1.23`)
+- [Ship Destroyed, escape pods found!](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1002.md) (`STH_expedition_1.1002`)
 
 ## Option 2 of 2: Retreat.
 
@@ -128,27 +128,27 @@ Button text key: `STH_expedition.21.b`
 
 Events that fire this event:
 
-- [`STH_expedition_1.1`](STH_expedition_1.1.md) - via its own effects (not a specific option)
-- [`STH_expedition_1.6`](STH_expedition_1.6.md) - via its own effects (not a specific option)
-- [`STH_expedition_1.7`](STH_expedition_1.7.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.6`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.6.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.7`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.7.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Three Year Mission 1: Victory](STH_expedition_1.22.md) (`STH_expedition_1.22`) - from option 1
-- [Three Year Mission 1: Defeat](STH_expedition_1.23.md) (`STH_expedition_1.23`) - from option 1
-- [Ship Destroyed, escape pods found!](STH_expedition_1.1002.md) (`STH_expedition_1.1002`) - from option 1
+- [Three Year Mission 1: Victory](https://www.stnewhorizons.org/ai/events/STH_expedition_1.22.md) (`STH_expedition_1.22`) - from option 1
+- [Three Year Mission 1: Defeat](https://www.stnewhorizons.org/ai/events/STH_expedition_1.23.md) (`STH_expedition_1.23`) - from option 1
+- [Ship Destroyed, escape pods found!](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1002.md) (`STH_expedition_1.1002`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](STH_expedition_1.1.md); this event is at depth 1.
+Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_1.1`](STH_expedition_1.1.md)
-- depth 1: [Three Year Mission 1: Under Attack](STH_expedition_1.21.md) (`STH_expedition_1.21`) <- **this event**
+- depth 0: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md)
+- depth 1: [Three Year Mission 1: Under Attack](https://www.stnewhorizons.org/ai/events/STH_expedition_1.21.md) (`STH_expedition_1.21`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

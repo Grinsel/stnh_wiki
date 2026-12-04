@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_spec_just_mining`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_spec_just_mining](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_spec_just_mining)
 
 ## Properties
@@ -37,10 +37,10 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Deuterium](../resources/sr_deuterium.md) (`sr_deuterium`) -1
+- **Upkeep:** [Deuterium](https://www.stnewhorizons.org/ai/resources/sr_deuterium.md) (`sr_deuterium`) -1
 - **Modifies resources (2):**
-  - +0.5 Output of [Alloys](../resources/alloys.md) (`alloys`) (`planet_miners_alloys_produces_add`, planet modifier)
-  - +25% Output of [Minerals](../resources/minerals.md) (`minerals`) (`planet_miners_minerals_produces_mult`, planet modifier)
+  - +0.5 Output of [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) (`planet_miners_alloys_produces_add`, planet modifier)
+  - +25% Output of [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) (`planet_miners_minerals_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -59,4 +59,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

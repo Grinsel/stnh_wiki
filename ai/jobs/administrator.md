@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `administrator`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=administrator](https://www.stnewhorizons.org/economy.html?tab=jobs&select=administrator)
 
 ## Info
@@ -35,7 +35,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
 
 ## Modifiers
 
@@ -83,17 +83,17 @@ Buildings, districts and deposits whose modifiers add this job (`job_administrat
 
 ### Buildings (10)
 
-- [Citadel of Elders](../buildings/building_city_ship_capital_5.md) (`building_city_ship_capital_5`): +600 (planet modifier)
-- [Trill Science Ministry](../buildings/building_galactic_institute_TRI.md) (`building_galactic_institute_TRI`): +50 (planet modifier)
-- [Circle of Science](../buildings/building_galactic_institute_VOT.md) (`building_galactic_institute_VOT`): +100 (planet modifier)
-- [Imperial Museum](../buildings/building_museum_2.md) (`building_museum_2`): +100 (planet modifier)
-- [Alpha Hunter Dome](../buildings/building_naval_HQ_1_hirogen.md) (`building_naval_HQ_1_hirogen`): +100 (planet modifier)
-- [Central Museum](../buildings/building_religious_capital_hurq_2.md) (`building_religious_capital_hurq_2`): +600 (planet modifier)
-- [Imperial Museum](../buildings/building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`): +600 (planet modifier)
-- [Central Museum Complex](../buildings/building_religious_capital_hurq_4.md) (`building_religious_capital_hurq_4`): +600 (planet modifier)
-- [Planetary Supercomputer](../buildings/building_supercomputer_1.md) (`building_supercomputer_1`): +200 (planet modifier)
-- [Hunter's Cabin](../buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
+- [Citadel of Elders](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_5.md) (`building_city_ship_capital_5`): +600 (planet modifier)
+- [Trill Science Ministry](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_TRI.md) (`building_galactic_institute_TRI`): +50 (planet modifier)
+- [Circle of Science](https://www.stnewhorizons.org/ai/buildings/building_galactic_institute_VOT.md) (`building_galactic_institute_VOT`): +100 (planet modifier)
+- [Imperial Museum](https://www.stnewhorizons.org/ai/buildings/building_museum_2.md) (`building_museum_2`): +100 (planet modifier)
+- [Alpha Hunter Dome](https://www.stnewhorizons.org/ai/buildings/building_naval_HQ_1_hirogen.md) (`building_naval_HQ_1_hirogen`): +100 (planet modifier)
+- [Central Museum](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_2.md) (`building_religious_capital_hurq_2`): +600 (planet modifier)
+- [Imperial Museum](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`): +600 (planet modifier)
+- [Central Museum Complex](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_4.md) (`building_religious_capital_hurq_4`): +600 (planet modifier)
+- [Planetary Supercomputer](https://www.stnewhorizons.org/ai/buildings/building_supercomputer_1.md) (`building_supercomputer_1`): +200 (planet modifier)
+- [Hunter's Cabin](https://www.stnewhorizons.org/ai/buildings/building_wilderness_capital_2.md) (`building_wilderness_capital_2`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

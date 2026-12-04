@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tribbles.7`
-- **Listed in:** [Events > STH_tribbles](groups/sth-tribbles.md)
+- **Listed in:** [Events > STH_tribbles](https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.7](https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.7)
 
 ## Properties
@@ -52,20 +52,20 @@ The option can only be picked if:
   - Large Fixed Influence Cost: **yes**
 - **Randomly choose one of:**
   - **50:**
-    - Trigger event [STH_tribbles.12](STH_tribbles.12.md) after 1 days
+    - Trigger event [STH_tribbles.12](https://www.stnewhorizons.org/ai/events/STH_tribbles.12.md) after 1 days
   - **30:**
-    - Trigger event [STH_tribbles.8](STH_tribbles.8.md) after 1 days
+    - Trigger event [STH_tribbles.8](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) after 1 days
   - **19:**
-    - Trigger event [STH_tribbles.11](STH_tribbles.11.md) after 1 days
+    - Trigger event [STH_tribbles.11](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) after 1 days
   - **1:**
-    - Trigger event [STH_tribbles.10](STH_tribbles.10.md) after 1 days
+    - Trigger event [STH_tribbles.10](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) after 1 days
 
 ### Triggers events
 
-- [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`)
-- [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`)
-- [Ship damaged](STH_tribbles.11.md) (`STH_tribbles.11`)
-- [A Tribble free zone](STH_tribbles.12.md) (`STH_tribbles.12`)
+- [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`)
+- [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`)
+- [Ship damaged](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) (`STH_tribbles.11`)
+- [A Tribble free zone](https://www.stnewhorizons.org/ai/events/STH_tribbles.12.md) (`STH_tribbles.12`)
 
 ## Option 2 of 2: Wait the situation out.
 
@@ -89,44 +89,44 @@ Button text key: `STH_tribbles.7.b`
       - **The leader:**
         - Gain trait: **The Evil Tribble**
   - **20:**
-    - Trigger event [STH_tribbles.11](STH_tribbles.11.md) after 1 days
+    - Trigger event [STH_tribbles.11](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) after 1 days
   - **5:**
-    - Trigger event [STH_tribbles.10](STH_tribbles.10.md) after 1 days
+    - Trigger event [STH_tribbles.10](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) after 1 days
 
 ### Triggers events
 
-- [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`)
-- [Ship damaged](STH_tribbles.11.md) (`STH_tribbles.11`)
+- [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`)
+- [Ship damaged](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) (`STH_tribbles.11`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_tribbles.30`](STH_tribbles.30.md) - via its own effects (not a specific option)
+- [`STH_tribbles.30`](https://www.stnewhorizons.org/ai/events/STH_tribbles.30.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`) - from option 1
-- [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`) - from option 1, option 2
-- [Ship damaged](STH_tribbles.11.md) (`STH_tribbles.11`) - from option 1, option 2
-- [A Tribble free zone](STH_tribbles.12.md) (`STH_tribbles.12`) - from option 1
+- [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`) - from option 1
+- [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`) - from option 1, option 2
+- [Ship damaged](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) (`STH_tribbles.11`) - from option 1, option 2
+- [A Tribble free zone](https://www.stnewhorizons.org/ai/events/STH_tribbles.12.md) (`STH_tribbles.12`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_tribbles.30`](STH_tribbles.30.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_tribbles.30`](https://www.stnewhorizons.org/ai/events/STH_tribbles.30.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tribbles.30`](STH_tribbles.30.md)
-- depth 1: [Tribbles on the loose!](STH_tribbles.7.md) (`STH_tribbles.7`) <- **this event**
-- depth 2: [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`)
-- depth 2: [Ship damaged](STH_tribbles.11.md) (`STH_tribbles.11`)
-- depth 2: [A Tribble free zone](STH_tribbles.12.md) (`STH_tribbles.12`)
-- depth 2: [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`)
-- depth 3: [Victory!](STH_tribbles.9.md) (`STH_tribbles.9`)
+- depth 0: [`STH_tribbles.30`](https://www.stnewhorizons.org/ai/events/STH_tribbles.30.md)
+- depth 1: [Tribbles on the loose!](https://www.stnewhorizons.org/ai/events/STH_tribbles.7.md) (`STH_tribbles.7`) <- **this event**
+- depth 2: [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`)
+- depth 2: [Ship damaged](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) (`STH_tribbles.11`)
+- depth 2: [A Tribble free zone](https://www.stnewhorizons.org/ai/events/STH_tribbles.12.md) (`STH_tribbles.12`)
+- depth 2: [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`)
+- depth 3: [Victory!](https://www.stnewhorizons.org/ai/events/STH_tribbles.9.md) (`STH_tribbles.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

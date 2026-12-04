@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_zhat_vash`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_zhat_vash](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_zhat_vash)
 
 ## Properties
@@ -58,11 +58,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ### Technologies (1)
 
-- [Zhat Vash](../tech/tech_society_21550.md) (`tech_society_21550`) - in: potential
+- [Zhat Vash](https://www.stnewhorizons.org/ai/tech/tech_society_21550.md) (`tech_society_21550`) - in: potential
 
 ## Referenced by (1)
 
@@ -70,8 +70,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Policies (1)
 
-- [Artificial Intelligence](../policies/artificial_intelligence_policy.md) (`artificial_intelligence_policy`) - in: policy options
+- [Artificial Intelligence](https://www.stnewhorizons.org/ai/policies/artificial_intelligence_policy.md) (`artificial_intelligence_policy`) - in: policy options
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

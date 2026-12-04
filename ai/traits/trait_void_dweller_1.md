@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_void_dweller_1`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_void_dweller_1](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_void_dweller_1)
 
 ## Description
@@ -30,4 +30,4 @@ None.
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

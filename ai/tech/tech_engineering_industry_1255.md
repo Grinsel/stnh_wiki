@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1255`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1255](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1255)
 
 ## Properties
@@ -26,8 +26,8 @@ Cubes and Tactical Cubes sufficiently handle most hostile encounters. We wish to
 
 All of these must be researched first:
 
-- [Omega](tech_engineering_12902.md) (`tech_engineering_12902`)
-- [Large Scale Shipyards](tech_engineering_12805.md) (`tech_engineering_12805`)
+- [Omega](https://www.stnewhorizons.org/ai/tech/tech_engineering_12902.md) (`tech_engineering_12902`)
+- [Large Scale Shipyards](https://www.stnewhorizons.org/ai/tech/tech_engineering_12805.md) (`tech_engineering_12805`)
 
 ## Leads to
 
@@ -65,8 +65,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Omega-Cube](../ships/super_cube.md) (`super_cube`)
+- [Omega-Cube](https://www.stnewhorizons.org/ai/ships/super_cube.md) (`super_cube`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

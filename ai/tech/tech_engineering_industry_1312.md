@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1312`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1312](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1312)
 
 ## Properties
@@ -26,14 +26,14 @@ The increase in energy output from our reactors allows us to pack a much larger 
 
 All of these must be researched first:
 
-- [S'Kul Heavy Raider](tech_engineering_industry_1311.md) (`tech_engineering_industry_1311`)
-- [Next Generation Rapid Deployment Gunboat](tech_engineering_03607.md) (`tech_engineering_03607`)
+- [S'Kul Heavy Raider](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1311.md) (`tech_engineering_industry_1311`)
+- [Next Generation Rapid Deployment Gunboat](https://www.stnewhorizons.org/ai/tech/tech_engineering_03607.md) (`tech_engineering_03607`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [NuQ'Duj Assault Fighter](tech_engineering_industry_1313.md) (`tech_engineering_industry_1313`)
+- [NuQ'Duj Assault Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1313.md) (`tech_engineering_industry_1313`)
 
 ## Effects
 
@@ -51,13 +51,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Fer'Jai Interceptor](../components/HANGAR_KLINGON_3_LARGE.md) (`HANGAR_KLINGON_3_LARGE`)
-- [Fer'Jai Interceptor](../components/HANGAR_KLINGON_3_MEDIUM.md) (`HANGAR_KLINGON_3_MEDIUM`)
-- [Fer'Jai Interceptor](../components/HANGAR_KLINGON_3_SMALL.md) (`HANGAR_KLINGON_3_SMALL`)
+- [Fer'Jai Interceptor](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_3_LARGE.md) (`HANGAR_KLINGON_3_LARGE`)
+- [Fer'Jai Interceptor](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_3_MEDIUM.md) (`HANGAR_KLINGON_3_MEDIUM`)
+- [Fer'Jai Interceptor](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_3_SMALL.md) (`HANGAR_KLINGON_3_SMALL`)
 
 ### Ship types (1)
 
-- [B'rel Defender](../ships/military_defense_kdf_2.md) (`military_defense_kdf_2`)
+- [B'rel Defender](https://www.stnewhorizons.org/ai/ships/military_defense_kdf_2.md) (`military_defense_kdf_2`)
 
 ## Faction availability
 
@@ -67,4 +67,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

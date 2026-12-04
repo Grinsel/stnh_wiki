@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.5`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.5](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.5)
 
 ## Properties
@@ -69,7 +69,7 @@ Button text key: `STH_occupation_situation.5.b`
     - Country flag *"cardassian_union"* is set
   - Set country flag *"world_occupier"*
   - Apply opinion modifier *"opinion_cardassians_disdain"* towards Target "bajor occupation country"
-  - Trigger event [STH_occupation_situation.5](STH_occupation_situation.5.md) after 3 days
+  - Trigger event [STH_occupation_situation.5](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.md) after 3 days
   - **Add Casus Belli:**
     - Type: Cb Occupation
     - Who: Event Target:Bajoran Republic
@@ -78,7 +78,7 @@ Button text key: `STH_occupation_situation.5.b`
   - **Where:**
     - Has communications with Target "cardassian union"
     - **Not:** Is the same as Target "cardassian union"
-  - Trigger event [STH_occupation_situation.10](STH_occupation_situation.10.md) after 1 days
+  - Trigger event [STH_occupation_situation.10](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.md) after 1 days
 
 ### AI weight
 
@@ -88,8 +88,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Invitation to join Cardassia](STH_occupation_situation.5.md) (`STH_occupation_situation.5`)
-- [Cardassia wishes to annex Bajor](STH_occupation_situation.10.md) (`STH_occupation_situation.10`)
+- [Invitation to join Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.md) (`STH_occupation_situation.5`)
+- [Cardassia wishes to annex Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.md) (`STH_occupation_situation.10`)
 
 ### Flags set
 
@@ -118,26 +118,26 @@ Button text key: `STH_occupation_situation.5.c`
 
 Events that fire this event:
 
-- [Resources low on Cardassia](STH_occupation_situation.4.md) (`STH_occupation_situation.4`) - via option 1 "Target Bajor."
-- [Invitation to join Cardassia](STH_occupation_situation.5.md) (`STH_occupation_situation.5`) - via option 2 "Bajor will never submit to Cardassia."
+- [Resources low on Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.md) (`STH_occupation_situation.4`) - via option 1 "Target Bajor."
+- [Invitation to join Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.md) (`STH_occupation_situation.5`) - via option 2 "Bajor will never submit to Cardassia."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Invitation to join Cardassia](STH_occupation_situation.5.md) (`STH_occupation_situation.5`) - from option 2
-- [Cardassia wishes to annex Bajor](STH_occupation_situation.10.md) (`STH_occupation_situation.10`) - from option 2
+- [Invitation to join Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.md) (`STH_occupation_situation.5`) - from option 2
+- [Cardassia wishes to annex Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.md) (`STH_occupation_situation.10`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Starvation strikes Cardassia Prime](STH_occupation_situation.1.md) (`STH_occupation_situation.1`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [Starvation strikes Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1.md) (`STH_occupation_situation.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Starvation strikes Cardassia Prime](STH_occupation_situation.1.md) (`STH_occupation_situation.1`)
-- depth 1: [Resources low on Cardassia](STH_occupation_situation.4.md) (`STH_occupation_situation.4`)
-- depth 2: [Cardassia wishes to annex Bajor](STH_occupation_situation.10.md) (`STH_occupation_situation.10`)
-- depth 2: [Invitation to join Cardassia](STH_occupation_situation.5.md) (`STH_occupation_situation.5`) <- **this event**
+- depth 0: [Starvation strikes Cardassia Prime](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1.md) (`STH_occupation_situation.1`)
+- depth 1: [Resources low on Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.4.md) (`STH_occupation_situation.4`)
+- depth 2: [Cardassia wishes to annex Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.10.md) (`STH_occupation_situation.10`)
+- depth 2: [Invitation to join Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.5.md) (`STH_occupation_situation.5`) <- **this event**
 
 ## Flags set by this event
 
@@ -145,4 +145,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

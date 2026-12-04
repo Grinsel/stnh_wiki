@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02499`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02499](https://www.stnewhorizons.org/tech.html?focus=tech_society_02499)
 
 ## Properties
@@ -26,13 +26,13 @@ Whether it's by controlling the largest market share, or having a monopoly on ce
 
 All of these must be researched first:
 
-- [Private Military Firms](tech_society_21543.md) (`tech_society_21543`)
+- [Private Military Firms](https://www.stnewhorizons.org/ai/tech/tech_society_21543.md) (`tech_society_21543`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Ferengi Gaming Commission](tech_society_12432.md) (`tech_society_12432`)
+- [Ferengi Gaming Commission](https://www.stnewhorizons.org/ai/tech/tech_society_12432.md) (`tech_society_12432`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Underground Market](../buildings/building_underground_market_1.md) (`building_underground_market_1`)
+- [Underground Market](https://www.stnewhorizons.org/ai/buildings/building_underground_market_1.md) (`building_underground_market_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

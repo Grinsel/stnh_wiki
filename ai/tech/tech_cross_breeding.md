@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_cross_breeding`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_cross_breeding](https://www.stnewhorizons.org/tech.html?focus=tech_cross_breeding)
 
 ## Properties
@@ -26,14 +26,14 @@ The strands of DNA between two species may allow for cross-breeding of each race
 
 All of these must be researched first:
 
-- [Xeno Compatibility](tech_society_12538.md) (`tech_society_12538`)
+- [Xeno Compatibility](https://www.stnewhorizons.org/ai/tech/tech_society_12538.md) (`tech_society_12538`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Gagarin Genetic Enhancements](tech_society_gagarin_458.md) (`tech_society_gagarin_458`)
-- [Xeno-Sociology](tech_society_12540.md) (`tech_society_12540`)
+- [Gagarin Genetic Enhancements](https://www.stnewhorizons.org/ai/tech/tech_society_gagarin_458.md) (`tech_society_gagarin_458`)
+- [Xeno-Sociology](https://www.stnewhorizons.org/ai/tech/tech_society_12540.md) (`tech_society_12540`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BASIC_DISRUPTOR_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BASIC_DISRUPTOR_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Heavy Disruptor: 870 Gigawatts
 
 Technologies required to use this component:
 
-- [Platform-Mounted Heavy Disruptor](../tech/tech_physics_01755.md) (`tech_physics_01755`)
+- [Platform-Mounted Heavy Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_01755.md) (`tech_physics_01755`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Resonance Disruptor](STARBASE_BASIC_DISRUPTOR_3.md) (`STARBASE_BASIC_DISRUPTOR_3`)
-- **Upgraded from:** [Mounted Disruptor Cannon](STARBASE_BASIC_DISRUPTOR_1.md) (`STARBASE_BASIC_DISRUPTOR_1`), [Mounted Plasma Disruptor](STARBASE_ANTIPROTON_DISRUPTOR_1.md) (`STARBASE_ANTIPROTON_DISRUPTOR_1`), [Mounted Tetryonic Disruptor](STARBASE_KANG_DISRUPTOR_1.md) (`STARBASE_KANG_DISRUPTOR_1`)
-- **Upgrade path from here:** Mounted Heavy Disruptor -> [Mounted Resonance Disruptor](STARBASE_BASIC_DISRUPTOR_3.md) (`STARBASE_BASIC_DISRUPTOR_3`) -> [Mounted Sub-Atomic Disruptor](STARBASE_BASIC_DISRUPTOR_4.md) (`STARBASE_BASIC_DISRUPTOR_4`)
+- **Upgrades to:** [Mounted Resonance Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_3.md) (`STARBASE_BASIC_DISRUPTOR_3`)
+- **Upgraded from:** [Mounted Disruptor Cannon](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_1.md) (`STARBASE_BASIC_DISRUPTOR_1`), [Mounted Plasma Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_ANTIPROTON_DISRUPTOR_1.md) (`STARBASE_ANTIPROTON_DISRUPTOR_1`), [Mounted Tetryonic Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_KANG_DISRUPTOR_1.md) (`STARBASE_KANG_DISRUPTOR_1`)
+- **Upgrade path from here:** Mounted Heavy Disruptor -> [Mounted Resonance Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_3.md) (`STARBASE_BASIC_DISRUPTOR_3`) -> [Mounted Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_BASIC_DISRUPTOR_4.md) (`STARBASE_BASIC_DISRUPTOR_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

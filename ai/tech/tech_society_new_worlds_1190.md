@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1190`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1190](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1190)
 
 ## Properties
@@ -26,14 +26,14 @@ Deep studies of our crystalline nature, as well as naturally forming crystal str
 
 All of these must be researched first:
 
-- [Self Healing Crystals](tech_society_21852.md) (`tech_society_21852`)
-- [Advanced Magma Sculpting](tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`)
+- [Self Healing Crystals](https://www.stnewhorizons.org/ai/tech/tech_society_21852.md) (`tech_society_21852`)
+- [Advanced Magma Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Twinned Tholian Pairing](tech_society_21854.md) (`tech_society_21854`)
+- [Twinned Tholian Pairing](https://www.stnewhorizons.org/ai/tech/tech_society_21854.md) (`tech_society_21854`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Tholian Crystalline Integrity Institute](../buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`)
+- [Tholian Crystalline Integrity Institute](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_3_tholian.md) (`building_frontier_clinic_3_tholian`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

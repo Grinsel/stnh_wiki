@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `XindiCouncil`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=XindiCouncil](https://www.stnewhorizons.org/empires.html?tab=empires&select=XindiCouncil)
 
 ## Overview
@@ -24,8 +24,8 @@ The result of an incredibly rare case of multiple convergent evolutions, the eco
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Executive Committee](../governments/gov_executive_committee.md) (`gov_executive_committee`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Executive Committee](https://www.stnewhorizons.org/ai/governments/gov_executive_committee.md) (`gov_executive_committee`)
 - **Origin:** The Xindi (`origin_xindi`)
 - **Ship Prefix:** XCV
 - **Culture:** `xindi_01`
@@ -41,8 +41,8 @@ The result of an incredibly rare case of multiple convergent evolutions, the eco
 
 ## Civics
 
-- [Convergent Evolution](../civics/civic_convergent_evolution.md) (`civic_convergent_evolution`)
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Convergent Evolution](https://www.stnewhorizons.org/ai/civics/civic_convergent_evolution.md) (`civic_convergent_evolution`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
 
 ## Species
 
@@ -67,11 +67,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Xindi](../traits/trait_xindi.md) (`trait_xindi`)
-- [Fragmented Society](../traits/trait_fragmented.md) (`trait_fragmented`)
-- [Survivors](../traits/trait_survivor.md) (`trait_survivor`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Xindi](https://www.stnewhorizons.org/ai/traits/trait_xindi.md) (`trait_xindi`)
+- [Fragmented Society](https://www.stnewhorizons.org/ai/traits/trait_fragmented.md) (`trait_fragmented`)
+- [Survivors](https://www.stnewhorizons.org/ai/traits/trait_survivor.md) (`trait_survivor`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Degra
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title:** Councillor (`PRESCRIPTED_ruler_title_male_XindiCouncil`)
 
 ## Galaxy maps
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

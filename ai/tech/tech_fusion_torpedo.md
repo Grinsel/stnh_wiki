@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_fusion_torpedo`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_fusion_torpedo](https://www.stnewhorizons.org/tech.html?focus=tech_fusion_torpedo)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Thermonuclear Warfare](tech_engineering_global_650.md) (`tech_engineering_global_650`)
+- [Advanced Thermonuclear Warfare](https://www.stnewhorizons.org/ai/tech/tech_engineering_global_650.md) (`tech_engineering_global_650`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Fusion Warhead](../components/TORPEDO_A_FUSION_TORPEDO_1.md) (`TORPEDO_A_FUSION_TORPEDO_1`)
-- [Light Fusion Warhead](../components/TORPEDO_B_FUSION_TORPEDO_1.md) (`TORPEDO_B_FUSION_TORPEDO_1`)
-- [Medium Fusion Warhead](../components/TORPEDO_C_FUSION_TORPEDO_1.md) (`TORPEDO_C_FUSION_TORPEDO_1`)
-- [Heavy Fusion Warhead](../components/TORPEDO_D_FUSION_TORPEDO_1.md) (`TORPEDO_D_FUSION_TORPEDO_1`)
-- [Very Heavy Fusion Warhead](../components/TORPEDO_E_FUSION_TORPEDO_1.md) (`TORPEDO_E_FUSION_TORPEDO_1`)
+- [Miniaturised Fusion Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_1.md) (`TORPEDO_A_FUSION_TORPEDO_1`)
+- [Light Fusion Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_1.md) (`TORPEDO_B_FUSION_TORPEDO_1`)
+- [Medium Fusion Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_1.md) (`TORPEDO_C_FUSION_TORPEDO_1`)
+- [Heavy Fusion Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_FUSION_TORPEDO_1.md) (`TORPEDO_D_FUSION_TORPEDO_1`)
+- [Very Heavy Fusion Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_E_FUSION_TORPEDO_1.md) (`TORPEDO_E_FUSION_TORPEDO_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

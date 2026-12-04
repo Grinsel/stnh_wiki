@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `STH_grand_archive`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_grand_archive](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=STH_grand_archive)
 
 ## Description
@@ -23,7 +23,7 @@ A dedicated orbital structure designed to house and display noteworthy objects a
 
 Technologies required:
 
-- [Galactic Archivism](../tech/tech_society_galactic_archivism.md) (`tech_society_galactic_archivism`)
+- [Galactic Archivism](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_archivism.md) (`tech_society_galactic_archivism`)
 
 ## Resources (cost, upkeep, production)
 
@@ -66,7 +66,7 @@ Technologies required:
   - **If the following is true:**
     - Country flag *"grand_archive_destroyed"* is set
   - **Then do:**
-    - Trigger event [grand_archive.4580](../events/grand_archive.4580.md)
+    - Trigger event [grand_archive.4580](https://www.stnewhorizons.org/ai/events/grand_archive.4580.md)
 - **The source's source -> The planet:**
   - Set planet flag *"has_megastructure"*
 - **The source's source:**
@@ -148,4 +148,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

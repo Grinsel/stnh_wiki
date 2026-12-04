@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_ekoor`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_ekoor](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_ekoor)
 
 ## Properties
@@ -26,7 +26,7 @@ The new Ekoor Class ships will put us on an equal footing with those who are foo
 
 All of these must be researched first:
 
-- [Heavy Raider Blueprints](tech_engineering_heavy_545.md) (`tech_engineering_heavy_545`)
+- [Heavy Raider Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_heavy_545.md) (`tech_engineering_heavy_545`)
 
 ## Leads to
 
@@ -38,8 +38,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +16% Ship Hull Points (`ship_hull_mult` = `0.16`; via component [Obsidian Order Operatives](../components/required_crew_cardassian_01_war_cruiser_ekoor_card_1.md) (`required_crew_cardassian_01_war_cruiser_ekoor_card_1`))
-- +6% Armor Hit Points (`ship_armor_mult` = `0.06`; via component [Obsidian Order Operatives](../components/required_crew_cardassian_01_war_cruiser_ekoor_card_1.md) (`required_crew_cardassian_01_war_cruiser_ekoor_card_1`))
+- +16% Ship Hull Points (`ship_hull_mult` = `0.16`; via component [Obsidian Order Operatives](https://www.stnewhorizons.org/ai/components/required_crew_cardassian_01_war_cruiser_ekoor_card_1.md) (`required_crew_cardassian_01_war_cruiser_ekoor_card_1`))
+- +6% Armor Hit Points (`ship_armor_mult` = `0.06`; via component [Obsidian Order Operatives](https://www.stnewhorizons.org/ai/components/required_crew_cardassian_01_war_cruiser_ekoor_card_1.md) (`required_crew_cardassian_01_war_cruiser_ekoor_card_1`))
 
 ## Unlocks
 
@@ -58,12 +58,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Obsidian Order Operatives](../components/required_crew_cardassian_01_war_cruiser_ekoor_card_1.md) (`required_crew_cardassian_01_war_cruiser_ekoor_card_1`)
+- [Obsidian Order Operatives](https://www.stnewhorizons.org/ai/components/required_crew_cardassian_01_war_cruiser_ekoor_card_1.md) (`required_crew_cardassian_01_war_cruiser_ekoor_card_1`)
 
 ### Ship types (1)
 
-- [War Cruiser](../ships/cardassian_01_war_cruiser_ekoor.md) (`cardassian_01_war_cruiser_ekoor`)
+- [War Cruiser](https://www.stnewhorizons.org/ai/ships/cardassian_01_war_cruiser_ekoor.md) (`cardassian_01_war_cruiser_ekoor`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_resolute.10`
-- **Listed in:** [Events > STH_resolute](groups/sth-resolute.md)
+- **Listed in:** [Events > STH_resolute](https://www.stnewhorizons.org/ai/events/groups/sth-resolute.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.10](https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.10)
 
 ## Properties
@@ -57,17 +57,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **65:**
-      - Trigger event [STH_resolute.14](STH_resolute.14.md) after 1 days
+      - Trigger event [STH_resolute.14](https://www.stnewhorizons.org/ai/events/STH_resolute.14.md) after 1 days
     - **30:**
-      - Trigger event [STH_resolute.13](STH_resolute.13.md) after 1 days
+      - Trigger event [STH_resolute.13](https://www.stnewhorizons.org/ai/events/STH_resolute.13.md) after 1 days
     - **5:**
-      - Trigger event [STH_resolute.15](STH_resolute.15.md) after 1 days
+      - Trigger event [STH_resolute.15](https://www.stnewhorizons.org/ai/events/STH_resolute.15.md) after 1 days
 
 ### Triggers events
 
-- [Minor damage sustained](STH_resolute.13.md) (`STH_resolute.13`)
-- [Critical damage sustained](STH_resolute.14.md) (`STH_resolute.14`)
-- [Ship destroyed](STH_resolute.15.md) (`STH_resolute.15`)
+- [Minor damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.13.md) (`STH_resolute.13`)
+- [Critical damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.14.md) (`STH_resolute.14`)
+- [Ship destroyed](https://www.stnewhorizons.org/ai/events/STH_resolute.15.md) (`STH_resolute.15`)
 
 ## Option 2 of 3: Take the risk.
 
@@ -84,17 +84,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **33:**
-      - Trigger event [STH_resolute.14](STH_resolute.14.md) after 1 days
+      - Trigger event [STH_resolute.14](https://www.stnewhorizons.org/ai/events/STH_resolute.14.md) after 1 days
     - **33:**
-      - Trigger event [STH_resolute.13](STH_resolute.13.md) after 1 days
+      - Trigger event [STH_resolute.13](https://www.stnewhorizons.org/ai/events/STH_resolute.13.md) after 1 days
     - **33:**
-      - Trigger event [STH_resolute.15](STH_resolute.15.md) after 1 days
+      - Trigger event [STH_resolute.15](https://www.stnewhorizons.org/ai/events/STH_resolute.15.md) after 1 days
 
 ### Triggers events
 
-- [Minor damage sustained](STH_resolute.13.md) (`STH_resolute.13`)
-- [Critical damage sustained](STH_resolute.14.md) (`STH_resolute.14`)
-- [Ship destroyed](STH_resolute.15.md) (`STH_resolute.15`)
+- [Minor damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.13.md) (`STH_resolute.13`)
+- [Critical damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.14.md) (`STH_resolute.14`)
+- [Ship destroyed](https://www.stnewhorizons.org/ai/events/STH_resolute.15.md) (`STH_resolute.15`)
 
 ## Option 3 of 3: It is too risky.
 
@@ -105,42 +105,42 @@ Button text key: `STH_resolute.10.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_resolute.11](STH_resolute.11.md)
+      - Trigger event [STH_resolute.11](https://www.stnewhorizons.org/ai/events/STH_resolute.11.md)
     - **20:**
-      - Trigger event [STH_resolute.12](STH_resolute.12.md)
+      - Trigger event [STH_resolute.12](https://www.stnewhorizons.org/ai/events/STH_resolute.12.md)
 
 ### Triggers events
 
-- [Ship and Crew Lost](STH_resolute.11.md) (`STH_resolute.11`)
-- [Ship and Crew Safe](STH_resolute.12.md) (`STH_resolute.12`)
+- [Ship and Crew Lost](https://www.stnewhorizons.org/ai/events/STH_resolute.11.md) (`STH_resolute.11`)
+- [Ship and Crew Safe](https://www.stnewhorizons.org/ai/events/STH_resolute.12.md) (`STH_resolute.12`)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Ship and Crew Lost](STH_resolute.11.md) (`STH_resolute.11`) - from option 3
-- [Ship and Crew Safe](STH_resolute.12.md) (`STH_resolute.12`) - from option 3
-- [Minor damage sustained](STH_resolute.13.md) (`STH_resolute.13`) - from option 1, option 2
-- [Critical damage sustained](STH_resolute.14.md) (`STH_resolute.14`) - from option 1, option 2
-- [Ship destroyed](STH_resolute.15.md) (`STH_resolute.15`) - from option 1, option 2
+- [Ship and Crew Lost](https://www.stnewhorizons.org/ai/events/STH_resolute.11.md) (`STH_resolute.11`) - from option 3
+- [Ship and Crew Safe](https://www.stnewhorizons.org/ai/events/STH_resolute.12.md) (`STH_resolute.12`) - from option 3
+- [Minor damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.13.md) (`STH_resolute.13`) - from option 1, option 2
+- [Critical damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.14.md) (`STH_resolute.14`) - from option 1, option 2
+- [Ship destroyed](https://www.stnewhorizons.org/ai/events/STH_resolute.15.md) (`STH_resolute.15`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Scientist rescued, hostiles in pursuit!](STH_resolute.10.md) (`STH_resolute.10`) (this event); this event is at depth 0.
+Part of a chain of 10 events linked by triggering. Chain start: [Scientist rescued, hostiles in pursuit!](https://www.stnewhorizons.org/ai/events/STH_resolute.10.md) (`STH_resolute.10`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Scientist rescued, hostiles in pursuit!](STH_resolute.10.md) (`STH_resolute.10`) <- **this event**
-- depth 1: [Ship and Crew Lost](STH_resolute.11.md) (`STH_resolute.11`)
-- depth 1: [Ship and Crew Safe](STH_resolute.12.md) (`STH_resolute.12`)
-- depth 1: [Minor damage sustained](STH_resolute.13.md) (`STH_resolute.13`)
-- depth 1: [Critical damage sustained](STH_resolute.14.md) (`STH_resolute.14`)
-- depth 1: [Ship destroyed](STH_resolute.15.md) (`STH_resolute.15`)
-- depth 2: [USS Resolute Refit Complete](STH_shipyards.530.md) (`STH_shipyards.530`)
-- depth 3: [Incoming Message](STH_resolute.8.md) (`STH_resolute.8`)
-- depth 4: [Scientist has een Rescued Successfully](STH_resolute.7.md) (`STH_resolute.7`)
-- depth 5: [Incoming Message](STH_resolute.9.md) (`STH_resolute.9`)
+- depth 0: [Scientist rescued, hostiles in pursuit!](https://www.stnewhorizons.org/ai/events/STH_resolute.10.md) (`STH_resolute.10`) <- **this event**
+- depth 1: [Ship and Crew Lost](https://www.stnewhorizons.org/ai/events/STH_resolute.11.md) (`STH_resolute.11`)
+- depth 1: [Ship and Crew Safe](https://www.stnewhorizons.org/ai/events/STH_resolute.12.md) (`STH_resolute.12`)
+- depth 1: [Minor damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.13.md) (`STH_resolute.13`)
+- depth 1: [Critical damage sustained](https://www.stnewhorizons.org/ai/events/STH_resolute.14.md) (`STH_resolute.14`)
+- depth 1: [Ship destroyed](https://www.stnewhorizons.org/ai/events/STH_resolute.15.md) (`STH_resolute.15`)
+- depth 2: [USS Resolute Refit Complete](https://www.stnewhorizons.org/ai/events/STH_shipyards.530.md) (`STH_shipyards.530`)
+- depth 3: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_resolute.8.md) (`STH_resolute.8`)
+- depth 4: [Scientist has een Rescued Successfully](https://www.stnewhorizons.org/ai/events/STH_resolute.7.md) (`STH_resolute.7`)
+- depth 5: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_resolute.9.md) (`STH_resolute.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

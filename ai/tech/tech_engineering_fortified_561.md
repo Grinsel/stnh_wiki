@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_fortified_561`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_fortified_561](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_fortified_561)
 
 ## Properties
@@ -26,7 +26,7 @@ Additional layers of armor plating within the structure itself improve the resil
 
 All of these must be researched first:
 
-- [Braving the Dark](tech_society_statecraft_924.md) (`tech_society_statecraft_924`)
+- [Braving the Dark](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_924.md) (`tech_society_statecraft_924`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

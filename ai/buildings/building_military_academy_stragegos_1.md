@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_military_academy_stragegos_1`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_stragegos_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_military_academy_stragegos_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Military Facility For nine millennia, the Zakdorn have been regarded by potentia
 
 All of these technologies must be researched before the building becomes available:
 
-- [Planetary Defenses](../tech/tech_defense_army.md) (`tech_defense_army`)
+- [Planetary Defenses](https://www.stnewhorizons.org/ai/tech/tech_defense_army.md) (`tech_defense_army`)
 
 ## Upgrades To
 
-- [Zakdornian Strategium](building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
+- [Zakdornian Strategium](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Zakdornian Military College](building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`) (this building)
-2. [Zakdornian Strategium](building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
-3. [Zakdornian High Strategos](building_military_academy_stragegos_3.md) (`building_military_academy_stragegos_3`)
-4. [Zakdornian Grand Strategos](building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
+1. [Zakdornian Military College](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_1.md) (`building_military_academy_stragegos_1`) (this building)
+2. [Zakdornian Strategium](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_2.md) (`building_military_academy_stragegos_2`)
+3. [Zakdornian High Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_3.md) (`building_military_academy_stragegos_3`)
+4. [Zakdornian Grand Strategos](https://www.stnewhorizons.org/ai/buildings/building_military_academy_stragegos_4.md) (`building_military_academy_stragegos_4`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Commodore](../jobs/commodore.md) (`commodore`): +100 (planet modifier)
+- [Commodore](https://www.stnewhorizons.org/ai/jobs/commodore.md) (`commodore`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_band_blood`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_band_blood](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_band_blood)
 
 ## Properties
@@ -34,9 +34,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Barbaric Despoilers](../civics/civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements, weight
-- [Death Cult](../civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements, weight
+- [Barbaric Despoilers](https://www.stnewhorizons.org/ai/civics/civic_barbaric_despoilers.md) (`civic_barbaric_despoilers`) - in: requirements, weight
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements, weight
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

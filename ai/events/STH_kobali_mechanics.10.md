@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_kobali_mechanics.10`
-- **Listed in:** [Events > STH_kobali_mechanics](groups/sth-kobali-mechanics.md)
+- **Listed in:** [Events > STH_kobali_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-kobali-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_kobali_mechanics&selectedEvent=STH_kobali_mechanics.10](https://www.stnewhorizons.org/events.html?namespace=STH_kobali_mechanics&selectedEvent=STH_kobali_mechanics.10)
 
 ## Properties
@@ -46,4 +46,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

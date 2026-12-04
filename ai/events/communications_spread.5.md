@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `communications_spread.5`
-- **Listed in:** [Events > communications_spread](groups/communications-spread.md)
+- **Listed in:** [Events > communications_spread](https://www.stnewhorizons.org/ai/events/groups/communications-spread.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=communications_spread&selectedEvent=communications_spread.5](https://www.stnewhorizons.org/events.html?namespace=communications_spread&selectedEvent=communications_spread.5)
 
 ## Properties
@@ -33,4 +33,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

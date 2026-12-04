@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13077`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13077](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13077)
 
 ## Properties
@@ -26,13 +26,13 @@ Energy usage throughout the transwarp matrix is constantly utilised with a high 
 
 All of these must be researched first:
 
-- [Transwarp-Enabled Interlink](tech_engineering_materials_1483.md) (`tech_engineering_materials_1483`)
+- [Transwarp-Enabled Interlink](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1483.md) (`tech_engineering_materials_1483`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Mobile Transwarp Aperture Construction](tech_engineering_industry_1551.md) (`tech_engineering_industry_1551`)
+- [Mobile Transwarp Aperture Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1551.md) (`tech_engineering_industry_1551`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

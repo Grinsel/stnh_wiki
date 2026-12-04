@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.202`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.202](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.202)
 
 ## Properties
@@ -68,17 +68,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Incursion into the Gamma Quadrant](STH_dominion_story.201.md) (`STH_dominion_story.201`) - via option 1 "Target the vessels.", option 3 "They pose no threat to the Dominion."
+- [Incursion into the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.md) (`STH_dominion_story.201`) - via option 1 "Target the vessels.", option 3 "They pose no threat to the Dominion."
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](STH_dominion_story.200.md); this event is at depth 2.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_dominion_story.200`](STH_dominion_story.200.md)
-- depth 1: [Incursion into the Gamma Quadrant](STH_dominion_story.201.md) (`STH_dominion_story.201`)
-- depth 2: [Review Incursion Policy](STH_dominion_story.202.md) (`STH_dominion_story.202`) <- **this event**
+- depth 0: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md)
+- depth 1: [Incursion into the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.md) (`STH_dominion_story.201`)
+- depth 2: [Review Incursion Policy](https://www.stnewhorizons.org/ai/events/STH_dominion_story.202.md) (`STH_dominion_story.202`) <- **this event**
 
 ## Flags set by this event
 
@@ -86,4 +86,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

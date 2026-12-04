@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_global_650`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_global_650](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_global_650)
 
 ## Properties
@@ -26,13 +26,13 @@ The basics of intersystem warfare at vast speeds require new tracking technology
 
 All of these must be researched first:
 
-- [Fusion Warhead](tech_fusion_torpedo.md) (`tech_fusion_torpedo`)
+- [Fusion Warhead](https://www.stnewhorizons.org/ai/tech/tech_fusion_torpedo.md) (`tech_fusion_torpedo`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fusion Missile Battery](tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
+- [Fusion Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
 
 ## Effects
 
@@ -50,10 +50,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Miniaturised Fusion Torpedo](../components/TORPEDO_A_FUSION_TORPEDO_2.md) (`TORPEDO_A_FUSION_TORPEDO_2`)
-- [Light Fusion Torpedo](../components/TORPEDO_B_FUSION_TORPEDO_2.md) (`TORPEDO_B_FUSION_TORPEDO_2`)
-- [Medium Fusion Torpedo](../components/TORPEDO_C_FUSION_TORPEDO_2.md) (`TORPEDO_C_FUSION_TORPEDO_2`)
+- [Miniaturised Fusion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_2.md) (`TORPEDO_A_FUSION_TORPEDO_2`)
+- [Light Fusion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_2.md) (`TORPEDO_B_FUSION_TORPEDO_2`)
+- [Medium Fusion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_2.md) (`TORPEDO_C_FUSION_TORPEDO_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

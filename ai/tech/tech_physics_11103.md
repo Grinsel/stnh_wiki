@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11103`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11103](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11103)
 
 ## Properties
@@ -26,16 +26,16 @@ The algorithms that power the iterative calculations of drones dedicated to rese
 
 All of these must be researched first:
 
-- [Introspective Prioritisation](tech_physics_11054.md) (`tech_physics_11054`)
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Introspective Prioritisation](https://www.stnewhorizons.org/ai/tech/tech_physics_11054.md) (`tech_physics_11054`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Combat Algorithms](tech_physics_01081.md) (`tech_physics_01081`)
-- [Entangled AI Network](tech_physics_11047.md) (`tech_physics_11047`)
-- [Vinculum](tech_physics_computing_25.md) (`tech_physics_computing_25`)
+- [Combat Algorithms](https://www.stnewhorizons.org/ai/tech/tech_physics_01081.md) (`tech_physics_01081`)
+- [Entangled AI Network](https://www.stnewhorizons.org/ai/tech/tech_physics_11047.md) (`tech_physics_11047`)
+- [Vinculum](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_25.md) (`tech_physics_computing_25`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

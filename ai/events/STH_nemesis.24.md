@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.24`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.24](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.24)
 
 ## Properties
@@ -74,11 +74,11 @@ Button text key: `STH_nemesis.24.a`
   - **Where:**
     - Has communications with The root scope
     - **Not:** Is the same as The root scope
-  - Trigger event [STH_nemesis.25](STH_nemesis.25.md) after 2 days
+  - Trigger event [STH_nemesis.25](https://www.stnewhorizons.org/ai/events/STH_nemesis.25.md) after 2 days
 
 ### Triggers events
 
-- [Reman population slaughtered](STH_nemesis.25.md) (`STH_nemesis.25`)
+- [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.25.md) (`STH_nemesis.25`)
 
 ## Option 2 of 2: There has been enough death for one day.
 
@@ -97,7 +97,7 @@ Button text key: `STH_nemesis.24.b`
   - **Where:**
     - Has communications with The root scope
     - **Not:** Is the same as The root scope
-  - Trigger event [STH_nemesis.26](STH_nemesis.26.md) after 2 days
+  - Trigger event [STH_nemesis.26](https://www.stnewhorizons.org/ai/events/STH_nemesis.26.md) after 2 days
 
 ### AI weight
 
@@ -107,7 +107,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Reman population slaughtered](STH_nemesis.26.md) (`STH_nemesis.26`)
+- [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.26.md) (`STH_nemesis.26`)
 
 ## Triggered by On-Actions
 
@@ -119,18 +119,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Reman population slaughtered](STH_nemesis.25.md) (`STH_nemesis.25`) - from option 1
-- [Reman population slaughtered](STH_nemesis.26.md) (`STH_nemesis.26`) - from option 2
+- [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.25.md) (`STH_nemesis.25`) - from option 1
+- [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.26.md) (`STH_nemesis.26`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Shinzon defeated](STH_nemesis.24.md) (`STH_nemesis.24`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.24.md) (`STH_nemesis.24`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Shinzon defeated](STH_nemesis.24.md) (`STH_nemesis.24`) <- **this event**
-- depth 1: [Reman population slaughtered](STH_nemesis.25.md) (`STH_nemesis.25`)
-- depth 1: [Reman population slaughtered](STH_nemesis.26.md) (`STH_nemesis.26`)
+- depth 0: [Shinzon defeated](https://www.stnewhorizons.org/ai/events/STH_nemesis.24.md) (`STH_nemesis.24`) <- **this event**
+- depth 1: [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.25.md) (`STH_nemesis.25`)
+- depth 1: [Reman population slaughtered](https://www.stnewhorizons.org/ai/events/STH_nemesis.26.md) (`STH_nemesis.26`)
 
 ## Flags set by this event
 
@@ -138,4 +138,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

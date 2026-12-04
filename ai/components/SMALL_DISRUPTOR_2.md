@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_DISRUPTOR_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_DISRUPTOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_DISRUPTOR_2)
 
 ## Properties
@@ -28,15 +28,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Small Phased Disruptor](SMALL_DISRUPTOR_3.md) (`SMALL_DISRUPTOR_3`)
-- **Upgraded from:** [Small Disruptor](SMALL_DISRUPTOR_1.md) (`SMALL_DISRUPTOR_1`)
+- **Upgrades to:** [Small Phased Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_DISRUPTOR_3.md) (`SMALL_DISRUPTOR_3`)
+- **Upgraded from:** [Small Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_DISRUPTOR_1.md) (`SMALL_DISRUPTOR_1`)
 
 ## Same component set (1)
 
 Other components in set `DISRUPTOR_2`:
 
-- [Medium Ion Disruptor](MEDIUM_DISRUPTOR_2.md) (`MEDIUM_DISRUPTOR_2`) - Medium
+- [Medium Ion Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_DISRUPTOR_2.md) (`MEDIUM_DISRUPTOR_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

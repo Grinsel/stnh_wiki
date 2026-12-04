@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.2030`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2030](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2030)
 
 ## Properties
@@ -37,7 +37,7 @@ Button text key: `STH_expedition.477.a`
 
 ### Effects
 
-- Trigger event [STH_expedition_4.2031](STH_expedition_4.2031.md) after 5 days (random delay up to 2 days)
+- Trigger event [STH_expedition_4.2031](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.md) after 5 days (random delay up to 2 days)
 - **Pick a random owned leader:**
   - **Where:**
     - Leader flag *"sth_expedition_hero_Leader_1"* is set
@@ -45,7 +45,7 @@ Button text key: `STH_expedition.477.a`
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2031.md) (`STH_expedition_4.2031`)
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.md) (`STH_expedition_4.2031`)
 
 ## Option 2 of 2: The crew should have more important things to do.
 
@@ -55,19 +55,19 @@ Button text key: `STH_expedition.477.b`
 
 Events this event fires:
 
-- [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2031.md) (`STH_expedition_4.2031`) - from option 1
+- [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.md) (`STH_expedition_4.2031`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2030.md) (`STH_expedition_4.2030`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.md) (`STH_expedition_4.2030`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2030.md) (`STH_expedition_4.2030`) <- **this event**
-- depth 1: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2031.md) (`STH_expedition_4.2031`)
-- depth 2: [Flagship 3-Year Mission Year 2: Elementary](STH_expedition_4.2032.md) (`STH_expedition_4.2032`)
-- depth 2: [World in a Bottle](STH_expedition_4.2033.md) (`STH_expedition_4.2033`)
+- depth 0: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2030.md) (`STH_expedition_4.2030`) <- **this event**
+- depth 1: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2031.md) (`STH_expedition_4.2031`)
+- depth 2: [Flagship 3-Year Mission Year 2: Elementary](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2032.md) (`STH_expedition_4.2032`)
+- depth 2: [World in a Bottle](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2033.md) (`STH_expedition_4.2033`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

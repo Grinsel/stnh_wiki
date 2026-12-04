@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_memorial_event.60`
-- **Listed in:** [Events > STH_memorial_event](groups/sth-memorial-event.md)
+- **Listed in:** [Events > STH_memorial_event](https://www.stnewhorizons.org/ai/events/groups/sth-memorial-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_memorial_event&selectedEvent=STH_memorial_event.60](https://www.stnewhorizons.org/events.html?namespace=STH_memorial_event&selectedEvent=STH_memorial_event.60)
 
 ## Properties
@@ -60,14 +60,14 @@ Button text key: `STH_memorial_event.60.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_memorial_event.70](STH_memorial_event.70.md) after 36000 days (random delay up to 18000 days)
+      - Trigger event [STH_memorial_event.70](https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.md) after 36000 days (random delay up to 18000 days)
     - **50:**
-      - Trigger event [STH_memorial_event.71](STH_memorial_event.71.md) after 36000 days (random delay up to 18000 days)
+      - Trigger event [STH_memorial_event.71](https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.md) after 36000 days (random delay up to 18000 days)
 
 ### Triggers events
 
-- [Memorial](STH_memorial_event.70.md) (`STH_memorial_event.70`)
-- [Memorial](STH_memorial_event.71.md) (`STH_memorial_event.71`)
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.md) (`STH_memorial_event.70`)
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.md) (`STH_memorial_event.71`)
 
 ## Option 2 of 3: Repair the monument.
 
@@ -88,14 +88,14 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **85:**
-      - Trigger event [STH_memorial_event.80](STH_memorial_event.80.md) after 14 days (random delay up to 3 days)
+      - Trigger event [STH_memorial_event.80](https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.md) after 14 days (random delay up to 3 days)
     - **15:**
-      - Trigger event [STH_memorial_event.81](STH_memorial_event.81.md) after 14 days (random delay up to 3 days)
+      - Trigger event [STH_memorial_event.81](https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.md) after 14 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [Memorial](STH_memorial_event.80.md) (`STH_memorial_event.80`)
-- [Memorial](STH_memorial_event.81.md) (`STH_memorial_event.81`)
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.md) (`STH_memorial_event.80`)
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.md) (`STH_memorial_event.81`)
 
 ## Option 3 of 3: Destroy the monument.
 
@@ -115,41 +115,41 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **75:**
-      - Trigger event [STH_memorial_event.90](STH_memorial_event.90.md) after 14 days (random delay up to 3 days)
+      - Trigger event [STH_memorial_event.90](https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.md) after 14 days (random delay up to 3 days)
     - **25:**
-      - Trigger event [STH_memorial_event.91](STH_memorial_event.91.md) after 14 days (random delay up to 3 days)
+      - Trigger event [STH_memorial_event.91](https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.md) after 14 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [Memorial](STH_memorial_event.90.md) (`STH_memorial_event.90`)
-- [Memorial](STH_memorial_event.91.md) (`STH_memorial_event.91`)
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.md) (`STH_memorial_event.90`)
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.md) (`STH_memorial_event.91`)
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [Memorial](STH_memorial_event.70.md) (`STH_memorial_event.70`) - from option 1
-- [Memorial](STH_memorial_event.71.md) (`STH_memorial_event.71`) - from option 1
-- [Memorial](STH_memorial_event.80.md) (`STH_memorial_event.80`) - from option 2
-- [Memorial](STH_memorial_event.81.md) (`STH_memorial_event.81`) - from option 2
-- [Memorial](STH_memorial_event.90.md) (`STH_memorial_event.90`) - from option 3
-- [Memorial](STH_memorial_event.91.md) (`STH_memorial_event.91`) - from option 3
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.md) (`STH_memorial_event.70`) - from option 1
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.md) (`STH_memorial_event.71`) - from option 1
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.md) (`STH_memorial_event.80`) - from option 2
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.md) (`STH_memorial_event.81`) - from option 2
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.md) (`STH_memorial_event.90`) - from option 3
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.md) (`STH_memorial_event.91`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Memorial](STH_memorial_event.60.md) (`STH_memorial_event.60`) (this event); this event is at depth 0.
+Part of a chain of 8 events linked by triggering. Chain start: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.60.md) (`STH_memorial_event.60`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Memorial](STH_memorial_event.60.md) (`STH_memorial_event.60`) <- **this event**
-- depth 1: [Memorial](STH_memorial_event.70.md) (`STH_memorial_event.70`)
-- depth 1: [Memorial](STH_memorial_event.71.md) (`STH_memorial_event.71`)
-- depth 1: [Memorial](STH_memorial_event.80.md) (`STH_memorial_event.80`)
-- depth 1: [Memorial](STH_memorial_event.81.md) (`STH_memorial_event.81`)
-- depth 1: [Memorial](STH_memorial_event.90.md) (`STH_memorial_event.90`)
-- depth 1: [Memorial](STH_memorial_event.91.md) (`STH_memorial_event.91`)
-- depth 2: [Memorial](STH_memorial_event.100.md) (`STH_memorial_event.100`)
+- depth 0: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.60.md) (`STH_memorial_event.60`) <- **this event**
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.md) (`STH_memorial_event.70`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.md) (`STH_memorial_event.71`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.md) (`STH_memorial_event.80`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.md) (`STH_memorial_event.81`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.md) (`STH_memorial_event.90`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.md) (`STH_memorial_event.91`)
+- depth 2: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.100.md) (`STH_memorial_event.100`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

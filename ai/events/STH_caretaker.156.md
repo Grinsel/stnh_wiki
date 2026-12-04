@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.156`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.156](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.156)
 
 ## Properties
@@ -93,16 +93,16 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_caretaker.1007`](STH_caretaker.1007.md) - via its own effects (not a specific option)
+- [`STH_caretaker.1007`](https://www.stnewhorizons.org/ai/events/STH_caretaker.1007.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_caretaker.1007`](STH_caretaker.1007.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_caretaker.1007`](https://www.stnewhorizons.org/ai/events/STH_caretaker.1007.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_caretaker.1007`](STH_caretaker.1007.md)
-- depth 1: [`STH_caretaker.156`](STH_caretaker.156.md) <- **this event**
+- depth 0: [`STH_caretaker.1007`](https://www.stnewhorizons.org/ai/events/STH_caretaker.1007.md)
+- depth 1: [`STH_caretaker.156`](https://www.stnewhorizons.org/ai/events/STH_caretaker.156.md) <- **this event**
 
 ## Flags set by this event
 
@@ -110,4 +110,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

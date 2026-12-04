@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03607`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03607](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03607)
 
 ## Properties
@@ -26,15 +26,15 @@ Rapid manufacturing of powerful vessels for our warriors to gain glory in are th
 
 All of these must be researched first:
 
-- [Advanced Battlecruiser Prototype](tech_engineering_03606.md) (`tech_engineering_03606`)
+- [Advanced Battlecruiser Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03606.md) (`tech_engineering_03606`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [B'rel Design Family Miniaturisation](tech_engineering_industry_1312.md) (`tech_engineering_industry_1312`)
-- [Klingon Warriors Lore Tellers](tech_klingon_society.md) (`tech_klingon_society`)
-- [Warship Blueprints](tech_engineering_03608.md) (`tech_engineering_03608`)
+- [B'rel Design Family Miniaturisation](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1312.md) (`tech_engineering_industry_1312`)
+- [Klingon Warriors Lore Tellers](https://www.stnewhorizons.org/ai/tech/tech_klingon_society.md) (`tech_klingon_society`)
+- [Warship Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03608.md) (`tech_engineering_03608`)
 
 ## Effects
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Bird-of-Prey IV](../ships/kdf_bop_brel.md) (`kdf_bop_brel`)
-- [Gunboat II](../ships/kdf_gunboat_brel_a.md) (`kdf_gunboat_brel_a`)
+- [Bird-of-Prey IV](https://www.stnewhorizons.org/ai/ships/kdf_bop_brel.md) (`kdf_bop_brel`)
+- [Gunboat II](https://www.stnewhorizons.org/ai/ships/kdf_gunboat_brel_a.md) (`kdf_gunboat_brel_a`)
 
 ## Faction availability
 
@@ -68,4 +68,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

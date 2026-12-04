@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_krenim_flavour.62`
-- **Listed in:** [Events > sth_krenim_flavour](groups/sth-krenim-flavour.md)
+- **Listed in:** [Events > sth_krenim_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.62](https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.62)
 
 ## Properties
@@ -33,7 +33,7 @@ Button text key: `sth_krenim_flavour.62.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"krenim_imperium"* is set
-  - Trigger event [sth_krenim_flavour.62](sth_krenim_flavour.62.md) after 1 days
+  - Trigger event [sth_krenim_flavour.62](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.62.md) after 1 days
   - **Pick a random owned ship:**
     - **Where:**
       - Ship size is **Time Ship**
@@ -41,20 +41,20 @@ Button text key: `sth_krenim_flavour.62.a`
 
 ### Triggers events
 
-- [Chroniton Frequency Exploited](sth_krenim_flavour.62.md) (`sth_krenim_flavour.62`)
+- [Chroniton Frequency Exploited](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.62.md) (`sth_krenim_flavour.62`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Chroniton Frequency Exploited](sth_krenim_flavour.62.md) (`sth_krenim_flavour.62`) - via option 1 "Excellent News."
+- [Chroniton Frequency Exploited](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.62.md) (`sth_krenim_flavour.62`) - via option 1 "Excellent News."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Chroniton Frequency Exploited](sth_krenim_flavour.62.md) (`sth_krenim_flavour.62`) - from option 1
+- [Chroniton Frequency Exploited](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.62.md) (`sth_krenim_flavour.62`) - from option 1
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

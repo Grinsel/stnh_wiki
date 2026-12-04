@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1148`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1148](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1148)
 
 ## Properties
@@ -33,7 +33,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country flag *"united_federation_of_planets"* is set OR Country flag *"united_earth"* is set
   - Set country flag *"skorr_jihad_crisis_resolved_forcefully"*
-  - Trigger event [STH_federation_story.1149](STH_federation_story.1149.md) after 7 days
+  - Trigger event [STH_federation_story.1149](https://www.stnewhorizons.org/ai/events/STH_federation_story.1149.md) after 7 days
 - **Pick a random country:**
   - **Where:**
     - Country flag *"tchars_rebellion"* is set
@@ -49,16 +49,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Soul of Alar](STH_federation_story.1149.md) (`STH_federation_story.1149`) - from the event's own effects (not a specific option)
+- [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1149.md) (`STH_federation_story.1149`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.1148`](STH_federation_story.1148.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_story.1148`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_story.1148`](STH_federation_story.1148.md) <- **this event**
-- depth 1: [Soul of Alar](STH_federation_story.1149.md) (`STH_federation_story.1149`)
+- depth 0: [`STH_federation_story.1148`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1148.md) <- **this event**
+- depth 1: [Soul of Alar](https://www.stnewhorizons.org/ai/events/STH_federation_story.1149.md) (`STH_federation_story.1149`)
 
 ## Flags set by this event
 
@@ -66,4 +66,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

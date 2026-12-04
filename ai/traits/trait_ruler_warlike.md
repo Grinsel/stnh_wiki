@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_warlike`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_warlike](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_warlike)
 
 ## Description
@@ -33,12 +33,12 @@ None.
 
 ## Pre-scripted empires with this trait (5)
 
-- [Klingon Empire](../empires/KlingonEmpire.md) (`KlingonEmpire`) - ruler trait
-- [Nausicaan Tribes](../empires/NausicaanTribes.md) (`NausicaanTribes`) - ruler trait
-- [Orion Trade Union](../empires/OrionFreeStates.md) (`OrionFreeStates`) - ruler trait
-- [Orion Trade Union](../empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - ruler trait
-- [Pakled Clan Groups](../empires/PakledGroupings.md) (`PakledGroupings`) - ruler trait
+- [Klingon Empire](https://www.stnewhorizons.org/ai/empires/KlingonEmpire.md) (`KlingonEmpire`) - ruler trait
+- [Nausicaan Tribes](https://www.stnewhorizons.org/ai/empires/NausicaanTribes.md) (`NausicaanTribes`) - ruler trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates.md) (`OrionFreeStates`) - ruler trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - ruler trait
+- [Pakled Clan Groups](https://www.stnewhorizons.org/ai/empires/PakledGroupings.md) (`PakledGroupings`) - ruler trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

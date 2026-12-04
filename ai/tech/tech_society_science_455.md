@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_science_455`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_science_455](https://www.stnewhorizons.org/tech.html?focus=tech_society_science_455)
 
 ## Properties
@@ -26,13 +26,13 @@ If we are to one day be on the cutting edge of technology, then we need to make 
 
 All of these must be researched first:
 
-- [Automated Exploration Protocols](tech_automated_exploring.md) (`tech_automated_exploring`)
+- [Automated Exploration Protocols](https://www.stnewhorizons.org/ai/tech/tech_automated_exploring.md) (`tech_automated_exploring`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Research Patterns](tech_society_biology_1049.md) (`tech_society_biology_1049`)
+- [Research Patterns](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1049.md) (`tech_society_biology_1049`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

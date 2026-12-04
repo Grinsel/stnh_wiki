@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_futility_borg_1`
-- **Listed in:** [Traditions > Futility Traditions](index.md)
+- **Listed in:** [Traditions > Futility Traditions](https://www.stnewhorizons.org/ai/traditions/groups/futility-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_futility_borg_1](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_futility_borg_1)
 
 ## Properties
@@ -26,17 +26,17 @@ No predecessor inside the tree (first row).
 
 Leads to (arrows out of this tradition):
 
-- [Tactical Subcommand Priority Interlink](tr_futility_borg_2.md) (`tr_futility_borg_2`)
+- [Tactical Subcommand Priority Interlink](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_2.md) (`tr_futility_borg_2`)
 
 The whole tree:
 
-- Adoption bonus: [Futility Traditions](tr_futility_borg_adopt.md) (`tr_futility_borg_adopt`)
-- Level 1: [Preloaded Engagement Patterns](tr_futility_borg_1.md) (`tr_futility_borg_1`)
-- Level 1: [Isothermal Containment Fields](tr_futility_borg_4.md) (`tr_futility_borg_4`)
-- Level 2: [Tactical Subcommand Priority Interlink](tr_futility_borg_2.md) (`tr_futility_borg_2`) - after Preloaded Engagement Patterns
-- Level 2: [Transtemporal Weapon Adaptations](tr_futility_borg_5.md) (`tr_futility_borg_5`) - after Isothermal Containment Fields
-- Level 3: [Predictive Targeting Sensors](tr_futility_borg_3.md) (`tr_futility_borg_3`) - after Tactical Subcommand Priority Interlink
-- Completion bonus: [Futility Traditions Finished](tr_futility_borg_finish.md) (`tr_futility_borg_finish`)
+- Adoption bonus: [Futility Traditions](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_adopt.md) (`tr_futility_borg_adopt`)
+- Level 1: [Preloaded Engagement Patterns](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_1.md) (`tr_futility_borg_1`)
+- Level 1: [Isothermal Containment Fields](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_4.md) (`tr_futility_borg_4`)
+- Level 2: [Tactical Subcommand Priority Interlink](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_2.md) (`tr_futility_borg_2`) - after Preloaded Engagement Patterns
+- Level 2: [Transtemporal Weapon Adaptations](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_5.md) (`tr_futility_borg_5`) - after Isothermal Containment Fields
+- Level 3: [Predictive Targeting Sensors](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_3.md) (`tr_futility_borg_3`) - after Tactical Subcommand Priority Interlink
+- Completion bonus: [Futility Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_finish.md) (`tr_futility_borg_finish`)
 
 ## Referenced by (1)
 
@@ -44,8 +44,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Traditions (1)
 
-- [Tactical Subcommand Priority Interlink](tr_futility_borg_2.md) (`tr_futility_borg_2`) - in: requirements
+- [Tactical Subcommand Priority Interlink](https://www.stnewhorizons.org/ai/traditions/tr_futility_borg_2.md) (`tr_futility_borg_2`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

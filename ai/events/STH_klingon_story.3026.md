@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.3026`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3026](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.3026)
 
 ## Properties
@@ -189,16 +189,16 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Failed to provide Aid](STH_klingon_story.3025.md) (`STH_klingon_story.3025`) - via option 1 "Understood."
+- [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3025.md) (`STH_klingon_story.3025`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Failed to provide Aid](STH_klingon_story.3025.md) (`STH_klingon_story.3025`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3025.md) (`STH_klingon_story.3025`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Failed to provide Aid](STH_klingon_story.3025.md) (`STH_klingon_story.3025`)
-- depth 1: [Failed to provide Aid](STH_klingon_story.3026.md) (`STH_klingon_story.3026`) <- **this event**
+- depth 0: [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3025.md) (`STH_klingon_story.3025`)
+- depth 1: [Failed to provide Aid](https://www.stnewhorizons.org/ai/events/STH_klingon_story.3026.md) (`STH_klingon_story.3026`) <- **this event**
 
 ## Flags set by this event
 
@@ -206,4 +206,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

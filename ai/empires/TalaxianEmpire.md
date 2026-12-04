@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TalaxianEmpire`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TalaxianEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=TalaxianEmpire)
 
 ## Overview
@@ -28,8 +28,8 @@ Talaxians tend to be very friendly, as well as quite spiritual in their beliefs.
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** TLS
 - **Culture:** `talaxian_01`
@@ -44,8 +44,8 @@ Talaxians tend to be very friendly, as well as quite spiritual in their beliefs.
 
 ## Civics
 
-- [Agrarian Idyll](../civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`)
-- [Beacon of Liberty](../civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`)
+- [Beacon of Liberty](https://www.stnewhorizons.org/ai/civics/civic_beacon_of_liberty.md) (`civic_beacon_of_liberty`)
 
 ## Species
 
@@ -70,11 +70,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Migratory](../traits/trait_nomadic.md) (`trait_nomadic`)
-- [Weak](../traits/trait_weak.md) (`trait_weak`)
-- [Quick Learners](../traits/trait_quick_learners.md) (`trait_quick_learners`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Migratory](https://www.stnewhorizons.org/ai/traits/trait_nomadic.md) (`trait_nomadic`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -90,7 +90,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Salix
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 
 ## Galaxy maps
 
@@ -114,4 +114,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

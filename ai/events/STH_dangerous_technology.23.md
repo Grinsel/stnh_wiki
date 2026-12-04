@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dangerous_technology.23`
-- **Listed in:** [Events > STH_dangerous_technology](groups/sth-dangerous-technology.md)
+- **Listed in:** [Events > STH_dangerous_technology](https://www.stnewhorizons.org/ai/events/groups/sth-dangerous-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.23](https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.23)
 
 ## Properties
@@ -36,4 +36,4 @@ Button text key: `STH_dangerous_technology.23.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

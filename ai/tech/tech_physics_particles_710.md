@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_710`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_710](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_710)
 
 ## Properties
@@ -26,13 +26,13 @@ Anti-torpedo point defence weapon systems have experienced varying success again
 
 All of these must be researched first:
 
-- [Neural Interlink Guided Charge](tech_physics_particles_708.md) (`tech_physics_particles_708`)
+- [Neural Interlink Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_708.md) (`tech_physics_particles_708`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Decalithium-Modified Guided Charge](tech_engineering_14030.md) (`tech_engineering_14030`)
+- [Decalithium-Modified Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_engineering_14030.md) (`tech_engineering_14030`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Interspatial Charge VI](../components/TORPEDO_A_BORG_TORPEDO_6.md) (`TORPEDO_A_BORG_TORPEDO_6`)
-- [Light Interspatial Charge VI](../components/TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`)
-- [Medium Interspatial Charge VI](../components/TORPEDO_C_BORG_TORPEDO_6.md) (`TORPEDO_C_BORG_TORPEDO_6`)
-- [Heavy Interspatial Charge VI](../components/TORPEDO_D_BORG_TORPEDO_6.md) (`TORPEDO_D_BORG_TORPEDO_6`)
-- [Very Heavy Interspatial Charge VI](../components/TORPEDO_E_BORG_TORPEDO_6.md) (`TORPEDO_E_BORG_TORPEDO_6`)
+- [Miniaturised Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_A_BORG_TORPEDO_6.md) (`TORPEDO_A_BORG_TORPEDO_6`)
+- [Light Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_B_BORG_TORPEDO_6.md) (`TORPEDO_B_BORG_TORPEDO_6`)
+- [Medium Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_C_BORG_TORPEDO_6.md) (`TORPEDO_C_BORG_TORPEDO_6`)
+- [Heavy Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_D_BORG_TORPEDO_6.md) (`TORPEDO_D_BORG_TORPEDO_6`)
+- [Very Heavy Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_E_BORG_TORPEDO_6.md) (`TORPEDO_E_BORG_TORPEDO_6`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

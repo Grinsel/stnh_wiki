@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_defense_556`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_defense_556](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_defense_556)
 
 ## Properties
@@ -26,14 +26,14 @@ Processes for platforms guarding the approaches to low planetary orbits without 
 
 All of these must be researched first:
 
-- [Braving the Dark](tech_society_statecraft_924.md) (`tech_society_statecraft_924`)
-- [Large Scale Infrastructure Construction](tech_engineering_12836.md) (`tech_engineering_12836`)
+- [Braving the Dark](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_924.md) (`tech_society_statecraft_924`)
+- [Large Scale Infrastructure Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12836.md) (`tech_engineering_12836`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Observing the Dark](tech_society_statecraft_925.md) (`tech_society_statecraft_925`)
+- [Observing the Dark](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_925.md) (`tech_society_statecraft_925`)
 
 ## Effects
 
@@ -49,4 +49,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

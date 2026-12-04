@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `undine_toiler`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_toiler](https://www.stnewhorizons.org/economy.html?tab=jobs&select=undine_toiler)
 
 ## Info
@@ -31,7 +31,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Energy Credits](../resources/energy.md) (`energy`) +1, [Food](../resources/food.md) (`food`) +1, [Minerals](../resources/minerals.md) (`minerals`) +1, [Unity](../resources/unity.md) (`unity`) +1
+- **Produces:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +1, [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +1, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +1, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +1
 
 ## Possible (pre-triggers)
 
@@ -68,8 +68,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_undine_toil
 
 ### Buildings (1)
 
-- [Undine Toiler Outpost](../buildings/building_undine_toiler_outpost.md) (`building_undine_toiler_outpost`): +1200 (planet modifier)
+- [Undine Toiler Outpost](https://www.stnewhorizons.org/ai/buildings/building_undine_toiler_outpost.md) (`building_undine_toiler_outpost`): +1200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_passenger_paradise`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_passenger_paradise](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_passenger_paradise)
 
 ## Properties
@@ -24,16 +24,16 @@ A fully enclosed habitation dome with a self-contained ecosystem, a private para
 
 All of these technologies must be researched before the building becomes available:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Upgraded from
 
-- [Passenger Estates](building_passenger_dorms.md) (`building_passenger_dorms`)
+- [Passenger Estates](https://www.stnewhorizons.org/ai/buildings/building_passenger_dorms.md) (`building_passenger_dorms`)
 
 ## Upgrade chain (2 levels)
 
-1. [Passenger Estates](building_passenger_dorms.md) (`building_passenger_dorms`)
-2. [Paradise Dome](building_passenger_paradise.md) (`building_passenger_paradise`) (this building)
+1. [Passenger Estates](https://www.stnewhorizons.org/ai/buildings/building_passenger_dorms.md) (`building_passenger_dorms`)
+2. [Paradise Dome](https://www.stnewhorizons.org/ai/buildings/building_passenger_paradise.md) (`building_passenger_paradise`) (this building)
 
 ## Resources
 
@@ -50,7 +50,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5, [Exotic Gases](../resources/exotic_gases.md) (`exotic_gases`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5, [Exotic Gases](https://www.stnewhorizons.org/ai/resources/exotic_gases.md) (`exotic_gases`) -1
 
 ## Modifiers
 
@@ -67,4 +67,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_BIO_ANTI_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BIO_ANTI_5](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_BIO_ANTI_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Bio-Pulse Weapon V: 10350 Gigawatts
 
 Technologies required to use this component:
 
-- [Extradimensional Antiproton Weapon](../tech/tech_physics_01950.md) (`tech_physics_01950`)
+- [Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01950.md) (`tech_physics_01950`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Mounted Bio-Pulse Weapon IV](STARBASE_BIO_ANTI_4.md) (`STARBASE_BIO_ANTI_4`)
+- **Upgraded from:** [Mounted Bio-Pulse Weapon IV](https://www.stnewhorizons.org/ai/components/STARBASE_BIO_ANTI_4.md) (`STARBASE_BIO_ANTI_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.9100`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.9100](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.9100)
 
 ## Properties
@@ -52,26 +52,26 @@ Executed as soon as the event fires, before the player picks an option:
         - +33 Distance
         - Angle:
     - Set country flag *"borg_sphere_emergency_cooldown"* (30 days)
-    - Trigger event [STH_borg.9101](STH_borg.9101.md) after 1 days
+    - Trigger event [STH_borg.9101](https://www.stnewhorizons.org/ai/events/STH_borg.9101.md) after 1 days
     - **From:**
-      - Trigger event [STH_borg.9102](STH_borg.9102.md) after 1 days
+      - Trigger event [STH_borg.9102](https://www.stnewhorizons.org/ai/events/STH_borg.9102.md) after 1 days
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Cube Destruction Emergency Protocol](STH_borg.9101.md) (`STH_borg.9101`) - from the event's own effects (not a specific option)
-- [A Sphere emerges!](STH_borg.9102.md) (`STH_borg.9102`) - from the event's own effects (not a specific option)
+- [Cube Destruction Emergency Protocol](https://www.stnewhorizons.org/ai/events/STH_borg.9101.md) (`STH_borg.9101`) - from the event's own effects (not a specific option)
+- [A Sphere emerges!](https://www.stnewhorizons.org/ai/events/STH_borg.9102.md) (`STH_borg.9102`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.9100`](STH_borg.9100.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_borg.9100`](https://www.stnewhorizons.org/ai/events/STH_borg.9100.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.9100`](STH_borg.9100.md) <- **this event**
-- depth 1: [Cube Destruction Emergency Protocol](STH_borg.9101.md) (`STH_borg.9101`)
-- depth 1: [A Sphere emerges!](STH_borg.9102.md) (`STH_borg.9102`)
+- depth 0: [`STH_borg.9100`](https://www.stnewhorizons.org/ai/events/STH_borg.9100.md) <- **this event**
+- depth 1: [Cube Destruction Emergency Protocol](https://www.stnewhorizons.org/ai/events/STH_borg.9101.md) (`STH_borg.9101`)
+- depth 1: [A Sphere emerges!](https://www.stnewhorizons.org/ai/events/STH_borg.9102.md) (`STH_borg.9102`)
 
 ## Flags set by this event
 
@@ -79,4 +79,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

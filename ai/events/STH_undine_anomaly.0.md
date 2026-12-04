@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_anomaly.0`
-- **Listed in:** [Events > STH_undine_anomaly](groups/sth-undine-anomaly.md)
+- **Listed in:** [Events > STH_undine_anomaly](https://www.stnewhorizons.org/ai/events/groups/sth-undine-anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_anomaly&selectedEvent=STH_undine_anomaly.0](https://www.stnewhorizons.org/events.html?namespace=STH_undine_anomaly&selectedEvent=STH_undine_anomaly.0)
 
 ## Properties
@@ -29,7 +29,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - The leader exists
     - Ship class is **Science Ship**
-  - Trigger event [STH_undine_anomaly.1](STH_undine_anomaly.1.md) after 5 days (random delay up to 2 days)
+  - Trigger event [STH_undine_anomaly.1](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.1.md) after 5 days (random delay up to 2 days)
 
 ## Triggered by On-Actions
 
@@ -41,22 +41,22 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [A disturbance in the Fluidic Realm](STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`) - from the event's own effects (not a specific option)
+- [A disturbance in the Fluidic Realm](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_undine_anomaly.0`](STH_undine_anomaly.0.md) (this event); this event is at depth 0.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_undine_anomaly.0`](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.0.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_anomaly.0`](STH_undine_anomaly.0.md) <- **this event**
-- depth 1: [A disturbance in the Fluidic Realm](STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`)
-- depth 2: [A disturbance in the Fluidic Realm](STH_undine_anomaly.2.md) (`STH_undine_anomaly.2`)
-- depth 2: [A disturbance in the Fluidic Realm](STH_undine_anomaly.3.md) (`STH_undine_anomaly.3`)
-- depth 3: [Bio Ship Lost!](STH_undine_anomaly.4.md) (`STH_undine_anomaly.4`)
-- depth 3: [Ship breaks free](STH_undine_anomaly.5.md) (`STH_undine_anomaly.5`)
-- depth 3: [The phenomenon vanishes](STH_undine_anomaly.6.md) (`STH_undine_anomaly.6`)
+- depth 0: [`STH_undine_anomaly.0`](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.0.md) <- **this event**
+- depth 1: [A disturbance in the Fluidic Realm](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`)
+- depth 2: [A disturbance in the Fluidic Realm](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.2.md) (`STH_undine_anomaly.2`)
+- depth 2: [A disturbance in the Fluidic Realm](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.3.md) (`STH_undine_anomaly.3`)
+- depth 3: [Bio Ship Lost!](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.4.md) (`STH_undine_anomaly.4`)
+- depth 3: [Ship breaks free](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.5.md) (`STH_undine_anomaly.5`)
+- depth 3: [The phenomenon vanishes](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.6.md) (`STH_undine_anomaly.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

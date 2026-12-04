@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.1010`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.1010](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.1010)
 
 ## Properties
@@ -50,18 +50,18 @@ Button text key: `STH_distress_call_event.1010.a`
 
 Events that fire this event:
 
-- [Distress Call](STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`) - via option 2 "Switch to backup relays and maintain the tractor."
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`) - via option 2 "Switch to backup relays and maintain the tractor."
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Distress Call](STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`)
-- depth 1: [Distress Call](STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`)
-- depth 2: [Distress Call](STH_distress_call_event.1010.md) (`STH_distress_call_event.1010`) <- **this event**
+- depth 0: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1000.md) (`STH_distress_call_event.1000`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1001.md) (`STH_distress_call_event.1001`)
+- depth 2: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.1010.md) (`STH_distress_call_event.1010`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

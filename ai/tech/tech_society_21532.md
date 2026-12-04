@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21532`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21532](https://www.stnewhorizons.org/tech.html?focus=tech_society_21532)
 
 ## Properties
@@ -26,14 +26,14 @@ Citizens travel from all over to visit the Emporium, where the most unique and s
 
 All of these must be researched first:
 
-- [Galactic Market Economics](tech_society_02425.md) (`tech_society_02425`)
+- [Galactic Market Economics](https://www.stnewhorizons.org/ai/tech/tech_society_02425.md) (`tech_society_02425`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Galactic Stock Exchange](tech_society_galactic_388.md) (`tech_society_galactic_388`)
-- [Intelligent Algo-Traders](tech_society_21533.md) (`tech_society_21533`)
+- [Galactic Stock Exchange](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_388.md) (`tech_society_galactic_388`)
+- [Intelligent Algo-Traders](https://www.stnewhorizons.org/ai/tech/tech_society_21533.md) (`tech_society_21533`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

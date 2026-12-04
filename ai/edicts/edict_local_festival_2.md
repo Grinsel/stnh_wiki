@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_local_festival_2`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_local_festival_2](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_local_festival_2)
 
 ## Properties
@@ -23,7 +23,7 @@ Kot'baval is a great annual celebration, marking the glorious victory of Kahless
 
 Technologies that must be researched before this edict is available:
 
-- [Party Competition Theory](../tech/tech_society_02217.md) (`tech_society_02217`)
+- [Party Competition Theory](https://www.stnewhorizons.org/ai/tech/tech_society_02217.md) (`tech_society_02217`)
 
 ## Resources
 
@@ -61,8 +61,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
+- [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

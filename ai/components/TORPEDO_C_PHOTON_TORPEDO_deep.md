@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_PHOTON_TORPEDO_deep`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PHOTON_TORPEDO_deep](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_PHOTON_TORPEDO_deep)
 
 ## Properties
@@ -32,7 +32,7 @@ Medium Advanced Long-Range Photon Torpedo: 680 IsotonsMedium Andorian Phaser: 4.
 
 Technologies required to use this component:
 
-- [Deep Strike Advanced Torpedoes](../tech/tech_engineering_deep_655.md) (`tech_engineering_deep_655`)
+- [Deep Strike Advanced Torpedoes](https://www.stnewhorizons.org/ai/tech/tech_engineering_deep_655.md) (`tech_engineering_deep_655`)
 
 ## Resources
 
@@ -50,4 +50,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

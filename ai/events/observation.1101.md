@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1101`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1101](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1101)
 
 ## Properties
@@ -49,13 +49,13 @@ Button text key: `DISCONCERTING`
     - **High:**
       - +10 Add Awareness
 - ***Behind the scenes:***
-  - Trigger event [observation.1102](observation.1102.md) after 900 days (random delay up to 1800 days)
+  - Trigger event [observation.1102](https://www.stnewhorizons.org/ai/events/observation.1102.md) after 900 days (random delay up to 1800 days)
 - **Observation Breach Effect:**
   - RESOLUTION: Non-Interference Act
 
 ### Triggers events
 
-- [\[pre_ftl_planet.GetName\]: Task Force Activities](observation.1102.md) (`observation.1102`)
+- [\[pre_ftl_planet.GetName\]: Task Force Activities](https://www.stnewhorizons.org/ai/events/observation.1102.md) (`observation.1102`)
 
 ## After Effects
 
@@ -68,27 +68,27 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`observation.1100`](observation.1100.md) - via its own effects (not a specific option)
+- [`observation.1100`](https://www.stnewhorizons.org/ai/events/observation.1100.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[pre_ftl_planet.GetName\]: Task Force Activities](observation.1102.md) (`observation.1102`) - from option 1
+- [\[pre_ftl_planet.GetName\]: Task Force Activities](https://www.stnewhorizons.org/ai/events/observation.1102.md) (`observation.1102`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`observation.1100`](observation.1100.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`observation.1100`](https://www.stnewhorizons.org/ai/events/observation.1100.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.1100`](observation.1100.md)
-- depth 1: [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](observation.1101.md) (`observation.1101`) <- **this event**
-- depth 2: [\[pre_ftl_planet.GetName\]: Task Force Activities](observation.1102.md) (`observation.1102`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Observation Post Lost](observation.1103.md) (`observation.1103`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Task Force Disbanded](observation.1104.md) (`observation.1104`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Surgical Strike](observation.1105.md) (`observation.1105`)
+- depth 0: [`observation.1100`](https://www.stnewhorizons.org/ai/events/observation.1100.md)
+- depth 1: [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](https://www.stnewhorizons.org/ai/events/observation.1101.md) (`observation.1101`) <- **this event**
+- depth 2: [\[pre_ftl_planet.GetName\]: Task Force Activities](https://www.stnewhorizons.org/ai/events/observation.1102.md) (`observation.1102`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Observation Post Lost](https://www.stnewhorizons.org/ai/events/observation.1103.md) (`observation.1103`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Task Force Disbanded](https://www.stnewhorizons.org/ai/events/observation.1104.md) (`observation.1104`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Surgical Strike](https://www.stnewhorizons.org/ai/events/observation.1105.md) (`observation.1105`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

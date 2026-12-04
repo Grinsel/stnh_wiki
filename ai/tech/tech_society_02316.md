@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02316`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02316](https://www.stnewhorizons.org/tech.html?focus=tech_society_02316)
 
 ## Properties
@@ -26,7 +26,7 @@ For nine millennia, the Zakdorn have been regarded by other races as having the 
 
 All of these must be researched first:
 
-- [Field Testing](tech_society_12319.md) (`tech_society_12319`)
+- [Field Testing](https://www.stnewhorizons.org/ai/tech/tech_society_12319.md) (`tech_society_12319`)
 
 ## Leads to
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Zakdornian Training Centre](../buildings/building_training_centre_2.md) (`building_training_centre_2`)
+- [Zakdornian Training Centre](https://www.stnewhorizons.org/ai/buildings/building_training_centre_2.md) (`building_training_centre_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -4,151 +4,151 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Curation Complete](../STH_relic_hunters.110.md) - `STH_relic_hunters.110` - Country event, 1 option, triggered only
-- [We have recovered the colAndor Scrolls!](../STH_relic_hunters.111.md) - `STH_relic_hunters.111` - Country event, 1 option, triggered only
-- [We have recovered the Rules of Acquisition!](../STH_relic_hunters.112.md) - `STH_relic_hunters.112` - Country event, 1 option, triggered only
-- [We have recovered the Sacred Chalice of Rixx!](../STH_relic_hunters.113.md) - `STH_relic_hunters.113` - Country event, 1 option, triggered only
-- [We have recovered the Kir'Shara!](../STH_relic_hunters.114.md) - `STH_relic_hunters.114` - Country event, 1 option, triggered only
-- [We have recovered several works of Cardassian literature!](../STH_relic_hunters.115.md) - `STH_relic_hunters.115` - Country event, 1 option, triggered only
-- [We have recovered many orbs of a dangerous nature!](../STH_relic_hunters.116.md) - `STH_relic_hunters.116` - Country event, 1 option, triggered only
-- [We have recovered several intriguing weapons and armor!](../STH_relic_hunters.117.md) - `STH_relic_hunters.117` - Country event, 1 option, triggered only
-- [We have recovered an intriguing artifact!](../STH_relic_hunters.118.md) - `STH_relic_hunters.118` - Country event, 1 option, triggered only
-- [We have recovered an intriguing artifact!](../STH_relic_hunters.119.md) - `STH_relic_hunters.119` - Country event, 1 option, triggered only
-- [We have recovered an intriguing artifact!](../STH_relic_hunters.120.md) - `STH_relic_hunters.120` - Country event, 1 option, triggered only
-- [We have recovered an intriguing pair of weapons!](../STH_relic_hunters.121.md) - `STH_relic_hunters.121` - Country event, 1 option, triggered only
-- [STH_relic_hunters.200](../STH_relic_hunters.200.md) - `STH_relic_hunters.200` - Country event, 0 options, hidden, triggered only
-- [Reading Rules of Acquisition](../STH_relic_hunters.201.md) - `STH_relic_hunters.201` - Country event, 1 option, triggered only
-- [Reading Rules of Acquisition](../STH_relic_hunters.202.md) - `STH_relic_hunters.202` - Country event, 1 option, triggered only
-- [Reading Rules of Acquisition](../STH_relic_hunters.203.md) - `STH_relic_hunters.203` - Country event, 1 option, triggered only
-- [Reading Rules of Acquisition](../STH_relic_hunters.204.md) - `STH_relic_hunters.204` - Country event, 1 option, triggered only
-- [Reading Rules of Acquisition](../STH_relic_hunters.205.md) - `STH_relic_hunters.205` - Country event, 1 option, triggered only
-- [Reading Rules of Acquisition](../STH_relic_hunters.206.md) - `STH_relic_hunters.206` - Country event, 1 option, triggered only
-- [Reading Rules of Acquisition](../STH_relic_hunters.207.md) - `STH_relic_hunters.207` - Country event, 1 option, triggered only
-- [STH_relic_hunters.300](../STH_relic_hunters.300.md) - `STH_relic_hunters.300` - Country event, 0 options, hidden, triggered only
-- [Teachings of Surak](../STH_relic_hunters.301.md) - `STH_relic_hunters.301` - Country event, 1 option, triggered only
-- [Teachings of Surak](../STH_relic_hunters.302.md) - `STH_relic_hunters.302` - Country event, 1 option, triggered only
-- [Teachings of Surak](../STH_relic_hunters.303.md) - `STH_relic_hunters.303` - Country event, 1 option, triggered only
-- [Teachings of Surak](../STH_relic_hunters.304.md) - `STH_relic_hunters.304` - Country event, 1 option, triggered only
-- [Teachings of Surak](../STH_relic_hunters.305.md) - `STH_relic_hunters.305` - Country event, 1 option, triggered only
-- [Literature Review](../STH_relic_hunters.500.md) - `STH_relic_hunters.500` - Country event, 1 option, triggered only
-- [Literature Review](../STH_relic_hunters.501.md) - `STH_relic_hunters.501` - Country event, 1 option, triggered only
-- [Literature Review](../STH_relic_hunters.502.md) - `STH_relic_hunters.502` - Country event, 1 option, triggered only
-- [Auctioning A Relic](../STH_relic_hunters.600.md) - `STH_relic_hunters.600` - Country event, 27 options, triggered only
-- [STH_relic_hunters.601](../STH_relic_hunters.601.md) - `STH_relic_hunters.601` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.602.md) - `STH_relic_hunters.602` - Country event, 6 options, triggered only
-- [STH_relic_hunters.603](../STH_relic_hunters.603.md) - `STH_relic_hunters.603` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.604.md) - `STH_relic_hunters.604` - Country event, 6 options, triggered only
-- [STH_relic_hunters.605](../STH_relic_hunters.605.md) - `STH_relic_hunters.605` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.606.md) - `STH_relic_hunters.606` - Country event, 6 options, triggered only
-- [STH_relic_hunters.607](../STH_relic_hunters.607.md) - `STH_relic_hunters.607` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.608.md) - `STH_relic_hunters.608` - Country event, 6 options, triggered only
-- [STH_relic_hunters.609](../STH_relic_hunters.609.md) - `STH_relic_hunters.609` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.610.md) - `STH_relic_hunters.610` - Country event, 6 options, triggered only
-- [STH_relic_hunters.611](../STH_relic_hunters.611.md) - `STH_relic_hunters.611` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.612.md) - `STH_relic_hunters.612` - Country event, 6 options, triggered only
-- [STH_relic_hunters.613](../STH_relic_hunters.613.md) - `STH_relic_hunters.613` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.614.md) - `STH_relic_hunters.614` - Country event, 6 options, triggered only
-- [STH_relic_hunters.615](../STH_relic_hunters.615.md) - `STH_relic_hunters.615` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.616.md) - `STH_relic_hunters.616` - Country event, 6 options, triggered only
-- [STH_relic_hunters.617](../STH_relic_hunters.617.md) - `STH_relic_hunters.617` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.618.md) - `STH_relic_hunters.618` - Country event, 6 options, triggered only
-- [STH_relic_hunters.619](../STH_relic_hunters.619.md) - `STH_relic_hunters.619` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.620.md) - `STH_relic_hunters.620` - Country event, 6 options, triggered only
-- [STH_relic_hunters.621](../STH_relic_hunters.621.md) - `STH_relic_hunters.621` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.622.md) - `STH_relic_hunters.622` - Country event, 6 options, triggered only
-- [STH_relic_hunters.623](../STH_relic_hunters.623.md) - `STH_relic_hunters.623` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.624.md) - `STH_relic_hunters.624` - Country event, 6 options, triggered only
-- [STH_relic_hunters.625](../STH_relic_hunters.625.md) - `STH_relic_hunters.625` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.626.md) - `STH_relic_hunters.626` - Country event, 6 options, triggered only
-- [STH_relic_hunters.627](../STH_relic_hunters.627.md) - `STH_relic_hunters.627` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.628.md) - `STH_relic_hunters.628` - Country event, 6 options, triggered only
-- [STH_relic_hunters.629](../STH_relic_hunters.629.md) - `STH_relic_hunters.629` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.630.md) - `STH_relic_hunters.630` - Country event, 6 options, triggered only
-- [STH_relic_hunters.631](../STH_relic_hunters.631.md) - `STH_relic_hunters.631` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.632.md) - `STH_relic_hunters.632` - Country event, 6 options, triggered only
-- [STH_relic_hunters.633](../STH_relic_hunters.633.md) - `STH_relic_hunters.633` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.634.md) - `STH_relic_hunters.634` - Country event, 6 options, triggered only
-- [STH_relic_hunters.635](../STH_relic_hunters.635.md) - `STH_relic_hunters.635` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.636.md) - `STH_relic_hunters.636` - Country event, 6 options, triggered only
-- [STH_relic_hunters.637](../STH_relic_hunters.637.md) - `STH_relic_hunters.637` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.638.md) - `STH_relic_hunters.638` - Country event, 6 options, triggered only
-- [STH_relic_hunters.639](../STH_relic_hunters.639.md) - `STH_relic_hunters.639` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.640.md) - `STH_relic_hunters.640` - Country event, 6 options, triggered only
-- [STH_relic_hunters.641](../STH_relic_hunters.641.md) - `STH_relic_hunters.641` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.642.md) - `STH_relic_hunters.642` - Country event, 6 options, triggered only
-- [STH_relic_hunters.643](../STH_relic_hunters.643.md) - `STH_relic_hunters.643` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.644.md) - `STH_relic_hunters.644` - Country event, 6 options, triggered only
-- [STH_relic_hunters.645](../STH_relic_hunters.645.md) - `STH_relic_hunters.645` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.646.md) - `STH_relic_hunters.646` - Country event, 6 options, triggered only
-- [STH_relic_hunters.647](../STH_relic_hunters.647.md) - `STH_relic_hunters.647` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.648.md) - `STH_relic_hunters.648` - Country event, 6 options, triggered only
-- [STH_relic_hunters.649](../STH_relic_hunters.649.md) - `STH_relic_hunters.649` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.650.md) - `STH_relic_hunters.650` - Country event, 6 options, triggered only
-- [STH_relic_hunters.651](../STH_relic_hunters.651.md) - `STH_relic_hunters.651` - Country event, 0 options, hidden, triggered only
-- [Auction Concluded](../STH_relic_hunters.652.md) - `STH_relic_hunters.652` - Country event, 6 options, triggered only
-- [Select an Empire](../STH_relic_hunters.700.md) - `STH_relic_hunters.700` - Country event, 6 options, triggered only
-- [Select a group of specialists](../STH_relic_hunters.701.md) - `STH_relic_hunters.701` - Country event, 10 options, triggered only
-- [Select an Amount of Support](../STH_relic_hunters.702.md) - `STH_relic_hunters.702` - Country event, 5 options, triggered only
-- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](../STH_relic_hunters.703.md) - `STH_relic_hunters.703` - Country event, 1 option, triggered only
-- [Success!](../STH_relic_hunters.704.md) - `STH_relic_hunters.704` - Country event, 1 option, triggered only
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](../STH_relic_hunters.705.md) - `STH_relic_hunters.705` - Country event, 1 option, triggered only
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](../STH_relic_hunters.706.md) - `STH_relic_hunters.706` - Country event, 1 option, triggered only
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](../STH_relic_hunters.707.md) - `STH_relic_hunters.707` - Country event, 1 option, triggered only
-- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](../STH_relic_hunters.708.md) - `STH_relic_hunters.708` - Country event, 1 option, triggered only
-- [Success!](../STH_relic_hunters.711.md) - `STH_relic_hunters.711` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.712.md) - `STH_relic_hunters.712` - Country event, 4 options, triggered only
-- [Success!](../STH_relic_hunters.713.md) - `STH_relic_hunters.713` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.714.md) - `STH_relic_hunters.714` - Country event, 3 options, triggered only
-- [Success!](../STH_relic_hunters.715.md) - `STH_relic_hunters.715` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.716.md) - `STH_relic_hunters.716` - Country event, 4 options, triggered only
-- [Success!](../STH_relic_hunters.717.md) - `STH_relic_hunters.717` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.718.md) - `STH_relic_hunters.718` - Country event, 3 options, triggered only
-- [Insertion Phase Successful!](../STH_relic_hunters.719.md) - `STH_relic_hunters.719` - Country event, 1 option, triggered only
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](../STH_relic_hunters.720.md) - `STH_relic_hunters.720` - Country event, 1 option, triggered only
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](../STH_relic_hunters.721.md) - `STH_relic_hunters.721` - Country event, 1 option, triggered only
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](../STH_relic_hunters.722.md) - `STH_relic_hunters.722` - Country event, 1 option, triggered only
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](../STH_relic_hunters.723.md) - `STH_relic_hunters.723` - Country event, 1 option, triggered only
-- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](../STH_relic_hunters.724.md) - `STH_relic_hunters.724` - Country event, 1 option, triggered only
-- [The local branch office was helpful!](../STH_relic_hunters.725.md) - `STH_relic_hunters.725` - Country event, 1 option, triggered only
-- [Success!](../STH_relic_hunters.726.md) - `STH_relic_hunters.726` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.727.md) - `STH_relic_hunters.727` - Country event, 4 options, triggered only
-- [Success!](../STH_relic_hunters.728.md) - `STH_relic_hunters.728` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.729.md) - `STH_relic_hunters.729` - Country event, 3 options, triggered only
-- [Success!](../STH_relic_hunters.730.md) - `STH_relic_hunters.730` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.731.md) - `STH_relic_hunters.731` - Country event, 4 options, triggered only
-- [Success!](../STH_relic_hunters.732.md) - `STH_relic_hunters.732` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.733.md) - `STH_relic_hunters.733` - Country event, 3 options, triggered only
-- [Location Phase Successful!](../STH_relic_hunters.734.md) - `STH_relic_hunters.734` - Country event, 1 option, triggered only
-- [The night before...](../STH_relic_hunters.735.md) - `STH_relic_hunters.735` - Country event, 1 option, triggered only
-- [The night before...](../STH_relic_hunters.736.md) - `STH_relic_hunters.736` - Country event, 1 option, triggered only
-- [The night before...](../STH_relic_hunters.737.md) - `STH_relic_hunters.737` - Country event, 1 option, triggered only
-- [The night before...](../STH_relic_hunters.738.md) - `STH_relic_hunters.738` - Country event, 1 option, triggered only
-- [The night before...](../STH_relic_hunters.739.md) - `STH_relic_hunters.739` - Country event, 1 option, triggered only
-- [Success!](../STH_relic_hunters.740.md) - `STH_relic_hunters.740` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.741.md) - `STH_relic_hunters.741` - Country event, 2 options, triggered only
-- [Success!](../STH_relic_hunters.742.md) - `STH_relic_hunters.742` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.743.md) - `STH_relic_hunters.743` - Country event, 2 options, triggered only
-- [Success!](../STH_relic_hunters.744.md) - `STH_relic_hunters.744` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.745.md) - `STH_relic_hunters.745` - Country event, 2 options, triggered only
-- [Success!](../STH_relic_hunters.746.md) - `STH_relic_hunters.746` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.747.md) - `STH_relic_hunters.747` - Country event, 2 options, triggered only
-- [Success!](../STH_relic_hunters.748.md) - `STH_relic_hunters.748` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.749.md) - `STH_relic_hunters.749` - Country event, 2 options, triggered only
-- [Execution Phase Successful!](../STH_relic_hunters.750.md) - `STH_relic_hunters.750` - Country event, 1 option, triggered only
-- [It's a fake!](../STH_relic_hunters.751.md) - `STH_relic_hunters.751` - Country event, 1 option, triggered only
-- [It's a fake!](../STH_relic_hunters.752.md) - `STH_relic_hunters.752` - Country event, 1 option, triggered only
-- [They are tracking us!](../STH_relic_hunters.753.md) - `STH_relic_hunters.753` - Country event, 1 option, triggered only
-- [Escape!](../STH_relic_hunters.754.md) - `STH_relic_hunters.754` - Country event, 1 option, triggered only
-- [Escape!](../STH_relic_hunters.755.md) - `STH_relic_hunters.755` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.756.md) - `STH_relic_hunters.756` - Country event, 2 options, triggered only
-- [Escape!](../STH_relic_hunters.757.md) - `STH_relic_hunters.757` - Country event, 1 option, triggered only
-- [Failure!](../STH_relic_hunters.758.md) - `STH_relic_hunters.758` - Country event, 2 options, triggered only
-- [A Successful Heist!](../STH_relic_hunters.759.md) - `STH_relic_hunters.759` - Country event, 1 option, triggered only
-- [Orb Examination](../STH_relic_hunters.2200.md) - `STH_relic_hunters.2200` - Country event, 1 option, triggered only
-- [Auction Failed!](../STH_relic_hunters.6000.md) - `STH_relic_hunters.6000` - Country event, 2 options, triggered only
-- [Attemted theft stopped!](../STH_relic_hunters.7000.md) - `STH_relic_hunters.7000` - Country event, 1 option, triggered only
-- [One of our cultural treasures was stolen!](../STH_relic_hunters.7001.md) - `STH_relic_hunters.7001` - Country event, 1 option, triggered only
-- [One of our cultural treasures was stolen!](../STH_relic_hunters.7002.md) - `STH_relic_hunters.7002` - Country event, 1 option, triggered only
-- [We have discovered the thieves!](../STH_relic_hunters.7003.md) - `STH_relic_hunters.7003` - Country event, 1 option, triggered only
+- [Curation Complete](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.110.md) - `STH_relic_hunters.110` - Country event, 1 option, triggered only
+- [We have recovered the colAndor Scrolls!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.md) - `STH_relic_hunters.111` - Country event, 1 option, triggered only
+- [We have recovered the Rules of Acquisition!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.md) - `STH_relic_hunters.112` - Country event, 1 option, triggered only
+- [We have recovered the Sacred Chalice of Rixx!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.md) - `STH_relic_hunters.113` - Country event, 1 option, triggered only
+- [We have recovered the Kir'Shara!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.md) - `STH_relic_hunters.114` - Country event, 1 option, triggered only
+- [We have recovered several works of Cardassian literature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.md) - `STH_relic_hunters.115` - Country event, 1 option, triggered only
+- [We have recovered many orbs of a dangerous nature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.md) - `STH_relic_hunters.116` - Country event, 1 option, triggered only
+- [We have recovered several intriguing weapons and armor!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.md) - `STH_relic_hunters.117` - Country event, 1 option, triggered only
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.md) - `STH_relic_hunters.118` - Country event, 1 option, triggered only
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.md) - `STH_relic_hunters.119` - Country event, 1 option, triggered only
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.md) - `STH_relic_hunters.120` - Country event, 1 option, triggered only
+- [We have recovered an intriguing pair of weapons!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.md) - `STH_relic_hunters.121` - Country event, 1 option, triggered only
+- [STH_relic_hunters.200](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.200.md) - `STH_relic_hunters.200` - Country event, 0 options, hidden, triggered only
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.201.md) - `STH_relic_hunters.201` - Country event, 1 option, triggered only
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.202.md) - `STH_relic_hunters.202` - Country event, 1 option, triggered only
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.203.md) - `STH_relic_hunters.203` - Country event, 1 option, triggered only
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.204.md) - `STH_relic_hunters.204` - Country event, 1 option, triggered only
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.205.md) - `STH_relic_hunters.205` - Country event, 1 option, triggered only
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.206.md) - `STH_relic_hunters.206` - Country event, 1 option, triggered only
+- [Reading Rules of Acquisition](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.207.md) - `STH_relic_hunters.207` - Country event, 1 option, triggered only
+- [STH_relic_hunters.300](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.300.md) - `STH_relic_hunters.300` - Country event, 0 options, hidden, triggered only
+- [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.301.md) - `STH_relic_hunters.301` - Country event, 1 option, triggered only
+- [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.302.md) - `STH_relic_hunters.302` - Country event, 1 option, triggered only
+- [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.303.md) - `STH_relic_hunters.303` - Country event, 1 option, triggered only
+- [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.304.md) - `STH_relic_hunters.304` - Country event, 1 option, triggered only
+- [Teachings of Surak](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.305.md) - `STH_relic_hunters.305` - Country event, 1 option, triggered only
+- [Literature Review](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.500.md) - `STH_relic_hunters.500` - Country event, 1 option, triggered only
+- [Literature Review](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.501.md) - `STH_relic_hunters.501` - Country event, 1 option, triggered only
+- [Literature Review](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.502.md) - `STH_relic_hunters.502` - Country event, 1 option, triggered only
+- [Auctioning A Relic](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.md) - `STH_relic_hunters.600` - Country event, 27 options, triggered only
+- [STH_relic_hunters.601](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.601.md) - `STH_relic_hunters.601` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.602.md) - `STH_relic_hunters.602` - Country event, 6 options, triggered only
+- [STH_relic_hunters.603](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.603.md) - `STH_relic_hunters.603` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.604.md) - `STH_relic_hunters.604` - Country event, 6 options, triggered only
+- [STH_relic_hunters.605](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.605.md) - `STH_relic_hunters.605` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.606.md) - `STH_relic_hunters.606` - Country event, 6 options, triggered only
+- [STH_relic_hunters.607](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.607.md) - `STH_relic_hunters.607` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.608.md) - `STH_relic_hunters.608` - Country event, 6 options, triggered only
+- [STH_relic_hunters.609](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.609.md) - `STH_relic_hunters.609` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.610.md) - `STH_relic_hunters.610` - Country event, 6 options, triggered only
+- [STH_relic_hunters.611](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.611.md) - `STH_relic_hunters.611` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.612.md) - `STH_relic_hunters.612` - Country event, 6 options, triggered only
+- [STH_relic_hunters.613](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.613.md) - `STH_relic_hunters.613` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.614.md) - `STH_relic_hunters.614` - Country event, 6 options, triggered only
+- [STH_relic_hunters.615](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.615.md) - `STH_relic_hunters.615` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.616.md) - `STH_relic_hunters.616` - Country event, 6 options, triggered only
+- [STH_relic_hunters.617](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.617.md) - `STH_relic_hunters.617` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.618.md) - `STH_relic_hunters.618` - Country event, 6 options, triggered only
+- [STH_relic_hunters.619](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.619.md) - `STH_relic_hunters.619` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.620.md) - `STH_relic_hunters.620` - Country event, 6 options, triggered only
+- [STH_relic_hunters.621](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.621.md) - `STH_relic_hunters.621` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.622.md) - `STH_relic_hunters.622` - Country event, 6 options, triggered only
+- [STH_relic_hunters.623](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.623.md) - `STH_relic_hunters.623` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.624.md) - `STH_relic_hunters.624` - Country event, 6 options, triggered only
+- [STH_relic_hunters.625](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.625.md) - `STH_relic_hunters.625` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.626.md) - `STH_relic_hunters.626` - Country event, 6 options, triggered only
+- [STH_relic_hunters.627](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.627.md) - `STH_relic_hunters.627` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.628.md) - `STH_relic_hunters.628` - Country event, 6 options, triggered only
+- [STH_relic_hunters.629](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.629.md) - `STH_relic_hunters.629` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.630.md) - `STH_relic_hunters.630` - Country event, 6 options, triggered only
+- [STH_relic_hunters.631](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.631.md) - `STH_relic_hunters.631` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.632.md) - `STH_relic_hunters.632` - Country event, 6 options, triggered only
+- [STH_relic_hunters.633](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.633.md) - `STH_relic_hunters.633` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.634.md) - `STH_relic_hunters.634` - Country event, 6 options, triggered only
+- [STH_relic_hunters.635](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.635.md) - `STH_relic_hunters.635` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.636.md) - `STH_relic_hunters.636` - Country event, 6 options, triggered only
+- [STH_relic_hunters.637](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.637.md) - `STH_relic_hunters.637` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.638.md) - `STH_relic_hunters.638` - Country event, 6 options, triggered only
+- [STH_relic_hunters.639](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.639.md) - `STH_relic_hunters.639` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.640.md) - `STH_relic_hunters.640` - Country event, 6 options, triggered only
+- [STH_relic_hunters.641](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.md) - `STH_relic_hunters.641` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.md) - `STH_relic_hunters.642` - Country event, 6 options, triggered only
+- [STH_relic_hunters.643](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.643.md) - `STH_relic_hunters.643` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.644.md) - `STH_relic_hunters.644` - Country event, 6 options, triggered only
+- [STH_relic_hunters.645](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.645.md) - `STH_relic_hunters.645` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.646.md) - `STH_relic_hunters.646` - Country event, 6 options, triggered only
+- [STH_relic_hunters.647](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.647.md) - `STH_relic_hunters.647` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.648.md) - `STH_relic_hunters.648` - Country event, 6 options, triggered only
+- [STH_relic_hunters.649](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.649.md) - `STH_relic_hunters.649` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.650.md) - `STH_relic_hunters.650` - Country event, 6 options, triggered only
+- [STH_relic_hunters.651](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.651.md) - `STH_relic_hunters.651` - Country event, 0 options, hidden, triggered only
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.652.md) - `STH_relic_hunters.652` - Country event, 6 options, triggered only
+- [Select an Empire](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.700.md) - `STH_relic_hunters.700` - Country event, 6 options, triggered only
+- [Select a group of specialists](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.701.md) - `STH_relic_hunters.701` - Country event, 10 options, triggered only
+- [Select an Amount of Support](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.702.md) - `STH_relic_hunters.702` - Country event, 5 options, triggered only
+- [They have set course for the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.703.md) - `STH_relic_hunters.703` - Country event, 1 option, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.704.md) - `STH_relic_hunters.704` - Country event, 1 option, triggered only
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.705.md) - `STH_relic_hunters.705` - Country event, 1 option, triggered only
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.706.md) - `STH_relic_hunters.706` - Country event, 1 option, triggered only
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.707.md) - `STH_relic_hunters.707` - Country event, 1 option, triggered only
+- [They have arrived near the borders of the \[STH_relic_hunters_mark_country.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.708.md) - `STH_relic_hunters.708` - Country event, 1 option, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.711.md) - `STH_relic_hunters.711` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.712.md) - `STH_relic_hunters.712` - Country event, 4 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.713.md) - `STH_relic_hunters.713` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.714.md) - `STH_relic_hunters.714` - Country event, 3 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.715.md) - `STH_relic_hunters.715` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.716.md) - `STH_relic_hunters.716` - Country event, 4 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.717.md) - `STH_relic_hunters.717` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.718.md) - `STH_relic_hunters.718` - Country event, 3 options, triggered only
+- [Insertion Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.719.md) - `STH_relic_hunters.719` - Country event, 1 option, triggered only
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.720.md) - `STH_relic_hunters.720` - Country event, 1 option, triggered only
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.721.md) - `STH_relic_hunters.721` - Country event, 1 option, triggered only
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.722.md) - `STH_relic_hunters.722` - Country event, 1 option, triggered only
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.723.md) - `STH_relic_hunters.723` - Country event, 1 option, triggered only
+- [They have landed on \[STH_relic_hunters_mark_country.Capital.GetName\]...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.724.md) - `STH_relic_hunters.724` - Country event, 1 option, triggered only
+- [The local branch office was helpful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.725.md) - `STH_relic_hunters.725` - Country event, 1 option, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.726.md) - `STH_relic_hunters.726` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.727.md) - `STH_relic_hunters.727` - Country event, 4 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.728.md) - `STH_relic_hunters.728` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.729.md) - `STH_relic_hunters.729` - Country event, 3 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.730.md) - `STH_relic_hunters.730` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.731.md) - `STH_relic_hunters.731` - Country event, 4 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.732.md) - `STH_relic_hunters.732` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.733.md) - `STH_relic_hunters.733` - Country event, 3 options, triggered only
+- [Location Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.734.md) - `STH_relic_hunters.734` - Country event, 1 option, triggered only
+- [The night before...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.735.md) - `STH_relic_hunters.735` - Country event, 1 option, triggered only
+- [The night before...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.736.md) - `STH_relic_hunters.736` - Country event, 1 option, triggered only
+- [The night before...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.737.md) - `STH_relic_hunters.737` - Country event, 1 option, triggered only
+- [The night before...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.738.md) - `STH_relic_hunters.738` - Country event, 1 option, triggered only
+- [The night before...](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.739.md) - `STH_relic_hunters.739` - Country event, 1 option, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.740.md) - `STH_relic_hunters.740` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.741.md) - `STH_relic_hunters.741` - Country event, 2 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.742.md) - `STH_relic_hunters.742` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.743.md) - `STH_relic_hunters.743` - Country event, 2 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.744.md) - `STH_relic_hunters.744` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.745.md) - `STH_relic_hunters.745` - Country event, 2 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.746.md) - `STH_relic_hunters.746` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.747.md) - `STH_relic_hunters.747` - Country event, 2 options, triggered only
+- [Success!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.748.md) - `STH_relic_hunters.748` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.749.md) - `STH_relic_hunters.749` - Country event, 2 options, triggered only
+- [Execution Phase Successful!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.750.md) - `STH_relic_hunters.750` - Country event, 1 option, triggered only
+- [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.751.md) - `STH_relic_hunters.751` - Country event, 1 option, triggered only
+- [It's a fake!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.752.md) - `STH_relic_hunters.752` - Country event, 1 option, triggered only
+- [They are tracking us!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.753.md) - `STH_relic_hunters.753` - Country event, 1 option, triggered only
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.754.md) - `STH_relic_hunters.754` - Country event, 1 option, triggered only
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.755.md) - `STH_relic_hunters.755` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.756.md) - `STH_relic_hunters.756` - Country event, 2 options, triggered only
+- [Escape!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.757.md) - `STH_relic_hunters.757` - Country event, 1 option, triggered only
+- [Failure!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.758.md) - `STH_relic_hunters.758` - Country event, 2 options, triggered only
+- [A Successful Heist!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.759.md) - `STH_relic_hunters.759` - Country event, 1 option, triggered only
+- [Orb Examination](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.2200.md) - `STH_relic_hunters.2200` - Country event, 1 option, triggered only
+- [Auction Failed!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.6000.md) - `STH_relic_hunters.6000` - Country event, 2 options, triggered only
+- [Attemted theft stopped!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7000.md) - `STH_relic_hunters.7000` - Country event, 1 option, triggered only
+- [One of our cultural treasures was stolen!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7001.md) - `STH_relic_hunters.7001` - Country event, 1 option, triggered only
+- [One of our cultural treasures was stolen!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7002.md) - `STH_relic_hunters.7002` - Country event, 1 option, triggered only
+- [We have discovered the thieves!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.7003.md) - `STH_relic_hunters.7003` - Country event, 1 option, triggered only

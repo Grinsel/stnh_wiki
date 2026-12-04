@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_fed_maco_marines`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_fed_maco_marines](https://www.stnewhorizons.org/tech.html?focus=tech_society_fed_maco_marines)
 
 ## Properties
@@ -26,13 +26,13 @@ Military Assault Command Operations (MACO) was a United Earth organization that 
 
 All of these must be researched first:
 
-- [Space Superiority](tech_society_space_393.md) (`tech_society_space_393`)
+- [Space Superiority](https://www.stnewhorizons.org/ai/tech/tech_society_space_393.md) (`tech_society_space_393`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Starfleet Marine Detachment](tech_society_fed_marines.md) (`tech_society_fed_marines`)
+- [Starfleet Marine Detachment](https://www.stnewhorizons.org/ai/tech/tech_society_fed_marines.md) (`tech_society_fed_marines`)
 
 ## Effects
 
@@ -50,7 +50,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [MACO Division](../components/required_tactical_fed_marines_1.md) (`required_tactical_fed_marines_1`)
+- [MACO Division](https://www.stnewhorizons.org/ai/components/required_tactical_fed_marines_1.md) (`required_tactical_fed_marines_1`)
 
 ## Faction availability
 
@@ -66,4 +66,4 @@ Faction-specific names of this technology:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

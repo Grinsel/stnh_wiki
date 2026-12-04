@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_TRICOBALT_TORPEDO_6`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_TRICOBALT_TORPEDO_6](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_TRICOBALT_TORPEDO_6)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Tricobalt Coilgun: 550 Isotons
 
 Technologies required to use this component:
 
-- [Next Generation Transwarp Torpedo](../tech/tech_engineering_rocketry_14001.md) (`tech_engineering_rocketry_14001`)
+- [Next Generation Transwarp Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_14001.md) (`tech_engineering_rocketry_14001`)
 
 ## Resources
 
@@ -49,4 +49,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `colony.57`
-- **Listed in:** [Events > colony](groups/colony.md)
+- **Listed in:** [Events > colony](https://www.stnewhorizons.org/ai/events/groups/colony.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.57](https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.57)
 
 ## Properties
@@ -121,11 +121,11 @@ Button text key: `ONSCREEN`
 ### Effects
 
 - End event chain: *"subterranean_civilization_chain"*
-- Trigger event [colony.58](colony.58.md)
+- Trigger event [colony.58](https://www.stnewhorizons.org/ai/events/colony.58.md)
 
 ### Triggers events
 
-- [Incoming Transmission](colony.58.md) (`colony.58`)
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/colony.58.md) (`colony.58`)
 
 ## Triggered by On-Actions
 
@@ -137,16 +137,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Incoming Transmission](colony.58.md) (`colony.58`) - from option 1
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/colony.58.md) (`colony.58`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Defeat on \[From.From.GetName\]!](colony.57.md) (`colony.57`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Defeat on \[From.From.GetName\]!](https://www.stnewhorizons.org/ai/events/colony.57.md) (`colony.57`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Defeat on \[From.From.GetName\]!](colony.57.md) (`colony.57`) <- **this event**
-- depth 1: [Incoming Transmission](colony.58.md) (`colony.58`)
+- depth 0: [Defeat on \[From.From.GetName\]!](https://www.stnewhorizons.org/ai/events/colony.57.md) (`colony.57`) <- **this event**
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/colony.58.md) (`colony.58`)
 
 ## Flags set by this event
 
@@ -154,4 +154,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_BIO_5_C`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 2)](groups/utility.small.component-set-required-defense.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_5_C](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_BIO_5_C)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Reactive Bio Field IV](../tech/tech_undine_defense_4.md) (`tech_undine_defense_4`)
+- [Reactive Bio Field IV](https://www.stnewhorizons.org/ai/tech/tech_undine_defense_4.md) (`tech_undine_defense_4`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-3 Psi Energy Field VI](REQUIRED_DEFENSE_BIO_6_C.md) (`REQUIRED_DEFENSE_BIO_6_C`)
-- **Upgraded from:** [Type-3 Psi Energy Field IV](REQUIRED_DEFENSE_BIO_4_C.md) (`REQUIRED_DEFENSE_BIO_4_C`)
-- **Upgrade path from here:** Type-3 Psi Energy Field V -> [Type-3 Psi Energy Field VI](REQUIRED_DEFENSE_BIO_6_C.md) (`REQUIRED_DEFENSE_BIO_6_C`) -> [Type-3 Psi Energy Field VII](REQUIRED_DEFENSE_BIO_7_C.md) (`REQUIRED_DEFENSE_BIO_7_C`) -> [Type-3 Psi Energy Field VIII](REQUIRED_DEFENSE_BIO_8_C.md) (`REQUIRED_DEFENSE_BIO_8_C`) -> [Type-3 Psi Energy Field IX](REQUIRED_DEFENSE_BIO_9_C.md) (`REQUIRED_DEFENSE_BIO_9_C`)
+- **Upgrades to:** [Type-3 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_C.md) (`REQUIRED_DEFENSE_BIO_6_C`)
+- **Upgraded from:** [Type-3 Psi Energy Field IV](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_4_C.md) (`REQUIRED_DEFENSE_BIO_4_C`)
+- **Upgrade path from here:** Type-3 Psi Energy Field V -> [Type-3 Psi Energy Field VI](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_6_C.md) (`REQUIRED_DEFENSE_BIO_6_C`) -> [Type-3 Psi Energy Field VII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_7_C.md) (`REQUIRED_DEFENSE_BIO_7_C`) -> [Type-3 Psi Energy Field VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_8_C.md) (`REQUIRED_DEFENSE_BIO_8_C`) -> [Type-3 Psi Energy Field IX](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BIO_9_C.md) (`REQUIRED_DEFENSE_BIO_9_C`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

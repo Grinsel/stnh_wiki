@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `cardassian_01_war_cruiser_letau`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 2 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=cardassian_01_war_cruiser_letau](https://www.stnewhorizons.org/ships.html?tab=ships&select=cardassian_01_war_cruiser_letau)
 
 ## Properties
@@ -31,7 +31,7 @@
 
 Technologies required to build this ship type:
 
-- [The Dark Jewels of the Union](../tech/tech_engineering_kulinor.md) (`tech_engineering_kulinor`)
+- [The Dark Jewels of the Union](https://www.stnewhorizons.org/ai/tech/tech_engineering_kulinor.md) (`tech_engineering_kulinor`)
 
 ## Resources
 
@@ -62,4 +62,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

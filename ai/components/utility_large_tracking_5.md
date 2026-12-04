@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_tracking_5`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_tracking_5](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_tracking_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Cetacean Operation Centres](../tech/tech_physics_cetacean.md) (`tech_physics_cetacean`)
+- [Cetacean Operation Centres](https://www.stnewhorizons.org/ai/tech/tech_physics_cetacean.md) (`tech_physics_cetacean`)
 
 ## Resources
 
@@ -53,8 +53,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Positronic Secondary Computer Core](utility_large_tracking_4.md) (`utility_large_tracking_4`)
+- **Upgraded from:** [Positronic Secondary Computer Core](https://www.stnewhorizons.org/ai/components/utility_large_tracking_4.md) (`utility_large_tracking_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.65`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.65](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.65)
 
 ## Properties
@@ -125,14 +125,14 @@ The option is only shown if:
         - **For any owned leader where:**
           - Leader flag *"klingon_cardassian_concerned_01"* is set
           - Has Total Skill: more than 3
-      - Trigger event [STH_galactic_war.66](STH_galactic_war.66.md) after 1 days
+      - Trigger event [STH_galactic_war.66](https://www.stnewhorizons.org/ai/events/STH_galactic_war.66.md) after 1 days
     - **10:**
       - **Modifier:**
         - `add = 20`
         - **For any owned leader where:**
           - Leader flag *"klingon_cardassian_concerned_01"* is set
           - Has Total Skill: fewer than 2
-      - Trigger event [STH_galactic_war.72](STH_galactic_war.72.md) after 1 days
+      - Trigger event [STH_galactic_war.72](https://www.stnewhorizons.org/ai/events/STH_galactic_war.72.md) after 1 days
 
 ### AI weight
 
@@ -142,8 +142,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Changeling Presence Revealed](STH_galactic_war.66.md) (`STH_galactic_war.66`)
-- [Covert team fails in its mission](STH_galactic_war.72.md) (`STH_galactic_war.72`)
+- [Changeling Presence Revealed](https://www.stnewhorizons.org/ai/events/STH_galactic_war.66.md) (`STH_galactic_war.66`)
+- [Covert team fails in its mission](https://www.stnewhorizons.org/ai/events/STH_galactic_war.72.md) (`STH_galactic_war.72`)
 
 ### Flags set
 
@@ -153,44 +153,44 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Incoming Message from Q'onoS](STH_galactic_war.60.md) (`STH_galactic_war.60`) - via option 1 "Prepare the fleets for combat."
+- [Incoming Message from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.60.md) (`STH_galactic_war.60`) - via option 1 "Prepare the fleets for combat."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Changeling Presence Revealed](STH_galactic_war.66.md) (`STH_galactic_war.66`) - from option 2
-- [Covert team fails in its mission](STH_galactic_war.72.md) (`STH_galactic_war.72`) - from option 2
+- [Changeling Presence Revealed](https://www.stnewhorizons.org/ai/events/STH_galactic_war.66.md) (`STH_galactic_war.66`) - from option 2
+- [Covert team fails in its mission](https://www.stnewhorizons.org/ai/events/STH_galactic_war.72.md) (`STH_galactic_war.72`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 22.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 22.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
-- depth 5: [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
-- depth 6: [Federation provocation](STH_tomed.11.md) (`STH_tomed.11`)
-- depth 7: [The Tomed Incident](STH_tomed.12.md) (`STH_tomed.12`)
-- depth 8: [`STH_utility_events.100`](STH_utility_events.100.md)
-- depth 9: [`STH_dominion_story.323`](STH_dominion_story.323.md)
-- depth 10: [Passage through the wormhole granted](STH_dominion_story.305.md) (`STH_dominion_story.305`)
-- depth 11: [A Time to Stand](STH_dominion_story.306.md) (`STH_dominion_story.306`)
-- depth 12: [Tal Shiar Report](STH_dominion_story.230.md) (`STH_dominion_story.230`)
-- depth 13: [Jem'Hadar Ambushed Defeated](STH_dominion_story.244.md) (`STH_dominion_story.244`)
-- depth 14: [Contact from the Cardassian Union](STH_dominion_story.224.md) (`STH_dominion_story.224`)
-- depth 15: [Contact from The Dominion](STH_dominion_story.225.md) (`STH_dominion_story.225`)
-- depth 16: [\[Root.Capital.GetName\] Will Rise Again](STH_cardassian_story.502.md) (`STH_cardassian_story.502`)
-- depth 17: [\[From.GetName\] Interests](STH_cardassian_story.501.md) (`STH_cardassian_story.501`)
-- depth 18: [\[Root.Capital.GetName\] Will Rise Again](STH_cardassian_story.500.md) (`STH_cardassian_story.500`)
-- depth 19: [`STH_cardassian_story.0`](STH_cardassian_story.0.md)
-- depth 20: [Changeling uncovered in our ranks!](STH_galactic_war.67.md) (`STH_galactic_war.67`)
-- depth 21: [Changeling Presence Revealed](STH_galactic_war.66.md) (`STH_galactic_war.66`)
-- depth 22: [Concerning news from Q'onoS](STH_galactic_war.65.md) (`STH_galactic_war.65`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
+- depth 5: [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
+- depth 6: [Federation provocation](https://www.stnewhorizons.org/ai/events/STH_tomed.11.md) (`STH_tomed.11`)
+- depth 7: [The Tomed Incident](https://www.stnewhorizons.org/ai/events/STH_tomed.12.md) (`STH_tomed.12`)
+- depth 8: [`STH_utility_events.100`](https://www.stnewhorizons.org/ai/events/STH_utility_events.100.md)
+- depth 9: [`STH_dominion_story.323`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.323.md)
+- depth 10: [Passage through the wormhole granted](https://www.stnewhorizons.org/ai/events/STH_dominion_story.305.md) (`STH_dominion_story.305`)
+- depth 11: [A Time to Stand](https://www.stnewhorizons.org/ai/events/STH_dominion_story.306.md) (`STH_dominion_story.306`)
+- depth 12: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_dominion_story.230.md) (`STH_dominion_story.230`)
+- depth 13: [Jem'Hadar Ambushed Defeated](https://www.stnewhorizons.org/ai/events/STH_dominion_story.244.md) (`STH_dominion_story.244`)
+- depth 14: [Contact from the Cardassian Union](https://www.stnewhorizons.org/ai/events/STH_dominion_story.224.md) (`STH_dominion_story.224`)
+- depth 15: [Contact from The Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.225.md) (`STH_dominion_story.225`)
+- depth 16: [\[Root.Capital.GetName\] Will Rise Again](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.502.md) (`STH_cardassian_story.502`)
+- depth 17: [\[From.GetName\] Interests](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.501.md) (`STH_cardassian_story.501`)
+- depth 18: [\[Root.Capital.GetName\] Will Rise Again](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.500.md) (`STH_cardassian_story.500`)
+- depth 19: [`STH_cardassian_story.0`](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.0.md)
+- depth 20: [Changeling uncovered in our ranks!](https://www.stnewhorizons.org/ai/events/STH_galactic_war.67.md) (`STH_galactic_war.67`)
+- depth 21: [Changeling Presence Revealed](https://www.stnewhorizons.org/ai/events/STH_galactic_war.66.md) (`STH_galactic_war.66`)
+- depth 22: [Concerning news from Q'onoS](https://www.stnewhorizons.org/ai/events/STH_galactic_war.65.md) (`STH_galactic_war.65`) <- **this event**
 
 ## Flags set by this event
 
@@ -198,4 +198,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

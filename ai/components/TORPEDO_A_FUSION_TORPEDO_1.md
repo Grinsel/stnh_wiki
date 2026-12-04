@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_FUSION_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_FUSION_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_FUSION_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Fusion Warhead: 1 Isotons
 
 Technologies required to use this component:
 
-- [Fusion Warhead](../tech/tech_fusion_torpedo.md) (`tech_fusion_torpedo`)
+- [Fusion Warhead](https://www.stnewhorizons.org/ai/tech/tech_fusion_torpedo.md) (`tech_fusion_torpedo`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Miniaturised Fusion Torpedo](TORPEDO_A_FUSION_TORPEDO_2.md) (`TORPEDO_A_FUSION_TORPEDO_2`)
-- **Upgrade path from here:** Miniaturised Fusion Warhead -> [Miniaturised Fusion Torpedo](TORPEDO_A_FUSION_TORPEDO_2.md) (`TORPEDO_A_FUSION_TORPEDO_2`) -> [Miniaturised Fusion Torpedo II](TORPEDO_A_FUSION_TORPEDO_3.md) (`TORPEDO_A_FUSION_TORPEDO_3`) -> [Miniaturised Fusion Torpedo III](TORPEDO_A_FUSION_TORPEDO_4.md) (`TORPEDO_A_FUSION_TORPEDO_4`) -> [Miniaturised Pion Torpedo](TORPEDO_A_FUSION_TORPEDO_5.md) (`TORPEDO_A_FUSION_TORPEDO_5`) -> [Miniaturised Kaon Torpedo](TORPEDO_A_FUSION_TORPEDO_6.md) (`TORPEDO_A_FUSION_TORPEDO_6`)
+- **Upgrades to:** [Miniaturised Fusion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_2.md) (`TORPEDO_A_FUSION_TORPEDO_2`)
+- **Upgrade path from here:** Miniaturised Fusion Warhead -> [Miniaturised Fusion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_2.md) (`TORPEDO_A_FUSION_TORPEDO_2`) -> [Miniaturised Fusion Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_3.md) (`TORPEDO_A_FUSION_TORPEDO_3`) -> [Miniaturised Fusion Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_4.md) (`TORPEDO_A_FUSION_TORPEDO_4`) -> [Miniaturised Pion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_5.md) (`TORPEDO_A_FUSION_TORPEDO_5`) -> [Miniaturised Kaon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_6.md) (`TORPEDO_A_FUSION_TORPEDO_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

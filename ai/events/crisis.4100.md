@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `crisis.4100`
-- **Listed in:** [Events > crisis](groups/crisis.md)
+- **Listed in:** [Events > crisis](https://www.stnewhorizons.org/ai/events/groups/crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4100](https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4100)
 
 ## Properties
@@ -55,18 +55,18 @@ Button text key: `crisis.4100.a`
 
 Events that fire this event:
 
-- [`crisis.4099`](crisis.4099.md) - via its own effects (not a specific option)
+- [`crisis.4099`](https://www.stnewhorizons.org/ai/events/crisis.4099.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`crisis.4099`](crisis.4099.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`crisis.4099`](https://www.stnewhorizons.org/ai/events/crisis.4099.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`crisis.4099`](crisis.4099.md)
-- depth 1: [Galactic Crisis Declared](crisis.4100.md) (`crisis.4100`) <- **this event**
-- depth 1: [Community Declares Us "Galactic Crisis"](crisis.4105.md) (`crisis.4105`)
+- depth 0: [`crisis.4099`](https://www.stnewhorizons.org/ai/events/crisis.4099.md)
+- depth 1: [Galactic Crisis Declared](https://www.stnewhorizons.org/ai/events/crisis.4100.md) (`crisis.4100`) <- **this event**
+- depth 1: [Community Declares Us "Galactic Crisis"](https://www.stnewhorizons.org/ai/events/crisis.4105.md) (`crisis.4105`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `planet_destruction.610`
-- **Listed in:** [Events > planet_destruction](groups/planet-destruction.md)
+- **Listed in:** [Events > planet_destruction](https://www.stnewhorizons.org/ai/events/groups/planet-destruction.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=planet_destruction&selectedEvent=planet_destruction.610](https://www.stnewhorizons.org/events.html?namespace=planet_destruction&selectedEvent=planet_destruction.610)
 
 ## Properties
@@ -168,24 +168,24 @@ Executed after the player has picked an option (whichever it is):
 - ***Behind the scenes:***
   - **Target "outraged FE":**
     - Set country flag *"holy_world_killed"*
-    - Trigger event [fallen_empires_awakening.1](fallen_empires_awakening.1.md)
+    - Trigger event [fallen_empires_awakening.1](https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`fallen_empires_awakening.1`](fallen_empires_awakening.1.md) - from the event's own effects (not a specific option)
+- [`fallen_empires_awakening.1`](https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [`fallen_empires_awakening.1`](fallen_empires_awakening.1.md)
-- depth 3: [\[outraged_FE.GetName\]](planet_destruction.610.md) (`planet_destruction.610`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [`fallen_empires_awakening.1`](https://www.stnewhorizons.org/ai/events/fallen_empires_awakening.1.md)
+- depth 3: [\[outraged_FE.GetName\]](https://www.stnewhorizons.org/ai/events/planet_destruction.610.md) (`planet_destruction.610`) <- **this event**
 
 ## Flags set by this event
 
@@ -193,4 +193,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

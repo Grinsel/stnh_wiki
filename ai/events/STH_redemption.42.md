@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.42`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.42](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.42)
 
 ## Properties
@@ -32,20 +32,20 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Worf Emerges Victorious](STH_redemption.31.md) (`STH_redemption.31`) - via option 1 "Duras is Dead."
+- [Worf Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.31.md) (`STH_redemption.31`) - via option 1 "Duras is Dead."
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 4.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [Right of Vengance](STH_redemption.30.md) (`STH_redemption.30`)
-- depth 3: [Worf Emerges Victorious](STH_redemption.31.md) (`STH_redemption.31`)
-- depth 4: [Duras Heir to the Empire](STH_redemption.42.md) (`STH_redemption.42`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [Right of Vengance](https://www.stnewhorizons.org/ai/events/STH_redemption.30.md) (`STH_redemption.30`)
+- depth 3: [Worf Emerges Victorious](https://www.stnewhorizons.org/ai/events/STH_redemption.31.md) (`STH_redemption.31`)
+- depth 4: [Duras Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.42.md) (`STH_redemption.42`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

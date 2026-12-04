@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_typhon_option_event.4`
-- **Listed in:** [Events > STH_typhon_option_event](groups/sth-typhon-option-event.md)
+- **Listed in:** [Events > STH_typhon_option_event](https://www.stnewhorizons.org/ai/events/groups/sth-typhon-option-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_typhon_option_event&selectedEvent=STH_typhon_option_event.4](https://www.stnewhorizons.org/events.html?namespace=STH_typhon_option_event&selectedEvent=STH_typhon_option_event.4)
 
 ## Properties
@@ -69,17 +69,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_typhon_option_event.3`](STH_typhon_option_event.3.md) - via its own effects (not a specific option)
+- [`STH_typhon_option_event.3`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.3.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_typhon_option_event.3`](STH_typhon_option_event.3.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_typhon_option_event.3`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.3.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_typhon_option_event.3`](STH_typhon_option_event.3.md)
-- depth 1: [`STH_typhon_option_event.4`](STH_typhon_option_event.4.md) <- **this event**
+- depth 0: [`STH_typhon_option_event.3`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.3.md)
+- depth 1: [`STH_typhon_option_event.4`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.4.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03515`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03515](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03515)
 
 ## Properties
@@ -26,15 +26,15 @@ The largest pitfall to our current technology is the mismatch of previous genera
 
 All of these must be researched first:
 
-- [Field Refits](tech_engineering_22316.md) (`tech_engineering_22316`)
-- [Warp Engine Technology Breakthrough](tech_specialization_warp.md) (`tech_specialization_warp`)
+- [Field Refits](https://www.stnewhorizons.org/ai/tech/tech_engineering_22316.md) (`tech_engineering_22316`)
+- [Warp Engine Technology Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_warp.md) (`tech_specialization_warp`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Experimental Transwarp Drive](tech_physics_experimental_71.md) (`tech_physics_experimental_71`)
-- [Third Generation Starship Technologies](tech_engineering_03516.md) (`tech_engineering_03516`)
+- [Experimental Transwarp Drive](https://www.stnewhorizons.org/ai/tech/tech_physics_experimental_71.md) (`tech_physics_experimental_71`)
+- [Third Generation Starship Technologies](https://www.stnewhorizons.org/ai/tech/tech_engineering_03516.md) (`tech_engineering_03516`)
 
 ## Effects (3)
 
@@ -42,9 +42,9 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Constitution-Class Advanced Flagship](../components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`))
-- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Constitution-Class Advanced Flagship](../components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`))
-- +20% Ship Fire Rate (`ship_fire_rate_mult` = `0.2`; via component [Constitution-Class Advanced Flagship](../components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`))
+- +20% Ship Hull Points (`ship_hull_mult` = `0.2`; via component [Constitution-Class Advanced Flagship](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`))
+- +20% Shield Hit Points (`ship_shield_mult` = `0.2`; via component [Constitution-Class Advanced Flagship](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`))
+- +20% Ship Fire Rate (`ship_fire_rate_mult` = `0.2`; via component [Constitution-Class Advanced Flagship](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`))
 
 ## Unlocks
 
@@ -67,13 +67,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Constitution-Class Advanced Flagship](../components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`)
+- [Constitution-Class Advanced Flagship](https://www.stnewhorizons.org/ai/components/required_data_fed_heavy_cruiser_constitution_3.md) (`required_data_fed_heavy_cruiser_constitution_3`)
 
 ### Ship types (2)
 
-- [Advanced Cruiser IIa](../ships/fed_advanced_cruiser_excelsior.md) (`fed_advanced_cruiser_excelsior`)
-- [Flagship II](../ships/fed_flagship_excelsior.md) (`fed_flagship_excelsior`)
+- [Advanced Cruiser IIa](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_excelsior.md) (`fed_advanced_cruiser_excelsior`)
+- [Flagship II](https://www.stnewhorizons.org/ai/ships/fed_flagship_excelsior.md) (`fed_flagship_excelsior`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

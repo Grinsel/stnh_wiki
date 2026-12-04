@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `cybernetics.5080`
-- **Listed in:** [Events > cybernetics](groups/cybernetics.md)
+- **Listed in:** [Events > cybernetics](https://www.stnewhorizons.org/ai/events/groups/cybernetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=cybernetics&selectedEvent=cybernetics.5080](https://www.stnewhorizons.org/events.html?namespace=cybernetics&selectedEvent=cybernetics.5080)
 
 ## Properties
@@ -52,4 +52,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

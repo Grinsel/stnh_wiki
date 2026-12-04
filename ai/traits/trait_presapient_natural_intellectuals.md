@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_presapient_natural_intellectuals`
-- **Listed in:** [Traits > Species traits > Species traits presapients](index.md)
+- **Listed in:** [Traits > Species traits > Species traits presapients](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-presapients.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_natural_intellectuals](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_natural_intellectuals)
 
 ## Description
@@ -30,8 +30,8 @@ Members of this species are more philosophically inclined than most.
 
 Cannot be combined with:
 
-- [Proles](trait_presapient_proles.md) (`trait_presapient_proles`)
+- [Proles](https://www.stnewhorizons.org/ai/traits/trait_presapient_proles.md) (`trait_presapient_proles`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

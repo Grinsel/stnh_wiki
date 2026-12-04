@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_3_terran`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_3_terran](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_3_terran)
 
 ## Properties
@@ -24,17 +24,17 @@ Government Facility Further enhanced and bigger, its so big you can not see. Rea
 
 All of these technologies must be researched before the building becomes available:
 
-- [Psionic Operatives](../tech/tech_society_biology_1067.md) (`tech_society_biology_1067`)
+- [Psionic Operatives](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1067.md) (`tech_society_biology_1067`)
 
 ## Upgraded from
 
-- [Renovated Imperial Intelligence HQ](building_secret_2_terran.md) (`building_secret_2_terran`)
+- [Renovated Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_terran.md) (`building_secret_2_terran`)
 
 ## Upgrade chain (3 levels)
 
-1. [Imperial Intelligence HQ](building_secret_1_terran.md) (`building_secret_1_terran`)
-2. [Renovated Imperial Intelligence HQ](building_secret_2_terran.md) (`building_secret_2_terran`)
-3. [Enhanced Imperial Intelligence HQ](building_secret_3_terran.md) (`building_secret_3_terran`) (this building)
+1. [Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_terran.md) (`building_secret_1_terran`)
+2. [Renovated Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_terran.md) (`building_secret_2_terran`)
+3. [Enhanced Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_terran.md) (`building_secret_3_terran`) (this building)
 
 ## Resources
 
@@ -50,14 +50,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Admiral](../jobs/admiral.md) (`admiral`): +300 (planet modifier)
-- [Telepath](../jobs/telepath.md) (`telepath`): +100 (planet modifier)
+- [Admiral](https://www.stnewhorizons.org/ai/jobs/admiral.md) (`admiral`): +300 (planet modifier)
+- [Telepath](https://www.stnewhorizons.org/ai/jobs/telepath.md) (`telepath`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +8
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +8
 
 ## Modifiers
 
@@ -91,4 +91,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

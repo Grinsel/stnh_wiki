@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_60`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_60](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_60)
 
 ## Properties
@@ -26,13 +26,13 @@ By emitting gravimetric waves, we are able to produce multiple gravimetric signa
 
 All of these must be researched first:
 
-- [Listening Post](tech_physics_computing_29.md) (`tech_physics_computing_29`)
+- [Listening Post](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_29.md) (`tech_physics_computing_29`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Verteron Overload Jammer](tech_physics_computing_70.md) (`tech_physics_computing_70`)
+- [Verteron Overload Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_70.md) (`tech_physics_computing_70`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -12 Accuracy (`ship_accuracy_add` = `-12`; via component [Gravimetric Countermeasures](../components/required_aura_cruiser_jammer_2.md) (`required_aura_cruiser_jammer_2`))
+- -12 Accuracy (`ship_accuracy_add` = `-12`; via component [Gravimetric Countermeasures](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_jammer_2.md) (`required_aura_cruiser_jammer_2`))
 
 ## Unlocks
 
@@ -56,8 +56,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Gravimetric Countermeasures](../components/required_aura_cruiser_jammer_2.md) (`required_aura_cruiser_jammer_2`)
+- [Gravimetric Countermeasures](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_jammer_2.md) (`required_aura_cruiser_jammer_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

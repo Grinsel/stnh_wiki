@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_typhon_option_rom`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_typhon_option_rom](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_typhon_option_rom)
 
 ## Properties
@@ -56,7 +56,7 @@ Only for empires with these country flags:
 Happens when this perk is picked:
 
 - ***Behind the scenes:***
-  - Trigger event [STH_typhon_option_event.1](../events/STH_typhon_option_event.1.md)
+  - Trigger event [STH_typhon_option_event.1](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.1.md)
 
 ## AI weight
 
@@ -79,8 +79,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Events (1)
 
-- [`STH_typhon_option_event.1`](../events/STH_typhon_option_event.1.md) - in: on enabled
+- [`STH_typhon_option_event.1`](https://www.stnewhorizons.org/ai/events/STH_typhon_option_event.1.md) - in: on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

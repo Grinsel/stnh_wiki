@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.2010`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.2010](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.2010)
 
 ## Properties
@@ -94,7 +94,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Is Spynetwork Level: more than 5
       - **Not:** Country flag *"recently_received_espionage_asset"* is set
     - **Then do:**
-      - Trigger event [espionage.1040](espionage.1040.md) after 15 days
+      - Trigger event [espionage.1040](https://www.stnewhorizons.org/ai/events/espionage.1040.md) after 15 days
   - **9:**
 
 ## Options (1)
@@ -119,22 +119,22 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`) - via its own effects (not a specific option)
+- [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [A Surprise Catch](espionage.1040.md) (`espionage.1040`) - from the event's own effects (not a specific option)
+- [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 1.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`) <- **this event**
 
 ## Flags set by this event
 
@@ -142,4 +142,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

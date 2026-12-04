@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_chromodynamic_power_module`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_chromodynamic_power_module](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_chromodynamic_power_module)
 
 ## Description
@@ -30,9 +30,9 @@ None.
 
 ## Pre-scripted empires with this trait (2)
 
-- [Cravic Imperative](../empires/CravicImperative.md) (`CravicImperative`) - species trait
-- [Pralor Auxiliary](../empires/PralorAuxiliary.md) (`PralorAuxiliary`) - species trait
+- [Cravic Imperative](https://www.stnewhorizons.org/ai/empires/CravicImperative.md) (`CravicImperative`) - species trait
+- [Pralor Auxiliary](https://www.stnewhorizons.org/ai/empires/PralorAuxiliary.md) (`PralorAuxiliary`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

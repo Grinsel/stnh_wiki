@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `utopia.2558`
-- **Listed in:** [Events > utopia](groups/utopia.md)
+- **Listed in:** [Events > utopia](https://www.stnewhorizons.org/ai/events/groups/utopia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2558](https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.2558)
 
 ## Properties
@@ -35,20 +35,20 @@ Button text key: `utopia.2558.a`
 
 Events that fire this event:
 
-- [`utopia.2557`](utopia.2557.md) - via its own effects (not a specific option)
+- [`utopia.2557`](https://www.stnewhorizons.org/ai/events/utopia.2557.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Synthetic Age](utopia.2551.md) (`utopia.2551`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [The Synthetic Age](https://www.stnewhorizons.org/ai/events/utopia.2551.md) (`utopia.2551`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Synthetic Age](utopia.2551.md) (`utopia.2551`)
-- depth 1: [Synthetic Transformation](utopia.2555.md) (`utopia.2555`)
-- depth 1: [Incoming Transmission](utopia.2556.md) (`utopia.2556`)
-- depth 1: [`utopia.2557`](utopia.2557.md)
-- depth 2: [Incoming Transmission](utopia.2558.md) (`utopia.2558`) <- **this event**
+- depth 0: [The Synthetic Age](https://www.stnewhorizons.org/ai/events/utopia.2551.md) (`utopia.2551`)
+- depth 1: [Synthetic Transformation](https://www.stnewhorizons.org/ai/events/utopia.2555.md) (`utopia.2555`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/utopia.2556.md) (`utopia.2556`)
+- depth 1: [`utopia.2557`](https://www.stnewhorizons.org/ai/events/utopia.2557.md)
+- depth 2: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/utopia.2558.md) (`utopia.2558`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

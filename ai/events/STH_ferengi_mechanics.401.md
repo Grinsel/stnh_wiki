@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ferengi_mechanics.401`
-- **Listed in:** [Events > STH_ferengi_mechanics](groups/sth-ferengi-mechanics.md)
+- **Listed in:** [Events > STH_ferengi_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-ferengi-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.401](https://www.stnewhorizons.org/events.html?namespace=STH_ferengi_mechanics&selectedEvent=STH_ferengi_mechanics.401)
 
 ## Properties
@@ -50,7 +50,7 @@ The option can only be picked if:
 
 - Gain Energy Credits -300, Minerals -300
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_mechanics.410](STH_ferengi_mechanics.410.md) after 7 days (random delay up to 2 days)
+  - Trigger event [STH_ferengi_mechanics.410](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.410.md) after 7 days (random delay up to 2 days)
 
 ### AI weight
 
@@ -63,7 +63,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.410.md) (`STH_ferengi_mechanics.410`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.410.md) (`STH_ferengi_mechanics.410`)
 
 ## Option 2 of 3: Nausicaan Raiders.
 
@@ -91,7 +91,7 @@ The option is only shown if:
 
 - Gain Energy Credits -600, Minerals -300
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_mechanics.411](STH_ferengi_mechanics.411.md) after 7 days (random delay up to 2 days)
+  - Trigger event [STH_ferengi_mechanics.411](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.411.md) after 7 days (random delay up to 2 days)
 
 ### AI weight
 
@@ -107,7 +107,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.411.md) (`STH_ferengi_mechanics.411`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.411.md) (`STH_ferengi_mechanics.411`)
 
 ## Option 3 of 3: Back.
 
@@ -116,37 +116,37 @@ Button text key: `STH_ferengi_mechanics.401.zz`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_ferengi_mechanics.400](STH_ferengi_mechanics.400.md)
+  - Trigger event [STH_ferengi_mechanics.400](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.md)
 
 ### Triggers events
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`)
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`) - via option 2 "\[ferengiPrivateerTargetCandidate1.GetName\]", option 3 "\[ferengiPrivateerTargetCandidate2.GetName\]", option 4 "\[ferengiPrivateerTargetCandidate3.GetName\]", option 5 "\[ferengiPrivateerTargetCandidate4.GetName\]"
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`) - via option 2 "\[ferengiPrivateerTargetCandidate1.GetName\]", option 3 "\[ferengiPrivateerTargetCandidate2.GetName\]", option 4 "\[ferengiPrivateerTargetCandidate3.GetName\]", option 5 "\[ferengiPrivateerTargetCandidate4.GetName\]"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`) - from option 3
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.410.md) (`STH_ferengi_mechanics.410`) - from option 1
-- [Ferengi Commerce Authority](STH_ferengi_mechanics.411.md) (`STH_ferengi_mechanics.411`) - from option 2
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`) - from option 3
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.410.md) (`STH_ferengi_mechanics.410`) - from option 1
+- [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.411.md) (`STH_ferengi_mechanics.411`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 3.
+Part of a chain of 22 events linked by triggering. Chain start: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Ferengi Commerce Authority](STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
-- depth 1: [Ferengi Commerce Authority](STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
-- depth 2: [Ferengi Commerce Authority](STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`)
-- depth 3: [Ferengi Commerce Authority](STH_ferengi_mechanics.401.md) (`STH_ferengi_mechanics.401`) <- **this event**
+- depth 0: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.300.md) (`STH_ferengi_mechanics.300`)
+- depth 1: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.2.md) (`STH_ferengi_mechanics.2`)
+- depth 2: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.400.md) (`STH_ferengi_mechanics.400`)
+- depth 3: [Ferengi Commerce Authority](https://www.stnewhorizons.org/ai/events/STH_ferengi_mechanics.401.md) (`STH_ferengi_mechanics.401`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

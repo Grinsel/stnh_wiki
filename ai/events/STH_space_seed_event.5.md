@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_space_seed_event.5`
-- **Listed in:** [Events > STH_space_seed_event](groups/sth-space-seed-event.md)
+- **Listed in:** [Events > STH_space_seed_event](https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.5](https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.5)
 
 ## Properties
@@ -41,11 +41,11 @@ Button text key: `STH_space_seed_event.5.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_space_seed_event.7](STH_space_seed_event.7.md) after 2 days
+  - Trigger event [STH_space_seed_event.7](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.7.md) after 2 days
 
 ### Triggers events
 
-- [Space Seed](STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
 
 ## Option 2 of 2: Let him die, the risk is too great.
 
@@ -54,35 +54,35 @@ Button text key: `STH_space_seed_event.5.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_space_seed_event.8](STH_space_seed_event.8.md) after 2 days
+  - Trigger event [STH_space_seed_event.8](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.8.md) after 2 days
 
 ### Triggers events
 
-- [Space Seed](STH_space_seed_event.8.md) (`STH_space_seed_event.8`)
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.8.md) (`STH_space_seed_event.8`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Space Seed](STH_space_seed_event.3.md) (`STH_space_seed_event.3`) - via option 1 "The bridge is yours, Number One."
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) (`STH_space_seed_event.3`) - via option 1 "The bridge is yours, Number One."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Space Seed](STH_space_seed_event.7.md) (`STH_space_seed_event.7`) - from option 1
-- [Space Seed](STH_space_seed_event.8.md) (`STH_space_seed_event.8`) - from option 2
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.7.md) (`STH_space_seed_event.7`) - from option 1
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.8.md) (`STH_space_seed_event.8`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 2.
+Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
-- depth 1: [Space Seed](STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
-- depth 2: [Space Seed](STH_space_seed_event.5.md) (`STH_space_seed_event.5`) <- **this event**
+- depth 0: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
+- depth 1: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
+- depth 2: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.5.md) (`STH_space_seed_event.5`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

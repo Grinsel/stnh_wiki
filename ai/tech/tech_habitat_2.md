@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_habitat_2`
-- **Listed in:** [Technologies > Engineering > Voidcraft](groups/engineering.voidcraft.md)
+- **Listed in:** [Technologies > Engineering > Voidcraft](https://www.stnewhorizons.org/ai/tech/groups/engineering.voidcraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_habitat_2](https://www.stnewhorizons.org/tech.html?focus=tech_habitat_2)
 
 ## Properties
@@ -26,14 +26,14 @@ Our early habitats were primitive things compared to the efficient designs we ca
 
 All of these must be researched first:
 
-- [Orbital Habitats](tech_habitat_1.md) (`tech_habitat_1`)
-- [Planetary Scale Construction](tech_starbase_4.md) (`tech_starbase_4`)
+- [Orbital Habitats](https://www.stnewhorizons.org/ai/tech/tech_habitat_1.md) (`tech_habitat_1`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_starbase_4.md) (`tech_starbase_4`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Space Habitation](tech_habitat_3.md) (`tech_habitat_3`)
+- [Advanced Space Habitation](https://www.stnewhorizons.org/ai/tech/tech_habitat_3.md) (`tech_habitat_3`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tellarite_story.18`
-- **Listed in:** [Events > STH_tellarite_story](groups/sth-tellarite-story.md)
+- **Listed in:** [Events > STH_tellarite_story](https://www.stnewhorizons.org/ai/events/groups/sth-tellarite-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.18](https://www.stnewhorizons.org/events.html?namespace=STH_tellarite_story&selectedEvent=STH_tellarite_story.18)
 
 ## Properties
@@ -41,9 +41,9 @@ Executed as soon as the event fires, before the player picks an option:
 - **Target "andorianNationalists colAndor":**
   - Destroy country: yes
 - **Target "tellariteCountry":**
-  - Trigger event [STH_tellarite_story.20](STH_tellarite_story.20.md) after 7 days
+  - Trigger event [STH_tellarite_story.20](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.20.md) after 7 days
 - **Target "andorianCountry":**
-  - Trigger event [STH_tellarite_story.21](STH_tellarite_story.21.md) after 7 days
+  - Trigger event [STH_tellarite_story.21](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.21.md) after 7 days
 - **For every country:**
   - **Where:**
     - Has communications with The root scope
@@ -53,7 +53,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Is the same as The root scope -> The source
       - Is the same as Target "tellariteCountry"
       - Is the same as Target "andorianCountry"
-  - Trigger event [STH_tellarite_story.22](STH_tellarite_story.22.md) after 7 days
+  - Trigger event [STH_tellarite_story.22](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.22.md) after 7 days
 
 ## Triggered by On-Actions
 
@@ -65,21 +65,21 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The colAndor Scrolls](STH_tellarite_story.20.md) (`STH_tellarite_story.20`) - from the event's own effects (not a specific option)
-- [The colAndor Scrolls](STH_tellarite_story.21.md) (`STH_tellarite_story.21`) - from the event's own effects (not a specific option)
-- [The colAndor Scrolls](STH_tellarite_story.22.md) (`STH_tellarite_story.22`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.20.md) (`STH_tellarite_story.20`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.21.md) (`STH_tellarite_story.21`) - from the event's own effects (not a specific option)
+- [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.22.md) (`STH_tellarite_story.22`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_tellarite_story.18`](STH_tellarite_story.18.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_tellarite_story.18`](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.18.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tellarite_story.18`](STH_tellarite_story.18.md) <- **this event**
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.20.md) (`STH_tellarite_story.20`)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.21.md) (`STH_tellarite_story.21`)
-- depth 1: [The colAndor Scrolls](STH_tellarite_story.22.md) (`STH_tellarite_story.22`)
+- depth 0: [`STH_tellarite_story.18`](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.18.md) <- **this event**
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.20.md) (`STH_tellarite_story.20`)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.21.md) (`STH_tellarite_story.21`)
+- depth 1: [The colAndor Scrolls](https://www.stnewhorizons.org/ai/events/STH_tellarite_story.22.md) (`STH_tellarite_story.22`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

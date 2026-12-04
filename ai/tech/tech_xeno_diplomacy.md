@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_xeno_diplomacy`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_xeno_diplomacy](https://www.stnewhorizons.org/tech.html?focus=tech_xeno_diplomacy)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [The Divergent Path](tech_specialization_diplomacy.md) (`tech_specialization_diplomacy`)
+- [The Divergent Path](https://www.stnewhorizons.org/ai/tech/tech_specialization_diplomacy.md) (`tech_specialization_diplomacy`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Risian Resorts](../buildings/building_resort_risa.md) (`building_resort_risa`)
+- [Risian Resorts](https://www.stnewhorizons.org/ai/buildings/building_resort_risa.md) (`building_resort_risa`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `BenzarianCommonwealth`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=BenzarianCommonwealth](https://www.stnewhorizons.org/empires.html?tab=empires&select=BenzarianCommonwealth)
 
 ## Overview
@@ -28,8 +28,8 @@ Benzites are known for being highly meticulous.
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Direct Democracy](../governments/gov_direct_democracy.md) (`gov_direct_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Direct Democracy](https://www.stnewhorizons.org/ai/governments/gov_direct_democracy.md) (`gov_direct_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `generic_05`
 - **Homeworld:** Benzar
@@ -43,8 +43,8 @@ Benzites are known for being highly meticulous.
 
 ## Civics
 
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
-- [Functional Architecture](../civics/civic_functional_architecture.md) (`civic_functional_architecture`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Functional Architecture](https://www.stnewhorizons.org/ai/civics/civic_functional_architecture.md) (`civic_functional_architecture`)
 
 ## Species
 
@@ -68,10 +68,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Quick Learners](../traits/trait_quick_learners.md) (`trait_quick_learners`)
-- [Breathing Apparatus](../traits/trait_breather_apparatus.md) (`trait_breather_apparatus`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
+- [Breathing Apparatus](https://www.stnewhorizons.org/ai/traits/trait_breather_apparatus.md) (`trait_breather_apparatus`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -109,4 +109,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

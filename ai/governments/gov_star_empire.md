@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_star_empire`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_star_empire](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_star_empire)
 
 ## Properties
@@ -36,20 +36,20 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Distinguished Admiralty](../civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
+- [Distinguished Admiralty](https://www.stnewhorizons.org/ai/civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
 
 ### Authorities (1)
 
-- [Imperial](../authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
+- [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Hirogen Hunters](../empires/HirogenHunters.md) (`HirogenHunters`) - as government
-- [Kzinti Patriarchy](../empires/KzintiEmpire.md) (`KzintiEmpire`) - as government
+- [Hirogen Hunters](https://www.stnewhorizons.org/ai/empires/HirogenHunters.md) (`HirogenHunters`) - as government
+- [Kzinti Patriarchy](https://www.stnewhorizons.org/ai/empires/KzintiEmpire.md) (`KzintiEmpire`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

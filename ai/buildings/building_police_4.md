@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_police_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_police_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_police_4)
 
 ## Properties
@@ -24,18 +24,18 @@ Law Enforcement Facility The ability to predict a crime before it occurs has lon
 
 All of these technologies must be researched before the building becomes available:
 
-- [Precognition Crime Prevention](../tech/tech_society_biology_1066.md) (`tech_society_biology_1066`)
+- [Precognition Crime Prevention](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1066.md) (`tech_society_biology_1066`)
 
 ## Upgraded from
 
-- [Psychotectic Rehabilitation Centre](building_police_3.md) (`building_police_3`)
+- [Psychotectic Rehabilitation Centre](https://www.stnewhorizons.org/ai/buildings/building_police_3.md) (`building_police_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Policing System](building_police_1.md) (`building_police_1`)
-2. [Rehabilitation and Re-Education Centre](building_police_2.md) (`building_police_2`)
-3. [Psychotectic Rehabilitation Centre](building_police_3.md) (`building_police_3`)
-4. [Psionic Crime Detection Centre](building_police_4.md) (`building_police_4`) (this building)
+1. [Policing System](https://www.stnewhorizons.org/ai/buildings/building_police_1.md) (`building_police_1`)
+2. [Rehabilitation and Re-Education Centre](https://www.stnewhorizons.org/ai/buildings/building_police_2.md) (`building_police_2`)
+3. [Psychotectic Rehabilitation Centre](https://www.stnewhorizons.org/ai/buildings/building_police_3.md) (`building_police_3`)
+4. [Psionic Crime Detection Centre](https://www.stnewhorizons.org/ai/buildings/building_police_4.md) (`building_police_4`) (this building)
 
 ## Resources
 
@@ -51,14 +51,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Telepath](../jobs/telepath.md) (`telepath`): +100 (planet modifier)
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +500 (triggered planet modifier, only while its condition is met)
+- [Telepath](https://www.stnewhorizons.org/ai/jobs/telepath.md) (`telepath`): +100 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +500 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -6
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -6
 
 ## Modifiers
 
@@ -91,4 +91,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

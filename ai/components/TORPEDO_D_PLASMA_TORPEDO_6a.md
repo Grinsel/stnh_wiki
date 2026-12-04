@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_PLASMA_TORPEDO_6a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_6a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_PLASMA_TORPEDO_6a)
 
 ## Properties
@@ -30,7 +30,7 @@ Heavy Phased Torpedo VI: 3130 Isotons
 
 Technologies required to use this component:
 
-- [Polarity-Charged Plasma Torpedo](../tech/tech_engineering_rocketry_1645.md) (`tech_engineering_rocketry_1645`)
+- [Polarity-Charged Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1645.md) (`tech_engineering_rocketry_1645`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Phased Torpedo VII](TORPEDO_D_PLASMA_TORPEDO_7a.md) (`TORPEDO_D_PLASMA_TORPEDO_7a`)
-- **Upgraded from:** [Heavy Phased Torpedo V](TORPEDO_D_PLASMA_TORPEDO_5a.md) (`TORPEDO_D_PLASMA_TORPEDO_5a`)
-- **Upgrade path from here:** Heavy Phased Torpedo VI -> [Heavy Phased Torpedo VII](TORPEDO_D_PLASMA_TORPEDO_7a.md) (`TORPEDO_D_PLASMA_TORPEDO_7a`) -> [Heavy Phased Torpedo VIII](TORPEDO_D_PLASMA_TORPEDO_8a.md) (`TORPEDO_D_PLASMA_TORPEDO_8a`)
+- **Upgrades to:** [Heavy Phased Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_7a.md) (`TORPEDO_D_PLASMA_TORPEDO_7a`)
+- **Upgraded from:** [Heavy Phased Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_5a.md) (`TORPEDO_D_PLASMA_TORPEDO_5a`)
+- **Upgrade path from here:** Heavy Phased Torpedo VI -> [Heavy Phased Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_7a.md) (`TORPEDO_D_PLASMA_TORPEDO_7a`) -> [Heavy Phased Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_8a.md) (`TORPEDO_D_PLASMA_TORPEDO_8a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

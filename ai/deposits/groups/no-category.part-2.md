@@ -1,48 +1,153 @@
 # Deposits > No category (part 2 of 2)
 
-40 entries.
+145 entries.
 
 Grouped by deposit category (raw category ID as in the wiki filter; most deposits have none); sorted by name. Each line: name, ID, category, flags, production.
 
-Up: [Deposits > No category](no-category.md) | [Deposits index](../index.md) | [All areas](../../index.md)
+Up: [Deposits > No category](https://www.stnewhorizons.org/ai/deposits/groups/no-category.md) | [Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Tycho City](../d_earth_tycho_city.md) - `d_earth_tycho_city` - no category, colonizable
-- [Tycho City](../d_luna_tycho_city.md) - `d_luna_tycho_city` - no category, colonizable
-- [Tycho Crater](../d_luna_tycho_crater.md) - `d_luna_tycho_crater` - no category, colonizable
-- [Tycho Crater](../d_luna_tycho_crater_2.md) - `d_luna_tycho_crater_2` - no category, colonizable
-- [Tzenketh City](../d_tzenketh_city.md) - `d_tzenketh_city` - no category, colonizable
-- [Underground Bunker](../d_vaadwaar_underground_bunker.md) - `d_vaadwaar_underground_bunker` - no category, colonizable, produces +10 Energy Credits
-- [Underground Refuge](../d_talos_refuge.md) - `d_talos_refuge` - no category, colonizable
-- [Undine Mustering Den](../d_bio_hive_mustering.md) - `d_bio_hive_mustering` - no category, colonizable, produces +5 Engineering Research +5 Physics Research +2 Trained Officers
-- [University of Alpha Centauri](../d_university_alpha_centauri.md) - `d_university_alpha_centauri` - no category, colonizable, produces +10 Physics Research, provides jobs
-- [Ural Mountains](../d_earth_ural_mountains.md) - `d_earth_ural_mountains` - no category, colonizable
-- [Ural Mountains](../d_terra_ural.md) - `d_terra_ural` - no category, colonizable
-- [Utopia Planitia](../d_mars_utopia_planitia.md) - `d_mars_utopia_planitia` - no category, colonizable
-- [Utopia Planitia](../d_mars_utopia_planitia_b.md) - `d_mars_utopia_planitia_b` - no category, colonizable
-- [Utopia Planitia](../d_mars_utopia_planitia_c.md) - `d_mars_utopia_planitia_c` - no category, colonizable
-- [Uttaberry Plantations](../d_tradegood_uttaberry.md) - `d_tradegood_uttaberry` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
-- [Valerian Root Growths](../d_tradegood_valerianroot.md) - `d_tradegood_valerianroot` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
-- [Valles Marineris](../d_mars_valles_marineris.md) - `d_mars_valles_marineris` - no category, colonizable
-- [Valles Marineris](../d_mars_valles_marineris_b.md) - `d_mars_valles_marineris_b` - no category, colonizable
-- [Valles Marineris](../d_mars_valles_marineris_c.md) - `d_mars_valles_marineris_c` - no category, colonizable
-- [Valley of Chula](../d_romulus_valley_of_chula.md) - `d_romulus_valley_of_chula` - no category, colonizable
-- [Valley of Qam-Chee](../d_boreth_valley_qamchee.md) - `d_boreth_valley_qamchee` - no category, colonizable
-- [Valley of Song](../d_betazed_valley_song.md) - `d_betazed_valley_song` - no category, colonizable
-- [Valley of the Hebitians](../d_cardassia_valley_hebitians.md) - `d_cardassia_valley_hebitians` - no category, colonizable
-- [Vault of Eisenberg](../d_ferenginar_vault.md) - `d_ferenginar_vault` - no category, colonizable, produces +5 Minerals +5 Dilithium
-- [Vault of Tomorrow](../d_janus_vi_vault_of_tomorrow.md) - `d_janus_vi_vault_of_tomorrow` - no category, colonizable
-- [Vergh Plateau](../d_boreth_vergh_plateau.md) - `d_boreth_vergh_plateau` - no category, colonizable
-- [Vermicula Vats](../d_tradegood_vermicula.md) - `d_tradegood_vermicula` - no category, colonizable, produces +10 Supplies +5 Latinum +10 Luxuries
-- [Vezhdar Plain](../d_andoria_vezhdar_plain.md) - `d_andoria_vezhdar_plain` - no category, colonizable
-- [Vulcan's Forge](../d_vulcan_forge.md) - `d_vulcan_forge` - no category, colonizable
-- [Wall of Heroes](../d_andoria_wall_of_heroes.md) - `d_andoria_wall_of_heroes` - no category, colonizable
-- [Weapons Testing Site](../d_remus_weapons_testing_site.md) - `d_remus_weapons_testing_site` - no category, colonizable
-- [Welcoming Sea](../d_welcoming_sea.md) - `d_welcoming_sea` - no category, colonizable
-- [Western Sea](../d_talos_sea.md) - `d_talos_sea` - no category, colonizable
-- [Weyzhiss Mountains](../d_andoria_weyzhiss_mountains.md) - `d_andoria_weyzhiss_mountains` - no category, colonizable
-- [Xahean Dilithium Fields](../d_xahean_dilithium_fields.md) - `d_xahean_dilithium_fields` - no category, colonizable, produces +1 Physics Research +5 Dilithium
-- [Xenomorphs](../d_animal_egg_alien.md) - `d_animal_egg_alien` - no category, colonizable, produces +10 Society Research
-- [Yaderan Green Wheat](../d_tradegood_greenbread.md) - `d_tradegood_greenbread` - no category, colonizable, produces +10 Supplies +10 Luxuries
-- [Yosemite](../d_earth_yosemite.md) - `d_earth_yosemite` - no category, colonizable
-- [Yridian Yak](../d_animal_yridianyak.md) - `d_animal_yridianyak` - no category, colonizable, produces +10 Society Research
-- [Zahlnerest](../d_zahl_zahlnerest.md) - `d_zahl_zahlnerest` - no category, colonizable
+- [Prime Unimatrix](https://www.stnewhorizons.org/ai/deposits/d_unimatrix_node.md) - `d_unimatrix_node` - no category, colonizable, produces +10 Energy Credits +10 Trained Officers
+- [Pyrithian Gorge](https://www.stnewhorizons.org/ai/deposits/d_talax_pyrithian_gorge.md) - `d_talax_pyrithian_gorge` - no category, colonizable
+- [Rabor Archipelago](https://www.stnewhorizons.org/ai/deposits/d_boliax_rabor_archipelago.md) - `d_boliax_rabor_archipelago` - no category, colonizable
+- [Rashtag City](https://www.stnewhorizons.org/ai/deposits/d_rashtag_city.md) - `d_rashtag_city` - no category, colonizable
+- [Rasnih Mountains](https://www.stnewhorizons.org/ai/deposits/d_boliax_rasnih_mountains.md) - `d_boliax_rasnih_mountains` - no category, colonizable
+- [Redbat](https://www.stnewhorizons.org/ai/deposits/d_animal_redbat.md) - `d_animal_redbat` - no category, colonizable, produces +10 Society Research
+- [Regnar Mountain Range](https://www.stnewhorizons.org/ai/deposits/d_cardassia_regnar_mountains.md) - `d_cardassia_regnar_mountains` - no category, colonizable
+- [Residential District](https://www.stnewhorizons.org/ai/deposits/d_voth_city_residential.md) - `d_voth_city_residential` - no category, colonizable, produces +20 Trained Officers
+- [Rexlar-D](https://www.stnewhorizons.org/ai/deposits/d_dosi_rexlar.md) - `d_dosi_rexlar` - no category, colonizable
+- [Rholdar](https://www.stnewhorizons.org/ai/deposits/d_boliax_rholdar.md) - `d_boliax_rholdar` - no category, colonizable
+- [Rhyl](https://www.stnewhorizons.org/ai/deposits/d_animal_rhyl.md) - `d_animal_rhyl` - no category, colonizable, produces +10 Society Research
+- [Rich Dilithium Veins](https://www.stnewhorizons.org/ai/deposits/d_remus_rich_dilithium_veins.md) - `d_remus_rich_dilithium_veins` - no category, colonizable, produces +10 Dilithium
+- [Rich Mining Deposits](https://www.stnewhorizons.org/ai/deposits/d_janus_vi_1.md) - `d_janus_vi_1` - no category, produces +1 Energy Credits +1 Minerals
+- [Rich Mining Deposits](https://www.stnewhorizons.org/ai/deposits/d_janus_vi_2.md) - `d_janus_vi_2` - no category, produces +1 Minerals +3 Pergium
+- [Rich Mining Deposits](https://www.stnewhorizons.org/ai/deposits/d_janus_vi_3.md) - `d_janus_vi_3` - no category, produces +1 Energy Credits +3 Pergium
+- [Rich Mining Deposits](https://www.stnewhorizons.org/ai/deposits/d_janus_vi_4.md) - `d_janus_vi_4` - no category, produces +20 Deuterium +3 Pergium
+- [Rigellian Hypnoid](https://www.stnewhorizons.org/ai/deposits/d_animal_hypnoid.md) - `d_animal_hypnoid` - no category, colonizable, produces +10 Society Research
+- [Rinax Marshlands](https://www.stnewhorizons.org/ai/deposits/d_rinax_marshlands.md) - `d_rinax_marshlands` - no category, colonizable
+- [Riparian Corridors](https://www.stnewhorizons.org/ai/deposits/d_talax_riparian_corridors.md) - `d_talax_riparian_corridors` - no category, colonizable
+- [Risan Sea Turtles](https://www.stnewhorizons.org/ai/deposits/d_animal_turtles.md) - `d_animal_turtles` - no category, colonizable, produces +10 Society Research
+- [River Skral](https://www.stnewhorizons.org/ai/deposits/d_qonos_river_skral.md) - `d_qonos_river_skral` - no category, colonizable
+- [Rixx](https://www.stnewhorizons.org/ai/deposits/d_betazed_rixx.md) - `d_betazed_rixx` - no category, colonizable
+- [Rockier Mountains](https://www.stnewhorizons.org/ai/deposits/d_rockier_mountains.md) - `d_rockier_mountains` - no category, colonizable
+- [Rogarin Province](https://www.stnewhorizons.org/ai/deposits/d_cardassia_rogorin_province.md) - `d_cardassia_rogorin_province` - no category, colonizable
+- [Rralrark](https://www.stnewhorizons.org/ai/deposits/d_rigel_rralrark.md) - `d_rigel_rralrark` - no category, colonizable
+- [Ruined City Complex](https://www.stnewhorizons.org/ai/deposits/d_talos_ruins.md) - `d_talos_ruins` - no category, colonizable, produces +10 Engineering Research +10 Physics Research
+- [Ruins of New Cravica](https://www.stnewhorizons.org/ai/deposits/d_cravica_ruins.md) - `d_cravica_ruins` - no category, colonizable
+- [Sacred Marketplace](https://www.stnewhorizons.org/ai/deposits/d_ferenginar_sacred_marketplace.md) - `d_ferenginar_sacred_marketplace` - no category, colonizable, produces +10 Supplies +5 Latinum +10 Luxuries
+- [Sakethan Glyphs](https://www.stnewhorizons.org/ai/deposits/d_ruins_sakethan.md) - `d_ruins_sakethan` - no category, colonizable, produces +10 Supplies +10 Luxuries
+- [San Francisco](https://www.stnewhorizons.org/ai/deposits/d_earth_san_francisco.md) - `d_earth_san_francisco` - no category, colonizable
+- [San Francisco](https://www.stnewhorizons.org/ai/deposits/d_terra_sanfran.md) - `d_terra_sanfran` - no category, colonizable
+- [Saurgrapes Plantations](https://www.stnewhorizons.org/ai/deposits/d_tradegood_saurgrapes.md) - `d_tradegood_saurgrapes` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
+- [Scarred Surface](https://www.stnewhorizons.org/ai/deposits/d_scarred_surface.md) - `d_scarred_surface` - no category, colonizable
+- [Scenic Moonrise](https://www.stnewhorizons.org/ai/deposits/d_ktaria_scenic_moonrise.md) - `d_ktaria_scenic_moonrise` - no category, colonizable
+- [Sea of Clouds](https://www.stnewhorizons.org/ai/deposits/d_luna_sea_of_clouds.md) - `d_luna_sea_of_clouds` - no category, colonizable
+- [Sea of Clouds](https://www.stnewhorizons.org/ai/deposits/d_luna_sea_of_clouds_2.md) - `d_luna_sea_of_clouds_2` - no category, colonizable
+- [Sea of Tranquility](https://www.stnewhorizons.org/ai/deposits/d_luna_sea_of_tranquillity.md) - `d_luna_sea_of_tranquillity` - no category, colonizable
+- [Sea of Tranquility](https://www.stnewhorizons.org/ai/deposits/d_luna_sea_of_tranquillity_2.md) - `d_luna_sea_of_tranquillity_2` - no category, colonizable
+- [Sehlats](https://www.stnewhorizons.org/ai/deposits/d_animal_sehlat.md) - `d_animal_sehlat` - no category, colonizable, produces +10 Society Research
+- [Senden Funnel](https://www.stnewhorizons.org/ai/deposits/d_boliax_senden_funnel.md) - `d_boliax_senden_funnel` - no category, colonizable
+- [Set'leth](https://www.stnewhorizons.org/ai/deposits/d_animal_setleth.md) - `d_animal_setleth` - no category, colonizable, produces +10 Society Research
+- [Shield Generators](https://www.stnewhorizons.org/ai/deposits/d_voth_city_shield.md) - `d_voth_city_shield` - no category, colonizable
+- [ShiKahr City](https://www.stnewhorizons.org/ai/deposits/d_vulcan_shikahr.md) - `d_vulcan_shikahr` - no category, colonizable
+- [Ship Central Reactor](https://www.stnewhorizons.org/ai/deposits/d_voth_city_reactor.md) - `d_voth_city_reactor` - no category, colonizable, produces +50 Energy Credits
+- [Small Orbital Dilithium](https://www.stnewhorizons.org/ai/deposits/d_sr_dilithium_orbit_deposit_small.md) - `d_sr_dilithium_orbit_deposit_small` - no category, produces +5 Dilithium
+- [Smap Fields](https://www.stnewhorizons.org/ai/deposits/d_smap_fields.md) - `d_smap_fields` - no category, colonizable, produces +5 Supplies
+- [Solum N'Kau Plains](https://www.stnewhorizons.org/ai/deposits/d_solum_time_crystal.md) - `d_solum_time_crystal` - no category, colonizable, produces +1 Physics Research +5 Time Crystal
+- [Son'a Refuge](https://www.stnewhorizons.org/ai/deposits/d_sona_refuge.md) - `d_sona_refuge` - no category, colonizable, produces +5 Dilithium +1 Ketracel White
+- [Southern Ice Cap](https://www.stnewhorizons.org/ai/deposits/d_mars_southern_ice_cap.md) - `d_mars_southern_ice_cap` - no category, colonizable
+- [Southern Ice Cap](https://www.stnewhorizons.org/ai/deposits/d_mars_southern_ice_cap_b.md) - `d_mars_southern_ice_cap_b` - no category, colonizable
+- [Southern Ice Cap](https://www.stnewhorizons.org/ai/deposits/d_mars_southern_ice_cap_c.md) - `d_mars_southern_ice_cap_c` - no category, colonizable
+- [Spice Emporium](https://www.stnewhorizons.org/ai/deposits/d_dosi_emporium.md) - `d_dosi_emporium` - no category, colonizable
+- [Spire of Commodities](https://www.stnewhorizons.org/ai/deposits/d_consumer_goods_obsessional_directive.md) - `d_consumer_goods_obsessional_directive` - no category, produces +2 Supplies
+- [Stabilized Veil Relay](https://www.stnewhorizons.org/ai/deposits/d_lembatta_veil_relay.md) - `d_lembatta_veil_relay` - no category, produces +4 Energy Credits
+- [Starfleet Academy](https://www.stnewhorizons.org/ai/deposits/d_starfleet_academy.md) - `d_starfleet_academy` - no category, colonizable, produces +10 Trained Officers +1 Unity, provides jobs
+- [Starward Hemisphere](https://www.stnewhorizons.org/ai/deposits/d_remus_starward_hemisphere.md) - `d_remus_starward_hemisphere` - no category, colonizable, produces +5 Dilithium
+- [Steam Pools](https://www.stnewhorizons.org/ai/deposits/d_risa_steam_pools.md) - `d_risa_steam_pools` - no category, colonizable
+- [Stellar Nursery](https://www.stnewhorizons.org/ai/deposits/d_protostar.md) - `d_protostar` - no category, produces +5 Energy Credits +10 Physics Research
+- [Storage Bay](https://www.stnewhorizons.org/ai/deposits/d_voth_city_storage.md) - `d_voth_city_storage` - no category, colonizable, produces +20 Supplies +5 Food +20 Minerals
+- [Straits of Bharaq](https://www.stnewhorizons.org/ai/deposits/d_bajor_straits_of_bharaq.md) - `d_bajor_straits_of_bharaq` - no category, colonizable
+- [Stratos](https://www.stnewhorizons.org/ai/deposits/d_ardana_stratos.md) - `d_ardana_stratos` - no category, colonizable, produces +10 Engineering Research
+- [Strelland Gorge](https://www.stnewhorizons.org/ai/deposits/d_remus_strelland_gorge.md) - `d_remus_strelland_gorge` - no category, colonizable
+- [Subterranean Gardens](https://www.stnewhorizons.org/ai/deposits/d_risa_subterranean_gardens.md) - `d_risa_subterranean_gardens` - no category, colonizable
+- [Sun Fields](https://www.stnewhorizons.org/ai/deposits/d_rinax_sun_fields.md) - `d_rinax_sun_fields` - no category, colonizable
+- [Sunward Hemisphere](https://www.stnewhorizons.org/ai/deposits/d_remus_sunward_hemisphere.md) - `d_remus_sunward_hemisphere` - no category, colonizable
+- [Supervised Security Relay](https://www.stnewhorizons.org/ai/deposits/d_lembatta_accord_security_relay.md) - `d_lembatta_accord_security_relay` - no category, produces +1 Alloys +2 Energy Credits
+- [Suraya Bay](https://www.stnewhorizons.org/ai/deposits/d_risa_suraya_bay.md) - `d_risa_suraya_bay` - no category, colonizable
+- [Surchid City](https://www.stnewhorizons.org/ai/deposits/d_wadi_surchid.md) - `d_wadi_surchid` - no category, colonizable
+- [T'Karath Sanctuary](https://www.stnewhorizons.org/ai/deposits/d_vulcan_tkarath_sanctuary.md) - `d_vulcan_tkarath_sanctuary` - no category, colonizable
+- [TaD'elth Glacier](https://www.stnewhorizons.org/ai/deposits/d_rura_glacier_elth.md) - `d_rura_glacier_elth` - no category, colonizable
+- [TaDHoHwl Glacier](https://www.stnewhorizons.org/ai/deposits/d_rura_glacier_tad.md) - `d_rura_glacier_tad` - no category, colonizable
+- [Tajchuch Glacier](https://www.stnewhorizons.org/ai/deposits/d_rura_glacier_tajchuch.md) - `d_rura_glacier_tajchuch` - no category, colonizable
+- [Talarian Hook Spider](https://www.stnewhorizons.org/ai/deposits/d_animal_hookspider.md) - `d_animal_hookspider` - no category, colonizable, produces +10 Society Research
+- [Talaxian Furfly](https://www.stnewhorizons.org/ai/deposits/d_animal_furfly.md) - `d_animal_furfly` - no category, colonizable, produces +10 Society Research
+- [Tallonian Crystals](https://www.stnewhorizons.org/ai/deposits/d_sr_tallonian_deposit.md) - `d_sr_tallonian_deposit` - no category, produces +5 Tallonian Crystal
+- [Talosian Singing Flower](https://www.stnewhorizons.org/ai/deposits/d_animal_singing_flower.md) - `d_animal_singing_flower` - no category, colonizable, produces +10 Society Research
+- [Tarala'n City](https://www.stnewhorizons.org/ai/deposits/d_taralan_city.md) - `d_taralan_city` - no category, colonizable, produces +5 Supplies +5 Luxuries
+- [Targhee Moonbeast](https://www.stnewhorizons.org/ai/deposits/d_animal_moonbeast.md) - `d_animal_moonbeast` - no category, colonizable, produces +10 Society Research
+- [Targs](https://www.stnewhorizons.org/ai/deposits/d_animal_targs.md) - `d_animal_targs` - no category, colonizable, produces +10 Society Research
+- [Temporal Chamber](https://www.stnewhorizons.org/ai/deposits/d_temporal_chamber.md) - `d_temporal_chamber` - no category, colonizable
+- [Temtibi Lagoon](https://www.stnewhorizons.org/ai/deposits/d_risa_temtibi_lagoon.md) - `d_risa_temtibi_lagoon` - no category, colonizable
+- [Tenaran Ice Cliffs](https://www.stnewhorizons.org/ai/deposits/d_trill_tenaran_cliffs.md) - `d_trill_tenaran_cliffs` - no category, colonizable
+- [Terekol Chasm](https://www.stnewhorizons.org/ai/deposits/d_ferenginar_terekol_chasm.md) - `d_ferenginar_terekol_chasm` - no category, colonizable
+- [The Ark](https://www.stnewhorizons.org/ai/deposits/d_helix_ark.md) - `d_helix_ark` - no category, colonizable, produces +2 Energy Credits
+- [The Frozen Glaciers of Ktaria](https://www.stnewhorizons.org/ai/deposits/d_ktaria_ktarian_glaciers.md) - `d_ktaria_ktarian_glaciers` - no category, colonizable
+- [The Great Biomass Lake](https://www.stnewhorizons.org/ai/deposits/d_bio_mass_lake.md) - `d_bio_mass_lake` - no category, colonizable, produces +5 Supplies +5 Society Research +2 Luxuries
+- [The Ktarian Black Grape Vineyards](https://www.stnewhorizons.org/ai/deposits/d_ktaria_black_grape_vineyard.md) - `d_ktaria_black_grape_vineyard` - no category, colonizable, produces +5 Supplies +1 Latinum +5 Luxuries
+- [The Lattice](https://www.stnewhorizons.org/ai/deposits/d_tholia_lattice.md) - `d_tholia_lattice` - no category, colonizable
+- [The Mandala](https://www.stnewhorizons.org/ai/deposits/d_shelia_mandala.md) - `d_shelia_mandala` - no category, colonizable
+- [The Menagerie](https://www.stnewhorizons.org/ai/deposits/d_talos_menagerie.md) - `d_talos_menagerie` - no category, colonizable
+- [The Spires](https://www.stnewhorizons.org/ai/deposits/d_boreth_spires.md) - `d_boreth_spires` - no category, colonizable
+- [Therhea Grain Crop](https://www.stnewhorizons.org/ai/deposits/d_therhea_grain_crop.md) - `d_therhea_grain_crop` - no category, colonizable, produces +1 Supplies +5 Food
+- [Time Crystals](https://www.stnewhorizons.org/ai/deposits/d_sr_time_crystal_orbit_deposit.md) - `d_sr_time_crystal_orbit_deposit` - no category, produces +1 Time Crystal
+- [Topaline](https://www.stnewhorizons.org/ai/deposits/d_sr_topaline_deposit.md) - `d_sr_topaline_deposit` - no category, produces +4 Topaline
+- [Torothan Goat](https://www.stnewhorizons.org/ai/deposits/d_animal_goat.md) - `d_animal_goat` - no category, colonizable, produces +10 Society Research
+- [Trapped Ice](https://www.stnewhorizons.org/ai/deposits/d_sr_water_deposit.md) - `d_sr_water_deposit` - no category, produces +20 Water-Ice
+- [Treetop](https://www.stnewhorizons.org/ai/deposits/d_kurill_treetop.md) - `d_kurill_treetop` - no category, colonizable
+- [Trellium-D](https://www.stnewhorizons.org/ai/deposits/d_sr_trellium_deposit.md) - `d_sr_trellium_deposit` - no category, produces +3 Trellium-D
+- [Tribute to Soong](https://www.stnewhorizons.org/ai/deposits/d_tribute_soong.md) - `d_tribute_soong` - no category, colonizable
+- [Trilar Peninsula](https://www.stnewhorizons.org/ai/deposits/d_bajor_trilar_peninsula.md) - `d_bajor_trilar_peninsula` - no category, colonizable
+- [Trophy Room](https://www.stnewhorizons.org/ai/deposits/d_idrin_treasure.md) - `d_idrin_treasure` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
+- [Trophy Room](https://www.stnewhorizons.org/ai/deposits/d_karrs_treasure.md) - `d_karrs_treasure` - no category, colonizable, produces +10 Supplies +5 Minerals +10 Luxuries
+- [Tube Grubs](https://www.stnewhorizons.org/ai/deposits/d_animal_tube_grubs.md) - `d_animal_tube_grubs` - no category, colonizable, produces +10 Society Research
+- [Tuber Fields](https://www.stnewhorizons.org/ai/deposits/d_tradegood_tuber.md) - `d_tradegood_tuber` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
+- [Tulaberry Plantations](https://www.stnewhorizons.org/ai/deposits/d_tradegood_tulaberry.md) - `d_tradegood_tulaberry` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
+- [Tycho City](https://www.stnewhorizons.org/ai/deposits/d_earth_tycho_city.md) - `d_earth_tycho_city` - no category, colonizable
+- [Tycho City](https://www.stnewhorizons.org/ai/deposits/d_luna_tycho_city.md) - `d_luna_tycho_city` - no category, colonizable
+- [Tycho Crater](https://www.stnewhorizons.org/ai/deposits/d_luna_tycho_crater.md) - `d_luna_tycho_crater` - no category, colonizable
+- [Tycho Crater](https://www.stnewhorizons.org/ai/deposits/d_luna_tycho_crater_2.md) - `d_luna_tycho_crater_2` - no category, colonizable
+- [Tzenketh City](https://www.stnewhorizons.org/ai/deposits/d_tzenketh_city.md) - `d_tzenketh_city` - no category, colonizable
+- [Underground Bunker](https://www.stnewhorizons.org/ai/deposits/d_vaadwaar_underground_bunker.md) - `d_vaadwaar_underground_bunker` - no category, colonizable, produces +10 Energy Credits
+- [Underground Refuge](https://www.stnewhorizons.org/ai/deposits/d_talos_refuge.md) - `d_talos_refuge` - no category, colonizable
+- [Undine Mustering Den](https://www.stnewhorizons.org/ai/deposits/d_bio_hive_mustering.md) - `d_bio_hive_mustering` - no category, colonizable, produces +5 Engineering Research +5 Physics Research +2 Trained Officers
+- [University of Alpha Centauri](https://www.stnewhorizons.org/ai/deposits/d_university_alpha_centauri.md) - `d_university_alpha_centauri` - no category, colonizable, produces +10 Physics Research, provides jobs
+- [Ural Mountains](https://www.stnewhorizons.org/ai/deposits/d_earth_ural_mountains.md) - `d_earth_ural_mountains` - no category, colonizable
+- [Ural Mountains](https://www.stnewhorizons.org/ai/deposits/d_terra_ural.md) - `d_terra_ural` - no category, colonizable
+- [Utopia Planitia](https://www.stnewhorizons.org/ai/deposits/d_mars_utopia_planitia.md) - `d_mars_utopia_planitia` - no category, colonizable
+- [Utopia Planitia](https://www.stnewhorizons.org/ai/deposits/d_mars_utopia_planitia_b.md) - `d_mars_utopia_planitia_b` - no category, colonizable
+- [Utopia Planitia](https://www.stnewhorizons.org/ai/deposits/d_mars_utopia_planitia_c.md) - `d_mars_utopia_planitia_c` - no category, colonizable
+- [Uttaberry Plantations](https://www.stnewhorizons.org/ai/deposits/d_tradegood_uttaberry.md) - `d_tradegood_uttaberry` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
+- [Valerian Root Growths](https://www.stnewhorizons.org/ai/deposits/d_tradegood_valerianroot.md) - `d_tradegood_valerianroot` - no category, colonizable, produces +10 Supplies +2 Latinum +10 Luxuries
+- [Valles Marineris](https://www.stnewhorizons.org/ai/deposits/d_mars_valles_marineris.md) - `d_mars_valles_marineris` - no category, colonizable
+- [Valles Marineris](https://www.stnewhorizons.org/ai/deposits/d_mars_valles_marineris_b.md) - `d_mars_valles_marineris_b` - no category, colonizable
+- [Valles Marineris](https://www.stnewhorizons.org/ai/deposits/d_mars_valles_marineris_c.md) - `d_mars_valles_marineris_c` - no category, colonizable
+- [Valley of Chula](https://www.stnewhorizons.org/ai/deposits/d_romulus_valley_of_chula.md) - `d_romulus_valley_of_chula` - no category, colonizable
+- [Valley of Qam-Chee](https://www.stnewhorizons.org/ai/deposits/d_boreth_valley_qamchee.md) - `d_boreth_valley_qamchee` - no category, colonizable
+- [Valley of Song](https://www.stnewhorizons.org/ai/deposits/d_betazed_valley_song.md) - `d_betazed_valley_song` - no category, colonizable
+- [Valley of the Hebitians](https://www.stnewhorizons.org/ai/deposits/d_cardassia_valley_hebitians.md) - `d_cardassia_valley_hebitians` - no category, colonizable
+- [Vault of Eisenberg](https://www.stnewhorizons.org/ai/deposits/d_ferenginar_vault.md) - `d_ferenginar_vault` - no category, colonizable, produces +5 Minerals +5 Dilithium
+- [Vault of Tomorrow](https://www.stnewhorizons.org/ai/deposits/d_janus_vi_vault_of_tomorrow.md) - `d_janus_vi_vault_of_tomorrow` - no category, colonizable
+- [Vergh Plateau](https://www.stnewhorizons.org/ai/deposits/d_boreth_vergh_plateau.md) - `d_boreth_vergh_plateau` - no category, colonizable
+- [Vermicula Vats](https://www.stnewhorizons.org/ai/deposits/d_tradegood_vermicula.md) - `d_tradegood_vermicula` - no category, colonizable, produces +10 Supplies +5 Latinum +10 Luxuries
+- [Vezhdar Plain](https://www.stnewhorizons.org/ai/deposits/d_andoria_vezhdar_plain.md) - `d_andoria_vezhdar_plain` - no category, colonizable
+- [Vulcan's Forge](https://www.stnewhorizons.org/ai/deposits/d_vulcan_forge.md) - `d_vulcan_forge` - no category, colonizable
+- [Wall of Heroes](https://www.stnewhorizons.org/ai/deposits/d_andoria_wall_of_heroes.md) - `d_andoria_wall_of_heroes` - no category, colonizable
+- [Weapons Testing Site](https://www.stnewhorizons.org/ai/deposits/d_remus_weapons_testing_site.md) - `d_remus_weapons_testing_site` - no category, colonizable
+- [Welcoming Sea](https://www.stnewhorizons.org/ai/deposits/d_welcoming_sea.md) - `d_welcoming_sea` - no category, colonizable
+- [Western Sea](https://www.stnewhorizons.org/ai/deposits/d_talos_sea.md) - `d_talos_sea` - no category, colonizable
+- [Weyzhiss Mountains](https://www.stnewhorizons.org/ai/deposits/d_andoria_weyzhiss_mountains.md) - `d_andoria_weyzhiss_mountains` - no category, colonizable
+- [Xahean Dilithium Fields](https://www.stnewhorizons.org/ai/deposits/d_xahean_dilithium_fields.md) - `d_xahean_dilithium_fields` - no category, colonizable, produces +1 Physics Research +5 Dilithium
+- [Xenomorphs](https://www.stnewhorizons.org/ai/deposits/d_animal_egg_alien.md) - `d_animal_egg_alien` - no category, colonizable, produces +10 Society Research
+- [Yaderan Green Wheat](https://www.stnewhorizons.org/ai/deposits/d_tradegood_greenbread.md) - `d_tradegood_greenbread` - no category, colonizable, produces +10 Supplies +10 Luxuries
+- [Yosemite](https://www.stnewhorizons.org/ai/deposits/d_earth_yosemite.md) - `d_earth_yosemite` - no category, colonizable
+- [Yridian Yak](https://www.stnewhorizons.org/ai/deposits/d_animal_yridianyak.md) - `d_animal_yridianyak` - no category, colonizable, produces +10 Society Research
+- [Zahlnerest](https://www.stnewhorizons.org/ai/deposits/d_zahl_zahlnerest.md) - `d_zahl_zahlnerest` - no category, colonizable

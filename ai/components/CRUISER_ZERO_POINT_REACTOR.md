@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `CRUISER_ZERO_POINT_REACTOR`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 3 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=CRUISER_ZERO_POINT_REACTOR](https://www.stnewhorizons.org/ships.html?tab=components&select=CRUISER_ZERO_POINT_REACTOR)
 
 ## Properties
@@ -34,7 +34,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Resources
 
@@ -47,8 +47,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dark Matter Reactor](CRUISER_DARK_MATTER_REACTOR.md) (`CRUISER_DARK_MATTER_REACTOR`)
-- **Upgraded from:** [Antimatter Reactor](CRUISER_ANTIMATTER_REACTOR.md) (`CRUISER_ANTIMATTER_REACTOR`)
+- **Upgrades to:** [Dark Matter Reactor](https://www.stnewhorizons.org/ai/components/CRUISER_DARK_MATTER_REACTOR.md) (`CRUISER_DARK_MATTER_REACTOR`)
+- **Upgraded from:** [Antimatter Reactor](https://www.stnewhorizons.org/ai/components/CRUISER_ANTIMATTER_REACTOR.md) (`CRUISER_ANTIMATTER_REACTOR`)
 
 ## Same component set
 
@@ -56,4 +56,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

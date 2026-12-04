@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `horta_stone_archivist`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=horta_stone_archivist](https://www.stnewhorizons.org/economy.html?tab=jobs&select=horta_stone_archivist)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +3, [Society Research](../resources/society_research.md) (`society_research`) +3
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -2
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +3, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +3
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -2
 
 ## Possible (pre-triggers)
 
@@ -66,8 +66,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_horta_stone
 
 ### Buildings (1)
 
-- [Stone of Memory](../buildings/building_stone_of_memory.md) (`building_stone_of_memory`): +300 (planet modifier)
+- [Stone of Memory](https://www.stnewhorizons.org/ai/buildings/building_stone_of_memory.md) (`building_stone_of_memory`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

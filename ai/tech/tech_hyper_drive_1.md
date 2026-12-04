@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_hyper_drive_1`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_hyper_drive_1](https://www.stnewhorizons.org/tech.html?focus=tech_hyper_drive_1)
 
 ## Properties
@@ -46,8 +46,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Hyper Drive I](../components/HYPER_DRIVE_1.md) (`HYPER_DRIVE_1`)
+- [Hyper Drive I](https://www.stnewhorizons.org/ai/components/HYPER_DRIVE_1.md) (`HYPER_DRIVE_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

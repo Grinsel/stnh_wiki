@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.140`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.140](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.140)
 
 ## Properties
@@ -356,17 +356,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Subjugating \[GetPreFTLUpperPlural\]](action.14.md) (`action.14`) - via its own effects (not a specific option)
+- [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.14.md) (`action.14`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Subjugating \[GetPreFTLUpperPlural\]](action.14.md) (`action.14`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.14.md) (`action.14`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Subjugating \[GetPreFTLUpperPlural\]](action.14.md) (`action.14`)
-- depth 1: [Subjugating \[GetPreFTLUpperPlural\]](action.140.md) (`action.140`) <- **this event**
+- depth 0: [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.14.md) (`action.14`)
+- depth 1: [Subjugating \[GetPreFTLUpperPlural\]](https://www.stnewhorizons.org/ai/events/action.140.md) (`action.140`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

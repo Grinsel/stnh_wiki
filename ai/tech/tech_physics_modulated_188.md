@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_modulated_188`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulated_188](https://www.stnewhorizons.org/tech.html?focus=tech_physics_modulated_188)
 
 ## Properties
@@ -26,13 +26,13 @@ Our prototype modulated phaser emitters have been spread across our starship's h
 
 All of these must be researched first:
 
-- [Modulated Phaser Weaponry](tech_physics_modulated_184.md) (`tech_physics_modulated_184`)
+- [Modulated Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_184.md) (`tech_physics_modulated_184`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Modulated Phaser Array](tech_physics_modulated_192.md) (`tech_physics_modulated_192`)
+- [Modulated Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_192.md) (`tech_physics_modulated_192`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Modulated Phaser II](../components/LARGE_MODULATED_PHASER_2.md) (`LARGE_MODULATED_PHASER_2`)
-- [Medium Modulated Phaser II](../components/MEDIUM_MODULATED_PHASER_2.md) (`MEDIUM_MODULATED_PHASER_2`)
-- [Light Modulated Phaser II](../components/SMALL_MODULATED_PHASER_2.md) (`SMALL_MODULATED_PHASER_2`)
+- [Heavy Modulated Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_2.md) (`LARGE_MODULATED_PHASER_2`)
+- [Medium Modulated Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_2.md) (`MEDIUM_MODULATED_PHASER_2`)
+- [Light Modulated Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_PHASER_2.md) (`SMALL_MODULATED_PHASER_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

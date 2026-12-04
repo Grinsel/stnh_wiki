@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_BORG_4_M`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BORG_4_M](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BORG_4_M)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Omni-Directional Avidyne Impulse Array](../tech/tech_engineering_materials_1525.md) (`tech_engineering_materials_1525`)
+- [Omni-Directional Avidyne Impulse Array](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1525.md) (`tech_engineering_materials_1525`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-16 Omni-Directional Impulse Array V](REQUIRED_THRUSTER_BORG_5_M.md) (`REQUIRED_THRUSTER_BORG_5_M`)
-- **Upgraded from:** [Type-16 Omni-Directional Impulse Array III](REQUIRED_THRUSTER_BORG_3_M.md) (`REQUIRED_THRUSTER_BORG_3_M`)
-- **Upgrade path from here:** Type-16 Omni-Directional Impulse Array IV -> [Type-16 Omni-Directional Impulse Array V](REQUIRED_THRUSTER_BORG_5_M.md) (`REQUIRED_THRUSTER_BORG_5_M`) -> [Type-16 Omni-Directional Impulse Array VI](REQUIRED_THRUSTER_BORG_6_M.md) (`REQUIRED_THRUSTER_BORG_6_M`) -> [Type-16 Omni-Directional Impulse Array VII](REQUIRED_THRUSTER_BORG_7_M.md) (`REQUIRED_THRUSTER_BORG_7_M`) -> [Type-16 Omni-Directional Paragravitic Impulse Array](REQUIRED_THRUSTER_BORG_8_M.md) (`REQUIRED_THRUSTER_BORG_8_M`)
+- **Upgrades to:** [Type-16 Omni-Directional Impulse Array V](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_5_M.md) (`REQUIRED_THRUSTER_BORG_5_M`)
+- **Upgraded from:** [Type-16 Omni-Directional Impulse Array III](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_3_M.md) (`REQUIRED_THRUSTER_BORG_3_M`)
+- **Upgrade path from here:** Type-16 Omni-Directional Impulse Array IV -> [Type-16 Omni-Directional Impulse Array V](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_5_M.md) (`REQUIRED_THRUSTER_BORG_5_M`) -> [Type-16 Omni-Directional Impulse Array VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_6_M.md) (`REQUIRED_THRUSTER_BORG_6_M`) -> [Type-16 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_M.md) (`REQUIRED_THRUSTER_BORG_7_M`) -> [Type-16 Omni-Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_8_M.md) (`REQUIRED_THRUSTER_BORG_8_M`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

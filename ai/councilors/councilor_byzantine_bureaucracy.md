@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_byzantine_bureaucracy`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_byzantine_bureaucracy](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_byzantine_bureaucracy)
 
 ## Properties
 
 - **Leader classes:** official
-- **Civic:** [Byzantine Bureaucracy](../civics/civic_byzantine_bureaucracy.md) (`civic_byzantine_bureaucracy`) (the data ties this position to this civic)
+- **Civic:** [Byzantine Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_byzantine_bureaucracy.md) (`civic_byzantine_bureaucracy`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_byzantine_bureaucracy`
@@ -32,4 +32,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

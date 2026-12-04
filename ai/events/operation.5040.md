@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5040`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5040](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5040)
 
 ## Properties
@@ -57,7 +57,7 @@ Button text key: `operation.5040.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **8:**
-      - Trigger event [operation.5041](operation.5041.md) after 2 days
+      - Trigger event [operation.5041](https://www.stnewhorizons.org/ai/events/operation.5041.md) after 2 days
     - **2:**
       - **Modifier:**
         - `factor = 2`
@@ -67,12 +67,12 @@ Button text key: `operation.5040.a`
         - `factor = 4`
         - **The source -> Target:**
           - Is Xenophobe
-      - Trigger event [operation.5042](operation.5042.md) after 2 days
+      - Trigger event [operation.5042](https://www.stnewhorizons.org/ai/events/operation.5042.md) after 2 days
 
 ### Triggers events
 
-- [Operatives Toe the Line](operation.5041.md) (`operation.5041`)
-- [Operatives Cut Ties](operation.5042.md) (`operation.5042`)
+- [Operatives Toe the Line](https://www.stnewhorizons.org/ai/events/operation.5041.md) (`operation.5041`)
+- [Operatives Cut Ties](https://www.stnewhorizons.org/ai/events/operation.5042.md) (`operation.5042`)
 
 ## Option 2 of 3: Dispose of these operatives.
 
@@ -121,18 +121,18 @@ The option can only be picked if:
 
 Events this event fires:
 
-- [Operatives Toe the Line](operation.5041.md) (`operation.5041`) - from option 1
-- [Operatives Cut Ties](operation.5042.md) (`operation.5042`) - from option 1
+- [Operatives Toe the Line](https://www.stnewhorizons.org/ai/events/operation.5041.md) (`operation.5041`) - from option 1
+- [Operatives Cut Ties](https://www.stnewhorizons.org/ai/events/operation.5042.md) (`operation.5042`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Drain on Resources](operation.5040.md) (`operation.5040`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Drain on Resources](https://www.stnewhorizons.org/ai/events/operation.5040.md) (`operation.5040`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Drain on Resources](operation.5040.md) (`operation.5040`) <- **this event**
-- depth 1: [Operatives Toe the Line](operation.5041.md) (`operation.5041`)
-- depth 1: [Operatives Cut Ties](operation.5042.md) (`operation.5042`)
+- depth 0: [Drain on Resources](https://www.stnewhorizons.org/ai/events/operation.5040.md) (`operation.5040`) <- **this event**
+- depth 1: [Operatives Toe the Line](https://www.stnewhorizons.org/ai/events/operation.5041.md) (`operation.5041`)
+- depth 1: [Operatives Cut Ties](https://www.stnewhorizons.org/ai/events/operation.5042.md) (`operation.5042`)
 
 ## Flags set by this event
 
@@ -140,4 +140,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

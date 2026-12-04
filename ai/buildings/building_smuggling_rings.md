@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_smuggling_rings`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_smuggling_rings](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_smuggling_rings)
 
 ## Properties
@@ -23,7 +23,7 @@ Criminal Syndicate Laws, taxes and tariffs can be avoided by the more wily merch
 
 All of these technologies must be researched before the building becomes available:
 
-- [Yridian Research Brokership](../tech/tech_society_12314.md) (`tech_society_12314`)
+- [Yridian Research Brokership](https://www.stnewhorizons.org/ai/tech/tech_society_12314.md) (`tech_society_12314`)
 
 ## Resources
 
@@ -42,14 +42,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Clerk](../jobs/clerk.md) (`clerk`): +100 (planet modifier)
+- [Clerk](https://www.stnewhorizons.org/ai/jobs/clerk.md) (`clerk`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +16, [Minerals](../resources/minerals.md) (`minerals`) +16
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +16, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +16
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -79,4 +79,4 @@ How strongly the AI prefers to build it:
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

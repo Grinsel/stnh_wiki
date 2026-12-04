@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `space_building_nursery_2`
-- **Listed in:** [Buildings > Pop Assembly](groups/pop-assembly.md)
+- **Listed in:** [Buildings > Pop Assembly](https://www.stnewhorizons.org/ai/buildings/groups/pop-assembly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_nursery_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=space_building_nursery_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Population Assembly Improvements to the nutrient mixtures and environmental cont
 
 All of these technologies must be researched before the building becomes available:
 
-- [Genome Optimisation techniques](../tech/tech_society_21914.md) (`tech_society_21914`)
+- [Genome Optimisation techniques](https://www.stnewhorizons.org/ai/tech/tech_society_21914.md) (`tech_society_21914`)
 
 ## Upgrades To
 
-- [Maturation Complex](space_building_nursery_3.md) (`space_building_nursery_3`)
+- [Maturation Complex](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_3.md) (`space_building_nursery_3`)
 
 ## Upgraded from
 
-- [Secondary Maturation Chamber](space_building_nursery_1.md) (`space_building_nursery_1`)
+- [Secondary Maturation Chamber](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_1.md) (`space_building_nursery_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Secondary Maturation Chamber](space_building_nursery_1.md) (`space_building_nursery_1`)
-2. [Maturation Chamber](space_building_nursery_2.md) (`space_building_nursery_2`) (this building)
-3. [Maturation Complex](space_building_nursery_3.md) (`space_building_nursery_3`)
-4. [Nursery](space_building_nursery_4.md) (`space_building_nursery_4`)
+1. [Secondary Maturation Chamber](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_1.md) (`space_building_nursery_1`)
+2. [Maturation Chamber](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_2.md) (`space_building_nursery_2`) (this building)
+3. [Maturation Complex](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_3.md) (`space_building_nursery_3`)
+4. [Nursery](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_4.md) (`space_building_nursery_4`)
 
 ## Resources
 
@@ -58,14 +58,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Nursery Drone](../jobs/spawning_drone_borg.md) (`spawning_drone_borg`): +200 (planet modifier)
+- [Nursery Drone](https://www.stnewhorizons.org/ai/jobs/spawning_drone_borg.md) (`spawning_drone_borg`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +10
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +10
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

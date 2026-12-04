@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.11`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.11](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.11)
 
 ## Properties
@@ -137,21 +137,21 @@ Executed as soon as the event fires, before the player picks an option:
             - +40 Distance
             - Angle:
           - Remember this as target *"dimensional_portal"*
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 15 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 30 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 55 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 90 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 180 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 265 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 340 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 425 days
-          - Trigger event [STH_andromeda.1003](STH_andromeda.1003.md) after 550 days
-          - Trigger event [STH_andromeda.1006](STH_andromeda.1006.md) after 20 days
-          - Trigger event [STH_andromeda.1006](STH_andromeda.1006.md) after 25 days
-          - Trigger event [STH_andromeda.1006](STH_andromeda.1006.md) after 160 days
-          - Trigger event [STH_andromeda.1006](STH_andromeda.1006.md) after 310 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 15 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 30 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 55 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 90 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 180 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 265 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 340 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 425 days
+          - Trigger event [STH_andromeda.1003](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) after 550 days
+          - Trigger event [STH_andromeda.1006](https://www.stnewhorizons.org/ai/events/STH_andromeda.1006.md) after 20 days
+          - Trigger event [STH_andromeda.1006](https://www.stnewhorizons.org/ai/events/STH_andromeda.1006.md) after 25 days
+          - Trigger event [STH_andromeda.1006](https://www.stnewhorizons.org/ai/events/STH_andromeda.1006.md) after 160 days
+          - Trigger event [STH_andromeda.1006](https://www.stnewhorizons.org/ai/events/STH_andromeda.1006.md) after 310 days
           - **Target "extradimensionals":**
-            - Trigger event [STH_andromeda.1260](STH_andromeda.1260.md) after 350 days
+            - Trigger event [STH_andromeda.1260](https://www.stnewhorizons.org/ai/events/STH_andromeda.1260.md) after 350 days
       - **Create a new leader:**
         - Class: Commander
         - Species: Event Target:AndromodianSpecies
@@ -223,7 +223,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Angle:
   - **Target "andromeda invaders":**
     - **Random Controlled Ship:**
-      - Trigger event [STH_andromeda.1280](STH_andromeda.1280.md)
+      - Trigger event [STH_andromeda.1280](https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.md)
   - **Target "andromeda invaders":**
     - Remember this as target *"andromeda_country"*
   - **For every country:**
@@ -232,7 +232,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **Intel Level:**
         - Level: High
         - System: Event Target:Andromeda Origin System
-    - Trigger event [STH_andromeda.1007](STH_andromeda.1007.md)
+    - Trigger event [STH_andromeda.1007](https://www.stnewhorizons.org/ai/events/STH_andromeda.1007.md)
   - **For every country:**
     - **Where:**
       - Is a normal country OR Country type is **Unaffected Race** OR Country flag *"stnh_sleeping_giant"* is set
@@ -240,7 +240,7 @@ Executed as soon as the event fires, before the player picks an option:
         - **Intel Level:**
           - Level: High
           - System: Event Target:Andromeda Origin System
-    - Trigger event [STH_andromeda.1008](STH_andromeda.1008.md)
+    - Trigger event [STH_andromeda.1008](https://www.stnewhorizons.org/ai/events/STH_andromeda.1008.md)
 
 ## Options (1)
 
@@ -291,30 +291,30 @@ Button text key: `STH_andromeda.11.a`
 
 Events that fire this event:
 
-- [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`) - via option 3 "Your help is most welcome.", option 4 "There must be no further impacts to the timeline."
-- [Incoming hail from Starfleet](STH_andromeda.9.md) (`STH_andromeda.9`) - via option 3 "Your help is most welcome.", option 4 "There must be no further impacts to the timeline."
+- [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`) - via option 3 "Your help is most welcome.", option 4 "There must be no further impacts to the timeline."
+- [Incoming hail from Starfleet](https://www.stnewhorizons.org/ai/events/STH_andromeda.9.md) (`STH_andromeda.9`) - via option 3 "Your help is most welcome.", option 4 "There must be no further impacts to the timeline."
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [`STH_andromeda.1003`](STH_andromeda.1003.md) - from the event's own effects (not a specific option)
-- [`STH_andromeda.1006`](STH_andromeda.1006.md) - from the event's own effects (not a specific option)
-- [Andromedan Invasion](STH_andromeda.1007.md) (`STH_andromeda.1007`) - from the event's own effects (not a specific option)
-- [Galactic Power Surge](STH_andromeda.1008.md) (`STH_andromeda.1008`) - from the event's own effects (not a specific option)
-- [`STH_andromeda.1260`](STH_andromeda.1260.md) - from the event's own effects (not a specific option)
-- [`STH_andromeda.1280`](STH_andromeda.1280.md) - from the event's own effects (not a specific option)
+- [`STH_andromeda.1003`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1003.md) - from the event's own effects (not a specific option)
+- [`STH_andromeda.1006`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1006.md) - from the event's own effects (not a specific option)
+- [Andromedan Invasion](https://www.stnewhorizons.org/ai/events/STH_andromeda.1007.md) (`STH_andromeda.1007`) - from the event's own effects (not a specific option)
+- [Galactic Power Surge](https://www.stnewhorizons.org/ai/events/STH_andromeda.1008.md) (`STH_andromeda.1008`) - from the event's own effects (not a specific option)
+- [`STH_andromeda.1260`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1260.md) - from the event's own effects (not a specific option)
+- [`STH_andromeda.1280`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1280.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Attackers Flee](STH_andromeda.2.md) (`STH_andromeda.2`)
-- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](STH_andromeda.4.md) (`STH_andromeda.4`)
-- depth 2: [Incoming hail from Starfleet?](STH_andromeda.8.md) (`STH_andromeda.8`)
-- depth 3: [The Invasion Begins](STH_andromeda.11.md) (`STH_andromeda.11`) <- **this event**
+- depth 0: [Attackers Flee](https://www.stnewhorizons.org/ai/events/STH_andromeda.2.md) (`STH_andromeda.2`)
+- depth 1: [\[andromeda_pre_planet_2.GetName\] destroyed by attackers](https://www.stnewhorizons.org/ai/events/STH_andromeda.4.md) (`STH_andromeda.4`)
+- depth 2: [Incoming hail from Starfleet?](https://www.stnewhorizons.org/ai/events/STH_andromeda.8.md) (`STH_andromeda.8`)
+- depth 3: [The Invasion Begins](https://www.stnewhorizons.org/ai/events/STH_andromeda.11.md) (`STH_andromeda.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -322,4 +322,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

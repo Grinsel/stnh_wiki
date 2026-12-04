@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.8001`
-- **Listed in:** [Events > (no namespace)](groups/no-namespace.md)
+- **Listed in:** [Events > (no namespace)](https://www.stnewhorizons.org/ai/events/groups/no-namespace.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?selectedEvent=STH_relic_hunters.8001](https://www.stnewhorizons.org/events.html?selectedEvent=STH_relic_hunters.8001)
 
 ## Properties
@@ -32,17 +32,17 @@ Button text key: `STH_relic_hunters.8001.a`
 
 Events that fire this event:
 
-- [`STH_relic_hunters.8000`](STH_relic_hunters.8000.md) - via its own effects (not a specific option)
+- [`STH_relic_hunters.8000`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8000.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_relic_hunters.8000`](STH_relic_hunters.8000.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_relic_hunters.8000`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relic_hunters.8000`](STH_relic_hunters.8000.md)
-- depth 1: [We have gained their cultural relics](STH_relic_hunters.8001.md) (`STH_relic_hunters.8001`) <- **this event**
+- depth 0: [`STH_relic_hunters.8000`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8000.md)
+- depth 1: [We have gained their cultural relics](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.8001.md) (`STH_relic_hunters.8001`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

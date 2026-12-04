@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_colonize_y_class`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_colonize_y_class](https://www.stnewhorizons.org/tech.html?focus=tech_colonize_y_class)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Shatter-Resistant Coating](tech_society_21842.md) (`tech_society_21842`)
+- [Shatter-Resistant Coating](https://www.stnewhorizons.org/ai/tech/tech_society_21842.md) (`tech_society_21842`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Nutrient Replicator](../buildings/building_nutrient_replicator.md) (`building_nutrient_replicator`)
+- [Nutrient Replicator](https://www.stnewhorizons.org/ai/buildings/building_nutrient_replicator.md) (`building_nutrient_replicator`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_pirate.21`
-- **Listed in:** [Events > STH_pirate](groups/sth-pirate.md)
+- **Listed in:** [Events > STH_pirate](https://www.stnewhorizons.org/ai/events/groups/sth-pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.21](https://www.stnewhorizons.org/events.html?namespace=STH_pirate&selectedEvent=STH_pirate.21)
 
 ## Properties
@@ -159,11 +159,11 @@ The option is only shown if:
 - **Target "raiding country target 1":**
   - Set country flag *"raiding_country_target_cooldown"* (600 days)
   - Set country flag *"raiding_country_target"* (100 days)
-  - Trigger event [STH_pirate.22](STH_pirate.22.md) after 4 days
+  - Trigger event [STH_pirate.22](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) after 4 days
 
 ### Triggers events
 
-- [Raiders Detected approaching \[raiding_target_planet.GetName\]](STH_pirate.22.md) (`STH_pirate.22`)
+- [Raiders Detected approaching \[raiding_target_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) (`STH_pirate.22`)
 
 ### Flags set
 
@@ -196,11 +196,11 @@ The option is only shown if:
 - **Target "raiding country target 2":**
   - Set country flag *"raiding_country_target_cooldown"* (600 days)
   - Set country flag *"raiding_country_target"* (100 days)
-  - Trigger event [STH_pirate.22](STH_pirate.22.md) after 4 days
+  - Trigger event [STH_pirate.22](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) after 4 days
 
 ### Triggers events
 
-- [Raiders Detected approaching \[raiding_target_planet.GetName\]](STH_pirate.22.md) (`STH_pirate.22`)
+- [Raiders Detected approaching \[raiding_target_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) (`STH_pirate.22`)
 
 ### Flags set
 
@@ -233,11 +233,11 @@ The option is only shown if:
 - **Target "raiding country target 3":**
   - Set country flag *"raiding_country_target_cooldown"* (600 days)
   - Set country flag *"raiding_country_target"* (100 days)
-  - Trigger event [STH_pirate.22](STH_pirate.22.md) after 4 days
+  - Trigger event [STH_pirate.22](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) after 4 days
 
 ### Triggers events
 
-- [Raiders Detected approaching \[raiding_target_planet.GetName\]](STH_pirate.22.md) (`STH_pirate.22`)
+- [Raiders Detected approaching \[raiding_target_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) (`STH_pirate.22`)
 
 ### Flags set
 
@@ -270,11 +270,11 @@ The option is only shown if:
 - **Target "raiding country target 4":**
   - Set country flag *"raiding_country_target_cooldown"* (600 days)
   - Set country flag *"raiding_country_target"* (100 days)
-  - Trigger event [STH_pirate.22](STH_pirate.22.md) after 4 days
+  - Trigger event [STH_pirate.22](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) after 4 days
 
 ### Triggers events
 
-- [Raiders Detected approaching \[raiding_target_planet.GetName\]](STH_pirate.22.md) (`STH_pirate.22`)
+- [Raiders Detected approaching \[raiding_target_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) (`STH_pirate.22`)
 
 ### Flags set
 
@@ -286,11 +286,11 @@ Button text key: `STH_klingon_mechanics.1020.a`
 
 ### Effects
 
-- Trigger event [STH_pirate.21](STH_pirate.21.md)
+- Trigger event [STH_pirate.21](https://www.stnewhorizons.org/ai/events/STH_pirate.21.md)
 
 ### Triggers events
 
-- [Our raiders grow restless](STH_pirate.21.md) (`STH_pirate.21`)
+- [Our raiders grow restless](https://www.stnewhorizons.org/ai/events/STH_pirate.21.md) (`STH_pirate.21`)
 
 ## Option 8 of 8: Cancel the Raid.
 
@@ -308,28 +308,28 @@ Button text key: `STH_pirate.21.z`
 
 Events that fire this event:
 
-- [`STH_pirate.20`](STH_pirate.20.md) - via its own effects (not a specific option)
-- [Our raiders grow restless](STH_pirate.21.md) (`STH_pirate.21`) - via option 7 "Refresh list."
+- [`STH_pirate.20`](https://www.stnewhorizons.org/ai/events/STH_pirate.20.md) - via its own effects (not a specific option)
+- [Our raiders grow restless](https://www.stnewhorizons.org/ai/events/STH_pirate.21.md) (`STH_pirate.21`) - via option 7 "Refresh list."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Our raiders grow restless](STH_pirate.21.md) (`STH_pirate.21`) - from option 7
-- [Raiders Detected approaching \[raiding_target_planet.GetName\]](STH_pirate.22.md) (`STH_pirate.22`) - from option 3, option 4, option 5, option 6
+- [Our raiders grow restless](https://www.stnewhorizons.org/ai/events/STH_pirate.21.md) (`STH_pirate.21`) - from option 7
+- [Raiders Detected approaching \[raiding_target_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) (`STH_pirate.22`) - from option 3, option 4, option 5, option 6
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_pirate.20`](STH_pirate.20.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_pirate.20`](https://www.stnewhorizons.org/ai/events/STH_pirate.20.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_pirate.20`](STH_pirate.20.md)
-- depth 1: [Our raiders grow restless](STH_pirate.21.md) (`STH_pirate.21`) <- **this event**
-- depth 2: [Raiders Detected approaching \[raiding_target_planet.GetName\]](STH_pirate.22.md) (`STH_pirate.22`)
-- depth 3: [Raid Target Surrenders](STH_pirate.23.md) (`STH_pirate.23`)
-- depth 3: [Raid Target willing to fight](STH_pirate.24.md) (`STH_pirate.24`)
-- depth 3: [System under raiding attack](STH_pirate.25.md) (`STH_pirate.25`)
+- depth 0: [`STH_pirate.20`](https://www.stnewhorizons.org/ai/events/STH_pirate.20.md)
+- depth 1: [Our raiders grow restless](https://www.stnewhorizons.org/ai/events/STH_pirate.21.md) (`STH_pirate.21`) <- **this event**
+- depth 2: [Raiders Detected approaching \[raiding_target_planet.GetName\]](https://www.stnewhorizons.org/ai/events/STH_pirate.22.md) (`STH_pirate.22`)
+- depth 3: [Raid Target Surrenders](https://www.stnewhorizons.org/ai/events/STH_pirate.23.md) (`STH_pirate.23`)
+- depth 3: [Raid Target willing to fight](https://www.stnewhorizons.org/ai/events/STH_pirate.24.md) (`STH_pirate.24`)
+- depth 3: [System under raiding attack](https://www.stnewhorizons.org/ai/events/STH_pirate.25.md) (`STH_pirate.25`)
 
 ## Flags set by this event
 
@@ -337,4 +337,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

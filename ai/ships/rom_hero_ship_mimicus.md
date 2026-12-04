@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `rom_hero_ship_mimicus`
-- **Listed in:** [Ship types > Science](groups/science.md)
+- **Listed in:** [Ship types > Science](https://www.stnewhorizons.org/ai/ships/groups/science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=rom_hero_ship_mimicus](https://www.stnewhorizons.org/ships.html?tab=ships&select=rom_hero_ship_mimicus)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Rea Class Bird-of-Prey](../tech/tech_rea_prey.md) (`tech_rea_prey`)
+- [Rea Class Bird-of-Prey](https://www.stnewhorizons.org/ai/tech/tech_rea_prey.md) (`tech_rea_prey`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

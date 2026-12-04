@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_odd_factory`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_odd_factory](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_odd_factory)
 
 ## Info
@@ -21,7 +21,7 @@ A well-crafted facility that produces high value resources, left on the planet b
 
 Job slots this deposit adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Odd Factory Worker](../jobs/odd_factory_worker.md) (`odd_factory_worker`): +100 (planet modifier)
+- [Odd Factory Worker](https://www.stnewhorizons.org/ai/jobs/odd_factory_worker.md) (`odd_factory_worker`): +100 (planet modifier)
 
 ## Modifiers
 
@@ -36,4 +36,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03605`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03605](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03605)
 
 ## Properties
@@ -26,14 +26,14 @@ Further advances by our neighbouring races require a vessel capable of leading o
 
 All of these must be researched first:
 
-- [Raider Blueprints](tech_engineering_03604.md) (`tech_engineering_03604`)
-- [Large Scale Infrastructure Construction](tech_engineering_12836.md) (`tech_engineering_12836`)
+- [Raider Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03604.md) (`tech_engineering_03604`)
+- [Large Scale Infrastructure Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12836.md) (`tech_engineering_12836`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Imperial Space Militia](tech_engineering_13607.md) (`tech_engineering_13607`)
+- [Imperial Space Militia](https://www.stnewhorizons.org/ai/tech/tech_engineering_13607.md) (`tech_engineering_13607`)
 
 ## Effects
 
@@ -65,11 +65,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (5)
 
-- [Battlecruiser](../ships/kdf_battlecruiser_d7.md) (`kdf_battlecruiser_d7`)
-- [Bird-of-Prey III](../ships/kdf_bop_homcha.md) (`kdf_bop_homcha`)
-- [Military Explorer II](../ships/kdf_hero_ship_d7.md) (`kdf_hero_ship_d7`)
-- [Raptor III](../ships/kdf_raptor_jev.md) (`kdf_raptor_jev`)
-- [Great House Battlecruiser](../ships/klingon_houses_battlecruiser_d7.md) (`klingon_houses_battlecruiser_d7`)
+- [Battlecruiser](https://www.stnewhorizons.org/ai/ships/kdf_battlecruiser_d7.md) (`kdf_battlecruiser_d7`)
+- [Bird-of-Prey III](https://www.stnewhorizons.org/ai/ships/kdf_bop_homcha.md) (`kdf_bop_homcha`)
+- [Military Explorer II](https://www.stnewhorizons.org/ai/ships/kdf_hero_ship_d7.md) (`kdf_hero_ship_d7`)
+- [Raptor III](https://www.stnewhorizons.org/ai/ships/kdf_raptor_jev.md) (`kdf_raptor_jev`)
+- [Great House Battlecruiser](https://www.stnewhorizons.org/ai/ships/klingon_houses_battlecruiser_d7.md) (`klingon_houses_battlecruiser_d7`)
 
 ## Faction availability
 
@@ -79,4 +79,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

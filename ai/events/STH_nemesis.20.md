@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.20`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.20](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.20)
 
 ## Properties
@@ -104,7 +104,7 @@ Button text key: `STH_nemesis.20.c`
 ### Effects
 
 - **Response text:** At once ...
-- Trigger event [STH_nemesis.30](STH_nemesis.30.md) after 3 days
+- Trigger event [STH_nemesis.30](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) after 3 days
 
 ### AI weight
 
@@ -115,7 +115,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`)
+- [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`)
 
 ## Option 4 of 4: Enough is enough, the Reman's must die.
 
@@ -125,7 +125,7 @@ Button text key: `STH_nemesis.20.d`
 
 - **Response text:** Understood...
 - Gain Influence -250, Energy Credits -1500, Dilithium -100
-- Trigger event [STH_nemesis.21](STH_nemesis.21.md) after 4 days
+- Trigger event [STH_nemesis.21](https://www.stnewhorizons.org/ai/events/STH_nemesis.21.md) after 4 days
 
 ### AI weight
 
@@ -136,7 +136,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Time to end the Reman threat](STH_nemesis.21.md) (`STH_nemesis.21`)
+- [Time to end the Reman threat](https://www.stnewhorizons.org/ai/events/STH_nemesis.21.md) (`STH_nemesis.21`)
 
 ## Triggered by On-Actions
 
@@ -148,26 +148,26 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_tng.11`](STH_tng.11.md) - via its own effects (not a specific option)
+- [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Time to end the Reman threat](STH_nemesis.21.md) (`STH_nemesis.21`) - from option 4
-- [The Reman Problem](STH_nemesis.30.md) (`STH_nemesis.30`) - from option 3
+- [Time to end the Reman threat](https://www.stnewhorizons.org/ai/events/STH_nemesis.21.md) (`STH_nemesis.21`) - from option 4
+- [The Reman Problem](https://www.stnewhorizons.org/ai/events/STH_nemesis.30.md) (`STH_nemesis.30`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 4.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [The Reman Question](STH_nemesis.20.md) (`STH_nemesis.20`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [The Reman Question](https://www.stnewhorizons.org/ai/events/STH_nemesis.20.md) (`STH_nemesis.20`) <- **this event**
 
 ## Flags set by this event
 
@@ -175,4 +175,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

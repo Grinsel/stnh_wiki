@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1303`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1303](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1303)
 
 ## Properties
@@ -26,14 +26,14 @@ Constructed with a duranium metal shell, the class F was propelled by an ion eng
 
 All of these must be researched first:
 
-- [Lander Pod Squadrons](tech_engineering_22334.md) (`tech_engineering_22334`)
-- [Advanced Cruiser Blueprints](tech_engineering_03510.md) (`tech_engineering_03510`)
+- [Lander Pod Squadrons](https://www.stnewhorizons.org/ai/tech/tech_engineering_22334.md) (`tech_engineering_22334`)
+- [Advanced Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03510.md) (`tech_engineering_03510`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Type 7 Shuttlecraft](tech_engineering_13551.md) (`tech_engineering_13551`)
+- [Type 7 Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_13551.md) (`tech_engineering_13551`)
 
 ## Effects
 
@@ -59,17 +59,17 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Class F Shuttlecraft Wing](../components/HANGAR_FEDERATION_2_LARGE.md) (`HANGAR_FEDERATION_2_LARGE`)
-- [Class F Shuttlecraft Wing](../components/HANGAR_FEDERATION_2_MEDIUM.md) (`HANGAR_FEDERATION_2_MEDIUM`)
-- [Class F Shuttlecraft Wing](../components/HANGAR_FEDERATION_2_SMALL.md) (`HANGAR_FEDERATION_2_SMALL`)
+- [Class F Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_2_LARGE.md) (`HANGAR_FEDERATION_2_LARGE`)
+- [Class F Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_2_MEDIUM.md) (`HANGAR_FEDERATION_2_MEDIUM`)
+- [Class F Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_2_SMALL.md) (`HANGAR_FEDERATION_2_SMALL`)
 
 ### Ship types (4)
 
-- [Fighter Wing](../ships/fed_attack_wing_galileo.md) (`fed_attack_wing_galileo`)
-- [Shuttle II](../ships/fed_shuttle_class_f_shuttle.md) (`fed_shuttle_class_f_shuttle`)
-- [Attack Fighter](../ships/kdf_attack_wing_daqtagh.md) (`kdf_attack_wing_daqtagh`)
-- [Attack Wing](../ships/rom_attack_wing_shalimar.md) (`rom_attack_wing_shalimar`)
+- [Fighter Wing](https://www.stnewhorizons.org/ai/ships/fed_attack_wing_galileo.md) (`fed_attack_wing_galileo`)
+- [Shuttle II](https://www.stnewhorizons.org/ai/ships/fed_shuttle_class_f_shuttle.md) (`fed_shuttle_class_f_shuttle`)
+- [Attack Fighter](https://www.stnewhorizons.org/ai/ships/kdf_attack_wing_daqtagh.md) (`kdf_attack_wing_daqtagh`)
+- [Attack Wing](https://www.stnewhorizons.org/ai/ships/rom_attack_wing_shalimar.md) (`rom_attack_wing_shalimar`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

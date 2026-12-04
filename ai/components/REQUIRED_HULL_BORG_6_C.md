@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_BORG_6_C`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_6_C](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_6_C)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Tetraburnium Nano-Weave Hull](../tech/tech_engineering_materials_1518.md) (`tech_engineering_materials_1518`)
+- [Tetraburnium Nano-Weave Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1518.md) (`tech_engineering_materials_1518`)
 
 ## Resources
 
@@ -56,9 +56,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-3 Tritanium Mesh Hull](REQUIRED_HULL_BORG_7_C.md) (`REQUIRED_HULL_BORG_7_C`)
-- **Upgraded from:** [Type-3 Kelindide-Victurium Composite Hull](REQUIRED_HULL_BORG_5_C.md) (`REQUIRED_HULL_BORG_5_C`)
-- **Upgrade path from here:** Type-3 Tetraburnium Nano-Weave Hull -> [Type-3 Tritanium Mesh Hull](REQUIRED_HULL_BORG_7_C.md) (`REQUIRED_HULL_BORG_7_C`) -> [Type-3 Tritanium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_8_C.md) (`REQUIRED_HULL_BORG_8_C`) -> [Type-3 Victurium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_9_C.md) (`REQUIRED_HULL_BORG_9_C`)
+- **Upgrades to:** [Type-3 Tritanium Mesh Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_7_C.md) (`REQUIRED_HULL_BORG_7_C`)
+- **Upgraded from:** [Type-3 Kelindide-Victurium Composite Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_5_C.md) (`REQUIRED_HULL_BORG_5_C`)
+- **Upgrade path from here:** Type-3 Tetraburnium Nano-Weave Hull -> [Type-3 Tritanium Mesh Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_7_C.md) (`REQUIRED_HULL_BORG_7_C`) -> [Type-3 Tritanium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_8_C.md) (`REQUIRED_HULL_BORG_8_C`) -> [Type-3 Victurium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_9_C.md) (`REQUIRED_HULL_BORG_9_C`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

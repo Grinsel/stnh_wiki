@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_latent_psionic`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_latent_psionic](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_latent_psionic)
 
 ## Description
@@ -25,9 +25,9 @@ No modifiers in the data.
 
 Cannot be combined with:
 
-- [Virtual](trait_robot_digital_1.md) (`trait_robot_digital_1`)
-- [Virtual](trait_robot_digital_2.md) (`trait_robot_digital_2`)
+- [Virtual](https://www.stnewhorizons.org/ai/traits/trait_robot_digital_1.md) (`trait_robot_digital_1`)
+- [Virtual](https://www.stnewhorizons.org/ai/traits/trait_robot_digital_2.md) (`trait_robot_digital_2`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

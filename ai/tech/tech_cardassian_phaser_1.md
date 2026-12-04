@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_cardassian_phaser_1`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_cardassian_phaser_1](https://www.stnewhorizons.org/tech.html?focus=tech_cardassian_phaser_1)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Compression Beam Weaponry](tech_physics_compression_167.md) (`tech_physics_compression_167`)
+- [Advanced Compression Beam Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_compression_167.md) (`tech_physics_compression_167`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Wave Disruptor](../components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1`)
-- [Heavy Wave Disruptor](../components/LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`LARGE_WAVE_DISRUPTOR_PHASER_1`)
-- [Medium Wave Disruptor](../components/MEDIUM_WAVE_DISRUPTOR_PHASER_1.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_1`)
-- [Wave Disruptor Turret](../components/POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1.md) (`POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1`)
-- [Light Wave Disruptor](../components/SMALL_WAVE_DISRUPTOR_PHASER_1.md) (`SMALL_WAVE_DISRUPTOR_PHASER_1`)
-- [Mounted Wave Disruptor](../components/STARBASE_WAVE_DISRUPTOR_PHASER_1.md) (`STARBASE_WAVE_DISRUPTOR_PHASER_1`)
+- [Very Heavy Wave Disruptor](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`EXTRA_LARGE_WAVE_DISRUPTOR_PHASER_1`)
+- [Heavy Wave Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`LARGE_WAVE_DISRUPTOR_PHASER_1`)
+- [Medium Wave Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_1.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_1`)
+- [Wave Disruptor Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1.md) (`POINT_DEFENCE_WAVE_DISRUPTOR_PHASER_1`)
+- [Light Wave Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_1.md) (`SMALL_WAVE_DISRUPTOR_PHASER_1`)
+- [Mounted Wave Disruptor](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_1.md) (`STARBASE_WAVE_DISRUPTOR_PHASER_1`)
 
 ## Faction availability
 
@@ -61,4 +61,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

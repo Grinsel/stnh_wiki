@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_undine_vanquish`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_vanquish](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_vanquish)
 
 ## Properties
@@ -26,8 +26,8 @@ The Vanquisher is designed with one purpose, to clear threats from Fluidic Space
 
 All of these must be researched first:
 
-- [Home among the Solid](tech_engineering_02865.md) (`tech_engineering_02865`)
-- [Large Scale Shipyards](tech_engineering_12805.md) (`tech_engineering_12805`)
+- [Home among the Solid](https://www.stnewhorizons.org/ai/tech/tech_engineering_02865.md) (`tech_engineering_02865`)
+- [Large Scale Shipyards](https://www.stnewhorizons.org/ai/tech/tech_engineering_12805.md) (`tech_engineering_12805`)
 
 ## Leads to
 
@@ -55,12 +55,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Advanced Undine Hatchery](../buildings/undine_building_nursery_3.md) (`undine_building_nursery_3`)
+- [Advanced Undine Hatchery](https://www.stnewhorizons.org/ai/buildings/undine_building_nursery_3.md) (`undine_building_nursery_3`)
 
 ### Ship types (1)
 
-- [Bio-Vanquisher](../ships/undine_01_bio_vanquisher.md) (`undine_01_bio_vanquisher`)
+- [Bio-Vanquisher](https://www.stnewhorizons.org/ai/ships/undine_01_bio_vanquisher.md) (`undine_01_bio_vanquisher`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

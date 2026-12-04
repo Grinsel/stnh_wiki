@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_theta-matrix_596`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_theta-matrix_596](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_theta-matrix_596)
 
 ## Properties
@@ -26,13 +26,13 @@ The extreme energy and force that a dilithium crystal experiences will slowly br
 
 All of these must be researched first:
 
-- [Dilithium Crystals Reamplification](tech_engineering_13027.md) (`tech_engineering_13027`)
+- [Dilithium Crystals Reamplification](https://www.stnewhorizons.org/ai/tech/tech_engineering_13027.md) (`tech_engineering_13027`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Matter Recombinations](tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
+- [Matter Recombinations](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

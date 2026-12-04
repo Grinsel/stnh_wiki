@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_SUBSPACE_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SUBSPACE_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SUBSPACE_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Subspace Radiation Weapon Turret: 50 Megawatts
 
 Technologies required to use this component:
 
-- [Subspace Radiation Weapon](../tech/tech_physics_01955.md) (`tech_physics_01955`)
+- [Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01955.md) (`tech_physics_01955`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Lower-Subspace Radiation Weapon](LARGE_SUBSPACE_ANTI_2.md) (`LARGE_SUBSPACE_ANTI_2`)
-- **Upgrade path from here:** Heavy Subspace Radiation Weapon -> [Heavy Lower-Subspace Radiation Weapon](LARGE_SUBSPACE_ANTI_2.md) (`LARGE_SUBSPACE_ANTI_2`) -> [Heavy Higher-Subspace Radiation Weapon](LARGE_SUBSPACE_ANTI_3.md) (`LARGE_SUBSPACE_ANTI_3`) -> [Heavy Subspace Disruption Field Projector](LARGE_SUBSPACE_ANTI_4.md) (`LARGE_SUBSPACE_ANTI_4`) -> [Heavy Subspace Surge Projector](LARGE_SUBSPACE_ANTI_5.md) (`LARGE_SUBSPACE_ANTI_5`) -> [Heavy Subspace Fracture Projector](LARGE_SUBSPACE_ANTI_6.md) (`LARGE_SUBSPACE_ANTI_6`)
+- **Upgrades to:** [Heavy Lower-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_2.md) (`LARGE_SUBSPACE_ANTI_2`)
+- **Upgrade path from here:** Heavy Subspace Radiation Weapon -> [Heavy Lower-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_2.md) (`LARGE_SUBSPACE_ANTI_2`) -> [Heavy Higher-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_3.md) (`LARGE_SUBSPACE_ANTI_3`) -> [Heavy Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_4.md) (`LARGE_SUBSPACE_ANTI_4`) -> [Heavy Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_5.md) (`LARGE_SUBSPACE_ANTI_5`) -> [Heavy Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_6.md) (`LARGE_SUBSPACE_ANTI_6`)
 
 ## Same component set (3)
 
 Other components in set `SUBSPACE_ANTI_1`:
 
-- [Light Subspace Radiation Weapon](SMALL_SUBSPACE_ANTI_1.md) (`SMALL_SUBSPACE_ANTI_1`) - Small
-- [Medium Subspace Radiation Weapon](MEDIUM_SUBSPACE_ANTI_1.md) (`MEDIUM_SUBSPACE_ANTI_1`) - Medium
-- [Subspace Radiation Weapon Turret](POINT_DEFENCE_SUBSPACE_ANTI_1.md) (`POINT_DEFENCE_SUBSPACE_ANTI_1`) - Point Defence
+- [Light Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_1.md) (`SMALL_SUBSPACE_ANTI_1`) - Small
+- [Medium Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_1.md) (`MEDIUM_SUBSPACE_ANTI_1`) - Medium
+- [Subspace Radiation Weapon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_SUBSPACE_ANTI_1.md) (`POINT_DEFENCE_SUBSPACE_ANTI_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

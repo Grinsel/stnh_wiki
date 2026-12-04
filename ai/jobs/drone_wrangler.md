@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `drone_wrangler`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=drone_wrangler](https://www.stnewhorizons.org/economy.html?tab=jobs&select=drone_wrangler)
 
 ## Info
@@ -36,4 +36,4 @@ Further conditions for a pop to work this job (`possible`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

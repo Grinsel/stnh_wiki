@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_FEDERATION_RUNABOUT_4_MEDIUM`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_RUNABOUT_4_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_RUNABOUT_4_MEDIUM)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Danube-Class Runabout](../tech/tech_engineering_13553.md) (`tech_engineering_13553`)
+- [Danube-Class Runabout](https://www.stnewhorizons.org/ai/tech/tech_engineering_13553.md) (`tech_engineering_13553`)
 
 ## Resources
 
@@ -55,4 +55,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

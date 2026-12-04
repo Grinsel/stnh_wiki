@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_assimilators`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_assimilators](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_assimilators)
 
 ## Properties
@@ -56,21 +56,21 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Borg Collective](../governments/gov_borg_collective.md) (`gov_borg_collective`) - in: requirements
+- [Borg Collective](https://www.stnewhorizons.org/ai/governments/gov_borg_collective.md) (`gov_borg_collective`) - in: requirements
 
 ### Councilors (4)
 
-- [Drone Prioritisation Node](../councilors/councilor_borg_done.md) (`councilor_borg_done`) - in: civic, requirements
-- [Primary Adjunct of Unimatrix Zero One](../councilors/councilor_borg_unity.md) (`councilor_borg_unity`) - in: civic, requirements
-- [Primary Defence Adjunct](../councilors/councilor_borg_defense.md) (`councilor_borg_defense`) - in: civic, requirements
-- [Primary Research Adjunct](../councilors/councilor_borg_scientist.md) (`councilor_borg_scientist`) - in: civic, requirements
+- [Drone Prioritisation Node](https://www.stnewhorizons.org/ai/councilors/councilor_borg_done.md) (`councilor_borg_done`) - in: civic, requirements
+- [Primary Adjunct of Unimatrix Zero One](https://www.stnewhorizons.org/ai/councilors/councilor_borg_unity.md) (`councilor_borg_unity`) - in: civic, requirements
+- [Primary Defence Adjunct](https://www.stnewhorizons.org/ai/councilors/councilor_borg_defense.md) (`councilor_borg_defense`) - in: civic, requirements
+- [Primary Research Adjunct](https://www.stnewhorizons.org/ai/councilors/councilor_borg_scientist.md) (`councilor_borg_scientist`) - in: civic, requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Borg Collective](../empires/BorgCollective.md) (`BorgCollective`) - as civic
+- [Borg Collective](https://www.stnewhorizons.org/ai/empires/BorgCollective.md) (`BorgCollective`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

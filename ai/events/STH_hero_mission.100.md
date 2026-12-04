@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mission.100`
-- **Listed in:** [Events > STH_hero_mission](groups/sth-hero-mission.md)
+- **Listed in:** [Events > STH_hero_mission](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.100](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.100)
 
 ## Properties
@@ -197,18 +197,18 @@ Button text key: `STH_hero_mission.1.b`
 
 Events that fire this event:
 
-- [Diplomatic Outreach](STH_hero_mission.1.md) (`STH_hero_mission.1`) - via option 3 "Target a Typhon Pact partner instead."
+- [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.md) (`STH_hero_mission.1`) - via option 3 "Target a Typhon Pact partner instead."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_mission.0`](STH_hero_mission.0.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_hero_mission.0`](https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_mission.0`](STH_hero_mission.0.md)
-- depth 1: [Diplomatic Outreach](STH_hero_mission.1.md) (`STH_hero_mission.1`)
-- depth 2: [Organize a diplomatic conference to Typhon Pact partner capital](STH_hero_mission.100.md) (`STH_hero_mission.100`) <- **this event**
+- depth 0: [`STH_hero_mission.0`](https://www.stnewhorizons.org/ai/events/STH_hero_mission.0.md)
+- depth 1: [Diplomatic Outreach](https://www.stnewhorizons.org/ai/events/STH_hero_mission.1.md) (`STH_hero_mission.1`)
+- depth 2: [Organize a diplomatic conference to Typhon Pact partner capital](https://www.stnewhorizons.org/ai/events/STH_hero_mission.100.md) (`STH_hero_mission.100`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

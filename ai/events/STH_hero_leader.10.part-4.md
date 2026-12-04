@@ -1,6 +1,6 @@
 # STH_hero_leader.10 (part 4 of 5)
 
-Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+Continuation of [STH_hero_leader.10](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.md)
 
 ## Immediate Effects (continued)
 
@@ -166,7 +166,7 @@ Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero
       - Hero Recruit Message: **yes**
   - Set country flag *"nooniensoong_spawned"*
   - *Log: "Noonien Soong Spawned"*
-  - Trigger event [STH_hero_mission.30](STH_hero_mission.30.md) after 360 days
+  - Trigger event [STH_hero_mission.30](https://www.stnewhorizons.org/ai/events/STH_hero_mission.30.md) after 360 days
 - **If the following is true:**
   - Years passed: 140
   - Is Any Starfleet Empire: **yes**
@@ -191,7 +191,7 @@ Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero
       - Legend Hero Recruit Message: **yes**
       - Set leader flag *"sthero"*
   - Set country flag *"morgan_bateson_spawned"*
-  - Trigger event [STH_cause_effect.102](STH_cause_effect.102.md) after 40 days
+  - Trigger event [STH_cause_effect.102](https://www.stnewhorizons.org/ai/events/STH_cause_effect.102.md) after 40 days
   - *Log: "Morgan Bateson Spawned"*
 - **If the following is true:**
   - Years passed: 120
@@ -902,7 +902,7 @@ Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero
   - Country flag *"sth_hero_has_fed_pops"* is set
   - **Not:** Country flag *"april_spawned"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader.47](STH_hero_leader.47.md) after 5 days
+  - Trigger event [STH_hero_leader.47](https://www.stnewhorizons.org/ai/events/STH_hero_leader.47.md) after 5 days
   - Set country flag *"april"*
   - Set country flag *"april_spawned"*
   - *Log: "Robert April Spawned"*
@@ -1224,7 +1224,7 @@ Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero
   - Country flag *"sth_hero_has_fed_pops"* is set
   - **Not:** Country flag *"garrett_spawned"* is set
 - **Then do:**
-  - Trigger event [STH_hero_leader.25](STH_hero_leader.25.md)
+  - Trigger event [STH_hero_leader.25](https://www.stnewhorizons.org/ai/events/STH_hero_leader.25.md)
   - Set country flag *"garrett_spawned"*
   - *Log: "Garrett Spawned"*
 - **If the following is true:**
@@ -1256,8 +1256,8 @@ Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero
   - Set country flag *"elizabethshelby_spawned"*
   - *Log: "Shelby Spawned"*
 
-Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_916`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_916](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_916)
 
 ## Properties
@@ -26,13 +26,13 @@ The lowliest of workers are easily forgotten in a galactic-scale bureaucracy, an
 
 All of these must be researched first:
 
-- [Fleet Liaison](tech_society_02238.md) (`tech_society_02238`)
+- [Fleet Liaison](https://www.stnewhorizons.org/ai/tech/tech_society_02238.md) (`tech_society_02238`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Admiralty Support Staff](tech_society_02234.md) (`tech_society_02234`)
+- [Admiralty Support Staff](https://www.stnewhorizons.org/ai/tech/tech_society_02234.md) (`tech_society_02234`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

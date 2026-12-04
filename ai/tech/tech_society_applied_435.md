@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_applied_435`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_applied_435](https://www.stnewhorizons.org/tech.html?focus=tech_society_applied_435)
 
 ## Properties
@@ -26,13 +26,13 @@ We have intercepted concerning transmissions made by our fellow rivals. Perhaps 
 
 All of these must be researched first:
 
-- [Population Management](tech_living_state.md) (`tech_living_state`)
+- [Population Management](https://www.stnewhorizons.org/ai/tech/tech_living_state.md) (`tech_living_state`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Orbital Panopticon](tech_society_02669.md) (`tech_society_02669`)
+- [Orbital Panopticon](https://www.stnewhorizons.org/ai/tech/tech_society_02669.md) (`tech_society_02669`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3035`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3035](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3035)
 
 ## Properties
@@ -55,13 +55,13 @@ Button text key: `STH_galactic_features.3033.a`
 
 ### Effects
 
-- Trigger event [STH_galactic_features.3036](STH_galactic_features.3036.md) after 1 days
+- Trigger event [STH_galactic_features.3036](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.md) after 1 days
 - Set global flag *"lursa_betor_defeated_flag_complete"*
 - Set country flag *"enterpriseD_crash"*
 
 ### Triggers events
 
-- [Time is the fire in which we burn](STH_galactic_features.3036.md) (`STH_galactic_features.3036`)
+- [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.md) (`STH_galactic_features.3036`)
 
 ### Flags set
 
@@ -77,17 +77,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Time is the fire in which we burn](STH_galactic_features.3036.md) (`STH_galactic_features.3036`) - from option 1
+- [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.md) (`STH_galactic_features.3036`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Duras Sisters Defeated](STH_galactic_features.3033.md) (`STH_galactic_features.3033`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Duras Sisters Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.md) (`STH_galactic_features.3033`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Duras Sisters Defeated](STH_galactic_features.3033.md) (`STH_galactic_features.3033`)
-- depth 1: [Time is the fire in which we burn](STH_galactic_features.3036.md) (`STH_galactic_features.3036`)
-- depth 2: [Duras Sisters Victorious](STH_galactic_features.3035.md) (`STH_galactic_features.3035`) <- **this event**
+- depth 0: [Duras Sisters Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.md) (`STH_galactic_features.3033`)
+- depth 1: [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.md) (`STH_galactic_features.3036`)
+- depth 2: [Duras Sisters Victorious](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3035.md) (`STH_galactic_features.3035`) <- **this event**
 
 ## Flags set by this event
 
@@ -95,4 +95,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

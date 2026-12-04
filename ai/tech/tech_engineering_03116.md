@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03116`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03116](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03116)
 
 ## Properties
@@ -26,13 +26,13 @@ Built from miniaturised assembly segments, to form a flexible, compound impulse 
 
 All of these must be researched first:
 
-- [Directional Paragravitic Impulse Array](tech_engineering_materials_1527.md) (`tech_engineering_materials_1527`)
+- [Directional Paragravitic Impulse Array](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1527.md) (`tech_engineering_materials_1527`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Omni-Directional Hyper-Impulse Array](tech_engineering_03117.md) (`tech_engineering_03117`)
+- [Omni-Directional Hyper-Impulse Array](https://www.stnewhorizons.org/ai/tech/tech_engineering_03117.md) (`tech_engineering_03117`)
 
 ## Effects (1)
 
@@ -41,15 +41,15 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 9 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 9 times this value):
-  - [Type-1 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_A.md) (`REQUIRED_THRUSTER_BORG_7_A`)
-  - [Type-3 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_C.md) (`REQUIRED_THRUSTER_BORG_7_C`)
-  - [Type-4 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_D.md) (`REQUIRED_THRUSTER_BORG_7_D`)
-  - [Type-10 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_J.md) (`REQUIRED_THRUSTER_BORG_7_J`)
-  - [Type-12 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_K.md) (`REQUIRED_THRUSTER_BORG_7_K`)
-  - [Type-14 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_L.md) (`REQUIRED_THRUSTER_BORG_7_L`)
-  - [Type-16 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_M.md) (`REQUIRED_THRUSTER_BORG_7_M`)
-  - [Type-18 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_N.md) (`REQUIRED_THRUSTER_BORG_7_N`)
-  - [Type-20 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_O.md) (`REQUIRED_THRUSTER_BORG_7_O`)
+  - [Type-1 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_A.md) (`REQUIRED_THRUSTER_BORG_7_A`)
+  - [Type-3 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_C.md) (`REQUIRED_THRUSTER_BORG_7_C`)
+  - [Type-4 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_D.md) (`REQUIRED_THRUSTER_BORG_7_D`)
+  - [Type-10 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_J.md) (`REQUIRED_THRUSTER_BORG_7_J`)
+  - [Type-12 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_K.md) (`REQUIRED_THRUSTER_BORG_7_K`)
+  - [Type-14 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_L.md) (`REQUIRED_THRUSTER_BORG_7_L`)
+  - [Type-16 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_M.md) (`REQUIRED_THRUSTER_BORG_7_M`)
+  - [Type-18 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_N.md) (`REQUIRED_THRUSTER_BORG_7_N`)
+  - [Type-20 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_O.md) (`REQUIRED_THRUSTER_BORG_7_O`)
 
 ## Unlocks
 
@@ -63,15 +63,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (9)
 
-- [Type-1 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_A.md) (`REQUIRED_THRUSTER_BORG_7_A`)
-- [Type-3 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_C.md) (`REQUIRED_THRUSTER_BORG_7_C`)
-- [Type-4 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_D.md) (`REQUIRED_THRUSTER_BORG_7_D`)
-- [Type-10 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_J.md) (`REQUIRED_THRUSTER_BORG_7_J`)
-- [Type-12 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_K.md) (`REQUIRED_THRUSTER_BORG_7_K`)
-- [Type-14 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_L.md) (`REQUIRED_THRUSTER_BORG_7_L`)
-- [Type-16 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_M.md) (`REQUIRED_THRUSTER_BORG_7_M`)
-- [Type-18 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_N.md) (`REQUIRED_THRUSTER_BORG_7_N`)
-- [Type-20 Omni-Directional Impulse Array VII](../components/REQUIRED_THRUSTER_BORG_7_O.md) (`REQUIRED_THRUSTER_BORG_7_O`)
+- [Type-1 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_A.md) (`REQUIRED_THRUSTER_BORG_7_A`)
+- [Type-3 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_C.md) (`REQUIRED_THRUSTER_BORG_7_C`)
+- [Type-4 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_D.md) (`REQUIRED_THRUSTER_BORG_7_D`)
+- [Type-10 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_J.md) (`REQUIRED_THRUSTER_BORG_7_J`)
+- [Type-12 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_K.md) (`REQUIRED_THRUSTER_BORG_7_K`)
+- [Type-14 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_L.md) (`REQUIRED_THRUSTER_BORG_7_L`)
+- [Type-16 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_M.md) (`REQUIRED_THRUSTER_BORG_7_M`)
+- [Type-18 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_N.md) (`REQUIRED_THRUSTER_BORG_7_N`)
+- [Type-20 Omni-Directional Impulse Array VII](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BORG_7_O.md) (`REQUIRED_THRUSTER_BORG_7_O`)
 
 ## Faction availability
 
@@ -81,4 +81,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

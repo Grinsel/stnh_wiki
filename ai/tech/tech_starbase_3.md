@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_starbase_3`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_starbase_3](https://www.stnewhorizons.org/tech.html?focus=tech_starbase_3)
 
 ## Properties
@@ -26,17 +26,17 @@ Our engineering projects continue to grow, not only in scope, but in size as wel
 
 All of these must be researched first:
 
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
 
 ## Leads to (5)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Starship Construction](tech_engineering_12821.md) (`tech_engineering_12821`)
-- [Cell Ship Reinforced Interlocks](tech_engineering_12914.md) (`tech_engineering_12914`)
-- [Gouge Mining](tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
-- [Large Scale Infrastructure Construction](tech_engineering_12836.md) (`tech_engineering_12836`)
-- [Orbital Habitats](tech_habitat_1.md) (`tech_habitat_1`)
+- [Advanced Starship Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12821.md) (`tech_engineering_12821`)
+- [Cell Ship Reinforced Interlocks](https://www.stnewhorizons.org/ai/tech/tech_engineering_12914.md) (`tech_engineering_12914`)
+- [Gouge Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_gouge_578.md) (`tech_engineering_gouge_578`)
+- [Large Scale Infrastructure Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12836.md) (`tech_engineering_12836`)
+- [Orbital Habitats](https://www.stnewhorizons.org/ai/tech/tech_habitat_1.md) (`tech_habitat_1`)
 
 ## Effects (1)
 
@@ -44,7 +44,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +30% Shield Hit Points (`ship_shield_mult` = `0.3`; via component [Type-20 Station Crew](../components/REQUIRED_CREW_STATION_1_O.md) (`REQUIRED_CREW_STATION_1_O`))
+- +30% Shield Hit Points (`ship_shield_mult` = `0.3`; via component [Type-20 Station Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_STATION_1_O.md) (`REQUIRED_CREW_STATION_1_O`))
 
 ## Unlocks
 
@@ -100,23 +100,23 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Megastructures (1)
 
-- [Major Shipyard](../megastructures/STH_mega_shipyard.md) (`STH_mega_shipyard`)
+- [Major Shipyard](https://www.stnewhorizons.org/ai/megastructures/STH_mega_shipyard.md) (`STH_mega_shipyard`)
 
 ### Ship components (4)
 
-- [Type-20 Station Crew](../components/REQUIRED_CREW_STATION_1_O.md) (`REQUIRED_CREW_STATION_1_O`)
-- [Station Engineering Labs](../components/required_science_lab_engineering_1.md) (`required_science_lab_engineering_1`)
-- [Station Physics Labs](../components/required_science_lab_physics_1.md) (`required_science_lab_physics_1`)
-- [Station Bio Labs](../components/required_science_lab_society_1.md) (`required_science_lab_society_1`)
+- [Type-20 Station Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_STATION_1_O.md) (`REQUIRED_CREW_STATION_1_O`)
+- [Station Engineering Labs](https://www.stnewhorizons.org/ai/components/required_science_lab_engineering_1.md) (`required_science_lab_engineering_1`)
+- [Station Physics Labs](https://www.stnewhorizons.org/ai/components/required_science_lab_physics_1.md) (`required_science_lab_physics_1`)
+- [Station Bio Labs](https://www.stnewhorizons.org/ai/components/required_science_lab_society_1.md) (`required_science_lab_society_1`)
 
 ### Ship types (5)
 
-- [Deep Space Station](../ships/deep_space_starbase.md) (`deep_space_starbase`)
-- [Nor-Class Station](../ships/nor_starbase_nor.md) (`nor_starbase_nor`)
-- [Orbital Cannon](../ships/orbital_cannon.md) (`orbital_cannon`)
-- [Science Station](../ships/research_starbase.md) (`research_starbase`)
-- [Starbase (Level II)](../ships/starbase_starhold.md) (`starbase_starhold`)
+- [Deep Space Station](https://www.stnewhorizons.org/ai/ships/deep_space_starbase.md) (`deep_space_starbase`)
+- [Nor-Class Station](https://www.stnewhorizons.org/ai/ships/nor_starbase_nor.md) (`nor_starbase_nor`)
+- [Orbital Cannon](https://www.stnewhorizons.org/ai/ships/orbital_cannon.md) (`orbital_cannon`)
+- [Science Station](https://www.stnewhorizons.org/ai/ships/research_starbase.md) (`research_starbase`)
+- [Starbase (Level II)](https://www.stnewhorizons.org/ai/ships/starbase_starhold.md) (`starbase_starhold`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

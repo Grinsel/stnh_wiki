@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.10014`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10014](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.10014)
 
 ## Properties
@@ -35,10 +35,10 @@ Executed as soon as the event fires, before the player picks an option:
   - **For every country:**
     - **Where:**
       - Is All Countries And Primitives: **yes**
-    - Trigger event [sth_start.12](sth_start.12.md) after 1 days
-    - Trigger event [sth_start.8](sth_start.8.md) after 2 days
-    - Trigger event [game_start.72](game_start.72.md) after 3 days
-    - Trigger event [game_start.73](game_start.73.md) after 4 days
+    - Trigger event [sth_start.12](https://www.stnewhorizons.org/ai/events/sth_start.12.md) after 1 days
+    - Trigger event [sth_start.8](https://www.stnewhorizons.org/ai/events/sth_start.8.md) after 2 days
+    - Trigger event [game_start.72](https://www.stnewhorizons.org/ai/events/game_start.72.md) after 3 days
+    - Trigger event [game_start.73](https://www.stnewhorizons.org/ai/events/game_start.73.md) after 4 days
 
 ## Triggered by On-Actions
 
@@ -50,29 +50,29 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`sth_start.10016`](sth_start.10016.md) - via its own effects (not a specific option)
+- [`sth_start.10016`](https://www.stnewhorizons.org/ai/events/sth_start.10016.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [`game_start.72`](game_start.72.md) - from the event's own effects (not a specific option)
-- [`game_start.73`](game_start.73.md) - from the event's own effects (not a specific option)
-- [`sth_start.8`](sth_start.8.md) - from the event's own effects (not a specific option)
-- [`sth_start.12`](sth_start.12.md) - from the event's own effects (not a specific option)
+- [`game_start.72`](https://www.stnewhorizons.org/ai/events/game_start.72.md) - from the event's own effects (not a specific option)
+- [`game_start.73`](https://www.stnewhorizons.org/ai/events/game_start.73.md) - from the event's own effects (not a specific option)
+- [`sth_start.8`](https://www.stnewhorizons.org/ai/events/sth_start.8.md) - from the event's own effects (not a specific option)
+- [`sth_start.12`](https://www.stnewhorizons.org/ai/events/sth_start.12.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`sth_start.10016`](sth_start.10016.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`sth_start.10016`](https://www.stnewhorizons.org/ai/events/sth_start.10016.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_start.10016`](sth_start.10016.md)
-- depth 1: [`sth_start.10014`](sth_start.10014.md) <- **this event**
-- depth 2: [`game_start.72`](game_start.72.md)
-- depth 2: [`game_start.73`](game_start.73.md)
-- depth 2: [`sth_start.12`](sth_start.12.md)
-- depth 2: [`sth_start.8`](sth_start.8.md)
+- depth 0: [`sth_start.10016`](https://www.stnewhorizons.org/ai/events/sth_start.10016.md)
+- depth 1: [`sth_start.10014`](https://www.stnewhorizons.org/ai/events/sth_start.10014.md) <- **this event**
+- depth 2: [`game_start.72`](https://www.stnewhorizons.org/ai/events/game_start.72.md)
+- depth 2: [`game_start.73`](https://www.stnewhorizons.org/ai/events/game_start.73.md)
+- depth 2: [`sth_start.12`](https://www.stnewhorizons.org/ai/events/sth_start.12.md)
+- depth 2: [`sth_start.8`](https://www.stnewhorizons.org/ai/events/sth_start.8.md)
 
 ## Flags set by this event
 
@@ -80,4 +80,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

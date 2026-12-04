@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.5`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.5](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.5)
 
 ## Properties
@@ -38,22 +38,22 @@ Button text key: `BORG_UNDERSTOOD`
 
 Events that fire this event:
 
-- [Imperfect Thinking](STH_borg_story.1.md) (`STH_borg_story.1`) - via option 1 "Expend maximum resources.", option 2 "Expend sufficient resources."
-- [Imperfect Thinking](STH_borg_story.1000.md) (`STH_borg_story.1000`) - via option 1 "Expend maximum resources.", option 2 "Expend sufficient resources."
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1.md) (`STH_borg_story.1`) - via option 1 "Expend maximum resources.", option 2 "Expend sufficient resources."
+- [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1000.md) (`STH_borg_story.1000`) - via option 1 "Expend maximum resources.", option 2 "Expend sufficient resources."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Imperfect Thinking](STH_borg_story.1000.md) (`STH_borg_story.1000`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1000.md) (`STH_borg_story.1000`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Imperfect Thinking](STH_borg_story.1000.md) (`STH_borg_story.1000`)
-- depth 1: [Imperfect Thinking](STH_borg_story.2.md) (`STH_borg_story.2`)
-- depth 1: [Imperfect Thinking](STH_borg_story.3.md) (`STH_borg_story.3`)
-- depth 1: [Imperfect Thinking](STH_borg_story.4.md) (`STH_borg_story.4`)
-- depth 1: [Imperfect Thinking](STH_borg_story.5.md) (`STH_borg_story.5`) <- **this event**
-- depth 2: [`STH_borg_story.6`](STH_borg_story.6.md)
-- depth 2: [Imperfect Thinking](STH_borg_story.1.md) (`STH_borg_story.1`)
+- depth 0: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1000.md) (`STH_borg_story.1000`)
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.2.md) (`STH_borg_story.2`)
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.3.md) (`STH_borg_story.3`)
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.4.md) (`STH_borg_story.4`)
+- depth 1: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.5.md) (`STH_borg_story.5`) <- **this event**
+- depth 2: [`STH_borg_story.6`](https://www.stnewhorizons.org/ai/events/STH_borg_story.6.md)
+- depth 2: [Imperfect Thinking](https://www.stnewhorizons.org/ai/events/STH_borg_story.1.md) (`STH_borg_story.1`)
 
 ## Flags set by this event
 
@@ -61,4 +61,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

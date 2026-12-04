@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21627`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21627](https://www.stnewhorizons.org/tech.html?focus=tech_society_21627)
 
 ## Properties
@@ -26,13 +26,13 @@ Adaptive protocols allow for entire farming facilities to be built which can man
 
 All of these must be researched first:
 
-- [Nano-Vitality Crops](tech_society_nano-vitality_484.md) (`tech_society_nano-vitality_484`)
+- [Nano-Vitality Crops](https://www.stnewhorizons.org/ai/tech/tech_society_nano-vitality_484.md) (`tech_society_nano-vitality_484`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Transgenic Crop](tech_society_transgenic_485.md) (`tech_society_transgenic_485`)
+- [Transgenic Crop](https://www.stnewhorizons.org/ai/tech/tech_society_transgenic_485.md) (`tech_society_transgenic_485`)
 
 ## Effects
 
@@ -54,10 +54,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Climate-Controlled Farm](../buildings/building_hydroponics_farm_4.md) (`building_hydroponics_farm_4`)
-- [Biomass Farm](../buildings/space_building_hydroponics_farm_4.md) (`space_building_hydroponics_farm_4`)
-- [Bioform Farm IV](../buildings/undine_building_hydroponics_farm_4.md) (`undine_building_hydroponics_farm_4`)
+- [Climate-Controlled Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_4.md) (`building_hydroponics_farm_4`)
+- [Biomass Farm](https://www.stnewhorizons.org/ai/buildings/space_building_hydroponics_farm_4.md) (`space_building_hydroponics_farm_4`)
+- [Bioform Farm IV](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_4.md) (`undine_building_hydroponics_farm_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

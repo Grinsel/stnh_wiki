@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_chosen_people`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_chosen_people](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_chosen_people)
 
 ## Description
@@ -29,8 +29,8 @@ None.
 
 ## Pre-scripted empires with this trait (1)
 
-- [Bajoran Second Republic](../empires/BajoranRepublic.md) (`BajoranRepublic`) - species trait
+- [Bajoran Second Republic](https://www.stnewhorizons.org/ai/empires/BajoranRepublic.md) (`BajoranRepublic`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

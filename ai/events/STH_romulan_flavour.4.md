@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.4`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.4](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.4)
 
 ## Properties
@@ -63,20 +63,20 @@ Button text key: `STH_romulan_flavour.4.a`
 
 Events that fire this event:
 
-- [Coup Rumblings](STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`) - via option 1 "Vigilance!"
+- [Coup Rumblings](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`) - via option 1 "Vigilance!"
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Coup Rumblings](STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [Coup Rumblings](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Coup Rumblings](STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`)
-- depth 1: [The Coup!](STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`)
-- depth 1: [The Coup!](STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`)
-- depth 1: [The Coup!](STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`) <- **this event**
-- depth 1: [The Coup!](STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`)
+- depth 0: [Coup Rumblings](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1.md) (`STH_romulan_flavour.1`)
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.2.md) (`STH_romulan_flavour.2`)
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.3.md) (`STH_romulan_flavour.3`)
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.4.md) (`STH_romulan_flavour.4`) <- **this event**
+- depth 1: [The Coup!](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.5.md) (`STH_romulan_flavour.5`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.400`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.400](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.400)
 
 ## Properties
@@ -43,18 +43,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`) - via option 1 "Rule \[klingon_house_target_planet.GetName\] on behalf of the Empire.", option 2 "These planets remain with the Empire.", option 3 "There are no suitable worlds to govern right now."
-- [Klingon House Politics](STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`) - via option 1 "You are correct and shall rule this planet."
-- [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`) - via option 1 "\[planetChoice1.GetName\].", option 2 "\[planetChoice2.GetName\].", option 3 "\[planetChoice3.GetName\].", option 4 "\[planetChoice4.GetName\].", option 5 "\[planetChoice6.GetName\].", option 6 "\[planetChoice5.GetName\]."
+- [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`) - via option 1 "Rule \[klingon_house_target_planet.GetName\] on behalf of the Empire.", option 2 "These planets remain with the Empire.", option 3 "There are no suitable worlds to govern right now."
+- [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`) - via option 1 "You are correct and shall rule this planet."
+- [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`) - via option 1 "\[planetChoice1.GetName\].", option 2 "\[planetChoice2.GetName\].", option 3 "\[planetChoice3.GetName\].", option 4 "\[planetChoice4.GetName\].", option 5 "\[planetChoice6.GetName\].", option 6 "\[planetChoice5.GetName\]."
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 1.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md) <- **this event**
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) <- **this event**
 
 ## Flags set by this event
 
@@ -62,4 +62,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

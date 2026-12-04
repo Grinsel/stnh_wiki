@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_hologram_bottle`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_hologram_bottle](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_hologram_bottle)
 
 ## Description
@@ -43,7 +43,7 @@ Description: An entire holographic universe designed as a containment device for
 - *Utilise Holographic Genius.*
 - ***Behind the scenes:***
   - Apply modifier **"Relic Activation Cooldown"** for 3600 days
-- Trigger event [STH_technology.1510](../events/STH_technology.1510.md)
+- Trigger event [STH_technology.1510](https://www.stnewhorizons.org/ai/events/STH_technology.1510.md)
 
 ## Possible (conditions to activate)
 
@@ -55,4 +55,4 @@ Description: An entire holographic universe designed as a containment device for
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

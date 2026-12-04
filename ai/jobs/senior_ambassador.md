@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `senior_ambassador`
-- **Listed in:** [Jobs > No category](index.md)
+- **Listed in:** [Jobs > No category](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=senior_ambassador](https://www.stnewhorizons.org/economy.html?tab=jobs&select=senior_ambassador)
 
 ## Info
@@ -24,4 +24,4 @@ Further conditions for a pop to work this job (`possible`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

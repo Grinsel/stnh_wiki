@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11285`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11285](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11285)
 
 ## Properties
@@ -26,13 +26,13 @@ Holoemitters can hide the true capabilities and shape of our vessels, sowing dis
 
 All of these must be researched first:
 
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multiphasic Cloaking](tech_physics_field_manipulation_182.md) (`tech_physics_field_manipulation_182`)
+- [Multiphasic Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_182.md) (`tech_physics_field_manipulation_182`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +4 Cloaking Strength (`ship_cloaking_strength_add` = `4`; via component [Holographic Cloaking](../components/required_science_rom_cloak_1.md) (`required_science_rom_cloak_1`))
+- +4 Cloaking Strength (`ship_cloaking_strength_add` = `4`; via component [Holographic Cloaking](https://www.stnewhorizons.org/ai/components/required_science_rom_cloak_1.md) (`required_science_rom_cloak_1`))
 
 ## Unlocks
 
@@ -54,11 +54,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Drone Fighter](../components/HANGAR_ROMULAN_HOLO_1_LARGE.md) (`HANGAR_ROMULAN_HOLO_1_LARGE`)
-- [Drone Fighter](../components/HANGAR_ROMULAN_HOLO_1_MEDIUM.md) (`HANGAR_ROMULAN_HOLO_1_MEDIUM`)
-- [Drone Fighter](../components/HANGAR_ROMULAN_HOLO_1_SMALL.md) (`HANGAR_ROMULAN_HOLO_1_SMALL`)
-- [Holographic Cloaking](../components/required_science_rom_cloak_1.md) (`required_science_rom_cloak_1`)
-- [Holographic Cloaking](../components/required_tactical_rom_cloak_1.md) (`required_tactical_rom_cloak_1`)
+- [Drone Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_ROMULAN_HOLO_1_LARGE.md) (`HANGAR_ROMULAN_HOLO_1_LARGE`)
+- [Drone Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_ROMULAN_HOLO_1_MEDIUM.md) (`HANGAR_ROMULAN_HOLO_1_MEDIUM`)
+- [Drone Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_ROMULAN_HOLO_1_SMALL.md) (`HANGAR_ROMULAN_HOLO_1_SMALL`)
+- [Holographic Cloaking](https://www.stnewhorizons.org/ai/components/required_science_rom_cloak_1.md) (`required_science_rom_cloak_1`)
+- [Holographic Cloaking](https://www.stnewhorizons.org/ai/components/required_tactical_rom_cloak_1.md) (`required_tactical_rom_cloak_1`)
 
 ## Faction availability
 
@@ -68,4 +68,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

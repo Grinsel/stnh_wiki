@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_perfect_memory`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_perfect_memory](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_perfect_memory)
 
 ## Properties
@@ -37,18 +37,18 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Ruling Conclave](../governments/gov_ruling_conclave.md) (`gov_ruling_conclave`) - in: requirements
+- [Ruling Conclave](https://www.stnewhorizons.org/ai/governments/gov_ruling_conclave.md) (`gov_ruling_conclave`) - in: requirements
 
 ### Policies (1)
 
-- [Orbital Bombardment](../policies/orbital_bombardment.md) (`orbital_bombardment`) - in: policy options
+- [Orbital Bombardment](https://www.stnewhorizons.org/ai/policies/orbital_bombardment.md) (`orbital_bombardment`) - in: policy options
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Tholian Assembly](../empires/TholianAssembly.md) (`TholianAssembly`) - as civic
+- [Tholian Assembly](https://www.stnewhorizons.org/ai/empires/TholianAssembly.md) (`TholianAssembly`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

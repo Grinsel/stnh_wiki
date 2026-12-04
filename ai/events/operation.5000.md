@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.5000`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5000](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.5000)
 
 ## Properties
@@ -63,7 +63,7 @@ The option can only be picked if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **8:**
-      - Trigger event [operation.5001](operation.5001.md) after 34 days
+      - Trigger event [operation.5001](https://www.stnewhorizons.org/ai/events/operation.5001.md) after 34 days
     - **2:**
       - **Modifier:**
         - `factor = 2`
@@ -75,7 +75,7 @@ The option can only be picked if:
           - **Relative Encryption Decryption:**
             - **Target:** root
             - Value: more than 1.2
-      - Trigger event [operation.5002](operation.5002.md) after 34 days
+      - Trigger event [operation.5002](https://www.stnewhorizons.org/ai/events/operation.5002.md) after 34 days
       - **The source -> Target:**
         - **If the following is true:**
           - **Any Spynetwork:**
@@ -85,7 +85,7 @@ The option can only be picked if:
               - Is the same as The root scope
         - **Then do:**
           - Set country flag *"espionage_caught_spies"* (20 days)
-          - Trigger event [espionage.1040](espionage.1040.md) after 15 days
+          - Trigger event [espionage.1040](https://www.stnewhorizons.org/ai/events/espionage.1040.md) after 15 days
 
 ### AI weight
 
@@ -98,9 +98,9 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- [Contact Re-Established](operation.5001.md) (`operation.5001`)
-- [Contact Confirmed Lost](operation.5002.md) (`operation.5002`)
+- [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- [Contact Re-Established](https://www.stnewhorizons.org/ai/events/operation.5001.md) (`operation.5001`)
+- [Contact Confirmed Lost](https://www.stnewhorizons.org/ai/events/operation.5002.md) (`operation.5002`)
 
 ### Flags set
 
@@ -219,7 +219,7 @@ The option is only shown if:
         - Has Espionage Category: Subterfuge OR Has Espionage Category: Economy
       - Destroy Espionage Asset: Logistics System
 - ***Behind the scenes:***
-  - Trigger event [operation.5001](operation.5001.md) after 4 days
+  - Trigger event [operation.5001](https://www.stnewhorizons.org/ai/events/operation.5001.md) after 4 days
 
 ### AI weight
 
@@ -229,26 +229,26 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Contact Re-Established](operation.5001.md) (`operation.5001`)
+- [Contact Re-Established](https://www.stnewhorizons.org/ai/events/operation.5001.md) (`operation.5001`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [A Surprise Catch](espionage.1040.md) (`espionage.1040`) - from option 1
-- [Contact Re-Established](operation.5001.md) (`operation.5001`) - from option 1, option 3
-- [Contact Confirmed Lost](operation.5002.md) (`operation.5002`) - from option 1
+- [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`) - from option 1
+- [Contact Re-Established](https://www.stnewhorizons.org/ai/events/operation.5001.md) (`operation.5001`) - from option 1, option 3
+- [Contact Confirmed Lost](https://www.stnewhorizons.org/ai/events/operation.5002.md) (`operation.5002`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 3.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- depth 3: [Contact Lost](operation.5000.md) (`operation.5000`) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- depth 3: [Contact Lost](https://www.stnewhorizons.org/ai/events/operation.5000.md) (`operation.5000`) <- **this event**
 
 ## Flags set by this event
 
@@ -256,4 +256,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `UTILITY_REACTOR_UNDINE_2_LARGE`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_UNDINE_2_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=UTILITY_REACTOR_UNDINE_2_LARGE)
 
 ## Properties
@@ -28,7 +28,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Fluidic Amplification Reactor](../tech/tech_undine_reactor_2.md) (`tech_undine_reactor_2`)
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_2.md) (`tech_undine_reactor_2`)
 
 ## Resources
 
@@ -43,9 +43,9 @@ Technologies required to use this component:
 
 Other components in set `utility_reactor_undine_2`:
 
-- [Fluidic Amplification Reactor](UTILITY_REACTOR_UNDINE_2_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_2_MEDIUM`) - Medium
-- [Fluidic Amplification Reactor](UTILITY_REACTOR_UNDINE_2_SMALL.md) (`UTILITY_REACTOR_UNDINE_2_SMALL`) - Small
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_2_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_2_MEDIUM`) - Medium
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_2_SMALL.md) (`UTILITY_REACTOR_UNDINE_2_SMALL`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

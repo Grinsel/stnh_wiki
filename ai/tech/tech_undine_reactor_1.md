@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_reactor_1`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_1](https://www.stnewhorizons.org/tech.html?focus=tech_undine_reactor_1)
 
 ## Properties
@@ -26,14 +26,14 @@ Specially applied concentrated bursts of nuclear energy against bio-matter gener
 
 All of these must be researched first:
 
-- [Early Fusion Power](tech_fission_power.md) (`tech_fission_power`)
-- [High-Energy Capacitors](tech_power_plant_1.md) (`tech_power_plant_1`)
+- [Early Fusion Power](https://www.stnewhorizons.org/ai/tech/tech_fission_power.md) (`tech_fission_power`)
+- [High-Energy Capacitors](https://www.stnewhorizons.org/ai/tech/tech_power_plant_1.md) (`tech_power_plant_1`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fluidic Amplification Reactor](tech_undine_reactor_2.md) (`tech_undine_reactor_2`)
+- [Fluidic Amplification Reactor](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_2.md) (`tech_undine_reactor_2`)
 
 ## Effects
 
@@ -51,10 +51,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Fluidic Generator](../components/UTILITY_REACTOR_UNDINE_1_LARGE.md) (`UTILITY_REACTOR_UNDINE_1_LARGE`)
-- [Fluidic Generator](../components/UTILITY_REACTOR_UNDINE_1_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_1_MEDIUM`)
-- [Fluidic Generator](../components/UTILITY_REACTOR_UNDINE_1_SMALL.md) (`UTILITY_REACTOR_UNDINE_1_SMALL`)
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_1_LARGE.md) (`UTILITY_REACTOR_UNDINE_1_LARGE`)
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_1_MEDIUM.md) (`UTILITY_REACTOR_UNDINE_1_MEDIUM`)
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_UNDINE_1_SMALL.md) (`UTILITY_REACTOR_UNDINE_1_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

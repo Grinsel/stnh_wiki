@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.305`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.305](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.305)
 
 ## Properties
@@ -104,11 +104,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.310](enclave.310.md)
+  - Trigger event [enclave.310](https://www.stnewhorizons.org/ai/events/enclave.310.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.310.md) (`enclave.310`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.310.md) (`enclave.310`)
 
 ## Option 2 of 7: What reclaimed vessels do you have?
 
@@ -140,11 +140,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.320](enclave.320.md)
+  - Trigger event [enclave.320](https://www.stnewhorizons.org/ai/events/enclave.320.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`)
 
 ## Option 3 of 7: Tell us about Salvage Works buildings.
 
@@ -168,11 +168,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.330](enclave.330.md)
+  - Trigger event [enclave.330](https://www.stnewhorizons.org/ai/events/enclave.330.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.330.md) (`enclave.330`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.330.md) (`enclave.330`)
 
 ## Option 4 of 7: We'd like you to salvage some debris.
 
@@ -195,11 +195,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.340](enclave.340.md)
+  - Trigger event [enclave.340](https://www.stnewhorizons.org/ai/events/enclave.340.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`)
 
 ## Option 5 of 7: Can you help us with engineering research?
 
@@ -226,11 +226,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.345](enclave.345.md)
+  - Trigger event [enclave.345](https://www.stnewhorizons.org/ai/events/enclave.345.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.345.md) (`enclave.345`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.345.md) (`enclave.345`)
 
 ## Option 6 of 7: Goodbye.
 
@@ -264,33 +264,33 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`enclave.300`](enclave.300.md) - via its own effects (not a specific option)
-- [`enclave.304`](enclave.304.md) - via its own effects (not a specific option)
-- [\[salvager_enclave_country.GetName\]](enclave.310.md) (`enclave.310`) - via option 1 "Good to know. About your other services..."
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`) - via option 1 "Good to know. About your other services..."
-- [\[salvager_enclave_country.GetName\]](enclave.330.md) (`enclave.330`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
-- [\[salvager_enclave_country.GetName\]](enclave.335.md) (`enclave.335`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
-- [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
-- [\[salvager_enclave_country.GetName\]](enclave.345.md) (`enclave.345`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
+- [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md) - via its own effects (not a specific option)
+- [`enclave.304`](https://www.stnewhorizons.org/ai/events/enclave.304.md) - via its own effects (not a specific option)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.310.md) (`enclave.310`) - via option 1 "Good to know. About your other services..."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`) - via option 1 "Good to know. About your other services..."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.330.md) (`enclave.330`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.335.md) (`enclave.335`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.345.md) (`enclave.345`) - via option 1 "Good to know. About your other services...", option 3 "We cannot afford that."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [\[salvager_enclave_country.GetName\]](enclave.310.md) (`enclave.310`) - from option 1
-- [\[salvager_enclave_country.GetName\]](enclave.320.md) (`enclave.320`) - from option 2
-- [\[salvager_enclave_country.GetName\]](enclave.330.md) (`enclave.330`) - from option 3
-- [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`) - from option 4
-- [\[salvager_enclave_country.GetName\]](enclave.345.md) (`enclave.345`) - from option 5
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.310.md) (`enclave.310`) - from option 1
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.320.md) (`enclave.320`) - from option 2
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.330.md) (`enclave.330`) - from option 3
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`) - from option 4
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.345.md) (`enclave.345`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](enclave.300.md); this event is at depth 1.
+Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`enclave.300`](enclave.300.md)
-- depth 1: [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) <- **this event**
+- depth 0: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md)
+- depth 1: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) <- **this event**
 
 ## Flags set by this event
 
@@ -298,4 +298,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.155`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.155](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.155)
 
 ## Properties
@@ -138,4 +138,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

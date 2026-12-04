@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.83`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.83](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.83)
 
 ## Properties
@@ -65,19 +65,19 @@ The option is only shown if:
         - **For any owned leader where:**
           - Leader flag *"sth_first_contact_leader"* is set
           - Is Hero: **yes**
-      - Trigger event [STH_borg_story.87](STH_borg_story.87.md) after 1 days
+      - Trigger event [STH_borg_story.87](https://www.stnewhorizons.org/ai/events/STH_borg_story.87.md) after 1 days
     - **10:**
       - **Modifier:**
         - `factor = 20`
         - Country flag *"first_contact_captain"* is set
-      - Trigger event [STH_borg_story.87](STH_borg_story.87.md) after 1 days
+      - Trigger event [STH_borg_story.87](https://www.stnewhorizons.org/ai/events/STH_borg_story.87.md) after 1 days
     - **10:**
-      - Trigger event [STH_borg_story.88](STH_borg_story.88.md) after 1 days
+      - Trigger event [STH_borg_story.88](https://www.stnewhorizons.org/ai/events/STH_borg_story.88.md) after 1 days
 
 ### Triggers events
 
-- [The Interplexing Beacon destroyed](STH_borg_story.87.md) (`STH_borg_story.87`)
-- [Unable to destroy the beacon](STH_borg_story.88.md) (`STH_borg_story.88`)
+- [The Interplexing Beacon destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.87.md) (`STH_borg_story.87`)
+- [Unable to destroy the beacon](https://www.stnewhorizons.org/ai/events/STH_borg_story.88.md) (`STH_borg_story.88`)
 
 ## Option 2 of 2: Attempt to fire on the dish.
 
@@ -88,52 +88,52 @@ Button text key: `STH_borg_story.83.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_borg_story.85](STH_borg_story.85.md) after 1 days
+      - Trigger event [STH_borg_story.85](https://www.stnewhorizons.org/ai/events/STH_borg_story.85.md) after 1 days
     - **30:**
-      - Trigger event [STH_borg_story.84](STH_borg_story.84.md) after 1 days
+      - Trigger event [STH_borg_story.84](https://www.stnewhorizons.org/ai/events/STH_borg_story.84.md) after 1 days
     - **10:**
-      - Trigger event [STH_borg_story.86](STH_borg_story.86.md) after 1 days
+      - Trigger event [STH_borg_story.86](https://www.stnewhorizons.org/ai/events/STH_borg_story.86.md) after 1 days
 
 ### Triggers events
 
-- [The Interplexing Beacon destroyed](STH_borg_story.84.md) (`STH_borg_story.84`)
-- [The Interplexing Beacon destroyed but ship takes damage](STH_borg_story.85.md) (`STH_borg_story.85`)
-- [Starship destroyed](STH_borg_story.86.md) (`STH_borg_story.86`)
+- [The Interplexing Beacon destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.84.md) (`STH_borg_story.84`)
+- [The Interplexing Beacon destroyed but ship takes damage](https://www.stnewhorizons.org/ai/events/STH_borg_story.85.md) (`STH_borg_story.85`)
+- [Starship destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.86.md) (`STH_borg_story.86`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Borg advance](STH_borg_story.82.md) (`STH_borg_story.82`) - via option 1 "Time for a space walk."
+- [The Borg advance](https://www.stnewhorizons.org/ai/events/STH_borg_story.82.md) (`STH_borg_story.82`) - via option 1 "Time for a space walk."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [The Interplexing Beacon destroyed](STH_borg_story.84.md) (`STH_borg_story.84`) - from option 2
-- [The Interplexing Beacon destroyed but ship takes damage](STH_borg_story.85.md) (`STH_borg_story.85`) - from option 2
-- [Starship destroyed](STH_borg_story.86.md) (`STH_borg_story.86`) - from option 2
-- [The Interplexing Beacon destroyed](STH_borg_story.87.md) (`STH_borg_story.87`) - from option 1
-- [Unable to destroy the beacon](STH_borg_story.88.md) (`STH_borg_story.88`) - from option 1
+- [The Interplexing Beacon destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.84.md) (`STH_borg_story.84`) - from option 2
+- [The Interplexing Beacon destroyed but ship takes damage](https://www.stnewhorizons.org/ai/events/STH_borg_story.85.md) (`STH_borg_story.85`) - from option 2
+- [Starship destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.86.md) (`STH_borg_story.86`) - from option 2
+- [The Interplexing Beacon destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.87.md) (`STH_borg_story.87`) - from option 1
+- [Unable to destroy the beacon](https://www.stnewhorizons.org/ai/events/STH_borg_story.88.md) (`STH_borg_story.88`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 10.
+Part of a chain of 43 events linked by triggering. Chain start: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`)
-- depth 1: [They went back and assimilated Earth](STH_borg_story.73.md) (`STH_borg_story.73`)
-- depth 2: [Borg Invasion successful](STH_borg_story.112.md) (`STH_borg_story.112`)
-- depth 3: [First Contact Failed](STH_borg_story.107.md) (`STH_borg_story.107`)
-- depth 4: [`STH_borg_story.102`](STH_borg_story.102.md)
-- depth 5: [This far, no further!](STH_borg_story.95.md) (`STH_borg_story.95`)
-- depth 6: [Warp speed achieved](STH_borg_story.91.md) (`STH_borg_story.91`)
-- depth 7: [The flight of the Phoenix](STH_borg_story.90.md) (`STH_borg_story.90`)
-- depth 8: [The flight of the Phoenix](STH_borg_story.89.md) (`STH_borg_story.89`)
-- depth 9: [The Interplexing Beacon destroyed](STH_borg_story.84.md) (`STH_borg_story.84`)
-- depth 10: [The outer hull](STH_borg_story.83.md) (`STH_borg_story.83`) <- **this event**
+- depth 0: [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`)
+- depth 1: [They went back and assimilated Earth](https://www.stnewhorizons.org/ai/events/STH_borg_story.73.md) (`STH_borg_story.73`)
+- depth 2: [Borg Invasion successful](https://www.stnewhorizons.org/ai/events/STH_borg_story.112.md) (`STH_borg_story.112`)
+- depth 3: [First Contact Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.107.md) (`STH_borg_story.107`)
+- depth 4: [`STH_borg_story.102`](https://www.stnewhorizons.org/ai/events/STH_borg_story.102.md)
+- depth 5: [This far, no further!](https://www.stnewhorizons.org/ai/events/STH_borg_story.95.md) (`STH_borg_story.95`)
+- depth 6: [Warp speed achieved](https://www.stnewhorizons.org/ai/events/STH_borg_story.91.md) (`STH_borg_story.91`)
+- depth 7: [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.90.md) (`STH_borg_story.90`)
+- depth 8: [The flight of the Phoenix](https://www.stnewhorizons.org/ai/events/STH_borg_story.89.md) (`STH_borg_story.89`)
+- depth 9: [The Interplexing Beacon destroyed](https://www.stnewhorizons.org/ai/events/STH_borg_story.84.md) (`STH_borg_story.84`)
+- depth 10: [The outer hull](https://www.stnewhorizons.org/ai/events/STH_borg_story.83.md) (`STH_borg_story.83`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

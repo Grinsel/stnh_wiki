@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_14027`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14027](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_14027)
 
 ## Properties
@@ -26,7 +26,7 @@ Greater availability of warp plasma rated composite materials means they can be 
 
 All of these must be researched first:
 
-- [Variable-Yield Class-12 Photon Warhead](tech_engineering_dynamic_679.md) (`tech_engineering_dynamic_679`)
+- [Variable-Yield Class-12 Photon Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_dynamic_679.md) (`tech_engineering_dynamic_679`)
 
 ## Leads to
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Miniaturised Mk. XIV Photon Torpedo](../components/TORPEDO_A_PHOTON_TORPEDO_9a.md) (`TORPEDO_A_PHOTON_TORPEDO_9a`)
-- [Light Rapid Mk. XIV Photon Torpedo](../components/TORPEDO_B_PHOTON_TORPEDO_9a.md) (`TORPEDO_B_PHOTON_TORPEDO_9a`)
+- [Miniaturised Mk. XIV Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_9a.md) (`TORPEDO_A_PHOTON_TORPEDO_9a`)
+- [Light Rapid Mk. XIV Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_9a.md) (`TORPEDO_B_PHOTON_TORPEDO_9a`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

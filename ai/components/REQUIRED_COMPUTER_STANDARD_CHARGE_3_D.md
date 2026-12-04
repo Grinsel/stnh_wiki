@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_STANDARD_CHARGE_3_D`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_3_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_STANDARD_CHARGE_3_D)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Duotronic Computers](../tech/tech_physics_duotronic_4.md) (`tech_physics_duotronic_4`)
+- [Duotronic Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_duotronic_4.md) (`tech_physics_duotronic_4`)
 
 ## Resources
 
@@ -59,9 +59,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-4 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_4_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_4_D`)
-- **Upgraded from:** [Type-4 Optical Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_2_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_2_D`)
-- **Upgrade path from here:** Type-4 Duotronic Computer -> [Type-4 Multitronic Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_4_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_4_D`) -> [Type-4 Isolinear Computer](REQUIRED_COMPUTER_STANDARD_CHARGE_5_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_5_D`)
+- **Upgrades to:** [Type-4 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_4_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_4_D`)
+- **Upgraded from:** [Type-4 Optical Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_2_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_2_D`)
+- **Upgrade path from here:** Type-4 Duotronic Computer -> [Type-4 Multitronic Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_4_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_4_D`) -> [Type-4 Isolinear Computer](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_STANDARD_CHARGE_5_D.md) (`REQUIRED_COMPUTER_STANDARD_CHARGE_5_D`)
 
 ## Same component set
 
@@ -69,4 +69,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

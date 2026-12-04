@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.178`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.178](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.178)
 
 ## Properties
@@ -51,7 +51,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Target "houseAgendaSource" exists
     - **Then do:**
       - Set country flag *"sth_klingon_house_agenda_recent"* (1800 days)
-      - Trigger event [STH_klingon_mechanics_new.179](STH_klingon_mechanics_new.179.md)
+      - Trigger event [STH_klingon_mechanics_new.179](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.179.md)
   - **45:**
     - **Modifier:**
       - `factor = 0`
@@ -68,7 +68,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Target "houseAgendaSource" exists
     - **Then do:**
       - Set country flag *"sth_klingon_house_agenda_recent"* (1800 days)
-      - Trigger event [STH_klingon_mechanics_new.180](STH_klingon_mechanics_new.180.md)
+      - Trigger event [STH_klingon_mechanics_new.180](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.180.md)
 
 ## Triggered by On-Actions
 
@@ -80,18 +80,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [A House Offers Its Strength](STH_klingon_mechanics_new.179.md) (`STH_klingon_mechanics_new.179`) - from the event's own effects (not a specific option)
-- [A House Presses Its Claim](STH_klingon_mechanics_new.180.md) (`STH_klingon_mechanics_new.180`) - from the event's own effects (not a specific option)
+- [A House Offers Its Strength](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.179.md) (`STH_klingon_mechanics_new.179`) - from the event's own effects (not a specific option)
+- [A House Presses Its Claim](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.180.md) (`STH_klingon_mechanics_new.180`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.178`](STH_klingon_mechanics_new.178.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.178`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.178.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics_new.178`](STH_klingon_mechanics_new.178.md) <- **this event**
-- depth 1: [A House Offers Its Strength](STH_klingon_mechanics_new.179.md) (`STH_klingon_mechanics_new.179`)
-- depth 1: [A House Presses Its Claim](STH_klingon_mechanics_new.180.md) (`STH_klingon_mechanics_new.180`)
+- depth 0: [`STH_klingon_mechanics_new.178`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.178.md) <- **this event**
+- depth 1: [A House Offers Its Strength](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.179.md) (`STH_klingon_mechanics_new.179`)
+- depth 1: [A House Presses Its Claim](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.180.md) (`STH_klingon_mechanics_new.180`)
 
 ## Flags set by this event
 
@@ -99,4 +99,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

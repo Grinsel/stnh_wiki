@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_quantum_140`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_quantum_140](https://www.stnewhorizons.org/tech.html?focus=tech_physics_quantum_140)
 
 ## Properties
@@ -26,8 +26,8 @@ These weapons resonate at such high frequencies at quantum level and with such i
 
 All of these must be researched first:
 
-- [High-Focusing Time-Crystal Array](tech_physics_particles_310.md) (`tech_physics_particles_310`)
-- [Muon Cannon](tech_physics_muon_139.md) (`tech_physics_muon_139`)
+- [High-Focusing Time-Crystal Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_310.md) (`tech_physics_particles_310`)
+- [Muon Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_muon_139.md) (`tech_physics_muon_139`)
 
 ## Leads to
 
@@ -47,8 +47,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Quantum Resonance Cannon](../components/EXTRA_LARGE_QUANTUM_SPECIAL_0.md) (`EXTRA_LARGE_QUANTUM_SPECIAL_0`)
+- [Quantum Resonance Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_QUANTUM_SPECIAL_0.md) (`EXTRA_LARGE_QUANTUM_SPECIAL_0`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

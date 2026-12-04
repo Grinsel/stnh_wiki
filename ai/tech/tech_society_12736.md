@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12736`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12736](https://www.stnewhorizons.org/tech.html?focus=tech_society_12736)
 
 ## Properties
@@ -26,13 +26,13 @@ The combined processing power of many APUs can be maximised in a hive node.
 
 All of these must be researched first:
 
-- [Chromodynamic Power Battery](tech_society_12735.md) (`tech_society_12735`)
+- [Chromodynamic Power Battery](https://www.stnewhorizons.org/ai/tech/tech_society_12735.md) (`tech_society_12735`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Faster APU Assembly Techniques](tech_society_12737.md) (`tech_society_12737`)
+- [Faster APU Assembly Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_12737.md) (`tech_society_12737`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

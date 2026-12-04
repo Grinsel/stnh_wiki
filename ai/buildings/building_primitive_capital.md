@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_primitive_capital`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_primitive_capital](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_primitive_capital)
 
 ## Properties
@@ -27,8 +27,8 @@ No technology required.
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Soldier](../jobs/primitive_warrior_2.md) (`primitive_warrior_2`): +200 (planet modifier)
-- [Farmer](../jobs/primitive_farmer.md) (`primitive_farmer`): +200 (planet modifier)
+- [Soldier](https://www.stnewhorizons.org/ai/jobs/primitive_warrior_2.md) (`primitive_warrior_2`): +200 (planet modifier)
+- [Farmer](https://www.stnewhorizons.org/ai/jobs/primitive_farmer.md) (`primitive_farmer`): +200 (planet modifier)
 
 ## Modifiers
 
@@ -56,4 +56,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

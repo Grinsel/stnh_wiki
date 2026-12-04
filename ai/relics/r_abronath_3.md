@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_abronath_3`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_abronath_3](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_abronath_3)
 
 ## Description
@@ -39,7 +39,7 @@ Description: The outer mechanism of the device known as the Abronath. It looks l
 ## Active Effect (triggered effect when activated)
 
 - *This relic has no active effect without it's other pieces.*
-- Trigger event [STH_abronath.211](../events/STH_abronath.211.md)
+- Trigger event [STH_abronath.211](https://www.stnewhorizons.org/ai/events/STH_abronath.211.md)
 - Apply modifier **"Relic Activation Cooldown"** for 3600 days
 
 ## Possible (conditions to activate)
@@ -52,4 +52,4 @@ Description: The outer mechanism of the device known as the Abronath. It looks l
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

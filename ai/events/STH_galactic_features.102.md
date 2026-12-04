@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.102`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.102](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.102)
 
 ## Properties
@@ -48,18 +48,18 @@ Button text key: `STH_galactic_features.102.a`
 
 Events that fire this event:
 
-- [`STH_galactic_features.100`](STH_galactic_features.100.md) - via its own effects (not a specific option)
+- [`STH_galactic_features.100`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.100.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.100`](STH_galactic_features.100.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.100`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.100.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.100`](STH_galactic_features.100.md)
-- depth 1: [Starship Lost](STH_galactic_features.102.md) (`STH_galactic_features.102`) <- **this event**
-- depth 1: [`STH_galactic_features.103`](STH_galactic_features.103.md)
+- depth 0: [`STH_galactic_features.100`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.100.md)
+- depth 1: [Starship Lost](https://www.stnewhorizons.org/ai/events/STH_galactic_features.102.md) (`STH_galactic_features.102`) <- **this event**
+- depth 1: [`STH_galactic_features.103`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.103.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

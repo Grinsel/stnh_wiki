@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_D_7_H`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_7_H](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_7_H)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Poly-Duranide Alloys](../tech/tech_engineering_13098.md) (`tech_engineering_13098`)
+- [Poly-Duranide Alloys](https://www.stnewhorizons.org/ai/tech/tech_engineering_13098.md) (`tech_engineering_13098`)
 
 ## Resources
 
@@ -55,8 +55,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-8 Plasticised Tritanium Mesh](REQUIRED_HULL_D_8_H.md) (`REQUIRED_HULL_D_8_H`)
-- **Upgraded from:** [Type-8 Non-Reactive Victurium Hull](REQUIRED_HULL_D_6_H.md) (`REQUIRED_HULL_D_6_H`)
+- **Upgrades to:** [Type-8 Plasticised Tritanium Mesh](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_8_H.md) (`REQUIRED_HULL_D_8_H`)
+- **Upgraded from:** [Type-8 Non-Reactive Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_6_H.md) (`REQUIRED_HULL_D_6_H`)
 
 ## Same component set
 
@@ -64,4 +64,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

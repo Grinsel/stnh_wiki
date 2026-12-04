@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.90`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.90](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.90)
 
 ## Properties
@@ -56,11 +56,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [sth_borg_situation.200](sth_borg_situation.200.md)
+  - Trigger event [sth_borg_situation.200](https://www.stnewhorizons.org/ai/events/sth_borg_situation.200.md)
 
 ### Triggers events
 
-- [Active Borg Drones Detected](sth_borg_situation.200.md) (`sth_borg_situation.200`)
+- [Active Borg Drones Detected](https://www.stnewhorizons.org/ai/events/sth_borg_situation.200.md) (`sth_borg_situation.200`)
 
 ## Option 2 of 2: Back
 
@@ -69,36 +69,36 @@ Button text key: `BACK`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.999](STH_policy.999.md)
+  - Trigger event [STH_policy.999](https://www.stnewhorizons.org/ai/events/STH_policy.999.md)
 
 ### Triggers events
 
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Active Borg Drones Detected](sth_borg_situation.200.md) (`sth_borg_situation.200`) - from option 1
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - from option 2
+- [Active Borg Drones Detected](https://www.stnewhorizons.org/ai/events/sth_borg_situation.200.md) (`sth_borg_situation.200`) - from option 1
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Assimilated Pops](STH_policy.90.md) (`STH_policy.90`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Assimilated Pops](https://www.stnewhorizons.org/ai/events/STH_policy.90.md) (`STH_policy.90`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

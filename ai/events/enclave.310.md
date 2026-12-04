@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.310`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.310](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.310)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:salvager_enclave_system`
-- **Based on event:** [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) (inherits its definition)
+- **Based on event:** [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) (inherits its definition)
 - **Picture:** `salvagers_room` ([image](https://www.stnewhorizons.org/pictures/salvagers_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -129,11 +129,11 @@ Button text key: `enclave.310.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.305](enclave.305.md)
+  - Trigger event [enclave.305](https://www.stnewhorizons.org/ai/events/enclave.305.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
 
 ## Option 2 of 6: Scrap the \[scrappable_fleet_1.GetName\].
 
@@ -197,13 +197,13 @@ The option is only shown if:
     - +1800 Expires
   - Set variable *"scrap_value_due"* = event_target:scrappable_fleet_1.scrap_value
   - **Target "scrappable fleet 1":**
-    - Trigger event [enclave.311](enclave.311.md)
-  - Trigger event [enclave.315](enclave.315.md)
+    - Trigger event [enclave.311](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+  - Trigger event [enclave.315](https://www.stnewhorizons.org/ai/events/enclave.315.md)
 
 ### Triggers events
 
-- [`enclave.311`](enclave.311.md)
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`)
+- [`enclave.311`](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`)
 
 ### Flags set
 
@@ -271,13 +271,13 @@ The option is only shown if:
     - +1800 Expires
   - Set variable *"scrap_value_due"* = event_target:scrappable_fleet_2.scrap_value
   - **Target "scrappable fleet 2":**
-    - Trigger event [enclave.311](enclave.311.md)
-  - Trigger event [enclave.315](enclave.315.md)
+    - Trigger event [enclave.311](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+  - Trigger event [enclave.315](https://www.stnewhorizons.org/ai/events/enclave.315.md)
 
 ### Triggers events
 
-- [`enclave.311`](enclave.311.md)
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`)
+- [`enclave.311`](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`)
 
 ### Flags set
 
@@ -345,13 +345,13 @@ The option is only shown if:
     - +1800 Expires
   - Set variable *"scrap_value_due"* = event_target:scrappable_fleet_3.scrap_value
   - **Target "scrappable fleet 3":**
-    - Trigger event [enclave.311](enclave.311.md)
-  - Trigger event [enclave.315](enclave.315.md)
+    - Trigger event [enclave.311](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+  - Trigger event [enclave.315](https://www.stnewhorizons.org/ai/events/enclave.315.md)
 
 ### Triggers events
 
-- [`enclave.311`](enclave.311.md)
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`)
+- [`enclave.311`](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`)
 
 ### Flags set
 
@@ -419,13 +419,13 @@ The option is only shown if:
     - +1800 Expires
   - Set variable *"scrap_value_due"* = event_target:scrappable_fleet_4.scrap_value
   - **Target "scrappable fleet 4":**
-    - Trigger event [enclave.311](enclave.311.md)
-  - Trigger event [enclave.315](enclave.315.md)
+    - Trigger event [enclave.311](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+  - Trigger event [enclave.315](https://www.stnewhorizons.org/ai/events/enclave.315.md)
 
 ### Triggers events
 
-- [`enclave.311`](enclave.311.md)
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`)
+- [`enclave.311`](https://www.stnewhorizons.org/ai/events/enclave.311.md)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`)
 
 ### Flags set
 
@@ -446,29 +446,29 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) - via option 1 "We'd like to scrap a fleet."
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`) - via option 1 "We'd like to scrap a fleet."
-- [\[salvager_enclave_country.GetName\]](enclave.325.md) (`enclave.325`) - via option 1 "We'd like to scrap a fleet."
-- [\[salvager_enclave_country.GetName\]](enclave.341.md) (`enclave.341`) - via option 1 "We'd like to scrap a fleet."
-- [\[salvager_enclave_country.GetName\]](enclave.342.md) (`enclave.342`) - via option 1 "We'd like to scrap a fleet."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) - via option 1 "We'd like to scrap a fleet."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`) - via option 1 "We'd like to scrap a fleet."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.325.md) (`enclave.325`) - via option 1 "We'd like to scrap a fleet."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.341.md) (`enclave.341`) - via option 1 "We'd like to scrap a fleet."
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.342.md) (`enclave.342`) - via option 1 "We'd like to scrap a fleet."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) - from option 1
-- [`enclave.311`](enclave.311.md) - from option 2, option 3, option 4, option 5
-- [\[salvager_enclave_country.GetName\]](enclave.315.md) (`enclave.315`) - from option 2, option 3, option 4, option 5
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) - from option 1
+- [`enclave.311`](https://www.stnewhorizons.org/ai/events/enclave.311.md) - from option 2, option 3, option 4, option 5
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.315.md) (`enclave.315`) - from option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](enclave.300.md); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`enclave.300`](enclave.300.md)
-- depth 1: [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
-- depth 2: [\[salvager_enclave_country.GetName\]](enclave.310.md) (`enclave.310`) <- **this event**
+- depth 0: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md)
+- depth 1: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
+- depth 2: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.310.md) (`enclave.310`) <- **this event**
 
 ## Flags set by this event
 
@@ -476,4 +476,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

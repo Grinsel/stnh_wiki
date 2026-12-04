@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_tetryonic_229`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryonic_229](https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryonic_229)
 
 ## Properties
@@ -26,13 +26,13 @@ Our prototype tetryonic disruptor beam emitters have been used across our starsh
 
 All of these must be researched first:
 
-- [Tetryonic Pulse Disruptor Beam](tech_physics_tetryonic_225.md) (`tech_physics_tetryonic_225`)
+- [Tetryonic Pulse Disruptor Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_225.md) (`tech_physics_tetryonic_225`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tetryonic Disruptor Beam Array](tech_physics_tetryonic_233.md) (`tech_physics_tetryonic_233`)
+- [Tetryonic Disruptor Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_233.md) (`tech_physics_tetryonic_233`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Pulse Disruptor Cannon II](../components/LARGE_PULSE_DISRUPTOR_2.md) (`LARGE_PULSE_DISRUPTOR_2`)
-- [Medium Pulse Disruptor Cannon II](../components/MEDIUM_PULSE_DISRUPTOR_2.md) (`MEDIUM_PULSE_DISRUPTOR_2`)
-- [Light Pulse Disruptor Cannon II](../components/SMALL_PULSE_DISRUPTOR_2.md) (`SMALL_PULSE_DISRUPTOR_2`)
+- [Heavy Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_2.md) (`LARGE_PULSE_DISRUPTOR_2`)
+- [Medium Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_2.md) (`MEDIUM_PULSE_DISRUPTOR_2`)
+- [Light Pulse Disruptor Cannon II](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_2.md) (`SMALL_PULSE_DISRUPTOR_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

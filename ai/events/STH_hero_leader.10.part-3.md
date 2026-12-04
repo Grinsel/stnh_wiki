@@ -1,6 +1,6 @@
 # STH_hero_leader.10 (part 3 of 5)
 
-Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+Continuation of [STH_hero_leader.10](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.md)
 
 ## Immediate Effects (continued)
 
@@ -1423,8 +1423,8 @@ Continuation of [STH_hero_leader.10](STH_hero_leader.10.md). Parts: [1](STH_hero
   - Country flag *"sth_hero_has_fed_pops"* is set
   - **Not:** Country flag *"drPulaski_spawned"* is set
 
-Parts: [1](STH_hero_leader.10.md) | [2](STH_hero_leader.10.part-2.md) | [3](STH_hero_leader.10.part-3.md) | [4](STH_hero_leader.10.part-4.md) | [5](STH_hero_leader.10.part-5.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.md) | [2](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-3.md) | [4](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-4.md) | [5](https://www.stnewhorizons.org/ai/events/STH_hero_leader.10.part-5.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

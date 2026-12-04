@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21939`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21939](https://www.stnewhorizons.org/tech.html?focus=tech_society_21939)
 
 ## Properties
@@ -26,8 +26,8 @@ Learning the techniques to let biomass grow within this vast dark universe is so
 
 All of these must be researched first:
 
-- [Hatching Complex](tech_society_21938.md) (`tech_society_21938`)
-- [Solar Reef Scale Biomass Production](tech_society_21946.md) (`tech_society_21946`)
+- [Hatching Complex](https://www.stnewhorizons.org/ai/tech/tech_society_21938.md) (`tech_society_21938`)
+- [Solar Reef Scale Biomass Production](https://www.stnewhorizons.org/ai/tech/tech_society_21946.md) (`tech_society_21946`)
 
 ## Leads to
 
@@ -43,4 +43,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

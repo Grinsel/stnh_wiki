@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rapid_675`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rapid_675](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rapid_675)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Rapid Ti-polaron decay Torpedo](tech_engineering_rapid_681.md) (`tech_engineering_rapid_681`)
+- [Rapid Ti-polaron decay Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rapid_681.md) (`tech_engineering_rapid_681`)
 
 ## Effects
 
@@ -46,9 +46,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Miniaturised Rapid Polaron Torpedo Launcher](../components/TORPEDO_A_POLARON_TORPEDO_5a.md) (`TORPEDO_A_POLARON_TORPEDO_5a`)
-- [Light Rapid Polaron Torpedo Launcher](../components/TORPEDO_B_POLARON_TORPEDO_5a.md) (`TORPEDO_B_POLARON_TORPEDO_5a`)
+- [Miniaturised Rapid Polaron Torpedo Launcher](https://www.stnewhorizons.org/ai/components/TORPEDO_A_POLARON_TORPEDO_5a.md) (`TORPEDO_A_POLARON_TORPEDO_5a`)
+- [Light Rapid Polaron Torpedo Launcher](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_5a.md) (`TORPEDO_B_POLARON_TORPEDO_5a`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

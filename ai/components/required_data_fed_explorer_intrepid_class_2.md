@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_explorer_intrepid_class_2`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 3 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_explorer_intrepid_class_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_explorer_intrepid_class_2)
 
 ## Properties
@@ -102,18 +102,18 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Interceptor-Class Explorer](required_data_fed_explorer_intrepid_class_3.md) (`required_data_fed_explorer_intrepid_class_3`)
-- **Upgraded from:** [Intrepid-Class Explorer](required_data_fed_explorer_intrepid_class_1.md) (`required_data_fed_explorer_intrepid_class_1`)
-- **Upgrade path from here:** Yeager-Class Explorer -> [Interceptor-Class Explorer](required_data_fed_explorer_intrepid_class_3.md) (`required_data_fed_explorer_intrepid_class_3`) -> [Intrepid-Class Explorer](required_data_fed_explorer_intrepid_class_4.md) (`required_data_fed_explorer_intrepid_class_4`)
+- **Upgrades to:** [Interceptor-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_intrepid_class_3.md) (`required_data_fed_explorer_intrepid_class_3`)
+- **Upgraded from:** [Intrepid-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_intrepid_class_1.md) (`required_data_fed_explorer_intrepid_class_1`)
+- **Upgrade path from here:** Yeager-Class Explorer -> [Interceptor-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_intrepid_class_3.md) (`required_data_fed_explorer_intrepid_class_3`) -> [Intrepid-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_intrepid_class_4.md) (`required_data_fed_explorer_intrepid_class_4`)
 
 ## Same component set (3)
 
 Other components in set `required_data_fed_explorer_intrepid_class`:
 
-- [Interceptor-Class Explorer](required_data_fed_explorer_intrepid_class_3.md) (`required_data_fed_explorer_intrepid_class_3`) - Small
-- [Intrepid-Class Explorer](required_data_fed_explorer_intrepid_class_1.md) (`required_data_fed_explorer_intrepid_class_1`) - Small
-- [Intrepid-Class Explorer](required_data_fed_explorer_intrepid_class_4.md) (`required_data_fed_explorer_intrepid_class_4`) - Small
+- [Interceptor-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_intrepid_class_3.md) (`required_data_fed_explorer_intrepid_class_3`) - Small
+- [Intrepid-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_intrepid_class_1.md) (`required_data_fed_explorer_intrepid_class_1`) - Small
+- [Intrepid-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_intrepid_class_4.md) (`required_data_fed_explorer_intrepid_class_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

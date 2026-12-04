@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_KANG_DISRUPTOR_6`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_KANG_DISRUPTOR_6](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_KANG_DISRUPTOR_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Crescent-Wave Disruptor VI: 90 Gigawatts
 
 Technologies required to use this component:
 
-- [Crescent-Wave Disruptor Technology](../tech/tech_physics_particles_509.md) (`tech_physics_particles_509`)
+- [Crescent-Wave Disruptor Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_509.md) (`tech_physics_particles_509`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Gravimetric Disruptor V](SMALL_KANG_DISRUPTOR_5.md) (`SMALL_KANG_DISRUPTOR_5`)
+- **Upgraded from:** [Light Gravimetric Disruptor V](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_5.md) (`SMALL_KANG_DISRUPTOR_5`)
 
 ## Same component set (2)
 
 Other components in set `KANG_DISRUPTOR_6`:
 
-- [`LARGE_KANG_DISRUPTOR_6`](LARGE_KANG_DISRUPTOR_6.md) - Large
-- [Medium Crescent-Wave Disruptor VI](MEDIUM_KANG_DISRUPTOR_6.md) (`MEDIUM_KANG_DISRUPTOR_6`) - Medium
+- [`LARGE_KANG_DISRUPTOR_6`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_6.md) - Large
+- [Medium Crescent-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_6.md) (`MEDIUM_KANG_DISRUPTOR_6`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

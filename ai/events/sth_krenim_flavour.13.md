@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_krenim_flavour.13`
-- **Listed in:** [Events > sth_krenim_flavour](groups/sth-krenim-flavour.md)
+- **Listed in:** [Events > sth_krenim_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.13](https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.13)
 
 ## Properties
@@ -75,24 +75,24 @@ Button text key: `sth_krenim_flavour.13.c`
 
 Events that fire this event:
 
-- [Year of Hell](sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`) - via option 1 "Send the additional data to the Temporal Defense Authority"
-- [Year of Hell](sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`) - via option 1 "Fascinating."
-- [Year of Hell](sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`) - via option 1 "Fascinating."
-- [Year of Hell](sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`) - via option 1 "Fascinating."
-- [Year of Hell](sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`) - via option 1 "Fascinating."
+- [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`) - via option 1 "Send the additional data to the Temporal Defense Authority"
+- [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`) - via option 1 "Fascinating."
+- [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`) - via option 1 "Fascinating."
+- [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`) - via option 1 "Fascinating."
+- [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`) - via option 1 "Fascinating."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Year of Hell](sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Year of Hell](sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`)
-- depth 1: [Year of Hell](sth_krenim_flavour.13.md) (`sth_krenim_flavour.13`) <- **this event**
-- depth 2: [Year of Hell](sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`)
-- depth 2: [Year of Hell](sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`)
-- depth 2: [Year of Hell](sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`)
-- depth 2: [Year of Hell](sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`)
+- depth 0: [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`)
+- depth 1: [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.13.md) (`sth_krenim_flavour.13`) <- **this event**
+- depth 2: [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`)
+- depth 2: [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`)
+- depth 2: [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`)
+- depth 2: [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`)
 
 ## Situation log event chains
 
@@ -104,7 +104,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `probes_searched` (goal 5)
 - **Picture:** `sth_GFX_krenim_probe`
 - **Source file:** `STH_krenim_event_chains.txt`
-- **Other events referring to it (11):** [Year of Hell](sth_krenim_flavour.1.md) (`sth_krenim_flavour.1`), [Year of Hell](sth_krenim_flavour.3.md) (`sth_krenim_flavour.3`), [Year of Hell](sth_krenim_flavour.4.md) (`sth_krenim_flavour.4`), [Year of Hell](sth_krenim_flavour.5.md) (`sth_krenim_flavour.5`), [Year of Hell](sth_krenim_flavour.6.md) (`sth_krenim_flavour.6`), [Year of Hell](sth_krenim_flavour.7.md) (`sth_krenim_flavour.7`), [Year of Hell](sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`), [Year of Hell](sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`), [Year of Hell](sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`), [Year of Hell](sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`), [Year of Hell](sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`)
+- **Other events referring to it (11):** [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.1.md) (`sth_krenim_flavour.1`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.3.md) (`sth_krenim_flavour.3`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.4.md) (`sth_krenim_flavour.4`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.5.md) (`sth_krenim_flavour.5`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.6.md) (`sth_krenim_flavour.6`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.7.md) (`sth_krenim_flavour.7`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.8.md) (`sth_krenim_flavour.8`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.9.md) (`sth_krenim_flavour.9`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.10.md) (`sth_krenim_flavour.10`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.11.md) (`sth_krenim_flavour.11`), [Year of Hell](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.12.md) (`sth_krenim_flavour.12`)
 
 ## Flags set by this event
 
@@ -112,4 +112,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

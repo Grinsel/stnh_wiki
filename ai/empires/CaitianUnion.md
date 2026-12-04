@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `CaitianUnion`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=CaitianUnion](https://www.stnewhorizons.org/empires.html?tab=empires&select=CaitianUnion)
 
 ## Overview
@@ -24,8 +24,8 @@ The Caitians are a humanoid, intelligent species who strongly prize loyalty with
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Military Commissariat](../governments/gov_military_commissariat.md) (`gov_military_commissariat`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Military Commissariat](https://www.stnewhorizons.org/ai/governments/gov_military_commissariat.md) (`gov_military_commissariat`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** CSV
 - **Culture:** `caitian_01`
@@ -41,8 +41,8 @@ The Caitians are a humanoid, intelligent species who strongly prize loyalty with
 
 ## Civics
 
-- [Distinguished Admiralty](../civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`)
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
+- [Distinguished Admiralty](https://www.stnewhorizons.org/ai/civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`)
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
 
 ## Species
 
@@ -68,12 +68,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Feline](../traits/trait_feline.md) (`trait_feline`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Solitary](../traits/trait_solitary.md) (`trait_solitary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Feline](https://www.stnewhorizons.org/ai/traits/trait_feline.md) (`trait_feline`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Solitary](https://www.stnewhorizons.org/ai/traits/trait_solitary.md) (`trait_solitary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Mress
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** Pridemaster (`PRESCRIPTED_ruler_title_male_CaitianUnion`)
 - **Ruler title female:** Pridemistress (`PRESCRIPTED_ruler_title_female_CaitianUnion`)
 
@@ -116,4 +116,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

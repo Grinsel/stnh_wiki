@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_caretaker.4`
-- **Listed in:** [Events > STH_caretaker](groups/sth-caretaker.md)
+- **Listed in:** [Events > STH_caretaker](https://www.stnewhorizons.org/ai/events/groups/sth-caretaker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.4](https://www.stnewhorizons.org/events.html?namespace=STH_caretaker&selectedEvent=STH_caretaker.4)
 
 ## Properties
@@ -49,7 +49,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_caretaker.10](STH_caretaker.10.md) after 1 days
+- Trigger event [STH_caretaker.10](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) after 1 days
 - ***Behind the scenes:***
   - **The owner:**
     - **Pick a random owned fleet:**
@@ -70,7 +70,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
+- [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
 
 ## Option 2 of 3: Prepare for impact!
 
@@ -84,7 +84,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_caretaker.10](STH_caretaker.10.md) after 1 days
+- Trigger event [STH_caretaker.10](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) after 1 days
 - ***Behind the scenes:***
   - **The owner:**
     - **Pick a random owned fleet:**
@@ -102,7 +102,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
+- [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
 
 ## Option 3 of 3: Prepare for impact!
 
@@ -116,7 +116,7 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_caretaker.10](STH_caretaker.10.md) after 1 days
+- Trigger event [STH_caretaker.10](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) after 1 days
 - ***Behind the scenes:***
   - **The owner:**
     - **Pick a random owned fleet:**
@@ -134,23 +134,23 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
+- [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`) - from option 1, option 2, option 3
+- [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 2.
+Part of a chain of 151 events linked by triggering. Chain start: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [... Far as the human eye could see](STH_caretaker.3.md) (`STH_caretaker.3`)
-- depth 1: [Welcome to the Delta Quadrant](STH_caretaker.10.md) (`STH_caretaker.10`)
-- depth 2: [... Far as the human eye could see](STH_caretaker.4.md) (`STH_caretaker.4`) <- **this event**
+- depth 0: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.3.md) (`STH_caretaker.3`)
+- depth 1: [Welcome to the Delta Quadrant](https://www.stnewhorizons.org/ai/events/STH_caretaker.10.md) (`STH_caretaker.10`)
+- depth 2: [... Far as the human eye could see](https://www.stnewhorizons.org/ai/events/STH_caretaker.4.md) (`STH_caretaker.4`) <- **this event**
 
 ## Flags set by this event
 
@@ -158,4 +158,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

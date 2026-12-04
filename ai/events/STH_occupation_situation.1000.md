@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.1000`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.1000](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.1000)
 
 ## Properties
@@ -87,7 +87,7 @@ Button text key: `STH_occupation_situation.6.a`
 
 - Apply modifier **"Occupying another world"** for 5000 days
 - ***Behind the scenes:***
-  - Trigger event [STH_occupation_situation.11](STH_occupation_situation.11.md) after 30 days
+  - Trigger event [STH_occupation_situation.11](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) after 30 days
   - **If the following is true:**
     - Target "bajoran republic" exists
   - **Then do:**
@@ -100,12 +100,12 @@ Button text key: `STH_occupation_situation.6.a`
     - **None of these:**
       - Is the same as Target "cardassian union"
       - Is the same as Target "bajoran republic"
-  - Trigger event [STH_occupation_situation.9](STH_occupation_situation.9.md) after 1 days
+  - Trigger event [STH_occupation_situation.9](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.9.md) after 1 days
 
 ### Triggers events
 
-- [Cardassia annexes Bajor](STH_occupation_situation.9.md) (`STH_occupation_situation.9`)
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- [Cardassia annexes Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.9.md) (`STH_occupation_situation.9`)
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
 
 ## Triggered by On-Actions
 
@@ -117,18 +117,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Cardassia annexes Bajor](STH_occupation_situation.9.md) (`STH_occupation_situation.9`) - from option 1
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - from option 1
+- [Cardassia annexes Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.9.md) (`STH_occupation_situation.9`) - from option 1
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 2.
+Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
-- depth 1: [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
-- depth 2: [Bajor belongs to us](STH_occupation_situation.1000.md) (`STH_occupation_situation.1000`) <- **this event**
+- depth 0: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
+- depth 1: [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- depth 2: [Bajor belongs to us](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.1000.md) (`STH_occupation_situation.1000`) <- **this event**
 
 ## Flags set by this event
 
@@ -136,4 +136,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

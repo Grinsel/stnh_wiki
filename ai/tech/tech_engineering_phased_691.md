@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_phased_691`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_phased_691](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_phased_691)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Charged Plasma Torpedo](tech_engineering_charged_689.md) (`tech_engineering_charged_689`)
+- [Charged Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_charged_689.md) (`tech_engineering_charged_689`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Phased Torpedo IV](../components/TORPEDO_A_PLASMA_TORPEDO_4a.md) (`TORPEDO_A_PLASMA_TORPEDO_4a`)
-- [Light Phased Torpedo IV](../components/TORPEDO_B_PLASMA_TORPEDO_4a.md) (`TORPEDO_B_PLASMA_TORPEDO_4a`)
-- [Medium Phased Torpedo IV](../components/TORPEDO_C_PLASMA_TORPEDO_4a.md) (`TORPEDO_C_PLASMA_TORPEDO_4a`)
-- [Heavy Phased Torpedo IV](../components/TORPEDO_D_PLASMA_TORPEDO_4a.md) (`TORPEDO_D_PLASMA_TORPEDO_4a`)
-- [Very Heavy Phased Torpedo IV](../components/TORPEDO_E_PLASMA_TORPEDO_4a.md) (`TORPEDO_E_PLASMA_TORPEDO_4a`)
+- [Miniaturised Phased Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PLASMA_TORPEDO_4a.md) (`TORPEDO_A_PLASMA_TORPEDO_4a`)
+- [Light Phased Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_4a.md) (`TORPEDO_B_PLASMA_TORPEDO_4a`)
+- [Medium Phased Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_4a.md) (`TORPEDO_C_PLASMA_TORPEDO_4a`)
+- [Heavy Phased Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_4a.md) (`TORPEDO_D_PLASMA_TORPEDO_4a`)
+- [Very Heavy Phased Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_4a.md) (`TORPEDO_E_PLASMA_TORPEDO_4a`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

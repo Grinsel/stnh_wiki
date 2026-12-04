@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_B_4_A`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_4_A](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_B_4_A)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Armored Hull Construction](../tech/tech_engineering_heavy_610.md) (`tech_engineering_heavy_610`)
+- [Armored Hull Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_heavy_610.md) (`tech_engineering_heavy_610`)
 
 ## Resources
 
@@ -54,8 +54,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-1 Reflective Kelindide Sheeting](REQUIRED_HULL_B_5_A.md) (`REQUIRED_HULL_B_5_A`)
-- **Upgrade path from here:** Type-1 Kelindide-Magnesite Hull -> [Type-1 Reflective Kelindide Sheeting](REQUIRED_HULL_B_5_A.md) (`REQUIRED_HULL_B_5_A`) -> [Type-1 Dispersive Kelindide Sheeting](REQUIRED_HULL_B_6_A.md) (`REQUIRED_HULL_B_6_A`) -> [Type-1 Reactive Kelindide Sheeting](REQUIRED_HULL_B_7_A.md) (`REQUIRED_HULL_B_7_A`) -> [Type-1 Heavy Kelindide-Tetraburnium Hull](REQUIRED_HULL_B_8_A.md) (`REQUIRED_HULL_B_8_A`) -> [Type-1 Heavy Tetraburnium-Victurium Hull](REQUIRED_HULL_B_9_A.md) (`REQUIRED_HULL_B_9_A`)
+- **Upgrades to:** [Type-1 Reflective Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_5_A.md) (`REQUIRED_HULL_B_5_A`)
+- **Upgrade path from here:** Type-1 Kelindide-Magnesite Hull -> [Type-1 Reflective Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_5_A.md) (`REQUIRED_HULL_B_5_A`) -> [Type-1 Dispersive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_6_A.md) (`REQUIRED_HULL_B_6_A`) -> [Type-1 Reactive Kelindide Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_7_A.md) (`REQUIRED_HULL_B_7_A`) -> [Type-1 Heavy Kelindide-Tetraburnium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_8_A.md) (`REQUIRED_HULL_B_8_A`) -> [Type-1 Heavy Tetraburnium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_B_9_A.md) (`REQUIRED_HULL_B_9_A`)
 
 ## Same component set
 
@@ -63,4 +63,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

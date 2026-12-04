@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_BIO_CHARGE_3_D`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BIO_CHARGE_3_D](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BIO_CHARGE_3_D)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Organic Computational Node](../tech/tech_physics_11037.md) (`tech_physics_11037`)
+- [Organic Computational Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11037.md) (`tech_physics_11037`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-4 High Frequency Neural Core IV](REQUIRED_COMPUTER_BIO_CHARGE_4_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_4_D`)
-- **Upgraded from:** [Type-4 Energised Neural Core II](REQUIRED_COMPUTER_BIO_CHARGE_2_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_2_D`)
-- **Upgrade path from here:** Type-4 Energised Neural Core III -> [Type-4 High Frequency Neural Core IV](REQUIRED_COMPUTER_BIO_CHARGE_4_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_4_D`) -> [Type-4 Linked Neural Core V](REQUIRED_COMPUTER_BIO_CHARGE_5_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_5_D`) -> [Type-4 Intergrated Neural Core VI](REQUIRED_COMPUTER_BIO_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_6_D`) -> [Type-4 Intergrated Neural Core VII](REQUIRED_COMPUTER_BIO_CHARGE_7_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_7_D`)
+- **Upgrades to:** [Type-4 High Frequency Neural Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BIO_CHARGE_4_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_4_D`)
+- **Upgraded from:** [Type-4 Energised Neural Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BIO_CHARGE_2_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_2_D`)
+- **Upgrade path from here:** Type-4 Energised Neural Core III -> [Type-4 High Frequency Neural Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BIO_CHARGE_4_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_4_D`) -> [Type-4 Linked Neural Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BIO_CHARGE_5_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_5_D`) -> [Type-4 Intergrated Neural Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BIO_CHARGE_6_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_6_D`) -> [Type-4 Intergrated Neural Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BIO_CHARGE_7_D.md) (`REQUIRED_COMPUTER_BIO_CHARGE_7_D`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

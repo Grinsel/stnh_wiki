@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_mechanics.1006`
-- **Listed in:** [Events > STH_undine_mechanics](groups/sth-undine-mechanics.md)
+- **Listed in:** [Events > STH_undine_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-undine-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&selectedEvent=STH_undine_mechanics.1006](https://www.stnewhorizons.org/events.html?namespace=STH_undine_mechanics&selectedEvent=STH_undine_mechanics.1006)
 
 ## Properties
@@ -30,23 +30,23 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - **FROM:**
-  - Trigger event [STH_undine_mechanics.1007](STH_undine_mechanics.1007.md)
+  - Trigger event [STH_undine_mechanics.1007](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1007.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The End of the Undine](STH_undine_mechanics.1007.md) (`STH_undine_mechanics.1007`) - from the event's own effects (not a specific option)
+- [The End of the Undine](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1007.md) (`STH_undine_mechanics.1007`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_undine_mechanics.1006`](STH_undine_mechanics.1006.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_undine_mechanics.1006`](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1006.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_mechanics.1006`](STH_undine_mechanics.1006.md) <- **this event**
-- depth 1: [The End of the Undine](STH_undine_mechanics.1007.md) (`STH_undine_mechanics.1007`)
+- depth 0: [`STH_undine_mechanics.1006`](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1006.md) <- **this event**
+- depth 1: [The End of the Undine](https://www.stnewhorizons.org/ai/events/STH_undine_mechanics.1007.md) (`STH_undine_mechanics.1007`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_investigations.12`
-- **Listed in:** [Events > STH_investigations](groups/sth-investigations.md)
+- **Listed in:** [Events > STH_investigations](https://www.stnewhorizons.org/ai/events/groups/sth-investigations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.12](https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.12)
 
 ## Properties
@@ -42,11 +42,11 @@ The option can only be picked if:
 
 - **The owner:**
   - Large Fixed Energy Cost: **yes**
-- Trigger event [STH_investigations.14](STH_investigations.14.md) after 2 days
+- Trigger event [STH_investigations.14](https://www.stnewhorizons.org/ai/events/STH_investigations.14.md) after 2 days
 
 ### Triggers events
 
-- [Ship breaks free](STH_investigations.14.md) (`STH_investigations.14`)
+- [Ship breaks free](https://www.stnewhorizons.org/ai/events/STH_investigations.14.md) (`STH_investigations.14`)
 
 ## Option 2 of 2: Keep pushing the engines.
 
@@ -54,39 +54,39 @@ Button text key: `STH_investigations.12.b`
 
 ### Effects
 
-- Trigger event [STH_investigations.15](STH_investigations.15.md) after 2 days
+- Trigger event [STH_investigations.15](https://www.stnewhorizons.org/ai/events/STH_investigations.15.md) after 2 days
 
 ### Triggers events
 
-- [Ship Destroyed](STH_investigations.15.md) (`STH_investigations.15`)
+- [Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_investigations.15.md) (`STH_investigations.15`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_investigations.9`](STH_investigations.9.md) - via its own effects (not a specific option)
+- [`STH_investigations.9`](https://www.stnewhorizons.org/ai/events/STH_investigations.9.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Ship breaks free](STH_investigations.14.md) (`STH_investigations.14`) - from option 1
-- [Ship Destroyed](STH_investigations.15.md) (`STH_investigations.15`) - from option 2
+- [Ship breaks free](https://www.stnewhorizons.org/ai/events/STH_investigations.14.md) (`STH_investigations.14`) - from option 1
+- [Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_investigations.15.md) (`STH_investigations.15`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_investigations.9`](STH_investigations.9.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_investigations.9`](https://www.stnewhorizons.org/ai/events/STH_investigations.9.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_investigations.9`](STH_investigations.9.md)
-- depth 1: [Black Hole Investigation](STH_investigations.10.md) (`STH_investigations.10`)
-- depth 1: [Black Hole Investigation](STH_investigations.11.md) (`STH_investigations.11`)
-- depth 1: [Ship being pulled into Black Hole](STH_investigations.12.md) (`STH_investigations.12`) <- **this event**
-- depth 1: [Black Hole Investigation](STH_investigations.13.md) (`STH_investigations.13`)
-- depth 2: [Ship breaks free](STH_investigations.14.md) (`STH_investigations.14`)
-- depth 2: [Ship Destroyed](STH_investigations.15.md) (`STH_investigations.15`)
+- depth 0: [`STH_investigations.9`](https://www.stnewhorizons.org/ai/events/STH_investigations.9.md)
+- depth 1: [Black Hole Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.10.md) (`STH_investigations.10`)
+- depth 1: [Black Hole Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.11.md) (`STH_investigations.11`)
+- depth 1: [Ship being pulled into Black Hole](https://www.stnewhorizons.org/ai/events/STH_investigations.12.md) (`STH_investigations.12`) <- **this event**
+- depth 1: [Black Hole Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.13.md) (`STH_investigations.13`)
+- depth 2: [Ship breaks free](https://www.stnewhorizons.org/ai/events/STH_investigations.14.md) (`STH_investigations.14`)
+- depth 2: [Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_investigations.15.md) (`STH_investigations.15`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

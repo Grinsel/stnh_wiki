@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terran_story.208`
-- **Listed in:** [Events > STH_terran_story](groups/sth-terran-story.md)
+- **Listed in:** [Events > STH_terran_story](https://www.stnewhorizons.org/ai/events/groups/sth-terran-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.208](https://www.stnewhorizons.org/events.html?namespace=STH_terran_story&selectedEvent=STH_terran_story.208)
 
 ## Properties
@@ -51,11 +51,11 @@ Button text key: `STH_terran_story.208.a`
 
 ### Effects
 
-- Trigger event [STH_terran_story.209](STH_terran_story.209.md) after 30 days (random delay up to 10 days)
+- Trigger event [STH_terran_story.209](https://www.stnewhorizons.org/ai/events/STH_terran_story.209.md) after 30 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [USS Vengeance ready to return to service](STH_terran_story.209.md) (`STH_terran_story.209`)
+- [USS Vengeance ready to return to service](https://www.stnewhorizons.org/ai/events/STH_terran_story.209.md) (`STH_terran_story.209`)
 
 ## Option 2 of 2: Reverse engineer the design.
 
@@ -75,17 +75,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [USS Vengeance ready to return to service](STH_terran_story.209.md) (`STH_terran_story.209`) - from option 1
+- [USS Vengeance ready to return to service](https://www.stnewhorizons.org/ai/events/STH_terran_story.209.md) (`STH_terran_story.209`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Vengeance destroyed](STH_terran_story.208.md) (`STH_terran_story.208`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Vengeance destroyed](https://www.stnewhorizons.org/ai/events/STH_terran_story.208.md) (`STH_terran_story.208`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Vengeance destroyed](STH_terran_story.208.md) (`STH_terran_story.208`) <- **this event**
-- depth 1: [USS Vengeance ready to return to service](STH_terran_story.209.md) (`STH_terran_story.209`)
+- depth 0: [Vengeance destroyed](https://www.stnewhorizons.org/ai/events/STH_terran_story.208.md) (`STH_terran_story.208`) <- **this event**
+- depth 1: [USS Vengeance ready to return to service](https://www.stnewhorizons.org/ai/events/STH_terran_story.209.md) (`STH_terran_story.209`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

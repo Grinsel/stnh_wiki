@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12315`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12315](https://www.stnewhorizons.org/tech.html?focus=tech_society_12315)
 
 ## Properties
@@ -26,15 +26,15 @@ Having pride in one's national identity can be a useful tool for the military-in
 
 All of these must be researched first:
 
-- [Centralised Army Command](tech_society_centralized_403.md) (`tech_society_centralized_403`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Centralised Army Command](https://www.stnewhorizons.org/ai/tech/tech_society_centralized_403.md) (`tech_society_centralized_403`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Corporate Ethos](tech_society_12287.md) (`tech_society_12287`)
-- [Fortified Ground Command](tech_society_12292.md) (`tech_society_12292`)
+- [Corporate Ethos](https://www.stnewhorizons.org/ai/tech/tech_society_12287.md) (`tech_society_12287`)
+- [Fortified Ground Command](https://www.stnewhorizons.org/ai/tech/tech_society_12292.md) (`tech_society_12292`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

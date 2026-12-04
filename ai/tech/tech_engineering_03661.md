@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03661`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03661](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03661)
 
 ## Properties
@@ -26,13 +26,13 @@ Improving the survivability of our Bird-of-Prey designs should enable them to ta
 
 All of these must be researched first:
 
-- [Advanced Romulan Ship Design](tech_engineering_03660.md) (`tech_engineering_03660`)
+- [Advanced Romulan Ship Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03660.md) (`tech_engineering_03660`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The D'Deridex Project](tech_engineering_03662.md) (`tech_engineering_03662`)
+- [The D'Deridex Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03662.md) (`tech_engineering_03662`)
 
 ## Effects
 
@@ -55,9 +55,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (2)
 
-- [Bird-of-Prey III](../ships/rom_bop_jorek.md) (`rom_bop_jorek`)
-- [Interceptor III](../ships/rom_interceptor_tmara.md) (`rom_interceptor_tmara`)
+- [Bird-of-Prey III](https://www.stnewhorizons.org/ai/ships/rom_bop_jorek.md) (`rom_bop_jorek`)
+- [Interceptor III](https://www.stnewhorizons.org/ai/ships/rom_interceptor_tmara.md) (`rom_interceptor_tmara`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

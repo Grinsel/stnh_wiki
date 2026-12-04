@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `hunting_grounds_2`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=hunting_grounds_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=hunting_grounds_2)
 
 ## Properties
@@ -24,21 +24,21 @@ A training and surveillance facility providing optimal hunting conditions for lo
 
 All of these technologies must be researched before the building becomes available:
 
-- [Galactic Forum](../tech/tech_society_12521.md) (`tech_society_12521`)
+- [Galactic Forum](https://www.stnewhorizons.org/ai/tech/tech_society_12521.md) (`tech_society_12521`)
 
 ## Upgrades To
 
-- [Hunting Nexus](hunting_grounds_3.md) (`hunting_grounds_3`)
+- [Hunting Nexus](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_3.md) (`hunting_grounds_3`)
 
 ## Upgraded from
 
-- [Hunting Grounds](hunting_grounds.md) (`hunting_grounds`)
+- [Hunting Grounds](https://www.stnewhorizons.org/ai/buildings/hunting_grounds.md) (`hunting_grounds`)
 
 ## Upgrade chain (3 levels)
 
-1. [Hunting Grounds](hunting_grounds.md) (`hunting_grounds`)
-2. [Hunting Expanse](hunting_grounds_2.md) (`hunting_grounds_2`) (this building)
-3. [Hunting Nexus](hunting_grounds_3.md) (`hunting_grounds_3`)
+1. [Hunting Grounds](https://www.stnewhorizons.org/ai/buildings/hunting_grounds.md) (`hunting_grounds`)
+2. [Hunting Expanse](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_2.md) (`hunting_grounds_2`) (this building)
+3. [Hunting Nexus](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_3.md) (`hunting_grounds_3`)
 
 ## Resources
 
@@ -54,7 +54,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Allow
 
@@ -64,4 +64,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

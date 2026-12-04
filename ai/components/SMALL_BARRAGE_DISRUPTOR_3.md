@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_BARRAGE_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BARRAGE_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_BARRAGE_DISRUPTOR_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Disruptor Gatling: 4.1 Gigawatts
 
 Technologies required to use this component:
 
-- [Disruptor Gatling](../tech/tech_physics_particles_521.md) (`tech_physics_particles_521`)
+- [Disruptor Gatling](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_521.md) (`tech_physics_particles_521`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Disruptor Autocannon Grid](SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`)
-- **Upgraded from:** [Light Disruptor Barbette](SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`)
+- **Upgrades to:** [Light Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`)
+- **Upgraded from:** [Light Disruptor Barbette](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_2.md) (`SMALL_BARRAGE_DISRUPTOR_2`)
 
 ## Same component set (1)
 
 Other components in set `BARRAGE_DISRUPTOR_3`:
 
-- [Medium Disruptor Gatling](MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`) - Medium
+- [Medium Disruptor Gatling](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

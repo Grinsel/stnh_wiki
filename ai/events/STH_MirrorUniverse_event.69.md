@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.69`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.69](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.69)
 
 ## Properties
@@ -102,11 +102,11 @@ Button text key: `STH_MirrorUniverse_event.69.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.70](STH_MirrorUniverse_event.70.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.70](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) after 1 days
 
 ### Triggers events
 
-- [Confrontation](STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
+- [Confrontation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
 
 ## Option 2 of 2: Ignore behaviour and assume nothing is wrong.
 
@@ -117,37 +117,37 @@ Button text key: `STH_MirrorUniverse_event.69.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.71](STH_MirrorUniverse_event.71.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.71](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.71.md) after 1 days
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.72](STH_MirrorUniverse_event.72.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.72](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.72.md) after 1 days
 
 ### Triggers events
 
-- [Attempted Mutiny](STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`)
-- [Disobeying Orders](STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`)
+- [Attempted Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`)
+- [Disobeying Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`) - via option 3 "Very well, you leave me no choice..."
+- [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`) - via option 3 "Very well, you leave me no choice..."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Confrontation](STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`) - from option 1
-- [Attempted Mutiny](STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`) - from option 2
-- [Disobeying Orders](STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`) - from option 2
+- [Confrontation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`) - from option 1
+- [Attempted Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`) - from option 2
+- [Disobeying Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 1.
+Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
-- depth 1: [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`) <- **this event**
+- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
+- depth 1: [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`) <- **this event**
 
 ## Flags set by this event
 
@@ -155,4 +155,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

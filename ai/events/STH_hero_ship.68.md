@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.68`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.68](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.68)
 
 ## Properties
@@ -100,35 +100,35 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_hero_ship.68](STH_hero_ship.68.md) after 360 days
+- Trigger event [STH_hero_ship.68](https://www.stnewhorizons.org/ai/events/STH_hero_ship.68.md) after 360 days
 
 ### Triggers events
 
-- [NX-01 Refit](STH_hero_ship.68.md) (`STH_hero_ship.68`)
+- [NX-01 Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.68.md) (`STH_hero_ship.68`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_hero_ship.3`](STH_hero_ship.3.md) - via its own effects (not a specific option)
-- [NX-01 Refit](STH_hero_ship.68.md) (`STH_hero_ship.68`) - via option 3 "Hold off on the upgrade."
+- [`STH_hero_ship.3`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.3.md) - via its own effects (not a specific option)
+- [NX-01 Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.68.md) (`STH_hero_ship.68`) - via option 3 "Hold off on the upgrade."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [NX-01 Refit](STH_hero_ship.68.md) (`STH_hero_ship.68`) - from option 3
+- [NX-01 Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.68.md) (`STH_hero_ship.68`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_hero_ship.3`](STH_hero_ship.3.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_hero_ship.3`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.3.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.3`](STH_hero_ship.3.md)
-- depth 1: [NX-01 Enterprise Refit](STH_hero_ship.5.md) (`STH_hero_ship.5`)
-- depth 1: [NX-01 Refit](STH_hero_ship.68.md) (`STH_hero_ship.68`) <- **this event**
-- depth 2: [NX-01 Enterprise Refit](STH_hero_ship.4.md) (`STH_hero_ship.4`)
+- depth 0: [`STH_hero_ship.3`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.3.md)
+- depth 1: [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.5.md) (`STH_hero_ship.5`)
+- depth 1: [NX-01 Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.68.md) (`STH_hero_ship.68`) <- **this event**
+- depth 2: [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.4.md) (`STH_hero_ship.4`)
 
 ## Situation log event chains
 
@@ -139,8 +139,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_nx01Refit1`
 - **Source file:** `STH_hero_ship_event_chains.txt`
-- **Other events referring to it (4):** [NX-01 Enterprise Refit](STH_hero_ship.2.md) (`STH_hero_ship.2`), [`STH_hero_ship.3`](STH_hero_ship.3.md), [NX-01 Enterprise Refit](STH_hero_ship.4.md) (`STH_hero_ship.4`), [`STH_hero_ship.69`](STH_hero_ship.69.md)
+- **Other events referring to it (4):** [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.2.md) (`STH_hero_ship.2`), [`STH_hero_ship.3`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.3.md), [NX-01 Enterprise Refit](https://www.stnewhorizons.org/ai/events/STH_hero_ship.4.md) (`STH_hero_ship.4`), [`STH_hero_ship.69`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.69.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

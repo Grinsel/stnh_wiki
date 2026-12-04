@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `origin_asteroid_category`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=origin_asteroid_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=origin_asteroid_category)
 
 ## Description
@@ -20,8 +20,8 @@ The material composition of this asteroid differs significantly from its neighbo
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Coprolite Asteroid](../events/anomaly.1.md) (`anomaly.1`) (weight: 1 = 50% of the total weight 2)
-- [Asteroid Fossils](../events/anomaly.15.md) (`anomaly.15`) (weight: 1 = 50% of the total weight 2)
+- [Coprolite Asteroid](https://www.stnewhorizons.org/ai/events/anomaly.1.md) (`anomaly.1`) (weight: 1 = 50% of the total weight 2)
+- [Asteroid Fossils](https://www.stnewhorizons.org/ai/events/anomaly.15.md) (`anomaly.15`) (weight: 1 = 50% of the total weight 2)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -38,4 +38,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_kaon_686`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_kaon_686](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_kaon_686)
 
 ## Properties
@@ -26,7 +26,7 @@ Kaon particles are formed when atomic nuclei collide with other highly charged s
 
 All of these must be researched first:
 
-- [Pion Torpedo](tech_engineering_pion_684.md) (`tech_engineering_pion_684`)
+- [Pion Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_pion_684.md) (`tech_engineering_pion_684`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Miniaturised Kaon Torpedo](../components/TORPEDO_A_FUSION_TORPEDO_6.md) (`TORPEDO_A_FUSION_TORPEDO_6`)
-- [Light Kaon Torpedo](../components/TORPEDO_B_FUSION_TORPEDO_6.md) (`TORPEDO_B_FUSION_TORPEDO_6`)
-- [Medium Kaon Torpedo](../components/TORPEDO_C_FUSION_TORPEDO_6.md) (`TORPEDO_C_FUSION_TORPEDO_6`)
+- [Miniaturised Kaon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_6.md) (`TORPEDO_A_FUSION_TORPEDO_6`)
+- [Light Kaon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_6.md) (`TORPEDO_B_FUSION_TORPEDO_6`)
+- [Medium Kaon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_6.md) (`TORPEDO_C_FUSION_TORPEDO_6`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

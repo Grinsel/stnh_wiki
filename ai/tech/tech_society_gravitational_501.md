@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_gravitational_501`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_gravitational_501](https://www.stnewhorizons.org/tech.html?focus=tech_society_gravitational_501)
 
 ## Properties
@@ -26,7 +26,7 @@ Increasingly powerful computation paradigms allow us to adapt individual constru
 
 All of these must be researched first:
 
-- [Advanced Urban Planning](tech_society_advanced_498.md) (`tech_society_advanced_498`)
+- [Advanced Urban Planning](https://www.stnewhorizons.org/ai/tech/tech_society_advanced_498.md) (`tech_society_advanced_498`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

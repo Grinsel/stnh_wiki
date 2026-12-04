@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andorian_flavour.11`
-- **Listed in:** [Events > STH_andorian_flavour](groups/sth-andorian-flavour.md)
+- **Listed in:** [Events > STH_andorian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.11](https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.11)
 
 ## Properties
@@ -48,7 +48,7 @@ Button text key: `STH_andorian_flavour.11.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"vulcan_high_command"* is set
-  - Trigger event [STH_andorian_flavour.12](STH_andorian_flavour.12.md) after 5 days (random delay up to 3 days)
+  - Trigger event [STH_andorian_flavour.12](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.md) after 5 days (random delay up to 3 days)
 
 ### AI weight
 
@@ -58,7 +58,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming Message from Andorian Empire](STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
+- [Incoming Message from Andorian Empire](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
 
 ### Flags set
 
@@ -80,22 +80,22 @@ Button text key: `STH_andorian_flavour.11.b`
 
 Events that fire this event:
 
-- [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md) - via its own effects (not a specific option)
+- [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Message from Andorian Empire](STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`) - from option 1
+- [Incoming Message from Andorian Empire](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md); this event is at depth 1.
+Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md)
-- depth 1: [Weytahn](STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`) <- **this event**
+- depth 0: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md)
+- depth 1: [Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

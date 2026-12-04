@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_penal_capital_rure_2`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_capital_rure_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_penal_capital_rure_2)
 
 ## Properties
@@ -23,17 +23,17 @@ Capitol Building Located on an icy world, the infamous prison of Rura Penthe is 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Klingon Great Houses](../tech/tech_engineering_great_houses_hq.md) (`tech_engineering_great_houses_hq`)
+- [Klingon Great Houses](https://www.stnewhorizons.org/ai/tech/tech_engineering_great_houses_hq.md) (`tech_engineering_great_houses_hq`)
 
 ## Upgrades To
 
-- [Rura Penthe Penal Complex](building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
+- [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Rura Penthe Penal HQ](building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`) (this building)
-2. [Rura Penthe Penal Complex](building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
-3. [Rura Penthe Penal Citadel](building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`)
+1. [Rura Penthe Penal HQ](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_2.md) (`building_penal_capital_rure_2`) (this building)
+2. [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
+3. [Rura Penthe Penal Citadel](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_4.md) (`building_penal_capital_rure_4`)
 
 ## Resources
 
@@ -47,17 +47,17 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
-- [Warden](../jobs/warden.md) (`warden`): +100 (planet modifier)
-- [Factory Worker](../jobs/foundry.md) (`foundry`): +100 (planet modifier)
-- [Soldier](../jobs/soldier.md) (`soldier`): +200 (planet modifier)
-- [Miner](../jobs/miner.md) (`miner`): +100 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
+- [Warden](https://www.stnewhorizons.org/ai/jobs/warden.md) (`warden`): +100 (planet modifier)
+- [Factory Worker](https://www.stnewhorizons.org/ai/jobs/foundry.md) (`foundry`): +100 (planet modifier)
+- [Soldier](https://www.stnewhorizons.org/ai/jobs/soldier.md) (`soldier`): +200 (planet modifier)
+- [Miner](https://www.stnewhorizons.org/ai/jobs/miner.md) (`miner`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -94,4 +94,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

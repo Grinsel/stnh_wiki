@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_crew_undine_01_bio_warship_und_2`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 3)](groups/utility.small.component-set-required-crew.part-3.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 4 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_crew_undine_01_bio_warship_und_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_crew_undine_01_bio_warship_und_2)
 
 ## Properties
@@ -34,7 +34,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Undine Infiltration Army](../tech/tech_society_undine_infiltration.md) (`tech_society_undine_infiltration`)
+- [Undine Infiltration Army](https://www.stnewhorizons.org/ai/tech/tech_society_undine_infiltration.md) (`tech_society_undine_infiltration`)
 
 ## Resources
 
@@ -58,4 +58,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

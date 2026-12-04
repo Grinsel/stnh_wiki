@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_flavour.31`
-- **Listed in:** [Events > STH_cardassian_flavour](groups/sth-cardassian-flavour.md)
+- **Listed in:** [Events > STH_cardassian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.31](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.31)
 
 ## Properties
@@ -79,18 +79,18 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_cardassian_flavour.30`](STH_cardassian_flavour.30.md) - via its own effects (not a specific option)
-- [`STH_fix.1001`](STH_fix.1001.md) - via its own effects (not a specific option)
+- [`STH_cardassian_flavour.30`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.30.md) - via its own effects (not a specific option)
+- [`STH_fix.1001`](https://www.stnewhorizons.org/ai/events/STH_fix.1001.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_cardassian_flavour.30`](STH_cardassian_flavour.30.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_cardassian_flavour.30`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.30.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_cardassian_flavour.30`](STH_cardassian_flavour.30.md)
-- depth 1: [The Great Drought](STH_cardassian_flavour.31.md) (`STH_cardassian_flavour.31`) <- **this event**
-- depth 2: [`STH_fix.1001`](STH_fix.1001.md)
+- depth 0: [`STH_cardassian_flavour.30`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.30.md)
+- depth 1: [The Great Drought](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.31.md) (`STH_cardassian_flavour.31`) <- **this event**
+- depth 2: [`STH_fix.1001`](https://www.stnewhorizons.org/ai/events/STH_fix.1001.md)
 
 ## Flags set by this event
 
@@ -98,4 +98,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

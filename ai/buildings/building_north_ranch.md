@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_north_ranch`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_north_ranch](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_north_ranch)
 
 ## Properties
@@ -36,7 +36,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Farmer](../jobs/farmer.md) (`farmer`): +500 (planet modifier)
+- [Farmer](https://www.stnewhorizons.org/ai/jobs/farmer.md) (`farmer`): +500 (planet modifier)
 
 ## Modifiers
 
@@ -52,4 +52,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

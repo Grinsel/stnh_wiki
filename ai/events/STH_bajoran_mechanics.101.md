@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_mechanics.101`
-- **Listed in:** [Events > STH_bajoran_mechanics](groups/sth-bajoran-mechanics.md)
+- **Listed in:** [Events > STH_bajoran_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.101](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.101)
 
 ## Properties
@@ -87,7 +87,7 @@ Button text key: `STH_bajoran_mechanics.101.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.101](STH_bajoran_mechanics.101.md)
+  - Trigger event [STH_bajoran_mechanics.101](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.md)
 - Gain Influence -5
 
 ### AI weight
@@ -98,7 +98,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Vedek Assembly](STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`)
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`)
 
 ## Option 2 of 7: Kai \[bajoranKai.GetName\].
 
@@ -113,7 +113,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.110](STH_bajoran_mechanics.110.md)
+  - Trigger event [STH_bajoran_mechanics.110](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ### AI weight
 
@@ -125,7 +125,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_bajoran_mechanics.110`](STH_bajoran_mechanics.110.md)
+- [`STH_bajoran_mechanics.110`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ## Option 3 of 7: Vedek \[bajoranVedek1.GetName\].
 
@@ -140,7 +140,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.110](STH_bajoran_mechanics.110.md)
+  - Trigger event [STH_bajoran_mechanics.110](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ### AI weight
 
@@ -150,7 +150,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_bajoran_mechanics.110`](STH_bajoran_mechanics.110.md)
+- [`STH_bajoran_mechanics.110`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ## Option 4 of 7: Vedek \[bajoranVedek2.GetName\].
 
@@ -165,7 +165,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.110](STH_bajoran_mechanics.110.md)
+  - Trigger event [STH_bajoran_mechanics.110](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ### AI weight
 
@@ -175,7 +175,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_bajoran_mechanics.110`](STH_bajoran_mechanics.110.md)
+- [`STH_bajoran_mechanics.110`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ## Option 5 of 7: Vedek \[bajoranVedek3.GetName\].
 
@@ -190,7 +190,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.110](STH_bajoran_mechanics.110.md)
+  - Trigger event [STH_bajoran_mechanics.110](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ### AI weight
 
@@ -200,7 +200,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_bajoran_mechanics.110`](STH_bajoran_mechanics.110.md)
+- [`STH_bajoran_mechanics.110`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
 
 ## Option 6 of 7: Back.
 
@@ -209,11 +209,11 @@ Button text key: `STH_bajoran_mechanics.101.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.100](STH_bajoran_mechanics.100.md)
+  - Trigger event [STH_bajoran_mechanics.100](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md)
 
 ### Triggers events
 
-- [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
 
 ## Option 7 of 7: OK
 
@@ -229,30 +229,30 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - via option 1 "Seek spiritual guidance."
-- [Vedek Assembly](STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`) - via option 1 "Humbly request a new list."
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - via option 1 "Seek spiritual guidance."
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`) - via option 1 "Humbly request a new list."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - from option 6
-- [Vedek Assembly](STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`) - from option 1
-- [`STH_bajoran_mechanics.110`](STH_bajoran_mechanics.110.md) - from option 2, option 3, option 4, option 5
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - from option 6
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`) - from option 1
+- [`STH_bajoran_mechanics.110`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md) - from option 2, option 3, option 4, option 5
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Vedek Assembly](STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Vedek Assembly](STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`)
-- depth 1: [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
-- depth 2: [Vedek Assembly](STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`) <- **this event**
-- depth 2: [Vedek Assembly](STH_bajoran_mechanics.103.md) (`STH_bajoran_mechanics.103`)
-- depth 3: [`STH_bajoran_mechanics.110`](STH_bajoran_mechanics.110.md)
-- depth 4: [Vedek Assembly](STH_bajoran_mechanics.111.md) (`STH_bajoran_mechanics.111`)
-- depth 4: [Vedek Assembly](STH_bajoran_mechanics.112.md) (`STH_bajoran_mechanics.112`)
+- depth 0: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`)
+- depth 1: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
+- depth 2: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`) <- **this event**
+- depth 2: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.103.md) (`STH_bajoran_mechanics.103`)
+- depth 3: [`STH_bajoran_mechanics.110`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
+- depth 4: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.111.md) (`STH_bajoran_mechanics.111`)
+- depth 4: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.112.md) (`STH_bajoran_mechanics.112`)
 
 ## Flags set by this event
 
@@ -260,4 +260,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

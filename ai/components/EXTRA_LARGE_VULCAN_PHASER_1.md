@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_VULCAN_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_VULCAN_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_VULCAN_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Particle Phaser: 70 Gigawatts
 
 Technologies required to use this component:
 
-- [Particle Phasers](../tech/tech_particle_phaser_1.md) (`tech_particle_phaser_1`)
+- [Particle Phasers](https://www.stnewhorizons.org/ai/tech/tech_particle_phaser_1.md) (`tech_particle_phaser_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Particle Phaser II](EXTRA_LARGE_VULCAN_PHASER_2.md) (`EXTRA_LARGE_VULCAN_PHASER_2`)
-- **Upgrade path from here:** Very Heavy Particle Phaser -> [Very Heavy Particle Phaser II](EXTRA_LARGE_VULCAN_PHASER_2.md) (`EXTRA_LARGE_VULCAN_PHASER_2`) -> [Very Heavy Particle Phaser III](EXTRA_LARGE_VULCAN_PHASER_3.md) (`EXTRA_LARGE_VULCAN_PHASER_3`) -> [Very Heavy Particle Phaser IV](EXTRA_LARGE_VULCAN_PHASER_4.md) (`EXTRA_LARGE_VULCAN_PHASER_4`) -> [Very Heavy Particle Phaser V](EXTRA_LARGE_VULCAN_PHASER_5.md) (`EXTRA_LARGE_VULCAN_PHASER_5`) -> [Very Heavy Particle Phaser VI](EXTRA_LARGE_VULCAN_PHASER_6.md) (`EXTRA_LARGE_VULCAN_PHASER_6`)
+- **Upgrades to:** [Very Heavy Particle Phaser II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_2.md) (`EXTRA_LARGE_VULCAN_PHASER_2`)
+- **Upgrade path from here:** Very Heavy Particle Phaser -> [Very Heavy Particle Phaser II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_2.md) (`EXTRA_LARGE_VULCAN_PHASER_2`) -> [Very Heavy Particle Phaser III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_3.md) (`EXTRA_LARGE_VULCAN_PHASER_3`) -> [Very Heavy Particle Phaser IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_4.md) (`EXTRA_LARGE_VULCAN_PHASER_4`) -> [Very Heavy Particle Phaser V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_5.md) (`EXTRA_LARGE_VULCAN_PHASER_5`) -> [Very Heavy Particle Phaser VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_6.md) (`EXTRA_LARGE_VULCAN_PHASER_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_anti-matter_652`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_anti-matter_652](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_anti-matter_652)
 
 ## Properties
@@ -26,14 +26,14 @@ Warp cores, a common reactor for powering starships and their warp drives, use a
 
 All of these must be researched first:
 
-- [Principles of Antimatter Warhead Weaponry](tech_engineering_12201.md) (`tech_engineering_12201`)
-- [Kemocite Refining](tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
+- [Principles of Antimatter Warhead Weaponry](https://www.stnewhorizons.org/ai/tech/tech_engineering_12201.md) (`tech_engineering_12201`)
+- [Kemocite Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_588.md) (`tech_engineering_mineral_588`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Photon Torpedo](tech_engineering_photon_653.md) (`tech_engineering_photon_653`)
+- [Photon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_photon_653.md) (`tech_engineering_photon_653`)
 
 ## Effects
 
@@ -49,12 +49,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Photonic Torpedo](../components/TORPEDO_A_PHOTON_TORPEDO_2.md) (`TORPEDO_A_PHOTON_TORPEDO_2`)
-- [Light Photonic Torpedo](../components/TORPEDO_B_PHOTON_TORPEDO_2.md) (`TORPEDO_B_PHOTON_TORPEDO_2`)
-- [Medium Photonic Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_2.md) (`TORPEDO_C_PHOTON_TORPEDO_2`)
-- [Heavy Photonic Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_2.md) (`TORPEDO_D_PHOTON_TORPEDO_2`)
-- [Very Heavy Photonic Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_2.md) (`TORPEDO_E_PHOTON_TORPEDO_2`)
+- [Miniaturised Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_2.md) (`TORPEDO_A_PHOTON_TORPEDO_2`)
+- [Light Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_2.md) (`TORPEDO_B_PHOTON_TORPEDO_2`)
+- [Medium Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_2.md) (`TORPEDO_C_PHOTON_TORPEDO_2`)
+- [Heavy Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_2.md) (`TORPEDO_D_PHOTON_TORPEDO_2`)
+- [Very Heavy Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_2.md) (`TORPEDO_E_PHOTON_TORPEDO_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

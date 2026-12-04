@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_stagnant_democracy`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_stagnant_democracy](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_stagnant_democracy)
 
 ## Properties
@@ -33,8 +33,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Lethargic Leadership](../civics/civic_lethargic_democracy.md) (`civic_lethargic_democracy`) - in: requirements
+- [Lethargic Leadership](https://www.stnewhorizons.org/ai/civics/civic_lethargic_democracy.md) (`civic_lethargic_democracy`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

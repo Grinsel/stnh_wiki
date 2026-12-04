@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_crusader_spirit`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_crusader_spirit](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_crusader_spirit)
 
 ## Properties
 
 - **Leader classes:** commander, legend
-- **Civic:** [Crusader Spirit](../civics/civic_crusader_spirit.md) (`civic_crusader_spirit`) (the data ties this position to this civic)
+- **Civic:** [Crusader Spirit](https://www.stnewhorizons.org/ai/civics/civic_crusader_spirit.md) (`civic_crusader_spirit`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_crusader_spirit`
@@ -33,4 +33,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1204`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1204](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1204)
 
 ## Properties
@@ -33,7 +33,7 @@ Executed as soon as the event fires, before the player picks an option:
       - `factor = 0`
       - **Target "pre ftl country":**
         - **Not:** Has Pre Ftl Age: Early Space Age
-    - Trigger event [observation.1205](observation.1205.md)
+    - Trigger event [observation.1205](https://www.stnewhorizons.org/ai/events/observation.1205.md)
 - **Target "pre ftl country":**
   - **Random Situation:**
     - **Where:**
@@ -44,27 +44,27 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [\[pre_ftl_planet.GetName\]: Implant Malfunctions](observation.1201.md) (`observation.1201`) - via option 2 "It is not our problem."
-- [\[pre_ftl_planet.GetName\]: Implants Not Removed](observation.1203.md) (`observation.1203`) - via option 1 "How could this have happened?"
+- [\[pre_ftl_planet.GetName\]: Implant Malfunctions](https://www.stnewhorizons.org/ai/events/observation.1201.md) (`observation.1201`) - via option 2 "It is not our problem."
+- [\[pre_ftl_planet.GetName\]: Implants Not Removed](https://www.stnewhorizons.org/ai/events/observation.1203.md) (`observation.1203`) - via option 1 "How could this have happened?"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[pre_ftl_planet.GetName\]: Implants Embraced](observation.1205.md) (`observation.1205`) - from the event's own effects (not a specific option)
+- [\[pre_ftl_planet.GetName\]: Implants Embraced](https://www.stnewhorizons.org/ai/events/observation.1205.md) (`observation.1205`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`observation.1200`](observation.1200.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`observation.1200`](https://www.stnewhorizons.org/ai/events/observation.1200.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.1200`](observation.1200.md)
-- depth 1: [\[pre_ftl_planet.GetName\]: Implant Malfunctions](observation.1201.md) (`observation.1201`)
-- depth 2: [`observation.1204`](observation.1204.md) <- **this event**
-- depth 3: [\[pre_ftl_planet.GetName\]: Implants Embraced](observation.1205.md) (`observation.1205`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Implants Not Removed](observation.1203.md) (`observation.1203`)
+- depth 0: [`observation.1200`](https://www.stnewhorizons.org/ai/events/observation.1200.md)
+- depth 1: [\[pre_ftl_planet.GetName\]: Implant Malfunctions](https://www.stnewhorizons.org/ai/events/observation.1201.md) (`observation.1201`)
+- depth 2: [`observation.1204`](https://www.stnewhorizons.org/ai/events/observation.1204.md) <- **this event**
+- depth 3: [\[pre_ftl_planet.GetName\]: Implants Embraced](https://www.stnewhorizons.org/ai/events/observation.1205.md) (`observation.1205`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Implants Not Removed](https://www.stnewhorizons.org/ai/events/observation.1203.md) (`observation.1203`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

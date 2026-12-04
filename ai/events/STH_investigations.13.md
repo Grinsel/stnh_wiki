@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_investigations.13`
-- **Listed in:** [Events > STH_investigations](groups/sth-investigations.md)
+- **Listed in:** [Events > STH_investigations](https://www.stnewhorizons.org/ai/events/groups/sth-investigations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.13](https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.13)
 
 ## Properties
@@ -39,22 +39,22 @@ Button text key: `STH_investigations.13.a`
 
 Events that fire this event:
 
-- [`STH_investigations.9`](STH_investigations.9.md) - via its own effects (not a specific option)
+- [`STH_investigations.9`](https://www.stnewhorizons.org/ai/events/STH_investigations.9.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_investigations.9`](STH_investigations.9.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_investigations.9`](https://www.stnewhorizons.org/ai/events/STH_investigations.9.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_investigations.9`](STH_investigations.9.md)
-- depth 1: [Black Hole Investigation](STH_investigations.10.md) (`STH_investigations.10`)
-- depth 1: [Black Hole Investigation](STH_investigations.11.md) (`STH_investigations.11`)
-- depth 1: [Ship being pulled into Black Hole](STH_investigations.12.md) (`STH_investigations.12`)
-- depth 1: [Black Hole Investigation](STH_investigations.13.md) (`STH_investigations.13`) <- **this event**
-- depth 2: [Ship breaks free](STH_investigations.14.md) (`STH_investigations.14`)
-- depth 2: [Ship Destroyed](STH_investigations.15.md) (`STH_investigations.15`)
+- depth 0: [`STH_investigations.9`](https://www.stnewhorizons.org/ai/events/STH_investigations.9.md)
+- depth 1: [Black Hole Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.10.md) (`STH_investigations.10`)
+- depth 1: [Black Hole Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.11.md) (`STH_investigations.11`)
+- depth 1: [Ship being pulled into Black Hole](https://www.stnewhorizons.org/ai/events/STH_investigations.12.md) (`STH_investigations.12`)
+- depth 1: [Black Hole Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.13.md) (`STH_investigations.13`) <- **this event**
+- depth 2: [Ship breaks free](https://www.stnewhorizons.org/ai/events/STH_investigations.14.md) (`STH_investigations.14`)
+- depth 2: [Ship Destroyed](https://www.stnewhorizons.org/ai/events/STH_investigations.15.md) (`STH_investigations.15`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

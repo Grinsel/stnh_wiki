@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theSilentEnemy_event.5`
-- **Listed in:** [Events > STH_theSilentEnemy_event](groups/sth-thesilentenemy-event.md)
+- **Listed in:** [Events > STH_theSilentEnemy_event](https://www.stnewhorizons.org/ai/events/groups/sth-thesilentenemy-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.5](https://www.stnewhorizons.org/events.html?namespace=STH_theSilentEnemy_event&selectedEvent=STH_theSilentEnemy_event.5)
 
 ## Properties
@@ -44,17 +44,17 @@ Button text key: `STH_theSilentEnemy_event.5.a`
 
 Events that fire this event:
 
-- [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) - via option 2 "Wait for the ship to return."
+- [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`) - via option 2 "Wait for the ship to return."
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`); this event is at depth 1.
+Part of a chain of 15 events linked by triggering. Chain start: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Silent Enemy](STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`)
-- depth 1: [The Silent Enemy](STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`) <- **this event**
+- depth 0: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.1.md) (`STH_theSilentEnemy_event.1`)
+- depth 1: [The Silent Enemy](https://www.stnewhorizons.org/ai/events/STH_theSilentEnemy_event.5.md) (`STH_theSilentEnemy_event.5`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

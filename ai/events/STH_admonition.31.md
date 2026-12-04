@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.31`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.31](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.31)
 
 ## Properties
@@ -87,9 +87,9 @@ The option is only shown if:
             - Has Total Skill: at least 5
         - **Randomly choose one of:**
           - **70:**
-            - Trigger event [STH_admonition.4](STH_admonition.4.md) after 1 days
+            - Trigger event [STH_admonition.4](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) after 1 days
           - **30:**
-            - Trigger event [STH_admonition.5](STH_admonition.5.md) after 1 days
+            - Trigger event [STH_admonition.5](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) after 1 days
       - **10:**
         - **Modifier:**
           - `factor = 50`
@@ -98,11 +98,11 @@ The option is only shown if:
             - Has Total Skill: at most 4
         - **Randomly choose one of:**
           - **30:**
-            - Trigger event [STH_admonition.4](STH_admonition.4.md) after 1 days
+            - Trigger event [STH_admonition.4](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) after 1 days
           - **40:**
-            - Trigger event [STH_admonition.5](STH_admonition.5.md) after 1 days
+            - Trigger event [STH_admonition.5](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) after 1 days
           - **30:**
-            - Trigger event [STH_admonition.6](STH_admonition.6.md) after 1 days
+            - Trigger event [STH_admonition.6](https://www.stnewhorizons.org/ai/events/STH_admonition.6.md) after 1 days
       - **10:**
         - **Modifier:**
           - `factor = 100`
@@ -110,15 +110,15 @@ The option is only shown if:
             - Has Total Skill: at most 2
         - **Randomly choose one of:**
           - **10:**
-            - Trigger event [STH_admonition.5](STH_admonition.5.md) after 1 days
+            - Trigger event [STH_admonition.5](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) after 1 days
           - **90:**
-            - Trigger event [STH_admonition.6](STH_admonition.6.md) after 1 days
+            - Trigger event [STH_admonition.6](https://www.stnewhorizons.org/ai/events/STH_admonition.6.md) after 1 days
 
 ### Triggers events
 
-- [The Admonition](STH_admonition.4.md) (`STH_admonition.4`)
-- [The Admonition](STH_admonition.5.md) (`STH_admonition.5`)
-- [The Admonition](STH_admonition.6.md) (`STH_admonition.6`)
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`)
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) (`STH_admonition.5`)
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.6.md) (`STH_admonition.6`)
 
 ## Option 2 of 3: Send the Admiral.
 
@@ -161,9 +161,9 @@ The option is only shown if:
             - Has Total Skill: at least 5
         - **Randomly choose one of:**
           - **70:**
-            - Trigger event [STH_admonition.4](STH_admonition.4.md) after 1 days
+            - Trigger event [STH_admonition.4](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) after 1 days
           - **30:**
-            - Trigger event [STH_admonition.5](STH_admonition.5.md) after 1 days
+            - Trigger event [STH_admonition.5](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) after 1 days
       - **10:**
         - **Modifier:**
           - `factor = 50`
@@ -172,11 +172,11 @@ The option is only shown if:
             - Has Total Skill: at most 4
         - **Randomly choose one of:**
           - **30:**
-            - Trigger event [STH_admonition.4](STH_admonition.4.md) after 1 days
+            - Trigger event [STH_admonition.4](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) after 1 days
           - **40:**
-            - Trigger event [STH_admonition.5](STH_admonition.5.md) after 1 days
+            - Trigger event [STH_admonition.5](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) after 1 days
           - **30:**
-            - Trigger event [STH_admonition.6](STH_admonition.6.md) after 1 days
+            - Trigger event [STH_admonition.6](https://www.stnewhorizons.org/ai/events/STH_admonition.6.md) after 1 days
       - **10:**
         - **Modifier:**
           - `factor = 100`
@@ -184,15 +184,15 @@ The option is only shown if:
             - Has Total Skill: at most 2
         - **Randomly choose one of:**
           - **10:**
-            - Trigger event [STH_admonition.5](STH_admonition.5.md) after 1 days
+            - Trigger event [STH_admonition.5](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) after 1 days
           - **90:**
-            - Trigger event [STH_admonition.6](STH_admonition.6.md) after 1 days
+            - Trigger event [STH_admonition.6](https://www.stnewhorizons.org/ai/events/STH_admonition.6.md) after 1 days
 
 ### Triggers events
 
-- [The Admonition](STH_admonition.4.md) (`STH_admonition.4`)
-- [The Admonition](STH_admonition.5.md) (`STH_admonition.5`)
-- [The Admonition](STH_admonition.6.md) (`STH_admonition.6`)
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`)
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) (`STH_admonition.5`)
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.6.md) (`STH_admonition.6`)
 
 ## Option 3 of 3: Cancel.
 
@@ -215,27 +215,27 @@ Button text key: `STH_admonition.31.c`
 
 Events that fire this event:
 
-- [`STH_admonition.30`](STH_admonition.30.md) - via its own effects (not a specific option)
+- [`STH_admonition.30`](https://www.stnewhorizons.org/ai/events/STH_admonition.30.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Admonition](STH_admonition.4.md) (`STH_admonition.4`) - from option 1, option 2
-- [The Admonition](STH_admonition.5.md) (`STH_admonition.5`) - from option 1, option 2
-- [The Admonition](STH_admonition.6.md) (`STH_admonition.6`) - from option 1, option 2
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`) - from option 1, option 2
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.5.md) (`STH_admonition.5`) - from option 1, option 2
+- [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.6.md) (`STH_admonition.6`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](STH_admonition.1.md); this event is at depth 4.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_admonition.1`](STH_admonition.1.md)
-- depth 1: [The Admonition](STH_admonition.2.md) (`STH_admonition.2`)
-- depth 2: [The Admonition](STH_admonition.3.md) (`STH_admonition.3`)
-- depth 3: [The Admonition](STH_admonition.4.md) (`STH_admonition.4`)
-- depth 4: [Zhat Vash - New Recruit](STH_admonition.31.md) (`STH_admonition.31`) <- **this event**
+- depth 0: [`STH_admonition.1`](https://www.stnewhorizons.org/ai/events/STH_admonition.1.md)
+- depth 1: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.2.md) (`STH_admonition.2`)
+- depth 2: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.3.md) (`STH_admonition.3`)
+- depth 3: [The Admonition](https://www.stnewhorizons.org/ai/events/STH_admonition.4.md) (`STH_admonition.4`)
+- depth 4: [Zhat Vash - New Recruit](https://www.stnewhorizons.org/ai/events/STH_admonition.31.md) (`STH_admonition.31`) <- **this event**
 
 ## Flags set by this event
 
@@ -243,4 +243,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

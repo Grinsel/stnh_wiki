@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_fleet_focus`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_fleet_focus](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_fleet_focus)
 
 ## Properties
@@ -23,7 +23,7 @@ Whether its to explore new worlds or subdue our enemies, this edict puts our fle
 
 Technologies that must be researched before this edict is available:
 
-- [Combined Arms](../tech/tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
 
 ## Resources
 
@@ -78,16 +78,16 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (5)
 
-- [Dagger of Maqatat](../traditions/tr_order_2.md) (`tr_order_2`) - in: potential
-- [Federation Merchant Association](../traditions/tr_federation_2.md) (`tr_federation_2`) - in: potential
-- [Irrelevant Data Filtration](../traditions/tr_perfection_2.md) (`tr_perfection_2`) - in: potential
-- [Upgraded Drone Alcoves](../traditions/tr_versatility_borg_2.md) (`tr_versatility_borg_2`) - in: potential
-- [Watchers of the Shadows](../traditions/tr_cunning_2.md) (`tr_cunning_2`) - in: potential
+- [Dagger of Maqatat](https://www.stnewhorizons.org/ai/traditions/tr_order_2.md) (`tr_order_2`) - in: potential
+- [Federation Merchant Association](https://www.stnewhorizons.org/ai/traditions/tr_federation_2.md) (`tr_federation_2`) - in: potential
+- [Irrelevant Data Filtration](https://www.stnewhorizons.org/ai/traditions/tr_perfection_2.md) (`tr_perfection_2`) - in: potential
+- [Upgraded Drone Alcoves](https://www.stnewhorizons.org/ai/traditions/tr_versatility_borg_2.md) (`tr_versatility_borg_2`) - in: potential
+- [Watchers of the Shadows](https://www.stnewhorizons.org/ai/traditions/tr_cunning_2.md) (`tr_cunning_2`) - in: potential
 
 ### Resources (1)
 
-- [Unity](../resources/unity.md) (`unity`) - in: resources
+- [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

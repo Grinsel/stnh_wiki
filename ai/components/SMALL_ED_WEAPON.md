@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_ED_WEAPON`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ED_WEAPON](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ED_WEAPON)
 
 ## Properties
@@ -36,9 +36,9 @@ None (no technology required).
 
 Other components in set `EXTRADIMENSIONAL_1`:
 
-- [Large Matter Disintegrator](LARGE_ED_WEAPON.md) (`LARGE_ED_WEAPON`) - Large
-- [Medium Matter Disintegrator](MEDIUM_ED_WEAPON.md) (`MEDIUM_ED_WEAPON`) - Medium
+- [Large Matter Disintegrator](https://www.stnewhorizons.org/ai/components/LARGE_ED_WEAPON.md) (`LARGE_ED_WEAPON`) - Large
+- [Medium Matter Disintegrator](https://www.stnewhorizons.org/ai/components/MEDIUM_ED_WEAPON.md) (`MEDIUM_ED_WEAPON`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

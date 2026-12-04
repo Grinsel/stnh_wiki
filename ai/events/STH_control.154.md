@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_control.154`
-- **Listed in:** [Events > STH_control](groups/sth-control.md)
+- **Listed in:** [Events > STH_control](https://www.stnewhorizons.org/ai/events/groups/sth-control.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.154](https://www.stnewhorizons.org/events.html?namespace=STH_control&selectedEvent=STH_control.154)
 
 ## Properties
@@ -82,16 +82,16 @@ Button text key: `STH_control.154.a`
 
 Events that fire this event:
 
-- [Major Fleet victory](STH_control.153.md) (`STH_control.153`) - via its own effects (not a specific option)
+- [Major Fleet victory](https://www.stnewhorizons.org/ai/events/STH_control.153.md) (`STH_control.153`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Major Fleet victory](STH_control.153.md) (`STH_control.153`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Major Fleet victory](https://www.stnewhorizons.org/ai/events/STH_control.153.md) (`STH_control.153`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Major Fleet victory](STH_control.153.md) (`STH_control.153`)
-- depth 1: [Victory over Control](STH_control.154.md) (`STH_control.154`) <- **this event**
+- depth 0: [Major Fleet victory](https://www.stnewhorizons.org/ai/events/STH_control.153.md) (`STH_control.153`)
+- depth 1: [Victory over Control](https://www.stnewhorizons.org/ai/events/STH_control.154.md) (`STH_control.154`) <- **this event**
 
 ## Flags set by this event
 
@@ -99,4 +99,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

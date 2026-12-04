@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_farming_spec_commercial_trade`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming_spec_commercial_trade](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming_spec_commercial_trade)
 
 ## Properties
@@ -37,9 +37,9 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) -2
+- **Upkeep:** [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) -2
 - **Modifies resources (1):**
-  - +15% Output of [Trade](../resources/trade.md) (`trade`) (`planet_jobs_trade_produces_mult`, planet modifier)
+  - +15% Output of [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) (`planet_jobs_trade_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -57,4 +57,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

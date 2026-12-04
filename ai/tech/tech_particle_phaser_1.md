@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_particle_phaser_1`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_particle_phaser_1](https://www.stnewhorizons.org/tech.html?focus=tech_particle_phaser_1)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Nadion Coherent Particle-Weaponry](tech_physics_particles_413.md) (`tech_physics_particles_413`)
+- [Nadion Coherent Particle-Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_413.md) (`tech_physics_particles_413`)
 
 ## Effects
 
@@ -46,13 +46,13 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Particle Phaser](../components/EXTRA_LARGE_VULCAN_PHASER_1.md) (`EXTRA_LARGE_VULCAN_PHASER_1`)
-- [Heavy Particle Phaser](../components/LARGE_VULCAN_PHASER_1.md) (`LARGE_VULCAN_PHASER_1`)
-- [Medium Particle Phaser](../components/MEDIUM_VULCAN_PHASER_1.md) (`MEDIUM_VULCAN_PHASER_1`)
-- [Particle Phaser Turret](../components/POINT_DEFENCE_VULCAN_PHASER_1.md) (`POINT_DEFENCE_VULCAN_PHASER_1`)
-- [Light Particle Phaser](../components/SMALL_VULCAN_PHASER_1.md) (`SMALL_VULCAN_PHASER_1`)
-- [Mounted Particle Phaser](../components/STARBASE_VULCAN_PHASER_1.md) (`STARBASE_VULCAN_PHASER_1`)
+- [Very Heavy Particle Phaser](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_VULCAN_PHASER_1.md) (`EXTRA_LARGE_VULCAN_PHASER_1`)
+- [Heavy Particle Phaser](https://www.stnewhorizons.org/ai/components/LARGE_VULCAN_PHASER_1.md) (`LARGE_VULCAN_PHASER_1`)
+- [Medium Particle Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_VULCAN_PHASER_1.md) (`MEDIUM_VULCAN_PHASER_1`)
+- [Particle Phaser Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_VULCAN_PHASER_1.md) (`POINT_DEFENCE_VULCAN_PHASER_1`)
+- [Light Particle Phaser](https://www.stnewhorizons.org/ai/components/SMALL_VULCAN_PHASER_1.md) (`SMALL_VULCAN_PHASER_1`)
+- [Mounted Particle Phaser](https://www.stnewhorizons.org/ai/components/STARBASE_VULCAN_PHASER_1.md) (`STARBASE_VULCAN_PHASER_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

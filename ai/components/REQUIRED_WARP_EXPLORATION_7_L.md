@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_EXPLORATION_7_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_EXPLORATION_7_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_EXPLORATION_7_L)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Tricyclic Input Manifold](../tech/tech_physics_tricyclic_76.md) (`tech_physics_tricyclic_76`)
+- [Tricyclic Input Manifold](https://www.stnewhorizons.org/ai/tech/tech_physics_tricyclic_76.md) (`tech_physics_tricyclic_76`)
 
 ## Resources
 
@@ -64,9 +64,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Isodynamic Warp Engine](REQUIRED_WARP_EXPLORATION_8_L.md) (`REQUIRED_WARP_EXPLORATION_8_L`)
-- **Upgraded from:** [Type-14 Dicyclic Warp Engine](REQUIRED_WARP_EXPLORATION_6_L.md) (`REQUIRED_WARP_EXPLORATION_6_L`)
-- **Upgrade path from here:** Type-14 Tricyclic Warp Engine -> [Type-14 Isodynamic Warp Engine](REQUIRED_WARP_EXPLORATION_8_L.md) (`REQUIRED_WARP_EXPLORATION_8_L`) -> [Type-14 Coaxial Warp Engine](REQUIRED_WARP_EXPLORATION_9_L.md) (`REQUIRED_WARP_EXPLORATION_9_L`)
+- **Upgrades to:** [Type-14 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_L.md) (`REQUIRED_WARP_EXPLORATION_8_L`)
+- **Upgraded from:** [Type-14 Dicyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_6_L.md) (`REQUIRED_WARP_EXPLORATION_6_L`)
+- **Upgrade path from here:** Type-14 Tricyclic Warp Engine -> [Type-14 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_L.md) (`REQUIRED_WARP_EXPLORATION_8_L`) -> [Type-14 Coaxial Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_9_L.md) (`REQUIRED_WARP_EXPLORATION_9_L`)
 
 ## Same component set
 
@@ -74,4 +74,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

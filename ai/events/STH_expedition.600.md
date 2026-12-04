@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition.600`
-- **Listed in:** [Events > STH_expedition](groups/sth-expedition.md)
+- **Listed in:** [Events > STH_expedition](https://www.stnewhorizons.org/ai/events/groups/sth-expedition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition&selectedEvent=STH_expedition.600](https://www.stnewhorizons.org/events.html?namespace=STH_expedition&selectedEvent=STH_expedition.600)
 
 ## Properties
@@ -62,19 +62,19 @@ Button text key: `STH_expedition.600.a`
 
 Events that fire this event:
 
-- [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`) - via option 1 "Energy for Omega Molecule.", option 2 "Energy for Pergium.", option 3 "Minerals for Dilithium.", option 4 "Nothing."
-- [Flagship 3-Year Mission Year 3: Mission from home](STH_expedition.487.md) (`STH_expedition.487`) - via option 1 "Proceed."
-- [Flagship 3-Year Mission Year 3: Attacked](STH_expedition_4.482.md) (`STH_expedition_4.482`) - via option 1 "Excellent."
+- [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`) - via option 1 "Energy for Omega Molecule.", option 2 "Energy for Pergium.", option 3 "Minerals for Dilithium.", option 4 "Nothing."
+- [Flagship 3-Year Mission Year 3: Mission from home](https://www.stnewhorizons.org/ai/events/STH_expedition.487.md) (`STH_expedition.487`) - via option 1 "Proceed."
+- [Flagship 3-Year Mission Year 3: Attacked](https://www.stnewhorizons.org/ai/events/STH_expedition_4.482.md) (`STH_expedition_4.482`) - via option 1 "Excellent."
 
 ## Event Chain
 
-Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 1.
+Part of a chain of 50 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Flagship 3-Year Mission Year 3: Trader](STH_expedition.486.md) (`STH_expedition.486`)
-- depth 1: [Flagship 3-Year Mission Year 3: Home](STH_expedition.600.md) (`STH_expedition.600`) <- **this event**
+- depth 0: [Flagship 3-Year Mission Year 3: Trader](https://www.stnewhorizons.org/ai/events/STH_expedition.486.md) (`STH_expedition.486`)
+- depth 1: [Flagship 3-Year Mission Year 3: Home](https://www.stnewhorizons.org/ai/events/STH_expedition.600.md) (`STH_expedition.600`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

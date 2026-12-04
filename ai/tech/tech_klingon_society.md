@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_klingon_society`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_klingon_society](https://www.stnewhorizons.org/tech.html?focus=tech_klingon_society)
 
 ## Properties
@@ -26,7 +26,7 @@ Our songs sing of glorious battles from history and of warriors who accomplished
 
 All of these must be researched first:
 
-- [Next Generation Rapid Deployment Gunboat](tech_engineering_03607.md) (`tech_engineering_03607`)
+- [Next Generation Rapid Deployment Gunboat](https://www.stnewhorizons.org/ai/tech/tech_engineering_03607.md) (`tech_engineering_03607`)
 
 ## Leads to
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

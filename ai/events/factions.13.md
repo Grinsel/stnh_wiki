@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `factions.13`
-- **Listed in:** [Events > factions](groups/factions.md)
+- **Listed in:** [Events > factions](https://www.stnewhorizons.org/ai/events/groups/factions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=factions&selectedEvent=factions.13](https://www.stnewhorizons.org/events.html?namespace=factions&selectedEvent=factions.13)
 
 ## Properties
@@ -47,4 +47,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

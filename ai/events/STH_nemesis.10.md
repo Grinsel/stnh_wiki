@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.10`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.10](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.10)
 
 ## Properties
@@ -55,11 +55,11 @@ Button text key: `STH_nemesis.10.a`
     - **Where:**
       - Has communications with The root scope
       - **Not:** Is the same as The root scope
-    - Trigger event [STH_nemesis.11](STH_nemesis.11.md) after 2 days
+    - Trigger event [STH_nemesis.11](https://www.stnewhorizons.org/ai/events/STH_nemesis.11.md) after 2 days
 
 ### Triggers events
 
-- [Reman forces destroyed](STH_nemesis.11.md) (`STH_nemesis.11`)
+- [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.11.md) (`STH_nemesis.11`)
 
 ## Triggered by On-Actions
 
@@ -71,17 +71,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Reman forces destroyed](STH_nemesis.11.md) (`STH_nemesis.11`) - from option 1
+- [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.11.md) (`STH_nemesis.11`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Reman forces destroyed](STH_nemesis.10.md) (`STH_nemesis.10`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.10.md) (`STH_nemesis.10`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Reman forces destroyed](STH_nemesis.10.md) (`STH_nemesis.10`) <- **this event**
-- depth 1: [Reman forces destroyed](STH_nemesis.11.md) (`STH_nemesis.11`)
+- depth 0: [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.10.md) (`STH_nemesis.10`) <- **this event**
+- depth 1: [Reman forces destroyed](https://www.stnewhorizons.org/ai/events/STH_nemesis.11.md) (`STH_nemesis.11`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

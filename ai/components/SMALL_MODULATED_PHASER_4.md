@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_MODULATED_PHASER_4`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULATED_PHASER_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_MODULATED_PHASER_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Modulated Phaser IV: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Modulated Phaser Rotating-Freq Matrix](../tech/tech_physics_particles_460.md) (`tech_physics_particles_460`)
+- [Modulated Phaser Rotating-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_460.md) (`tech_physics_particles_460`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Modulated Phaser III](SMALL_MODULATED_PHASER_3.md) (`SMALL_MODULATED_PHASER_3`)
+- **Upgraded from:** [Light Modulated Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_PHASER_3.md) (`SMALL_MODULATED_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `MODULATED_PHASER_4`:
 
-- [Heavy Modulated Phaser IV](LARGE_MODULATED_PHASER_4.md) (`LARGE_MODULATED_PHASER_4`) - Large
-- [Medium Modulated Phaser IV](MEDIUM_MODULATED_PHASER_4.md) (`MEDIUM_MODULATED_PHASER_4`) - Medium
+- [Heavy Modulated Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_4.md) (`LARGE_MODULATED_PHASER_4`) - Large
+- [Medium Modulated Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_4.md) (`MEDIUM_MODULATED_PHASER_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.1001`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.1001](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.1001)
 
 ## Properties
@@ -130,15 +130,15 @@ Button text key: `sth_start.1001.e`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_quadrant_isolation.8](STH_quadrant_isolation.8.md)
-  - Trigger event [STH_quadrant_isolation.1](STH_quadrant_isolation.1.md) after 3 days
-  - Trigger event [sth_start.114](sth_start.114.md) after 200 days
+  - Trigger event [STH_quadrant_isolation.8](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.8.md)
+  - Trigger event [STH_quadrant_isolation.1](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.1.md) after 3 days
+  - Trigger event [sth_start.114](https://www.stnewhorizons.org/ai/events/sth_start.114.md) after 200 days
 
 ### Triggers events
 
-- [`STH_quadrant_isolation.1`](STH_quadrant_isolation.1.md)
-- [`STH_quadrant_isolation.8`](STH_quadrant_isolation.8.md)
-- [`sth_start.114`](sth_start.114.md)
+- [`STH_quadrant_isolation.1`](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.1.md)
+- [`STH_quadrant_isolation.8`](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.8.md)
+- [`sth_start.114`](https://www.stnewhorizons.org/ai/events/sth_start.114.md)
 
 ## Option 2 of 38: Hybrid Voth Start.
 
@@ -165,13 +165,13 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Red Option
-- Trigger event [sth_voth_great_journey.19](sth_voth_great_journey.19.md)
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_voth_great_journey.19](https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- [`sth_voth_great_journey.19`](sth_voth_great_journey.19.md)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- [`sth_voth_great_journey.19`](https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.md)
 
 ## Option 3 of 38: Challenge Mode - OFF.
 
@@ -195,11 +195,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set country flag *"start_challenge_mode"*
-- Trigger event [sth_start.100](sth_start.100.md)
+- Trigger event [sth_start.100](https://www.stnewhorizons.org/ai/events/sth_start.100.md)
 
 ### Triggers events
 
-- [An Extra Challenge](sth_start.100.md) (`sth_start.100`)
+- [An Extra Challenge](https://www.stnewhorizons.org/ai/events/sth_start.100.md) (`sth_start.100`)
 
 ### Flags set
 
@@ -227,11 +227,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Set country flag *"start_challenge_mode"*
-- Trigger event [sth_start.100](sth_start.100.md)
+- Trigger event [sth_start.100](https://www.stnewhorizons.org/ai/events/sth_start.100.md)
 
 ### Triggers events
 
-- [An Extra Challenge](sth_start.100.md) (`sth_start.100`)
+- [An Extra Challenge](https://www.stnewhorizons.org/ai/events/sth_start.100.md) (`sth_start.100`)
 
 ### Flags set
 
@@ -253,11 +253,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set country flag *"start_tech_slowdown"*
-- Trigger event [sth_start.110](sth_start.110.md)
+- Trigger event [sth_start.110](https://www.stnewhorizons.org/ai/events/sth_start.110.md)
 
 ### Triggers events
 
-- [The Great Technology Race (beta)](sth_start.110.md) (`sth_start.110`)
+- [The Great Technology Race (beta)](https://www.stnewhorizons.org/ai/events/sth_start.110.md) (`sth_start.110`)
 
 ### Flags set
 
@@ -279,11 +279,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Set country flag *"start_tech_slowdown"*
-- Trigger event [sth_start.110](sth_start.110.md)
+- Trigger event [sth_start.110](https://www.stnewhorizons.org/ai/events/sth_start.110.md)
 
 ### Triggers events
 
-- [The Great Technology Race (beta)](sth_start.110.md) (`sth_start.110`)
+- [The Great Technology Race (beta)](https://www.stnewhorizons.org/ai/events/sth_start.110.md) (`sth_start.110`)
 
 ### Flags set
 
@@ -305,11 +305,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Set global flag *"stnh_no_crisis_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -331,11 +331,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Remove global flag *"stnh_no_crisis_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 9 of 38: Sandbox Mode - OFF.
 
@@ -353,11 +353,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Set global flag *"stnh_no_events_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -379,11 +379,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Remove global flag *"stnh_no_events_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 11 of 38: Canon Wars Mode - OFF.
 
@@ -402,11 +402,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set country flag *"start_canon_wars"*
-- Trigger event [STH_galactic_war.2](STH_galactic_war.2.md)
+- Trigger event [STH_galactic_war.2](https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.md)
 
 ### Triggers events
 
-- [Galactic Wars](STH_galactic_war.2.md) (`STH_galactic_war.2`)
+- [Galactic Wars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.md) (`STH_galactic_war.2`)
 
 ### Flags set
 
@@ -429,11 +429,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Set country flag *"start_canon_wars"*
-- Trigger event [STH_galactic_war.2](STH_galactic_war.2.md)
+- Trigger event [STH_galactic_war.2](https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.md)
 
 ### Triggers events
 
-- [Galactic Wars](STH_galactic_war.2.md) (`STH_galactic_war.2`)
+- [Galactic Wars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.md) (`STH_galactic_war.2`)
 
 ### Flags set
 
@@ -456,7 +456,7 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set global flag *"STH_canon_mode_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 - ***Behind the scenes:***
   - **Pick a random country:**
     - **Where:**
@@ -465,17 +465,17 @@ The option is only shown if:
     - **If the following is true:**
       - Is AI-controlled
     - **Then do:**
-      - Trigger event [STH_babel.11](STH_babel.11.md) after 5400 days
+      - Trigger event [STH_babel.11](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) after 5400 days
     - **If the following is true:**
       - Is player-controlled
     - **Then do:**
-      - Trigger event [STH_babel.1](STH_babel.1.md) after 5400 days
+      - Trigger event [STH_babel.1](https://www.stnewhorizons.org/ai/events/STH_babel.1.md) after 5400 days
 
 ### Triggers events
 
-- [`STH_babel.1`](STH_babel.1.md)
-- [An invitation to join the peace summit at Babel One](STH_babel.11.md) (`STH_babel.11`)
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [`STH_babel.1`](https://www.stnewhorizons.org/ai/events/STH_babel.1.md)
+- [An invitation to join the peace summit at Babel One](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) (`STH_babel.11`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -498,11 +498,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Remove global flag *"STH_canon_mode_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 15 of 38: Quadrant Contact Isolation - OFF.
 
@@ -521,11 +521,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set global flag *"sth_quadrant_contact_isolation_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -548,11 +548,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Remove global flag *"sth_quadrant_contact_isolation_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 17 of 38: Increased Minor to Major Promotions - ON.
 
@@ -570,11 +570,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Remove global flag *"sth_full_experience"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 18 of 38: Increased Minor to Major Promotions OFF.
 
@@ -592,11 +592,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set global flag *"sth_full_experience"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -630,11 +630,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set country flag *"start_ufp"*
-- Trigger event [sth_start.102](sth_start.102.md)
+- Trigger event [sth_start.102](https://www.stnewhorizons.org/ai/events/sth_start.102.md)
 
 ### Triggers events
 
-- [The United Federation of Planets](sth_start.102.md) (`sth_start.102`)
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/sth_start.102.md) (`sth_start.102`)
 
 ### Flags set
 
@@ -673,11 +673,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Set country flag *"start_ufp"*
-- Trigger event [sth_start.102](sth_start.102.md)
+- Trigger event [sth_start.102](https://www.stnewhorizons.org/ai/events/sth_start.102.md)
 
 ### Triggers events
 
-- [The United Federation of Planets](sth_start.102.md) (`sth_start.102`)
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/sth_start.102.md) (`sth_start.102`)
 
 ### Flags set
 
@@ -741,11 +741,11 @@ The option is only shown if:
       - Is Sth Fallen Empire: **no**
     - **Then do:**
       - Apply modifier **"Realistic Expansion III"** for -1 days
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -790,11 +790,11 @@ The option is only shown if:
       - Has active modifier **Realistic Expansion IV**
     - **Then do:**
       - Remove modifier **"Realistic Expansion IV"**
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 23 of 38: Vanilla Survey Speed - OFF.
 
@@ -816,11 +816,11 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **For every country:**
     - Apply modifier **"Realistic Expansion Random Maps"** for -1 days
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -849,11 +849,11 @@ The option is only shown if:
       - Has active modifier **Realistic Expansion Random Maps**
     - **Then do:**
       - Remove modifier **"Realistic Expansion Random Maps"**
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 25 of 38: More Wars Mode - ON.
 
@@ -871,11 +871,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Remove global flag *"sth_more_wars_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 26 of 38: More Wars Mode - OFF.
 
@@ -891,11 +891,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set global flag *"sth_more_wars_mode"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -917,11 +917,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Remove global flag *"sth_borg_cooldown_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 28 of 38: Borg Sleep Cycle Mode - OFF.
 
@@ -939,11 +939,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set global flag *"sth_borg_cooldown_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -966,11 +966,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Remove global flag *"stnh_cosmic_storms_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 30 of 38: Storms Mode - OFF.
 
@@ -989,15 +989,15 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set global flag *"stnh_cosmic_storms_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 - ***Behind the scenes:***
   - **Target "global event country":**
-    - Trigger event [cstorms.905](cstorms.905.md) after 3600 days
+    - Trigger event [cstorms.905](https://www.stnewhorizons.org/ai/events/cstorms.905.md) after 3600 days
 
 ### Triggers events
 
-- [`cstorms.905`](cstorms.905.md)
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [`cstorms.905`](https://www.stnewhorizons.org/ai/events/cstorms.905.md)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -1013,11 +1013,11 @@ Button text key: `sth_start.1001.ethics`
 
 - Custom Gui: STH Green Option
 - Remove global flag *"stnh_cosmic_storms_on"*
-- Trigger event [sth_start.1200](sth_start.1200.md)
+- Trigger event [sth_start.1200](https://www.stnewhorizons.org/ai/events/sth_start.1200.md)
 
 ### Triggers events
 
-- [Pop Ethics & Faction Options](sth_start.1200.md) (`sth_start.1200`)
+- [Pop Ethics & Faction Options](https://www.stnewhorizons.org/ai/events/sth_start.1200.md) (`sth_start.1200`)
 
 ## Option 32 of 38: Naval Cap Penalty - ON.
 
@@ -1035,11 +1035,11 @@ The option is only shown if:
 
 - Custom Gui: STH Green Option
 - Remove global flag *"sth_naval_cap_penalty_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 33 of 38: Naval Cap Penalty - OFF.
 
@@ -1057,11 +1057,11 @@ The option is only shown if:
 
 - Custom Gui: STH Red Option
 - Set global flag *"sth_naval_cap_penalty_on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -1082,11 +1082,11 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_qpedia.1](STH_qpedia.1.md)
+- Trigger event [STH_qpedia.1](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md)
 
 ### Triggers events
 
-- [The Q Continuum](STH_qpedia.1.md) (`STH_qpedia.1`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md) (`STH_qpedia.1`)
 
 ## Option 35 of 38: Remove the Borg.
 
@@ -1127,11 +1127,11 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Red Option
-- Trigger event [sth_start.1300](sth_start.1300.md)
+- Trigger event [sth_start.1300](https://www.stnewhorizons.org/ai/events/sth_start.1300.md)
 
 ### Triggers events
 
-- [The classic Birth of the Federation country expansion](sth_start.1300.md) (`sth_start.1300`)
+- [The classic Birth of the Federation country expansion](https://www.stnewhorizons.org/ai/events/sth_start.1300.md) (`sth_start.1300`)
 
 ## Option 37 of 38: Classic Birth of the Federation expansion - ON
 
@@ -1149,11 +1149,11 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_start.1300](sth_start.1300.md)
+- Trigger event [sth_start.1300](https://www.stnewhorizons.org/ai/events/sth_start.1300.md)
 
 ### Triggers events
 
-- [The classic Birth of the Federation country expansion](sth_start.1300.md) (`sth_start.1300`)
+- [The classic Birth of the Federation country expansion](https://www.stnewhorizons.org/ai/events/sth_start.1300.md) (`sth_start.1300`)
 
 ## Option 38 of 38: Unlock Pre-TNG Techs.
 
@@ -1170,11 +1170,11 @@ The option is only shown if:
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ## After Effects
 
@@ -1194,56 +1194,56 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Galactic Wars](STH_galactic_war.2.md) (`STH_galactic_war.2`) - via option 1 "Switch on Canon Wars Mode.", option 2 "Switch off Canon Wars Mode."
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 3 "Speak to the Q."
-- [The Q Continuum](STH_qpedia.1.md) (`STH_qpedia.1`) - via option 18 "Back."
-- [An Extra Challenge](sth_start.100.md) (`sth_start.100`) - via option 1 "I would like the extra challenge.", option 2 "No thank you."
-- [The United Federation of Planets](sth_start.102.md) (`sth_start.102`) - via option 1 "Ensure the formation of the UFP.", option 2 "No thank you."
-- [The Great Technology Race (beta)](sth_start.110.md) (`sth_start.110`) - via option 1 "I would like the extra challenge.", option 2 "No thank you."
-- [`sth_start.1000`](sth_start.1000.md) - via its own effects (not a specific option)
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - via option 2 "Hybrid Voth Start.", option 7 "STNH No Crisis Mode - OFF.", option 8 "STNH No Crisis Mode - ON.", option 9 "Sandbox Mode - OFF.", option 10 "Sandbox Mode - ON.", option 13 "Canon Mode - OFF.", option 14 "Canon Mode - ON.", option 15 "Quadrant Contact Isolation - OFF.", option 16 "Quadrant Contact Isolation - ON.", option 17 "Increased Minor to Major Promotions - ON.", option 18 "Increased Minor to Major Promotions OFF.", option 21 "Realistic Map Expansion (beta) - OFF.", option 22 "Realistic Map Expansion (beta) - ON.", option 23 "Vanilla Survey Speed - OFF.", option 24 "Vanilla Survey Speed - ON.", option 25 "More Wars Mode - ON.", option 26 "More Wars Mode - OFF.", option 27 "Borg Sleep Cycle Mode - ON.", option 28 "Borg Sleep Cycle Mode - OFF.", option 29 "Storms Mode - ON.", option 30 "Storms Mode - OFF.", option 32 "Naval Cap Penalty - ON.", option 33 "Naval Cap Penalty - OFF."
-- [`sth_start.1003`](sth_start.1003.md) - via its own effects (not a specific option)
-- [Pop Ethics & Faction Options](sth_start.1200.md) (`sth_start.1200`) - via option 1 "Switch off Ethics & Factions.", option 2 "Switch off for the AI.", option 3 "Play Vanilla Style.", option 4 "Back"
-- [The classic Birth of the Federation country expansion](sth_start.1300.md) (`sth_start.1300`) - via option 1 "Set only the classic majors to expand.", option 2 "Allow other empires to expand too."
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`) - via option 23 "Continue."
+- [Galactic Wars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.md) (`STH_galactic_war.2`) - via option 1 "Switch on Canon Wars Mode.", option 2 "Switch off Canon Wars Mode."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 3 "Speak to the Q."
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md) (`STH_qpedia.1`) - via option 18 "Back."
+- [An Extra Challenge](https://www.stnewhorizons.org/ai/events/sth_start.100.md) (`sth_start.100`) - via option 1 "I would like the extra challenge.", option 2 "No thank you."
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/sth_start.102.md) (`sth_start.102`) - via option 1 "Ensure the formation of the UFP.", option 2 "No thank you."
+- [The Great Technology Race (beta)](https://www.stnewhorizons.org/ai/events/sth_start.110.md) (`sth_start.110`) - via option 1 "I would like the extra challenge.", option 2 "No thank you."
+- [`sth_start.1000`](https://www.stnewhorizons.org/ai/events/sth_start.1000.md) - via its own effects (not a specific option)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - via option 2 "Hybrid Voth Start.", option 7 "STNH No Crisis Mode - OFF.", option 8 "STNH No Crisis Mode - ON.", option 9 "Sandbox Mode - OFF.", option 10 "Sandbox Mode - ON.", option 13 "Canon Mode - OFF.", option 14 "Canon Mode - ON.", option 15 "Quadrant Contact Isolation - OFF.", option 16 "Quadrant Contact Isolation - ON.", option 17 "Increased Minor to Major Promotions - ON.", option 18 "Increased Minor to Major Promotions OFF.", option 21 "Realistic Map Expansion (beta) - OFF.", option 22 "Realistic Map Expansion (beta) - ON.", option 23 "Vanilla Survey Speed - OFF.", option 24 "Vanilla Survey Speed - ON.", option 25 "More Wars Mode - ON.", option 26 "More Wars Mode - OFF.", option 27 "Borg Sleep Cycle Mode - ON.", option 28 "Borg Sleep Cycle Mode - OFF.", option 29 "Storms Mode - ON.", option 30 "Storms Mode - OFF.", option 32 "Naval Cap Penalty - ON.", option 33 "Naval Cap Penalty - OFF."
+- [`sth_start.1003`](https://www.stnewhorizons.org/ai/events/sth_start.1003.md) - via its own effects (not a specific option)
+- [Pop Ethics & Faction Options](https://www.stnewhorizons.org/ai/events/sth_start.1200.md) (`sth_start.1200`) - via option 1 "Switch off Ethics & Factions.", option 2 "Switch off for the AI.", option 3 "Play Vanilla Style.", option 4 "Back"
+- [The classic Birth of the Federation country expansion](https://www.stnewhorizons.org/ai/events/sth_start.1300.md) (`sth_start.1300`) - via option 1 "Set only the classic majors to expand.", option 2 "Allow other empires to expand too."
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`) - via option 23 "Continue."
 
 ## Triggers (16)
 
 Events this event fires:
 
-- [`cstorms.905`](cstorms.905.md) - from option 30
-- [`STH_babel.1`](STH_babel.1.md) - from option 13
-- [An invitation to join the peace summit at Babel One](STH_babel.11.md) (`STH_babel.11`) - from option 13
-- [Galactic Wars](STH_galactic_war.2.md) (`STH_galactic_war.2`) - from option 11, option 12
-- [The Q Continuum](STH_qpedia.1.md) (`STH_qpedia.1`) - from option 34
-- [`STH_quadrant_isolation.1`](STH_quadrant_isolation.1.md) - from option 1
-- [`STH_quadrant_isolation.8`](STH_quadrant_isolation.8.md) - from option 1
-- [An Extra Challenge](sth_start.100.md) (`sth_start.100`) - from option 3, option 4
-- [The United Federation of Planets](sth_start.102.md) (`sth_start.102`) - from option 19, option 20
-- [The Great Technology Race (beta)](sth_start.110.md) (`sth_start.110`) - from option 5, option 6
-- [`sth_start.114`](sth_start.114.md) - from option 1
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - from option 2, option 7, option 8, option 9, option 10, option 13, option 14, option 15, option 16, option 17, option 18, option 21, option 22, option 23, option 24, option 25, option 26, option 27, option 28, option 29, option 30, option 32, option 33
-- [Pop Ethics & Faction Options](sth_start.1200.md) (`sth_start.1200`) - from option 31
-- [The classic Birth of the Federation country expansion](sth_start.1300.md) (`sth_start.1300`) - from option 36, option 37
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`) - from option 38
-- [`sth_voth_great_journey.19`](sth_voth_great_journey.19.md) - from option 2
+- [`cstorms.905`](https://www.stnewhorizons.org/ai/events/cstorms.905.md) - from option 30
+- [`STH_babel.1`](https://www.stnewhorizons.org/ai/events/STH_babel.1.md) - from option 13
+- [An invitation to join the peace summit at Babel One](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) (`STH_babel.11`) - from option 13
+- [Galactic Wars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.2.md) (`STH_galactic_war.2`) - from option 11, option 12
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md) (`STH_qpedia.1`) - from option 34
+- [`STH_quadrant_isolation.1`](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.1.md) - from option 1
+- [`STH_quadrant_isolation.8`](https://www.stnewhorizons.org/ai/events/STH_quadrant_isolation.8.md) - from option 1
+- [An Extra Challenge](https://www.stnewhorizons.org/ai/events/sth_start.100.md) (`sth_start.100`) - from option 3, option 4
+- [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/sth_start.102.md) (`sth_start.102`) - from option 19, option 20
+- [The Great Technology Race (beta)](https://www.stnewhorizons.org/ai/events/sth_start.110.md) (`sth_start.110`) - from option 5, option 6
+- [`sth_start.114`](https://www.stnewhorizons.org/ai/events/sth_start.114.md) - from option 1
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - from option 2, option 7, option 8, option 9, option 10, option 13, option 14, option 15, option 16, option 17, option 18, option 21, option 22, option 23, option 24, option 25, option 26, option 27, option 28, option 29, option 30, option 32, option 33
+- [Pop Ethics & Faction Options](https://www.stnewhorizons.org/ai/events/sth_start.1200.md) (`sth_start.1200`) - from option 31
+- [The classic Birth of the Federation country expansion](https://www.stnewhorizons.org/ai/events/sth_start.1300.md) (`sth_start.1300`) - from option 36, option 37
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`) - from option 38
+- [`sth_voth_great_journey.19`](https://www.stnewhorizons.org/ai/events/sth_voth_great_journey.19.md) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) <- **this event**
 
 ## Flags set by this event
 
@@ -1251,4 +1251,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

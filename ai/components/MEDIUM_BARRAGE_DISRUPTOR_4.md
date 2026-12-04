@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BARRAGE_DISRUPTOR_4`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BARRAGE_DISRUPTOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BARRAGE_DISRUPTOR_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Disruptor Autocannon Grid: 7.2 Gigawatts
 
 Technologies required to use this component:
 
-- [Disruptor Autocannon Grid](../tech/tech_physics_particles_522.md) (`tech_physics_particles_522`)
+- [Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_522.md) (`tech_physics_particles_522`)
 
 ## Resources
 
@@ -49,14 +49,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Disruptor Gatling](MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`)
+- **Upgraded from:** [Medium Disruptor Gatling](https://www.stnewhorizons.org/ai/components/MEDIUM_BARRAGE_DISRUPTOR_3.md) (`MEDIUM_BARRAGE_DISRUPTOR_3`)
 
 ## Same component set (1)
 
 Other components in set `BARRAGE_DISRUPTOR_4`:
 
-- [Light Disruptor Autocannon Grid](SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`) - Small
+- [Light Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/components/SMALL_BARRAGE_DISRUPTOR_4.md) (`SMALL_BARRAGE_DISRUPTOR_4`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.1216`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1216](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.1216)
 
 ## Properties
@@ -104,19 +104,19 @@ Button text key: `theFederation.1216.c`
 
 Events that fire this event:
 
-- [Incoming Demand!](theFederation.1214.md) (`theFederation.1214`) - via option 3 "We will not comply!"
+- [Incoming Demand!](https://www.stnewhorizons.org/ai/events/theFederation.1214.md) (`theFederation.1214`) - via option 3 "We will not comply!"
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Clearing Crime](theFederation.1213.md) (`theFederation.1213`); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [Clearing Crime](https://www.stnewhorizons.org/ai/events/theFederation.1213.md) (`theFederation.1213`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Clearing Crime](theFederation.1213.md) (`theFederation.1213`)
-- depth 1: [Incoming Demand!](theFederation.1214.md) (`theFederation.1214`)
-- depth 2: [Branch Office Closed](theFederation.1215.md) (`theFederation.1215`)
-- depth 2: [Branch Office Remains Open!](theFederation.1216.md) (`theFederation.1216`) <- **this event**
+- depth 0: [Clearing Crime](https://www.stnewhorizons.org/ai/events/theFederation.1213.md) (`theFederation.1213`)
+- depth 1: [Incoming Demand!](https://www.stnewhorizons.org/ai/events/theFederation.1214.md) (`theFederation.1214`)
+- depth 2: [Branch Office Closed](https://www.stnewhorizons.org/ai/events/theFederation.1215.md) (`theFederation.1215`)
+- depth 2: [Branch Office Remains Open!](https://www.stnewhorizons.org/ai/events/theFederation.1216.md) (`theFederation.1216`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

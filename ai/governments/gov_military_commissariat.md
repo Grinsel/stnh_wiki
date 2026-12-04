@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_military_commissariat`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_military_commissariat](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_military_commissariat)
 
 ## Properties
@@ -36,23 +36,23 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Distinguished Admiralty](../civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
+- [Distinguished Admiralty](https://www.stnewhorizons.org/ai/civics/civic_distinguished_admiralty.md) (`civic_distinguished_admiralty`) - in: weight
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`) - in: weight
 
 ### Authorities (1)
 
-- [Democratic](../authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
+- [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`) - in: requirements
 
 ## Empires starting with this (5)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Antican Packs](../empires/AnticanPacks.md) (`AnticanPacks`) - as government
-- [Argrathi Commonwealth](../empires/ArgrathianCommonwealth.md) (`ArgrathianCommonwealth`) - as government
-- [Caitian Union](../empires/CaitianUnion.md) (`CaitianUnion`) - as government
-- [Lyran Star Empire](../empires/LyranStarEmpire.md) (`LyranStarEmpire`) - as government
-- [Selay Clutches](../empires/SelayClutches.md) (`SelayClutches`) - as government
+- [Antican Packs](https://www.stnewhorizons.org/ai/empires/AnticanPacks.md) (`AnticanPacks`) - as government
+- [Argrathi Commonwealth](https://www.stnewhorizons.org/ai/empires/ArgrathianCommonwealth.md) (`ArgrathianCommonwealth`) - as government
+- [Caitian Union](https://www.stnewhorizons.org/ai/empires/CaitianUnion.md) (`CaitianUnion`) - as government
+- [Lyran Star Empire](https://www.stnewhorizons.org/ai/empires/LyranStarEmpire.md) (`LyranStarEmpire`) - as government
+- [Selay Clutches](https://www.stnewhorizons.org/ai/empires/SelayClutches.md) (`SelayClutches`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

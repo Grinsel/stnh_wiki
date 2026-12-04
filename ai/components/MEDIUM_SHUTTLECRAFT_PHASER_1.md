@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_SHUTTLECRAFT_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SHUTTLECRAFT_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SHUTTLECRAFT_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Coherent Phaser: 10 Gigawatts
 
 Technologies required to use this component:
 
-- [Phaser Emitter](../tech/tech_physics_burst_160.md) (`tech_physics_burst_160`)
+- [Phaser Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_burst_160.md) (`tech_physics_burst_160`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Coherent Phaser II](MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`)
-- **Upgrade path from here:** Medium Coherent Phaser -> [Medium Coherent Phaser II](MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
+- **Upgrades to:** [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`)
+- **Upgrade path from here:** Medium Coherent Phaser -> [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `SHUTTLECRAFT_PHASER_1`:
 
-- [Heavy Coherent Phaser](LARGE_SHUTTLECRAFT_PHASER_1.md) (`LARGE_SHUTTLECRAFT_PHASER_1`) - Large
-- [Light Coherent Phaser](SMALL_SHUTTLECRAFT_PHASER_1.md) (`SMALL_SHUTTLECRAFT_PHASER_1`) - Small
+- [Heavy Coherent Phaser](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_1.md) (`LARGE_SHUTTLECRAFT_PHASER_1`) - Large
+- [Light Coherent Phaser](https://www.stnewhorizons.org/ai/components/SMALL_SHUTTLECRAFT_PHASER_1.md) (`SMALL_SHUTTLECRAFT_PHASER_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

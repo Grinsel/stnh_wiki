@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_BORG_2_LARGE`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_BORG_2_LARGE](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_BORG_2_LARGE)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [A Resilient Cube](../tech/tech_engineering_industry_1254.md) (`tech_engineering_industry_1254`)
+- [A Resilient Cube](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1254.md) (`tech_engineering_industry_1254`)
 
 ## Resources
 
@@ -55,4 +55,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

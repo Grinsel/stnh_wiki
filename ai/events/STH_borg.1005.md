@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.1005`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1005](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1005)
 
 ## Properties
@@ -162,4 +162,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

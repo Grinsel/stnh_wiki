@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `hirogen_worthy_prey`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=hirogen_worthy_prey](https://www.stnewhorizons.org/economy.html?tab=jobs&select=hirogen_worthy_prey)
 
 ## Info
@@ -31,7 +31,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +1, [Society Research](../resources/society_research.md) (`society_research`) +0.5, [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) +0.5, [Unity](../resources/unity.md) (`unity`) +0.5
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +1, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +0.5, [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) +0.5, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +0.5
 
 ## Possible (pre-triggers)
 
@@ -72,8 +72,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_hirogen_wor
 
 ### Buildings (1)
 
-- [Worthy Prey Reserve](../buildings/building_hirogen_worthy_prey_reserve.md) (`building_hirogen_worthy_prey_reserve`): +1100 (planet modifier)
+- [Worthy Prey Reserve](https://www.stnewhorizons.org/ai/buildings/building_hirogen_worthy_prey_reserve.md) (`building_hirogen_worthy_prey_reserve`): +1100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

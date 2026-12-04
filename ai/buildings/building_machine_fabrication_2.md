@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_machine_fabrication_2`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_fabrication_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_machine_fabrication_2)
 
 ## Properties
@@ -24,21 +24,21 @@ Manufacturing Building Conveyor belts and assembly lines allow for the creation 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Nanite Fabrication](../tech/tech_society_12552.md) (`tech_society_12552`)
+- [Nanite Fabrication](https://www.stnewhorizons.org/ai/tech/tech_society_12552.md) (`tech_society_12552`)
 
 ## Upgrades To
 
-- [Fabrication Complex III](building_machine_fabrication_3.md) (`building_machine_fabrication_3`)
+- [Fabrication Complex III](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_3.md) (`building_machine_fabrication_3`)
 
 ## Upgraded from
 
-- [Fabrication Complex I](building_machine_fabrication_1.md) (`building_machine_fabrication_1`)
+- [Fabrication Complex I](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`)
 
 ## Upgrade chain (3 levels)
 
-1. [Fabrication Complex I](building_machine_fabrication_1.md) (`building_machine_fabrication_1`)
-2. [Fabrication Complex II](building_machine_fabrication_2.md) (`building_machine_fabrication_2`) (this building)
-3. [Fabrication Complex III](building_machine_fabrication_3.md) (`building_machine_fabrication_3`)
+1. [Fabrication Complex I](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_1.md) (`building_machine_fabrication_1`)
+2. [Fabrication Complex II](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_2.md) (`building_machine_fabrication_2`) (this building)
+3. [Fabrication Complex III](https://www.stnewhorizons.org/ai/buildings/building_machine_fabrication_3.md) (`building_machine_fabrication_3`)
 
 ## Resources
 
@@ -55,14 +55,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Matter Synthesiser](../jobs/commerce_machine.md) (`commerce_machine`): +200 (planet modifier)
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+- [Matter Synthesiser](https://www.stnewhorizons.org/ai/jobs/commerce_machine.md) (`commerce_machine`): +200 (planet modifier)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -27, [Minerals](../resources/minerals.md) (`minerals`) -27
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -27, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -27
 
 ## Modifiers
 
@@ -94,4 +94,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

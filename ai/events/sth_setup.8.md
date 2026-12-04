@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_setup.8`
-- **Listed in:** [Events > sth_setup](groups/sth-setup.md)
+- **Listed in:** [Events > sth_setup](https://www.stnewhorizons.org/ai/events/groups/sth-setup.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_setup&selectedEvent=sth_setup.8](https://www.stnewhorizons.org/events.html?namespace=sth_setup&selectedEvent=sth_setup.8)
 
 ## Properties
@@ -80,11 +80,11 @@ Button text key: `sth_setup.1.d`
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [sth_setup.5](sth_setup.5.md)
+- Trigger event [sth_setup.5](https://www.stnewhorizons.org/ai/events/sth_setup.5.md)
 
 ### Triggers events
 
-- [Manually add Majors](sth_setup.5.md) (`sth_setup.5`)
+- [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`)
 
 ## Option 2 of 21: Banea.
 
@@ -748,25 +748,25 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Manually add Majors](sth_setup.5.md) (`sth_setup.5`) - via option 4 "Add Delta Empires."
+- [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`) - via option 4 "Add Delta Empires."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Manually add Majors](sth_setup.5.md) (`sth_setup.5`) - from option 1
+- [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 4.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [Manually add Majors](sth_setup.5.md) (`sth_setup.5`)
-- depth 4: [Empires of the Delta Quadrant](sth_setup.8.md) (`sth_setup.8`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [Manually add Majors](https://www.stnewhorizons.org/ai/events/sth_setup.5.md) (`sth_setup.5`)
+- depth 4: [Empires of the Delta Quadrant](https://www.stnewhorizons.org/ai/events/sth_setup.8.md) (`sth_setup.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -774,4 +774,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

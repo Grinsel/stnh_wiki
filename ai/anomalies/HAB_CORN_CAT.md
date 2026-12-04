@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `HAB_CORN_CAT`
-- **Listed in:** [Anomalies > Level 4](index.md)
+- **Listed in:** [Anomalies > Level 4](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=HAB_CORN_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=HAB_CORN_CAT)
 
 ## Description
@@ -20,8 +20,8 @@ Optical scans indicate that the surface of \[Root.GetName\] is unusually verdant
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Cornucopicturesque](../events/anomaly.215.md) (`anomaly.215`) (weight: 1 = 50% of the total weight 2)
-- [Ancient Automata](../events/anomaly.3025.md) (`anomaly.3025`) (weight: 1 = 50% of the total weight 2) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- [Cornucopicturesque](https://www.stnewhorizons.org/ai/events/anomaly.215.md) (`anomaly.215`) (weight: 1 = 50% of the total weight 2)
+- [Ancient Automata](https://www.stnewhorizons.org/ai/events/anomaly.3025.md) (`anomaly.3025`) (weight: 1 = 50% of the total weight 2) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -38,4 +38,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `flagship_module_duranium_1`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=flagship_module_duranium_1](https://www.stnewhorizons.org/ships.html?tab=components&select=flagship_module_duranium_1)
 
 ## Properties
@@ -48,14 +48,14 @@ None (no technology required).
 
 Other components in set `flagship_module`:
 
-- [Astrographics Department](flagship_module_astrographics_1.md) (`flagship_module_astrographics_1`) - Small
-- [Escape Pods](flagship_module_escape_1.md) (`flagship_module_escape_1`) - Small
-- [Positron Imaging Sensor Grid](flagship_module_sensor_1.md) (`flagship_module_sensor_1`) - Small
-- [Quantum Impulse Engine](flagship_module_impulse_1.md) (`flagship_module_impulse_1`) - Small
-- [Science Bay](flagship_module_science_1.md) (`flagship_module_science_1`) - Small
-- [Soliton Charged Warp Drive](flagship_module_warp_1.md) (`flagship_module_warp_1`) - Small
-- [Swivel-mounted Maneuvering Thrusters](flagship_module_thruster_1.md) (`flagship_module_thruster_1`) - Small
+- [Astrographics Department](https://www.stnewhorizons.org/ai/components/flagship_module_astrographics_1.md) (`flagship_module_astrographics_1`) - Small
+- [Escape Pods](https://www.stnewhorizons.org/ai/components/flagship_module_escape_1.md) (`flagship_module_escape_1`) - Small
+- [Positron Imaging Sensor Grid](https://www.stnewhorizons.org/ai/components/flagship_module_sensor_1.md) (`flagship_module_sensor_1`) - Small
+- [Quantum Impulse Engine](https://www.stnewhorizons.org/ai/components/flagship_module_impulse_1.md) (`flagship_module_impulse_1`) - Small
+- [Science Bay](https://www.stnewhorizons.org/ai/components/flagship_module_science_1.md) (`flagship_module_science_1`) - Small
+- [Soliton Charged Warp Drive](https://www.stnewhorizons.org/ai/components/flagship_module_warp_1.md) (`flagship_module_warp_1`) - Small
+- [Swivel-mounted Maneuvering Thrusters](https://www.stnewhorizons.org/ai/components/flagship_module_thruster_1.md) (`flagship_module_thruster_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

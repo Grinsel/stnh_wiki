@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_space-fitted_205`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_space-fitted_205](https://www.stnewhorizons.org/tech.html?focus=tech_physics_space-fitted_205)
 
 ## Properties
@@ -26,14 +26,14 @@ Running massive amounts of power through the plasma arrays onboard the ship allo
 
 All of these must be researched first:
 
-- [Space-Fitted Blas Assault Disruptor](tech_physics_11750.md) (`tech_physics_11750`)
-- [Hadron Collimator](tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
+- [Space-Fitted Blas Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_11750.md) (`tech_physics_11750`)
+- [Hadron Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Gravimetric Disruptor](tech_physics_kang_206.md) (`tech_physics_kang_206`)
+- [Gravimetric Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_kang_206.md) (`tech_physics_kang_206`)
 
 ## Effects
 
@@ -49,11 +49,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Very Heavy Tetryonic Disruptor III](../components/EXTRA_LARGE_KANG_DISRUPTOR_3.md) (`EXTRA_LARGE_KANG_DISRUPTOR_3`)
-- [`LARGE_KANG_DISRUPTOR_3`](../components/LARGE_KANG_DISRUPTOR_3.md)
-- [Medium Pulse Disruptor Type-3](../components/MEDIUM_DISCO_DISRUPTOR_2.md) (`MEDIUM_DISCO_DISRUPTOR_2`)
-- [Medium Bach'Hich Disruptor III](../components/MEDIUM_KANG_DISRUPTOR_3.md) (`MEDIUM_KANG_DISRUPTOR_3`)
-- [Light Bach'Hich Disruptor III](../components/SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`)
+- [Very Heavy Tetryonic Disruptor III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_KANG_DISRUPTOR_3.md) (`EXTRA_LARGE_KANG_DISRUPTOR_3`)
+- [`LARGE_KANG_DISRUPTOR_3`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_3.md)
+- [Medium Pulse Disruptor Type-3](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_DISRUPTOR_2.md) (`MEDIUM_DISCO_DISRUPTOR_2`)
+- [Medium Bach'Hich Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_3.md) (`MEDIUM_KANG_DISRUPTOR_3`)
+- [Light Bach'Hich Disruptor III](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`)
 
 ## Faction availability
 
@@ -63,4 +63,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

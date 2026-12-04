@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_underground_market_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_underground_market_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_underground_market_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility An underground market is a clandestine market for transactio
 
 All of these technologies must be researched before the building becomes available:
 
-- [Corner the Market](../tech/tech_society_02499.md) (`tech_society_02499`)
+- [Corner the Market](https://www.stnewhorizons.org/ai/tech/tech_society_02499.md) (`tech_society_02499`)
 
 ## Resources
 
@@ -41,7 +41,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -67,4 +67,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

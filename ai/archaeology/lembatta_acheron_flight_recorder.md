@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `lembatta_acheron_flight_recorder`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=lembatta_acheron_flight_recorder](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=lembatta_acheron_flight_recorder)
 
 ## Description
@@ -20,9 +20,9 @@ A lost Acheron shuttle has been found in a decaying orbit above Onferin, carryin
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [STH_lembatta_dig.4.name](../events/STH_lembatta_dig.4.md) (`STH_lembatta_dig.4`) (difficulty 2, icon `GFX_archaeology_runes_F1`)
-- Stage 2: event [STH_lembatta_dig.5.name](../events/STH_lembatta_dig.5.md) (`STH_lembatta_dig.5`) (difficulty 3, icon `GFX_archaeology_runes_F2`)
-- Stage 3: event [STH_lembatta_dig.6.name](../events/STH_lembatta_dig.6.md) (`STH_lembatta_dig.6`) (difficulty 4, icon `GFX_archaeology_runes_F3`)
+- Stage 1: event [STH_lembatta_dig.4.name](https://www.stnewhorizons.org/ai/events/STH_lembatta_dig.4.md) (`STH_lembatta_dig.4`) (difficulty 2, icon `GFX_archaeology_runes_F1`)
+- Stage 2: event [STH_lembatta_dig.5.name](https://www.stnewhorizons.org/ai/events/STH_lembatta_dig.5.md) (`STH_lembatta_dig.5`) (difficulty 3, icon `GFX_archaeology_runes_F2`)
+- Stage 3: event [STH_lembatta_dig.6.name](https://www.stnewhorizons.org/ai/events/STH_lembatta_dig.6.md) (`STH_lembatta_dig.6`) (difficulty 4, icon `GFX_archaeology_runes_F3`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -46,4 +46,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

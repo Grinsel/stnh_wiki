@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `observation_station`
-- **Listed in:** [Ship types > Observation Station](groups/observation-station.md)
+- **Listed in:** [Ship types > Observation Station](https://www.stnewhorizons.org/ai/ships/groups/observation-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=observation_station](https://www.stnewhorizons.org/ships.html?tab=ships&select=observation_station)
 
 ## Properties
@@ -48,4 +48,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

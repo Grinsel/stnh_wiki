@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vidiian_mechanics.103`
-- **Listed in:** [Events > STH_vidiian_mechanics](groups/sth-vidiian-mechanics.md)
+- **Listed in:** [Events > STH_vidiian_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-vidiian-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_mechanics&selectedEvent=STH_vidiian_mechanics.103](https://www.stnewhorizons.org/events.html?namespace=STH_vidiian_mechanics&selectedEvent=STH_vidiian_mechanics.103)
 
 ## Properties
@@ -44,17 +44,17 @@ Button text key: `STH_vidiian_mechanics.103.a`
 
 Events that fire this event:
 
-- [`STH_vidiian_mechanics.102`](STH_vidiian_mechanics.102.md) - via its own effects (not a specific option)
+- [`STH_vidiian_mechanics.102`](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.102.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_vidiian_mechanics.102`](STH_vidiian_mechanics.102.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_vidiian_mechanics.102`](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.102.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_vidiian_mechanics.102`](STH_vidiian_mechanics.102.md)
-- depth 1: [We have exhausted a group of organ donors...](STH_vidiian_mechanics.103.md) (`STH_vidiian_mechanics.103`) <- **this event**
+- depth 0: [`STH_vidiian_mechanics.102`](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.102.md)
+- depth 1: [We have exhausted a group of organ donors...](https://www.stnewhorizons.org/ai/events/STH_vidiian_mechanics.103.md) (`STH_vidiian_mechanics.103`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

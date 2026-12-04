@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `stnh_great_house_ethics_repair.1`
-- **Listed in:** [Events > stnh_great_house_ethics_repair](groups/stnh-great-house-ethics-repair.md)
+- **Listed in:** [Events > stnh_great_house_ethics_repair](https://www.stnewhorizons.org/ai/events/groups/stnh-great-house-ethics-repair.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=stnh_great_house_ethics_repair&selectedEvent=stnh_great_house_ethics_repair.1](https://www.stnewhorizons.org/events.html?namespace=stnh_great_house_ethics_repair&selectedEvent=stnh_great_house_ethics_repair.1)
 
 ## Properties
@@ -104,17 +104,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`stnh_great_house_ethics_repair.2`](stnh_great_house_ethics_repair.2.md) - via its own effects (not a specific option)
+- [`stnh_great_house_ethics_repair.2`](https://www.stnewhorizons.org/ai/events/stnh_great_house_ethics_repair.2.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`stnh_great_house_ethics_repair.2`](stnh_great_house_ethics_repair.2.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`stnh_great_house_ethics_repair.2`](https://www.stnewhorizons.org/ai/events/stnh_great_house_ethics_repair.2.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`stnh_great_house_ethics_repair.2`](stnh_great_house_ethics_repair.2.md)
-- depth 1: [`stnh_great_house_ethics_repair.1`](stnh_great_house_ethics_repair.1.md) <- **this event**
+- depth 0: [`stnh_great_house_ethics_repair.2`](https://www.stnewhorizons.org/ai/events/stnh_great_house_ethics_repair.2.md)
+- depth 1: [`stnh_great_house_ethics_repair.1`](https://www.stnewhorizons.org/ai/events/stnh_great_house_ethics_repair.1.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

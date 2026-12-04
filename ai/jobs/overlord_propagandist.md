@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_propagandist`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_propagandist](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_propagandist)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Unity](../resources/unity.md) (`unity`) -1
+- **Upkeep:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) -1
 
 ## Possible (pre-triggers)
 
@@ -58,8 +58,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_pr
 
 ### Buildings (1)
 
-- [Ministry of Truth](../buildings/holding_propaganda_office.md) (`holding_propaganda_office`): +200 (triggered planet modifier, only while its condition is met)
+- [Ministry of Truth](https://www.stnewhorizons.org/ai/buildings/holding_propaganda_office.md) (`holding_propaganda_office`): +200 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

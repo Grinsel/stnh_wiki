@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng.1000`
-- **Listed in:** [Events > STH_tng](groups/sth-tng.md)
+- **Listed in:** [Events > STH_tng](https://www.stnewhorizons.org/ai/events/groups/sth-tng.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.1000](https://www.stnewhorizons.org/events.html?namespace=STH_tng&selectedEvent=STH_tng.1000)
 
 ## Properties
@@ -97,11 +97,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Improved Impulse Manifold
 - Set country flag *"tng_era_thrusters_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -141,11 +141,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Cooled Impulse Capacitance Cell
 - Set country flag *"tng_era_thrusters_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -169,11 +169,11 @@ The option can only be picked if:
   - **Give Technology:**
     - Tech: Main-Stage Flux-Chiller
 - Set country flag *"tng_era_warp_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -202,11 +202,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Dedicated Dilithium Crystal Circuit
 - Set country flag *"tng_era_warp_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -243,11 +243,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Covariant Pulse Shield Generator
 - Set country flag *"tng_era_shields_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -276,11 +276,11 @@ The option can only be picked if:
 - **Give Technology:**
   - Tech: Auto-Regenerative Shield Emitter
 - Set country flag *"tng_era_shields_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -309,11 +309,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Light Hull Construction
 - Set country flag *"tng_era_hull_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -342,11 +342,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Armored Hull Construction
 - Set country flag *"tng_era_hull_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -373,11 +373,11 @@ The option can only be picked if:
     - **Give Technology:**
       - Tech: Reinforced Hull Construction
 - Set country flag *"tng_era_hull_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -404,11 +404,11 @@ The option can only be picked if:
     - **Give Technology:**
       - Tech: Modular Hull Construction
 - Set country flag *"tng_era_hull_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -434,11 +434,11 @@ The option can only be picked if:
     - **Give Technology:**
       - Tech: Phased Plasma Torpedo
 - Set country flag *"tng_era_plasma_torps_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -464,11 +464,11 @@ The option can only be picked if:
     - **Give Technology:**
       - Tech: Enriched Plasma Torpedo
 - Set country flag *"tng_era_plasma_torps_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -492,11 +492,11 @@ The option can only be picked if:
   - **Give Technology:**
     - Tech: Phased Plasma Torpedo
 - Set country flag *"tng_era_borg_plasma_torps_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -523,11 +523,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Enriched Plasma Torpedo
 - Set country flag *"tng_era_borg_plasma_torps_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -556,11 +556,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Modulated Phaser Weaponry
 - Set country flag *"tng_era_unique_phasers_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -592,11 +592,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Tunneling Phaser Weaponry
 - Set country flag *"tng_era_generic_phasers_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -626,11 +626,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Multiphased Phaser Weaponry
 - Set country flag *"tng_era_generic_phasers_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -657,11 +657,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Beam Weapons Superiority
 - Set country flag *"tng_era_generic_weapons_beam_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -688,11 +688,11 @@ The option is only shown if:
 - **Give Technology:**
   - Tech: Cannon Weapons Superiority
 - Set country flag *"tng_era_generic_weapons_cannon_picked"*
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ### Flags set
 
@@ -712,11 +712,11 @@ The option can only be picked if:
 
 - **Give Technology:**
   - Tech: Shield Damage Specialisation
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ## Option 21 of 23: Warp Age Weapons - Cannon.
 
@@ -732,11 +732,11 @@ The option can only be picked if:
 
 - **Give Technology:**
   - Tech: Hull Damage Specialisation
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ## Option 22 of 23: Warp Age Weapons - Cannon.
 
@@ -752,11 +752,11 @@ The option can only be picked if:
 
 - **Give Technology:**
   - Tech: Armor Damage Specialisation
-- Trigger event [STH_tng.1000](STH_tng.1000.md)
+- Trigger event [STH_tng.1000](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md)
 
 ### Triggers events
 
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`)
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`)
 
 ## Option 23 of 23: Continue.
 
@@ -764,43 +764,43 @@ Button text key: `STH_tng.1000.z`
 
 ### Effects
 
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - via option 38 "Unlock Pre-TNG Techs."
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`) - via option 1 "High Energy Impulse Thrusters", option 2 "Low Temperature Thrusters", option 3 "Exploration Warp Core", option 4 "Military Warp Core", option 5 "Covariant Shields", option 6 "Regenerative Shields", option 7 "Light Hull Construction", option 8 "Armoured Hull Construction", option 9 "Reinforced Hull Construction", option 10 "Reinforced Hull Construction", option 11 "Phased Plasma Torpedo", option 12 "Enriched Plasma Torpedo", option 13 "Phased Plasma Torpedo", option 14 "Enriched Plasma Torpedo", option 15 "Phaser Specialisation - UFP/Cardassians.", option 16 "Phaser Specialisation (Non UFP/Cardassians) - Coherent.", option 17 "Phaser Specialisation (Non UFP/Cardassians) - Coherent.", option 18 "Warp Age Weapons - Beam.", option 19 "Warp Age Weapons - Cannon.", option 20 "Warp Age Weapons - Cannon.", option 21 "Warp Age Weapons - Cannon.", option 22 "Warp Age Weapons - Cannon."
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - via option 38 "Unlock Pre-TNG Techs."
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`) - via option 1 "High Energy Impulse Thrusters", option 2 "Low Temperature Thrusters", option 3 "Exploration Warp Core", option 4 "Military Warp Core", option 5 "Covariant Shields", option 6 "Regenerative Shields", option 7 "Light Hull Construction", option 8 "Armoured Hull Construction", option 9 "Reinforced Hull Construction", option 10 "Reinforced Hull Construction", option 11 "Phased Plasma Torpedo", option 12 "Enriched Plasma Torpedo", option 13 "Phased Plasma Torpedo", option 14 "Enriched Plasma Torpedo", option 15 "Phaser Specialisation - UFP/Cardassians.", option 16 "Phaser Specialisation (Non UFP/Cardassians) - Coherent.", option 17 "Phaser Specialisation (Non UFP/Cardassians) - Coherent.", option 18 "Warp Age Weapons - Beam.", option 19 "Warp Age Weapons - Cannon.", option 20 "Warp Age Weapons - Cannon.", option 21 "Warp Age Weapons - Cannon.", option 22 "Warp Age Weapons - Cannon."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - from option 23
-- [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12, option 13, option 14, option 15, option 16, option 17, option 18, option 19, option 20, option 21, option 22
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - from option 23
+- [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`) - from option 1, option 2, option 3, option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11, option 12, option 13, option 14, option 15, option 16, option 17, option 18, option 19, option 20, option 21, option 22
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- depth 10: [Technology Specialisation](STH_tng.1000.md) (`STH_tng.1000`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [Technology Specialisation](https://www.stnewhorizons.org/ai/events/STH_tng.1000.md) (`STH_tng.1000`) <- **this event**
 
 ## Flags set by this event
 
@@ -808,4 +808,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

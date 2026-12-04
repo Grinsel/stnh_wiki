@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_dmz_story.4`
-- **Listed in:** [Events > STH_maquis_dmz_story](groups/sth-maquis-dmz-story.md)
+- **Listed in:** [Events > STH_maquis_dmz_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.4](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.4)
 
 ## Properties
@@ -89,7 +89,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Randomly choose one of:**
     - **50:**
     - **50:**
-      - Trigger event [STH_maquis_dmz_story.40](STH_maquis_dmz_story.40.md) after 360 days (random delay up to 10 days)
+      - Trigger event [STH_maquis_dmz_story.40](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.40.md) after 360 days (random delay up to 10 days)
   - Apply opinion modifier *"opinion_demanded_subjectization"* towards Target "cardassian union"
 - **The newly created fleet:**
   - Transfer ownership to: Target "maquisCountryDMZ"
@@ -98,32 +98,32 @@ Executed as soon as the event fires, before the player picks an option:
   - Apply opinion modifier *"opinion_insult"* towards Target "maquisCountryDMZ"
   - Apply opinion modifier *"opinion_cardassians_disdain"* towards Target "maquisCountryDMZ"
 - **The source:**
-  - Trigger event [STH_maquis_dmz_story.30](STH_maquis_dmz_story.30.md) after 2 days
+  - Trigger event [STH_maquis_dmz_story.30](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.30.md) after 2 days
 - **Target "cardassian union":**
-  - Trigger event [STH_maquis_dmz_story.31](STH_maquis_dmz_story.31.md) after 2 days
+  - Trigger event [STH_maquis_dmz_story.31](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.md) after 2 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md) - via its own effects (not a specific option)
+- [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [The Maquis](STH_maquis_dmz_story.30.md) (`STH_maquis_dmz_story.30`) - from the event's own effects (not a specific option)
-- [The \[FromFrom.GetName\]](STH_maquis_dmz_story.31.md) (`STH_maquis_dmz_story.31`) - from the event's own effects (not a specific option)
-- [`STH_maquis_dmz_story.40`](STH_maquis_dmz_story.40.md) - from the event's own effects (not a specific option)
+- [The Maquis](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.30.md) (`STH_maquis_dmz_story.30`) - from the event's own effects (not a specific option)
+- [The \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.31.md) (`STH_maquis_dmz_story.31`) - from the event's own effects (not a specific option)
+- [`STH_maquis_dmz_story.40`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.40.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md); this event is at depth 1.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md)
-- depth 1: [`STH_maquis_dmz_story.4`](STH_maquis_dmz_story.4.md) <- **this event**
+- depth 0: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md)
+- depth 1: [`STH_maquis_dmz_story.4`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.4.md) <- **this event**
 
 ## Flags set by this event
 
@@ -131,4 +131,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

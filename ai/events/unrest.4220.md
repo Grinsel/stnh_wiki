@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `unrest.4220`
-- **Listed in:** [Events > unrest](groups/unrest.md)
+- **Listed in:** [Events > unrest](https://www.stnewhorizons.org/ai/events/groups/unrest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4220](https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4220)
 
 ## Properties
@@ -66,17 +66,17 @@ Button text key: `EXCELLENT`
 
 Events that fire this event:
 
-- [Unrest: Revolt on \[Root.Target.GetName\]!](unrest.4200.md) (`unrest.4200`) - via its own effects (not a specific option)
+- [Unrest: Revolt on \[Root.Target.GetName\]!](https://www.stnewhorizons.org/ai/events/unrest.4200.md) (`unrest.4200`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Unrest: Revolt on \[Root.Target.GetName\]!](unrest.4200.md) (`unrest.4200`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Unrest: Revolt on \[Root.Target.GetName\]!](https://www.stnewhorizons.org/ai/events/unrest.4200.md) (`unrest.4200`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Unrest: Revolt on \[Root.Target.GetName\]!](unrest.4200.md) (`unrest.4200`)
-- depth 1: [The Annexation of \[rebel_planet.GetName\]](unrest.4220.md) (`unrest.4220`) <- **this event**
+- depth 0: [Unrest: Revolt on \[Root.Target.GetName\]!](https://www.stnewhorizons.org/ai/events/unrest.4200.md) (`unrest.4200`)
+- depth 1: [The Annexation of \[rebel_planet.GetName\]](https://www.stnewhorizons.org/ai/events/unrest.4220.md) (`unrest.4220`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

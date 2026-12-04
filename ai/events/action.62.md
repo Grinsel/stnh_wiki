@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.62`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.62](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.62)
 
 ## Properties
@@ -41,18 +41,18 @@ Button text key: `OK`
 
 Events that fire this event:
 
-- [`action.61`](action.61.md) - via its own effects (not a specific option)
+- [`action.61`](https://www.stnewhorizons.org/ai/events/action.61.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`action.61`](action.61.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`action.61`](https://www.stnewhorizons.org/ai/events/action.61.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`action.61`](action.61.md)
-- depth 1: [End of the \[LastKilledCountryName\]](action.62.md) (`action.62`) <- **this event**
-- depth 1: [End of the \[LastKilledCountryName\]](action.63.md) (`action.63`)
+- depth 0: [`action.61`](https://www.stnewhorizons.org/ai/events/action.61.md)
+- depth 1: [End of the \[LastKilledCountryName\]](https://www.stnewhorizons.org/ai/events/action.62.md) (`action.62`) <- **this event**
+- depth 1: [End of the \[LastKilledCountryName\]](https://www.stnewhorizons.org/ai/events/action.63.md) (`action.63`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

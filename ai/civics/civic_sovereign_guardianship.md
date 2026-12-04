@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_sovereign_guardianship`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_sovereign_guardianship](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_sovereign_guardianship)
 
 ## Properties
@@ -81,18 +81,18 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (8)
 
-- [Corporate Protectorate](civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
-- [Eager Explorers](civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
-- [Exploration Protocols](civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Inward Perfection](civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
-- [Privatized Exploration](civic_privatized_exploration.md) (`civic_privatized_exploration`) - in: requirements
-- [Reanimators](civic_reanimated_armies.md) (`civic_reanimated_armies`) - in: requirements
-- [Stargazers](civic_hive_stargazers.md) (`civic_hive_stargazers`) - in: requirements
+- [Corporate Protectorate](https://www.stnewhorizons.org/ai/civics/civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
+- [Eager Explorers](https://www.stnewhorizons.org/ai/civics/civic_eager_explorers.md) (`civic_eager_explorers`) - in: requirements
+- [Exploration Protocols](https://www.stnewhorizons.org/ai/civics/civic_machine_exploration_protocol.md) (`civic_machine_exploration_protocol`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
+- [Privatized Exploration](https://www.stnewhorizons.org/ai/civics/civic_privatized_exploration.md) (`civic_privatized_exploration`) - in: requirements
+- [Reanimators](https://www.stnewhorizons.org/ai/civics/civic_reanimated_armies.md) (`civic_reanimated_armies`) - in: requirements
+- [Stargazers](https://www.stnewhorizons.org/ai/civics/civic_hive_stargazers.md) (`civic_hive_stargazers`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (3)
 
@@ -100,16 +100,16 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Defensive Union](../governments/gov_defensive_union.md) (`gov_defensive_union`) - in: requirements
+- [Defensive Union](https://www.stnewhorizons.org/ai/governments/gov_defensive_union.md) (`gov_defensive_union`) - in: requirements
 
 ### Civics (1)
 
-- [Corporate Protectorate](civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
+- [Corporate Protectorate](https://www.stnewhorizons.org/ai/civics/civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
 
 ### Councilors (1)
 
-- [First Citadel](../councilors/councilor_sovereign_guardianship.md) (`councilor_sovereign_guardianship`) - in: civic
+- [First Citadel](https://www.stnewhorizons.org/ai/councilors/councilor_sovereign_guardianship.md) (`councilor_sovereign_guardianship`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

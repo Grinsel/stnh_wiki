@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_trill_mechanics.200`
-- **Listed in:** [Events > STH_trill_mechanics](groups/sth-trill-mechanics.md)
+- **Listed in:** [Events > STH_trill_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-trill-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.200](https://www.stnewhorizons.org/events.html?namespace=STH_trill_mechanics&selectedEvent=STH_trill_mechanics.200)
 
 ## Properties
@@ -72,7 +72,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Flag: Temp Trill Flag
             - `days = 5`
           - +200 Add Experience
-        - Trigger event [STH_trill_mechanics.201](STH_trill_mechanics.201.md)
+        - Trigger event [STH_trill_mechanics.201](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.201.md)
 
 ## Triggered by On-Actions
 
@@ -84,16 +84,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_trill_mechanics.201`](STH_trill_mechanics.201.md) - from the event's own effects (not a specific option)
+- [`STH_trill_mechanics.201`](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.201.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_trill_mechanics.200`](STH_trill_mechanics.200.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_trill_mechanics.200`](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.200.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_trill_mechanics.200`](STH_trill_mechanics.200.md) <- **this event**
-- depth 1: [`STH_trill_mechanics.201`](STH_trill_mechanics.201.md)
+- depth 0: [`STH_trill_mechanics.200`](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.200.md) <- **this event**
+- depth 1: [`STH_trill_mechanics.201`](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.201.md)
 
 ## Flags set by this event
 
@@ -101,4 +101,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_undine_anticloak_1`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_undine_anticloak_1](https://www.stnewhorizons.org/tech.html?focus=tech_physics_undine_anticloak_1)
 
 ## Properties
@@ -26,7 +26,7 @@ Using powerful projection waves we can equip our ships with the ability to detec
 
 All of these must be researched first:
 
-- [Organic Computational Node](tech_physics_11037.md) (`tech_physics_11037`)
+- [Organic Computational Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11037.md) (`tech_physics_11037`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

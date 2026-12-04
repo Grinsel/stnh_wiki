@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nemesis.45`
-- **Listed in:** [Events > STH_nemesis](groups/sth-nemesis.md)
+- **Listed in:** [Events > STH_nemesis](https://www.stnewhorizons.org/ai/events/groups/sth-nemesis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.45](https://www.stnewhorizons.org/events.html?namespace=STH_nemesis&selectedEvent=STH_nemesis.45)
 
 ## Properties
@@ -43,33 +43,33 @@ Button text key: `STH_nemesis.45.a`
 
 - **The owner:**
   - Medium Fixed Unity Cost: **yes**
-  - Trigger event [STH_nemesis.46](STH_nemesis.46.md) after 5 days
+  - Trigger event [STH_nemesis.46](https://www.stnewhorizons.org/ai/events/STH_nemesis.46.md) after 5 days
 - **For every country:**
   - **Where:**
     - Has communications with Target "romulan star empire"
     - **Not:** Is the same as The root scope
     - **Not:** Country flag *"sth_nemesis_target_country"* is set
-  - Trigger event [STH_nemesis.46](STH_nemesis.46.md) after 2 days
+  - Trigger event [STH_nemesis.46](https://www.stnewhorizons.org/ai/events/STH_nemesis.46.md) after 2 days
 
 ### Triggers events
 
-- [Reman Scimitar Victorious](STH_nemesis.46.md) (`STH_nemesis.46`)
+- [Reman Scimitar Victorious](https://www.stnewhorizons.org/ai/events/STH_nemesis.46.md) (`STH_nemesis.46`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Reman Scimitar Victorious](STH_nemesis.46.md) (`STH_nemesis.46`) - from option 1
+- [Reman Scimitar Victorious](https://www.stnewhorizons.org/ai/events/STH_nemesis.46.md) (`STH_nemesis.46`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Ship Fails to escape](STH_nemesis.45.md) (`STH_nemesis.45`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Ship Fails to escape](https://www.stnewhorizons.org/ai/events/STH_nemesis.45.md) (`STH_nemesis.45`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ship Fails to escape](STH_nemesis.45.md) (`STH_nemesis.45`) <- **this event**
-- depth 1: [Reman Scimitar Victorious](STH_nemesis.46.md) (`STH_nemesis.46`)
+- depth 0: [Ship Fails to escape](https://www.stnewhorizons.org/ai/events/STH_nemesis.45.md) (`STH_nemesis.45`) <- **this event**
+- depth 1: [Reman Scimitar Victorious](https://www.stnewhorizons.org/ai/events/STH_nemesis.46.md) (`STH_nemesis.46`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_syncretic_evolution`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_syncretic_evolution](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_syncretic_evolution)
 
 ## Properties
@@ -55,17 +55,17 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (7)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Life-Seeded](civic_life_seeded.md) (`civic_life_seeded`) - in: requirements
-- [Mechanist](civic_mechanists.md) (`civic_mechanists`) - in: requirements
-- [Post-Apocalyptic](civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
-- [Shared Burdens](civic_shared_burden.md) (`civic_shared_burden`) - in: requirements
-- [Slaver Guilds](civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Life-Seeded](https://www.stnewhorizons.org/ai/civics/civic_life_seeded.md) (`civic_life_seeded`) - in: requirements
+- [Mechanist](https://www.stnewhorizons.org/ai/civics/civic_mechanists.md) (`civic_mechanists`) - in: requirements
+- [Post-Apocalyptic](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
+- [Shared Burdens](https://www.stnewhorizons.org/ai/civics/civic_shared_burden.md) (`civic_shared_burden`) - in: requirements
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (6)
 
@@ -73,19 +73,19 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (6)
 
-- [Agrarian Idyll](civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Mechanist](civic_mechanists.md) (`civic_mechanists`) - in: requirements
-- [Post-Apocalyptic](civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
-- [Slave Masters](civic_slaver_superior.md) (`civic_slaver_superior`) - in: requirements
-- [Slaver Guilds](civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
+- [Agrarian Idyll](https://www.stnewhorizons.org/ai/civics/civic_agrarian_idyll.md) (`civic_agrarian_idyll`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Mechanist](https://www.stnewhorizons.org/ai/civics/civic_mechanists.md) (`civic_mechanists`) - in: requirements
+- [Post-Apocalyptic](https://www.stnewhorizons.org/ai/civics/civic_post_apocalyptic.md) (`civic_post_apocalyptic`) - in: requirements
+- [Slave Masters](https://www.stnewhorizons.org/ai/civics/civic_slaver_superior.md) (`civic_slaver_superior`) - in: requirements
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Oschean Hunters](../empires/OscheanHunters.md) (`OscheanHunters`) - as civic
+- [Oschean Hunters](https://www.stnewhorizons.org/ai/empires/OscheanHunters.md) (`OscheanHunters`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

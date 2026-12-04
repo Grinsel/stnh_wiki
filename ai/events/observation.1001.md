@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1001`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1001](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1001)
 
 ## Properties
@@ -67,11 +67,11 @@ Button text key: `observation.1001.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [observation.1004](observation.1004.md) after 900 days (random delay up to 1800 days)
+  - Trigger event [observation.1004](https://www.stnewhorizons.org/ai/events/observation.1004.md) after 900 days (random delay up to 1800 days)
 
 ### Triggers events
 
-- [Breakthrough on \[pre_ftl_planet.GetName\]!](observation.1004.md) (`observation.1004`)
+- [Breakthrough on \[pre_ftl_planet.GetName\]!](https://www.stnewhorizons.org/ai/events/observation.1004.md) (`observation.1004`)
 
 ## After Effects
 
@@ -84,24 +84,24 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`observation.1000`](observation.1000.md) - via its own effects (not a specific option)
+- [`observation.1000`](https://www.stnewhorizons.org/ai/events/observation.1000.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Breakthrough on \[pre_ftl_planet.GetName\]!](observation.1004.md) (`observation.1004`) - from option 2
+- [Breakthrough on \[pre_ftl_planet.GetName\]!](https://www.stnewhorizons.org/ai/events/observation.1004.md) (`observation.1004`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`observation.1000`](observation.1000.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`observation.1000`](https://www.stnewhorizons.org/ai/events/observation.1000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.1000`](observation.1000.md)
-- depth 1: [Abduction Proposal](observation.1001.md) (`observation.1001`) <- **this event**
-- depth 2: [Breakthrough on \[pre_ftl_planet.GetName\]!](observation.1004.md) (`observation.1004`)
+- depth 0: [`observation.1000`](https://www.stnewhorizons.org/ai/events/observation.1000.md)
+- depth 1: [Abduction Proposal](https://www.stnewhorizons.org/ai/events/observation.1001.md) (`observation.1001`) <- **this event**
+- depth 2: [Breakthrough on \[pre_ftl_planet.GetName\]!](https://www.stnewhorizons.org/ai/events/observation.1004.md) (`observation.1004`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `diplomatic.10`
-- **Listed in:** [Events > diplomatic](groups/diplomatic.md)
+- **Listed in:** [Events > diplomatic](https://www.stnewhorizons.org/ai/events/groups/diplomatic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.10](https://www.stnewhorizons.org/events.html?namespace=diplomatic&selectedEvent=diplomatic.10)
 
 ## Properties
@@ -39,11 +39,11 @@ Button text key: `diplomatic.10.a`
   - Status: **yes**
 - Apply opinion modifier *"encroaching_scientists"* towards FROMFROM
 - **FROMFROM:**
-  - Trigger event [diplomatic.11](diplomatic.11.md) after 7 days
+  - Trigger event [diplomatic.11](https://www.stnewhorizons.org/ai/events/diplomatic.11.md) after 7 days
 
 ### Triggers events
 
-- [\[From.GetName\] Closes Borders](diplomatic.11.md) (`diplomatic.11`)
+- [\[From.GetName\] Closes Borders](https://www.stnewhorizons.org/ai/events/diplomatic.11.md) (`diplomatic.11`)
 
 ## Option 2 of 2: Science vessels are fellow researchers, not spies.
 
@@ -57,30 +57,30 @@ Button text key: `diplomatic.10.b`
 
 Events that fire this event:
 
-- [`diplomatic.9`](diplomatic.9.md) - via its own effects (not a specific option)
+- [`diplomatic.9`](https://www.stnewhorizons.org/ai/events/diplomatic.9.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[From.GetName\] Closes Borders](diplomatic.11.md) (`diplomatic.11`) - from option 1
+- [\[From.GetName\] Closes Borders](https://www.stnewhorizons.org/ai/events/diplomatic.11.md) (`diplomatic.11`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 9 events linked by triggering. Chain start: [`diplomatic.9`](diplomatic.9.md); this event is at depth 1.
+Part of a chain of 9 events linked by triggering. Chain start: [`diplomatic.9`](https://www.stnewhorizons.org/ai/events/diplomatic.9.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`diplomatic.9`](diplomatic.9.md)
-- depth 1: [Researchers Suspect Foreign Ships](diplomatic.10.md) (`diplomatic.10`) <- **this event**
-- depth 1: [\[From.From.GetName\] Suspected of Mapping Genome](diplomatic.12.md) (`diplomatic.12`)
-- depth 1: [Prying \[From.From.GetAdj\] Scientist](diplomatic.15.md) (`diplomatic.15`)
-- depth 2: [\[From.GetName\] Closes Borders](diplomatic.11.md) (`diplomatic.11`)
-- depth 2: [\[From.GetName\] Closes Borders](diplomatic.13.md) (`diplomatic.13`)
-- depth 2: [\[From.GetName\] Closes Borders](diplomatic.16.md) (`diplomatic.16`)
-- depth 2: [Heretical Discovery in \[From.GetName\]](diplomatic.17.md) (`diplomatic.17`)
-- depth 3: [\[encroaching_research_leader.GetName\] Publishes Heresy](diplomatic.18.md) (`diplomatic.18`)
+- depth 0: [`diplomatic.9`](https://www.stnewhorizons.org/ai/events/diplomatic.9.md)
+- depth 1: [Researchers Suspect Foreign Ships](https://www.stnewhorizons.org/ai/events/diplomatic.10.md) (`diplomatic.10`) <- **this event**
+- depth 1: [\[From.From.GetName\] Suspected of Mapping Genome](https://www.stnewhorizons.org/ai/events/diplomatic.12.md) (`diplomatic.12`)
+- depth 1: [Prying \[From.From.GetAdj\] Scientist](https://www.stnewhorizons.org/ai/events/diplomatic.15.md) (`diplomatic.15`)
+- depth 2: [\[From.GetName\] Closes Borders](https://www.stnewhorizons.org/ai/events/diplomatic.11.md) (`diplomatic.11`)
+- depth 2: [\[From.GetName\] Closes Borders](https://www.stnewhorizons.org/ai/events/diplomatic.13.md) (`diplomatic.13`)
+- depth 2: [\[From.GetName\] Closes Borders](https://www.stnewhorizons.org/ai/events/diplomatic.16.md) (`diplomatic.16`)
+- depth 2: [Heretical Discovery in \[From.GetName\]](https://www.stnewhorizons.org/ai/events/diplomatic.17.md) (`diplomatic.17`)
+- depth 3: [\[encroaching_research_leader.GetName\] Publishes Heresy](https://www.stnewhorizons.org/ai/events/diplomatic.18.md) (`diplomatic.18`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

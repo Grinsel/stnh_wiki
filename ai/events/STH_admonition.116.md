@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.116`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.116](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.116)
 
 ## Properties
@@ -82,39 +82,39 @@ Button text key: `sth_understood`
 
 ### Effects
 
-- Trigger event [STH_admonition.119](STH_admonition.119.md) after 10 days (random delay up to 5 days)
+- Trigger event [STH_admonition.119](https://www.stnewhorizons.org/ai/events/STH_admonition.119.md) after 10 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [`STH_admonition.119`](STH_admonition.119.md)
+- [`STH_admonition.119`](https://www.stnewhorizons.org/ai/events/STH_admonition.119.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Romulan Sun Supernova](STH_admonition.115.md) (`STH_admonition.115`) - via option 1 "Understood."
+- [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.115.md) (`STH_admonition.115`) - via option 1 "Understood."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_admonition.119`](STH_admonition.119.md) - from option 1
+- [`STH_admonition.119`](https://www.stnewhorizons.org/ai/events/STH_admonition.119.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 8.
+Part of a chain of 27 events linked by triggering. Chain start: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Romulan Empire requires aid](STH_admonition.107.md) (`STH_admonition.107`)
-- depth 1: [Romulan Sun Supernova](STH_admonition.108.md) (`STH_admonition.108`)
-- depth 2: [`STH_admonition.112`](STH_admonition.112.md)
-- depth 3: [Romulan Sun Supernova](STH_admonition.113.md) (`STH_admonition.113`)
-- depth 4: [Romulan Sun Supernova](STH_admonition.114.md) (`STH_admonition.114`)
-- depth 5: [Romulan Sun Supernova](STH_admonition.117.md) (`STH_admonition.117`)
-- depth 6: [Romulan Sun Supernova](STH_admonition.118.md) (`STH_admonition.118`)
-- depth 7: [Romulan Sun Supernova](STH_admonition.115.md) (`STH_admonition.115`)
-- depth 8: [Romulan Sun Supernova](STH_admonition.116.md) (`STH_admonition.116`) <- **this event**
+- depth 0: [The Romulan Empire requires aid](https://www.stnewhorizons.org/ai/events/STH_admonition.107.md) (`STH_admonition.107`)
+- depth 1: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.108.md) (`STH_admonition.108`)
+- depth 2: [`STH_admonition.112`](https://www.stnewhorizons.org/ai/events/STH_admonition.112.md)
+- depth 3: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.113.md) (`STH_admonition.113`)
+- depth 4: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.114.md) (`STH_admonition.114`)
+- depth 5: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.117.md) (`STH_admonition.117`)
+- depth 6: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.118.md) (`STH_admonition.118`)
+- depth 7: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.115.md) (`STH_admonition.115`)
+- depth 8: [Romulan Sun Supernova](https://www.stnewhorizons.org/ai/events/STH_admonition.116.md) (`STH_admonition.116`) <- **this event**
 
 ## Flags set by this event
 
@@ -122,4 +122,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

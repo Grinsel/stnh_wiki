@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.526`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.526](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.526)
 
 ## Properties
@@ -54,14 +54,14 @@ Button text key: `STH_expedition_4.526.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_expedition_4.528](STH_expedition_4.528.md) after 1 days
+      - Trigger event [STH_expedition_4.528](https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.md) after 1 days
     - **20:**
-      - Trigger event [STH_expedition_4.529](STH_expedition_4.529.md) after 1 days
+      - Trigger event [STH_expedition_4.529](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) after 1 days
 
 ### Triggers events
 
-- [Diplomatic Success](STH_expedition_4.528.md) (`STH_expedition_4.528`)
-- [Diplomatic Failure](STH_expedition_4.529.md) (`STH_expedition_4.529`)
+- [Diplomatic Success](https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.md) (`STH_expedition_4.528`)
+- [Diplomatic Failure](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) (`STH_expedition_4.529`)
 
 ## Option 2 of 3: Host the conference.
 
@@ -73,14 +73,14 @@ Button text key: `STH_expedition_4.526.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_expedition_4.528](STH_expedition_4.528.md) after 1 days
+      - Trigger event [STH_expedition_4.528](https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.md) after 1 days
     - **40:**
-      - Trigger event [STH_expedition_4.529](STH_expedition_4.529.md) after 1 days
+      - Trigger event [STH_expedition_4.529](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) after 1 days
 
 ### Triggers events
 
-- [Diplomatic Success](STH_expedition_4.528.md) (`STH_expedition_4.528`)
-- [Diplomatic Failure](STH_expedition_4.529.md) (`STH_expedition_4.529`)
+- [Diplomatic Success](https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.md) (`STH_expedition_4.528`)
+- [Diplomatic Failure](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) (`STH_expedition_4.529`)
 
 ## Option 3 of 3: Sabotage the conference.
 
@@ -91,11 +91,11 @@ Button text key: `STH_expedition_4.526.c`
 - Medium Fixed Influence Cost: **yes**
 - Set country flag *"STH_expedition_4_sabotage"* (15 days)
 - ***Behind the scenes:***
-  - Trigger event [STH_expedition_4.529](STH_expedition_4.529.md) after 1 days
+  - Trigger event [STH_expedition_4.529](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) after 1 days
 
 ### Triggers events
 
-- [Diplomatic Failure](STH_expedition_4.529.md) (`STH_expedition_4.529`)
+- [Diplomatic Failure](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) (`STH_expedition_4.529`)
 
 ### Flags set
 
@@ -105,26 +105,26 @@ Button text key: `STH_expedition_4.526.c`
 
 Events that fire this event:
 
-- [Diplomatic Conference.](STH_expedition_4.522.md) (`STH_expedition_4.522`) - via option 1 "Accept."
+- [Diplomatic Conference.](https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.md) (`STH_expedition_4.522`) - via option 1 "Accept."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Diplomatic Success](STH_expedition_4.528.md) (`STH_expedition_4.528`) - from option 1, option 2
-- [Diplomatic Failure](STH_expedition_4.529.md) (`STH_expedition_4.529`) - from option 1, option 2, option 3
+- [Diplomatic Success](https://www.stnewhorizons.org/ai/events/STH_expedition_4.528.md) (`STH_expedition_4.528`) - from option 1, option 2
+- [Diplomatic Failure](https://www.stnewhorizons.org/ai/events/STH_expedition_4.529.md) (`STH_expedition_4.529`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](STH_expedition_4.426.md); this event is at depth 4.
+Part of a chain of 18 events linked by triggering. Chain start: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_4.426`](STH_expedition_4.426.md)
-- depth 1: [Diplomatic Conference](STH_expedition_4.520.md) (`STH_expedition_4.520`)
-- depth 2: [Diplomatic Conference](STH_expedition_4.521.md) (`STH_expedition_4.521`)
-- depth 3: [Diplomatic Conference.](STH_expedition_4.522.md) (`STH_expedition_4.522`)
-- depth 4: [Diplomatic Conference Accepted](STH_expedition_4.526.md) (`STH_expedition_4.526`) <- **this event**
+- depth 0: [`STH_expedition_4.426`](https://www.stnewhorizons.org/ai/events/STH_expedition_4.426.md)
+- depth 1: [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.520.md) (`STH_expedition_4.520`)
+- depth 2: [Diplomatic Conference](https://www.stnewhorizons.org/ai/events/STH_expedition_4.521.md) (`STH_expedition_4.521`)
+- depth 3: [Diplomatic Conference.](https://www.stnewhorizons.org/ai/events/STH_expedition_4.522.md) (`STH_expedition_4.522`)
+- depth 4: [Diplomatic Conference Accepted](https://www.stnewhorizons.org/ai/events/STH_expedition_4.526.md) (`STH_expedition_4.526`) <- **this event**
 
 ## Flags set by this event
 
@@ -132,4 +132,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

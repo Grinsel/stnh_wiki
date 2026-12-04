@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2001`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2001](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2001)
 
 ## Properties
@@ -56,14 +56,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.2002](STH_relics_flavour.2002.md) after 30 days
+  - Trigger event [STH_relics_flavour.2002](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) after 30 days
 - **Begin event chain:**
   - Event Chain: Stone Of Gol Chain
   - **Target:** THIS
 
 ### Triggers events
 
-- [Stone of Gol](STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
 
 ## Option 2 of 3: We agree, it is our heritage.
 
@@ -78,14 +78,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_relics_flavour.2002](STH_relics_flavour.2002.md) after 30 days
+  - Trigger event [STH_relics_flavour.2002](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) after 30 days
 - **Begin event chain:**
   - Event Chain: Stone Of Gol Chain
   - **Target:** THIS
 
 ### Triggers events
 
-- [Stone of Gol](STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
 
 ## Option 3 of 3: This is nonsense. We decline.
 
@@ -99,23 +99,23 @@ Button text key: `STH_relics_flavour.2001.c`
 
 Events that fire this event:
 
-- [`STH_relics_flavour.2000`](STH_relics_flavour.2000.md) - via its own effects (not a specific option)
+- [`STH_relics_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2000.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Stone of Gol](STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`) - from option 1, option 2
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_relics_flavour.2000`](STH_relics_flavour.2000.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_relics_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.2000`](STH_relics_flavour.2000.md)
-- depth 1: [Vulcan Archaeologist](STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`) <- **this event**
-- depth 2: [Stone of Gol](STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
+- depth 0: [`STH_relics_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2000.md)
+- depth 1: [Vulcan Archaeologist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`) <- **this event**
+- depth 2: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`)
 
 ## Situation log event chains
 
@@ -127,7 +127,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `stone_of_gol_clues` (goal 3)
 - **Picture:** `sth_GFX_evt_stone_of_gol`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (4):** [Stone of Gol](STH_relics_flavour.2010.md) (`STH_relics_flavour.2010`), [Stone of Gol](STH_relics_flavour.2021.md) (`STH_relics_flavour.2021`), [Stone of Gol](STH_relics_flavour.2031.md) (`STH_relics_flavour.2031`), [Stone of Gol](STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`)
+- **Other events referring to it (4):** [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2010.md) (`STH_relics_flavour.2010`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2021.md) (`STH_relics_flavour.2021`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2031.md) (`STH_relics_flavour.2031`), [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`)
 
 ## Flags set by this event
 
@@ -135,4 +135,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

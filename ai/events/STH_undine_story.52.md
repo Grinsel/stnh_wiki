@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.52`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.52](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.52)
 
 ## Properties
@@ -154,16 +154,16 @@ Button text key: `STH_undine_story.52.a`
 
 Events that fire this event:
 
-- [Alien ship found](STH_undine_story.51.md) (`STH_undine_story.51`) - via option 1 "This is alarming."
+- [Alien ship found](https://www.stnewhorizons.org/ai/events/STH_undine_story.51.md) (`STH_undine_story.51`) - via option 1 "This is alarming."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Alien ship found](STH_undine_story.51.md) (`STH_undine_story.51`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Alien ship found](https://www.stnewhorizons.org/ai/events/STH_undine_story.51.md) (`STH_undine_story.51`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Alien ship found](STH_undine_story.51.md) (`STH_undine_story.51`)
-- depth 1: [Fluidic Rifts](STH_undine_story.52.md) (`STH_undine_story.52`) <- **this event**
+- depth 0: [Alien ship found](https://www.stnewhorizons.org/ai/events/STH_undine_story.51.md) (`STH_undine_story.51`)
+- depth 1: [Fluidic Rifts](https://www.stnewhorizons.org/ai/events/STH_undine_story.52.md) (`STH_undine_story.52`) <- **this event**
 
 ## Flags set by this event
 
@@ -171,4 +171,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

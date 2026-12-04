@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_diplomacy`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_diplomacy](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_diplomacy)
 
 ## Properties
@@ -26,14 +26,14 @@ How we treat others will reflect on how they view us. Are alien races to be ensl
 
 All of these must be researched first:
 
-- [Xeno Diplomacy](tech_xeno_diplomacy.md) (`tech_xeno_diplomacy`)
+- [Xeno Diplomacy](https://www.stnewhorizons.org/ai/tech/tech_xeno_diplomacy.md) (`tech_xeno_diplomacy`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Adaptive Linguacode Translator](tech_society_adapting_429.md) (`tech_society_adapting_429`)
-- [Institute for Slave Labour](tech_society_that_487.md) (`tech_society_that_487`)
+- [Adaptive Linguacode Translator](https://www.stnewhorizons.org/ai/tech/tech_society_adapting_429.md) (`tech_society_adapting_429`)
+- [Institute for Slave Labour](https://www.stnewhorizons.org/ai/tech/tech_society_that_487.md) (`tech_society_that_487`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_1.8`
-- **Listed in:** [Events > STH_expedition_1](groups/sth-expedition-1.md)
+- **Listed in:** [Events > STH_expedition_1](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.8](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_1&selectedEvent=STH_expedition_1.8)
 
 ## Properties
@@ -55,9 +55,9 @@ Button text key: `STH_expedition.8.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **90:**
-      - Trigger event [STH_expedition_1.9](STH_expedition_1.9.md) after 3 days
+      - Trigger event [STH_expedition_1.9](https://www.stnewhorizons.org/ai/events/STH_expedition_1.9.md) after 3 days
     - **10:**
-      - Trigger event [STH_expedition_1.10](STH_expedition_1.10.md) after 3 days
+      - Trigger event [STH_expedition_1.10](https://www.stnewhorizons.org/ai/events/STH_expedition_1.10.md) after 3 days
   - **Randomly choose one of:**
     - **33:**
       - Set country flag *"STH_expedition_1_9_1"* (10 days)
@@ -68,8 +68,8 @@ Button text key: `STH_expedition.8.a`
 
 ### Triggers events
 
-- [Three Year Mission 1: Planet Survey](STH_expedition_1.9.md) (`STH_expedition_1.9`)
-- [Three Year Mission 1: Planet Survey](STH_expedition_1.10.md) (`STH_expedition_1.10`)
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_1.9.md) (`STH_expedition_1.9`)
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_1.10.md) (`STH_expedition_1.10`)
 
 ### Flags set
 
@@ -79,25 +79,25 @@ Button text key: `STH_expedition.8.a`
 
 Events that fire this event:
 
-- [`STH_expedition_1.1`](STH_expedition_1.1.md) - via its own effects (not a specific option)
-- [`STH_expedition_1.6`](STH_expedition_1.6.md) - via its own effects (not a specific option)
-- [`STH_expedition_1.7`](STH_expedition_1.7.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.6`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.6.md) - via its own effects (not a specific option)
+- [`STH_expedition_1.7`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.7.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Three Year Mission 1: Planet Survey](STH_expedition_1.9.md) (`STH_expedition_1.9`) - from option 1
-- [Three Year Mission 1: Planet Survey](STH_expedition_1.10.md) (`STH_expedition_1.10`) - from option 1
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_1.9.md) (`STH_expedition_1.9`) - from option 1
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_1.10.md) (`STH_expedition_1.10`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](STH_expedition_1.1.md); this event is at depth 1.
+Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_1.1`](STH_expedition_1.1.md)
-- depth 1: [Three Year Mission 1: Planet Survey](STH_expedition_1.8.md) (`STH_expedition_1.8`) <- **this event**
+- depth 0: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md)
+- depth 1: [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_1.8.md) (`STH_expedition_1.8`) <- **this event**
 
 ## Flags set by this event
 
@@ -105,4 +105,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

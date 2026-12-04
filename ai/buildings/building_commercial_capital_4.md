@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_commercial_capital_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_commercial_capital_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_commercial_capital_4)
 
 ## Properties
@@ -24,21 +24,21 @@ Capitol Building Scaling the complex to the size of a capital takes business tra
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgrades To
 
-- [Main Commercial Capital](building_commercial_capital_5.md) (`building_commercial_capital_5`)
+- [Main Commercial Capital](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_5.md) (`building_commercial_capital_5`)
 
 ## Upgraded from
 
-- [Commercial Complex](building_commercial_capital_3.md) (`building_commercial_capital_3`)
+- [Commercial Complex](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_3.md) (`building_commercial_capital_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Commercial Complex](building_commercial_capital_3.md) (`building_commercial_capital_3`)
-2. [Commercial Capital](building_commercial_capital_4.md) (`building_commercial_capital_4`) (this building)
-3. [Main Commercial Capital](building_commercial_capital_5.md) (`building_commercial_capital_5`)
+1. [Commercial Complex](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_3.md) (`building_commercial_capital_3`)
+2. [Commercial Capital](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_4.md) (`building_commercial_capital_4`) (this building)
+3. [Main Commercial Capital](https://www.stnewhorizons.org/ai/buildings/building_commercial_capital_5.md) (`building_commercial_capital_5`)
 
 ## Resources
 
@@ -54,14 +54,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Merchant](../jobs/merchant.md) (`merchant`): +100 (planet modifier)
-- [Trader](../jobs/commerce.md) (`commerce`): +600 (planet modifier)
+- [Merchant](https://www.stnewhorizons.org/ai/jobs/merchant.md) (`merchant`): +100 (planet modifier)
+- [Trader](https://www.stnewhorizons.org/ai/jobs/commerce.md) (`commerce`): +600 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -96,4 +96,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

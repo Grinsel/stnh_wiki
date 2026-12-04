@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_KLINGON_1_SMALL`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_1_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_1_SMALL)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [DuQwl Light Raider](../tech/tech_engineering_industry_1310.md) (`tech_engineering_industry_1310`)
+- [DuQwl Light Raider](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1310.md) (`tech_engineering_industry_1310`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [S'Kul Raider Wing](HANGAR_KLINGON_2_SMALL.md) (`HANGAR_KLINGON_2_SMALL`)
-- **Upgrade path from here:** DuQwl Raider Wing -> [S'Kul Raider Wing](HANGAR_KLINGON_2_SMALL.md) (`HANGAR_KLINGON_2_SMALL`) -> [Fer'Jai Interceptor](HANGAR_KLINGON_3_SMALL.md) (`HANGAR_KLINGON_3_SMALL`) -> [NuQ'Duj Assault Fighter](HANGAR_KLINGON_4_SMALL.md) (`HANGAR_KLINGON_4_SMALL`)
+- **Upgrades to:** [S'Kul Raider Wing](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_2_SMALL.md) (`HANGAR_KLINGON_2_SMALL`)
+- **Upgrade path from here:** DuQwl Raider Wing -> [S'Kul Raider Wing](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_2_SMALL.md) (`HANGAR_KLINGON_2_SMALL`) -> [Fer'Jai Interceptor](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_3_SMALL.md) (`HANGAR_KLINGON_3_SMALL`) -> [NuQ'Duj Assault Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_4_SMALL.md) (`HANGAR_KLINGON_4_SMALL`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

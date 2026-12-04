@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_ship.51`
-- **Listed in:** [Events > STH_hero_ship](groups/sth-hero-ship.md)
+- **Listed in:** [Events > STH_hero_ship](https://www.stnewhorizons.org/ai/events/groups/sth-hero-ship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.51](https://www.stnewhorizons.org/events.html?namespace=STH_hero_ship&selectedEvent=STH_hero_ship.51)
 
 ## Properties
@@ -159,12 +159,12 @@ The option is only shown if:
       - **Target:** root.capital_scope
       - +50 Distance
       - Angle:
-- Trigger event [STH_hero_ship.200](STH_hero_ship.200.md) after 2 days
+- Trigger event [STH_hero_ship.200](https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.md) after 2 days
 - Remove country flag *"drydock_fed_hero_ship_nx"*
 
 ### Triggers events
 
-- [Getting from there to here](STH_hero_ship.200.md) (`STH_hero_ship.200`)
+- [Getting from there to here](https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.md) (`STH_hero_ship.200`)
 
 ### Flags set
 
@@ -184,38 +184,38 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_hero_ship.52](STH_hero_ship.52.md) after 1080 days (random delay up to 90 days)
+  - Trigger event [STH_hero_ship.52](https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.md) after 1080 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [The NX Project](STH_hero_ship.52.md) (`STH_hero_ship.52`)
+- [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.md) (`STH_hero_ship.52`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The NX Project](STH_hero_ship.50.md) (`STH_hero_ship.50`) - via option 1 "Proceed with the NX Project."
+- [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.md) (`STH_hero_ship.50`) - via option 1 "Proceed with the NX Project."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The NX Project](STH_hero_ship.52.md) (`STH_hero_ship.52`) - from option 4
-- [Getting from there to here](STH_hero_ship.200.md) (`STH_hero_ship.200`) - from option 3
+- [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.md) (`STH_hero_ship.52`) - from option 4
+- [Getting from there to here](https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.md) (`STH_hero_ship.200`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_hero_ship.49`](STH_hero_ship.49.md); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_hero_ship.49`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hero_ship.49`](STH_hero_ship.49.md)
-- depth 1: [The NX Project](STH_hero_ship.50.md) (`STH_hero_ship.50`)
-- depth 2: [The NX Project](STH_hero_ship.51.md) (`STH_hero_ship.51`) <- **this event**
-- depth 3: [Getting from there to here](STH_hero_ship.200.md) (`STH_hero_ship.200`)
-- depth 3: [The NX Project](STH_hero_ship.52.md) (`STH_hero_ship.52`)
-- depth 4: [`STH_hero_ship.201`](STH_hero_ship.201.md)
-- depth 4: [`STH_hero_ship.202`](STH_hero_ship.202.md)
+- depth 0: [`STH_hero_ship.49`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.49.md)
+- depth 1: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.50.md) (`STH_hero_ship.50`)
+- depth 2: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.51.md) (`STH_hero_ship.51`) <- **this event**
+- depth 3: [Getting from there to here](https://www.stnewhorizons.org/ai/events/STH_hero_ship.200.md) (`STH_hero_ship.200`)
+- depth 3: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_hero_ship.52.md) (`STH_hero_ship.52`)
+- depth 4: [`STH_hero_ship.201`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.201.md)
+- depth 4: [`STH_hero_ship.202`](https://www.stnewhorizons.org/ai/events/STH_hero_ship.202.md)
 
 ## Flags set by this event
 
@@ -223,4 +223,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

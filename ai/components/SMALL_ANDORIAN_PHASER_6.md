@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_ANDORIAN_PHASER_6`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANDORIAN_PHASER_6](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_ANDORIAN_PHASER_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Andorian Phaser VI: 90 Gigawatts
 
 Technologies required to use this component:
 
-- [Co-Efficient Phaser Matrix](../tech/tech_physics_01613.md) (`tech_physics_01613`)
+- [Co-Efficient Phaser Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_01613.md) (`tech_physics_01613`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Andorian Phaser V](SMALL_ANDORIAN_PHASER_5.md) (`SMALL_ANDORIAN_PHASER_5`)
+- **Upgraded from:** [Light Andorian Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_5.md) (`SMALL_ANDORIAN_PHASER_5`)
 
 ## Same component set (2)
 
 Other components in set `ANDORIAN_PHASER_6`:
 
-- [`LARGE_ANDORIAN_PHASER_6`](LARGE_ANDORIAN_PHASER_6.md) - Large
-- [Medium Andorian Phaser VI](MEDIUM_ANDORIAN_PHASER_6.md) (`MEDIUM_ANDORIAN_PHASER_6`) - Medium
+- [`LARGE_ANDORIAN_PHASER_6`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_6.md) - Large
+- [Medium Andorian Phaser VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_6.md) (`MEDIUM_ANDORIAN_PHASER_6`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

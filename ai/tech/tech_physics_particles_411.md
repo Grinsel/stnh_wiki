@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_411`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_411](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_411)
 
 ## Properties
@@ -26,13 +26,13 @@ Improvements to our power supply and storage devices allow for incremental impro
 
 All of these must be researched first:
 
-- [Co-Efficient Phaser Pulse](tech_physics_phaser_164.md) (`tech_physics_phaser_164`)
+- [Co-Efficient Phaser Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_164.md) (`tech_physics_phaser_164`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Co-Efficient Phaser Array](tech_physics_particles_412.md) (`tech_physics_particles_412`)
+- [Co-Efficient Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_412.md) (`tech_physics_particles_412`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Andorian Phaser IV](../components/EXTRA_LARGE_ANDORIAN_PHASER_4.md) (`EXTRA_LARGE_ANDORIAN_PHASER_4`)
-- [`LARGE_ANDORIAN_PHASER_4`](../components/LARGE_ANDORIAN_PHASER_4.md)
-- [Medium Andorian Phaser IV](../components/MEDIUM_ANDORIAN_PHASER_4.md) (`MEDIUM_ANDORIAN_PHASER_4`)
-- [Light Andorian Phaser IV](../components/SMALL_ANDORIAN_PHASER_4.md) (`SMALL_ANDORIAN_PHASER_4`)
+- [Very Heavy Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANDORIAN_PHASER_4.md) (`EXTRA_LARGE_ANDORIAN_PHASER_4`)
+- [`LARGE_ANDORIAN_PHASER_4`](https://www.stnewhorizons.org/ai/components/LARGE_ANDORIAN_PHASER_4.md)
+- [Medium Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/MEDIUM_ANDORIAN_PHASER_4.md) (`MEDIUM_ANDORIAN_PHASER_4`)
+- [Light Andorian Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_ANDORIAN_PHASER_4.md) (`SMALL_ANDORIAN_PHASER_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

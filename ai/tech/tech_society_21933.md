@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21933`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21933](https://www.stnewhorizons.org/tech.html?focus=tech_society_21933)
 
 ## Properties
@@ -26,13 +26,13 @@ The planetary reefs upon which we now rely are filled with challenge and torment
 
 All of these must be researched first:
 
-- [Hatchery Pods](tech_society_21932.md) (`tech_society_21932`)
+- [Hatchery Pods](https://www.stnewhorizons.org/ai/tech/tech_society_21932.md) (`tech_society_21932`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Solar Reef](tech_society_21934.md) (`tech_society_21934`)
+- [Solar Reef](https://www.stnewhorizons.org/ai/tech/tech_society_21934.md) (`tech_society_21934`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

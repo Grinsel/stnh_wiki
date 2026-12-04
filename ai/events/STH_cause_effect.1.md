@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.1`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.1](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.1)
 
 ## Properties
@@ -53,11 +53,11 @@ Button text key: `STH_cause_effect.1.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.2](STH_cause_effect.2.md)
+  - Trigger event [STH_cause_effect.2](https://www.stnewhorizons.org/ai/events/STH_cause_effect.2.md)
 
 ### Triggers events
 
-- [Cause and Effect](STH_cause_effect.2.md) (`STH_cause_effect.2`)
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.2.md) (`STH_cause_effect.2`)
 
 ## Option 2 of 2: We have no time for this.
 
@@ -66,11 +66,11 @@ Button text key: `STH_cause_effect.1.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.3](STH_cause_effect.3.md)
+  - Trigger event [STH_cause_effect.3](https://www.stnewhorizons.org/ai/events/STH_cause_effect.3.md)
 
 ### Triggers events
 
-- [Cause and Effect](STH_cause_effect.3.md) (`STH_cause_effect.3`)
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.3.md) (`STH_cause_effect.3`)
 
 ## Triggered by On-Actions
 
@@ -82,25 +82,25 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_cause_effect.100`](STH_cause_effect.100.md) - via its own effects (not a specific option)
+- [`STH_cause_effect.100`](https://www.stnewhorizons.org/ai/events/STH_cause_effect.100.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Cause and Effect](STH_cause_effect.2.md) (`STH_cause_effect.2`) - from option 1
-- [Cause and Effect](STH_cause_effect.3.md) (`STH_cause_effect.3`) - from option 2
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.2.md) (`STH_cause_effect.2`) - from option 1
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.3.md) (`STH_cause_effect.3`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_cause_effect.100`](STH_cause_effect.100.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_cause_effect.100`](https://www.stnewhorizons.org/ai/events/STH_cause_effect.100.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_cause_effect.100`](STH_cause_effect.100.md)
-- depth 1: [Cause and Effect](STH_cause_effect.1.md) (`STH_cause_effect.1`) <- **this event**
-- depth 2: [Cause and Effect](STH_cause_effect.2.md) (`STH_cause_effect.2`)
-- depth 2: [Cause and Effect](STH_cause_effect.3.md) (`STH_cause_effect.3`)
+- depth 0: [`STH_cause_effect.100`](https://www.stnewhorizons.org/ai/events/STH_cause_effect.100.md)
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.1.md) (`STH_cause_effect.1`) <- **this event**
+- depth 2: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.2.md) (`STH_cause_effect.2`)
+- depth 2: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.3.md) (`STH_cause_effect.3`)
 
 ## Flags set by this event
 
@@ -108,4 +108,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

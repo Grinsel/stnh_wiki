@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.998`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.998](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.998)
 
 ## Properties
@@ -86,20 +86,20 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_war.999`](STH_war.999.md) - via its own effects (not a specific option)
+- [`STH_war.999`](https://www.stnewhorizons.org/ai/events/STH_war.999.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 5.
+Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
-- depth 1: [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
-- depth 2: [Bajor belongs to us](STH_occupation_situation.7.md) (`STH_occupation_situation.7`)
-- depth 3: [`STH_war.9971`](STH_war.9971.md)
-- depth 4: [`STH_war.999`](STH_war.999.md)
-- depth 5: [`STH_war.998`](STH_war.998.md) <- **this event**
+- depth 0: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
+- depth 1: [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- depth 2: [Bajor belongs to us](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.md) (`STH_occupation_situation.7`)
+- depth 3: [`STH_war.9971`](https://www.stnewhorizons.org/ai/events/STH_war.9971.md)
+- depth 4: [`STH_war.999`](https://www.stnewhorizons.org/ai/events/STH_war.999.md)
+- depth 5: [`STH_war.998`](https://www.stnewhorizons.org/ai/events/STH_war.998.md) <- **this event**
 
 ## Situation log event chains
 
@@ -116,15 +116,15 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_groundBattle1`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (3):** [Incoming Tactical Information](STH_war.1.md) (`STH_war.1`), [Strategic Target Identified](STH_war.3.md) (`STH_war.3`), [Enemy Codes Changed](STH_war.4.md) (`STH_war.4`)
+- **Other events referring to it (3):** [Incoming Tactical Information](https://www.stnewhorizons.org/ai/events/STH_war.1.md) (`STH_war.1`), [Strategic Target Identified](https://www.stnewhorizons.org/ai/events/STH_war.3.md) (`STH_war.3`), [Enemy Codes Changed](https://www.stnewhorizons.org/ai/events/STH_war.4.md) (`STH_war.4`)
 
 ### `war_system_invasion_chain`
 
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_spaceBattle3`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (6):** [System targeted for hostile takeover](STH_war.100.md) (`STH_war.100`), [System Successfully Captured](STH_war.102.md) (`STH_war.102`), [System Successfully Captured](STH_war.103.md) (`STH_war.103`), [System Successfully Captured](STH_war.104.md) (`STH_war.104`), [System Successfully Captured](STH_war.105.md) (`STH_war.105`), [System Successfully Invaded](STH_war.106.md) (`STH_war.106`)
+- **Other events referring to it (6):** [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.100.md) (`STH_war.100`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.102.md) (`STH_war.102`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.103.md) (`STH_war.103`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.104.md) (`STH_war.104`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.105.md) (`STH_war.105`), [System Successfully Invaded](https://www.stnewhorizons.org/ai/events/STH_war.106.md) (`STH_war.106`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

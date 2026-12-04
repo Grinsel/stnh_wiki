@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_components.4000`
-- **Listed in:** [Events > STH_components](groups/sth-components.md)
+- **Listed in:** [Events > STH_components](https://www.stnewhorizons.org/ai/events/groups/sth-components.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.4000](https://www.stnewhorizons.org/events.html?namespace=STH_components&selectedEvent=STH_components.4000)
 
 ## Properties
@@ -51,9 +51,9 @@ Executed as soon as the event fires, before the player picks an option:
             - Flag: Escape Pod Leader
             - `days = 3`
           - Unassign leader
-      - Trigger event [STH_components.4001](STH_components.4001.md) after 1 days
+      - Trigger event [STH_components.4001](https://www.stnewhorizons.org/ai/events/STH_components.4001.md) after 1 days
     - **40:**
-      - Trigger event [STH_components.4002](STH_components.4002.md) after 1 days
+      - Trigger event [STH_components.4002](https://www.stnewhorizons.org/ai/events/STH_components.4002.md) after 1 days
 
 ## Triggered by On-Actions
 
@@ -65,18 +65,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [\[escape_pod_leader.GetName\] rescued from the destruction of \[destroyed_escape_pod_ship.GetName\]](STH_components.4001.md) (`STH_components.4001`) - from the event's own effects (not a specific option)
-- [\[FROMFROMFROM.GetName\] destroyed with no survivors](STH_components.4002.md) (`STH_components.4002`) - from the event's own effects (not a specific option)
+- [\[escape_pod_leader.GetName\] rescued from the destruction of \[destroyed_escape_pod_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_components.4001.md) (`STH_components.4001`) - from the event's own effects (not a specific option)
+- [\[FROMFROMFROM.GetName\] destroyed with no survivors](https://www.stnewhorizons.org/ai/events/STH_components.4002.md) (`STH_components.4002`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.4000`](STH_components.4000.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_components.4000`](https://www.stnewhorizons.org/ai/events/STH_components.4000.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_components.4000`](STH_components.4000.md) <- **this event**
-- depth 1: [\[escape_pod_leader.GetName\] rescued from the destruction of \[destroyed_escape_pod_ship.GetName\]](STH_components.4001.md) (`STH_components.4001`)
-- depth 1: [\[FROMFROMFROM.GetName\] destroyed with no survivors](STH_components.4002.md) (`STH_components.4002`)
+- depth 0: [`STH_components.4000`](https://www.stnewhorizons.org/ai/events/STH_components.4000.md) <- **this event**
+- depth 1: [\[escape_pod_leader.GetName\] rescued from the destruction of \[destroyed_escape_pod_ship.GetName\]](https://www.stnewhorizons.org/ai/events/STH_components.4001.md) (`STH_components.4001`)
+- depth 1: [\[FROMFROMFROM.GetName\] destroyed with no survivors](https://www.stnewhorizons.org/ai/events/STH_components.4002.md) (`STH_components.4002`)
 
 ## Flags set by this event
 
@@ -84,4 +84,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

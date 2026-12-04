@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_MODULATED_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_MODULATED_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_MODULATED_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Modulated Phaser III: 48 Gigawatts
 
 Technologies required to use this component:
 
-- [Modulated Phaser Array](../tech/tech_physics_modulated_192.md) (`tech_physics_modulated_192`)
+- [Modulated Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_192.md) (`tech_physics_modulated_192`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Modulated Phaser IV](LARGE_MODULATED_PHASER_4.md) (`LARGE_MODULATED_PHASER_4`)
-- **Upgraded from:** [Heavy Modulated Phaser II](LARGE_MODULATED_PHASER_2.md) (`LARGE_MODULATED_PHASER_2`)
+- **Upgrades to:** [Heavy Modulated Phaser IV](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_4.md) (`LARGE_MODULATED_PHASER_4`)
+- **Upgraded from:** [Heavy Modulated Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_MODULATED_PHASER_2.md) (`LARGE_MODULATED_PHASER_2`)
 
 ## Same component set (2)
 
 Other components in set `MODULATED_PHASER_3`:
 
-- [Light Modulated Phaser III](SMALL_MODULATED_PHASER_3.md) (`SMALL_MODULATED_PHASER_3`) - Small
-- [Medium Modulated Phaser III](MEDIUM_MODULATED_PHASER_3.md) (`MEDIUM_MODULATED_PHASER_3`) - Medium
+- [Light Modulated Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_MODULATED_PHASER_3.md) (`SMALL_MODULATED_PHASER_3`) - Small
+- [Medium Modulated Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULATED_PHASER_3.md) (`MEDIUM_MODULATED_PHASER_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

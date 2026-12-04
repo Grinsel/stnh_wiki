@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_KLINGON_2_MEDIUM`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_2_MEDIUM](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_KLINGON_2_MEDIUM)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [S'Kul Heavy Raider](../tech/tech_engineering_industry_1311.md) (`tech_engineering_industry_1311`)
+- [S'Kul Heavy Raider](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1311.md) (`tech_engineering_industry_1311`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Fer'Jai Interceptor](HANGAR_KLINGON_3_MEDIUM.md) (`HANGAR_KLINGON_3_MEDIUM`)
-- **Upgraded from:** [DuQwl Raider Wing](HANGAR_KLINGON_1_MEDIUM.md) (`HANGAR_KLINGON_1_MEDIUM`)
-- **Upgrade path from here:** S'Kul Raider Wing -> [Fer'Jai Interceptor](HANGAR_KLINGON_3_MEDIUM.md) (`HANGAR_KLINGON_3_MEDIUM`) -> [NuQ'Duj Assault Fighter](HANGAR_KLINGON_4_MEDIUM.md) (`HANGAR_KLINGON_4_MEDIUM`)
+- **Upgrades to:** [Fer'Jai Interceptor](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_3_MEDIUM.md) (`HANGAR_KLINGON_3_MEDIUM`)
+- **Upgraded from:** [DuQwl Raider Wing](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_1_MEDIUM.md) (`HANGAR_KLINGON_1_MEDIUM`)
+- **Upgrade path from here:** S'Kul Raider Wing -> [Fer'Jai Interceptor](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_3_MEDIUM.md) (`HANGAR_KLINGON_3_MEDIUM`) -> [NuQ'Duj Assault Fighter](https://www.stnewhorizons.org/ai/components/HANGAR_KLINGON_4_MEDIUM.md) (`HANGAR_KLINGON_4_MEDIUM`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

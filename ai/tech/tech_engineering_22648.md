@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22648`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22648](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22648)
 
 ## Properties
@@ -26,14 +26,14 @@ The combining of motivators on a large scale allows for rapid construction of ma
 
 All of these must be researched first:
 
-- [Binary Motivators](tech_engineering_13047.md) (`tech_engineering_13047`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Binary Motivators](https://www.stnewhorizons.org/ai/tech/tech_engineering_13047.md) (`tech_engineering_13047`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Dedicated Replication Platform](tech_engineering_13043.md) (`tech_engineering_13043`)
+- [Dedicated Replication Platform](https://www.stnewhorizons.org/ai/tech/tech_engineering_13043.md) (`tech_engineering_13043`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

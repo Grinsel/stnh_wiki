@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_beholder`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_beholder](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_beholder)
 
 ## Info
@@ -34,7 +34,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Alloys](../resources/alloys.md) (`alloys`) -2
+- **Upkeep:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) -2
 
 ## Possible (pre-triggers)
 
@@ -64,8 +64,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_be
 
 ### Buildings (1)
 
-- [Vigil Command](../buildings/holding_overlord_vigil_command.md) (`holding_overlord_vigil_command`): +100 (triggered planet modifier, only while its condition is met)
+- [Vigil Command](https://www.stnewhorizons.org/ai/buildings/holding_overlord_vigil_command.md) (`holding_overlord_vigil_command`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

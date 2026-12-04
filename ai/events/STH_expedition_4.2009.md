@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.2009`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2009](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.2009)
 
 ## Properties
@@ -70,18 +70,18 @@ Button text key: `STH_expedition.9.a`
 
 Events that fire this event:
 
-- [Three Year Mission 1: Planet Survey](STH_expedition_4.2008.md) (`STH_expedition_4.2008`) - via its own effects (not a specific option)
+- [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2008.md) (`STH_expedition_4.2008`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Three Year Mission 1: Planet Survey](STH_expedition_4.2008.md) (`STH_expedition_4.2008`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2008.md) (`STH_expedition_4.2008`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Three Year Mission 1: Planet Survey](STH_expedition_4.2008.md) (`STH_expedition_4.2008`)
-- depth 1: [Three Year Mission 1: Planet Survey](STH_expedition_4.2009.md) (`STH_expedition_4.2009`) <- **this event**
-- depth 1: [Three Year Mission 1: Planet Survey](STH_expedition_4.2010.md) (`STH_expedition_4.2010`)
+- depth 0: [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2008.md) (`STH_expedition_4.2008`)
+- depth 1: [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2009.md) (`STH_expedition_4.2009`) <- **this event**
+- depth 1: [Three Year Mission 1: Planet Survey](https://www.stnewhorizons.org/ai/events/STH_expedition_4.2010.md) (`STH_expedition_4.2010`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

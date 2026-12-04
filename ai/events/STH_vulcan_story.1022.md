@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_story.1022`
-- **Listed in:** [Events > STH_vulcan_story](groups/sth-vulcan-story.md)
+- **Listed in:** [Events > STH_vulcan_story](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1022](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.1022)
 
 ## Properties
@@ -94,41 +94,41 @@ Button text key: `STH_vulcan_story.1022.a`
       - Apply modifier **"Confederacy of Surak"**
       - +1 Create Fleet From Naval Cap
   - **Every Relation:**
-    - Trigger event [STH_vulcan_story.1023](STH_vulcan_story.1023.md) after 3 days
+    - Trigger event [STH_vulcan_story.1023](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1023.md) after 3 days
 
 ### Triggers events
 
-- [\[From.GetSpeciesName\] Civil War](STH_vulcan_story.1023.md) (`STH_vulcan_story.1023`)
+- [\[From.GetSpeciesName\] Civil War](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1023.md) (`STH_vulcan_story.1023`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [Syrrannite Protests](STH_vulcan_story.1021.md) (`STH_vulcan_story.1021`) - via option 1 "Surpress dissent."
-- [Kir'Shara](STH_vulcan_story.1029.md) (`STH_vulcan_story.1029`) - via option 1 "Surpress Syrrannite dissent."
-- [Syrrannite Protests](STH_vulcan_story.1056.md) (`STH_vulcan_story.1056`) - via option 1 "Surpress Syrranite dissent."
+- [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1021.md) (`STH_vulcan_story.1021`) - via option 1 "Surpress dissent."
+- [Kir'Shara](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1029.md) (`STH_vulcan_story.1029`) - via option 1 "Surpress Syrrannite dissent."
+- [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1056.md) (`STH_vulcan_story.1056`) - via option 1 "Surpress Syrranite dissent."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[From.GetSpeciesName\] Civil War](STH_vulcan_story.1023.md) (`STH_vulcan_story.1023`) - from option 1
+- [\[From.GetSpeciesName\] Civil War](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1023.md) (`STH_vulcan_story.1023`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 7.
+Part of a chain of 49 events linked by triggering. Chain start: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Embassy Bombing](STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
-- depth 1: [Embassy Bombing](STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
-- depth 2: [Embassy Bombing](STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
-- depth 3: [Syrrannite Protests](STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`)
-- depth 4: [Syrrannite Protests](STH_vulcan_story.1053.md) (`STH_vulcan_story.1053`)
-- depth 5: [Syrrannite Protests](STH_vulcan_story.1055.md) (`STH_vulcan_story.1055`)
-- depth 6: [Syrrannite Protests](STH_vulcan_story.1056.md) (`STH_vulcan_story.1056`)
-- depth 7: [Civil War](STH_vulcan_story.1022.md) (`STH_vulcan_story.1022`) <- **this event**
+- depth 0: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1000.md) (`STH_vulcan_story.1000`)
+- depth 1: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1001.md) (`STH_vulcan_story.1001`)
+- depth 2: [Embassy Bombing](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1050.md) (`STH_vulcan_story.1050`)
+- depth 3: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1052.md) (`STH_vulcan_story.1052`)
+- depth 4: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1053.md) (`STH_vulcan_story.1053`)
+- depth 5: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1055.md) (`STH_vulcan_story.1055`)
+- depth 6: [Syrrannite Protests](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1056.md) (`STH_vulcan_story.1056`)
+- depth 7: [Civil War](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1022.md) (`STH_vulcan_story.1022`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `klingon_houses_raider_sech`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=klingon_houses_raider_sech](https://www.stnewhorizons.org/ships.html?tab=ships&select=klingon_houses_raider_sech)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Advanced B-Series Bird-of-Prey](../tech/tech_engineering_13604.md) (`tech_engineering_13604`)
+- [Advanced B-Series Bird-of-Prey](https://www.stnewhorizons.org/ai/tech/tech_engineering_13604.md) (`tech_engineering_13604`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

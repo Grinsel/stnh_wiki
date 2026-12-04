@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_catalytic_processing`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_catalytic_processing](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_catalytic_processing)
 
 ## Properties
@@ -47,12 +47,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Catalytic Recyclers](civic_corporate_catalytic_processing.md) (`civic_corporate_catalytic_processing`) - in: requirements
+- [Catalytic Recyclers](https://www.stnewhorizons.org/ai/civics/civic_corporate_catalytic_processing.md) (`civic_corporate_catalytic_processing`) - in: requirements
 
 ### Councilors (1)
 
-- [Principal Catalyst](../councilors/councilor_catalytic_processing.md) (`councilor_catalytic_processing`) - in: civic
+- [Principal Catalyst](https://www.stnewhorizons.org/ai/councilors/councilor_catalytic_processing.md) (`councilor_catalytic_processing`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

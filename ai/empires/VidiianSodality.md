@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `VidiianSodality`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=VidiianSodality](https://www.stnewhorizons.org/empires.html?tab=empires&select=VidiianSodality)
 
 ## Overview
@@ -26,8 +26,8 @@ The medical science of the Vidiians couldn't keep up with the mutation of the di
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Medical Directorate](../governments/gov_medical_directorate.md) (`gov_medical_directorate`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Medical Directorate](https://www.stnewhorizons.org/ai/governments/gov_medical_directorate.md) (`gov_medical_directorate`)
 - **Origin:** Biological Plague (`origin_biological_plague`)
 - **Ship Prefix:** VSV
 - **Culture:** `vidiian_01`
@@ -43,8 +43,8 @@ The medical science of the Vidiians couldn't keep up with the mutation of the di
 
 ## Civics
 
-- [Unrelenting Struggle](../civics/civic_unrelenting_struggle.md) (`civic_unrelenting_struggle`)
-- [Medical Society](../civics/civic_medical_society.md) (`civic_medical_society`)
+- [Unrelenting Struggle](https://www.stnewhorizons.org/ai/civics/civic_unrelenting_struggle.md) (`civic_unrelenting_struggle`)
+- [Medical Society](https://www.stnewhorizons.org/ai/civics/civic_medical_society.md) (`civic_medical_society`)
 
 ## Species
 
@@ -70,12 +70,12 @@ Resolved:
 
 ### Species traits (6)
 
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [The Phage](../traits/trait_the_phage.md) (`trait_the_phage`)
-- [Master Geneticists](../traits/trait_master_geneticist.md) (`trait_master_geneticist`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [The Phage](https://www.stnewhorizons.org/ai/traits/trait_the_phage.md) (`trait_the_phage`)
+- [Master Geneticists](https://www.stnewhorizons.org/ai/traits/trait_master_geneticist.md) (`trait_master_geneticist`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -93,7 +93,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Derath
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Chief Surgeon`
 - **Ruler title female:** `Chief Surgeon`
 
@@ -119,4 +119,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

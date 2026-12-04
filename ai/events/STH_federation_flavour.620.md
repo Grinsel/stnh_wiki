@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.620`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.620](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.620)
 
 ## Properties
@@ -36,7 +36,7 @@ Button text key: `STH_federation_flavour.620.a`
 - **The leader:**
   - +250 Add Experience
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_flavour.621](STH_federation_flavour.621.md) after 360 days
+  - Trigger event [STH_federation_flavour.621](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) after 360 days
   - Set ship flag *"captain_day_ship"*
   - **The leader:**
     - **Set Timed Leader Flag:**
@@ -47,7 +47,7 @@ Button text key: `STH_federation_flavour.620.a`
 
 ### Triggers events
 
-- [Shipboard Activities](STH_federation_flavour.621.md) (`STH_federation_flavour.621`)
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) (`STH_federation_flavour.621`)
 
 ### Flags set
 
@@ -57,22 +57,22 @@ Button text key: `STH_federation_flavour.620.a`
 
 Events that fire this event:
 
-- [`STH_federation_flavour.603`](STH_federation_flavour.603.md) - via its own effects (not a specific option)
+- [`STH_federation_flavour.603`](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Shipboard Activities](STH_federation_flavour.621.md) (`STH_federation_flavour.621`) - from option 1
+- [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.621.md) (`STH_federation_flavour.621`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`STH_federation_flavour.603`](STH_federation_flavour.603.md); this event is at depth 1.
+Part of a chain of 13 events linked by triggering. Chain start: [`STH_federation_flavour.603`](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_flavour.603`](STH_federation_flavour.603.md)
-- depth 1: [Shipboard Activities](STH_federation_flavour.620.md) (`STH_federation_flavour.620`) <- **this event**
+- depth 0: [`STH_federation_flavour.603`](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.603.md)
+- depth 1: [Shipboard Activities](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.620.md) (`STH_federation_flavour.620`) <- **this event**
 
 ## Flags set by this event
 
@@ -80,4 +80,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

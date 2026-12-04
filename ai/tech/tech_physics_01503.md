@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01503`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01503](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01503)
 
 ## Properties
@@ -26,20 +26,20 @@ The Plasmadyne Relay is a component of a starship's warp drive systems, capable 
 
 All of these must be researched first:
 
-- [Laser Weaponry](tech_physics_particles_300.md) (`tech_physics_particles_300`)
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
-- [Inertia Manipulation](tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
+- [Laser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_300.md) (`tech_physics_particles_300`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Inertia Manipulation](https://www.stnewhorizons.org/ai/tech/tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
 
 ## Leads to (6)
 
 Technologies that list this one as a prerequisite:
 
-- [Composite Hadron Collider](tech_physics_particles_523.md) (`tech_physics_particles_523`)
-- [Dedicated Oscillating Phaser Weaponry](tech_physics_01626.md) (`tech_physics_01626`)
-- [EPS Manifold](tech_physics_particles_301.md) (`tech_physics_particles_301`)
-- [Polaron Emitter](tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
-- [Reinforced Plasma Chamber](tech_physics_01807.md) (`tech_physics_01807`)
-- [Secondary Subspace Manifold Extruder](tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
+- [Composite Hadron Collider](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_523.md) (`tech_physics_particles_523`)
+- [Dedicated Oscillating Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_01626.md) (`tech_physics_01626`)
+- [EPS Manifold](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_301.md) (`tech_physics_particles_301`)
+- [Polaron Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
+- [Reinforced Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_01807.md) (`tech_physics_01807`)
+- [Secondary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_344.md) (`tech_physics_tetryon_344`)
 
 ## Effects (2)
 
@@ -48,11 +48,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Sonic Disruption Field](../components/utility_medium_disruptor_1.md) (`utility_medium_disruptor_1`)
-  - [Secondary Plasmadyne Relay](../components/utility_medium_plasmadyne_1.md) (`utility_medium_plasmadyne_1`)
+  - [Sonic Disruption Field](https://www.stnewhorizons.org/ai/components/utility_medium_disruptor_1.md) (`utility_medium_disruptor_1`)
+  - [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_1.md) (`utility_medium_plasmadyne_1`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Sonic Disruption Field](../components/utility_medium_disruptor_1.md) (`utility_medium_disruptor_1`)
-  - [Secondary Plasmadyne Relay](../components/utility_medium_plasmadyne_1.md) (`utility_medium_plasmadyne_1`)
+  - [Sonic Disruption Field](https://www.stnewhorizons.org/ai/components/utility_medium_disruptor_1.md) (`utility_medium_disruptor_1`)
+  - [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_1.md) (`utility_medium_plasmadyne_1`)
 
 ## Unlocks
 
@@ -64,9 +64,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Sonic Disruption Field](../components/utility_medium_disruptor_1.md) (`utility_medium_disruptor_1`)
-- [Secondary Plasmadyne Relay](../components/utility_medium_plasmadyne_1.md) (`utility_medium_plasmadyne_1`)
+- [Sonic Disruption Field](https://www.stnewhorizons.org/ai/components/utility_medium_disruptor_1.md) (`utility_medium_disruptor_1`)
+- [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/components/utility_medium_plasmadyne_1.md) (`utility_medium_plasmadyne_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

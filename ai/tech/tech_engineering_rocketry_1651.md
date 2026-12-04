@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1651`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1651](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1651)
 
 ## Properties
@@ -26,7 +26,7 @@ Containing the warp plasma torpedo in a static warp shell decreases the rate of 
 
 All of these must be researched first:
 
-- [Warp Plasma Torpedo](tech_engineering_warp_694.md) (`tech_engineering_warp_694`)
+- [Warp Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_warp_694.md) (`tech_engineering_warp_694`)
 
 ## Leads to
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Charged Torpedo VIII](../components/TORPEDO_A_PLASMA_TORPEDO_8b.md) (`TORPEDO_A_PLASMA_TORPEDO_8b`)
-- [Light Charged Torpedo VIII](../components/TORPEDO_B_PLASMA_TORPEDO_8b.md) (`TORPEDO_B_PLASMA_TORPEDO_8b`)
-- [Medium Charged Torpedo VIII](../components/TORPEDO_C_PLASMA_TORPEDO_8b.md) (`TORPEDO_C_PLASMA_TORPEDO_8b`)
-- [Heavy Charged Torpedo VIII](../components/TORPEDO_D_PLASMA_TORPEDO_8b.md) (`TORPEDO_D_PLASMA_TORPEDO_8b`)
-- [Very Heavy Charged Torpedo VIII](../components/TORPEDO_E_PLASMA_TORPEDO_8b.md) (`TORPEDO_E_PLASMA_TORPEDO_8b`)
+- [Miniaturised Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PLASMA_TORPEDO_8b.md) (`TORPEDO_A_PLASMA_TORPEDO_8b`)
+- [Light Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_8b.md) (`TORPEDO_B_PLASMA_TORPEDO_8b`)
+- [Medium Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_8b.md) (`TORPEDO_C_PLASMA_TORPEDO_8b`)
+- [Heavy Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_8b.md) (`TORPEDO_D_PLASMA_TORPEDO_8b`)
+- [Very Heavy Charged Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_8b.md) (`TORPEDO_E_PLASMA_TORPEDO_8b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_high-yield_656`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_high-yield_656](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_high-yield_656)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Variable-Yield Class-12 Photon Warhead](tech_engineering_dynamic_679.md) (`tech_engineering_dynamic_679`)
+- [Variable-Yield Class-12 Photon Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_dynamic_679.md) (`tech_engineering_dynamic_679`)
 
 ## Effects
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Medium Type-10 Photon Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_7b.md) (`TORPEDO_C_PHOTON_TORPEDO_7b`)
-- [Heavy Type-10 Photon Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_7b.md) (`TORPEDO_D_PHOTON_TORPEDO_7b`)
-- [Very Heavy Type-10 Photon Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_7b.md) (`TORPEDO_E_PHOTON_TORPEDO_7b`)
+- [Medium Type-10 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_7b.md) (`TORPEDO_C_PHOTON_TORPEDO_7b`)
+- [Heavy Type-10 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_7b.md) (`TORPEDO_D_PHOTON_TORPEDO_7b`)
+- [Very Heavy Type-10 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_7b.md) (`TORPEDO_E_PHOTON_TORPEDO_7b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

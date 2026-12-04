@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13604`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13604](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13604)
 
 ## Properties
@@ -26,15 +26,15 @@ Designing a new powerful Bird-of-Prey is a difficult task, but technology advanc
 
 All of these must be researched first:
 
-- [The D5 Project](tech_engineering_03603.md) (`tech_engineering_03603`)
-- [Space-Fitted Blas Assault Disruptor](tech_physics_11750.md) (`tech_physics_11750`)
+- [The D5 Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03603.md) (`tech_engineering_03603`)
+- [Space-Fitted Blas Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_11750.md) (`tech_physics_11750`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Raider Blueprints](tech_engineering_03604.md) (`tech_engineering_03604`)
-- [The Ship of the Dead](tech_engineering_22422.md) (`tech_engineering_22422`)
+- [Raider Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03604.md) (`tech_engineering_03604`)
+- [The Ship of the Dead](https://www.stnewhorizons.org/ai/tech/tech_engineering_22422.md) (`tech_engineering_22422`)
 
 ## Effects
 
@@ -63,11 +63,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (5)
 
-- [Bird-of-Prey II](../ships/kdf_bop_blasrika.md) (`kdf_bop_blasrika`)
-- [Great House Raider](../ships/kdf_raider_sech.md) (`kdf_raider_sech`)
-- [Great House Raptor](../ships/kdf_raptor_qoj.md) (`kdf_raptor_qoj`)
-- [Great House Raider](../ships/klingon_houses_raider_sech.md) (`klingon_houses_raider_sech`)
-- [Great House Raptor II](../ships/klingon_houses_raptor_qoj.md) (`klingon_houses_raptor_qoj`)
+- [Bird-of-Prey II](https://www.stnewhorizons.org/ai/ships/kdf_bop_blasrika.md) (`kdf_bop_blasrika`)
+- [Great House Raider](https://www.stnewhorizons.org/ai/ships/kdf_raider_sech.md) (`kdf_raider_sech`)
+- [Great House Raptor](https://www.stnewhorizons.org/ai/ships/kdf_raptor_qoj.md) (`kdf_raptor_qoj`)
+- [Great House Raider](https://www.stnewhorizons.org/ai/ships/klingon_houses_raider_sech.md) (`klingon_houses_raider_sech`)
+- [Great House Raptor II](https://www.stnewhorizons.org/ai/ships/klingon_houses_raptor_qoj.md) (`klingon_houses_raptor_qoj`)
 
 ## Faction availability
 
@@ -77,4 +77,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

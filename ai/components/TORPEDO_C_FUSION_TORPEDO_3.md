@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_C_FUSION_TORPEDO_3`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_FUSION_TORPEDO_3](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_C_FUSION_TORPEDO_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Fusion Torpedo II: 24 Isotons
 
 Technologies required to use this component:
 
-- [Fusion Missile Battery](../tech/tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
+- [Fusion Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1638.md) (`tech_engineering_rocketry_1638`)
 
 ## Resources
 
@@ -47,10 +47,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Fusion Torpedo III](TORPEDO_C_FUSION_TORPEDO_4.md) (`TORPEDO_C_FUSION_TORPEDO_4`)
-- **Upgraded from:** [Medium Fusion Torpedo](TORPEDO_C_FUSION_TORPEDO_2.md) (`TORPEDO_C_FUSION_TORPEDO_2`)
-- **Upgrade path from here:** Medium Fusion Torpedo II -> [Medium Fusion Torpedo III](TORPEDO_C_FUSION_TORPEDO_4.md) (`TORPEDO_C_FUSION_TORPEDO_4`) -> [Medium Pion Torpedo](TORPEDO_C_FUSION_TORPEDO_5.md) (`TORPEDO_C_FUSION_TORPEDO_5`) -> [Medium Kaon Torpedo](TORPEDO_C_FUSION_TORPEDO_6.md) (`TORPEDO_C_FUSION_TORPEDO_6`)
+- **Upgrades to:** [Medium Fusion Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_4.md) (`TORPEDO_C_FUSION_TORPEDO_4`)
+- **Upgraded from:** [Medium Fusion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_2.md) (`TORPEDO_C_FUSION_TORPEDO_2`)
+- **Upgrade path from here:** Medium Fusion Torpedo II -> [Medium Fusion Torpedo III](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_4.md) (`TORPEDO_C_FUSION_TORPEDO_4`) -> [Medium Pion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_5.md) (`TORPEDO_C_FUSION_TORPEDO_5`) -> [Medium Kaon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_6.md) (`TORPEDO_C_FUSION_TORPEDO_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

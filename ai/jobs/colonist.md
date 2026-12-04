@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `colonist`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=colonist](https://www.stnewhorizons.org/economy.html?tab=jobs&select=colonist)
 
 ## Info
@@ -33,7 +33,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +2
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +2
 
 ## Modifiers
 
@@ -78,8 +78,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_colonist_ad
 
 ### Buildings (1)
 
-- [Field Headquarters](../buildings/building_colony_shelter.md) (`building_colony_shelter`): +300 (planet modifier)
+- [Field Headquarters](https://www.stnewhorizons.org/ai/buildings/building_colony_shelter.md) (`building_colony_shelter`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

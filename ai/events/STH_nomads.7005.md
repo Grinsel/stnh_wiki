@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nomads.7005`
-- **Listed in:** [Events > STH_nomads](groups/sth-nomads.md)
+- **Listed in:** [Events > STH_nomads](https://www.stnewhorizons.org/ai/events/groups/sth-nomads.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nomads&selectedEvent=STH_nomads.7005](https://www.stnewhorizons.org/events.html?namespace=STH_nomads&selectedEvent=STH_nomads.7005)
 
 ## Properties
@@ -153,18 +153,18 @@ The option can only be picked if:
 
 Events that fire this event:
 
-- [`nomads.7000`](nomads.7000.md) - via its own effects (not a specific option)
+- [`nomads.7000`](https://www.stnewhorizons.org/ai/events/nomads.7000.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`); this event is at depth 3.
+Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`)
-- depth 1: [`arkship.1`](arkship.1.md)
-- depth 2: [`nomads.7000`](nomads.7000.md)
-- depth 3: [Drifters and Settlers](STH_nomads.7005.md) (`STH_nomads.7005`) <- **this event**
+- depth 0: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`)
+- depth 1: [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md)
+- depth 2: [`nomads.7000`](https://www.stnewhorizons.org/ai/events/nomads.7000.md)
+- depth 3: [Drifters and Settlers](https://www.stnewhorizons.org/ai/events/STH_nomads.7005.md) (`STH_nomads.7005`) <- **this event**
 
 ## Flags set by this event
 
@@ -172,4 +172,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

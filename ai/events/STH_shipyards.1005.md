@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.1005`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.1005](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.1005)
 
 ## Properties
@@ -31,23 +31,23 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [STH_shipyards.1006](STH_shipyards.1006.md) after 600 days (random delay up to 100 days)
+- Trigger event [STH_shipyards.1006](https://www.stnewhorizons.org/ai/events/STH_shipyards.1006.md) after 600 days (random delay up to 100 days)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Utopia Planitia Fleet Yards](STH_shipyards.1006.md) (`STH_shipyards.1006`) - from the event's own effects (not a specific option)
+- [Utopia Planitia Fleet Yards](https://www.stnewhorizons.org/ai/events/STH_shipyards.1006.md) (`STH_shipyards.1006`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_shipyards.1005`](STH_shipyards.1005.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_shipyards.1005`](https://www.stnewhorizons.org/ai/events/STH_shipyards.1005.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_shipyards.1005`](STH_shipyards.1005.md) <- **this event**
-- depth 1: [Utopia Planitia Fleet Yards](STH_shipyards.1006.md) (`STH_shipyards.1006`)
+- depth 0: [`STH_shipyards.1005`](https://www.stnewhorizons.org/ai/events/STH_shipyards.1005.md) <- **this event**
+- depth 1: [Utopia Planitia Fleet Yards](https://www.stnewhorizons.org/ai/events/STH_shipyards.1006.md) (`STH_shipyards.1006`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

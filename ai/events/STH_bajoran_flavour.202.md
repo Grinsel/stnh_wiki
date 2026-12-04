@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_flavour.202`
-- **Listed in:** [Events > STH_bajoran_flavour](groups/sth-bajoran-flavour.md)
+- **Listed in:** [Events > STH_bajoran_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&selectedEvent=STH_bajoran_flavour.202](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&selectedEvent=STH_bajoran_flavour.202)
 
 ## Properties
@@ -35,17 +35,17 @@ Button text key: `STH_bajoran_flavour.202.a`
 
 Events that fire this event:
 
-- [Lost City of B'hala](STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`) - via option 1 "If it is the will of the Prophets."
+- [Lost City of B'hala](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`) - via option 1 "If it is the will of the Prophets."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Lost City of B'hala](STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Lost City of B'hala](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Lost City of B'hala](STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`)
-- depth 1: [\[From.GetName\] Isolation](STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`) <- **this event**
+- depth 0: [Lost City of B'hala](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`)
+- depth 1: [\[From.GetName\] Isolation](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

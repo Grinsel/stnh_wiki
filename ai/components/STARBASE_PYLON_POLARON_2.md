@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_PYLON_POLARON_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_PYLON_POLARON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_PYLON_POLARON_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Stabilized Polaron Emitter II: 1330 Gigawatts
 
 Technologies required to use this component:
 
-- [Platform-Mounted Heavy Polaron Beam](../tech/tech_physics_02027.md) (`tech_physics_02027`)
+- [Platform-Mounted Heavy Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02027.md) (`tech_physics_02027`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Stabilized Polaron Emitter III](STARBASE_PYLON_POLARON_3.md) (`STARBASE_PYLON_POLARON_3`)
-- **Upgraded from:** [Mounted Polaron Beam](STARBASE_REVERSE_POLARON_1.md) (`STARBASE_REVERSE_POLARON_1`)
-- **Upgrade path from here:** Mounted Stabilized Polaron Emitter II -> [Mounted Stabilized Polaron Emitter III](STARBASE_PYLON_POLARON_3.md) (`STARBASE_PYLON_POLARON_3`) -> [Mounted Stabilized Polaron Emitter IV](STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
+- **Upgrades to:** [Mounted Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_3.md) (`STARBASE_PYLON_POLARON_3`)
+- **Upgraded from:** [Mounted Polaron Beam](https://www.stnewhorizons.org/ai/components/STARBASE_REVERSE_POLARON_1.md) (`STARBASE_REVERSE_POLARON_1`)
+- **Upgrade path from here:** Mounted Stabilized Polaron Emitter II -> [Mounted Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_3.md) (`STARBASE_PYLON_POLARON_3`) -> [Mounted Stabilized Polaron Emitter IV](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

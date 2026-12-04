@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_E`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 3)](groups/utility.small.component-set-required-computer.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_CHARGE_2_E)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Main Plexus](../tech/tech_physics_11043.md) (`tech_physics_11043`)
+- [Main Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_11043.md) (`tech_physics_11043`)
 
 ## Resources
 
@@ -58,9 +58,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-5 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E`)
-- **Upgraded from:** [Type-5 AI Core](REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_E`)
-- **Upgrade path from here:** Type-5 Main AI Core II -> [Type-5 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E`) -> [Type-5 High Capacity AI Core IV](REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_E`) -> [Type-5 Distributed AI Core V](REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_E`) -> [Type-5 Entangled AI Core VI](REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_E`) -> [Type-5 Full Entangled AI Core VII](REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_E`)
+- **Upgrades to:** [Type-5 Central AI Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E`)
+- **Upgraded from:** [Type-5 AI Core](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_1_E`)
+- **Upgrade path from here:** Type-5 Main AI Core II -> [Type-5 Central AI Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_3_E`) -> [Type-5 High Capacity AI Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_4_E`) -> [Type-5 Distributed AI Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_5_E`) -> [Type-5 Entangled AI Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_6_E`) -> [Type-5 Full Entangled AI Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_E.md) (`REQUIRED_COMPUTER_ROBOTIC_CHARGE_7_E`)
 
 ## Same component set
 
@@ -68,4 +68,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

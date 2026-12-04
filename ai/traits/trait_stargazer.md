@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_stargazer`
-- **Listed in:** [Traits > Species traits > First contact traits](index.md)
+- **Listed in:** [Traits > Species traits > First contact traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.first-contact-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_stargazer](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_stargazer)
 
 ## Description
@@ -28,10 +28,10 @@ This species has always, consciously or not, longed to traverse the void between
 
 Cannot be combined with:
 
-- [Earthbound](trait_presapient_earthbound.md) (`trait_presapient_earthbound`)
-- [Starborn](trait_presapient_starborn.md) (`trait_presapient_starborn`)
-- [Sedentary](trait_sedentary.md) (`trait_sedentary`)
+- [Earthbound](https://www.stnewhorizons.org/ai/traits/trait_presapient_earthbound.md) (`trait_presapient_earthbound`)
+- [Starborn](https://www.stnewhorizons.org/ai/traits/trait_presapient_starborn.md) (`trait_presapient_starborn`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

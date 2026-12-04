@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_interstellar_410`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_410](https://www.stnewhorizons.org/tech.html?focus=tech_society_interstellar_410)
 
 ## Properties
@@ -26,13 +26,13 @@ War is sometimes inevitable and if this is going to be the case we must expand o
 
 All of these must be researched first:
 
-- [Fluid Fleet Templates](tech_society_fluid_413.md) (`tech_society_fluid_413`)
+- [Fluid Fleet Templates](https://www.stnewhorizons.org/ai/tech/tech_society_fluid_413.md) (`tech_society_fluid_413`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Fleet Management Procedures](tech_society_02233.md) (`tech_society_02233`)
+- [Fleet Management Procedures](https://www.stnewhorizons.org/ai/tech/tech_society_02233.md) (`tech_society_02233`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

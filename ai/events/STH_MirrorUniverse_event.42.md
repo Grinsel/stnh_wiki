@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.42`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.42](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.42)
 
 ## Properties
@@ -69,17 +69,17 @@ Button text key: `STH_MirrorUniverse_event.42.b`
 
 Events that fire this event:
 
-- [Rebellion Crushed](STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`) - via option 1 "Victory is ours!"
+- [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`) - via option 1 "Victory is ours!"
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Rebellion Crushed](STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rebellion Crushed](STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`)
-- depth 1: [High Aspirations](STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`) <- **this event**
+- depth 0: [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`)
+- depth 1: [High Aspirations](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

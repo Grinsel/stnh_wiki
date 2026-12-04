@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `LyranStarEmpire`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=LyranStarEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=LyranStarEmpire)
 
 ## Overview
@@ -24,8 +24,8 @@ The Lyrans are believed to be the lost tribe from the Kzin, who left to seek pow
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Military Commissariat](../governments/gov_military_commissariat.md) (`gov_military_commissariat`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Military Commissariat](https://www.stnewhorizons.org/ai/governments/gov_military_commissariat.md) (`gov_military_commissariat`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Ship Prefix:** LSE
 - **Culture:** `lyran_01`
@@ -41,8 +41,8 @@ The Lyrans are believed to be the lost tribe from the Kzin, who left to seek pow
 
 ## Civics
 
-- [Barbaric Society](../civics/civic_barbaric_society.md) (`civic_barbaric_society`)
-- [Feudal Society](../civics/civic_feudal_realm.md) (`civic_feudal_realm`)
+- [Barbaric Society](https://www.stnewhorizons.org/ai/civics/civic_barbaric_society.md) (`civic_barbaric_society`)
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) (`civic_feudal_realm`)
 
 ## Species
 
@@ -67,11 +67,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Feline](../traits/trait_feline.md) (`trait_feline`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Untrustworthy](../traits/trait_untrustworthy.md) (`trait_untrustworthy`)
-- [Unruly](../traits/trait_unruly.md) (`trait_unruly`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Feline](https://www.stnewhorizons.org/ai/traits/trait_feline.md) (`trait_feline`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Untrustworthy](https://www.stnewhorizons.org/ai/traits/trait_untrustworthy.md) (`trait_untrustworthy`)
+- [Unruly](https://www.stnewhorizons.org/ai/traits/trait_unruly.md) (`trait_unruly`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Scarfang
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `PRESCRIPTED_ruler_title_male_LyranStarEmpire`
 - **Ruler title female:** `PRESCRIPTED_ruler_title_female_LyranStarEmpire`
 
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

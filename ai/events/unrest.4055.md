@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `unrest.4055`
-- **Listed in:** [Events > unrest](groups/unrest.md)
+- **Listed in:** [Events > unrest](https://www.stnewhorizons.org/ai/events/groups/unrest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4055](https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.4055)
 
 ## Properties
@@ -88,7 +88,7 @@ The option can only be picked if:
     - *@event_target = true*
     - `revolt_situation = true`
     - **Target "revolt situation":**
-      - Trigger event [unrest.4060](unrest.4060.md)
+      - Trigger event [unrest.4060](https://www.stnewhorizons.org/ai/events/unrest.4060.md)
 
 ### AI weight
 
@@ -125,4 +125,4 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

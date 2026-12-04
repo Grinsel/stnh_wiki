@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22106`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22106](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22106)
 
 ## Properties
@@ -26,24 +26,24 @@ Construction in space presents our Engineers with new design challenges that mus
 
 All of these must be researched first:
 
-- [Planetary Scale Construction](tech_starbase_4.md) (`tech_starbase_4`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_starbase_4.md) (`tech_starbase_4`)
 
 ## Leads to (12)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Administration](tech_society_16005.md) (`tech_society_16005`)
-- [Advanced Field Prototypes](tech_engineering_22319.md) (`tech_engineering_22319`)
-- [Advanced Habitation Methods](tech_society_16000.md) (`tech_society_16000`)
-- [Advanced Harvesting Methods](tech_society_16001.md) (`tech_society_16001`)
-- [Advanced Industrialisation](tech_society_16002.md) (`tech_society_16002`)
-- [Advanced Production Techniques](tech_society_16003.md) (`tech_society_16003`)
-- [Advanced Research Production](tech_society_16004.md) (`tech_society_16004`)
-- [Central Structural Integrity Field](tech_engineering_central_565.md) (`tech_engineering_central_565`)
-- [Mega-Engineering](tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
-- [Multi-Dimensional Analysis](tech_physics_20005.md) (`tech_physics_20005`)
-- [The Solidity of the Cube](tech_engineering_industry_1253.md) (`tech_engineering_industry_1253`)
-- [Warship Blueprints](tech_engineering_03608.md) (`tech_engineering_03608`)
+- [Advanced Administration](https://www.stnewhorizons.org/ai/tech/tech_society_16005.md) (`tech_society_16005`)
+- [Advanced Field Prototypes](https://www.stnewhorizons.org/ai/tech/tech_engineering_22319.md) (`tech_engineering_22319`)
+- [Advanced Habitation Methods](https://www.stnewhorizons.org/ai/tech/tech_society_16000.md) (`tech_society_16000`)
+- [Advanced Harvesting Methods](https://www.stnewhorizons.org/ai/tech/tech_society_16001.md) (`tech_society_16001`)
+- [Advanced Industrialisation](https://www.stnewhorizons.org/ai/tech/tech_society_16002.md) (`tech_society_16002`)
+- [Advanced Production Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_16003.md) (`tech_society_16003`)
+- [Advanced Research Production](https://www.stnewhorizons.org/ai/tech/tech_society_16004.md) (`tech_society_16004`)
+- [Central Structural Integrity Field](https://www.stnewhorizons.org/ai/tech/tech_engineering_central_565.md) (`tech_engineering_central_565`)
+- [Mega-Engineering](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
+- [Multi-Dimensional Analysis](https://www.stnewhorizons.org/ai/tech/tech_physics_20005.md) (`tech_physics_20005`)
+- [The Solidity of the Cube](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1253.md) (`tech_engineering_industry_1253`)
+- [Warship Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03608.md) (`tech_engineering_03608`)
 
 ## Effects
 
@@ -55,4 +55,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_survivor`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_survivor](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_survivor)
 
 ## Description
@@ -28,9 +28,9 @@ None.
 
 ## Pre-scripted empires with this trait (2)
 
-- [Suliban Cabal](../empires/SulibanCabal.md) (`SulibanCabal`) - species trait
-- [Xindi Council](../empires/XindiCouncil.md) (`XindiCouncil`) - species trait
+- [Suliban Cabal](https://www.stnewhorizons.org/ai/empires/SulibanCabal.md) (`SulibanCabal`) - species trait
+- [Xindi Council](https://www.stnewhorizons.org/ai/empires/XindiCouncil.md) (`XindiCouncil`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_COMBAT_4_A`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](groups/utility.small.component-set-required-warp.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_COMBAT_4_A](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_COMBAT_4_A)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Dedicated Dilithium Crystal Circuit](../tech/tech_physics_militarized_69.md) (`tech_physics_militarized_69`)
+- [Dedicated Dilithium Crystal Circuit](https://www.stnewhorizons.org/ai/tech/tech_physics_militarized_69.md) (`tech_physics_militarized_69`)
 
 ## Resources
 
@@ -64,8 +64,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-1 Polarised Combat Warp Engine](REQUIRED_WARP_COMBAT_5_A.md) (`REQUIRED_WARP_COMBAT_5_A`)
-- **Upgrade path from here:** Type-1 Battle-Ready Combat Warp Engine -> [Type-1 Polarised Combat Warp Engine](REQUIRED_WARP_COMBAT_5_A.md) (`REQUIRED_WARP_COMBAT_5_A`) -> [Type-1 Theta-Class Combat Warp Engine](REQUIRED_WARP_COMBAT_6_A.md) (`REQUIRED_WARP_COMBAT_6_A`) -> [Type-1 Bi-Polar Combat Warp Engine](REQUIRED_WARP_COMBAT_7_A.md) (`REQUIRED_WARP_COMBAT_7_A`) -> [Type-1 Hyper-Injection Combat Warp Engine](REQUIRED_WARP_COMBAT_8_A.md) (`REQUIRED_WARP_COMBAT_8_A`) -> [Type-1 Coaxial Combat Warp Engine](REQUIRED_WARP_COMBAT_9_A.md) (`REQUIRED_WARP_COMBAT_9_A`)
+- **Upgrades to:** [Type-1 Polarised Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_5_A.md) (`REQUIRED_WARP_COMBAT_5_A`)
+- **Upgrade path from here:** Type-1 Battle-Ready Combat Warp Engine -> [Type-1 Polarised Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_5_A.md) (`REQUIRED_WARP_COMBAT_5_A`) -> [Type-1 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_A.md) (`REQUIRED_WARP_COMBAT_6_A`) -> [Type-1 Bi-Polar Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_7_A.md) (`REQUIRED_WARP_COMBAT_7_A`) -> [Type-1 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_A.md) (`REQUIRED_WARP_COMBAT_8_A`) -> [Type-1 Coaxial Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_9_A.md) (`REQUIRED_WARP_COMBAT_9_A`)
 
 ## Same component set
 
@@ -73,4 +73,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

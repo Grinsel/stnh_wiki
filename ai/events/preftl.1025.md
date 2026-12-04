@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.1025`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1025](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1025)
 
 ## Properties
@@ -72,8 +72,8 @@ Executed as soon as the event fires, before the player picks an option:
           - **Observation Outpost:**
             - Dismantle: **yes**
         - Gain 60 intel on Target "current uprising"
-        - Trigger event [preftl.1110](preftl.1110.md)
-        - Trigger event [preftl.1115](preftl.1115.md) after 5 days
+        - Trigger event [preftl.1110](https://www.stnewhorizons.org/ai/events/preftl.1110.md)
+        - Trigger event [preftl.1115](https://www.stnewhorizons.org/ai/events/preftl.1115.md) after 5 days
   - **Otherwise:**
     - **Target "system owner":**
       - **Create Message:**
@@ -191,19 +191,19 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Successful Robotic Uprising](preftl.1110.md) (`preftl.1110`) - from the event's own effects (not a specific option)
-- [\[event_target:current_uprising.GetName\]](preftl.1115.md) (`preftl.1115`) - from the event's own effects (not a specific option)
+- [Successful Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1110.md) (`preftl.1110`) - from the event's own effects (not a specific option)
+- [\[event_target:current_uprising.GetName\]](https://www.stnewhorizons.org/ai/events/preftl.1115.md) (`preftl.1115`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1025`](preftl.1025.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1025`](https://www.stnewhorizons.org/ai/events/preftl.1025.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.1025`](preftl.1025.md) <- **this event**
-- depth 1: [Successful Robotic Uprising](preftl.1110.md) (`preftl.1110`)
-- depth 1: [\[event_target:current_uprising.GetName\]](preftl.1115.md) (`preftl.1115`)
+- depth 0: [`preftl.1025`](https://www.stnewhorizons.org/ai/events/preftl.1025.md) <- **this event**
+- depth 1: [Successful Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1110.md) (`preftl.1110`)
+- depth 1: [\[event_target:current_uprising.GetName\]](https://www.stnewhorizons.org/ai/events/preftl.1115.md) (`preftl.1115`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

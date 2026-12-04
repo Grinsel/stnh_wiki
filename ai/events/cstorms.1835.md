@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `cstorms.1835`
-- **Listed in:** [Events > cstorms](groups/cstorms.md)
+- **Listed in:** [Events > cstorms](https://www.stnewhorizons.org/ai/events/groups/cstorms.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=cstorms&selectedEvent=cstorms.1835](https://www.stnewhorizons.org/events.html?namespace=cstorms&selectedEvent=cstorms.1835)
 
 ## Properties
@@ -84,4 +84,4 @@ Button text key: `cstorms.1835.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

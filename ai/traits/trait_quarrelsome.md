@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_quarrelsome`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_quarrelsome](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_quarrelsome)
 
 ## Description
@@ -26,16 +26,16 @@ While not inherently distrustful, members of this species are often socially com
 
 Cannot be combined with:
 
-- [Traditional](trait_traditional.md) (`trait_traditional`)
+- [Traditional](https://www.stnewhorizons.org/ai/traits/trait_traditional.md) (`trait_traditional`)
 
 ## Pre-scripted empires with this trait (5)
 
-- [Breen Confederacy](../empires/BreenConfederacy.md) (`BreenConfederacy`) - species trait
-- [Kzinti Patriarchy](../empires/KzintiEmpire.md) (`KzintiEmpire`) - species trait
-- [Turei Commonwealth](../empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
-- [Valtese Senate](../empires/ValteseSenate.md) (`ValteseSenate`) - species trait
-- [Vau N'Akat Order](../empires/VauNakatOrder.md) (`VauNakatOrder`) - species trait
+- [Breen Confederacy](https://www.stnewhorizons.org/ai/empires/BreenConfederacy.md) (`BreenConfederacy`) - species trait
+- [Kzinti Patriarchy](https://www.stnewhorizons.org/ai/empires/KzintiEmpire.md) (`KzintiEmpire`) - species trait
+- [Turei Commonwealth](https://www.stnewhorizons.org/ai/empires/TureiCommonwealth.md) (`TureiCommonwealth`) - species trait
+- [Valtese Senate](https://www.stnewhorizons.org/ai/empires/ValteseSenate.md) (`ValteseSenate`) - species trait
+- [Vau N'Akat Order](https://www.stnewhorizons.org/ai/empires/VauNakatOrder.md) (`VauNakatOrder`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

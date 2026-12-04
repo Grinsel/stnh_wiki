@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.2501`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2501](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.2501)
 
 ## Properties
@@ -96,7 +96,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Set Fleet Stance: Aggressive
         - Set Aggro Range Measure From: Self
         - +100 Set Aggro Range
-        - Trigger event [STH_undine_story.2503](STH_undine_story.2503.md)
+        - Trigger event [STH_undine_story.2503](https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.md)
     - **Create a new fleet:**
       - Name: Fluidic Dwellers
       - **Effect:**
@@ -117,7 +117,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Set Fleet Stance: Aggressive
         - Set Aggro Range Measure From: Self
         - +100 Set Aggro Range
-        - Trigger event [STH_undine_story.2503](STH_undine_story.2503.md)
+        - Trigger event [STH_undine_story.2503](https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.md)
     - **Create a new fleet:**
       - Name: Fluidic Dwellers
       - **Effect:**
@@ -138,7 +138,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Set Fleet Stance: Aggressive
         - Set Aggro Range Measure From: Self
         - +100 Set Aggro Range
-        - Trigger event [STH_undine_story.2503](STH_undine_story.2503.md)
+        - Trigger event [STH_undine_story.2503](https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.md)
 
 ## Options (1)
 
@@ -152,23 +152,23 @@ Button text key: `STH_undine_story.2501.a`
 
 Events that fire this event:
 
-- [`STH_undine_story.2500`](STH_undine_story.2500.md) - via its own effects (not a specific option)
+- [`STH_undine_story.2500`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_undine_story.2503`](STH_undine_story.2503.md) - from the event's own effects (not a specific option)
+- [`STH_undine_story.2503`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_story.2500`](STH_undine_story.2500.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_undine_story.2500`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_undine_story.2500`](STH_undine_story.2500.md)
-- depth 1: [Fluidic Parasites detected](STH_undine_story.2501.md) (`STH_undine_story.2501`) <- **this event**
-- depth 2: [`STH_undine_story.2503`](STH_undine_story.2503.md)
+- depth 0: [`STH_undine_story.2500`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2500.md)
+- depth 1: [Fluidic Parasites detected](https://www.stnewhorizons.org/ai/events/STH_undine_story.2501.md) (`STH_undine_story.2501`) <- **this event**
+- depth 2: [`STH_undine_story.2503`](https://www.stnewhorizons.org/ai/events/STH_undine_story.2503.md)
 
 ## Flags set by this event
 
@@ -176,4 +176,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

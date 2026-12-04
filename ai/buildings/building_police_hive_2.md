@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_police_hive_2`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_police_hive_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_police_hive_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Law Enforcement Facility Balancing the cohesion of the Collective alongside auto
 
 All of these technologies must be researched before the building becomes available:
 
-- [Multithreaded Processing Algorithms](../tech/tech_society_12704.md) (`tech_society_12704`)
+- [Multithreaded Processing Algorithms](https://www.stnewhorizons.org/ai/tech/tech_society_12704.md) (`tech_society_12704`)
 
 ## Upgrades To
 
-- [Hive Equilibrium Segment](building_police_hive_3.md) (`building_police_hive_3`)
+- [Hive Equilibrium Segment](https://www.stnewhorizons.org/ai/buildings/building_police_hive_3.md) (`building_police_hive_3`)
 
 ## Upgraded from
 
-- [Hive Equilibrium Depot](building_police_hive_1.md) (`building_police_hive_1`)
+- [Hive Equilibrium Depot](https://www.stnewhorizons.org/ai/buildings/building_police_hive_1.md) (`building_police_hive_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Hive Equilibrium Depot](building_police_hive_1.md) (`building_police_hive_1`)
-2. [Hive Equilibrium Node](building_police_hive_2.md) (`building_police_hive_2`) (this building)
-3. [Hive Equilibrium Segment](building_police_hive_3.md) (`building_police_hive_3`)
-4. [Hive Equilibrium Complex](building_police_hive_4.md) (`building_police_hive_4`)
+1. [Hive Equilibrium Depot](https://www.stnewhorizons.org/ai/buildings/building_police_hive_1.md) (`building_police_hive_1`)
+2. [Hive Equilibrium Node](https://www.stnewhorizons.org/ai/buildings/building_police_hive_2.md) (`building_police_hive_2`) (this building)
+3. [Hive Equilibrium Segment](https://www.stnewhorizons.org/ai/buildings/building_police_hive_3.md) (`building_police_hive_3`)
+4. [Hive Equilibrium Complex](https://www.stnewhorizons.org/ai/buildings/building_police_hive_4.md) (`building_police_hive_4`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Patrol Drone](../jobs/patrol_drone.md) (`patrol_drone`): +300 (triggered planet modifier, only while its condition is met)
+- [Patrol Drone](https://www.stnewhorizons.org/ai/jobs/patrol_drone.md) (`patrol_drone`): +300 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

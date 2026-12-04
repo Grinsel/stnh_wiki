@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.56`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.56](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.56)
 
 ## Properties
@@ -47,17 +47,17 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [`STH_admonition.57`](STH_admonition.57.md) - via its own effects (not a specific option)
+- [`STH_admonition.57`](https://www.stnewhorizons.org/ai/events/STH_admonition.57.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_admonition.57`](STH_admonition.57.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_admonition.57`](https://www.stnewhorizons.org/ai/events/STH_admonition.57.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_admonition.57`](STH_admonition.57.md)
-- depth 1: [Borg Ship Active!](STH_admonition.56.md) (`STH_admonition.56`) <- **this event**
+- depth 0: [`STH_admonition.57`](https://www.stnewhorizons.org/ai/events/STH_admonition.57.md)
+- depth 1: [Borg Ship Active!](https://www.stnewhorizons.org/ai/events/STH_admonition.56.md) (`STH_admonition.56`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

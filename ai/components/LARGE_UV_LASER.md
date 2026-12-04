@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_UV_LASER`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_UV_LASER](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_UV_LASER)
 
 ## Properties
@@ -32,17 +32,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Large X-Ray Laser](LARGE_XRAY_LASER.md) (`LARGE_XRAY_LASER`)
-- **Upgraded from:** [Large Blue Laser](LARGE_BLUE_LASER.md) (`LARGE_BLUE_LASER`)
-- **Upgrade path from here:** Large UV Laser -> [Large X-Ray Laser](LARGE_XRAY_LASER.md) (`LARGE_XRAY_LASER`) -> [Large Gamma Laser](LARGE_GAMMA_LASER.md) (`LARGE_GAMMA_LASER`)
+- **Upgrades to:** [Large X-Ray Laser](https://www.stnewhorizons.org/ai/components/LARGE_XRAY_LASER.md) (`LARGE_XRAY_LASER`)
+- **Upgraded from:** [Large Blue Laser](https://www.stnewhorizons.org/ai/components/LARGE_BLUE_LASER.md) (`LARGE_BLUE_LASER`)
+- **Upgrade path from here:** Large UV Laser -> [Large X-Ray Laser](https://www.stnewhorizons.org/ai/components/LARGE_XRAY_LASER.md) (`LARGE_XRAY_LASER`) -> [Large Gamma Laser](https://www.stnewhorizons.org/ai/components/LARGE_GAMMA_LASER.md) (`LARGE_GAMMA_LASER`)
 
 ## Same component set (2)
 
 Other components in set `UV_LASER`:
 
-- [Medium UV Laser](MEDIUM_UV_LASER.md) (`MEDIUM_UV_LASER`) - Medium
-- [Small UV Laser](SMALL_UV_LASER.md) (`SMALL_UV_LASER`) - Small
+- [Medium UV Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_UV_LASER.md) (`MEDIUM_UV_LASER`) - Medium
+- [Small UV Laser](https://www.stnewhorizons.org/ai/components/SMALL_UV_LASER.md) (`SMALL_UV_LASER`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

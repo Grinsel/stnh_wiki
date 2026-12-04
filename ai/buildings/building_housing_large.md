@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_housing_large`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_housing_large](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_housing_large)
 
 ## Properties
@@ -24,16 +24,16 @@ Amenity Building An incredible feat of engineering that combines efficient, prac
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgraded from
 
-- [Housing Complex](building_housing.md) (`building_housing`)
+- [Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing.md) (`building_housing`)
 
 ## Upgrade chain (2 levels)
 
-1. [Housing Complex](building_housing.md) (`building_housing`)
-2. [Large Housing Complex](building_housing_large.md) (`building_housing_large`) (this building)
+1. [Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing.md) (`building_housing`)
+2. [Large Housing Complex](https://www.stnewhorizons.org/ai/buildings/building_housing_large.md) (`building_housing_large`) (this building)
 
 ## Resources
 
@@ -51,7 +51,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1, [Energy Credits](../resources/energy.md) (`energy`) -3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3
 
 ## Modifiers
 
@@ -83,4 +83,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

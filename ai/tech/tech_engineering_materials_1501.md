@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1501`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1501](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1501)
 
 ## Properties
@@ -26,13 +26,13 @@ Paralithium synthesis technology has long been on the watchlist of Avidyne Steal
 
 All of these must be researched first:
 
-- [Low Temperature Thruster](tech_engineering_low_632.md) (`tech_engineering_low_632`)
+- [Low Temperature Thruster](https://www.stnewhorizons.org/ai/tech/tech_engineering_low_632.md) (`tech_engineering_low_632`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Low Temperature RCS Thruster](tech_engineering_low_634.md) (`tech_engineering_low_634`)
+- [Low Temperature RCS Thruster](https://www.stnewhorizons.org/ai/tech/tech_engineering_low_634.md) (`tech_engineering_low_634`)
 
 ## Effects (1)
 
@@ -41,21 +41,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 15 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 15 times this value):
-  - [Type-1 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_A.md) (`REQUIRED_THRUSTER_B_3_A`)
-  - [Type-2 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_B.md) (`REQUIRED_THRUSTER_B_3_B`)
-  - [Type-3 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_C.md) (`REQUIRED_THRUSTER_B_3_C`)
-  - [Type-4 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_D.md) (`REQUIRED_THRUSTER_B_3_D`)
-  - [Type-5 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_E.md) (`REQUIRED_THRUSTER_B_3_E`)
-  - [Type-6 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_F.md) (`REQUIRED_THRUSTER_B_3_F`)
-  - [Type-7 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_G.md) (`REQUIRED_THRUSTER_B_3_G`)
-  - [Type-8 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_H.md) (`REQUIRED_THRUSTER_B_3_H`)
-  - [Type-9 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_I.md) (`REQUIRED_THRUSTER_B_3_I`)
-  - [Type-10 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_J.md) (`REQUIRED_THRUSTER_B_3_J`)
-  - [Type-12 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_K.md) (`REQUIRED_THRUSTER_B_3_K`)
-  - [Type-14 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_L.md) (`REQUIRED_THRUSTER_B_3_L`)
-  - [Type-16 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_M.md) (`REQUIRED_THRUSTER_B_3_M`)
-  - [Type-18 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_N.md) (`REQUIRED_THRUSTER_B_3_N`)
-  - [Type-20 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_O.md) (`REQUIRED_THRUSTER_B_3_O`)
+  - [Type-1 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_A.md) (`REQUIRED_THRUSTER_B_3_A`)
+  - [Type-2 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_B.md) (`REQUIRED_THRUSTER_B_3_B`)
+  - [Type-3 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_C.md) (`REQUIRED_THRUSTER_B_3_C`)
+  - [Type-4 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_D.md) (`REQUIRED_THRUSTER_B_3_D`)
+  - [Type-5 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_E.md) (`REQUIRED_THRUSTER_B_3_E`)
+  - [Type-6 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_F.md) (`REQUIRED_THRUSTER_B_3_F`)
+  - [Type-7 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_G.md) (`REQUIRED_THRUSTER_B_3_G`)
+  - [Type-8 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_H.md) (`REQUIRED_THRUSTER_B_3_H`)
+  - [Type-9 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_I.md) (`REQUIRED_THRUSTER_B_3_I`)
+  - [Type-10 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_J.md) (`REQUIRED_THRUSTER_B_3_J`)
+  - [Type-12 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_K.md) (`REQUIRED_THRUSTER_B_3_K`)
+  - [Type-14 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_L.md) (`REQUIRED_THRUSTER_B_3_L`)
+  - [Type-16 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_M.md) (`REQUIRED_THRUSTER_B_3_M`)
+  - [Type-18 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_N.md) (`REQUIRED_THRUSTER_B_3_N`)
+  - [Type-20 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_O.md) (`REQUIRED_THRUSTER_B_3_O`)
 
 ## Unlocks
 
@@ -69,22 +69,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_A.md) (`REQUIRED_THRUSTER_B_3_A`)
-- [Type-2 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_B.md) (`REQUIRED_THRUSTER_B_3_B`)
-- [Type-3 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_C.md) (`REQUIRED_THRUSTER_B_3_C`)
-- [Type-4 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_D.md) (`REQUIRED_THRUSTER_B_3_D`)
-- [Type-5 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_E.md) (`REQUIRED_THRUSTER_B_3_E`)
-- [Type-6 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_F.md) (`REQUIRED_THRUSTER_B_3_F`)
-- [Type-7 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_G.md) (`REQUIRED_THRUSTER_B_3_G`)
-- [Type-8 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_H.md) (`REQUIRED_THRUSTER_B_3_H`)
-- [Type-9 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_I.md) (`REQUIRED_THRUSTER_B_3_I`)
-- [Type-10 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_J.md) (`REQUIRED_THRUSTER_B_3_J`)
-- [Type-12 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_K.md) (`REQUIRED_THRUSTER_B_3_K`)
-- [Type-14 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_L.md) (`REQUIRED_THRUSTER_B_3_L`)
-- [Type-16 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_M.md) (`REQUIRED_THRUSTER_B_3_M`)
-- [Type-18 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_N.md) (`REQUIRED_THRUSTER_B_3_N`)
-- [Type-20 Paralithium Mk. III Stealth Thrusters](../components/REQUIRED_THRUSTER_B_3_O.md) (`REQUIRED_THRUSTER_B_3_O`)
+- [Type-1 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_A.md) (`REQUIRED_THRUSTER_B_3_A`)
+- [Type-2 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_B.md) (`REQUIRED_THRUSTER_B_3_B`)
+- [Type-3 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_C.md) (`REQUIRED_THRUSTER_B_3_C`)
+- [Type-4 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_D.md) (`REQUIRED_THRUSTER_B_3_D`)
+- [Type-5 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_E.md) (`REQUIRED_THRUSTER_B_3_E`)
+- [Type-6 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_F.md) (`REQUIRED_THRUSTER_B_3_F`)
+- [Type-7 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_G.md) (`REQUIRED_THRUSTER_B_3_G`)
+- [Type-8 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_H.md) (`REQUIRED_THRUSTER_B_3_H`)
+- [Type-9 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_I.md) (`REQUIRED_THRUSTER_B_3_I`)
+- [Type-10 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_J.md) (`REQUIRED_THRUSTER_B_3_J`)
+- [Type-12 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_K.md) (`REQUIRED_THRUSTER_B_3_K`)
+- [Type-14 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_L.md) (`REQUIRED_THRUSTER_B_3_L`)
+- [Type-16 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_M.md) (`REQUIRED_THRUSTER_B_3_M`)
+- [Type-18 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_N.md) (`REQUIRED_THRUSTER_B_3_N`)
+- [Type-20 Paralithium Mk. III Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_3_O.md) (`REQUIRED_THRUSTER_B_3_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

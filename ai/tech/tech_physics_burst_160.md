@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_burst_160`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_burst_160](https://www.stnewhorizons.org/tech.html?focus=tech_physics_burst_160)
 
 ## Properties
@@ -26,13 +26,13 @@ Early versions of the phaser turret have been promising. The addition of more ca
 
 All of these must be researched first:
 
-- [Phaser Coil](tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
+- [Phaser Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_158.md) (`tech_physics_phaser_158`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Regenerative Phaser Weaponry](tech_physics_regenerative_161.md) (`tech_physics_regenerative_161`)
+- [Regenerative Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_regenerative_161.md) (`tech_physics_regenerative_161`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Coherent Phaser](../components/LARGE_SHUTTLECRAFT_PHASER_1.md) (`LARGE_SHUTTLECRAFT_PHASER_1`)
-- [Medium Coherent Phaser](../components/MEDIUM_SHUTTLECRAFT_PHASER_1.md) (`MEDIUM_SHUTTLECRAFT_PHASER_1`)
-- [Light Coherent Phaser](../components/SMALL_SHUTTLECRAFT_PHASER_1.md) (`SMALL_SHUTTLECRAFT_PHASER_1`)
+- [Heavy Coherent Phaser](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_1.md) (`LARGE_SHUTTLECRAFT_PHASER_1`)
+- [Medium Coherent Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_1.md) (`MEDIUM_SHUTTLECRAFT_PHASER_1`)
+- [Light Coherent Phaser](https://www.stnewhorizons.org/ai/components/SMALL_SHUTTLECRAFT_PHASER_1.md) (`SMALL_SHUTTLECRAFT_PHASER_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

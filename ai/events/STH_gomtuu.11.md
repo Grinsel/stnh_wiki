@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.11`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.11](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.11)
 
 ## Properties
@@ -155,34 +155,34 @@ Button text key: `STH_gomtuu.11.a`
 - **Target "Gomtuu nau pirates2":**
   - **Set Faction Hostility:**
     - Become hostile towards no
-- Trigger event [STH_gomtuu.12](STH_gomtuu.12.md) after 1 days
+- Trigger event [STH_gomtuu.12](https://www.stnewhorizons.org/ai/events/STH_gomtuu.12.md) after 1 days
 
 ### Triggers events
 
-- [Incoming Message](STH_gomtuu.12.md) (`STH_gomtuu.12`)
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_gomtuu.12.md) (`STH_gomtuu.12`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Communication from Gomtuu](STH_gomtuu.10.md) (`STH_gomtuu.10`) - via option 6 "Why did you allow us to find you now?", option 7 "Can we help you?"
+- [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.md) (`STH_gomtuu.10`) - via option 6 "Why did you allow us to find you now?", option 7 "Can we help you?"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Incoming Message](STH_gomtuu.12.md) (`STH_gomtuu.12`) - from option 1
+- [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_gomtuu.12.md) (`STH_gomtuu.12`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](STH_gomtuu.7.md); this event is at depth 3.
+Part of a chain of 22 events linked by triggering. Chain start: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_gomtuu.7`](STH_gomtuu.7.md)
-- depth 1: [Tin Man found safe](STH_gomtuu.8.md) (`STH_gomtuu.8`)
-- depth 2: [Communication from Gomtuu](STH_gomtuu.10.md) (`STH_gomtuu.10`)
-- depth 3: [Pirates spotted](STH_gomtuu.11.md) (`STH_gomtuu.11`) <- **this event**
+- depth 0: [`STH_gomtuu.7`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.7.md)
+- depth 1: [Tin Man found safe](https://www.stnewhorizons.org/ai/events/STH_gomtuu.8.md) (`STH_gomtuu.8`)
+- depth 2: [Communication from Gomtuu](https://www.stnewhorizons.org/ai/events/STH_gomtuu.10.md) (`STH_gomtuu.10`)
+- depth 3: [Pirates spotted](https://www.stnewhorizons.org/ai/events/STH_gomtuu.11.md) (`STH_gomtuu.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -190,4 +190,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_slave_bazaar`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_slave_bazaar](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_slave_bazaar)
 
 ## Properties
@@ -23,7 +23,7 @@ Criminal Syndicate Highly illegal on some worlds, the lucrative slave bazaar is 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Orion Commodity Standards](../tech/tech_society_12312.md) (`tech_society_12312`)
+- [Orion Commodity Standards](https://www.stnewhorizons.org/ai/tech/tech_society_12312.md) (`tech_society_12312`)
 
 ## Resources
 
@@ -41,14 +41,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Clerk](../jobs/clerk.md) (`clerk`): +100 (planet modifier)
+- [Clerk](https://www.stnewhorizons.org/ai/jobs/clerk.md) (`clerk`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) +25
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) +25
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -78,4 +78,4 @@ How strongly the AI prefers to build it:
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

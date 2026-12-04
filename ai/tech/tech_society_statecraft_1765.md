@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_1765`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1765](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1765)
 
 ## Properties
@@ -26,13 +26,13 @@ Modular limb attachments ranging from heavy weaponry to repair tools can enable 
 
 All of these must be researched first:
 
-- [Will of the Collective](tech_society_statecraft_984.md) (`tech_society_statecraft_984`)
+- [Will of the Collective](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_984.md) (`tech_society_statecraft_984`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Strength in Numbers](tech_society_statecraft_986.md) (`tech_society_statecraft_986`)
+- [Strength in Numbers](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_986.md) (`tech_society_statecraft_986`)
 
 ## Effects
 
@@ -61,7 +61,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Planetary Defense Node](../buildings/building_military_camp_borg_2.md) (`building_military_camp_borg_2`)
+- [Planetary Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_2.md) (`building_military_camp_borg_2`)
 
 ## Faction availability
 
@@ -71,4 +71,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

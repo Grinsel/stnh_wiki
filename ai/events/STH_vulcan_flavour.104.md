@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_flavour.104`
-- **Listed in:** [Events > STH_vulcan_flavour](groups/sth-vulcan-flavour.md)
+- **Listed in:** [Events > STH_vulcan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_flavour&selectedEvent=STH_vulcan_flavour.104](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_flavour&selectedEvent=STH_vulcan_flavour.104)
 
 ## Properties
@@ -54,19 +54,19 @@ Button text key: `STH_vulcan_flavour.104.a`
 
 Events that fire this event:
 
-- [Kolinahr](STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`) - via option 1 "Fascinating."
+- [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`) - via option 1 "Fascinating."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Kolinahr](STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Kolinahr](STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`)
-- depth 1: [Kolinahr](STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`)
-- depth 1: [Kolinahr](STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`)
-- depth 1: [Kolinahr](STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`) <- **this event**
+- depth 0: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.101.md) (`STH_vulcan_flavour.101`)
+- depth 1: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.102.md) (`STH_vulcan_flavour.102`)
+- depth 1: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.103.md) (`STH_vulcan_flavour.103`)
+- depth 1: [Kolinahr](https://www.stnewhorizons.org/ai/events/STH_vulcan_flavour.104.md) (`STH_vulcan_flavour.104`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

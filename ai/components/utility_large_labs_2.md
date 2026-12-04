@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_large_labs_2`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_labs_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_large_labs_2)
 
 ## Properties
@@ -32,7 +32,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Subspace Differential Sensors](../tech/tech_physics_subspace_34.md) (`tech_physics_subspace_34`)
+- [Subspace Differential Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_subspace_34.md) (`tech_physics_subspace_34`)
 
 ## Resources
 
@@ -53,10 +53,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Stellar Cartography Lab](utility_large_labs_3.md) (`utility_large_labs_3`)
-- **Upgraded from:** [Additional Multi-Purpose Labs](utility_large_labs_1.md) (`utility_large_labs_1`)
-- **Upgrade path from here:** Nuclear Electronic Lab -> [Stellar Cartography Lab](utility_large_labs_3.md) (`utility_large_labs_3`) -> [Astrometrics Lab](utility_large_labs_4.md) (`utility_large_labs_4`)
+- **Upgrades to:** [Stellar Cartography Lab](https://www.stnewhorizons.org/ai/components/utility_large_labs_3.md) (`utility_large_labs_3`)
+- **Upgraded from:** [Additional Multi-Purpose Labs](https://www.stnewhorizons.org/ai/components/utility_large_labs_1.md) (`utility_large_labs_1`)
+- **Upgrade path from here:** Nuclear Electronic Lab -> [Stellar Cartography Lab](https://www.stnewhorizons.org/ai/components/utility_large_labs_3.md) (`utility_large_labs_3`) -> [Astrometrics Lab](https://www.stnewhorizons.org/ai/components/utility_large_labs_4.md) (`utility_large_labs_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

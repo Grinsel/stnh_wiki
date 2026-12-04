@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terranempire_flavour.60`
-- **Listed in:** [Events > STH_terranempire_flavour](groups/sth-terranempire-flavour.md)
+- **Listed in:** [Events > STH_terranempire_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-terranempire-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.60](https://www.stnewhorizons.org/events.html?namespace=STH_terranempire_flavour&selectedEvent=STH_terranempire_flavour.60)
 
 ## Properties
@@ -39,18 +39,18 @@ Button text key: `STH_terranempire_flavour.60.a`
 
 Events that fire this event:
 
-- [The Interregnum](STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`) - via option 1 "Bribe opponents with gifts.", option 2 "Lavish opponents with gifts."
+- [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`) - via option 1 "Bribe opponents with gifts.", option 2 "Lavish opponents with gifts."
 
 ## Event Chain
 
-Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md); this event is at depth 2.
+Part of a chain of 27 events linked by triggering. Chain start: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_terranempire_flavour.45`](STH_terranempire_flavour.45.md)
-- depth 1: [The Interregnum](STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`)
-- depth 2: [The Interregnum](STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`) <- **this event**
+- depth 0: [`STH_terranempire_flavour.45`](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.45.md)
+- depth 1: [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.50.md) (`STH_terranempire_flavour.50`)
+- depth 2: [The Interregnum](https://www.stnewhorizons.org/ai/events/STH_terranempire_flavour.60.md) (`STH_terranempire_flavour.60`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

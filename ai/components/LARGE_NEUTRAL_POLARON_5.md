@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_NEUTRAL_POLARON_5`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_NEUTRAL_POLARON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_NEUTRAL_POLARON_5)
 
 ## Properties
@@ -28,7 +28,7 @@ Light Neutral Particle Beam V: 80 Gigawatts
 
 Technologies required to use this component:
 
-- [Experimental Phased Particle Weapon Matrix](../tech/tech_physics_particles_14012.md) (`tech_physics_particles_14012`)
+- [Experimental Phased Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14012.md) (`tech_physics_particles_14012`)
 
 ## Resources
 
@@ -47,15 +47,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Neutral Particle Beam IV](LARGE_NEUTRAL_POLARON_4.md) (`LARGE_NEUTRAL_POLARON_4`)
+- **Upgraded from:** [Heavy Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_4.md) (`LARGE_NEUTRAL_POLARON_4`)
 
 ## Same component set (2)
 
 Other components in set `NEUTRAL_POLARON_5`:
 
-- [Light Neutral Particle Beam V](SMALL_NEUTRAL_POLARON_5.md) (`SMALL_NEUTRAL_POLARON_5`) - Small
-- [Medium Neutral Particle Beam V](MEDIUM_NEUTRAL_POLARON_5.md) (`MEDIUM_NEUTRAL_POLARON_5`) - Medium
+- [Light Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/SMALL_NEUTRAL_POLARON_5.md) (`SMALL_NEUTRAL_POLARON_5`) - Small
+- [Medium Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_5.md) (`MEDIUM_NEUTRAL_POLARON_5`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

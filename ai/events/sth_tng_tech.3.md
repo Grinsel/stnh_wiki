@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_tng_tech.3`
-- **Listed in:** [Events > sth_tng_tech](groups/sth-tng-tech.md)
+- **Listed in:** [Events > sth_tng_tech](https://www.stnewhorizons.org/ai/events/groups/sth-tng-tech.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_tng_tech&selectedEvent=sth_tng_tech.3](https://www.stnewhorizons.org/events.html?namespace=sth_tng_tech&selectedEvent=sth_tng_tech.3)
 
 ## Properties
@@ -86,30 +86,30 @@ Executed as soon as the event fires, before the player picks an option:
     - **Not:** Country flag *"tng_drone_techs_added"* is set
   - Add Tng Drone Tech: **yes**
   - Set country flag *"tng_drone_techs_added"*
-- Trigger event [sth_tng_tech.4](sth_tng_tech.4.md)
+- Trigger event [sth_tng_tech.4](https://www.stnewhorizons.org/ai/events/sth_tng_tech.4.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`) - via option 3 "Create recommended Minors and Warp-Capables.", option 4 "Create all Minors and Warp-Capables.", option 5 "Create all Minors and Warp-Capables."
+- [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`) - via option 3 "Create recommended Minors and Warp-Capables.", option 4 "Create all Minors and Warp-Capables.", option 5 "Create all Minors and Warp-Capables."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`sth_tng_tech.4`](sth_tng_tech.4.md) - from the event's own effects (not a specific option)
+- [`sth_tng_tech.4`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.4.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 3.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`sth_tng_tech.3`](sth_tng_tech.3.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`sth_tng_tech.3`](https://www.stnewhorizons.org/ai/events/sth_tng_tech.3.md) <- **this event**
 
 ## Flags set by this event
 
@@ -117,4 +117,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

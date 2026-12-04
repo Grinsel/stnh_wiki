@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.203`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.203](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.203)
 
 ## Properties
@@ -45,11 +45,11 @@ Executed as soon as the event fires, before the player picks an option:
   - **20:**
     - *Log: "STH_dominion_story.203 - minor"*
     - **The owner:**
-      - Trigger event [STH_dominion_story.204](STH_dominion_story.204.md) after 30 days (random delay up to 10 days)
+      - Trigger event [STH_dominion_story.204](https://www.stnewhorizons.org/ai/events/STH_dominion_story.204.md) after 30 days (random delay up to 10 days)
   - **20:**
     - *Log: "STH_dominion_story.203 - Med"*
     - **The owner:**
-      - Trigger event [STH_dominion_story.206](STH_dominion_story.206.md) after 30 days (random delay up to 20 days)
+      - Trigger event [STH_dominion_story.206](https://www.stnewhorizons.org/ai/events/STH_dominion_story.206.md) after 30 days (random delay up to 20 days)
   - **20:**
     - *Log: "STH_dominion_story.203 - major"*
     - **Modifier:**
@@ -57,12 +57,12 @@ Executed as soon as the event fires, before the player picks an option:
       - **The owner:**
         - Country flag *"ignored_warning_dom"* is set
     - **The owner:**
-      - Trigger event [STH_dominion_story.208](STH_dominion_story.208.md) after 30 days (random delay up to 10 days)
+      - Trigger event [STH_dominion_story.208](https://www.stnewhorizons.org/ai/events/STH_dominion_story.208.md) after 30 days (random delay up to 10 days)
 - ***Behind the scenes:***
   - **Pick a random country:**
     - **Where:**
       - Country flag *"the_dominion"* is set
-    - Trigger event [STH_dominion_story.232](STH_dominion_story.232.md) after 720 days (random delay up to 180 days)
+    - Trigger event [STH_dominion_story.232](https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.md) after 720 days (random delay up to 180 days)
 
 ## Triggered by On-Actions
 
@@ -74,21 +74,21 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Vessel damaged whilst in the Gamma Quadrant](STH_dominion_story.204.md) (`STH_dominion_story.204`) - from the event's own effects (not a specific option)
-- [Vessel damaged whilst in the Gamma Quadrant](STH_dominion_story.206.md) (`STH_dominion_story.206`) - from the event's own effects (not a specific option)
-- [Vessel destroyed whilst on patrol in the Gamma Quadrant](STH_dominion_story.208.md) (`STH_dominion_story.208`) - from the event's own effects (not a specific option)
-- [Encroaching Threat from the Solids](STH_dominion_story.232.md) (`STH_dominion_story.232`) - from the event's own effects (not a specific option)
+- [Vessel damaged whilst in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.204.md) (`STH_dominion_story.204`) - from the event's own effects (not a specific option)
+- [Vessel damaged whilst in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.206.md) (`STH_dominion_story.206`) - from the event's own effects (not a specific option)
+- [Vessel destroyed whilst on patrol in the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.208.md) (`STH_dominion_story.208`) - from the event's own effects (not a specific option)
+- [Encroaching Threat from the Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.md) (`STH_dominion_story.232`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](STH_dominion_story.200.md); this event is at depth 3.
+Part of a chain of 14 events linked by triggering. Chain start: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_dominion_story.200`](STH_dominion_story.200.md)
-- depth 1: [Incursion into the Gamma Quadrant](STH_dominion_story.201.md) (`STH_dominion_story.201`)
-- depth 2: [Encroaching Threat from the Solids](STH_dominion_story.232.md) (`STH_dominion_story.232`)
-- depth 3: [`STH_dominion_story.203`](STH_dominion_story.203.md) <- **this event**
+- depth 0: [`STH_dominion_story.200`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.200.md)
+- depth 1: [Incursion into the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_dominion_story.201.md) (`STH_dominion_story.201`)
+- depth 2: [Encroaching Threat from the Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_story.232.md) (`STH_dominion_story.232`)
+- depth 3: [`STH_dominion_story.203`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.203.md) <- **this event**
 
 ## Flags set by this event
 
@@ -96,4 +96,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

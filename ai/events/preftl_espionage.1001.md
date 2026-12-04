@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl_espionage.1001`
-- **Listed in:** [Events > preftl_espionage](groups/preftl-espionage.md)
+- **Listed in:** [Events > preftl_espionage](https://www.stnewhorizons.org/ai/events/groups/preftl-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1001](https://www.stnewhorizons.org/events.html?namespace=preftl_espionage&selectedEvent=preftl_espionage.1001)
 
 ## Properties
@@ -44,30 +44,30 @@ Button text key: `observation.3101.a`
 Executed after the player has picked an option (whichever it is):
 
 - ***Behind the scenes:***
-  - Trigger event [preftl_espionage.1002](preftl_espionage.1002.md) after 1 days (random delay up to 15 days)
+  - Trigger event [preftl_espionage.1002](https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.md) after 1 days (random delay up to 15 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`preftl_espionage.1000`](preftl_espionage.1000.md) - via its own effects (not a specific option)
+- [`preftl_espionage.1000`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[rogue_agent_planet.GetName\]: Incoming Transmission](preftl_espionage.1002.md) (`preftl_espionage.1002`) - from the event's own effects (not a specific option)
+- [\[rogue_agent_planet.GetName\]: Incoming Transmission](https://www.stnewhorizons.org/ai/events/preftl_espionage.1002.md) (`preftl_espionage.1002`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](preftl_espionage.2.md); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`preftl_espionage.2`](preftl_espionage.2.md)
-- depth 1: [`preftl_espionage.1000`](preftl_espionage.1000.md)
-- depth 2: [\[rogue_agent_planet.GetName\]: Rogue Agent](preftl_espionage.1001.md) (`preftl_espionage.1001`) <- **this event**
+- depth 0: [`preftl_espionage.2`](https://www.stnewhorizons.org/ai/events/preftl_espionage.2.md)
+- depth 1: [`preftl_espionage.1000`](https://www.stnewhorizons.org/ai/events/preftl_espionage.1000.md)
+- depth 2: [\[rogue_agent_planet.GetName\]: Rogue Agent](https://www.stnewhorizons.org/ai/events/preftl_espionage.1001.md) (`preftl_espionage.1001`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

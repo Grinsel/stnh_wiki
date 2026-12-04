@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1681`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1681](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1681)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Harmonic Resonance Torpedo](tech_engineering_rocketry_1682.md) (`tech_engineering_rocketry_1682`)
+- [Harmonic Resonance Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1682.md) (`tech_engineering_rocketry_1682`)
 
 ## Effects
 
@@ -46,11 +46,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Resonance Torpedo](../components/TORPEDO_A_RESONANCE_TORPEDO_1.md) (`TORPEDO_A_RESONANCE_TORPEDO_1`)
-- [Light Resonance Torpedo](../components/TORPEDO_B_RESONANCE_TORPEDO_1.md) (`TORPEDO_B_RESONANCE_TORPEDO_1`)
-- [Medium Resonance Torpedo](../components/TORPEDO_C_RESONANCE_TORPEDO_1.md) (`TORPEDO_C_RESONANCE_TORPEDO_1`)
-- [Heavy Resonance Torpedo](../components/TORPEDO_D_RESONANCE_TORPEDO_1.md) (`TORPEDO_D_RESONANCE_TORPEDO_1`)
-- [Very Heavy Resonance Torpedo](../components/TORPEDO_E_RESONANCE_TORPEDO_1.md) (`TORPEDO_E_RESONANCE_TORPEDO_1`)
+- [Miniaturised Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_RESONANCE_TORPEDO_1.md) (`TORPEDO_A_RESONANCE_TORPEDO_1`)
+- [Light Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_RESONANCE_TORPEDO_1.md) (`TORPEDO_B_RESONANCE_TORPEDO_1`)
+- [Medium Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_RESONANCE_TORPEDO_1.md) (`TORPEDO_C_RESONANCE_TORPEDO_1`)
+- [Heavy Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_RESONANCE_TORPEDO_1.md) (`TORPEDO_D_RESONANCE_TORPEDO_1`)
+- [Very Heavy Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_RESONANCE_TORPEDO_1.md) (`TORPEDO_E_RESONANCE_TORPEDO_1`)
 
 ## Faction availability
 
@@ -60,4 +60,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

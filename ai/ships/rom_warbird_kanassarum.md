@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `rom_warbird_kanassarum`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 2 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=rom_warbird_kanassarum](https://www.stnewhorizons.org/ships.html?tab=ships&select=rom_warbird_kanassarum)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Advanced Romulan Ship Design](../tech/tech_engineering_03660.md) (`tech_engineering_03660`)
+- [Advanced Romulan Ship Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03660.md) (`tech_engineering_03660`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

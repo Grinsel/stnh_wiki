@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_radon_690`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_radon_690](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_radon_690)
 
 ## Properties
@@ -26,13 +26,13 @@ These torpedoes utilise Radon plasma instead of Noble Gas plasma. It offers a sl
 
 All of these must be researched first:
 
-- [Enriched Plasma Torpedo](tech_engineering_enriched_692.md) (`tech_engineering_enriched_692`)
+- [Enriched Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_enriched_692.md) (`tech_engineering_enriched_692`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Noble Gas Plasma Torpedo](tech_engineering_noble_688.md) (`tech_engineering_noble_688`)
+- [Noble Gas Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_noble_688.md) (`tech_engineering_noble_688`)
 
 ## Effects
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Charged Torpedo V](../components/TORPEDO_A_PLASMA_TORPEDO_5b.md) (`TORPEDO_A_PLASMA_TORPEDO_5b`)
-- [Light Charged Torpedo V](../components/TORPEDO_B_PLASMA_TORPEDO_5b.md) (`TORPEDO_B_PLASMA_TORPEDO_5b`)
-- [Medium Charged Torpedo V](../components/TORPEDO_C_PLASMA_TORPEDO_5b.md) (`TORPEDO_C_PLASMA_TORPEDO_5b`)
-- [Heavy Charged Torpedo V](../components/TORPEDO_D_PLASMA_TORPEDO_5b.md) (`TORPEDO_D_PLASMA_TORPEDO_5b`)
-- [Very Heavy Charged Torpedo V](../components/TORPEDO_E_PLASMA_TORPEDO_5b.md) (`TORPEDO_E_PLASMA_TORPEDO_5b`)
+- [Miniaturised Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PLASMA_TORPEDO_5b.md) (`TORPEDO_A_PLASMA_TORPEDO_5b`)
+- [Light Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_5b.md) (`TORPEDO_B_PLASMA_TORPEDO_5b`)
+- [Medium Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_5b.md) (`TORPEDO_C_PLASMA_TORPEDO_5b`)
+- [Heavy Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_5b.md) (`TORPEDO_D_PLASMA_TORPEDO_5b`)
+- [Very Heavy Charged Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_5b.md) (`TORPEDO_E_PLASMA_TORPEDO_5b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

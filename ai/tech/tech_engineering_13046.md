@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13046`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13046](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13046)
 
 ## Properties
@@ -26,13 +26,13 @@ Smaller nanite assemblers can be utilised in order to produce nanites which can 
 
 All of these must be researched first:
 
-- [Dynamic Infrastructure](tech_engineering_13045.md) (`tech_engineering_13045`)
+- [Dynamic Infrastructure](https://www.stnewhorizons.org/ai/tech/tech_engineering_13045.md) (`tech_engineering_13045`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Binary Motivators](tech_engineering_13047.md) (`tech_engineering_13047`)
+- [Binary Motivators](https://www.stnewhorizons.org/ai/tech/tech_engineering_13047.md) (`tech_engineering_13047`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

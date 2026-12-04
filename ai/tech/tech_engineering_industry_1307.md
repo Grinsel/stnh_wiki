@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1307`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1307](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1307)
 
 ## Properties
@@ -26,13 +26,13 @@ Small, stealthy fighters, these attack ships are designed to scout enemy activit
 
 All of these must be researched first:
 
-- [Short-Range Pursuit Craft](tech_engineering_industry_1306.md) (`tech_engineering_industry_1306`)
+- [Short-Range Pursuit Craft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1306.md) (`tech_engineering_industry_1306`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Hideki Assault Vessel](tech_engineering_industry_1308.md) (`tech_engineering_industry_1308`)
+- [Hideki Assault Vessel](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1308.md) (`tech_engineering_industry_1308`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Vystan Stealth Fighters Wing](../components/HANGAR_CARDASSIAN_2_LARGE.md) (`HANGAR_CARDASSIAN_2_LARGE`)
-- [Vystan Stealth Fighters Wing](../components/HANGAR_CARDASSIAN_2_MEDIUM.md) (`HANGAR_CARDASSIAN_2_MEDIUM`)
-- [Vystan Stealth Fighters Wing](../components/HANGAR_CARDASSIAN_2_SMALL.md) (`HANGAR_CARDASSIAN_2_SMALL`)
+- [Vystan Stealth Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_CARDASSIAN_2_LARGE.md) (`HANGAR_CARDASSIAN_2_LARGE`)
+- [Vystan Stealth Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_CARDASSIAN_2_MEDIUM.md) (`HANGAR_CARDASSIAN_2_MEDIUM`)
+- [Vystan Stealth Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_CARDASSIAN_2_SMALL.md) (`HANGAR_CARDASSIAN_2_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

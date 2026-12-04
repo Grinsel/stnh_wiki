@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_qomar_dignitatum`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_qomar_dignitatum](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_qomar_dignitatum)
 
 ## Properties
@@ -34,8 +34,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Aristocratic Elite](../civics/civic_aristocratic_elite.md) (`civic_aristocratic_elite`) - in: requirements
+- [Aristocratic Elite](https://www.stnewhorizons.org/ai/civics/civic_aristocratic_elite.md) (`civic_aristocratic_elite`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

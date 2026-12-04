@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_master_geneticist`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_master_geneticist](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_master_geneticist)
 
 ## Description
@@ -29,11 +29,11 @@ None.
 
 ## Pre-scripted empires with this trait (4)
 
-- [Brunali Empire](../empires/BrunaliEmpire.md) (`BrunaliEmpire`) - species trait
-- [Suliban Cabal](../empires/SulibanCabal.md) (`SulibanCabal`) - species trait
-- [Dominion](../empires/TheDominion.md) (`TheDominion`) - species trait
-- [Vidiian Sodality](../empires/VidiianSodality.md) (`VidiianSodality`) - species trait
+- [Brunali Empire](https://www.stnewhorizons.org/ai/empires/BrunaliEmpire.md) (`BrunaliEmpire`) - species trait
+- [Suliban Cabal](https://www.stnewhorizons.org/ai/empires/SulibanCabal.md) (`SulibanCabal`) - species trait
+- [Dominion](https://www.stnewhorizons.org/ai/empires/TheDominion.md) (`TheDominion`) - species trait
+- [Vidiian Sodality](https://www.stnewhorizons.org/ai/empires/VidiianSodality.md) (`VidiianSodality`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

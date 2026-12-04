@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_council.301`
-- **Listed in:** [Events > STH_federation_council](groups/sth-federation-council.md)
+- **Listed in:** [Events > STH_federation_council](https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.301](https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.301)
 
 ## Properties
@@ -301,16 +301,16 @@ Button text key: `STH_federation_council.301.f`
 
 Events that fire this event:
 
-- [`STH_federation_council.300`](STH_federation_council.300.md) - via its own effects (not a specific option)
+- [`STH_federation_council.300`](https://www.stnewhorizons.org/ai/events/STH_federation_council.300.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_council.300`](STH_federation_council.300.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_federation_council.300`](https://www.stnewhorizons.org/ai/events/STH_federation_council.300.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_federation_council.300`](STH_federation_council.300.md)
-- depth 1: [Request for Aid](STH_federation_council.301.md) (`STH_federation_council.301`) <- **this event**
+- depth 0: [`STH_federation_council.300`](https://www.stnewhorizons.org/ai/events/STH_federation_council.300.md)
+- depth 1: [Request for Aid](https://www.stnewhorizons.org/ai/events/STH_federation_council.301.md) (`STH_federation_council.301`) <- **this event**
 
 ## Flags set by this event
 
@@ -318,4 +318,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

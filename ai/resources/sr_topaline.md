@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `sr_topaline`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_topaline](https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_topaline)
 
 ## Info
@@ -29,7 +29,7 @@ Resource Category: Uncommon Initial uses for the rare mineral Topaline consisted
 
 All of these technologies must be researched before the resource becomes available:
 
-- [Topaline Refining](../tech/tech_engineering_advanced_589.md) (`tech_engineering_advanced_589`)
+- [Topaline Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_advanced_589.md) (`tech_engineering_advanced_589`)
 
 ## Producers (2)
 
@@ -37,18 +37,18 @@ Entries whose output (`produces`) includes this resource, with the flat amount:
 
 ### Buildings (1)
 
-- [Commercial Forum](../buildings/building_commercial_forum.md) (`building_commercial_forum`) +1
+- [Commercial Forum](https://www.stnewhorizons.org/ai/buildings/building_commercial_forum.md) (`building_commercial_forum`) +1
 
 ### Deposits (1)
 
-- [Topaline](../deposits/d_sr_topaline_deposit.md) (`d_sr_topaline_deposit`) +4
+- [Topaline](https://www.stnewhorizons.org/ai/deposits/d_sr_topaline_deposit.md) (`d_sr_topaline_deposit`) +4
 
 ## Modifiers Affecting This Resource (1)
 
 Boosts and penalties to output, upkeep or cost of this resource, and where they come from. Each line is a separate source with its own value; the lines are not one combined bonus:
 
-- +20% Output from [Energy Gathering Protocol Optimisation](../edicts/edict_capacity_overload_borg.md) (`edict_capacity_overload_borg`) (`country_sr_topaline_produces_mult`)
+- +20% Output from [Energy Gathering Protocol Optimisation](https://www.stnewhorizons.org/ai/edicts/edict_capacity_overload_borg.md) (`edict_capacity_overload_borg`) (`country_sr_topaline_produces_mult`)
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

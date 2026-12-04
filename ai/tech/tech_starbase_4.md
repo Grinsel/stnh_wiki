@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_starbase_4`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_starbase_4](https://www.stnewhorizons.org/tech.html?focus=tech_starbase_4)
 
 ## Properties
@@ -26,16 +26,16 @@ Construction in space presents our engineers with new design challenges that mus
 
 All of these must be researched first:
 
-- [Large Scale Infrastructure Construction](tech_engineering_12836.md) (`tech_engineering_12836`)
+- [Large Scale Infrastructure Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12836.md) (`tech_engineering_12836`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Battleship Blueprints](tech_engineering_battleship_544.md) (`tech_engineering_battleship_544`)
-- [Habitat Expansion](tech_habitat_2.md) (`tech_habitat_2`)
-- [Planetary Scale Construction](tech_engineering_22106.md) (`tech_engineering_22106`)
-- [Stratified Mining Complex](tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
+- [Battleship Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_battleship_544.md) (`tech_engineering_battleship_544`)
+- [Habitat Expansion](https://www.stnewhorizons.org/ai/tech/tech_habitat_2.md) (`tech_habitat_2`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22106.md) (`tech_engineering_22106`)
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/tech/tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
 
 ## Effects
 
@@ -71,8 +71,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Starbase (Level III)](../ships/starbase_starfortress.md) (`starbase_starfortress`)
+- [Starbase (Level III)](https://www.stnewhorizons.org/ai/ships/starbase_starfortress.md) (`starbase_starfortress`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

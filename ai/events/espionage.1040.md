@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `espionage.1040`
-- **Listed in:** [Events > espionage](groups/espionage.md)
+- **Listed in:** [Events > espionage](https://www.stnewhorizons.org/ai/events/groups/espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1040](https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1040)
 
 ## Properties
@@ -204,23 +204,23 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`espionage.2`](espionage.2.md) - via its own effects (not a specific option)
-- [Contact Lost](operation.5000.md) (`operation.5000`) - via option 1 "Find our operatives."
-- [Multi-Phasic Force Fields](operation.5016.md) (`operation.5016`) - via its own effects (not a specific option)
-- [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`) - via its own effects (not a specific option)
-- [Anti-Cloak Equipment Sabotaged at \[target.GetName\]](STH_operation.2016.md) (`STH_operation.2016`) - via its own effects (not a specific option)
-- [\[target_country.GetAdj\] Operations Disrupted](STH_operation.2575.md) (`STH_operation.2575`) - via option 2 "Keep at it."
-- [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`) - via its own effects (not a specific option)
+- [`espionage.2`](https://www.stnewhorizons.org/ai/events/espionage.2.md) - via its own effects (not a specific option)
+- [Contact Lost](https://www.stnewhorizons.org/ai/events/operation.5000.md) (`operation.5000`) - via option 1 "Find our operatives."
+- [Multi-Phasic Force Fields](https://www.stnewhorizons.org/ai/events/operation.5016.md) (`operation.5016`) - via its own effects (not a specific option)
+- [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`) - via its own effects (not a specific option)
+- [Anti-Cloak Equipment Sabotaged at \[target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_operation.2016.md) (`STH_operation.2016`) - via its own effects (not a specific option)
+- [\[target_country.GetAdj\] Operations Disrupted](https://www.stnewhorizons.org/ai/events/STH_operation.2575.md) (`STH_operation.2575`) - via option 2 "Keep at it."
+- [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 2.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`)
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`) <- **this event**
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`)
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`) <- **this event**
 
 ## Flags set by this event
 
@@ -228,4 +228,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

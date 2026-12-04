@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21201`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21201](https://www.stnewhorizons.org/tech.html?focus=tech_society_21201)
 
 ## Properties
@@ -26,24 +26,24 @@ Further applications of behavioral science allow for our government to manage th
 
 All of these must be researched first:
 
-- [Planetary Government](tech_planetary_government.md) (`tech_planetary_government`)
+- [Planetary Government](https://www.stnewhorizons.org/ai/tech/tech_planetary_government.md) (`tech_planetary_government`)
 
 ## Leads to (12)
 
 Technologies that list this one as a prerequisite:
 
-- [Centre of Anomaly Studies](tech_society_biology_1048.md) (`tech_society_biology_1048`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
-- [Combined Arms](tech_society_combined_397.md) (`tech_society_combined_397`)
-- [Decryption Protocols](tech_espionage_decrypt_1.md) (`tech_espionage_decrypt_1`)
-- [Encryption Protocols](tech_espionage_encrypt_1.md) (`tech_espionage_encrypt_1`)
-- [Frontier Medicine](tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
-- [Galactic Ambitions](tech_society_galactic_364.md) (`tech_society_galactic_364`)
-- [Hive Confluence](tech_society_12740.md) (`tech_society_12740`)
-- [Private Contractors](tech_society_counter-intelligence_438.md) (`tech_society_counter-intelligence_438`)
-- [Regional Administration](tech_society_statecraft_911.md) (`tech_society_statecraft_911`)
-- [Rehabilitative Therapy](tech_society_new_worlds_1163.md) (`tech_society_new_worlds_1163`)
-- [Theta Radiation Containment](tech_society_14519.md) (`tech_society_14519`)
+- [Centre of Anomaly Studies](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1048.md) (`tech_society_biology_1048`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_1.md) (`tech_espionage_decrypt_1`)
+- [Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_1.md) (`tech_espionage_encrypt_1`)
+- [Frontier Medicine](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1102.md) (`tech_society_new_worlds_1102`)
+- [Galactic Ambitions](https://www.stnewhorizons.org/ai/tech/tech_society_galactic_364.md) (`tech_society_galactic_364`)
+- [Hive Confluence](https://www.stnewhorizons.org/ai/tech/tech_society_12740.md) (`tech_society_12740`)
+- [Private Contractors](https://www.stnewhorizons.org/ai/tech/tech_society_counter-intelligence_438.md) (`tech_society_counter-intelligence_438`)
+- [Regional Administration](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_911.md) (`tech_society_statecraft_911`)
+- [Rehabilitative Therapy](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1163.md) (`tech_society_new_worlds_1163`)
+- [Theta Radiation Containment](https://www.stnewhorizons.org/ai/tech/tech_society_14519.md) (`tech_society_14519`)
 
 ## Effects
 
@@ -82,34 +82,34 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (27)
 
-- [Optimization Building](../buildings/building_automation_2.md) (`building_automation_2`)
-- [Optimization Building](../buildings/building_automation_city_2.md) (`building_automation_city_2`)
-- [Optimization Building: Farmer](../buildings/building_automation_farmer_2.md) (`building_automation_farmer_2`)
-- [Agro-Systems Automation Matrix](../buildings/building_automation_farming_2.md) (`building_automation_farming_2`)
-- [Power Distribution Automation Matrix](../buildings/building_automation_generator_2.md) (`building_automation_generator_2`)
-- [Optimization Building: Miner](../buildings/building_automation_miner_2.md) (`building_automation_miner_2`)
-- [Subsurface Extraction Automation Matrix](../buildings/building_automation_mining_2.md) (`building_automation_mining_2`)
-- [Optimization Building: Technician](../buildings/building_automation_technician_2.md) (`building_automation_technician_2`)
-- [Optimization Building](../buildings/building_automation_urban_2.md) (`building_automation_urban_2`)
-- [Prime Node](../buildings/building_borg_capital_3.md) (`building_borg_capital_3`)
-- [Regional Capital](../buildings/building_capital_3.md) (`building_capital_3`)
-- [City Ship Command Centre](../buildings/building_city_ship_capital_3.md) (`building_city_ship_capital_3`)
-- [Cloning Complex](../buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`)
-- [Diplomatic Enclave](../buildings/building_embassy_capital_3.md) (`building_embassy_capital_3`)
-- [Regional Node](../buildings/building_machine_capital_3.md) (`building_machine_capital_3`)
-- [Orbital Administration](../buildings/building_orbital_capital_3.md) (`building_orbital_capital_3`)
-- [Prison Headquarters II](../buildings/building_penal_capital_3.md) (`building_penal_capital_3`)
-- [Rura Penthe Penal Complex](../buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
-- [Panopticon Ward](../buildings/building_penal_slave_colony_3.md) (`building_penal_slave_colony_3`)
-- [Holy Shrine](../buildings/building_religious_capital_3.md) (`building_religious_capital_3`)
-- [Imperial Museum](../buildings/building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`)
-- [Boreth Great Monastery](../buildings/building_religious_capital_klingon_3.md) (`building_religious_capital_klingon_3`)
-- [P'Jem Great Monastery](../buildings/building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`)
-- [Resort Nexus](../buildings/building_resort_capital_3.md) (`building_resort_capital_3`)
-- [Planetary Hive Complex](../buildings/building_undine_capital_3.md) (`building_undine_capital_3`)
-- [Undine Toiler Outpost](../buildings/building_undine_toiler_outpost.md) (`building_undine_toiler_outpost`)
-- [Campus Complex](../buildings/building_university_capital_3.md) (`building_university_capital_3`)
+- [Optimization Building](https://www.stnewhorizons.org/ai/buildings/building_automation_2.md) (`building_automation_2`)
+- [Optimization Building](https://www.stnewhorizons.org/ai/buildings/building_automation_city_2.md) (`building_automation_city_2`)
+- [Optimization Building: Farmer](https://www.stnewhorizons.org/ai/buildings/building_automation_farmer_2.md) (`building_automation_farmer_2`)
+- [Agro-Systems Automation Matrix](https://www.stnewhorizons.org/ai/buildings/building_automation_farming_2.md) (`building_automation_farming_2`)
+- [Power Distribution Automation Matrix](https://www.stnewhorizons.org/ai/buildings/building_automation_generator_2.md) (`building_automation_generator_2`)
+- [Optimization Building: Miner](https://www.stnewhorizons.org/ai/buildings/building_automation_miner_2.md) (`building_automation_miner_2`)
+- [Subsurface Extraction Automation Matrix](https://www.stnewhorizons.org/ai/buildings/building_automation_mining_2.md) (`building_automation_mining_2`)
+- [Optimization Building: Technician](https://www.stnewhorizons.org/ai/buildings/building_automation_technician_2.md) (`building_automation_technician_2`)
+- [Optimization Building](https://www.stnewhorizons.org/ai/buildings/building_automation_urban_2.md) (`building_automation_urban_2`)
+- [Prime Node](https://www.stnewhorizons.org/ai/buildings/building_borg_capital_3.md) (`building_borg_capital_3`)
+- [Regional Capital](https://www.stnewhorizons.org/ai/buildings/building_capital_3.md) (`building_capital_3`)
+- [City Ship Command Centre](https://www.stnewhorizons.org/ai/buildings/building_city_ship_capital_3.md) (`building_city_ship_capital_3`)
+- [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`)
+- [Diplomatic Enclave](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_3.md) (`building_embassy_capital_3`)
+- [Regional Node](https://www.stnewhorizons.org/ai/buildings/building_machine_capital_3.md) (`building_machine_capital_3`)
+- [Orbital Administration](https://www.stnewhorizons.org/ai/buildings/building_orbital_capital_3.md) (`building_orbital_capital_3`)
+- [Prison Headquarters II](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_3.md) (`building_penal_capital_3`)
+- [Rura Penthe Penal Complex](https://www.stnewhorizons.org/ai/buildings/building_penal_capital_rure_3.md) (`building_penal_capital_rure_3`)
+- [Panopticon Ward](https://www.stnewhorizons.org/ai/buildings/building_penal_slave_colony_3.md) (`building_penal_slave_colony_3`)
+- [Holy Shrine](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_3.md) (`building_religious_capital_3`)
+- [Imperial Museum](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_hurq_3.md) (`building_religious_capital_hurq_3`)
+- [Boreth Great Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_klingon_3.md) (`building_religious_capital_klingon_3`)
+- [P'Jem Great Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`)
+- [Resort Nexus](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_3.md) (`building_resort_capital_3`)
+- [Planetary Hive Complex](https://www.stnewhorizons.org/ai/buildings/building_undine_capital_3.md) (`building_undine_capital_3`)
+- [Undine Toiler Outpost](https://www.stnewhorizons.org/ai/buildings/building_undine_toiler_outpost.md) (`building_undine_toiler_outpost`)
+- [Campus Complex](https://www.stnewhorizons.org/ai/buildings/building_university_capital_3.md) (`building_university_capital_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

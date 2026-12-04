@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `defense_platform_protocols`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=defense_platform_protocols](https://www.stnewhorizons.org/governments.html?tab=policies&select=defense_platform_protocols)
 
 ## Properties
@@ -131,8 +131,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (1)
 
-- [Starbase Construction](../tech/tech_starbase_1.md) (`tech_starbase_1`) - in: potential
+- [Starbase Construction](https://www.stnewhorizons.org/ai/tech/tech_starbase_1.md) (`tech_starbase_1`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

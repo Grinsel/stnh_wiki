@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PLASMA_CANNON_DISRUPTOR_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_CANNON_DISRUPTOR_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PLASMA_CANNON_DISRUPTOR_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Disruptor Cannon V: 36 Gigawatts
 
 Technologies required to use this component:
 
-- [Plasma Disruptor Type-5 Cannon](../tech/tech_physics_particles_563.md) (`tech_physics_particles_563`)
+- [Plasma Disruptor Type-5 Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_563.md) (`tech_physics_particles_563`)
 
 ## Resources
 
@@ -51,9 +51,9 @@ Technologies required to use this component:
 
 Other components in set `PLASMA_CANNON_DISRUPTOR_5`:
 
-- [Heavy Plasma Disruptor Cannon V](LARGE_PLASMA_CANNON_DISRUPTOR_5.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_5`) - Large
-- [Light Plasma Disruptor Cannon V](SMALL_PLASMA_CANNON_DISRUPTOR_5.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_5`) - Small
+- [Heavy Plasma Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_CANNON_DISRUPTOR_5.md) (`LARGE_PLASMA_CANNON_DISRUPTOR_5`) - Large
+- [Light Plasma Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_CANNON_DISRUPTOR_5.md) (`SMALL_PLASMA_CANNON_DISRUPTOR_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

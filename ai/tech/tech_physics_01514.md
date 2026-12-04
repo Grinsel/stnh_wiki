@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01514`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01514](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01514)
 
 ## Properties
@@ -36,8 +36,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Field Burst Pattern](../components/utility_medium_scatter_2.md) (`utility_medium_scatter_2`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Field Burst Pattern](../components/utility_medium_scatter_2.md) (`utility_medium_scatter_2`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Field Burst Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_2.md) (`utility_medium_scatter_2`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Field Burst Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_2.md) (`utility_medium_scatter_2`))
 
 ## Unlocks
 
@@ -49,8 +49,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Field Burst Pattern](../components/utility_medium_scatter_2.md) (`utility_medium_scatter_2`)
+- [Field Burst Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_2.md) (`utility_medium_scatter_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

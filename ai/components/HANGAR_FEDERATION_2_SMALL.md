@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `HANGAR_FEDERATION_2_SMALL`
-- **Listed in:** [Ship components > Strike Craft > Large](groups/strike-craft.md)
+- **Listed in:** [Ship components > Strike Craft > Large](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_2_SMALL](https://www.stnewhorizons.org/ships.html?tab=components&select=HANGAR_FEDERATION_2_SMALL)
 
 ## Properties
@@ -38,7 +38,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Class F Shuttlecraft](../tech/tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
+- [Class F Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
 
 ## Resources
 
@@ -55,10 +55,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type 7 Shuttlecraft Wing](HANGAR_FEDERATION_3_SMALL.md) (`HANGAR_FEDERATION_3_SMALL`)
-- **Upgraded from:** [NX Shuttlepod Wing](HANGAR_FEDERATION_1_SMALL.md) (`HANGAR_FEDERATION_1_SMALL`)
-- **Upgrade path from here:** Class F Shuttlecraft Wing -> [Type 7 Shuttlecraft Wing](HANGAR_FEDERATION_3_SMALL.md) (`HANGAR_FEDERATION_3_SMALL`) -> [SC-Type Shuttlecraft Wing](HANGAR_FEDERATION_5_SMALL.md) (`HANGAR_FEDERATION_5_SMALL`)
+- **Upgrades to:** [Type 7 Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_3_SMALL.md) (`HANGAR_FEDERATION_3_SMALL`)
+- **Upgraded from:** [NX Shuttlepod Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_1_SMALL.md) (`HANGAR_FEDERATION_1_SMALL`)
+- **Upgrade path from here:** Class F Shuttlecraft Wing -> [Type 7 Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_3_SMALL.md) (`HANGAR_FEDERATION_3_SMALL`) -> [SC-Type Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_5_SMALL.md) (`HANGAR_FEDERATION_5_SMALL`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

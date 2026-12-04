@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.3`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.3](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.3)
 
 ## Properties
@@ -57,21 +57,21 @@ Button text key: `STH_militaryship.3.a`
 
 Events that fire this event:
 
-- [`STH_militaryship.2`](STH_militaryship.2.md) - via its own effects (not a specific option)
-- [`STH_militaryship.6`](STH_militaryship.6.md) - via its own effects (not a specific option)
+- [`STH_militaryship.2`](https://www.stnewhorizons.org/ai/events/STH_militaryship.2.md) - via its own effects (not a specific option)
+- [`STH_militaryship.6`](https://www.stnewhorizons.org/ai/events/STH_militaryship.6.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_militaryship.2`](STH_militaryship.2.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_militaryship.2`](https://www.stnewhorizons.org/ai/events/STH_militaryship.2.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_militaryship.2`](STH_militaryship.2.md)
-- depth 1: [Criminal faction defeated](STH_militaryship.3.md) (`STH_militaryship.3`) <- **this event**
-- depth 1: [Criminal faction dealt a blow](STH_militaryship.4.md) (`STH_militaryship.4`)
-- depth 1: [Unable to defeat criminals](STH_militaryship.5.md) (`STH_militaryship.5`)
-- depth 2: [`STH_militaryship.6`](STH_militaryship.6.md)
+- depth 0: [`STH_militaryship.2`](https://www.stnewhorizons.org/ai/events/STH_militaryship.2.md)
+- depth 1: [Criminal faction defeated](https://www.stnewhorizons.org/ai/events/STH_militaryship.3.md) (`STH_militaryship.3`) <- **this event**
+- depth 1: [Criminal faction dealt a blow](https://www.stnewhorizons.org/ai/events/STH_militaryship.4.md) (`STH_militaryship.4`)
+- depth 1: [Unable to defeat criminals](https://www.stnewhorizons.org/ai/events/STH_militaryship.5.md) (`STH_militaryship.5`)
+- depth 2: [`STH_militaryship.6`](https://www.stnewhorizons.org/ai/events/STH_militaryship.6.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

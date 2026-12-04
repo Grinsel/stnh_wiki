@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamestersOfTriskelion_event.3`
-- **Listed in:** [Events > STH_gamestersOfTriskelion_event](groups/sth-gamestersoftriskelion-event.md)
+- **Listed in:** [Events > STH_gamestersOfTriskelion_event](https://www.stnewhorizons.org/ai/events/groups/sth-gamestersoftriskelion-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&selectedEvent=STH_gamestersOfTriskelion_event.3](https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&selectedEvent=STH_gamestersOfTriskelion_event.3)
 
 ## Properties
@@ -51,44 +51,44 @@ Button text key: `STH_gamestersOfTriskelion_event.3.a`
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_gamestersOfTriskelion_event.4](STH_gamestersOfTriskelion_event.4.md)
+    - Trigger event [STH_gamestersOfTriskelion_event.4](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.md)
 
 ### Triggers events
 
-- [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`)
+- [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`) - from option 1
+- [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`) (this event); this event is at depth 0.
+Part of a chain of 20 events linked by triggering. Chain start: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`) <- **this event**
-- depth 1: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`)
-- depth 2: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.5.md) (`STH_gamestersOfTriskelion_event.5`)
-- depth 2: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.7.md) (`STH_gamestersOfTriskelion_event.7`)
-- depth 3: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.6.md) (`STH_gamestersOfTriskelion_event.6`)
-- depth 3: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.14.md) (`STH_gamestersOfTriskelion_event.14`)
-- depth 3: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.19.md) (`STH_gamestersOfTriskelion_event.19`)
-- depth 3: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.8.md) (`STH_gamestersOfTriskelion_event.8`)
-- depth 4: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.15.md) (`STH_gamestersOfTriskelion_event.15`)
-- depth 4: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.20.md) (`STH_gamestersOfTriskelion_event.20`)
-- depth 4: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.21.md) (`STH_gamestersOfTriskelion_event.21`)
-- depth 4: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.22.md) (`STH_gamestersOfTriskelion_event.22`)
-- depth 4: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.9.md) (`STH_gamestersOfTriskelion_event.9`)
-- depth 5: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.16.md) (`STH_gamestersOfTriskelion_event.16`)
-- depth 5: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.17.md) (`STH_gamestersOfTriskelion_event.17`)
-- depth 5: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.10.md) (`STH_gamestersOfTriskelion_event.10`)
-- depth 5: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.11.md) (`STH_gamestersOfTriskelion_event.11`)
-- depth 6: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.13.md) (`STH_gamestersOfTriskelion_event.13`)
-- depth 6: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.18.md) (`STH_gamestersOfTriskelion_event.18`)
-- depth 6: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.12.md) (`STH_gamestersOfTriskelion_event.12`)
+- depth 0: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`) <- **this event**
+- depth 1: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`)
+- depth 2: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.5.md) (`STH_gamestersOfTriskelion_event.5`)
+- depth 2: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.7.md) (`STH_gamestersOfTriskelion_event.7`)
+- depth 3: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.6.md) (`STH_gamestersOfTriskelion_event.6`)
+- depth 3: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.14.md) (`STH_gamestersOfTriskelion_event.14`)
+- depth 3: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.19.md) (`STH_gamestersOfTriskelion_event.19`)
+- depth 3: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.8.md) (`STH_gamestersOfTriskelion_event.8`)
+- depth 4: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.15.md) (`STH_gamestersOfTriskelion_event.15`)
+- depth 4: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.20.md) (`STH_gamestersOfTriskelion_event.20`)
+- depth 4: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.21.md) (`STH_gamestersOfTriskelion_event.21`)
+- depth 4: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.22.md) (`STH_gamestersOfTriskelion_event.22`)
+- depth 4: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.9.md) (`STH_gamestersOfTriskelion_event.9`)
+- depth 5: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.16.md) (`STH_gamestersOfTriskelion_event.16`)
+- depth 5: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.17.md) (`STH_gamestersOfTriskelion_event.17`)
+- depth 5: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.10.md) (`STH_gamestersOfTriskelion_event.10`)
+- depth 5: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.11.md) (`STH_gamestersOfTriskelion_event.11`)
+- depth 6: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.13.md) (`STH_gamestersOfTriskelion_event.13`)
+- depth 6: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.18.md) (`STH_gamestersOfTriskelion_event.18`)
+- depth 6: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.12.md) (`STH_gamestersOfTriskelion_event.12`)
 
 ## Flags set by this event
 
@@ -96,4 +96,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

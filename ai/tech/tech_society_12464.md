@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12464`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12464](https://www.stnewhorizons.org/tech.html?focus=tech_society_12464)
 
 ## Properties
@@ -26,13 +26,13 @@ The progress we made calls for a new, nimbler form of administration that may ai
 
 All of these must be researched first:
 
-- [University Complex](tech_society_university_452.md) (`tech_society_university_452`)
+- [University Complex](https://www.stnewhorizons.org/ai/tech/tech_society_university_452.md) (`tech_society_university_452`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Holographic Education](tech_society_holographic_461.md) (`tech_society_holographic_461`)
+- [Holographic Education](https://www.stnewhorizons.org/ai/tech/tech_society_holographic_461.md) (`tech_society_holographic_461`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

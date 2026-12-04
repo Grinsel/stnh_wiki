@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_QUANTUM_TORPEDO_7b`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_QUANTUM_TORPEDO_7b](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_QUANTUM_TORPEDO_7b)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Shield Piercing Quantum Torpedo III: 12120 Isotons
 
 Technologies required to use this component:
 
-- [Experimental Fields Quantum Torpedo](../tech/tech_engineering_14029.md) (`tech_engineering_14029`)
+- [Experimental Fields Quantum Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_14029.md) (`tech_engineering_14029`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Shield Piercing Quantum Torpedo II](TORPEDO_E_QUANTUM_TORPEDO_6b.md) (`TORPEDO_E_QUANTUM_TORPEDO_6b`)
+- **Upgraded from:** [Very Heavy Shield Piercing Quantum Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_E_QUANTUM_TORPEDO_6b.md) (`TORPEDO_E_QUANTUM_TORPEDO_6b`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

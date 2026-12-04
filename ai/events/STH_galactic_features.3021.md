@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3021`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3021](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3021)
 
 ## Properties
@@ -58,19 +58,19 @@ Button text key: `STH_galactic_features.3021.a`
         - **For any owned leader where:**
           - Leader flag *"amargosa_ship_leader"* is set
           - Is Hero: **yes**
-      - Trigger event [STH_galactic_features.3022](STH_galactic_features.3022.md) after 2 days
+      - Trigger event [STH_galactic_features.3022](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.md) after 2 days
     - **20:**
-      - Trigger event [STH_galactic_features.3023](STH_galactic_features.3023.md) after 2 days
+      - Trigger event [STH_galactic_features.3023](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.md) after 2 days
     - **10:**
-      - Trigger event [STH_galactic_features.3024](STH_galactic_features.3024.md) after 2 days
-  - Trigger event [STH_galactic_features.3025](STH_galactic_features.3025.md) after 3 days
+      - Trigger event [STH_galactic_features.3024](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.md) after 2 days
+  - Trigger event [STH_galactic_features.3025](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) after 3 days
 
 ### Triggers events
 
-- [The Doctor Escapes](STH_galactic_features.3022.md) (`STH_galactic_features.3022`)
-- [Crew Member Wounded](STH_galactic_features.3023.md) (`STH_galactic_features.3023`)
-- [\[amargosa_ship_leader.GetName\] Killed](STH_galactic_features.3024.md) (`STH_galactic_features.3024`)
-- [Star Explodes](STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
+- [The Doctor Escapes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.md) (`STH_galactic_features.3022`)
+- [Crew Member Wounded](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.md) (`STH_galactic_features.3023`)
+- [\[amargosa_ship_leader.GetName\] Killed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.md) (`STH_galactic_features.3024`)
+- [Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
 
 ## Option 2 of 2: Evacuate.
 
@@ -79,11 +79,11 @@ Button text key: `STH_galactic_features.3021.b`
 ### Effects
 
 - Set country flag *"generations_3"*
-- Trigger event [STH_galactic_features.3025](STH_galactic_features.3025.md) after 2 days
+- Trigger event [STH_galactic_features.3025](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) after 2 days
 
 ### Triggers events
 
-- [Star Explodes](STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
+- [Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
 
 ### Flags set
 
@@ -93,30 +93,30 @@ Button text key: `STH_galactic_features.3021.b`
 
 Events that fire this event:
 
-- [Observatory Under Attack](STH_galactic_features.3020.md) (`STH_galactic_features.3020`) - via option 1 "Captain, the Doctor has returned to the Station?!"
+- [Observatory Under Attack](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.md) (`STH_galactic_features.3020`) - via option 1 "Captain, the Doctor has returned to the Station?!"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [The Doctor Escapes](STH_galactic_features.3022.md) (`STH_galactic_features.3022`) - from option 1
-- [Crew Member Wounded](STH_galactic_features.3023.md) (`STH_galactic_features.3023`) - from option 1
-- [\[amargosa_ship_leader.GetName\] Killed](STH_galactic_features.3024.md) (`STH_galactic_features.3024`) - from option 1
-- [Star Explodes](STH_galactic_features.3025.md) (`STH_galactic_features.3025`) - from option 1, option 2
+- [The Doctor Escapes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.md) (`STH_galactic_features.3022`) - from option 1
+- [Crew Member Wounded](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.md) (`STH_galactic_features.3023`) - from option 1
+- [\[amargosa_ship_leader.GetName\] Killed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.md) (`STH_galactic_features.3024`) - from option 1
+- [Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) (`STH_galactic_features.3025`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Observatory Under Attack](STH_galactic_features.3020.md) (`STH_galactic_features.3020`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Observatory Under Attack](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.md) (`STH_galactic_features.3020`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Observatory Under Attack](STH_galactic_features.3020.md) (`STH_galactic_features.3020`)
-- depth 1: [Time is the fire in which we burn](STH_galactic_features.3021.md) (`STH_galactic_features.3021`) <- **this event**
-- depth 2: [The Doctor Escapes](STH_galactic_features.3022.md) (`STH_galactic_features.3022`)
-- depth 2: [Crew Member Wounded](STH_galactic_features.3023.md) (`STH_galactic_features.3023`)
-- depth 2: [\[amargosa_ship_leader.GetName\] Killed](STH_galactic_features.3024.md) (`STH_galactic_features.3024`)
-- depth 2: [Star Explodes](STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
-- depth 3: [An Appointment with Eternity](STH_galactic_features.3026.md) (`STH_galactic_features.3026`)
+- depth 0: [Observatory Under Attack](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.md) (`STH_galactic_features.3020`)
+- depth 1: [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.md) (`STH_galactic_features.3021`) <- **this event**
+- depth 2: [The Doctor Escapes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.md) (`STH_galactic_features.3022`)
+- depth 2: [Crew Member Wounded](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.md) (`STH_galactic_features.3023`)
+- depth 2: [\[amargosa_ship_leader.GetName\] Killed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.md) (`STH_galactic_features.3024`)
+- depth 2: [Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
+- depth 3: [An Appointment with Eternity](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.md) (`STH_galactic_features.3026`)
 
 ## Flags set by this event
 
@@ -124,4 +124,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

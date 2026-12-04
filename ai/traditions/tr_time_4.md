@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_time_4`
-- **Listed in:** [Traditions > Masters of Time Traditions](index.md)
+- **Listed in:** [Traditions > Masters of Time Traditions](https://www.stnewhorizons.org/ai/traditions/groups/masters-of-time-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_time_4](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_time_4)
 
 ## Properties
@@ -34,17 +34,17 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [Thief of time](tr_time_3.md) (`tr_time_3`)
+- [Thief of time](https://www.stnewhorizons.org/ai/traditions/tr_time_3.md) (`tr_time_3`)
 
 The whole tree:
 
-- Adoption bonus: [Masters of Time Traditions](tr_time_adopt.md) (`tr_time_adopt`)
-- Level 1: [Time, the devourer of all things](tr_time_1.md) (`tr_time_1`)
-- Level 1: [Thief of time](tr_time_3.md) (`tr_time_3`)
-- Level 2: [Eternity Begins](tr_time_2.md) (`tr_time_2`) - after Time, the devourer of all things
-- Level 2: [The fire in which we burn](tr_time_4.md) (`tr_time_4`) - after Thief of time
-- Level 2: [Time and Tide](tr_time_5.md) (`tr_time_5`) - after Thief of time
-- Completion bonus: [Time Traditions Finished](tr_time_finish.md) (`tr_time_finish`)
+- Adoption bonus: [Masters of Time Traditions](https://www.stnewhorizons.org/ai/traditions/tr_time_adopt.md) (`tr_time_adopt`)
+- Level 1: [Time, the devourer of all things](https://www.stnewhorizons.org/ai/traditions/tr_time_1.md) (`tr_time_1`)
+- Level 1: [Thief of time](https://www.stnewhorizons.org/ai/traditions/tr_time_3.md) (`tr_time_3`)
+- Level 2: [Eternity Begins](https://www.stnewhorizons.org/ai/traditions/tr_time_2.md) (`tr_time_2`) - after Time, the devourer of all things
+- Level 2: [The fire in which we burn](https://www.stnewhorizons.org/ai/traditions/tr_time_4.md) (`tr_time_4`) - after Thief of time
+- Level 2: [Time and Tide](https://www.stnewhorizons.org/ai/traditions/tr_time_5.md) (`tr_time_5`) - after Thief of time
+- Completion bonus: [Time Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_time_finish.md) (`tr_time_finish`)
 
 ## AI weight
 
@@ -58,8 +58,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Thief of time](tr_time_3.md) (`tr_time_3`) - in: requirements
+- [Thief of time](https://www.stnewhorizons.org/ai/traditions/tr_time_3.md) (`tr_time_3`) - in: requirements
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

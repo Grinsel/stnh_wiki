@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.52`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.52](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.52)
 
 ## Properties
@@ -46,16 +46,16 @@ Button text key: `STH_klingon_story.52.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **75:**
-      - Trigger event [STH_klingon_story.60](STH_klingon_story.60.md) after 10 days
+      - Trigger event [STH_klingon_story.60](https://www.stnewhorizons.org/ai/events/STH_klingon_story.60.md) after 10 days
     - **25:**
-      - Trigger event [STH_klingon_story.61](STH_klingon_story.61.md) after 10 days
+      - Trigger event [STH_klingon_story.61](https://www.stnewhorizons.org/ai/events/STH_klingon_story.61.md) after 10 days
 - **The owner:**
   - End event chain: *"sword_of_kahless_chain"*
 
 ### Triggers events
 
-- [The Sword of Kahless](STH_klingon_story.60.md) (`STH_klingon_story.60`)
-- [The Sword of Kahless](STH_klingon_story.61.md) (`STH_klingon_story.61`)
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.60.md) (`STH_klingon_story.60`)
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.61.md) (`STH_klingon_story.61`)
 
 ## Option 2 of 3: For the House of \[Root.GetLeaderName\]!
 
@@ -66,16 +66,16 @@ Button text key: `STH_klingon_story.52.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_klingon_story.62](STH_klingon_story.62.md) after 10 days
+      - Trigger event [STH_klingon_story.62](https://www.stnewhorizons.org/ai/events/STH_klingon_story.62.md) after 10 days
     - **50:**
-      - Trigger event [STH_klingon_story.63](STH_klingon_story.63.md) after 10 days
+      - Trigger event [STH_klingon_story.63](https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.md) after 10 days
 - **The owner:**
   - End event chain: *"sword_of_kahless_chain"*
 
 ### Triggers events
 
-- [The Sword of Kahless](STH_klingon_story.62.md) (`STH_klingon_story.62`)
-- [The Sword of Kahless](STH_klingon_story.63.md) (`STH_klingon_story.63`)
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.62.md) (`STH_klingon_story.62`)
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.md) (`STH_klingon_story.63`)
 
 ## Option 3 of 3: For the good of the Empire!
 
@@ -87,36 +87,36 @@ Button text key: `STH_klingon_story.52.c`
   - **Randomly choose one of:**
     - **100:**
       - **The owner:**
-        - Trigger event [STH_klingon_story.64](STH_klingon_story.64.md) after 10 days
+        - Trigger event [STH_klingon_story.64](https://www.stnewhorizons.org/ai/events/STH_klingon_story.64.md) after 10 days
 - **The owner:**
   - End event chain: *"sword_of_kahless_chain"*
 
 ### Triggers events
 
-- [The Sword of Kahless](STH_klingon_story.64.md) (`STH_klingon_story.64`)
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.64.md) (`STH_klingon_story.64`)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [The Sword of Kahless](STH_klingon_story.60.md) (`STH_klingon_story.60`) - from option 1
-- [The Sword of Kahless](STH_klingon_story.61.md) (`STH_klingon_story.61`) - from option 1
-- [The Sword of Kahless](STH_klingon_story.62.md) (`STH_klingon_story.62`) - from option 2
-- [The Sword of Kahless](STH_klingon_story.63.md) (`STH_klingon_story.63`) - from option 2
-- [The Sword of Kahless](STH_klingon_story.64.md) (`STH_klingon_story.64`) - from option 3
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.60.md) (`STH_klingon_story.60`) - from option 1
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.61.md) (`STH_klingon_story.61`) - from option 1
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.62.md) (`STH_klingon_story.62`) - from option 2
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.md) (`STH_klingon_story.63`) - from option 2
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.64.md) (`STH_klingon_story.64`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [The Sword of Kahless](STH_klingon_story.52.md) (`STH_klingon_story.52`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Sword of Kahless](STH_klingon_story.52.md) (`STH_klingon_story.52`) <- **this event**
-- depth 1: [The Sword of Kahless](STH_klingon_story.60.md) (`STH_klingon_story.60`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.61.md) (`STH_klingon_story.61`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.62.md) (`STH_klingon_story.62`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.63.md) (`STH_klingon_story.63`)
-- depth 1: [The Sword of Kahless](STH_klingon_story.64.md) (`STH_klingon_story.64`)
+- depth 0: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.52.md) (`STH_klingon_story.52`) <- **this event**
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.60.md) (`STH_klingon_story.60`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.61.md) (`STH_klingon_story.61`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.62.md) (`STH_klingon_story.62`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.63.md) (`STH_klingon_story.63`)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.64.md) (`STH_klingon_story.64`)
 
 ## Situation log event chains
 
@@ -128,8 +128,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `sword_of_kahless_clues` (goal 5)
 - **Picture:** `sth_GFX_evt_theSwordOfKahless11`
 - **Source file:** `STH_klingon_event_chains.txt`
-- **Other events referring to it (6):** [The Sword of Kahless](STH_klingon_story.1.md) (`STH_klingon_story.1`), [The Sword of Kahless](STH_klingon_story.10.md) (`STH_klingon_story.10`), [The Sword of Kahless](STH_klingon_story.21.md) (`STH_klingon_story.21`), [The Sword of Kahless](STH_klingon_story.31.md) (`STH_klingon_story.31`), [The Sword of Kahless](STH_klingon_story.41.md) (`STH_klingon_story.41`), [The Sword of Kahless](STH_klingon_story.51.md) (`STH_klingon_story.51`)
+- **Other events referring to it (6):** [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1.md) (`STH_klingon_story.1`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.10.md) (`STH_klingon_story.10`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.21.md) (`STH_klingon_story.21`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.31.md) (`STH_klingon_story.31`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.41.md) (`STH_klingon_story.41`), [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.51.md) (`STH_klingon_story.51`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

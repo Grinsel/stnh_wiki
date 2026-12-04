@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.6870`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.6870](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.6870)
 
 ## Properties
@@ -37,17 +37,17 @@ Button text key: `anomaly.6870.a`
 
 Events that fire this event:
 
-- [Express Mail](anomaly.6865.md) (`anomaly.6865`) - via option 1 "Send the notes back to \[Owner.Capital.GetName\]."
+- [Express Mail](https://www.stnewhorizons.org/ai/events/anomaly.6865.md) (`anomaly.6865`) - via option 1 "Send the notes back to \[Owner.Capital.GetName\]."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Express Mail](anomaly.6865.md) (`anomaly.6865`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Express Mail](https://www.stnewhorizons.org/ai/events/anomaly.6865.md) (`anomaly.6865`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Express Mail](anomaly.6865.md) (`anomaly.6865`)
-- depth 1: [Closing the Loop](anomaly.6870.md) (`anomaly.6870`) <- **this event**
+- depth 0: [Express Mail](https://www.stnewhorizons.org/ai/events/anomaly.6865.md) (`anomaly.6865`)
+- depth 1: [Closing the Loop](https://www.stnewhorizons.org/ai/events/anomaly.6870.md) (`anomaly.6870`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

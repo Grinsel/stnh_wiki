@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `space_fauna_growth`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=space_fauna_growth](https://www.stnewhorizons.org/governments.html?tab=policies&select=space_fauna_growth)
 
 ## Properties
@@ -51,4 +51,4 @@ No modifiers listed.
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

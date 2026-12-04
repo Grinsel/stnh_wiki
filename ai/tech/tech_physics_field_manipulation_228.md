@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_228`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_228](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_228)
 
 ## Properties
@@ -26,13 +26,13 @@ The development of fast goal seeking algorithms to automatically devise and appl
 
 All of these must be researched first:
 
-- [Self-Adapting Harmonics Force Field](tech_physics_01305.md) (`tech_physics_01305`)
+- [Self-Adapting Harmonics Force Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01305.md) (`tech_physics_01305`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Quantum-Triaxilating Field](tech_physics_field_manipulation_14007.md) (`tech_physics_field_manipulation_14007`)
+- [Quantum-Triaxilating Field](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_14007.md) (`tech_physics_field_manipulation_14007`)
 
 ## Effects (21)
 
@@ -40,27 +40,27 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +1300 Armor Hit Points (`ship_armor_add` = `1300`; via component [Type-1 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_A.md) (`REQUIRED_DEFENSE_BORG_8_A`))
-- +2.10 Daily Armor Regen (`ship_armor_regen_add_static` = `2.1`; via component [Type-1 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_A.md) (`REQUIRED_DEFENSE_BORG_8_A`))
-- +2300 Armor Hit Points (`ship_armor_add` = `2300`; via component [Type-3 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_C.md) (`REQUIRED_DEFENSE_BORG_8_C`))
-- +3.70 Daily Armor Regen (`ship_armor_regen_add_static` = `3.7`; via component [Type-3 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_C.md) (`REQUIRED_DEFENSE_BORG_8_C`))
-- +3100 Armor Hit Points (`ship_armor_add` = `3100`; via component [Type-4 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_D.md) (`REQUIRED_DEFENSE_BORG_8_D`))
-- +4.90 Daily Armor Regen (`ship_armor_regen_add_static` = `4.9`; via component [Type-4 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_D.md) (`REQUIRED_DEFENSE_BORG_8_D`))
-- +12900 Armor Hit Points (`ship_armor_add` = `12900`; via component [Type-9 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_I.md) (`REQUIRED_DEFENSE_BORG_8_I`))
-- +20.50 Daily Armor Regen (`ship_armor_regen_add_static` = `20.5`; via component [Type-9 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_I.md) (`REQUIRED_DEFENSE_BORG_8_I`))
-- +17200 Armor Hit Points (`ship_armor_add` = `17200`; via component [Type-10 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_J.md) (`REQUIRED_DEFENSE_BORG_8_J`))
-- +27.30 Daily Armor Regen (`ship_armor_regen_add_static` = `27.3`; via component [Type-10 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_J.md) (`REQUIRED_DEFENSE_BORG_8_J`))
-- +23000 Armor Hit Points (`ship_armor_add` = `23000`; via component [Type-12 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_K.md) (`REQUIRED_DEFENSE_BORG_8_K`))
-- +36.40 Daily Armor Regen (`ship_armor_regen_add_static` = `36.4`; via component [Type-12 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_K.md) (`REQUIRED_DEFENSE_BORG_8_K`))
-- +30600 Armor Hit Points (`ship_armor_add` = `30600`; via component [Type-14 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_L.md) (`REQUIRED_DEFENSE_BORG_8_L`))
-- +48.50 Daily Armor Regen (`ship_armor_regen_add_static` = `48.5`; via component [Type-14 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_L.md) (`REQUIRED_DEFENSE_BORG_8_L`))
-- +40800 Armor Hit Points (`ship_armor_add` = `40800`; via component [Type-16 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_M.md) (`REQUIRED_DEFENSE_BORG_8_M`))
-- +64.70 Daily Armor Regen (`ship_armor_regen_add_static` = `64.7`; via component [Type-16 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_M.md) (`REQUIRED_DEFENSE_BORG_8_M`))
-- +54400 Armor Hit Points (`ship_armor_add` = `54400`; via component [Type-18 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_N.md) (`REQUIRED_DEFENSE_BORG_8_N`))
-- +86.20 Daily Armor Regen (`ship_armor_regen_add_static` = `86.2`; via component [Type-18 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_N.md) (`REQUIRED_DEFENSE_BORG_8_N`))
-- +72500 Armor Hit Points (`ship_armor_add` = `72500`; via component [Type-20 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_O.md) (`REQUIRED_DEFENSE_BORG_8_O`))
-- +114.90 Daily Armor Regen (`ship_armor_regen_add_static` = `114.9`; via component [Type-20 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_O.md) (`REQUIRED_DEFENSE_BORG_8_O`))
-- -50% Armor Penetration (`ship_armor_penetration_mult` = `-0.5`; via component [Multi-Adaptive Plexus IV](../components/required_aura_destroyer_borg_adaptive_4.md) (`required_aura_destroyer_borg_adaptive_4`))
+- +1300 Armor Hit Points (`ship_armor_add` = `1300`; via component [Type-1 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_A.md) (`REQUIRED_DEFENSE_BORG_8_A`))
+- +2.10 Daily Armor Regen (`ship_armor_regen_add_static` = `2.1`; via component [Type-1 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_A.md) (`REQUIRED_DEFENSE_BORG_8_A`))
+- +2300 Armor Hit Points (`ship_armor_add` = `2300`; via component [Type-3 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_C.md) (`REQUIRED_DEFENSE_BORG_8_C`))
+- +3.70 Daily Armor Regen (`ship_armor_regen_add_static` = `3.7`; via component [Type-3 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_C.md) (`REQUIRED_DEFENSE_BORG_8_C`))
+- +3100 Armor Hit Points (`ship_armor_add` = `3100`; via component [Type-4 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_D.md) (`REQUIRED_DEFENSE_BORG_8_D`))
+- +4.90 Daily Armor Regen (`ship_armor_regen_add_static` = `4.9`; via component [Type-4 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_D.md) (`REQUIRED_DEFENSE_BORG_8_D`))
+- +12900 Armor Hit Points (`ship_armor_add` = `12900`; via component [Type-9 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_I.md) (`REQUIRED_DEFENSE_BORG_8_I`))
+- +20.50 Daily Armor Regen (`ship_armor_regen_add_static` = `20.5`; via component [Type-9 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_I.md) (`REQUIRED_DEFENSE_BORG_8_I`))
+- +17200 Armor Hit Points (`ship_armor_add` = `17200`; via component [Type-10 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_J.md) (`REQUIRED_DEFENSE_BORG_8_J`))
+- +27.30 Daily Armor Regen (`ship_armor_regen_add_static` = `27.3`; via component [Type-10 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_J.md) (`REQUIRED_DEFENSE_BORG_8_J`))
+- +23000 Armor Hit Points (`ship_armor_add` = `23000`; via component [Type-12 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_K.md) (`REQUIRED_DEFENSE_BORG_8_K`))
+- +36.40 Daily Armor Regen (`ship_armor_regen_add_static` = `36.4`; via component [Type-12 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_K.md) (`REQUIRED_DEFENSE_BORG_8_K`))
+- +30600 Armor Hit Points (`ship_armor_add` = `30600`; via component [Type-14 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_L.md) (`REQUIRED_DEFENSE_BORG_8_L`))
+- +48.50 Daily Armor Regen (`ship_armor_regen_add_static` = `48.5`; via component [Type-14 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_L.md) (`REQUIRED_DEFENSE_BORG_8_L`))
+- +40800 Armor Hit Points (`ship_armor_add` = `40800`; via component [Type-16 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_M.md) (`REQUIRED_DEFENSE_BORG_8_M`))
+- +64.70 Daily Armor Regen (`ship_armor_regen_add_static` = `64.7`; via component [Type-16 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_M.md) (`REQUIRED_DEFENSE_BORG_8_M`))
+- +54400 Armor Hit Points (`ship_armor_add` = `54400`; via component [Type-18 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_N.md) (`REQUIRED_DEFENSE_BORG_8_N`))
+- +86.20 Daily Armor Regen (`ship_armor_regen_add_static` = `86.2`; via component [Type-18 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_N.md) (`REQUIRED_DEFENSE_BORG_8_N`))
+- +72500 Armor Hit Points (`ship_armor_add` = `72500`; via component [Type-20 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_O.md) (`REQUIRED_DEFENSE_BORG_8_O`))
+- +114.90 Daily Armor Regen (`ship_armor_regen_add_static` = `114.9`; via component [Type-20 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_O.md) (`REQUIRED_DEFENSE_BORG_8_O`))
+- -50% Armor Penetration (`ship_armor_penetration_mult` = `-0.5`; via component [Multi-Adaptive Plexus IV](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_4.md) (`required_aura_destroyer_borg_adaptive_4`))
 
 ## Unlocks
 
@@ -74,17 +74,17 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (11)
 
-- [Type-1 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_A.md) (`REQUIRED_DEFENSE_BORG_8_A`)
-- [Type-3 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_C.md) (`REQUIRED_DEFENSE_BORG_8_C`)
-- [Type-4 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_D.md) (`REQUIRED_DEFENSE_BORG_8_D`)
-- [Type-9 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_I.md) (`REQUIRED_DEFENSE_BORG_8_I`)
-- [Type-10 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_J.md) (`REQUIRED_DEFENSE_BORG_8_J`)
-- [Type-12 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_K.md) (`REQUIRED_DEFENSE_BORG_8_K`)
-- [Type-14 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_L.md) (`REQUIRED_DEFENSE_BORG_8_L`)
-- [Type-16 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_M.md) (`REQUIRED_DEFENSE_BORG_8_M`)
-- [Type-18 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_N.md) (`REQUIRED_DEFENSE_BORG_8_N`)
-- [Type-20 Neural-Coordinated Triaxilating Field](../components/REQUIRED_DEFENSE_BORG_8_O.md) (`REQUIRED_DEFENSE_BORG_8_O`)
-- [Multi-Adaptive Plexus IV](../components/required_aura_destroyer_borg_adaptive_4.md) (`required_aura_destroyer_borg_adaptive_4`)
+- [Type-1 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_A.md) (`REQUIRED_DEFENSE_BORG_8_A`)
+- [Type-3 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_C.md) (`REQUIRED_DEFENSE_BORG_8_C`)
+- [Type-4 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_D.md) (`REQUIRED_DEFENSE_BORG_8_D`)
+- [Type-9 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_I.md) (`REQUIRED_DEFENSE_BORG_8_I`)
+- [Type-10 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_J.md) (`REQUIRED_DEFENSE_BORG_8_J`)
+- [Type-12 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_K.md) (`REQUIRED_DEFENSE_BORG_8_K`)
+- [Type-14 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_L.md) (`REQUIRED_DEFENSE_BORG_8_L`)
+- [Type-16 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_M.md) (`REQUIRED_DEFENSE_BORG_8_M`)
+- [Type-18 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_N.md) (`REQUIRED_DEFENSE_BORG_8_N`)
+- [Type-20 Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_BORG_8_O.md) (`REQUIRED_DEFENSE_BORG_8_O`)
+- [Multi-Adaptive Plexus IV](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_4.md) (`required_aura_destroyer_borg_adaptive_4`)
 
 ## Faction availability
 
@@ -94,4 +94,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

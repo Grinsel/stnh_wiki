@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.2200`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2200](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2200)
 
 ## Properties
@@ -138,7 +138,7 @@ Executed as soon as the event fires, before the player picks an option:
       - **The newly created fleet:**
         - Set fleet flag *"whale_probe_fleet"*
         - Remember this globally as target *"whale_probe_fleet"*
-        - Trigger event [STH_federation_story.2202](STH_federation_story.2202.md) after 360 days
+        - Trigger event [STH_federation_story.2202](https://www.stnewhorizons.org/ai/events/STH_federation_story.2202.md) after 360 days
 - **Target "whaleProbeSpawnSystem":**
   - **Random Fleet In System:**
     - **Where:**
@@ -153,7 +153,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Source: Event Target:WhaleProbeSpawnPlanet
         - Max Distance: at most 100
     - **Not:** Is the same as Root
-  - Trigger event [STH_federation_story.2201](STH_federation_story.2201.md)
+  - Trigger event [STH_federation_story.2201](https://www.stnewhorizons.org/ai/events/STH_federation_story.2201.md)
 - **Randomly choose one of:**
   - **75:**
     - Set variable *"original_series_era_crisis"* = 2
@@ -187,35 +187,35 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_federation_story.2204](STH_federation_story.2204.md)
+- Trigger event [STH_federation_story.2204](https://www.stnewhorizons.org/ai/events/STH_federation_story.2204.md)
 
 ### Triggers events
 
-- [Unknown Probe](STH_federation_story.2204.md) (`STH_federation_story.2204`)
+- [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2204.md) (`STH_federation_story.2204`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_federation_story.2001`](STH_federation_story.2001.md) - via its own effects (not a specific option)
+- [`STH_federation_story.2001`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.md) - via its own effects (not a specific option)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Unknown Probe](STH_federation_story.2201.md) (`STH_federation_story.2201`) - from the event's own effects (not a specific option)
-- [`STH_federation_story.2202`](STH_federation_story.2202.md) - from the event's own effects (not a specific option)
-- [Unknown Probe](STH_federation_story.2204.md) (`STH_federation_story.2204`) - from option 2
+- [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2201.md) (`STH_federation_story.2201`) - from the event's own effects (not a specific option)
+- [`STH_federation_story.2202`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2202.md) - from the event's own effects (not a specific option)
+- [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2204.md) (`STH_federation_story.2204`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](STH_federation_story.2000.md); this event is at depth 2.
+Part of a chain of 33 events linked by triggering. Chain start: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.2000`](STH_federation_story.2000.md)
-- depth 1: [`STH_federation_story.2001`](STH_federation_story.2001.md)
-- depth 2: [Unknown Probe](STH_federation_story.2200.md) (`STH_federation_story.2200`) <- **this event**
+- depth 0: [`STH_federation_story.2000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2000.md)
+- depth 1: [`STH_federation_story.2001`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2001.md)
+- depth 2: [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2200.md) (`STH_federation_story.2200`) <- **this event**
 
 ## Flags set by this event
 
@@ -223,4 +223,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

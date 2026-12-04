@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_story.1000`
-- **Listed in:** [Events > STH_cardassian_story](groups/sth-cardassian-story.md)
+- **Listed in:** [Events > STH_cardassian_story](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.1000](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.1000)
 
 ## Properties
@@ -57,14 +57,14 @@ The option is only shown if:
       - **None of these:**
         - Is the same as The root scope
         - Country flag *"hebitian_country"* is set
-    - Trigger event [STH_cardassian_story.1001](STH_cardassian_story.1001.md) after 1 days
+    - Trigger event [STH_cardassian_story.1001](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1001.md) after 1 days
   - **For every country:**
     - **Where:**
       - **None of these:**
         - Species class is **Humanoid**
         - Is the same as The root scope
       - Has Established Contact: Root
-    - Trigger event [STH_cardassian_story.1002](STH_cardassian_story.1002.md) after 7 days (random delay up to 3 days)
+    - Trigger event [STH_cardassian_story.1002](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1002.md) after 7 days (random delay up to 3 days)
 
 ### AI weight
 
@@ -79,8 +79,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Hebitian Restoration](STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
-- [Hebitian Restoration](STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`)
+- [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
+- [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`)
 
 ## Option 2 of 3: Embrace our Hebitian heritage.
 
@@ -104,7 +104,7 @@ The option is only shown if:
       - **None of these:**
         - Is the same as The root scope
         - Country flag *"hebitian_country"* is set
-    - Trigger event [STH_cardassian_story.1001](STH_cardassian_story.1001.md)
+    - Trigger event [STH_cardassian_story.1001](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1001.md)
 
 ### AI weight
 
@@ -116,7 +116,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Hebitian Restoration](STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
+- [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
 
 ## Option 3 of 3: Accept our Hebitian origins.
 
@@ -130,19 +130,19 @@ Button text key: `STH_cardassian_story.1000.c`
 
 Events this event fires:
 
-- [Hebitian Restoration](STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`) - from option 1, option 2
-- [Hebitian Restoration](STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`) - from option 1
+- [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`) - from option 1, option 2
+- [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Hebitian Restoration](STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Hebitian Restoration](STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`) <- **this event**
-- depth 1: [Hebitian Restoration](STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
-- depth 1: [Hebitian Restoration](STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`)
+- depth 0: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`) <- **this event**
+- depth 1: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
+- depth 1: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

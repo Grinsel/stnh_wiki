@@ -1,9 +1,176 @@
 # Ship components > Utility > Small > Component set required_warp (part 3 of 3)
 
-1 entry.
+168 entries.
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [Ship components > Utility > Small > Component set required_warp](utility.small.component-set-required-warp.md) | [Ship components index](../index.md) | [All areas](../../index.md)
+Up: [Ship components > Utility > Small > Component set required_warp](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.md) | [Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Type-9 Yoyodyne Pulse Fusion Warp Engine](../REQUIRED_WARP_2_I.md) - `REQUIRED_WARP_2_I` - Utility, Small, Tech: 1
+- [Type-5 Cyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_5_E.md) - `REQUIRED_WARP_EXPLORATION_5_E` - Utility, Small, Tech: 1
+- [Type-5 Dicyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_6_E.md) - `REQUIRED_WARP_EXPLORATION_6_E` - Utility, Small, Tech: 1
+- [Type-5 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_E.md) - `REQUIRED_WARP_RING_6_E` - Utility, Small, Tech: 1
+- [Type-5 Gravimetric Manifold Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_3_E.md) - `REQUIRED_WARP_3_E` - Utility, Small, Tech: 1
+- [Type-5 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_E.md) - `REQUIRED_WARP_COMBAT_8_E` - Utility, Small, Tech: 1
+- [Type-5 Interlocking Mk. IV Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_4_E.md) - `REQUIRED_WARP_RING_4_E` - Utility, Small, Tech: 1
+- [Type-5 Internal Reactor](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_NULL_E.md) - `REQUIRED_WARP_NULL_E` - Utility, Small
+- [Type-5 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_E.md) - `REQUIRED_WARP_EXPLORATION_8_E` - Utility, Small, Tech: 1
+- [Type-5 Main-Stage Exploration Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_4_E.md) - `REQUIRED_WARP_EXPLORATION_4_E` - Utility, Small, Tech: 1
+- [Type-5 Multi-Ring Mk. VII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_7_E.md) - `REQUIRED_WARP_RING_7_E` - Utility, Small, Tech: 1
+- [Type-5 Multi-Ring Mk. VIII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_8_E.md) - `REQUIRED_WARP_RING_8_E` - Utility, Small, Tech: 1
+- [Type-5 Polarised Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_5_E.md) - `REQUIRED_WARP_COMBAT_5_E` - Utility, Small, Tech: 1
+- [Type-5 Superior Mk. III Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_3_E.md) - `REQUIRED_WARP_RING_3_E` - Utility, Small, Tech: 1
+- [Type-5 Temporal Core Jump Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_KRENIM_9_E.md) - `REQUIRED_WARP_KRENIM_9_E` - Utility, Small, Tech: 1
+- [Type-5 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_E.md) - `REQUIRED_WARP_COMBAT_6_E` - Utility, Small, Tech: 1
+- [Type-5 Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_1_E.md) - `REQUIRED_WARP_BORG_1_E` - Utility, Small, Tech: 1
+- [Type-5 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_E.md) - `REQUIRED_WARP_EXPLORATION_7_E` - Utility, Small, Tech: 1
+- [Type-5 Triple-Ring Mk. V Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_5_E.md) - `REQUIRED_WARP_RING_5_E` - Utility, Small, Tech: 1
+- [Type-5 Xindi Subspace Vortex Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_XINDI_1_E.md) - `REQUIRED_WARP_XINDI_1_E` - Utility, Small, Tech: 1
+- [Type-5 Yoyodyne Pulse Fusion Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_2_E.md) - `REQUIRED_WARP_2_E` - Utility, Small, Tech: 1
+- [Type-6 Advanced Mk. II Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_2_F.md) - `REQUIRED_WARP_RING_2_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Lower-Space Singularity Core VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_8_F.md) - `REQUIRED_WARP_SINGULARITY_8_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Macro-Singularity Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_3_F.md) - `REQUIRED_WARP_SINGULARITY_3_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_F.md) - `REQUIRED_WARP_SINGULARITY_2_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_F.md) - `REQUIRED_WARP_SINGULARITY_5_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Quantum Singularity Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_6_F.md) - `REQUIRED_WARP_SINGULARITY_6_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Quantum Singularity Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_7_F.md) - `REQUIRED_WARP_SINGULARITY_7_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Singularity Core](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_1_F.md) - `REQUIRED_WARP_SINGULARITY_1_F` - Utility, Small, Tech: 1
+- [Type-6 Artificial Thoron-Enriched Singularity Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_4_F.md) - `REQUIRED_WARP_SINGULARITY_4_F` - Utility, Small, Tech: 1
+- [Type-6 Basic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_1_F.md) - `REQUIRED_WARP_1_F` - Utility, Small, Tech: 1
+- [Type-6 Battle-Ready Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_4_F.md) - `REQUIRED_WARP_COMBAT_4_F` - Utility, Small, Tech: 1
+- [Type-6 Bi-Polar Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_7_F.md) - `REQUIRED_WARP_COMBAT_7_F` - Utility, Small, Tech: 1
+- [Type-6 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_F.md) - `REQUIRED_WARP_BIO_1_F` - Utility, Small, Tech: 1
+- [Type-6 Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_1_F.md) - `REQUIRED_WARP_RING_1_F` - Utility, Small, Tech: 1
+- [Type-6 Cyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_5_F.md) - `REQUIRED_WARP_EXPLORATION_5_F` - Utility, Small, Tech: 1
+- [Type-6 Dicyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_6_F.md) - `REQUIRED_WARP_EXPLORATION_6_F` - Utility, Small, Tech: 1
+- [Type-6 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_F.md) - `REQUIRED_WARP_RING_6_F` - Utility, Small, Tech: 1
+- [Type-6 Gravimetric Manifold Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_3_F.md) - `REQUIRED_WARP_3_F` - Utility, Small, Tech: 1
+- [Type-6 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_F.md) - `REQUIRED_WARP_COMBAT_8_F` - Utility, Small, Tech: 1
+- [Type-6 Interlocking Mk. IV Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_4_F.md) - `REQUIRED_WARP_RING_4_F` - Utility, Small, Tech: 1
+- [Type-6 Internal Reactor](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_NULL_F.md) - `REQUIRED_WARP_NULL_F` - Utility, Small
+- [Type-6 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_F.md) - `REQUIRED_WARP_EXPLORATION_8_F` - Utility, Small, Tech: 1
+- [Type-6 Main-Stage Exploration Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_4_F.md) - `REQUIRED_WARP_EXPLORATION_4_F` - Utility, Small, Tech: 1
+- [Type-6 Multi-Ring Mk. VII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_7_F.md) - `REQUIRED_WARP_RING_7_F` - Utility, Small, Tech: 1
+- [Type-6 Multi-Ring Mk. VIII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_8_F.md) - `REQUIRED_WARP_RING_8_F` - Utility, Small, Tech: 1
+- [Type-6 Polarised Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_5_F.md) - `REQUIRED_WARP_COMBAT_5_F` - Utility, Small, Tech: 1
+- [Type-6 Quantum Slipstream Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SLIPSTREAM_1_F.md) - `REQUIRED_WARP_Z_SLIPSTREAM_1_F` - Utility, Small, Tech: 1
+- [Type-6 Superior Mk. III Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_3_F.md) - `REQUIRED_WARP_RING_3_F` - Utility, Small, Tech: 1
+- [Type-6 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_F.md) - `REQUIRED_WARP_COMBAT_6_F` - Utility, Small, Tech: 1
+- [Type-6 Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_1_F.md) - `REQUIRED_WARP_BORG_1_F` - Utility, Small, Tech: 1
+- [Type-6 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_F.md) - `REQUIRED_WARP_EXPLORATION_7_F` - Utility, Small, Tech: 1
+- [Type-6 Triple-Ring Mk. V Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_5_F.md) - `REQUIRED_WARP_RING_5_F` - Utility, Small, Tech: 1
+- [Type-6 Yoyodyne Pulse Fusion Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_2_F.md) - `REQUIRED_WARP_2_F` - Utility, Small, Tech: 1
+- [Type-7 Advanced Mk. II Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_2_G.md) - `REQUIRED_WARP_RING_2_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Lower-Space Singularity Core IX](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_9_G.md) - `REQUIRED_WARP_SINGULARITY_9_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Lower-Space Singularity Core VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_8_G.md) - `REQUIRED_WARP_SINGULARITY_8_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Macro-Singularity Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_3_G.md) - `REQUIRED_WARP_SINGULARITY_3_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_G.md) - `REQUIRED_WARP_SINGULARITY_2_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_G.md) - `REQUIRED_WARP_SINGULARITY_5_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Quantum Singularity Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_6_G.md) - `REQUIRED_WARP_SINGULARITY_6_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Quantum Singularity Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_7_G.md) - `REQUIRED_WARP_SINGULARITY_7_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Singularity Core](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_1_G.md) - `REQUIRED_WARP_SINGULARITY_1_G` - Utility, Small, Tech: 1
+- [Type-7 Artificial Thoron-Enriched Singularity Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_4_G.md) - `REQUIRED_WARP_SINGULARITY_4_G` - Utility, Small, Tech: 1
+- [Type-7 Basic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_1_G.md) - `REQUIRED_WARP_1_G` - Utility, Small, Tech: 1
+- [Type-7 Battle-Ready Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_4_G.md) - `REQUIRED_WARP_COMBAT_4_G` - Utility, Small, Tech: 1
+- [Type-7 Bi-Polar Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_7_G.md) - `REQUIRED_WARP_COMBAT_7_G` - Utility, Small, Tech: 1
+- [Type-7 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_G.md) - `REQUIRED_WARP_BIO_1_G` - Utility, Small, Tech: 1
+- [Type-7 Coaxial Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_9_G.md) - `REQUIRED_WARP_COMBAT_9_G` - Utility, Small, Tech: 1
+- [Type-7 Coaxial Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_9_G.md) - `REQUIRED_WARP_EXPLORATION_9_G` - Utility, Small, Tech: 1
+- [Type-7 Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_1_G.md) - `REQUIRED_WARP_RING_1_G` - Utility, Small, Tech: 1
+- [Type-7 Cyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_5_G.md) - `REQUIRED_WARP_EXPLORATION_5_G` - Utility, Small, Tech: 1
+- [Type-7 Dicyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_6_G.md) - `REQUIRED_WARP_EXPLORATION_6_G` - Utility, Small, Tech: 1
+- [Type-7 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_G.md) - `REQUIRED_WARP_RING_6_G` - Utility, Small, Tech: 1
+- [Type-7 Gravimetric Manifold Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_3_G.md) - `REQUIRED_WARP_3_G` - Utility, Small, Tech: 1
+- [Type-7 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_G.md) - `REQUIRED_WARP_COMBAT_8_G` - Utility, Small, Tech: 1
+- [Type-7 Interlocking Mk. IV Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_4_G.md) - `REQUIRED_WARP_RING_4_G` - Utility, Small, Tech: 1
+- [Type-7 Internal Reactor](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_NULL_G.md) - `REQUIRED_WARP_NULL_G` - Utility, Small
+- [Type-7 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_G.md) - `REQUIRED_WARP_EXPLORATION_8_G` - Utility, Small, Tech: 1
+- [Type-7 Main-Stage Exploration Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_4_G.md) - `REQUIRED_WARP_EXPLORATION_4_G` - Utility, Small, Tech: 1
+- [Type-7 Multi-Ring Mk. VII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_7_G.md) - `REQUIRED_WARP_RING_7_G` - Utility, Small, Tech: 1
+- [Type-7 Multi-Ring Mk. VIII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_8_G.md) - `REQUIRED_WARP_RING_8_G` - Utility, Small, Tech: 1
+- [Type-7 Polarised Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_5_G.md) - `REQUIRED_WARP_COMBAT_5_G` - Utility, Small, Tech: 1
+- [Type-7 Superior Mk. III Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_3_G.md) - `REQUIRED_WARP_RING_3_G` - Utility, Small, Tech: 1
+- [Type-7 Temporal Core Jump Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_KRENIM_9_G.md) - `REQUIRED_WARP_KRENIM_9_G` - Utility, Small, Tech: 1
+- [Type-7 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_G.md) - `REQUIRED_WARP_COMBAT_6_G` - Utility, Small, Tech: 1
+- [Type-7 Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_1_G.md) - `REQUIRED_WARP_BORG_1_G` - Utility, Small, Tech: 1
+- [Type-7 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_G.md) - `REQUIRED_WARP_EXPLORATION_7_G` - Utility, Small, Tech: 1
+- [Type-7 Triple-Ring Mk. V Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_5_G.md) - `REQUIRED_WARP_RING_5_G` - Utility, Small, Tech: 1
+- [Type-7 Xindi Subspace Vortex Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_XINDI_1_G.md) - `REQUIRED_WARP_XINDI_1_G` - Utility, Small, Tech: 1
+- [Type-7 Yoyodyne Pulse Fusion Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_2_G.md) - `REQUIRED_WARP_2_G` - Utility, Small, Tech: 1
+- [Type-8 Advanced Mk. II Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_2_H.md) - `REQUIRED_WARP_RING_2_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Lower-Space Singularity Core IX](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_9_H.md) - `REQUIRED_WARP_SINGULARITY_9_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Lower-Space Singularity Core VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_8_H.md) - `REQUIRED_WARP_SINGULARITY_8_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Macro-Singularity Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_3_H.md) - `REQUIRED_WARP_SINGULARITY_3_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_H.md) - `REQUIRED_WARP_SINGULARITY_2_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_H.md) - `REQUIRED_WARP_SINGULARITY_5_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Quantum Singularity Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_6_H.md) - `REQUIRED_WARP_SINGULARITY_6_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Quantum Singularity Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_7_H.md) - `REQUIRED_WARP_SINGULARITY_7_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Singularity Core](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_1_H.md) - `REQUIRED_WARP_SINGULARITY_1_H` - Utility, Small, Tech: 1
+- [Type-8 Artificial Thoron-Enriched Singularity Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_4_H.md) - `REQUIRED_WARP_SINGULARITY_4_H` - Utility, Small, Tech: 1
+- [Type-8 Basic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_1_H.md) - `REQUIRED_WARP_1_H` - Utility, Small, Tech: 1
+- [Type-8 Battle-Ready Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_4_H.md) - `REQUIRED_WARP_COMBAT_4_H` - Utility, Small, Tech: 1
+- [Type-8 Bi-Polar Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_7_H.md) - `REQUIRED_WARP_COMBAT_7_H` - Utility, Small, Tech: 1
+- [Type-8 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_H.md) - `REQUIRED_WARP_BIO_1_H` - Utility, Small, Tech: 1
+- [Type-8 Coaxial Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_9_H.md) - `REQUIRED_WARP_COMBAT_9_H` - Utility, Small, Tech: 1
+- [Type-8 Coaxial Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_9_H.md) - `REQUIRED_WARP_EXPLORATION_9_H` - Utility, Small, Tech: 1
+- [Type-8 Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_1_H.md) - `REQUIRED_WARP_RING_1_H` - Utility, Small, Tech: 1
+- [Type-8 Cyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_5_H.md) - `REQUIRED_WARP_EXPLORATION_5_H` - Utility, Small, Tech: 1
+- [Type-8 Dicyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_6_H.md) - `REQUIRED_WARP_EXPLORATION_6_H` - Utility, Small, Tech: 1
+- [Type-8 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_H.md) - `REQUIRED_WARP_RING_6_H` - Utility, Small, Tech: 1
+- [Type-8 Gravimetric Manifold Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_3_H.md) - `REQUIRED_WARP_3_H` - Utility, Small, Tech: 1
+- [Type-8 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_H.md) - `REQUIRED_WARP_COMBAT_8_H` - Utility, Small, Tech: 1
+- [Type-8 Interlocking Mk. IV Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_4_H.md) - `REQUIRED_WARP_RING_4_H` - Utility, Small, Tech: 1
+- [Type-8 Internal Reactor](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_NULL_H.md) - `REQUIRED_WARP_NULL_H` - Utility, Small
+- [Type-8 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_H.md) - `REQUIRED_WARP_EXPLORATION_8_H` - Utility, Small, Tech: 1
+- [Type-8 Main-Stage Exploration Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_4_H.md) - `REQUIRED_WARP_EXPLORATION_4_H` - Utility, Small, Tech: 1
+- [Type-8 Multi-Ring Mk. VII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_7_H.md) - `REQUIRED_WARP_RING_7_H` - Utility, Small, Tech: 1
+- [Type-8 Multi-Ring Mk. VIII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_8_H.md) - `REQUIRED_WARP_RING_8_H` - Utility, Small, Tech: 1
+- [Type-8 Polarised Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_5_H.md) - `REQUIRED_WARP_COMBAT_5_H` - Utility, Small, Tech: 1
+- [Type-8 Superior Mk. III Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_3_H.md) - `REQUIRED_WARP_RING_3_H` - Utility, Small, Tech: 1
+- [Type-8 Temporal Core Jump Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_KRENIM_9_H.md) - `REQUIRED_WARP_KRENIM_9_H` - Utility, Small, Tech: 1
+- [Type-8 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_H.md) - `REQUIRED_WARP_COMBAT_6_H` - Utility, Small, Tech: 1
+- [Type-8 Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_1_H.md) - `REQUIRED_WARP_BORG_1_H` - Utility, Small, Tech: 1
+- [Type-8 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_H.md) - `REQUIRED_WARP_EXPLORATION_7_H` - Utility, Small, Tech: 1
+- [Type-8 Triple-Ring Mk. V Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_5_H.md) - `REQUIRED_WARP_RING_5_H` - Utility, Small, Tech: 1
+- [Type-8 Xindi Subspace Vortex Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_XINDI_1_H.md) - `REQUIRED_WARP_XINDI_1_H` - Utility, Small, Tech: 1
+- [Type-8 Yoyodyne Pulse Fusion Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_2_H.md) - `REQUIRED_WARP_2_H` - Utility, Small, Tech: 1
+- [Type-9 Advanced Mk. II Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_2_I.md) - `REQUIRED_WARP_RING_2_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Lower-Space Singularity Core IX](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_9_I.md) - `REQUIRED_WARP_SINGULARITY_9_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Lower-Space Singularity Core VIII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_8_I.md) - `REQUIRED_WARP_SINGULARITY_8_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Macro-Singularity Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_3_I.md) - `REQUIRED_WARP_SINGULARITY_3_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Micro-Singularity Core II](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_2_I.md) - `REQUIRED_WARP_SINGULARITY_2_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Quantum Singularity Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_5_I.md) - `REQUIRED_WARP_SINGULARITY_5_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Quantum Singularity Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_6_I.md) - `REQUIRED_WARP_SINGULARITY_6_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Quantum Singularity Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_7_I.md) - `REQUIRED_WARP_SINGULARITY_7_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Singularity Core](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_1_I.md) - `REQUIRED_WARP_SINGULARITY_1_I` - Utility, Small, Tech: 1
+- [Type-9 Artificial Thoron-Enriched Singularity Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_SINGULARITY_4_I.md) - `REQUIRED_WARP_SINGULARITY_4_I` - Utility, Small, Tech: 1
+- [Type-9 Basic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_1_I.md) - `REQUIRED_WARP_1_I` - Utility, Small, Tech: 1
+- [Type-9 Battle-Ready Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_4_I.md) - `REQUIRED_WARP_COMBAT_4_I` - Utility, Small, Tech: 1
+- [Type-9 Bi-Polar Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_7_I.md) - `REQUIRED_WARP_COMBAT_7_I` - Utility, Small, Tech: 1
+- [Type-9 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_I.md) - `REQUIRED_WARP_BIO_1_I` - Utility, Small, Tech: 1
+- [Type-9 Coaxial Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_9_I.md) - `REQUIRED_WARP_COMBAT_9_I` - Utility, Small, Tech: 1
+- [Type-9 Coaxial Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_9_I.md) - `REQUIRED_WARP_EXPLORATION_9_I` - Utility, Small, Tech: 1
+- [Type-9 Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_1_I.md) - `REQUIRED_WARP_RING_1_I` - Utility, Small, Tech: 1
+- [Type-9 Cyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_5_I.md) - `REQUIRED_WARP_EXPLORATION_5_I` - Utility, Small, Tech: 1
+- [Type-9 Dicyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_6_I.md) - `REQUIRED_WARP_EXPLORATION_6_I` - Utility, Small, Tech: 1
+- [Type-9 Dynamic Arc Mk. VI Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_6_I.md) - `REQUIRED_WARP_RING_6_I` - Utility, Small, Tech: 1
+- [Type-9 Gravimetric Manifold Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_3_I.md) - `REQUIRED_WARP_3_I` - Utility, Small, Tech: 1
+- [Type-9 Hyper-Injection Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_8_I.md) - `REQUIRED_WARP_COMBAT_8_I` - Utility, Small, Tech: 1
+- [Type-9 Interlocking Mk. IV Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_4_I.md) - `REQUIRED_WARP_RING_4_I` - Utility, Small, Tech: 1
+- [Type-9 Internal Reactor](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_NULL_I.md) - `REQUIRED_WARP_NULL_I` - Utility, Small
+- [Type-9 Isodynamic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_8_I.md) - `REQUIRED_WARP_EXPLORATION_8_I` - Utility, Small, Tech: 1
+- [Type-9 Main-Stage Exploration Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_4_I.md) - `REQUIRED_WARP_EXPLORATION_4_I` - Utility, Small, Tech: 1
+- [Type-9 Multi-Ring Mk. VII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_7_I.md) - `REQUIRED_WARP_RING_7_I` - Utility, Small, Tech: 1
+- [Type-9 Multi-Ring Mk. VIII Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_8_I.md) - `REQUIRED_WARP_RING_8_I` - Utility, Small, Tech: 1
+- [Type-9 Polarised Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_5_I.md) - `REQUIRED_WARP_COMBAT_5_I` - Utility, Small, Tech: 1
+- [Type-9 Quantum Slipstream Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SLIPSTREAM_1_I.md) - `REQUIRED_WARP_Z_SLIPSTREAM_1_I` - Utility, Small, Tech: 1
+- [Type-9 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_I.md) - `REQUIRED_WARP_Z_SPORE_1_I` - Utility, Small, Tech: 1
+- [Type-9 Super-Mycelial Reactor](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_MYLECIAL_1_I.md) - `REQUIRED_WARP_Z_MYLECIAL_1_I` - Utility, Small, Tech: 1
+- [Type-9 Superior Mk. III Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_3_I.md) - `REQUIRED_WARP_RING_3_I` - Utility, Small, Tech: 1
+- [Type-9 Temporal Core Jump Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_KRENIM_9_I.md) - `REQUIRED_WARP_KRENIM_9_I` - Utility, Small, Tech: 1
+- [Type-9 Theta-Class Combat Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_COMBAT_6_I.md) - `REQUIRED_WARP_COMBAT_6_I` - Utility, Small, Tech: 1
+- [Type-9 Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_1_I.md) - `REQUIRED_WARP_BORG_1_I` - Utility, Small, Tech: 1
+- [Type-9 Transwarp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_TRANSWARP_1_I.md) - `REQUIRED_WARP_Z_TRANSWARP_1_I` - Utility, Small, Tech: 1
+- [Type-9 Tricyclic Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_EXPLORATION_7_I.md) - `REQUIRED_WARP_EXPLORATION_7_I` - Utility, Small, Tech: 1
+- [Type-9 Triple-Ring Mk. V Coleopteric Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_RING_5_I.md) - `REQUIRED_WARP_RING_5_I` - Utility, Small, Tech: 1
+- [Type-9 Xindi Subspace Vortex Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_XINDI_1_I.md) - `REQUIRED_WARP_XINDI_1_I` - Utility, Small, Tech: 1
+- [Type-9 Yoyodyne Pulse Fusion Warp Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_2_I.md) - `REQUIRED_WARP_2_I` - Utility, Small, Tech: 1

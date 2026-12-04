@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12706`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12706](https://www.stnewhorizons.org/tech.html?focus=tech_society_12706)
 
 ## Properties
@@ -26,13 +26,13 @@ Detecting rogue commands within a populace is just the first step in the protoco
 
 All of these must be researched first:
 
-- [Unity of Purpose](tech_society_12742.md) (`tech_society_12742`)
+- [Unity of Purpose](https://www.stnewhorizons.org/ai/tech/tech_society_12742.md) (`tech_society_12742`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Slaved Drone Hives](tech_society_12707.md) (`tech_society_12707`)
+- [Slaved Drone Hives](https://www.stnewhorizons.org/ai/tech/tech_society_12707.md) (`tech_society_12707`)
 
 ## Effects
 
@@ -52,10 +52,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Hive Equilibrium Segment](../buildings/building_police_hive_3.md) (`building_police_hive_3`)
-- [Hive Order Segment](../buildings/building_undine_police_hive_3.md) (`building_undine_police_hive_3`)
-- [Bioform Farm III](../buildings/undine_building_hydroponics_farm_3.md) (`undine_building_hydroponics_farm_3`)
+- [Hive Equilibrium Segment](https://www.stnewhorizons.org/ai/buildings/building_police_hive_3.md) (`building_police_hive_3`)
+- [Hive Order Segment](https://www.stnewhorizons.org/ai/buildings/building_undine_police_hive_3.md) (`building_undine_police_hive_3`)
+- [Bioform Farm III](https://www.stnewhorizons.org/ai/buildings/undine_building_hydroponics_farm_3.md) (`undine_building_hydroponics_farm_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

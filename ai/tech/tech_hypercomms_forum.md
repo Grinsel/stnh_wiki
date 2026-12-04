@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_hypercomms_forum`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_hypercomms_forum](https://www.stnewhorizons.org/tech.html?focus=tech_hypercomms_forum)
 
 ## Properties
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Hunting Nexus](../buildings/hunting_grounds_3.md) (`hunting_grounds_3`)
-- [Wildlife Nexus](../buildings/wildlife_ranch_3.md) (`wildlife_ranch_3`)
-- [Sanctuary Nexus](../buildings/wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`)
+- [Hunting Nexus](https://www.stnewhorizons.org/ai/buildings/hunting_grounds_3.md) (`hunting_grounds_3`)
+- [Wildlife Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_ranch_3.md) (`wildlife_ranch_3`)
+- [Sanctuary Nexus](https://www.stnewhorizons.org/ai/buildings/wildlife_sanctuary_3.md) (`wildlife_sanctuary_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

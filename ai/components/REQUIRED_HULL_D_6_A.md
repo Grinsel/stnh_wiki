@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_D_6_A`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_6_A](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_D_6_A)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Non-Reactive Hull Design](../tech/tech_engineering_13097.md) (`tech_engineering_13097`)
+- [Non-Reactive Hull Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_13097.md) (`tech_engineering_13097`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-1 Duranide Alloy Hull](REQUIRED_HULL_D_7_A.md) (`REQUIRED_HULL_D_7_A`)
-- **Upgraded from:** [Type-1 Parametallic Magnesite Hull](REQUIRED_HULL_D_5_A.md) (`REQUIRED_HULL_D_5_A`)
-- **Upgrade path from here:** Type-1 Non-Reactive Victurium Hull -> [Type-1 Duranide Alloy Hull](REQUIRED_HULL_D_7_A.md) (`REQUIRED_HULL_D_7_A`) -> [Type-1 Plasticised Tritanium Mesh](REQUIRED_HULL_D_8_A.md) (`REQUIRED_HULL_D_8_A`)
+- **Upgrades to:** [Type-1 Duranide Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_7_A.md) (`REQUIRED_HULL_D_7_A`)
+- **Upgraded from:** [Type-1 Parametallic Magnesite Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_5_A.md) (`REQUIRED_HULL_D_5_A`)
+- **Upgrade path from here:** Type-1 Non-Reactive Victurium Hull -> [Type-1 Duranide Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_7_A.md) (`REQUIRED_HULL_D_7_A`) -> [Type-1 Plasticised Tritanium Mesh](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_D_8_A.md) (`REQUIRED_HULL_D_8_A`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

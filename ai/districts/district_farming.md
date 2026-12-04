@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_farming`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_farming)
 
 ## Properties
@@ -44,10 +44,10 @@ Cost to build, upkeep and production:
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +3
-- **Upkeep:** [Water-Ice](../resources/sr_water.md) (`sr_water`) -1
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +3
+- **Upkeep:** [Water-Ice](https://www.stnewhorizons.org/ai/resources/sr_water.md) (`sr_water`) -1
 - **Modifies resources (1):**
-  - +5% Output of [Food](../resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
+  - +5% Output of [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) (`planet_farmers_food_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -92,4 +92,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

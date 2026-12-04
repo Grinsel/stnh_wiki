@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_BIO_ANTI_5`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BIO_ANTI_5](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BIO_ANTI_5)
 
 ## Properties
@@ -37,7 +37,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Fluidic Antiproton Weapon](../tech/tech_physics_01949.md) (`tech_physics_01949`)
+- [Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01949.md) (`tech_physics_01949`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Directed Fluidic Pulse](EXTRA_LARGE_BIO_ANTI_6.md) (`EXTRA_LARGE_BIO_ANTI_6`)
-- **Upgraded from:** [Very Heavy Directed Bio-Pulse](EXTRA_LARGE_BIO_ANTI_4.md) (`EXTRA_LARGE_BIO_ANTI_4`)
+- **Upgrades to:** [Very Heavy Directed Fluidic Pulse](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BIO_ANTI_6.md) (`EXTRA_LARGE_BIO_ANTI_6`)
+- **Upgraded from:** [Very Heavy Directed Bio-Pulse](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BIO_ANTI_4.md) (`EXTRA_LARGE_BIO_ANTI_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `apoc.10`
-- **Listed in:** [Events > apoc](groups/apoc.md)
+- **Listed in:** [Events > apoc](https://www.stnewhorizons.org/ai/events/groups/apoc.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=apoc&selectedEvent=apoc.10](https://www.stnewhorizons.org/events.html?namespace=apoc&selectedEvent=apoc.10)
 
 ## Properties
@@ -129,4 +129,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

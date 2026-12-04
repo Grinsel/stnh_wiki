@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22634`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22634](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22634)
 
 ## Properties
@@ -26,13 +26,13 @@ By creating adjoining colony buttresses to the main hub we can increase the amou
 
 All of these must be researched first:
 
-- [Urban Planning](tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
+- [Urban Planning](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1439.md) (`tech_engineering_materials_1439`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Planetary Industrial Complex](tech_engineering_13041.md) (`tech_engineering_13041`)
+- [Planetary Industrial Complex](https://www.stnewhorizons.org/ai/tech/tech_engineering_13041.md) (`tech_engineering_13041`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

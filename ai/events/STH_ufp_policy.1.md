@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ufp_policy.1`
-- **Listed in:** [Events > STH_ufp_policy](groups/sth-ufp-policy.md)
+- **Listed in:** [Events > STH_ufp_policy](https://www.stnewhorizons.org/ai/events/groups/sth-ufp-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ufp_policy&selectedEvent=STH_ufp_policy.1](https://www.stnewhorizons.org/events.html?namespace=STH_ufp_policy&selectedEvent=STH_ufp_policy.1)
 
 ## Properties
@@ -36,23 +36,23 @@ Executed after the player has picked an option (whichever it is):
     - Country type is **Ufp Member World**
   - **The root scope:**
     - Set variable *"federation_members"* = 1
-- Trigger event [STH_ufp_policy.10](STH_ufp_policy.10.md)
+- Trigger event [STH_ufp_policy.10](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.10.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_ufp_policy.10`](STH_ufp_policy.10.md) - from the event's own effects (not a specific option)
+- [`STH_ufp_policy.10`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.10.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_ufp_policy.1`](STH_ufp_policy.1.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_ufp_policy.1`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.1.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_ufp_policy.1`](STH_ufp_policy.1.md) <- **this event**
-- depth 1: [`STH_ufp_policy.10`](STH_ufp_policy.10.md)
+- depth 0: [`STH_ufp_policy.1`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.1.md) <- **this event**
+- depth 1: [`STH_ufp_policy.10`](https://www.stnewhorizons.org/ai/events/STH_ufp_policy.10.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

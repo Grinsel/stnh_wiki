@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_WARP_BORG_5_C`
-- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](groups/utility.small.component-set-required-warp.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_warp (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-warp.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BORG_5_C](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_WARP_BORG_5_C)
 
 ## Properties
@@ -40,7 +40,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Transwarp Aperture Projector](../tech/tech_physics_field_manipulation_174.md) (`tech_physics_field_manipulation_174`)
+- [Transwarp Aperture Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_174.md) (`tech_physics_field_manipulation_174`)
 
 ## Resources
 
@@ -64,9 +64,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-3 Transwarp Conduit VI](REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`)
-- **Upgraded from:** [Type-3 Transwarp Conduit IV](REQUIRED_WARP_BORG_4_C.md) (`REQUIRED_WARP_BORG_4_C`)
-- **Upgrade path from here:** Type-3 Transwarp Conduit V -> [Type-3 Transwarp Conduit VI](REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`) -> [Type-3 Transwarp Conduit VII](REQUIRED_WARP_BORG_7_C.md) (`REQUIRED_WARP_BORG_7_C`) -> [Type-3 Interlinked Transwarp Conduit](REQUIRED_WARP_BORG_8_C.md) (`REQUIRED_WARP_BORG_8_C`) -> [Type-3 Multi-Adaptive Transwarp Hub](REQUIRED_WARP_BORG_9_C.md) (`REQUIRED_WARP_BORG_9_C`)
+- **Upgrades to:** [Type-3 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`)
+- **Upgraded from:** [Type-3 Transwarp Conduit IV](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_4_C.md) (`REQUIRED_WARP_BORG_4_C`)
+- **Upgrade path from here:** Type-3 Transwarp Conduit V -> [Type-3 Transwarp Conduit VI](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_6_C.md) (`REQUIRED_WARP_BORG_6_C`) -> [Type-3 Transwarp Conduit VII](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_7_C.md) (`REQUIRED_WARP_BORG_7_C`) -> [Type-3 Interlinked Transwarp Conduit](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_8_C.md) (`REQUIRED_WARP_BORG_8_C`) -> [Type-3 Multi-Adaptive Transwarp Hub](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BORG_9_C.md) (`REQUIRED_WARP_BORG_9_C`)
 
 ## Same component set
 
@@ -74,4 +74,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

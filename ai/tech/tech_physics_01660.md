@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01660`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01660](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01660)
 
 ## Properties
@@ -26,13 +26,13 @@ Mixing the phaser coils with small amounts of prefiring plasma allows for bursts
 
 All of these must be researched first:
 
-- [Phase-Modulated Particle Weaponry](tech_physics_phase-modulated_157.md) (`tech_physics_phase-modulated_157`)
+- [Phase-Modulated Particle Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-modulated_157.md) (`tech_physics_phase-modulated_157`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Burst Phaser Mk. II](tech_physics_01670.md) (`tech_physics_01670`)
+- [Burst Phaser Mk. II](https://www.stnewhorizons.org/ai/tech/tech_physics_01670.md) (`tech_physics_01670`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Heavy Dual Phaser Bank Type-1](../components/LARGE_DUAL_PHASER_1.md) (`LARGE_DUAL_PHASER_1`)
-- [Medium Pulse Phaser Bank Type-2](../components/MEDIUM_DISCO_PHASER_1.md) (`MEDIUM_DISCO_PHASER_1`)
-- [Medium Auto-Fire Phaser Bank Type-2](../components/MEDIUM_KELVIN_PHASER_1.md) (`MEDIUM_KELVIN_PHASER_1`)
-- [Light Burst Phaser Type-2](../components/SMALL_MIRANDA_PHASER_1.md) (`SMALL_MIRANDA_PHASER_1`)
+- [Heavy Dual Phaser Bank Type-1](https://www.stnewhorizons.org/ai/components/LARGE_DUAL_PHASER_1.md) (`LARGE_DUAL_PHASER_1`)
+- [Medium Pulse Phaser Bank Type-2](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_PHASER_1.md) (`MEDIUM_DISCO_PHASER_1`)
+- [Medium Auto-Fire Phaser Bank Type-2](https://www.stnewhorizons.org/ai/components/MEDIUM_KELVIN_PHASER_1.md) (`MEDIUM_KELVIN_PHASER_1`)
+- [Light Burst Phaser Type-2](https://www.stnewhorizons.org/ai/components/SMALL_MIRANDA_PHASER_1.md) (`SMALL_MIRANDA_PHASER_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

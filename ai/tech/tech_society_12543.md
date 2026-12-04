@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12543`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12543](https://www.stnewhorizons.org/tech.html?focus=tech_society_12543)
 
 ## Properties
@@ -26,13 +26,13 @@ Drawing raw water from deep within ice reserves on a world; and cleansing, disti
 
 All of these must be researched first:
 
-- [Orbital Hydroponics](tech_society_12542.md) (`tech_society_12542`)
+- [Orbital Hydroponics](https://www.stnewhorizons.org/ai/tech/tech_society_12542.md) (`tech_society_12542`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Eco Simulation](tech_society_12545.md) (`tech_society_12545`)
+- [Eco Simulation](https://www.stnewhorizons.org/ai/tech/tech_society_12545.md) (`tech_society_12545`)
 
 ## Effects
 
@@ -50,8 +50,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Industrial Water Extractor](../buildings/space_building_generator_water_1.md) (`space_building_generator_water_1`)
+- [Industrial Water Extractor](https://www.stnewhorizons.org/ai/buildings/space_building_generator_water_1.md) (`space_building_generator_water_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

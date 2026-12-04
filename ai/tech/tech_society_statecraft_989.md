@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_989`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_989](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_989)
 
 ## Properties
@@ -26,14 +26,14 @@ Most of our efforts to keep drones functioning while their vessel is under attac
 
 All of these must be researched first:
 
-- [Adaptive Combat Software](tech_society_02294.md) (`tech_society_02294`)
-- [Hive Defense Perimeter](tech_society_12354.md) (`tech_society_12354`)
+- [Adaptive Combat Software](https://www.stnewhorizons.org/ai/tech/tech_society_02294.md) (`tech_society_02294`)
+- [Hive Defense Perimeter](https://www.stnewhorizons.org/ai/tech/tech_society_12354.md) (`tech_society_12354`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Vacuum Pressure Nanite Injector](tech_society_02289.md) (`tech_society_02289`)
+- [Vacuum Pressure Nanite Injector](https://www.stnewhorizons.org/ai/tech/tech_society_02289.md) (`tech_society_02289`)
 
 ## Effects
 
@@ -55,7 +55,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Sector Defense Node](../buildings/building_military_camp_borg_4.md) (`building_military_camp_borg_4`)
+- [Sector Defense Node](https://www.stnewhorizons.org/ai/buildings/building_military_camp_borg_4.md) (`building_military_camp_borg_4`)
 
 ## Faction availability
 
@@ -65,4 +65,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_story.512`
-- **Listed in:** [Events > STH_romulan_story](groups/sth-romulan-story.md)
+- **Listed in:** [Events > STH_romulan_story](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.512](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.512)
 
 ## Properties
@@ -76,7 +76,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `relics_of_the_sundering_chain_ships` (goal )
 - **Picture:** `sth_GFX_evt_MirrorUniverse1`
 - **Source file:** `STH_romulan_event_chains.txt`
-- **Other events referring to it (16):** [The Sundering](STH_romulan_story.500.md) (`STH_romulan_story.500`), [Relics of the Sundering](STH_romulan_story.510.md) (`STH_romulan_story.510`), [Relics of the Sundering](STH_romulan_story.511.md) (`STH_romulan_story.511`), [Relics of the Sundering](STH_romulan_story.520.md) (`STH_romulan_story.520`), [Relics of the Sundering](STH_romulan_story.521.md) (`STH_romulan_story.521`), [Relics of the Sundering](STH_romulan_story.522.md) (`STH_romulan_story.522`), [Relics of the Sundering](STH_romulan_story.530.md) (`STH_romulan_story.530`), [Relics of the Sundering](STH_romulan_story.531.md) (`STH_romulan_story.531`), [Relics of the Sundering](STH_romulan_story.532.md) (`STH_romulan_story.532`), [Relics of the Sundering](STH_romulan_story.540.md) (`STH_romulan_story.540`), [Relics of the Sundering](STH_romulan_story.541.md) (`STH_romulan_story.541`), [Relics of the Sundering](STH_romulan_story.542.md) (`STH_romulan_story.542`), [Relics of the Sundering](STH_romulan_story.550.md) (`STH_romulan_story.550`), [Relics of the Sundering](STH_romulan_story.551.md) (`STH_romulan_story.551`), [Relics of the Sundering](STH_romulan_story.552.md) (`STH_romulan_story.552`), [Relics of the Sundering](STH_romulan_story.600.md) (`STH_romulan_story.600`)
+- **Other events referring to it (16):** [The Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.500.md) (`STH_romulan_story.500`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.510.md) (`STH_romulan_story.510`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.511.md) (`STH_romulan_story.511`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.520.md) (`STH_romulan_story.520`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.521.md) (`STH_romulan_story.521`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.522.md) (`STH_romulan_story.522`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.530.md) (`STH_romulan_story.530`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.531.md) (`STH_romulan_story.531`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.532.md) (`STH_romulan_story.532`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.540.md) (`STH_romulan_story.540`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.541.md) (`STH_romulan_story.541`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.542.md) (`STH_romulan_story.542`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.550.md) (`STH_romulan_story.550`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.551.md) (`STH_romulan_story.551`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.552.md) (`STH_romulan_story.552`), [Relics of the Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.600.md) (`STH_romulan_story.600`)
 
 ## Flags set by this event
 
@@ -84,4 +84,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

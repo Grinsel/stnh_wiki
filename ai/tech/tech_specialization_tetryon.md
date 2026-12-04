@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_specialization_tetryon`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_specialization_tetryon](https://www.stnewhorizons.org/tech.html?focus=tech_specialization_tetryon)
 
 ## Properties
@@ -26,7 +26,7 @@ As technology advances and we develop new combat tactics, new weapons are requir
 
 All of these must be researched first:
 
-- [Tetryon Turret](tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
+- [Tetryon Turret](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_330.md) (`tech_physics_tetryon_330`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_mechanics.10`
-- **Listed in:** [Events > STH_bajoran_mechanics](groups/sth-bajoran-mechanics.md)
+- **Listed in:** [Events > STH_bajoran_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.10](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.10)
 
 ## Properties
@@ -130,7 +130,7 @@ Button text key: `STH_bajoran_mechanics.10.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.9](STH_bajoran_mechanics.9.md)
+  - Trigger event [STH_bajoran_mechanics.9](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.9.md)
 
 ### AI weight
 
@@ -140,25 +140,25 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Time to appoint a new Vedek to the Assembly](STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`)
+- [Time to appoint a new Vedek to the Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Time to appoint a new Vedek to the Assembly](STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`) - from option 4
+- [Time to appoint a new Vedek to the Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_bajoran_mechanics.4`](STH_bajoran_mechanics.4.md); this event is at depth 3.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_bajoran_mechanics.4`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.4.md); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_bajoran_mechanics.4`](STH_bajoran_mechanics.4.md)
-- depth 1: [Death of Vedek \[deadBajoranKai.GetName\]](STH_bajoran_mechanics.6.md) (`STH_bajoran_mechanics.6`)
-- depth 2: [Time to appoint a new Vedek to the Assembly](STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`)
-- depth 3: [Nominations to the Vedek Assembly](STH_bajoran_mechanics.10.md) (`STH_bajoran_mechanics.10`) <- **this event**
+- depth 0: [`STH_bajoran_mechanics.4`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.4.md)
+- depth 1: [Death of Vedek \[deadBajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.6.md) (`STH_bajoran_mechanics.6`)
+- depth 2: [Time to appoint a new Vedek to the Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.9.md) (`STH_bajoran_mechanics.9`)
+- depth 3: [Nominations to the Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.10.md) (`STH_bajoran_mechanics.10`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

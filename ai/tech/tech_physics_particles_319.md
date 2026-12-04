@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_319`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_319](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_319)
 
 ## Properties
@@ -26,7 +26,7 @@ By adding an additional intermix chamber to our weapons, we can increase the amo
 
 All of these must be researched first:
 
-- [Aceton Assimilator](tech_physics_aceton_133.md) (`tech_physics_aceton_133`)
+- [Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_aceton_133.md) (`tech_physics_aceton_133`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

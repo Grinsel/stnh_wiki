@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_undine_cruiser`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_cruiser](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_undine_cruiser)
 
 ## Properties
@@ -26,15 +26,15 @@ The universe of non-fluidic space is alien to us, we have further adapted our de
 
 All of these must be researched first:
 
-- [The Might of the Destroyer](tech_engineering_undine_destroyer.md) (`tech_engineering_undine_destroyer`)
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
+- [The Might of the Destroyer](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_destroyer.md) (`tech_engineering_undine_destroyer`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Bio Field Co-ordination](tech_undine_coordination.md) (`tech_undine_coordination`)
-- [The Wrath of the Unknown](tech_engineering_undine_bioship_2.md) (`tech_engineering_undine_bioship_2`)
+- [Bio Field Co-ordination](https://www.stnewhorizons.org/ai/tech/tech_undine_coordination.md) (`tech_undine_coordination`)
+- [The Wrath of the Unknown](https://www.stnewhorizons.org/ai/tech/tech_engineering_undine_bioship_2.md) (`tech_engineering_undine_bioship_2`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Bio-Cruiser](../ships/undine_01_bio_cruiser.md) (`undine_01_bio_cruiser`)
+- [Bio-Cruiser](https://www.stnewhorizons.org/ai/ships/undine_01_bio_cruiser.md) (`undine_01_bio_cruiser`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

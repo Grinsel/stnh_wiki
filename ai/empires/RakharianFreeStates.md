@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `RakharianFreeStates`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=RakharianFreeStates](https://www.stnewhorizons.org/empires.html?tab=empires&select=RakharianFreeStates)
 
 ## Overview
@@ -26,8 +26,8 @@ The Rakhari government does not tolerate any political dissident. Their brutal c
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Constitutional Dictatorship](../governments/gov_constitutional_dictatorship.md) (`gov_constitutional_dictatorship`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Constitutional Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_constitutional_dictatorship.md) (`gov_constitutional_dictatorship`)
 - **Origin:** Order (`origin_authoritarian`)
 - **Ship Prefix:** RFS
 - **Culture:** `generic_01`
@@ -42,8 +42,8 @@ The Rakhari government does not tolerate any political dissident. Their brutal c
 
 ## Civics
 
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
 
 ## Species
 
@@ -67,10 +67,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Resilient](../traits/trait_resilient.md) (`trait_resilient`)
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Solitary](../traits/trait_solitary.md) (`trait_solitary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Resilient](https://www.stnewhorizons.org/ai/traits/trait_resilient.md) (`trait_resilient`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Solitary](https://www.stnewhorizons.org/ai/traits/trait_solitary.md) (`trait_solitary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Natani
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `High Exarch`
 
 ## Galaxy maps
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

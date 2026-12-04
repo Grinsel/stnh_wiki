@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.168`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.168](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.168)
 
 ## Properties
@@ -115,20 +115,20 @@ Button text key: `anomaly.168.d`
 
 Events that fire this event:
 
-- [Old Gods: Shrine to the Benefactress](anomaly.165.md) (`anomaly.165`) - via option 1 "Fascinating."
-- [Old Gods: Shrine to the Undaunted](anomaly.166.md) (`anomaly.166`) - via option 1 "Fascinating."
-- [Old Gods: Shrine to the Percipient](anomaly.167.md) (`anomaly.167`) - via option 1 "Fascinating."
+- [Old Gods: Shrine to the Benefactress](https://www.stnewhorizons.org/ai/events/anomaly.165.md) (`anomaly.165`) - via option 1 "Fascinating."
+- [Old Gods: Shrine to the Undaunted](https://www.stnewhorizons.org/ai/events/anomaly.166.md) (`anomaly.166`) - via option 1 "Fascinating."
+- [Old Gods: Shrine to the Percipient](https://www.stnewhorizons.org/ai/events/anomaly.167.md) (`anomaly.167`) - via option 1 "Fascinating."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Old Gods: Shrine to the Benefactress](anomaly.165.md) (`anomaly.165`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Old Gods: Shrine to the Benefactress](https://www.stnewhorizons.org/ai/events/anomaly.165.md) (`anomaly.165`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Old Gods: Shrine to the Benefactress](anomaly.165.md) (`anomaly.165`)
-- depth 1: [Old Gods: Revelation](anomaly.168.md) (`anomaly.168`) <- **this event**
-- depth 2: [Old Gods: Shrine to the Undaunted](anomaly.166.md) (`anomaly.166`)
-- depth 2: [Old Gods: Shrine to the Percipient](anomaly.167.md) (`anomaly.167`)
+- depth 0: [Old Gods: Shrine to the Benefactress](https://www.stnewhorizons.org/ai/events/anomaly.165.md) (`anomaly.165`)
+- depth 1: [Old Gods: Revelation](https://www.stnewhorizons.org/ai/events/anomaly.168.md) (`anomaly.168`) <- **this event**
+- depth 2: [Old Gods: Shrine to the Undaunted](https://www.stnewhorizons.org/ai/events/anomaly.166.md) (`anomaly.166`)
+- depth 2: [Old Gods: Shrine to the Percipient](https://www.stnewhorizons.org/ai/events/anomaly.167.md) (`anomaly.167`)
 
 ## Flags set by this event
 
@@ -136,4 +136,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

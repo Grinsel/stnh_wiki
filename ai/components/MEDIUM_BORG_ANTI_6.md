@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BORG_ANTI_6`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BORG_ANTI_6](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BORG_ANTI_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Resonance Cutting Beam VI: 190 Gigawatts
 
 Technologies required to use this component:
 
-- [Tri-Reinforced Cutting Beam](../tech/tech_physics_particles_711.md) (`tech_physics_particles_711`)
+- [Tri-Reinforced Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_711.md) (`tech_physics_particles_711`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Resonance Cutting Beam VII](MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`)
-- **Upgraded from:** [Medium Resonance Cutting Beam V](MEDIUM_BORG_ANTI_5.md) (`MEDIUM_BORG_ANTI_5`)
+- **Upgrades to:** [Medium Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`)
+- **Upgraded from:** [Medium Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_5.md) (`MEDIUM_BORG_ANTI_5`)
 
 ## Same component set (2)
 
 Other components in set `BORG_ANTI_6`:
 
-- [Heavy Resonance Cutting Beam VI](LARGE_BORG_ANTI_6.md) (`LARGE_BORG_ANTI_6`) - Large
-- [Light Resonance Cutting Beam VI](SMALL_BORG_ANTI_6.md) (`SMALL_BORG_ANTI_6`) - Small
+- [Heavy Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_6.md) (`LARGE_BORG_ANTI_6`) - Large
+- [Light Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_6.md) (`SMALL_BORG_ANTI_6`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

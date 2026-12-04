@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1436`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1436](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1436)
 
 ## Properties
@@ -26,8 +26,8 @@ The particle fountain enables the manipulation and creation of even the rarest p
 
 All of these must be researched first:
 
-- [Particle Impeller Mining](tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
-- [Mega-Engineering](tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
+- [Particle Impeller Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
+- [Mega-Engineering](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1207.md) (`tech_engineering_industry_1207`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

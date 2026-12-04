@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.3025`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3025](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.3025)
 
 ## Properties
@@ -128,7 +128,7 @@ Button text key: `STH_klingon_houses.3025.a`
         - **Target:** event_target:accuser_target_planet
         - +200 Distance
         - Angle:
-  - Trigger event [STH_klingon_mechanics_new.400](STH_klingon_mechanics_new.400.md) after 2 days
+  - Trigger event [STH_klingon_mechanics_new.400](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) after 2 days
 - **Target "great house defender":**
   - Apply opinion modifier *"opinion_house_promotion_bad"* towards Target "klingon empire"
   - Apply opinion modifier *"opinion_stole_a_world_from_us"* towards Target "great house accuser"
@@ -164,7 +164,7 @@ Button text key: `STH_klingon_houses.3025.a`
         - **Target:** event_target:klingon_home
         - +80 Distance
         - Angle:
-  - Trigger event [STH_klingon_mechanics_new.400](STH_klingon_mechanics_new.400.md) after 2 days
+  - Trigger event [STH_klingon_mechanics_new.400](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) after 2 days
 
 ### AI weight
 
@@ -178,7 +178,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
+- [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
 
 ### Flags set
 
@@ -280,23 +280,23 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`STH_klingon_houses.3000`](STH_klingon_houses.3000.md) - via its own effects (not a specific option)
+- [`STH_klingon_houses.3000`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md) - from option 1
+- [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 2.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
-- depth 2: [Klingon House Politics](STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`) <- **this event**
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`)
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
+- depth 2: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`) <- **this event**
 
 ## Flags set by this event
 
@@ -304,4 +304,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

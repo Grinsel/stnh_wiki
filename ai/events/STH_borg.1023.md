@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.1023`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1023](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1023)
 
 ## Properties
@@ -42,28 +42,28 @@ Executed as soon as the event fires, before the player picks an option:
 - Remove modifier **"Borg Assimilation Preparation"**
 - Remove country flag *"stnh_borg_campaign_preparation"*
 - Set country flag *"stnh_borg_campaign_launch"* (30 days)
-- Trigger event [STH_borg_story.50](STH_borg_story.50.md)
+- Trigger event [STH_borg_story.50](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_borg.1022`](STH_borg.1022.md) - via its own effects (not a specific option)
+- [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`) - from the event's own effects (not a specific option)
+- [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 1.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md) <- **this event**
 
 ## Flags set by this event
 
@@ -71,4 +71,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

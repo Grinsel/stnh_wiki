@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_flavour.1`
-- **Listed in:** [Events > STH_klingon_flavour](groups/sth-klingon-flavour.md)
+- **Listed in:** [Events > STH_klingon_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.1](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.1)
 
 ## Properties
@@ -125,7 +125,7 @@ Button text key: `STH_klingon_flavour.1.a`
         - `factor = 5`
         - **The leader:**
           - +10 Has Total Skill
-      - Trigger event [STH_klingon_flavour.2](STH_klingon_flavour.2.md) after 1 days
+      - Trigger event [STH_klingon_flavour.2](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.2.md) after 1 days
       - **Modifier:**
         - `add = 10`
         - **The leader:**
@@ -175,7 +175,7 @@ Button text key: `STH_klingon_flavour.1.a`
         - `add = 5`
         - **The leader:**
           - Has trait **Aggressive**
-      - Trigger event [STH_klingon_flavour.3](STH_klingon_flavour.3.md) after 1 days
+      - Trigger event [STH_klingon_flavour.3](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.3.md) after 1 days
     - **20:**
       - **Modifier:**
         - `factor = 1.25`
@@ -217,7 +217,7 @@ Button text key: `STH_klingon_flavour.1.a`
         - `add = 5`
         - **The leader:**
           - Has trait **Cautious**
-      - Trigger event [STH_klingon_flavour.4](STH_klingon_flavour.4.md) after 1 days
+      - Trigger event [STH_klingon_flavour.4](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.4.md) after 1 days
     - **40:**
       - **Modifier:**
         - `factor = 5`
@@ -227,43 +227,43 @@ Button text key: `STH_klingon_flavour.1.a`
         - `factor = 5`
         - **The leader:**
           - Has trait **Carefree**
-      - Trigger event [STH_klingon_flavour.5](STH_klingon_flavour.5.md) after 1 days
+      - Trigger event [STH_klingon_flavour.5](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.5.md) after 1 days
 
 ### Triggers events
 
-- [Leadership Challenge](STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`)
-- [Leadership Challenge](STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`)
-- [Leadership Challenge](STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`)
-- [Leadership Challenge](STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`)
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`)
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`)
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`)
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_klingon_flavour.0`](STH_klingon_flavour.0.md) - via its own effects (not a specific option)
+- [`STH_klingon_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.0.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Leadership Challenge](STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`) - from option 1
-- [Leadership Challenge](STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`) - from option 1
-- [Leadership Challenge](STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`) - from option 1
-- [Leadership Challenge](STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`) - from option 1
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`) - from option 1
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`) - from option 1
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`) - from option 1
+- [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Leadership Challenge](STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Leadership Challenge](STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`) <- **this event**
-- depth 1: [Leadership Challenge](STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`)
-- depth 1: [Leadership Challenge](STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`)
-- depth 1: [Leadership Challenge](STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`)
-- depth 1: [Leadership Challenge](STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`)
-- depth 1: [`STH_klingon_flavour.0`](STH_klingon_flavour.0.md)
+- depth 0: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.1.md) (`STH_klingon_flavour.1`) <- **this event**
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.2.md) (`STH_klingon_flavour.2`)
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.3.md) (`STH_klingon_flavour.3`)
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.4.md) (`STH_klingon_flavour.4`)
+- depth 1: [Leadership Challenge](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.5.md) (`STH_klingon_flavour.5`)
+- depth 1: [`STH_klingon_flavour.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.0.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4157`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4157](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4157)
 
 ## Properties
@@ -28,7 +28,7 @@ The container found on \[WarriorHomePlanet.GetName\] turned out to be a cryogeni
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [story.5](story.5.md) after 30 days
+- Trigger event [story.5](https://www.stnewhorizons.org/ai/events/story.5.md) after 30 days
 - **The source:**
   - Remember this as target *"HomePlanet"*
   - **The owner:**
@@ -69,12 +69,12 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4158](anomaly.4158.md)
+  - Trigger event [anomaly.4158](https://www.stnewhorizons.org/ai/events/anomaly.4158.md)
   - Set country flag *"suspected_angels"*
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4158.md) (`anomaly.4158`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4158.md) (`anomaly.4158`)
 
 ### Flags set
 
@@ -87,11 +87,11 @@ Button text key: `anomaly.4157.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4158](anomaly.4158.md)
+  - Trigger event [anomaly.4158](https://www.stnewhorizons.org/ai/events/anomaly.4158.md)
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4158.md) (`anomaly.4158`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4158.md) (`anomaly.4158`)
 
 ## Option 3 of 3: We salvaged what we could of your ruined homeworld.
 
@@ -116,12 +116,12 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.4159](anomaly.4159.md)
+  - Trigger event [anomaly.4159](https://www.stnewhorizons.org/ai/events/anomaly.4159.md)
   - Set country flag *"suspected_assholes"*
 
 ### Triggers events
 
-- [Cryopod Warrior](anomaly.4159.md) (`anomaly.4159`)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4159.md) (`anomaly.4159`)
 
 ### Flags set
 
@@ -131,19 +131,19 @@ The option is only shown if:
 
 Events this event fires:
 
-- [Cryopod Warrior](anomaly.4158.md) (`anomaly.4158`) - from option 1, option 2
-- [Cryopod Warrior](anomaly.4159.md) (`anomaly.4159`) - from option 3
-- [Contact Report: Remnants](story.5.md) (`story.5`) - from the event's own effects (not a specific option)
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4158.md) (`anomaly.4158`) - from option 1, option 2
+- [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4159.md) (`anomaly.4159`) - from option 3
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Cryopod Warrior](anomaly.4157.md) (`anomaly.4157`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Cryopod Warrior](https://www.stnewhorizons.org/ai/events/anomaly.4157.md) (`anomaly.4157`) <- **this event**
 
 ## Flags set by this event
 
@@ -151,4 +151,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

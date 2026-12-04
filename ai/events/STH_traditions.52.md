@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_traditions.52`
-- **Listed in:** [Events > STH_traditions](groups/sth-traditions.md)
+- **Listed in:** [Events > STH_traditions](https://www.stnewhorizons.org/ai/events/groups/sth-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_traditions&selectedEvent=STH_traditions.52](https://www.stnewhorizons.org/events.html?namespace=STH_traditions&selectedEvent=STH_traditions.52)
 
 ## Properties
@@ -51,11 +51,11 @@ The option can only be picked if:
 
 - Gain Latinum -50
 - Set country flag *"bribe_country_low"* (30 days)
-- Trigger event [STH_traditions.53](STH_traditions.53.md) after 2 days
+- Trigger event [STH_traditions.53](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md) after 2 days
 
 ### Triggers events
 
-- [`STH_traditions.53`](STH_traditions.53.md)
+- [`STH_traditions.53`](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md)
 
 ### Flags set
 
@@ -76,11 +76,11 @@ The option can only be picked if:
 
 - Medium Fixed Latinum Cost: **yes**
 - Set country flag *"bribe_country_med"* (30 days)
-- Trigger event [STH_traditions.53](STH_traditions.53.md) after 2 days
+- Trigger event [STH_traditions.53](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md) after 2 days
 
 ### Triggers events
 
-- [`STH_traditions.53`](STH_traditions.53.md)
+- [`STH_traditions.53`](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md)
 
 ### Flags set
 
@@ -101,11 +101,11 @@ The option can only be picked if:
 
 - Gain Latinum -150
 - Set country flag *"bribe_country_high"* (30 days)
-- Trigger event [STH_traditions.53](STH_traditions.53.md) after 2 days
+- Trigger event [STH_traditions.53](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md) after 2 days
 
 ### Triggers events
 
-- [`STH_traditions.53`](STH_traditions.53.md)
+- [`STH_traditions.53`](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md)
 
 ### Flags set
 
@@ -119,26 +119,26 @@ Button text key: `STH_traditions.52.d`
 
 Events that fire this event:
 
-- [Every Man Has His Price](STH_traditions.51.md) (`STH_traditions.51`) - via option 1 "Send them to \[bribe_country_1.GetName\].", option 2 "Send them to \[bribe_country_2.GetName\].", option 3 "Send them to \[bribe_country_3.GetName\]."
+- [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.51.md) (`STH_traditions.51`) - via option 1 "Send them to \[bribe_country_1.GetName\].", option 2 "Send them to \[bribe_country_2.GetName\].", option 3 "Send them to \[bribe_country_3.GetName\]."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_traditions.53`](STH_traditions.53.md) - from option 1, option 2, option 3
+- [`STH_traditions.53`](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Every Man Has His Price](STH_traditions.50.md) (`STH_traditions.50`); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.50.md) (`STH_traditions.50`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Every Man Has His Price](STH_traditions.50.md) (`STH_traditions.50`)
-- depth 1: [Every Man Has His Price](STH_traditions.51.md) (`STH_traditions.51`)
-- depth 2: [Every Man Has His Price](STH_traditions.52.md) (`STH_traditions.52`) <- **this event**
-- depth 3: [`STH_traditions.53`](STH_traditions.53.md)
-- depth 4: [Bribe Successful](STH_traditions.54.md) (`STH_traditions.54`)
-- depth 4: [Bribe Failed](STH_traditions.55.md) (`STH_traditions.55`)
+- depth 0: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.50.md) (`STH_traditions.50`)
+- depth 1: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.51.md) (`STH_traditions.51`)
+- depth 2: [Every Man Has His Price](https://www.stnewhorizons.org/ai/events/STH_traditions.52.md) (`STH_traditions.52`) <- **this event**
+- depth 3: [`STH_traditions.53`](https://www.stnewhorizons.org/ai/events/STH_traditions.53.md)
+- depth 4: [Bribe Successful](https://www.stnewhorizons.org/ai/events/STH_traditions.54.md) (`STH_traditions.54`)
+- depth 4: [Bribe Failed](https://www.stnewhorizons.org/ai/events/STH_traditions.55.md) (`STH_traditions.55`)
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

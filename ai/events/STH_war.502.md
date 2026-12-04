@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.502`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.502](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.502)
 
 ## Properties
@@ -48,11 +48,11 @@ Button text key: `STH_war.502.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"war_defender_country"* is set
-  - Trigger event [STH_war.503](STH_war.503.md)
+  - Trigger event [STH_war.503](https://www.stnewhorizons.org/ai/events/STH_war.503.md)
 - **Pick a random country:**
   - **Where:**
     - Country flag *"war_attacker_country"* is set
-  - Trigger event [STH_war.505](STH_war.505.md)
+  - Trigger event [STH_war.505](https://www.stnewhorizons.org/ai/events/STH_war.505.md)
 
 ### AI weight
 
@@ -64,8 +64,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Aid in our darkest hour](STH_war.503.md) (`STH_war.503`)
-- [\[war_sos_help_country.GetName\] joins the war against us](STH_war.505.md) (`STH_war.505`)
+- [Aid in our darkest hour](https://www.stnewhorizons.org/ai/events/STH_war.503.md) (`STH_war.503`)
+- [\[war_sos_help_country.GetName\] joins the war against us](https://www.stnewhorizons.org/ai/events/STH_war.505.md) (`STH_war.505`)
 
 ## Option 2 of 2: This war is not our concern.
 
@@ -76,7 +76,7 @@ Button text key: `STH_war.502.b`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"war_defender_country"* is set
-  - Trigger event [STH_war.504](STH_war.504.md)
+  - Trigger event [STH_war.504](https://www.stnewhorizons.org/ai/events/STH_war.504.md)
 
 ### AI weight
 
@@ -88,35 +88,35 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Abandoned by our neighbours](STH_war.504.md) (`STH_war.504`)
+- [Abandoned by our neighbours](https://www.stnewhorizons.org/ai/events/STH_war.504.md) (`STH_war.504`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [A call for help](STH_war.501.md) (`STH_war.501`) - via option 1 "Request aid from \[war_sos_help_1.GetName\].", option 2 "Request aid from \[war_sos_help_2.GetName\].", option 3 "Request aid from \[war_sos_help_3.GetName\].", option 4 "Request aid from \[war_sos_help_4.GetName\]."
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.501.md) (`STH_war.501`) - via option 1 "Request aid from \[war_sos_help_1.GetName\].", option 2 "Request aid from \[war_sos_help_2.GetName\].", option 3 "Request aid from \[war_sos_help_3.GetName\].", option 4 "Request aid from \[war_sos_help_4.GetName\]."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Aid in our darkest hour](STH_war.503.md) (`STH_war.503`) - from option 1
-- [Abandoned by our neighbours](STH_war.504.md) (`STH_war.504`) - from option 2
-- [\[war_sos_help_country.GetName\] joins the war against us](STH_war.505.md) (`STH_war.505`) - from option 1
+- [Aid in our darkest hour](https://www.stnewhorizons.org/ai/events/STH_war.503.md) (`STH_war.503`) - from option 1
+- [Abandoned by our neighbours](https://www.stnewhorizons.org/ai/events/STH_war.504.md) (`STH_war.504`) - from option 2
+- [\[war_sos_help_country.GetName\] joins the war against us](https://www.stnewhorizons.org/ai/events/STH_war.505.md) (`STH_war.505`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.500`](STH_war.500.md); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.500`](https://www.stnewhorizons.org/ai/events/STH_war.500.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_war.500`](STH_war.500.md)
-- depth 1: [A call for help](STH_war.501.md) (`STH_war.501`)
-- depth 2: [A call for help](STH_war.502.md) (`STH_war.502`) <- **this event**
-- depth 3: [Aid in our darkest hour](STH_war.503.md) (`STH_war.503`)
-- depth 3: [Abandoned by our neighbours](STH_war.504.md) (`STH_war.504`)
-- depth 3: [\[war_sos_help_country.GetName\] joins the war against us](STH_war.505.md) (`STH_war.505`)
+- depth 0: [`STH_war.500`](https://www.stnewhorizons.org/ai/events/STH_war.500.md)
+- depth 1: [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.501.md) (`STH_war.501`)
+- depth 2: [A call for help](https://www.stnewhorizons.org/ai/events/STH_war.502.md) (`STH_war.502`) <- **this event**
+- depth 3: [Aid in our darkest hour](https://www.stnewhorizons.org/ai/events/STH_war.503.md) (`STH_war.503`)
+- depth 3: [Abandoned by our neighbours](https://www.stnewhorizons.org/ai/events/STH_war.504.md) (`STH_war.504`)
+- depth 3: [\[war_sos_help_country.GetName\] joins the war against us](https://www.stnewhorizons.org/ai/events/STH_war.505.md) (`STH_war.505`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

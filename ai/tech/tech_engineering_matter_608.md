@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_matter_608`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_matter_608](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_matter_608)
 
 ## Properties
@@ -26,7 +26,7 @@ Compressing suitable materials into ultra-dense forms is a cheap and efficient w
 
 All of these must be researched first:
 
-- [Matter Recombinations](tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
+- [Matter Recombinations](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1425.md) (`tech_engineering_materials_1425`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

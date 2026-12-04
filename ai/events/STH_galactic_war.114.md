@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.114`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.114](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.114)
 
 ## Properties
@@ -134,7 +134,7 @@ Button text key: `STH_galactic_war.114.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_galactic_war.115](STH_galactic_war.115.md) after 2 days
+  - Trigger event [STH_galactic_war.115](https://www.stnewhorizons.org/ai/events/STH_galactic_war.115.md) after 2 days
   - **Pick a random owned fleet:**
     - **Where:**
       - Fleet flag *"ship_of_dead_fleet"* is set
@@ -143,12 +143,12 @@ Button text key: `STH_galactic_war.114.a`
     - Set fleet flag *"tkuvma_fleet"*
 - ***Behind the scenes:***
   - Set global flag *"battle_of_the_binary"*
-  - Trigger event [STH_galactic_war.116](STH_galactic_war.116.md) after 2 days
+  - Trigger event [STH_galactic_war.116](https://www.stnewhorizons.org/ai/events/STH_galactic_war.116.md) after 2 days
 
 ### Triggers events
 
-- [Fleets flock to T'Kuvma](STH_galactic_war.115.md) (`STH_galactic_war.115`)
-- [`STH_galactic_war.116`](STH_galactic_war.116.md)
+- [Fleets flock to T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.115.md) (`STH_galactic_war.115`)
+- [`STH_galactic_war.116`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.116.md)
 
 ### Flags set
 
@@ -158,29 +158,29 @@ Button text key: `STH_galactic_war.114.a`
 
 Events that fire this event:
 
-- [Battle of the Binary Stars](STH_galactic_war.111.md) (`STH_galactic_war.111`) - via option 1 "Open Fire.", option 2 "We come in peace."
+- [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.111.md) (`STH_galactic_war.111`) - via option 1 "Open Fire.", option 2 "We come in peace."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Fleets flock to T'Kuvma](STH_galactic_war.115.md) (`STH_galactic_war.115`) - from option 1
-- [`STH_galactic_war.116`](STH_galactic_war.116.md) - from option 1
+- [Fleets flock to T'Kuvma](https://www.stnewhorizons.org/ai/events/STH_galactic_war.115.md) (`STH_galactic_war.115`) - from option 1
+- [`STH_galactic_war.116`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.116.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](STH_fix.133.md); this event is at depth 7.
+Part of a chain of 31 events linked by triggering. Chain start: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.133`](STH_fix.133.md)
-- depth 1: [Ship of the Dead recovered](STH_galactic_war.131.md) (`STH_galactic_war.131`)
-- depth 2: [`STH_galactic_war.102`](STH_galactic_war.102.md)
-- depth 3: [Contact lost with remote relay station](STH_galactic_war.108.md) (`STH_galactic_war.108`)
-- depth 4: [Binary Stars](STH_galactic_war.109.md) (`STH_galactic_war.109`)
-- depth 5: [The Vulcan Hello](STH_galactic_war.110.md) (`STH_galactic_war.110`)
-- depth 6: [Battle of the Binary Stars](STH_galactic_war.111.md) (`STH_galactic_war.111`)
-- depth 7: [Battle of the Binary Stars](STH_galactic_war.114.md) (`STH_galactic_war.114`) <- **this event**
+- depth 0: [`STH_fix.133`](https://www.stnewhorizons.org/ai/events/STH_fix.133.md)
+- depth 1: [Ship of the Dead recovered](https://www.stnewhorizons.org/ai/events/STH_galactic_war.131.md) (`STH_galactic_war.131`)
+- depth 2: [`STH_galactic_war.102`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.102.md)
+- depth 3: [Contact lost with remote relay station](https://www.stnewhorizons.org/ai/events/STH_galactic_war.108.md) (`STH_galactic_war.108`)
+- depth 4: [Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.109.md) (`STH_galactic_war.109`)
+- depth 5: [The Vulcan Hello](https://www.stnewhorizons.org/ai/events/STH_galactic_war.110.md) (`STH_galactic_war.110`)
+- depth 6: [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.111.md) (`STH_galactic_war.111`)
+- depth 7: [Battle of the Binary Stars](https://www.stnewhorizons.org/ai/events/STH_galactic_war.114.md) (`STH_galactic_war.114`) <- **this event**
 
 ## Flags set by this event
 
@@ -188,4 +188,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

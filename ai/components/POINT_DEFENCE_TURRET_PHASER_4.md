@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_TURRET_PHASER_4`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_PHASER_4](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_TURRET_PHASER_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Dedicated Phaser IV Turret: 800 Megawatts
 
 Technologies required to use this component:
 
-- [Co-Variant Pulse](../tech/tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
+- [Co-Variant Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_co-variant_166.md) (`tech_physics_co-variant_166`)
 
 ## Resources
 
@@ -50,8 +50,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Dedicated Phaser III Turret](POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`)
+- **Upgraded from:** [Dedicated Phaser III Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_PHASER_3.md) (`POINT_DEFENCE_TURRET_PHASER_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

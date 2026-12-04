@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2)
 
 ## Properties
@@ -51,18 +51,18 @@ Button text key: `STH_klingon_story.2.a`
 
 Events that fire this event:
 
-- [The Sword of Kahless](STH_klingon_story.1.md) (`STH_klingon_story.1`) - via option 1 "We must find the sword."
+- [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1.md) (`STH_klingon_story.1`) - via option 1 "We must find the sword."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_story.0`](STH_klingon_story.0.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_story.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.0.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_story.0`](STH_klingon_story.0.md)
-- depth 1: [The Sword of Kahless](STH_klingon_story.1.md) (`STH_klingon_story.1`)
-- depth 2: [The Sword of Kahless](STH_klingon_story.2.md) (`STH_klingon_story.2`) <- **this event**
+- depth 0: [`STH_klingon_story.0`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.0.md)
+- depth 1: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.1.md) (`STH_klingon_story.1`)
+- depth 2: [The Sword of Kahless](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2.md) (`STH_klingon_story.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

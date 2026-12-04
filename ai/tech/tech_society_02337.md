@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02337`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02337](https://www.stnewhorizons.org/tech.html?focus=tech_society_02337)
 
 ## Properties
@@ -26,7 +26,7 @@ Sovereignty is the full right and power of a governing body over itself, without
 
 All of these must be researched first:
 
-- [Polity](tech_society_02223.md) (`tech_society_02223`)
+- [Polity](https://www.stnewhorizons.org/ai/tech/tech_society_02223.md) (`tech_society_02223`)
 
 ## Leads to
 
@@ -50,10 +50,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (3)
 
-- [Starbase Reinforcement](../edicts/edict_fortress_proclamation.md) (`edict_fortress_proclamation`)
-- [The Grand Fleet](../edicts/edict_grand_fleet.md) (`edict_grand_fleet`)
-- [The Weak Will Perish](../edicts/edict_the_weak_shall_perish.md) (`edict_the_weak_shall_perish`)
+- [Starbase Reinforcement](https://www.stnewhorizons.org/ai/edicts/edict_fortress_proclamation.md) (`edict_fortress_proclamation`)
+- [The Grand Fleet](https://www.stnewhorizons.org/ai/edicts/edict_grand_fleet.md) (`edict_grand_fleet`)
+- [The Weak Will Perish](https://www.stnewhorizons.org/ai/edicts/edict_the_weak_shall_perish.md) (`edict_the_weak_shall_perish`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

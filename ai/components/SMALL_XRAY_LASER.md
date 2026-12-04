@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_XRAY_LASER`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_XRAY_LASER](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_XRAY_LASER)
 
 ## Properties
@@ -28,16 +28,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Small Gamma Laser](SMALL_GAMMA_LASER.md) (`SMALL_GAMMA_LASER`)
-- **Upgraded from:** [Small UV Laser](SMALL_UV_LASER.md) (`SMALL_UV_LASER`)
+- **Upgrades to:** [Small Gamma Laser](https://www.stnewhorizons.org/ai/components/SMALL_GAMMA_LASER.md) (`SMALL_GAMMA_LASER`)
+- **Upgraded from:** [Small UV Laser](https://www.stnewhorizons.org/ai/components/SMALL_UV_LASER.md) (`SMALL_UV_LASER`)
 
 ## Same component set (2)
 
 Other components in set `XRAY_LASER`:
 
-- [Large X-Ray Laser](LARGE_XRAY_LASER.md) (`LARGE_XRAY_LASER`) - Large
-- [Medium X-Ray Laser](MEDIUM_XRAY_LASER.md) (`MEDIUM_XRAY_LASER`) - Medium
+- [Large X-Ray Laser](https://www.stnewhorizons.org/ai/components/LARGE_XRAY_LASER.md) (`LARGE_XRAY_LASER`) - Large
+- [Medium X-Ray Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_XRAY_LASER.md) (`MEDIUM_XRAY_LASER`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

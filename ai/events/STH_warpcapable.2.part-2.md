@@ -1,6 +1,6 @@
 # First Contact (part 2 of 2)
 
-Continuation of [First Contact](STH_warpcapable.2.md). Parts: [1](STH_warpcapable.2.md) | [2](STH_warpcapable.2.part-2.md)
+Continuation of [First Contact](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.md). Parts: [1](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.md) | [2](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.part-2.md)
 
 ## Description variant 69 of 122
 
@@ -268,7 +268,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Where:**
       - Is the ruler
     - Remember this as target *"contact_ruler"*
-- Trigger event [anomaly.4016](anomaly.4016.md)
+- Trigger event [anomaly.4016](https://www.stnewhorizons.org/ai/events/anomaly.4016.md)
 - *Log: "STH_warpcapable.2 triggered for \[root.GetName\] with \[FROM.GetName\]"*
 - **Random Galaxy Planet:**
   - **Where:**
@@ -477,28 +477,28 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_first_contact.1000`](STH_first_contact.1000.md) - via its own effects (not a specific option)
-- [`STH_warpcapable.1`](STH_warpcapable.1.md) - via its own effects (not a specific option)
+- [`STH_first_contact.1000`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1000.md) - via its own effects (not a specific option)
+- [`STH_warpcapable.1`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.1.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[DefiledCountry.GetName\]](anomaly.4016.md) (`anomaly.4016`) - from the event's own effects (not a specific option)
+- [\[DefiledCountry.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.4016.md) (`anomaly.4016`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [\[DefiledCountry.GetName\]](anomaly.4016.md) (`anomaly.4016`)
-- depth 3: [First Contact](STH_warpcapable.2.md) (`STH_warpcapable.2`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [\[DefiledCountry.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.4016.md) (`anomaly.4016`)
+- depth 3: [First Contact](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.md) (`STH_warpcapable.2`) <- **this event**
 
-Parts: [1](STH_warpcapable.2.md) | [2](STH_warpcapable.2.part-2.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.md) | [2](https://www.stnewhorizons.org/ai/events/STH_warpcapable.2.part-2.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

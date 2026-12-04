@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.78`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.78](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.78)
 
 ## Properties
@@ -77,41 +77,41 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.79](STH_MirrorUniverse_event.79.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.79](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.79.md) after 1 days
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.80](STH_MirrorUniverse_event.80.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.80](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.80.md) after 1 days
 
 ### Triggers events
 
-- [No Revolution](STH_MirrorUniverse_event.79.md) (`STH_MirrorUniverse_event.79`)
-- [Revolution](STH_MirrorUniverse_event.80.md) (`STH_MirrorUniverse_event.80`)
+- [No Revolution](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.79.md) (`STH_MirrorUniverse_event.79`)
+- [Revolution](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.80.md) (`STH_MirrorUniverse_event.80`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Transporter Success](STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`) - via option 1 "In every revolution there is one person..."
-- [Escaped!](STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`) - via option 1 "Long live the \[Root.Owner.GetName\]!"
+- [Transporter Success](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`) - via option 1 "In every revolution there is one person..."
+- [Escaped!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`) - via option 1 "Long live the \[Root.Owner.GetName\]!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [No Revolution](STH_MirrorUniverse_event.79.md) (`STH_MirrorUniverse_event.79`) - from option 2
-- [Revolution](STH_MirrorUniverse_event.80.md) (`STH_MirrorUniverse_event.80`) - from option 2
+- [No Revolution](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.79.md) (`STH_MirrorUniverse_event.79`) - from option 2
+- [Revolution](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.80.md) (`STH_MirrorUniverse_event.80`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 4.
+Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
-- depth 1: [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
-- depth 2: [Confrontation](STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
-- depth 3: [Transporter Success](STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`)
-- depth 4: [Orders](STH_MirrorUniverse_event.78.md) (`STH_MirrorUniverse_event.78`) <- **this event**
+- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
+- depth 1: [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
+- depth 2: [Confrontation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`)
+- depth 3: [Transporter Success](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`)
+- depth 4: [Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.78.md) (`STH_MirrorUniverse_event.78`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21964`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21964](https://www.stnewhorizons.org/tech.html?focus=tech_society_21964)
 
 ## Properties
@@ -26,7 +26,7 @@ Techniques utilised in archaeology of ancient races can be traced back to Ventan
 
 All of these must be researched first:
 
-- [Arcane Deciphering](tech_society_21963.md) (`tech_society_21963`)
+- [Arcane Deciphering](https://www.stnewhorizons.org/ai/tech/tech_society_21963.md) (`tech_society_21963`)
 
 ## Leads to
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

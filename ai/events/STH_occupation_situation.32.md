@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.32`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.32](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.32)
 
 ## Properties
@@ -61,19 +61,19 @@ Button text key: `STH_occupation_situation.32.a`
 
 Events that fire this event:
 
-- [Bajoran Dissent](STH_occupation_situation.28.md) (`STH_occupation_situation.28`) - via option 4 "Have the leader arrested."
+- [Bajoran Dissent](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.28.md) (`STH_occupation_situation.28`) - via option 4 "Have the leader arrested."
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](STH_occupation_situation.23.md); this event is at depth 3.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_occupation_situation.23`](STH_occupation_situation.23.md)
-- depth 1: [Religious Leader Speaks Out](STH_occupation_situation.27.md) (`STH_occupation_situation.27`)
-- depth 2: [Bajoran Dissent](STH_occupation_situation.28.md) (`STH_occupation_situation.28`)
-- depth 3: [A message from Cardassia](STH_occupation_situation.32.md) (`STH_occupation_situation.32`) <- **this event**
+- depth 0: [`STH_occupation_situation.23`](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.23.md)
+- depth 1: [Religious Leader Speaks Out](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.27.md) (`STH_occupation_situation.27`)
+- depth 2: [Bajoran Dissent](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.28.md) (`STH_occupation_situation.28`)
+- depth 3: [A message from Cardassia](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.32.md) (`STH_occupation_situation.32`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

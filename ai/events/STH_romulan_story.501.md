@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_story.501`
-- **Listed in:** [Events > STH_romulan_story](groups/sth-romulan-story.md)
+- **Listed in:** [Events > STH_romulan_story](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.501](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_story&selectedEvent=STH_romulan_story.501)
 
 ## Properties
@@ -60,18 +60,18 @@ Button text key: `STH_romulan_story.501.c`
 
 Events that fire this event:
 
-- [The Sundering](STH_romulan_story.500.md) (`STH_romulan_story.500`) - via option 2 "Battlestations!"
+- [The Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.500.md) (`STH_romulan_story.500`) - via option 2 "Battlestations!"
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_first_contact.1001`](STH_first_contact.1001.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_first_contact.1001`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_first_contact.1001`](STH_first_contact.1001.md)
-- depth 1: [The Sundering](STH_romulan_story.500.md) (`STH_romulan_story.500`)
-- depth 2: [Corillian Remnant](STH_romulan_story.501.md) (`STH_romulan_story.501`) <- **this event**
+- depth 0: [`STH_first_contact.1001`](https://www.stnewhorizons.org/ai/events/STH_first_contact.1001.md)
+- depth 1: [The Sundering](https://www.stnewhorizons.org/ai/events/STH_romulan_story.500.md) (`STH_romulan_story.500`)
+- depth 2: [Corillian Remnant](https://www.stnewhorizons.org/ai/events/STH_romulan_story.501.md) (`STH_romulan_story.501`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

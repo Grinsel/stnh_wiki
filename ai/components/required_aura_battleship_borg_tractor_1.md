@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_battleship_borg_tractor_1`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_borg_tractor_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_borg_tractor_1)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Adaptive Deflector Field](../tech/tech_borg_defense.md) (`tech_borg_defense`)
+- [Adaptive Deflector Field](https://www.stnewhorizons.org/ai/tech/tech_borg_defense.md) (`tech_borg_defense`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Borg Cutting Beam](required_aura_battleship_borg_tractor_2.md) (`required_aura_battleship_borg_tractor_2`)
-- **Upgrade path from here:** Borg Tractor Beam -> [Borg Cutting Beam](required_aura_battleship_borg_tractor_2.md) (`required_aura_battleship_borg_tractor_2`) -> [Borg Coherent Cutting Beam](required_aura_battleship_borg_tractor_3.md) (`required_aura_battleship_borg_tractor_3`) -> [Borg Focused Cutting Beam](required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
+- **Upgrades to:** [Borg Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_tractor_2.md) (`required_aura_battleship_borg_tractor_2`)
+- **Upgrade path from here:** Borg Tractor Beam -> [Borg Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_tractor_2.md) (`required_aura_battleship_borg_tractor_2`) -> [Borg Coherent Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_tractor_3.md) (`required_aura_battleship_borg_tractor_3`) -> [Borg Focused Cutting Beam](https://www.stnewhorizons.org/ai/components/required_aura_battleship_borg_tractor_4.md) (`required_aura_battleship_borg_tractor_4`)
 
 ## Same component set
 
@@ -58,4 +58,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

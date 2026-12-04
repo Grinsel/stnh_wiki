@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `calculator`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=calculator](https://www.stnewhorizons.org/economy.html?tab=jobs&select=calculator)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +5, [Physics Research](../resources/physics_research.md) (`physics_research`) +5, [Society Research](../resources/society_research.md) (`society_research`) +5
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +5, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +5, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +5
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Possible (pre-triggers)
 
@@ -63,18 +63,18 @@ Buildings, districts and deposits whose modifiers add this job (`job_calculator_
 
 ### Buildings (11)
 
-- [Data Node](../buildings/building_research_lab_1.md) (`building_research_lab_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Long-Term Data Archive](../buildings/building_research_lab_2.md) (`building_research_lab_2`): +400 (triggered planet modifier, only while its condition is met)
-- [Planetary Data Storage](../buildings/building_research_lab_3.md) (`building_research_lab_3`): +600 (triggered planet modifier, only while its condition is met)
-- [Interstellar Data Storage Network](../buildings/building_research_lab_4.md) (`building_research_lab_4`): +700 (triggered planet modifier, only while its condition is met)
-- [Engineering Advancement Hive](../buildings/building_undine_engineering_1.md) (`building_undine_engineering_1`): +600 (triggered planet modifier, only while its condition is met)
-- [Physics Commune](../buildings/building_undine_physics_1.md) (`building_undine_physics_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Undine Research Pool](../buildings/building_undine_research_lab_1.md) (`building_undine_research_lab_1`): +200 (triggered planet modifier, only while its condition is met)
-- [Undine Research Archive](../buildings/building_undine_research_lab_2.md) (`building_undine_research_lab_2`): +400 (triggered planet modifier, only while its condition is met)
-- [Planetary Research Pool](../buildings/building_undine_research_lab_3.md) (`building_undine_research_lab_3`): +600 (triggered planet modifier, only while its condition is met)
-- [Interdimensional Research Archive](../buildings/building_undine_research_lab_4.md) (`building_undine_research_lab_4`): +800 (triggered planet modifier, only while its condition is met)
-- [Biology Perfection Hive](../buildings/building_undine_society_1.md) (`building_undine_society_1`): +400 (triggered planet modifier, only while its condition is met)
+- [Data Node](https://www.stnewhorizons.org/ai/buildings/building_research_lab_1.md) (`building_research_lab_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Long-Term Data Archive](https://www.stnewhorizons.org/ai/buildings/building_research_lab_2.md) (`building_research_lab_2`): +400 (triggered planet modifier, only while its condition is met)
+- [Planetary Data Storage](https://www.stnewhorizons.org/ai/buildings/building_research_lab_3.md) (`building_research_lab_3`): +600 (triggered planet modifier, only while its condition is met)
+- [Interstellar Data Storage Network](https://www.stnewhorizons.org/ai/buildings/building_research_lab_4.md) (`building_research_lab_4`): +700 (triggered planet modifier, only while its condition is met)
+- [Engineering Advancement Hive](https://www.stnewhorizons.org/ai/buildings/building_undine_engineering_1.md) (`building_undine_engineering_1`): +600 (triggered planet modifier, only while its condition is met)
+- [Physics Commune](https://www.stnewhorizons.org/ai/buildings/building_undine_physics_1.md) (`building_undine_physics_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Undine Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_1.md) (`building_undine_research_lab_1`): +200 (triggered planet modifier, only while its condition is met)
+- [Undine Research Archive](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_2.md) (`building_undine_research_lab_2`): +400 (triggered planet modifier, only while its condition is met)
+- [Planetary Research Pool](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_3.md) (`building_undine_research_lab_3`): +600 (triggered planet modifier, only while its condition is met)
+- [Interdimensional Research Archive](https://www.stnewhorizons.org/ai/buildings/building_undine_research_lab_4.md) (`building_undine_research_lab_4`): +800 (triggered planet modifier, only while its condition is met)
+- [Biology Perfection Hive](https://www.stnewhorizons.org/ai/buildings/building_undine_society_1.md) (`building_undine_society_1`): +400 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

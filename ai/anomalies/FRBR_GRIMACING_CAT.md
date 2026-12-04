@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `FRBR_GRIMACING_CAT`
-- **Listed in:** [Anomalies > Level 5](index.md)
+- **Listed in:** [Anomalies > Level 5](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=FRBR_GRIMACING_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=FRBR_GRIMACING_CAT)
 
 ## Description
@@ -37,4 +37,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

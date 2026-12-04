@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath.204`
-- **Listed in:** [Events > STH_abronath](groups/sth-abronath.md)
+- **Listed in:** [Events > STH_abronath](https://www.stnewhorizons.org/ai/events/groups/sth-abronath.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.204](https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.204)
 
 ## Properties
@@ -36,17 +36,17 @@ Button text key: `STH_abronath.204.a`
 
 Events that fire this event:
 
-- [`STH_abronath.203`](STH_abronath.203.md) - via its own effects (not a specific option)
+- [`STH_abronath.203`](https://www.stnewhorizons.org/ai/events/STH_abronath.203.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_abronath.203`](STH_abronath.203.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_abronath.203`](https://www.stnewhorizons.org/ai/events/STH_abronath.203.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_abronath.203`](STH_abronath.203.md)
-- depth 1: [Scavengers from \[LastKilledCountryName\]](STH_abronath.204.md) (`STH_abronath.204`) <- **this event**
+- depth 0: [`STH_abronath.203`](https://www.stnewhorizons.org/ai/events/STH_abronath.203.md)
+- depth 1: [Scavengers from \[LastKilledCountryName\]](https://www.stnewhorizons.org/ai/events/STH_abronath.204.md) (`STH_abronath.204`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

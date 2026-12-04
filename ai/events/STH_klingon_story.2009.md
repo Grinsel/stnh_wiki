@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2009`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2009](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2009)
 
 ## Properties
@@ -41,17 +41,17 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Khitomer: Attack in progress](STH_klingon_story.2008.md) (`STH_klingon_story.2008`) - via its own effects (not a specific option)
+- [Khitomer: Attack in progress](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2008.md) (`STH_klingon_story.2008`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Attack in progress](STH_klingon_story.2008.md) (`STH_klingon_story.2008`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Khitomer: Attack in progress](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2008.md) (`STH_klingon_story.2008`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Khitomer: Attack in progress](STH_klingon_story.2008.md) (`STH_klingon_story.2008`)
-- depth 1: [`STH_klingon_story.2009`](STH_klingon_story.2009.md) <- **this event**
+- depth 0: [Khitomer: Attack in progress](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2008.md) (`STH_klingon_story.2008`)
+- depth 1: [`STH_klingon_story.2009`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2009.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.13`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.13](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.13)
 
 ## Properties
@@ -29,29 +29,29 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 0.5`
       - Country flag *"ktarian_game_2"* is set
-    - Trigger event [STH_warpcapable.14](STH_warpcapable.14.md) after 3 days
+    - Trigger event [STH_warpcapable.14](https://www.stnewhorizons.org/ai/events/STH_warpcapable.14.md) after 3 days
   - **30:**
     - **Modifier:**
       - `add = 80`
       - Country flag *"ktarian_game_2"* is set
-    - Trigger event [STH_warpcapable.15](STH_warpcapable.15.md) after 3 days
+    - Trigger event [STH_warpcapable.15](https://www.stnewhorizons.org/ai/events/STH_warpcapable.15.md) after 3 days
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Game](STH_warpcapable.14.md) (`STH_warpcapable.14`) - from the event's own effects (not a specific option)
-- [The Game](STH_warpcapable.15.md) (`STH_warpcapable.15`) - from the event's own effects (not a specific option)
+- [The Game](https://www.stnewhorizons.org/ai/events/STH_warpcapable.14.md) (`STH_warpcapable.14`) - from the event's own effects (not a specific option)
+- [The Game](https://www.stnewhorizons.org/ai/events/STH_warpcapable.15.md) (`STH_warpcapable.15`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_warpcapable.13`](STH_warpcapable.13.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_warpcapable.13`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.13.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_warpcapable.13`](STH_warpcapable.13.md) <- **this event**
-- depth 1: [The Game](STH_warpcapable.14.md) (`STH_warpcapable.14`)
-- depth 1: [The Game](STH_warpcapable.15.md) (`STH_warpcapable.15`)
+- depth 0: [`STH_warpcapable.13`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.13.md) <- **this event**
+- depth 1: [The Game](https://www.stnewhorizons.org/ai/events/STH_warpcapable.14.md) (`STH_warpcapable.14`)
+- depth 1: [The Game](https://www.stnewhorizons.org/ai/events/STH_warpcapable.15.md) (`STH_warpcapable.15`)
 
 ## Flags set by this event
 
@@ -59,4 +59,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

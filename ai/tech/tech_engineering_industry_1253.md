@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1253`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1253](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1253)
 
 ## Properties
@@ -26,14 +26,14 @@ The Cube is another simple shape; twelve edges share a single length. It tessell
 
 All of these must be researched first:
 
-- [The Intricacy of the Diamond](tech_engineering_industry_1252.md) (`tech_engineering_industry_1252`)
-- [Planetary Scale Construction](tech_engineering_22106.md) (`tech_engineering_22106`)
+- [The Intricacy of the Diamond](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1252.md) (`tech_engineering_industry_1252`)
+- [Planetary Scale Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_22106.md) (`tech_engineering_22106`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [A Resilient Cube](tech_engineering_industry_1254.md) (`tech_engineering_industry_1254`)
+- [A Resilient Cube](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1254.md) (`tech_engineering_industry_1254`)
 
 ## Effects (1)
 
@@ -67,12 +67,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Traits (1)
 
-- [Cube Focus](../traits/trait_ruler_cube_focus.md) (`trait_ruler_cube_focus`)
+- [Cube Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_cube_focus.md) (`trait_ruler_cube_focus`)
 
 ### Ship types (1)
 
-- [Cube](../ships/borg_cube.md) (`borg_cube`)
+- [Cube](https://www.stnewhorizons.org/ai/ships/borg_cube.md) (`borg_cube`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_ancient_caches_of_technology`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_ancient_caches_of_technology](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_ancient_caches_of_technology)
 
 ## Properties
@@ -41,12 +41,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Awakened Ascendancy](../governments/gov_awakened_ascendancy.md) (`gov_awakened_ascendancy`) - in: requirements
+- [Awakened Ascendancy](https://www.stnewhorizons.org/ai/governments/gov_awakened_ascendancy.md) (`gov_awakened_ascendancy`) - in: requirements
 
 ### Councilors (1)
 
-- [`councilor_ancient_caches_of_technology`](../councilors/councilor_ancient_caches_of_technology.md) - in: civic
+- [`councilor_ancient_caches_of_technology`](https://www.stnewhorizons.org/ai/councilors/councilor_ancient_caches_of_technology.md) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

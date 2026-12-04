@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theTerratinIncident_event.14`
-- **Listed in:** [Events > STH_theTerratinIncident_event](groups/sth-theterratinincident-event.md)
+- **Listed in:** [Events > STH_theTerratinIncident_event](https://www.stnewhorizons.org/ai/events/groups/sth-theterratinincident-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theTerratinIncident_event&selectedEvent=STH_theTerratinIncident_event.14](https://www.stnewhorizons.org/events.html?namespace=STH_theTerratinIncident_event&selectedEvent=STH_theTerratinIncident_event.14)
 
 ## Properties
@@ -36,4 +36,4 @@ Button text key: `STH_theTerratinIncident_event.14.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

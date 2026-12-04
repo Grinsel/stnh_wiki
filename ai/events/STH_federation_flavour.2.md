@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.2`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.2](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.2)
 
 ## Properties
@@ -92,35 +92,35 @@ Button text key: `STH_federation_flavour.2.c`
   - **Randomly choose one of:**
     - **80:**
     - **20:**
-      - Trigger event [STH_federation_flavour.3](STH_federation_flavour.3.md) after 4 days
+      - Trigger event [STH_federation_flavour.3](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.md) after 4 days
 - Tiny Fixed Unity Reward: **yes**
 
 ### Triggers events
 
-- [Bajor Backs out of Federation Membership](STH_federation_flavour.3.md) (`STH_federation_flavour.3`)
+- [Bajor Backs out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.md) (`STH_federation_flavour.3`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [\[bajoran_republic.GetName\] Accession Process](STH_federation_flavour.1.md) (`STH_federation_flavour.1`) - via option 1 "Schedule a meeting with the Kai."
+- [\[bajoran_republic.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.md) (`STH_federation_flavour.1`) - via option 1 "Schedule a meeting with the Kai."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Bajor Backs out of Federation Membership](STH_federation_flavour.3.md) (`STH_federation_flavour.3`) - from option 3
+- [Bajor Backs out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.md) (`STH_federation_flavour.3`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [\[bajoran_republic.GetName\] Accession Process](STH_federation_flavour.1.md) (`STH_federation_flavour.1`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [\[bajoran_republic.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.md) (`STH_federation_flavour.1`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[bajoran_republic.GetName\] Accession Process](STH_federation_flavour.1.md) (`STH_federation_flavour.1`)
-- depth 1: [Incoming Transmission From Kai \[bajoranKai.GetName\]](STH_federation_flavour.2.md) (`STH_federation_flavour.2`) <- **this event**
-- depth 2: [Bajor Backs out of Federation Membership](STH_federation_flavour.3.md) (`STH_federation_flavour.3`)
+- depth 0: [\[bajoran_republic.GetName\] Accession Process](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.1.md) (`STH_federation_flavour.1`)
+- depth 1: [Incoming Transmission From Kai \[bajoranKai.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.2.md) (`STH_federation_flavour.2`) <- **this event**
+- depth 2: [Bajor Backs out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.3.md) (`STH_federation_flavour.3`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

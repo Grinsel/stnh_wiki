@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_idyllic_bloom`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_idyllic_bloom](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_idyllic_bloom)
 
 ## Properties
@@ -52,7 +52,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (3)
 
@@ -60,13 +60,13 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (2)
 
-- [Relentless Industrialists](civic_relentless_industrialists.md) (`civic_relentless_industrialists`) - in: requirements
-- [Shareholder Values](civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
+- [Relentless Industrialists](https://www.stnewhorizons.org/ai/civics/civic_relentless_industrialists.md) (`civic_relentless_industrialists`) - in: requirements
+- [Shareholder Values](https://www.stnewhorizons.org/ai/civics/civic_corporate_relentless_industrialists.md) (`civic_corporate_relentless_industrialists`) - in: requirements
 
 ### Councilors (1)
 
-- [Bloom Herald](../councilors/councilor_idyllic_bloom.md) (`councilor_idyllic_bloom`) - in: civic
+- [Bloom Herald](https://www.stnewhorizons.org/ai/councilors/councilor_idyllic_bloom.md) (`councilor_idyllic_bloom`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

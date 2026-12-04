@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `DRAGON_SECONDARY_WEAPON`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=DRAGON_SECONDARY_WEAPON](https://www.stnewhorizons.org/ships.html?tab=components&select=DRAGON_SECONDARY_WEAPON)
 
 ## Properties
@@ -27,4 +27,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

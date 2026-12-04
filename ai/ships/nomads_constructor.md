@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `nomads_constructor`
-- **Listed in:** [Ship types > Constructor](groups/constructor.md)
+- **Listed in:** [Ship types > Constructor](https://www.stnewhorizons.org/ai/ships/groups/constructor.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=nomads_constructor](https://www.stnewhorizons.org/ships.html?tab=ships&select=nomads_constructor)
 
 ## Properties
@@ -31,7 +31,7 @@
 
 Technologies required to build this ship type:
 
-- [Civilian Infrastructure](../tech/tech_civilian_infrastructure.md) (`tech_civilian_infrastructure`)
+- [Civilian Infrastructure](https://www.stnewhorizons.org/ai/tech/tech_civilian_infrastructure.md) (`tech_civilian_infrastructure`)
 
 ## Resources
 
@@ -62,4 +62,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

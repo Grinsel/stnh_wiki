@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_limited_cybernetic`
-- **Listed in:** [Traits > Species traits > Machine age traits](index.md)
+- **Listed in:** [Traits > Species traits > Machine age traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.machine-age-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_limited_cybernetic](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_limited_cybernetic)
 
 ## Description
@@ -26,9 +26,9 @@ This species has the least amount of implants necessary to function in a cyberne
 
 Cannot be combined with:
 
-- [Latent Psionic](trait_latent_psionic.md) (`trait_latent_psionic`)
-- [Psionic](trait_psionic.md) (`trait_psionic`)
+- [Latent Psionic](https://www.stnewhorizons.org/ai/traits/trait_latent_psionic.md) (`trait_latent_psionic`)
+- [Psionic](https://www.stnewhorizons.org/ai/traits/trait_psionic.md) (`trait_psionic`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.2`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.2](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.2)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:pirate_system`
-- **Based on event:** [The Birth of Space Piracy](pirate.1.md) (`pirate.1`) (inherits its definition)
+- **Based on event:** [The Birth of Space Piracy](https://www.stnewhorizons.org/ai/events/pirate.1.md) (`pirate.1`) (inherits its definition)
 - **Picture:** `GFX_evt_pirate_armada` ([image](https://www.stnewhorizons.org/pictures/pirate_armada.webp))
 - **Source file:** `pirate_events.txt`
 
@@ -298,4 +298,4 @@ The option is only shown if:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.19`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.19](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.19)
 
 ## Properties
@@ -91,17 +91,17 @@ Button text key: `STH_synthetics.19.a`
 
 Events that fire this event:
 
-- [`STH_synthetics.17`](STH_synthetics.17.md) - via its own effects (not a specific option)
+- [`STH_synthetics.17`](https://www.stnewhorizons.org/ai/events/STH_synthetics.17.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_synthetics.17`](STH_synthetics.17.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_synthetics.17`](https://www.stnewhorizons.org/ai/events/STH_synthetics.17.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_synthetics.17`](STH_synthetics.17.md)
-- depth 1: [La Sirena Destroyed](STH_synthetics.18.md) (`STH_synthetics.18`)
-- depth 1: [A new leader takes on the mantel](STH_synthetics.19.md) (`STH_synthetics.19`) <- **this event**
+- depth 0: [`STH_synthetics.17`](https://www.stnewhorizons.org/ai/events/STH_synthetics.17.md)
+- depth 1: [La Sirena Destroyed](https://www.stnewhorizons.org/ai/events/STH_synthetics.18.md) (`STH_synthetics.18`)
+- depth 1: [A new leader takes on the mantel](https://www.stnewhorizons.org/ai/events/STH_synthetics.19.md) (`STH_synthetics.19`) <- **this event**
 
 ## Flags set by this event
 
@@ -109,4 +109,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_varon-t_220`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_varon-t_220](https://www.stnewhorizons.org/tech.html?focus=tech_physics_varon-t_220)
 
 ## Properties
@@ -26,8 +26,8 @@ Varon-T disruptors work by disrupting the target's molecular bonds. This process
 
 All of these must be researched first:
 
-- [Hadron Collimator](tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
-- [Combined Arms](tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Hadron Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_swivel_204.md) (`tech_physics_swivel_204`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
 
 ## Leads to
 
@@ -43,4 +43,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

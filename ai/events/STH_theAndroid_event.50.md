@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theAndroid_event.50`
-- **Listed in:** [Events > STH_theAndroid_event](groups/sth-theandroid-event.md)
+- **Listed in:** [Events > STH_theAndroid_event](https://www.stnewhorizons.org/ai/events/groups/sth-theandroid-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&selectedEvent=STH_theAndroid_event.50](https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&selectedEvent=STH_theAndroid_event.50)
 
 ## Properties
@@ -86,4 +86,4 @@ Button text key: `STH_theAndroid_event.50.b`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_machine_ota_updates`
-- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Gestalt civics (02_gestalt_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/gestalt-civics-02-gestalt-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_ota_updates](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_machine_ota_updates)
 
 ## Properties
@@ -42,8 +42,8 @@ Weight when a random or AI empire picks civics (not shown on the interactive pag
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Cravic Imperative](../empires/CravicImperative.md) (`CravicImperative`) - as civic
+- [Cravic Imperative](https://www.stnewhorizons.org/ai/empires/CravicImperative.md) (`CravicImperative`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

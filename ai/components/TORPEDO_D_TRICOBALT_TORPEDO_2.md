@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_D_TRICOBALT_TORPEDO_2`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_TRICOBALT_TORPEDO_2](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_D_TRICOBALT_TORPEDO_2)
 
 ## Properties
@@ -32,7 +32,7 @@ Heavy Dicobalt Warhead: 1050 IsotonsHeavy Disruptor Cannon: 5.9 Isotons
 
 Technologies required to use this component:
 
-- [Tricobalt Explosives](../tech/tech_engineering_tricolbat_705.md) (`tech_engineering_tricolbat_705`)
+- [Tricobalt Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricolbat_705.md) (`tech_engineering_tricolbat_705`)
 
 ## Resources
 
@@ -50,10 +50,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Tricobalt Warhead](TORPEDO_D_TRICOBALT_TORPEDO_3.md) (`TORPEDO_D_TRICOBALT_TORPEDO_3`)
-- **Upgraded from:** [Heavy Dicobalt Charge](TORPEDO_D_TRICOBALT_TORPEDO_1.md) (`TORPEDO_D_TRICOBALT_TORPEDO_1`)
-- **Upgrade path from here:** Heavy Dicobalt Warhead -> [Heavy Tricobalt Warhead](TORPEDO_D_TRICOBALT_TORPEDO_3.md) (`TORPEDO_D_TRICOBALT_TORPEDO_3`) -> [Heavy Tricobalt Torpedo](TORPEDO_D_TRICOBALT_TORPEDO_4.md) (`TORPEDO_D_TRICOBALT_TORPEDO_4`) -> [Very Heavy Tricobalt Railgun](TORPEDO_D_TRICOBALT_TORPEDO_5.md) (`TORPEDO_D_TRICOBALT_TORPEDO_5`)
+- **Upgrades to:** [Heavy Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_3.md) (`TORPEDO_D_TRICOBALT_TORPEDO_3`)
+- **Upgraded from:** [Heavy Dicobalt Charge](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_1.md) (`TORPEDO_D_TRICOBALT_TORPEDO_1`)
+- **Upgrade path from here:** Heavy Dicobalt Warhead -> [Heavy Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_3.md) (`TORPEDO_D_TRICOBALT_TORPEDO_3`) -> [Heavy Tricobalt Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_4.md) (`TORPEDO_D_TRICOBALT_TORPEDO_4`) -> [Very Heavy Tricobalt Railgun](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_5.md) (`TORPEDO_D_TRICOBALT_TORPEDO_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

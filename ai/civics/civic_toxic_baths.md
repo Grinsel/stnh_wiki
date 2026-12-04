@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_toxic_baths`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_toxic_baths](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_toxic_baths)
 
 ## Properties
@@ -47,7 +47,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -55,12 +55,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Mutagenic Luxury](civic_corporate_toxic_baths.md) (`civic_corporate_toxic_baths`) - in: requirements
+- [Mutagenic Luxury](https://www.stnewhorizons.org/ai/civics/civic_corporate_toxic_baths.md) (`civic_corporate_toxic_baths`) - in: requirements
 
 ### Councilors (1)
 
-- [Warden of the Baths](../councilors/councilor_toxic_baths.md) (`councilor_toxic_baths`) - in: civic
+- [Warden of the Baths](https://www.stnewhorizons.org/ai/councilors/councilor_toxic_baths.md) (`councilor_toxic_baths`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

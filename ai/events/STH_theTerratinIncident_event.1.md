@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theTerratinIncident_event.1`
-- **Listed in:** [Events > STH_theTerratinIncident_event](groups/sth-theterratinincident-event.md)
+- **Listed in:** [Events > STH_theTerratinIncident_event](https://www.stnewhorizons.org/ai/events/groups/sth-theterratinincident-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theTerratinIncident_event&selectedEvent=STH_theTerratinIncident_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_theTerratinIncident_event&selectedEvent=STH_theTerratinIncident_event.1)
 
 ## Properties
@@ -40,17 +40,17 @@ Button text key: `STH_theTerratinIncident_event.1.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **10:**
-      - Trigger event [STH_theTerratinIncident_event.2](STH_theTerratinIncident_event.2.md) after 2 days
+      - Trigger event [STH_theTerratinIncident_event.2](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.2.md) after 2 days
     - **60:**
-      - Trigger event [STH_theTerratinIncident_event.3](STH_theTerratinIncident_event.3.md) after 2 days
+      - Trigger event [STH_theTerratinIncident_event.3](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.3.md) after 2 days
     - **30:**
-      - Trigger event [STH_theTerratinIncident_event.4](STH_theTerratinIncident_event.4.md) after 2 days
+      - Trigger event [STH_theTerratinIncident_event.4](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.4.md) after 2 days
 
 ### Triggers events
 
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.2.md) (`STH_theTerratinIncident_event.2`)
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.3.md) (`STH_theTerratinIncident_event.3`)
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`)
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.2.md) (`STH_theTerratinIncident_event.2`)
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.3.md) (`STH_theTerratinIncident_event.3`)
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`)
 
 ## Option 2 of 3: Prepare an away team while we still can.
 
@@ -61,14 +61,14 @@ Button text key: `STH_theTerratinIncident_event.1.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_theTerratinIncident_event.5](STH_theTerratinIncident_event.5.md) after 2 days
+      - Trigger event [STH_theTerratinIncident_event.5](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.5.md) after 2 days
     - **20:**
-      - Trigger event [STH_theTerratinIncident_event.10](STH_theTerratinIncident_event.10.md) after 2 days
+      - Trigger event [STH_theTerratinIncident_event.10](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.10.md) after 2 days
 
 ### Triggers events
 
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.5.md) (`STH_theTerratinIncident_event.5`)
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`)
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.5.md) (`STH_theTerratinIncident_event.5`)
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`)
 
 ## Option 3 of 3: Bombard the planet from orbit!
 
@@ -79,43 +79,43 @@ Button text key: `STH_theTerratinIncident_event.1.c`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **100:**
-      - Trigger event [STH_theTerratinIncident_event.13](STH_theTerratinIncident_event.13.md) after 2 days
+      - Trigger event [STH_theTerratinIncident_event.13](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.13.md) after 2 days
 
 ### Triggers events
 
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.13.md) (`STH_theTerratinIncident_event.13`)
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.13.md) (`STH_theTerratinIncident_event.13`)
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.2.md) (`STH_theTerratinIncident_event.2`) - from option 1
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.3.md) (`STH_theTerratinIncident_event.3`) - from option 1
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`) - from option 1
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.5.md) (`STH_theTerratinIncident_event.5`) - from option 2
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`) - from option 2
-- [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.13.md) (`STH_theTerratinIncident_event.13`) - from option 3
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.2.md) (`STH_theTerratinIncident_event.2`) - from option 1
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.3.md) (`STH_theTerratinIncident_event.3`) - from option 1
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`) - from option 1
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.5.md) (`STH_theTerratinIncident_event.5`) - from option 2
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`) - from option 2
+- [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.13.md) (`STH_theTerratinIncident_event.13`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`) (this event); this event is at depth 0.
+Part of a chain of 13 events linked by triggering. Chain start: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`) <- **this event**
-- depth 1: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`)
-- depth 1: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.13.md) (`STH_theTerratinIncident_event.13`)
-- depth 1: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.2.md) (`STH_theTerratinIncident_event.2`)
-- depth 1: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.3.md) (`STH_theTerratinIncident_event.3`)
-- depth 1: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`)
-- depth 1: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.5.md) (`STH_theTerratinIncident_event.5`)
-- depth 2: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.11.md) (`STH_theTerratinIncident_event.11`)
-- depth 2: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.12.md) (`STH_theTerratinIncident_event.12`)
-- depth 2: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.6.md) (`STH_theTerratinIncident_event.6`)
-- depth 2: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.7.md) (`STH_theTerratinIncident_event.7`)
-- depth 2: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.8.md) (`STH_theTerratinIncident_event.8`)
-- depth 2: [The \[From.From.GetName\] Incident](STH_theTerratinIncident_event.9.md) (`STH_theTerratinIncident_event.9`)
+- depth 0: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.1.md) (`STH_theTerratinIncident_event.1`) <- **this event**
+- depth 1: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.10.md) (`STH_theTerratinIncident_event.10`)
+- depth 1: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.13.md) (`STH_theTerratinIncident_event.13`)
+- depth 1: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.2.md) (`STH_theTerratinIncident_event.2`)
+- depth 1: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.3.md) (`STH_theTerratinIncident_event.3`)
+- depth 1: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.4.md) (`STH_theTerratinIncident_event.4`)
+- depth 1: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.5.md) (`STH_theTerratinIncident_event.5`)
+- depth 2: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.11.md) (`STH_theTerratinIncident_event.11`)
+- depth 2: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.12.md) (`STH_theTerratinIncident_event.12`)
+- depth 2: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.6.md) (`STH_theTerratinIncident_event.6`)
+- depth 2: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.7.md) (`STH_theTerratinIncident_event.7`)
+- depth 2: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.8.md) (`STH_theTerratinIncident_event.8`)
+- depth 2: [The \[From.From.GetName\] Incident](https://www.stnewhorizons.org/ai/events/STH_theTerratinIncident_event.9.md) (`STH_theTerratinIncident_event.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1251`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1251](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1251)
 
 ## Properties
@@ -26,13 +26,13 @@ The Sphere embodies perfect simplicity. It can be described in one simple though
 
 All of these must be researched first:
 
-- [The Geometry of the Pyramid](tech_engineering_02892.md) (`tech_engineering_02892`)
+- [The Geometry of the Pyramid](https://www.stnewhorizons.org/ai/tech/tech_engineering_02892.md) (`tech_engineering_02892`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Intricacy of the Diamond](tech_engineering_industry_1252.md) (`tech_engineering_industry_1252`)
+- [The Intricacy of the Diamond](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1252.md) (`tech_engineering_industry_1252`)
 
 ## Effects (2)
 
@@ -70,12 +70,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Traits (1)
 
-- [Sphere Focus](../traits/trait_ruler_sphere_focus.md) (`trait_ruler_sphere_focus`)
+- [Sphere Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_sphere_focus.md) (`trait_ruler_sphere_focus`)
 
 ### Ship types (1)
 
-- [Sphere](../ships/borg_sphere.md) (`borg_sphere`)
+- [Sphere](https://www.stnewhorizons.org/ai/ships/borg_sphere.md) (`borg_sphere`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

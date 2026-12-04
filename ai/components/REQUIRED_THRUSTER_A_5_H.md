@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_A_5_H`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 2 of 2)](groups/utility.small.component-set-required-thruster.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_A_5_H](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_A_5_H)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Improved Impulse Manifold](../tech/tech_engineering_improved_635.md) (`tech_engineering_improved_635`)
+- [Improved Impulse Manifold](https://www.stnewhorizons.org/ai/tech/tech_engineering_improved_635.md) (`tech_engineering_improved_635`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-8 Impulse Manifold Mk. VI](REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`)
-- **Upgraded from:** [Type-8 Avidyne Impulse Thrusters](REQUIRED_THRUSTER_A_4_H.md) (`REQUIRED_THRUSTER_A_4_H`)
-- **Upgrade path from here:** Type-8 Impulse Manifold -> [Type-8 Impulse Manifold Mk. VI](REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`) -> [Type-8 Compound Impulse Manifold](REQUIRED_THRUSTER_A_7_H.md) (`REQUIRED_THRUSTER_A_7_H`) -> [Type-8 Hyper-Impulse Engine](REQUIRED_THRUSTER_A_8_H.md) (`REQUIRED_THRUSTER_A_8_H`)
+- **Upgrades to:** [Type-8 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`)
+- **Upgraded from:** [Type-8 Avidyne Impulse Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_4_H.md) (`REQUIRED_THRUSTER_A_4_H`)
+- **Upgrade path from here:** Type-8 Impulse Manifold -> [Type-8 Impulse Manifold Mk. VI](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_6_H.md) (`REQUIRED_THRUSTER_A_6_H`) -> [Type-8 Compound Impulse Manifold](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_7_H.md) (`REQUIRED_THRUSTER_A_7_H`) -> [Type-8 Hyper-Impulse Engine](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_A_8_H.md) (`REQUIRED_THRUSTER_A_8_H`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

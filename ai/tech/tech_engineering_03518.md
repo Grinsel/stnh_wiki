@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03518`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03518](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03518)
 
 ## Properties
@@ -26,7 +26,7 @@ The Galaxy Class Starship Development Project is the project responsible for the
 
 All of these must be researched first:
 
-- [Galaxy Project Design Principles](tech_engineering_13519.md) (`tech_engineering_13519`)
+- [Galaxy Project Design Principles](https://www.stnewhorizons.org/ai/tech/tech_engineering_13519.md) (`tech_engineering_13519`)
 
 ## Leads to
 
@@ -65,12 +65,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (5)
 
-- [Exploration Cruiser III](../ships/fed_exploration_cruiser_galaxy.md) (`fed_exploration_cruiser_galaxy`)
-- [Flagship IV](../ships/fed_flagship_galaxy.md) (`fed_flagship_galaxy`)
-- [Heavy Cruiser V](../ships/fed_heavy_cruiser_nebula.md) (`fed_heavy_cruiser_nebula`)
-- [Exploratory Starship V](../ships/fed_hero_ship_galaxy.md) (`fed_hero_ship_galaxy`)
-- [Scout V](../ships/fed_scout_freedom_tng.md) (`fed_scout_freedom_tng`)
+- [Exploration Cruiser III](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_galaxy.md) (`fed_exploration_cruiser_galaxy`)
+- [Flagship IV](https://www.stnewhorizons.org/ai/ships/fed_flagship_galaxy.md) (`fed_flagship_galaxy`)
+- [Heavy Cruiser V](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_nebula.md) (`fed_heavy_cruiser_nebula`)
+- [Exploratory Starship V](https://www.stnewhorizons.org/ai/ships/fed_hero_ship_galaxy.md) (`fed_hero_ship_galaxy`)
+- [Scout V](https://www.stnewhorizons.org/ai/ships/fed_scout_freedom_tng.md) (`fed_scout_freedom_tng`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

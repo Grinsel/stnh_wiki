@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_eager_explorers`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_eager_explorers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_eager_explorers)
 
 ## Properties
@@ -60,11 +60,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Inward Perfection](civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (7)
 
@@ -72,17 +72,17 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (6)
 
-- [Beastmasters](civic_beastmasters.md) (`civic_beastmasters`) - in: requirements
-- [Corporate Protectorate](civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
-- [Genesis Guides](civic_guided_sapience.md) (`civic_guided_sapience`) - in: requirements
-- [Hyperspace Specialty](civic_hyperspace_specialty.md) (`civic_hyperspace_specialty`) - in: requirements
-- [Hyperspace Trade](civic_corporate_hyperspace_specialty.md) (`civic_corporate_hyperspace_specialty`) - in: requirements
-- [Sovereign Guardianship](civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
+- [Beastmasters](https://www.stnewhorizons.org/ai/civics/civic_beastmasters.md) (`civic_beastmasters`) - in: requirements
+- [Corporate Protectorate](https://www.stnewhorizons.org/ai/civics/civic_corporate_sovereign_guardianship.md) (`civic_corporate_sovereign_guardianship`) - in: requirements
+- [Genesis Guides](https://www.stnewhorizons.org/ai/civics/civic_guided_sapience.md) (`civic_guided_sapience`) - in: requirements
+- [Hyperspace Specialty](https://www.stnewhorizons.org/ai/civics/civic_hyperspace_specialty.md) (`civic_hyperspace_specialty`) - in: requirements
+- [Hyperspace Trade](https://www.stnewhorizons.org/ai/civics/civic_corporate_hyperspace_specialty.md) (`civic_corporate_hyperspace_specialty`) - in: requirements
+- [Sovereign Guardianship](https://www.stnewhorizons.org/ai/civics/civic_sovereign_guardianship.md) (`civic_sovereign_guardianship`) - in: requirements
 
 ### Councilors (1)
 
-- [Minister of Exploration](../councilors/councilor_eager_explorers.md) (`councilor_eager_explorers`) - in: civic
+- [Minister of Exploration](https://www.stnewhorizons.org/ai/councilors/councilor_eager_explorers.md) (`councilor_eager_explorers`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

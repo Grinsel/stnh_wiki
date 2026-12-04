@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_adapting_429`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_adapting_429](https://www.stnewhorizons.org/tech.html?focus=tech_society_adapting_429)
 
 ## Properties
@@ -26,14 +26,14 @@ Our universal translators have enabled us to communicate better with other alien
 
 All of these must be researched first:
 
-- [The Divergent Path](tech_specialization_diplomacy.md) (`tech_specialization_diplomacy`)
+- [The Divergent Path](https://www.stnewhorizons.org/ai/tech/tech_specialization_diplomacy.md) (`tech_specialization_diplomacy`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Kelpien Breeding](tech_society_02489.md) (`tech_society_02489`)
-- [Open-standard Translation Matrix](tech_society_open-standard_430.md) (`tech_society_open-standard_430`)
+- [Kelpien Breeding](https://www.stnewhorizons.org/ai/tech/tech_society_02489.md) (`tech_society_02489`)
+- [Open-standard Translation Matrix](https://www.stnewhorizons.org/ai/tech/tech_society_open-standard_430.md) (`tech_society_open-standard_430`)
 
 ## Effects
 
@@ -47,4 +47,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_planetary_inhibitor_1_tholian`
-- **Listed in:** [Buildings > Army](groups/army.md)
+- **Listed in:** [Buildings > Army](https://www.stnewhorizons.org/ai/buildings/groups/army.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_planetary_inhibitor_1_tholian](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_planetary_inhibitor_1_tholian)
 
 ## Properties
@@ -24,7 +24,7 @@ Military Facility The power requirements to neutralise warp fields within local 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Energy Filament Spinner](../tech/tech_physics_field_manipulation_240.md) (`tech_physics_field_manipulation_240`)
+- [Energy Filament Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_240.md) (`tech_physics_field_manipulation_240`)
 
 ## Resources
 
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Technician Drone](../jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
+- [Technician Drone](https://www.stnewhorizons.org/ai/jobs/technician_drone.md) (`technician_drone`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Modifiers
 
@@ -61,4 +61,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

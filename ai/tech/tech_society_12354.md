@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12354`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12354](https://www.stnewhorizons.org/tech.html?focus=tech_society_12354)
 
 ## Properties
@@ -26,13 +26,13 @@ Sentry nodes with active scanners will boost the threat detection radius of all 
 
 All of these must be researched first:
 
-- [Emergency Hive Defensive Protocols](tech_society_12353.md) (`tech_society_12353`)
+- [Emergency Hive Defensive Protocols](https://www.stnewhorizons.org/ai/tech/tech_society_12353.md) (`tech_society_12353`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Shielded Thoracic Assembly](tech_society_statecraft_989.md) (`tech_society_statecraft_989`)
+- [Shielded Thoracic Assembly](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_989.md) (`tech_society_statecraft_989`)
 
 ## Effects
 
@@ -55,4 +55,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_tankbound`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_tankbound](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_tankbound)
 
 ## Properties
@@ -43,4 +43,4 @@ Weight when a random or AI empire picks civics (not shown on the interactive pag
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

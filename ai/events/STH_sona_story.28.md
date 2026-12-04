@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.28`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.28](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.28)
 
 ## Properties
@@ -44,7 +44,7 @@ Button text key: `STH_sona_story.28.a`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"baku_planet_country"* is set
-    - Trigger event [STH_sona_story.29](STH_sona_story.29.md) after 2 days
+    - Trigger event [STH_sona_story.29](https://www.stnewhorizons.org/ai/events/STH_sona_story.29.md) after 2 days
 
 ### AI weight
 
@@ -54,7 +54,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Son'a wish to negotiate a cease-fire](STH_sona_story.29.md) (`STH_sona_story.29`)
+- [The Son'a wish to negotiate a cease-fire](https://www.stnewhorizons.org/ai/events/STH_sona_story.29.md) (`STH_sona_story.29`)
 
 ## Option 2 of 2: React with anger.
 
@@ -71,11 +71,11 @@ Button text key: `STH_sona_story.28.b`
   - **Pick a random country:**
     - **Where:**
       - Country flag *"baku_planet_country"* is set
-    - Trigger event [STH_sona_story.30](STH_sona_story.30.md) after 2 days
+    - Trigger event [STH_sona_story.30](https://www.stnewhorizons.org/ai/events/STH_sona_story.30.md) after 2 days
 
 ### Triggers events
 
-- [Message from Son'a Prime](STH_sona_story.30.md) (`STH_sona_story.30`)
+- [Message from Son'a Prime](https://www.stnewhorizons.org/ai/events/STH_sona_story.30.md) (`STH_sona_story.30`)
 
 ### Flags set
 
@@ -85,25 +85,25 @@ Button text key: `STH_sona_story.28.b`
 
 Events that fire this event:
 
-- [We're getting too old for this!](STH_sona_story.27.md) (`STH_sona_story.27`) - via its own effects (not a specific option)
+- [We're getting too old for this!](https://www.stnewhorizons.org/ai/events/STH_sona_story.27.md) (`STH_sona_story.27`) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Son'a wish to negotiate a cease-fire](STH_sona_story.29.md) (`STH_sona_story.29`) - from option 1
-- [Message from Son'a Prime](STH_sona_story.30.md) (`STH_sona_story.30`) - from option 2
+- [The Son'a wish to negotiate a cease-fire](https://www.stnewhorizons.org/ai/events/STH_sona_story.29.md) (`STH_sona_story.29`) - from option 1
+- [Message from Son'a Prime](https://www.stnewhorizons.org/ai/events/STH_sona_story.30.md) (`STH_sona_story.30`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [We're getting too old for this!](STH_sona_story.27.md) (`STH_sona_story.27`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [We're getting too old for this!](https://www.stnewhorizons.org/ai/events/STH_sona_story.27.md) (`STH_sona_story.27`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [We're getting too old for this!](STH_sona_story.27.md) (`STH_sona_story.27`)
-- depth 1: [Our forces were defeated](STH_sona_story.28.md) (`STH_sona_story.28`) <- **this event**
-- depth 2: [The Son'a wish to negotiate a cease-fire](STH_sona_story.29.md) (`STH_sona_story.29`)
-- depth 2: [Message from Son'a Prime](STH_sona_story.30.md) (`STH_sona_story.30`)
+- depth 0: [We're getting too old for this!](https://www.stnewhorizons.org/ai/events/STH_sona_story.27.md) (`STH_sona_story.27`)
+- depth 1: [Our forces were defeated](https://www.stnewhorizons.org/ai/events/STH_sona_story.28.md) (`STH_sona_story.28`) <- **this event**
+- depth 2: [The Son'a wish to negotiate a cease-fire](https://www.stnewhorizons.org/ai/events/STH_sona_story.29.md) (`STH_sona_story.29`)
+- depth 2: [Message from Son'a Prime](https://www.stnewhorizons.org/ai/events/STH_sona_story.30.md) (`STH_sona_story.30`)
 
 ## Flags set by this event
 
@@ -111,4 +111,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

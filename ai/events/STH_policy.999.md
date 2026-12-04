@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_policy.999`
-- **Listed in:** [Events > STH_policy](groups/sth-policy.md)
+- **Listed in:** [Events > STH_policy](https://www.stnewhorizons.org/ai/events/groups/sth-policy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.999](https://www.stnewhorizons.org/events.html?namespace=STH_policy&selectedEvent=STH_policy.999)
 
 ## Properties
@@ -74,11 +74,11 @@ Button text key: `sth_start.1001.qpedia`
 ### Effects
 
 - Custom Gui: STH Green Option
-- Trigger event [STH_qpedia.1](STH_qpedia.1.md)
+- Trigger event [STH_qpedia.1](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md)
 
 ### Triggers events
 
-- [The Q Continuum](STH_qpedia.1.md) (`STH_qpedia.1`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md) (`STH_qpedia.1`)
 
 ## Option 2 of 22: Galactic Politics Menu.
 
@@ -88,11 +88,11 @@ Button text key: `STH_policy.999.a`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.10](STH_policy.10.md)
+  - Trigger event [STH_policy.10](https://www.stnewhorizons.org/ai/events/STH_policy.10.md)
 
 ### Triggers events
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
 
 ## Option 3 of 22: Speak to the Q.
 
@@ -102,11 +102,11 @@ Button text key: `STH_policy.999.q`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [sth_start.1001](sth_start.1001.md)
+  - Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ## Option 4 of 22: Federation Council Menu.
 
@@ -123,11 +123,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_council.102](STH_federation_council.102.md)
+  - Trigger event [STH_federation_council.102](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md)
 
 ### Triggers events
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
 
 ## Option 5 of 22: Starfleet Naval Museum Menu.
 
@@ -144,11 +144,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1000](STH_naval_museum.1000.md)
+  - Trigger event [STH_naval_museum.1000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md)
 
 ### Triggers events
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
 
 ## Option 6 of 22: Terran Naval Museum Menu.
 
@@ -165,11 +165,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1000](STH_naval_museum.1000.md)
+  - Trigger event [STH_naval_museum.1000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md)
 
 ### Triggers events
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
 
 ## Option 7 of 22: Confederation Naval Museum Menu.
 
@@ -186,11 +186,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1000](STH_naval_museum.1000.md)
+  - Trigger event [STH_naval_museum.1000](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md)
 
 ### Triggers events
 
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`)
 
 ## Option 8 of 22: Klingon War Museum Menu.
 
@@ -207,11 +207,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1100](STH_naval_museum.1100.md)
+  - Trigger event [STH_naval_museum.1100](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md)
 
 ### Triggers events
 
-- [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`)
 
 ## Option 9 of 22: Romulan Navy Museum Menu.
 
@@ -228,11 +228,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_naval_museum.1200](STH_naval_museum.1200.md)
+  - Trigger event [STH_naval_museum.1200](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md)
 
 ### Triggers events
 
-- [Praetorian Naval Museum](STH_naval_museum.1200.md) (`STH_naval_museum.1200`)
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md) (`STH_naval_museum.1200`)
 
 ## Option 10 of 22: Trill Symbiosis Commission Menu.
 
@@ -249,11 +249,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_trill_mechanics.9](STH_trill_mechanics.9.md)
+  - Trigger event [STH_trill_mechanics.9](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md)
 
 ### Triggers events
 
-- [Trill Symbiosis Commission](STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`)
+- [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`)
 
 ## Option 11 of 22: Science Institute Menu.
 
@@ -270,11 +270,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.10](STH_science.10.md)
+  - Trigger event [STH_science.10](https://www.stnewhorizons.org/ai/events/STH_science.10.md)
 
 ### Triggers events
 
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`)
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`)
 
 ## Option 12 of 22: Klingon Science Institute Menu.
 
@@ -291,11 +291,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.1010](STH_science.1010.md)
+  - Trigger event [STH_science.1010](https://www.stnewhorizons.org/ai/events/STH_science.1010.md)
 
 ### Triggers events
 
-- [Klingon War and Science Facility](STH_science.1010.md) (`STH_science.1010`)
+- [Klingon War and Science Facility](https://www.stnewhorizons.org/ai/events/STH_science.1010.md) (`STH_science.1010`)
 
 ## Option 13 of 22: Romulan Science Institute Menu.
 
@@ -312,11 +312,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.1010](STH_science.1010.md)
+  - Trigger event [STH_science.1010](https://www.stnewhorizons.org/ai/events/STH_science.1010.md)
 
 ### Triggers events
 
-- [Klingon War and Science Facility](STH_science.1010.md) (`STH_science.1010`)
+- [Klingon War and Science Facility](https://www.stnewhorizons.org/ai/events/STH_science.1010.md) (`STH_science.1010`)
 
 ## Option 14 of 22: Dominion Science Institute Menu.
 
@@ -333,11 +333,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.3020](STH_science.3020.md)
+  - Trigger event [STH_science.3020](https://www.stnewhorizons.org/ai/events/STH_science.3020.md)
 
 ### Triggers events
 
-- [Dominion Sciences](STH_science.3020.md) (`STH_science.3020`)
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3020.md) (`STH_science.3020`)
 
 ## Option 15 of 22: Utopia Planitia Menu.
 
@@ -354,11 +354,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_shipyards.10](STH_shipyards.10.md)
+  - Trigger event [STH_shipyards.10](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md)
 
 ### Triggers events
 
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
 
 ## Option 16 of 22: 32nd Century Starfleet.
 
@@ -376,11 +376,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.201](STH_agency.201.md)
+  - Trigger event [STH_agency.201](https://www.stnewhorizons.org/ai/events/STH_agency.201.md)
 
 ### Triggers events
 
-- [32nd Century Starfleet Outpost](STH_agency.201.md) (`STH_agency.201`)
+- [32nd Century Starfleet Outpost](https://www.stnewhorizons.org/ai/events/STH_agency.201.md) (`STH_agency.201`)
 
 ## Option 17 of 22: Interspecies Medical Exchange Menu.
 
@@ -396,11 +396,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.50](STH_agency.50.md)
+  - Trigger event [STH_agency.50](https://www.stnewhorizons.org/ai/events/STH_agency.50.md)
 
 ### Triggers events
 
-- [Interspecies Medical Exchange](STH_agency.50.md) (`STH_agency.50`)
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.50.md) (`STH_agency.50`)
 
 ## Option 18 of 22: Expeditions Menu.
 
@@ -416,11 +416,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.80](STH_policy.80.md)
+  - Trigger event [STH_policy.80](https://www.stnewhorizons.org/ai/events/STH_policy.80.md)
 
 ### Triggers events
 
-- [Expedition Menu](STH_policy.80.md) (`STH_policy.80`)
+- [Expedition Menu](https://www.stnewhorizons.org/ai/events/STH_policy.80.md) (`STH_policy.80`)
 
 ## Option 19 of 22: De-Assimilation Menu.
 
@@ -438,11 +438,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.80](STH_policy.80.md)
+  - Trigger event [STH_policy.80](https://www.stnewhorizons.org/ai/events/STH_policy.80.md)
 
 ### Triggers events
 
-- [Expedition Menu](STH_policy.80.md) (`STH_policy.80`)
+- [Expedition Menu](https://www.stnewhorizons.org/ai/events/STH_policy.80.md) (`STH_policy.80`)
 
 ## Option 20 of 22: Advanced country data logging options.
 
@@ -461,11 +461,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.100](STH_policy.100.md)
+  - Trigger event [STH_policy.100](https://www.stnewhorizons.org/ai/events/STH_policy.100.md)
 
 ### Triggers events
 
-- [Country game stats logging options](STH_policy.100.md) (`STH_policy.100`)
+- [Country game stats logging options](https://www.stnewhorizons.org/ai/events/STH_policy.100.md) (`STH_policy.100`)
 
 ## Option 21 of 22: Coalition Outreach.
 
@@ -502,11 +502,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.110](STH_policy.110.md)
+  - Trigger event [STH_policy.110](https://www.stnewhorizons.org/ai/events/STH_policy.110.md)
 
 ### Triggers events
 
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`)
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`)
 
 ## Option 22 of 22: Exit
 
@@ -523,48 +523,48 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Expedition Menu](STH_policy.80.md) (`STH_policy.80`) - via option 9 "Back"
-- [Assimilated Pops](STH_policy.90.md) (`STH_policy.90`) - via option 2 "Back"
-- [Country game stats logging options](STH_policy.100.md) (`STH_policy.100`) - via option 6 "Back"
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`) - via option 7 "Back."
+- [Expedition Menu](https://www.stnewhorizons.org/ai/events/STH_policy.80.md) (`STH_policy.80`) - via option 9 "Back"
+- [Assimilated Pops](https://www.stnewhorizons.org/ai/events/STH_policy.90.md) (`STH_policy.90`) - via option 2 "Back"
+- [Country game stats logging options](https://www.stnewhorizons.org/ai/events/STH_policy.100.md) (`STH_policy.100`) - via option 6 "Back"
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`) - via option 7 "Back."
 
 ## Triggers (17)
 
 Events this event fires:
 
-- [Interspecies Medical Exchange](STH_agency.50.md) (`STH_agency.50`) - from option 17
-- [32nd Century Starfleet Outpost](STH_agency.201.md) (`STH_agency.201`) - from option 16
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) - from option 4
-- [Naval Museum](STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 5, option 6, option 7
-- [wo' noH 'angweD](STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - from option 8
-- [Praetorian Naval Museum](STH_naval_museum.1200.md) (`STH_naval_museum.1200`) - from option 9
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - from option 2
-- [Expedition Menu](STH_policy.80.md) (`STH_policy.80`) - from option 18, option 19
-- [Country game stats logging options](STH_policy.100.md) (`STH_policy.100`) - from option 20
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`) - from option 21
-- [The Q Continuum](STH_qpedia.1.md) (`STH_qpedia.1`) - from option 1
-- [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`) - from option 11
-- [Klingon War and Science Facility](STH_science.1010.md) (`STH_science.1010`) - from option 12, option 13
-- [Dominion Sciences](STH_science.3020.md) (`STH_science.3020`) - from option 14
-- [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`) - from option 15
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - from option 3
-- [Trill Symbiosis Commission](STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`) - from option 10
+- [Interspecies Medical Exchange](https://www.stnewhorizons.org/ai/events/STH_agency.50.md) (`STH_agency.50`) - from option 17
+- [32nd Century Starfleet Outpost](https://www.stnewhorizons.org/ai/events/STH_agency.201.md) (`STH_agency.201`) - from option 16
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) - from option 4
+- [Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1000.md) (`STH_naval_museum.1000`) - from option 5, option 6, option 7
+- [wo' noH 'angweD](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1100.md) (`STH_naval_museum.1100`) - from option 8
+- [Praetorian Naval Museum](https://www.stnewhorizons.org/ai/events/STH_naval_museum.1200.md) (`STH_naval_museum.1200`) - from option 9
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - from option 2
+- [Expedition Menu](https://www.stnewhorizons.org/ai/events/STH_policy.80.md) (`STH_policy.80`) - from option 18, option 19
+- [Country game stats logging options](https://www.stnewhorizons.org/ai/events/STH_policy.100.md) (`STH_policy.100`) - from option 20
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`) - from option 21
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/STH_qpedia.1.md) (`STH_qpedia.1`) - from option 1
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`) - from option 11
+- [Klingon War and Science Facility](https://www.stnewhorizons.org/ai/events/STH_science.1010.md) (`STH_science.1010`) - from option 12, option 13
+- [Dominion Sciences](https://www.stnewhorizons.org/ai/events/STH_science.3020.md) (`STH_science.3020`) - from option 14
+- [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`) - from option 15
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - from option 3
+- [Trill Symbiosis Commission](https://www.stnewhorizons.org/ai/events/STH_trill_mechanics.9.md) (`STH_trill_mechanics.9`) - from option 10
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 8.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) <- **this event**
 
 ## Flags set by this event
 
@@ -572,4 +572,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

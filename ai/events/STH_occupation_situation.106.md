@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.106`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.106](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.106)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
     - Country flag *"bajoran_republic"* is set
   - Remove country flag *"occupied_country"*
   - ***Behind the scenes:***
-    - Trigger event [STH_bajoran_mechanics.1000](STH_bajoran_mechanics.1000.md) after 360 days
+    - Trigger event [STH_bajoran_mechanics.1000](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.1000.md) after 360 days
     - **Add Casus Belli:**
       - Type: Cb Occupation Subject
       - Who: Event Target:Cardassian Union
@@ -143,7 +143,7 @@ The option is only shown if:
     - Remove modifier **"Heavily Armed Bajoran Resistance Cells"**
     - Remove modifier **"Occupation"**
     - Apply modifier **"Liberation Fever"** for 1000 days
-    - Trigger event [STH_occupation_situation.108](STH_occupation_situation.108.md) after 2 days
+    - Trigger event [STH_occupation_situation.108](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.108.md) after 2 days
 
 ### AI weight
 
@@ -153,7 +153,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Cardassia withdraws from Bajor](STH_occupation_situation.108.md) (`STH_occupation_situation.108`)
+- [Cardassia withdraws from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.108.md) (`STH_occupation_situation.108`)
 
 ## Option 3 of 3: Bajor belongs to us.
 
@@ -171,7 +171,7 @@ Button text key: `STH_occupation_situation.106.c`
     - Remove modifier **"Occupation"**
     - Remove country flag *"bajoran_republic_resistance_movement"*
     - Apply modifier **"Liberation Fever"** for 1000 days
-    - Trigger event [STH_occupation_situation.107](STH_occupation_situation.107.md) after 2 days
+    - Trigger event [STH_occupation_situation.107](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.107.md) after 2 days
 - **Add Casus Belli:**
   - Type: Cb Occupation
   - Who: Event Target:Bajoran Republic
@@ -185,31 +185,31 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Cardassia Denies us Liberation](STH_occupation_situation.107.md) (`STH_occupation_situation.107`)
+- [Cardassia Denies us Liberation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.107.md) (`STH_occupation_situation.107`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [The Occupation must end](STH_occupation_situation.105.md) (`STH_occupation_situation.105`) - via option 1 "Demand the withdrawal of \[bajoran_overlords.GetName\]."
-- [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`) - via option 1 "Punish the Bajoran people.", option 2 "Attempt to root out the terrorists."
+- [The Occupation must end](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.105.md) (`STH_occupation_situation.105`) - via option 1 "Demand the withdrawal of \[bajoran_overlords.GetName\]."
+- [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`) - via option 1 "Punish the Bajoran people.", option 2 "Attempt to root out the terrorists."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [`STH_bajoran_mechanics.1000`](STH_bajoran_mechanics.1000.md) - from the event's own effects (not a specific option)
-- [Cardassia Denies us Liberation](STH_occupation_situation.107.md) (`STH_occupation_situation.107`) - from option 3
-- [Cardassia withdraws from Bajor](STH_occupation_situation.108.md) (`STH_occupation_situation.108`) - from option 2
+- [`STH_bajoran_mechanics.1000`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.1000.md) - from the event's own effects (not a specific option)
+- [Cardassia Denies us Liberation](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.107.md) (`STH_occupation_situation.107`) - from option 3
+- [Cardassia withdraws from Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.108.md) (`STH_occupation_situation.108`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 1.
+Part of a chain of 29 events linked by triggering. Chain start: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Peace conference sabotaged](STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
-- depth 1: [Bajoran Freedom](STH_occupation_situation.106.md) (`STH_occupation_situation.106`) <- **this event**
+- depth 0: [Peace conference sabotaged](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.115.md) (`STH_occupation_situation.115`)
+- depth 1: [Bajoran Freedom](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.106.md) (`STH_occupation_situation.106`) <- **this event**
 
 ## Flags set by this event
 
@@ -217,4 +217,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_crew_2`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_crew_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_crew_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Merchant Marines](../tech/tech_society_02248.md) (`tech_society_02248`)
+- [Merchant Marines](https://www.stnewhorizons.org/ai/tech/tech_society_02248.md) (`tech_society_02248`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Crew Quarters](utility_aux_crew_3.md) (`utility_aux_crew_3`)
-- **Upgraded from:** [Crew Pods](utility_aux_crew_1.md) (`utility_aux_crew_1`)
-- **Upgrade path from here:** Crew Bunks -> [Crew Quarters](utility_aux_crew_3.md) (`utility_aux_crew_3`) -> [Crew Suites](utility_aux_crew_4.md) (`utility_aux_crew_4`)
+- **Upgrades to:** [Crew Quarters](https://www.stnewhorizons.org/ai/components/utility_aux_crew_3.md) (`utility_aux_crew_3`)
+- **Upgraded from:** [Crew Pods](https://www.stnewhorizons.org/ai/components/utility_aux_crew_1.md) (`utility_aux_crew_1`)
+- **Upgrade path from here:** Crew Bunks -> [Crew Quarters](https://www.stnewhorizons.org/ai/components/utility_aux_crew_3.md) (`utility_aux_crew_3`) -> [Crew Suites](https://www.stnewhorizons.org/ai/components/utility_aux_crew_4.md) (`utility_aux_crew_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

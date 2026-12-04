@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03654`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03654](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03654)
 
 ## Properties
@@ -26,14 +26,14 @@ Designed to wage war, these larger vessels are capable of fighting one on one wi
 
 All of these must be researched first:
 
-- [Interceptor Blueprints](tech_engineering_03653.md) (`tech_engineering_03653`)
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
+- [Interceptor Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03653.md) (`tech_engineering_03653`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Starbird Blueprints](tech_engineering_03655.md) (`tech_engineering_03655`)
+- [Starbird Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03655.md) (`tech_engineering_03655`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Warbird](../ships/rom_warbird_tellus.md) (`rom_warbird_tellus`)
+- [Warbird](https://www.stnewhorizons.org/ai/ships/rom_warbird_tellus.md) (`rom_warbird_tellus`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

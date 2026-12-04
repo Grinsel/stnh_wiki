@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_20292b`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_20292b](https://www.stnewhorizons.org/tech.html?focus=tech_physics_20292b)
 
 ## Properties
@@ -26,14 +26,14 @@ The projection of hard light holograms across a vast area requires new technolog
 
 All of these must be researched first:
 
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
-- [Advanced Cruiser Blueprints](tech_engineering_03510.md) (`tech_engineering_03510`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Advanced Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03510.md) (`tech_engineering_03510`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Interphase Cloaking](tech_physics_interphase_98b.md) (`tech_physics_interphase_98b`)
+- [Interphase Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_interphase_98b.md) (`tech_physics_interphase_98b`)
 
 ## Effects (2)
 
@@ -41,11 +41,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +10 Evasion Chance (`ship_evasion_add` = `10`; via component [`required_tactical_basic_fed_cloak_1`](../components/required_tactical_basic_fed_cloak_1.md))
+- +10 Evasion Chance (`ship_evasion_add` = `10`; via component [`required_tactical_basic_fed_cloak_1`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_1.md))
 
 ### Ships
 
-- +5% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.05`; via component [`required_tactical_basic_fed_cloak_1`](../components/required_tactical_basic_fed_cloak_1.md))
+- +5% Combat Disengagement Chance (`ship_disengage_chance_mult` = `0.05`; via component [`required_tactical_basic_fed_cloak_1`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_1.md))
 
 ## Unlocks
 
@@ -57,8 +57,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [`required_tactical_basic_fed_cloak_1`](../components/required_tactical_basic_fed_cloak_1.md)
+- [`required_tactical_basic_fed_cloak_1`](https://www.stnewhorizons.org/ai/components/required_tactical_basic_fed_cloak_1.md)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

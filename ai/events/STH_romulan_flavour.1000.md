@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.1000`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.1000](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.1000)
 
 ## Properties
@@ -115,15 +115,15 @@ Button text key: `STH_romulan_flavour.1000.a`
             - `add = 10`
             - **Target "romulanLeader1":**
               - **Not:** Has trait **Adaptable**
-          - Trigger event [STH_romulan_flavour.1001](STH_romulan_flavour.1001.md) after 7 days
+          - Trigger event [STH_romulan_flavour.1001](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.md) after 7 days
         - **0:**
           - **Modifier:**
             - `add = 10`
             - **Target "romulanLeader1":**
               - **Not:** Has trait **Latrunculo Master**
-          - Trigger event [STH_romulan_flavour.1002](STH_romulan_flavour.1002.md) after 7 days
+          - Trigger event [STH_romulan_flavour.1002](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.md) after 7 days
         - **10:**
-          - Trigger event [STH_romulan_flavour.1003](STH_romulan_flavour.1003.md) after 7 days
+          - Trigger event [STH_romulan_flavour.1003](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.md) after 7 days
     - **10:**
       - **Modifier:**
         - `add = 10`
@@ -147,15 +147,15 @@ Button text key: `STH_romulan_flavour.1000.a`
             - `add = 10`
             - **Target "romulanLeader2":**
               - **Not:** Has trait **Adaptable**
-          - Trigger event [STH_romulan_flavour.1001](STH_romulan_flavour.1001.md) after 7 days
+          - Trigger event [STH_romulan_flavour.1001](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.md) after 7 days
         - **0:**
           - **Modifier:**
             - `add = 10`
             - **Target "romulanLeader2":**
               - **Not:** Has trait **Latrunculo Master**
-          - Trigger event [STH_romulan_flavour.1002](STH_romulan_flavour.1002.md) after 7 days
+          - Trigger event [STH_romulan_flavour.1002](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.md) after 7 days
         - **10:**
-          - Trigger event [STH_romulan_flavour.1003](STH_romulan_flavour.1003.md) after 7 days
+          - Trigger event [STH_romulan_flavour.1003](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.md) after 7 days
     - **10:**
       - **Modifier:**
         - `add = 50`
@@ -163,43 +163,43 @@ Button text key: `STH_romulan_flavour.1000.a`
           - Has trait **Latrunculo Master**
         - **Target "romulanLeader2":**
           - Has trait **Latrunculo Master**
-      - Trigger event [STH_romulan_flavour.1004](STH_romulan_flavour.1004.md) after 7 days
+      - Trigger event [STH_romulan_flavour.1004](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.md) after 7 days
 
 ### Triggers events
 
-- [Latrunculo](STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`)
-- [Latrunculo](STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`)
-- [Latrunculo](STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`)
-- [Latrunculo](STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`)
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`)
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`)
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`)
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_romulan_flavour.99`](STH_romulan_flavour.99.md) - via its own effects (not a specific option)
+- [`STH_romulan_flavour.99`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Latrunculo](STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`) - from option 1
-- [Latrunculo](STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`) - from option 1
-- [Latrunculo](STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`) - from option 1
-- [Latrunculo](STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`) - from option 1
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`) - from option 1
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`) - from option 1
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`) - from option 1
+- [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_romulan_flavour.99`](STH_romulan_flavour.99.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_romulan_flavour.99`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_romulan_flavour.99`](STH_romulan_flavour.99.md)
-- depth 1: [The Wait](STH_romulan_flavour.100.md) (`STH_romulan_flavour.100`)
-- depth 1: [Latrunculo](STH_romulan_flavour.1000.md) (`STH_romulan_flavour.1000`) <- **this event**
-- depth 2: [Latrunculo](STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`)
-- depth 2: [Latrunculo](STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`)
-- depth 2: [Latrunculo](STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`)
-- depth 2: [Latrunculo](STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`)
+- depth 0: [`STH_romulan_flavour.99`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.99.md)
+- depth 1: [The Wait](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.100.md) (`STH_romulan_flavour.100`)
+- depth 1: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1000.md) (`STH_romulan_flavour.1000`) <- **this event**
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1001.md) (`STH_romulan_flavour.1001`)
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1002.md) (`STH_romulan_flavour.1002`)
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1003.md) (`STH_romulan_flavour.1003`)
+- depth 2: [Latrunculo](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.1004.md) (`STH_romulan_flavour.1004`)
 
 ## Flags set by this event
 
@@ -207,4 +207,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

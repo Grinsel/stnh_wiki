@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_migrating_forest_reserve`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_migrating_forest_reserve](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_migrating_forest_reserve)
 
 ## Info
@@ -22,7 +22,7 @@ This entire region has been set aside for the migrating forests that are native 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +20% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
+  - +20% Output of [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) (`planet_jobs_society_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -37,4 +37,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

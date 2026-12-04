@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_warp`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_warp](https://www.stnewhorizons.org/tech.html?focus=tech_undine_warp)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Inter-Dimensional Travel](tech_physics_01343.md) (`tech_physics_01343`)
+- [Inter-Dimensional Travel](https://www.stnewhorizons.org/ai/tech/tech_physics_01343.md) (`tech_physics_01343`)
 
 ## Effects (12)
 
@@ -39,43 +39,43 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +1% Shield Hit Points (`ship_shield_mult` = `0.01`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-1 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_A.md) (`REQUIRED_WARP_BIO_1_A`)
-  - [Type-2 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_B.md) (`REQUIRED_WARP_BIO_1_B`)
-  - [Type-3 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_C.md) (`REQUIRED_WARP_BIO_1_C`)
+  - [Type-1 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_A.md) (`REQUIRED_WARP_BIO_1_A`)
+  - [Type-2 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_B.md) (`REQUIRED_WARP_BIO_1_B`)
+  - [Type-3 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_C.md) (`REQUIRED_WARP_BIO_1_C`)
 - +0.01 Ship Weapons Damage (`ship_weapon_damage` = `0.01`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-1 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_A.md) (`REQUIRED_WARP_BIO_1_A`)
-  - [Type-2 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_B.md) (`REQUIRED_WARP_BIO_1_B`)
-  - [Type-3 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_C.md) (`REQUIRED_WARP_BIO_1_C`)
+  - [Type-1 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_A.md) (`REQUIRED_WARP_BIO_1_A`)
+  - [Type-2 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_B.md) (`REQUIRED_WARP_BIO_1_B`)
+  - [Type-3 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_C.md) (`REQUIRED_WARP_BIO_1_C`)
 - +2% Shield Hit Points (`ship_shield_mult` = `0.02`) - carried by each of these 5 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 5 times this value):
-  - [Type-4 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_D.md) (`REQUIRED_WARP_BIO_1_D`)
-  - [Type-5 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_E.md) (`REQUIRED_WARP_BIO_1_E`)
-  - [Type-6 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_F.md) (`REQUIRED_WARP_BIO_1_F`)
-  - [Type-7 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_G.md) (`REQUIRED_WARP_BIO_1_G`)
-  - [Type-8 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_H.md) (`REQUIRED_WARP_BIO_1_H`)
+  - [Type-4 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_D.md) (`REQUIRED_WARP_BIO_1_D`)
+  - [Type-5 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_E.md) (`REQUIRED_WARP_BIO_1_E`)
+  - [Type-6 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_F.md) (`REQUIRED_WARP_BIO_1_F`)
+  - [Type-7 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_G.md) (`REQUIRED_WARP_BIO_1_G`)
+  - [Type-8 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_H.md) (`REQUIRED_WARP_BIO_1_H`)
 - +0.02 Ship Weapons Damage (`ship_weapon_damage` = `0.02`) - carried by each of these 5 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 5 times this value):
-  - [Type-4 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_D.md) (`REQUIRED_WARP_BIO_1_D`)
-  - [Type-5 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_E.md) (`REQUIRED_WARP_BIO_1_E`)
-  - [Type-6 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_F.md) (`REQUIRED_WARP_BIO_1_F`)
-  - [Type-7 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_G.md) (`REQUIRED_WARP_BIO_1_G`)
-  - [Type-8 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_H.md) (`REQUIRED_WARP_BIO_1_H`)
+  - [Type-4 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_D.md) (`REQUIRED_WARP_BIO_1_D`)
+  - [Type-5 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_E.md) (`REQUIRED_WARP_BIO_1_E`)
+  - [Type-6 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_F.md) (`REQUIRED_WARP_BIO_1_F`)
+  - [Type-7 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_G.md) (`REQUIRED_WARP_BIO_1_G`)
+  - [Type-8 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_H.md) (`REQUIRED_WARP_BIO_1_H`)
 - +3% Shield Hit Points (`ship_shield_mult` = `0.03`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-9 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_I.md) (`REQUIRED_WARP_BIO_1_I`)
-  - [Type-10 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_J.md) (`REQUIRED_WARP_BIO_1_J`)
-  - [Type-12 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_K.md) (`REQUIRED_WARP_BIO_1_K`)
+  - [Type-9 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_I.md) (`REQUIRED_WARP_BIO_1_I`)
+  - [Type-10 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_J.md) (`REQUIRED_WARP_BIO_1_J`)
+  - [Type-12 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_K.md) (`REQUIRED_WARP_BIO_1_K`)
 - +0.03 Ship Weapons Damage (`ship_weapon_damage` = `0.03`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Type-9 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_I.md) (`REQUIRED_WARP_BIO_1_I`)
-  - [Type-10 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_J.md) (`REQUIRED_WARP_BIO_1_J`)
-  - [Type-12 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_K.md) (`REQUIRED_WARP_BIO_1_K`)
+  - [Type-9 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_I.md) (`REQUIRED_WARP_BIO_1_I`)
+  - [Type-10 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_J.md) (`REQUIRED_WARP_BIO_1_J`)
+  - [Type-12 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_K.md) (`REQUIRED_WARP_BIO_1_K`)
 - +4% Shield Hit Points (`ship_shield_mult` = `0.04`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Type-14 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_L.md) (`REQUIRED_WARP_BIO_1_L`)
-  - [Type-16 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_M.md) (`REQUIRED_WARP_BIO_1_M`)
+  - [Type-14 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_L.md) (`REQUIRED_WARP_BIO_1_L`)
+  - [Type-16 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_M.md) (`REQUIRED_WARP_BIO_1_M`)
 - +0.04 Ship Weapons Damage (`ship_weapon_damage` = `0.04`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Type-14 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_L.md) (`REQUIRED_WARP_BIO_1_L`)
-  - [Type-16 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_M.md) (`REQUIRED_WARP_BIO_1_M`)
-- +5% Shield Hit Points (`ship_shield_mult` = `0.05`; via component [Type-18 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_N.md) (`REQUIRED_WARP_BIO_1_N`))
-- +0.05 Ship Weapons Damage (`ship_weapon_damage` = `0.05`; via component [Type-18 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_N.md) (`REQUIRED_WARP_BIO_1_N`))
-- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-20 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_O.md) (`REQUIRED_WARP_BIO_1_O`))
-- +0.06 Ship Weapons Damage (`ship_weapon_damage` = `0.06`; via component [Type-20 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_O.md) (`REQUIRED_WARP_BIO_1_O`))
+  - [Type-14 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_L.md) (`REQUIRED_WARP_BIO_1_L`)
+  - [Type-16 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_M.md) (`REQUIRED_WARP_BIO_1_M`)
+- +5% Shield Hit Points (`ship_shield_mult` = `0.05`; via component [Type-18 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_N.md) (`REQUIRED_WARP_BIO_1_N`))
+- +0.05 Ship Weapons Damage (`ship_weapon_damage` = `0.05`; via component [Type-18 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_N.md) (`REQUIRED_WARP_BIO_1_N`))
+- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-20 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_O.md) (`REQUIRED_WARP_BIO_1_O`))
+- +0.06 Ship Weapons Damage (`ship_weapon_damage` = `0.06`; via component [Type-20 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_O.md) (`REQUIRED_WARP_BIO_1_O`))
 
 ## Unlocks
 
@@ -89,22 +89,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_A.md) (`REQUIRED_WARP_BIO_1_A`)
-- [Type-2 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_B.md) (`REQUIRED_WARP_BIO_1_B`)
-- [Type-3 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_C.md) (`REQUIRED_WARP_BIO_1_C`)
-- [Type-4 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_D.md) (`REQUIRED_WARP_BIO_1_D`)
-- [Type-5 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_E.md) (`REQUIRED_WARP_BIO_1_E`)
-- [Type-6 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_F.md) (`REQUIRED_WARP_BIO_1_F`)
-- [Type-7 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_G.md) (`REQUIRED_WARP_BIO_1_G`)
-- [Type-8 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_H.md) (`REQUIRED_WARP_BIO_1_H`)
-- [Type-9 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_I.md) (`REQUIRED_WARP_BIO_1_I`)
-- [Type-10 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_J.md) (`REQUIRED_WARP_BIO_1_J`)
-- [Type-12 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_K.md) (`REQUIRED_WARP_BIO_1_K`)
-- [Type-14 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_L.md) (`REQUIRED_WARP_BIO_1_L`)
-- [Type-16 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_M.md) (`REQUIRED_WARP_BIO_1_M`)
-- [Type-18 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_N.md) (`REQUIRED_WARP_BIO_1_N`)
-- [Type-20 Bio Warp Drive](../components/REQUIRED_WARP_BIO_1_O.md) (`REQUIRED_WARP_BIO_1_O`)
+- [Type-1 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_A.md) (`REQUIRED_WARP_BIO_1_A`)
+- [Type-2 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_B.md) (`REQUIRED_WARP_BIO_1_B`)
+- [Type-3 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_C.md) (`REQUIRED_WARP_BIO_1_C`)
+- [Type-4 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_D.md) (`REQUIRED_WARP_BIO_1_D`)
+- [Type-5 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_E.md) (`REQUIRED_WARP_BIO_1_E`)
+- [Type-6 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_F.md) (`REQUIRED_WARP_BIO_1_F`)
+- [Type-7 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_G.md) (`REQUIRED_WARP_BIO_1_G`)
+- [Type-8 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_H.md) (`REQUIRED_WARP_BIO_1_H`)
+- [Type-9 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_I.md) (`REQUIRED_WARP_BIO_1_I`)
+- [Type-10 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_J.md) (`REQUIRED_WARP_BIO_1_J`)
+- [Type-12 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_K.md) (`REQUIRED_WARP_BIO_1_K`)
+- [Type-14 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_L.md) (`REQUIRED_WARP_BIO_1_L`)
+- [Type-16 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_M.md) (`REQUIRED_WARP_BIO_1_M`)
+- [Type-18 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_N.md) (`REQUIRED_WARP_BIO_1_N`)
+- [Type-20 Bio Warp Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_BIO_1_O.md) (`REQUIRED_WARP_BIO_1_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

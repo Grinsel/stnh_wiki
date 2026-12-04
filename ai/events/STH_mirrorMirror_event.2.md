@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mirrorMirror_event.2`
-- **Listed in:** [Events > STH_mirrorMirror_event](groups/sth-mirrormirror-event.md)
+- **Listed in:** [Events > STH_mirrorMirror_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirrormirror-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirrorMirror_event&selectedEvent=STH_mirrorMirror_event.2](https://www.stnewhorizons.org/events.html?namespace=STH_mirrorMirror_event&selectedEvent=STH_mirrorMirror_event.2)
 
 ## Properties
@@ -39,14 +39,14 @@ Button text key: `STH_mirrorMirror_event.2.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_mirrorMirror_event.5](STH_mirrorMirror_event.5.md) after 2 days
+      - Trigger event [STH_mirrorMirror_event.5](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.5.md) after 2 days
     - **50:**
-      - Trigger event [STH_mirrorMirror_event.6](STH_mirrorMirror_event.6.md) after 2 days
+      - Trigger event [STH_mirrorMirror_event.6](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.6.md) after 2 days
 
 ### Triggers events
 
-- [Mirror, Mirror](STH_mirrorMirror_event.5.md) (`STH_mirrorMirror_event.5`)
-- [Mirror, Mirror](STH_mirrorMirror_event.6.md) (`STH_mirrorMirror_event.6`)
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.5.md) (`STH_mirrorMirror_event.5`)
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.6.md) (`STH_mirrorMirror_event.6`)
 
 ## Option 2 of 2: The risks are too great...
 
@@ -57,42 +57,42 @@ Button text key: `STH_mirrorMirror_event.2.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_mirrorMirror_event.7](STH_mirrorMirror_event.7.md) after 2 days
+      - Trigger event [STH_mirrorMirror_event.7](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.7.md) after 2 days
     - **50:**
-      - Trigger event [STH_mirrorMirror_event.8](STH_mirrorMirror_event.8.md) after 2 days
+      - Trigger event [STH_mirrorMirror_event.8](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.8.md) after 2 days
 
 ### Triggers events
 
-- [Mirror, Mirror](STH_mirrorMirror_event.7.md) (`STH_mirrorMirror_event.7`)
-- [Mirror, Mirror](STH_mirrorMirror_event.8.md) (`STH_mirrorMirror_event.8`)
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.7.md) (`STH_mirrorMirror_event.7`)
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.8.md) (`STH_mirrorMirror_event.8`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [Mirror, Mirror](STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`) - via option 1 "Force the Captain and away team to go to sickbay."
-- [Mirror, Mirror](STH_mirrorMirror_event.3.md) (`STH_mirrorMirror_event.3`) - via option 1 "Order the medical examination."
-- [Mirror, Mirror](STH_mirrorMirror_event.4.md) (`STH_mirrorMirror_event.4`) - via option 1 "Order the medical examination."
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`) - via option 1 "Force the Captain and away team to go to sickbay."
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.3.md) (`STH_mirrorMirror_event.3`) - via option 1 "Order the medical examination."
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.4.md) (`STH_mirrorMirror_event.4`) - via option 1 "Order the medical examination."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Mirror, Mirror](STH_mirrorMirror_event.5.md) (`STH_mirrorMirror_event.5`) - from option 1
-- [Mirror, Mirror](STH_mirrorMirror_event.6.md) (`STH_mirrorMirror_event.6`) - from option 1
-- [Mirror, Mirror](STH_mirrorMirror_event.7.md) (`STH_mirrorMirror_event.7`) - from option 2
-- [Mirror, Mirror](STH_mirrorMirror_event.8.md) (`STH_mirrorMirror_event.8`) - from option 2
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.5.md) (`STH_mirrorMirror_event.5`) - from option 1
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.6.md) (`STH_mirrorMirror_event.6`) - from option 1
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.7.md) (`STH_mirrorMirror_event.7`) - from option 2
+- [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.8.md) (`STH_mirrorMirror_event.8`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [`STH_mirrorMirror_event.1000`](STH_mirrorMirror_event.1000.md); this event is at depth 2.
+Part of a chain of 17 events linked by triggering. Chain start: [`STH_mirrorMirror_event.1000`](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1000.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_mirrorMirror_event.1000`](STH_mirrorMirror_event.1000.md)
-- depth 1: [Mirror, Mirror](STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`)
-- depth 2: [Mirror, Mirror](STH_mirrorMirror_event.2.md) (`STH_mirrorMirror_event.2`) <- **this event**
+- depth 0: [`STH_mirrorMirror_event.1000`](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1000.md)
+- depth 1: [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.1.md) (`STH_mirrorMirror_event.1`)
+- depth 2: [Mirror, Mirror](https://www.stnewhorizons.org/ai/events/STH_mirrorMirror_event.2.md) (`STH_mirrorMirror_event.2`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `NyberriteAlliance`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=NyberriteAlliance](https://www.stnewhorizons.org/empires.html?tab=empires&select=NyberriteAlliance)
 
 ## Overview
@@ -26,8 +26,8 @@ Known for being protective of their sovereignty, they nevertheless have good rel
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** NSS
 - **Culture:** `nyberite_01`
@@ -43,8 +43,8 @@ Known for being protective of their sovereignty, they nevertheless have good rel
 
 ## Civics
 
-- [Free Haven](../civics/civic_free_haven.md) (`civic_free_haven`)
-- [Parliamentary System](../civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) (`civic_free_haven`)
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
 
 ## Species
 
@@ -67,9 +67,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Aira
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `Prime Minister`
 
 ## Galaxy maps
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_obsidian_order`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_obsidian_order](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_obsidian_order)
 
 ## Properties
 
 - **Leader classes:** scientist, official, commander, legend
-- **Civic:** [Obsidian Order](../civics/civic_obsidian_order.md) (`civic_obsidian_order`) (the data ties this position to this civic)
+- **Civic:** [Obsidian Order](https://www.stnewhorizons.org/ai/civics/civic_obsidian_order.md) (`civic_obsidian_order`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_obsidian_order`
@@ -52,8 +52,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Obsidian Order](../civics/civic_obsidian_order.md) (`civic_obsidian_order`) - in: requirements
+- [Obsidian Order](https://www.stnewhorizons.org/ai/civics/civic_obsidian_order.md) (`civic_obsidian_order`) - in: requirements
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

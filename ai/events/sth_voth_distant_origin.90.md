@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.90`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.90](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.90)
 
 ## Properties
@@ -36,20 +36,20 @@ Executed as soon as the event fires, before the player picks an option:
     - Voth Distant Origin Expedition Can Start: **yes**
   - **Then do:**
     - Start Voth Distant Origin Expedition Effect: **yes**
-  - Trigger event [sth_voth_distant_origin.90](sth_voth_distant_origin.90.md) after 180 days (random delay up to 30 days)
+  - Trigger event [sth_voth_distant_origin.90](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.90.md) after 180 days (random delay up to 30 days)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`sth_voth_distant_origin.90`](sth_voth_distant_origin.90.md) - via its own effects (not a specific option)
+- [`sth_voth_distant_origin.90`](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.90.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`sth_voth_distant_origin.90`](sth_voth_distant_origin.90.md) - from the event's own effects (not a specific option)
+- [`sth_voth_distant_origin.90`](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.90.md) - from the event's own effects (not a specific option)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

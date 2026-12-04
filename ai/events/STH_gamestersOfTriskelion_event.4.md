@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamestersOfTriskelion_event.4`
-- **Listed in:** [Events > STH_gamestersOfTriskelion_event](groups/sth-gamestersoftriskelion-event.md)
+- **Listed in:** [Events > STH_gamestersOfTriskelion_event](https://www.stnewhorizons.org/ai/events/groups/sth-gamestersoftriskelion-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&selectedEvent=STH_gamestersOfTriskelion_event.4](https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&selectedEvent=STH_gamestersOfTriskelion_event.4)
 
 ## Properties
@@ -39,11 +39,11 @@ Button text key: `STH_gamestersOfTriskelion_event.4.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_gamestersOfTriskelion_event.5](STH_gamestersOfTriskelion_event.5.md) after 1 days
+  - Trigger event [STH_gamestersOfTriskelion_event.5](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.5.md) after 1 days
 
 ### Triggers events
 
-- [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.5.md) (`STH_gamestersOfTriskelion_event.5`)
+- [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.5.md) (`STH_gamestersOfTriskelion_event.5`)
 
 ## Option 2 of 2: We have no choice but to obey, for now.
 
@@ -52,34 +52,34 @@ Button text key: `STH_gamestersOfTriskelion_event.4.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_gamestersOfTriskelion_event.7](STH_gamestersOfTriskelion_event.7.md) after 1 days
+  - Trigger event [STH_gamestersOfTriskelion_event.7](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.7.md) after 1 days
 
 ### Triggers events
 
-- [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.7.md) (`STH_gamestersOfTriskelion_event.7`)
+- [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.7.md) (`STH_gamestersOfTriskelion_event.7`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`) - via option 1 "This is a disaster!"
+- [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`) - via option 1 "This is a disaster!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.5.md) (`STH_gamestersOfTriskelion_event.5`) - from option 1
-- [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.7.md) (`STH_gamestersOfTriskelion_event.7`) - from option 2
+- [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.5.md) (`STH_gamestersOfTriskelion_event.5`) - from option 1
+- [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.7.md) (`STH_gamestersOfTriskelion_event.7`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`); this event is at depth 1.
+Part of a chain of 20 events linked by triggering. Chain start: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`)
-- depth 1: [The Gamesters of Triskelion](STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`) <- **this event**
+- depth 0: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.3.md) (`STH_gamestersOfTriskelion_event.3`)
+- depth 1: [The Gamesters of Triskelion](https://www.stnewhorizons.org/ai/events/STH_gamestersOfTriskelion_event.4.md) (`STH_gamestersOfTriskelion_event.4`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

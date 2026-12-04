@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_shipyards.1001`
-- **Listed in:** [Events > STH_shipyards](groups/sth-shipyards.md)
+- **Listed in:** [Events > STH_shipyards](https://www.stnewhorizons.org/ai/events/groups/sth-shipyards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.1001](https://www.stnewhorizons.org/events.html?namespace=STH_shipyards&selectedEvent=STH_shipyards.1001)
 
 ## Properties
@@ -38,17 +38,17 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [`STH_shipyards.1000`](STH_shipyards.1000.md) - via its own effects (not a specific option)
+- [`STH_shipyards.1000`](https://www.stnewhorizons.org/ai/events/STH_shipyards.1000.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_shipyards.1000`](STH_shipyards.1000.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_shipyards.1000`](https://www.stnewhorizons.org/ai/events/STH_shipyards.1000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_shipyards.1000`](STH_shipyards.1000.md)
-- depth 1: [Utopia Planitia Fleet Yards](STH_shipyards.1001.md) (`STH_shipyards.1001`) <- **this event**
+- depth 0: [`STH_shipyards.1000`](https://www.stnewhorizons.org/ai/events/STH_shipyards.1000.md)
+- depth 1: [Utopia Planitia Fleet Yards](https://www.stnewhorizons.org/ai/events/STH_shipyards.1001.md) (`STH_shipyards.1001`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

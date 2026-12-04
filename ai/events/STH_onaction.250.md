@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_onaction.250`
-- **Listed in:** [Events > STH_onaction](groups/sth-onaction.md)
+- **Listed in:** [Events > STH_onaction](https://www.stnewhorizons.org/ai/events/groups/sth-onaction.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_onaction&selectedEvent=STH_onaction.250](https://www.stnewhorizons.org/events.html?namespace=STH_onaction&selectedEvent=STH_onaction.250)
 
 ## Properties
@@ -107,4 +107,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

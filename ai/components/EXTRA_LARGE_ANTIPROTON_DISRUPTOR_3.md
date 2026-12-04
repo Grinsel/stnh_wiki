@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_ANTIPROTON_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ANTIPROTON_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_ANTIPROTON_DISRUPTOR_3)
 
 ## Properties
@@ -47,7 +47,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Positronic Disruptors](../tech/tech_physics_anti-proton_208.md) (`tech_physics_anti-proton_208`)
+- [Positronic Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_208.md) (`tech_physics_anti-proton_208`)
 
 ## Resources
 
@@ -65,10 +65,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Plasma Disruptor IV](EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4`)
-- **Upgraded from:** [Very Heavy Plasma Disruptor II](EXTRA_LARGE_ANTIPROTON_DISRUPTOR_2.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_2`)
-- **Upgrade path from here:** Very Heavy Plasma Disruptor III -> [Very Heavy Plasma Disruptor IV](EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4`) -> [Very Heavy Plasma Disruptor V](EXTRA_LARGE_ANTIPROTON_DISRUPTOR_5.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_5`) -> [Very Heavy Plasma Disruptor VI](EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6`)
+- **Upgrades to:** [Very Heavy Plasma Disruptor IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4`)
+- **Upgraded from:** [Very Heavy Plasma Disruptor II](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_2.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_2`)
+- **Upgrade path from here:** Very Heavy Plasma Disruptor III -> [Very Heavy Plasma Disruptor IV](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_4`) -> [Very Heavy Plasma Disruptor V](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_5.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_5`) -> [Very Heavy Plasma Disruptor VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_council.102`
-- **Listed in:** [Events > STH_federation_council](groups/sth-federation-council.md)
+- **Listed in:** [Events > STH_federation_council](https://www.stnewhorizons.org/ai/events/groups/sth-federation-council.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.102](https://www.stnewhorizons.org/events.html?namespace=STH_federation_council&selectedEvent=STH_federation_council.102)
 
 ## Properties
@@ -126,7 +126,7 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.1200](theFederation.1200.md)
+  - Trigger event [theFederation.1200](https://www.stnewhorizons.org/ai/events/theFederation.1200.md)
 - Set country flag *"federation_council_country_cooldown"* (60 days)
 
 ### AI weight
@@ -137,7 +137,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Manage Member World](theFederation.1200.md) (`theFederation.1200`)
+- [Manage Member World](https://www.stnewhorizons.org/ai/events/theFederation.1200.md) (`theFederation.1200`)
 
 ### Flags set
 
@@ -309,7 +309,7 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_onaction.550](STH_onaction.550.md)
+  - Trigger event [STH_onaction.550](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
 - Set country flag *"federation_council_country_cooldown"* (60 days)
 
 ### AI weight
@@ -320,7 +320,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_onaction.550`](STH_onaction.550.md)
+- [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
 
 ### Flags set
 
@@ -349,11 +349,11 @@ Button text key: `theFederation.90.m`
         - Is a colony
       - Transfer ownership to: The root scope
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_council.102](STH_federation_council.102.md)
+  - Trigger event [STH_federation_council.102](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md)
 
 ### Triggers events
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
 
 ## Option 6 of 13: Request War Support.
 
@@ -411,19 +411,19 @@ The option can only be picked if:
       - **Modifier:**
         - `factor = 10`
         - Target "ufp war member" exists
-      - Trigger event [STH_federation_council.110](STH_federation_council.110.md) after 1 days
+      - Trigger event [STH_federation_council.110](https://www.stnewhorizons.org/ai/events/STH_federation_council.110.md) after 1 days
     - **30:**
       - **Modifier:**
         - `factor = 10`
         - Target "ufp peace member" exists
-      - Trigger event [STH_federation_council.111](STH_federation_council.111.md) after 1 days
-  - Trigger event [STH_federation_council.102](STH_federation_council.102.md)
+      - Trigger event [STH_federation_council.111](https://www.stnewhorizons.org/ai/events/STH_federation_council.111.md) after 1 days
+  - Trigger event [STH_federation_council.102](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md)
 
 ### Triggers events
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- [Federation Council Session](STH_federation_council.110.md) (`STH_federation_council.110`)
-- [Federation Council Session](STH_federation_council.111.md) (`STH_federation_council.111`)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.110.md) (`STH_federation_council.110`)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.111.md) (`STH_federation_council.111`)
 
 ### Flags set
 
@@ -443,7 +443,7 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.180](theFederation.180.md)
+  - Trigger event [theFederation.180](https://www.stnewhorizons.org/ai/events/theFederation.180.md)
 
 ### AI weight
 
@@ -453,7 +453,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Update the Federation Flag](theFederation.180.md) (`theFederation.180`)
+- [Update the Federation Flag](https://www.stnewhorizons.org/ai/events/theFederation.180.md) (`theFederation.180`)
 
 ## Option 8 of 13: Galactic Politics.
 
@@ -470,7 +470,7 @@ The option can only be picked if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_policy.10](STH_policy.10.md)
+    - Trigger event [STH_policy.10](https://www.stnewhorizons.org/ai/events/STH_policy.10.md)
 
 ### AI weight
 
@@ -480,7 +480,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
 
 ## Option 9 of 13: Remove all Members Fleets.
 
@@ -531,14 +531,14 @@ The option can only be picked if:
 
 ### Effects
 
-- Trigger event [STH_federation_council.400](STH_federation_council.400.md)
+- Trigger event [STH_federation_council.400](https://www.stnewhorizons.org/ai/events/STH_federation_council.400.md)
 - Set country flag *"recently_shared_all_tech"* (90 days)
-- Trigger event [STH_federation_council.102](STH_federation_council.102.md)
+- Trigger event [STH_federation_council.102](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md)
 
 ### Triggers events
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- [`STH_federation_council.400`](STH_federation_council.400.md)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- [`STH_federation_council.400`](https://www.stnewhorizons.org/ai/events/STH_federation_council.400.md)
 
 ### Flags set
 
@@ -579,11 +579,11 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_policy.110](STH_policy.110.md)
+  - Trigger event [STH_policy.110](https://www.stnewhorizons.org/ai/events/STH_policy.110.md)
 
 ### Triggers events
 
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`)
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`)
 
 ## Option 12 of 13: Return to Previous Menu.
 
@@ -600,11 +600,11 @@ The option can only be picked if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [theFederation.90](theFederation.90.md)
+    - Trigger event [theFederation.90](https://www.stnewhorizons.org/ai/events/theFederation.90.md)
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`)
 
 ## Option 13 of 13: Bring Council Session to an end.
 
@@ -621,51 +621,51 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`STH_federation_council.101`](STH_federation_council.101.md) - via its own effects (not a specific option)
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) - via option 5 "Reclaim systems from Member Worlds.", option 6 "Request War Support.", option 10 "Share all Tech with Member Worlds."
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 4 "Federation Council Menu."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`) - via option 10 "Address the Federation Council directly."
-- [Update the Federation Flag](theFederation.180.md) (`theFederation.180`) - via option 8 "Back."
-- [Manage Member World](theFederation.1200.md) (`theFederation.1200`) - via option 7 "Back."
-- [Manage Member World](theFederation.1201.md) (`theFederation.1201`) - via option 12 "Back."
-- [Upgrade Fleet Potential](theFederation.1205.md) (`theFederation.1205`) - via option 6 "Back."
-- [Upgrade Fleet Potential](theFederation.1206.md) (`theFederation.1206`) - via option 6 "Back."
-- [Share Technology](theFederation.1208.md) (`theFederation.1208`) - via option 2 "Back."
-- [Transfer Starbase](theFederation.1210.md) (`theFederation.1210`) - via option 2 "Back."
-- [Rid Member World of Crime](theFederation.1212.md) (`theFederation.1212`) - via option 3 "Back."
-- [Fund Building Development](theFederation.1220.md) (`theFederation.1220`) - via option 11 "Back."
+- [`STH_federation_council.101`](https://www.stnewhorizons.org/ai/events/STH_federation_council.101.md) - via its own effects (not a specific option)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) - via option 5 "Reclaim systems from Member Worlds.", option 6 "Request War Support.", option 10 "Share all Tech with Member Worlds."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 4 "Federation Council Menu."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`) - via option 10 "Address the Federation Council directly."
+- [Update the Federation Flag](https://www.stnewhorizons.org/ai/events/theFederation.180.md) (`theFederation.180`) - via option 8 "Back."
+- [Manage Member World](https://www.stnewhorizons.org/ai/events/theFederation.1200.md) (`theFederation.1200`) - via option 7 "Back."
+- [Manage Member World](https://www.stnewhorizons.org/ai/events/theFederation.1201.md) (`theFederation.1201`) - via option 12 "Back."
+- [Upgrade Fleet Potential](https://www.stnewhorizons.org/ai/events/theFederation.1205.md) (`theFederation.1205`) - via option 6 "Back."
+- [Upgrade Fleet Potential](https://www.stnewhorizons.org/ai/events/theFederation.1206.md) (`theFederation.1206`) - via option 6 "Back."
+- [Share Technology](https://www.stnewhorizons.org/ai/events/theFederation.1208.md) (`theFederation.1208`) - via option 2 "Back."
+- [Transfer Starbase](https://www.stnewhorizons.org/ai/events/theFederation.1210.md) (`theFederation.1210`) - via option 2 "Back."
+- [Rid Member World of Crime](https://www.stnewhorizons.org/ai/events/theFederation.1212.md) (`theFederation.1212`) - via option 3 "Back."
+- [Fund Building Development](https://www.stnewhorizons.org/ai/events/theFederation.1220.md) (`theFederation.1220`) - via option 11 "Back."
 
 ## Triggers (10)
 
 Events this event fires:
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) - from option 5, option 6, option 10
-- [Federation Council Session](STH_federation_council.110.md) (`STH_federation_council.110`) - from option 6
-- [Federation Council Session](STH_federation_council.111.md) (`STH_federation_council.111`) - from option 6
-- [`STH_federation_council.400`](STH_federation_council.400.md) - from option 10
-- [`STH_onaction.550`](STH_onaction.550.md) - from option 4
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - from option 8
-- [Coalition Realignment](STH_policy.110.md) (`STH_policy.110`) - from option 11
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`) - from option 12
-- [Update the Federation Flag](theFederation.180.md) (`theFederation.180`) - from option 7
-- [Manage Member World](theFederation.1200.md) (`theFederation.1200`) - from option 2
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) - from option 5, option 6, option 10
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.110.md) (`STH_federation_council.110`) - from option 6
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.111.md) (`STH_federation_council.111`) - from option 6
+- [`STH_federation_council.400`](https://www.stnewhorizons.org/ai/events/STH_federation_council.400.md) - from option 10
+- [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md) - from option 4
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - from option 8
+- [Coalition Realignment](https://www.stnewhorizons.org/ai/events/STH_policy.110.md) (`STH_policy.110`) - from option 11
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`) - from option 12
+- [Update the Federation Flag](https://www.stnewhorizons.org/ai/events/theFederation.180.md) (`theFederation.180`) - from option 7
+- [Manage Member World](https://www.stnewhorizons.org/ai/events/theFederation.1200.md) (`theFederation.1200`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) <- **this event**
 
 ## Flags set by this event
 
@@ -673,4 +673,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

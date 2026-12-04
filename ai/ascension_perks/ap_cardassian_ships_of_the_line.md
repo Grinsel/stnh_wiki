@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_cardassian_ships_of_the_line`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_cardassian_ships_of_the_line](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_cardassian_ships_of_the_line)
 
 ## Properties
@@ -63,9 +63,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Technologies (2)
 
-- [Supercarrier Blueprints](../tech/tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`) - in: on enabled, potential
-- [The Bite of the Predator](../tech/tech_engineering_ekoor.md) (`tech_engineering_ekoor`) - in: on enabled
+- [Supercarrier Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`) - in: on enabled, potential
+- [The Bite of the Predator](https://www.stnewhorizons.org/ai/tech/tech_engineering_ekoor.md) (`tech_engineering_ekoor`) - in: on enabled
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

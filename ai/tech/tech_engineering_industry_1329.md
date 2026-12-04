@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1329`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1329](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1329)
 
 ## Properties
@@ -26,8 +26,8 @@ Romulan Imperial engineers have produced the latest generation of Romulan Warbir
 
 All of these must be researched first:
 
-- [Ultimate Warbird Design](tech_engineering_13666.md) (`tech_engineering_13666`)
-- [Ultimate Interceptor Design](tech_engineering_03665.md) (`tech_engineering_03665`)
+- [Ultimate Warbird Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_13666.md) (`tech_engineering_13666`)
+- [Ultimate Interceptor Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03665.md) (`tech_engineering_03665`)
 
 ## Leads to
 
@@ -45,4 +45,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

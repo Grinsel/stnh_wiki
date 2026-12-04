@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_gospel_of_the_masses`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_gospel_of_the_masses](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_gospel_of_the_masses)
 
 ## Properties
@@ -53,11 +53,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (6)
 
@@ -65,16 +65,16 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (5)
 
-- [Augmented MegaChurch](../governments/gov_cyber_creed_megachurch.md) (`gov_cyber_creed_megachurch`) - in: requirements, weight
-- [Machine Cult](../governments/gov_cyber_creed_subversive_cult.md) (`gov_cyber_creed_subversive_cult`) - in: requirements, weight
-- [MegaChurch](../governments/gov_megachurch.md) (`gov_megachurch`) - in: requirements
-- [Sacrificial Megachurch](../governments/gov_sacrificial_megachurch.md) (`gov_sacrificial_megachurch`) - in: requirements, weight
-- [Subversive Cult](../governments/gov_subversive_cult.md) (`gov_subversive_cult`) - in: requirements, weight
+- [Augmented MegaChurch](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_megachurch.md) (`gov_cyber_creed_megachurch`) - in: requirements, weight
+- [Machine Cult](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_subversive_cult.md) (`gov_cyber_creed_subversive_cult`) - in: requirements, weight
+- [MegaChurch](https://www.stnewhorizons.org/ai/governments/gov_megachurch.md) (`gov_megachurch`) - in: requirements
+- [Sacrificial Megachurch](https://www.stnewhorizons.org/ai/governments/gov_sacrificial_megachurch.md) (`gov_sacrificial_megachurch`) - in: requirements, weight
+- [Subversive Cult](https://www.stnewhorizons.org/ai/governments/gov_subversive_cult.md) (`gov_subversive_cult`) - in: requirements, weight
 
 ### Councilors (1)
 
-- [Executive High Priest](../councilors/councilor_gospel_of_the_masses.md) (`councilor_gospel_of_the_masses`) - in: civic
+- [Executive High Priest](https://www.stnewhorizons.org/ai/councilors/councilor_gospel_of_the_masses.md) (`councilor_gospel_of_the_masses`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

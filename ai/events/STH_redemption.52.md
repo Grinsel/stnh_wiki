@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.52`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.52](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.52)
 
 ## Properties
@@ -32,17 +32,17 @@ Button text key: `STH_redemption.52.a`
 
 Events that fire this event:
 
-- [`STH_redemption.51`](STH_redemption.51.md) - via its own effects (not a specific option)
+- [`STH_redemption.51`](https://www.stnewhorizons.org/ai/events/STH_redemption.51.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_redemption.51`](STH_redemption.51.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_redemption.51`](https://www.stnewhorizons.org/ai/events/STH_redemption.51.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_redemption.51`](STH_redemption.51.md)
-- depth 1: [Rebel Fleet Destroyed](STH_redemption.52.md) (`STH_redemption.52`) <- **this event**
+- depth 0: [`STH_redemption.51`](https://www.stnewhorizons.org/ai/events/STH_redemption.51.md)
+- depth 1: [Rebel Fleet Destroyed](https://www.stnewhorizons.org/ai/events/STH_redemption.52.md) (`STH_redemption.52`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_pahvo_music_category`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_pahvo_music_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_pahvo_music_category)
 
 ## Description
@@ -26,4 +26,4 @@ None in the data.
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

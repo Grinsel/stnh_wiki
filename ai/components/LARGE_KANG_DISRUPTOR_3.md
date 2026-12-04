@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_KANG_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_KANG_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_KANG_DISRUPTOR_3)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Bach'Hich Assault Disruptor](../tech/tech_physics_space-fitted_205.md) (`tech_physics_space-fitted_205`)
+- [Bach'Hich Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_space-fitted_205.md) (`tech_physics_space-fitted_205`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_KANG_DISRUPTOR_4`](LARGE_KANG_DISRUPTOR_4.md)
-- **Upgraded from:** [`LARGE_KANG_DISRUPTOR_2`](LARGE_KANG_DISRUPTOR_2.md)
-- **Upgrade path from here:** LARGE_KANG_DISRUPTOR_3 -> [`LARGE_KANG_DISRUPTOR_4`](LARGE_KANG_DISRUPTOR_4.md) -> [`LARGE_KANG_DISRUPTOR_5`](LARGE_KANG_DISRUPTOR_5.md) -> [`LARGE_KANG_DISRUPTOR_6`](LARGE_KANG_DISRUPTOR_6.md)
+- **Upgrades to:** [`LARGE_KANG_DISRUPTOR_4`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_4.md)
+- **Upgraded from:** [`LARGE_KANG_DISRUPTOR_2`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_2.md)
+- **Upgrade path from here:** LARGE_KANG_DISRUPTOR_3 -> [`LARGE_KANG_DISRUPTOR_4`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_4.md) -> [`LARGE_KANG_DISRUPTOR_5`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_5.md) -> [`LARGE_KANG_DISRUPTOR_6`](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_6.md)
 
 ## Same component set (2)
 
 Other components in set `KANG_DISRUPTOR_3`:
 
-- [Light Bach'Hich Disruptor III](SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`) - Small
-- [Medium Bach'Hich Disruptor III](MEDIUM_KANG_DISRUPTOR_3.md) (`MEDIUM_KANG_DISRUPTOR_3`) - Medium
+- [Light Bach'Hich Disruptor III](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_3.md) (`SMALL_KANG_DISRUPTOR_3`) - Small
+- [Medium Bach'Hich Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_3.md) (`MEDIUM_KANG_DISRUPTOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

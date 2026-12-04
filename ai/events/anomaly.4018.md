@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4018`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4018](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4018)
 
 ## Properties
@@ -46,18 +46,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [The Final Rest](anomaly.4015.md) (`anomaly.4015`) - via option 2 "Open the coffin and study the corpse.", option 3 "Bring it to \[Root.Owner.Capital.GetName\] and display it in a museum."
+- [The Final Rest](https://www.stnewhorizons.org/ai/events/anomaly.4015.md) (`anomaly.4015`) - via option 2 "Open the coffin and study the corpse.", option 3 "Bring it to \[Root.Owner.Capital.GetName\] and display it in a museum."
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [The Final Rest](anomaly.4015.md) (`anomaly.4015`)
-- depth 3: [`anomaly.4018`](anomaly.4018.md) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [The Final Rest](https://www.stnewhorizons.org/ai/events/anomaly.4015.md) (`anomaly.4015`)
+- depth 3: [`anomaly.4018`](https://www.stnewhorizons.org/ai/events/anomaly.4018.md) <- **this event**
 
 ## Flags set by this event
 
@@ -65,4 +65,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

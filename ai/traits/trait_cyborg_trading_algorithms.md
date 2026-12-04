@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_trading_algorithms`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_trading_algorithms](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_trading_algorithms)
 
 ## Description
@@ -26,9 +26,9 @@ Predictive algorithms allow for maximum optimization. Infinitesimal market fluct
 
 Cannot be combined with:
 
-- [Scarcity Algorithms](trait_cyborg_scarcity_algorithms.md) (`trait_cyborg_scarcity_algorithms`)
-- [Hive-Minded](trait_hive_mind.md) (`trait_hive_mind`)
+- [Scarcity Algorithms](https://www.stnewhorizons.org/ai/traits/trait_cyborg_scarcity_algorithms.md) (`trait_cyborg_scarcity_algorithms`)
+- [Hive-Minded](https://www.stnewhorizons.org/ai/traits/trait_hive_mind.md) (`trait_hive_mind`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.69`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.69](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.69)
 
 ## Properties
@@ -43,19 +43,19 @@ Button text key: `BORG_UNDERSTOOD`
 
 Events that fire this event:
 
-- [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`) - via its own effects (not a specific option)
-- [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.129.md) (`STH_borg_story.129`) - via its own effects (not a specific option)
+- [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`) - via its own effects (not a specific option)
+- [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.129.md) (`STH_borg_story.129`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.68.md) (`STH_borg_story.68`)
-- depth 1: [Assimilation of \[borg_planet_target.GetName\] Failed](STH_borg_story.69.md) (`STH_borg_story.69`) <- **this event**
-- depth 1: [Borg Defeated on \[borg_planet_target.GetName\]](STH_borg_story.70.md) (`STH_borg_story.70`)
-- depth 2: [\[borg_planet_target.GetName\] Successfully Defended](STH_borg_story.129.md) (`STH_borg_story.129`)
+- depth 0: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.68.md) (`STH_borg_story.68`)
+- depth 1: [Assimilation of \[borg_planet_target.GetName\] Failed](https://www.stnewhorizons.org/ai/events/STH_borg_story.69.md) (`STH_borg_story.69`) <- **this event**
+- depth 1: [Borg Defeated on \[borg_planet_target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_borg_story.70.md) (`STH_borg_story.70`)
+- depth 2: [\[borg_planet_target.GetName\] Successfully Defended](https://www.stnewhorizons.org/ai/events/STH_borg_story.129.md) (`STH_borg_story.129`)
 
 ## Situation log event chains
 
@@ -66,8 +66,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_borgTMPEra`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (5):** [\[borg_target_invasion.GetName\] Defense Perimeter Breached](STH_borg_story.53.md) (`STH_borg_story.53`), [Borg Cube Defeated!](STH_borg_story.62.md) (`STH_borg_story.62`), [Planetary Assimilation Underway](STH_borg_story.65.md) (`STH_borg_story.65`), [Borg Invasion defeated](STH_borg_story.110.md) (`STH_borg_story.110`), [Borg Invasion defeated](STH_borg_story.111.md) (`STH_borg_story.111`)
+- **Other events referring to it (5):** [\[borg_target_invasion.GetName\] Defense Perimeter Breached](https://www.stnewhorizons.org/ai/events/STH_borg_story.53.md) (`STH_borg_story.53`), [Borg Cube Defeated!](https://www.stnewhorizons.org/ai/events/STH_borg_story.62.md) (`STH_borg_story.62`), [Planetary Assimilation Underway](https://www.stnewhorizons.org/ai/events/STH_borg_story.65.md) (`STH_borg_story.65`), [Borg Invasion defeated](https://www.stnewhorizons.org/ai/events/STH_borg_story.110.md) (`STH_borg_story.110`), [Borg Invasion defeated](https://www.stnewhorizons.org/ai/events/STH_borg_story.111.md) (`STH_borg_story.111`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

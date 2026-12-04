@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_ancient_particle_accelerator`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_ancient_particle_accelerator](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_ancient_particle_accelerator)
 
 ## Info
@@ -22,7 +22,7 @@ This old particle accelerator was built using a novel design, and the surviving 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (1):**
-  - +20% Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
+  - +20% Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_jobs_physics_research_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -37,4 +37,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

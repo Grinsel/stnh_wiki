@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `abbot`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=abbot](https://www.stnewhorizons.org/economy.html?tab=jobs&select=abbot)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +5.5
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +5.5
 
 ## Modifiers
 
@@ -76,16 +76,16 @@ Buildings, districts and deposits whose modifiers add this job (`job_abbot_add`)
 
 ### Buildings (9)
 
-- [Holy Site](../buildings/building_religious_capital_2.md) (`building_religious_capital_2`): +400 (planet modifier)
-- [Holy Shrine](../buildings/building_religious_capital_3.md) (`building_religious_capital_3`): +400 (planet modifier)
-- [Holy Temple](../buildings/building_religious_capital_4.md) (`building_religious_capital_4`): +400 (planet modifier)
-- [Boreth Monastery](../buildings/building_religious_capital_klingon_2.md) (`building_religious_capital_klingon_2`): +200 (planet modifier)
-- [Boreth Great Monastery](../buildings/building_religious_capital_klingon_3.md) (`building_religious_capital_klingon_3`): +200 (planet modifier)
-- [Boreth Sacred Citadel](../buildings/building_religious_capital_klingon_4.md) (`building_religious_capital_klingon_4`): +200 (planet modifier)
-- [P'Jem Monastery](../buildings/building_religious_capital_vulcan_2.md) (`building_religious_capital_vulcan_2`): +300 (planet modifier)
-- [P'Jem Great Monastery](../buildings/building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`): +300 (planet modifier)
-- [P'Jem Sacred Sanctuary](../buildings/building_religious_capital_vulcan_4.md) (`building_religious_capital_vulcan_4`): +300 (planet modifier)
+- [Holy Site](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_2.md) (`building_religious_capital_2`): +400 (planet modifier)
+- [Holy Shrine](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_3.md) (`building_religious_capital_3`): +400 (planet modifier)
+- [Holy Temple](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_4.md) (`building_religious_capital_4`): +400 (planet modifier)
+- [Boreth Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_klingon_2.md) (`building_religious_capital_klingon_2`): +200 (planet modifier)
+- [Boreth Great Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_klingon_3.md) (`building_religious_capital_klingon_3`): +200 (planet modifier)
+- [Boreth Sacred Citadel](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_klingon_4.md) (`building_religious_capital_klingon_4`): +200 (planet modifier)
+- [P'Jem Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_2.md) (`building_religious_capital_vulcan_2`): +300 (planet modifier)
+- [P'Jem Great Monastery](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_3.md) (`building_religious_capital_vulcan_3`): +300 (planet modifier)
+- [P'Jem Sacred Sanctuary](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_vulcan_4.md) (`building_religious_capital_vulcan_4`): +300 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

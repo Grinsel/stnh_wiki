@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.907`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.907](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.907)
 
 ## Properties
@@ -115,30 +115,30 @@ Button text key: `STH_federation_story.907.b`
 ### Effects
 
 - **Response text:** So be it.
-- Trigger event [STH_federation_story.908](STH_federation_story.908.md) after 1 days (random delay up to 3 days)
-- Trigger event [STH_federation_story.909](STH_federation_story.909.md) after 4 days
+- Trigger event [STH_federation_story.908](https://www.stnewhorizons.org/ai/events/STH_federation_story.908.md) after 1 days (random delay up to 3 days)
+- Trigger event [STH_federation_story.909](https://www.stnewhorizons.org/ai/events/STH_federation_story.909.md) after 4 days
 
 ### Triggers events
 
-- [The Vengeance turns its weapons on us](STH_federation_story.908.md) (`STH_federation_story.908`)
-- [Send a crew to the Enterprise](STH_federation_story.909.md) (`STH_federation_story.909`)
+- [The Vengeance turns its weapons on us](https://www.stnewhorizons.org/ai/events/STH_federation_story.908.md) (`STH_federation_story.908`)
+- [Send a crew to the Enterprise](https://www.stnewhorizons.org/ai/events/STH_federation_story.909.md) (`STH_federation_story.909`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Vengeance turns its weapons on us](STH_federation_story.908.md) (`STH_federation_story.908`) - from option 2
-- [Send a crew to the Enterprise](STH_federation_story.909.md) (`STH_federation_story.909`) - from option 2
+- [The Vengeance turns its weapons on us](https://www.stnewhorizons.org/ai/events/STH_federation_story.908.md) (`STH_federation_story.908`) - from option 2
+- [Send a crew to the Enterprise](https://www.stnewhorizons.org/ai/events/STH_federation_story.909.md) (`STH_federation_story.909`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Incoming Communication](STH_federation_story.907.md) (`STH_federation_story.907`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Incoming Communication](https://www.stnewhorizons.org/ai/events/STH_federation_story.907.md) (`STH_federation_story.907`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Incoming Communication](STH_federation_story.907.md) (`STH_federation_story.907`) <- **this event**
-- depth 1: [The Vengeance turns its weapons on us](STH_federation_story.908.md) (`STH_federation_story.908`)
-- depth 1: [Send a crew to the Enterprise](STH_federation_story.909.md) (`STH_federation_story.909`)
+- depth 0: [Incoming Communication](https://www.stnewhorizons.org/ai/events/STH_federation_story.907.md) (`STH_federation_story.907`) <- **this event**
+- depth 1: [The Vengeance turns its weapons on us](https://www.stnewhorizons.org/ai/events/STH_federation_story.908.md) (`STH_federation_story.908`)
+- depth 1: [Send a crew to the Enterprise](https://www.stnewhorizons.org/ai/events/STH_federation_story.909.md) (`STH_federation_story.909`)
 
 ## Flags set by this event
 
@@ -146,4 +146,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

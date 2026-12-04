@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.121`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.121](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.121)
 
 ## Properties
@@ -56,19 +56,19 @@ Button text key: `STH_borg_story.121.a`
       - Remember this as target *"last_assimilated_leader"*
     - Set Event Locked: **no**
   - **Target "borgCollective":**
-    - Trigger event [STH_borg_story.122](STH_borg_story.122.md) after 1 days
+    - Trigger event [STH_borg_story.122](https://www.stnewhorizons.org/ai/events/STH_borg_story.122.md) after 1 days
   - **Target "borg target invasion":**
-    - Trigger event [STH_borg.6301](STH_borg.6301.md) after 1 days
+    - Trigger event [STH_borg.6301](https://www.stnewhorizons.org/ai/events/STH_borg.6301.md) after 1 days
   - **For every country:**
     - **Where:**
       - Country flag *"the_borg_collective"* is set OR Is the same as Target "borg target invasion" OR Is Neighbor Of: Event Target:Borg Target Invasion
-    - Trigger event [STH_borg_story.117](STH_borg_story.117.md) after 45 days
+    - Trigger event [STH_borg_story.117](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) after 45 days
 
 ### Triggers events
 
-- [Leader Assimilated](STH_borg.6301.md) (`STH_borg.6301`)
-- [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`)
-- [Locutus Acquired](STH_borg_story.122.md) (`STH_borg_story.122`)
+- [Leader Assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.6301.md) (`STH_borg.6301`)
+- [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`)
+- [Locutus Acquired](https://www.stnewhorizons.org/ai/events/STH_borg_story.122.md) (`STH_borg_story.122`)
 
 ### Flags set
 
@@ -78,24 +78,24 @@ Button text key: `STH_borg_story.121.a`
 
 Events this event fires:
 
-- [Leader Assimilated](STH_borg.6301.md) (`STH_borg.6301`) - from option 1
-- [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`) - from option 1
-- [Locutus Acquired](STH_borg_story.122.md) (`STH_borg_story.122`) - from option 1
+- [Leader Assimilated](https://www.stnewhorizons.org/ai/events/STH_borg.6301.md) (`STH_borg.6301`) - from option 1
+- [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`) - from option 1
+- [Locutus Acquired](https://www.stnewhorizons.org/ai/events/STH_borg_story.122.md) (`STH_borg_story.122`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 7.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`)
-- depth 3: [`STH_borg_story.51`](STH_borg_story.51.md)
-- depth 4: [Construct Assimilation Cube](STH_borg_story.52.md) (`STH_borg_story.52`)
-- depth 5: [Assimilation Cube Ready](STH_borg_story.56.md) (`STH_borg_story.56`)
-- depth 6: [Invasion Imminent](STH_borg_story.117.md) (`STH_borg_story.117`)
-- depth 7: [Cube Confrontation](STH_borg_story.121.md) (`STH_borg_story.121`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`)
+- depth 3: [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
+- depth 4: [Construct Assimilation Cube](https://www.stnewhorizons.org/ai/events/STH_borg_story.52.md) (`STH_borg_story.52`)
+- depth 5: [Assimilation Cube Ready](https://www.stnewhorizons.org/ai/events/STH_borg_story.56.md) (`STH_borg_story.56`)
+- depth 6: [Invasion Imminent](https://www.stnewhorizons.org/ai/events/STH_borg_story.117.md) (`STH_borg_story.117`)
+- depth 7: [Cube Confrontation](https://www.stnewhorizons.org/ai/events/STH_borg_story.121.md) (`STH_borg_story.121`) <- **this event**
 
 ## Flags set by this event
 
@@ -103,4 +103,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

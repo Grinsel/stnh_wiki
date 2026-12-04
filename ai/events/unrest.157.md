@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `unrest.157`
-- **Listed in:** [Events > unrest](groups/unrest.md)
+- **Listed in:** [Events > unrest](https://www.stnewhorizons.org/ai/events/groups/unrest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.157](https://www.stnewhorizons.org/events.html?namespace=unrest&selectedEvent=unrest.157)
 
 ## Properties
@@ -77,4 +77,4 @@ Executed after the player has picked an option (whichever it is):
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_RED_LASER`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_RED_LASER](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_RED_LASER)
 
 ## Properties
@@ -28,16 +28,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Blue Laser](MEDIUM_BLUE_LASER.md) (`MEDIUM_BLUE_LASER`)
-- **Upgrade path from here:** Medium Red Laser -> [Medium Blue Laser](MEDIUM_BLUE_LASER.md) (`MEDIUM_BLUE_LASER`) -> [Medium UV Laser](MEDIUM_UV_LASER.md) (`MEDIUM_UV_LASER`) -> [Medium X-Ray Laser](MEDIUM_XRAY_LASER.md) (`MEDIUM_XRAY_LASER`) -> [Medium Gamma Laser](MEDIUM_GAMMA_LASER.md) (`MEDIUM_GAMMA_LASER`)
+- **Upgrades to:** [Medium Blue Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_BLUE_LASER.md) (`MEDIUM_BLUE_LASER`)
+- **Upgrade path from here:** Medium Red Laser -> [Medium Blue Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_BLUE_LASER.md) (`MEDIUM_BLUE_LASER`) -> [Medium UV Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_UV_LASER.md) (`MEDIUM_UV_LASER`) -> [Medium X-Ray Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_XRAY_LASER.md) (`MEDIUM_XRAY_LASER`) -> [Medium Gamma Laser](https://www.stnewhorizons.org/ai/components/MEDIUM_GAMMA_LASER.md) (`MEDIUM_GAMMA_LASER`)
 
 ## Same component set (2)
 
 Other components in set `RED_LASER`:
 
-- [Large Red Laser](LARGE_RED_LASER.md) (`LARGE_RED_LASER`) - Large
-- [Small Red Laser](SMALL_RED_LASER.md) (`SMALL_RED_LASER`) - Small
+- [Large Red Laser](https://www.stnewhorizons.org/ai/components/LARGE_RED_LASER.md) (`LARGE_RED_LASER`) - Large
+- [Small Red Laser](https://www.stnewhorizons.org/ai/components/SMALL_RED_LASER.md) (`SMALL_RED_LASER`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

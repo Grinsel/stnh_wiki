@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_UNDINE_TORPEDO_4`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_UNDINE_TORPEDO_4](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_UNDINE_TORPEDO_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Interphased Bio Torpedo: 460 Isotons
 
 Technologies required to use this component:
 
-- [InterPhased Bio Torpedo](../tech/tech_undine_torpedo_4.md) (`tech_undine_torpedo_4`)
+- [InterPhased Bio Torpedo](https://www.stnewhorizons.org/ai/tech/tech_undine_torpedo_4.md) (`tech_undine_torpedo_4`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Multi-Phased Bio Torpedo](TORPEDO_E_UNDINE_TORPEDO_5.md) (`TORPEDO_E_UNDINE_TORPEDO_5`)
-- **Upgraded from:** [Very Heavy High Density Bio Torpedo](TORPEDO_E_UNDINE_TORPEDO_3.md) (`TORPEDO_E_UNDINE_TORPEDO_3`)
-- **Upgrade path from here:** Very Heavy Interphased Bio Torpedo -> [Very Heavy Multi-Phased Bio Torpedo](TORPEDO_E_UNDINE_TORPEDO_5.md) (`TORPEDO_E_UNDINE_TORPEDO_5`) -> [Very Heavy Enriched Chroniton Bio Torpedo](TORPEDO_E_UNDINE_TORPEDO_6.md) (`TORPEDO_E_UNDINE_TORPEDO_6`)
+- **Upgrades to:** [Very Heavy Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_UNDINE_TORPEDO_5.md) (`TORPEDO_E_UNDINE_TORPEDO_5`)
+- **Upgraded from:** [Very Heavy High Density Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_UNDINE_TORPEDO_3.md) (`TORPEDO_E_UNDINE_TORPEDO_3`)
+- **Upgrade path from here:** Very Heavy Interphased Bio Torpedo -> [Very Heavy Multi-Phased Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_UNDINE_TORPEDO_5.md) (`TORPEDO_E_UNDINE_TORPEDO_5`) -> [Very Heavy Enriched Chroniton Bio Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_UNDINE_TORPEDO_6.md) (`TORPEDO_E_UNDINE_TORPEDO_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

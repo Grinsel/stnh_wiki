@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_farming_subsidies_nomad`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_farming_subsidies_nomad](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_farming_subsidies_nomad)
 
 ## Properties
@@ -23,7 +23,7 @@ Provides aggressive economic stimulus for positive, quantifiable impacts on food
 
 Technologies that must be researched before this edict is available:
 
-- [Planetary Unification](../tech/tech_society_planetary_367.md) (`tech_society_planetary_367`)
+- [Planetary Unification](https://www.stnewhorizons.org/ai/tech/tech_society_planetary_367.md) (`tech_society_planetary_367`)
 
 ## Resources
 
@@ -64,9 +64,9 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (2)
 
-- [Food](../resources/food.md) (`food`) - in: AI weight
-- [Water-Ice](../resources/sr_water.md) (`sr_water`) - in: resources
+- [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) - in: AI weight
+- [Water-Ice](https://www.stnewhorizons.org/ai/resources/sr_water.md) (`sr_water`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

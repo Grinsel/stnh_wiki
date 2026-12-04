@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.1445`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.1445](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.1445)
 
 ## Properties
@@ -35,4 +35,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

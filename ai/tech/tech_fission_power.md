@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_fission_power`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_fission_power](https://www.stnewhorizons.org/tech.html?focus=tech_fission_power)
 
 ## Properties
@@ -30,8 +30,8 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Fluidic Generator](tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
-- [Mass Scale Matter Enrichment](tech_physics_20201.md) (`tech_physics_20201`)
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
+- [Mass Scale Matter Enrichment](https://www.stnewhorizons.org/ai/tech/tech_physics_20201.md) (`tech_physics_20201`)
 
 ## Effects (1)
 
@@ -39,7 +39,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- -75% Ships Logistics (`ships_logistics_mult` = `-0.75`; via component [Fission Reactor](../components/JUGGERNAUT_FISSION_REACTOR.md) (`JUGGERNAUT_FISSION_REACTOR`))
+- -75% Ships Logistics (`ships_logistics_mult` = `-0.75`; via component [Fission Reactor](https://www.stnewhorizons.org/ai/components/JUGGERNAUT_FISSION_REACTOR.md) (`JUGGERNAUT_FISSION_REACTOR`))
 
 ## Unlocks
 
@@ -51,18 +51,18 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (11)
 
-- [Fission Reactor](../components/BATTLESHIP_FISSION_REACTOR.md) (`BATTLESHIP_FISSION_REACTOR`)
-- [Fission Reactor](../components/CORVETTE_FISSION_REACTOR.md) (`CORVETTE_FISSION_REACTOR`)
-- [Fission Reactor](../components/CRUISER_FISSION_REACTOR.md) (`CRUISER_FISSION_REACTOR`)
-- [Fission Reactor](../components/DESTROYER_FISSION_REACTOR.md) (`DESTROYER_FISSION_REACTOR`)
-- [Fission Reactor](../components/JUGGERNAUT_FISSION_REACTOR.md) (`JUGGERNAUT_FISSION_REACTOR`)
-- [Fission Reactor](../components/PLATFORM_FISSION_REACTOR.md) (`PLATFORM_FISSION_REACTOR`)
-- [Fission Reactor](../components/STARBASE_FISSION_REACTOR.md) (`STARBASE_FISSION_REACTOR`)
-- [Fission Reactor](../components/TITAN_FISSION_REACTOR.md) (`TITAN_FISSION_REACTOR`)
-- [Nuclear Reactor](../components/UTILITY_REACTOR_1_LARGE.md) (`UTILITY_REACTOR_1_LARGE`)
-- [Nuclear Reactor](../components/UTILITY_REACTOR_1_MEDIUM.md) (`UTILITY_REACTOR_1_MEDIUM`)
-- [Nuclear Reactor](../components/UTILITY_REACTOR_1_SMALL.md) (`UTILITY_REACTOR_1_SMALL`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/BATTLESHIP_FISSION_REACTOR.md) (`BATTLESHIP_FISSION_REACTOR`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/CORVETTE_FISSION_REACTOR.md) (`CORVETTE_FISSION_REACTOR`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/CRUISER_FISSION_REACTOR.md) (`CRUISER_FISSION_REACTOR`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/DESTROYER_FISSION_REACTOR.md) (`DESTROYER_FISSION_REACTOR`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/JUGGERNAUT_FISSION_REACTOR.md) (`JUGGERNAUT_FISSION_REACTOR`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/PLATFORM_FISSION_REACTOR.md) (`PLATFORM_FISSION_REACTOR`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/STARBASE_FISSION_REACTOR.md) (`STARBASE_FISSION_REACTOR`)
+- [Fission Reactor](https://www.stnewhorizons.org/ai/components/TITAN_FISSION_REACTOR.md) (`TITAN_FISSION_REACTOR`)
+- [Nuclear Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_1_LARGE.md) (`UTILITY_REACTOR_1_LARGE`)
+- [Nuclear Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_1_MEDIUM.md) (`UTILITY_REACTOR_1_MEDIUM`)
+- [Nuclear Reactor](https://www.stnewhorizons.org/ai/components/UTILITY_REACTOR_1_SMALL.md) (`UTILITY_REACTOR_1_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

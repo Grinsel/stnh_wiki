@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_vaadwaur_hangar_bay`
-- **Listed in:** [Deposits > deposit_cat_rare_blocker](groups/deposit-cat-rare-blocker.md)
+- **Listed in:** [Deposits > deposit_cat_rare_blocker](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare-blocker.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_vaadwaur_hangar_bay](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_vaadwaur_hangar_bay)
 
 ## Info
@@ -31,7 +31,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Potential
 
@@ -47,4 +47,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

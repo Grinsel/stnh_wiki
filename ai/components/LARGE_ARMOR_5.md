@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ARMOR_5`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARMOR_5](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARMOR_5)
 
 ## Properties
@@ -41,15 +41,15 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgraded from:** [Large Durasteel Armor](LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`)
+- **Upgraded from:** [Large Durasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`)
 
 ## Same component set (2)
 
 Other components in set `ARMOR_5`:
 
-- [Medium Neutronium Armor](MEDIUM_ARMOR_5.md) (`MEDIUM_ARMOR_5`) - Medium
-- [Small Neutronium Armor](SMALL_ARMOR_5.md) (`SMALL_ARMOR_5`) - Small
+- [Medium Neutronium Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_5.md) (`MEDIUM_ARMOR_5`) - Medium
+- [Small Neutronium Armor](https://www.stnewhorizons.org/ai/components/SMALL_ARMOR_5.md) (`SMALL_ARMOR_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

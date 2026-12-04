@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_CRYSTAL_SHIP_YELLOW_LIGHTNING`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CRYSTAL_SHIP_YELLOW_LIGHTNING](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_CRYSTAL_SHIP_YELLOW_LIGHTNING)
 
 ## Properties
@@ -36,9 +36,9 @@ None (no technology required).
 
 Other components in set `YELLOW_CRYSTAL_WEAPON_1`:
 
-- [Large Shard Thrower](LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) (`LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING`) - Large
-- [Medium Shard Thrower](MEDIUM_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) (`MEDIUM_CRYSTAL_SHIP_YELLOW_LIGHTNING`) - Medium
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) (`LARGE_CRYSTAL_SHIP_YELLOW_LIGHTNING`) - Large
+- [Medium Shard Thrower](https://www.stnewhorizons.org/ai/components/MEDIUM_CRYSTAL_SHIP_YELLOW_LIGHTNING.md) (`MEDIUM_CRYSTAL_SHIP_YELLOW_LIGHTNING`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

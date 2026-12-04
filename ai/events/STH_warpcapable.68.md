@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.68`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.68](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.68)
 
 ## Properties
@@ -59,17 +59,17 @@ Button text key: `STH_warpcapable.68.a`
 
 Events that fire this event:
 
-- [Symbiosis - Cure found](STH_warpcapable.67.md) (`STH_warpcapable.67`) - via option 1 "They deserve this chance."
+- [Symbiosis - Cure found](https://www.stnewhorizons.org/ai/events/STH_warpcapable.67.md) (`STH_warpcapable.67`) - via option 1 "They deserve this chance."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Symbiosis - Cure found](STH_warpcapable.67.md) (`STH_warpcapable.67`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Symbiosis - Cure found](https://www.stnewhorizons.org/ai/events/STH_warpcapable.67.md) (`STH_warpcapable.67`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Symbiosis - Cure found](STH_warpcapable.67.md) (`STH_warpcapable.67`)
-- depth 1: [Symbiosis](STH_warpcapable.68.md) (`STH_warpcapable.68`) <- **this event**
+- depth 0: [Symbiosis - Cure found](https://www.stnewhorizons.org/ai/events/STH_warpcapable.67.md) (`STH_warpcapable.67`)
+- depth 1: [Symbiosis](https://www.stnewhorizons.org/ai/events/STH_warpcapable.68.md) (`STH_warpcapable.68`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

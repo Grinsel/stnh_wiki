@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.4002`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.4002](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.4002)
 
 ## Properties
@@ -36,18 +36,18 @@ Button text key: `STH_distress_call_event.4002.a`
 
 Events that fire this event:
 
-- [`STH_distress_call_event.4001`](STH_distress_call_event.4001.md) - via its own effects (not a specific option)
+- [`STH_distress_call_event.4001`](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.4001.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_distress_call_event.4001`](STH_distress_call_event.4001.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_distress_call_event.4001`](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.4001.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_distress_call_event.4001`](STH_distress_call_event.4001.md)
-- depth 1: [Distress Call](STH_distress_call_event.4002.md) (`STH_distress_call_event.4002`) <- **this event**
-- depth 1: [Distress Call](STH_distress_call_event.4003.md) (`STH_distress_call_event.4003`)
+- depth 0: [`STH_distress_call_event.4001`](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.4001.md)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.4002.md) (`STH_distress_call_event.4002`) <- **this event**
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.4003.md) (`STH_distress_call_event.4003`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

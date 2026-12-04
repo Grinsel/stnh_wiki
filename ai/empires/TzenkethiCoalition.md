@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TzenkethiCoalition`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TzenkethiCoalition](https://www.stnewhorizons.org/empires.html?tab=empires&select=TzenkethiCoalition)
 
 ## Overview
@@ -24,8 +24,8 @@ The Tzenkethi are a non-humanoid four-armed reptilian race originating from the 
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Citizen Stratocracy](../governments/gov_citizen_stratocracy.md) (`gov_citizen_stratocracy`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Citizen Stratocracy](https://www.stnewhorizons.org/ai/governments/gov_citizen_stratocracy.md) (`gov_citizen_stratocracy`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Ship Prefix:** CSS
 - **Culture:** `tzenkethi_01`
@@ -41,8 +41,8 @@ The Tzenkethi are a non-humanoid four-armed reptilian race originating from the 
 
 ## Civics
 
-- [Citizen Service](../civics/civic_citizen_service.md) (`civic_citizen_service`)
-- [Corvée System](../civics/civic_corvee_system.md) (`civic_corvee_system`)
+- [Citizen Service](https://www.stnewhorizons.org/ai/civics/civic_citizen_service.md) (`civic_citizen_service`)
+- [Corvée System](https://www.stnewhorizons.org/ai/civics/civic_corvee_system.md) (`civic_corvee_system`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Reptilian](../traits/trait_reptilian.md) (`trait_reptilian`)
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Reptilian](https://www.stnewhorizons.org/ai/traits/trait_reptilian.md) (`trait_reptilian`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Taziitzh
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title:** `Administrator`
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

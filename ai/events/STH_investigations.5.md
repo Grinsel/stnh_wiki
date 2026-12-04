@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_investigations.5`
-- **Listed in:** [Events > STH_investigations](groups/sth-investigations.md)
+- **Listed in:** [Events > STH_investigations](https://www.stnewhorizons.org/ai/events/groups/sth-investigations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.5](https://www.stnewhorizons.org/events.html?namespace=STH_investigations&selectedEvent=STH_investigations.5)
 
 ## Properties
@@ -62,20 +62,20 @@ Button text key: `STH_investigations.5.a`
 
 Events that fire this event:
 
-- [`STH_investigations.3`](STH_investigations.3.md) - via its own effects (not a specific option)
+- [`STH_investigations.3`](https://www.stnewhorizons.org/ai/events/STH_investigations.3.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_investigations.3`](STH_investigations.3.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_investigations.3`](https://www.stnewhorizons.org/ai/events/STH_investigations.3.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_investigations.3`](STH_investigations.3.md)
-- depth 1: [Nebula Investigation](STH_investigations.4.md) (`STH_investigations.4`)
-- depth 1: [Nebula Investigation](STH_investigations.5.md) (`STH_investigations.5`) <- **this event**
-- depth 1: [Ambush in the Nebula](STH_investigations.6.md) (`STH_investigations.6`)
-- depth 1: [Nebula Investigation](STH_investigations.7.md) (`STH_investigations.7`)
+- depth 0: [`STH_investigations.3`](https://www.stnewhorizons.org/ai/events/STH_investigations.3.md)
+- depth 1: [Nebula Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.4.md) (`STH_investigations.4`)
+- depth 1: [Nebula Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.5.md) (`STH_investigations.5`) <- **this event**
+- depth 1: [Ambush in the Nebula](https://www.stnewhorizons.org/ai/events/STH_investigations.6.md) (`STH_investigations.6`)
+- depth 1: [Nebula Investigation](https://www.stnewhorizons.org/ai/events/STH_investigations.7.md) (`STH_investigations.7`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

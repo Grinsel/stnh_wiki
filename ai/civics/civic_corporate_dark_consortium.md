@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_dark_consortium`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_dark_consortium](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_dark_consortium)
 
 ## Properties
@@ -41,12 +41,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Dark Consortium](civic_dark_consortium.md) (`civic_dark_consortium`) - in: potential
+- [Dark Consortium](https://www.stnewhorizons.org/ai/civics/civic_dark_consortium.md) (`civic_dark_consortium`) - in: potential
 
 ### Councilors (1)
 
-- [Shadow Broker](../councilors/councilor_dark_consortium_corporate.md) (`councilor_dark_consortium_corporate`) - in: civic
+- [Shadow Broker](https://www.stnewhorizons.org/ai/councilors/councilor_dark_consortium_corporate.md) (`councilor_dark_consortium_corporate`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

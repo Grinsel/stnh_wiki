@@ -2,7 +2,7 @@
 
 - **Type:** Resource
 - **ID:** `sr_zro`
-- **Listed in:** [Resources > Strategic](index.md)
+- **Listed in:** [Resources > Strategic](https://www.stnewhorizons.org/ai/resources/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_zro](https://www.stnewhorizons.org/economy.html?tab=resources&select=sr_zro)
 
 ## Info
@@ -28,7 +28,7 @@ An extremely rare aerosol of exotic particles. It has been deposited on a number
 
 All of these technologies must be researched before the resource becomes available:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Producers (2)
 
@@ -36,9 +36,9 @@ Entries whose output (`produces`) includes this resource, with the flat amount:
 
 ### Deposits (2)
 
-- [Ghostly Canyon](../deposits/d_ghostly_canyon.md) (`d_ghostly_canyon`) +1
-- [Fields of Zro](../deposits/d_shroud_storm_2_zro.md) (`d_shroud_storm_2_zro`) +2
+- [Ghostly Canyon](https://www.stnewhorizons.org/ai/deposits/d_ghostly_canyon.md) (`d_ghostly_canyon`) +1
+- [Fields of Zro](https://www.stnewhorizons.org/ai/deposits/d_shroud_storm_2_zro.md) (`d_shroud_storm_2_zro`) +2
 
 ---
 
-[Resources index](index.md) | [All areas](../index.md)
+[Resources index](https://www.stnewhorizons.org/ai/resources/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

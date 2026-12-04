@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_morphegenic_474`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_morphegenic_474](https://www.stnewhorizons.org/tech.html?focus=tech_society_morphegenic_474)
 
 ## Properties
@@ -26,7 +26,7 @@ From its cradle as a purely pharmaceutical venture, advancements in our understa
 
 All of these must be researched first:
 
-- [The Perfect Soldier](tech_society_the_476.md) (`tech_society_the_476`)
+- [The Perfect Soldier](https://www.stnewhorizons.org/ai/tech/tech_society_the_476.md) (`tech_society_the_476`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

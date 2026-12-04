@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `overlord_offspring_drone_feeder`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_offspring_drone_feeder](https://www.stnewhorizons.org/economy.html?tab=jobs&select=overlord_offspring_drone_feeder)
 
 ## Info
@@ -32,7 +32,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Minerals](../resources/minerals.md) (`minerals`) -6
+- **Upkeep:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -6
 
 ## Modifiers
 
@@ -67,8 +67,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_overlord_of
 
 ### Buildings (1)
 
-- [Offspring Nest](../buildings/holding_offspring_nest.md) (`holding_offspring_nest`): +100 (triggered planet modifier, only while its condition is met)
+- [Offspring Nest](https://www.stnewhorizons.org/ai/buildings/holding_offspring_nest.md) (`holding_offspring_nest`): +100 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

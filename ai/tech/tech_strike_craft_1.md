@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_strike_craft_1`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_strike_craft_1](https://www.stnewhorizons.org/tech.html?focus=tech_strike_craft_1)
 
 ## Properties
@@ -26,13 +26,13 @@ Designed to operate with a base of operation close by, these transorbital fighte
 
 All of these must be researched first:
 
-- [Patrol Frigate Blueprints](tech_patrol_frigate.md) (`tech_patrol_frigate`)
+- [Patrol Frigate Blueprints](https://www.stnewhorizons.org/ai/tech/tech_patrol_frigate.md) (`tech_patrol_frigate`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Miniaturised Warp Core](tech_engineering_industry_1258.md) (`tech_engineering_industry_1258`)
+- [Miniaturised Warp Core](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1258.md) (`tech_engineering_industry_1258`)
 
 ## Effects
 
@@ -58,14 +58,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Transorbital Fighters Wing](../components/HANGAR_STANDARD_1_LARGE.md) (`HANGAR_STANDARD_1_LARGE`)
-- [Transorbital Fighters Wing](../components/HANGAR_STANDARD_1_MEDIUM.md) (`HANGAR_STANDARD_1_MEDIUM`)
-- [Transorbital Fighters Wing](../components/HANGAR_STANDARD_1_SMALL.md) (`HANGAR_STANDARD_1_SMALL`)
+- [Transorbital Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_1_LARGE.md) (`HANGAR_STANDARD_1_LARGE`)
+- [Transorbital Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_1_MEDIUM.md) (`HANGAR_STANDARD_1_MEDIUM`)
+- [Transorbital Fighters Wing](https://www.stnewhorizons.org/ai/components/HANGAR_STANDARD_1_SMALL.md) (`HANGAR_STANDARD_1_SMALL`)
 
 ### Ship types (1)
 
-- [Transorbital Fighter Craft](../ships/military_defense_generic_1.md) (`military_defense_generic_1`)
+- [Transorbital Fighter Craft](https://www.stnewhorizons.org/ai/ships/military_defense_generic_1.md) (`military_defense_generic_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

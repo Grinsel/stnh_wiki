@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_cruiser_aceton_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_aceton_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_aceton_2)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Miniaturised Aceton Assimilator](../tech/tech_physics_01548.md) (`tech_physics_01548`)
+- [Miniaturised Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_01548.md) (`tech_physics_01548`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Comatizer Mk. III Assimilator](required_aura_cruiser_aceton_3.md) (`required_aura_cruiser_aceton_3`)
-- **Upgraded from:** [Aceton Assimilator](required_aura_cruiser_aceton_1.md) (`required_aura_cruiser_aceton_1`)
+- **Upgrades to:** [Comatizer Mk. III Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_3.md) (`required_aura_cruiser_aceton_3`)
+- **Upgraded from:** [Aceton Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_1.md) (`required_aura_cruiser_aceton_1`)
 
 ## Same component set
 
@@ -58,4 +58,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

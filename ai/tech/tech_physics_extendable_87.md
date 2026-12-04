@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_extendable_87`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_extendable_87](https://www.stnewhorizons.org/tech.html?focus=tech_physics_extendable_87)
 
 ## Properties
@@ -26,14 +26,14 @@ Shield emitters can be recalibrated to change the shield's geometry. More extens
 
 All of these must be researched first:
 
-- [Starbase Central Shield Generator](tech_engineering_spaceport_564.md) (`tech_engineering_spaceport_564`)
+- [Starbase Central Shield Generator](https://www.stnewhorizons.org/ai/tech/tech_engineering_spaceport_564.md) (`tech_engineering_spaceport_564`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Containment System](tech_physics_01352.md) (`tech_physics_01352`)
-- [Fast Modulating Force Fields](tech_physics_field_manipulation_192.md) (`tech_physics_field_manipulation_192`)
+- [Advanced Containment System](https://www.stnewhorizons.org/ai/tech/tech_physics_01352.md) (`tech_physics_01352`)
+- [Fast Modulating Force Fields](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_192.md) (`tech_physics_field_manipulation_192`)
 
 ## Effects (6)
 
@@ -41,12 +41,12 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +280 Armor Hit Points (`ship_armor_add` = `280`; via component [Enhanced Hardened Shields](../components/utility_small_hard_3.md) (`utility_small_hard_3`))
-- +280 Ship Hull Points (`ship_hull_add` = `280`; via component [Enhanced Hardened Shields](../components/utility_small_hard_3.md) (`utility_small_hard_3`))
-- +280 Shield Hit Points (`ship_shield_add` = `280`; via component [Enhanced Hardened Shields](../components/utility_small_hard_3.md) (`utility_small_hard_3`))
-- +1.00 Daily Armor Regen (`ship_armor_regen_add_static` = `1`; via component [Enhanced Hardened Shields](../components/utility_small_hard_3.md) (`utility_small_hard_3`))
-- +1.00 Daily Shield Regen (`ship_shield_regen_add_static` = `1`; via component [Enhanced Hardened Shields](../components/utility_small_hard_3.md) (`utility_small_hard_3`))
-- +0.15 Daily Shield Regen (`ship_shield_regen_add_perc` = `0.15`; via component [Extended Shield](../components/required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`))
+- +280 Armor Hit Points (`ship_armor_add` = `280`; via component [Enhanced Hardened Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_3.md) (`utility_small_hard_3`))
+- +280 Ship Hull Points (`ship_hull_add` = `280`; via component [Enhanced Hardened Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_3.md) (`utility_small_hard_3`))
+- +280 Shield Hit Points (`ship_shield_add` = `280`; via component [Enhanced Hardened Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_3.md) (`utility_small_hard_3`))
+- +1.00 Daily Armor Regen (`ship_armor_regen_add_static` = `1`; via component [Enhanced Hardened Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_3.md) (`utility_small_hard_3`))
+- +1.00 Daily Shield Regen (`ship_shield_regen_add_static` = `1`; via component [Enhanced Hardened Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_3.md) (`utility_small_hard_3`))
+- +0.15 Daily Shield Regen (`ship_shield_regen_add_perc` = `0.15`; via component [Extended Shield](https://www.stnewhorizons.org/ai/components/required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`))
 
 ## Unlocks
 
@@ -60,9 +60,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Extended Shield](../components/required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`)
-- [Enhanced Hardened Shields](../components/utility_small_hard_3.md) (`utility_small_hard_3`)
+- [Extended Shield](https://www.stnewhorizons.org/ai/components/required_aura_battleship_shield_1.md) (`required_aura_battleship_shield_1`)
+- [Enhanced Hardened Shields](https://www.stnewhorizons.org/ai/components/utility_small_hard_3.md) (`utility_small_hard_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

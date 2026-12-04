@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_agency`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_agency](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_agency)
 
 ## Properties
@@ -25,12 +25,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Agency](../governments/gov_agency.md) (`gov_agency`) - in: requirements
+- [Agency](https://www.stnewhorizons.org/ai/governments/gov_agency.md) (`gov_agency`) - in: requirements
 
 ### Civics (1)
 
-- [Meritocracy](../civics/civic_meritocracy.md) (`civic_meritocracy`) - in: requirements
+- [Meritocracy](https://www.stnewhorizons.org/ai/civics/civic_meritocracy.md) (`civic_meritocracy`) - in: requirements
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

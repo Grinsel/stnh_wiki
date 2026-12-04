@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `fedev.500`
-- **Listed in:** [Events > fedev](groups/fedev.md)
+- **Listed in:** [Events > fedev](https://www.stnewhorizons.org/ai/events/groups/fedev.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=fedev&selectedEvent=fedev.500](https://www.stnewhorizons.org/events.html?namespace=fedev&selectedEvent=fedev.500)
 
 ## Properties
@@ -109,16 +109,16 @@ Button text key: `fedev.500.a`
 
 Events that fire this event:
 
-- [`fedev.499`](fedev.499.md) - via its own effects (not a specific option)
+- [`fedev.499`](https://www.stnewhorizons.org/ai/events/fedev.499.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`fedev.499`](fedev.499.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`fedev.499`](https://www.stnewhorizons.org/ai/events/fedev.499.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`fedev.499`](fedev.499.md)
-- depth 1: [A New Federation](fedev.500.md) (`fedev.500`) <- **this event**
+- depth 0: [`fedev.499`](https://www.stnewhorizons.org/ai/events/fedev.499.md)
+- depth 1: [A New Federation](https://www.stnewhorizons.org/ai/events/fedev.500.md) (`fedev.500`) <- **this event**
 
 ## Flags set by this event
 
@@ -126,4 +126,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

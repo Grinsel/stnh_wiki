@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.181`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.181](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.181)
 
 ## Properties
@@ -91,7 +91,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
-    - Trigger event [STH_klingon_mechanics_new.182](STH_klingon_mechanics_new.182.md)
+    - Trigger event [STH_klingon_mechanics_new.182](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.182.md)
   - **Otherwise:**
     - **Randomly choose one of:**
       - **60:**
@@ -133,16 +133,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Rival Claims Before the Council](STH_klingon_mechanics_new.182.md) (`STH_klingon_mechanics_new.182`) - from the event's own effects (not a specific option)
+- [Rival Claims Before the Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.182.md) (`STH_klingon_mechanics_new.182`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.181`](STH_klingon_mechanics_new.181.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_klingon_mechanics_new.181`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.181.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_mechanics_new.181`](STH_klingon_mechanics_new.181.md) <- **this event**
-- depth 1: [Rival Claims Before the Council](STH_klingon_mechanics_new.182.md) (`STH_klingon_mechanics_new.182`)
+- depth 0: [`STH_klingon_mechanics_new.181`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.181.md) <- **this event**
+- depth 1: [Rival Claims Before the Council](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.182.md) (`STH_klingon_mechanics_new.182`)
 
 ## Flags set by this event
 
@@ -150,4 +150,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

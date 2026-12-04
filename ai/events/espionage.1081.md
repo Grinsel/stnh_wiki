@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `espionage.1081`
-- **Listed in:** [Events > espionage](groups/espionage.md)
+- **Listed in:** [Events > espionage](https://www.stnewhorizons.org/ai/events/groups/espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1081](https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.1081)
 
 ## Properties
@@ -150,30 +150,30 @@ Executed after the player has picked an option (whichever it is):
 
 - Remove country flag *"insidious_plot_samecountry"*
 - **Target "insidious plot country":**
-  - Trigger event [espionage.1085](espionage.1085.md) after 1 days
+  - Trigger event [espionage.1085](https://www.stnewhorizons.org/ai/events/espionage.1085.md) after 1 days
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`espionage.1080`](espionage.1080.md) - via its own effects (not a specific option)
+- [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Implicated in a Plot](espionage.1085.md) (`espionage.1085`) - from the event's own effects (not a specific option)
+- [Implicated in a Plot](https://www.stnewhorizons.org/ai/events/espionage.1085.md) (`espionage.1085`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`); this event is at depth 2.
+Part of a chain of 20 events linked by triggering. Chain start: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](operation.3005.md) (`operation.3005`)
-- depth 1: [`espionage.1080`](espionage.1080.md)
-- depth 2: [Insidious Plot Uncovered](espionage.1081.md) (`espionage.1081`) <- **this event**
+- depth 0: [\[fromfrom.GetAdj\] Smear Campaign](https://www.stnewhorizons.org/ai/events/operation.3005.md) (`operation.3005`)
+- depth 1: [`espionage.1080`](https://www.stnewhorizons.org/ai/events/espionage.1080.md)
+- depth 2: [Insidious Plot Uncovered](https://www.stnewhorizons.org/ai/events/espionage.1081.md) (`espionage.1081`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

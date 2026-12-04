@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_557`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_557](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_557)
 
 ## Properties
@@ -26,13 +26,13 @@ Contemporary subspace scanning technology has the potential to reveal the secret
 
 All of these must be researched first:
 
-- [Tetryonic Type-2 Disruptor Cannon](tech_physics_tetryonic_232.md) (`tech_physics_tetryonic_232`)
+- [Tetryonic Type-2 Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_232.md) (`tech_physics_tetryonic_232`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tetryonic Type-5 Disruptor Cannon](tech_physics_particles_561.md) (`tech_physics_particles_561`)
+- [Tetryonic Type-5 Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_561.md) (`tech_physics_particles_561`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Tetryonic Disruptor Cannon IV](../components/LARGE_TETRYONIC_DISRUPTOR_4.md) (`LARGE_TETRYONIC_DISRUPTOR_4`)
-- [Medium Tetryonic Disruptor Cannon IV](../components/MEDIUM_TETRYONIC_DISRUPTOR_4.md) (`MEDIUM_TETRYONIC_DISRUPTOR_4`)
-- [Light Tetryonic Disruptor Cannon IV](../components/SMALL_TETRYONIC_DISRUPTOR_4.md) (`SMALL_TETRYONIC_DISRUPTOR_4`)
+- [Heavy Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_TETRYONIC_DISRUPTOR_4.md) (`LARGE_TETRYONIC_DISRUPTOR_4`)
+- [Medium Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_TETRYONIC_DISRUPTOR_4.md) (`MEDIUM_TETRYONIC_DISRUPTOR_4`)
+- [Light Tetryonic Disruptor Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_TETRYONIC_DISRUPTOR_4.md) (`SMALL_TETRYONIC_DISRUPTOR_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

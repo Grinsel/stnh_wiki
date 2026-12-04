@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war.106`
-- **Listed in:** [Events > STH_war](groups/sth-war.md)
+- **Listed in:** [Events > STH_war](https://www.stnewhorizons.org/ai/events/groups/sth-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.106](https://www.stnewhorizons.org/events.html?namespace=STH_war&selectedEvent=STH_war.106)
 
 ## Properties
@@ -50,22 +50,22 @@ Button text key: `STH_war.105.a`
 
 Events that fire this event:
 
-- [System Successfully Captured](STH_war.103.md) (`STH_war.103`) - via option 1 "Excellent."
-- [System Successfully Captured](STH_war.104.md) (`STH_war.104`) - via option 1 "Excellent."
-- [System Successfully Captured](STH_war.105.md) (`STH_war.105`) - via option 1 "Excellent."
+- [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.103.md) (`STH_war.103`) - via option 1 "Excellent."
+- [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.104.md) (`STH_war.104`) - via option 1 "Excellent."
+- [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.105.md) (`STH_war.105`) - via option 1 "Excellent."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.101`](STH_war.101.md); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_war.101`](https://www.stnewhorizons.org/ai/events/STH_war.101.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_war.101`](STH_war.101.md)
-- depth 1: [System Successfully Captured](STH_war.102.md) (`STH_war.102`)
-- depth 1: [System Successfully Captured](STH_war.103.md) (`STH_war.103`)
-- depth 1: [System Successfully Captured](STH_war.104.md) (`STH_war.104`)
-- depth 1: [System Successfully Captured](STH_war.105.md) (`STH_war.105`)
-- depth 2: [System Successfully Invaded](STH_war.106.md) (`STH_war.106`) <- **this event**
+- depth 0: [`STH_war.101`](https://www.stnewhorizons.org/ai/events/STH_war.101.md)
+- depth 1: [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.102.md) (`STH_war.102`)
+- depth 1: [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.103.md) (`STH_war.103`)
+- depth 1: [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.104.md) (`STH_war.104`)
+- depth 1: [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.105.md) (`STH_war.105`)
+- depth 2: [System Successfully Invaded](https://www.stnewhorizons.org/ai/events/STH_war.106.md) (`STH_war.106`) <- **this event**
 
 ## Situation log event chains
 
@@ -76,7 +76,7 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `sth_GFX_evt_spaceBattle3`
 - **Source file:** `STH_generic_event_chains.txt`
-- **Other events referring to it (6):** [System targeted for hostile takeover](STH_war.100.md) (`STH_war.100`), [System Successfully Captured](STH_war.102.md) (`STH_war.102`), [System Successfully Captured](STH_war.103.md) (`STH_war.103`), [System Successfully Captured](STH_war.104.md) (`STH_war.104`), [System Successfully Captured](STH_war.105.md) (`STH_war.105`), [`STH_war.998`](STH_war.998.md)
+- **Other events referring to it (6):** [System targeted for hostile takeover](https://www.stnewhorizons.org/ai/events/STH_war.100.md) (`STH_war.100`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.102.md) (`STH_war.102`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.103.md) (`STH_war.103`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.104.md) (`STH_war.104`), [System Successfully Captured](https://www.stnewhorizons.org/ai/events/STH_war.105.md) (`STH_war.105`), [`STH_war.998`](https://www.stnewhorizons.org/ai/events/STH_war.998.md)
 
 ## Flags set by this event
 
@@ -84,4 +84,4 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `default`
-- **Listed in:** [Empires > Other](index.md)
+- **Listed in:** [Empires > Other](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=default](https://www.stnewhorizons.org/empires.html?tab=empires&select=default)
 
 ## Overview
@@ -14,8 +14,8 @@
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Despotic Empire](../governments/gov_despotic_empire.md) (`gov_despotic_empire`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Despotic Empire](https://www.stnewhorizons.org/ai/governments/gov_despotic_empire.md) (`gov_despotic_empire`)
 - **Origin:** Prosperous Unification (`origin_default`)
 - **Ship Prefix:** ISS
 - **Culture:** `mammalian_01`
@@ -49,4 +49,4 @@ Not listed in the galaxy-map data.
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

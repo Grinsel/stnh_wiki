@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_BIO_7_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BIO_7_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_BIO_7_O)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Bio Propulsion Compound Array](../tech/tech_undine_thruster_7.md) (`tech_undine_thruster_7`)
+- [Bio Propulsion Compound Array](https://www.stnewhorizons.org/ai/tech/tech_undine_thruster_7.md) (`tech_undine_thruster_7`)
 
 ## Resources
 
@@ -57,8 +57,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-20 Bio Propulsion Hyper-Impulse Array](REQUIRED_THRUSTER_BIO_8_O.md) (`REQUIRED_THRUSTER_BIO_8_O`)
-- **Upgraded from:** [Type-20 Bio Propulsion High-Gain Impulse Array](REQUIRED_THRUSTER_BIO_6_O.md) (`REQUIRED_THRUSTER_BIO_6_O`)
+- **Upgrades to:** [Type-20 Bio Propulsion Hyper-Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_8_O.md) (`REQUIRED_THRUSTER_BIO_8_O`)
+- **Upgraded from:** [Type-20 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_O.md) (`REQUIRED_THRUSTER_BIO_6_O`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

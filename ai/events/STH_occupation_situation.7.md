@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.7`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.7](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.7)
 
 ## Properties
@@ -102,19 +102,19 @@ Button text key: `STH_occupation_situation.7.a`
 - **The root scope:**
   - Set country flag *"cardassian_war_occupation_block"*
 - ***Behind the scenes:***
-  - Trigger event [STH_occupation_situation.11](STH_occupation_situation.11.md) after 30 days
+  - Trigger event [STH_occupation_situation.11](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) after 30 days
 - **For every country:**
   - **Where:**
     - Has communications with Target "cardassian union"
     - **None of these:**
       - Is the same as Target "cardassian union"
       - Is the same as Target "bajoran republic"
-  - Trigger event [STH_occupation_situation.9](STH_occupation_situation.9.md) after 1 days
+  - Trigger event [STH_occupation_situation.9](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.9.md) after 1 days
 
 ### Triggers events
 
-- [Cardassia annexes Bajor](STH_occupation_situation.9.md) (`STH_occupation_situation.9`)
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- [Cardassia annexes Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.9.md) (`STH_occupation_situation.9`)
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
 
 ### Flags set
 
@@ -124,24 +124,24 @@ Button text key: `STH_occupation_situation.7.a`
 
 Events that fire this event:
 
-- [`STH_war.9971`](STH_war.9971.md) - via its own effects (not a specific option)
+- [`STH_war.9971`](https://www.stnewhorizons.org/ai/events/STH_war.9971.md) - via its own effects (not a specific option)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Cardassia annexes Bajor](STH_occupation_situation.9.md) (`STH_occupation_situation.9`) - from option 1
-- [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - from option 1
+- [Cardassia annexes Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.9.md) (`STH_occupation_situation.9`) - from option 1
+- [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 2.
+Part of a chain of 65 events linked by triggering. Chain start: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Time to put the Bajoran's to Work](STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
-- depth 1: [A Prefect for Bajor](STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
-- depth 2: [Bajor belongs to us](STH_occupation_situation.7.md) (`STH_occupation_situation.7`) <- **this event**
+- depth 0: [Time to put the Bajoran's to Work](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.3.md) (`STH_occupation_situation.3`)
+- depth 1: [A Prefect for Bajor](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.11.md) (`STH_occupation_situation.11`)
+- depth 2: [Bajor belongs to us](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.7.md) (`STH_occupation_situation.7`) <- **this event**
 
 ## Flags set by this event
 
@@ -149,4 +149,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_loaned_cloak`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_loaned_cloak](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_loaned_cloak)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Loaned Romulan Cloaking Tech](../tech/tech_physics_loaned_cloak.md) (`tech_physics_loaned_cloak`)
+- [Loaned Romulan Cloaking Tech](https://www.stnewhorizons.org/ai/tech/tech_physics_loaned_cloak.md) (`tech_physics_loaned_cloak`)
 
 ## Resources
 
@@ -51,14 +51,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [`required_aura_defiant_null`](required_aura_defiant_null.md)
+- **Upgraded from:** [`required_aura_defiant_null`](https://www.stnewhorizons.org/ai/components/required_aura_defiant_null.md)
 
 ## Same component set (1)
 
 Other components in set `required_aura_defiant`:
 
-- [`required_aura_defiant_null`](required_aura_defiant_null.md) - Medium
+- [`required_aura_defiant_null`](https://www.stnewhorizons.org/ai/components/required_aura_defiant_null.md) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_plasma_231`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_231](https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_231)
 
 ## Properties
@@ -26,13 +26,13 @@ Our prototype plasma disruptor beam emitters have been used in low numbers, spre
 
 All of these must be researched first:
 
-- [Plasma Disruptor Beam](tech_physics_plasma_227.md) (`tech_physics_plasma_227`)
+- [Plasma Disruptor Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_227.md) (`tech_physics_plasma_227`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Plasma Disruptor Beam Array](tech_physics_plasma_235.md) (`tech_physics_plasma_235`)
+- [Plasma Disruptor Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_235.md) (`tech_physics_plasma_235`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Plasma Disruptor Beam II](../components/LARGE_PLASMA_BEAM_DISRUPTOR_2.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_2`)
-- [Medium Plasma Disruptor Beam II](../components/MEDIUM_PLASMA_BEAM_DISRUPTOR_2.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_2`)
-- [Light Plasma Disruptor Beam II](../components/SMALL_PLASMA_BEAM_DISRUPTOR_2.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_2`)
+- [Heavy Plasma Disruptor Beam II](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_BEAM_DISRUPTOR_2.md) (`LARGE_PLASMA_BEAM_DISRUPTOR_2`)
+- [Medium Plasma Disruptor Beam II](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_BEAM_DISRUPTOR_2.md) (`MEDIUM_PLASMA_BEAM_DISRUPTOR_2`)
+- [Light Plasma Disruptor Beam II](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_BEAM_DISRUPTOR_2.md) (`SMALL_PLASMA_BEAM_DISRUPTOR_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

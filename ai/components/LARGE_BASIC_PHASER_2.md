@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_BASIC_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BASIC_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BASIC_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Phaser II: 2.1 Gigawatts
 
 Technologies required to use this component:
 
-- [Nadion Spinner](../tech/tech_physics_nadion_159.md) (`tech_physics_nadion_159`)
+- [Nadion Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_nadion_159.md) (`tech_physics_nadion_159`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Heavy Phaser III](LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`)
-- **Upgraded from:** [Heavy Phaser](LARGE_BASIC_PHASER_1.md) (`LARGE_BASIC_PHASER_1`)
-- **Upgrade path from here:** Heavy Phaser II -> [Heavy Phaser III](LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`) -> [Heavy Coherent Phaser II](LARGE_SHUTTLECRAFT_PHASER_2.md) (`LARGE_SHUTTLECRAFT_PHASER_2`) -> [Heavy Coherent Phaser III](LARGE_SHUTTLECRAFT_PHASER_3.md) (`LARGE_SHUTTLECRAFT_PHASER_3`)
+- **Upgrades to:** [Heavy Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`)
+- **Upgraded from:** [Heavy Phaser](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_1.md) (`LARGE_BASIC_PHASER_1`)
+- **Upgrade path from here:** Heavy Phaser II -> [Heavy Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`) -> [Heavy Coherent Phaser II](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_2.md) (`LARGE_SHUTTLECRAFT_PHASER_2`) -> [Heavy Coherent Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_SHUTTLECRAFT_PHASER_3.md) (`LARGE_SHUTTLECRAFT_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `BASIC_PHASER_2`:
 
-- [Light Phaser II](SMALL_BASIC_PHASER_2.md) (`SMALL_BASIC_PHASER_2`) - Small
-- [Medium Phaser II](MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`) - Medium
+- [Light Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_PHASER_2.md) (`SMALL_BASIC_PHASER_2`) - Small
+- [Medium Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.25`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.25](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.25)
 
 ## Properties
@@ -54,7 +54,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_synthetics.26](STH_synthetics.26.md) after 3 days
+  - Trigger event [STH_synthetics.26](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md) after 3 days
   - **Pick a random owned leader:**
     - **Where:**
       - Leader flag *"synthetics_sevenofnine"* is set
@@ -78,7 +78,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_synthetics.26`](STH_synthetics.26.md)
+- [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md)
 
 ## Option 2 of 2: Hugh to the rescue!
 
@@ -93,7 +93,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_synthetics.26](STH_synthetics.26.md) after 3 days
+  - Trigger event [STH_synthetics.26](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md) after 3 days
   - **Pick a random owned leader:**
     - **Where:**
       - Leader flag *"synthetics_hugh"* is set
@@ -117,7 +117,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [`STH_synthetics.26`](STH_synthetics.26.md)
+- [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md)
 
 ## Triggered by On-Actions
 
@@ -129,20 +129,20 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_synthetics.26`](STH_synthetics.26.md) - from option 1, option 2
+- [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [La Sirena victorious](STH_synthetics.25.md) (`STH_synthetics.25`) <- **this event**
-- depth 1: [`STH_synthetics.26`](STH_synthetics.26.md)
-- depth 2: [The Impossible Box](STH_synthetics.28.md) (`STH_synthetics.28`)
-- depth 3: [Incoming Transmission](STH_synthetics.29.md) (`STH_synthetics.29`)
-- depth 4: [The Impossible Box](STH_synthetics.30.md) (`STH_synthetics.30`)
-- depth 4: [The Impossible Box](STH_synthetics.31.md) (`STH_synthetics.31`)
+- depth 0: [La Sirena victorious](https://www.stnewhorizons.org/ai/events/STH_synthetics.25.md) (`STH_synthetics.25`) <- **this event**
+- depth 1: [`STH_synthetics.26`](https://www.stnewhorizons.org/ai/events/STH_synthetics.26.md)
+- depth 2: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.28.md) (`STH_synthetics.28`)
+- depth 3: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/STH_synthetics.29.md) (`STH_synthetics.29`)
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.30.md) (`STH_synthetics.30`)
+- depth 4: [The Impossible Box](https://www.stnewhorizons.org/ai/events/STH_synthetics.31.md) (`STH_synthetics.31`)
 
 ## Situation log event chains
 
@@ -154,8 +154,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Counters:** `crew_recruited` (goal 5)
 - **Picture:** `sth_GFX_evt_LaSirena`
 - **Source file:** `STH_picard_1_event_chains.txt`
-- **Other events referring to it (8):** [A mysterious contact](STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`), [\[admonition_scientist_exile_2.GetName\] recruited](STH_synthetics.20.md) (`STH_synthetics.20`), [Soji Asha Recruited](STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](STH_synthetics.103.md) (`STH_synthetics.103`)
+- **Other events referring to it (8):** [A mysterious contact](https://www.stnewhorizons.org/ai/events/STH_synthetics.3.md) (`STH_synthetics.3`), [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`), [\[admonition_scientist_exile_2.GetName\] recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.20.md) (`STH_synthetics.20`), [Soji Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.32.md) (`STH_synthetics.32`), [Broken Pieces](https://www.stnewhorizons.org/ai/events/STH_synthetics.35.md) (`STH_synthetics.35`), [Zhat Vash: Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.41.md) (`STH_synthetics.41`), [Day of Annihilation](https://www.stnewhorizons.org/ai/events/STH_synthetics.56.md) (`STH_synthetics.56`), [The End is the Beginning](https://www.stnewhorizons.org/ai/events/STH_synthetics.103.md) (`STH_synthetics.103`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

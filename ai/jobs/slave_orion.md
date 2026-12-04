@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `slave_orion`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_orion](https://www.stnewhorizons.org/economy.html?tab=jobs&select=slave_orion)
 
 ## Info
@@ -28,9 +28,9 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Trained Officers](../resources/sr_crew.md) (`sr_crew`) -2
+- **Upkeep:** [Trained Officers](https://www.stnewhorizons.org/ai/resources/sr_crew.md) (`sr_crew`) -2
 - **Modifies resources (1):**
-  - +3% Output of [Trade](../resources/trade.md) (`trade`) (`planet_buildings_trade_produces_mult`, planet modifier)
+  - +3% Output of [Trade](https://www.stnewhorizons.org/ai/resources/trade.md) (`trade`) (`planet_buildings_trade_produces_mult`, planet modifier)
 
 ## Modifiers
 
@@ -56,8 +56,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_slave_orion
 
 ### Buildings (1)
 
-- [Slave Market](../buildings/building_slave_camp_1.md) (`building_slave_camp_1`): +100 (planet modifier)
+- [Slave Market](https://www.stnewhorizons.org/ai/buildings/building_slave_camp_1.md) (`building_slave_camp_1`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

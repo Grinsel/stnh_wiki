@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_tetryonic_233`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryonic_233](https://www.stnewhorizons.org/tech.html?focus=tech_physics_tetryonic_233)
 
 ## Properties
@@ -26,13 +26,13 @@ Tetryonic beam weapons have traditionally been arranged into banks of a small nu
 
 All of these must be researched first:
 
-- [Tetryonic Disruptor Beam Bank](tech_physics_tetryonic_229.md) (`tech_physics_tetryonic_229`)
+- [Tetryonic Disruptor Beam Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_229.md) (`tech_physics_tetryonic_229`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tetryonic Disruptor Matrix](tech_physics_particles_558.md) (`tech_physics_particles_558`)
+- [Tetryonic Disruptor Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_558.md) (`tech_physics_particles_558`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Pulse Disruptor Cannon III](../components/LARGE_PULSE_DISRUPTOR_3.md) (`LARGE_PULSE_DISRUPTOR_3`)
-- [Medium Pulse Disruptor Cannon III](../components/MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`)
-- [Light Pulse Disruptor Cannon III](../components/SMALL_PULSE_DISRUPTOR_3.md) (`SMALL_PULSE_DISRUPTOR_3`)
+- [Heavy Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_3.md) (`LARGE_PULSE_DISRUPTOR_3`)
+- [Medium Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_3.md) (`MEDIUM_PULSE_DISRUPTOR_3`)
+- [Light Pulse Disruptor Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_3.md) (`SMALL_PULSE_DISRUPTOR_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

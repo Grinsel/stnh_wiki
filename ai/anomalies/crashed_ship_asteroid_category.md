@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `crashed_ship_asteroid_category`
-- **Listed in:** [Anomalies > Level 3](index.md)
+- **Listed in:** [Anomalies > Level 3](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=crashed_ship_asteroid_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=crashed_ship_asteroid_category)
 
 ## Description
@@ -20,8 +20,8 @@ A vessel of some kind has crashed into the surface of this asteroid. Wreckage fr
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Crashed Scout Craft](../events/anomaly.35.md) (`anomaly.35`) (weight: 1 = 50% of the total weight 2) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
-- [Crashed Ore Freighter](../events/anomaly.65.md) (`anomaly.65`) (weight: 1 = 50% of the total weight 2) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- [Crashed Scout Craft](https://www.stnewhorizons.org/ai/events/anomaly.35.md) (`anomaly.35`) (weight: 1 = 50% of the total weight 2) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- [Crashed Ore Freighter](https://www.stnewhorizons.org/ai/events/anomaly.65.md) (`anomaly.65`) (weight: 1 = 50% of the total weight 2) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -38,4 +38,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

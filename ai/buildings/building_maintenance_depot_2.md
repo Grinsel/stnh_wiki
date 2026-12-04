@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_maintenance_depot_2`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_maintenance_depot_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_maintenance_depot_2)
 
 ## Properties
@@ -24,21 +24,21 @@ Amenity Building Equipped with automated subsystems, the maintenance station all
 
 All of these technologies must be researched before the building becomes available:
 
-- [Dynamic Infrastructure](../tech/tech_engineering_13045.md) (`tech_engineering_13045`)
+- [Dynamic Infrastructure](https://www.stnewhorizons.org/ai/tech/tech_engineering_13045.md) (`tech_engineering_13045`)
 
 ## Upgrades To
 
-- [Maintenance Complex](building_maintenance_depot_3.md) (`building_maintenance_depot_3`)
+- [Maintenance Complex](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_3.md) (`building_maintenance_depot_3`)
 
 ## Upgraded from
 
-- [Maintenance Depot](building_maintenance_depot_1.md) (`building_maintenance_depot_1`)
+- [Maintenance Depot](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_1.md) (`building_maintenance_depot_1`)
 
 ## Upgrade chain (3 levels)
 
-1. [Maintenance Depot](building_maintenance_depot_1.md) (`building_maintenance_depot_1`)
-2. [Maintenance Station](building_maintenance_depot_2.md) (`building_maintenance_depot_2`) (this building)
-3. [Maintenance Complex](building_maintenance_depot_3.md) (`building_maintenance_depot_3`)
+1. [Maintenance Depot](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_1.md) (`building_maintenance_depot_1`)
+2. [Maintenance Station](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_2.md) (`building_maintenance_depot_2`) (this building)
+3. [Maintenance Complex](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_3.md) (`building_maintenance_depot_3`)
 
 ## Resources
 
@@ -54,13 +54,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +400 (triggered planet modifier, only while its condition is met)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +400 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -88,4 +88,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_envoy_events.1001`
-- **Listed in:** [Events > STH_envoy_events](groups/sth-envoy-events.md)
+- **Listed in:** [Events > STH_envoy_events](https://www.stnewhorizons.org/ai/events/groups/sth-envoy-events.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.1001](https://www.stnewhorizons.org/events.html?namespace=STH_envoy_events&selectedEvent=STH_envoy_events.1001)
 
 ## Properties
@@ -22,31 +22,31 @@ Executed as soon as the event fires, before the player picks an option:
 - **Randomly choose one of:**
   - **30:**
   - **70:**
-    - Trigger event [STH_envoy_events.1](STH_envoy_events.1.md)
+    - Trigger event [STH_envoy_events.1](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_envoy_events.1000`](STH_envoy_events.1000.md) - via its own effects (not a specific option)
+- [`STH_envoy_events.1000`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Meddling Envoys](STH_envoy_events.1.md) (`STH_envoy_events.1`) - from the event's own effects (not a specific option)
+- [Meddling Envoys](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.md) (`STH_envoy_events.1`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_envoy_events.1000`](STH_envoy_events.1000.md); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_envoy_events.1000`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_envoy_events.1000`](STH_envoy_events.1000.md)
-- depth 1: [`STH_envoy_events.1001`](STH_envoy_events.1001.md) <- **this event**
-- depth 2: [Meddling Envoys](STH_envoy_events.1.md) (`STH_envoy_events.1`)
-- depth 3: [Murder on \[From.Capital.GetName\]!](STH_envoy_events.2.md) (`STH_envoy_events.2`)
+- depth 0: [`STH_envoy_events.1000`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1000.md)
+- depth 1: [`STH_envoy_events.1001`](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1001.md) <- **this event**
+- depth 2: [Meddling Envoys](https://www.stnewhorizons.org/ai/events/STH_envoy_events.1.md) (`STH_envoy_events.1`)
+- depth 3: [Murder on \[From.Capital.GetName\]!](https://www.stnewhorizons.org/ai/events/STH_envoy_events.2.md) (`STH_envoy_events.2`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

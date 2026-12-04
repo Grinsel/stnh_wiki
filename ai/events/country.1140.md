@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1140`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1140](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1140)
 
 ## Properties
@@ -59,11 +59,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [country.1155](country.1155.md)
+    - Trigger event [country.1155](https://www.stnewhorizons.org/ai/events/country.1155.md)
 
 ### Triggers events
 
-- [Mass Extinction: Study Complete](country.1155.md) (`country.1155`)
+- [Mass Extinction: Study Complete](https://www.stnewhorizons.org/ai/events/country.1155.md) (`country.1155`)
 
 ## Option 2 of 2: OK
 
@@ -83,21 +83,21 @@ The option is only shown if:
 
 Events this event fires:
 
-- [Mass Extinction: Study Complete](country.1155.md) (`country.1155`) - from option 1
+- [Mass Extinction: Study Complete](https://www.stnewhorizons.org/ai/events/country.1155.md) (`country.1155`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Mass Extinction: Asteroid](country.1130.md) (`country.1130`); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [Mass Extinction: Asteroid](https://www.stnewhorizons.org/ai/events/country.1130.md) (`country.1130`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Mass Extinction: Asteroid](country.1130.md) (`country.1130`)
-- depth 1: [Mass Extinction: Study Complete](country.1155.md) (`country.1155`)
-- depth 2: [Mass Extinction: Molten](country.1135.md) (`country.1135`)
-- depth 2: [Mass Extinction: Barren](country.1140.md) (`country.1140`) <- **this event**
-- depth 2: [Mass Extinction: Toxic](country.1145.md) (`country.1145`)
-- depth 2: [Mass Extinction: Frozen](country.1150.md) (`country.1150`)
+- depth 0: [Mass Extinction: Asteroid](https://www.stnewhorizons.org/ai/events/country.1130.md) (`country.1130`)
+- depth 1: [Mass Extinction: Study Complete](https://www.stnewhorizons.org/ai/events/country.1155.md) (`country.1155`)
+- depth 2: [Mass Extinction: Molten](https://www.stnewhorizons.org/ai/events/country.1135.md) (`country.1135`)
+- depth 2: [Mass Extinction: Barren](https://www.stnewhorizons.org/ai/events/country.1140.md) (`country.1140`) <- **this event**
+- depth 2: [Mass Extinction: Toxic](https://www.stnewhorizons.org/ai/events/country.1145.md) (`country.1145`)
+- depth 2: [Mass Extinction: Frozen](https://www.stnewhorizons.org/ai/events/country.1150.md) (`country.1150`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

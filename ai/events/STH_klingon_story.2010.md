@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_story.2010`
-- **Listed in:** [Events > STH_klingon_story](groups/sth-klingon-story.md)
+- **Listed in:** [Events > STH_klingon_story](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2010](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_story&selectedEvent=STH_klingon_story.2010)
 
 ## Properties
@@ -34,7 +34,7 @@ Executed as soon as the event fires, before the player picks an option:
 - *Log: "STH_klingon_story.2010 - test"*
 - Set global flag *"khitomer_talshiar_destroyed"*
 - **Target "klingon empire":**
-  - Trigger event [STH_klingon_story.2015](STH_klingon_story.2015.md)
+  - Trigger event [STH_klingon_story.2015](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.md)
 - **The source:**
   - Destroy country: yes
 
@@ -48,19 +48,19 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Khitomer defended](STH_klingon_story.2015.md) (`STH_klingon_story.2015`) - from the event's own effects (not a specific option)
+- [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.md) (`STH_klingon_story.2015`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_klingon_story.2010`](STH_klingon_story.2010.md) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_klingon_story.2010`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_story.2010`](STH_klingon_story.2010.md) <- **this event**
-- depth 1: [Khitomer defended](STH_klingon_story.2015.md) (`STH_klingon_story.2015`)
-- depth 2: [Khitomer defended](STH_klingon_story.2016.md) (`STH_klingon_story.2016`)
-- depth 2: [Khitomer defended](STH_klingon_story.2017.md) (`STH_klingon_story.2017`)
-- depth 3: [Send a team to Khitomer](STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
+- depth 0: [`STH_klingon_story.2010`](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2010.md) <- **this event**
+- depth 1: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2015.md) (`STH_klingon_story.2015`)
+- depth 2: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2016.md) (`STH_klingon_story.2016`)
+- depth 2: [Khitomer defended](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2017.md) (`STH_klingon_story.2017`)
+- depth 3: [Send a team to Khitomer](https://www.stnewhorizons.org/ai/events/STH_klingon_story.2018.md) (`STH_klingon_story.2018`)
 
 ## Flags set by this event
 
@@ -68,4 +68,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

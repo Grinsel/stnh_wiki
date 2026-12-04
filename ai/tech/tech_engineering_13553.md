@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13553`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13553](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13553)
 
 ## Properties
@@ -26,13 +26,13 @@ The Danube-class designs are meant to deal with situations that demand a vessel 
 
 All of these must be researched first:
 
-- [Type 7 Shuttlecraft](tech_engineering_13551.md) (`tech_engineering_13551`)
+- [Type 7 Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_13551.md) (`tech_engineering_13551`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Yellowstone Runabout](tech_engineering_22341.md) (`tech_engineering_22341`)
+- [Yellowstone Runabout](https://www.stnewhorizons.org/ai/tech/tech_engineering_22341.md) (`tech_engineering_22341`)
 
 ## Effects
 
@@ -52,15 +52,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [`HANGAR_FEDERATION_RUNABOUT_4_MEDIUM`](../components/HANGAR_FEDERATION_RUNABOUT_4_MEDIUM.md)
-- [`HANGAR_FEDERATION_RUNABOUT_4_SMALL`](../components/HANGAR_FEDERATION_RUNABOUT_4_SMALL.md)
-- [Runabout Wing](../components/hangar_federation_runabout_4_large.md) (`hangar_federation_runabout_4_large`)
+- [`HANGAR_FEDERATION_RUNABOUT_4_MEDIUM`](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_RUNABOUT_4_MEDIUM.md)
+- [`HANGAR_FEDERATION_RUNABOUT_4_SMALL`](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_RUNABOUT_4_SMALL.md)
+- [Runabout Wing](https://www.stnewhorizons.org/ai/components/hangar_federation_runabout_4_large.md) (`hangar_federation_runabout_4_large`)
 
 ### Ship types (2)
 
-- [Runabout](../ships/fed_runabout_danube.md) (`fed_runabout_danube`)
-- [Danube Runabout](../ships/military_defense_fed_2.md) (`military_defense_fed_2`)
+- [Runabout](https://www.stnewhorizons.org/ai/ships/fed_runabout_danube.md) (`fed_runabout_danube`)
+- [Danube Runabout](https://www.stnewhorizons.org/ai/ships/military_defense_fed_2.md) (`military_defense_fed_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

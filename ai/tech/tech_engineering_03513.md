@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03513`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03513](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03513)
 
 ## Properties
@@ -26,13 +26,13 @@ The advent of duotronic computers allows for the construction of larger vessels,
 
 All of these must be researched first:
 
-- [Age of Discovery](tech_engineering_22312.md) (`tech_engineering_22312`)
+- [Age of Discovery](https://www.stnewhorizons.org/ai/tech/tech_engineering_22312.md) (`tech_engineering_22312`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Second Generation Starship Technologies](tech_engineering_03514.md) (`tech_engineering_03514`)
+- [Second Generation Starship Technologies](https://www.stnewhorizons.org/ai/tech/tech_engineering_03514.md) (`tech_engineering_03514`)
 
 ## Effects
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Exploration Cruiser](../ships/fed_exploration_cruiser_federation.md) (`fed_exploration_cruiser_federation`)
+- [Exploration Cruiser](https://www.stnewhorizons.org/ai/ships/fed_exploration_cruiser_federation.md) (`fed_exploration_cruiser_federation`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

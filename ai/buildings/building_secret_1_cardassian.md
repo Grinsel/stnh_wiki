@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_1_cardassian`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_cardassian](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_cardassian)
 
 ## Properties
@@ -24,17 +24,17 @@ Government Facility The Obsidian Order is the primary intelligence agency of the
 
 All of these technologies must be researched before the building becomes available:
 
-- [Obsidian Order](../tech/tech_society_12294.md) (`tech_society_12294`)
+- [Obsidian Order](https://www.stnewhorizons.org/ai/tech/tech_society_12294.md) (`tech_society_12294`)
 
 ## Upgrades To
 
-- [Renovated Obsidian Order HQ](building_secret_2_cardassian.md) (`building_secret_2_cardassian`)
+- [Renovated Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_cardassian.md) (`building_secret_2_cardassian`)
 
 ## Upgrade chain (3 levels)
 
-1. [Obsidian Order HQ](building_secret_1_cardassian.md) (`building_secret_1_cardassian`) (this building)
-2. [Renovated Obsidian Order HQ](building_secret_2_cardassian.md) (`building_secret_2_cardassian`)
-3. [Enhanced Obsidian Order HQ](building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
+1. [Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_cardassian.md) (`building_secret_1_cardassian`) (this building)
+2. [Renovated Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_cardassian.md) (`building_secret_2_cardassian`)
+3. [Enhanced Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_cardassian.md) (`building_secret_3_cardassian`)
 
 ## Resources
 
@@ -50,13 +50,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -90,4 +90,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

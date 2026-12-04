@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.391`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.391](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.391)
 
 ## Properties
@@ -38,18 +38,18 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [A second class Cardassia?](STH_dominion_story.390.md) (`STH_dominion_story.390`) - via option 1 "Cardassia will Fight."
+- [A second class Cardassia?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.390.md) (`STH_dominion_story.390`) - via option 1 "Cardassia will Fight."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [A second class Cardassia?](STH_dominion_story.390.md) (`STH_dominion_story.390`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [A second class Cardassia?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.390.md) (`STH_dominion_story.390`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A second class Cardassia?](STH_dominion_story.390.md) (`STH_dominion_story.390`)
-- depth 1: [Cardassia United against the Dominion](STH_dominion_story.391.md) (`STH_dominion_story.391`) <- **this event**
-- depth 1: [Cardassia Rebels against the Dominion](STH_dominion_story.392.md) (`STH_dominion_story.392`)
+- depth 0: [A second class Cardassia?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.390.md) (`STH_dominion_story.390`)
+- depth 1: [Cardassia United against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.391.md) (`STH_dominion_story.391`) <- **this event**
+- depth 1: [Cardassia Rebels against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.392.md) (`STH_dominion_story.392`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

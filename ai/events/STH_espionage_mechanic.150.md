@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.150`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.150](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.150)
 
 ## Properties
@@ -107,14 +107,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.152](STH_espionage_mechanic.152.md)
+  - Trigger event [STH_espionage_mechanic.152](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md)
   - **Target "und exfiltrationTarget1.owner":**
-    - Trigger event [STH_espionage_mechanic.151](STH_espionage_mechanic.151.md) after 7 days
+    - Trigger event [STH_espionage_mechanic.151](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) after 7 days
 
 ### Triggers events
 
-- [Infiltrator Missing in Action](STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
-- [Infiltrator Recovered](STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
+- [Infiltrator Missing in Action](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
+- [Infiltrator Recovered](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
 
 ## Option 2 of 6: Exfiltrate \[exfiltrationTarget2.GetName\] from \[exfiltrationTarget2.Owner.GetName\]. (\[exfiltrationTarget2.GetTitle\])
 
@@ -135,14 +135,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.152](STH_espionage_mechanic.152.md)
+  - Trigger event [STH_espionage_mechanic.152](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md)
   - **Target "und exfiltrationTarget2.owner":**
-    - Trigger event [STH_espionage_mechanic.151](STH_espionage_mechanic.151.md) after 7 days
+    - Trigger event [STH_espionage_mechanic.151](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) after 7 days
 
 ### Triggers events
 
-- [Infiltrator Missing in Action](STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
-- [Infiltrator Recovered](STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
+- [Infiltrator Missing in Action](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
+- [Infiltrator Recovered](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
 
 ## Option 3 of 6: Exfiltrate \[exfiltrationTarget3.GetName\] from \[exfiltrationTarget3.Owner.GetName\]. (\[exfiltrationTarget3.GetTitle\])
 
@@ -163,14 +163,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.152](STH_espionage_mechanic.152.md)
+  - Trigger event [STH_espionage_mechanic.152](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md)
   - **Target "und exfiltrationTarget3.owner":**
-    - Trigger event [STH_espionage_mechanic.151](STH_espionage_mechanic.151.md) after 7 days
+    - Trigger event [STH_espionage_mechanic.151](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) after 7 days
 
 ### Triggers events
 
-- [Infiltrator Missing in Action](STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
-- [Infiltrator Recovered](STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
+- [Infiltrator Missing in Action](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
+- [Infiltrator Recovered](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
 
 ## Option 4 of 6: Exfiltrate \[exfiltrationTarget4.GetName\] from \[exfiltrationTarget4.Owner.GetName\]. (\[exfiltrationTarget4.GetTitle\])
 
@@ -191,14 +191,14 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.152](STH_espionage_mechanic.152.md)
+  - Trigger event [STH_espionage_mechanic.152](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md)
   - **Target "und exfiltrationTarget4.owner":**
-    - Trigger event [STH_espionage_mechanic.151](STH_espionage_mechanic.151.md) after 7 days
+    - Trigger event [STH_espionage_mechanic.151](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) after 7 days
 
 ### Triggers events
 
-- [Infiltrator Missing in Action](STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
-- [Infiltrator Recovered](STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
+- [Infiltrator Missing in Action](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
+- [Infiltrator Recovered](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
 
 ## Option 5 of 6: Revise List.
 
@@ -207,11 +207,11 @@ Button text key: `STH_dominion_flavour.1050.y`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.150](STH_espionage_mechanic.150.md)
+  - Trigger event [STH_espionage_mechanic.150](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md)
 
 ### Triggers events
 
-- [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`)
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`)
 
 ## Option 6 of 6: Back.
 
@@ -220,39 +220,39 @@ Button text key: `STH_dominion_flavour.1050.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.100](STH_espionage_mechanic.100.md)
+  - Trigger event [STH_espionage_mechanic.100](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md)
 
 ### Triggers events
 
-- [Undine Infiltration](STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`)
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Undine Infiltration](STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) - via option 2 "Recall an Infiltrator from action."
-- [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - via option 5 "Revise List."
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) - via option 2 "Recall an Infiltrator from action."
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - via option 5 "Revise List."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Undine Infiltration](STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) - from option 6
-- [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - from option 5
-- [Infiltrator Missing in Action](STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`) - from option 1, option 2, option 3, option 4
-- [Infiltrator Recovered](STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`) - from option 1, option 2, option 3, option 4
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`) - from option 6
+- [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) - from option 5
+- [Infiltrator Missing in Action](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`) - from option 1, option 2, option 3, option 4
+- [Infiltrator Recovered](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Undine Infiltration](STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Undine Infiltration](STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`)
-- depth 1: [Undine Infiltration](STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) <- **this event**
-- depth 2: [Infiltrator Missing in Action](STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
-- depth 2: [Infiltrator Recovered](STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
+- depth 0: [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.100.md) (`STH_espionage_mechanic.100`)
+- depth 1: [Undine Infiltration](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.150.md) (`STH_espionage_mechanic.150`) <- **this event**
+- depth 2: [Infiltrator Missing in Action](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.151.md) (`STH_espionage_mechanic.151`)
+- depth 2: [Infiltrator Recovered](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.152.md) (`STH_espionage_mechanic.152`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

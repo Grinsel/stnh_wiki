@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_phase-modulated_157`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_phase-modulated_157](https://www.stnewhorizons.org/tech.html?focus=tech_physics_phase-modulated_157)
 
 ## Properties
@@ -26,13 +26,13 @@ Modulating a phase cannon's particle beam allows some non-nadion particles to be
 
 All of these must be researched first:
 
-- [Phase Weaponry](tech_physics_phase_156.md) (`tech_physics_phase_156`)
+- [Phase Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phase_156.md) (`tech_physics_phase_156`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Burst Phaser](tech_physics_01660.md) (`tech_physics_01660`)
+- [Burst Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01660.md) (`tech_physics_01660`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Pulse Phaser Cannon](../components/EXTRA_LARGE_PULSE_PHASER_3.md) (`EXTRA_LARGE_PULSE_PHASER_3`)
-- [`LARGE_PULSE_PHASER_3`](../components/LARGE_PULSE_PHASER_3.md)
-- [Medium Pulse Phase Cannon](../components/MEDIUM_PULSE_PHASER_3.md) (`MEDIUM_PULSE_PHASER_3`)
-- [Light Pulse Phaser III](../components/SMALL_PULSE_PHASER_3.md) (`SMALL_PULSE_PHASER_3`)
+- [Very Heavy Pulse Phaser Cannon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_PULSE_PHASER_3.md) (`EXTRA_LARGE_PULSE_PHASER_3`)
+- [`LARGE_PULSE_PHASER_3`](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_PHASER_3.md)
+- [Medium Pulse Phase Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_PHASER_3.md) (`MEDIUM_PULSE_PHASER_3`)
+- [Light Pulse Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_PHASER_3.md) (`SMALL_PULSE_PHASER_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

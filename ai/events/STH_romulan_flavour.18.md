@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_romulan_flavour.18`
-- **Listed in:** [Events > STH_romulan_flavour](groups/sth-romulan-flavour.md)
+- **Listed in:** [Events > STH_romulan_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-romulan-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.18](https://www.stnewhorizons.org/events.html?namespace=STH_romulan_flavour&selectedEvent=STH_romulan_flavour.18)
 
 ## Properties
@@ -49,19 +49,19 @@ Button text key: `STH_romulan_flavour.18.a`
 
 Events that fire this event:
 
-- [A strange discovery](STH_romulan_flavour.17.md) (`STH_romulan_flavour.17`) - via option 1 "This must be investigated."
+- [A strange discovery](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.17.md) (`STH_romulan_flavour.17`) - via option 1 "This must be investigated."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_romulan_flavour.26`](STH_romulan_flavour.26.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_romulan_flavour.26`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.26.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_romulan_flavour.26`](STH_romulan_flavour.26.md)
-- depth 1: [A strange discovery](STH_romulan_flavour.17.md) (`STH_romulan_flavour.17`)
-- depth 2: [Obsidian Lockbox](STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`) <- **this event**
-- depth 2: [Obsidian Lockbox](STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`)
+- depth 0: [`STH_romulan_flavour.26`](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.26.md)
+- depth 1: [A strange discovery](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.17.md) (`STH_romulan_flavour.17`)
+- depth 2: [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.18.md) (`STH_romulan_flavour.18`) <- **this event**
+- depth 2: [Obsidian Lockbox](https://www.stnewhorizons.org/ai/events/STH_romulan_flavour.19.md) (`STH_romulan_flavour.19`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

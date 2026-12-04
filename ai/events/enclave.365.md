@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.365`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.365](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.365)
 
 ## Properties
@@ -88,11 +88,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.340](enclave.340.md)
+  - Trigger event [enclave.340](https://www.stnewhorizons.org/ai/events/enclave.340.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`)
 
 ## After Effects
 
@@ -136,25 +136,25 @@ if = {
 
 Events that fire this event:
 
-- [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`) - via option 2 "It's a deal!"
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`) - via option 2 "It's a deal!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`) - from option 4
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](enclave.300.md); this event is at depth 3.
+Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`enclave.300`](enclave.300.md)
-- depth 1: [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
-- depth 2: [\[salvager_enclave_country.GetName\]](enclave.340.md) (`enclave.340`)
-- depth 3: [Commissioned Salvage](enclave.365.md) (`enclave.365`) <- **this event**
+- depth 0: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md)
+- depth 1: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
+- depth 2: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.340.md) (`enclave.340`)
+- depth 3: [Commissioned Salvage](https://www.stnewhorizons.org/ai/events/enclave.365.md) (`enclave.365`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_abronath.201`
-- **Listed in:** [Events > STH_abronath](groups/sth-abronath.md)
+- **Listed in:** [Events > STH_abronath](https://www.stnewhorizons.org/ai/events/groups/sth-abronath.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.201](https://www.stnewhorizons.org/events.html?namespace=STH_abronath&selectedEvent=STH_abronath.201)
 
 ## Properties
@@ -29,7 +29,7 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Country type is **Fail text**
     - Is independent
-  - Trigger event [STH_abronath.202](STH_abronath.202.md)
+  - Trigger event [STH_abronath.202](https://www.stnewhorizons.org/ai/events/STH_abronath.202.md)
 
 ## Triggered by On-Actions
 
@@ -41,17 +41,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Scavengers from \[LastKilledCountryName\]](STH_abronath.202.md) (`STH_abronath.202`) - from the event's own effects (not a specific option)
+- [Scavengers from \[LastKilledCountryName\]](https://www.stnewhorizons.org/ai/events/STH_abronath.202.md) (`STH_abronath.202`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_abronath.201`](STH_abronath.201.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_abronath.201`](https://www.stnewhorizons.org/ai/events/STH_abronath.201.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_abronath.201`](STH_abronath.201.md) <- **this event**
-- depth 1: [Scavengers from \[LastKilledCountryName\]](STH_abronath.202.md) (`STH_abronath.202`)
+- depth 0: [`STH_abronath.201`](https://www.stnewhorizons.org/ai/events/STH_abronath.201.md) <- **this event**
+- depth 1: [Scavengers from \[LastKilledCountryName\]](https://www.stnewhorizons.org/ai/events/STH_abronath.202.md) (`STH_abronath.202`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

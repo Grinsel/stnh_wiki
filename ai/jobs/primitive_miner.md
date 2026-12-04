@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `primitive_miner`
-- **Listed in:** [Jobs > worker](index.md)
+- **Listed in:** [Jobs > worker](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_miner](https://www.stnewhorizons.org/economy.html?tab=jobs&select=primitive_miner)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Minerals](../resources/minerals.md) (`minerals`) +3
+- **Produces:** [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +3
 
 ## Possible (pre-triggers)
 
@@ -62,8 +62,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_primitive_m
 
 ### Buildings (1)
 
-- [Primitive Mine](../buildings/building_primitive_mine.md) (`building_primitive_mine`): +200 (planet modifier)
+- [Primitive Mine](https://www.stnewhorizons.org/ai/buildings/building_primitive_mine.md) (`building_primitive_mine`): +200 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

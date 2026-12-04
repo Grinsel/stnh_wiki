@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.35`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.35](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.35)
 
 ## Properties
@@ -32,19 +32,19 @@ Button text key: `STH_redemption.35.a`
 
 Events that fire this event:
 
-- [Explosion Rocks the Chamber!](STH_redemption.24.md) (`STH_redemption.24`) - via its own effects (not a specific option)
+- [Explosion Rocks the Chamber!](https://www.stnewhorizons.org/ai/events/STH_redemption.24.md) (`STH_redemption.24`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 3.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [Explosion Rocks the Chamber!](STH_redemption.24.md) (`STH_redemption.24`)
-- depth 3: [Bomb Explodes at UFP-Klingon Conference](STH_redemption.35.md) (`STH_redemption.35`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [Explosion Rocks the Chamber!](https://www.stnewhorizons.org/ai/events/STH_redemption.24.md) (`STH_redemption.24`)
+- depth 3: [Bomb Explodes at UFP-Klingon Conference](https://www.stnewhorizons.org/ai/events/STH_redemption.35.md) (`STH_redemption.35`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

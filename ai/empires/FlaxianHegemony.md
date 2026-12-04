@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `FlaxianHegemony`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=FlaxianHegemony](https://www.stnewhorizons.org/empires.html?tab=empires&select=FlaxianHegemony)
 
 ## Overview
@@ -26,8 +26,8 @@ Little is known of this species, but numerous assassinations have been reported 
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Military Junta](../governments/gov_military_junta.md) (`gov_military_junta`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Military Junta](https://www.stnewhorizons.org/ai/governments/gov_military_junta.md) (`gov_military_junta`)
 - **Origin:** The Improbable Cause (`origin_flaxian`)
 - **Culture:** `generic_01`
 - **Homeworld:** Flaxia Prime
@@ -42,8 +42,8 @@ Little is known of this species, but numerous assassinations have been reported 
 
 ## Civics
 
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Charismatic](../traits/trait_charismatic.md) (`trait_charismatic`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Nonadaptive](../traits/trait_nonadaptive.md) (`trait_nonadaptive`)
-- [Quick Learners](../traits/trait_quick_learners.md) (`trait_quick_learners`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_charismatic.md) (`trait_charismatic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Nonadaptive](https://www.stnewhorizons.org/ai/traits/trait_nonadaptive.md) (`trait_nonadaptive`)
+- [Quick Learners](https://www.stnewhorizons.org/ai/traits/trait_quick_learners.md) (`trait_quick_learners`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

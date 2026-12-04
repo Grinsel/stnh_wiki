@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `DevoreImperium`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=DevoreImperium](https://www.stnewhorizons.org/empires.html?tab=empires&select=DevoreImperium)
 
 ## Overview
@@ -26,8 +26,8 @@ Not much is known of the Devore, except for their intolerance of foreigneres and
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Totalitarian Regime](../governments/gov_totalitarian_regime.md) (`gov_totalitarian_regime`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Totalitarian Regime](https://www.stnewhorizons.org/ai/governments/gov_totalitarian_regime.md) (`gov_totalitarian_regime`)
 - **Origin:** Order (`origin_authoritarian`)
 - **Culture:** `devore_01`
 - **Homeworld:** Devore
@@ -42,8 +42,8 @@ Not much is known of the Devore, except for their intolerance of foreigneres and
 
 ## Civics
 
-- [Telepath Hunters](../civics/civic_telepath_hunters.md) (`civic_telepath_hunters`)
-- [Efficient Bureaucracy](../civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
+- [Telepath Hunters](https://www.stnewhorizons.org/ai/civics/civic_telepath_hunters.md) (`civic_telepath_hunters`)
+- [Efficient Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_efficient_bureaucracy.md) (`civic_efficient_bureaucracy`)
 
 ## Species
 
@@ -65,8 +65,8 @@ Resolved:
 
 ### Species traits (2)
 
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -83,7 +83,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Kashyk
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Lord General`
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

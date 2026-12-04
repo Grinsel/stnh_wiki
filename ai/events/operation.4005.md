@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `operation.4005`
-- **Listed in:** [Events > operation](groups/operation.md)
+- **Listed in:** [Events > operation](https://www.stnewhorizons.org/ai/events/groups/operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.4005](https://www.stnewhorizons.org/events.html?namespace=operation&selectedEvent=operation.4005)
 
 ## Properties
@@ -77,7 +77,7 @@ Executed as soon as the event fires, before the player picks an option:
         - **Espionage Crisis Beacon Lure:**
           - Type: Swarm
 - **Target "crisis beacon target country":**
-  - Trigger event [operation.4010](operation.4010.md)
+  - Trigger event [operation.4010](https://www.stnewhorizons.org/ai/events/operation.4010.md)
 
 ## Options (1)
 
@@ -104,25 +104,25 @@ Executed after the player has picked an option (whichever it is):
     - **The owner:**
       - Set variable *"tinker_tailor_soldier_blorg_achievement_count"* = 1
       - Set country flag *"operation_complete_crisis_beacon"*
-  - Trigger event [operation.4006](operation.4006.md) after 1440 days
+  - Trigger event [operation.4006](https://www.stnewhorizons.org/ai/events/operation.4006.md) after 1440 days
 - Destroy Espionage Operation: From
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`operation.4006`](operation.4006.md) - from the event's own effects (not a specific option)
-- [\[crisis_beacon_crisis_fleet.GetName\] on Course for \[root.capital_scope.GetName\]](operation.4010.md) (`operation.4010`) - from the event's own effects (not a specific option)
+- [`operation.4006`](https://www.stnewhorizons.org/ai/events/operation.4006.md) - from the event's own effects (not a specific option)
+- [\[crisis_beacon_crisis_fleet.GetName\] on Course for \[root.capital_scope.GetName\]](https://www.stnewhorizons.org/ai/events/operation.4010.md) (`operation.4010`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [The \[crisis_beacon_crisis_country.GetName\], Hooked](operation.4005.md) (`operation.4005`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [The \[crisis_beacon_crisis_country.GetName\], Hooked](https://www.stnewhorizons.org/ai/events/operation.4005.md) (`operation.4005`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The \[crisis_beacon_crisis_country.GetName\], Hooked](operation.4005.md) (`operation.4005`) <- **this event**
-- depth 1: [`operation.4006`](operation.4006.md)
-- depth 1: [\[crisis_beacon_crisis_fleet.GetName\] on Course for \[root.capital_scope.GetName\]](operation.4010.md) (`operation.4010`)
+- depth 0: [The \[crisis_beacon_crisis_country.GetName\], Hooked](https://www.stnewhorizons.org/ai/events/operation.4005.md) (`operation.4005`) <- **this event**
+- depth 1: [`operation.4006`](https://www.stnewhorizons.org/ai/events/operation.4006.md)
+- depth 1: [\[crisis_beacon_crisis_fleet.GetName\] on Course for \[root.capital_scope.GetName\]](https://www.stnewhorizons.org/ai/events/operation.4010.md) (`operation.4010`)
 
 ## Flags set by this event
 
@@ -130,4 +130,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

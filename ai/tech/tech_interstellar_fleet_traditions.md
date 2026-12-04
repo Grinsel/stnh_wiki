@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_interstellar_fleet_traditions`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_interstellar_fleet_traditions](https://www.stnewhorizons.org/tech.html?focus=tech_interstellar_fleet_traditions)
 
 ## Properties
@@ -26,14 +26,14 @@ A body of knowledge regarding combat behaviors is useless without a strong code 
 
 All of these must be researched first:
 
-- [Long-Term Space Habitation](tech_society_long-term_401.md) (`tech_society_long-term_401`)
-- [Colonial Authority](tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Long-Term Space Habitation](https://www.stnewhorizons.org/ai/tech/tech_society_long-term_401.md) (`tech_society_long-term_401`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Master Situation Monitor](tech_society_statecraft_961.md) (`tech_society_statecraft_961`)
+- [Master Situation Monitor](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_961.md) (`tech_society_statecraft_961`)
 
 ## Effects (1)
 
@@ -41,7 +41,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +15% Evasion Chance (`ship_evasion_mult` = `0.15`; via component [Type-2 Shuttle Crew](../components/REQUIRED_CREW_SHUTTLE_1_B.md) (`REQUIRED_CREW_SHUTTLE_1_B`))
+- +15% Evasion Chance (`ship_evasion_mult` = `0.15`; via component [Type-2 Shuttle Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_SHUTTLE_1_B.md) (`REQUIRED_CREW_SHUTTLE_1_B`))
 
 ## Unlocks
 
@@ -68,14 +68,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Type-2 Shuttle Crew](../components/REQUIRED_CREW_SHUTTLE_1_B.md) (`REQUIRED_CREW_SHUTTLE_1_B`)
+- [Type-2 Shuttle Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_SHUTTLE_1_B.md) (`REQUIRED_CREW_SHUTTLE_1_B`)
 
 ### Ship types (3)
 
-- [War Shuttle](../ships/kdf_shuttle_kivra.md) (`kdf_shuttle_kivra`)
-- [Shuttle](../ships/rom_shuttle_tajen.md) (`rom_shuttle_tajen`)
-- [Shuttle](../ships/shuttle.md) (`shuttle`)
+- [War Shuttle](https://www.stnewhorizons.org/ai/ships/kdf_shuttle_kivra.md) (`kdf_shuttle_kivra`)
+- [Shuttle](https://www.stnewhorizons.org/ai/ships/rom_shuttle_tajen.md) (`rom_shuttle_tajen`)
+- [Shuttle](https://www.stnewhorizons.org/ai/ships/shuttle.md) (`shuttle`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_mechanics.103`
-- **Listed in:** [Events > STH_bajoran_mechanics](groups/sth-bajoran-mechanics.md)
+- **Listed in:** [Events > STH_bajoran_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.103](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_mechanics&selectedEvent=STH_bajoran_mechanics.103)
 
 ## Properties
@@ -161,37 +161,37 @@ Button text key: `STH_bajoran_mechanics.103.z`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_bajoran_mechanics.100](STH_bajoran_mechanics.100.md)
+  - Trigger event [STH_bajoran_mechanics.100](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md)
 
 ### Triggers events
 
-- [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - via option 3 "Request to consult an Orb."
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - via option 3 "Request to consult an Orb."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - from option 4
+- [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Vedek Assembly](STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Vedek Assembly](STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`)
-- depth 1: [Vedek Assembly](STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
-- depth 2: [Vedek Assembly](STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`)
-- depth 2: [Vedek Assembly](STH_bajoran_mechanics.103.md) (`STH_bajoran_mechanics.103`) <- **this event**
-- depth 3: [`STH_bajoran_mechanics.110`](STH_bajoran_mechanics.110.md)
-- depth 4: [Vedek Assembly](STH_bajoran_mechanics.111.md) (`STH_bajoran_mechanics.111`)
-- depth 4: [Vedek Assembly](STH_bajoran_mechanics.112.md) (`STH_bajoran_mechanics.112`)
+- depth 0: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.102.md) (`STH_bajoran_mechanics.102`)
+- depth 1: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.100.md) (`STH_bajoran_mechanics.100`)
+- depth 2: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.101.md) (`STH_bajoran_mechanics.101`)
+- depth 2: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.103.md) (`STH_bajoran_mechanics.103`) <- **this event**
+- depth 3: [`STH_bajoran_mechanics.110`](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.110.md)
+- depth 4: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.111.md) (`STH_bajoran_mechanics.111`)
+- depth 4: [Vedek Assembly](https://www.stnewhorizons.org/ai/events/STH_bajoran_mechanics.112.md) (`STH_bajoran_mechanics.112`)
 
 ## Flags set by this event
 
@@ -199,4 +199,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

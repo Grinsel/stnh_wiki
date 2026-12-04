@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21898`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21898](https://www.stnewhorizons.org/tech.html?focus=tech_society_21898)
 
 ## Properties
@@ -26,13 +26,13 @@ The power within chromodynamic power modules themselves can now be regenerated b
 
 All of these must be researched first:
 
-- [Chromodynamic Power Cell](tech_society_12738.md) (`tech_society_12738`)
+- [Chromodynamic Power Cell](https://www.stnewhorizons.org/ai/tech/tech_society_12738.md) (`tech_society_12738`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Modular Design Concepts](tech_society_modular_407.md) (`tech_society_modular_407`)
+- [Modular Design Concepts](https://www.stnewhorizons.org/ai/tech/tech_society_modular_407.md) (`tech_society_modular_407`)
 
 ## Effects
 
@@ -54,4 +54,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

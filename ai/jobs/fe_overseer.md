@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `fe_overseer`
-- **Listed in:** [Jobs > precursor](index.md)
+- **Listed in:** [Jobs > precursor](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=fe_overseer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=fe_overseer)
 
 ## Info
@@ -54,4 +54,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

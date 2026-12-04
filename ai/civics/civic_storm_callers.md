@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_storm_callers`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_storm_callers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_storm_callers)
 
 ## Properties
@@ -48,8 +48,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Councilors (1)
 
-- [Grand Herald of Storms](../councilors/councilor_storm_callers.md) (`councilor_storm_callers`) - in: civic
+- [Grand Herald of Storms](https://www.stnewhorizons.org/ai/councilors/councilor_storm_callers.md) (`councilor_storm_callers`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

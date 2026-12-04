@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_diplomatic_432`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_diplomatic_432](https://www.stnewhorizons.org/tech.html?focus=tech_society_diplomatic_432)
 
 ## Properties
@@ -26,13 +26,13 @@ Allowing other species to have a permanent sovereign-like residences, making the
 
 All of these must be researched first:
 
-- [Talent Nurturing](tech_society_talent_463.md) (`tech_society_talent_463`)
+- [Talent Nurturing](https://www.stnewhorizons.org/ai/tech/tech_society_talent_463.md) (`tech_society_talent_463`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Embassy World](tech_society_21511.md) (`tech_society_21511`)
+- [Embassy World](https://www.stnewhorizons.org/ai/tech/tech_society_21511.md) (`tech_society_21511`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

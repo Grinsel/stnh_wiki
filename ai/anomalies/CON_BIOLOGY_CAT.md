@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `CON_BIOLOGY_CAT`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=CON_BIOLOGY_CAT](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=CON_BIOLOGY_CAT)
 
 ## Description
@@ -22,7 +22,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [Sanctuary](../events/anomaly.4095.md) (`anomaly.4095`)
+- Event: [Sanctuary](https://www.stnewhorizons.org/ai/events/anomaly.4095.md) (`anomaly.4095`)
 - Base weight: 1
 
 #### Weight changes
@@ -33,7 +33,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 2
 
-- Event: [The Rulers of the Water Plains](../events/anomaly.4100.md) (`anomaly.4100`) - leads to: [The Rulers of the Water Plains](../events/anomaly.4103.md) (`anomaly.4103`), [The Rulers of the Water Plains](../events/anomaly.4104.md) (`anomaly.4104`), [Contact Report: Planetary Animalia](../events/story.3.md) (`story.3`)
+- Event: [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4100.md) (`anomaly.4100`) - leads to: [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4103.md) (`anomaly.4103`), [The Rulers of the Water Plains](https://www.stnewhorizons.org/ai/events/anomaly.4104.md) (`anomaly.4104`), [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`)
 - Base weight: 1
 
 #### Weight changes
@@ -44,12 +44,12 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 3
 
-- Event: [Lurking in the Dark](../events/anomaly.4115.md) (`anomaly.4115`) - leads to: [Contact Report: Planetary Animalia](../events/story.3.md) (`story.3`)
+- Event: [Lurking in the Dark](https://www.stnewhorizons.org/ai/events/anomaly.4115.md) (`anomaly.4115`) - leads to: [Contact Report: Planetary Animalia](https://www.stnewhorizons.org/ai/events/story.3.md) (`story.3`)
 - Base weight: 1
 
 ### Outcome 4
 
-- Event: [Teachings of Traders](../events/anomaly.4150.md) (`anomaly.4150`) - leads to: [Contact Report: Remnants](../events/story.5.md) (`story.5`)
+- Event: [Teachings of Traders](https://www.stnewhorizons.org/ai/events/anomaly.4150.md) (`anomaly.4150`) - leads to: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 - Base weight: 1
 
 ## Spawn Chance (where and how often it appears)
@@ -67,4 +67,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_krenim_flavour.61`
-- **Listed in:** [Events > sth_krenim_flavour](groups/sth-krenim-flavour.md)
+- **Listed in:** [Events > sth_krenim_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-krenim-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.61](https://www.stnewhorizons.org/events.html?namespace=sth_krenim_flavour&selectedEvent=sth_krenim_flavour.61)
 
 ## Properties
@@ -65,16 +65,16 @@ Button text key: `sth_krenim_flavour.61.b`
 
 Events that fire this event:
 
-- [`sth_krenim_flavour.60`](sth_krenim_flavour.60.md) - via its own effects (not a specific option)
+- [`sth_krenim_flavour.60`](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.60.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_krenim_flavour.60`](sth_krenim_flavour.60.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_krenim_flavour.60`](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.60.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_krenim_flavour.60`](sth_krenim_flavour.60.md)
-- depth 1: [Chroniton Frequency Detected](sth_krenim_flavour.61.md) (`sth_krenim_flavour.61`) <- **this event**
+- depth 0: [`sth_krenim_flavour.60`](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.60.md)
+- depth 1: [Chroniton Frequency Detected](https://www.stnewhorizons.org/ai/events/sth_krenim_flavour.61.md) (`sth_krenim_flavour.61`) <- **this event**
 
 ## Flags set by this event
 
@@ -82,4 +82,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

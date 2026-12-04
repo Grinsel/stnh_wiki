@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_zero_583`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_zero_583](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_zero_583)
 
 ## Properties
@@ -26,7 +26,7 @@ Second-stage processing of pseudo-refined minerals allow for more efficient stor
 
 All of these must be researched first:
 
-- [Stratified Mining Complex](tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/tech/tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
 
 ## Leads to
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Storage Silo](../buildings/building_resource_silo_1.md) (`building_resource_silo_1`)
+- [Storage Silo](https://www.stnewhorizons.org/ai/buildings/building_resource_silo_1.md) (`building_resource_silo_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_the_chase_category`
-- **Listed in:** [Anomalies > Level 8](index.md)
+- **Listed in:** [Anomalies > Level 8](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_chase_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_the_chase_category)
 
 ## Description
@@ -20,8 +20,8 @@ Trace DNA strands found nearby appear to bear resemblance to other species found
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [DNA Strands](../events/STH_minor_anomaly.450.md) (`STH_minor_anomaly.450`) (weight: 80 = 80% of the total weight 100)
-- [DNA Strands](../events/STH_minor_anomaly.451.md) (`STH_minor_anomaly.451`) (weight: 20 = 20% of the total weight 100)
+- [DNA Strands](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.450.md) (`STH_minor_anomaly.450`) (weight: 80 = 80% of the total weight 100)
+- [DNA Strands](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.451.md) (`STH_minor_anomaly.451`) (weight: 20 = 20% of the total weight 100)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -46,4 +46,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

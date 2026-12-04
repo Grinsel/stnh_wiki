@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_admonition.59`
-- **Listed in:** [Events > STH_admonition](groups/sth-admonition.md)
+- **Listed in:** [Events > STH_admonition](https://www.stnewhorizons.org/ai/events/groups/sth-admonition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.59](https://www.stnewhorizons.org/events.html?namespace=STH_admonition&selectedEvent=STH_admonition.59)
 
 ## Properties
@@ -49,17 +49,17 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Borg Artifact destroyed](STH_admonition.58.md) (`STH_admonition.58`) - via its own effects (not a specific option)
+- [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.58.md) (`STH_admonition.58`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Borg Artifact destroyed](STH_admonition.58.md) (`STH_admonition.58`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.58.md) (`STH_admonition.58`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Borg Artifact destroyed](STH_admonition.58.md) (`STH_admonition.58`)
-- depth 1: [Borg Artifact destroyed](STH_admonition.59.md) (`STH_admonition.59`) <- **this event**
+- depth 0: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.58.md) (`STH_admonition.58`)
+- depth 1: [Borg Artifact destroyed](https://www.stnewhorizons.org/ai/events/STH_admonition.59.md) (`STH_admonition.59`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

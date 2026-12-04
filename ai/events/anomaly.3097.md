@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3097`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3097](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3097)
 
 ## Properties
@@ -45,7 +45,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Flag: Ransomeer Relation
         - ***Behind the scenes:***
           - Remove Point Of Interest: Ransomeer Poi
-        - Trigger event [anomaly.3098](anomaly.3098.md)
+        - Trigger event [anomaly.3098](https://www.stnewhorizons.org/ai/events/anomaly.3098.md)
     - **50:**
       - **Pick a random country:**
         - **Where:**
@@ -54,7 +54,7 @@ Executed as soon as the event fires, before the player picks an option:
             - Flag: Ransomeer Relation
         - ***Behind the scenes:***
           - Remove Point Of Interest: Ransomeer Poi
-        - Trigger event [anomaly.3099](anomaly.3099.md)
+        - Trigger event [anomaly.3099](https://www.stnewhorizons.org/ai/events/anomaly.3099.md)
 - **If the following is true:**
   - **The source:**
     - **Any one of:**
@@ -68,7 +68,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Flag: Ransomeer Relation
     - ***Behind the scenes:***
       - Remove Point Of Interest: Ransomeer Poi
-    - Trigger event [anomaly.3100](anomaly.3100.md)
+    - Trigger event [anomaly.3100](https://www.stnewhorizons.org/ai/events/anomaly.3100.md)
 
 ## Triggered by On-Actions
 
@@ -80,21 +80,21 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The Ransomeers: Dust and Echoes](anomaly.3098.md) (`anomaly.3098`) - from the event's own effects (not a specific option)
-- [The Ransomeers: Unexpected Saviors](anomaly.3099.md) (`anomaly.3099`) - from the event's own effects (not a specific option)
-- [The Ransomeers: Assailed](anomaly.3100.md) (`anomaly.3100`) - from the event's own effects (not a specific option)
+- [The Ransomeers: Dust and Echoes](https://www.stnewhorizons.org/ai/events/anomaly.3098.md) (`anomaly.3098`) - from the event's own effects (not a specific option)
+- [The Ransomeers: Unexpected Saviors](https://www.stnewhorizons.org/ai/events/anomaly.3099.md) (`anomaly.3099`) - from the event's own effects (not a specific option)
+- [The Ransomeers: Assailed](https://www.stnewhorizons.org/ai/events/anomaly.3100.md) (`anomaly.3100`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`anomaly.3097`](anomaly.3097.md) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [`anomaly.3097`](https://www.stnewhorizons.org/ai/events/anomaly.3097.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`anomaly.3097`](anomaly.3097.md) <- **this event**
-- depth 1: [The Ransomeers: Dust and Echoes](anomaly.3098.md) (`anomaly.3098`)
-- depth 1: [The Ransomeers: Unexpected Saviors](anomaly.3099.md) (`anomaly.3099`)
-- depth 1: [The Ransomeers: Assailed](anomaly.3100.md) (`anomaly.3100`)
+- depth 0: [`anomaly.3097`](https://www.stnewhorizons.org/ai/events/anomaly.3097.md) <- **this event**
+- depth 1: [The Ransomeers: Dust and Echoes](https://www.stnewhorizons.org/ai/events/anomaly.3098.md) (`anomaly.3098`)
+- depth 1: [The Ransomeers: Unexpected Saviors](https://www.stnewhorizons.org/ai/events/anomaly.3099.md) (`anomaly.3099`)
+- depth 1: [The Ransomeers: Assailed](https://www.stnewhorizons.org/ai/events/anomaly.3100.md) (`anomaly.3100`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

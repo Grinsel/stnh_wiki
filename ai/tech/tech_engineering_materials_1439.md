@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_materials_1439`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1439](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_materials_1439)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Buttressed Core Support Hub](tech_engineering_22634.md) (`tech_engineering_22634`)
+- [Buttressed Core Support Hub](https://www.stnewhorizons.org/ai/tech/tech_engineering_22634.md) (`tech_engineering_22634`)
 
 ## Effects
 
@@ -58,11 +58,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (4)
 
-- [Supply Acquisition Site I](../buildings/building_acquisition_plant_1.md) (`building_acquisition_plant_1`)
-- [Civilian Industrial Centre](../buildings/building_factory_1.md) (`building_factory_1`)
-- [Distillery I](../buildings/building_factory_distillery_1.md) (`building_factory_distillery_1`)
-- [Alloy Foundries](../buildings/building_foundry_1.md) (`building_foundry_1`)
+- [Supply Acquisition Site I](https://www.stnewhorizons.org/ai/buildings/building_acquisition_plant_1.md) (`building_acquisition_plant_1`)
+- [Civilian Industrial Centre](https://www.stnewhorizons.org/ai/buildings/building_factory_1.md) (`building_factory_1`)
+- [Distillery I](https://www.stnewhorizons.org/ai/buildings/building_factory_distillery_1.md) (`building_factory_distillery_1`)
+- [Alloy Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_1.md) (`building_foundry_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

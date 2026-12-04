@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.164`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.164](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.164)
 
 ## Properties
@@ -47,21 +47,21 @@ Button text key: `STH_espionage_mechanic.164.a`
 
 Events that fire this event:
 
-- [`STH_espionage_mechanic.160`](STH_espionage_mechanic.160.md) - via its own effects (not a specific option)
+- [`STH_espionage_mechanic.160`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.160.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`STH_espionage_mechanic.160`](STH_espionage_mechanic.160.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`STH_espionage_mechanic.160`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.160.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_espionage_mechanic.160`](STH_espionage_mechanic.160.md)
-- depth 1: [Missing \[Root.GetCaptainTitle\]](STH_espionage_mechanic.161.md) (`STH_espionage_mechanic.161`)
-- depth 1: [Infiltration Successful](STH_espionage_mechanic.162.md) (`STH_espionage_mechanic.162`)
-- depth 1: [Ships Damaged prior to Combat](STH_espionage_mechanic.163.md) (`STH_espionage_mechanic.163`)
-- depth 1: [Infiltration Successful](STH_espionage_mechanic.164.md) (`STH_espionage_mechanic.164`) <- **this event**
-- depth 1: [Infiltration Successful](STH_espionage_mechanic.165.md) (`STH_espionage_mechanic.165`)
+- depth 0: [`STH_espionage_mechanic.160`](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.160.md)
+- depth 1: [Missing \[Root.GetCaptainTitle\]](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.161.md) (`STH_espionage_mechanic.161`)
+- depth 1: [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.162.md) (`STH_espionage_mechanic.162`)
+- depth 1: [Ships Damaged prior to Combat](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.163.md) (`STH_espionage_mechanic.163`)
+- depth 1: [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.164.md) (`STH_espionage_mechanic.164`) <- **this event**
+- depth 1: [Infiltration Successful](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.165.md) (`STH_espionage_mechanic.165`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

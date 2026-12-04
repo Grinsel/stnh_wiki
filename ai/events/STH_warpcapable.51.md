@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.51`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.51](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.51)
 
 ## Properties
@@ -78,14 +78,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_warpcapable.53](STH_warpcapable.53.md) after 5 days
+      - Trigger event [STH_warpcapable.53](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md) after 5 days
     - **20:**
-      - Trigger event [STH_warpcapable.52](STH_warpcapable.52.md) after 5 days
+      - Trigger event [STH_warpcapable.52](https://www.stnewhorizons.org/ai/events/STH_warpcapable.52.md) after 5 days
 
 ### Triggers events
 
-- [The winning bid!](STH_warpcapable.52.md) (`STH_warpcapable.52`)
-- [`STH_warpcapable.53`](STH_warpcapable.53.md)
+- [The winning bid!](https://www.stnewhorizons.org/ai/events/STH_warpcapable.52.md) (`STH_warpcapable.52`)
+- [`STH_warpcapable.53`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md)
 
 ### Flags set
 
@@ -110,14 +110,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_warpcapable.53](STH_warpcapable.53.md) after 5 days
+      - Trigger event [STH_warpcapable.53](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md) after 5 days
     - **50:**
-      - Trigger event [STH_warpcapable.52](STH_warpcapable.52.md) after 5 days
+      - Trigger event [STH_warpcapable.52](https://www.stnewhorizons.org/ai/events/STH_warpcapable.52.md) after 5 days
 
 ### Triggers events
 
-- [The winning bid!](STH_warpcapable.52.md) (`STH_warpcapable.52`)
-- [`STH_warpcapable.53`](STH_warpcapable.53.md)
+- [The winning bid!](https://www.stnewhorizons.org/ai/events/STH_warpcapable.52.md) (`STH_warpcapable.52`)
+- [`STH_warpcapable.53`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md)
 
 ### Flags set
 
@@ -142,14 +142,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **15:**
-      - Trigger event [STH_warpcapable.53](STH_warpcapable.53.md) after 5 days
+      - Trigger event [STH_warpcapable.53](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md) after 5 days
     - **85:**
-      - Trigger event [STH_warpcapable.52](STH_warpcapable.52.md) after 5 days
+      - Trigger event [STH_warpcapable.52](https://www.stnewhorizons.org/ai/events/STH_warpcapable.52.md) after 5 days
 
 ### Triggers events
 
-- [The winning bid!](STH_warpcapable.52.md) (`STH_warpcapable.52`)
-- [`STH_warpcapable.53`](STH_warpcapable.53.md)
+- [The winning bid!](https://www.stnewhorizons.org/ai/events/STH_warpcapable.52.md) (`STH_warpcapable.52`)
+- [`STH_warpcapable.53`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md)
 
 ### Flags set
 
@@ -161,44 +161,44 @@ Button text key: `STH_warpcapable.51.d`
 
 ### Effects
 
-- Trigger event [STH_warpcapable.53](STH_warpcapable.53.md) after 5 days
+- Trigger event [STH_warpcapable.53](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md) after 5 days
 
 ### Triggers events
 
-- [`STH_warpcapable.53`](STH_warpcapable.53.md)
+- [`STH_warpcapable.53`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Barzan Wormhole](STH_warpcapable.50.md) (`STH_warpcapable.50`) - via option 3 "We shall bid!"
+- [The Barzan Wormhole](https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.md) (`STH_warpcapable.50`) - via option 3 "We shall bid!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The winning bid!](STH_warpcapable.52.md) (`STH_warpcapable.52`) - from option 1, option 2, option 3
-- [`STH_warpcapable.53`](STH_warpcapable.53.md) - from option 1, option 2, option 3, option 4
+- [The winning bid!](https://www.stnewhorizons.org/ai/events/STH_warpcapable.52.md) (`STH_warpcapable.52`) - from option 1, option 2, option 3
+- [`STH_warpcapable.53`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.53.md) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [Manage Member World](theFederation.1201.md) (`theFederation.1201`)
-- depth 11: [The Barzan Wormhole](STH_warpcapable.50.md) (`STH_warpcapable.50`)
-- depth 12: [The Barzan Wormhole](STH_warpcapable.51.md) (`STH_warpcapable.51`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [Manage Member World](https://www.stnewhorizons.org/ai/events/theFederation.1201.md) (`theFederation.1201`)
+- depth 11: [The Barzan Wormhole](https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.md) (`STH_warpcapable.50`)
+- depth 12: [The Barzan Wormhole](https://www.stnewhorizons.org/ai/events/STH_warpcapable.51.md) (`STH_warpcapable.51`) <- **this event**
 
 ## Flags set by this event
 
@@ -206,4 +206,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

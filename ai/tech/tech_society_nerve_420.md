@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_nerve_420`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_nerve_420](https://www.stnewhorizons.org/tech.html?focus=tech_society_nerve_420)
 
 ## Properties
@@ -26,7 +26,7 @@ Careful tuning of pain receptors allows soldiers to fight through what would pre
 
 All of these must be researched first:
 
-- [Global Defense Grid](tech_society_12357.md) (`tech_society_12357`)
+- [Global Defense Grid](https://www.stnewhorizons.org/ai/tech/tech_society_12357.md) (`tech_society_12357`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

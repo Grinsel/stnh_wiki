@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_organ_storage_facility`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_organ_storage_facility](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_organ_storage_facility)
 
 ## Properties
@@ -24,7 +24,7 @@ Amenity Building A storage facility for replacement organ containers, allowing f
 
 All of these technologies must be researched before the building becomes available:
 
-- [Harvesting Centre](../tech/tech_society_12415.md) (`tech_society_12415`)
+- [Harvesting Centre](https://www.stnewhorizons.org/ai/tech/tech_society_12415.md) (`tech_society_12415`)
 
 ## Resources
 
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Honatta](../jobs/healthcare_vidiian_honatta.md) (`healthcare_vidiian_honatta`): +200 (planet modifier)
+- [Honatta](https://www.stnewhorizons.org/ai/jobs/healthcare_vidiian_honatta.md) (`healthcare_vidiian_honatta`): +200 (planet modifier)
 
 ## Modifiers
 
@@ -61,4 +61,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

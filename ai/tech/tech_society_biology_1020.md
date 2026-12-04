@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1020`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1020](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1020)
 
 ## Properties
@@ -26,7 +26,7 @@ The will to power describes what many have believe to be the main driving force 
 
 All of these must be researched first:
 
-- [Ministry of Public Enlightenment](tech_society_biology_1013.md) (`tech_society_biology_1013`)
+- [Ministry of Public Enlightenment](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1013.md) (`tech_society_biology_1013`)
 
 ## Leads to
 
@@ -54,14 +54,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (3)
 
-- [Renovated Obsidian Order HQ](../buildings/building_secret_2_cardassian.md) (`building_secret_2_cardassian`)
-- [Renovated Tal Shiar HQ](../buildings/building_secret_2_romulan.md) (`building_secret_2_romulan`)
-- [Renovated Imperial Intelligence HQ](../buildings/building_secret_2_terran.md) (`building_secret_2_terran`)
+- [Renovated Obsidian Order HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_cardassian.md) (`building_secret_2_cardassian`)
+- [Renovated Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_romulan.md) (`building_secret_2_romulan`)
+- [Renovated Imperial Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_terran.md) (`building_secret_2_terran`)
 
 ### Edicts (1)
 
-- [Will to Power](../edicts/edict_will_to_power.md) (`edict_will_to_power`)
+- [Will to Power](https://www.stnewhorizons.org/ai/edicts/edict_will_to_power.md) (`edict_will_to_power`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

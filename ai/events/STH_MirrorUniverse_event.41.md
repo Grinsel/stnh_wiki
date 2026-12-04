@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.41`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.41](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.41)
 
 ## Properties
@@ -35,27 +35,27 @@ Button text key: `STH_MirrorUniverse_event.41.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_event.42](STH_MirrorUniverse_event.42.md)
+  - Trigger event [STH_MirrorUniverse_event.42](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.42.md)
 
 ### Triggers events
 
-- [High Aspirations](STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`)
+- [High Aspirations](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [High Aspirations](STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`) - from option 1
+- [High Aspirations](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Rebellion Crushed](STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rebellion Crushed](STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`) <- **this event**
-- depth 1: [High Aspirations](STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`)
+- depth 0: [Rebellion Crushed](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.41.md) (`STH_MirrorUniverse_event.41`) <- **this event**
+- depth 1: [High Aspirations](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.42.md) (`STH_MirrorUniverse_event.42`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

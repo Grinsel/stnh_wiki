@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.30`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.30](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.30)
 
 ## Properties
@@ -65,7 +65,7 @@ Executed as soon as the event fires, before the player picks an option:
         - **Distance:**
           - Source: Event Target:DoomsdayMachinePlanet
           - Max Distance: at most 100
-    - Trigger event [STH_galactic_features.4](STH_galactic_features.4.md)
+    - Trigger event [STH_galactic_features.4](https://www.stnewhorizons.org/ai/events/STH_galactic_features.4.md)
 - **If the following is true:**
   - **The source:**
     - Set variable *"doomsday_consumption"* = \[object Object\]
@@ -81,7 +81,7 @@ Executed as soon as the event fires, before the player picks an option:
         - **Distance:**
           - Source: Event Target:DoomsdayMachinePlanet
           - Max Distance: at most 100
-    - Trigger event [STH_galactic_features.5](STH_galactic_features.5.md)
+    - Trigger event [STH_galactic_features.5](https://www.stnewhorizons.org/ai/events/STH_galactic_features.5.md)
 - **If the following is true:**
   - **The source:**
     - Set variable *"doomsday_consumption"* = \[object Object\]
@@ -96,9 +96,9 @@ Executed as soon as the event fires, before the player picks an option:
         - **Distance:**
           - Source: Event Target:DoomsdayMachinePlanet
           - Max Distance: at most 100
-    - Trigger event [STH_galactic_features.6](STH_galactic_features.6.md)
+    - Trigger event [STH_galactic_features.6](https://www.stnewhorizons.org/ai/events/STH_galactic_features.6.md)
 - **The owner:**
-  - Trigger event [STH_galactic_features.3](STH_galactic_features.3.md) after 30 days (random delay up to 10 days)
+  - Trigger event [STH_galactic_features.3](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3.md) after 30 days (random delay up to 10 days)
 
 Raw data (game script form) of the entries shown above as "[object Object]" (the wiki's readable view cannot display these values):
 
@@ -216,25 +216,25 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_galactic_features.3`](STH_galactic_features.3.md) - from the event's own effects (not a specific option)
-- [Planet Eater](STH_galactic_features.4.md) (`STH_galactic_features.4`) - from the event's own effects (not a specific option)
-- [Planet Eater](STH_galactic_features.5.md) (`STH_galactic_features.5`) - from the event's own effects (not a specific option)
-- [Planet Eater](STH_galactic_features.6.md) (`STH_galactic_features.6`) - from the event's own effects (not a specific option)
+- [`STH_galactic_features.3`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3.md) - from the event's own effects (not a specific option)
+- [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.4.md) (`STH_galactic_features.4`) - from the event's own effects (not a specific option)
+- [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.5.md) (`STH_galactic_features.5`) - from the event's own effects (not a specific option)
+- [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.6.md) (`STH_galactic_features.6`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Strange Readings](STH_galactic_features.1.md) (`STH_galactic_features.1`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1.md) (`STH_galactic_features.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Strange Readings](STH_galactic_features.1.md) (`STH_galactic_features.1`)
-- depth 1: [Strange Readings](STH_galactic_features.2.md) (`STH_galactic_features.2`)
-- depth 1: [`STH_galactic_features.3`](STH_galactic_features.3.md)
-- depth 2: [Planet Eater](STH_galactic_features.4.md) (`STH_galactic_features.4`)
-- depth 2: [Planet Eater](STH_galactic_features.5.md) (`STH_galactic_features.5`)
-- depth 2: [Planet Eater](STH_galactic_features.6.md) (`STH_galactic_features.6`)
-- depth 2: [`STH_galactic_features.30`](STH_galactic_features.30.md) <- **this event**
+- depth 0: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.1.md) (`STH_galactic_features.1`)
+- depth 1: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_galactic_features.2.md) (`STH_galactic_features.2`)
+- depth 1: [`STH_galactic_features.3`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3.md)
+- depth 2: [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.4.md) (`STH_galactic_features.4`)
+- depth 2: [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.5.md) (`STH_galactic_features.5`)
+- depth 2: [Planet Eater](https://www.stnewhorizons.org/ai/events/STH_galactic_features.6.md) (`STH_galactic_features.6`)
+- depth 2: [`STH_galactic_features.30`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.30.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

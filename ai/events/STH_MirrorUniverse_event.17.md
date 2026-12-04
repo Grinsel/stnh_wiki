@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.17`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.17](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.17)
 
 ## Properties
@@ -180,11 +180,11 @@ The option is only shown if:
     - Name: Study the Defiant
     - Location: Event Target:Terran Empire.Capital Scope
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_event.18](STH_MirrorUniverse_event.18.md)
+  - Trigger event [STH_MirrorUniverse_event.18](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md)
 
 ### Triggers events
 
-- [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
+- [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
 
 ## Option 2 of 3: Set a course for \[coalition_of_hope.Capital.GetName\].
 
@@ -205,11 +205,11 @@ The option is only shown if:
     - Name: Crush the Rebellion
     - Location: Event Target:Coalition Of Hope.Capital Scope
 - ***Behind the scenes:***
-  - Trigger event [STH_MirrorUniverse_event.19](STH_MirrorUniverse_event.19.md)
+  - Trigger event [STH_MirrorUniverse_event.19](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.md)
 
 ### Triggers events
 
-- [Disobeyed Orders](STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`)
+- [Disobeyed Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`)
 
 ## Option 3 of 3: We will fight to the end!
 
@@ -226,23 +226,23 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`) - via option 1 "The \[Root.Owner.GetName\] will not be denied!"
+- [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`) - via option 1 "The \[Root.Owner.GetName\] will not be denied!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) - from option 1
-- [Disobeyed Orders](STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`) - from option 2
+- [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) - from option 1
+- [Disobeyed Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.19.md) (`STH_MirrorUniverse_event.19`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 1.
+Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
-- depth 1: [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`) <- **this event**
+- depth 0: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
+- depth 1: [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`) <- **this event**
 
 ## Flags set by this event
 
@@ -250,4 +250,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.5`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.5](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.5)
 
 ## Properties
@@ -86,35 +86,35 @@ Button text key: `STH_federation_flavour.5.c`
   - **Randomly choose one of:**
     - **60:**
     - **40:**
-      - Trigger event [STH_federation_flavour.6](STH_federation_flavour.6.md) after 4 days
+      - Trigger event [STH_federation_flavour.6](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.6.md) after 4 days
 - Tiny Fixed Unity Reward: **yes**
 
 ### Triggers events
 
-- [The Klingons back out of Federation Membership](STH_federation_flavour.6.md) (`STH_federation_flavour.6`)
+- [The Klingons back out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.6.md) (`STH_federation_flavour.6`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Klingon House Markings](STH_federation_flavour.4.md) (`STH_federation_flavour.4`) - via option 1 "Agree to discuss with the Chancellor."
+- [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.4.md) (`STH_federation_flavour.4`) - via option 1 "Agree to discuss with the Chancellor."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Klingons back out of Federation Membership](STH_federation_flavour.6.md) (`STH_federation_flavour.6`) - from option 3
+- [The Klingons back out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.6.md) (`STH_federation_flavour.6`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](STH_federation_flavour.4.md) (`STH_federation_flavour.4`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.4.md) (`STH_federation_flavour.4`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Klingon House Markings](STH_federation_flavour.4.md) (`STH_federation_flavour.4`)
-- depth 1: [Meeting with the Chancellor](STH_federation_flavour.5.md) (`STH_federation_flavour.5`) <- **this event**
-- depth 2: [The Klingons back out of Federation Membership](STH_federation_flavour.6.md) (`STH_federation_flavour.6`)
+- depth 0: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.4.md) (`STH_federation_flavour.4`)
+- depth 1: [Meeting with the Chancellor](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.5.md) (`STH_federation_flavour.5`) <- **this event**
+- depth 2: [The Klingons back out of Federation Membership](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.6.md) (`STH_federation_flavour.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

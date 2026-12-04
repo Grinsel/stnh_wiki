@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_operation.1151`
-- **Listed in:** [Events > STH_borg_operation](groups/sth-borg-operation.md)
+- **Listed in:** [Events > STH_borg_operation](https://www.stnewhorizons.org/ai/events/groups/sth-borg-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1151](https://www.stnewhorizons.org/events.html?namespace=STH_borg_operation&selectedEvent=STH_borg_operation.1151)
 
 ## Properties
@@ -111,7 +111,7 @@ The option is only shown if:
   - **Target:** FROMFROM
   - Name: Colony Harvest Retaliation
   - Attacker War Goal: Wg Borg Assimilation Defence
-- Trigger event [STH_borg_operation.1154](STH_borg_operation.1154.md)
+- Trigger event [STH_borg_operation.1154](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1154.md)
 
 ### AI weight
 
@@ -123,7 +123,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Colony Rescue](STH_borg_operation.1154.md) (`STH_borg_operation.1154`)
+- [Colony Rescue](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1154.md) (`STH_borg_operation.1154`)
 
 ## Option 3 of 3: Prepare to investigate this mystery.
 
@@ -144,24 +144,24 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`) - via option 1 "Assimilate \[colony_harvest_target_1.GetName\] (\[colony_harvest_target_1.pops_to_harvest\] Pops).", option 2 "Assimilate \[colony_harvest_target_2.GetName\] (\[colony_harvest_target_2.pops_to_harvest\] Pops).", option 3 "Assimilate \[colony_harvest_target_3.GetName\] (\[colony_harvest_target_3.pops_to_harvest\] Pops)."
+- [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`) - via option 1 "Assimilate \[colony_harvest_target_1.GetName\] (\[colony_harvest_target_1.pops_to_harvest\] Pops).", option 2 "Assimilate \[colony_harvest_target_2.GetName\] (\[colony_harvest_target_2.pops_to_harvest\] Pops).", option 3 "Assimilate \[colony_harvest_target_3.GetName\] (\[colony_harvest_target_3.pops_to_harvest\] Pops)."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Colony Rescue](STH_borg_operation.1154.md) (`STH_borg_operation.1154`) - from option 2
+- [Colony Rescue](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1154.md) (`STH_borg_operation.1154`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Parameter Designation](STH_borg_operation.1101.md) (`STH_borg_operation.1101`)
-- depth 1: [Silent Colony](STH_borg_operation.1151.md) (`STH_borg_operation.1151`) <- **this event**
-- depth 2: [Colony Rescue](STH_borg_operation.1154.md) (`STH_borg_operation.1154`)
+- depth 0: [Parameter Designation](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1101.md) (`STH_borg_operation.1101`)
+- depth 1: [Silent Colony](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1151.md) (`STH_borg_operation.1151`) <- **this event**
+- depth 2: [Colony Rescue](https://www.stnewhorizons.org/ai/events/STH_borg_operation.1154.md) (`STH_borg_operation.1154`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

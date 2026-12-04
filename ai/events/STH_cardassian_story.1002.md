@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_story.1002`
-- **Listed in:** [Events > STH_cardassian_story](groups/sth-cardassian-story.md)
+- **Listed in:** [Events > STH_cardassian_story](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.1002](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_story&selectedEvent=STH_cardassian_story.1002)
 
 ## Properties
@@ -32,18 +32,18 @@ Button text key: `STH_cardassian_story.1002.a`
 
 Events that fire this event:
 
-- [Hebitian Restoration](STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`) - via option 1 "Restore the Hebitian Union."
+- [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`) - via option 1 "Restore the Hebitian Union."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Hebitian Restoration](STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Hebitian Restoration](STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`)
-- depth 1: [Hebitian Restoration](STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
-- depth 1: [Hebitian Restoration](STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`) <- **this event**
+- depth 0: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1000.md) (`STH_cardassian_story.1000`)
+- depth 1: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1001.md) (`STH_cardassian_story.1001`)
+- depth 1: [Hebitian Restoration](https://www.stnewhorizons.org/ai/events/STH_cardassian_story.1002.md) (`STH_cardassian_story.1002`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

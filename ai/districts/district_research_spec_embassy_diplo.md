@@ -2,7 +2,7 @@
 
 - **Type:** District
 - **ID:** `district_research_spec_embassy_diplo`
-- **Listed in:** [Districts](index.md)
+- **Listed in:** [Districts](https://www.stnewhorizons.org/ai/districts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_spec_embassy_diplo](https://www.stnewhorizons.org/economy.html?tab=districts&select=district_research_spec_embassy_diplo)
 
 ## Properties
@@ -37,13 +37,13 @@ Cost to build, upkeep and production:
 
 Job slots this district adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Diplomat](../jobs/diplomat.md) (`diplomat`): +200 (planet modifier)
+- [Diplomat](https://www.stnewhorizons.org/ai/jobs/diplomat.md) (`diplomat`): +200 (planet modifier)
 
 ## Resource links
 
 How this district appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) -2
+- **Upkeep:** [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) -2
 
 ## Modifiers
 
@@ -62,4 +62,4 @@ Conditions for the district to be available on a planet (`potential`):
 
 ---
 
-[Districts index](index.md) | [All areas](../index.md)
+[Districts index](https://www.stnewhorizons.org/ai/districts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

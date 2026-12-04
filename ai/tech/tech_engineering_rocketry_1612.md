@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_rocketry_1612`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1612](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_rocketry_1612)
 
 ## Properties
@@ -26,7 +26,7 @@ Using various EM, optical and subspace sensors and scanners, we are now able to 
 
 All of these must be researched first:
 
-- [High Yield Fusion Explosives](tech_engineering_nuclear_702.md) (`tech_engineering_nuclear_702`)
+- [High Yield Fusion Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_nuclear_702.md) (`tech_engineering_nuclear_702`)
 
 ## Leads to
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Mine Sweeper](../components/required_aura_battleship_sweeper.md) (`required_aura_battleship_sweeper`)
-- [Mine Sweeper](../components/required_aura_cruiser_sweeper.md) (`required_aura_cruiser_sweeper`)
-- [Mine Sweeper](../components/required_aura_destroyer_sweeper.md) (`required_aura_destroyer_sweeper`)
+- [Mine Sweeper](https://www.stnewhorizons.org/ai/components/required_aura_battleship_sweeper.md) (`required_aura_battleship_sweeper`)
+- [Mine Sweeper](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_sweeper.md) (`required_aura_cruiser_sweeper`)
+- [Mine Sweeper](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_sweeper.md) (`required_aura_destroyer_sweeper`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

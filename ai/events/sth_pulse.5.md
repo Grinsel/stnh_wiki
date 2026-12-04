@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_pulse.5`
-- **Listed in:** [Events > sth_pulse](groups/sth-pulse.md)
+- **Listed in:** [Events > sth_pulse](https://www.stnewhorizons.org/ai/events/groups/sth-pulse.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.5](https://www.stnewhorizons.org/events.html?namespace=sth_pulse&selectedEvent=sth_pulse.5)
 
 ## Properties
@@ -30,33 +30,33 @@ Executed as soon as the event fires, before the player picks an option:
   - Has researched **Constitution & Federation Class Heavy Cruisers**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.3](sthera.3.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.3](https://www.stnewhorizons.org/ai/events/sthera.3.md) after 360 days (random delay up to 30 days)
 - **If the following is true:**
   - Country flag *"starfleet_tos"* is set
   - Has researched **The Grand Experiment**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.2](sthera.2.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.2](https://www.stnewhorizons.org/ai/events/sthera.2.md) after 360 days (random delay up to 30 days)
   - Set country flag *"new_era_in_progress"* (3000 days)
 - **If the following is true:**
   - Country flag *"starfleet_ent"* is set
   - Has researched **The Galaxy Project**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.1](sthera.1.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.1](https://www.stnewhorizons.org/ai/events/sthera.1.md) after 360 days (random delay up to 30 days)
   - Set country flag *"new_era_in_progress"* (3000 days)
 - **If the following is true:**
   - Country flag *"generic_tmp"* is set
   - Has researched **Advanced Starbase Construction Methods**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.15](sthera.15.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.15](https://www.stnewhorizons.org/ai/events/sthera.15.md) after 360 days (random delay up to 30 days)
 - **If the following is true:**
   - Country flag *"generic_tos"* is set
   - Has researched **Planetary Scale Construction**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.14](sthera.14.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.14](https://www.stnewhorizons.org/ai/events/sthera.14.md) after 360 days (random delay up to 30 days)
   - Set country flag *"new_era_in_progress"* (3000 days)
 - **If the following is true:**
   - Country flag *"generic_ent"* is set
@@ -64,59 +64,59 @@ Executed as soon as the event fires, before the player picks an option:
   - Has researched **Cruiser Blueprints**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.13](sthera.13.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.13](https://www.stnewhorizons.org/ai/events/sthera.13.md) after 360 days (random delay up to 30 days)
   - Set country flag *"new_era_in_progress"* (3000 days)
 - **If the following is true:**
   - Country flag *"borg_tmp"* is set
   - Has researched **Advanced Starbase Construction Methods**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.19](sthera.19.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.19](https://www.stnewhorizons.org/ai/events/sthera.19.md) after 360 days (random delay up to 30 days)
 - **If the following is true:**
   - Country flag *"borg_tos"* is set
   - Has researched **Planetary Scale Construction**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.18](sthera.18.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.18](https://www.stnewhorizons.org/ai/events/sthera.18.md) after 360 days (random delay up to 30 days)
   - Set country flag *"new_era_in_progress"* (3000 days)
 - **If the following is true:**
   - Country flag *"borg_ent"* is set
   - Has researched **Large Scale Space Manufacturing**
   - **Not:** Country flag *"new_era_in_progress"* is set
 - **Then do:**
-  - Trigger event [sthera.17](sthera.17.md) after 360 days (random delay up to 30 days)
+  - Trigger event [sthera.17](https://www.stnewhorizons.org/ai/events/sthera.17.md) after 360 days (random delay up to 30 days)
   - Set country flag *"new_era_in_progress"* (3000 days)
 
 ## Triggers (9)
 
 Events this event fires:
 
-- [A Bold New Era](sthera.1.md) (`sthera.1`) - from the event's own effects (not a specific option)
-- [A Bold New Era](sthera.2.md) (`sthera.2`) - from the event's own effects (not a specific option)
-- [A Bold New Era](sthera.3.md) (`sthera.3`) - from the event's own effects (not a specific option)
-- [A New Era](sthera.13.md) (`sthera.13`) - from the event's own effects (not a specific option)
-- [A New Era](sthera.14.md) (`sthera.14`) - from the event's own effects (not a specific option)
-- [A New Era](sthera.15.md) (`sthera.15`) - from the event's own effects (not a specific option)
-- [The Geometry of Change](sthera.17.md) (`sthera.17`) - from the event's own effects (not a specific option)
-- [The Geometry of Change](sthera.18.md) (`sthera.18`) - from the event's own effects (not a specific option)
-- [The Geometry of Change](sthera.19.md) (`sthera.19`) - from the event's own effects (not a specific option)
+- [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.1.md) (`sthera.1`) - from the event's own effects (not a specific option)
+- [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.2.md) (`sthera.2`) - from the event's own effects (not a specific option)
+- [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.3.md) (`sthera.3`) - from the event's own effects (not a specific option)
+- [A New Era](https://www.stnewhorizons.org/ai/events/sthera.13.md) (`sthera.13`) - from the event's own effects (not a specific option)
+- [A New Era](https://www.stnewhorizons.org/ai/events/sthera.14.md) (`sthera.14`) - from the event's own effects (not a specific option)
+- [A New Era](https://www.stnewhorizons.org/ai/events/sthera.15.md) (`sthera.15`) - from the event's own effects (not a specific option)
+- [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.17.md) (`sthera.17`) - from the event's own effects (not a specific option)
+- [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.18.md) (`sthera.18`) - from the event's own effects (not a specific option)
+- [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.19.md) (`sthera.19`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`sth_pulse.5`](sth_pulse.5.md) (this event); this event is at depth 0.
+Part of a chain of 10 events linked by triggering. Chain start: [`sth_pulse.5`](https://www.stnewhorizons.org/ai/events/sth_pulse.5.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_pulse.5`](sth_pulse.5.md) <- **this event**
-- depth 1: [A Bold New Era](sthera.1.md) (`sthera.1`)
-- depth 1: [A New Era](sthera.13.md) (`sthera.13`)
-- depth 1: [A New Era](sthera.14.md) (`sthera.14`)
-- depth 1: [A New Era](sthera.15.md) (`sthera.15`)
-- depth 1: [The Geometry of Change](sthera.17.md) (`sthera.17`)
-- depth 1: [The Geometry of Change](sthera.18.md) (`sthera.18`)
-- depth 1: [The Geometry of Change](sthera.19.md) (`sthera.19`)
-- depth 1: [A Bold New Era](sthera.2.md) (`sthera.2`)
-- depth 1: [A Bold New Era](sthera.3.md) (`sthera.3`)
+- depth 0: [`sth_pulse.5`](https://www.stnewhorizons.org/ai/events/sth_pulse.5.md) <- **this event**
+- depth 1: [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.1.md) (`sthera.1`)
+- depth 1: [A New Era](https://www.stnewhorizons.org/ai/events/sthera.13.md) (`sthera.13`)
+- depth 1: [A New Era](https://www.stnewhorizons.org/ai/events/sthera.14.md) (`sthera.14`)
+- depth 1: [A New Era](https://www.stnewhorizons.org/ai/events/sthera.15.md) (`sthera.15`)
+- depth 1: [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.17.md) (`sthera.17`)
+- depth 1: [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.18.md) (`sthera.18`)
+- depth 1: [The Geometry of Change](https://www.stnewhorizons.org/ai/events/sthera.19.md) (`sthera.19`)
+- depth 1: [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.2.md) (`sthera.2`)
+- depth 1: [A Bold New Era](https://www.stnewhorizons.org/ai/events/sthera.3.md) (`sthera.3`)
 
 ## Flags set by this event
 
@@ -124,4 +124,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

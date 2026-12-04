@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_resort_capital_2`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resort_capital_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resort_capital_2)
 
 ## Properties
@@ -23,18 +23,18 @@ Capitol Building Ensuring the freeflow of visitors to the resort and ensuring th
 
 All of these technologies must be researched before the building becomes available:
 
-- [Guild of Entertainment Directors](../tech/tech_society_02420.md) (`tech_society_02420`)
+- [Guild of Entertainment Directors](https://www.stnewhorizons.org/ai/tech/tech_society_02420.md) (`tech_society_02420`)
 
 ## Upgrades To
 
-- [Resort Nexus](building_resort_capital_3.md) (`building_resort_capital_3`)
+- [Resort Nexus](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_3.md) (`building_resort_capital_3`)
 
 ## Upgrade chain (4 levels)
 
-1. [Resort Centre](building_resort_capital_2.md) (`building_resort_capital_2`) (this building)
-2. [Resort Nexus](building_resort_capital_3.md) (`building_resort_capital_3`)
-3. [Galactic Leisure Hub](building_resort_capital_4.md) (`building_resort_capital_4`)
-4. [The Omni-Resort](building_resort_capital_5.md) (`building_resort_capital_5`)
+1. [Resort Centre](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_2.md) (`building_resort_capital_2`) (this building)
+2. [Resort Nexus](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_3.md) (`building_resort_capital_3`)
+3. [Galactic Leisure Hub](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_4.md) (`building_resort_capital_4`)
+4. [The Omni-Resort](https://www.stnewhorizons.org/ai/buildings/building_resort_capital_5.md) (`building_resort_capital_5`)
 
 ## Resources
 
@@ -48,15 +48,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Reservation Caretaker](../jobs/caretaker.md) (`caretaker`): +100 (planet modifier)
-- [Trader](../jobs/commerce.md) (`commerce`): +100 (planet modifier)
-- [Entertainer](../jobs/entertainer.md) (`entertainer`): +400 (planet modifier)
+- [Reservation Caretaker](https://www.stnewhorizons.org/ai/jobs/caretaker.md) (`caretaker`): +100 (planet modifier)
+- [Trader](https://www.stnewhorizons.org/ai/jobs/commerce.md) (`commerce`): +100 (planet modifier)
+- [Entertainer](https://www.stnewhorizons.org/ai/jobs/entertainer.md) (`entertainer`): +400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

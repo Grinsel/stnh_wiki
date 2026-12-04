@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_PHOTON_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_PHOTON_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_PHOTON_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Basic Photonic Torpedo: 2.7 Isotons
 
 Technologies required to use this component:
 
-- [Early Photonic Torpedo](../tech/tech_early_photonic.md) (`tech_early_photonic`)
+- [Early Photonic Torpedo](https://www.stnewhorizons.org/ai/tech/tech_early_photonic.md) (`tech_early_photonic`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Photonic Torpedo](TORPEDO_B_PHOTON_TORPEDO_2.md) (`TORPEDO_B_PHOTON_TORPEDO_2`)
-- **Upgrade path from here:** Light Basic Photonic Torpedo -> [Light Photonic Torpedo](TORPEDO_B_PHOTON_TORPEDO_2.md) (`TORPEDO_B_PHOTON_TORPEDO_2`) -> [Light Photon Torpedo](TORPEDO_B_PHOTON_TORPEDO_3.md) (`TORPEDO_B_PHOTON_TORPEDO_3`) -> [Light Type-4 Photon Torpedo](TORPEDO_B_PHOTON_TORPEDO_4.md) (`TORPEDO_B_PHOTON_TORPEDO_4`) -> [Light Type-6 Photon Torpedo](TORPEDO_B_PHOTON_TORPEDO_5.md) (`TORPEDO_B_PHOTON_TORPEDO_5`) -> [Light Type-8 Photon Torpedo](TORPEDO_B_PHOTON_TORPEDO_6.md) (`TORPEDO_B_PHOTON_TORPEDO_6`) -> [Light Rapid Mk. X Photon Torpedo](TORPEDO_B_PHOTON_TORPEDO_7a.md) (`TORPEDO_B_PHOTON_TORPEDO_7a`) -> [Light Rapid Mk. XII Photon Torpedo](TORPEDO_B_PHOTON_TORPEDO_8a.md) (`TORPEDO_B_PHOTON_TORPEDO_8a`)
+- **Upgrades to:** [Light Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_2.md) (`TORPEDO_B_PHOTON_TORPEDO_2`)
+- **Upgrade path from here:** Light Basic Photonic Torpedo -> [Light Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_2.md) (`TORPEDO_B_PHOTON_TORPEDO_2`) -> [Light Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_3.md) (`TORPEDO_B_PHOTON_TORPEDO_3`) -> [Light Type-4 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_4.md) (`TORPEDO_B_PHOTON_TORPEDO_4`) -> [Light Type-6 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_5.md) (`TORPEDO_B_PHOTON_TORPEDO_5`) -> [Light Type-8 Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_6.md) (`TORPEDO_B_PHOTON_TORPEDO_6`) -> [Light Rapid Mk. X Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_7a.md) (`TORPEDO_B_PHOTON_TORPEDO_7a`) -> [Light Rapid Mk. XII Photon Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_8a.md) (`TORPEDO_B_PHOTON_TORPEDO_8a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

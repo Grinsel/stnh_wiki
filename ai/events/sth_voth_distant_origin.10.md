@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_voth_distant_origin.10`
-- **Listed in:** [Events > sth_voth_distant_origin](groups/sth-voth-distant-origin.md)
+- **Listed in:** [Events > sth_voth_distant_origin](https://www.stnewhorizons.org/ai/events/groups/sth-voth-distant-origin.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.10](https://www.stnewhorizons.org/events.html?namespace=sth_voth_distant_origin&selectedEvent=sth_voth_distant_origin.10)
 
 ## Properties
@@ -43,11 +43,11 @@ Button text key: `sth_voth_distant_origin.10.a`
 - Set variable *"sth_voth_remembrance_pressure"* = 1
 - Gain Society Research +150
 - Apply modifier **"Uneasiness in the society"** for 1800 days
-- Trigger event [sth_voth_distant_origin.20](sth_voth_distant_origin.20.md) after 45 days (random delay up to 5 days)
+- Trigger event [sth_voth_distant_origin.20](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) after 45 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
+- [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
 
 ## Option 2 of 3: Seal the disputed vaults and suppress the speculation.
 
@@ -58,11 +58,11 @@ Button text key: `sth_voth_distant_origin.10.b`
 - Set variable *"sth_voth_doctrine_pressure"* = 1
 - Gain Unity +100
 - Apply modifier **"Suppress science"** for 1800 days
-- Trigger event [sth_voth_distant_origin.20](sth_voth_distant_origin.20.md) after 45 days (random delay up to 5 days)
+- Trigger event [sth_voth_distant_origin.20](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) after 45 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
+- [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
 
 ## Option 3 of 3: Expand security patrols around the archive decks.
 
@@ -72,28 +72,28 @@ Button text key: `sth_voth_distant_origin.10.c`
 
 - Set variable *"sth_voth_reclamation_pressure"* = 1
 - Gain Influence +50, Alloys +300
-- Trigger event [sth_voth_distant_origin.20](sth_voth_distant_origin.20.md) after 45 days (random delay up to 5 days)
+- Trigger event [sth_voth_distant_origin.20](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) after 45 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
+- [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`) - from option 1, option 2, option 3
+- [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [The Fossil Discontinuity](sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [The Fossil Discontinuity](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Fossil Discontinuity](sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`) <- **this event**
-- depth 1: [The Missing Cradle](sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
-- depth 2: [The Heresy Index](sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
+- depth 0: [The Fossil Discontinuity](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.10.md) (`sth_voth_distant_origin.10`) <- **this event**
+- depth 1: [The Missing Cradle](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.20.md) (`sth_voth_distant_origin.20`)
+- depth 2: [The Heresy Index](https://www.stnewhorizons.org/ai/events/sth_voth_distant_origin.30.md) (`sth_voth_distant_origin.30`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

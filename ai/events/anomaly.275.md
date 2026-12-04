@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.275`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.275](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.275)
 
 ## Properties
@@ -55,11 +55,11 @@ The option is only shown if:
       - `max = 500`
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.5](story.5.md) after 30 days
+    - Trigger event [story.5](https://www.stnewhorizons.org/ai/events/story.5.md) after 30 days
 
 ### Triggers events
 
-- [Contact Report: Remnants](story.5.md) (`story.5`)
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 
 ## Option 2 of 2: Leave the alien devilry be.
 
@@ -82,28 +82,28 @@ The option is only shown if:
     - `max = 100`
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.5](story.5.md) after 30 days
+    - Trigger event [story.5](https://www.stnewhorizons.org/ai/events/story.5.md) after 30 days
 
 ### Triggers events
 
-- [Contact Report: Remnants](story.5.md) (`story.5`)
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Contact Report: Remnants](story.5.md) (`story.5`) - from option 1, option 2
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Abandoned Thrusting](anomaly.275.md) (`anomaly.275`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Abandoned Thrusting](https://www.stnewhorizons.org/ai/events/anomaly.275.md) (`anomaly.275`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

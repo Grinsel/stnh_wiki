@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_BASIC_1_F`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BASIC_1_F](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BASIC_1_F)
 
 ## Properties
@@ -45,8 +45,8 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-6 Tritanium Hull](REQUIRED_HULL_BASIC_2_F.md) (`REQUIRED_HULL_BASIC_2_F`)
-- **Upgrade path from here:** Type-6 Titanium Hull -> [Type-6 Tritanium Hull](REQUIRED_HULL_BASIC_2_F.md) (`REQUIRED_HULL_BASIC_2_F`) -> [Type-6 Tritanium-Magnesite Hull](REQUIRED_HULL_BASIC_3_F.md) (`REQUIRED_HULL_BASIC_3_F`)
+- **Upgrades to:** [Type-6 Tritanium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BASIC_2_F.md) (`REQUIRED_HULL_BASIC_2_F`)
+- **Upgrade path from here:** Type-6 Titanium Hull -> [Type-6 Tritanium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BASIC_2_F.md) (`REQUIRED_HULL_BASIC_2_F`) -> [Type-6 Tritanium-Magnesite Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BASIC_3_F.md) (`REQUIRED_HULL_BASIC_3_F`)
 
 ## Same component set
 
@@ -54,4 +54,4 @@ None (no technology required).
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

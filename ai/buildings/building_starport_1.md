@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_starport_1`
-- **Listed in:** [Buildings > Trade](groups/trade.md)
+- **Listed in:** [Buildings > Trade](https://www.stnewhorizons.org/ai/buildings/groups/trade.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_starport_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_starport_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Manufacturing Building Not much more than a clearing and some basic facilities f
 
 All of these technologies must be researched before the building becomes available:
 
-- [Universal Currency](../tech/tech_society_biology_1021.md) (`tech_society_biology_1021`)
+- [Universal Currency](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1021.md) (`tech_society_biology_1021`)
 
 ## Resources
 
@@ -40,7 +40,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Latinum](../resources/sr_latinum.md) (`sr_latinum`) +5
+- **Produces:** [Latinum](https://www.stnewhorizons.org/ai/resources/sr_latinum.md) (`sr_latinum`) +5
 
 ## Modifiers
 
@@ -68,4 +68,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

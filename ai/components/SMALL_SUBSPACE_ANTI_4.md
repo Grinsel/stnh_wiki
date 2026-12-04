@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_SUBSPACE_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SUBSPACE_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SUBSPACE_ANTI_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Subspace Disruption Field Projector: 31 Gigawatts
 
 Technologies required to use this component:
 
-- [Subspace Disruption Field Projector](../tech/tech_physics_01958.md) (`tech_physics_01958`)
+- [Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_01958.md) (`tech_physics_01958`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Subspace Surge Projector](SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`)
-- **Upgraded from:** [Light Higher-Subspace Radiation Weapon](SMALL_SUBSPACE_ANTI_3.md) (`SMALL_SUBSPACE_ANTI_3`)
-- **Upgrade path from here:** Light Subspace Disruption Field Projector -> [Light Subspace Surge Projector](SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`) -> [Light Subspace Fracture Projector](SMALL_SUBSPACE_ANTI_6.md) (`SMALL_SUBSPACE_ANTI_6`)
+- **Upgrades to:** [Light Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`)
+- **Upgraded from:** [Light Higher-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_3.md) (`SMALL_SUBSPACE_ANTI_3`)
+- **Upgrade path from here:** Light Subspace Disruption Field Projector -> [Light Subspace Surge Projector](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_5.md) (`SMALL_SUBSPACE_ANTI_5`) -> [Light Subspace Fracture Projector](https://www.stnewhorizons.org/ai/components/SMALL_SUBSPACE_ANTI_6.md) (`SMALL_SUBSPACE_ANTI_6`)
 
 ## Same component set (2)
 
 Other components in set `SUBSPACE_ANTI_4`:
 
-- [Heavy Subspace Disruption Field Projector](LARGE_SUBSPACE_ANTI_4.md) (`LARGE_SUBSPACE_ANTI_4`) - Large
-- [Medium Subspace Disruption Field Projector](MEDIUM_SUBSPACE_ANTI_4.md) (`MEDIUM_SUBSPACE_ANTI_4`) - Medium
+- [Heavy Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/components/LARGE_SUBSPACE_ANTI_4.md) (`LARGE_SUBSPACE_ANTI_4`) - Large
+- [Medium Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/components/MEDIUM_SUBSPACE_ANTI_4.md) (`MEDIUM_SUBSPACE_ANTI_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

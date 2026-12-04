@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13523`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13523](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13523)
 
 ## Properties
@@ -26,14 +26,14 @@ Situations arise that are too unimportant for a larger starship but still need t
 
 All of these must be researched first:
 
-- [Streamlined Hull Design](tech_engineering_13522.md) (`tech_engineering_13522`)
+- [Streamlined Hull Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_13522.md) (`tech_engineering_13522`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Future-Tech Overhaul](tech_engineering_03524.md) (`tech_engineering_03524`)
-- [Future-Tech Starship Design](tech_engineering_03599.md) (`tech_engineering_03599`)
+- [Future-Tech Overhaul](https://www.stnewhorizons.org/ai/tech/tech_engineering_03524.md) (`tech_engineering_03524`)
+- [Future-Tech Starship Design](https://www.stnewhorizons.org/ai/tech/tech_engineering_03599.md) (`tech_engineering_03599`)
 
 ## Effects
 
@@ -57,10 +57,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (3)
 
-- [Light Cruiser X](../ships/fed_light_cruiser_parliament.md) (`fed_light_cruiser_parliament`)
-- [Light Cruiser IX](../ships/fed_light_cruiser_saber.md) (`fed_light_cruiser_saber`)
-- [Light Cruiser VIII](../ships/fed_light_cruiser_steamrunner.md) (`fed_light_cruiser_steamrunner`)
+- [Light Cruiser X](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_parliament.md) (`fed_light_cruiser_parliament`)
+- [Light Cruiser IX](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_saber.md) (`fed_light_cruiser_saber`)
+- [Light Cruiser VIII](https://www.stnewhorizons.org/ai/ships/fed_light_cruiser_steamrunner.md) (`fed_light_cruiser_steamrunner`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

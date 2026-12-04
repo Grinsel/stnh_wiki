@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `deep_space_station_upgrade_stage_3`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=deep_space_station_upgrade_stage_3](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=deep_space_station_upgrade_stage_3)
 
 ## Description
@@ -102,7 +102,7 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`deep_space_station_upgrade_stage_N`, usually the construction stages in order): [Upgrade Deep Space Station](deep_space_station_upgrade_stage_1.md) (`deep_space_station_upgrade_stage_1`) -> [Upgrade Nor Class Facility](deep_space_station_upgrade_stage_2.md) (`deep_space_station_upgrade_stage_2`) -> **this entry** (`deep_space_station_upgrade_stage_3`)
+- Same series (`deep_space_station_upgrade_stage_N`, usually the construction stages in order): [Upgrade Deep Space Station](https://www.stnewhorizons.org/ai/megastructures/deep_space_station_upgrade_stage_1.md) (`deep_space_station_upgrade_stage_1`) -> [Upgrade Nor Class Facility](https://www.stnewhorizons.org/ai/megastructures/deep_space_station_upgrade_stage_2.md) (`deep_space_station_upgrade_stage_2`) -> **this entry** (`deep_space_station_upgrade_stage_3`)
 
 ## Flags set
 
@@ -115,4 +115,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

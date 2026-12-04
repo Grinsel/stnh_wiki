@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PULSAR_PLASMA_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PULSAR_PLASMA_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PULSAR_PLASMA_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Plasma Pulse Cannon II: 1800 Megawatts
 
 Technologies required to use this component:
 
-- [Coherent Pulsar Cannon](../tech/tech_physics_plasma_250.md) (`tech_physics_plasma_250`)
+- [Coherent Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_250.md) (`tech_physics_plasma_250`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Plasma Pulse Cannon III](SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`)
-- **Upgraded from:** [Light Plasma Pulse Cannon](SMALL_PULSAR_PLASMA_1.md) (`SMALL_PULSAR_PLASMA_1`)
-- **Upgrade path from here:** Light Plasma Pulse Cannon II -> [Light Plasma Pulse Cannon III](SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`) -> [Light Plasma Pulse Cannon IV](SMALL_PULSAR_PLASMA_4.md) (`SMALL_PULSAR_PLASMA_4`)
+- **Upgrades to:** [Light Plasma Pulse Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`)
+- **Upgraded from:** [Light Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_1.md) (`SMALL_PULSAR_PLASMA_1`)
+- **Upgrade path from here:** Light Plasma Pulse Cannon II -> [Light Plasma Pulse Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_3.md) (`SMALL_PULSAR_PLASMA_3`) -> [Light Plasma Pulse Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PULSAR_PLASMA_4.md) (`SMALL_PULSAR_PLASMA_4`)
 
 ## Same component set (1)
 
 Other components in set `PULSAR_PLASMA_2`:
 
-- [Medium Plasma Pulse Cannon II](MEDIUM_PULSAR_PLASMA_2.md) (`MEDIUM_PULSAR_PLASMA_2`) - Medium
+- [Medium Plasma Pulse Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSAR_PLASMA_2.md) (`MEDIUM_PULSAR_PLASMA_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `crisis.4150`
-- **Listed in:** [Events > crisis](groups/crisis.md)
+- **Listed in:** [Events > crisis](https://www.stnewhorizons.org/ai/events/groups/crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4150](https://www.stnewhorizons.org/events.html?namespace=crisis&selectedEvent=crisis.4150)
 
 ## Properties
@@ -88,4 +88,4 @@ Button text key: `crisis.4150.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

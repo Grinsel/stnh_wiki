@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.135`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.135](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.135)
 
 ## Properties
@@ -56,24 +56,24 @@ Button text key: `STH_federation_flavour.134.a`
 
 Events that fire this event:
 
-- [Criminal Underworld Concerns](STH_federation_flavour.132.md) (`STH_federation_flavour.132`) - via option 3 "Accept the request."
+- [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.md) (`STH_federation_flavour.132`) - via option 3 "Accept the request."
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Criminal Underworld Concerns](STH_federation_flavour.131.md) (`STH_federation_flavour.131`); this event is at depth 2.
+Part of a chain of 10 events linked by triggering. Chain start: [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.md) (`STH_federation_flavour.131`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Criminal Underworld Concerns](STH_federation_flavour.131.md) (`STH_federation_flavour.131`)
-- depth 1: [Criminal Underworld Concerns](STH_federation_flavour.132.md) (`STH_federation_flavour.132`)
-- depth 1: [\[temp_target.GetName\] agrees to remove crime](STH_federation_flavour.133.md) (`STH_federation_flavour.133`)
-- depth 1: [Message from Member World](STH_federation_flavour.136.md) (`STH_federation_flavour.136`)
-- depth 2: [Bribe Requested](STH_federation_flavour.134.md) (`STH_federation_flavour.134`)
-- depth 2: [\[temp_target.GetName\] refuse to change](STH_federation_flavour.135.md) (`STH_federation_flavour.135`) <- **this event**
-- depth 2: [Slaving Concerns](STH_federation_flavour.137.md) (`STH_federation_flavour.137`)
-- depth 3: [Slaving Concerns](STH_federation_flavour.138.md) (`STH_federation_flavour.138`)
-- depth 4: [\[temp_target.GetName\] agrees to remove crime](STH_federation_flavour.139.md) (`STH_federation_flavour.139`)
-- depth 4: [\[temp_target.GetName\] refuses to change](STH_federation_flavour.140.md) (`STH_federation_flavour.140`)
+- depth 0: [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.md) (`STH_federation_flavour.131`)
+- depth 1: [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.md) (`STH_federation_flavour.132`)
+- depth 1: [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.md) (`STH_federation_flavour.133`)
+- depth 1: [Message from Member World](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.md) (`STH_federation_flavour.136`)
+- depth 2: [Bribe Requested](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.134.md) (`STH_federation_flavour.134`)
+- depth 2: [\[temp_target.GetName\] refuse to change](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.135.md) (`STH_federation_flavour.135`) <- **this event**
+- depth 2: [Slaving Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.137.md) (`STH_federation_flavour.137`)
+- depth 3: [Slaving Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.138.md) (`STH_federation_flavour.138`)
+- depth 4: [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.139.md) (`STH_federation_flavour.139`)
+- depth 4: [\[temp_target.GetName\] refuses to change](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.140.md) (`STH_federation_flavour.140`)
 
 ## Flags set by this event
 
@@ -81,4 +81,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_978`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_978](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_978)
 
 ## Properties
@@ -26,7 +26,7 @@ The vast technological advances of the last century open up a whole new world of
 
 All of these must be researched first:
 
-- [Centralised Army Command](tech_society_centralized_403.md) (`tech_society_centralized_403`)
+- [Centralised Army Command](https://www.stnewhorizons.org/ai/tech/tech_society_centralized_403.md) (`tech_society_centralized_403`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

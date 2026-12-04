@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `arkship.725`
-- **Listed in:** [Events > arkship](groups/arkship.md)
+- **Listed in:** [Events > arkship](https://www.stnewhorizons.org/ai/events/groups/arkship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.725](https://www.stnewhorizons.org/events.html?namespace=arkship&selectedEvent=arkship.725)
 
 ## Properties
@@ -54,26 +54,26 @@ Executed after the player has picked an option (whichever it is):
 
 - **The owner:**
   - ***Behind the scenes:***
-    - Trigger event [arkship.1](arkship.1.md) after 5400 days (random delay up to 1800 days)
+    - Trigger event [arkship.1](https://www.stnewhorizons.org/ai/events/arkship.1.md) after 5400 days (random delay up to 1800 days)
 - Destroy Situation: This
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`arkship.1`](arkship.1.md) - from the event's own effects (not a specific option)
+- [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Primary Logic Override Confirmed](arkship.725.md) (`arkship.725`) <- **this event**
-- depth 1: [`arkship.1`](arkship.1.md)
-- depth 2: [`nomads.7000`](nomads.7000.md)
-- depth 3: [Drifters and Settlers](STH_nomads.7005.md) (`STH_nomads.7005`)
+- depth 0: [Primary Logic Override Confirmed](https://www.stnewhorizons.org/ai/events/arkship.725.md) (`arkship.725`) <- **this event**
+- depth 1: [`arkship.1`](https://www.stnewhorizons.org/ai/events/arkship.1.md)
+- depth 2: [`nomads.7000`](https://www.stnewhorizons.org/ai/events/nomads.7000.md)
+- depth 3: [Drifters and Settlers](https://www.stnewhorizons.org/ai/events/STH_nomads.7005.md) (`STH_nomads.7005`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_science.10`
-- **Listed in:** [Events > STH_science](groups/sth-science.md)
+- **Listed in:** [Events > STH_science](https://www.stnewhorizons.org/ai/events/groups/sth-science.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.10](https://www.stnewhorizons.org/events.html?namespace=STH_science&selectedEvent=STH_science.10)
 
 ## Properties
@@ -127,11 +127,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.20](STH_science.20.md)
+  - Trigger event [STH_science.20](https://www.stnewhorizons.org/ai/events/STH_science.20.md)
 
 ### Triggers events
 
-- [Research Focus Department](STH_science.20.md) (`STH_science.20`)
+- [Research Focus Department](https://www.stnewhorizons.org/ai/events/STH_science.20.md) (`STH_science.20`)
 
 ## Option 4 of 7: Research rare or special technologies.
 
@@ -149,11 +149,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.300](STH_science.300.md)
+  - Trigger event [STH_science.300](https://www.stnewhorizons.org/ai/events/STH_science.300.md)
 
 ### Triggers events
 
-- [Starfleet Science and Engineering](STH_science.300.md) (`STH_science.300`)
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.300.md) (`STH_science.300`)
 
 ## Option 5 of 7: Visit Science Council to adjust research focus.
 
@@ -175,7 +175,7 @@ The option is only shown if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [theFederation.99](theFederation.99.md)
+  - Trigger event [theFederation.99](https://www.stnewhorizons.org/ai/events/theFederation.99.md)
 
 ### AI weight
 
@@ -185,7 +185,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.99.md) (`theFederation.99`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.99.md) (`theFederation.99`)
 
 ## Option 6 of 7: Recruit Scientists from the Science Division.
 
@@ -203,11 +203,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_science.200](STH_science.200.md)
+  - Trigger event [STH_science.200](https://www.stnewhorizons.org/ai/events/STH_science.200.md)
 
 ### Triggers events
 
-- [Starfleet Science and Engineering](STH_science.200.md) (`STH_science.200`)
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.200.md) (`STH_science.200`)
 
 ## Option 7 of 7: End Session.
 
@@ -228,38 +228,38 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 11 "Science Institute Menu."
-- [`STH_science.1`](STH_science.1.md) - via its own effects (not a specific option)
-- [Research Focus Department](STH_science.20.md) (`STH_science.20`) - via option 4 "Back."
-- [Starfleet Science and Engineering](STH_science.200.md) (`STH_science.200`) - via option 9 "Back."
-- [Starfleet Science and Engineering](STH_science.300.md) (`STH_science.300`) - via option 30 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.99.md) (`theFederation.99`) - via option 2 "Back."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 11 "Science Institute Menu."
+- [`STH_science.1`](https://www.stnewhorizons.org/ai/events/STH_science.1.md) - via its own effects (not a specific option)
+- [Research Focus Department](https://www.stnewhorizons.org/ai/events/STH_science.20.md) (`STH_science.20`) - via option 4 "Back."
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.200.md) (`STH_science.200`) - via option 9 "Back."
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.300.md) (`STH_science.300`) - via option 30 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.99.md) (`theFederation.99`) - via option 2 "Back."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Research Focus Department](STH_science.20.md) (`STH_science.20`) - from option 3
-- [Starfleet Science and Engineering](STH_science.200.md) (`STH_science.200`) - from option 6
-- [Starfleet Science and Engineering](STH_science.300.md) (`STH_science.300`) - from option 4
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.99.md) (`theFederation.99`) - from option 5
+- [Research Focus Department](https://www.stnewhorizons.org/ai/events/STH_science.20.md) (`STH_science.20`) - from option 3
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.200.md) (`STH_science.200`) - from option 6
+- [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.300.md) (`STH_science.300`) - from option 4
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.99.md) (`theFederation.99`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Starfleet Science and Engineering](STH_science.10.md) (`STH_science.10`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Starfleet Science and Engineering](https://www.stnewhorizons.org/ai/events/STH_science.10.md) (`STH_science.10`) <- **this event**
 
 ## Flags set by this event
 
@@ -267,4 +267,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

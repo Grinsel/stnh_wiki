@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theCrossing_event.30`
-- **Listed in:** [Events > STH_theCrossing_event](groups/sth-thecrossing-event.md)
+- **Listed in:** [Events > STH_theCrossing_event](https://www.stnewhorizons.org/ai/events/groups/sth-thecrossing-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theCrossing_event&selectedEvent=STH_theCrossing_event.30](https://www.stnewhorizons.org/events.html?namespace=STH_theCrossing_event&selectedEvent=STH_theCrossing_event.30)
 
 ## Properties
@@ -37,11 +37,11 @@ Button text key: `STH_theCrossing_event.30.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_theCrossing_event.40](STH_theCrossing_event.40.md) after 1 days
+  - Trigger event [STH_theCrossing_event.40](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.40.md) after 1 days
 
 ### Triggers events
 
-- [The Crossing](STH_theCrossing_event.40.md) (`STH_theCrossing_event.40`)
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.40.md) (`STH_theCrossing_event.40`)
 
 ## Option 2 of 2: Investigate countermeasures.
 
@@ -50,36 +50,36 @@ Button text key: `STH_theCrossing_event.30.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_theCrossing_event.50](STH_theCrossing_event.50.md) after 1 days
+  - Trigger event [STH_theCrossing_event.50](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.50.md) after 1 days
 
 ### Triggers events
 
-- [The Crossing](STH_theCrossing_event.50.md) (`STH_theCrossing_event.50`)
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.50.md) (`STH_theCrossing_event.50`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [The Crossing](STH_theCrossing_event.10.md) (`STH_theCrossing_event.10`) - via option 2 "Investigate the interior."
-- [The Crossing](STH_theCrossing_event.20.md) (`STH_theCrossing_event.20`) - via option 1 "Investigate the interior."
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.10.md) (`STH_theCrossing_event.10`) - via option 2 "Investigate the interior."
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.20.md) (`STH_theCrossing_event.20`) - via option 1 "Investigate the interior."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Crossing](STH_theCrossing_event.40.md) (`STH_theCrossing_event.40`) - from option 1
-- [The Crossing](STH_theCrossing_event.50.md) (`STH_theCrossing_event.50`) - from option 2
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.40.md) (`STH_theCrossing_event.40`) - from option 1
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.50.md) (`STH_theCrossing_event.50`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [The Crossing](STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Crossing](STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`)
-- depth 1: [The Crossing](STH_theCrossing_event.10.md) (`STH_theCrossing_event.10`)
-- depth 2: [The Crossing](STH_theCrossing_event.30.md) (`STH_theCrossing_event.30`) <- **this event**
+- depth 0: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`)
+- depth 1: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.10.md) (`STH_theCrossing_event.10`)
+- depth 2: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.30.md) (`STH_theCrossing_event.30`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `HydranKingdom`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=HydranKingdom](https://www.stnewhorizons.org/empires.html?tab=empires&select=HydranKingdom)
 
 ## Overview
@@ -24,8 +24,8 @@ The Hydrans is the official name of the Hydran government, a society run by nume
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Elective Monarchy](../governments/gov_elective_monarchy.md) (`gov_elective_monarchy`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Elective Monarchy](https://www.stnewhorizons.org/ai/governments/gov_elective_monarchy.md) (`gov_elective_monarchy`)
 - **Origin:** Spiritual Origins (`origin_spiritualist`)
 - **Ship Prefix:** HKS
 - **Culture:** `hydran_01`
@@ -41,8 +41,8 @@ The Hydrans is the official name of the Hydran government, a society run by nume
 
 ## Civics
 
-- [Philosopher King](../civics/civic_philosopher_king.md) (`civic_philosopher_king`)
-- [Feudal Society](../civics/civic_feudal_realm.md) (`civic_feudal_realm`)
+- [Philosopher King](https://www.stnewhorizons.org/ai/civics/civic_philosopher_king.md) (`civic_philosopher_king`)
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) (`civic_feudal_realm`)
 
 ## Species
 
@@ -67,11 +67,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Amphibian](../traits/trait_amphibian.md) (`trait_amphibian`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Complex Family Structures](../traits/trait_complex_family_structures.md) (`trait_complex_family_structures`)
-- [Repugnant](../traits/trait_repugnant.md) (`trait_repugnant`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Amphibian](https://www.stnewhorizons.org/ai/traits/trait_amphibian.md) (`trait_amphibian`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Complex Family Structures](https://www.stnewhorizons.org/ai/traits/trait_complex_family_structures.md) (`trait_complex_family_structures`)
+- [Repugnant](https://www.stnewhorizons.org/ai/traits/trait_repugnant.md) (`trait_repugnant`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Hydrix
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `High King`
 - **Ruler title female:** `High Queen`
 
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

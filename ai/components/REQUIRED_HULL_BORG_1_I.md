@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_BORG_1_I`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 2)](groups/utility.small.component-set-required-hull.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_1_I](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_BORG_1_I)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Living Metallic Hull](../tech/tech_borg_hull.md) (`tech_borg_hull`)
+- [Living Metallic Hull](https://www.stnewhorizons.org/ai/tech/tech_borg_hull.md) (`tech_borg_hull`)
 
 ## Resources
 
@@ -56,8 +56,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-9 Duranium PolyWeave Hull](REQUIRED_HULL_BORG_2_I.md) (`REQUIRED_HULL_BORG_2_I`)
-- **Upgrade path from here:** Type-9 Living Metallic Hull -> [Type-9 Duranium PolyWeave Hull](REQUIRED_HULL_BORG_2_I.md) (`REQUIRED_HULL_BORG_2_I`) -> [Type-9 Paricium Memory Foam Alloy Hull](REQUIRED_HULL_BORG_3_I.md) (`REQUIRED_HULL_BORG_3_I`) -> [Type-9 Duranium Buckyball Sheeting](REQUIRED_HULL_BORG_4_I.md) (`REQUIRED_HULL_BORG_4_I`) -> [Type-9 Kelindide-Victurium Composite Hull](REQUIRED_HULL_BORG_5_I.md) (`REQUIRED_HULL_BORG_5_I`) -> [Type-9 Tetraburnium Nano-Weave Hull](REQUIRED_HULL_BORG_6_I.md) (`REQUIRED_HULL_BORG_6_I`) -> [Type-9 Tritanium Mesh Hull](REQUIRED_HULL_BORG_7_I.md) (`REQUIRED_HULL_BORG_7_I`) -> [Type-9 Tritanium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_8_I.md) (`REQUIRED_HULL_BORG_8_I`) -> [Type-9 Victurium Shape Memory Alloy Hull](REQUIRED_HULL_BORG_9_I.md) (`REQUIRED_HULL_BORG_9_I`)
+- **Upgrades to:** [Type-9 Duranium PolyWeave Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_2_I.md) (`REQUIRED_HULL_BORG_2_I`)
+- **Upgrade path from here:** Type-9 Living Metallic Hull -> [Type-9 Duranium PolyWeave Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_2_I.md) (`REQUIRED_HULL_BORG_2_I`) -> [Type-9 Paricium Memory Foam Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_3_I.md) (`REQUIRED_HULL_BORG_3_I`) -> [Type-9 Duranium Buckyball Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_4_I.md) (`REQUIRED_HULL_BORG_4_I`) -> [Type-9 Kelindide-Victurium Composite Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_5_I.md) (`REQUIRED_HULL_BORG_5_I`) -> [Type-9 Tetraburnium Nano-Weave Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_6_I.md) (`REQUIRED_HULL_BORG_6_I`) -> [Type-9 Tritanium Mesh Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_7_I.md) (`REQUIRED_HULL_BORG_7_I`) -> [Type-9 Tritanium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_8_I.md) (`REQUIRED_HULL_BORG_8_I`) -> [Type-9 Victurium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_BORG_9_I.md) (`REQUIRED_HULL_BORG_9_I`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2170`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2170](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2170)
 
 ## Properties
@@ -79,26 +79,26 @@ Button text key: `STH_relics_flavour.2170.a`
 - **If the following is true:**
   - Country flag *"generations_relic_3"* is set
 - **Then do:**
-  - Trigger event [STH_relics_flavour.2171](STH_relics_flavour.2171.md) after 15 days
+  - Trigger event [STH_relics_flavour.2171](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2171.md) after 15 days
 
 ### Triggers events
 
-- [Remove Starship Wreckage](STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`)
+- [Remove Starship Wreckage](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Remove Starship Wreckage](STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`) - from option 1
+- [Remove Starship Wreckage](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Starship Crash Site](STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Starship Crash Site](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Starship Crash Site](STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`) <- **this event**
-- depth 1: [Remove Starship Wreckage](STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`)
+- depth 0: [Starship Crash Site](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2170.md) (`STH_relics_flavour.2170`) <- **this event**
+- depth 1: [Remove Starship Wreckage](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2171.md) (`STH_relics_flavour.2171`)
 
 ## Flags set by this event
 
@@ -106,4 +106,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

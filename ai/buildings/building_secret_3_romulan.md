@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_3_romulan`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_3_romulan](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_3_romulan)
 
 ## Properties
@@ -24,17 +24,17 @@ Government Facility This facility represents the pinnacle of Romulan intelligenc
 
 All of these technologies must be researched before the building becomes available:
 
-- [Psionic Operatives](../tech/tech_society_biology_1067.md) (`tech_society_biology_1067`)
+- [Psionic Operatives](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1067.md) (`tech_society_biology_1067`)
 
 ## Upgraded from
 
-- [Renovated Tal Shiar HQ](building_secret_2_romulan.md) (`building_secret_2_romulan`)
+- [Renovated Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_romulan.md) (`building_secret_2_romulan`)
 
 ## Upgrade chain (3 levels)
 
-1. [Tal Shiar HQ](building_secret_1_romulan.md) (`building_secret_1_romulan`)
-2. [Renovated Tal Shiar HQ](building_secret_2_romulan.md) (`building_secret_2_romulan`)
-3. [Enhanced Tal Shiar HQ](building_secret_3_romulan.md) (`building_secret_3_romulan`) (this building)
+1. [Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_romulan.md) (`building_secret_1_romulan`)
+2. [Renovated Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_romulan.md) (`building_secret_2_romulan`)
+3. [Enhanced Tal Shiar HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_3_romulan.md) (`building_secret_3_romulan`) (this building)
 
 ## Resources
 
@@ -50,13 +50,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Continuing Committee Senator](../jobs/high_senator.md) (`high_senator`): +300 (planet modifier)
+- [Continuing Committee Senator](https://www.stnewhorizons.org/ai/jobs/high_senator.md) (`high_senator`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +8
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +8
 
 ## Modifiers
 
@@ -85,4 +85,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

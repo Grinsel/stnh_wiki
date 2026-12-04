@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2002`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2002](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2002)
 
 ## Properties
@@ -91,18 +91,18 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Vulcan Archaeologist](STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`) - via option 1 "We agree.", option 2 "We agree, it is our heritage."
+- [Vulcan Archaeologist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`) - via option 1 "We agree.", option 2 "We agree, it is our heritage."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_relics_flavour.2000`](STH_relics_flavour.2000.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_relics_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2000.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.2000`](STH_relics_flavour.2000.md)
-- depth 1: [Vulcan Archaeologist](STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`)
-- depth 2: [Stone of Gol](STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`) <- **this event**
+- depth 0: [`STH_relics_flavour.2000`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2000.md)
+- depth 1: [Vulcan Archaeologist](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2001.md) (`STH_relics_flavour.2001`)
+- depth 2: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2002.md) (`STH_relics_flavour.2002`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

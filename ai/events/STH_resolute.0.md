@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_resolute.0`
-- **Listed in:** [Events > STH_resolute](groups/sth-resolute.md)
+- **Listed in:** [Events > STH_resolute](https://www.stnewhorizons.org/ai/events/groups/sth-resolute.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.0](https://www.stnewhorizons.org/events.html?namespace=STH_resolute&selectedEvent=STH_resolute.0)
 
 ## Properties
@@ -58,12 +58,12 @@ Button text key: `STH_resolute.0.a`
     - Remove country flag *"drydock_fed_light_cruiser_centaur"*
     - Set variable *"recomissioned_ships"* = 1
     - Set country flag *"5"* (1800 days)
-- Trigger event [STH_shipyards.529](STH_shipyards.529.md) after 200 days
+- Trigger event [STH_shipyards.529](https://www.stnewhorizons.org/ai/events/STH_shipyards.529.md) after 200 days
 - Set country flag *"resolute_complete"*
 
 ### Triggers events
 
-- [USS Resolute NCC-92317 Commissioned](STH_shipyards.529.md) (`STH_shipyards.529`)
+- [USS Resolute NCC-92317 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.529.md) (`STH_shipyards.529`)
 
 ### Flags set
 
@@ -118,24 +118,24 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [USS Resolute NCC-92317 Commissioned](STH_shipyards.529.md) (`STH_shipyards.529`) - from option 1
+- [USS Resolute NCC-92317 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.529.md) (`STH_shipyards.529`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Available Starship designs](STH_shipyards.31.md) (`STH_shipyards.31`)
-- depth 8: [USS Resolute NCC-92317 Commissioned](STH_shipyards.529.md) (`STH_shipyards.529`)
-- depth 9: [USS Resolute Ready for Action](STH_resolute.0.md) (`STH_resolute.0`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.31.md) (`STH_shipyards.31`)
+- depth 8: [USS Resolute NCC-92317 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.529.md) (`STH_shipyards.529`)
+- depth 9: [USS Resolute Ready for Action](https://www.stnewhorizons.org/ai/events/STH_resolute.0.md) (`STH_resolute.0`) <- **this event**
 
 ## Flags set by this event
 
@@ -143,4 +143,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tribbles.8`
-- **Listed in:** [Events > STH_tribbles](groups/sth-tribbles.md)
+- **Listed in:** [Events > STH_tribbles](https://www.stnewhorizons.org/ai/events/groups/sth-tribbles.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.8](https://www.stnewhorizons.org/events.html?namespace=STH_tribbles&selectedEvent=STH_tribbles.8)
 
 ## Properties
@@ -92,11 +92,11 @@ The option is only shown if:
 - **Set Timed Ship Flag:**
   - Flag: Tribble Missles Fired
   - `days = 5`
-- Trigger event [STH_tribbles.8](STH_tribbles.8.md) after 1 days
+- Trigger event [STH_tribbles.8](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) after 1 days
 
 ### Triggers events
 
-- [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`)
+- [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`)
 
 ### Flags set
 
@@ -116,43 +116,43 @@ Button text key: `STH_tribbles.8.b`
         - The leader exists
         - **The leader:**
           - Is Hero: **yes**
-      - Trigger event [STH_tribbles.9](STH_tribbles.9.md) after 1 days
+      - Trigger event [STH_tribbles.9](https://www.stnewhorizons.org/ai/events/STH_tribbles.9.md) after 1 days
     - **30:**
-      - Trigger event [STH_tribbles.10](STH_tribbles.10.md) after 1 days
+      - Trigger event [STH_tribbles.10](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) after 1 days
 
 ### Triggers events
 
-- [Victory!](STH_tribbles.9.md) (`STH_tribbles.9`)
-- [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`)
+- [Victory!](https://www.stnewhorizons.org/ai/events/STH_tribbles.9.md) (`STH_tribbles.9`)
+- [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Tribbles on the loose!](STH_tribbles.7.md) (`STH_tribbles.7`) - via option 1 "Actively remove the Tribbles."
-- [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`) - via option 1 "Fire Tribble Missiles."
+- [Tribbles on the loose!](https://www.stnewhorizons.org/ai/events/STH_tribbles.7.md) (`STH_tribbles.7`) - via option 1 "Actively remove the Tribbles."
+- [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`) - via option 1 "Fire Tribble Missiles."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`) - from option 1
-- [Victory!](STH_tribbles.9.md) (`STH_tribbles.9`) - from option 2
-- [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`) - from option 2
+- [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`) - from option 1
+- [Victory!](https://www.stnewhorizons.org/ai/events/STH_tribbles.9.md) (`STH_tribbles.9`) - from option 2
+- [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_tribbles.30`](STH_tribbles.30.md); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_tribbles.30`](https://www.stnewhorizons.org/ai/events/STH_tribbles.30.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_tribbles.30`](STH_tribbles.30.md)
-- depth 1: [Tribbles on the loose!](STH_tribbles.7.md) (`STH_tribbles.7`)
-- depth 2: [Ship destroyed!](STH_tribbles.10.md) (`STH_tribbles.10`)
-- depth 2: [Ship damaged](STH_tribbles.11.md) (`STH_tribbles.11`)
-- depth 2: [A Tribble free zone](STH_tribbles.12.md) (`STH_tribbles.12`)
-- depth 2: [Vessel under attack!](STH_tribbles.8.md) (`STH_tribbles.8`) <- **this event**
-- depth 3: [Victory!](STH_tribbles.9.md) (`STH_tribbles.9`)
+- depth 0: [`STH_tribbles.30`](https://www.stnewhorizons.org/ai/events/STH_tribbles.30.md)
+- depth 1: [Tribbles on the loose!](https://www.stnewhorizons.org/ai/events/STH_tribbles.7.md) (`STH_tribbles.7`)
+- depth 2: [Ship destroyed!](https://www.stnewhorizons.org/ai/events/STH_tribbles.10.md) (`STH_tribbles.10`)
+- depth 2: [Ship damaged](https://www.stnewhorizons.org/ai/events/STH_tribbles.11.md) (`STH_tribbles.11`)
+- depth 2: [A Tribble free zone](https://www.stnewhorizons.org/ai/events/STH_tribbles.12.md) (`STH_tribbles.12`)
+- depth 2: [Vessel under attack!](https://www.stnewhorizons.org/ai/events/STH_tribbles.8.md) (`STH_tribbles.8`) <- **this event**
+- depth 3: [Victory!](https://www.stnewhorizons.org/ai/events/STH_tribbles.9.md) (`STH_tribbles.9`)
 
 ## Flags set by this event
 
@@ -160,4 +160,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

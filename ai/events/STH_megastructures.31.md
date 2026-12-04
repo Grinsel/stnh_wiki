@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_megastructures.31`
-- **Listed in:** [Events > STH_megastructures](groups/sth-megastructures.md)
+- **Listed in:** [Events > STH_megastructures](https://www.stnewhorizons.org/ai/events/groups/sth-megastructures.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_megastructures&selectedEvent=STH_megastructures.31](https://www.stnewhorizons.org/events.html?namespace=STH_megastructures&selectedEvent=STH_megastructures.31)
 
 ## Properties
@@ -39,56 +39,56 @@ Executed as soon as the event fires, before the player picks an option:
       - Has Recycle Megastructure 1: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.1](STH_megastructures.1.md)
+      - Trigger event [STH_megastructures.1](https://www.stnewhorizons.org/ai/events/STH_megastructures.1.md)
   - **If the following is true:**
     - **The owner:**
       - Starfleet Graphical Culture: **yes**
       - Has Recycle Megastructure 2: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.2](STH_megastructures.2.md)
+      - Trigger event [STH_megastructures.2](https://www.stnewhorizons.org/ai/events/STH_megastructures.2.md)
   - **If the following is true:**
     - **The owner:**
       - Klingon Graphical Culture: **yes**
       - Has Recycle Megastructure 1: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.3](STH_megastructures.3.md)
+      - Trigger event [STH_megastructures.3](https://www.stnewhorizons.org/ai/events/STH_megastructures.3.md)
   - **If the following is true:**
     - **The owner:**
       - Klingon Graphical Culture: **yes**
       - Has Recycle Megastructure 2: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.4](STH_megastructures.4.md)
+      - Trigger event [STH_megastructures.4](https://www.stnewhorizons.org/ai/events/STH_megastructures.4.md)
   - **If the following is true:**
     - **The owner:**
       - Klingon Graphical Culture: **yes**
       - Has Recycle Megastructure 1: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.5](STH_megastructures.5.md)
+      - Trigger event [STH_megastructures.5](https://www.stnewhorizons.org/ai/events/STH_megastructures.5.md)
   - **If the following is true:**
     - **The owner:**
       - Romulan Graphical Culture: **yes**
       - Has Recycle Megastructure 2: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.6](STH_megastructures.6.md)
+      - Trigger event [STH_megastructures.6](https://www.stnewhorizons.org/ai/events/STH_megastructures.6.md)
   - **If the following is true:**
     - **The owner:**
       - Is Borg Empire: **yes**
       - Has Recycle Megastructure 1: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.7](STH_megastructures.7.md)
+      - Trigger event [STH_megastructures.7](https://www.stnewhorizons.org/ai/events/STH_megastructures.7.md)
   - **If the following is true:**
     - **The owner:**
       - Is Borg Empire: **yes**
       - Has Recycle Megastructure 2: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.8](STH_megastructures.8.md)
+      - Trigger event [STH_megastructures.8](https://www.stnewhorizons.org/ai/events/STH_megastructures.8.md)
   - **If the following is true:**
     - **The owner:**
       - Is Undine Empire: **no**
@@ -99,7 +99,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Has Recycle Megastructure 1: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.9](STH_megastructures.9.md)
+      - Trigger event [STH_megastructures.9](https://www.stnewhorizons.org/ai/events/STH_megastructures.9.md)
   - **If the following is true:**
     - **The owner:**
       - Is Undine Empire: **no**
@@ -110,7 +110,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Has Recycle Megastructure 2: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_megastructures.10](STH_megastructures.10.md)
+      - Trigger event [STH_megastructures.10](https://www.stnewhorizons.org/ai/events/STH_megastructures.10.md)
 
 ## Triggered by On-Actions
 
@@ -122,36 +122,36 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Starship Reclamation](STH_megastructures.1.md) (`STH_megastructures.1`) - from the event's own effects (not a specific option)
-- [Starship Reclamation](STH_megastructures.2.md) (`STH_megastructures.2`) - from the event's own effects (not a specific option)
-- [Vessel Retirement](STH_megastructures.3.md) (`STH_megastructures.3`) - from the event's own effects (not a specific option)
-- [Vessel Retirement](STH_megastructures.4.md) (`STH_megastructures.4`) - from the event's own effects (not a specific option)
-- [Starship Reclamation](STH_megastructures.5.md) (`STH_megastructures.5`) - from the event's own effects (not a specific option)
-- [Starship Reclamation](STH_megastructures.6.md) (`STH_megastructures.6`) - from the event's own effects (not a specific option)
-- [Asset Reclamation](STH_megastructures.7.md) (`STH_megastructures.7`) - from the event's own effects (not a specific option)
-- [Asset Reclamation](STH_megastructures.8.md) (`STH_megastructures.8`) - from the event's own effects (not a specific option)
-- [Vessel Recycling Centre](STH_megastructures.9.md) (`STH_megastructures.9`) - from the event's own effects (not a specific option)
-- [Vessel Recycling Centre](STH_megastructures.10.md) (`STH_megastructures.10`) - from the event's own effects (not a specific option)
+- [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.1.md) (`STH_megastructures.1`) - from the event's own effects (not a specific option)
+- [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.2.md) (`STH_megastructures.2`) - from the event's own effects (not a specific option)
+- [Vessel Retirement](https://www.stnewhorizons.org/ai/events/STH_megastructures.3.md) (`STH_megastructures.3`) - from the event's own effects (not a specific option)
+- [Vessel Retirement](https://www.stnewhorizons.org/ai/events/STH_megastructures.4.md) (`STH_megastructures.4`) - from the event's own effects (not a specific option)
+- [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.5.md) (`STH_megastructures.5`) - from the event's own effects (not a specific option)
+- [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.6.md) (`STH_megastructures.6`) - from the event's own effects (not a specific option)
+- [Asset Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.7.md) (`STH_megastructures.7`) - from the event's own effects (not a specific option)
+- [Asset Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.8.md) (`STH_megastructures.8`) - from the event's own effects (not a specific option)
+- [Vessel Recycling Centre](https://www.stnewhorizons.org/ai/events/STH_megastructures.9.md) (`STH_megastructures.9`) - from the event's own effects (not a specific option)
+- [Vessel Recycling Centre](https://www.stnewhorizons.org/ai/events/STH_megastructures.10.md) (`STH_megastructures.10`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [`STH_megastructures.30`](STH_megastructures.30.md); this event is at depth 2.
+Part of a chain of 12 events linked by triggering. Chain start: [`STH_megastructures.30`](https://www.stnewhorizons.org/ai/events/STH_megastructures.30.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_megastructures.30`](STH_megastructures.30.md)
-- depth 1: [Starship Reclamation](STH_megastructures.1.md) (`STH_megastructures.1`)
-- depth 1: [Vessel Recycling Centre](STH_megastructures.10.md) (`STH_megastructures.10`)
-- depth 1: [Starship Reclamation](STH_megastructures.2.md) (`STH_megastructures.2`)
-- depth 1: [Vessel Retirement](STH_megastructures.3.md) (`STH_megastructures.3`)
-- depth 1: [Vessel Retirement](STH_megastructures.4.md) (`STH_megastructures.4`)
-- depth 1: [Starship Reclamation](STH_megastructures.5.md) (`STH_megastructures.5`)
-- depth 1: [Starship Reclamation](STH_megastructures.6.md) (`STH_megastructures.6`)
-- depth 1: [Asset Reclamation](STH_megastructures.7.md) (`STH_megastructures.7`)
-- depth 1: [Asset Reclamation](STH_megastructures.8.md) (`STH_megastructures.8`)
-- depth 1: [Vessel Recycling Centre](STH_megastructures.9.md) (`STH_megastructures.9`)
-- depth 2: [`STH_megastructures.31`](STH_megastructures.31.md) <- **this event**
+- depth 0: [`STH_megastructures.30`](https://www.stnewhorizons.org/ai/events/STH_megastructures.30.md)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.1.md) (`STH_megastructures.1`)
+- depth 1: [Vessel Recycling Centre](https://www.stnewhorizons.org/ai/events/STH_megastructures.10.md) (`STH_megastructures.10`)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.2.md) (`STH_megastructures.2`)
+- depth 1: [Vessel Retirement](https://www.stnewhorizons.org/ai/events/STH_megastructures.3.md) (`STH_megastructures.3`)
+- depth 1: [Vessel Retirement](https://www.stnewhorizons.org/ai/events/STH_megastructures.4.md) (`STH_megastructures.4`)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.5.md) (`STH_megastructures.5`)
+- depth 1: [Starship Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.6.md) (`STH_megastructures.6`)
+- depth 1: [Asset Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.7.md) (`STH_megastructures.7`)
+- depth 1: [Asset Reclamation](https://www.stnewhorizons.org/ai/events/STH_megastructures.8.md) (`STH_megastructures.8`)
+- depth 1: [Vessel Recycling Centre](https://www.stnewhorizons.org/ai/events/STH_megastructures.9.md) (`STH_megastructures.9`)
+- depth 2: [`STH_megastructures.31`](https://www.stnewhorizons.org/ai/events/STH_megastructures.31.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

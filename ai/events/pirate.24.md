@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `pirate.24`
-- **Listed in:** [Events > pirate](groups/pirate.md)
+- **Listed in:** [Events > pirate](https://www.stnewhorizons.org/ai/events/groups/pirate.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.24](https://www.stnewhorizons.org/events.html?namespace=pirate&selectedEvent=pirate.24)
 
 ## Properties
@@ -36,9 +36,9 @@ Executed as soon as the event fires, before the player picks an option:
 - **If the following is true:**
   - Country flag *"rogue_jem_hadar"* is set
 - **Then do:**
-  - Trigger event [pirate.28](pirate.28.md)
+  - Trigger event [pirate.28](https://www.stnewhorizons.org/ai/events/pirate.28.md)
 - **Otherwise:**
-  - Trigger event [pirate.25](pirate.25.md)
+  - Trigger event [pirate.25](https://www.stnewhorizons.org/ai/events/pirate.25.md)
 
 ## Triggered by On-Actions
 
@@ -50,19 +50,19 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Pirate Station Raided](pirate.25.md) (`pirate.25`) - from the event's own effects (not a specific option)
-- [Rogue Jem'Hadar Station Destroyed](pirate.28.md) (`pirate.28`) - from the event's own effects (not a specific option)
+- [Pirate Station Raided](https://www.stnewhorizons.org/ai/events/pirate.25.md) (`pirate.25`) - from the event's own effects (not a specific option)
+- [Rogue Jem'Hadar Station Destroyed](https://www.stnewhorizons.org/ai/events/pirate.28.md) (`pirate.28`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`pirate.24`](pirate.24.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`pirate.24`](https://www.stnewhorizons.org/ai/events/pirate.24.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`pirate.24`](pirate.24.md) <- **this event**
-- depth 1: [Pirate Station Raided](pirate.25.md) (`pirate.25`)
-- depth 1: [Rogue Jem'Hadar Station Destroyed](pirate.28.md) (`pirate.28`)
+- depth 0: [`pirate.24`](https://www.stnewhorizons.org/ai/events/pirate.24.md) <- **this event**
+- depth 1: [Pirate Station Raided](https://www.stnewhorizons.org/ai/events/pirate.25.md) (`pirate.25`)
+- depth 1: [Rogue Jem'Hadar Station Destroyed](https://www.stnewhorizons.org/ai/events/pirate.28.md) (`pirate.28`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

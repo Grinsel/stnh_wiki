@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_astrometrics_40`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_astrometrics_40](https://www.stnewhorizons.org/tech.html?focus=tech_physics_astrometrics_40)
 
 ## Properties
@@ -26,8 +26,8 @@ Through advancements in Stellar Cartography, special astrometric labs are now po
 
 All of these must be researched first:
 
-- [Subspace Radio Telescope Array](tech_physics_computing_33.md) (`tech_physics_computing_33`)
-- [Holodeck](tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Subspace Radio Telescope Array](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_33.md) (`tech_physics_computing_33`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
 
 ## Leads to
 
@@ -40,13 +40,13 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Combat
 
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Onboard Physics Lab III](../components/utility_large_lab_physics_3.md) (`utility_large_lab_physics_3`)
-  - [Onboard Biology Lab III](../components/utility_large_lab_society_3.md) (`utility_large_lab_society_3`)
-  - [Onboard Technology Lab III](../components/utility_large_lab_engineering_3.md) (`utility_large_lab_engineering_3`)
+  - [Onboard Physics Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_physics_3.md) (`utility_large_lab_physics_3`)
+  - [Onboard Biology Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_society_3.md) (`utility_large_lab_society_3`)
+  - [Onboard Technology Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_engineering_3.md) (`utility_large_lab_engineering_3`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 3 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 3 times this value):
-  - [Onboard Physics Lab III](../components/utility_large_lab_physics_3.md) (`utility_large_lab_physics_3`)
-  - [Onboard Biology Lab III](../components/utility_large_lab_society_3.md) (`utility_large_lab_society_3`)
-  - [Onboard Technology Lab III](../components/utility_large_lab_engineering_3.md) (`utility_large_lab_engineering_3`)
+  - [Onboard Physics Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_physics_3.md) (`utility_large_lab_physics_3`)
+  - [Onboard Biology Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_society_3.md) (`utility_large_lab_society_3`)
+  - [Onboard Technology Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_engineering_3.md) (`utility_large_lab_engineering_3`)
 
 ## Unlocks
 
@@ -58,10 +58,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Onboard Technology Lab III](../components/utility_large_lab_engineering_3.md) (`utility_large_lab_engineering_3`)
-- [Onboard Physics Lab III](../components/utility_large_lab_physics_3.md) (`utility_large_lab_physics_3`)
-- [Onboard Biology Lab III](../components/utility_large_lab_society_3.md) (`utility_large_lab_society_3`)
+- [Onboard Technology Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_engineering_3.md) (`utility_large_lab_engineering_3`)
+- [Onboard Physics Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_physics_3.md) (`utility_large_lab_physics_3`)
+- [Onboard Biology Lab III](https://www.stnewhorizons.org/ai/components/utility_large_lab_society_3.md) (`utility_large_lab_society_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

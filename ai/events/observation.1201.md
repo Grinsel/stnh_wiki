@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.1201`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1201](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.1201)
 
 ## Properties
@@ -67,11 +67,11 @@ The option is only shown if:
     - **Weighted Random Owned Pop Group:**
       - Kill Single Pop: **yes**
 - ***Behind the scenes:***
-  - Trigger event [observation.1204](observation.1204.md) after 900 days (random delay up to 1800 days)
+  - Trigger event [observation.1204](https://www.stnewhorizons.org/ai/events/observation.1204.md) after 900 days (random delay up to 1800 days)
 
 ### Triggers events
 
-- [`observation.1204`](observation.1204.md)
+- [`observation.1204`](https://www.stnewhorizons.org/ai/events/observation.1204.md)
 
 ## After Effects
 
@@ -86,26 +86,26 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`observation.1200`](observation.1200.md) - via its own effects (not a specific option)
+- [`observation.1200`](https://www.stnewhorizons.org/ai/events/observation.1200.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`observation.1204`](observation.1204.md) - from option 2
+- [`observation.1204`](https://www.stnewhorizons.org/ai/events/observation.1204.md) - from option 2
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`observation.1200`](observation.1200.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`observation.1200`](https://www.stnewhorizons.org/ai/events/observation.1200.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`observation.1200`](observation.1200.md)
-- depth 1: [\[pre_ftl_planet.GetName\]: Implant Malfunctions](observation.1201.md) (`observation.1201`) <- **this event**
-- depth 2: [`observation.1204`](observation.1204.md)
-- depth 3: [\[pre_ftl_planet.GetName\]: Implants Embraced](observation.1205.md) (`observation.1205`)
-- depth 3: [\[pre_ftl_planet.GetName\]: Implants Not Removed](observation.1203.md) (`observation.1203`)
+- depth 0: [`observation.1200`](https://www.stnewhorizons.org/ai/events/observation.1200.md)
+- depth 1: [\[pre_ftl_planet.GetName\]: Implant Malfunctions](https://www.stnewhorizons.org/ai/events/observation.1201.md) (`observation.1201`) <- **this event**
+- depth 2: [`observation.1204`](https://www.stnewhorizons.org/ai/events/observation.1204.md)
+- depth 3: [\[pre_ftl_planet.GetName\]: Implants Embraced](https://www.stnewhorizons.org/ai/events/observation.1205.md) (`observation.1205`)
+- depth 3: [\[pre_ftl_planet.GetName\]: Implants Not Removed](https://www.stnewhorizons.org/ai/events/observation.1203.md) (`observation.1203`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

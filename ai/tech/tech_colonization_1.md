@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_colonization_1`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_colonization_1](https://www.stnewhorizons.org/tech.html?focus=tech_colonization_1)
 
 ## Properties
@@ -30,17 +30,17 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Dangerous Wildlife Removal](tech_tb_dangerous_wildlife.md) (`tech_tb_dangerous_wildlife`)
-- [Deep Sinkhole Removal](tech_tb_deep_sinkhole.md) (`tech_tb_deep_sinkhole`)
-- [Dense Jungle Removal](tech_tb_dense_jungle.md) (`tech_tb_dense_jungle`)
-- [Massive Glacier Removal](tech_tb_massive_glacier.md) (`tech_tb_massive_glacier`)
-- [Mountain Range Removal](tech_tb_mountain_range.md) (`tech_tb_mountain_range`)
-- [Noxious Swamp Removal](tech_tb_noxious_swamp.md) (`tech_tb_noxious_swamp`)
-- [Quicksand Basin Removal](tech_tb_quicksand_basin.md) (`tech_tb_quicksand_basin`)
-- [Stasis Pods](tech_society_stasis_507.md) (`tech_society_stasis_507`)
-- [Sulfuric World Terraforming](tech_society_new_worlds_water.md) (`tech_society_new_worlds_water`)
-- [Toxic Kelp Removal](tech_tb_toxic_kelp.md) (`tech_tb_toxic_kelp`)
-- [Volcano Removal](tech_tb_volcano.md) (`tech_tb_volcano`)
+- [Dangerous Wildlife Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_dangerous_wildlife.md) (`tech_tb_dangerous_wildlife`)
+- [Deep Sinkhole Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_deep_sinkhole.md) (`tech_tb_deep_sinkhole`)
+- [Dense Jungle Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_dense_jungle.md) (`tech_tb_dense_jungle`)
+- [Massive Glacier Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_massive_glacier.md) (`tech_tb_massive_glacier`)
+- [Mountain Range Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_mountain_range.md) (`tech_tb_mountain_range`)
+- [Noxious Swamp Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_noxious_swamp.md) (`tech_tb_noxious_swamp`)
+- [Quicksand Basin Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_quicksand_basin.md) (`tech_tb_quicksand_basin`)
+- [Stasis Pods](https://www.stnewhorizons.org/ai/tech/tech_society_stasis_507.md) (`tech_society_stasis_507`)
+- [Sulfuric World Terraforming](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_water.md) (`tech_society_new_worlds_water`)
+- [Toxic Kelp Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_toxic_kelp.md) (`tech_tb_toxic_kelp`)
+- [Volcano Removal](https://www.stnewhorizons.org/ai/tech/tech_tb_volcano.md) (`tech_tb_volcano`)
 
 ## Effects
 
@@ -60,8 +60,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Colony Ship](../ships/colonizer.md) (`colonizer`)
+- [Colony Ship](https://www.stnewhorizons.org/ai/ships/colonizer.md) (`colonizer`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

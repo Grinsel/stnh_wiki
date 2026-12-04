@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_fix.144`
-- **Listed in:** [Events > STH_fix](groups/sth-fix.md)
+- **Listed in:** [Events > STH_fix](https://www.stnewhorizons.org/ai/events/groups/sth-fix.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.144](https://www.stnewhorizons.org/events.html?namespace=STH_fix&selectedEvent=STH_fix.144)
 
 ## Properties
@@ -133,11 +133,11 @@ Button text key: `STH_borg_story.200.f`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_fix.144](STH_fix.144.md)
+  - Trigger event [STH_fix.144](https://www.stnewhorizons.org/ai/events/STH_fix.144.md)
 
 ### Triggers events
 
-- [Remove Established Contact](STH_fix.144.md) (`STH_fix.144`)
+- [Remove Established Contact](https://www.stnewhorizons.org/ai/events/STH_fix.144.md) (`STH_fix.144`)
 
 ## Option 6 of 6: Close.
 
@@ -147,14 +147,14 @@ Button text key: `STH_abronath.211.f`
 
 Events that fire this event:
 
-- [Remove Established Contact](STH_fix.144.md) (`STH_fix.144`) - via option 5 "Revise list."
+- [Remove Established Contact](https://www.stnewhorizons.org/ai/events/STH_fix.144.md) (`STH_fix.144`) - via option 5 "Revise list."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Remove Established Contact](STH_fix.144.md) (`STH_fix.144`) - from option 5
+- [Remove Established Contact](https://www.stnewhorizons.org/ai/events/STH_fix.144.md) (`STH_fix.144`) - from option 5
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1011`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1011](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1011)
 
 ## Properties
@@ -34,36 +34,36 @@ Button text key: `country.1010.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [country.1015](country.1015.md)
+  - Trigger event [country.1015](https://www.stnewhorizons.org/ai/events/country.1015.md)
 
 ### Triggers events
 
-- [Wanderlust: The Drones](country.1015.md) (`country.1015`)
+- [Wanderlust: The Drones](https://www.stnewhorizons.org/ai/events/country.1015.md) (`country.1015`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [country.1010.name](country.1010.md) (`country.1010`) - via option 2 "We can assign ships to escort you home."
+- [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1010.md) (`country.1010`) - via option 2 "We can assign ships to escort you home."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Wanderlust: The Drones](country.1015.md) (`country.1015`) - from option 1
+- [Wanderlust: The Drones](https://www.stnewhorizons.org/ai/events/country.1015.md) (`country.1015`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Wanderlust: A Glimpse](country.1005.md) (`country.1005`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [Wanderlust: A Glimpse](https://www.stnewhorizons.org/ai/events/country.1005.md) (`country.1005`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Wanderlust: A Glimpse](country.1005.md) (`country.1005`)
-- depth 1: [country.1010.name](country.1010.md) (`country.1010`)
-- depth 2: [country.1010.name](country.1011.md) (`country.1011`) <- **this event**
-- depth 2: [country.1010.name](country.1012.md) (`country.1012`)
-- depth 3: [Wanderlust: The Drones](country.1015.md) (`country.1015`)
+- depth 0: [Wanderlust: A Glimpse](https://www.stnewhorizons.org/ai/events/country.1005.md) (`country.1005`)
+- depth 1: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1010.md) (`country.1010`)
+- depth 2: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1011.md) (`country.1011`) <- **this event**
+- depth 2: [country.1010.name](https://www.stnewhorizons.org/ai/events/country.1012.md) (`country.1012`)
+- depth 3: [Wanderlust: The Drones](https://www.stnewhorizons.org/ai/events/country.1015.md) (`country.1015`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

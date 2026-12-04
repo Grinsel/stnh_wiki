@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_flavour.13`
-- **Listed in:** [Events > STH_klingon_flavour](groups/sth-klingon-flavour.md)
+- **Listed in:** [Events > STH_klingon_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.13](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_flavour&selectedEvent=STH_klingon_flavour.13)
 
 ## Properties
@@ -30,7 +30,7 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [STH_klingon_flavour.7](STH_klingon_flavour.7.md) after 2 days
+- Trigger event [STH_klingon_flavour.7](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.md) after 2 days
 
 ## Triggered by On-Actions
 
@@ -42,18 +42,18 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Praxis Mining Operations](STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`) - from the event's own effects (not a specific option)
+- [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_flavour.13`](STH_klingon_flavour.13.md) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_klingon_flavour.13`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.13.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_klingon_flavour.13`](STH_klingon_flavour.13.md) <- **this event**
-- depth 1: [Praxis Mining Operations](STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`)
-- depth 2: [Praxis Mining Operations](STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`)
+- depth 0: [`STH_klingon_flavour.13`](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.13.md) <- **this event**
+- depth 1: [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.7.md) (`STH_klingon_flavour.7`)
+- depth 2: [Praxis Mining Operations](https://www.stnewhorizons.org/ai/events/STH_klingon_flavour.6.md) (`STH_klingon_flavour.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.46`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.46](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.46)
 
 ## Properties
@@ -52,17 +52,17 @@ Button text key: `STH_occupation_situation.46.a`
 
 Events that fire this event:
 
-- [Gallitep labor camp](STH_occupation_situation.45.md) (`STH_occupation_situation.45`) - via option 1 "Understood."
+- [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.45.md) (`STH_occupation_situation.45`) - via option 1 "Understood."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Gallitep labor camp](STH_occupation_situation.45.md) (`STH_occupation_situation.45`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.45.md) (`STH_occupation_situation.45`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Gallitep labor camp](STH_occupation_situation.45.md) (`STH_occupation_situation.45`)
-- depth 1: [Gallitep labor camp](STH_occupation_situation.46.md) (`STH_occupation_situation.46`) <- **this event**
+- depth 0: [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.45.md) (`STH_occupation_situation.45`)
+- depth 1: [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.46.md) (`STH_occupation_situation.46`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

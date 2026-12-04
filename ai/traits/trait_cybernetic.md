@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cybernetic`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cybernetic](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cybernetic)
 
 ## Description
@@ -28,9 +28,9 @@ This species has embraced cybernetics on such a scale that its members may be co
 
 Cannot be combined with:
 
-- [Latent Psionic](trait_latent_psionic.md) (`trait_latent_psionic`)
-- [Psionic](trait_psionic.md) (`trait_psionic`)
+- [Latent Psionic](https://www.stnewhorizons.org/ai/traits/trait_latent_psionic.md) (`trait_latent_psionic`)
+- [Psionic](https://www.stnewhorizons.org/ai/traits/trait_psionic.md) (`trait_psionic`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

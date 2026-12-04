@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage.9000`
-- **Listed in:** [Events > STH_espionage](groups/sth-espionage.md)
+- **Listed in:** [Events > STH_espionage](https://www.stnewhorizons.org/ai/events/groups/sth-espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.9000](https://www.stnewhorizons.org/events.html?namespace=STH_espionage&selectedEvent=STH_espionage.9000)
 
 ## Properties
@@ -92,4 +92,4 @@ Button text key: `INTERESTING`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

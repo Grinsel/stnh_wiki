@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mission.32`
-- **Listed in:** [Events > STH_hero_mission](groups/sth-hero-mission.md)
+- **Listed in:** [Events > STH_hero_mission](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mission.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.32](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mission&selectedEvent=STH_hero_mission.32)
 
 ## Properties
@@ -113,16 +113,16 @@ Button text key: `STH_hero_mission.32.b`
 
 Events that fire this event:
 
-- [Android Research](STH_hero_mission.31.md) (`STH_hero_mission.31`) - via option 1 "Focus on incorporating Emotions.", option 2 "Focus on imbuing with wonder for humanity.", option 3 "Focus on creating a basic model."
+- [Android Research](https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.md) (`STH_hero_mission.31`) - via option 1 "Focus on incorporating Emotions.", option 2 "Focus on imbuing with wonder for humanity.", option 3 "Focus on creating a basic model."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Android Research](STH_hero_mission.31.md) (`STH_hero_mission.31`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Android Research](https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.md) (`STH_hero_mission.31`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Android Research](STH_hero_mission.31.md) (`STH_hero_mission.31`)
-- depth 1: [Lost Contact with Colony](STH_hero_mission.32.md) (`STH_hero_mission.32`) <- **this event**
+- depth 0: [Android Research](https://www.stnewhorizons.org/ai/events/STH_hero_mission.31.md) (`STH_hero_mission.31`)
+- depth 1: [Lost Contact with Colony](https://www.stnewhorizons.org/ai/events/STH_hero_mission.32.md) (`STH_hero_mission.32`) <- **this event**
 
 ## Flags set by this event
 
@@ -130,4 +130,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

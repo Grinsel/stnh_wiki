@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `colony.53`
-- **Listed in:** [Events > colony](groups/colony.md)
+- **Listed in:** [Events > colony](https://www.stnewhorizons.org/ai/events/groups/colony.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.53](https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.53)
 
 ## Properties
@@ -68,4 +68,4 @@ Button text key: `colony.53.c`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

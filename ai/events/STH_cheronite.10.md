@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cheronite.10`
-- **Listed in:** [Events > STH_cheronite](groups/sth-cheronite.md)
+- **Listed in:** [Events > STH_cheronite](https://www.stnewhorizons.org/ai/events/groups/sth-cheronite.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cheronite&selectedEvent=STH_cheronite.10](https://www.stnewhorizons.org/events.html?namespace=STH_cheronite&selectedEvent=STH_cheronite.10)
 
 ## Properties
@@ -39,29 +39,29 @@ Button text key: `TERRIBLE`
     - Show Notification: **no**
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_cheronite.11](STH_cheronite.11.md)
+    - Trigger event [STH_cheronite.11](https://www.stnewhorizons.org/ai/events/STH_cheronite.11.md)
 
 ### Triggers events
 
-- [`STH_cheronite.11`](STH_cheronite.11.md)
+- [`STH_cheronite.11`](https://www.stnewhorizons.org/ai/events/STH_cheronite.11.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_cheronite.11`](STH_cheronite.11.md) - from option 1
+- [`STH_cheronite.11`](https://www.stnewhorizons.org/ai/events/STH_cheronite.11.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [The Last Battlefield](STH_cheronite.7.md) (`STH_cheronite.7`); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.7.md) (`STH_cheronite.7`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Last Battlefield](STH_cheronite.7.md) (`STH_cheronite.7`)
-- depth 1: [`STH_cheronite.11`](STH_cheronite.11.md)
-- depth 2: [The Last Battlefield](STH_cheronite.10.md) (`STH_cheronite.10`) <- **this event**
-- depth 2: [The Last Battlefield](STH_cheronite.8.md) (`STH_cheronite.8`)
-- depth 2: [The Last Battlefield](STH_cheronite.9.md) (`STH_cheronite.9`)
+- depth 0: [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.7.md) (`STH_cheronite.7`)
+- depth 1: [`STH_cheronite.11`](https://www.stnewhorizons.org/ai/events/STH_cheronite.11.md)
+- depth 2: [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.10.md) (`STH_cheronite.10`) <- **this event**
+- depth 2: [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.8.md) (`STH_cheronite.8`)
+- depth 2: [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.9.md) (`STH_cheronite.9`)
 
 ## Situation log event chains
 
@@ -72,8 +72,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `GFX_evt_nuclear_explosion`
 - **Source file:** `STH_cheronite_event_chains.txt`
-- **Other events referring to it (7):** [The Last Battlefield](STH_cheronite.3.md) (`STH_cheronite.3`), [`STH_cheronite.4`](STH_cheronite.4.md), [The Last Battlefield](STH_cheronite.5.md) (`STH_cheronite.5`), [The Last Battlefield](STH_cheronite.6.md) (`STH_cheronite.6`), [The Last Battlefield](STH_cheronite.7.md) (`STH_cheronite.7`), [The Last Battlefield](STH_cheronite.8.md) (`STH_cheronite.8`), [The Last Battlefield](STH_cheronite.9.md) (`STH_cheronite.9`)
+- **Other events referring to it (7):** [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.3.md) (`STH_cheronite.3`), [`STH_cheronite.4`](https://www.stnewhorizons.org/ai/events/STH_cheronite.4.md), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.5.md) (`STH_cheronite.5`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.6.md) (`STH_cheronite.6`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.7.md) (`STH_cheronite.7`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.8.md) (`STH_cheronite.8`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.9.md) (`STH_cheronite.9`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `MoneanMaritimeSovereignty`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=MoneanMaritimeSovereignty](https://www.stnewhorizons.org/empires.html?tab=empires&select=MoneanMaritimeSovereignty)
 
 ## Overview
@@ -24,8 +24,8 @@ The Moneans are a spacefaring humanoid species from the Delta Quadrant. Original
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Maritime Sovereignty](../governments/gov_maritime_sovereignty.md) (`gov_maritime_sovereignty`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Maritime Sovereignty](https://www.stnewhorizons.org/ai/governments/gov_maritime_sovereignty.md) (`gov_maritime_sovereignty`)
 - **Origin:** The Waters (`origin_water_world`)
 - **Ship Prefix:** MMS
 - **Culture:** `generic_06`
@@ -41,8 +41,8 @@ The Moneans are a spacefaring humanoid species from the Delta Quadrant. Original
 
 ## Civics
 
-- [Aquatic Bliss](../civics/civic_antede_1.md) (`civic_antede_1`)
-- [Idealistic Foundation](../civics/civic_idealistic_foundation.md) (`civic_idealistic_foundation`)
+- [Aquatic Bliss](https://www.stnewhorizons.org/ai/civics/civic_antede_1.md) (`civic_antede_1`)
+- [Idealistic Foundation](https://www.stnewhorizons.org/ai/civics/civic_idealistic_foundation.md) (`civic_idealistic_foundation`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Burkus
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** King (`PRESCRIPTED_ruler_title_monean`)
 
 ## Galaxy maps
@@ -105,4 +105,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ARMOR_2`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARMOR_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ARMOR_2)
 
 ## Properties
@@ -41,17 +41,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Large Plasteel Armor](LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`)
-- **Upgraded from:** [Large Nanocomposite Armor](LARGE_ARMOR_1.md) (`LARGE_ARMOR_1`)
-- **Upgrade path from here:** Large Ceramo-Metal Armor -> [Large Plasteel Armor](LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`) -> [Large Durasteel Armor](LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`) -> [Large Neutronium Armor](LARGE_ARMOR_5.md) (`LARGE_ARMOR_5`)
+- **Upgrades to:** [Large Plasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`)
+- **Upgraded from:** [Large Nanocomposite Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_1.md) (`LARGE_ARMOR_1`)
+- **Upgrade path from here:** Large Ceramo-Metal Armor -> [Large Plasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_3.md) (`LARGE_ARMOR_3`) -> [Large Durasteel Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_4.md) (`LARGE_ARMOR_4`) -> [Large Neutronium Armor](https://www.stnewhorizons.org/ai/components/LARGE_ARMOR_5.md) (`LARGE_ARMOR_5`)
 
 ## Same component set (2)
 
 Other components in set `ARMOR_2`:
 
-- [Medium Ceramo-Metal Armor](MEDIUM_ARMOR_2.md) (`MEDIUM_ARMOR_2`) - Medium
-- [Small Ceramo-Metal Armor](SMALL_ARMOR_2.md) (`SMALL_ARMOR_2`) - Small
+- [Medium Ceramo-Metal Armor](https://www.stnewhorizons.org/ai/components/MEDIUM_ARMOR_2.md) (`MEDIUM_ARMOR_2`) - Medium
+- [Small Ceramo-Metal Armor](https://www.stnewhorizons.org/ai/components/SMALL_ARMOR_2.md) (`SMALL_ARMOR_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `military_defense_fed_3`
-- **Listed in:** [Ship types > Military Station](groups/military-station.md)
+- **Listed in:** [Ship types > Military Station](https://www.stnewhorizons.org/ai/ships/groups/military-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=military_defense_fed_3](https://www.stnewhorizons.org/ships.html?tab=ships&select=military_defense_fed_3)
 
 ## Properties
@@ -31,7 +31,7 @@
 
 Technologies required to build this ship type:
 
-- [Yellowstone Runabout](../tech/tech_engineering_22341.md) (`tech_engineering_22341`)
+- [Yellowstone Runabout](https://www.stnewhorizons.org/ai/tech/tech_engineering_22341.md) (`tech_engineering_22341`)
 
 ## Resources
 
@@ -62,4 +62,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

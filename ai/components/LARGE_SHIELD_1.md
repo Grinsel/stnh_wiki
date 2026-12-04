@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_SHIELD_1`
-- **Listed in:** [Ship components > Utility > Large](groups/utility.large.md)
+- **Listed in:** [Ship components > Utility > Large](https://www.stnewhorizons.org/ai/components/groups/utility.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SHIELD_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_SHIELD_1)
 
 ## Properties
@@ -42,16 +42,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Large Improved Deflectors](LARGE_SHIELD_2.md) (`LARGE_SHIELD_2`)
-- **Upgrade path from here:** Large Deflectors -> [Large Improved Deflectors](LARGE_SHIELD_2.md) (`LARGE_SHIELD_2`) -> [Large Shields](LARGE_SHIELD_3.md) (`LARGE_SHIELD_3`) -> [Large Advanced Shields](LARGE_SHIELD_4.md) (`LARGE_SHIELD_4`) -> [Large Hyper Shields](LARGE_SHIELD_5.md) (`LARGE_SHIELD_5`) -> [Large Dark Matter Deflectors](LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`)
+- **Upgrades to:** [Large Improved Deflectors](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_2.md) (`LARGE_SHIELD_2`)
+- **Upgrade path from here:** Large Deflectors -> [Large Improved Deflectors](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_2.md) (`LARGE_SHIELD_2`) -> [Large Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_3.md) (`LARGE_SHIELD_3`) -> [Large Advanced Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_4.md) (`LARGE_SHIELD_4`) -> [Large Hyper Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_5.md) (`LARGE_SHIELD_5`) -> [Large Dark Matter Deflectors](https://www.stnewhorizons.org/ai/components/LARGE_DARK_MATTER_DEFLECTOR.md) (`LARGE_DARK_MATTER_DEFLECTOR`)
 
 ## Same component set (2)
 
 Other components in set `SHIELD_1`:
 
-- [Medium Deflectors](MEDIUM_SHIELD_1.md) (`MEDIUM_SHIELD_1`) - Medium
-- [Small Deflectors](SMALL_SHIELD_1.md) (`SMALL_SHIELD_1`) - Small
+- [Medium Deflectors](https://www.stnewhorizons.org/ai/components/MEDIUM_SHIELD_1.md) (`MEDIUM_SHIELD_1`) - Medium
+- [Small Deflectors](https://www.stnewhorizons.org/ai/components/SMALL_SHIELD_1.md) (`SMALL_SHIELD_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

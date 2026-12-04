@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_dimensional_worship`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_dimensional_worship](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_dimensional_worship)
 
 ## Properties
@@ -48,12 +48,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Dimensional Worship](civic_dimensional_worship.md) (`civic_dimensional_worship`) - in: potential
+- [Dimensional Worship](https://www.stnewhorizons.org/ai/civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) - in: potential
 
 ### Councilors (1)
 
-- [Astral Minister](../councilors/councilor_dimensional_worship_corporate.md) (`councilor_dimensional_worship_corporate`) - in: civic
+- [Astral Minister](https://www.stnewhorizons.org/ai/councilors/councilor_dimensional_worship_corporate.md) (`councilor_dimensional_worship_corporate`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

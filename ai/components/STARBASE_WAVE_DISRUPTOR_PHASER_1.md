@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_WAVE_DISRUPTOR_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_WAVE_DISRUPTOR_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_WAVE_DISRUPTOR_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Wave Disruptor: 50 Gigawatts
 
 Technologies required to use this component:
 
-- [Wave Disruptors](../tech/tech_cardassian_phaser_1.md) (`tech_cardassian_phaser_1`)
+- [Wave Disruptors](https://www.stnewhorizons.org/ai/tech/tech_cardassian_phaser_1.md) (`tech_cardassian_phaser_1`)
 
 ## Resources
 
@@ -48,9 +48,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`STARBASE_WAVE_DISRUPTOR_PHASER_2`](STARBASE_WAVE_DISRUPTOR_PHASER_2.md)
-- **Upgrade path from here:** Mounted Wave Disruptor -> [`STARBASE_WAVE_DISRUPTOR_PHASER_2`](STARBASE_WAVE_DISRUPTOR_PHASER_2.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_3`](STARBASE_WAVE_DISRUPTOR_PHASER_3.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_4`](STARBASE_WAVE_DISRUPTOR_PHASER_4.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_5`](STARBASE_WAVE_DISRUPTOR_PHASER_5.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_6`](STARBASE_WAVE_DISRUPTOR_PHASER_6.md)
+- **Upgrades to:** [`STARBASE_WAVE_DISRUPTOR_PHASER_2`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_2.md)
+- **Upgrade path from here:** Mounted Wave Disruptor -> [`STARBASE_WAVE_DISRUPTOR_PHASER_2`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_2.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_3`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_3.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_4`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_4.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_5`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_5.md) -> [`STARBASE_WAVE_DISRUPTOR_PHASER_6`](https://www.stnewhorizons.org/ai/components/STARBASE_WAVE_DISRUPTOR_PHASER_6.md)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

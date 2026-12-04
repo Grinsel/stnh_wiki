@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andromeda.9998`
-- **Listed in:** [Events > STH_andromeda](groups/sth-andromeda.md)
+- **Listed in:** [Events > STH_andromeda](https://www.stnewhorizons.org/ai/events/groups/sth-andromeda.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.9998](https://www.stnewhorizons.org/events.html?namespace=STH_andromeda&selectedEvent=STH_andromeda.9998)
 
 ## Properties
@@ -127,19 +127,19 @@ Button text key: `STH_andromeda.9998.c`
 
 Events that fire this event:
 
-- [Andromeda Invasion Defeated](STH_andromeda.1271.md) (`STH_andromeda.1271`) - via its own effects (not a specific option)
+- [Andromeda Invasion Defeated](https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.md) (`STH_andromeda.1271`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_andromeda.1269`](STH_andromeda.1269.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_andromeda.1269`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1269.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_andromeda.1269`](STH_andromeda.1269.md)
-- depth 1: [Andromeda Invasion Defeated](STH_andromeda.1271.md) (`STH_andromeda.1271`)
-- depth 2: [The Future is safe](STH_andromeda.9998.md) (`STH_andromeda.9998`) <- **this event**
-- depth 2: [`STH_andromeda.1270`](STH_andromeda.1270.md)
-- depth 2: [Invasion Defeated](observer.40.md) (`observer.40`)
+- depth 0: [`STH_andromeda.1269`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1269.md)
+- depth 1: [Andromeda Invasion Defeated](https://www.stnewhorizons.org/ai/events/STH_andromeda.1271.md) (`STH_andromeda.1271`)
+- depth 2: [The Future is safe](https://www.stnewhorizons.org/ai/events/STH_andromeda.9998.md) (`STH_andromeda.9998`) <- **this event**
+- depth 2: [`STH_andromeda.1270`](https://www.stnewhorizons.org/ai/events/STH_andromeda.1270.md)
+- depth 2: [Invasion Defeated](https://www.stnewhorizons.org/ai/events/observer.40.md) (`observer.40`)
 
 ## Flags set by this event
 
@@ -147,4 +147,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

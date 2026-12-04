@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_time_crystal_mining_facility`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_time_crystal_mining_facility](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_time_crystal_mining_facility)
 
 ## Properties
@@ -23,7 +23,7 @@ Overlord Building Rare time crystal's can be a crucial resource to an empire. Th
 
 All of these technologies must be researched before the building becomes available:
 
-- [Micro Wormhole Time Travel Suit](../tech/tech_physics_20221.md) (`tech_physics_20221`)
+- [Micro Wormhole Time Travel Suit](https://www.stnewhorizons.org/ai/tech/tech_physics_20221.md) (`tech_physics_20221`)
 
 ## Resources
 
@@ -42,10 +42,10 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Time Crystal](../resources/sr_time_crystal.md) (`sr_time_crystal`) +1
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Produces:** [Time Crystal](https://www.stnewhorizons.org/ai/resources/sr_time_crystal.md) (`sr_time_crystal`) +1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 - **Modifies resources (1):**
-  - +5% Output of [Time Crystal](../resources/sr_time_crystal.md) (`sr_time_crystal`) (`country_sr_time_crystal_produces_mult`, country modifier)
+  - +5% Output of [Time Crystal](https://www.stnewhorizons.org/ai/resources/sr_time_crystal.md) (`sr_time_crystal`) (`country_sr_time_crystal_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -64,4 +64,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

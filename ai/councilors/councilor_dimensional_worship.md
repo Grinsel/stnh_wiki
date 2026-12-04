@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_dimensional_worship`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_dimensional_worship](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_dimensional_worship)
 
 ## Properties
 
 - **Leader classes:** official, scientist
-- **Civic:** [Dimensional Worship](../civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) (the data ties this position to this civic)
+- **Civic:** [Dimensional Worship](https://www.stnewhorizons.org/ai/civics/civic_dimensional_worship.md) (`civic_dimensional_worship`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `01_astral_planes_councilors.txt`
 - **Icon:** `civic_dimensional_worship`
@@ -32,4 +32,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

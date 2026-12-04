@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_houses.300`
-- **Listed in:** [Events > STH_klingon_houses](groups/sth-klingon-houses.md)
+- **Listed in:** [Events > STH_klingon_houses](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-houses.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.300](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_houses&selectedEvent=STH_klingon_houses.300)
 
 ## Properties
@@ -148,7 +148,7 @@ The option is only shown if:
         - +45 Angle
 - **Target "new klingon great house":**
   - Apply opinion modifier *"opinion_house_granted_stewardship"* towards Target "klingon empire"
-  - Trigger event [STH_klingon_mechanics_new.400](STH_klingon_mechanics_new.400.md) after 2 days
+  - Trigger event [STH_klingon_mechanics_new.400](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) after 2 days
   - **If the following is true:**
     - **Has Opinion Modifier:**
       - Who: Event Target:Klingon Empire
@@ -169,7 +169,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
+- [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
 
 ### Flags set
 
@@ -220,7 +220,7 @@ The option is only shown if:
 - **For every country:**
   - **Where:**
     - Country type is **Great House**
-  - Trigger event [STH_klingon_mechanics_new.400](STH_klingon_mechanics_new.400.md) after 2 days
+  - Trigger event [STH_klingon_mechanics_new.400](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) after 2 days
   - **Every Owned Starbase:**
     - Set Ship Construction Type: Starbase Shipyard
 
@@ -235,7 +235,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
+- [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
 
 ### Flags set
 
@@ -279,7 +279,7 @@ The option is only shown if:
 - **For every country:**
   - **Where:**
     - Country type is **Great House**
-  - Trigger event [STH_klingon_mechanics_new.400](STH_klingon_mechanics_new.400.md) after 2 days
+  - Trigger event [STH_klingon_mechanics_new.400](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) after 2 days
   - **Every Owned Starbase:**
     - Set Ship Construction Type: Starbase Shipyard
 
@@ -291,7 +291,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
+- [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
 
 ### Flags set
 
@@ -301,60 +301,60 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events this event fires:
 
-- [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md) - from option 1, option 2, option 3
+- [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`) (this event); this event is at depth 0.
+Part of a chain of 46 events linked by triggering. Chain start: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [High Stewardship within the Empire](STH_klingon_houses.300.md) (`STH_klingon_houses.300`) <- **this event**
-- depth 1: [`STH_klingon_mechanics_new.400`](STH_klingon_mechanics_new.400.md)
-- depth 2: [Klingon House Politics](STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`)
-- depth 2: [Planet Administration](STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
-- depth 3: [`STH_klingon_houses.3000`](STH_klingon_houses.3000.md)
-- depth 3: [The \[Root.GetName\]](STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`)
-- depth 3: [`STH_klingon_mechanics_new.1`](STH_klingon_mechanics_new.1.md)
-- depth 4: [`STH_klingon_houses.2999`](STH_klingon_houses.2999.md)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3010.md) (`STH_klingon_houses.3010`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3015.md) (`STH_klingon_houses.3015`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3016.md) (`STH_klingon_houses.3016`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3020.md) (`STH_klingon_houses.3020`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3026.md) (`STH_klingon_houses.3026`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3027.md) (`STH_klingon_houses.3027`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3030.md) (`STH_klingon_houses.3030`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3031.md) (`STH_klingon_houses.3031`)
-- depth 4: [Klingon House Politics](STH_klingon_houses.3032.md) (`STH_klingon_houses.3032`)
-- depth 4: [`STH_klingon_mechanics.90`](STH_klingon_mechanics.90.md)
-- depth 4: [Remove planet from Great House](STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`)
-- depth 4: [Award Titles and Honours](STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`)
-- depth 4: [Dispense Discommendation](STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`)
-- depth 4: [Restore House Honour](STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`)
-- depth 4: [Commandeer a Fleet](STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`)
-- depth 4: [Gift a Fleet](STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`)
-- depth 4: [Remove Great House Control of a System](STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`)
-- depth 4: [`STH_klingon_mechanics_new.90`](STH_klingon_mechanics_new.90.md)
-- depth 5: [House Conflict Resolved](STH_klingon_houses.3011.md) (`STH_klingon_houses.3011`)
-- depth 5: [House Conflict Remains](STH_klingon_houses.3012.md) (`STH_klingon_houses.3012`)
-- depth 5: [House Conflict Resolved](STH_klingon_houses.3017.md) (`STH_klingon_houses.3017`)
-- depth 5: [House Conflict Remains](STH_klingon_houses.3018.md) (`STH_klingon_houses.3018`)
-- depth 5: [Ritual Combat](STH_klingon_houses.3021.md) (`STH_klingon_houses.3021`)
-- depth 5: [Ritual Combat](STH_klingon_houses.3022.md) (`STH_klingon_houses.3022`)
-- depth 5: [Combat ends in statemate](STH_klingon_houses.3023.md) (`STH_klingon_houses.3023`)
-- depth 5: [STH_klingon_houses.3028.name](STH_klingon_houses.3028.md) (`STH_klingon_houses.3028`)
-- depth 5: [Ritual Combat](STH_klingon_houses.3029.md) (`STH_klingon_houses.3029`)
-- depth 5: [\[factionCountryTemp.GetName\] has rebelled](STH_klingon_mechanics_new.120.md) (`STH_klingon_mechanics_new.120`)
-- depth 5: [Incoming Message](STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`)
-- depth 6: [Donation has been accepted](STH_klingon_mechanics_new.301.md) (`STH_klingon_mechanics_new.301`)
-- depth 6: [Donation has been rejected](STH_klingon_mechanics_new.302.md) (`STH_klingon_mechanics_new.302`)
-- depth 6: [Fleet Transfer](STH_klingon_mechanics_new.305.md) (`STH_klingon_mechanics_new.305`)
-- depth 6: [House Turns on the Empire](STH_klingon_mechanics_new.306.md) (`STH_klingon_mechanics_new.306`)
-- depth 6: [House Remains loyal](STH_klingon_mechanics_new.307.md) (`STH_klingon_mechanics_new.307`)
-- depth 7: [A Great House has accepted a bribe](STH_klingon_mechanics_new.304.md) (`STH_klingon_mechanics_new.304`)
-- depth 7: [A Great House has rejected a bribe](STH_klingon_mechanics_new.303.md) (`STH_klingon_mechanics_new.303`)
-- depth 7: [Great House willing to betray us](STH_klingon_mechanics_new.309.md) (`STH_klingon_mechanics_new.309`)
-- depth 7: [Great House remains loyal](STH_klingon_mechanics_new.308.md) (`STH_klingon_mechanics_new.308`)
+- depth 0: [High Stewardship within the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.300.md) (`STH_klingon_houses.300`) <- **this event**
+- depth 1: [`STH_klingon_mechanics_new.400`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.400.md)
+- depth 2: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3025.md) (`STH_klingon_houses.3025`)
+- depth 2: [Planet Administration](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.101.md) (`STH_klingon_mechanics_new.101`)
+- depth 3: [`STH_klingon_houses.3000`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3000.md)
+- depth 3: [The \[Root.GetName\]](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.100.md) (`STH_klingon_mechanics_new.100`)
+- depth 3: [`STH_klingon_mechanics_new.1`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.1.md)
+- depth 4: [`STH_klingon_houses.2999`](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.2999.md)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3010.md) (`STH_klingon_houses.3010`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3015.md) (`STH_klingon_houses.3015`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3016.md) (`STH_klingon_houses.3016`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3020.md) (`STH_klingon_houses.3020`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3026.md) (`STH_klingon_houses.3026`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3027.md) (`STH_klingon_houses.3027`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3030.md) (`STH_klingon_houses.3030`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3031.md) (`STH_klingon_houses.3031`)
+- depth 4: [Klingon House Politics](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3032.md) (`STH_klingon_houses.3032`)
+- depth 4: [`STH_klingon_mechanics.90`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics.90.md)
+- depth 4: [Remove planet from Great House](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.102.md) (`STH_klingon_mechanics_new.102`)
+- depth 4: [Award Titles and Honours](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.103.md) (`STH_klingon_mechanics_new.103`)
+- depth 4: [Dispense Discommendation](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.104.md) (`STH_klingon_mechanics_new.104`)
+- depth 4: [Restore House Honour](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.105.md) (`STH_klingon_mechanics_new.105`)
+- depth 4: [Commandeer a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.106.md) (`STH_klingon_mechanics_new.106`)
+- depth 4: [Gift a Fleet](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.107.md) (`STH_klingon_mechanics_new.107`)
+- depth 4: [Remove Great House Control of a System](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.110.md) (`STH_klingon_mechanics_new.110`)
+- depth 4: [`STH_klingon_mechanics_new.90`](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.90.md)
+- depth 5: [House Conflict Resolved](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3011.md) (`STH_klingon_houses.3011`)
+- depth 5: [House Conflict Remains](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3012.md) (`STH_klingon_houses.3012`)
+- depth 5: [House Conflict Resolved](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3017.md) (`STH_klingon_houses.3017`)
+- depth 5: [House Conflict Remains](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3018.md) (`STH_klingon_houses.3018`)
+- depth 5: [Ritual Combat](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3021.md) (`STH_klingon_houses.3021`)
+- depth 5: [Ritual Combat](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3022.md) (`STH_klingon_houses.3022`)
+- depth 5: [Combat ends in statemate](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3023.md) (`STH_klingon_houses.3023`)
+- depth 5: [STH_klingon_houses.3028.name](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3028.md) (`STH_klingon_houses.3028`)
+- depth 5: [Ritual Combat](https://www.stnewhorizons.org/ai/events/STH_klingon_houses.3029.md) (`STH_klingon_houses.3029`)
+- depth 5: [\[factionCountryTemp.GetName\] has rebelled](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.120.md) (`STH_klingon_mechanics_new.120`)
+- depth 5: [Incoming Message](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.300.md) (`STH_klingon_mechanics_new.300`)
+- depth 6: [Donation has been accepted](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.301.md) (`STH_klingon_mechanics_new.301`)
+- depth 6: [Donation has been rejected](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.302.md) (`STH_klingon_mechanics_new.302`)
+- depth 6: [Fleet Transfer](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.305.md) (`STH_klingon_mechanics_new.305`)
+- depth 6: [House Turns on the Empire](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.306.md) (`STH_klingon_mechanics_new.306`)
+- depth 6: [House Remains loyal](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.307.md) (`STH_klingon_mechanics_new.307`)
+- depth 7: [A Great House has accepted a bribe](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.304.md) (`STH_klingon_mechanics_new.304`)
+- depth 7: [A Great House has rejected a bribe](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.303.md) (`STH_klingon_mechanics_new.303`)
+- depth 7: [Great House willing to betray us](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.309.md) (`STH_klingon_mechanics_new.309`)
+- depth 7: [Great House remains loyal](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.308.md) (`STH_klingon_mechanics_new.308`)
 
 ## Flags set by this event
 
@@ -362,4 +362,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

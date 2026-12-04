@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13044`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13044](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13044)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Micro Replicators](tech_engineering_13128.md) (`tech_engineering_13128`)
+- [Micro Replicators](https://www.stnewhorizons.org/ai/tech/tech_engineering_13128.md) (`tech_engineering_13128`)
 
 ## Effects
 
@@ -51,11 +51,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (4)
 
-- [Alloy Foundries](../buildings/building_foundry_machine_1.md) (`building_foundry_machine_1`)
-- [Biomass Foundries](../buildings/building_foundry_undine_1.md) (`building_foundry_undine_1`)
-- [Communal Merging Centre](../buildings/building_holodeck_undine_1.md) (`building_holodeck_undine_1`)
-- [Maintenance Depot](../buildings/building_maintenance_depot_1.md) (`building_maintenance_depot_1`)
+- [Alloy Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_machine_1.md) (`building_foundry_machine_1`)
+- [Biomass Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_1.md) (`building_foundry_undine_1`)
+- [Communal Merging Centre](https://www.stnewhorizons.org/ai/buildings/building_holodeck_undine_1.md) (`building_holodeck_undine_1`)
+- [Maintenance Depot](https://www.stnewhorizons.org/ai/buildings/building_maintenance_depot_1.md) (`building_maintenance_depot_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

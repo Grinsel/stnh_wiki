@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.1001`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1001](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1001)
 
 ## Properties
@@ -66,7 +66,7 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1010](STH_dominion_flavour.1010.md)
+  - Trigger event [STH_dominion_flavour.1010](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1010.md)
 
 ### AI weight
 
@@ -76,7 +76,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Great Link](STH_dominion_flavour.1010.md) (`STH_dominion_flavour.1010`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1010.md) (`STH_dominion_flavour.1010`)
 
 ## Option 2 of 11: Replace an Envoy.
 
@@ -109,7 +109,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1110](STH_dominion_flavour.1110.md)
+  - Trigger event [STH_dominion_flavour.1110](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1110.md)
 
 ### AI weight
 
@@ -119,7 +119,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Replace an Envoy](STH_dominion_flavour.1110.md) (`STH_dominion_flavour.1110`)
+- [Replace an Envoy](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1110.md) (`STH_dominion_flavour.1110`)
 
 ## Option 3 of 11: Recall a Changeling Infiltrator.
 
@@ -146,7 +146,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1050](STH_dominion_flavour.1050.md)
+  - Trigger event [STH_dominion_flavour.1050](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md)
 
 ### AI weight
 
@@ -156,7 +156,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Great Link](STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`)
 
 ## Option 4 of 11: Engage in Contemplations.
 
@@ -171,7 +171,7 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.1060](STH_dominion_flavour.1060.md)
+  - Trigger event [STH_dominion_flavour.1060](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1060.md)
 
 ### AI weight
 
@@ -181,7 +181,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Great Link](STH_dominion_flavour.1060.md) (`STH_dominion_flavour.1060`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1060.md) (`STH_dominion_flavour.1060`)
 
 ## Option 5 of 11: Engage with Member States.
 
@@ -212,7 +212,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.3000](STH_dominion_flavour.3000.md)
+  - Trigger event [STH_dominion_flavour.3000](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.md)
 
 ### AI weight
 
@@ -222,7 +222,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [On the Subject of Solids](STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`)
+- [On the Subject of Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`)
 
 ## Option 6 of 11: Expand the Dominion's Reach.
 
@@ -252,7 +252,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.4000](STH_dominion_flavour.4000.md)
+  - Trigger event [STH_dominion_flavour.4000](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4000.md)
 
 ### AI weight
 
@@ -262,7 +262,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Great Link](STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`)
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`)
 
 ## Option 7 of 11: Invite an ally to join the Dominion.
 
@@ -298,11 +298,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5000](STH_dominion_flavour.5000.md)
+  - Trigger event [STH_dominion_flavour.5000](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md)
 
 ### Triggers events
 
-- [Expand the Dominion](STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`)
+- [Expand the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`)
 
 ## Option 8 of 11: Remove all Dominion Members from our Coalition.
 
@@ -313,11 +313,11 @@ Button text key: `STH_dominion_flavour.1001.h`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_onaction.550](STH_onaction.550.md)
+  - Trigger event [STH_onaction.550](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
 
 ### Triggers events
 
-- [`STH_onaction.550`](STH_onaction.550.md)
+- [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
 
 ## Option 9 of 11: Replace our Scientists.
 
@@ -334,11 +334,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.5050](STH_dominion_flavour.5050.md)
+  - Trigger event [STH_dominion_flavour.5050](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5050.md)
 
 ### Triggers events
 
-- [We shall find scientists who can...](STH_dominion_flavour.5050.md) (`STH_dominion_flavour.5050`)
+- [We shall find scientists who can...](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5050.md) (`STH_dominion_flavour.5050`)
 
 ## Option 10 of 11: Convert Vassals to Member Worlds.
 
@@ -357,7 +357,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_dominion_flavour.6070](STH_dominion_flavour.6070.md)
+  - Trigger event [STH_dominion_flavour.6070](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6070.md)
 
 ### AI weight
 
@@ -367,7 +367,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Promote a Vassal State](STH_dominion_flavour.6070.md) (`STH_dominion_flavour.6070`)
+- [Promote a Vassal State](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6070.md) (`STH_dominion_flavour.6070`)
 
 ## Option 11 of 11: Do Nothing.
 
@@ -377,49 +377,49 @@ Button text key: `STH_dominion_flavour.1001.z`
 
 Events that fire this event:
 
-- [The Great Link](STH_dominion_flavour.1010.md) (`STH_dominion_flavour.1010`) - via option 7 "Back."
-- [The Great Link](STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - via option 6 "Back."
-- [The Great Link](STH_dominion_flavour.1060.md) (`STH_dominion_flavour.1060`) - via option 2 "Back."
-- [Replace an Envoy](STH_dominion_flavour.1110.md) (`STH_dominion_flavour.1110`) - via option 5 "Back."
-- [Replace an Envoy](STH_dominion_flavour.1111.md) (`STH_dominion_flavour.1111`) - via option 7 "Back."
-- [On the Subject of Solids](STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`) - via option 9 "Back."
-- [Expand the Dominion](STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - via option 8 "Back."
-- [We shall find scientists who can...](STH_dominion_flavour.5050.md) (`STH_dominion_flavour.5050`) - via option 4 "Back."
-- [Promote a Vassal State](STH_dominion_flavour.6070.md) (`STH_dominion_flavour.6070`) - via option 7 "Back."
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1010.md) (`STH_dominion_flavour.1010`) - via option 7 "Back."
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - via option 6 "Back."
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1060.md) (`STH_dominion_flavour.1060`) - via option 2 "Back."
+- [Replace an Envoy](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1110.md) (`STH_dominion_flavour.1110`) - via option 5 "Back."
+- [Replace an Envoy](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1111.md) (`STH_dominion_flavour.1111`) - via option 7 "Back."
+- [On the Subject of Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`) - via option 9 "Back."
+- [Expand the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - via option 8 "Back."
+- [We shall find scientists who can...](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5050.md) (`STH_dominion_flavour.5050`) - via option 4 "Back."
+- [Promote a Vassal State](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6070.md) (`STH_dominion_flavour.6070`) - via option 7 "Back."
 
 ## Triggers (10)
 
 Events this event fires:
 
-- [The Great Link](STH_dominion_flavour.1010.md) (`STH_dominion_flavour.1010`) - from option 1
-- [The Great Link](STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - from option 3
-- [The Great Link](STH_dominion_flavour.1060.md) (`STH_dominion_flavour.1060`) - from option 4
-- [Replace an Envoy](STH_dominion_flavour.1110.md) (`STH_dominion_flavour.1110`) - from option 2
-- [On the Subject of Solids](STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`) - from option 5
-- [The Great Link](STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`) - from option 6
-- [Expand the Dominion](STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - from option 7
-- [We shall find scientists who can...](STH_dominion_flavour.5050.md) (`STH_dominion_flavour.5050`) - from option 9
-- [Promote a Vassal State](STH_dominion_flavour.6070.md) (`STH_dominion_flavour.6070`) - from option 10
-- [`STH_onaction.550`](STH_onaction.550.md) - from option 8
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1010.md) (`STH_dominion_flavour.1010`) - from option 1
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1050.md) (`STH_dominion_flavour.1050`) - from option 3
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1060.md) (`STH_dominion_flavour.1060`) - from option 4
+- [Replace an Envoy](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1110.md) (`STH_dominion_flavour.1110`) - from option 2
+- [On the Subject of Solids](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.3000.md) (`STH_dominion_flavour.3000`) - from option 5
+- [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.4000.md) (`STH_dominion_flavour.4000`) - from option 6
+- [Expand the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5000.md) (`STH_dominion_flavour.5000`) - from option 7
+- [We shall find scientists who can...](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.5050.md) (`STH_dominion_flavour.5050`) - from option 9
+- [Promote a Vassal State](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.6070.md) (`STH_dominion_flavour.6070`) - from option 10
+- [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md) - from option 8
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 11.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [`STH_onaction.550`](STH_onaction.550.md)
-- depth 11: [The Great Link](STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [`STH_onaction.550`](https://www.stnewhorizons.org/ai/events/STH_onaction.550.md)
+- depth 11: [The Great Link](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1001.md) (`STH_dominion_flavour.1001`) <- **this event**
 
 ## Flags set by this event
 
@@ -427,4 +427,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

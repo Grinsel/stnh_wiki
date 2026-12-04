@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_chemical_dependancy`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_chemical_dependancy](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_chemical_dependancy)
 
 ## Description
@@ -31,9 +31,9 @@ This species has become dependent on a chemical substance for their very surviva
 
 Cannot be combined with:
 
-- [Very Strong](trait_very_strong.md) (`trait_very_strong`)
-- [Strong](trait_strong.md) (`trait_strong`)
+- [Very Strong](https://www.stnewhorizons.org/ai/traits/trait_very_strong.md) (`trait_very_strong`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

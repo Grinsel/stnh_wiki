@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_ancient_reactor_pits`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 1 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_ancient_reactor_pits](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_ancient_reactor_pits)
 
 ## Info
@@ -29,4 +29,4 @@ Conditions for the deposit to be possible on a planet (`potential`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TamarianUnity`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TamarianUnity](https://www.stnewhorizons.org/empires.html?tab=empires&select=TamarianUnity)
 
 ## Overview
@@ -28,8 +28,8 @@ The Tamarians are known for their unique language, which is spoken entirely by a
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Celestial Empire](../governments/gov_celestial_empire.md) (`gov_celestial_empire`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Celestial Empire](https://www.stnewhorizons.org/ai/governments/gov_celestial_empire.md) (`gov_celestial_empire`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `tamarian_01`
 - **Homeworld:** Sigma Tama IV
@@ -44,8 +44,8 @@ The Tamarians are known for their unique language, which is spoken entirely by a
 
 ## Civics
 
-- [Inward Perfection](../civics/civic_inwards_perfection.md) (`civic_inwards_perfection`)
-- [Philosopher King](../civics/civic_philosopher_king.md) (`civic_philosopher_king`)
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`)
+- [Philosopher King](https://www.stnewhorizons.org/ai/civics/civic_philosopher_king.md) (`civic_philosopher_king`)
 
 ## Species
 
@@ -70,11 +70,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Dalthon
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title female:** Rakkul (`PRESCRIPTED_ruler_title_TamarianUnity`)
 
 ## Galaxy maps
@@ -116,4 +116,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

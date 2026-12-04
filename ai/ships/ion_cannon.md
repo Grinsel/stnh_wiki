@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `ion_cannon`
-- **Listed in:** [Ship types > Military Station](groups/military-station.md)
+- **Listed in:** [Ship types > Military Station](https://www.stnewhorizons.org/ai/ships/groups/military-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=ion_cannon](https://www.stnewhorizons.org/ships.html?tab=ships&select=ion_cannon)
 
 ## Properties
@@ -30,7 +30,7 @@
 
 Technologies required to build this ship type:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Modifiers
 
@@ -53,4 +53,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

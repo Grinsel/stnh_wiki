@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.641`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.641](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.641)
 
 ## Properties
@@ -35,7 +35,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Then do:**
   - **Target "STH relic hunters cultural owner country":**
     - Remember this as target *"STH_relic_hunters_winning_bidder_country_cultural_owner"*
-  - Trigger event [STH_relic_hunters.642](STH_relic_hunters.642.md)
+  - Trigger event [STH_relic_hunters.642](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.md)
 - **Otherwise, if:**
   - **Not:** Target "STH relic hunters broker country" exists
   - **For any country where:**
@@ -55,7 +55,7 @@ Executed as soon as the event fires, before the player picks an option:
         - Resource: Latinum
         - Value: more than 10
     - Remember this as target *"STH_relic_hunters_winning_bidder_country"*
-  - Trigger event [STH_relic_hunters.642](STH_relic_hunters.642.md)
+  - Trigger event [STH_relic_hunters.642](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.md)
 - **Otherwise, if:**
   - Target "STH relic hunters broker country" exists
   - **For any country where:**
@@ -79,32 +79,32 @@ Executed as soon as the event fires, before the player picks an option:
         - Resource: Latinum
         - Value: more than 10
     - Remember this as target *"STH_relic_hunters_winning_bidder_country"*
-  - Trigger event [STH_relic_hunters.642](STH_relic_hunters.642.md)
+  - Trigger event [STH_relic_hunters.642](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.md)
 - **Otherwise:**
-  - Trigger event [STH_relic_hunters.6000](STH_relic_hunters.6000.md)
+  - Trigger event [STH_relic_hunters.6000](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.6000.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Auctioning A Relic](STH_relic_hunters.600.md) (`STH_relic_hunters.600`) - via option 21 "Yan-Isleth - Min Bid:"
+- [Auctioning A Relic](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.md) (`STH_relic_hunters.600`) - via option 21 "Yan-Isleth - Min Bid:"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Auction Concluded](STH_relic_hunters.642.md) (`STH_relic_hunters.642`) - from the event's own effects (not a specific option)
-- [Auction Failed!](STH_relic_hunters.6000.md) (`STH_relic_hunters.6000`) - from the event's own effects (not a specific option)
+- [Auction Concluded](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.642.md) (`STH_relic_hunters.642`) - from the event's own effects (not a specific option)
+- [Auction Failed!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.6000.md) (`STH_relic_hunters.6000`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 54 events linked by triggering. Chain start: [Auctioning A Relic](STH_relic_hunters.600.md) (`STH_relic_hunters.600`); this event is at depth 1.
+Part of a chain of 54 events linked by triggering. Chain start: [Auctioning A Relic](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.md) (`STH_relic_hunters.600`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Auctioning A Relic](STH_relic_hunters.600.md) (`STH_relic_hunters.600`)
-- depth 1: [`STH_relic_hunters.641`](STH_relic_hunters.641.md) <- **this event**
+- depth 0: [Auctioning A Relic](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.600.md) (`STH_relic_hunters.600`)
+- depth 1: [`STH_relic_hunters.641`](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.641.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

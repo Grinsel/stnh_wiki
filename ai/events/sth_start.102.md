@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.102`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.102](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.102)
 
 ## Properties
@@ -44,7 +44,7 @@ Button text key: `sth_start.102.a`
 - Set global flag *"sth_ufp_force_on"*
 - Remove global flag *"sth_ufp_force_off"*
 - *Log: "UFP mode on"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 - ***Behind the scenes:***
   - **Pick a random country:**
     - **Where:**
@@ -53,22 +53,22 @@ Button text key: `sth_start.102.a`
     - **If the following is true:**
       - Is AI-controlled
     - **Then do:**
-      - Trigger event [STH_babel.11](STH_babel.11.md) after 5400 days
+      - Trigger event [STH_babel.11](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) after 5400 days
     - **If the following is true:**
       - Global flag *"STH_canon_mode_on"* is set
     - **Then do:**
-      - Trigger event [STH_vulcan_story.1](STH_vulcan_story.1.md) after 400 days (random delay up to 30 days)
+      - Trigger event [STH_vulcan_story.1](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1.md) after 400 days (random delay up to 30 days)
     - **If the following is true:**
       - Is player-controlled
     - **Then do:**
-      - Trigger event [STH_babel.1](STH_babel.1.md) after 5400 days
+      - Trigger event [STH_babel.1](https://www.stnewhorizons.org/ai/events/STH_babel.1.md) after 5400 days
 
 ### Triggers events
 
-- [`STH_babel.1`](STH_babel.1.md)
-- [An invitation to join the peace summit at Babel One](STH_babel.11.md) (`STH_babel.11`)
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- [Listening Post on P'Jem](STH_vulcan_story.1.md) (`STH_vulcan_story.1`)
+- [`STH_babel.1`](https://www.stnewhorizons.org/ai/events/STH_babel.1.md)
+- [An invitation to join the peace summit at Babel One](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) (`STH_babel.11`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- [Listening Post on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1.md) (`STH_vulcan_story.1`)
 
 ### Flags set
 
@@ -83,11 +83,11 @@ Button text key: `sth_start.102.b`
 - Set global flag *"sth_ufp_force_off"*
 - Remove global flag *"sth_ufp_force_on"*
 - *Log: "UFP mode off"*
-- Trigger event [sth_start.1001](sth_start.1001.md)
+- Trigger event [sth_start.1001](https://www.stnewhorizons.org/ai/events/sth_start.1001.md)
 
 ### Triggers events
 
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
 
 ### Flags set
 
@@ -97,35 +97,35 @@ Button text key: `sth_start.102.b`
 
 Events that fire this event:
 
-- [`sth_start.101`](sth_start.101.md) - via its own effects (not a specific option)
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - via option 19 "AI UFP Formation Mode - OFF.", option 20 "AI UFP Formation Mode - ON."
+- [`sth_start.101`](https://www.stnewhorizons.org/ai/events/sth_start.101.md) - via its own effects (not a specific option)
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - via option 19 "AI UFP Formation Mode - OFF.", option 20 "AI UFP Formation Mode - ON."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [`STH_babel.1`](STH_babel.1.md) - from option 1
-- [An invitation to join the peace summit at Babel One](STH_babel.11.md) (`STH_babel.11`) - from option 1
-- [The Q Continuum](sth_start.1001.md) (`sth_start.1001`) - from option 1, option 2
-- [Listening Post on P'Jem](STH_vulcan_story.1.md) (`STH_vulcan_story.1`) - from option 1
+- [`STH_babel.1`](https://www.stnewhorizons.org/ai/events/STH_babel.1.md) - from option 1
+- [An invitation to join the peace summit at Babel One](https://www.stnewhorizons.org/ai/events/STH_babel.11.md) (`STH_babel.11`) - from option 1
+- [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`) - from option 1, option 2
+- [Listening Post on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.1.md) (`STH_vulcan_story.1`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [The Q Continuum](sth_start.1001.md) (`sth_start.1001`)
-- depth 10: [The United Federation of Planets](sth_start.102.md) (`sth_start.102`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [The Q Continuum](https://www.stnewhorizons.org/ai/events/sth_start.1001.md) (`sth_start.1001`)
+- depth 10: [The United Federation of Planets](https://www.stnewhorizons.org/ai/events/sth_start.102.md) (`sth_start.102`) <- **this event**
 
 ## Flags set by this event
 
@@ -133,4 +133,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `SonaCommand`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=SonaCommand](https://www.stnewhorizons.org/empires.html?tab=empires&select=SonaCommand)
 
 ## Overview
@@ -26,8 +26,8 @@ The Son'a are considered a narcissistic and materialistic people, and they put g
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Son'a Command](../governments/gov_sona_command.md) (`gov_sona_command`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Son'a Command](https://www.stnewhorizons.org/ai/governments/gov_sona_command.md) (`gov_sona_command`)
 - **Origin:** Order (`origin_authoritarian`)
 - **Culture:** `sona_01`
 - **Homeworld:** Son'a Prime
@@ -42,8 +42,8 @@ The Son'a are considered a narcissistic and materialistic people, and they put g
 
 ## Civics
 
-- [Exiles from Paradise](../civics/civic_sona_1.md) (`civic_sona_1`)
-- [Nomadic Acquisition](../civics/civic_sona_2.md) (`civic_sona_2`)
+- [Exiles from Paradise](https://www.stnewhorizons.org/ai/civics/civic_sona_1.md) (`civic_sona_1`)
+- [Nomadic Acquisition](https://www.stnewhorizons.org/ai/civics/civic_sona_2.md) (`civic_sona_2`)
 
 ## Species
 
@@ -68,11 +68,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Migratory](../traits/trait_nomadic.md) (`trait_nomadic`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Migratory](https://www.stnewhorizons.org/ai/traits/trait_nomadic.md) (`trait_nomadic`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Mu'afo
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Adhar`
 
 ## Galaxy maps
@@ -98,4 +98,4 @@ Not listed in the galaxy-map data.
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3039`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3039](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3039)
 
 ## Properties
@@ -33,11 +33,11 @@ Button text key: `STH_galactic_features.3038.c`
 ### Effects
 
 - Set country flag *"generations_nexus_tempted"*
-- Trigger event [STH_galactic_features.3040](STH_galactic_features.3040.md)
+- Trigger event [STH_galactic_features.3040](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md)
 
 ### Triggers events
 
-- [You could stay forever...](STH_galactic_features.3040.md) (`STH_galactic_features.3040`)
+- [You could stay forever...](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md) (`STH_galactic_features.3040`)
 
 ### Flags set
 
@@ -50,11 +50,11 @@ Button text key: `STH_galactic_features.3038.b`
 ### Effects
 
 - Set country flag *"generations_nexus_tempted"*
-- Trigger event [STH_galactic_features.3040](STH_galactic_features.3040.md)
+- Trigger event [STH_galactic_features.3040](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md)
 
 ### Triggers events
 
-- [You could stay forever...](STH_galactic_features.3040.md) (`STH_galactic_features.3040`)
+- [You could stay forever...](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md) (`STH_galactic_features.3040`)
 
 ### Flags set
 
@@ -67,11 +67,11 @@ Button text key: `STH_galactic_features.3038.a`
 ### Effects
 
 - Set country flag *"generations_nexus_refused"*
-- Trigger event [STH_galactic_features.3040](STH_galactic_features.3040.md)
+- Trigger event [STH_galactic_features.3040](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md)
 
 ### Triggers events
 
-- [You could stay forever...](STH_galactic_features.3040.md) (`STH_galactic_features.3040`)
+- [You could stay forever...](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md) (`STH_galactic_features.3040`)
 
 ### Flags set
 
@@ -81,25 +81,25 @@ Button text key: `STH_galactic_features.3038.a`
 
 Events that fire this event:
 
-- [Time has no meaning there](STH_galactic_features.3038.md) (`STH_galactic_features.3038`) - via option 1 "Something... doesn't seem right.", option 2 "\[veridian_ship_leader.GetName\] could stay forever.", option 3 "It is so perfect."
+- [Time has no meaning there](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3038.md) (`STH_galactic_features.3038`) - via option 1 "Something... doesn't seem right.", option 2 "\[veridian_ship_leader.GetName\] could stay forever.", option 3 "It is so perfect."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [You could stay forever...](STH_galactic_features.3040.md) (`STH_galactic_features.3040`) - from option 1, option 2, option 3
+- [You could stay forever...](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3040.md) (`STH_galactic_features.3040`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Duras Sisters Defeated](STH_galactic_features.3033.md) (`STH_galactic_features.3033`); this event is at depth 4.
+Part of a chain of 13 events linked by triggering. Chain start: [Duras Sisters Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.md) (`STH_galactic_features.3033`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Duras Sisters Defeated](STH_galactic_features.3033.md) (`STH_galactic_features.3033`)
-- depth 1: [Time is the fire in which we burn](STH_galactic_features.3036.md) (`STH_galactic_features.3036`)
-- depth 2: [So many things unfinished in our lives](STH_galactic_features.3037.md) (`STH_galactic_features.3037`)
-- depth 3: [Time has no meaning there](STH_galactic_features.3038.md) (`STH_galactic_features.3038`)
-- depth 4: [Time has no meaning there](STH_galactic_features.3039.md) (`STH_galactic_features.3039`) <- **this event**
+- depth 0: [Duras Sisters Defeated](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3033.md) (`STH_galactic_features.3033`)
+- depth 1: [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3036.md) (`STH_galactic_features.3036`)
+- depth 2: [So many things unfinished in our lives](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3037.md) (`STH_galactic_features.3037`)
+- depth 3: [Time has no meaning there](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3038.md) (`STH_galactic_features.3038`)
+- depth 4: [Time has no meaning there](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3039.md) (`STH_galactic_features.3039`) <- **this event**
 
 ## Flags set by this event
 
@@ -107,4 +107,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_robot_artificial_physicists`
-- **Listed in:** [Traits > Species traits > Species traits robotic](index.md)
+- **Listed in:** [Traits > Species traits > Species traits robotic](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-robotic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_artificial_physicists](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_robot_artificial_physicists)
 
 ## Description
@@ -26,9 +26,9 @@ Bespoke processing units and memory subroutines for physics research reduce the 
 
 Cannot be combined with:
 
-- [Sociology Core](trait_robot_artificial_sociologists.md) (`trait_robot_artificial_sociologists`)
-- [Engineering Core](trait_robot_artificial_engineers.md) (`trait_robot_artificial_engineers`)
+- [Sociology Core](https://www.stnewhorizons.org/ai/traits/trait_robot_artificial_sociologists.md) (`trait_robot_artificial_sociologists`)
+- [Engineering Core](https://www.stnewhorizons.org/ai/traits/trait_robot_artificial_engineers.md) (`trait_robot_artificial_engineers`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

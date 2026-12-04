@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_912`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_912](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_912)
 
 ## Properties
@@ -26,7 +26,7 @@ Coupling recent advances in the understanding of the behavior of individuals wit
 
 All of these must be researched first:
 
-- [Interplanetary Unification](tech_society_statecraft_991.md) (`tech_society_statecraft_991`)
+- [Interplanetary Unification](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_991.md) (`tech_society_statecraft_991`)
 
 ## Leads to
 
@@ -48,4 +48,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

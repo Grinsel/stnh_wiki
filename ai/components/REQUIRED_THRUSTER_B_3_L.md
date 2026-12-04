@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_THRUSTER_B_3_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](groups/utility.small.component-set-required-thruster.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_thruster (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-thruster.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_B_3_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_THRUSTER_B_3_L)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Sub-Impulse Paralithium Thruster](../tech/tech_engineering_materials_1501.md) (`tech_engineering_materials_1501`)
+- [Sub-Impulse Paralithium Thruster](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1501.md) (`tech_engineering_materials_1501`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 RCS Mk. IV Stealth Thrusters](REQUIRED_THRUSTER_B_4_L.md) (`REQUIRED_THRUSTER_B_4_L`)
-- **Upgraded from:** [Type-14 Stealth Thrusters](REQUIRED_THRUSTER_B_2_L.md) (`REQUIRED_THRUSTER_B_2_L`)
-- **Upgrade path from here:** Type-14 Paralithium Mk. III Stealth Thrusters -> [Type-14 RCS Mk. IV Stealth Thrusters](REQUIRED_THRUSTER_B_4_L.md) (`REQUIRED_THRUSTER_B_4_L`) -> [Type-14 Cooled Mk. V Stealth Thrusters](REQUIRED_THRUSTER_B_5_L.md) (`REQUIRED_THRUSTER_B_5_L`) -> [Type-14 Masked Mk. VI Stealth Thrusters](REQUIRED_THRUSTER_B_6_L.md) (`REQUIRED_THRUSTER_B_6_L`) -> [Type-14 Paragravitic Mk. VII Stealth Thrusters](REQUIRED_THRUSTER_B_7_L.md) (`REQUIRED_THRUSTER_B_7_L`) -> [Type-14 Subspace-Shifted Mk. VIII Stealth Thrusters](REQUIRED_THRUSTER_B_8_L.md) (`REQUIRED_THRUSTER_B_8_L`)
+- **Upgrades to:** [Type-14 RCS Mk. IV Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_4_L.md) (`REQUIRED_THRUSTER_B_4_L`)
+- **Upgraded from:** [Type-14 Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_2_L.md) (`REQUIRED_THRUSTER_B_2_L`)
+- **Upgrade path from here:** Type-14 Paralithium Mk. III Stealth Thrusters -> [Type-14 RCS Mk. IV Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_4_L.md) (`REQUIRED_THRUSTER_B_4_L`) -> [Type-14 Cooled Mk. V Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_5_L.md) (`REQUIRED_THRUSTER_B_5_L`) -> [Type-14 Masked Mk. VI Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_6_L.md) (`REQUIRED_THRUSTER_B_6_L`) -> [Type-14 Paragravitic Mk. VII Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_7_L.md) (`REQUIRED_THRUSTER_B_7_L`) -> [Type-14 Subspace-Shifted Mk. VIII Stealth Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_B_8_L.md) (`REQUIRED_THRUSTER_B_8_L`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

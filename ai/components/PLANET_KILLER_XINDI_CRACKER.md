@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `PLANET_KILLER_XINDI_CRACKER`
-- **Listed in:** [Ship components > Weapon > Planet Killer](groups/weapon.planet-killer.md)
+- **Listed in:** [Ship components > Weapon > Planet Killer](https://www.stnewhorizons.org/ai/components/groups/weapon.planet-killer.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_XINDI_CRACKER](https://www.stnewhorizons.org/ships.html?tab=components&select=PLANET_KILLER_XINDI_CRACKER)
 
 ## Properties
@@ -30,14 +30,14 @@ The United minds of the Xindi species have created a weapon of devastating force
 
 Technologies required to use this component:
 
-- [Xindi Weapon Ship](../tech/tech_engineering_xindi_cracker.md) (`tech_engineering_xindi_cracker`)
+- [Xindi Weapon Ship](https://www.stnewhorizons.org/ai/tech/tech_engineering_xindi_cracker.md) (`tech_engineering_xindi_cracker`)
 
 ## Same component set (1)
 
 Other components in set `PLANET_KILLER_CRACKER`:
 
-- [World Cracker](PLANET_KILLER_CRACKER.md) (`PLANET_KILLER_CRACKER`) - Planet Killer
+- [World Cracker](https://www.stnewhorizons.org/ai/components/PLANET_KILLER_CRACKER.md) (`PLANET_KILLER_CRACKER`) - Planet Killer
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

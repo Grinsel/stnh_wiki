@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_308`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_308](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_308)
 
 ## Properties
@@ -26,7 +26,7 @@ Comatising the pulse arrays and inverting plasma functions allows for a large ar
 
 All of these must be researched first:
 
-- [Miniaturised Aceton Assimilator](tech_physics_01548.md) (`tech_physics_01548`)
+- [Miniaturised Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_01548.md) (`tech_physics_01548`)
 
 ## Leads to
 
@@ -38,7 +38,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -30% Shield Hit Points (`ship_shield_mult` = `-0.3`; via component [Comatizer Mk. III Assimilator](../components/required_aura_cruiser_aceton_3.md) (`required_aura_cruiser_aceton_3`))
+- -30% Shield Hit Points (`ship_shield_mult` = `-0.3`; via component [Comatizer Mk. III Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_3.md) (`required_aura_cruiser_aceton_3`))
 
 ## Unlocks
 
@@ -52,8 +52,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Comatizer Mk. III Assimilator](../components/required_aura_cruiser_aceton_3.md) (`required_aura_cruiser_aceton_3`)
+- [Comatizer Mk. III Assimilator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_aceton_3.md) (`required_aura_cruiser_aceton_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

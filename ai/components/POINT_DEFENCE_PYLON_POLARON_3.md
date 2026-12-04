@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_PYLON_POLARON_3`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_POLARON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_POLARON_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Polaron Pylon Turret III: 1250 Megawatts
 
 Technologies required to use this component:
 
-- [Polaron Emitter](../tech/tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
+- [Polaron Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_302.md) (`tech_physics_polaron_302`)
 
 ## Resources
 
@@ -50,16 +50,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Polaron Pylon Turret IV](POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`)
-- **Upgraded from:** [Polaron Pylon Turret II](POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`)
+- **Upgrades to:** [Polaron Pylon Turret IV](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_4.md) (`POINT_DEFENCE_PYLON_POLARON_4`)
+- **Upgraded from:** [Polaron Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_POLARON_2.md) (`POINT_DEFENCE_PYLON_POLARON_2`)
 
 ## Same component set (2)
 
 Other components in set `PYLON_POLARON_3`:
 
-- [Heavy Stabilized Polaron Emitter III](LARGE_PYLON_POLARON_3.md) (`LARGE_PYLON_POLARON_3`) - Large
-- [Medium Stabilized Polaron Emitter III](MEDIUM_PYLON_POLARON_3.md) (`MEDIUM_PYLON_POLARON_3`) - Medium
+- [Heavy Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/LARGE_PYLON_POLARON_3.md) (`LARGE_PYLON_POLARON_3`) - Large
+- [Medium Stabilized Polaron Emitter III](https://www.stnewhorizons.org/ai/components/MEDIUM_PYLON_POLARON_3.md) (`MEDIUM_PYLON_POLARON_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

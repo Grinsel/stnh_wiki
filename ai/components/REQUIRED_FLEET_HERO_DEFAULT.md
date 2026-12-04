@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_FLEET_HERO_DEFAULT`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_HERO_DEFAULT](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_FLEET_HERO_DEFAULT)
 
 ## Properties
@@ -32,8 +32,8 @@ None (no technology required).
 
 Other components in set `required_fleet_hero`:
 
-- [Close-Range Flagship Tactics](REQUIRED_FLEET_HERO_CLOSE.md) (`REQUIRED_FLEET_HERO_CLOSE`) - Small
+- [Close-Range Flagship Tactics](https://www.stnewhorizons.org/ai/components/REQUIRED_FLEET_HERO_CLOSE.md) (`REQUIRED_FLEET_HERO_CLOSE`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

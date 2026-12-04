@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `observation.211`
-- **Listed in:** [Events > observation](groups/observation.md)
+- **Listed in:** [Events > observation](https://www.stnewhorizons.org/ai/events/groups/observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.211](https://www.stnewhorizons.org/events.html?namespace=observation&selectedEvent=observation.211)
 
 ## Properties
@@ -144,26 +144,26 @@ Button text key: `observation.211.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [observation.212](observation.212.md) after 20 days (random delay up to 10 days)
+  - Trigger event [observation.212](https://www.stnewhorizons.org/ai/events/observation.212.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Hostages Executed](observation.212.md) (`observation.212`)
+- [Hostages Executed](https://www.stnewhorizons.org/ai/events/observation.212.md) (`observation.212`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Hostages Executed](observation.212.md) (`observation.212`) - from option 3
+- [Hostages Executed](https://www.stnewhorizons.org/ai/events/observation.212.md) (`observation.212`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Hostage Deal](observation.211.md) (`observation.211`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Hostage Deal](https://www.stnewhorizons.org/ai/events/observation.211.md) (`observation.211`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Hostage Deal](observation.211.md) (`observation.211`) <- **this event**
-- depth 1: [Hostages Executed](observation.212.md) (`observation.212`)
+- depth 0: [Hostage Deal](https://www.stnewhorizons.org/ai/events/observation.211.md) (`observation.211`) <- **this event**
+- depth 1: [Hostages Executed](https://www.stnewhorizons.org/ai/events/observation.212.md) (`observation.212`)
 
 ## Flags set by this event
 
@@ -171,4 +171,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

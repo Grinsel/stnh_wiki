@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `KessokHeliolatry`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=KessokHeliolatry](https://www.stnewhorizons.org/empires.html?tab=empires&select=KessokHeliolatry)
 
 ## Overview
@@ -26,8 +26,8 @@ The Kessok are a silicon-based species with a deep understanding and union with 
 
 ## Info
 
-- **Authority:** [Imperial](../authorities/auth_imperial.md) (`auth_imperial`)
-- **Government:** [Illuminated Autocracy](../governments/gov_illuminated_autocracy.md) (`gov_illuminated_autocracy`)
+- **Authority:** [Imperial](https://www.stnewhorizons.org/ai/authorities/auth_imperial.md) (`auth_imperial`)
+- **Government:** [Illuminated Autocracy](https://www.stnewhorizons.org/ai/governments/gov_illuminated_autocracy.md) (`gov_illuminated_autocracy`)
 - **Origin:** Solarformers (`origin_kessok`)
 - **Ship Prefix:** KSS
 - **Culture:** `kessok_01`
@@ -43,8 +43,8 @@ The Kessok are a silicon-based species with a deep understanding and union with 
 
 ## Civics
 
-- [Philosopher King](../civics/civic_philosopher_king.md) (`civic_philosopher_king`)
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
+- [Philosopher King](https://www.stnewhorizons.org/ai/civics/civic_philosopher_king.md) (`civic_philosopher_king`)
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
 
 ## Species
 
@@ -69,9 +69,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Silicon Lifeform](../traits/trait_silicon.md) (`trait_silicon`)
-- [Trained Warriors](../traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
-- [Natural Physicists](../traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Silicon Lifeform](https://www.stnewhorizons.org/ai/traits/trait_silicon.md) (`trait_silicon`)
+- [Trained Warriors](https://www.stnewhorizons.org/ai/traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Neb-Lus
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** Primus (`PRESCRIPTED_ruler_title_male_KessokHeliolatry`)
 - **Ruler title female:** Primus (`PRESCRIPTED_ruler_title_female_KessokHeliolatry`)
 
@@ -107,4 +107,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

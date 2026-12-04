@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_tricobalt_696`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_tricobalt_696](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_tricobalt_696)
 
 ## Properties
@@ -26,14 +26,14 @@ Tricobalt is a new type of explosive that could be used as anything between a sm
 
 All of these must be researched first:
 
-- [Tricobalt Explosives](tech_engineering_tricolbat_705.md) (`tech_engineering_tricolbat_705`)
-- [Anti-Matter Bombardment](tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
+- [Tricobalt Explosives](https://www.stnewhorizons.org/ai/tech/tech_engineering_tricolbat_705.md) (`tech_engineering_tricolbat_705`)
+- [Anti-Matter Bombardment](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1613.md) (`tech_engineering_rocketry_1613`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tricobalt Torpedo](tech_engineering_rocketry_1657.md) (`tech_engineering_rocketry_1657`)
+- [Tricobalt Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1657.md) (`tech_engineering_rocketry_1657`)
 
 ## Effects
 
@@ -49,12 +49,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Tricobalt Warhead](../components/TORPEDO_A_TRICOBALT_TORPEDO_3.md) (`TORPEDO_A_TRICOBALT_TORPEDO_3`)
-- [Light Tricobalt Warhead](../components/TORPEDO_B_TRICOBALT_TORPEDO_3.md) (`TORPEDO_B_TRICOBALT_TORPEDO_3`)
-- [Medium Tricobalt Warhead](../components/TORPEDO_C_TRICOBALT_TORPEDO_3.md) (`TORPEDO_C_TRICOBALT_TORPEDO_3`)
-- [Heavy Tricobalt Warhead](../components/TORPEDO_D_TRICOBALT_TORPEDO_3.md) (`TORPEDO_D_TRICOBALT_TORPEDO_3`)
-- [Very Heavy Tricobalt Warhead](../components/TORPEDO_E_TRICOBALT_TORPEDO_3.md) (`TORPEDO_E_TRICOBALT_TORPEDO_3`)
+- [Miniaturised Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TRICOBALT_TORPEDO_3.md) (`TORPEDO_A_TRICOBALT_TORPEDO_3`)
+- [Light Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_B_TRICOBALT_TORPEDO_3.md) (`TORPEDO_B_TRICOBALT_TORPEDO_3`)
+- [Medium Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_C_TRICOBALT_TORPEDO_3.md) (`TORPEDO_C_TRICOBALT_TORPEDO_3`)
+- [Heavy Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_D_TRICOBALT_TORPEDO_3.md) (`TORPEDO_D_TRICOBALT_TORPEDO_3`)
+- [Very Heavy Tricobalt Warhead](https://www.stnewhorizons.org/ai/components/TORPEDO_E_TRICOBALT_TORPEDO_3.md) (`TORPEDO_E_TRICOBALT_TORPEDO_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

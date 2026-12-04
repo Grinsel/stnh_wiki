@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01350`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01350](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01350)
 
 ## Properties
@@ -36,7 +36,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Vulcan Sensors](../components/utility_aux_vulcan_1.md) (`utility_aux_vulcan_1`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Vulcan Sensors](https://www.stnewhorizons.org/ai/components/utility_aux_vulcan_1.md) (`utility_aux_vulcan_1`))
 
 ## Unlocks
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Vulcan Sensors](../components/utility_aux_vulcan_1.md) (`utility_aux_vulcan_1`)
+- [Vulcan Sensors](https://www.stnewhorizons.org/ai/components/utility_aux_vulcan_1.md) (`utility_aux_vulcan_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

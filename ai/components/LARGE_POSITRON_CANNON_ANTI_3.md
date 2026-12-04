@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_POSITRON_CANNON_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_POSITRON_CANNON_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_POSITRON_CANNON_ANTI_3)
 
 ## Properties
@@ -34,7 +34,7 @@ Medium Gravimetric Disruptor V: 200 Gigawatts
 
 Technologies required to use this component:
 
-- [Gluon Blaster Cannon](../tech/tech_physics_particles_717.md) (`tech_physics_particles_717`)
+- [Gluon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_717.md) (`tech_physics_particles_717`)
 
 ## Resources
 
@@ -53,14 +53,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Muon Cannon](LARGE_POSITRON_CANNON_ANTI_2.md) (`LARGE_POSITRON_CANNON_ANTI_2`), [Heavy Red Field](LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`)
+- **Upgraded from:** [Heavy Muon Cannon](https://www.stnewhorizons.org/ai/components/LARGE_POSITRON_CANNON_ANTI_2.md) (`LARGE_POSITRON_CANNON_ANTI_2`), [Heavy Red Field](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_4.md) (`LARGE_SPREAD_ANTI_4`)
 
 ## Same component set (1)
 
 Other components in set `POSITRON_CANNON_ANTI_3`:
 
-- [Medium Gluon Cannon](MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`) - Medium
+- [Medium Gluon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_cruiser_jammer_3`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_jammer_3](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_cruiser_jammer_3)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Verteron Overload Jammer](../tech/tech_physics_computing_70.md) (`tech_physics_computing_70`)
+- [Verteron Overload Jammer](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_70.md) (`tech_physics_computing_70`)
 
 ## Resources
 
@@ -49,7 +49,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Gravimetric Countermeasures](required_aura_cruiser_jammer_2.md) (`required_aura_cruiser_jammer_2`)
+- **Upgraded from:** [Gravimetric Countermeasures](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_jammer_2.md) (`required_aura_cruiser_jammer_2`)
 
 ## Same component set
 
@@ -57,4 +57,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

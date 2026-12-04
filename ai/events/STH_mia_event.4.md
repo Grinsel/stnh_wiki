@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mia_event.4`
-- **Listed in:** [Events > STH_mia_event](groups/sth-mia-event.md)
+- **Listed in:** [Events > STH_mia_event](https://www.stnewhorizons.org/ai/events/groups/sth-mia-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mia_event&selectedEvent=STH_mia_event.4](https://www.stnewhorizons.org/events.html?namespace=STH_mia_event&selectedEvent=STH_mia_event.4)
 
 ## Properties
@@ -43,27 +43,27 @@ Button text key: `STH_mia_event.4.a`
 
 ### Effects
 
-- Trigger event [STH_mia_event.5](STH_mia_event.5.md) after 100 days
+- Trigger event [STH_mia_event.5](https://www.stnewhorizons.org/ai/events/STH_mia_event.5.md) after 100 days
 
 ### Triggers events
 
-- [Repair ship arrives at \[TH_mia_fleet_1.GetName\]](STH_mia_event.5.md) (`STH_mia_event.5`)
+- [Repair ship arrives at \[TH_mia_fleet_1.GetName\]](https://www.stnewhorizons.org/ai/events/STH_mia_event.5.md) (`STH_mia_event.5`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Repair ship arrives at \[TH_mia_fleet_1.GetName\]](STH_mia_event.5.md) (`STH_mia_event.5`) - from option 1
+- [Repair ship arrives at \[TH_mia_fleet_1.GetName\]](https://www.stnewhorizons.org/ai/events/STH_mia_event.5.md) (`STH_mia_event.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [A repair ship is sent to aid the mia fleet](STH_mia_event.4.md) (`STH_mia_event.4`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [A repair ship is sent to aid the mia fleet](https://www.stnewhorizons.org/ai/events/STH_mia_event.4.md) (`STH_mia_event.4`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A repair ship is sent to aid the mia fleet](STH_mia_event.4.md) (`STH_mia_event.4`) <- **this event**
-- depth 1: [Repair ship arrives at \[TH_mia_fleet_1.GetName\]](STH_mia_event.5.md) (`STH_mia_event.5`)
-- depth 2: [\[STH_mia_fleet_1.GetName\] repaired](STH_mia_event.6.md) (`STH_mia_event.6`)
+- depth 0: [A repair ship is sent to aid the mia fleet](https://www.stnewhorizons.org/ai/events/STH_mia_event.4.md) (`STH_mia_event.4`) <- **this event**
+- depth 1: [Repair ship arrives at \[TH_mia_fleet_1.GetName\]](https://www.stnewhorizons.org/ai/events/STH_mia_event.5.md) (`STH_mia_event.5`)
+- depth 2: [\[STH_mia_fleet_1.GetName\] repaired](https://www.stnewhorizons.org/ai/events/STH_mia_event.6.md) (`STH_mia_event.6`)
 
 ## Flags set by this event
 
@@ -71,4 +71,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

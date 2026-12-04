@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TheDominion`
-- **Listed in:** [Empires > Major Powers](index.md)
+- **Listed in:** [Empires > Major Powers](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TheDominion](https://www.stnewhorizons.org/empires.html?tab=empires&select=TheDominion)
 
 ## Overview
@@ -28,8 +28,8 @@ The military arm of the Dominion is run by the Jem'Hadar, a genetically engineer
 
 ## Info
 
-- **Authority:** [Composite Consciousness](../authorities/auth_great_link.md) (`auth_great_link`)
-- **Government:** [The Great Link](../governments/gov_great_link.md) (`gov_great_link`)
+- **Authority:** [Composite Consciousness](https://www.stnewhorizons.org/ai/authorities/auth_great_link.md) (`auth_great_link`)
+- **Government:** [The Great Link](https://www.stnewhorizons.org/ai/governments/gov_great_link.md) (`gov_great_link`)
 - **Origin:** Dominion (`origin_galactic_dominion`)
 - **Ship Prefix:** PRESCRIPTED_ship_prefix_TheDominion
 - **Culture:** `dominion_01`
@@ -45,8 +45,8 @@ The military arm of the Dominion is run by the Jem'Hadar, a genetically engineer
 
 ## Civics
 
-- [The Ocean becomes the Drop](../civics/civic_river_1.md) (`civic_river_1`)
-- [The Drop becomes the Ocean](../civics/civic_river_2.md) (`civic_river_2`)
+- [The Ocean becomes the Drop](https://www.stnewhorizons.org/ai/civics/civic_river_1.md) (`civic_river_1`)
+- [The Drop becomes the Ocean](https://www.stnewhorizons.org/ai/civics/civic_river_2.md) (`civic_river_2`)
 
 ## Species
 
@@ -71,9 +71,9 @@ Resolved:
 
 ### Species traits (3)
 
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Shapeshifter](../traits/trait_shapeshifter.md) (`trait_shapeshifter`)
-- [Master Geneticists](../traits/trait_master_geneticist.md) (`trait_master_geneticist`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Shapeshifter](https://www.stnewhorizons.org/ai/traits/trait_shapeshifter.md) (`trait_shapeshifter`)
+- [Master Geneticists](https://www.stnewhorizons.org/ai/traits/trait_master_geneticist.md) (`trait_master_geneticist`)
 
 ## Ruler
 
@@ -91,7 +91,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** `PRESCRIPTED_ruler_name_TheDominion` (localisation key without text)
-- **Ruler trait:** [Shapeshifter](../traits/trait_ruler_shapeshifter.md) (`trait_ruler_shapeshifter`)
+- **Ruler trait:** [Shapeshifter](https://www.stnewhorizons.org/ai/traits/trait_ruler_shapeshifter.md) (`trait_ruler_shapeshifter`)
 - **Ruler title:** `Changeling`
 - **Heir title:** `Changeling`
 
@@ -116,4 +116,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

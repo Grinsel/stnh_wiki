@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_C_8_N`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_C_8_N](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_C_8_N)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Poly-Duranium Weave Hull](../tech/tech_engineering_polyduranium_616.md) (`tech_engineering_polyduranium_616`)
+- [Poly-Duranium Weave Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_polyduranium_616.md) (`tech_engineering_polyduranium_616`)
 
 ## Resources
 
@@ -55,7 +55,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Type-18 Duranium Composite Sheeting](REQUIRED_HULL_C_7_N.md) (`REQUIRED_HULL_C_7_N`)
+- **Upgraded from:** [Type-18 Duranium Composite Sheeting](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_C_7_N.md) (`REQUIRED_HULL_C_7_N`)
 
 ## Same component set
 
@@ -63,4 +63,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

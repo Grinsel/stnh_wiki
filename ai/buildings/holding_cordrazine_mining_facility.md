@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_cordrazine_mining_facility`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_cordrazine_mining_facility](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_cordrazine_mining_facility)
 
 ## Properties
@@ -23,7 +23,7 @@ Overlord Building Catering for the medical needs of both the local population an
 
 All of these technologies must be researched before the building becomes available:
 
-- [Cordrazine](../tech/tech_society_12697.md) (`tech_society_12697`)
+- [Cordrazine](https://www.stnewhorizons.org/ai/tech/tech_society_12697.md) (`tech_society_12697`)
 
 ## Resources
 
@@ -41,10 +41,10 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Cordrazine](../resources/sr_cordrazine.md) (`sr_cordrazine`) +10
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Cordrazine](https://www.stnewhorizons.org/ai/resources/sr_cordrazine.md) (`sr_cordrazine`) +10
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 - **Modifies resources (1):**
-  - +5% Output of [Cordrazine](../resources/sr_cordrazine.md) (`sr_cordrazine`) (`country_sr_cordrazine_produces_mult`, country modifier)
+  - +5% Output of [Cordrazine](https://www.stnewhorizons.org/ai/resources/sr_cordrazine.md) (`sr_cordrazine`) (`country_sr_cordrazine_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -61,4 +61,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

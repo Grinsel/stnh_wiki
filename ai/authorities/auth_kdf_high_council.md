@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_kdf_high_council`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_kdf_high_council](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_kdf_high_council)
 
 ## Properties
@@ -52,21 +52,21 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (2)
 
-- [High Council](../governments/gov_high_council.md) (`gov_high_council`) - in: requirements
-- [Holy Tribunal](../governments/gov_holy_tribunal.md) (`gov_holy_tribunal`) - in: requirements
+- [High Council](https://www.stnewhorizons.org/ai/governments/gov_high_council.md) (`gov_high_council`) - in: requirements
+- [Holy Tribunal](https://www.stnewhorizons.org/ai/governments/gov_holy_tribunal.md) (`gov_holy_tribunal`) - in: requirements
 
 ### Civics (3)
 
-- [Exalted Priesthood](../civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
-- [Great Houses](../civics/civic_great_houses.md) (`civic_great_houses`) - in: requirements
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`) - in: requirements
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
+- [Great Houses](https://www.stnewhorizons.org/ai/civics/civic_great_houses.md) (`civic_great_houses`) - in: requirements
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Klingon Empire](../empires/KlingonEmpire.md) (`KlingonEmpire`) - as authority
+- [Klingon Empire](https://www.stnewhorizons.org/ai/empires/KlingonEmpire.md) (`KlingonEmpire`) - as authority
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

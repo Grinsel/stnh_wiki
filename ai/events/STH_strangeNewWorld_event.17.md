@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_strangeNewWorld_event.17`
-- **Listed in:** [Events > STH_strangeNewWorld_event](groups/sth-strangenewworld-event.md)
+- **Listed in:** [Events > STH_strangeNewWorld_event](https://www.stnewhorizons.org/ai/events/groups/sth-strangenewworld-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.17](https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.17)
 
 ## Properties
@@ -37,4 +37,4 @@ Button text key: `STH_strangeNewWorld_event.17.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

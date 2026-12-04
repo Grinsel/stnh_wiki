@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_battleship_repair_1`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_repair_1](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_battleship_repair_1)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Automated Repair Depot](../tech/tech_society_12340.md) (`tech_society_12340`)
+- [Automated Repair Depot](https://www.stnewhorizons.org/ai/tech/tech_society_12340.md) (`tech_society_12340`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mobile Repair Depot](required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`)
-- **Upgrade path from here:** Field Repair Depot -> [Mobile Repair Depot](required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`) -> [Nano-Repair Bots Injectors](required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`)
+- **Upgrades to:** [Mobile Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`)
+- **Upgrade path from here:** Field Repair Depot -> [Mobile Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`) -> [Nano-Repair Bots Injectors](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`)
 
 ## Same component set
 
@@ -58,4 +58,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

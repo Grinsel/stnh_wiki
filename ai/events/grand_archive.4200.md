@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `grand_archive.4200`
-- **Listed in:** [Events > grand_archive](groups/grand-archive.md)
+- **Listed in:** [Events > grand_archive](https://www.stnewhorizons.org/ai/events/groups/grand-archive.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.4200](https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.4200)
 
 ## Properties
@@ -82,4 +82,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

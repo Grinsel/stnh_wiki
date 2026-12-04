@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_resort_risa`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resort_risa](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resort_risa)
 
 ## Properties
@@ -24,7 +24,7 @@ Resource Building The beauty and hospitality of the Risian people is legendary a
 
 All of these technologies must be researched before the building becomes available:
 
-- [Xeno Diplomacy](../tech/tech_xeno_diplomacy.md) (`tech_xeno_diplomacy`)
+- [Xeno Diplomacy](https://www.stnewhorizons.org/ai/tech/tech_xeno_diplomacy.md) (`tech_xeno_diplomacy`)
 
 ## Resources
 
@@ -40,13 +40,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Reservation Caretaker](../jobs/caretaker.md) (`caretaker`): +100 (planet modifier)
+- [Reservation Caretaker](https://www.stnewhorizons.org/ai/jobs/caretaker.md) (`caretaker`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -66,4 +66,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

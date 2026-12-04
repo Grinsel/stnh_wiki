@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_start.51`
-- **Listed in:** [Events > sth_start](groups/sth-start.md)
+- **Listed in:** [Events > sth_start](https://www.stnewhorizons.org/ai/events/groups/sth-start.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.51](https://www.stnewhorizons.org/events.html?namespace=sth_start&selectedEvent=sth_start.51)
 
 ## Properties
@@ -107,28 +107,28 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`sth_pulse.400`](sth_pulse.400.md) - via its own effects (not a specific option)
-- [`sth_start.70`](sth_start.70.md) - via its own effects (not a specific option)
-- [`sth_start.71`](sth_start.71.md) - via its own effects (not a specific option)
-- [`sth_start.72`](sth_start.72.md) - via its own effects (not a specific option)
-- [`sth_start.74`](sth_start.74.md) - via its own effects (not a specific option)
-- [`sth_start.75`](sth_start.75.md) - via its own effects (not a specific option)
-- [`sth_start.76`](sth_start.76.md) - via its own effects (not a specific option)
-- [`sth_start.700`](sth_start.700.md) - via its own effects (not a specific option)
-- [`sth_start.770`](sth_start.770.md) - via its own effects (not a specific option)
+- [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md) - via its own effects (not a specific option)
+- [`sth_start.70`](https://www.stnewhorizons.org/ai/events/sth_start.70.md) - via its own effects (not a specific option)
+- [`sth_start.71`](https://www.stnewhorizons.org/ai/events/sth_start.71.md) - via its own effects (not a specific option)
+- [`sth_start.72`](https://www.stnewhorizons.org/ai/events/sth_start.72.md) - via its own effects (not a specific option)
+- [`sth_start.74`](https://www.stnewhorizons.org/ai/events/sth_start.74.md) - via its own effects (not a specific option)
+- [`sth_start.75`](https://www.stnewhorizons.org/ai/events/sth_start.75.md) - via its own effects (not a specific option)
+- [`sth_start.76`](https://www.stnewhorizons.org/ai/events/sth_start.76.md) - via its own effects (not a specific option)
+- [`sth_start.700`](https://www.stnewhorizons.org/ai/events/sth_start.700.md) - via its own effects (not a specific option)
+- [`sth_start.770`](https://www.stnewhorizons.org/ai/events/sth_start.770.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 4.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`sth_pulse.400`](sth_pulse.400.md)
-- depth 4: [`sth_start.51`](sth_start.51.md) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`sth_pulse.400`](https://www.stnewhorizons.org/ai/events/sth_pulse.400.md)
+- depth 4: [`sth_start.51`](https://www.stnewhorizons.org/ai/events/sth_start.51.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

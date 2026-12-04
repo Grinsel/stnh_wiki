@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_kulinor`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_kulinor](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_kulinor)
 
 ## Properties
@@ -26,7 +26,7 @@ They are created secretly by military engineers in order to create a powerful ba
 
 All of these must be researched first:
 
-- [Heavy Raider Blueprints](tech_engineering_heavy_545.md) (`tech_engineering_heavy_545`)
+- [Heavy Raider Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_heavy_545.md) (`tech_engineering_heavy_545`)
 
 ## Leads to
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [War Cruiser II](../ships/cardassian_01_war_cruiser_letau.md) (`cardassian_01_war_cruiser_letau`)
+- [War Cruiser II](https://www.stnewhorizons.org/ai/ships/cardassian_01_war_cruiser_letau.md) (`cardassian_01_war_cruiser_letau`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

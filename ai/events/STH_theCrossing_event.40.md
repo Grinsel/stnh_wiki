@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theCrossing_event.40`
-- **Listed in:** [Events > STH_theCrossing_event](groups/sth-thecrossing-event.md)
+- **Listed in:** [Events > STH_theCrossing_event](https://www.stnewhorizons.org/ai/events/groups/sth-thecrossing-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theCrossing_event&selectedEvent=STH_theCrossing_event.40](https://www.stnewhorizons.org/events.html?namespace=STH_theCrossing_event&selectedEvent=STH_theCrossing_event.40)
 
 ## Properties
@@ -53,14 +53,14 @@ Button text key: `STH_theCrossing_event.40.a`
         - `add = 40`
         - **The leader:**
           - Has Total Skill: at least 5
-      - Trigger event [STH_theCrossing_event.41](STH_theCrossing_event.41.md) after 1 days
+      - Trigger event [STH_theCrossing_event.41](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.41.md) after 1 days
     - **50:**
-      - Trigger event [STH_theCrossing_event.42](STH_theCrossing_event.42.md) after 1 days
+      - Trigger event [STH_theCrossing_event.42](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.42.md) after 1 days
 
 ### Triggers events
 
-- [The Crossing](STH_theCrossing_event.41.md) (`STH_theCrossing_event.41`)
-- [The Crossing](STH_theCrossing_event.42.md) (`STH_theCrossing_event.42`)
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.41.md) (`STH_theCrossing_event.41`)
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.42.md) (`STH_theCrossing_event.42`)
 
 ## Option 2 of 2: Exploit the vessel's weakened state.
 
@@ -87,9 +87,9 @@ Button text key: `STH_theCrossing_event.40.b`
         - `add = 20`
         - **The leader:**
           - Has Total Skill: at least 5
-      - Trigger event [STH_theCrossing_event.45](STH_theCrossing_event.45.md) after 1 days
+      - Trigger event [STH_theCrossing_event.45](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.45.md) after 1 days
     - **50:**
-      - Trigger event [STH_theCrossing_event.46](STH_theCrossing_event.46.md) after 1 days
+      - Trigger event [STH_theCrossing_event.46](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.46.md) after 1 days
     - **50:**
       - **Modifier:**
         - `add = -10`
@@ -107,41 +107,41 @@ Button text key: `STH_theCrossing_event.40.b`
         - `add = -40`
         - **The leader:**
           - Has Total Skill: at least 5
-      - Trigger event [STH_theCrossing_event.47](STH_theCrossing_event.47.md) after 1 days
+      - Trigger event [STH_theCrossing_event.47](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.47.md) after 1 days
 
 ### Triggers events
 
-- [The Crossing](STH_theCrossing_event.45.md) (`STH_theCrossing_event.45`)
-- [The Crossing](STH_theCrossing_event.46.md) (`STH_theCrossing_event.46`)
-- [The Crossing](STH_theCrossing_event.47.md) (`STH_theCrossing_event.47`)
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.45.md) (`STH_theCrossing_event.45`)
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.46.md) (`STH_theCrossing_event.46`)
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.47.md) (`STH_theCrossing_event.47`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [The Crossing](STH_theCrossing_event.30.md) (`STH_theCrossing_event.30`) - via option 1 "Attempt a dialogue."
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.30.md) (`STH_theCrossing_event.30`) - via option 1 "Attempt a dialogue."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [The Crossing](STH_theCrossing_event.41.md) (`STH_theCrossing_event.41`) - from option 1
-- [The Crossing](STH_theCrossing_event.42.md) (`STH_theCrossing_event.42`) - from option 1
-- [The Crossing](STH_theCrossing_event.45.md) (`STH_theCrossing_event.45`) - from option 2
-- [The Crossing](STH_theCrossing_event.46.md) (`STH_theCrossing_event.46`) - from option 2
-- [The Crossing](STH_theCrossing_event.47.md) (`STH_theCrossing_event.47`) - from option 2
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.41.md) (`STH_theCrossing_event.41`) - from option 1
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.42.md) (`STH_theCrossing_event.42`) - from option 1
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.45.md) (`STH_theCrossing_event.45`) - from option 2
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.46.md) (`STH_theCrossing_event.46`) - from option 2
+- [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.47.md) (`STH_theCrossing_event.47`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [The Crossing](STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`); this event is at depth 3.
+Part of a chain of 18 events linked by triggering. Chain start: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Crossing](STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`)
-- depth 1: [The Crossing](STH_theCrossing_event.10.md) (`STH_theCrossing_event.10`)
-- depth 2: [The Crossing](STH_theCrossing_event.30.md) (`STH_theCrossing_event.30`)
-- depth 3: [The Crossing](STH_theCrossing_event.40.md) (`STH_theCrossing_event.40`) <- **this event**
+- depth 0: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.1.md) (`STH_theCrossing_event.1`)
+- depth 1: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.10.md) (`STH_theCrossing_event.10`)
+- depth 2: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.30.md) (`STH_theCrossing_event.30`)
+- depth 3: [The Crossing](https://www.stnewhorizons.org/ai/events/STH_theCrossing_event.40.md) (`STH_theCrossing_event.40`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

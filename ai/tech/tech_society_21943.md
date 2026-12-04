@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21943`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21943](https://www.stnewhorizons.org/tech.html?focus=tech_society_21943)
 
 ## Properties
@@ -26,13 +26,13 @@ Pulsating rotational wave theory allows for inter-dimensional breaches to have i
 
 All of these must be researched first:
 
-- [Rapid Regeneration Biomass](tech_society_21942.md) (`tech_society_21942`)
+- [Rapid Regeneration Biomass](https://www.stnewhorizons.org/ai/tech/tech_society_21942.md) (`tech_society_21942`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Planet-Scale Biomass Production](tech_society_21944.md) (`tech_society_21944`)
+- [Planet-Scale Biomass Production](https://www.stnewhorizons.org/ai/tech/tech_society_21944.md) (`tech_society_21944`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

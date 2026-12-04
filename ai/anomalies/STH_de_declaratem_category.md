@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_de_declaratem_category`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_de_declaratem_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_de_declaratem_category)
 
 ## Description
@@ -20,9 +20,9 @@ Sensors have detected what appears to be a ship trapped just below \[FromFrom.Ge
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [De Declaratem](../events/STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`) (weight: 40 = 93% of the total weight 43) - leads to: [De Declaratem](../events/STH_deDeclaratem_event.2.md) (`STH_deDeclaratem_event.2`), [De Declaratem](../events/STH_deDeclaratem_event.3.md) (`STH_deDeclaratem_event.3`), [De Declaratem](../events/STH_deDeclaratem_event.4.md) (`STH_deDeclaratem_event.4`), [De Declaratem](../events/STH_deDeclaratem_event.5.md) (`STH_deDeclaratem_event.5`), [De Declaratem](../events/STH_deDeclaratem_event.6.md) (`STH_deDeclaratem_event.6`), [De Declaratem](../events/STH_deDeclaratem_event.7.md) (`STH_deDeclaratem_event.7`), [De Declaratem](../events/STH_deDeclaratem_event.8.md) (`STH_deDeclaratem_event.8`)
-- [De Declaratem](../events/STH_deDeclaratem_event.100.md) (`STH_deDeclaratem_event.100`) (weight: 2 = 4.7% of the total weight 43)
-- [De Declaratem](../events/STH_deDeclaratem_event.200.md) (`STH_deDeclaratem_event.200`) (weight: 1 = 2.3% of the total weight 43)
+- [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.1.md) (`STH_deDeclaratem_event.1`) (weight: 40 = 93% of the total weight 43) - leads to: [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.2.md) (`STH_deDeclaratem_event.2`), [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.3.md) (`STH_deDeclaratem_event.3`), [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.4.md) (`STH_deDeclaratem_event.4`), [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.5.md) (`STH_deDeclaratem_event.5`), [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.6.md) (`STH_deDeclaratem_event.6`), [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.7.md) (`STH_deDeclaratem_event.7`), [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.8.md) (`STH_deDeclaratem_event.8`)
+- [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.100.md) (`STH_deDeclaratem_event.100`) (weight: 2 = 4.7% of the total weight 43)
+- [De Declaratem](https://www.stnewhorizons.org/ai/events/STH_deDeclaratem_event.200.md) (`STH_deDeclaratem_event.200`) (weight: 1 = 2.3% of the total weight 43)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -47,4 +47,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

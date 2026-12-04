@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_SUBATOMIC_CANNON_SPECIAL_0`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_SUBATOMIC_CANNON_SPECIAL_0](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_SUBATOMIC_CANNON_SPECIAL_0)
 
 ## Properties
@@ -30,7 +30,7 @@ Subatomic Temporal Disruptor Cannon: 4740 Gigawatts
 
 Technologies required to use this component:
 
-- [Subatomic Temporal Disruptor](../tech/tech_physics_subatomic_145.md) (`tech_physics_subatomic_145`)
+- [Subatomic Temporal Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_subatomic_145.md) (`tech_physics_subatomic_145`)
 
 ## Resources
 
@@ -47,4 +47,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

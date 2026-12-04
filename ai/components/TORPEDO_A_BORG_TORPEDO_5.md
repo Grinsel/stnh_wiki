@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_BORG_TORPEDO_5`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_BORG_TORPEDO_5](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_BORG_TORPEDO_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Miniaturised Interspatial Charge V: 190 Isotons
 
 Technologies required to use this component:
 
-- [Neural Interlink Guided Charge](../tech/tech_physics_particles_708.md) (`tech_physics_particles_708`)
+- [Neural Interlink Guided Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_708.md) (`tech_physics_particles_708`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Miniaturised Interspatial Charge VI](TORPEDO_A_BORG_TORPEDO_6.md) (`TORPEDO_A_BORG_TORPEDO_6`)
-- **Upgraded from:** [Miniaturised Interspatial Charge IV](TORPEDO_A_BORG_TORPEDO_4.md) (`TORPEDO_A_BORG_TORPEDO_4`)
-- **Upgrade path from here:** Miniaturised Interspatial Charge V -> [Miniaturised Interspatial Charge VI](TORPEDO_A_BORG_TORPEDO_6.md) (`TORPEDO_A_BORG_TORPEDO_6`) -> [Miniaturised Interspatial Charge VII](TORPEDO_A_BORG_TORPEDO_7.md) (`TORPEDO_A_BORG_TORPEDO_7`)
+- **Upgrades to:** [Miniaturised Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_A_BORG_TORPEDO_6.md) (`TORPEDO_A_BORG_TORPEDO_6`)
+- **Upgraded from:** [Miniaturised Interspatial Charge IV](https://www.stnewhorizons.org/ai/components/TORPEDO_A_BORG_TORPEDO_4.md) (`TORPEDO_A_BORG_TORPEDO_4`)
+- **Upgrade path from here:** Miniaturised Interspatial Charge V -> [Miniaturised Interspatial Charge VI](https://www.stnewhorizons.org/ai/components/TORPEDO_A_BORG_TORPEDO_6.md) (`TORPEDO_A_BORG_TORPEDO_6`) -> [Miniaturised Interspatial Charge VII](https://www.stnewhorizons.org/ai/components/TORPEDO_A_BORG_TORPEDO_7.md) (`TORPEDO_A_BORG_TORPEDO_7`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

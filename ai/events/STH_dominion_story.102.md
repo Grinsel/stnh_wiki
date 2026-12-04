@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.102`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.102](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.102)
 
 ## Properties
@@ -110,11 +110,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_dominion_story.110](STH_dominion_story.110.md) after 1440 days (random delay up to 720 days)
+    - Trigger event [STH_dominion_story.110](https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.md) after 1440 days (random delay up to 720 days)
 
 ### Triggers events
 
-- [The Changeling](STH_dominion_story.110.md) (`STH_dominion_story.110`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.md) (`STH_dominion_story.110`)
 
 ## Option 2 of 5: Return the changeling to the \[changeling_empire.GetName\].
 
@@ -134,11 +134,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_dominion_story.120](STH_dominion_story.120.md) after 14 days (random delay up to 3 days)
+    - Trigger event [STH_dominion_story.120](https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.md) after 14 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [The Changeling](STH_dominion_story.120.md) (`STH_dominion_story.120`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.md) (`STH_dominion_story.120`)
 
 ## Option 3 of 5: Ransom the changeling to the \[changeling_empire.GetName\].
 
@@ -158,11 +158,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_dominion_story.130](STH_dominion_story.130.md) after 14 days (random delay up to 3 days)
+    - Trigger event [STH_dominion_story.130](https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.md) after 14 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [The Changeling](STH_dominion_story.130.md) (`STH_dominion_story.130`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.md) (`STH_dominion_story.130`)
 
 ## Option 4 of 5: Return the Founder to the Great Link.
 
@@ -179,11 +179,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [STH_dominion_story.140](STH_dominion_story.140.md) after 14 days (random delay up to 3 days)
+    - Trigger event [STH_dominion_story.140](https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.md) after 14 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [The Changeling](STH_dominion_story.140.md) (`STH_dominion_story.140`)
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.md) (`STH_dominion_story.140`)
 
 ## Option 5 of 5: Return it to the surface.
 
@@ -200,33 +200,33 @@ The option is only shown if:
 
 Events this event fires:
 
-- [The Changeling](STH_dominion_story.110.md) (`STH_dominion_story.110`) - from option 1
-- [The Changeling](STH_dominion_story.120.md) (`STH_dominion_story.120`) - from option 2
-- [The Changeling](STH_dominion_story.130.md) (`STH_dominion_story.130`) - from option 3
-- [The Changeling](STH_dominion_story.140.md) (`STH_dominion_story.140`) - from option 4
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.md) (`STH_dominion_story.110`) - from option 1
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.md) (`STH_dominion_story.120`) - from option 2
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.md) (`STH_dominion_story.130`) - from option 3
+- [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.md) (`STH_dominion_story.140`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 15 events linked by triggering. Chain start: [Anomalous Substance](STH_dominion_story.102.md) (`STH_dominion_story.102`) (this event); this event is at depth 0.
+Part of a chain of 15 events linked by triggering. Chain start: [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.md) (`STH_dominion_story.102`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Anomalous Substance](STH_dominion_story.102.md) (`STH_dominion_story.102`) <- **this event**
-- depth 1: [The Changeling](STH_dominion_story.110.md) (`STH_dominion_story.110`)
-- depth 1: [The Changeling](STH_dominion_story.120.md) (`STH_dominion_story.120`)
-- depth 1: [The Changeling](STH_dominion_story.130.md) (`STH_dominion_story.130`)
-- depth 1: [The Changeling](STH_dominion_story.140.md) (`STH_dominion_story.140`)
-- depth 2: [The Changeling](STH_dominion_story.121.md) (`STH_dominion_story.121`)
-- depth 2: [The Changeling](STH_dominion_story.131.md) (`STH_dominion_story.131`)
-- depth 2: [The Changeling](STH_dominion_story.132.md) (`STH_dominion_story.132`)
-- depth 2: [The Changeling](STH_dominion_story.133.md) (`STH_dominion_story.133`)
-- depth 2: [The Changeling](STH_dominion_story.134.md) (`STH_dominion_story.134`)
-- depth 3: [The Changeling](STH_dominion_story.136.md) (`STH_dominion_story.136`)
-- depth 3: [The Changeling](STH_dominion_story.137.md) (`STH_dominion_story.137`)
-- depth 3: [The Changeling](STH_dominion_story.138.md) (`STH_dominion_story.138`)
-- depth 3: [The Changeling](STH_dominion_story.135.md) (`STH_dominion_story.135`)
-- depth 2: [The Changeling](STH_dominion_story.139.md) (`STH_dominion_story.139`)
+- depth 0: [Anomalous Substance](https://www.stnewhorizons.org/ai/events/STH_dominion_story.102.md) (`STH_dominion_story.102`) <- **this event**
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.110.md) (`STH_dominion_story.110`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.120.md) (`STH_dominion_story.120`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.130.md) (`STH_dominion_story.130`)
+- depth 1: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.140.md) (`STH_dominion_story.140`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.121.md) (`STH_dominion_story.121`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.131.md) (`STH_dominion_story.131`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.132.md) (`STH_dominion_story.132`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.133.md) (`STH_dominion_story.133`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.134.md) (`STH_dominion_story.134`)
+- depth 3: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.136.md) (`STH_dominion_story.136`)
+- depth 3: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.137.md) (`STH_dominion_story.137`)
+- depth 3: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.138.md) (`STH_dominion_story.138`)
+- depth 3: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.135.md) (`STH_dominion_story.135`)
+- depth 2: [The Changeling](https://www.stnewhorizons.org/ai/events/STH_dominion_story.139.md) (`STH_dominion_story.139`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

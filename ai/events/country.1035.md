@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1035`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1035](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1035)
 
 ## Properties
@@ -62,34 +62,34 @@ Button text key: `country.1035.c`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [country.1040](country.1040.md)
+  - Trigger event [country.1040](https://www.stnewhorizons.org/ai/events/country.1040.md)
 
 ### Triggers events
 
-- [country.1040.name](country.1040.md) (`country.1040`)
+- [country.1040.name](https://www.stnewhorizons.org/ai/events/country.1040.md) (`country.1040`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`country.1031`](country.1031.md) - via its own effects (not a specific option)
+- [`country.1031`](https://www.stnewhorizons.org/ai/events/country.1031.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [country.1040.name](country.1040.md) (`country.1040`) - from option 3
+- [country.1040.name](https://www.stnewhorizons.org/ai/events/country.1040.md) (`country.1040`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Wanderlust: In Trouble](country.1030.md) (`country.1030`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [Wanderlust: In Trouble](https://www.stnewhorizons.org/ai/events/country.1030.md) (`country.1030`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Wanderlust: In Trouble](country.1030.md) (`country.1030`)
-- depth 1: [`country.1031`](country.1031.md)
-- depth 2: [country.1035.name](country.1035.md) (`country.1035`) <- **this event**
+- depth 0: [Wanderlust: In Trouble](https://www.stnewhorizons.org/ai/events/country.1030.md) (`country.1030`)
+- depth 1: [`country.1031`](https://www.stnewhorizons.org/ai/events/country.1031.md)
+- depth 2: [country.1035.name](https://www.stnewhorizons.org/ai/events/country.1035.md) (`country.1035`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

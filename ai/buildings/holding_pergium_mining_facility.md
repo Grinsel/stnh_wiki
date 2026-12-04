@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_pergium_mining_facility`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_pergium_mining_facility](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_pergium_mining_facility)
 
 ## Properties
@@ -23,7 +23,7 @@ Overlord Building Pergium that is harvested on this world is distributed onwards
 
 All of these technologies must be researched before the building becomes available:
 
-- [Pergium Refining](../tech/tech_engineering_pergium_592.md) (`tech_engineering_pergium_592`)
+- [Pergium Refining](https://www.stnewhorizons.org/ai/tech/tech_engineering_pergium_592.md) (`tech_engineering_pergium_592`)
 
 ## Resources
 
@@ -39,9 +39,9 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 - **Modifies resources (1):**
-  - +5% Output of [Pergium](../resources/sr_pergium.md) (`sr_pergium`) (`country_sr_pergium_produces_mult`, country modifier)
+  - +5% Output of [Pergium](https://www.stnewhorizons.org/ai/resources/sr_pergium.md) (`sr_pergium`) (`country_sr_pergium_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -60,4 +60,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

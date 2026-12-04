@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12630`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12630](https://www.stnewhorizons.org/tech.html?focus=tech_society_12630)
 
 ## Properties
@@ -26,13 +26,13 @@ The conditions on demon class planets are so far outside the extremes of humanoi
 
 All of these must be researched first:
 
-- [Advanced Magma Sculpting](tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`)
+- [Advanced Magma Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1137.md) (`tech_society_new_worlds_1137`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Magma Sculpting](tech_society_tholian_514.md) (`tech_society_tholian_514`)
+- [Magma Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_tholian_514.md) (`tech_society_tholian_514`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

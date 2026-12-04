@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_story.50`
-- **Listed in:** [Events > STH_borg_story](groups/sth-borg-story.md)
+- **Listed in:** [Events > STH_borg_story](https://www.stnewhorizons.org/ai/events/groups/sth-borg-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.50](https://www.stnewhorizons.org/events.html?namespace=STH_borg_story&selectedEvent=STH_borg_story.50)
 
 ## Properties
@@ -183,10 +183,10 @@ The option is only shown if:
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
-    - Trigger event [STH_borg.1024](STH_borg.1024.md) after 1 days
+    - Trigger event [STH_borg.1024](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) after 1 days
   - *Log: "Borg Target - \[borg_target_name_1.GetName\]"*
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_story.51](STH_borg_story.51.md) after 1 days
+  - Trigger event [STH_borg_story.51](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md) after 1 days
 
 ### AI weight
 
@@ -208,8 +208,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Borg Threat](STH_borg.1024.md) (`STH_borg.1024`)
-- [`STH_borg_story.51`](STH_borg_story.51.md)
+- [Borg Threat](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) (`STH_borg.1024`)
+- [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
 
 ### Flags set
 
@@ -236,10 +236,10 @@ The option is only shown if:
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
-    - Trigger event [STH_borg.1024](STH_borg.1024.md) after 1 days
+    - Trigger event [STH_borg.1024](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) after 1 days
   - *Log: "Borg Target - \[borg_target_name_2.GetName\]"*
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_story.51](STH_borg_story.51.md) after 1 days
+  - Trigger event [STH_borg_story.51](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md) after 1 days
 
 ### AI weight
 
@@ -258,8 +258,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Borg Threat](STH_borg.1024.md) (`STH_borg.1024`)
-- [`STH_borg_story.51`](STH_borg_story.51.md)
+- [Borg Threat](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) (`STH_borg.1024`)
+- [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
 
 ### Flags set
 
@@ -286,10 +286,10 @@ The option is only shown if:
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
-    - Trigger event [STH_borg.1024](STH_borg.1024.md) after 1 days
+    - Trigger event [STH_borg.1024](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) after 1 days
   - *Log: "Borg Target - \[borg_target_name_3.GetName\]"*
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_story.51](STH_borg_story.51.md) after 1 days
+  - Trigger event [STH_borg_story.51](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md) after 1 days
 
 ### AI weight
 
@@ -308,8 +308,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Borg Threat](STH_borg.1024.md) (`STH_borg.1024`)
-- [`STH_borg_story.51`](STH_borg_story.51.md)
+- [Borg Threat](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) (`STH_borg.1024`)
+- [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
 
 ### Flags set
 
@@ -336,10 +336,10 @@ The option is only shown if:
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
-    - Trigger event [STH_borg.1024](STH_borg.1024.md) after 1 days
+    - Trigger event [STH_borg.1024](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) after 1 days
   - *Log: "Borg Target - \[borg_target_name_4.GetName\]"*
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_story.51](STH_borg_story.51.md) after 1 days
+  - Trigger event [STH_borg_story.51](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md) after 1 days
 
 ### AI weight
 
@@ -358,8 +358,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Borg Threat](STH_borg.1024.md) (`STH_borg.1024`)
-- [`STH_borg_story.51`](STH_borg_story.51.md)
+- [Borg Threat](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) (`STH_borg.1024`)
+- [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md)
 
 ### Flags set
 
@@ -388,28 +388,28 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_borg.1023`](STH_borg.1023.md) - via its own effects (not a specific option)
-- [`STH_fix.4`](STH_fix.4.md) - via its own effects (not a specific option)
-- [Let Sleeping Borg Lie](STH_prodigy.83.md) (`STH_prodigy.83`) - via option 1 "Understood."
-- [Let Sleeping Borg Lie](STH_prodigy.84.md) (`STH_prodigy.84`) - via option 1 "Resistance is Futile."
-- [Let Sleeping Borg Lie](STH_prodigy.87.md) (`STH_prodigy.87`) - via option 1 "Understood."
+- [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md) - via its own effects (not a specific option)
+- [`STH_fix.4`](https://www.stnewhorizons.org/ai/events/STH_fix.4.md) - via its own effects (not a specific option)
+- [Let Sleeping Borg Lie](https://www.stnewhorizons.org/ai/events/STH_prodigy.83.md) (`STH_prodigy.83`) - via option 1 "Understood."
+- [Let Sleeping Borg Lie](https://www.stnewhorizons.org/ai/events/STH_prodigy.84.md) (`STH_prodigy.84`) - via option 1 "Resistance is Futile."
+- [Let Sleeping Borg Lie](https://www.stnewhorizons.org/ai/events/STH_prodigy.87.md) (`STH_prodigy.87`) - via option 1 "Understood."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Borg Threat](STH_borg.1024.md) (`STH_borg.1024`) - from option 1, option 2, option 3, option 4
-- [`STH_borg_story.51`](STH_borg_story.51.md) - from option 1, option 2, option 3, option 4
+- [Borg Threat](https://www.stnewhorizons.org/ai/events/STH_borg.1024.md) (`STH_borg.1024`) - from option 1, option 2, option 3, option 4
+- [`STH_borg_story.51`](https://www.stnewhorizons.org/ai/events/STH_borg_story.51.md) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](STH_borg.1022.md); this event is at depth 2.
+Part of a chain of 24 events linked by triggering. Chain start: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_borg.1022`](STH_borg.1022.md)
-- depth 1: [`STH_borg.1023`](STH_borg.1023.md)
-- depth 2: [Assimilation Target Identified](STH_borg_story.50.md) (`STH_borg_story.50`) <- **this event**
+- depth 0: [`STH_borg.1022`](https://www.stnewhorizons.org/ai/events/STH_borg.1022.md)
+- depth 1: [`STH_borg.1023`](https://www.stnewhorizons.org/ai/events/STH_borg.1023.md)
+- depth 2: [Assimilation Target Identified](https://www.stnewhorizons.org/ai/events/STH_borg_story.50.md) (`STH_borg_story.50`) <- **this event**
 
 ## Flags set by this event
 
@@ -417,4 +417,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

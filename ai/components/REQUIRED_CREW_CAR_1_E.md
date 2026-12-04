@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_CAR_1_E`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 3)](groups/utility.small.component-set-required-crew.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 3 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_CAR_1_E](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_CAR_1_E)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Obsidian Order](../tech/tech_society_12294.md) (`tech_society_12294`)
+- [Obsidian Order](https://www.stnewhorizons.org/ai/tech/tech_society_12294.md) (`tech_society_12294`)
 
 ## Resources
 
@@ -53,7 +53,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-5 Obsidian Order Operatives](REQUIRED_CREW_CAR_2_E.md) (`REQUIRED_CREW_CAR_2_E`)
+- **Upgrades to:** [Type-5 Obsidian Order Operatives](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_CAR_2_E.md) (`REQUIRED_CREW_CAR_2_E`)
 
 ## Same component set
 
@@ -61,4 +61,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

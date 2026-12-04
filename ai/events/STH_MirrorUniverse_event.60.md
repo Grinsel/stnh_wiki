@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.60`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.60](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.60)
 
 ## Properties
@@ -96,20 +96,20 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [Rebellion!](STH_MirrorUniverse_event.4.md) (`STH_MirrorUniverse_event.4`) - via option 2 "Become the \[coalition_of_hope.GetName\]."
+- [Rebellion!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.4.md) (`STH_MirrorUniverse_event.4`) - via option 2 "Become the \[coalition_of_hope.GetName\]."
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_MirrorUniverse_event.3`](STH_MirrorUniverse_event.3.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_MirrorUniverse_event.3`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_MirrorUniverse_event.3`](STH_MirrorUniverse_event.3.md)
-- depth 1: [Rebellion!](STH_MirrorUniverse_event.4.md) (`STH_MirrorUniverse_event.4`)
-- depth 2: [Formation of the Alliance](STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`) <- **this event**
-- depth 2: [The NX Project](STH_terran_story.100.md) (`STH_terran_story.100`)
-- depth 3: [The NX Project](STH_terran_story.101.md) (`STH_terran_story.101`)
+- depth 0: [`STH_MirrorUniverse_event.3`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.3.md)
+- depth 1: [Rebellion!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.4.md) (`STH_MirrorUniverse_event.4`)
+- depth 2: [Formation of the Alliance](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.60.md) (`STH_MirrorUniverse_event.60`) <- **this event**
+- depth 2: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_terran_story.100.md) (`STH_terran_story.100`)
+- depth 3: [The NX Project](https://www.stnewhorizons.org/ai/events/STH_terran_story.101.md) (`STH_terran_story.101`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

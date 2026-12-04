@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01045`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01045](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01045)
 
 ## Properties
@@ -26,15 +26,15 @@ The designs for a large holographic training environment, suitable for training 
 
 All of these must be researched first:
 
-- [Early Holographic Communication](tech_physics_11018.md) (`tech_physics_11018`)
+- [Early Holographic Communication](https://www.stnewhorizons.org/ai/tech/tech_physics_11018.md) (`tech_physics_11018`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Holodeck](tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
-- [Holomatrix Research](tech_physics_holomatrix.md) (`tech_physics_holomatrix`)
-- [Subspace Relay Network](tech_physics_computing_39.md) (`tech_physics_computing_39`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Holomatrix Research](https://www.stnewhorizons.org/ai/tech/tech_physics_holomatrix.md) (`tech_physics_holomatrix`)
+- [Subspace Relay Network](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_39.md) (`tech_physics_computing_39`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

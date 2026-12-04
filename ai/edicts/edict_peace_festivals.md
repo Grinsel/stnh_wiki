@@ -2,7 +2,7 @@
 
 - **Type:** Edict
 - **ID:** `edict_peace_festivals`
-- **Listed in:** [Edicts > Regular edicts](index.md)
+- **Listed in:** [Edicts > Regular edicts](https://www.stnewhorizons.org/ai/edicts/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_peace_festivals](https://www.stnewhorizons.org/governments.html?tab=edicts&select=edict_peace_festivals)
 
 ## Properties
@@ -21,7 +21,7 @@ This Pacifist Edict fosters a spirit of unity and good cheer through whole seaso
 
 Technologies that must be researched before this edict is available:
 
-- [Party Competition Theory](../tech/tech_society_02217.md) (`tech_society_02217`)
+- [Party Competition Theory](https://www.stnewhorizons.org/ai/tech/tech_society_02217.md) (`tech_society_02217`)
 
 ## Resources
 
@@ -58,8 +58,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Resources (1)
 
-- [Luxuries](../resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
+- [Luxuries](https://www.stnewhorizons.org/ai/resources/sr_luxuries.md) (`sr_luxuries`) - in: resources
 
 ---
 
-[Edicts index](index.md) | [All areas](../index.md)
+[Edicts index](https://www.stnewhorizons.org/ai/edicts/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

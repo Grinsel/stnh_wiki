@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_METREON_ANTI_1`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_METREON_ANTI_1](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_METREON_ANTI_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Metreon Energy Weapon Turret: 61 Megawatts
 
 Technologies required to use this component:
 
-- [Metreon Energy Weapon](../tech/tech_physics_01936.md) (`tech_physics_01936`)
+- [Metreon Energy Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01936.md) (`tech_physics_01936`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_METREON_ANTI_2`](LARGE_METREON_ANTI_2.md)
-- **Upgrade path from here:** Heavy Metreon Energy Weapon -> [`LARGE_METREON_ANTI_2`](LARGE_METREON_ANTI_2.md) -> [`LARGE_METREON_ANTI_3`](LARGE_METREON_ANTI_3.md) -> [`LARGE_METREON_ANTI_4`](LARGE_METREON_ANTI_4.md) -> [`LARGE_METREON_ANTI_5`](LARGE_METREON_ANTI_5.md) -> [`LARGE_METREON_ANTI_6`](LARGE_METREON_ANTI_6.md)
+- **Upgrades to:** [`LARGE_METREON_ANTI_2`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_2.md)
+- **Upgrade path from here:** Heavy Metreon Energy Weapon -> [`LARGE_METREON_ANTI_2`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_2.md) -> [`LARGE_METREON_ANTI_3`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_3.md) -> [`LARGE_METREON_ANTI_4`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_4.md) -> [`LARGE_METREON_ANTI_5`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_5.md) -> [`LARGE_METREON_ANTI_6`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_6.md)
 
 ## Same component set (3)
 
 Other components in set `METREON_ANTI_1`:
 
-- [Light Metreon Energy Weapon](SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`) - Small
-- [Medium Metreon Energy Weapon](MEDIUM_METREON_ANTI_1.md) (`MEDIUM_METREON_ANTI_1`) - Medium
-- [Metreon Energy Weapon Turret](POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`) - Point Defence
+- [Light Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`) - Small
+- [Medium Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_1.md) (`MEDIUM_METREON_ANTI_1`) - Medium
+- [Metreon Energy Weapon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`) - Point Defence
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

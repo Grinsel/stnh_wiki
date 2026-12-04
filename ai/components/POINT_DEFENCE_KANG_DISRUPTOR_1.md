@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_KANG_DISRUPTOR_1`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_KANG_DISRUPTOR_1](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_KANG_DISRUPTOR_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Tetryonic Disruptor Turret: 4.5 Megawatts
 
 Technologies required to use this component:
 
-- [Tetryonic Disruptors](../tech/tech_disruptor_klingon_cannon_1.md) (`tech_disruptor_klingon_cannon_1`)
+- [Tetryonic Disruptors](https://www.stnewhorizons.org/ai/tech/tech_disruptor_klingon_cannon_1.md) (`tech_disruptor_klingon_cannon_1`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Disruptor Cannon Turret](POINT_DEFENCE_BASIC_DISRUPTOR_1.md) (`POINT_DEFENCE_BASIC_DISRUPTOR_1`)
-- **Upgrade path from here:** Tetryonic Disruptor Turret -> [Disruptor Cannon Turret](POINT_DEFENCE_BASIC_DISRUPTOR_1.md) (`POINT_DEFENCE_BASIC_DISRUPTOR_1`) -> [Dedicated Disruptor IV Turret](POINT_DEFENCE_TURRET_DISRUPTOR_4.md) (`POINT_DEFENCE_TURRET_DISRUPTOR_4`)
+- **Upgrades to:** [Disruptor Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BASIC_DISRUPTOR_1.md) (`POINT_DEFENCE_BASIC_DISRUPTOR_1`)
+- **Upgrade path from here:** Tetryonic Disruptor Turret -> [Disruptor Cannon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BASIC_DISRUPTOR_1.md) (`POINT_DEFENCE_BASIC_DISRUPTOR_1`) -> [Dedicated Disruptor IV Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_TURRET_DISRUPTOR_4.md) (`POINT_DEFENCE_TURRET_DISRUPTOR_4`)
 
 ## Same component set (3)
 
 Other components in set `KANG_DISRUPTOR_1`:
 
-- [Heavy Tetryonic Disruptor](LARGE_KANG_DISRUPTOR_1.md) (`LARGE_KANG_DISRUPTOR_1`) - Large
-- [Light Tetryonic Disruptor](SMALL_KANG_DISRUPTOR_1.md) (`SMALL_KANG_DISRUPTOR_1`) - Small
-- [Medium Tetryonic Disruptor](MEDIUM_KANG_DISRUPTOR_1.md) (`MEDIUM_KANG_DISRUPTOR_1`) - Medium
+- [Heavy Tetryonic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_KANG_DISRUPTOR_1.md) (`LARGE_KANG_DISRUPTOR_1`) - Large
+- [Light Tetryonic Disruptor](https://www.stnewhorizons.org/ai/components/SMALL_KANG_DISRUPTOR_1.md) (`SMALL_KANG_DISRUPTOR_1`) - Small
+- [Medium Tetryonic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_KANG_DISRUPTOR_1.md) (`MEDIUM_KANG_DISRUPTOR_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

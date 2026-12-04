@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_AUTO_CANNON_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_AUTO_CANNON_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_AUTO_CANNON_PHASER_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Phaser Autocannon II: 580 Megawatts
 
 Technologies required to use this component:
 
-- [Phaser Lance](../tech/tech_physics_01661.md) (`tech_physics_01661`)
+- [Phaser Lance](https://www.stnewhorizons.org/ai/tech/tech_physics_01661.md) (`tech_physics_01661`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Phaser Autocannon III](MEDIUM_AUTO_CANNON_PHASER_3.md) (`MEDIUM_AUTO_CANNON_PHASER_3`)
-- **Upgraded from:** [Medium Phaser Autocannon](MEDIUM_AUTO_CANNON_PHASER_1.md) (`MEDIUM_AUTO_CANNON_PHASER_1`)
+- **Upgrades to:** [Medium Phaser Autocannon III](https://www.stnewhorizons.org/ai/components/MEDIUM_AUTO_CANNON_PHASER_3.md) (`MEDIUM_AUTO_CANNON_PHASER_3`)
+- **Upgraded from:** [Medium Phaser Autocannon](https://www.stnewhorizons.org/ai/components/MEDIUM_AUTO_CANNON_PHASER_1.md) (`MEDIUM_AUTO_CANNON_PHASER_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

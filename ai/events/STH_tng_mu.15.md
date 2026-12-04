@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tng_mu.15`
-- **Listed in:** [Events > STH_tng_mu](groups/sth-tng-mu.md)
+- **Listed in:** [Events > STH_tng_mu](https://www.stnewhorizons.org/ai/events/groups/sth-tng-mu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.15](https://www.stnewhorizons.org/events.html?namespace=STH_tng_mu&selectedEvent=STH_tng_mu.15)
 
 ## Properties
@@ -75,18 +75,18 @@ Executed as soon as the event fires, before the player picks an option:
 
 Events that fire this event:
 
-- [`STH_tng_mu.14`](STH_tng_mu.14.md) - via its own effects (not a specific option)
+- [`STH_tng_mu.14`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Klingon-Cardassian Alliance](STH_tng_mu.2.md) (`STH_tng_mu.2`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Klingon-Cardassian Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.2.md) (`STH_tng_mu.2`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Klingon-Cardassian Alliance](STH_tng_mu.2.md) (`STH_tng_mu.2`)
-- depth 1: [`STH_tng_mu.14`](STH_tng_mu.14.md)
-- depth 2: [`STH_tng_mu.15`](STH_tng_mu.15.md) <- **this event**
+- depth 0: [Klingon-Cardassian Alliance](https://www.stnewhorizons.org/ai/events/STH_tng_mu.2.md) (`STH_tng_mu.2`)
+- depth 1: [`STH_tng_mu.14`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.14.md)
+- depth 2: [`STH_tng_mu.15`](https://www.stnewhorizons.org/ai/events/STH_tng_mu.15.md) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

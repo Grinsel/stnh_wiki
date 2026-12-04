@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_PHASED_POLARON_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PHASED_POLARON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_PHASED_POLARON_5)
 
 ## Properties
@@ -28,7 +28,7 @@ Light Charged Polaron Beam V: 120 Gigawatts
 
 Technologies required to use this component:
 
-- [Experimental Phased Particle Weapon Matrix](../tech/tech_physics_particles_14011.md) (`tech_physics_particles_14011`)
+- [Experimental Phased Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14011.md) (`tech_physics_particles_14011`)
 
 ## Resources
 
@@ -47,15 +47,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Medium Charged Polaron Beam IV](MEDIUM_PHASED_POLARON_4.md) (`MEDIUM_PHASED_POLARON_4`)
+- **Upgraded from:** [Medium Charged Polaron Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_POLARON_4.md) (`MEDIUM_PHASED_POLARON_4`)
 
 ## Same component set (2)
 
 Other components in set `PHASED_POLARON_5`:
 
-- [Heavy Charged Polaron Beam V](LARGE_PHASED_POLARON_5.md) (`LARGE_PHASED_POLARON_5`) - Large
-- [Light Charged Polaron Beam V](SMALL_PHASED_POLARON_5.md) (`SMALL_PHASED_POLARON_5`) - Small
+- [Heavy Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_POLARON_5.md) (`LARGE_PHASED_POLARON_5`) - Large
+- [Light Charged Polaron Beam V](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_POLARON_5.md) (`SMALL_PHASED_POLARON_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

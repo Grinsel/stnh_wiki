@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `utopia.6001`
-- **Listed in:** [Events > utopia](groups/utopia.md)
+- **Listed in:** [Events > utopia](https://www.stnewhorizons.org/ai/events/groups/utopia.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.6001](https://www.stnewhorizons.org/events.html?namespace=utopia&selectedEvent=utopia.6001)
 
 ## Properties
@@ -49,4 +49,4 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

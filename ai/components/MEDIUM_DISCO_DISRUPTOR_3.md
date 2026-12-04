@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_DISCO_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_DISCO_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_DISCO_DISRUPTOR_3)
 
 ## Properties
@@ -32,7 +32,7 @@ Medium Pulse Phase Cannon: 24 Gigawatts
 
 Technologies required to use this component:
 
-- [Gravimetric Disruptor](../tech/tech_physics_kang_206.md) (`tech_physics_kang_206`)
+- [Gravimetric Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_kang_206.md) (`tech_physics_kang_206`)
 
 ## Resources
 
@@ -51,10 +51,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Phase Disruptor](MEDIUM_PHASE_DISRUPTOR_1.md) (`MEDIUM_PHASE_DISRUPTOR_1`)
-- **Upgraded from:** [Medium Pulse Disruptor Type-3](MEDIUM_DISCO_DISRUPTOR_2.md) (`MEDIUM_DISCO_DISRUPTOR_2`)
-- **Upgrade path from here:** Medium Pulse Disruptor Type-4 -> [Medium Phase Disruptor](MEDIUM_PHASE_DISRUPTOR_1.md) (`MEDIUM_PHASE_DISRUPTOR_1`) -> [Medium Harmonics Disruptor](MEDIUM_PHASE_DISRUPTOR_2.md) (`MEDIUM_PHASE_DISRUPTOR_2`) -> [Medium Photonic Disruptor](MEDIUM_PHASE_DISRUPTOR_3.md) (`MEDIUM_PHASE_DISRUPTOR_3`)
+- **Upgrades to:** [Medium Phase Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_1.md) (`MEDIUM_PHASE_DISRUPTOR_1`)
+- **Upgraded from:** [Medium Pulse Disruptor Type-3](https://www.stnewhorizons.org/ai/components/MEDIUM_DISCO_DISRUPTOR_2.md) (`MEDIUM_DISCO_DISRUPTOR_2`)
+- **Upgrade path from here:** Medium Pulse Disruptor Type-4 -> [Medium Phase Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_1.md) (`MEDIUM_PHASE_DISRUPTOR_1`) -> [Medium Harmonics Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_2.md) (`MEDIUM_PHASE_DISRUPTOR_2`) -> [Medium Photonic Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASE_DISRUPTOR_3.md) (`MEDIUM_PHASE_DISRUPTOR_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

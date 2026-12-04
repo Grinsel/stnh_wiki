@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_ARC_PLASMA_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARC_PLASMA_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_ARC_PLASMA_5)
 
 ## Properties
@@ -32,7 +32,7 @@ Light Plasma Disruptor: 240 Megawatts
 
 Technologies required to use this component:
 
-- [Plasma Arc Launcher](../tech/tech_physics_plasma_245.md) (`tech_physics_plasma_245`)
+- [Plasma Arc Launcher](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_245.md) (`tech_physics_plasma_245`)
 
 ## Resources
 
@@ -51,16 +51,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Warp Plasma Arc Thrower VI](MEDIUM_ARC_PLASMA_6.md) (`MEDIUM_ARC_PLASMA_6`)
-- **Upgraded from:** [Medium Plasma Arc Thrower IV](MEDIUM_ARC_PLASMA_4.md) (`MEDIUM_ARC_PLASMA_4`)
+- **Upgrades to:** [Medium Warp Plasma Arc Thrower VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_6.md) (`MEDIUM_ARC_PLASMA_6`)
+- **Upgraded from:** [Medium Plasma Arc Thrower IV](https://www.stnewhorizons.org/ai/components/MEDIUM_ARC_PLASMA_4.md) (`MEDIUM_ARC_PLASMA_4`)
 
 ## Same component set (2)
 
 Other components in set `ARC_PLASMA_5`:
 
-- [`LARGE_ARC_PLASMA_5`](LARGE_ARC_PLASMA_5.md) - Large
-- [Light Plasma Arc Thrower V](SMALL_ARC_PLASMA_5.md) (`SMALL_ARC_PLASMA_5`) - Small
+- [`LARGE_ARC_PLASMA_5`](https://www.stnewhorizons.org/ai/components/LARGE_ARC_PLASMA_5.md) - Large
+- [Light Plasma Arc Thrower V](https://www.stnewhorizons.org/ai/components/SMALL_ARC_PLASMA_5.md) (`SMALL_ARC_PLASMA_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

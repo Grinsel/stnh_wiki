@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.5012`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5012](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5012)
 
 ## Properties
@@ -40,27 +40,27 @@ Button text key: `anomaly.5012.a`
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [anomaly.5013](anomaly.5013.md)
+    - Trigger event [anomaly.5013](https://www.stnewhorizons.org/ai/events/anomaly.5013.md)
 
 ### Triggers events
 
-- [Revolutionary Front](anomaly.5013.md) (`anomaly.5013`)
+- [Revolutionary Front](https://www.stnewhorizons.org/ai/events/anomaly.5013.md) (`anomaly.5013`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Revolutionary Front](anomaly.5013.md) (`anomaly.5013`) - from option 1
+- [Revolutionary Front](https://www.stnewhorizons.org/ai/events/anomaly.5013.md) (`anomaly.5013`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Special Project Completed](anomaly.5012.md) (`anomaly.5012`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5012.md) (`anomaly.5012`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](anomaly.5012.md) (`anomaly.5012`) <- **this event**
-- depth 1: [Revolutionary Front](anomaly.5013.md) (`anomaly.5013`)
-- depth 2: [Baldarak Responds](anomaly.5014.md) (`anomaly.5014`)
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5012.md) (`anomaly.5012`) <- **this event**
+- depth 1: [Revolutionary Front](https://www.stnewhorizons.org/ai/events/anomaly.5013.md) (`anomaly.5013`)
+- depth 2: [Baldarak Responds](https://www.stnewhorizons.org/ai/events/anomaly.5014.md) (`anomaly.5014`)
 
 ## Flags set by this event
 
@@ -68,4 +68,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

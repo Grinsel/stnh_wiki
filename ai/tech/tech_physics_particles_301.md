@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_301`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_301](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_301)
 
 ## Properties
@@ -26,16 +26,16 @@ Linking the EPS manifolds directly into our weapon systems allows the rapid tran
 
 All of these must be researched first:
 
-- [Secondary Plasmadyne Relay](tech_physics_01503.md) (`tech_physics_01503`)
-- [Tallonian Crystal Mining](tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
-- [Space Superiority](tech_society_space_393.md) (`tech_society_space_393`)
+- [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_01503.md) (`tech_physics_01503`)
+- [Tallonian Crystal Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1421.md) (`tech_engineering_materials_1421`)
+- [Space Superiority](https://www.stnewhorizons.org/ai/tech/tech_society_space_393.md) (`tech_society_space_393`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Aceton Assimilator](tech_physics_aceton_133.md) (`tech_physics_aceton_133`)
-- [Phase Interlocker Customisation](tech_phase_interlocker_spec.md) (`tech_phase_interlocker_spec`)
+- [Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_aceton_133.md) (`tech_physics_aceton_133`)
+- [Phase Interlocker Customisation](https://www.stnewhorizons.org/ai/tech/tech_phase_interlocker_spec.md) (`tech_phase_interlocker_spec`)
 
 ## Effects (4)
 
@@ -43,14 +43,14 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.10 Ship Weapons Damage (`ship_weapon_damage` = `0.1`; via component [Tactical Console](../components/required_tactical_tactical.md) (`required_tactical_tactical`))
-- +0.03 Ship Weapons Damage (`ship_weapon_damage` = `0.03`; via component [EPS Manifold](../components/utility_medium_eps_2.md) (`utility_medium_eps_2`))
+- +0.10 Ship Weapons Damage (`ship_weapon_damage` = `0.1`; via component [Tactical Console](https://www.stnewhorizons.org/ai/components/required_tactical_tactical.md) (`required_tactical_tactical`))
+- +0.03 Ship Weapons Damage (`ship_weapon_damage` = `0.03`; via component [EPS Manifold](https://www.stnewhorizons.org/ai/components/utility_medium_eps_2.md) (`utility_medium_eps_2`))
 - +100 Armor Hit Points (`ship_armor_add` = `100`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [EPS Manifold](../components/utility_medium_eps_2.md) (`utility_medium_eps_2`)
-  - [Wide-Dispersal Pattern](../components/utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
+  - [EPS Manifold](https://www.stnewhorizons.org/ai/components/utility_medium_eps_2.md) (`utility_medium_eps_2`)
+  - [Wide-Dispersal Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
 - +0% Armor Hit Points (`ship_armor_mult` = `0.001`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [EPS Manifold](../components/utility_medium_eps_2.md) (`utility_medium_eps_2`)
-  - [Wide-Dispersal Pattern](../components/utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
+  - [EPS Manifold](https://www.stnewhorizons.org/ai/components/utility_medium_eps_2.md) (`utility_medium_eps_2`)
+  - [Wide-Dispersal Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
 
 ## Unlocks
 
@@ -64,10 +64,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Tactical Console](../components/required_tactical_tactical.md) (`required_tactical_tactical`)
-- [EPS Manifold](../components/utility_medium_eps_2.md) (`utility_medium_eps_2`)
-- [Wide-Dispersal Pattern](../components/utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
+- [Tactical Console](https://www.stnewhorizons.org/ai/components/required_tactical_tactical.md) (`required_tactical_tactical`)
+- [EPS Manifold](https://www.stnewhorizons.org/ai/components/utility_medium_eps_2.md) (`utility_medium_eps_2`)
+- [Wide-Dispersal Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

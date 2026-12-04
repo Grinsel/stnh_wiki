@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_thrifty`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_thrifty](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_thrifty)
 
 ## Description
@@ -28,22 +28,22 @@ This species is instinctively economical and is always looking to make a good pr
 
 Cannot be combined with:
 
-- [Hive-Minded](trait_hive_mind.md) (`trait_hive_mind`)
-- [Scarcity Algorithms](trait_cyborg_scarcity_algorithms.md) (`trait_cyborg_scarcity_algorithms`)
+- [Hive-Minded](https://www.stnewhorizons.org/ai/traits/trait_hive_mind.md) (`trait_hive_mind`)
+- [Scarcity Algorithms](https://www.stnewhorizons.org/ai/traits/trait_cyborg_scarcity_algorithms.md) (`trait_cyborg_scarcity_algorithms`)
 
 ## Pre-scripted empires with this trait (10)
 
-- [Bolian League](../empires/BolianLeague.md) (`BolianLeague`) - species trait
-- [Ferengi Alliance](../empires/FerengiAlliance.md) (`FerengiAlliance`) - species trait
-- [Ferengi Alliance](../empires/FerengiAlliance_B.md) (`FerengiAlliance_B`) - species trait
-- [Karemman Foundation](../empires/KaremmanFoundation.md) (`KaremmanFoundation`) - species trait
-- [Karemman Foundation](../empires/KaremmanFoundation_B.md) (`KaremmanFoundation_B`) - species trait
-- [Orion Trade Union](../empires/OrionFreeStates.md) (`OrionFreeStates`) - species trait
-- [Orion Trade Union](../empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - species trait
-- [Valerian Freeholds](../empires/ValerianFreeholds.md) (`ValerianFreeholds`) - species trait
-- [Wadi Emirates](../empires/WadiEmirates.md) (`WadiEmirates`) - species trait
-- [Xepolite Guilds](../empires/XepoliteGuilds.md) (`XepoliteGuilds`) - species trait
+- [Bolian League](https://www.stnewhorizons.org/ai/empires/BolianLeague.md) (`BolianLeague`) - species trait
+- [Ferengi Alliance](https://www.stnewhorizons.org/ai/empires/FerengiAlliance.md) (`FerengiAlliance`) - species trait
+- [Ferengi Alliance](https://www.stnewhorizons.org/ai/empires/FerengiAlliance_B.md) (`FerengiAlliance_B`) - species trait
+- [Karemman Foundation](https://www.stnewhorizons.org/ai/empires/KaremmanFoundation.md) (`KaremmanFoundation`) - species trait
+- [Karemman Foundation](https://www.stnewhorizons.org/ai/empires/KaremmanFoundation_B.md) (`KaremmanFoundation_B`) - species trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates.md) (`OrionFreeStates`) - species trait
+- [Orion Trade Union](https://www.stnewhorizons.org/ai/empires/OrionFreeStates_B.md) (`OrionFreeStates_B`) - species trait
+- [Valerian Freeholds](https://www.stnewhorizons.org/ai/empires/ValerianFreeholds.md) (`ValerianFreeholds`) - species trait
+- [Wadi Emirates](https://www.stnewhorizons.org/ai/empires/WadiEmirates.md) (`WadiEmirates`) - species trait
+- [Xepolite Guilds](https://www.stnewhorizons.org/ai/empires/XepoliteGuilds.md) (`XepoliteGuilds`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

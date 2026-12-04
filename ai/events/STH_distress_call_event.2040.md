@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_distress_call_event.2040`
-- **Listed in:** [Events > STH_distress_call_event](groups/sth-distress-call-event.md)
+- **Listed in:** [Events > STH_distress_call_event](https://www.stnewhorizons.org/ai/events/groups/sth-distress-call-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2040](https://www.stnewhorizons.org/events.html?namespace=STH_distress_call_event&selectedEvent=STH_distress_call_event.2040)
 
 ## Properties
@@ -60,20 +60,20 @@ Button text key: `STH_distress_call_event.2040.a`
 
 Events that fire this event:
 
-- [Distress Call](STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`) - via option 1 "Disastrous."
+- [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`) - via option 1 "Disastrous."
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`); this event is at depth 4.
+Part of a chain of 13 events linked by triggering. Chain start: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Distress Call](STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`)
-- depth 1: [Distress Call](STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`)
-- depth 2: [Distress Call](STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`)
-- depth 3: [Distress Call](STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`)
-- depth 4: [Eye of the Needle](STH_distress_call_event.2040.md) (`STH_distress_call_event.2040`) <- **this event**
+- depth 0: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2001.md) (`STH_distress_call_event.2001`)
+- depth 1: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2010.md) (`STH_distress_call_event.2010`)
+- depth 2: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2011.md) (`STH_distress_call_event.2011`)
+- depth 3: [Distress Call](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2020.md) (`STH_distress_call_event.2020`)
+- depth 4: [Eye of the Needle](https://www.stnewhorizons.org/ai/events/STH_distress_call_event.2040.md) (`STH_distress_call_event.2040`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

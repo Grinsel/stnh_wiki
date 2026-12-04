@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `fed_shuttle_type_7_shuttle`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_shuttle_type_7_shuttle](https://www.stnewhorizons.org/ships.html?tab=ships&select=fed_shuttle_type_7_shuttle)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Type 7 Shuttlecraft](../tech/tech_engineering_13551.md) (`tech_engineering_13551`)
+- [Type 7 Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_13551.md) (`tech_engineering_13551`)
 
 ## Resources
 
@@ -65,4 +65,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

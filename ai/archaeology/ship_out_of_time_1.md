@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `ship_out_of_time_1`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=ship_out_of_time_1](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=ship_out_of_time_1)
 
 ## Description
@@ -20,10 +20,10 @@ The chroniton pulses observed from orbit have been localised to a single source,
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [Buried Starship](../events/STH_archaeology_events.100.md) (`STH_archaeology_events.100`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
-- Stage 2: event [Buried Starship](../events/STH_archaeology_events.110.md) (`STH_archaeology_events.110`) (difficulty 2, icon `GFX_archaeology_runes_F2`)
-- Stage 3: event [Buried Starship](../events/STH_archaeology_events.120.md) (`STH_archaeology_events.120`) (difficulty 2, icon `GFX_archaeology_runes_F3`)
-- Stage 4: event [Buried Starship](../events/STH_archaeology_events.130.md) (`STH_archaeology_events.130`) (difficulty 3, icon `GFX_archaeology_runes_F4`)
+- Stage 1: event [Buried Starship](https://www.stnewhorizons.org/ai/events/STH_archaeology_events.100.md) (`STH_archaeology_events.100`) (difficulty 1, icon `GFX_archaeology_runes_F1`)
+- Stage 2: event [Buried Starship](https://www.stnewhorizons.org/ai/events/STH_archaeology_events.110.md) (`STH_archaeology_events.110`) (difficulty 2, icon `GFX_archaeology_runes_F2`)
+- Stage 3: event [Buried Starship](https://www.stnewhorizons.org/ai/events/STH_archaeology_events.120.md) (`STH_archaeology_events.120`) (difficulty 2, icon `GFX_archaeology_runes_F3`)
+- Stage 4: event [Buried Starship](https://www.stnewhorizons.org/ai/events/STH_archaeology_events.130.md) (`STH_archaeology_events.130`) (difficulty 3, icon `GFX_archaeology_runes_F4`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -46,4 +46,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

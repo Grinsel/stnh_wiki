@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_medium_scatter_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_scatter_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_scatter_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Heavy Weapons Specialisation](../tech/tech_physics_01514.md) (`tech_physics_01514`)
+- [Heavy Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01514.md) (`tech_physics_01514`)
 
 ## Resources
 
@@ -51,10 +51,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Scattershot Pattern](utility_medium_scatter_3.md) (`utility_medium_scatter_3`)
-- **Upgraded from:** [Wide-Dispersal Pattern](utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
-- **Upgrade path from here:** Field Burst Pattern -> [Scattershot Pattern](utility_medium_scatter_3.md) (`utility_medium_scatter_3`) -> [Subspace Scatter Pattern](utility_medium_scatter_4.md) (`utility_medium_scatter_4`)
+- **Upgrades to:** [Scattershot Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_3.md) (`utility_medium_scatter_3`)
+- **Upgraded from:** [Wide-Dispersal Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_1.md) (`utility_medium_scatter_1`)
+- **Upgrade path from here:** Field Burst Pattern -> [Scattershot Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_3.md) (`utility_medium_scatter_3`) -> [Subspace Scatter Pattern](https://www.stnewhorizons.org/ai/components/utility_medium_scatter_4.md) (`utility_medium_scatter_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

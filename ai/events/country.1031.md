@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1031`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1031](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1031)
 
 ## Properties
@@ -62,28 +62,28 @@ Executed as soon as the event fires, before the player picks an option:
   - **Where:**
     - Leader Class: Scientist
   - Remember this as target *"scientist_portrait"*
-- Trigger event [country.1035](country.1035.md)
+- Trigger event [country.1035](https://www.stnewhorizons.org/ai/events/country.1035.md)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Wanderlust: In Trouble](country.1030.md) (`country.1030`) - via option 1 "Unfortunate."
+- [Wanderlust: In Trouble](https://www.stnewhorizons.org/ai/events/country.1030.md) (`country.1030`) - via option 1 "Unfortunate."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [country.1035.name](country.1035.md) (`country.1035`) - from the event's own effects (not a specific option)
+- [country.1035.name](https://www.stnewhorizons.org/ai/events/country.1035.md) (`country.1035`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [Wanderlust: In Trouble](country.1030.md) (`country.1030`); this event is at depth 1.
+Part of a chain of 13 events linked by triggering. Chain start: [Wanderlust: In Trouble](https://www.stnewhorizons.org/ai/events/country.1030.md) (`country.1030`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Wanderlust: In Trouble](country.1030.md) (`country.1030`)
-- depth 1: [`country.1031`](country.1031.md) <- **this event**
+- depth 0: [Wanderlust: In Trouble](https://www.stnewhorizons.org/ai/events/country.1030.md) (`country.1030`)
+- depth 1: [`country.1031`](https://www.stnewhorizons.org/ai/events/country.1031.md) <- **this event**
 
 ## Flags set by this event
 
@@ -91,4 +91,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

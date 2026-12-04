@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `SelayClutches`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=SelayClutches](https://www.stnewhorizons.org/empires.html?tab=empires&select=SelayClutches)
 
 ## Overview
@@ -24,8 +24,8 @@ The Selay are a humanoid reptilian species with distinctly snake like heads, who
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Military Commissariat](../governments/gov_military_commissariat.md) (`gov_military_commissariat`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Military Commissariat](https://www.stnewhorizons.org/ai/governments/gov_military_commissariat.md) (`gov_military_commissariat`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Culture:** `selay_01`
 - **Homeworld:** Beta Renner Secunda IV
@@ -40,8 +40,8 @@ The Selay are a humanoid reptilian species with distinctly snake like heads, who
 
 ## Civics
 
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
 
 ## Species
 
@@ -66,11 +66,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Reptilian](../traits/trait_reptilian.md) (`trait_reptilian`)
-- [Resilient](../traits/trait_resilient.md) (`trait_resilient`)
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Reptilian](https://www.stnewhorizons.org/ai/traits/trait_reptilian.md) (`trait_reptilian`)
+- [Resilient](https://www.stnewhorizons.org/ai/traits/trait_resilient.md) (`trait_resilient`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -87,7 +87,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Ssetar
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** Overseer (`PRESCRIPTED_ruler_title_male_SelayClutches`)
 
 ## Galaxy maps
@@ -111,4 +111,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

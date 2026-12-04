@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg_crisis.5`
-- **Listed in:** [Events > STH_borg_crisis](groups/sth-borg-crisis.md)
+- **Listed in:** [Events > STH_borg_crisis](https://www.stnewhorizons.org/ai/events/groups/sth-borg-crisis.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.5](https://www.stnewhorizons.org/events.html?namespace=STH_borg_crisis&selectedEvent=STH_borg_crisis.5)
 
 ## Properties
@@ -75,16 +75,16 @@ The option can only be picked if:
   - Set country flag *"exploredTranswarpCorridor"*
   - **Randomly choose one of:**
     - **60:**
-      - Trigger event [STH_borg_crisis.8](STH_borg_crisis.8.md) after 7 days
-      - Trigger event [STH_borg_crisis.5](STH_borg_crisis.5.md) after 720 days (random delay up to 90 days)
+      - Trigger event [STH_borg_crisis.8](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.8.md) after 7 days
+      - Trigger event [STH_borg_crisis.5](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) after 720 days (random delay up to 90 days)
     - **40:**
-      - Trigger event [STH_borg_crisis.7](STH_borg_crisis.7.md) after 7 days
+      - Trigger event [STH_borg_crisis.7](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) after 7 days
       - **For every country:**
         - **Where:**
           - Is a normal country
           - Has communications with The root scope
           - **Not:** Is Country: Root
-        - Trigger event [STH_borg_crisis.6](STH_borg_crisis.6.md) after 28 days (random delay up to 7 days)
+        - Trigger event [STH_borg_crisis.6](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.6.md) after 28 days (random delay up to 7 days)
 
 ### AI weight
 
@@ -94,10 +94,10 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Transwarp Corridor](STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
-- [Borg Invasion](STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
-- [Borg Invasion](STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
-- [Transwarp Corridor](STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
+- [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
+- [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
 
 ### Flags set
 
@@ -120,23 +120,23 @@ The option can only be picked if:
   - Set country flag *"exploredTranswarpCorridor"*
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_borg_crisis.8](STH_borg_crisis.8.md) after 7 days
-      - Trigger event [STH_borg_crisis.5](STH_borg_crisis.5.md) after 720 days (random delay up to 90 days)
+      - Trigger event [STH_borg_crisis.8](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.8.md) after 7 days
+      - Trigger event [STH_borg_crisis.5](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) after 720 days (random delay up to 90 days)
     - **20:**
-      - Trigger event [STH_borg_crisis.7](STH_borg_crisis.7.md) after 7 days
+      - Trigger event [STH_borg_crisis.7](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) after 7 days
       - **For every country:**
         - **Where:**
           - Is a normal country
           - Has communications with The root scope
           - **Not:** Is Country: Root
-        - Trigger event [STH_borg_crisis.6](STH_borg_crisis.6.md) after 28 days (random delay up to 7 days)
+        - Trigger event [STH_borg_crisis.6](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.6.md) after 28 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Transwarp Corridor](STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
-- [Borg Invasion](STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
-- [Borg Invasion](STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
-- [Transwarp Corridor](STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
+- [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
+- [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
 
 ### Flags set
 
@@ -156,11 +156,11 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"delayed_borg_investigation"*
-  - Trigger event [STH_borg_crisis.5](STH_borg_crisis.5.md) after 720 days (random delay up to 90 days)
+  - Trigger event [STH_borg_crisis.5](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) after 720 days (random delay up to 90 days)
 
 ### Triggers events
 
-- [Transwarp Corridor](STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) (`STH_borg_crisis.5`)
 
 ### Flags set
 
@@ -173,7 +173,7 @@ Button text key: `STH_borg_crisis.5.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_borg_crisis.7](STH_borg_crisis.7.md) after 1 days (random delay up to 180 days)
+  - Trigger event [STH_borg_crisis.7](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) after 1 days (random delay up to 180 days)
 
 ### AI weight
 
@@ -183,38 +183,38 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Borg Invasion](STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
+- [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Transwarp Corridor Discovered](STH_borg_crisis.3.md) (`STH_borg_crisis.3`) - via option 1 "Proceed."
-- [Transwarp Corridor](STH_borg_crisis.5.md) (`STH_borg_crisis.5`) - via option 1 "Send a small exploratory fleet.", option 2 "Send a large exploratory fleet.", option 3 "Review in 2 years."
+- [Transwarp Corridor Discovered](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.3.md) (`STH_borg_crisis.3`) - via option 1 "Proceed."
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) (`STH_borg_crisis.5`) - via option 1 "Send a small exploratory fleet.", option 2 "Send a large exploratory fleet.", option 3 "Review in 2 years."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Transwarp Corridor](STH_borg_crisis.5.md) (`STH_borg_crisis.5`) - from option 1, option 2, option 3
-- [Borg Invasion](STH_borg_crisis.6.md) (`STH_borg_crisis.6`) - from option 1, option 2
-- [Borg Invasion](STH_borg_crisis.7.md) (`STH_borg_crisis.7`) - from option 1, option 2, option 4
-- [Transwarp Corridor](STH_borg_crisis.8.md) (`STH_borg_crisis.8`) - from option 1, option 2
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) (`STH_borg_crisis.5`) - from option 1, option 2, option 3
+- [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.6.md) (`STH_borg_crisis.6`) - from option 1, option 2
+- [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) (`STH_borg_crisis.7`) - from option 1, option 2, option 4
+- [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.8.md) (`STH_borg_crisis.8`) - from option 1, option 2
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Transwarp Anomaly](STH_borg_crisis.1.md) (`STH_borg_crisis.1`); this event is at depth 2.
+Part of a chain of 8 events linked by triggering. Chain start: [Transwarp Anomaly](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.1.md) (`STH_borg_crisis.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Transwarp Anomaly](STH_borg_crisis.1.md) (`STH_borg_crisis.1`)
-- depth 1: [Strange Readings](STH_borg_crisis.2.md) (`STH_borg_crisis.2`)
-- depth 1: [Transwarp Corridor Discovered](STH_borg_crisis.3.md) (`STH_borg_crisis.3`)
-- depth 1: [Borg Invasion](STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
-- depth 2: [Strange Readings](STH_borg_crisis.4.md) (`STH_borg_crisis.4`)
-- depth 2: [Transwarp Corridor](STH_borg_crisis.5.md) (`STH_borg_crisis.5`) <- **this event**
-- depth 3: [Borg Invasion](STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
-- depth 3: [Transwarp Corridor](STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
+- depth 0: [Transwarp Anomaly](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.1.md) (`STH_borg_crisis.1`)
+- depth 1: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.2.md) (`STH_borg_crisis.2`)
+- depth 1: [Transwarp Corridor Discovered](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.3.md) (`STH_borg_crisis.3`)
+- depth 1: [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.7.md) (`STH_borg_crisis.7`)
+- depth 2: [Strange Readings](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.4.md) (`STH_borg_crisis.4`)
+- depth 2: [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.5.md) (`STH_borg_crisis.5`) <- **this event**
+- depth 3: [Borg Invasion](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.6.md) (`STH_borg_crisis.6`)
+- depth 3: [Transwarp Corridor](https://www.stnewhorizons.org/ai/events/STH_borg_crisis.8.md) (`STH_borg_crisis.8`)
 
 ## Flags set by this event
 
@@ -222,4 +222,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `shipyard_worker`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=shipyard_worker](https://www.stnewhorizons.org/economy.html?tab=jobs&select=shipyard_worker)
 
 ## Info
@@ -32,8 +32,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +2, [Energy Credits](../resources/energy.md) (`energy`) +2, [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +2
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +2, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +2, [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +2
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1
 
 ## Modifiers
 
@@ -71,8 +71,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_shipyard_wo
 
 ### Districts (1)
 
-- [Naval Shipyard](../districts/district_generator_spec_fortress_naval.md) (`district_generator_spec_fortress_naval`): +100 (planet modifier)
+- [Naval Shipyard](https://www.stnewhorizons.org/ai/districts/district_generator_spec_fortress_naval.md) (`district_generator_spec_fortress_naval`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

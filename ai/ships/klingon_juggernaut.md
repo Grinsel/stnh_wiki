@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `klingon_juggernaut`
-- **Listed in:** [Ship types > Starbase](groups/starbase.md)
+- **Listed in:** [Ship types > Starbase](https://www.stnewhorizons.org/ai/ships/groups/starbase.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=klingon_juggernaut](https://www.stnewhorizons.org/ships.html?tab=ships&select=klingon_juggernaut)
 
 ## Properties
@@ -32,7 +32,7 @@
 
 Technologies required to build this ship type:
 
-- [Borghel-Class Bird-of-Prey](../tech/tech_borghel_prey.md) (`tech_borghel_prey`)
+- [Borghel-Class Bird-of-Prey](https://www.stnewhorizons.org/ai/tech/tech_borghel_prey.md) (`tech_borghel_prey`)
 
 ## Resources
 
@@ -67,4 +67,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

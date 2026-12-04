@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relic_hunters.110`
-- **Listed in:** [Events > STH_relic_hunters](groups/sth-relic-hunters.md)
+- **Listed in:** [Events > STH_relic_hunters](https://www.stnewhorizons.org/ai/events/groups/sth-relic-hunters.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.110](https://www.stnewhorizons.org/events.html?namespace=STH_relic_hunters&selectedEvent=STH_relic_hunters.110)
 
 ## Properties
@@ -58,7 +58,7 @@ Button text key: `STH_relic_hunters.110.a`
       - **Not:** Has Relic: colAndor Scrolls
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.111](STH_relic_hunters.111.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.111](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -69,7 +69,7 @@ Button text key: `STH_relic_hunters.110.a`
       - **Not:** Has Relic: Rules of Acquisition
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.112](STH_relic_hunters.112.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.112](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -80,7 +80,7 @@ Button text key: `STH_relic_hunters.110.a`
       - **Not:** Has Relic: Sacred Chalice of Rixx
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.113](STH_relic_hunters.113.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.113](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -91,7 +91,7 @@ Button text key: `STH_relic_hunters.110.a`
       - **Not:** Has Relic: Kir'Shara
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.114](STH_relic_hunters.114.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.114](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -105,7 +105,7 @@ Button text key: `STH_relic_hunters.110.a`
         - Has Relic: Meditations on a Crimson Shadow
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.115](STH_relic_hunters.115.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.115](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -132,7 +132,7 @@ Button text key: `STH_relic_hunters.110.a`
         - Has Relic: Orb of Wisdom
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.116](STH_relic_hunters.116.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.116](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -155,7 +155,7 @@ Button text key: `STH_relic_hunters.110.a`
         - Has Relic: Yan-Isleth
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.117](STH_relic_hunters.117.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.117](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -166,7 +166,7 @@ Button text key: `STH_relic_hunters.110.a`
       - **Not:** Has Relic: Sword of Kahless
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.118](STH_relic_hunters.118.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.118](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -178,7 +178,7 @@ Button text key: `STH_relic_hunters.110.a`
       - Global flag *"mirror_universe_crisis"* is set
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.119](STH_relic_hunters.119.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.119](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid** OR Species class is **Humanoid**
     - **None of the following:**
@@ -190,7 +190,7 @@ Button text key: `STH_relic_hunters.110.a`
       - Global flag *"mirror_universe_crisis"* is set
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.120](STH_relic_hunters.120.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.120](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.md) after 7 days (random delay up to 3 days)
   - **Otherwise, if:**
     - Species class is **Humanoid**
     - **None of the following:**
@@ -204,57 +204,57 @@ Button text key: `STH_relic_hunters.110.a`
       - Sth Mirror Maps: **yes**
   - **Then do:**
     - **The owner:**
-      - Trigger event [STH_relic_hunters.121](STH_relic_hunters.121.md) after 7 days (random delay up to 3 days)
+      - Trigger event [STH_relic_hunters.121](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.md) after 7 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [We have recovered the colAndor Scrolls!](STH_relic_hunters.111.md) (`STH_relic_hunters.111`)
-- [We have recovered the Rules of Acquisition!](STH_relic_hunters.112.md) (`STH_relic_hunters.112`)
-- [We have recovered the Sacred Chalice of Rixx!](STH_relic_hunters.113.md) (`STH_relic_hunters.113`)
-- [We have recovered the Kir'Shara!](STH_relic_hunters.114.md) (`STH_relic_hunters.114`)
-- [We have recovered several works of Cardassian literature!](STH_relic_hunters.115.md) (`STH_relic_hunters.115`)
-- [We have recovered many orbs of a dangerous nature!](STH_relic_hunters.116.md) (`STH_relic_hunters.116`)
-- [We have recovered several intriguing weapons and armor!](STH_relic_hunters.117.md) (`STH_relic_hunters.117`)
-- [We have recovered an intriguing artifact!](STH_relic_hunters.118.md) (`STH_relic_hunters.118`)
-- [We have recovered an intriguing artifact!](STH_relic_hunters.119.md) (`STH_relic_hunters.119`)
-- [We have recovered an intriguing artifact!](STH_relic_hunters.120.md) (`STH_relic_hunters.120`)
-- [We have recovered an intriguing pair of weapons!](STH_relic_hunters.121.md) (`STH_relic_hunters.121`)
+- [We have recovered the colAndor Scrolls!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.md) (`STH_relic_hunters.111`)
+- [We have recovered the Rules of Acquisition!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.md) (`STH_relic_hunters.112`)
+- [We have recovered the Sacred Chalice of Rixx!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.md) (`STH_relic_hunters.113`)
+- [We have recovered the Kir'Shara!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.md) (`STH_relic_hunters.114`)
+- [We have recovered several works of Cardassian literature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.md) (`STH_relic_hunters.115`)
+- [We have recovered many orbs of a dangerous nature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.md) (`STH_relic_hunters.116`)
+- [We have recovered several intriguing weapons and armor!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.md) (`STH_relic_hunters.117`)
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.md) (`STH_relic_hunters.118`)
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.md) (`STH_relic_hunters.119`)
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.md) (`STH_relic_hunters.120`)
+- [We have recovered an intriguing pair of weapons!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.md) (`STH_relic_hunters.121`)
 
 ## Triggers (11)
 
 Events this event fires:
 
-- [We have recovered the colAndor Scrolls!](STH_relic_hunters.111.md) (`STH_relic_hunters.111`) - from option 1
-- [We have recovered the Rules of Acquisition!](STH_relic_hunters.112.md) (`STH_relic_hunters.112`) - from option 1
-- [We have recovered the Sacred Chalice of Rixx!](STH_relic_hunters.113.md) (`STH_relic_hunters.113`) - from option 1
-- [We have recovered the Kir'Shara!](STH_relic_hunters.114.md) (`STH_relic_hunters.114`) - from option 1
-- [We have recovered several works of Cardassian literature!](STH_relic_hunters.115.md) (`STH_relic_hunters.115`) - from option 1
-- [We have recovered many orbs of a dangerous nature!](STH_relic_hunters.116.md) (`STH_relic_hunters.116`) - from option 1
-- [We have recovered several intriguing weapons and armor!](STH_relic_hunters.117.md) (`STH_relic_hunters.117`) - from option 1
-- [We have recovered an intriguing artifact!](STH_relic_hunters.118.md) (`STH_relic_hunters.118`) - from option 1
-- [We have recovered an intriguing artifact!](STH_relic_hunters.119.md) (`STH_relic_hunters.119`) - from option 1
-- [We have recovered an intriguing artifact!](STH_relic_hunters.120.md) (`STH_relic_hunters.120`) - from option 1
-- [We have recovered an intriguing pair of weapons!](STH_relic_hunters.121.md) (`STH_relic_hunters.121`) - from option 1
+- [We have recovered the colAndor Scrolls!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.md) (`STH_relic_hunters.111`) - from option 1
+- [We have recovered the Rules of Acquisition!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.md) (`STH_relic_hunters.112`) - from option 1
+- [We have recovered the Sacred Chalice of Rixx!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.md) (`STH_relic_hunters.113`) - from option 1
+- [We have recovered the Kir'Shara!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.md) (`STH_relic_hunters.114`) - from option 1
+- [We have recovered several works of Cardassian literature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.md) (`STH_relic_hunters.115`) - from option 1
+- [We have recovered many orbs of a dangerous nature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.md) (`STH_relic_hunters.116`) - from option 1
+- [We have recovered several intriguing weapons and armor!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.md) (`STH_relic_hunters.117`) - from option 1
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.md) (`STH_relic_hunters.118`) - from option 1
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.md) (`STH_relic_hunters.119`) - from option 1
+- [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.md) (`STH_relic_hunters.120`) - from option 1
+- [We have recovered an intriguing pair of weapons!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.md) (`STH_relic_hunters.121`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 12 events linked by triggering. Chain start: [Curation Complete](STH_relic_hunters.110.md) (`STH_relic_hunters.110`) (this event); this event is at depth 0.
+Part of a chain of 12 events linked by triggering. Chain start: [Curation Complete](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.110.md) (`STH_relic_hunters.110`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Curation Complete](STH_relic_hunters.110.md) (`STH_relic_hunters.110`) <- **this event**
-- depth 1: [We have recovered the colAndor Scrolls!](STH_relic_hunters.111.md) (`STH_relic_hunters.111`)
-- depth 1: [We have recovered the Rules of Acquisition!](STH_relic_hunters.112.md) (`STH_relic_hunters.112`)
-- depth 1: [We have recovered the Sacred Chalice of Rixx!](STH_relic_hunters.113.md) (`STH_relic_hunters.113`)
-- depth 1: [We have recovered the Kir'Shara!](STH_relic_hunters.114.md) (`STH_relic_hunters.114`)
-- depth 1: [We have recovered several works of Cardassian literature!](STH_relic_hunters.115.md) (`STH_relic_hunters.115`)
-- depth 1: [We have recovered many orbs of a dangerous nature!](STH_relic_hunters.116.md) (`STH_relic_hunters.116`)
-- depth 1: [We have recovered several intriguing weapons and armor!](STH_relic_hunters.117.md) (`STH_relic_hunters.117`)
-- depth 1: [We have recovered an intriguing artifact!](STH_relic_hunters.118.md) (`STH_relic_hunters.118`)
-- depth 1: [We have recovered an intriguing artifact!](STH_relic_hunters.119.md) (`STH_relic_hunters.119`)
-- depth 1: [We have recovered an intriguing artifact!](STH_relic_hunters.120.md) (`STH_relic_hunters.120`)
-- depth 1: [We have recovered an intriguing pair of weapons!](STH_relic_hunters.121.md) (`STH_relic_hunters.121`)
+- depth 0: [Curation Complete](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.110.md) (`STH_relic_hunters.110`) <- **this event**
+- depth 1: [We have recovered the colAndor Scrolls!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.111.md) (`STH_relic_hunters.111`)
+- depth 1: [We have recovered the Rules of Acquisition!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.112.md) (`STH_relic_hunters.112`)
+- depth 1: [We have recovered the Sacred Chalice of Rixx!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.113.md) (`STH_relic_hunters.113`)
+- depth 1: [We have recovered the Kir'Shara!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.114.md) (`STH_relic_hunters.114`)
+- depth 1: [We have recovered several works of Cardassian literature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.115.md) (`STH_relic_hunters.115`)
+- depth 1: [We have recovered many orbs of a dangerous nature!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.116.md) (`STH_relic_hunters.116`)
+- depth 1: [We have recovered several intriguing weapons and armor!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.117.md) (`STH_relic_hunters.117`)
+- depth 1: [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.118.md) (`STH_relic_hunters.118`)
+- depth 1: [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.119.md) (`STH_relic_hunters.119`)
+- depth 1: [We have recovered an intriguing artifact!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.120.md) (`STH_relic_hunters.120`)
+- depth 1: [We have recovered an intriguing pair of weapons!](https://www.stnewhorizons.org/ai/events/STH_relic_hunters.121.md) (`STH_relic_hunters.121`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

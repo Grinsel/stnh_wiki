@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22334`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22334](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22334)
 
 ## Properties
@@ -26,13 +26,13 @@ A small utility craft that can be outfitted with weaponry. The pod comprises a s
 
 All of these must be researched first:
 
-- [Shuttlepod](tech_engineering_industry_1302.md) (`tech_engineering_industry_1302`)
+- [Shuttlepod](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1302.md) (`tech_engineering_industry_1302`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Class F Shuttlecraft](tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
+- [Class F Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Lander Pod Wing](../components/HANGAR_FEDERATION_POD_1_LARGE.md) (`HANGAR_FEDERATION_POD_1_LARGE`)
-- [Lander Pod Wing](../components/HANGAR_FEDERATION_POD_1_MEDIUM.md) (`HANGAR_FEDERATION_POD_1_MEDIUM`)
-- [Lander Pod Wing](../components/HANGAR_FEDERATION_POD_1_SMALL.md) (`HANGAR_FEDERATION_POD_1_SMALL`)
+- [Lander Pod Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_POD_1_LARGE.md) (`HANGAR_FEDERATION_POD_1_LARGE`)
+- [Lander Pod Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_POD_1_MEDIUM.md) (`HANGAR_FEDERATION_POD_1_MEDIUM`)
+- [Lander Pod Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_POD_1_SMALL.md) (`HANGAR_FEDERATION_POD_1_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mia_event.3`
-- **Listed in:** [Events > STH_mia_event](groups/sth-mia-event.md)
+- **Listed in:** [Events > STH_mia_event](https://www.stnewhorizons.org/ai/events/groups/sth-mia-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mia_event&selectedEvent=STH_mia_event.3](https://www.stnewhorizons.org/events.html?namespace=STH_mia_event&selectedEvent=STH_mia_event.3)
 
 ## Properties
@@ -34,4 +34,4 @@ Button text key: `STH_mia_event.3.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

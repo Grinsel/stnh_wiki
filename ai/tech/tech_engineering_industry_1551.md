@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1551`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1551](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1551)
 
 ## Properties
@@ -26,13 +26,13 @@ Travelling through transwarp requires complex calculations, reinforced structura
 
 All of these must be researched first:
 
-- [Transwarp Energy Matrices](tech_engineering_13077.md) (`tech_engineering_13077`)
+- [Transwarp Energy Matrices](https://www.stnewhorizons.org/ai/tech/tech_engineering_13077.md) (`tech_engineering_13077`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Intergalactic Expansion](tech_engineering_13073.md) (`tech_engineering_13073`)
+- [Intergalactic Expansion](https://www.stnewhorizons.org/ai/tech/tech_engineering_13073.md) (`tech_engineering_13073`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

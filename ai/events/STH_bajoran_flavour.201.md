@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_bajoran_flavour.201`
-- **Listed in:** [Events > STH_bajoran_flavour](groups/sth-bajoran-flavour.md)
+- **Listed in:** [Events > STH_bajoran_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-bajoran-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&selectedEvent=STH_bajoran_flavour.201](https://www.stnewhorizons.org/events.html?namespace=STH_bajoran_flavour&selectedEvent=STH_bajoran_flavour.201)
 
 ## Properties
@@ -43,14 +43,14 @@ Button text key: `STH_bajoran_flavour.201.a`
   - **Every Relation:**
     - **Where:**
       - Has Normal Events: **yes**
-    - Trigger event [STH_bajoran_flavour.202](STH_bajoran_flavour.202.md) after 3 days
+    - Trigger event [STH_bajoran_flavour.202](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.md) after 3 days
 - **Leave Alliance:**
   - Override Requirements: **yes**
   - Apply Opinion Penalty: **no**
 
 ### Triggers events
 
-- [\[From.GetName\] Isolation](STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`)
+- [\[From.GetName\] Isolation](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`)
 
 ## Option 2 of 2: \[From.GetName\] will honour its commitments to our allies.
 
@@ -66,17 +66,17 @@ Button text key: `STH_bajoran_flavour.201.b`
 
 Events this event fires:
 
-- [\[From.GetName\] Isolation](STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`) - from option 1
+- [\[From.GetName\] Isolation](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Lost City of B'hala](STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Lost City of B'hala](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Lost City of B'hala](STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`) <- **this event**
-- depth 1: [\[From.GetName\] Isolation](STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`)
+- depth 0: [Lost City of B'hala](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.201.md) (`STH_bajoran_flavour.201`) <- **this event**
+- depth 1: [\[From.GetName\] Isolation](https://www.stnewhorizons.org/ai/events/STH_bajoran_flavour.202.md) (`STH_bajoran_flavour.202`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

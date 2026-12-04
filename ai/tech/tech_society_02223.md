@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02223`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02223](https://www.stnewhorizons.org/tech.html?focus=tech_society_02223)
 
 ## Properties
@@ -26,13 +26,13 @@ Uniting the population behind a self-reflected cohesive force, such as identity,
 
 All of these must be researched first:
 
-- [Governor Mansion](tech_society_statecraft_930.md) (`tech_society_statecraft_930`)
+- [Governor Mansion](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_930.md) (`tech_society_statecraft_930`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Sovereignty](tech_society_02337.md) (`tech_society_02337`)
+- [Sovereignty](https://www.stnewhorizons.org/ai/tech/tech_society_02337.md) (`tech_society_02337`)
 
 ## Effects
 
@@ -52,10 +52,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (3)
 
-- [Architectural Renaissance](../edicts/edict_architectural_renaissance.md) (`edict_architectural_renaissance`)
-- [Full War Footing](../edicts/edict_desperate_measures.md) (`edict_desperate_measures`)
-- [Research Footing](../edicts/edict_research_footing.md) (`edict_research_footing`)
+- [Architectural Renaissance](https://www.stnewhorizons.org/ai/edicts/edict_architectural_renaissance.md) (`edict_architectural_renaissance`)
+- [Full War Footing](https://www.stnewhorizons.org/ai/edicts/edict_desperate_measures.md) (`edict_desperate_measures`)
+- [Research Footing](https://www.stnewhorizons.org/ai/edicts/edict_research_footing.md) (`edict_research_footing`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

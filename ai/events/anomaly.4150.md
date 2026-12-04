@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.4150`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4150](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.4150)
 
 ## Properties
@@ -29,7 +29,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.5](story.5.md) after 30 days
+    - Trigger event [story.5](https://www.stnewhorizons.org/ai/events/story.5.md) after 30 days
 - **The owner:**
   - Set country flag *"masters_writings_diplomacy_found"*
   - **Pick a random owned planet:**
@@ -76,17 +76,17 @@ Button text key: `anomaly.4135.b`
 
 Events this event fires:
 
-- [Contact Report: Remnants](story.5.md) (`story.5`) - from the event's own effects (not a specific option)
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Teachings of Traders](anomaly.4150.md) (`anomaly.4150`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Teachings of Traders](https://www.stnewhorizons.org/ai/events/anomaly.4150.md) (`anomaly.4150`) <- **this event**
 
 ## Flags set by this event
 
@@ -94,4 +94,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

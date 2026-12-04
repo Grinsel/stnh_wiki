@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `LissepianParliaments`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=LissepianParliaments](https://www.stnewhorizons.org/empires.html?tab=empires&select=LissepianParliaments)
 
 ## Overview
@@ -24,8 +24,8 @@ A humanoid species, the Lissepians are known for their strong trading relationsh
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Representative Democracy](../governments/gov_representative_democracy.md) (`gov_representative_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Representative Democracy](https://www.stnewhorizons.org/ai/governments/gov_representative_democracy.md) (`gov_representative_democracy`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Ship Prefix:** LPS
 - **Culture:** `generic_02`
@@ -41,8 +41,8 @@ A humanoid species, the Lissepians are known for their strong trading relationsh
 
 ## Civics
 
-- [Parliamentary System](../civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
-- [Smugglers](../civics/civic_bandits_smugglers.md) (`civic_bandits_smugglers`)
+- [Parliamentary System](https://www.stnewhorizons.org/ai/civics/civic_parliamentary_system.md) (`civic_parliamentary_system`)
+- [Smugglers](https://www.stnewhorizons.org/ai/civics/civic_bandits_smugglers.md) (`civic_bandits_smugglers`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Natural Engineers](../traits/trait_natural_engineers.md) (`trait_natural_engineers`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Drufo
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** Councillor (`PRESCRIPTED_ruler_title_male_LissepianParliaments`)
 
 ## Galaxy maps
@@ -108,4 +108,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

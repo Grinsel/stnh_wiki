@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13073`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13073](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13073)
 
 ## Properties
@@ -26,8 +26,8 @@ The continued expansion of the Collective's starbases across the stars requires 
 
 All of these must be researched first:
 
-- [Mobile Transwarp Aperture Construction](tech_engineering_industry_1551.md) (`tech_engineering_industry_1551`)
-- [Tritanium Shape Memory Alloy Hull](tech_engineering_materials_1522.md) (`tech_engineering_materials_1522`)
+- [Mobile Transwarp Aperture Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1551.md) (`tech_engineering_industry_1551`)
+- [Tritanium Shape Memory Alloy Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1522.md) (`tech_engineering_materials_1522`)
 
 ## Leads to
 
@@ -49,4 +49,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

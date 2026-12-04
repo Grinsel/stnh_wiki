@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ArgrathianCommonwealth`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ArgrathianCommonwealth](https://www.stnewhorizons.org/empires.html?tab=empires&select=ArgrathianCommonwealth)
 
 ## Overview
@@ -28,8 +28,8 @@ The Argrathi are known for their unique justice system where, using advanced min
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Military Commissariat](../governments/gov_military_commissariat.md) (`gov_military_commissariat`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Military Commissariat](https://www.stnewhorizons.org/ai/governments/gov_military_commissariat.md) (`gov_military_commissariat`)
 - **Origin:** Hard Time (`origin_argrathian`)
 - **Culture:** `generic_01`
 - **Homeworld:** Argratha Prime
@@ -44,8 +44,8 @@ The Argrathi are known for their unique justice system where, using advanced min
 
 ## Civics
 
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`)
 
 ## Species
 
@@ -69,10 +69,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Conformists](../traits/trait_conformists.md) (`trait_conformists`)
-- [Rigid](../traits/trait_rigid.md) (`trait_rigid`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Rigid](https://www.stnewhorizons.org/ai/traits/trait_rigid.md) (`trait_rigid`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -89,7 +89,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Aa'cho
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title female:** `Prime Minister`
 
 ## Galaxy maps
@@ -113,4 +113,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

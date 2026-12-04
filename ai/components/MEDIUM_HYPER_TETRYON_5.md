@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_HYPER_TETRYON_5`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_HYPER_TETRYON_5](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_HYPER_TETRYON_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Hyper-Thermic Charge V: 18 Gigawatts
 
 Technologies required to use this component:
 
-- [Hyper-Thermic Charge](../tech/tech_physics_particles_761.md) (`tech_physics_particles_761`)
+- [Hyper-Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_761.md) (`tech_physics_particles_761`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Hyper-Thermic Charge VI](MEDIUM_HYPER_TETRYON_6.md) (`MEDIUM_HYPER_TETRYON_6`)
-- **Upgraded from:** [Medium Hyper-Thermic Charge IV](MEDIUM_HYPER_TETRYON_4.md) (`MEDIUM_HYPER_TETRYON_4`)
+- **Upgrades to:** [Medium Hyper-Thermic Charge VI](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_6.md) (`MEDIUM_HYPER_TETRYON_6`)
+- **Upgraded from:** [Medium Hyper-Thermic Charge IV](https://www.stnewhorizons.org/ai/components/MEDIUM_HYPER_TETRYON_4.md) (`MEDIUM_HYPER_TETRYON_4`)
 
 ## Same component set (2)
 
 Other components in set `HYPER_TETRYON_5`:
 
-- [`LARGE_HYPER_TETRYON_5`](LARGE_HYPER_TETRYON_5.md) - Large
-- [Light Hyper-Thermic Charge V](SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`) - Small
+- [`LARGE_HYPER_TETRYON_5`](https://www.stnewhorizons.org/ai/components/LARGE_HYPER_TETRYON_5.md) - Large
+- [Light Hyper-Thermic Charge V](https://www.stnewhorizons.org/ai/components/SMALL_HYPER_TETRYON_5.md) (`SMALL_HYPER_TETRYON_5`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

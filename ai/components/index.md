@@ -6,8 +6,8 @@ All ship components (weapons, utilities, strike craft, and the STNH required cre
 
 Grouped by component type and size (the large Utility / Small group further by component set); within a group sorted by name. Each line: name, ID, type, size, number of tech prerequisites.
 
-Up: [All areas](../index.md)
+Up: [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [Strike Craft](groups/strike-craft.md) (107 entries)
-- [Utility](groups/utility.md) (5,000 entries)
-- [Weapon](groups/weapon.md) (1,425 entries)
+- [Strike Craft](https://www.stnewhorizons.org/ai/components/groups/strike-craft.md) (107 entries)
+- [Utility](https://www.stnewhorizons.org/ai/components/groups/utility.md) (5,000 entries)
+- [Weapon](https://www.stnewhorizons.org/ai/components/groups/weapon.md) (1,425 entries)

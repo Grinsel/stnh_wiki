@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_cloak_defensive`
-- **Listed in:** [Technologies > Physics > Military Theory](groups/physics.military-theory.md)
+- **Listed in:** [Technologies > Physics > Military Theory](https://www.stnewhorizons.org/ai/tech/groups/physics.military-theory.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_cloak_defensive](https://www.stnewhorizons.org/tech.html?focus=tech_cloak_defensive)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Cloaking Offensive Tactics](tech_cloak_combat.md) (`tech_cloak_combat`)
+- [Cloaking Offensive Tactics](https://www.stnewhorizons.org/ai/tech/tech_cloak_combat.md) (`tech_cloak_combat`)
 
 ## Effects
 
@@ -54,4 +54,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

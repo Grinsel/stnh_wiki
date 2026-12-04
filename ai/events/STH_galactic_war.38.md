@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_war.38`
-- **Listed in:** [Events > STH_galactic_war](groups/sth-galactic-war.md)
+- **Listed in:** [Events > STH_galactic_war](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-war.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.38](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_war&selectedEvent=STH_galactic_war.38)
 
 ## Properties
@@ -28,7 +28,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **For every country:**
   - **Where:**
     - Country type is **Demilitarized Zone**
-  - Trigger event [STH_galactic_war.39](STH_galactic_war.39.md) after 7 days
+  - Trigger event [STH_galactic_war.39](https://www.stnewhorizons.org/ai/events/STH_galactic_war.39.md) after 7 days
 
 ## Triggered by On-Actions
 
@@ -40,17 +40,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_galactic_war.39`](STH_galactic_war.39.md) - from the event's own effects (not a specific option)
+- [`STH_galactic_war.39`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.39.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_galactic_war.38`](STH_galactic_war.38.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_galactic_war.38`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.38.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_war.38`](STH_galactic_war.38.md) <- **this event**
-- depth 1: [`STH_galactic_war.39`](STH_galactic_war.39.md)
+- depth 0: [`STH_galactic_war.38`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.38.md) <- **this event**
+- depth 1: [`STH_galactic_war.39`](https://www.stnewhorizons.org/ai/events/STH_galactic_war.39.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

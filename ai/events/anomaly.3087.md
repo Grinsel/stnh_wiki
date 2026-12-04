@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.3087`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3087](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.3087)
 
 ## Properties
@@ -47,19 +47,19 @@ Button text key: `anomaly.3087.a`
 
 Events that fire this event:
 
-- [The Prince, Legible](anomaly.3086.md) (`anomaly.3086`) - via option 2 "We will return it to its proper owners. Hail them."
+- [The Prince, Legible](https://www.stnewhorizons.org/ai/events/anomaly.3086.md) (`anomaly.3086`) - via option 2 "We will return it to its proper owners. Hail them."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [The Prince, Legible](anomaly.3086.md) (`anomaly.3086`); this event is at depth 1.
+Part of a chain of 4 events linked by triggering. Chain start: [The Prince, Legible](https://www.stnewhorizons.org/ai/events/anomaly.3086.md) (`anomaly.3086`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Prince, Legible](anomaly.3086.md) (`anomaly.3086`)
-- depth 1: [\[book_writer.GetName\]](anomaly.3087.md) (`anomaly.3087`) <- **this event**
-- depth 1: [\[book_writer.GetName\]](anomaly.3088.md) (`anomaly.3088`)
-- depth 2: [\[book_writer.GetName\]](anomaly.3089.md) (`anomaly.3089`)
+- depth 0: [The Prince, Legible](https://www.stnewhorizons.org/ai/events/anomaly.3086.md) (`anomaly.3086`)
+- depth 1: [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3087.md) (`anomaly.3087`) <- **this event**
+- depth 1: [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3088.md) (`anomaly.3088`)
+- depth 2: [\[book_writer.GetName\]](https://www.stnewhorizons.org/ai/events/anomaly.3089.md) (`anomaly.3089`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

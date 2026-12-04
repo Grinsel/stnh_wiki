@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `country.1105`
-- **Listed in:** [Events > country](groups/country.md)
+- **Listed in:** [Events > country](https://www.stnewhorizons.org/ai/events/groups/country.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1105](https://www.stnewhorizons.org/events.html?namespace=country&selectedEvent=country.1105)
 
 ## Properties
@@ -139,20 +139,20 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`country.1102`](country.1102.md) - via its own effects (not a specific option)
+- [`country.1102`](https://www.stnewhorizons.org/ai/events/country.1102.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [`country.1102`](country.1102.md); this event is at depth 1.
+Part of a chain of 6 events linked by triggering. Chain start: [`country.1102`](https://www.stnewhorizons.org/ai/events/country.1102.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`country.1102`](country.1102.md)
-- depth 1: [Mass Extinction: Broken Planet](country.1105.md) (`country.1105`) <- **this event**
-- depth 1: [Mass Extinction: Burned Planet](country.1110.md) (`country.1110`)
-- depth 1: [Mass Extinction: Desolate Planet](country.1115.md) (`country.1115`)
-- depth 1: [Mass Extinction: Noxious Planet](country.1120.md) (`country.1120`)
-- depth 1: [Mass Extinction: Chilly Planet](country.1125.md) (`country.1125`)
+- depth 0: [`country.1102`](https://www.stnewhorizons.org/ai/events/country.1102.md)
+- depth 1: [Mass Extinction: Broken Planet](https://www.stnewhorizons.org/ai/events/country.1105.md) (`country.1105`) <- **this event**
+- depth 1: [Mass Extinction: Burned Planet](https://www.stnewhorizons.org/ai/events/country.1110.md) (`country.1110`)
+- depth 1: [Mass Extinction: Desolate Planet](https://www.stnewhorizons.org/ai/events/country.1115.md) (`country.1115`)
+- depth 1: [Mass Extinction: Noxious Planet](https://www.stnewhorizons.org/ai/events/country.1120.md) (`country.1120`)
+- depth 1: [Mass Extinction: Chilly Planet](https://www.stnewhorizons.org/ai/events/country.1125.md) (`country.1125`)
 
 ## Flags set by this event
 
@@ -160,4 +160,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

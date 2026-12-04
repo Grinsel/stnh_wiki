@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_NEUTRAL_POLARON_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_NEUTRAL_POLARON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_NEUTRAL_POLARON_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Neutral Particle Beam II: 26 Gigawatts
 
 Technologies required to use this component:
 
-- [Neutral Particle Weapon Bank](../tech/tech_physics_particle_313.md) (`tech_physics_particle_313`)
+- [Neutral Particle Weapon Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_particle_313.md) (`tech_physics_particle_313`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Neutral Particle Beam III](MEDIUM_NEUTRAL_POLARON_3.md) (`MEDIUM_NEUTRAL_POLARON_3`)
-- **Upgraded from:** [Medium Neutral Particle Beam](MEDIUM_NEUTRAL_POLARON_1.md) (`MEDIUM_NEUTRAL_POLARON_1`)
-- **Upgrade path from here:** Medium Neutral Particle Beam II -> [Medium Neutral Particle Beam III](MEDIUM_NEUTRAL_POLARON_3.md) (`MEDIUM_NEUTRAL_POLARON_3`) -> [Medium Neutral Particle Beam IV](MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`) -> [Medium Neutral Particle Beam V](MEDIUM_NEUTRAL_POLARON_5.md) (`MEDIUM_NEUTRAL_POLARON_5`)
+- **Upgrades to:** [Medium Neutral Particle Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_3.md) (`MEDIUM_NEUTRAL_POLARON_3`)
+- **Upgraded from:** [Medium Neutral Particle Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_1.md) (`MEDIUM_NEUTRAL_POLARON_1`)
+- **Upgrade path from here:** Medium Neutral Particle Beam II -> [Medium Neutral Particle Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_3.md) (`MEDIUM_NEUTRAL_POLARON_3`) -> [Medium Neutral Particle Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_4.md) (`MEDIUM_NEUTRAL_POLARON_4`) -> [Medium Neutral Particle Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_NEUTRAL_POLARON_5.md) (`MEDIUM_NEUTRAL_POLARON_5`)
 
 ## Same component set (2)
 
 Other components in set `NEUTRAL_POLARON_2`:
 
-- [Heavy Neutral Particle Beam II](LARGE_NEUTRAL_POLARON_2.md) (`LARGE_NEUTRAL_POLARON_2`) - Large
-- [Light Neutral Particle Beam II](SMALL_NEUTRAL_POLARON_2.md) (`SMALL_NEUTRAL_POLARON_2`) - Small
+- [Heavy Neutral Particle Beam II](https://www.stnewhorizons.org/ai/components/LARGE_NEUTRAL_POLARON_2.md) (`LARGE_NEUTRAL_POLARON_2`) - Large
+- [Light Neutral Particle Beam II](https://www.stnewhorizons.org/ai/components/SMALL_NEUTRAL_POLARON_2.md) (`SMALL_NEUTRAL_POLARON_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

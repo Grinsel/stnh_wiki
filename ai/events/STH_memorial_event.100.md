@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_memorial_event.100`
-- **Listed in:** [Events > STH_memorial_event](groups/sth-memorial-event.md)
+- **Listed in:** [Events > STH_memorial_event](https://www.stnewhorizons.org/ai/events/groups/sth-memorial-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_memorial_event&selectedEvent=STH_memorial_event.100](https://www.stnewhorizons.org/events.html?namespace=STH_memorial_event&selectedEvent=STH_memorial_event.100)
 
 ## Properties
@@ -44,23 +44,23 @@ Button text key: `STH_memorial_event.100.a`
 
 Events that fire this event:
 
-- [Memorial](STH_memorial_event.80.md) (`STH_memorial_event.80`) - via option 1 "Excellent."
+- [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.md) (`STH_memorial_event.80`) - via option 1 "Excellent."
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Memorial](STH_memorial_event.60.md) (`STH_memorial_event.60`); this event is at depth 2.
+Part of a chain of 8 events linked by triggering. Chain start: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.60.md) (`STH_memorial_event.60`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Memorial](STH_memorial_event.60.md) (`STH_memorial_event.60`)
-- depth 1: [Memorial](STH_memorial_event.70.md) (`STH_memorial_event.70`)
-- depth 1: [Memorial](STH_memorial_event.71.md) (`STH_memorial_event.71`)
-- depth 1: [Memorial](STH_memorial_event.80.md) (`STH_memorial_event.80`)
-- depth 1: [Memorial](STH_memorial_event.81.md) (`STH_memorial_event.81`)
-- depth 1: [Memorial](STH_memorial_event.90.md) (`STH_memorial_event.90`)
-- depth 1: [Memorial](STH_memorial_event.91.md) (`STH_memorial_event.91`)
-- depth 2: [Memorial](STH_memorial_event.100.md) (`STH_memorial_event.100`) <- **this event**
+- depth 0: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.60.md) (`STH_memorial_event.60`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.70.md) (`STH_memorial_event.70`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.71.md) (`STH_memorial_event.71`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.80.md) (`STH_memorial_event.80`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.81.md) (`STH_memorial_event.81`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.90.md) (`STH_memorial_event.90`)
+- depth 1: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.91.md) (`STH_memorial_event.91`)
+- depth 2: [Memorial](https://www.stnewhorizons.org/ai/events/STH_memorial_event.100.md) (`STH_memorial_event.100`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

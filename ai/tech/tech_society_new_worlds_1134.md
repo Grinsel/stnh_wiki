@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1134`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1134](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1134)
 
 ## Properties
@@ -26,13 +26,13 @@ In order to purify worlds outside the regular temperature range of our Y class p
 
 All of these must be researched first:
 
-- [Shatter-Resistant Coating](tech_society_21842.md) (`tech_society_21842`)
+- [Shatter-Resistant Coating](https://www.stnewhorizons.org/ai/tech/tech_society_21842.md) (`tech_society_21842`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Modular Habitation Dome](tech_society_12544.md) (`tech_society_12544`)
+- [Modular Habitation Dome](https://www.stnewhorizons.org/ai/tech/tech_society_12544.md) (`tech_society_12544`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

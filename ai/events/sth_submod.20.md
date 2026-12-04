@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_submod.20`
-- **Listed in:** [Events > sth_submod](groups/sth-submod.md)
+- **Listed in:** [Events > sth_submod](https://www.stnewhorizons.org/ai/events/groups/sth-submod.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_submod&selectedEvent=sth_submod.20](https://www.stnewhorizons.org/events.html?namespace=sth_submod&selectedEvent=sth_submod.20)
 
 ## Properties
@@ -188,4 +188,4 @@ Button text key: `sth_submod.20.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

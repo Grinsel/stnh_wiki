@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `STH_sleepingDogs_category`
-- **Listed in:** [Anomalies > Level 3](index.md)
+- **Listed in:** [Anomalies > Level 3](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_sleepingDogs_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=STH_sleepingDogs_category)
 
 ## Description
@@ -20,9 +20,9 @@ After launching a Class V probe we have detected a damaged ship in \[From.GetNam
 
 When the anomaly is researched successfully, one of these events fires (chosen by weight). Direct follow-up events are listed after "leads to":
 
-- [Sleeping Dogs](../events/STH_sleepingDogs_event.1.md) (`STH_sleepingDogs_event.1`) (weight: 20 = 87% of the total weight 23)
-- [Sleeping Dogs](../events/STH_sleepingDogs_fail.1.md) (`STH_sleepingDogs_fail.1`) (weight: 2 = 8.7% of the total weight 23)
-- [Sleeping Dogs](../events/STH_sleepingDogs_fail.2.md) (`STH_sleepingDogs_fail.2`) (weight: 1 = 4.3% of the total weight 23)
+- [Sleeping Dogs](https://www.stnewhorizons.org/ai/events/STH_sleepingDogs_event.1.md) (`STH_sleepingDogs_event.1`) (weight: 20 = 87% of the total weight 23)
+- [Sleeping Dogs](https://www.stnewhorizons.org/ai/events/STH_sleepingDogs_fail.1.md) (`STH_sleepingDogs_fail.1`) (weight: 2 = 8.7% of the total weight 23)
+- [Sleeping Dogs](https://www.stnewhorizons.org/ai/events/STH_sleepingDogs_fail.2.md) (`STH_sleepingDogs_fail.2`) (weight: 1 = 4.3% of the total weight 23)
 
 ## Spawn Chance (where and how often it appears)
 
@@ -45,4 +45,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

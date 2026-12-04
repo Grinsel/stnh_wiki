@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_463`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_463](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_463)
 
 ## Properties
@@ -26,13 +26,13 @@ This technology amplifies phaser energy by manipulating gravitational forces wit
 
 All of these must be researched first:
 
-- [Graviton-Phaser Array](tech_physics_tunneling_195.md) (`tech_physics_tunneling_195`)
+- [Graviton-Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_195.md) (`tech_physics_tunneling_195`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Graviton-Phaser Regenerative Grid](tech_physics_particles_467.md) (`tech_physics_particles_467`)
+- [Graviton-Phaser Regenerative Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_467.md) (`tech_physics_particles_467`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Graviton-Phaser V](../components/LARGE_MODULAR_PHASER_4.md) (`LARGE_MODULAR_PHASER_4`)
-- [Medium Graviton-Phaser V](../components/MEDIUM_MODULAR_PHASER_4.md) (`MEDIUM_MODULAR_PHASER_4`)
-- [Light Graviton-Phaser V](../components/SMALL_MODULAR_PHASER_4.md) (`SMALL_MODULAR_PHASER_4`)
+- [Heavy Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/LARGE_MODULAR_PHASER_4.md) (`LARGE_MODULAR_PHASER_4`)
+- [Medium Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/MEDIUM_MODULAR_PHASER_4.md) (`MEDIUM_MODULAR_PHASER_4`)
+- [Light Graviton-Phaser V](https://www.stnewhorizons.org/ai/components/SMALL_MODULAR_PHASER_4.md) (`SMALL_MODULAR_PHASER_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

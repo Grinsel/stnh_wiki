@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_crystal_plant_3`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_crystal_plant_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_crystal_plant_3)
 
 ## Properties
@@ -24,17 +24,17 @@ Manufacturing Building Harmonisation emitters are utilised in the production of 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Piezoelectric Field Harvesters](../tech/tech_engineering_piezoelectric_597.md) (`tech_engineering_piezoelectric_597`)
+- [Piezoelectric Field Harvesters](https://www.stnewhorizons.org/ai/tech/tech_engineering_piezoelectric_597.md) (`tech_engineering_piezoelectric_597`)
 
 ## Upgraded from
 
-- [Gamma-Radiation Synthetic Dilithium Manufactury](building_crystal_plant_2.md) (`building_crystal_plant_2`)
+- [Gamma-Radiation Synthetic Dilithium Manufactury](https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_2.md) (`building_crystal_plant_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Primitive Synthetic Dilithium Manufactury](building_crystal_plant_1.md) (`building_crystal_plant_1`)
-2. [Gamma-Radiation Synthetic Dilithium Manufactury](building_crystal_plant_2.md) (`building_crystal_plant_2`)
-3. [Piezoelectric Synthetic Dilithium Manufactury](building_crystal_plant_3.md) (`building_crystal_plant_3`) (this building)
+1. [Primitive Synthetic Dilithium Manufactury](https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_1.md) (`building_crystal_plant_1`)
+2. [Gamma-Radiation Synthetic Dilithium Manufactury](https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_2.md) (`building_crystal_plant_2`)
+3. [Piezoelectric Synthetic Dilithium Manufactury](https://www.stnewhorizons.org/ai/buildings/building_crystal_plant_3.md) (`building_crystal_plant_3`) (this building)
 
 ## Resources
 
@@ -53,14 +53,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Dilithium](../resources/sr_dilithium.md) (`sr_dilithium`) +15
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -18, [Minerals](../resources/minerals.md) (`minerals`) -15
+- **Produces:** [Dilithium](https://www.stnewhorizons.org/ai/resources/sr_dilithium.md) (`sr_dilithium`) +15
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -18, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) -15
 
 ## Modifiers
 
@@ -90,4 +90,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_medium_tactical_station_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_tactical_station_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_tactical_station_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Secondary Tactical Node](../tech/tech_physics_01541.md) (`tech_physics_01541`)
+- [Secondary Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_01541.md) (`tech_physics_01541`)
 
 ## Resources
 
@@ -52,9 +52,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Tactical Station III](utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
-- **Upgraded from:** [Tactical Station](utility_medium_tactical_station_1.md) (`utility_medium_tactical_station_1`)
+- **Upgrades to:** [Tactical Station III](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_3.md) (`utility_medium_tactical_station_3`)
+- **Upgraded from:** [Tactical Station](https://www.stnewhorizons.org/ai/components/utility_medium_tactical_station_1.md) (`utility_medium_tactical_station_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

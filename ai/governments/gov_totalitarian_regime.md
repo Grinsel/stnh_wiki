@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_totalitarian_regime`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_totalitarian_regime](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_totalitarian_regime)
 
 ## Properties
@@ -34,14 +34,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
+- [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Devore Imperium](../empires/DevoreImperium.md) (`DevoreImperium`) - as government
+- [Devore Imperium](https://www.stnewhorizons.org/ai/empires/DevoreImperium.md) (`DevoreImperium`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_espionage_encrypt_1`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_espionage_encrypt_1](https://www.stnewhorizons.org/tech.html?focus=tech_espionage_encrypt_1)
 
 ## Properties
@@ -26,14 +26,14 @@ The process of converting information or data into a code, especially to prevent
 
 All of these must be researched first:
 
-- [Streamlined Planetary Bureaucracy](tech_society_21201.md) (`tech_society_21201`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Decryption Protocols](tech_espionage_decrypt_1.md) (`tech_espionage_decrypt_1`)
-- [Improved Encryption Protocols](tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`)
+- [Decryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_decrypt_1.md) (`tech_espionage_decrypt_1`)
+- [Improved Encryption Protocols](https://www.stnewhorizons.org/ai/tech/tech_espionage_encrypt_2.md) (`tech_espionage_encrypt_2`)
 
 ## Effects (1)
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Basic Counter Intelligence](../edicts/edict_counter_esp_1.md) (`edict_counter_esp_1`)
+- [Basic Counter Intelligence](https://www.stnewhorizons.org/ai/edicts/edict_counter_esp_1.md) (`edict_counter_esp_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

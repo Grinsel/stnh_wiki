@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ElaurianAuditorium`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ElaurianAuditorium](https://www.stnewhorizons.org/empires.html?tab=empires&select=ElaurianAuditorium)
 
 ## Overview
@@ -24,8 +24,8 @@ They were a long-lived race of 'listeners' who possessed perceptive abilities th
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Direct Democracy](../governments/gov_direct_democracy.md) (`gov_direct_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Direct Democracy](https://www.stnewhorizons.org/ai/governments/gov_direct_democracy.md) (`gov_direct_democracy`)
 - **Origin:** The Listeners (`origin_elaurian`)
 - **Ship Prefix:** EAOS
 - **Culture:** `generic_08`
@@ -41,8 +41,8 @@ They were a long-lived race of 'listeners' who possessed perceptive abilities th
 
 ## Civics
 
-- [Artist Collective](../civics/civic_artist_collective.md) (`civic_artist_collective`)
-- [Meritocracy](../civics/civic_meritocracy.md) (`civic_meritocracy`)
+- [Artist Collective](https://www.stnewhorizons.org/ai/civics/civic_artist_collective.md) (`civic_artist_collective`)
+- [Meritocracy](https://www.stnewhorizons.org/ai/civics/civic_meritocracy.md) (`civic_meritocracy`)
 
 ## Species
 
@@ -66,10 +66,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [The Listeners](../traits/trait_listener.md) (`trait_listener`)
-- [Natural Sociologists](../traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [The Listeners](https://www.stnewhorizons.org/ai/traits/trait_listener.md) (`trait_listener`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -86,7 +86,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Toran
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Prime Minister`
 
 ## Galaxy maps
@@ -105,4 +105,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

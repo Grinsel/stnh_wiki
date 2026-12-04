@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_strangeNewWorld_event.5`
-- **Listed in:** [Events > STH_strangeNewWorld_event](groups/sth-strangenewworld-event.md)
+- **Listed in:** [Events > STH_strangeNewWorld_event](https://www.stnewhorizons.org/ai/events/groups/sth-strangenewworld-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.5](https://www.stnewhorizons.org/events.html?namespace=STH_strangeNewWorld_event&selectedEvent=STH_strangeNewWorld_event.5)
 
 ## Properties
@@ -40,34 +40,34 @@ Button text key: `STH_strangeNewWorld_event.5.a`
 - **The leader:**
   - +50 Add Experience
 - ***Behind the scenes:***
-  - Trigger event [STH_strangeNewWorld_event.8](STH_strangeNewWorld_event.8.md) after 2 days
+  - Trigger event [STH_strangeNewWorld_event.8](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.8.md) after 2 days
 
 ### Triggers events
 
-- [Strange New World](STH_strangeNewWorld_event.8.md) (`STH_strangeNewWorld_event.8`)
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.8.md) (`STH_strangeNewWorld_event.8`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Strange New World](STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`) - via option 1 "Search the caves immediately.", option 2 "Wait until the storm dies down."
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`) - via option 1 "Search the caves immediately.", option 2 "Wait until the storm dies down."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Strange New World](STH_strangeNewWorld_event.8.md) (`STH_strangeNewWorld_event.8`) - from option 1
+- [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.8.md) (`STH_strangeNewWorld_event.8`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Strange New World](STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`)
-- depth 1: [Strange New World](STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`)
-- depth 2: [Strange New World](STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`) <- **this event**
+- depth 0: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.1.md) (`STH_strangeNewWorld_event.1`)
+- depth 1: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.2.md) (`STH_strangeNewWorld_event.2`)
+- depth 2: [Strange New World](https://www.stnewhorizons.org/ai/events/STH_strangeNewWorld_event.5.md) (`STH_strangeNewWorld_event.5`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

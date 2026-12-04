@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1141`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1141](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1141)
 
 ## Properties
@@ -26,13 +26,13 @@ The Corporate requires more resources be invested in terraforming worlds to be m
 
 All of these must be researched first:
 
-- [Weather Control System](tech_society_weather_500.md) (`tech_society_weather_500`)
+- [Weather Control System](https://www.stnewhorizons.org/ai/tech/tech_society_weather_500.md) (`tech_society_weather_500`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Global Environment Colony Kit](tech_society_new_worlds_1113.md) (`tech_society_new_worlds_1113`)
+- [Global Environment Colony Kit](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1113.md) (`tech_society_new_worlds_1113`)
 
 ## Effects
 
@@ -46,4 +46,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

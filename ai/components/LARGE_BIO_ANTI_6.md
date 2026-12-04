@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_BIO_ANTI_6`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BIO_ANTI_6](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_BIO_ANTI_6)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Extradimensional Antiproton Weapon: 160 Gigawatts
 
 Technologies required to use this component:
 
-- [Extradimensional Antiproton Weapon](../tech/tech_physics_01950.md) (`tech_physics_01950`)
+- [Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01950.md) (`tech_physics_01950`)
 
 ## Resources
 
@@ -49,15 +49,15 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Fluidic Antiproton Weapon](LARGE_BIO_ANTI_5.md) (`LARGE_BIO_ANTI_5`)
+- **Upgraded from:** [Heavy Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/components/LARGE_BIO_ANTI_5.md) (`LARGE_BIO_ANTI_5`)
 
 ## Same component set (2)
 
 Other components in set `BIO_ANTI_6`:
 
-- [Light Extradimensional Antiproton Weapon](SMALL_BIO_ANTI_6.md) (`SMALL_BIO_ANTI_6`) - Small
-- [Medium Extradimensional Antiproton Weapon](MEDIUM_BIO_ANTI_6.md) (`MEDIUM_BIO_ANTI_6`) - Medium
+- [Light Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/SMALL_BIO_ANTI_6.md) (`SMALL_BIO_ANTI_6`) - Small
+- [Medium Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_BIO_ANTI_6.md) (`MEDIUM_BIO_ANTI_6`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

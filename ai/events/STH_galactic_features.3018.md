@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3018`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3018](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3018)
 
 ## Properties
@@ -71,18 +71,18 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Star Explodes Unexpectedly](STH_galactic_features.3017.md) (`STH_galactic_features.3017`) - via option 1 "This is a concern."
+- [Star Explodes Unexpectedly](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) (`STH_galactic_features.3017`) - via option 1 "This is a concern."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Distress Call from Observatory](STH_galactic_features.3047.md) (`STH_galactic_features.3047`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) (`STH_galactic_features.3047`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Distress Call from Observatory](STH_galactic_features.3047.md) (`STH_galactic_features.3047`)
-- depth 1: [Star Explodes Unexpectedly](STH_galactic_features.3017.md) (`STH_galactic_features.3017`)
-- depth 2: [Another Star Explodes](STH_galactic_features.3018.md) (`STH_galactic_features.3018`) <- **this event**
+- depth 0: [Distress Call from Observatory](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3047.md) (`STH_galactic_features.3047`)
+- depth 1: [Star Explodes Unexpectedly](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3017.md) (`STH_galactic_features.3017`)
+- depth 2: [Another Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3018.md) (`STH_galactic_features.3018`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

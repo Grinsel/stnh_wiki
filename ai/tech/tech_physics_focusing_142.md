@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_focusing_142`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_focusing_142](https://www.stnewhorizons.org/tech.html?focus=tech_physics_focusing_142)
 
 ## Properties
@@ -26,7 +26,7 @@ Perfecting the firing cadence of laser weaponry is a task that could keep the En
 
 All of these must be researched first:
 
-- [Beam Weapons Superiority](tech_physics_beam_132.md) (`tech_physics_beam_132`)
+- [Beam Weapons Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_beam_132.md) (`tech_physics_beam_132`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

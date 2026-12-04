@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hall_justice_1`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hall_justice_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hall_justice_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Unity Building Sharp edges and security gates mark this building. The prison cel
 
 All of these technologies must be researched before the building becomes available:
 
-- [Bureau of Colonial Affairs](../tech/tech_society_12666.md) (`tech_society_12666`)
+- [Bureau of Colonial Affairs](https://www.stnewhorizons.org/ai/tech/tech_society_12666.md) (`tech_society_12666`)
 
 ## Upgrades To
 
-- [House of Justice](building_hall_justice_2.md) (`building_hall_justice_2`)
+- [House of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_2.md) (`building_hall_justice_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Chamber of Justice](building_hall_justice_1.md) (`building_hall_justice_1`) (this building)
-2. [House of Justice](building_hall_justice_2.md) (`building_hall_justice_2`)
-3. [Forum of Justice](building_hall_justice_3.md) (`building_hall_justice_3`)
-4. [Hall of Justice](building_hall_justice_4.md) (`building_hall_justice_4`)
+1. [Chamber of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_1.md) (`building_hall_justice_1`) (this building)
+2. [House of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_2.md) (`building_hall_justice_2`)
+3. [Forum of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_3.md) (`building_hall_justice_3`)
+4. [Hall of Justice](https://www.stnewhorizons.org/ai/buildings/building_hall_justice_4.md) (`building_hall_justice_4`)
 
 ## Resources
 
@@ -56,14 +56,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Manager](../jobs/manager.md) (`manager`): +200 (planet modifier)
+- [Manager](https://www.stnewhorizons.org/ai/jobs/manager.md) (`manager`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -86,4 +86,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

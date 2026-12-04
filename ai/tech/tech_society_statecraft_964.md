@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_964`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_964](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_964)
 
 ## Properties
@@ -26,7 +26,7 @@ Advances in nanotechnology have allowed us to equip our mobile repair units with
 
 All of these must be researched first:
 
-- [Emergency Command Hologram](tech_society_02261.md) (`tech_society_02261`)
+- [Emergency Command Hologram](https://www.stnewhorizons.org/ai/tech/tech_society_02261.md) (`tech_society_02261`)
 
 ## Leads to
 
@@ -38,11 +38,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +14.50 Daily Armor Regen (`ship_armor_regen_add_static` = `14.5`; via component [Holographic Operations Station](../components/utility_aux_operation_4.md) (`utility_aux_operation_4`))
-- +14.50 Daily Hull Regen (`ship_hull_regen_add_static` = `14.5`; via component [Holographic Operations Station](../components/utility_aux_operation_4.md) (`utility_aux_operation_4`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Holographic Operations Station](../components/utility_aux_operation_4.md) (`utility_aux_operation_4`))
-- +4.00 Daily Hull Regen (`ship_hull_regen_add_static` = `4`; via component [Nano-Repair Bots Injectors](../components/required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`))
-- +4.00 Daily Armor Regen (`ship_armor_regen_add_static` = `4`; via component [Nano-Repair Bots Injectors](../components/required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`))
+- +14.50 Daily Armor Regen (`ship_armor_regen_add_static` = `14.5`; via component [Holographic Operations Station](https://www.stnewhorizons.org/ai/components/utility_aux_operation_4.md) (`utility_aux_operation_4`))
+- +14.50 Daily Hull Regen (`ship_hull_regen_add_static` = `14.5`; via component [Holographic Operations Station](https://www.stnewhorizons.org/ai/components/utility_aux_operation_4.md) (`utility_aux_operation_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Holographic Operations Station](https://www.stnewhorizons.org/ai/components/utility_aux_operation_4.md) (`utility_aux_operation_4`))
+- +4.00 Daily Hull Regen (`ship_hull_regen_add_static` = `4`; via component [Nano-Repair Bots Injectors](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`))
+- +4.00 Daily Armor Regen (`ship_armor_regen_add_static` = `4`; via component [Nano-Repair Bots Injectors](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`))
 
 ## Unlocks
 
@@ -56,9 +56,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Nano-Repair Bots Injectors](../components/required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`)
-- [Holographic Operations Station](../components/utility_aux_operation_4.md) (`utility_aux_operation_4`)
+- [Nano-Repair Bots Injectors](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_3.md) (`required_aura_battleship_repair_3`)
+- [Holographic Operations Station](https://www.stnewhorizons.org/ai/components/utility_aux_operation_4.md) (`utility_aux_operation_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

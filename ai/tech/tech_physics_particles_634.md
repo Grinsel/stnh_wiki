@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_634`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_634](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_634)
 
 ## Properties
@@ -26,13 +26,13 @@ Controlling the phase of the plasma bolts allows for smaller blasts of plasma to
 
 All of these must be researched first:
 
-- [Tunneling Plasma Hyper-Cannon](tech_physics_particles_632.md) (`tech_physics_particles_632`)
+- [Tunneling Plasma Hyper-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_632.md) (`tech_physics_particles_632`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Tunneling Plasma Autocannon Matrix](tech_physics_particles_636.md) (`tech_physics_particles_636`)
+- [Tunneling Plasma Autocannon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_636.md) (`tech_physics_particles_636`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Tunneling Plasma Cannon IV](../components/LARGE_PHASED_PLASMA_4.md) (`LARGE_PHASED_PLASMA_4`)
-- [Medium Tunneling Plasma Cannon IV](../components/MEDIUM_PHASED_PLASMA_4.md) (`MEDIUM_PHASED_PLASMA_4`)
-- [Light Tunneling Plasma Cannon IV](../components/SMALL_PHASED_PLASMA_4.md) (`SMALL_PHASED_PLASMA_4`)
+- [Heavy Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_PLASMA_4.md) (`LARGE_PHASED_PLASMA_4`)
+- [Medium Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_PLASMA_4.md) (`MEDIUM_PHASED_PLASMA_4`)
+- [Light Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_PLASMA_4.md) (`SMALL_PHASED_PLASMA_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

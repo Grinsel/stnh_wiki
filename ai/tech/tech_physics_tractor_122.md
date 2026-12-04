@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_tractor_122`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_tractor_122](https://www.stnewhorizons.org/tech.html?focus=tech_physics_tractor_122)
 
 ## Properties
@@ -26,15 +26,15 @@ Tractor Beams are beams of gravitons that create artificial gravity fields aroun
 
 All of these must be researched first:
 
-- [Gravity Manipulations](tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
-- [Inertia Manipulation](tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
+- [Gravity Manipulations](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_82.md) (`tech_physics_gravity_82`)
+- [Inertia Manipulation](https://www.stnewhorizons.org/ai/tech/tech_engineering_inertial_629.md) (`tech_engineering_inertial_629`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Gravity Plating](tech_physics_gravity_121.md) (`tech_physics_gravity_121`)
-- [Inertial Nullifier](tech_physics_field_manipulation_236.md) (`tech_physics_field_manipulation_236`)
+- [Advanced Gravity Plating](https://www.stnewhorizons.org/ai/tech/tech_physics_gravity_121.md) (`tech_physics_gravity_121`)
+- [Inertial Nullifier](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_236.md) (`tech_physics_field_manipulation_236`)
 
 ## Effects (1)
 
@@ -42,7 +42,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- -20% Sublight Speed (`ship_speed_mult` = `-0.2`; via component [Tractor Beam](../components/required_aura_destroyer_tractor_2.md) (`required_aura_destroyer_tractor_2`))
+- -20% Sublight Speed (`ship_speed_mult` = `-0.2`; via component [Tractor Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_tractor_2.md) (`required_aura_destroyer_tractor_2`))
 
 ## Unlocks
 
@@ -58,8 +58,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Tractor Beam](../components/required_aura_destroyer_tractor_2.md) (`required_aura_destroyer_tractor_2`)
+- [Tractor Beam](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_tractor_2.md) (`required_aura_destroyer_tractor_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_STATION_REACTOR_4_K`
-- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](groups/utility.small.component-set-required-station-reactor.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_station_reactor](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-station-reactor.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_4_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_STATION_REACTOR_4_K)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Deuterium/Tritium Reaction Reactor](../tech/tech_physics_pure_57.md) (`tech_physics_pure_57`)
+- [Deuterium/Tritium Reaction Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_pure_57.md) (`tech_physics_pure_57`)
 
 ## Resources
 
@@ -56,8 +56,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-12 Fusion Array Power Core](REQUIRED_STATION_REACTOR_5_K.md) (`REQUIRED_STATION_REACTOR_5_K`)
-- **Upgraded from:** [Type-12 Carbon Reaction Fusion Power Core](REQUIRED_STATION_REACTOR_3_K.md) (`REQUIRED_STATION_REACTOR_3_K`)
+- **Upgrades to:** [Type-12 Fusion Array Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_5_K.md) (`REQUIRED_STATION_REACTOR_5_K`)
+- **Upgraded from:** [Type-12 Carbon Reaction Fusion Power Core](https://www.stnewhorizons.org/ai/components/REQUIRED_STATION_REACTOR_3_K.md) (`REQUIRED_STATION_REACTOR_3_K`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

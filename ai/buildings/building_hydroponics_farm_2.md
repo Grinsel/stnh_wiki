@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hydroponics_farm_2`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hydroponics_farm_2](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hydroponics_farm_2)
 
 ## Properties
@@ -24,22 +24,22 @@ Hydroponic Farm Employing autonomous systems and advanced robotics to cultivate 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Gene Crops](../tech/tech_society_gene_481.md) (`tech_society_gene_481`)
+- [Gene Crops](https://www.stnewhorizons.org/ai/tech/tech_society_gene_481.md) (`tech_society_gene_481`)
 
 ## Upgrades To
 
-- [Engineered Crop Fields](building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`)
+- [Engineered Crop Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`)
 
 ## Upgraded from
 
-- [Large-Scale Hydroponic Fields](building_hydroponics_farm_1.md) (`building_hydroponics_farm_1`)
+- [Large-Scale Hydroponic Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_1.md) (`building_hydroponics_farm_1`)
 
 ## Upgrade chain (4 levels)
 
-1. [Large-Scale Hydroponic Fields](building_hydroponics_farm_1.md) (`building_hydroponics_farm_1`)
-2. [Drone-Assisted Farm](building_hydroponics_farm_2.md) (`building_hydroponics_farm_2`) (this building)
-3. [Engineered Crop Fields](building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`)
-4. [Climate-Controlled Farm](building_hydroponics_farm_4.md) (`building_hydroponics_farm_4`)
+1. [Large-Scale Hydroponic Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_1.md) (`building_hydroponics_farm_1`)
+2. [Drone-Assisted Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_2.md) (`building_hydroponics_farm_2`) (this building)
+3. [Engineered Crop Fields](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_3.md) (`building_hydroponics_farm_3`)
+4. [Climate-Controlled Farm](https://www.stnewhorizons.org/ai/buildings/building_hydroponics_farm_4.md) (`building_hydroponics_farm_4`)
 
 ## Resources
 
@@ -59,7 +59,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Brizeen Nitrate](../resources/sr_brizeen.md) (`sr_brizeen`) -1
+- **Upkeep:** [Brizeen Nitrate](https://www.stnewhorizons.org/ai/resources/sr_brizeen.md) (`sr_brizeen`) -1
 
 ## Modifiers
 
@@ -83,4 +83,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_323`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_323](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_323)
 
 ## Properties
@@ -26,7 +26,7 @@ Our hyper-spatial dissipator forms subspace anomalies that drain and dampen the 
 
 All of these must be researched first:
 
-- [Intermix-Dampening Enhanced Dissipator](tech_physics_01555.md) (`tech_physics_01555`)
+- [Intermix-Dampening Enhanced Dissipator](https://www.stnewhorizons.org/ai/tech/tech_physics_01555.md) (`tech_physics_01555`)
 
 ## Leads to
 
@@ -38,10 +38,10 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- -40% Ship Fire Rate (`ship_fire_rate_mult` = `-0.4`; via component [Hyper-Spatial Energy Dissipator](../components/required_aura_destroyer_breen_4.md) (`required_aura_destroyer_breen_4`))
+- -40% Ship Fire Rate (`ship_fire_rate_mult` = `-0.4`; via component [Hyper-Spatial Energy Dissipator](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_breen_4.md) (`required_aura_destroyer_breen_4`))
 - -30% Ship Fire Rate (`ship_fire_rate_mult` = `-0.3`) - carried by each of these 2 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 2 times this value):
-  - [Hyper-Spatial Energy Dissipator](../components/required_aura_cruiser_breen_4.md) (`required_aura_cruiser_breen_4`)
-  - [Hyper-Spatial Energy Dissipator](../components/required_aura_battleship_breen_4.md) (`required_aura_battleship_breen_4`)
+  - [Hyper-Spatial Energy Dissipator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_breen_4.md) (`required_aura_cruiser_breen_4`)
+  - [Hyper-Spatial Energy Dissipator](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_4.md) (`required_aura_battleship_breen_4`)
 
 ## Unlocks
 
@@ -55,9 +55,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Hyper-Spatial Energy Dissipator](../components/required_aura_battleship_breen_4.md) (`required_aura_battleship_breen_4`)
-- [Hyper-Spatial Energy Dissipator](../components/required_aura_cruiser_breen_4.md) (`required_aura_cruiser_breen_4`)
-- [Hyper-Spatial Energy Dissipator](../components/required_aura_destroyer_breen_4.md) (`required_aura_destroyer_breen_4`)
+- [Hyper-Spatial Energy Dissipator](https://www.stnewhorizons.org/ai/components/required_aura_battleship_breen_4.md) (`required_aura_battleship_breen_4`)
+- [Hyper-Spatial Energy Dissipator](https://www.stnewhorizons.org/ai/components/required_aura_cruiser_breen_4.md) (`required_aura_cruiser_breen_4`)
+- [Hyper-Spatial Energy Dissipator](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_breen_4.md) (`required_aura_destroyer_breen_4`)
 
 ## Faction availability
 
@@ -67,4 +67,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

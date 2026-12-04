@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_early_photonic`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_early_photonic](https://www.stnewhorizons.org/tech.html?focus=tech_early_photonic)
 
 ## Properties
@@ -44,12 +44,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Basic Photonic Torpedo](../components/TORPEDO_A_PHOTON_TORPEDO_1.md) (`TORPEDO_A_PHOTON_TORPEDO_1`)
-- [Light Basic Photonic Torpedo](../components/TORPEDO_B_PHOTON_TORPEDO_1.md) (`TORPEDO_B_PHOTON_TORPEDO_1`)
-- [Medium Basic Photonic Torpedo](../components/TORPEDO_C_PHOTON_TORPEDO_1.md) (`TORPEDO_C_PHOTON_TORPEDO_1`)
-- [Heavy Basic Photonic Torpedo](../components/TORPEDO_D_PHOTON_TORPEDO_1.md) (`TORPEDO_D_PHOTON_TORPEDO_1`)
-- [Very Heavy Basic Photonic Torpedo](../components/TORPEDO_E_PHOTON_TORPEDO_1.md) (`TORPEDO_E_PHOTON_TORPEDO_1`)
+- [Miniaturised Basic Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PHOTON_TORPEDO_1.md) (`TORPEDO_A_PHOTON_TORPEDO_1`)
+- [Light Basic Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PHOTON_TORPEDO_1.md) (`TORPEDO_B_PHOTON_TORPEDO_1`)
+- [Medium Basic Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PHOTON_TORPEDO_1.md) (`TORPEDO_C_PHOTON_TORPEDO_1`)
+- [Heavy Basic Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PHOTON_TORPEDO_1.md) (`TORPEDO_D_PHOTON_TORPEDO_1`)
+- [Very Heavy Basic Photonic Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PHOTON_TORPEDO_1.md) (`TORPEDO_E_PHOTON_TORPEDO_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

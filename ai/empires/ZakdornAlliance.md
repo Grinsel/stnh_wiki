@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ZakdornAlliance`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ZakdornAlliance](https://www.stnewhorizons.org/empires.html?tab=empires&select=ZakdornAlliance)
 
 ## Overview
@@ -24,8 +24,8 @@ The pursuit of excellence drives everything in Zakdorn society and gives them a 
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Rational Consensus](../governments/gov_rational_consensus.md) (`gov_rational_consensus`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Rational Consensus](https://www.stnewhorizons.org/ai/governments/gov_rational_consensus.md) (`gov_rational_consensus`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `generic_05`
 - **Homeworld:** Zakdorn
@@ -40,8 +40,8 @@ The pursuit of excellence drives everything in Zakdorn society and gives them a 
 
 ## Civics
 
-- [Master Strategists](../civics/civic_master_strategy.md) (`civic_master_strategy`)
-- [Technological Revolution](../civics/civic_technological_revolution.md) (`civic_technological_revolution`)
+- [Master Strategists](https://www.stnewhorizons.org/ai/civics/civic_master_strategy.md) (`civic_master_strategy`)
+- [Technological Revolution](https://www.stnewhorizons.org/ai/civics/civic_technological_revolution.md) (`civic_technological_revolution`)
 
 ## Species
 
@@ -65,10 +65,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Highly Talented](../traits/trait_highly_talented.md) (`trait_highly_talented`)
-- [Weak](../traits/trait_weak.md) (`trait_weak`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Highly Talented](https://www.stnewhorizons.org/ai/traits/trait_highly_talented.md) (`trait_highly_talented`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -85,7 +85,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Sirna Dokachin
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title:** Prime Strategos (`PRESCRIPTED_ruler_title_male_ZakdornAlliance`)
 
 ## Galaxy maps
@@ -109,4 +109,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

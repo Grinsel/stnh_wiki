@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_scion_663`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_scion_663](https://www.stnewhorizons.org/tech.html?focus=tech_society_scion_663)
 
 ## Properties
@@ -26,13 +26,13 @@ In a time long past, the Scions of the Great Link lead the changelings. Now they
 
 All of these must be researched first:
 
-- [Artificial Ketracel White Synthesis](tech_society_12425.md) (`tech_society_12425`)
+- [Artificial Ketracel White Synthesis](https://www.stnewhorizons.org/ai/tech/tech_society_12425.md) (`tech_society_12425`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Vorta Cloning Complex](tech_society_12535.md) (`tech_society_12535`)
+- [Vorta Cloning Complex](https://www.stnewhorizons.org/ai/tech/tech_society_12535.md) (`tech_society_12535`)
 
 ## Effects
 
@@ -48,4 +48,4 @@ The in-game tooltip of this technology has 2 hand-written unlock entries (game s
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

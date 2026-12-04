@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.85`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.85](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.85)
 
 ## Properties
@@ -50,18 +50,18 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Offer to be Integrated](STH_warpcapable.83.md) (`STH_warpcapable.83`) - via option 1 "Begin Membership Journey."
+- [Offer to be Integrated](https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.md) (`STH_warpcapable.83`) - via option 1 "Begin Membership Journey."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Offer to be Integrated](STH_warpcapable.83.md) (`STH_warpcapable.83`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Offer to be Integrated](https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.md) (`STH_warpcapable.83`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Offer to be Integrated](STH_warpcapable.83.md) (`STH_warpcapable.83`)
-- depth 1: [Offer Rejected](STH_warpcapable.84.md) (`STH_warpcapable.84`)
-- depth 1: [Offer Accepted](STH_warpcapable.85.md) (`STH_warpcapable.85`) <- **this event**
+- depth 0: [Offer to be Integrated](https://www.stnewhorizons.org/ai/events/STH_warpcapable.83.md) (`STH_warpcapable.83`)
+- depth 1: [Offer Rejected](https://www.stnewhorizons.org/ai/events/STH_warpcapable.84.md) (`STH_warpcapable.84`)
+- depth 1: [Offer Accepted](https://www.stnewhorizons.org/ai/events/STH_warpcapable.85.md) (`STH_warpcapable.85`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

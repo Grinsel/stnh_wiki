@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.70`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.70](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.70)
 
 ## Properties
@@ -39,14 +39,14 @@ Button text key: `STH_MirrorUniverse_event.70.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.73](STH_MirrorUniverse_event.73.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.73](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.73.md) after 1 days
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.74](STH_MirrorUniverse_event.74.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.74](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.74.md) after 1 days
 
 ### Triggers events
 
-- [Transporter Success](STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`)
-- [Another Transporter Accident](STH_MirrorUniverse_event.74.md) (`STH_MirrorUniverse_event.74`)
+- [Transporter Success](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`)
+- [Another Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.74.md) (`STH_MirrorUniverse_event.74`)
 
 ## Option 2 of 2: Put an end to this charade!
 
@@ -57,42 +57,42 @@ Button text key: `STH_MirrorUniverse_event.70.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.75](STH_MirrorUniverse_event.75.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.75](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.75.md) after 1 days
     - **50:**
-      - Trigger event [STH_MirrorUniverse_event.76](STH_MirrorUniverse_event.76.md) after 1 days
+      - Trigger event [STH_MirrorUniverse_event.76](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.76.md) after 1 days
 
 ### Triggers events
 
-- [Necessary Measures](STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`)
-- [Escaped!](STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`)
+- [Necessary Measures](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`)
+- [Escaped!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`) - via option 1 "Have the Captain followed."
-- [Attempted Mutiny](STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`) - via option 1 "Follow the Captain and the away team."
-- [Disobeying Orders](STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`) - via option 1 "Follow the Captain and the away team."
+- [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`) - via option 1 "Have the Captain followed."
+- [Attempted Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.71.md) (`STH_MirrorUniverse_event.71`) - via option 1 "Follow the Captain and the away team."
+- [Disobeying Orders](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.72.md) (`STH_MirrorUniverse_event.72`) - via option 1 "Follow the Captain and the away team."
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Transporter Success](STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`) - from option 1
-- [Another Transporter Accident](STH_MirrorUniverse_event.74.md) (`STH_MirrorUniverse_event.74`) - from option 1
-- [Necessary Measures](STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`) - from option 2
-- [Escaped!](STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`) - from option 2
+- [Transporter Success](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.73.md) (`STH_MirrorUniverse_event.73`) - from option 1
+- [Another Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.74.md) (`STH_MirrorUniverse_event.74`) - from option 1
+- [Necessary Measures](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.75.md) (`STH_MirrorUniverse_event.75`) - from option 2
+- [Escaped!](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.76.md) (`STH_MirrorUniverse_event.76`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 2.
+Part of a chain of 13 events linked by triggering. Chain start: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
-- depth 1: [Transporter Accident](STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
-- depth 2: [Confrontation](STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`) <- **this event**
+- depth 0: [\[terran_mirrorMirror_colony_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.68.md) (`STH_MirrorUniverse_event.68`)
+- depth 1: [Transporter Accident](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.69.md) (`STH_MirrorUniverse_event.69`)
+- depth 2: [Confrontation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.70.md) (`STH_MirrorUniverse_event.70`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

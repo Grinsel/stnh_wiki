@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_trill_flavour.1`
-- **Listed in:** [Events > STH_trill_flavour](groups/sth-trill-flavour.md)
+- **Listed in:** [Events > STH_trill_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-trill-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_trill_flavour&selectedEvent=STH_trill_flavour.1](https://www.stnewhorizons.org/events.html?namespace=STH_trill_flavour&selectedEvent=STH_trill_flavour.1)
 
 ## Properties
@@ -52,4 +52,4 @@ Button text key: `STH_trill_flavour.1.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

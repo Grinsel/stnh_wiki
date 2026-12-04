@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_terra_nova_event.4002`
-- **Listed in:** [Events > STH_terra_nova_event](groups/sth-terra-nova-event.md)
+- **Listed in:** [Events > STH_terra_nova_event](https://www.stnewhorizons.org/ai/events/groups/sth-terra-nova-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&selectedEvent=STH_terra_nova_event.4002](https://www.stnewhorizons.org/events.html?namespace=STH_terra_nova_event&selectedEvent=STH_terra_nova_event.4002)
 
 ## Properties
@@ -64,21 +64,21 @@ Button text key: `STH_terra_nova_event.4002.a`
 
 Events that fire this event:
 
-- [Terra Nova](STH_terra_nova_event.401.md) (`STH_terra_nova_event.401`) - via option 2 "Prepare an assault."
+- [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.401.md) (`STH_terra_nova_event.401`) - via option 2 "Prepare an assault."
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Lost Colony](STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`); this event is at depth 5.
+Part of a chain of 19 events linked by triggering. Chain start: [The Lost Colony](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Lost Colony](STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`)
-- depth 1: [Terra Nova](STH_terra_nova_event.1.md) (`STH_terra_nova_event.1`)
-- depth 2: [Terra Nova](STH_terra_nova_event.3.md) (`STH_terra_nova_event.3`)
-- depth 3: [Terra Nova](STH_terra_nova_event.4.md) (`STH_terra_nova_event.4`)
-- depth 4: [Terra Nova](STH_terra_nova_event.401.md) (`STH_terra_nova_event.401`)
-- depth 5: [Terra Nova](STH_terra_nova_event.4002.md) (`STH_terra_nova_event.4002`) <- **this event**
+- depth 0: [The Lost Colony](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.10.md) (`STH_terra_nova_event.10`)
+- depth 1: [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.1.md) (`STH_terra_nova_event.1`)
+- depth 2: [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.3.md) (`STH_terra_nova_event.3`)
+- depth 3: [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4.md) (`STH_terra_nova_event.4`)
+- depth 4: [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.401.md) (`STH_terra_nova_event.401`)
+- depth 5: [Terra Nova](https://www.stnewhorizons.org/ai/events/STH_terra_nova_event.4002.md) (`STH_terra_nova_event.4002`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

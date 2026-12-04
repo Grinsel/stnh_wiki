@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.9`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.9](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.9)
 
 ## Properties
@@ -72,18 +72,18 @@ Button text key: `STH_federation_flavour.9.a`
 
 Events that fire this event:
 
-- [Message from the Nagus](STH_federation_flavour.8.md) (`STH_federation_flavour.8`) - via option 1 "This is acceptable.", option 2 "Our deal is final Ferengi."
+- [Message from the Nagus](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) (`STH_federation_flavour.8`) - via option 1 "This is acceptable.", option 2 "Our deal is final Ferengi."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](STH_federation_flavour.7.md) (`STH_federation_flavour.7`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) (`STH_federation_flavour.7`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Klingon House Markings](STH_federation_flavour.7.md) (`STH_federation_flavour.7`)
-- depth 1: [Message from the Nagus](STH_federation_flavour.8.md) (`STH_federation_flavour.8`)
-- depth 2: [Urgent Message from \[objecting_country.GetName\] Ambassador](STH_federation_flavour.9.md) (`STH_federation_flavour.9`) <- **this event**
+- depth 0: [Klingon House Markings](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.7.md) (`STH_federation_flavour.7`)
+- depth 1: [Message from the Nagus](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.8.md) (`STH_federation_flavour.8`)
+- depth 2: [Urgent Message from \[objecting_country.GetName\] Ambassador](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.9.md) (`STH_federation_flavour.9`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

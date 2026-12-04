@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `nomads.20`
-- **Listed in:** [Events > nomads](groups/nomads.md)
+- **Listed in:** [Events > nomads](https://www.stnewhorizons.org/ai/events/groups/nomads.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=nomads&selectedEvent=nomads.20](https://www.stnewhorizons.org/events.html?namespace=nomads&selectedEvent=nomads.20)
 
 ## Properties
@@ -40,4 +40,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

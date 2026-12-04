@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_cruiser_focus`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_cruiser_focus](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_cruiser_focus)
 
 ## Description
@@ -33,16 +33,16 @@ This leader is intent on promoting the construction of Cruisers.
 
 Cannot be combined with:
 
-- [Patrol Frigate Focus](trait_ruler_corvette_focus.md) (`trait_ruler_corvette_focus`)
-- [Destroyer Production Focus](trait_ruler_destroyer_focus.md) (`trait_ruler_destroyer_focus`)
-- [Battleship Production Focus](trait_ruler_battleship_focus.md) (`trait_ruler_battleship_focus`)
+- [Patrol Frigate Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_corvette_focus.md) (`trait_ruler_corvette_focus`)
+- [Destroyer Production Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_destroyer_focus.md) (`trait_ruler_destroyer_focus`)
+- [Battleship Production Focus](https://www.stnewhorizons.org/ai/traits/trait_ruler_battleship_focus.md) (`trait_ruler_battleship_focus`)
 
 ## Prerequisites (1)
 
 Technologies required:
 
-- [Cruisers](../tech/tech_cruisers.md) (`tech_cruisers`)
+- [Cruisers](https://www.stnewhorizons.org/ai/tech/tech_cruisers.md) (`tech_cruisers`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

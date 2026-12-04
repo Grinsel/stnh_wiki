@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.9`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.9](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.9)
 
 ## Properties
@@ -46,17 +46,17 @@ Button text key: `STH_MirrorUniverse_event.9.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **20:**
-      - Trigger event [STH_MirrorUniverse_event.10](STH_MirrorUniverse_event.10.md)
+      - Trigger event [STH_MirrorUniverse_event.10](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.10.md)
     - **56:**
-      - Trigger event [STH_MirrorUniverse_event.11](STH_MirrorUniverse_event.11.md)
+      - Trigger event [STH_MirrorUniverse_event.11](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.11.md)
     - **24:**
-      - Trigger event [STH_MirrorUniverse_event.12](STH_MirrorUniverse_event.12.md)
+      - Trigger event [STH_MirrorUniverse_event.12](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.12.md)
 
 ### Triggers events
 
-- [An Unlikely Bargain](STH_MirrorUniverse_event.10.md) (`STH_MirrorUniverse_event.10`)
-- [No Deal](STH_MirrorUniverse_event.11.md) (`STH_MirrorUniverse_event.11`)
-- [No Deal](STH_MirrorUniverse_event.12.md) (`STH_MirrorUniverse_event.12`)
+- [An Unlikely Bargain](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.10.md) (`STH_MirrorUniverse_event.10`)
+- [No Deal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.11.md) (`STH_MirrorUniverse_event.11`)
+- [No Deal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.12.md) (`STH_MirrorUniverse_event.12`)
 
 ## Option 2 of 2: Lower the temperature!
 
@@ -67,39 +67,39 @@ Button text key: `STH_MirrorUniverse_event.9.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **30:**
-      - Trigger event [STH_MirrorUniverse_event.13](STH_MirrorUniverse_event.13.md)
+      - Trigger event [STH_MirrorUniverse_event.13](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.md)
     - **70:**
       - **Modifier:**
         - `factor = 10000`
         - Canon Mode Activated: **yes**
-      - Trigger event [STH_MirrorUniverse_event.14](STH_MirrorUniverse_event.14.md)
+      - Trigger event [STH_MirrorUniverse_event.14](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.14.md)
 
 ### Triggers events
 
-- [Shattered](STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`)
-- [Fractured](STH_MirrorUniverse_event.14.md) (`STH_MirrorUniverse_event.14`)
+- [Shattered](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`)
+- [Fractured](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.14.md) (`STH_MirrorUniverse_event.14`)
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [An Unlikely Bargain](STH_MirrorUniverse_event.10.md) (`STH_MirrorUniverse_event.10`) - from option 1
-- [No Deal](STH_MirrorUniverse_event.11.md) (`STH_MirrorUniverse_event.11`) - from option 1
-- [No Deal](STH_MirrorUniverse_event.12.md) (`STH_MirrorUniverse_event.12`) - from option 1
-- [Shattered](STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`) - from option 2
-- [Fractured](STH_MirrorUniverse_event.14.md) (`STH_MirrorUniverse_event.14`) - from option 2
+- [An Unlikely Bargain](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.10.md) (`STH_MirrorUniverse_event.10`) - from option 1
+- [No Deal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.11.md) (`STH_MirrorUniverse_event.11`) - from option 1
+- [No Deal](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.12.md) (`STH_MirrorUniverse_event.12`) - from option 1
+- [Shattered](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`) - from option 2
+- [Fractured](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.14.md) (`STH_MirrorUniverse_event.14`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
+Part of a chain of 24 events linked by triggering. Chain start: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed Capture](STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
-- depth 1: [New Intelligence](STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
-- depth 2: [Shattered](STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`)
-- depth 3: [Interrogation](STH_MirrorUniverse_event.9.md) (`STH_MirrorUniverse_event.9`) <- **this event**
+- depth 0: [Failed Capture](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.7.md) (`STH_MirrorUniverse_event.7`)
+- depth 1: [New Intelligence](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.35.md) (`STH_MirrorUniverse_event.35`)
+- depth 2: [Shattered](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.13.md) (`STH_MirrorUniverse_event.13`)
+- depth 3: [Interrogation](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.9.md) (`STH_MirrorUniverse_event.9`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

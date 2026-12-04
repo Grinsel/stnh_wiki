@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_industry_1320`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1320](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_industry_1320)
 
 ## Properties
@@ -26,13 +26,13 @@ These patrol boats are small and nimble with enhanced polaron weaponry and shiel
 
 All of these must be researched first:
 
-- [Jem'Hadar Assault Craft](tech_engineering_industry_1319.md) (`tech_engineering_industry_1319`)
+- [Jem'Hadar Assault Craft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1319.md) (`tech_engineering_industry_1319`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Alpha Jem'Hadar Fighter](tech_engineering_industry_1321.md) (`tech_engineering_industry_1321`)
+- [Alpha Jem'Hadar Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1321.md) (`tech_engineering_industry_1321`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Jem'Hadar Heavy Patrol Boat](../components/HANGAR_DOMINION_3_LARGE.md) (`HANGAR_DOMINION_3_LARGE`)
-- [Jem'Hadar Heavy Patrol Boat](../components/HANGAR_DOMINION_3_MEDIUM.md) (`HANGAR_DOMINION_3_MEDIUM`)
-- [Jem'Hadar Heavy Patrol Boat](../components/HANGAR_DOMINION_3_SMALL.md) (`HANGAR_DOMINION_3_SMALL`)
+- [Jem'Hadar Heavy Patrol Boat](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_3_LARGE.md) (`HANGAR_DOMINION_3_LARGE`)
+- [Jem'Hadar Heavy Patrol Boat](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_3_MEDIUM.md) (`HANGAR_DOMINION_3_MEDIUM`)
+- [Jem'Hadar Heavy Patrol Boat](https://www.stnewhorizons.org/ai/components/HANGAR_DOMINION_3_SMALL.md) (`HANGAR_DOMINION_3_SMALL`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

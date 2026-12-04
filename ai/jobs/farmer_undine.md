@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `farmer_undine`
-- **Listed in:** [Jobs > simple_drone](index.md)
+- **Listed in:** [Jobs > simple_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=farmer_undine](https://www.stnewhorizons.org/economy.html?tab=jobs&select=farmer_undine)
 
 ## Info
@@ -31,7 +31,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +25
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +25
 
 ## Possible (pre-triggers)
 
@@ -79,8 +79,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_farmer_undi
 
 ### Districts (1)
 
-- [Bio Cultivation Zone](../districts/district_farming_undine.md) (`district_farming_undine`): +200 (triggered planet modifier, only while its condition is met)
+- [Bio Cultivation Zone](https://www.stnewhorizons.org/ai/districts/district_farming_undine.md) (`district_farming_undine`): +200 (triggered planet modifier, only while its condition is met)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition.502`
-- **Listed in:** [Events > STH_expedition](groups/sth-expedition.md)
+- **Listed in:** [Events > STH_expedition](https://www.stnewhorizons.org/ai/events/groups/sth-expedition.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition&selectedEvent=STH_expedition.502](https://www.stnewhorizons.org/events.html?namespace=STH_expedition&selectedEvent=STH_expedition.502)
 
 ## Properties
@@ -47,11 +47,11 @@ Button text key: `STH_expedition.500.a`
 
 ### Effects
 
-- Trigger event [STH_expedition.503](STH_expedition.503.md) after 10 days
+- Trigger event [STH_expedition.503](https://www.stnewhorizons.org/ai/events/STH_expedition.503.md) after 10 days
 
 ### Triggers events
 
-- [The faith of the crew](STH_expedition.503.md) (`STH_expedition.503`)
+- [The faith of the crew](https://www.stnewhorizons.org/ai/events/STH_expedition.503.md) (`STH_expedition.503`)
 
 ## Option 2 of 2: Not our business what they are up to. Leave.
 
@@ -72,26 +72,26 @@ Button text key: `STH_expedition.500.b`
 
 Events that fire this event:
 
-- [`STH_expedition_3.60`](STH_expedition_3.60.md) - via its own effects (not a specific option)
-- [`STH_expedition_3.61`](STH_expedition_3.61.md) - via its own effects (not a specific option)
-- [`STH_expedition_3.62`](STH_expedition_3.62.md) - via its own effects (not a specific option)
+- [`STH_expedition_3.60`](https://www.stnewhorizons.org/ai/events/STH_expedition_3.60.md) - via its own effects (not a specific option)
+- [`STH_expedition_3.61`](https://www.stnewhorizons.org/ai/events/STH_expedition_3.61.md) - via its own effects (not a specific option)
+- [`STH_expedition_3.62`](https://www.stnewhorizons.org/ai/events/STH_expedition_3.62.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The faith of the crew](STH_expedition.503.md) (`STH_expedition.503`) - from option 1
+- [The faith of the crew](https://www.stnewhorizons.org/ai/events/STH_expedition.503.md) (`STH_expedition.503`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](STH_expedition_1.1.md); this event is at depth 3.
+Part of a chain of 87 events linked by triggering. Chain start: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_expedition_1.1`](STH_expedition_1.1.md)
-- depth 1: [Three Year Mission 1: A derelict ship discovered](STH_expedition.500.md) (`STH_expedition.500`)
-- depth 2: [The faith of the crew](STH_expedition.503.md) (`STH_expedition.503`)
-- depth 3: [Three Year Mission 3: A derelict ship discovered](STH_expedition.502.md) (`STH_expedition.502`) <- **this event**
+- depth 0: [`STH_expedition_1.1`](https://www.stnewhorizons.org/ai/events/STH_expedition_1.1.md)
+- depth 1: [Three Year Mission 1: A derelict ship discovered](https://www.stnewhorizons.org/ai/events/STH_expedition.500.md) (`STH_expedition.500`)
+- depth 2: [The faith of the crew](https://www.stnewhorizons.org/ai/events/STH_expedition.503.md) (`STH_expedition.503`)
+- depth 3: [Three Year Mission 3: A derelict ship discovered](https://www.stnewhorizons.org/ai/events/STH_expedition.502.md) (`STH_expedition.502`) <- **this event**
 
 ## Flags set by this event
 
@@ -99,4 +99,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

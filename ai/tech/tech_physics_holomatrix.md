@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_holomatrix`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_holomatrix](https://www.stnewhorizons.org/tech.html?focus=tech_physics_holomatrix)
 
 ## Properties
@@ -26,7 +26,7 @@ The holomatrix was the programming code for holographic software such as holonov
 
 All of these must be researched first:
 
-- [Holographic Training Simulator](tech_physics_01045.md) (`tech_physics_01045`)
+- [Holographic Training Simulator](https://www.stnewhorizons.org/ai/tech/tech_physics_01045.md) (`tech_physics_01045`)
 
 ## Leads to
 
@@ -48,12 +48,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Holomatrix Complex](../buildings/building_holo_assembly_plant_1.md) (`building_holo_assembly_plant_1`)
+- [Holomatrix Complex](https://www.stnewhorizons.org/ai/buildings/building_holo_assembly_plant_1.md) (`building_holo_assembly_plant_1`)
 
 ### Resources (1)
 
-- [Holographic Capacity](../resources/sr_holographic.md) (`sr_holographic`)
+- [Holographic Capacity](https://www.stnewhorizons.org/ai/resources/sr_holographic.md) (`sr_holographic`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

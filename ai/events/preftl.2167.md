@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.2167`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2167](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2167)
 
 ## Properties
@@ -135,16 +135,16 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`preftl.2166`](preftl.2166.md) - via its own effects (not a specific option)
+- [`preftl.2166`](https://www.stnewhorizons.org/ai/events/preftl.2166.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`preftl.2166`](preftl.2166.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`preftl.2166`](https://www.stnewhorizons.org/ai/events/preftl.2166.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.2166`](preftl.2166.md)
-- depth 1: [New World Order](preftl.2167.md) (`preftl.2167`) <- **this event**
+- depth 0: [`preftl.2166`](https://www.stnewhorizons.org/ai/events/preftl.2166.md)
+- depth 1: [New World Order](https://www.stnewhorizons.org/ai/events/preftl.2167.md) (`preftl.2167`) <- **this event**
 
 ## Flags set by this event
 
@@ -152,4 +152,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

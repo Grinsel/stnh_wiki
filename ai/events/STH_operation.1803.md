@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.1803`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1803](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.1803)
 
 ## Properties
@@ -103,7 +103,7 @@ The option can only be picked if:
         - `add = 25`
         - **The root scope:**
           - Has Espionage Policy Special: **yes**
-      - Trigger event [STH_espionage_mechanic.16](STH_espionage_mechanic.16.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.16](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) after 90 days
     - **10:**
       - **Modifier:**
         - `add = 5`
@@ -125,12 +125,12 @@ The option can only be picked if:
         - The owner exists
         - **The owner:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_espionage_mechanic.18](STH_espionage_mechanic.18.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.18](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.18.md) after 90 days
 
 ### Triggers events
 
-- [Public Infrastructure Targeted](STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
-- [Sabotage Attempt Prevented](STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`)
+- [Public Infrastructure Targeted](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
+- [Sabotage Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`)
 
 ### Flags set
 
@@ -181,7 +181,7 @@ The option can only be picked if:
         - `add = 25`
         - **The root scope:**
           - Has Espionage Policy Special: **yes**
-      - Trigger event [STH_espionage_mechanic.16](STH_espionage_mechanic.16.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.16](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) after 90 days
     - **10:**
       - **Modifier:**
         - `add = 5`
@@ -203,12 +203,12 @@ The option can only be picked if:
         - The owner exists
         - **The owner:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_espionage_mechanic.18](STH_espionage_mechanic.18.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.18](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.18.md) after 90 days
 
 ### Triggers events
 
-- [Public Infrastructure Targeted](STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
-- [Sabotage Attempt Prevented](STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`)
+- [Public Infrastructure Targeted](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
+- [Sabotage Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`)
 
 ### Flags set
 
@@ -259,7 +259,7 @@ The option can only be picked if:
         - `add = 25`
         - **The root scope:**
           - Has Espionage Policy Special: **yes**
-      - Trigger event [STH_espionage_mechanic.16](STH_espionage_mechanic.16.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.16](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) after 90 days
     - **10:**
       - **Modifier:**
         - `add = 5`
@@ -281,12 +281,12 @@ The option can only be picked if:
         - The owner exists
         - **The owner:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_espionage_mechanic.18](STH_espionage_mechanic.18.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.18](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.18.md) after 90 days
 
 ### Triggers events
 
-- [Public Infrastructure Targeted](STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
-- [Sabotage Attempt Prevented](STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`)
+- [Public Infrastructure Targeted](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
+- [Sabotage Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`)
 
 ### Flags set
 
@@ -300,29 +300,29 @@ Button text key: `STH_operation.1700.b`
 
 Events that fire this event:
 
-- [Operations Surveillance Report](STH_operation.1802.md) (`STH_operation.1802`) - via option 1 "Target the \[sabotageBuildingCandidatePrior.GetName\]."
+- [Operations Surveillance Report](https://www.stnewhorizons.org/ai/events/STH_operation.1802.md) (`STH_operation.1802`) - via option 1 "Target the \[sabotageBuildingCandidatePrior.GetName\]."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Public Infrastructure Targeted](STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`) - from option 1, option 2, option 3
-- [Sabotage Attempt Prevented](STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`) - from option 1, option 2, option 3
+- [Public Infrastructure Targeted](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`) - from option 1, option 2, option 3
+- [Sabotage Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.18.md) (`STH_espionage_mechanic.18`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 7.
+Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
-- depth 2: [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
-- depth 3: [Intelligence Oversight Committee](STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
-- depth 4: [Intelligence Oversight Committee](STH_espionage_mechanic.5.md) (`STH_espionage_mechanic.5`)
-- depth 5: [Intelligence Oversight Committee](STH_espionage_mechanic.6.md) (`STH_espionage_mechanic.6`)
-- depth 6: [Public Infrastructure Targeted](STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
-- depth 7: [Operations Surveillance Report](STH_operation.1803.md) (`STH_operation.1803`) <- **this event**
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`)
+- depth 2: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- depth 3: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.2.md) (`STH_espionage_mechanic.2`)
+- depth 4: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.5.md) (`STH_espionage_mechanic.5`)
+- depth 5: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.6.md) (`STH_espionage_mechanic.6`)
+- depth 6: [Public Infrastructure Targeted](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.16.md) (`STH_espionage_mechanic.16`)
+- depth 7: [Operations Surveillance Report](https://www.stnewhorizons.org/ai/events/STH_operation.1803.md) (`STH_operation.1803`) <- **this event**
 
 ## Flags set by this event
 
@@ -330,4 +330,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

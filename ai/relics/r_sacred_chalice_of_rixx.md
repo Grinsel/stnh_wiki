@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_sacred_chalice_of_rixx`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_sacred_chalice_of_rixx](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_sacred_chalice_of_rixx)
 
 ## Description
@@ -49,4 +49,4 @@ Description: The Sacred Chalice of Rixx lies in the hands of the Fifth House of 
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

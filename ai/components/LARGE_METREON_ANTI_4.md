@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_METREON_ANTI_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_METREON_ANTI_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_METREON_ANTI_4)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Focused Dark Matter Beam](../tech/tech_physics_01939.md) (`tech_physics_01939`)
+- [Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01939.md) (`tech_physics_01939`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_METREON_ANTI_5`](LARGE_METREON_ANTI_5.md)
-- **Upgraded from:** [`LARGE_METREON_ANTI_3`](LARGE_METREON_ANTI_3.md)
-- **Upgrade path from here:** LARGE_METREON_ANTI_4 -> [`LARGE_METREON_ANTI_5`](LARGE_METREON_ANTI_5.md) -> [`LARGE_METREON_ANTI_6`](LARGE_METREON_ANTI_6.md)
+- **Upgrades to:** [`LARGE_METREON_ANTI_5`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_5.md)
+- **Upgraded from:** [`LARGE_METREON_ANTI_3`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_3.md)
+- **Upgrade path from here:** LARGE_METREON_ANTI_4 -> [`LARGE_METREON_ANTI_5`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_5.md) -> [`LARGE_METREON_ANTI_6`](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_6.md)
 
 ## Same component set (2)
 
 Other components in set `METREON_ANTI_4`:
 
-- [Light Focused Dark Matter Beam](SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`) - Small
-- [Medium Focused Dark Matter Beam](MEDIUM_METREON_ANTI_4.md) (`MEDIUM_METREON_ANTI_4`) - Medium
+- [Light Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_4.md) (`SMALL_METREON_ANTI_4`) - Small
+- [Medium Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_4.md) (`MEDIUM_METREON_ANTI_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_CRYSTAL_SHIP_RED_LIGHTNING`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_CRYSTAL_SHIP_RED_LIGHTNING](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_CRYSTAL_SHIP_RED_LIGHTNING)
 
 ## Properties
@@ -36,9 +36,9 @@ None (no technology required).
 
 Other components in set `RED_CRYSTAL_WEAPON_1`:
 
-- [Large Shard Thrower](LARGE_CRYSTAL_SHIP_RED_LIGHTNING.md) (`LARGE_CRYSTAL_SHIP_RED_LIGHTNING`) - Large
-- [Small Shard Thrower](SMALL_CRYSTAL_SHIP_RED_LIGHTNING.md) (`SMALL_CRYSTAL_SHIP_RED_LIGHTNING`) - Small
+- [Large Shard Thrower](https://www.stnewhorizons.org/ai/components/LARGE_CRYSTAL_SHIP_RED_LIGHTNING.md) (`LARGE_CRYSTAL_SHIP_RED_LIGHTNING`) - Large
+- [Small Shard Thrower](https://www.stnewhorizons.org/ai/components/SMALL_CRYSTAL_SHIP_RED_LIGHTNING.md) (`SMALL_CRYSTAL_SHIP_RED_LIGHTNING`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

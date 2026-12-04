@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `story.401`
-- **Listed in:** [Events > story](groups/story.md)
+- **Listed in:** [Events > story](https://www.stnewhorizons.org/ai/events/groups/story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.401](https://www.stnewhorizons.org/events.html?namespace=story&selectedEvent=story.401)
 
 ## Properties
@@ -102,17 +102,17 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`story.400`](story.400.md) - via its own effects (not a specific option)
+- [`story.400`](https://www.stnewhorizons.org/ai/events/story.400.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`story.400`](story.400.md); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [`story.400`](https://www.stnewhorizons.org/ai/events/story.400.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`story.400`](story.400.md)
-- depth 1: [Void Clouds](story.401.md) (`story.401`) <- **this event**
+- depth 0: [`story.400`](https://www.stnewhorizons.org/ai/events/story.400.md)
+- depth 1: [Void Clouds](https://www.stnewhorizons.org/ai/events/story.401.md) (`story.401`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BASIC_PHASER_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_PHASER_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BASIC_PHASER_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Phaser III: 11 Gigawatts
 
 Technologies required to use this component:
 
-- [Reinforced Nadion Spinner](../tech/tech_physics_01662.md) (`tech_physics_01662`)
+- [Reinforced Nadion Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_01662.md) (`tech_physics_01662`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Coherent Phaser II](MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`)
-- **Upgraded from:** [Medium Phaser II](MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`)
-- **Upgrade path from here:** Medium Phaser III -> [Medium Coherent Phaser II](MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
+- **Upgrades to:** [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`)
+- **Upgraded from:** [Medium Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_BASIC_PHASER_2.md) (`MEDIUM_BASIC_PHASER_2`)
+- **Upgrade path from here:** Medium Phaser III -> [Medium Coherent Phaser II](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_2.md) (`MEDIUM_SHUTTLECRAFT_PHASER_2`) -> [Medium Coherent Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_SHUTTLECRAFT_PHASER_3.md) (`MEDIUM_SHUTTLECRAFT_PHASER_3`)
 
 ## Same component set (2)
 
 Other components in set `BASIC_PHASER_3`:
 
-- [Heavy Phaser III](LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`) - Large
-- [Light Phaser III](SMALL_BASIC_PHASER_3.md) (`SMALL_BASIC_PHASER_3`) - Small
+- [Heavy Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_BASIC_PHASER_3.md) (`LARGE_BASIC_PHASER_3`) - Large
+- [Light Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_BASIC_PHASER_3.md) (`SMALL_BASIC_PHASER_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

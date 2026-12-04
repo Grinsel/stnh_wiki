@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_forever_cruise_passenger_research`
-- **Listed in:** [Buildings > Unity](groups/unity.md)
+- **Listed in:** [Buildings > Unity](https://www.stnewhorizons.org/ai/buildings/groups/unity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_forever_cruise_passenger_research](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_forever_cruise_passenger_research)
 
 ## Properties
@@ -24,7 +24,7 @@ Luxury cabins retooled as classrooms and labs turn passengers into active partne
 
 All of these technologies must be researched before the building becomes available:
 
-- [Flagships](../tech/tech_hero_ships.md) (`tech_hero_ships`)
+- [Flagships](https://www.stnewhorizons.org/ai/tech/tech_hero_ships.md) (`tech_hero_ships`)
 
 ## Resources
 
@@ -41,12 +41,12 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5, [Exotic Gases](../resources/exotic_gases.md) (`exotic_gases`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5, [Exotic Gases](https://www.stnewhorizons.org/ai/resources/exotic_gases.md) (`exotic_gases`) -1
 - **Modifies resources (4):**
-  - +1 Upkeep of [Supplies](../resources/consumer_goods.md) (`consumer_goods`) (`planet_cruise_passengers_consumer_goods_upkeep_add`, planet modifier)
-  - +0.5 Output of [Engineering Research](../resources/engineering_research.md) (`engineering_research`) (`planet_cruise_passengers_engineering_research_produces_add`, planet modifier)
-  - +0.5 Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_cruise_passengers_physics_research_produces_add`, planet modifier)
-  - +0.5 Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_cruise_passengers_society_research_produces_add`, planet modifier)
+  - +1 Upkeep of [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) (`planet_cruise_passengers_consumer_goods_upkeep_add`, planet modifier)
+  - +0.5 Output of [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) (`planet_cruise_passengers_engineering_research_produces_add`, planet modifier)
+  - +0.5 Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_cruise_passengers_physics_research_produces_add`, planet modifier)
+  - +0.5 Output of [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) (`planet_cruise_passengers_society_research_produces_add`, planet modifier)
 
 ## Modifiers
 
@@ -66,4 +66,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

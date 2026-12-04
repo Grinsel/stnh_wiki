@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_expedition_4.459`
-- **Listed in:** [Events > STH_expedition_4](groups/sth-expedition-4.md)
+- **Listed in:** [Events > STH_expedition_4](https://www.stnewhorizons.org/ai/events/groups/sth-expedition-4.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.459](https://www.stnewhorizons.org/events.html?namespace=STH_expedition_4&selectedEvent=STH_expedition_4.459)
 
 ## Properties
@@ -73,38 +73,38 @@ Button text key: `STH_expedition.459.b`
 
 - **Randomly choose one of:**
   - **30:**
-    - Trigger event [STH_expedition_4.460](STH_expedition_4.460.md) after 15 days (random delay up to 5 days)
+    - Trigger event [STH_expedition_4.460](https://www.stnewhorizons.org/ai/events/STH_expedition_4.460.md) after 15 days (random delay up to 5 days)
   - **30:**
-    - Trigger event [STH_expedition_4.462](STH_expedition_4.462.md) after 15 days (random delay up to 5 days)
+    - Trigger event [STH_expedition_4.462](https://www.stnewhorizons.org/ai/events/STH_expedition_4.462.md) after 15 days (random delay up to 5 days)
   - **5:**
-    - Trigger event [STH_expedition_4.461](STH_expedition_4.461.md) after 15 days (random delay up to 5 days)
+    - Trigger event [STH_expedition_4.461](https://www.stnewhorizons.org/ai/events/STH_expedition_4.461.md) after 15 days (random delay up to 5 days)
 
 ### Triggers events
 
-- [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.460.md) (`STH_expedition_4.460`)
-- [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.461.md) (`STH_expedition_4.461`)
-- [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.462.md) (`STH_expedition_4.462`)
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.460.md) (`STH_expedition_4.460`)
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.461.md) (`STH_expedition_4.461`)
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.462.md) (`STH_expedition_4.462`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.460.md) (`STH_expedition_4.460`) - from option 2
-- [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.461.md) (`STH_expedition_4.461`) - from option 2
-- [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.462.md) (`STH_expedition_4.462`) - from option 2
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.460.md) (`STH_expedition_4.460`) - from option 2
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.461.md) (`STH_expedition_4.461`) - from option 2
+- [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.462.md) (`STH_expedition_4.462`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.459.md) (`STH_expedition_4.459`) (this event); this event is at depth 0.
+Part of a chain of 5 events linked by triggering. Chain start: [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.459.md) (`STH_expedition_4.459`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.459.md) (`STH_expedition_4.459`) <- **this event**
-- depth 1: [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.460.md) (`STH_expedition_4.460`)
-- depth 1: [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.461.md) (`STH_expedition_4.461`)
-- depth 1: [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.462.md) (`STH_expedition_4.462`)
-- depth 2: [Flagship 3-Year Mission Year 2: Strange Events](STH_expedition_4.463.md) (`STH_expedition_4.463`)
+- depth 0: [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.459.md) (`STH_expedition_4.459`) <- **this event**
+- depth 1: [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.460.md) (`STH_expedition_4.460`)
+- depth 1: [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.461.md) (`STH_expedition_4.461`)
+- depth 1: [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.462.md) (`STH_expedition_4.462`)
+- depth 2: [Flagship 3-Year Mission Year 2: Strange Events](https://www.stnewhorizons.org/ai/events/STH_expedition_4.463.md) (`STH_expedition_4.463`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

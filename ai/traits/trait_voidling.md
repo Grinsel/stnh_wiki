@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_voidling`
-- **Listed in:** [Traits > Species traits > Ascension traits](index.md)
+- **Listed in:** [Traits > Species traits > Ascension traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.ascension-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_voidling](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_voidling)
 
 ## Description
@@ -26,12 +26,12 @@ This species has the genetic material from the Voidspawn spliced into its DNA. S
 
 Cannot be combined with:
 
-- [Phototrophic](trait_plantoid_phototrophic.md) (`trait_plantoid_phototrophic`)
-- [Radiotrophic](trait_lithoid_radiotrophic.md) (`trait_lithoid_radiotrophic`)
-- [Phototrophic](trait_advanced_phototrophic.md) (`trait_advanced_phototrophic`)
-- [Radiotrophic](trait_advanced_radiotrophic.md) (`trait_advanced_radiotrophic`)
-- [Radiotrophic](trait_harvested_radiotrophic.md) (`trait_harvested_radiotrophic`)
+- [Phototrophic](https://www.stnewhorizons.org/ai/traits/trait_plantoid_phototrophic.md) (`trait_plantoid_phototrophic`)
+- [Radiotrophic](https://www.stnewhorizons.org/ai/traits/trait_lithoid_radiotrophic.md) (`trait_lithoid_radiotrophic`)
+- [Phototrophic](https://www.stnewhorizons.org/ai/traits/trait_advanced_phototrophic.md) (`trait_advanced_phototrophic`)
+- [Radiotrophic](https://www.stnewhorizons.org/ai/traits/trait_advanced_radiotrophic.md) (`trait_advanced_radiotrophic`)
+- [Radiotrophic](https://www.stnewhorizons.org/ai/traits/trait_harvested_radiotrophic.md) (`trait_harvested_radiotrophic`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

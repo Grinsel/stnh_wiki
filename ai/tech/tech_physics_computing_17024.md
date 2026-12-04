@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_computing_17024`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_17024](https://www.stnewhorizons.org/tech.html?focus=tech_physics_computing_17024)
 
 ## Properties
@@ -36,13 +36,13 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.70 Ship Weapons Damage (`ship_weapon_damage` = `0.7`; via component [Type-8 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_H.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_H`))
-- +0.90 Ship Weapons Damage (`ship_weapon_damage` = `0.9`; via component [Type-9 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_I.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_I`))
-- +0.22 Ship Weapons Damage (`ship_weapon_damage` = `0.22`; via component [Type-10 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_J.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_J`))
-- +0.30 Ship Weapons Damage (`ship_weapon_damage` = `0.3`; via component [Type-14 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_L.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_L`))
-- +0.34 Ship Weapons Damage (`ship_weapon_damage` = `0.34`; via component [Type-16 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_M.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_M`))
-- +0.59 Ship Weapons Damage (`ship_weapon_damage` = `0.59`; via component [Type-18 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_N.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_N`))
-- +0.68 Ship Weapons Damage (`ship_weapon_damage` = `0.68`; via component [Type-20 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_O.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_O`))
+- +0.70 Ship Weapons Damage (`ship_weapon_damage` = `0.7`; via component [Type-8 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_H.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_H`))
+- +0.90 Ship Weapons Damage (`ship_weapon_damage` = `0.9`; via component [Type-9 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_I.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_I`))
+- +0.22 Ship Weapons Damage (`ship_weapon_damage` = `0.22`; via component [Type-10 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_J.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_J`))
+- +0.30 Ship Weapons Damage (`ship_weapon_damage` = `0.3`; via component [Type-14 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_L.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_L`))
+- +0.34 Ship Weapons Damage (`ship_weapon_damage` = `0.34`; via component [Type-16 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_M.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_M`))
+- +0.59 Ship Weapons Damage (`ship_weapon_damage` = `0.59`; via component [Type-18 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_N.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_N`))
+- +0.68 Ship Weapons Damage (`ship_weapon_damage` = `0.68`; via component [Type-20 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_O.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_O`))
 
 ## Unlocks
 
@@ -56,15 +56,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (8)
 
-- [Type-8 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_H.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_H`)
-- [Type-9 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_I.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_I`)
-- [Type-10 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_J.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_J`)
-- [Type-12 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_K.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_K`)
-- [Type-14 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_L.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_L`)
-- [Type-16 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_M.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_M`)
-- [Type-18 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_N.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_N`)
-- [Type-20 Insectoid Hive Interface](../components/REQUIRED_COMPUTER_XINDI_SNIPER_1_O.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_O`)
+- [Type-8 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_H.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_H`)
+- [Type-9 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_I.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_I`)
+- [Type-10 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_J.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_J`)
+- [Type-12 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_K.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_K`)
+- [Type-14 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_L.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_L`)
+- [Type-16 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_M.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_M`)
+- [Type-18 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_N.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_N`)
+- [Type-20 Insectoid Hive Interface](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_XINDI_SNIPER_1_O.md) (`REQUIRED_COMPUTER_XINDI_SNIPER_1_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

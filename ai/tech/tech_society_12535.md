@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12535`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12535](https://www.stnewhorizons.org/tech.html?focus=tech_society_12535)
 
 ## Properties
@@ -26,14 +26,14 @@ Operated by Vorta, this simple cloning complex is designed to grow new clones ef
 
 All of these must be researched first:
 
-- [The Great Link Acorn](tech_society_scion_663.md) (`tech_society_scion_663`)
+- [The Great Link Acorn](https://www.stnewhorizons.org/ai/tech/tech_society_scion_663.md) (`tech_society_scion_663`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Enriched Yridium Processing](tech_society_12497.md) (`tech_society_12497`)
-- [Planetary Cloning Complex](tech_society_21612.md) (`tech_society_21612`)
+- [Enriched Yridium Processing](https://www.stnewhorizons.org/ai/tech/tech_society_12497.md) (`tech_society_12497`)
+- [Planetary Cloning Complex](https://www.stnewhorizons.org/ai/tech/tech_society_21612.md) (`tech_society_21612`)
 
 ## Effects
 
@@ -52,9 +52,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Jem'Hadar Elimination Grounds](../buildings/building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`)
-- [Cloning Complex](../buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`)
+- [Jem'Hadar Elimination Grounds](https://www.stnewhorizons.org/ai/buildings/building_jemhadar_mustering_2.md) (`building_jemhadar_mustering_2`)
+- [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

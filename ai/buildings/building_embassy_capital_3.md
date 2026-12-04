@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_embassy_capital_3`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_embassy_capital_3](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_embassy_capital_3)
 
 ## Properties
@@ -24,22 +24,22 @@ Capitol Building The expansion of dedicated facilities and advanced security pro
 
 All of these technologies must be researched before the building becomes available:
 
-- [Streamlined Planetary Bureaucracy](../tech/tech_society_21201.md) (`tech_society_21201`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Upgrades To
 
-- [Galactic Conclave](building_embassy_capital_4.md) (`building_embassy_capital_4`)
+- [Galactic Conclave](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_4.md) (`building_embassy_capital_4`)
 
 ## Upgraded from
 
-- [Embassy Centre](building_embassy_capital_2.md) (`building_embassy_capital_2`)
+- [Embassy Centre](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_2.md) (`building_embassy_capital_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Embassy Centre](building_embassy_capital_2.md) (`building_embassy_capital_2`)
-2. [Diplomatic Enclave](building_embassy_capital_3.md) (`building_embassy_capital_3`) (this building)
-3. [Galactic Conclave](building_embassy_capital_4.md) (`building_embassy_capital_4`)
-4. [The Grand Embassy Spire](building_embassy_capital_5.md) (`building_embassy_capital_5`)
+1. [Embassy Centre](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_2.md) (`building_embassy_capital_2`)
+2. [Diplomatic Enclave](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_3.md) (`building_embassy_capital_3`) (this building)
+3. [Galactic Conclave](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_4.md) (`building_embassy_capital_4`)
+4. [The Grand Embassy Spire](https://www.stnewhorizons.org/ai/buildings/building_embassy_capital_5.md) (`building_embassy_capital_5`)
 
 ## Resources
 
@@ -55,13 +55,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Diplomat](../jobs/diplomat.md) (`diplomat`): +600 (planet modifier)
+- [Diplomat](https://www.stnewhorizons.org/ai/jobs/diplomat.md) (`diplomat`): +600 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -3
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3
 
 ## Modifiers
 
@@ -95,4 +95,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

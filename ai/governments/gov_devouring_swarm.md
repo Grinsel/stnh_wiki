@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_devouring_swarm`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_devouring_swarm](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_devouring_swarm)
 
 ## Properties
@@ -34,12 +34,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Devouring Swarm](../civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: requirements
+- [Devouring Swarm](https://www.stnewhorizons.org/ai/civics/civic_hive_devouring_swarm.md) (`civic_hive_devouring_swarm`) - in: requirements
 
 ### Authorities (1)
 
-- [Hive Mind](../authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: requirements
+- [Hive Mind](https://www.stnewhorizons.org/ai/authorities/auth_hive_mind.md) (`auth_hive_mind`) - in: requirements
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

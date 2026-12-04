@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_rebels`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_rebels](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_rebels)
 
 ## Description
@@ -26,10 +26,10 @@ This species are naturally inclined to rebel against anything and everyone.
 
 Cannot be combined with:
 
-- [Conformists](trait_conformists.md) (`trait_conformists`)
-- [Hive-Minded](trait_hive_mind.md) (`trait_hive_mind`)
-- [Machine](trait_machine_unit.md) (`trait_machine_unit`)
+- [Conformists](https://www.stnewhorizons.org/ai/traits/trait_conformists.md) (`trait_conformists`)
+- [Hive-Minded](https://www.stnewhorizons.org/ai/traits/trait_hive_mind.md) (`trait_hive_mind`)
+- [Machine](https://www.stnewhorizons.org/ai/traits/trait_machine_unit.md) (`trait_machine_unit`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

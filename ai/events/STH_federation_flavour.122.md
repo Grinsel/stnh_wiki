@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.122`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.122](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.122)
 
 ## Properties
@@ -56,21 +56,21 @@ Button text key: `sth_understood`
 
 Events that fire this event:
 
-- [Gender Policy Concerns](STH_federation_flavour.121.md) (`STH_federation_flavour.121`) - via option 1 "Agree."
+- [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) (`STH_federation_flavour.121`) - via option 1 "Agree."
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Gender Policy Concerns](STH_federation_flavour.120.md) (`STH_federation_flavour.120`); this event is at depth 2.
+Part of a chain of 6 events linked by triggering. Chain start: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) (`STH_federation_flavour.120`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Gender Policy Concerns](STH_federation_flavour.120.md) (`STH_federation_flavour.120`)
-- depth 1: [Gender Policy Concerns](STH_federation_flavour.121.md) (`STH_federation_flavour.121`)
-- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
-- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
-- depth 2: [Gender Policy Reformed](STH_federation_flavour.122.md) (`STH_federation_flavour.122`) <- **this event**
-- depth 2: [Gender Policy Rejected](STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
+- depth 0: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) (`STH_federation_flavour.120`)
+- depth 1: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) (`STH_federation_flavour.121`)
+- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
+- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
+- depth 2: [Gender Policy Reformed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.md) (`STH_federation_flavour.122`) <- **this event**
+- depth 2: [Gender Policy Rejected](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

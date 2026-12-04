@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `surgeon_denobulan`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=surgeon_denobulan](https://www.stnewhorizons.org/economy.html?tab=jobs&select=surgeon_denobulan)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +3
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +3
 
 ## Modifiers
 
@@ -70,8 +70,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_surgeon_den
 
 ### Buildings (1)
 
-- [Denobulan Xenological Centre](../buildings/building_xeno_zoo_denobulan.md) (`building_xeno_zoo_denobulan`): +100 (planet modifier)
+- [Denobulan Xenological Centre](https://www.stnewhorizons.org/ai/buildings/building_xeno_zoo_denobulan.md) (`building_xeno_zoo_denobulan`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

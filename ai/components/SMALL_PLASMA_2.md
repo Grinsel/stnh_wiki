@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PLASMA_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PLASMA_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PLASMA_2)
 
 ## Properties
@@ -32,16 +32,16 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Small Plasma Cannon](SMALL_PLASMA_3.md) (`SMALL_PLASMA_3`)
-- **Upgraded from:** [Small Plasma Thrower](SMALL_PLASMA_1.md) (`SMALL_PLASMA_1`)
+- **Upgrades to:** [Small Plasma Cannon](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_3.md) (`SMALL_PLASMA_3`)
+- **Upgraded from:** [Small Plasma Thrower](https://www.stnewhorizons.org/ai/components/SMALL_PLASMA_1.md) (`SMALL_PLASMA_1`)
 
 ## Same component set (2)
 
 Other components in set `PLASMA_2`:
 
-- [Large Plasma Accelerator](LARGE_PLASMA_2.md) (`LARGE_PLASMA_2`) - Large
-- [Medium Plasma Accelerator](MEDIUM_PLASMA_2.md) (`MEDIUM_PLASMA_2`) - Medium
+- [Large Plasma Accelerator](https://www.stnewhorizons.org/ai/components/LARGE_PLASMA_2.md) (`LARGE_PLASMA_2`) - Large
+- [Medium Plasma Accelerator](https://www.stnewhorizons.org/ai/components/MEDIUM_PLASMA_2.md) (`MEDIUM_PLASMA_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

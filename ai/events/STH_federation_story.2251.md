@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.2251`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2251](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.2251)
 
 ## Properties
@@ -33,39 +33,39 @@ Button text key: `STH_federation_story.2251.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.2253](STH_federation_story.2253.md) after 90 days (random delay up to 9 days)
+  - Trigger event [STH_federation_story.2253](https://www.stnewhorizons.org/ai/events/STH_federation_story.2253.md) after 90 days (random delay up to 9 days)
 
 ### Triggers events
 
-- [Whale Population](STH_federation_story.2253.md) (`STH_federation_story.2253`)
+- [Whale Population](https://www.stnewhorizons.org/ai/events/STH_federation_story.2253.md) (`STH_federation_story.2253`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [`STH_federation_story.2250`](STH_federation_story.2250.md) - via its own effects (not a specific option)
+- [`STH_federation_story.2250`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2250.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Whale Population](STH_federation_story.2253.md) (`STH_federation_story.2253`) - from option 1
+- [Whale Population](https://www.stnewhorizons.org/ai/events/STH_federation_story.2253.md) (`STH_federation_story.2253`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [A Voyage In Time](STH_federation_story.2220.md) (`STH_federation_story.2220`); this event is at depth 7.
+Part of a chain of 14 events linked by triggering. Chain start: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2220.md) (`STH_federation_story.2220`); this event is at depth 7.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [A Voyage In Time](STH_federation_story.2220.md) (`STH_federation_story.2220`)
-- depth 1: [A Voyage In Time](STH_federation_story.2221.md) (`STH_federation_story.2221`)
-- depth 2: [A Voyage In Time](STH_federation_story.2222.md) (`STH_federation_story.2222`)
-- depth 3: [A Voyage In Time](STH_federation_story.2223.md) (`STH_federation_story.2223`)
-- depth 4: [A Voyage In Time](STH_federation_story.2224.md) (`STH_federation_story.2224`)
-- depth 5: [A Voyage In Time](STH_federation_story.2226.md) (`STH_federation_story.2226`)
-- depth 6: [`STH_federation_story.2250`](STH_federation_story.2250.md)
-- depth 7: [Unknown Probe](STH_federation_story.2251.md) (`STH_federation_story.2251`) <- **this event**
+- depth 0: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2220.md) (`STH_federation_story.2220`)
+- depth 1: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2221.md) (`STH_federation_story.2221`)
+- depth 2: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2222.md) (`STH_federation_story.2222`)
+- depth 3: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2223.md) (`STH_federation_story.2223`)
+- depth 4: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2224.md) (`STH_federation_story.2224`)
+- depth 5: [A Voyage In Time](https://www.stnewhorizons.org/ai/events/STH_federation_story.2226.md) (`STH_federation_story.2226`)
+- depth 6: [`STH_federation_story.2250`](https://www.stnewhorizons.org/ai/events/STH_federation_story.2250.md)
+- depth 7: [Unknown Probe](https://www.stnewhorizons.org/ai/events/STH_federation_story.2251.md) (`STH_federation_story.2251`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_vulcan_trophy`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_vulcan_trophy](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_vulcan_trophy)
 
 ## Description
@@ -57,4 +57,4 @@ Description: A prize from our victory over the Vulcans.
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

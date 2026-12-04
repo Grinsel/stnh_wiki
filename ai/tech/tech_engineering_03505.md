@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03505`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03505](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03505)
 
 ## Properties
@@ -26,14 +26,14 @@ The results from the NX programme offer some insight into our next step, includi
 
 All of these must be researched first:
 
-- [The NX Project](tech_engineering_03504.md) (`tech_engineering_03504`)
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
+- [The NX Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_03504.md) (`tech_engineering_03504`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multi-Mission Cruiser Blueprints](tech_engineering_03506.md) (`tech_engineering_03506`)
+- [Multi-Mission Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03506.md) (`tech_engineering_03506`)
 
 ## Effects (2)
 
@@ -41,11 +41,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +15% Ship Hull Points (`ship_hull_mult` = `0.15`; via component [Columbia-Class Refit](../components/required_data_fed_explorer_nx_2.md) (`required_data_fed_explorer_nx_2`))
+- +15% Ship Hull Points (`ship_hull_mult` = `0.15`; via component [Columbia-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_nx_2.md) (`required_data_fed_explorer_nx_2`))
 
 ### Economy
 
-- -10% Ships Upkeep (`ships_upkeep_mult` = `-0.1`; via component [Columbia-Class Refit](../components/required_data_fed_explorer_nx_2.md) (`required_data_fed_explorer_nx_2`))
+- -10% Ships Upkeep (`ships_upkeep_mult` = `-0.1`; via component [Columbia-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_nx_2.md) (`required_data_fed_explorer_nx_2`))
 
 ## Unlocks
 
@@ -63,12 +63,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Columbia-Class Refit](../components/required_data_fed_explorer_nx_2.md) (`required_data_fed_explorer_nx_2`)
+- [Columbia-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_nx_2.md) (`required_data_fed_explorer_nx_2`)
 
 ### Ship types (1)
 
-- [Transport Cruiser II](../ships/fed_carrier_minuteman.md) (`fed_carrier_minuteman`)
+- [Transport Cruiser II](https://www.stnewhorizons.org/ai/ships/fed_carrier_minuteman.md) (`fed_carrier_minuteman`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

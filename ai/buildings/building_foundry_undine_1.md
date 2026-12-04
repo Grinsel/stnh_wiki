@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_foundry_undine_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_undine_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_foundry_undine_1)
 
 ## Properties
@@ -24,17 +24,17 @@ Manufacturing Building Organic collectors harvest the biomass using native metho
 
 All of these technologies must be researched before the building becomes available:
 
-- [Industrial Hive](../tech/tech_engineering_13044.md) (`tech_engineering_13044`)
+- [Industrial Hive](https://www.stnewhorizons.org/ai/tech/tech_engineering_13044.md) (`tech_engineering_13044`)
 
 ## Upgrades To
 
-- [Biomass Mega-Forges](building_foundry_undine_2.md) (`building_foundry_undine_2`)
+- [Biomass Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_2.md) (`building_foundry_undine_2`)
 
 ## Upgrade chain (3 levels)
 
-1. [Biomass Foundries](building_foundry_undine_1.md) (`building_foundry_undine_1`) (this building)
-2. [Biomass Mega-Forges](building_foundry_undine_2.md) (`building_foundry_undine_2`)
-3. [Biomass Nano-Plant Complex](building_foundry_undine_3.md) (`building_foundry_undine_3`)
+1. [Biomass Foundries](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_1.md) (`building_foundry_undine_1`) (this building)
+2. [Biomass Mega-Forges](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_2.md) (`building_foundry_undine_2`)
+3. [Biomass Nano-Plant Complex](https://www.stnewhorizons.org/ai/buildings/building_foundry_undine_3.md) (`building_foundry_undine_3`)
 
 ## Resources
 
@@ -50,13 +50,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Bio-Metallurgist](../jobs/undine_factory.md) (`undine_factory`): +300 (planet modifier)
+- [Bio-Metallurgist](https://www.stnewhorizons.org/ai/jobs/undine_factory.md) (`undine_factory`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -73,4 +73,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

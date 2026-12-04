@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `liquidator`
-- **Listed in:** [Jobs > ruler](index.md)
+- **Listed in:** [Jobs > ruler](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=liquidator](https://www.stnewhorizons.org/economy.html?tab=jobs&select=liquidator)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) +1, [Unity](../resources/unity.md) (`unity`) +2.5
+- **Produces:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) +1, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2.5
 
 ## Modifiers
 
@@ -76,9 +76,9 @@ Buildings, districts and deposits whose modifiers add this job (`job_liquidator_
 
 ### Buildings (2)
 
-- [The Sacred Marketplace](../buildings/building_coporate_palace_1_ferengi.md) (`building_coporate_palace_1_ferengi`): +300 (planet modifier)
-- [The Tower of Commerce](../buildings/building_galactic_exchange_ferengi.md) (`building_galactic_exchange_ferengi`): +100 (planet modifier)
+- [The Sacred Marketplace](https://www.stnewhorizons.org/ai/buildings/building_coporate_palace_1_ferengi.md) (`building_coporate_palace_1_ferengi`): +300 (planet modifier)
+- [The Tower of Commerce](https://www.stnewhorizons.org/ai/buildings/building_galactic_exchange_ferengi.md) (`building_galactic_exchange_ferengi`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

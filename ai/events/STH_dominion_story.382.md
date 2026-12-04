@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.382`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.382](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.382)
 
 ## Properties
@@ -99,11 +99,11 @@ The option can only be picked if:
 - **Pick a random owned ship:**
   - **Where:**
     - Ship class is **Science Ship**
-  - Trigger event [STH_dominion_story.383](STH_dominion_story.383.md) after 180 days (random delay up to 20 days)
+  - Trigger event [STH_dominion_story.383](https://www.stnewhorizons.org/ai/events/STH_dominion_story.383.md) after 180 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Minefield Removed](STH_dominion_story.383.md) (`STH_dominion_story.383`)
+- [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.383.md) (`STH_dominion_story.383`)
 
 ## Option 3 of 4: No.
 
@@ -121,7 +121,7 @@ Button text key: `STH_dominion_story.382.c`
 
 ### Effects
 
-- Trigger event [STH_dominion_story.382](STH_dominion_story.382.md) after 180 days
+- Trigger event [STH_dominion_story.382](https://www.stnewhorizons.org/ai/events/STH_dominion_story.382.md) after 180 days
 
 ### AI weight
 
@@ -131,34 +131,34 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Victory at the Battle of Bajor](STH_dominion_story.382.md) (`STH_dominion_story.382`)
+- [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.382.md) (`STH_dominion_story.382`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_dominion_story.380`](STH_dominion_story.380.md) - via its own effects (not a specific option)
-- [Victory at the Battle of Bajor](STH_dominion_story.382.md) (`STH_dominion_story.382`) - via option 4 "Ask again in 6 months."
+- [`STH_dominion_story.380`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.380.md) - via its own effects (not a specific option)
+- [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.382.md) (`STH_dominion_story.382`) - via option 4 "Ask again in 6 months."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Victory at the Battle of Bajor](STH_dominion_story.382.md) (`STH_dominion_story.382`) - from option 4
-- [Minefield Removed](STH_dominion_story.383.md) (`STH_dominion_story.383`) - from option 2
+- [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.382.md) (`STH_dominion_story.382`) - from option 4
+- [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.383.md) (`STH_dominion_story.383`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_dominion_story.380`](STH_dominion_story.380.md); this event is at depth 1.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_dominion_story.380`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.380.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_dominion_story.380`](STH_dominion_story.380.md)
-- depth 1: [Defeat at the Battle of Bajor](STH_dominion_story.381.md) (`STH_dominion_story.381`)
-- depth 1: [Victory at the Battle of Bajor](STH_dominion_story.382.md) (`STH_dominion_story.382`) <- **this event**
-- depth 2: [Minefield Removed](STH_dominion_story.383.md) (`STH_dominion_story.383`)
-- depth 3: [Minefield Removed](STH_dominion_story.384.md) (`STH_dominion_story.384`)
+- depth 0: [`STH_dominion_story.380`](https://www.stnewhorizons.org/ai/events/STH_dominion_story.380.md)
+- depth 1: [Defeat at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.381.md) (`STH_dominion_story.381`)
+- depth 1: [Victory at the Battle of Bajor](https://www.stnewhorizons.org/ai/events/STH_dominion_story.382.md) (`STH_dominion_story.382`) <- **this event**
+- depth 2: [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.383.md) (`STH_dominion_story.383`)
+- depth 3: [Minefield Removed](https://www.stnewhorizons.org/ai/events/STH_dominion_story.384.md) (`STH_dominion_story.384`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

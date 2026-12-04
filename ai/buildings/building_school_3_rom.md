@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_school_3_rom`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_rom](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_3_rom)
 
 ## Properties
@@ -24,22 +24,22 @@ Research Facility The Academy is now a preeminent scientific institution within 
 
 All of these technologies must be researched before the building becomes available:
 
-- [Interstellar Academic Board](../tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
+- [Interstellar Academic Board](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
 
 ## Upgrades To
 
-- [Romulan Astrophysical Academy IV](building_school_4_rom.md) (`building_school_4_rom`)
+- [Romulan Astrophysical Academy IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_rom.md) (`building_school_4_rom`)
 
 ## Upgraded from
 
-- [Romulan Astrophysical Academy II](building_school_2_rom.md) (`building_school_2_rom`)
+- [Romulan Astrophysical Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_rom.md) (`building_school_2_rom`)
 
 ## Upgrade chain (4 levels)
 
-1. [Romulan Astrophysical Academy I](building_school_1_rom.md) (`building_school_1_rom`)
-2. [Romulan Astrophysical Academy II](building_school_2_rom.md) (`building_school_2_rom`)
-3. [Romulan Astrophysical Academy III](building_school_3_rom.md) (`building_school_3_rom`) (this building)
-4. [Romulan Astrophysical Academy IV](building_school_4_rom.md) (`building_school_4_rom`)
+1. [Romulan Astrophysical Academy I](https://www.stnewhorizons.org/ai/buildings/building_school_1_rom.md) (`building_school_1_rom`)
+2. [Romulan Astrophysical Academy II](https://www.stnewhorizons.org/ai/buildings/building_school_2_rom.md) (`building_school_2_rom`)
+3. [Romulan Astrophysical Academy III](https://www.stnewhorizons.org/ai/buildings/building_school_3_rom.md) (`building_school_3_rom`) (this building)
+4. [Romulan Astrophysical Academy IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_rom.md) (`building_school_4_rom`)
 
 ## Resources
 
@@ -55,15 +55,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Academic](../jobs/student.md) (`student`): +400 (planet modifier)
+- [Academic](https://www.stnewhorizons.org/ai/jobs/student.md) (`student`): +400 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -4
 - **Modifies resources (1):**
-  - +3% Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_researchers_physics_research_produces_mult`, country modifier)
+  - +3% Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_researchers_physics_research_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

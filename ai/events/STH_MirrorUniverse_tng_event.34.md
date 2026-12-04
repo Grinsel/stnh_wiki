@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_tng_event.34`
-- **Listed in:** [Events > STH_MirrorUniverse_tng_event](groups/sth-mirroruniverse-tng-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_tng_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-tng-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.34](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_tng_event&selectedEvent=STH_MirrorUniverse_tng_event.34)
 
 ## Properties
@@ -37,7 +37,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"terran_empire"* is set
-  - Trigger event [STH_MirrorUniverse_tng_event.35](STH_MirrorUniverse_tng_event.35.md) after 1 days
+  - Trigger event [STH_MirrorUniverse_tng_event.35](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.35.md) after 1 days
 
 ## Triggered by On-Actions
 
@@ -49,17 +49,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Shattered Mirror](STH_MirrorUniverse_tng_event.35.md) (`STH_MirrorUniverse_tng_event.35`) - from the event's own effects (not a specific option)
+- [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.35.md) (`STH_MirrorUniverse_tng_event.35`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.34`](STH_MirrorUniverse_tng_event.34.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_MirrorUniverse_tng_event.34`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.34.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_MirrorUniverse_tng_event.34`](STH_MirrorUniverse_tng_event.34.md) <- **this event**
-- depth 1: [Shattered Mirror](STH_MirrorUniverse_tng_event.35.md) (`STH_MirrorUniverse_tng_event.35`)
+- depth 0: [`STH_MirrorUniverse_tng_event.34`](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.34.md) <- **this event**
+- depth 1: [Shattered Mirror](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_tng_event.35.md) (`STH_MirrorUniverse_tng_event.35`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

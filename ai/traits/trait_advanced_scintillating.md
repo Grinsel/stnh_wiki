@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_advanced_scintillating`
-- **Listed in:** [Traits > Species traits > Ascension traits](index.md)
+- **Listed in:** [Traits > Species traits > Ascension traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.ascension-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_advanced_scintillating](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_advanced_scintillating)
 
 ## Description
@@ -25,13 +25,13 @@ No modifiers in the data.
 
 Cannot be combined with:
 
-- [Gaseous Byproducts](trait_lithoid_gaseous_byproducts.md) (`trait_lithoid_gaseous_byproducts`)
-- [Scintillating Skin](trait_lithoid_scintillating.md) (`trait_lithoid_scintillating`)
-- [Volatile Excretions](trait_lithoid_volatile_excretions.md) (`trait_lithoid_volatile_excretions`)
-- [Volatile Excretions](trait_advanced_volatile_excretions.md) (`trait_advanced_volatile_excretions`)
-- [Gaseous Byproducts](trait_advanced_gaseous_byproducts.md) (`trait_advanced_gaseous_byproducts`)
-- [Drake-Scaled](trait_drake_scaled.md) (`trait_drake_scaled`)
+- [Gaseous Byproducts](https://www.stnewhorizons.org/ai/traits/trait_lithoid_gaseous_byproducts.md) (`trait_lithoid_gaseous_byproducts`)
+- [Scintillating Skin](https://www.stnewhorizons.org/ai/traits/trait_lithoid_scintillating.md) (`trait_lithoid_scintillating`)
+- [Volatile Excretions](https://www.stnewhorizons.org/ai/traits/trait_lithoid_volatile_excretions.md) (`trait_lithoid_volatile_excretions`)
+- [Volatile Excretions](https://www.stnewhorizons.org/ai/traits/trait_advanced_volatile_excretions.md) (`trait_advanced_volatile_excretions`)
+- [Gaseous Byproducts](https://www.stnewhorizons.org/ai/traits/trait_advanced_gaseous_byproducts.md) (`trait_advanced_gaseous_byproducts`)
+- [Drake-Scaled](https://www.stnewhorizons.org/ai/traits/trait_drake_scaled.md) (`trait_drake_scaled`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

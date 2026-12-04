@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_artist_collective`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_artist_collective](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_artist_collective)
 
 ## Properties
@@ -34,14 +34,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Artist Enclave](../governments/gov_artist_enclave.md) (`gov_artist_enclave`) - in: requirements
+- [Artist Enclave](https://www.stnewhorizons.org/ai/governments/gov_artist_enclave.md) (`gov_artist_enclave`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [El-Aurian Auditorium](../empires/ElaurianAuditorium.md) (`ElaurianAuditorium`) - as civic
+- [El-Aurian Auditorium](https://www.stnewhorizons.org/ai/empires/ElaurianAuditorium.md) (`ElaurianAuditorium`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

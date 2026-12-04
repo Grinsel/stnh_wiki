@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.1023`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1023](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.1023)
 
 ## Properties
@@ -45,11 +45,11 @@ The option can only be picked if:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_federation_story.1023](STH_federation_story.1023.md)
+  - Trigger event [STH_federation_story.1023](https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.md)
 
 ### Triggers events
 
-- [Tribute Demanded](STH_federation_story.1023.md) (`STH_federation_story.1023`)
+- [Tribute Demanded](https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.md) (`STH_federation_story.1023`)
 
 ## Option 2 of 2: Pay and apologise.
 
@@ -60,45 +60,45 @@ Button text key: `STH_federation_story.1023.a`
 - **Pick a random country:**
   - **Where:**
     - Country flag *"klingon_empire"* is set
-  - Trigger event [STH_federation_story.1020](STH_federation_story.1020.md)
+  - Trigger event [STH_federation_story.1020](https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.md)
 
 ### Triggers events
 
-- [Demand Compensation](STH_federation_story.1020.md) (`STH_federation_story.1020`)
+- [Demand Compensation](https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.md) (`STH_federation_story.1020`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Demand Tribute](STH_federation_story.1022.md) (`STH_federation_story.1022`) - via option 1 "Demand Tribute."
-- [Tribute Demanded](STH_federation_story.1023.md) (`STH_federation_story.1023`) - via option 1 "Pay and apologise."
+- [Demand Tribute](https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.md) (`STH_federation_story.1022`) - via option 1 "Demand Tribute."
+- [Tribute Demanded](https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.md) (`STH_federation_story.1023`) - via option 1 "Pay and apologise."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Demand Compensation](STH_federation_story.1020.md) (`STH_federation_story.1020`) - from option 2
-- [Tribute Demanded](STH_federation_story.1023.md) (`STH_federation_story.1023`) - from option 1
+- [Demand Compensation](https://www.stnewhorizons.org/ai/events/STH_federation_story.1020.md) (`STH_federation_story.1020`) - from option 2
+- [Tribute Demanded](https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.md) (`STH_federation_story.1023`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](STH_federation_story.1000.md); this event is at depth 11.
+Part of a chain of 49 events linked by triggering. Chain start: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md); this event is at depth 11.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_federation_story.1000`](STH_federation_story.1000.md)
-- depth 1: [A new beginning for the Empire](STH_federation_story.1001.md) (`STH_federation_story.1001`)
-- depth 2: [General Chang](STH_federation_story.1002.md) (`STH_federation_story.1002`)
-- depth 3: [A Brave New World](STH_federation_story.1003.md) (`STH_federation_story.1003`)
-- depth 4: [The Undiscovered Country](STH_federation_story.1010.md) (`STH_federation_story.1010`)
-- depth 5: [Guess who's coming to dinner?](STH_federation_story.1011.md) (`STH_federation_story.1011`)
-- depth 6: [Federation Hospitality](STH_federation_story.1012.md) (`STH_federation_story.1012`)
-- depth 7: [The Undiscovered Country](STH_federation_story.1013.md) (`STH_federation_story.1013`)
-- depth 8: [`STH_federation_story.1014`](STH_federation_story.1014.md)
-- depth 9: [Assassination attempt prevented](STH_federation_story.1025.md) (`STH_federation_story.1025`)
-- depth 10: [Demand Tribute](STH_federation_story.1022.md) (`STH_federation_story.1022`)
-- depth 11: [Tribute Demanded](STH_federation_story.1023.md) (`STH_federation_story.1023`) <- **this event**
+- depth 0: [`STH_federation_story.1000`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1000.md)
+- depth 1: [A new beginning for the Empire](https://www.stnewhorizons.org/ai/events/STH_federation_story.1001.md) (`STH_federation_story.1001`)
+- depth 2: [General Chang](https://www.stnewhorizons.org/ai/events/STH_federation_story.1002.md) (`STH_federation_story.1002`)
+- depth 3: [A Brave New World](https://www.stnewhorizons.org/ai/events/STH_federation_story.1003.md) (`STH_federation_story.1003`)
+- depth 4: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1010.md) (`STH_federation_story.1010`)
+- depth 5: [Guess who's coming to dinner?](https://www.stnewhorizons.org/ai/events/STH_federation_story.1011.md) (`STH_federation_story.1011`)
+- depth 6: [Federation Hospitality](https://www.stnewhorizons.org/ai/events/STH_federation_story.1012.md) (`STH_federation_story.1012`)
+- depth 7: [The Undiscovered Country](https://www.stnewhorizons.org/ai/events/STH_federation_story.1013.md) (`STH_federation_story.1013`)
+- depth 8: [`STH_federation_story.1014`](https://www.stnewhorizons.org/ai/events/STH_federation_story.1014.md)
+- depth 9: [Assassination attempt prevented](https://www.stnewhorizons.org/ai/events/STH_federation_story.1025.md) (`STH_federation_story.1025`)
+- depth 10: [Demand Tribute](https://www.stnewhorizons.org/ai/events/STH_federation_story.1022.md) (`STH_federation_story.1022`)
+- depth 11: [Tribute Demanded](https://www.stnewhorizons.org/ai/events/STH_federation_story.1023.md) (`STH_federation_story.1023`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

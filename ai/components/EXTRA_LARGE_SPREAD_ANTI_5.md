@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_SPREAD_ANTI_5`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_SPREAD_ANTI_5](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_SPREAD_ANTI_5)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Deadly Crimson Field: 16590 Gigawatts
 
 Technologies required to use this component:
 
-- [The Deadly Crimson Field](../tech/tech_physics_01910.md) (`tech_physics_01910`)
+- [The Deadly Crimson Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01910.md) (`tech_physics_01910`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Anti-Proton Beam](EXTRA_LARGE_SPREAD_ANTI_1.md) (`EXTRA_LARGE_SPREAD_ANTI_1`)
+- **Upgraded from:** [Very Heavy Anti-Proton Beam](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_SPREAD_ANTI_1.md) (`EXTRA_LARGE_SPREAD_ANTI_1`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

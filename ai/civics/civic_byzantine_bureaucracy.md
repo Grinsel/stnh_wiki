@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_byzantine_bureaucracy`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_byzantine_bureaucracy](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_byzantine_bureaucracy)
 
 ## Properties
@@ -65,14 +65,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (4)
 
-- [Aristocratic Elite](civic_aristocratic_elite.md) (`civic_aristocratic_elite`) - in: requirements
-- [Exalted Priesthood](civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
-- [Merchant Guilds](civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
-- [Technocracy](civic_technocracy.md) (`civic_technocracy`) - in: requirements
+- [Aristocratic Elite](https://www.stnewhorizons.org/ai/civics/civic_aristocratic_elite.md) (`civic_aristocratic_elite`) - in: requirements
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
+- [Merchant Guilds](https://www.stnewhorizons.org/ai/civics/civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (4)
 
@@ -80,14 +80,14 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (3)
 
-- [Merchant Guilds](civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
-- [Technocracy](civic_technocracy.md) (`civic_technocracy`) - in: requirements
-- [Technological Revolution](civic_technological_revolution.md) (`civic_technological_revolution`) - in: requirements
+- [Merchant Guilds](https://www.stnewhorizons.org/ai/civics/civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
+- [Technological Revolution](https://www.stnewhorizons.org/ai/civics/civic_technological_revolution.md) (`civic_technological_revolution`) - in: requirements
 
 ### Councilors (1)
 
-- [Administrative Coordinator](../councilors/councilor_byzantine_bureaucracy.md) (`councilor_byzantine_bureaucracy`) - in: civic
+- [Administrative Coordinator](https://www.stnewhorizons.org/ai/councilors/councilor_byzantine_bureaucracy.md) (`councilor_byzantine_bureaucracy`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

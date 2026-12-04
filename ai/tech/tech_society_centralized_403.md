@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_centralized_403`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_centralized_403](https://www.stnewhorizons.org/tech.html?focus=tech_society_centralized_403)
 
 ## Properties
@@ -26,20 +26,20 @@ With the need for expansion comes the need to protect what we already own. Havin
 
 All of these must be researched first:
 
-- [Combined Arms](tech_society_combined_397.md) (`tech_society_combined_397`)
-- [Planetary Defenses Consolidation](tech_society_12382.md) (`tech_society_12382`)
+- [Combined Arms](https://www.stnewhorizons.org/ai/tech/tech_society_combined_397.md) (`tech_society_combined_397`)
+- [Planetary Defenses Consolidation](https://www.stnewhorizons.org/ai/tech/tech_society_12382.md) (`tech_society_12382`)
 
 ## Leads to (7)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Guerrilla Tactics](tech_society_statecraft_978.md) (`tech_society_statecraft_978`)
-- [Civilian Militia](tech_society_statecraft_972.md) (`tech_society_statecraft_972`)
-- [Core Cracking](tech_pk_cracker.md) (`tech_pk_cracker`)
-- [National Pride](tech_society_12315.md) (`tech_society_12315`)
-- [Neo-Wayne Salvo Model](tech_society_statecraft_973.md) (`tech_society_statecraft_973`)
-- [Reaction-Based Psychological Evaluation](tech_society_statecraft_992.md) (`tech_society_statecraft_992`)
-- [Recruitment Drive](tech_society_statecraft_979.md) (`tech_society_statecraft_979`)
+- [Advanced Guerrilla Tactics](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_978.md) (`tech_society_statecraft_978`)
+- [Civilian Militia](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_972.md) (`tech_society_statecraft_972`)
+- [Core Cracking](https://www.stnewhorizons.org/ai/tech/tech_pk_cracker.md) (`tech_pk_cracker`)
+- [National Pride](https://www.stnewhorizons.org/ai/tech/tech_society_12315.md) (`tech_society_12315`)
+- [Neo-Wayne Salvo Model](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_973.md) (`tech_society_statecraft_973`)
+- [Reaction-Based Psychological Evaluation](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_992.md) (`tech_society_statecraft_992`)
+- [Recruitment Drive](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_979.md) (`tech_society_statecraft_979`)
 
 ## Effects
 
@@ -53,4 +53,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

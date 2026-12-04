@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_pion_684`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_pion_684](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_pion_684)
 
 ## Properties
@@ -26,13 +26,13 @@ Matter/Antimatter reactions are used to generate meson decay reactions, which ca
 
 All of these must be researched first:
 
-- [Hydrogen Nova Missile Battery](tech_engineering_rocketry_1639.md) (`tech_engineering_rocketry_1639`)
+- [Hydrogen Nova Missile Battery](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1639.md) (`tech_engineering_rocketry_1639`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Kaon Torpedo](tech_engineering_kaon_686.md) (`tech_engineering_kaon_686`)
+- [Kaon Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_kaon_686.md) (`tech_engineering_kaon_686`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Miniaturised Pion Torpedo](../components/TORPEDO_A_FUSION_TORPEDO_5.md) (`TORPEDO_A_FUSION_TORPEDO_5`)
-- [Light Pion Torpedo](../components/TORPEDO_B_FUSION_TORPEDO_5.md) (`TORPEDO_B_FUSION_TORPEDO_5`)
-- [Medium Pion Torpedo](../components/TORPEDO_C_FUSION_TORPEDO_5.md) (`TORPEDO_C_FUSION_TORPEDO_5`)
+- [Miniaturised Pion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_A_FUSION_TORPEDO_5.md) (`TORPEDO_A_FUSION_TORPEDO_5`)
+- [Light Pion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_FUSION_TORPEDO_5.md) (`TORPEDO_B_FUSION_TORPEDO_5`)
+- [Medium Pion Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_C_FUSION_TORPEDO_5.md) (`TORPEDO_C_FUSION_TORPEDO_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

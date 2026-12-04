@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01340`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01340](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01340)
 
 ## Properties
@@ -26,13 +26,13 @@ The creation of a massive interwoven defensive forcefield across the entire Unic
 
 All of these must be researched first:
 
-- [Self-Adapting Force Field](tech_physics_field_manipulation_226.md) (`tech_physics_field_manipulation_226`)
+- [Self-Adapting Force Field](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_226.md) (`tech_physics_field_manipulation_226`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Integrated Cutting Beam](tech_physics_field_manipulation_223.md) (`tech_physics_field_manipulation_223`)
+- [Integrated Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_223.md) (`tech_physics_field_manipulation_223`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +1000 Armor Hit Points (`ship_armor_add` = `1000`; via component [Station Subspace Field](../components/utility_small_borg_starbase_generator_1.md) (`utility_small_borg_starbase_generator_1`))
+- +1000 Armor Hit Points (`ship_armor_add` = `1000`; via component [Station Subspace Field](https://www.stnewhorizons.org/ai/components/utility_small_borg_starbase_generator_1.md) (`utility_small_borg_starbase_generator_1`))
 
 ## Unlocks
 
@@ -54,7 +54,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Station Subspace Field](../components/utility_small_borg_starbase_generator_1.md) (`utility_small_borg_starbase_generator_1`)
+- [Station Subspace Field](https://www.stnewhorizons.org/ai/components/utility_small_borg_starbase_generator_1.md) (`utility_small_borg_starbase_generator_1`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

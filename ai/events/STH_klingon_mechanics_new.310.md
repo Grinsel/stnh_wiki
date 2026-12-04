@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_klingon_mechanics_new.310`
-- **Listed in:** [Events > STH_klingon_mechanics_new](groups/sth-klingon-mechanics-new.md)
+- **Listed in:** [Events > STH_klingon_mechanics_new](https://www.stnewhorizons.org/ai/events/groups/sth-klingon-mechanics-new.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.310](https://www.stnewhorizons.org/events.html?namespace=STH_klingon_mechanics_new&selectedEvent=STH_klingon_mechanics_new.310)
 
 ## Properties
@@ -70,11 +70,11 @@ Button text key: `STH_klingon_mechanics_new.310.a`
 ### Effects
 
 - **Target "great house war pledged supporter":**
-  - Trigger event [STH_klingon_mechanics_new.311](STH_klingon_mechanics_new.311.md) after 2 days
+  - Trigger event [STH_klingon_mechanics_new.311](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.311.md) after 2 days
 
 ### Triggers events
 
-- [A call for help](STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`)
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`)
 
 ## Option 2 of 2: Call for aid.
 
@@ -88,18 +88,18 @@ Button text key: `STH_klingon_mechanics_new.310.a`
 
 Events this event fires:
 
-- [A call for help](STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`) - from option 1
+- [A call for help](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Call for assistance](STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Call for assistance](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Call for assistance](STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`) <- **this event**
-- depth 1: [A call for help](STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`)
-- depth 2: [Betrayed!](STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`)
+- depth 0: [Call for assistance](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.310.md) (`STH_klingon_mechanics_new.310`) <- **this event**
+- depth 1: [A call for help](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.311.md) (`STH_klingon_mechanics_new.311`)
+- depth 2: [Betrayed!](https://www.stnewhorizons.org/ai/events/STH_klingon_mechanics_new.312.md) (`STH_klingon_mechanics_new.312`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

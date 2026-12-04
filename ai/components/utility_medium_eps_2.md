@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_medium_eps_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_eps_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_medium_eps_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [EPS Manifold](../tech/tech_physics_particles_301.md) (`tech_physics_particles_301`)
+- [EPS Manifold](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_301.md) (`tech_physics_particles_301`)
 
 ## Resources
 
@@ -50,10 +50,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [EPS Relay](utility_medium_eps_3.md) (`utility_medium_eps_3`)
-- **Upgraded from:** [EPS Conduit](utility_medium_eps_1.md) (`utility_medium_eps_1`)
-- **Upgrade path from here:** EPS Manifold -> [EPS Relay](utility_medium_eps_3.md) (`utility_medium_eps_3`) -> [EPS Matrix](utility_medium_eps_4.md) (`utility_medium_eps_4`) -> [Warp Plasma Infused EPS Relay](utility_medium_eps_5.md) (`utility_medium_eps_5`)
+- **Upgrades to:** [EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_3.md) (`utility_medium_eps_3`)
+- **Upgraded from:** [EPS Conduit](https://www.stnewhorizons.org/ai/components/utility_medium_eps_1.md) (`utility_medium_eps_1`)
+- **Upgrade path from here:** EPS Manifold -> [EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_3.md) (`utility_medium_eps_3`) -> [EPS Matrix](https://www.stnewhorizons.org/ai/components/utility_medium_eps_4.md) (`utility_medium_eps_4`) -> [Warp Plasma Infused EPS Relay](https://www.stnewhorizons.org/ai/components/utility_medium_eps_5.md) (`utility_medium_eps_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

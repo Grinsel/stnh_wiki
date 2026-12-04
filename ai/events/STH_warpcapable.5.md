@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_warpcapable.5`
-- **Listed in:** [Events > STH_warpcapable](groups/sth-warpcapable.md)
+- **Listed in:** [Events > STH_warpcapable](https://www.stnewhorizons.org/ai/events/groups/sth-warpcapable.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.5](https://www.stnewhorizons.org/events.html?namespace=STH_warpcapable&selectedEvent=STH_warpcapable.5)
 
 ## Properties
@@ -207,11 +207,11 @@ The option is only shown if:
 ### Effects
 
 - **FROM:**
-  - Trigger event [STH_warpcapable.80](STH_warpcapable.80.md) after 2 days
+  - Trigger event [STH_warpcapable.80](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) after 2 days
 
 ### Triggers events
 
-- [Federation Membership](STH_warpcapable.80.md) (`STH_warpcapable.80`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) (`STH_warpcapable.80`)
 
 ## Option 4 of 23: Join the Cardassian Union for a stronger future.
 
@@ -255,11 +255,11 @@ The option is only shown if:
 ### Effects
 
 - **FROM:**
-  - Trigger event [STH_warpcapable.80](STH_warpcapable.80.md) after 2 days
+  - Trigger event [STH_warpcapable.80](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) after 2 days
 
 ### Triggers events
 
-- [Federation Membership](STH_warpcapable.80.md) (`STH_warpcapable.80`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) (`STH_warpcapable.80`)
 
 ## Option 6 of 23: Imagine the profit that could be made if you were to join us in an economic union.
 
@@ -303,11 +303,11 @@ The option is only shown if:
 ### Effects
 
 - **FROM:**
-  - Trigger event [STH_warpcapable.80](STH_warpcapable.80.md) after 2 days
+  - Trigger event [STH_warpcapable.80](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) after 2 days
 
 ### Triggers events
 
-- [Federation Membership](STH_warpcapable.80.md) (`STH_warpcapable.80`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) (`STH_warpcapable.80`)
 
 ## Option 8 of 23: The Romulan Star Empire can offer you protection and power.
 
@@ -351,11 +351,11 @@ The option is only shown if:
 ### Effects
 
 - **FROM:**
-  - Trigger event [STH_warpcapable.80](STH_warpcapable.80.md) after 2 days
+  - Trigger event [STH_warpcapable.80](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) after 2 days
 
 ### Triggers events
 
-- [Federation Membership](STH_warpcapable.80.md) (`STH_warpcapable.80`)
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) (`STH_warpcapable.80`)
 
 ## Option 10 of 23: Switch to regular Diplomatic Window for 30 days.
 
@@ -374,11 +374,11 @@ The option is only shown if:
 - **FROM:**
   - Set country flag *"warp_capable_dip_freeze"* (29 days)
   - Set Country Type: Static Primitive
-  - Trigger event [STH_warpcapable.500](STH_warpcapable.500.md) after 30 days
+  - Trigger event [STH_warpcapable.500](https://www.stnewhorizons.org/ai/events/STH_warpcapable.500.md) after 30 days
 
 ### Triggers events
 
-- [`STH_warpcapable.500`](STH_warpcapable.500.md)
+- [`STH_warpcapable.500`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.500.md)
 
 ### Flags set
 
@@ -405,13 +405,13 @@ The option is only shown if:
 
 - Set country flag *"warpcapable_second_contact"*
 - Set country flag *"warpcapable_second_contact_delay"* (360 days)
-- Trigger event [STH_warpcapable.30](STH_warpcapable.30.md) after 7 days (random delay up to 1 days)
+- Trigger event [STH_warpcapable.30](https://www.stnewhorizons.org/ai/events/STH_warpcapable.30.md) after 7 days (random delay up to 1 days)
 - **The source:**
   - Set country flag *"second_contact_country"* (30 days)
 
 ### Triggers events
 
-- [Second Contact Mission](STH_warpcapable.30.md) (`STH_warpcapable.30`)
+- [Second Contact Mission](https://www.stnewhorizons.org/ai/events/STH_warpcapable.30.md) (`STH_warpcapable.30`)
 
 ### Flags set
 
@@ -440,12 +440,12 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** We would love to host one of your scientific teams, they are welcome to spend some time amongst our own scientific and cultural teams. I am sure we have some things we could teach even your great minds.
-- Trigger event [STH_warpcapable.21](STH_warpcapable.21.md) after 4 days (random delay up to 1 days)
+- Trigger event [STH_warpcapable.21](https://www.stnewhorizons.org/ai/events/STH_warpcapable.21.md) after 4 days (random delay up to 1 days)
 - Set country flag *"STH_warpcapable_conf_cooldown"* (30 days)
 
 ### Triggers events
 
-- [Knowledge Sharing](STH_warpcapable.21.md) (`STH_warpcapable.21`)
+- [Knowledge Sharing](https://www.stnewhorizons.org/ai/events/STH_warpcapable.21.md) (`STH_warpcapable.21`)
 
 ### Flags set
 
@@ -473,12 +473,12 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** It appears there are two sentient species on the planet both looking for control of Kaminar. The Technologically advanced Ba'ul and the docile Kelpiens.
-- Trigger event [STH_kelpien_flavour.2](STH_kelpien_flavour.2.md) after 5 days
+- Trigger event [STH_kelpien_flavour.2](https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.2.md) after 5 days
 - Set country flag *"STH_warpcapable.5.baul1_start"*
 
 ### Triggers events
 
-- [The Sound of Thunder](STH_kelpien_flavour.2.md) (`STH_kelpien_flavour.2`)
+- [The Sound of Thunder](https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.2.md) (`STH_kelpien_flavour.2`)
 
 ### Flags set
 
@@ -535,11 +535,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** The prophets guide us along our path, and we believe all beings contain the spiritual pagh. We welcome you to visit one of our temples and experience the wisdom of the Prophets.
-- Trigger event [STH_warpcapable.10](STH_warpcapable.10.md) after 5 days
+- Trigger event [STH_warpcapable.10](https://www.stnewhorizons.org/ai/events/STH_warpcapable.10.md) after 5 days
 
 ### Triggers events
 
-- [Bajoran Temple Visit](STH_warpcapable.10.md) (`STH_warpcapable.10`)
+- [Bajoran Temple Visit](https://www.stnewhorizons.org/ai/events/STH_warpcapable.10.md) (`STH_warpcapable.10`)
 
 ## Option 16 of 23: Can we request shore leave?
 
@@ -561,11 +561,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** Our golden beaches, tropical climates and our hospitality industry can not wait to welcome you to Risa.
-- Trigger event [STH_warpcapable.25](STH_warpcapable.25.md) after 5 days
+- Trigger event [STH_warpcapable.25](https://www.stnewhorizons.org/ai/events/STH_warpcapable.25.md) after 5 days
 
 ### Triggers events
 
-- [Risan Shore Leave](STH_warpcapable.25.md) (`STH_warpcapable.25`)
+- [Risan Shore Leave](https://www.stnewhorizons.org/ai/events/STH_warpcapable.25.md) (`STH_warpcapable.25`)
 
 ## Option 17 of 23: The Caves of Mak'ala.
 
@@ -587,11 +587,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** A visit to the Trill symbionts at the Caves of Mak'ala, a series of interconnecting underground caves on Trill is considered a great honour.
-- Trigger event [STH_warpcapable.17](STH_warpcapable.17.md) after 5 days (random delay up to 3 days)
+- Trigger event [STH_warpcapable.17](https://www.stnewhorizons.org/ai/events/STH_warpcapable.17.md) after 5 days (random delay up to 3 days)
 
 ### Triggers events
 
-- [The Caves of Mak'ala](STH_warpcapable.17.md) (`STH_warpcapable.17`)
+- [The Caves of Mak'ala](https://www.stnewhorizons.org/ai/events/STH_warpcapable.17.md) (`STH_warpcapable.17`)
 
 ## Option 18 of 23: May we try this famous Ktarian game we have heard so much about?
 
@@ -613,11 +613,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** Be our guests, but be careful it can be addictive!
-- Trigger event [STH_warpcapable.12](STH_warpcapable.12.md) after 2 days (random delay up to 1 days)
+- Trigger event [STH_warpcapable.12](https://www.stnewhorizons.org/ai/events/STH_warpcapable.12.md) after 2 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [A mysterious game](STH_warpcapable.12.md) (`STH_warpcapable.12`)
+- [A mysterious game](https://www.stnewhorizons.org/ai/events/STH_warpcapable.12.md) (`STH_warpcapable.12`)
 
 ## Option 19 of 23: The Barzan Wormhole.
 
@@ -649,11 +649,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** The Barzan Wormhole is a spectacular sight, we have little interest in travel, but plenty of interest in Latinum. Will you consider joining the auction?
-- Trigger event [STH_warpcapable.50](STH_warpcapable.50.md) after 2 days (random delay up to 1 days)
+- Trigger event [STH_warpcapable.50](https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.md) after 2 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [The Barzan Wormhole](STH_warpcapable.50.md) (`STH_warpcapable.50`)
+- [The Barzan Wormhole](https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.md) (`STH_warpcapable.50`)
 
 ## Option 20 of 23: Request a sample of purified Dilithium.
 
@@ -675,11 +675,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** Xahea processes some of the most pure natural Dilithium in the Beta Quadrant, we would be willing to provide you a sample as an offer of goodwill.
-- Trigger event [STH_warpcapable.20](STH_warpcapable.20.md) after 3 days (random delay up to 1 days)
+- Trigger event [STH_warpcapable.20](https://www.stnewhorizons.org/ai/events/STH_warpcapable.20.md) after 3 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Natural Dilithium](STH_warpcapable.20.md) (`STH_warpcapable.20`)
+- [Natural Dilithium](https://www.stnewhorizons.org/ai/events/STH_warpcapable.20.md) (`STH_warpcapable.20`)
 
 ## Option 21 of 23: Answer a distress Call.
 
@@ -701,11 +701,11 @@ The option is only shown if:
 ### Effects
 
 - **Response text:** STH Warpcapable.5.Orn.Response
-- Trigger event [STH_warpcapable.62](STH_warpcapable.62.md) after 3 days (random delay up to 1 days)
+- Trigger event [STH_warpcapable.62](https://www.stnewhorizons.org/ai/events/STH_warpcapable.62.md) after 3 days (random delay up to 1 days)
 
 ### Triggers events
 
-- [Symbiosis](STH_warpcapable.62.md) (`STH_warpcapable.62`)
+- [Symbiosis](https://www.stnewhorizons.org/ai/events/STH_warpcapable.62.md) (`STH_warpcapable.62`)
 
 ## Option 22 of 23: Reintegration of \[mars.GetName\].
 
@@ -739,38 +739,38 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [The Sound of Thunder](STH_kelpien_flavour.2.md) (`STH_kelpien_flavour.2`) - from option 13
-- [Bajoran Temple Visit](STH_warpcapable.10.md) (`STH_warpcapable.10`) - from option 15
-- [A mysterious game](STH_warpcapable.12.md) (`STH_warpcapable.12`) - from option 18
-- [The Caves of Mak'ala](STH_warpcapable.17.md) (`STH_warpcapable.17`) - from option 17
-- [Natural Dilithium](STH_warpcapable.20.md) (`STH_warpcapable.20`) - from option 20
-- [Knowledge Sharing](STH_warpcapable.21.md) (`STH_warpcapable.21`) - from option 12
-- [Risan Shore Leave](STH_warpcapable.25.md) (`STH_warpcapable.25`) - from option 16
-- [Second Contact Mission](STH_warpcapable.30.md) (`STH_warpcapable.30`) - from option 11
-- [The Barzan Wormhole](STH_warpcapable.50.md) (`STH_warpcapable.50`) - from option 19
-- [Symbiosis](STH_warpcapable.62.md) (`STH_warpcapable.62`) - from option 21
-- [Federation Membership](STH_warpcapable.80.md) (`STH_warpcapable.80`) - from option 3, option 5, option 7, option 9
-- [`STH_warpcapable.500`](STH_warpcapable.500.md) - from option 10
+- [The Sound of Thunder](https://www.stnewhorizons.org/ai/events/STH_kelpien_flavour.2.md) (`STH_kelpien_flavour.2`) - from option 13
+- [Bajoran Temple Visit](https://www.stnewhorizons.org/ai/events/STH_warpcapable.10.md) (`STH_warpcapable.10`) - from option 15
+- [A mysterious game](https://www.stnewhorizons.org/ai/events/STH_warpcapable.12.md) (`STH_warpcapable.12`) - from option 18
+- [The Caves of Mak'ala](https://www.stnewhorizons.org/ai/events/STH_warpcapable.17.md) (`STH_warpcapable.17`) - from option 17
+- [Natural Dilithium](https://www.stnewhorizons.org/ai/events/STH_warpcapable.20.md) (`STH_warpcapable.20`) - from option 20
+- [Knowledge Sharing](https://www.stnewhorizons.org/ai/events/STH_warpcapable.21.md) (`STH_warpcapable.21`) - from option 12
+- [Risan Shore Leave](https://www.stnewhorizons.org/ai/events/STH_warpcapable.25.md) (`STH_warpcapable.25`) - from option 16
+- [Second Contact Mission](https://www.stnewhorizons.org/ai/events/STH_warpcapable.30.md) (`STH_warpcapable.30`) - from option 11
+- [The Barzan Wormhole](https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.md) (`STH_warpcapable.50`) - from option 19
+- [Symbiosis](https://www.stnewhorizons.org/ai/events/STH_warpcapable.62.md) (`STH_warpcapable.62`) - from option 21
+- [Federation Membership](https://www.stnewhorizons.org/ai/events/STH_warpcapable.80.md) (`STH_warpcapable.80`) - from option 3, option 5, option 7, option 9
+- [`STH_warpcapable.500`](https://www.stnewhorizons.org/ai/events/STH_warpcapable.500.md) - from option 10
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 12.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 12.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [Manage Member World](theFederation.1201.md) (`theFederation.1201`)
-- depth 11: [The Barzan Wormhole](STH_warpcapable.50.md) (`STH_warpcapable.50`)
-- depth 12: [Warp-Capable Species Contact](STH_warpcapable.5.md) (`STH_warpcapable.5`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [Manage Member World](https://www.stnewhorizons.org/ai/events/theFederation.1201.md) (`theFederation.1201`)
+- depth 11: [The Barzan Wormhole](https://www.stnewhorizons.org/ai/events/STH_warpcapable.50.md) (`STH_warpcapable.50`)
+- depth 12: [Warp-Capable Species Contact](https://www.stnewhorizons.org/ai/events/STH_warpcapable.5.md) (`STH_warpcapable.5`) <- **this event**
 
 ## Flags set by this event
 
@@ -778,4 +778,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

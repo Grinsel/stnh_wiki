@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_diversity_4`
-- **Listed in:** [Traditions > Diversity Traditions](index.md)
+- **Listed in:** [Traditions > Diversity Traditions](https://www.stnewhorizons.org/ai/traditions/groups/diversity-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_diversity_4](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_diversity_4)
 
 ## Properties
@@ -30,17 +30,17 @@ Conditions to adopt this tradition (possible):
 
 Unlocks after (arrows into this tradition):
 
-- [Field Trip](tr_diversity_3.md) (`tr_diversity_3`)
+- [Field Trip](https://www.stnewhorizons.org/ai/traditions/tr_diversity_3.md) (`tr_diversity_3`)
 
 The whole tree:
 
-- Adoption bonus: [Diversity Traditions](tr_diversity_adopt.md) (`tr_diversity_adopt`)
-- Level 1: [Dissimilarity of Thought](tr_diversity_1.md) (`tr_diversity_1`)
-- Level 1: [Field Trip](tr_diversity_3.md) (`tr_diversity_3`)
-- Level 2: [Embracing the Beyond](tr_diversity_2.md) (`tr_diversity_2`) - after Dissimilarity of Thought
-- Level 2: [Conviction in Science](tr_diversity_4.md) (`tr_diversity_4`) - after Field Trip
-- Level 2: [Singularity](tr_diversity_5.md) (`tr_diversity_5`) - after Field Trip
-- Completion bonus: [Diversity Traditions Finished](tr_diversity_finish.md) (`tr_diversity_finish`)
+- Adoption bonus: [Diversity Traditions](https://www.stnewhorizons.org/ai/traditions/tr_diversity_adopt.md) (`tr_diversity_adopt`)
+- Level 1: [Dissimilarity of Thought](https://www.stnewhorizons.org/ai/traditions/tr_diversity_1.md) (`tr_diversity_1`)
+- Level 1: [Field Trip](https://www.stnewhorizons.org/ai/traditions/tr_diversity_3.md) (`tr_diversity_3`)
+- Level 2: [Embracing the Beyond](https://www.stnewhorizons.org/ai/traditions/tr_diversity_2.md) (`tr_diversity_2`) - after Dissimilarity of Thought
+- Level 2: [Conviction in Science](https://www.stnewhorizons.org/ai/traditions/tr_diversity_4.md) (`tr_diversity_4`) - after Field Trip
+- Level 2: [Singularity](https://www.stnewhorizons.org/ai/traditions/tr_diversity_5.md) (`tr_diversity_5`) - after Field Trip
+- Completion bonus: [Diversity Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_diversity_finish.md) (`tr_diversity_finish`)
 
 ## AI weight
 
@@ -54,7 +54,7 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Field Trip](tr_diversity_3.md) (`tr_diversity_3`) - in: requirements
+- [Field Trip](https://www.stnewhorizons.org/ai/traditions/tr_diversity_3.md) (`tr_diversity_3`) - in: requirements
 
 ## Referenced by (1)
 
@@ -62,8 +62,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Edicts (1)
 
-- [STEM Subsidies](../edicts/edict_research_focus_2.md) (`edict_research_focus_2`) - in: potential
+- [STEM Subsidies](https://www.stnewhorizons.org/ai/edicts/edict_research_focus_2.md) (`edict_research_focus_2`) - in: potential
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

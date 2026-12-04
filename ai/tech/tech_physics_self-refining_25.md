@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_self-refining_25`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_self-refining_25](https://www.stnewhorizons.org/tech.html?focus=tech_physics_self-refining_25)
 
 ## Properties
@@ -26,7 +26,7 @@ Application of Isolinear technologies in replicators had been prohibitive, but i
 
 All of these must be researched first:
 
-- [Industrial Replicator](tech_physics_replicators_24.md) (`tech_physics_replicators_24`)
+- [Industrial Replicator](https://www.stnewhorizons.org/ai/tech/tech_physics_replicators_24.md) (`tech_physics_replicators_24`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

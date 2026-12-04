@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_WAVE_DISRUPTOR_PHASER_2`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_WAVE_DISRUPTOR_PHASER_2](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_WAVE_DISRUPTOR_PHASER_2)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Advanced Compression Beam Weaponry](../tech/tech_physics_compression_167.md) (`tech_physics_compression_167`)
+- [Advanced Compression Beam Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_compression_167.md) (`tech_physics_compression_167`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Large Wave Disruptor Phaser 3](LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`LARGE_WAVE_DISRUPTOR_PHASER_3`)
-- **Upgraded from:** [Heavy Wave Disruptor](LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`LARGE_WAVE_DISRUPTOR_PHASER_1`)
-- **Upgrade path from here:** LARGE_WAVE_DISRUPTOR_PHASER_2 -> [Large Wave Disruptor Phaser 3](LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`LARGE_WAVE_DISRUPTOR_PHASER_3`) -> [Large Wave Disruptor III](LARGE_WAVE_DISRUPTOR_PHASER_4.md) (`LARGE_WAVE_DISRUPTOR_PHASER_4`) -> [Large Wave Disruptor Phaser 5](LARGE_WAVE_DISRUPTOR_PHASER_5.md) (`LARGE_WAVE_DISRUPTOR_PHASER_5`) -> [Large Cresting-Wave Disruptor VI](LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`LARGE_WAVE_DISRUPTOR_PHASER_6`)
+- **Upgrades to:** [Large Wave Disruptor Phaser 3](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`LARGE_WAVE_DISRUPTOR_PHASER_3`)
+- **Upgraded from:** [Heavy Wave Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_1.md) (`LARGE_WAVE_DISRUPTOR_PHASER_1`)
+- **Upgrade path from here:** LARGE_WAVE_DISRUPTOR_PHASER_2 -> [Large Wave Disruptor Phaser 3](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_3.md) (`LARGE_WAVE_DISRUPTOR_PHASER_3`) -> [Large Wave Disruptor III](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_4.md) (`LARGE_WAVE_DISRUPTOR_PHASER_4`) -> [Large Wave Disruptor Phaser 5](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_5.md) (`LARGE_WAVE_DISRUPTOR_PHASER_5`) -> [Large Cresting-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/LARGE_WAVE_DISRUPTOR_PHASER_6.md) (`LARGE_WAVE_DISRUPTOR_PHASER_6`)
 
 ## Same component set (2)
 
 Other components in set `WAVE_DISRUPTOR_PHASER_2`:
 
-- [Light Wave Disruptor II](SMALL_WAVE_DISRUPTOR_PHASER_2.md) (`SMALL_WAVE_DISRUPTOR_PHASER_2`) - Small
-- [Medium Wave Disruptor II](MEDIUM_WAVE_DISRUPTOR_PHASER_2.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_2`) - Medium
+- [Light Wave Disruptor II](https://www.stnewhorizons.org/ai/components/SMALL_WAVE_DISRUPTOR_PHASER_2.md) (`SMALL_WAVE_DISRUPTOR_PHASER_2`) - Small
+- [Medium Wave Disruptor II](https://www.stnewhorizons.org/ai/components/MEDIUM_WAVE_DISRUPTOR_PHASER_2.md) (`MEDIUM_WAVE_DISRUPTOR_PHASER_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

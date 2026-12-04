@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.120`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.120](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.120)
 
 ## Properties
@@ -93,11 +93,11 @@ Button text key: `STH_federation_flavour.120.a`
 
 - ***Behind the scenes:***
   - **The source:**
-    - Trigger event [STH_federation_flavour.121](STH_federation_flavour.121.md) after 7 days (random delay up to 2 days)
+    - Trigger event [STH_federation_flavour.121](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) after 7 days (random delay up to 2 days)
 
 ### Triggers events
 
-- [Gender Policy Concerns](STH_federation_flavour.121.md) (`STH_federation_flavour.121`)
+- [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) (`STH_federation_flavour.121`)
 
 ## Option 2 of 2: Make an exception.
 
@@ -130,7 +130,7 @@ The option can only be picked if:
       - Set country flag *"STH_federation_flavour_120"* (30 days)
       - **Randomly choose one of:**
         - **50:**
-          - Trigger event [STH_federation_flavour.124](STH_federation_flavour.124.md) after 5 days
+          - Trigger event [STH_federation_flavour.124](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.md) after 5 days
         - **50:**
   - **If the following is true:**
     - **The source:**
@@ -142,13 +142,13 @@ The option can only be picked if:
       - Set country flag *"STH_federation_flavour_120"* (30 days)
       - **Randomly choose one of:**
         - **50:**
-          - Trigger event [STH_federation_flavour.125](STH_federation_flavour.125.md) after 5 days
+          - Trigger event [STH_federation_flavour.125](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.md) after 5 days
         - **50:**
 
 ### Triggers events
 
-- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
-- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
+- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
+- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
 
 ### Flags set
 
@@ -158,22 +158,22 @@ The option can only be picked if:
 
 Events this event fires:
 
-- [Gender Policy Concerns](STH_federation_flavour.121.md) (`STH_federation_flavour.121`) - from option 1
-- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.124.md) (`STH_federation_flavour.124`) - from option 2
-- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.125.md) (`STH_federation_flavour.125`) - from option 2
+- [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) (`STH_federation_flavour.121`) - from option 1
+- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.md) (`STH_federation_flavour.124`) - from option 2
+- [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.md) (`STH_federation_flavour.125`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Gender Policy Concerns](STH_federation_flavour.120.md) (`STH_federation_flavour.120`) (this event); this event is at depth 0.
+Part of a chain of 6 events linked by triggering. Chain start: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) (`STH_federation_flavour.120`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Gender Policy Concerns](STH_federation_flavour.120.md) (`STH_federation_flavour.120`) <- **this event**
-- depth 1: [Gender Policy Concerns](STH_federation_flavour.121.md) (`STH_federation_flavour.121`)
-- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
-- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
-- depth 2: [Gender Policy Reformed](STH_federation_flavour.122.md) (`STH_federation_flavour.122`)
-- depth 2: [Gender Policy Rejected](STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
+- depth 0: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.120.md) (`STH_federation_flavour.120`) <- **this event**
+- depth 1: [Gender Policy Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.121.md) (`STH_federation_flavour.121`)
+- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.124.md) (`STH_federation_flavour.124`)
+- depth 1: [Formal Objection from \[STH_federation_flavour_120_country.GetName\]](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.125.md) (`STH_federation_flavour.125`)
+- depth 2: [Gender Policy Reformed](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.122.md) (`STH_federation_flavour.122`)
+- depth 2: [Gender Policy Rejected](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.123.md) (`STH_federation_flavour.123`)
 
 ## Flags set by this event
 
@@ -181,4 +181,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

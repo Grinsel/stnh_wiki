@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_magnetic_storm_1_minerals`
-- **Listed in:** [Deposits > deposit_cat_rare](groups/deposit-cat-rare.md)
+- **Listed in:** [Deposits > deposit_cat_rare](https://www.stnewhorizons.org/ai/deposits/groups/deposit-cat-rare.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_magnetic_storm_1_minerals](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_magnetic_storm_1_minerals)
 
 ## Info
@@ -22,8 +22,8 @@ A passing cosmic storm has magnetized an immense amount of previously unexploite
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
 - **Modifies resources (2):**
-  - +25% Output of [Minerals](../resources/minerals.md) (`minerals`) (`planet_jobs_minerals_produces_mult`, planet modifier)
-  - +1 Output of [Physics Research](../resources/physics_research.md) (`physics_research`) (`planet_miners_physics_research_produces_add`, planet modifier)
+  - +25% Output of [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) (`planet_jobs_minerals_produces_mult`, planet modifier)
+  - +1 Output of [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) (`planet_miners_physics_research_produces_add`, planet modifier)
 
 ## Modifiers
 
@@ -40,4 +40,4 @@ Conditions for the deposit to be possible on a planet (`potential`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

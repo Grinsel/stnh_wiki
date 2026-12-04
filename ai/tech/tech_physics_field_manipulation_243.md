@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_243`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_243](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_243)
 
 ## Properties
@@ -26,16 +26,16 @@ Two researchers have come up with a rare idea that at a quantum level, there is 
 
 All of these must be researched first:
 
-- [Gravimetric Field Displacement](tech_physics_gravimetric_65.md) (`tech_physics_gravimetric_65`)
-- [Advanced Cruiser Blueprints](tech_engineering_03510.md) (`tech_engineering_03510`)
+- [Gravimetric Field Displacement](https://www.stnewhorizons.org/ai/tech/tech_physics_gravimetric_65.md) (`tech_physics_gravimetric_65`)
+- [Advanced Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03510.md) (`tech_engineering_03510`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Advanced Containment System](tech_physics_01352.md) (`tech_physics_01352`)
-- [Experimental Transwarp Drive](tech_physics_experimental_71.md) (`tech_physics_experimental_71`)
-- [Super-Mycelial Reactor](tech_physics_01341.md) (`tech_physics_01341`)
+- [Advanced Containment System](https://www.stnewhorizons.org/ai/tech/tech_physics_01352.md) (`tech_physics_01352`)
+- [Experimental Transwarp Drive](https://www.stnewhorizons.org/ai/tech/tech_physics_experimental_71.md) (`tech_physics_experimental_71`)
+- [Super-Mycelial Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_01341.md) (`tech_physics_01341`)
 
 ## Effects (5)
 
@@ -43,11 +43,11 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +3% Shield Hit Points (`ship_shield_mult` = `0.03`; via component [Type-3 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_C.md) (`REQUIRED_WARP_Z_SPORE_1_C`))
-- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-9 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_I.md) (`REQUIRED_WARP_Z_SPORE_1_I`))
-- +8% Shield Hit Points (`ship_shield_mult` = `0.08`; via component [Type-12 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_K.md) (`REQUIRED_WARP_Z_SPORE_1_K`))
-- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Type-14 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_L.md) (`REQUIRED_WARP_Z_SPORE_1_L`))
-- +11% Shield Hit Points (`ship_shield_mult` = `0.11`; via component [Type-16 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_M.md) (`REQUIRED_WARP_Z_SPORE_1_M`))
+- +3% Shield Hit Points (`ship_shield_mult` = `0.03`; via component [Type-3 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_C.md) (`REQUIRED_WARP_Z_SPORE_1_C`))
+- +6% Shield Hit Points (`ship_shield_mult` = `0.06`; via component [Type-9 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_I.md) (`REQUIRED_WARP_Z_SPORE_1_I`))
+- +8% Shield Hit Points (`ship_shield_mult` = `0.08`; via component [Type-12 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_K.md) (`REQUIRED_WARP_Z_SPORE_1_K`))
+- +10% Shield Hit Points (`ship_shield_mult` = `0.1`; via component [Type-14 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_L.md) (`REQUIRED_WARP_Z_SPORE_1_L`))
+- +11% Shield Hit Points (`ship_shield_mult` = `0.11`; via component [Type-16 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_M.md) (`REQUIRED_WARP_Z_SPORE_1_M`))
 
 ## Unlocks
 
@@ -61,12 +61,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Type-3 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_C.md) (`REQUIRED_WARP_Z_SPORE_1_C`)
-- [Type-9 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_I.md) (`REQUIRED_WARP_Z_SPORE_1_I`)
-- [Type-12 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_K.md) (`REQUIRED_WARP_Z_SPORE_1_K`)
-- [Type-14 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_L.md) (`REQUIRED_WARP_Z_SPORE_1_L`)
-- [Type-16 Spore Drive](../components/REQUIRED_WARP_Z_SPORE_1_M.md) (`REQUIRED_WARP_Z_SPORE_1_M`)
+- [Type-3 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_C.md) (`REQUIRED_WARP_Z_SPORE_1_C`)
+- [Type-9 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_I.md) (`REQUIRED_WARP_Z_SPORE_1_I`)
+- [Type-12 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_K.md) (`REQUIRED_WARP_Z_SPORE_1_K`)
+- [Type-14 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_L.md) (`REQUIRED_WARP_Z_SPORE_1_L`)
+- [Type-16 Spore Drive](https://www.stnewhorizons.org/ai/components/REQUIRED_WARP_Z_SPORE_1_M.md) (`REQUIRED_WARP_Z_SPORE_1_M`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

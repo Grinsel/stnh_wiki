@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_assimilation_1`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_assimilation_1](https://www.stnewhorizons.org/tech.html?focus=tech_assimilation_1)
 
 ## Properties
@@ -26,17 +26,17 @@ The dispersal of airborne nanites into the atmosphere of a planet or ship would 
 
 All of these must be researched first:
 
-- [Transwarp Communication](tech_society_new_worlds_1704.md) (`tech_society_new_worlds_1704`)
-- [Hive Confluence](tech_society_12740.md) (`tech_society_12740`)
+- [Transwarp Communication](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1704.md) (`tech_society_new_worlds_1704`)
+- [Hive Confluence](https://www.stnewhorizons.org/ai/tech/tech_society_12740.md) (`tech_society_12740`)
 
 ## Leads to (4)
 
 Technologies that list this one as a prerequisite:
 
-- [Drone Allocation and Redistribution](tech_society_new_worlds_1756.md) (`tech_society_new_worlds_1756`)
-- [Genome Optimisation techniques](tech_society_21914.md) (`tech_society_21914`)
-- [Industrial Unicomplex Expansion](tech_society_new_worlds_1708.md) (`tech_society_new_worlds_1708`)
-- [Second-Generation Nanites](tech_society_12727.md) (`tech_society_12727`)
+- [Drone Allocation and Redistribution](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1756.md) (`tech_society_new_worlds_1756`)
+- [Genome Optimisation techniques](https://www.stnewhorizons.org/ai/tech/tech_society_21914.md) (`tech_society_21914`)
+- [Industrial Unicomplex Expansion](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1708.md) (`tech_society_new_worlds_1708`)
+- [Second-Generation Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_12727.md) (`tech_society_12727`)
 
 ## Effects
 
@@ -58,4 +58,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

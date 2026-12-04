@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `roboticist_dominion`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=roboticist_dominion](https://www.stnewhorizons.org/economy.html?tab=jobs&select=roboticist_dominion)
 
 ## Info
@@ -28,7 +28,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -3
 
 ## Modifiers
 
@@ -70,15 +70,15 @@ Buildings, districts and deposits whose modifiers add this job (`job_roboticist_
 
 ### Buildings (8)
 
-- [Cloning Centre](../buildings/building_cloning_capital_2.md) (`building_cloning_capital_2`): +200 (planet modifier)
-- [Cloning Complex](../buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`): +200 (planet modifier)
-- [Cloning Capital](../buildings/building_cloning_capital_4.md) (`building_cloning_capital_4`): +200 (planet modifier)
-- [Main Cloning Capital](../buildings/building_cloning_capital_5.md) (`building_cloning_capital_5`): +200 (planet modifier)
-- [Cloning Facility](../buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`): +100 (planet modifier)
-- [Cloning Complex](../buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`): +150 (planet modifier)
-- [Automated Cloning Centre](../buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`): +200 (planet modifier)
-- [Fully Automated Cloning Facility](../buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`): +250 (planet modifier)
+- [Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_2.md) (`building_cloning_capital_2`): +200 (planet modifier)
+- [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_3.md) (`building_cloning_capital_3`): +200 (planet modifier)
+- [Cloning Capital](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_4.md) (`building_cloning_capital_4`): +200 (planet modifier)
+- [Main Cloning Capital](https://www.stnewhorizons.org/ai/buildings/building_cloning_capital_5.md) (`building_cloning_capital_5`): +200 (planet modifier)
+- [Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_1.md) (`building_spawning_pool_1`): +100 (planet modifier)
+- [Cloning Complex](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_2.md) (`building_spawning_pool_2`): +150 (planet modifier)
+- [Automated Cloning Centre](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_3.md) (`building_spawning_pool_3`): +200 (planet modifier)
+- [Fully Automated Cloning Facility](https://www.stnewhorizons.org/ai/buildings/building_spawning_pool_4.md) (`building_spawning_pool_4`): +250 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

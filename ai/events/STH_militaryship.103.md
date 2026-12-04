@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_militaryship.103`
-- **Listed in:** [Events > STH_militaryship](groups/sth-militaryship.md)
+- **Listed in:** [Events > STH_militaryship](https://www.stnewhorizons.org/ai/events/groups/sth-militaryship.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.103](https://www.stnewhorizons.org/events.html?namespace=STH_militaryship&selectedEvent=STH_militaryship.103)
 
 ## Properties
@@ -32,17 +32,17 @@ Button text key: `STH_militaryship.103.a`
 
 Events that fire this event:
 
-- [Diplomat Escort](STH_militaryship.102.md) (`STH_militaryship.102`) - via option 1 "Terrible news."
+- [Diplomat Escort](https://www.stnewhorizons.org/ai/events/STH_militaryship.102.md) (`STH_militaryship.102`) - via option 1 "Terrible news."
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [Diplomat Escort](STH_militaryship.102.md) (`STH_militaryship.102`); this event is at depth 1.
+Part of a chain of 14 events linked by triggering. Chain start: [Diplomat Escort](https://www.stnewhorizons.org/ai/events/STH_militaryship.102.md) (`STH_militaryship.102`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Diplomat Escort](STH_militaryship.102.md) (`STH_militaryship.102`)
-- depth 1: [Diplomat Escort - Failure](STH_militaryship.103.md) (`STH_militaryship.103`) <- **this event**
+- depth 0: [Diplomat Escort](https://www.stnewhorizons.org/ai/events/STH_militaryship.102.md) (`STH_militaryship.102`)
+- depth 1: [Diplomat Escort - Failure](https://www.stnewhorizons.org/ai/events/STH_militaryship.103.md) (`STH_militaryship.103`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

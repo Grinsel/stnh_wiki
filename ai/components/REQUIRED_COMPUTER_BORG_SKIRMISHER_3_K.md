@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_BORG_SKIRMISHER_3_K`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_SKIRMISHER_3_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_BORG_SKIRMISHER_3_K)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Central Plexus](../tech/tech_physics_computing_23.md) (`tech_physics_computing_23`)
+- [Central Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_23.md) (`tech_physics_computing_23`)
 
 ## Resources
 
@@ -56,9 +56,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-12 Interlinked Computational Array IV](REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K`)
-- **Upgraded from:** [Type-12 Interlinked Computational Array II](REQUIRED_COMPUTER_BORG_SKIRMISHER_2_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_2_K`)
-- **Upgrade path from here:** Type-12 Interlinked Computational Array III -> [Type-12 Interlinked Computational Array IV](REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K`) -> [Type-12 Interlinked Computational Array V](REQUIRED_COMPUTER_BORG_SKIRMISHER_5_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_5_K`) -> [Type-12 Vinculum Basic](REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K`) -> [Type-12 Interlinked Vinculum](REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K`)
+- **Upgrades to:** [Type-12 Interlinked Computational Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K`)
+- **Upgraded from:** [Type-12 Interlinked Computational Array II](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_2_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_2_K`)
+- **Upgrade path from here:** Type-12 Interlinked Computational Array III -> [Type-12 Interlinked Computational Array IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_4_K`) -> [Type-12 Interlinked Computational Array V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_5_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_5_K`) -> [Type-12 Vinculum Basic](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_6_K`) -> [Type-12 Interlinked Vinculum](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K.md) (`REQUIRED_COMPUTER_BORG_SKIRMISHER_7_K`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

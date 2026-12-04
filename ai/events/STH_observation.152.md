@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_observation.152`
-- **Listed in:** [Events > STH_observation](groups/sth-observation.md)
+- **Listed in:** [Events > STH_observation](https://www.stnewhorizons.org/ai/events/groups/sth-observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_observation&selectedEvent=STH_observation.152](https://www.stnewhorizons.org/events.html?namespace=STH_observation&selectedEvent=STH_observation.152)
 
 ## Properties
@@ -95,14 +95,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_observation.153](STH_observation.153.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.153](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) after 20 days (random delay up to 10 days)
     - **20:**
-      - Trigger event [STH_observation.154](STH_observation.154.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.154](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Impact of Hidden Deals](STH_observation.153.md) (`STH_observation.153`)
-- [Impact of Hidden Deals](STH_observation.154.md) (`STH_observation.154`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) (`STH_observation.153`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) (`STH_observation.154`)
 
 ## Option 2 of 12: Send for the Eliminators! Pay what it takes to stop them!
 
@@ -123,14 +123,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_observation.153](STH_observation.153.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.153](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) after 20 days (random delay up to 10 days)
     - **20:**
-      - Trigger event [STH_observation.154](STH_observation.154.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.154](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Impact of Hidden Deals](STH_observation.153.md) (`STH_observation.153`)
-- [Impact of Hidden Deals](STH_observation.154.md) (`STH_observation.154`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) (`STH_observation.153`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) (`STH_observation.154`)
 
 ## Option 3 of 12: Send a large kemocite shipment. Hit every target.
 
@@ -151,14 +151,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_observation.153](STH_observation.153.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.153](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) after 20 days (random delay up to 10 days)
     - **20:**
-      - Trigger event [STH_observation.154](STH_observation.154.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.154](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Impact of Hidden Deals](STH_observation.153.md) (`STH_observation.153`)
-- [Impact of Hidden Deals](STH_observation.154.md) (`STH_observation.154`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) (`STH_observation.153`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) (`STH_observation.154`)
 
 ## Option 4 of 12: Cure this disease and provide a large amount of medical supplies.
 
@@ -179,14 +179,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_observation.153](STH_observation.153.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.153](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) after 20 days (random delay up to 10 days)
     - **20:**
-      - Trigger event [STH_observation.154](STH_observation.154.md) after 20 days (random delay up to 10 days)
+      - Trigger event [STH_observation.154](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) after 20 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Impact of Hidden Deals](STH_observation.153.md) (`STH_observation.153`)
-- [Impact of Hidden Deals](STH_observation.154.md) (`STH_observation.154`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) (`STH_observation.153`)
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) (`STH_observation.154`)
 
 ## Option 5 of 12: We can spare a few to minimise the damage.
 
@@ -376,19 +376,19 @@ The option is only shown if:
 
 Events this event fires:
 
-- [Impact of Hidden Deals](STH_observation.153.md) (`STH_observation.153`) - from option 1, option 2, option 3, option 4
-- [Impact of Hidden Deals](STH_observation.154.md) (`STH_observation.154`) - from option 1, option 2, option 3, option 4
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) (`STH_observation.153`) - from option 1, option 2, option 3, option 4
+- [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) (`STH_observation.154`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Hidden Dealings](STH_observation.152.md) (`STH_observation.152`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Hidden Dealings](https://www.stnewhorizons.org/ai/events/STH_observation.152.md) (`STH_observation.152`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Hidden Dealings](STH_observation.152.md) (`STH_observation.152`) <- **this event**
-- depth 1: [Impact of Hidden Deals](STH_observation.153.md) (`STH_observation.153`)
-- depth 1: [Impact of Hidden Deals](STH_observation.154.md) (`STH_observation.154`)
+- depth 0: [Hidden Dealings](https://www.stnewhorizons.org/ai/events/STH_observation.152.md) (`STH_observation.152`) <- **this event**
+- depth 1: [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) (`STH_observation.153`)
+- depth 1: [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) (`STH_observation.154`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

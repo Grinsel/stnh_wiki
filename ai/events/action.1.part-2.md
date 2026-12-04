@@ -1,6 +1,6 @@
 # First Contact (part 2 of 3)
 
-Continuation of [First Contact](action.1.md). Parts: [1](action.1.md) | [2](action.1.part-2.md) | [3](action.1.part-3.md)
+Continuation of [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md). Parts: [1](https://www.stnewhorizons.org/ai/events/action.1.md) | [2](https://www.stnewhorizons.org/ai/events/action.1.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/action.1.part-3.md)
 
 ## Description variant 68 of 154
 
@@ -757,7 +757,7 @@ The event can only fire if:
 
 Executed as soon as the event fires, before the player picks an option:
 
-- Trigger event [anomaly.4016](anomaly.4016.md)
+- Trigger event [anomaly.4016](https://www.stnewhorizons.org/ai/events/anomaly.4016.md)
 - **Target "contact empire":**
   - Remember this as target *"contact_speaker"*
 - *Log: "action.1 triggered for \[root.GetName\] with \[event_target:contact_empire.GetName\]"*
@@ -1033,34 +1033,8 @@ Executed after the player has picked an option (whichever it is):
       - **Then do:**
         - Set country flag *"StoryFirst"*
 
-## Triggered By (15)
-
-Events that fire this event:
-
-- [Communications Established](action.11.md) (`action.11`) - via option 1 "Excellent.", option 2 "Worrying.", option 3 "OK"
-- [`action.40`](action.40.md) - via its own effects (not a specific option)
-- [Special Project Completed](anomaly.4012.md) (`anomaly.4012`) - via option 1 "Help them."
-- [`fallen_empires.10`](fallen_empires.10.md) - via its own effects (not a specific option)
-- [`fallen_empires_awakening.1`](fallen_empires_awakening.1.md) - via its own effects (not a specific option)
-- [`fallen_empires_awakening.3`](fallen_empires_awakening.3.md) - via its own effects (not a specific option)
-- [`fallen_empires_awakening.2001`](fallen_empires_awakening.2001.md) - via its own effects (not a specific option)
-- [`first_contact.1050`](first_contact.1050.md) - via its own effects (not a specific option)
-- [`first_contact_critters.1000`](first_contact_critters.1000.md) - via its own effects (not a specific option)
-- [Communications Established](preftl.1111.md) (`preftl.1111`) - via its own effects (not a specific option)
-- [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`) - via option 1 "Help them."
-- [New Contact](STH_operation.2551.md) (`STH_operation.2551`) - via option 1 "Interesting..."
-- [The Protostar arrives](STH_prodigy.10.md) (`STH_prodigy.10`) - via option 1 "Battle Stations."
-- [Harsh Words from Solum](STH_prodigy.123.md) (`STH_prodigy.123`) - via option 1 "We must prepare."
-- [A message of Peace from Solum](STH_prodigy.125.md) (`STH_prodigy.125`) - via option 1 "Understood."
-
-## Triggers (1)
-
-Events this event fires:
-
-- [\[DefiledCountry.GetName\]](anomaly.4016.md) (`anomaly.4016`) - from the event's own effects (not a specific option)
-
-Parts: [1](action.1.md) | [2](action.1.part-2.md) | [3](action.1.part-3.md)
+Parts: [1](https://www.stnewhorizons.org/ai/events/action.1.md) | [2](https://www.stnewhorizons.org/ai/events/action.1.part-2.md) | [3](https://www.stnewhorizons.org/ai/events/action.1.part-3.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

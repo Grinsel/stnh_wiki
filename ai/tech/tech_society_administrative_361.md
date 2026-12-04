@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_administrative_361`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_administrative_361](https://www.stnewhorizons.org/tech.html?focus=tech_society_administrative_361)
 
 ## Properties
@@ -26,7 +26,7 @@ Unencoded broadcasts signaling our claims on nearby systems are a basic but effe
 
 All of these must be researched first:
 
-- [Colonial Bureaucracy](tech_society_statecraft_918.md) (`tech_society_statecraft_918`)
+- [Colonial Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_918.md) (`tech_society_statecraft_918`)
 
 ## Leads to
 
@@ -42,4 +42,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

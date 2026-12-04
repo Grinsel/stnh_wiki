@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.75`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.75](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.75)
 
 ## Properties
@@ -40,11 +40,11 @@ Button text key: `anomaly.75.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [anomaly.80](anomaly.80.md) after 5 days
+  - Trigger event [anomaly.80](https://www.stnewhorizons.org/ai/events/anomaly.80.md) after 5 days
 
 ### Triggers events
 
-- [Rock Migraine](anomaly.80.md) (`anomaly.80`)
+- [Rock Migraine](https://www.stnewhorizons.org/ai/events/anomaly.80.md) (`anomaly.80`)
 
 ## Option 2 of 2: Make do with what you can study from the surface.
 
@@ -63,17 +63,17 @@ Button text key: `anomaly.75.b`
 
 Events this event fires:
 
-- [Rock Migraine](anomaly.80.md) (`anomaly.80`) - from option 1
+- [Rock Migraine](https://www.stnewhorizons.org/ai/events/anomaly.80.md) (`anomaly.80`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Rock Brain](anomaly.75.md) (`anomaly.75`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Rock Brain](https://www.stnewhorizons.org/ai/events/anomaly.75.md) (`anomaly.75`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rock Brain](anomaly.75.md) (`anomaly.75`) <- **this event**
-- depth 1: [Rock Migraine](anomaly.80.md) (`anomaly.80`)
+- depth 0: [Rock Brain](https://www.stnewhorizons.org/ai/events/anomaly.75.md) (`anomaly.75`) <- **this event**
+- depth 1: [Rock Migraine](https://www.stnewhorizons.org/ai/events/anomaly.80.md) (`anomaly.80`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_trans-spectral_42`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_trans-spectral_42](https://www.stnewhorizons.org/tech.html?focus=tech_physics_trans-spectral_42)
 
 ## Properties
@@ -26,13 +26,13 @@ Research into advanced subspace physics has made it possible to detect tiny ripp
 
 All of these must be researched first:
 
-- [Tachyon Detection Grid](tech_sensors_3.md) (`tech_sensors_3`)
+- [Tachyon Detection Grid](https://www.stnewhorizons.org/ai/tech/tech_sensors_3.md) (`tech_sensors_3`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Subspace Plaxan Sensors](tech_physics_20037.md) (`tech_physics_20037`)
+- [Subspace Plaxan Sensors](https://www.stnewhorizons.org/ai/tech/tech_physics_20037.md) (`tech_physics_20037`)
 
 ## Effects
 
@@ -50,11 +50,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Light Multiphasic Sensors](../components/required_sensor_mobile_station_4.md) (`required_sensor_mobile_station_4`)
-- [Multiphasic Sensor Array](../components/required_sensor_science_4.md) (`required_sensor_science_4`)
-- [Fixed-Mount Multiphasic Sensors](../components/required_sensor_starbase_4.md) (`required_sensor_starbase_4`)
-- [Fixed-Mount Multiphasic Sensors](../components/required_sensor_station_4.md) (`required_sensor_station_4`)
+- [Light Multiphasic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_mobile_station_4.md) (`required_sensor_mobile_station_4`)
+- [Multiphasic Sensor Array](https://www.stnewhorizons.org/ai/components/required_sensor_science_4.md) (`required_sensor_science_4`)
+- [Fixed-Mount Multiphasic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_starbase_4.md) (`required_sensor_starbase_4`)
+- [Fixed-Mount Multiphasic Sensors](https://www.stnewhorizons.org/ai/components/required_sensor_station_4.md) (`required_sensor_station_4`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

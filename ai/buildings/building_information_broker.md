@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_information_broker`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_information_broker](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_information_broker)
 
 ## Properties
@@ -23,7 +23,7 @@ Criminal Syndicate Information is power, and shadow brokers trade their informat
 
 All of these technologies must be researched before the building becomes available:
 
-- [Yridian Research Brokership](../tech/tech_society_12314.md) (`tech_society_12314`)
+- [Yridian Research Brokership](https://www.stnewhorizons.org/ai/tech/tech_society_12314.md) (`tech_society_12314`)
 
 ## Resources
 
@@ -43,14 +43,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Clerk](../jobs/clerk.md) (`clerk`): +100 (planet modifier)
+- [Clerk](https://www.stnewhorizons.org/ai/jobs/clerk.md) (`clerk`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Engineering Research](../resources/engineering_research.md) (`engineering_research`) +16, [Physics Research](../resources/physics_research.md) (`physics_research`) +16, [Society Research](../resources/society_research.md) (`society_research`) +16
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Engineering Research](https://www.stnewhorizons.org/ai/resources/engineering_research.md) (`engineering_research`) +16, [Physics Research](https://www.stnewhorizons.org/ai/resources/physics_research.md) (`physics_research`) +16, [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +16
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ How strongly the AI prefers to build it:
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

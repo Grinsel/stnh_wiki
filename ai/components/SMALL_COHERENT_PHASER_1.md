@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_COHERENT_PHASER_1`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_COHERENT_PHASER_1](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_COHERENT_PHASER_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Multiphased Phaser: 11 Gigawatts
 
 Technologies required to use this component:
 
-- [Multiphased Phaser Weaponry](../tech/tech_physics_modular_186.md) (`tech_physics_modular_186`)
+- [Multiphased Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_modular_186.md) (`tech_physics_modular_186`)
 
 ## Resources
 
@@ -48,16 +48,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Multiphased Phaser II](SMALL_COHERENT_PHASER_2.md) (`SMALL_COHERENT_PHASER_2`)
-- **Upgrade path from here:** Light Multiphased Phaser -> [Light Multiphased Phaser II](SMALL_COHERENT_PHASER_2.md) (`SMALL_COHERENT_PHASER_2`) -> [Light Multiphased Phaser III](SMALL_COHERENT_PHASER_3.md) (`SMALL_COHERENT_PHASER_3`) -> [Light Multiphased Phaser IV](SMALL_COHERENT_PHASER_4.md) (`SMALL_COHERENT_PHASER_4`)
+- **Upgrades to:** [Light Multiphased Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_2.md) (`SMALL_COHERENT_PHASER_2`)
+- **Upgrade path from here:** Light Multiphased Phaser -> [Light Multiphased Phaser II](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_2.md) (`SMALL_COHERENT_PHASER_2`) -> [Light Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_3.md) (`SMALL_COHERENT_PHASER_3`) -> [Light Multiphased Phaser IV](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_4.md) (`SMALL_COHERENT_PHASER_4`)
 
 ## Same component set (2)
 
 Other components in set `COHERENT_PHASER_1`:
 
-- [Heavy Multiphased Phaser](LARGE_COHERENT_PHASER_1.md) (`LARGE_COHERENT_PHASER_1`) - Large
-- [Medium Multiphased Phaser](MEDIUM_COHERENT_PHASER_1.md) (`MEDIUM_COHERENT_PHASER_1`) - Medium
+- [Heavy Multiphased Phaser](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_1.md) (`LARGE_COHERENT_PHASER_1`) - Large
+- [Medium Multiphased Phaser](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_1.md) (`MEDIUM_COHERENT_PHASER_1`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

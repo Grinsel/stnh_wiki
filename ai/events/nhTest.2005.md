@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `nhTest.2005`
-- **Listed in:** [Events > nhTest](groups/nhtest.md)
+- **Listed in:** [Events > nhTest](https://www.stnewhorizons.org/ai/events/groups/nhtest.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.2005](https://www.stnewhorizons.org/events.html?namespace=nhTest&selectedEvent=nhTest.2005)
 
 ## Properties
@@ -45,4 +45,4 @@ Button text key: `tech_assimilation_2`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

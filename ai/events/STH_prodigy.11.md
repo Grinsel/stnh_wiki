@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.11`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.11](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.11)
 
 ## Properties
@@ -74,11 +74,11 @@ Button text key: `STH_prodigy.11.a`
       - +20 Orbit Distance
     - Link Wormholes: Event Target:Prodigy System
 - ***Behind the scenes:***
-  - Trigger event [STH_prodigy.12](STH_prodigy.12.md) after 10 days (random delay up to 2 days)
+  - Trigger event [STH_prodigy.12](https://www.stnewhorizons.org/ai/events/STH_prodigy.12.md) after 10 days (random delay up to 2 days)
 
 ### Triggers events
 
-- [Ships fall prey to the Construct](STH_prodigy.12.md) (`STH_prodigy.12`)
+- [Ships fall prey to the Construct](https://www.stnewhorizons.org/ai/events/STH_prodigy.12.md) (`STH_prodigy.12`)
 
 ### Flags set
 
@@ -88,24 +88,24 @@ Button text key: `STH_prodigy.11.a`
 
 Events that fire this event:
 
-- [The Protostar arrives](STH_prodigy.10.md) (`STH_prodigy.10`) - via option 1 "Battle Stations."
+- [The Protostar arrives](https://www.stnewhorizons.org/ai/events/STH_prodigy.10.md) (`STH_prodigy.10`) - via option 1 "Battle Stations."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Ships fall prey to the Construct](STH_prodigy.12.md) (`STH_prodigy.12`) - from option 1
+- [Ships fall prey to the Construct](https://www.stnewhorizons.org/ai/events/STH_prodigy.12.md) (`STH_prodigy.12`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [The Protostar arrives](STH_prodigy.10.md) (`STH_prodigy.10`)
-- depth 3: [Fleets compromised by the Construct](STH_prodigy.11.md) (`STH_prodigy.11`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [The Protostar arrives](https://www.stnewhorizons.org/ai/events/STH_prodigy.10.md) (`STH_prodigy.10`)
+- depth 3: [Fleets compromised by the Construct](https://www.stnewhorizons.org/ai/events/STH_prodigy.11.md) (`STH_prodigy.11`) <- **this event**
 
 ## Flags set by this event
 
@@ -113,4 +113,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

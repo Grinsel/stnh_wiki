@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_harvesting_centre_1`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_harvesting_centre_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_harvesting_centre_1)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility Harvesting the organs of those unaffected by the Phage allow
 
 All of these technologies must be researched before the building becomes available:
 
-- [Harvesting Centre](../tech/tech_society_12415.md) (`tech_society_12415`)
+- [Harvesting Centre](https://www.stnewhorizons.org/ai/tech/tech_society_12415.md) (`tech_society_12415`)
 
 ## Resources
 
@@ -38,7 +38,7 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Slave Auctioneer](../jobs/slave_vidiian.md) (`slave_vidiian`): +100 (planet modifier)
+- [Slave Auctioneer](https://www.stnewhorizons.org/ai/jobs/slave_vidiian.md) (`slave_vidiian`): +100 (planet modifier)
 
 ## Modifiers
 
@@ -57,4 +57,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

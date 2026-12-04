@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_QUANTUM_TETRYON_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_QUANTUM_TETRYON_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_QUANTUM_TETRYON_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Quantum Resonance Charge II: 1300 Megawatts
 
 Technologies required to use this component:
 
-- [Resonance Charge](../tech/tech_physics_particles_748.md) (`tech_physics_particles_748`)
+- [Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_748.md) (`tech_physics_particles_748`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Quantum Resonance Charge III](MEDIUM_QUANTUM_TETRYON_3.md) (`MEDIUM_QUANTUM_TETRYON_3`)
-- **Upgraded from:** [Medium Quantum Resonance Charge](MEDIUM_QUANTUM_TETRYON_1.md) (`MEDIUM_QUANTUM_TETRYON_1`)
-- **Upgrade path from here:** Medium Quantum Resonance Charge II -> [Medium Quantum Resonance Charge III](MEDIUM_QUANTUM_TETRYON_3.md) (`MEDIUM_QUANTUM_TETRYON_3`) -> [Medium Quantum Resonance Charge IV](MEDIUM_QUANTUM_TETRYON_4.md) (`MEDIUM_QUANTUM_TETRYON_4`) -> [Medium Quantum Resonance Charge V](MEDIUM_QUANTUM_TETRYON_5.md) (`MEDIUM_QUANTUM_TETRYON_5`) -> [Medium Quantum Resonance Charge VI](MEDIUM_QUANTUM_TETRYON_6.md) (`MEDIUM_QUANTUM_TETRYON_6`)
+- **Upgrades to:** [Medium Quantum Resonance Charge III](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_3.md) (`MEDIUM_QUANTUM_TETRYON_3`)
+- **Upgraded from:** [Medium Quantum Resonance Charge](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_1.md) (`MEDIUM_QUANTUM_TETRYON_1`)
+- **Upgrade path from here:** Medium Quantum Resonance Charge II -> [Medium Quantum Resonance Charge III](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_3.md) (`MEDIUM_QUANTUM_TETRYON_3`) -> [Medium Quantum Resonance Charge IV](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_4.md) (`MEDIUM_QUANTUM_TETRYON_4`) -> [Medium Quantum Resonance Charge V](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_5.md) (`MEDIUM_QUANTUM_TETRYON_5`) -> [Medium Quantum Resonance Charge VI](https://www.stnewhorizons.org/ai/components/MEDIUM_QUANTUM_TETRYON_6.md) (`MEDIUM_QUANTUM_TETRYON_6`)
 
 ## Same component set (2)
 
 Other components in set `QUANTUM_TETRYON_2`:
 
-- [`LARGE_QUANTUM_TETRYON_2`](LARGE_QUANTUM_TETRYON_2.md) - Large
-- [Light Quantum Resonance Charge II](SMALL_QUANTUM_TETRYON_2.md) (`SMALL_QUANTUM_TETRYON_2`) - Small
+- [`LARGE_QUANTUM_TETRYON_2`](https://www.stnewhorizons.org/ai/components/LARGE_QUANTUM_TETRYON_2.md) - Large
+- [Light Quantum Resonance Charge II](https://www.stnewhorizons.org/ai/components/SMALL_QUANTUM_TETRYON_2.md) (`SMALL_QUANTUM_TETRYON_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_the_royale.10`
-- **Listed in:** [Events > STH_the_royale](groups/sth-the-royale.md)
+- **Listed in:** [Events > STH_the_royale](https://www.stnewhorizons.org/ai/events/groups/sth-the-royale.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.10](https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.10)
 
 ## Properties
@@ -42,21 +42,21 @@ Button text key: `STH_the_royale.10.a`
 
 Events that fire this event:
 
-- [Contact with the ship re-established](STH_the_royale.5.md) (`STH_the_royale.5`) - via option 2 "Try to beam out from the structure."
+- [Contact with the ship re-established](https://www.stnewhorizons.org/ai/events/STH_the_royale.5.md) (`STH_the_royale.5`) - via option 2 "Try to beam out from the structure."
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](STH_the_royale.1.md); this event is at depth 5.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md); this event is at depth 5.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_the_royale.1`](STH_the_royale.1.md)
-- depth 1: [A structure found on the planet's surface](STH_the_royale.2.md) (`STH_the_royale.2`)
-- depth 2: [The structure on the surface](STH_the_royale.3.md) (`STH_the_royale.3`)
-- depth 3: [Stuck inside](STH_the_royale.4.md) (`STH_the_royale.4`)
-- depth 4: [Contact with the ship re-established](STH_the_royale.5.md) (`STH_the_royale.5`)
-- depth 5: [Transporting](STH_the_royale.10.md) (`STH_the_royale.10`) <- **this event**
+- depth 0: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md)
+- depth 1: [A structure found on the planet's surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.2.md) (`STH_the_royale.2`)
+- depth 2: [The structure on the surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.3.md) (`STH_the_royale.3`)
+- depth 3: [Stuck inside](https://www.stnewhorizons.org/ai/events/STH_the_royale.4.md) (`STH_the_royale.4`)
+- depth 4: [Contact with the ship re-established](https://www.stnewhorizons.org/ai/events/STH_the_royale.5.md) (`STH_the_royale.5`)
+- depth 5: [Transporting](https://www.stnewhorizons.org/ai/events/STH_the_royale.10.md) (`STH_the_royale.10`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

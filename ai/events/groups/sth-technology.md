@@ -4,102 +4,102 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [STH_technology.0](../STH_technology.0.md) - `STH_technology.0` - Country event, 0 options, hidden, triggered only
-- [STH_technology.1](../STH_technology.1.md) - `STH_technology.1` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2](../STH_technology.2.md) - `STH_technology.2` - Country event, 0 options, hidden, triggered only
-- [STH_technology.3](../STH_technology.3.md) - `STH_technology.3` - Country event, 0 options, hidden, triggered only
-- [STH_technology.4](../STH_technology.4.md) - `STH_technology.4` - Country event, 0 options, hidden, triggered only
-- [STH_technology.5](../STH_technology.5.md) - `STH_technology.5` - Country event, 0 options, hidden, triggered only
-- [STH_technology.6](../STH_technology.6.md) - `STH_technology.6` - Country event, 0 options, hidden, triggered only
-- [STH_technology.7](../STH_technology.7.md) - `STH_technology.7` - Country event, 0 options, hidden, triggered only
-- [STH_technology.8](../STH_technology.8.md) - `STH_technology.8` - Country event, 0 options, hidden, triggered only
-- [STH_technology.9](../STH_technology.9.md) - `STH_technology.9` - Country event, 0 options, hidden, triggered only
-- [STH_technology.10](../STH_technology.10.md) - `STH_technology.10` - Country event, 0 options, hidden, triggered only
-- [STH_technology.11](../STH_technology.11.md) - `STH_technology.11` - Country event, 0 options, hidden, triggered only
-- [Warp Engine Technology Breakthrough](../STH_technology.1000.md) - `STH_technology.1000` - Country event, 4 options, triggered only
-- [Shield Technology Breakthrough](../STH_technology.1001.md) - `STH_technology.1001` - Country event, 4 options, triggered only
-- [Weapons Technology Breakthrough](../STH_technology.1002.md) - `STH_technology.1002` - Country event, 4 options, triggered only
-- [Phaser Technology Breakthrough](../STH_technology.1003.md) - `STH_technology.1003` - Country event, 5 options, triggered only
-- [Disruptor Technology Breakthrough](../STH_technology.1004.md) - `STH_technology.1004` - Country event, 6 options, triggered only
-- [Plasma Technology Breakthrough](../STH_technology.1005.md) - `STH_technology.1005` - Country event, 4 options, triggered only
-- [Anti-Proton Technology Breakthrough](../STH_technology.1006.md) - `STH_technology.1006` - Country event, 4 options, triggered only
-- [Polaron Technology Breakthrough](../STH_technology.1007.md) - `STH_technology.1007` - Country event, 4 options, triggered only
-- [Tetryon Technology Breakthrough](../STH_technology.1008.md) - `STH_technology.1008` - Country event, 4 options, triggered only
-- [Xeno-relations Technology Breakthrough](../STH_technology.1009.md) - `STH_technology.1009` - Country event, 4 options, triggered only
-- [Colonisation Technology Breakthrough](../STH_technology.1010.md) - `STH_technology.1010` - Country event, 4 options, triggered only
-- [Materials Technology Breakthrough](../STH_technology.1011.md) - `STH_technology.1011` - Country event, 6 options, triggered only
-- [Propulsion Technology Breakthrough](../STH_technology.1012.md) - `STH_technology.1012` - Country event, 4 options, triggered only
-- [Photon Technology Breakthrough](../STH_technology.1014.md) - `STH_technology.1014` - Country event, 4 options, triggered only
-- [Quantum Torpedo Technology Breakthrough](../STH_technology.1015.md) - `STH_technology.1015` - Country event, 3 options, triggered only
-- [Polaron Torpedo Technology Breakthrough](../STH_technology.1016.md) - `STH_technology.1016` - Country event, 4 options, triggered only
-- [Plasma Torpedo Technology Breakthrough](../STH_technology.1018.md) - `STH_technology.1018` - Country event, 4 options, triggered only
-- [Starship Design Breakthrough](../STH_technology.1020.md) - `STH_technology.1020` - Country event, 5 options, triggered only
-- [Anti-Proton Technology Breakthrough](../STH_technology.1021.md) - `STH_technology.1021` - Country event, 3 options, triggered only, fires once
-- [Plasma Torpedo Technology Breakthrough](../STH_technology.1022.md) - `STH_technology.1022` - Country event, 4 options, triggered only
-- [Weapons Technology Breakthrough](../STH_technology.1023.md) - `STH_technology.1023` - Country event, 5 options, triggered only
-- [Phase Interlock Specialization](../STH_technology.1030.md) - `STH_technology.1030` - Country event, 5 options, triggered only
-- [Warp-Age Weapon Miniaturization](../STH_technology.1031.md) - `STH_technology.1031` - Country event, 5 options, triggered only
-- [Warp-Age Weapon R&D](../STH_technology.1032.md) - `STH_technology.1032` - Country event, 6 options, triggered only
-- [Phase Interlock Specialization](../STH_technology.1033.md) - `STH_technology.1033` - Country event, 4 options, triggered only
-- [Destroyer Prototype](../STH_technology.1100.md) - `STH_technology.1100` - Country event, 4 options, triggered only
-- [Cruiser Prototype](../STH_technology.1101.md) - `STH_technology.1101` - Country event, 5 options, triggered only
-- [Battlecruiser Prototype](../STH_technology.1102.md) - `STH_technology.1102` - Country event, 5 options, triggered only
-- [Battleship Prototype](../STH_technology.1103.md) - `STH_technology.1103` - Country event, 5 options, triggered only
-- [Heavy Raider Prototype](../STH_technology.1104.md) - `STH_technology.1104` - Country event, 5 options, triggered only
-- [Light Cruiser Prototype](../STH_technology.1200.md) - `STH_technology.1200` - Country event, 5 options, triggered only
-- [Long-Range Explorer Prototype](../STH_technology.1201.md) - `STH_technology.1201` - Country event, 5 options, triggered only
-- [Multi-Mission Vessel Prototype](../STH_technology.1202.md) - `STH_technology.1202` - Country event, 5 options, triggered only
-- [Heavy Cruiser Prototype](../STH_technology.1203.md) - `STH_technology.1203` - Country event, 5 options, triggered only
-- [Advanced Cruiser Prototype](../STH_technology.1204.md) - `STH_technology.1204` - Country event, 5 options, triggered only
-- [Exploration Cruiser Prototype](../STH_technology.1205.md) - `STH_technology.1205` - Country event, 5 options, triggered only
-- [Heavy Escort Prototype](../STH_technology.1206.md) - `STH_technology.1206` - Country event, 5 options, triggered only
-- [Raptor Prototype](../STH_technology.1301.md) - `STH_technology.1301` - Country event, 5 options, triggered only
-- [Raider Prototype](../STH_technology.1302.md) - `STH_technology.1302` - Country event, 5 options, triggered only
-- [Battlecruiser Prototype](../STH_technology.1303.md) - `STH_technology.1303` - Country event, 5 options, triggered only
-- [Warship Prototype](../STH_technology.1304.md) - `STH_technology.1304` - Country event, 5 options, triggered only
-- [Interceptor Prototype](../STH_technology.1401.md) - `STH_technology.1401` - Country event, 5 options, triggered only
-- [Warbird Prototype](../STH_technology.1402.md) - `STH_technology.1402` - Country event, 5 options, triggered only
-- [Starbird Prototype](../STH_technology.1403.md) - `STH_technology.1403` - Country event, 5 options, triggered only
-- [Battleship Prototype](../STH_technology.1404.md) - `STH_technology.1404` - Country event, 5 options, triggered only
-- [Galactic Sponsorship](../STH_technology.1405.md) - `STH_technology.1405` - Country event, 4 options, triggered only
-- [STH_technology.1500](../STH_technology.1500.md) - `STH_technology.1500` - Country event, 0 options, hidden, triggered only
-- [Virtuoso](../STH_technology.1501.md) - `STH_technology.1501` - Country event, 1 option, triggered only
-- [Virtuoso](../STH_technology.1502.md) - `STH_technology.1502` - Country event, 1 option, triggered only
-- [Hologram in a bottle](../STH_technology.1510.md) - `STH_technology.1510` - Country event, 1 option, triggered only
-- [STH_technology.1600](../STH_technology.1600.md) - `STH_technology.1600` - Country event, 0 options, hidden, triggered only
-- [Deep Space Stations](../STH_technology.1605.md) - `STH_technology.1605` - Country event, 1 option, triggered only, fires once
-- [STH_technology.1650](../STH_technology.1650.md) - `STH_technology.1650` - Country event, 0 options, hidden, triggered only, fires once
-- [STH_technology.1700](../STH_technology.1700.md) - `STH_technology.1700` - Ship event, 0 options, hidden, triggered only
-- [STH_technology.1720](../STH_technology.1720.md) - `STH_technology.1720` - Country event, 0 options, hidden, triggered only, fires once
-- [STH_technology.1721](../STH_technology.1721.md) - `STH_technology.1721` - Country event, 0 options, hidden, triggered only, fires once
-- [STH_technology.1722](../STH_technology.1722.md) - `STH_technology.1722` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2000](../STH_technology.2000.md) - `STH_technology.2000` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2001](../STH_technology.2001.md) - `STH_technology.2001` - Country event, 0 options, hidden, triggered only
-- [Temporal Potential](../STH_technology.2003.md) - `STH_technology.2003` - Country event, 1 option, triggered only
-- [STH_technology.2004](../STH_technology.2004.md) - `STH_technology.2004` - Country event, 0 options, hidden, triggered only
-- [Strength through Purity](../STH_technology.2005.md) - `STH_technology.2005` - Country event, 1 option, triggered only
-- [STH_technology.2010](../STH_technology.2010.md) - `STH_technology.2010` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2011](../STH_technology.2011.md) - `STH_technology.2011` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2012](../STH_technology.2012.md) - `STH_technology.2012` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2013](../STH_technology.2013.md) - `STH_technology.2013` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2014](../STH_technology.2014.md) - `STH_technology.2014` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2015](../STH_technology.2015.md) - `STH_technology.2015` - Country event, 0 options, hidden, triggered only
-- [STH_technology.2020](../STH_technology.2020.md) - `STH_technology.2020` - Country event, 0 options, hidden, triggered only
-- [STH_technology.3000](../STH_technology.3000.md) - `STH_technology.3000` - Ship event, 0 options, hidden, triggered only
-- [STH_technology.3001](../STH_technology.3001.md) - `STH_technology.3001` - Ship event, 0 options, hidden, triggered only
-- [Navigation Failure](../STH_technology.3010.md) - `STH_technology.3010` - Ship event, 1 option, triggered only
-- [Hull Damage](../STH_technology.3011.md) - `STH_technology.3011` - Ship event, 1 option, triggered only
-- [Drive Failure](../STH_technology.3012.md) - `STH_technology.3012` - Ship event, 1 option, triggered only
-- [Systems Failure](../STH_technology.3013.md) - `STH_technology.3013` - Ship event, 1 option, triggered only
-- [Thrusters Failure](../STH_technology.3014.md) - `STH_technology.3014` - Ship event, 1 option, triggered only
-- [Ship Failure](../STH_technology.3015.md) - `STH_technology.3015` - Ship event, 1 option, triggered only
-- [STH_technology.3020](../STH_technology.3020.md) - `STH_technology.3020` - Ship event, 0 options, hidden, triggered only
-- [STH_technology.3021](../STH_technology.3021.md) - `STH_technology.3021` - Ship event, 0 options, hidden, triggered only
-- [Warp Drive Overload - Hull Damage](../STH_technology.3022.md) - `STH_technology.3022` - Ship event, 1 option, triggered only
-- [Warp Drive Overload - Warp Drive](../STH_technology.3023.md) - `STH_technology.3023` - Ship event, 1 option, triggered only
-- [Warp Drive Overload - Major Power loss!](../STH_technology.3024.md) - `STH_technology.3024` - Ship event, 1 option, triggered only
-- [Warp Drive Overload](../STH_technology.3025.md) - `STH_technology.3025` - Ship event, 1 option, triggered only
-- [Warp 2.0](../STH_technology.3030.md) - `STH_technology.3030` - Country event, 1 option, triggered only
-- [STH_technology.5000](../STH_technology.5000.md) - `STH_technology.5000` - Country event, 0 options, hidden, triggered only
+- [STH_technology.0](https://www.stnewhorizons.org/ai/events/STH_technology.0.md) - `STH_technology.0` - Country event, 0 options, hidden, triggered only
+- [STH_technology.1](https://www.stnewhorizons.org/ai/events/STH_technology.1.md) - `STH_technology.1` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2](https://www.stnewhorizons.org/ai/events/STH_technology.2.md) - `STH_technology.2` - Country event, 0 options, hidden, triggered only
+- [STH_technology.3](https://www.stnewhorizons.org/ai/events/STH_technology.3.md) - `STH_technology.3` - Country event, 0 options, hidden, triggered only
+- [STH_technology.4](https://www.stnewhorizons.org/ai/events/STH_technology.4.md) - `STH_technology.4` - Country event, 0 options, hidden, triggered only
+- [STH_technology.5](https://www.stnewhorizons.org/ai/events/STH_technology.5.md) - `STH_technology.5` - Country event, 0 options, hidden, triggered only
+- [STH_technology.6](https://www.stnewhorizons.org/ai/events/STH_technology.6.md) - `STH_technology.6` - Country event, 0 options, hidden, triggered only
+- [STH_technology.7](https://www.stnewhorizons.org/ai/events/STH_technology.7.md) - `STH_technology.7` - Country event, 0 options, hidden, triggered only
+- [STH_technology.8](https://www.stnewhorizons.org/ai/events/STH_technology.8.md) - `STH_technology.8` - Country event, 0 options, hidden, triggered only
+- [STH_technology.9](https://www.stnewhorizons.org/ai/events/STH_technology.9.md) - `STH_technology.9` - Country event, 0 options, hidden, triggered only
+- [STH_technology.10](https://www.stnewhorizons.org/ai/events/STH_technology.10.md) - `STH_technology.10` - Country event, 0 options, hidden, triggered only
+- [STH_technology.11](https://www.stnewhorizons.org/ai/events/STH_technology.11.md) - `STH_technology.11` - Country event, 0 options, hidden, triggered only
+- [Warp Engine Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1000.md) - `STH_technology.1000` - Country event, 4 options, triggered only
+- [Shield Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) - `STH_technology.1001` - Country event, 4 options, triggered only
+- [Weapons Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1002.md) - `STH_technology.1002` - Country event, 4 options, triggered only
+- [Phaser Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1003.md) - `STH_technology.1003` - Country event, 5 options, triggered only
+- [Disruptor Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1004.md) - `STH_technology.1004` - Country event, 6 options, triggered only
+- [Plasma Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1005.md) - `STH_technology.1005` - Country event, 4 options, triggered only
+- [Anti-Proton Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1006.md) - `STH_technology.1006` - Country event, 4 options, triggered only
+- [Polaron Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1007.md) - `STH_technology.1007` - Country event, 4 options, triggered only
+- [Tetryon Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1008.md) - `STH_technology.1008` - Country event, 4 options, triggered only
+- [Xeno-relations Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1009.md) - `STH_technology.1009` - Country event, 4 options, triggered only
+- [Colonisation Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1010.md) - `STH_technology.1010` - Country event, 4 options, triggered only
+- [Materials Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1011.md) - `STH_technology.1011` - Country event, 6 options, triggered only
+- [Propulsion Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1012.md) - `STH_technology.1012` - Country event, 4 options, triggered only
+- [Photon Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1014.md) - `STH_technology.1014` - Country event, 4 options, triggered only
+- [Quantum Torpedo Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1015.md) - `STH_technology.1015` - Country event, 3 options, triggered only
+- [Polaron Torpedo Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1016.md) - `STH_technology.1016` - Country event, 4 options, triggered only
+- [Plasma Torpedo Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1018.md) - `STH_technology.1018` - Country event, 4 options, triggered only
+- [Starship Design Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1020.md) - `STH_technology.1020` - Country event, 5 options, triggered only
+- [Anti-Proton Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1021.md) - `STH_technology.1021` - Country event, 3 options, triggered only, fires once
+- [Plasma Torpedo Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1022.md) - `STH_technology.1022` - Country event, 4 options, triggered only
+- [Weapons Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1023.md) - `STH_technology.1023` - Country event, 5 options, triggered only
+- [Phase Interlock Specialization](https://www.stnewhorizons.org/ai/events/STH_technology.1030.md) - `STH_technology.1030` - Country event, 5 options, triggered only
+- [Warp-Age Weapon Miniaturization](https://www.stnewhorizons.org/ai/events/STH_technology.1031.md) - `STH_technology.1031` - Country event, 5 options, triggered only
+- [Warp-Age Weapon R&D](https://www.stnewhorizons.org/ai/events/STH_technology.1032.md) - `STH_technology.1032` - Country event, 6 options, triggered only
+- [Phase Interlock Specialization](https://www.stnewhorizons.org/ai/events/STH_technology.1033.md) - `STH_technology.1033` - Country event, 4 options, triggered only
+- [Destroyer Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1100.md) - `STH_technology.1100` - Country event, 4 options, triggered only
+- [Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1101.md) - `STH_technology.1101` - Country event, 5 options, triggered only
+- [Battlecruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1102.md) - `STH_technology.1102` - Country event, 5 options, triggered only
+- [Battleship Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1103.md) - `STH_technology.1103` - Country event, 5 options, triggered only
+- [Heavy Raider Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1104.md) - `STH_technology.1104` - Country event, 5 options, triggered only
+- [Light Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1200.md) - `STH_technology.1200` - Country event, 5 options, triggered only
+- [Long-Range Explorer Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1201.md) - `STH_technology.1201` - Country event, 5 options, triggered only
+- [Multi-Mission Vessel Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1202.md) - `STH_technology.1202` - Country event, 5 options, triggered only
+- [Heavy Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1203.md) - `STH_technology.1203` - Country event, 5 options, triggered only
+- [Advanced Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1204.md) - `STH_technology.1204` - Country event, 5 options, triggered only
+- [Exploration Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1205.md) - `STH_technology.1205` - Country event, 5 options, triggered only
+- [Heavy Escort Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1206.md) - `STH_technology.1206` - Country event, 5 options, triggered only
+- [Raptor Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1301.md) - `STH_technology.1301` - Country event, 5 options, triggered only
+- [Raider Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1302.md) - `STH_technology.1302` - Country event, 5 options, triggered only
+- [Battlecruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1303.md) - `STH_technology.1303` - Country event, 5 options, triggered only
+- [Warship Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1304.md) - `STH_technology.1304` - Country event, 5 options, triggered only
+- [Interceptor Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1401.md) - `STH_technology.1401` - Country event, 5 options, triggered only
+- [Warbird Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1402.md) - `STH_technology.1402` - Country event, 5 options, triggered only
+- [Starbird Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1403.md) - `STH_technology.1403` - Country event, 5 options, triggered only
+- [Battleship Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1404.md) - `STH_technology.1404` - Country event, 5 options, triggered only
+- [Galactic Sponsorship](https://www.stnewhorizons.org/ai/events/STH_technology.1405.md) - `STH_technology.1405` - Country event, 4 options, triggered only
+- [STH_technology.1500](https://www.stnewhorizons.org/ai/events/STH_technology.1500.md) - `STH_technology.1500` - Country event, 0 options, hidden, triggered only
+- [Virtuoso](https://www.stnewhorizons.org/ai/events/STH_technology.1501.md) - `STH_technology.1501` - Country event, 1 option, triggered only
+- [Virtuoso](https://www.stnewhorizons.org/ai/events/STH_technology.1502.md) - `STH_technology.1502` - Country event, 1 option, triggered only
+- [Hologram in a bottle](https://www.stnewhorizons.org/ai/events/STH_technology.1510.md) - `STH_technology.1510` - Country event, 1 option, triggered only
+- [STH_technology.1600](https://www.stnewhorizons.org/ai/events/STH_technology.1600.md) - `STH_technology.1600` - Country event, 0 options, hidden, triggered only
+- [Deep Space Stations](https://www.stnewhorizons.org/ai/events/STH_technology.1605.md) - `STH_technology.1605` - Country event, 1 option, triggered only, fires once
+- [STH_technology.1650](https://www.stnewhorizons.org/ai/events/STH_technology.1650.md) - `STH_technology.1650` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_technology.1700](https://www.stnewhorizons.org/ai/events/STH_technology.1700.md) - `STH_technology.1700` - Ship event, 0 options, hidden, triggered only
+- [STH_technology.1720](https://www.stnewhorizons.org/ai/events/STH_technology.1720.md) - `STH_technology.1720` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_technology.1721](https://www.stnewhorizons.org/ai/events/STH_technology.1721.md) - `STH_technology.1721` - Country event, 0 options, hidden, triggered only, fires once
+- [STH_technology.1722](https://www.stnewhorizons.org/ai/events/STH_technology.1722.md) - `STH_technology.1722` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2000](https://www.stnewhorizons.org/ai/events/STH_technology.2000.md) - `STH_technology.2000` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2001](https://www.stnewhorizons.org/ai/events/STH_technology.2001.md) - `STH_technology.2001` - Country event, 0 options, hidden, triggered only
+- [Temporal Potential](https://www.stnewhorizons.org/ai/events/STH_technology.2003.md) - `STH_technology.2003` - Country event, 1 option, triggered only
+- [STH_technology.2004](https://www.stnewhorizons.org/ai/events/STH_technology.2004.md) - `STH_technology.2004` - Country event, 0 options, hidden, triggered only
+- [Strength through Purity](https://www.stnewhorizons.org/ai/events/STH_technology.2005.md) - `STH_technology.2005` - Country event, 1 option, triggered only
+- [STH_technology.2010](https://www.stnewhorizons.org/ai/events/STH_technology.2010.md) - `STH_technology.2010` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2011](https://www.stnewhorizons.org/ai/events/STH_technology.2011.md) - `STH_technology.2011` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2012](https://www.stnewhorizons.org/ai/events/STH_technology.2012.md) - `STH_technology.2012` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2013](https://www.stnewhorizons.org/ai/events/STH_technology.2013.md) - `STH_technology.2013` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2014](https://www.stnewhorizons.org/ai/events/STH_technology.2014.md) - `STH_technology.2014` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2015](https://www.stnewhorizons.org/ai/events/STH_technology.2015.md) - `STH_technology.2015` - Country event, 0 options, hidden, triggered only
+- [STH_technology.2020](https://www.stnewhorizons.org/ai/events/STH_technology.2020.md) - `STH_technology.2020` - Country event, 0 options, hidden, triggered only
+- [STH_technology.3000](https://www.stnewhorizons.org/ai/events/STH_technology.3000.md) - `STH_technology.3000` - Ship event, 0 options, hidden, triggered only
+- [STH_technology.3001](https://www.stnewhorizons.org/ai/events/STH_technology.3001.md) - `STH_technology.3001` - Ship event, 0 options, hidden, triggered only
+- [Navigation Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3010.md) - `STH_technology.3010` - Ship event, 1 option, triggered only
+- [Hull Damage](https://www.stnewhorizons.org/ai/events/STH_technology.3011.md) - `STH_technology.3011` - Ship event, 1 option, triggered only
+- [Drive Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3012.md) - `STH_technology.3012` - Ship event, 1 option, triggered only
+- [Systems Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3013.md) - `STH_technology.3013` - Ship event, 1 option, triggered only
+- [Thrusters Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3014.md) - `STH_technology.3014` - Ship event, 1 option, triggered only
+- [Ship Failure](https://www.stnewhorizons.org/ai/events/STH_technology.3015.md) - `STH_technology.3015` - Ship event, 1 option, triggered only
+- [STH_technology.3020](https://www.stnewhorizons.org/ai/events/STH_technology.3020.md) - `STH_technology.3020` - Ship event, 0 options, hidden, triggered only
+- [STH_technology.3021](https://www.stnewhorizons.org/ai/events/STH_technology.3021.md) - `STH_technology.3021` - Ship event, 0 options, hidden, triggered only
+- [Warp Drive Overload - Hull Damage](https://www.stnewhorizons.org/ai/events/STH_technology.3022.md) - `STH_technology.3022` - Ship event, 1 option, triggered only
+- [Warp Drive Overload - Warp Drive](https://www.stnewhorizons.org/ai/events/STH_technology.3023.md) - `STH_technology.3023` - Ship event, 1 option, triggered only
+- [Warp Drive Overload - Major Power loss!](https://www.stnewhorizons.org/ai/events/STH_technology.3024.md) - `STH_technology.3024` - Ship event, 1 option, triggered only
+- [Warp Drive Overload](https://www.stnewhorizons.org/ai/events/STH_technology.3025.md) - `STH_technology.3025` - Ship event, 1 option, triggered only
+- [Warp 2.0](https://www.stnewhorizons.org/ai/events/STH_technology.3030.md) - `STH_technology.3030` - Country event, 1 option, triggered only
+- [STH_technology.5000](https://www.stnewhorizons.org/ai/events/STH_technology.5000.md) - `STH_technology.5000` - Country event, 0 options, hidden, triggered only

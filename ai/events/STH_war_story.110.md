@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.110`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.110](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.110)
 
 ## Properties
@@ -60,11 +60,11 @@ Button text key: `STH_war_story.110.a`
 ### Effects
 
 - Set country flag *"cheron_plan_aggressive"*
-- Trigger event [STH_war_story.112](STH_war_story.112.md) after 1 days
+- Trigger event [STH_war_story.112](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md) after 1 days
 
 ### Triggers events
 
-- [`STH_war_story.112`](STH_war_story.112.md)
+- [`STH_war_story.112`](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md)
 
 ### Flags set
 
@@ -77,11 +77,11 @@ Button text key: `STH_war_story.110.b`
 ### Effects
 
 - Set country flag *"cheron_plan_measured"*
-- Trigger event [STH_war_story.112](STH_war_story.112.md) after 1 days
+- Trigger event [STH_war_story.112](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md) after 1 days
 
 ### Triggers events
 
-- [`STH_war_story.112`](STH_war_story.112.md)
+- [`STH_war_story.112`](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md)
 
 ### Flags set
 
@@ -94,11 +94,11 @@ Button text key: `STH_war_story.110.c`
 ### Effects
 
 - Set country flag *"cheron_plan_logistical"*
-- Trigger event [STH_war_story.112](STH_war_story.112.md) after 1 days
+- Trigger event [STH_war_story.112](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md) after 1 days
 
 ### Triggers events
 
-- [`STH_war_story.112`](STH_war_story.112.md)
+- [`STH_war_story.112`](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md)
 
 ### Flags set
 
@@ -123,11 +123,11 @@ The option is only shown if:
     - **Where:**
       - Country flag *"andorian_empire"* is set OR Country flag *"cop_andoria"* is set
     - Remember this as target *"cheron_andorian_delegate"*
-  - Trigger event [STH_war_story.111](STH_war_story.111.md) after 1 days
+  - Trigger event [STH_war_story.111](https://www.stnewhorizons.org/ai/events/STH_war_story.111.md) after 1 days
 
 ### Triggers events
 
-- [Andorian Intelligence Review](STH_war_story.111.md) (`STH_war_story.111`)
+- [Andorian Intelligence Review](https://www.stnewhorizons.org/ai/events/STH_war_story.111.md) (`STH_war_story.111`)
 
 ### Flags set
 
@@ -137,26 +137,26 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`) - via option 1 "We will defend ourselves."
-- [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`) - via option 2 "We declare War!"
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`) - via option 1 "We will defend ourselves."
+- [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`) - via option 2 "We declare War!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Andorian Intelligence Review](STH_war_story.111.md) (`STH_war_story.111`) - from option 4
-- [`STH_war_story.112`](STH_war_story.112.md) - from option 1, option 2, option 3
+- [Andorian Intelligence Review](https://www.stnewhorizons.org/ai/events/STH_war_story.111.md) (`STH_war_story.111`) - from option 4
+- [`STH_war_story.112`](https://www.stnewhorizons.org/ai/events/STH_war_story.112.md) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [Federation War Council](STH_war_story.110.md) (`STH_war_story.110`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [Federation War Council](https://www.stnewhorizons.org/ai/events/STH_war_story.110.md) (`STH_war_story.110`) <- **this event**
 
 ## Flags set by this event
 
@@ -164,4 +164,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

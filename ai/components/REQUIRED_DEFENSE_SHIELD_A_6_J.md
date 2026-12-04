@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_DEFENSE_SHIELD_A_6_J`
-- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 2)](groups/utility.small.component-set-required-defense.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_defense (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-defense.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_6_J](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_DEFENSE_SHIELD_A_6_J)
 
 ## Properties
@@ -38,7 +38,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Interphased Shielding Grid](../tech/tech_physics_interphased_105.md) (`tech_physics_interphased_105`)
+- [Interphased Shielding Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_interphased_105.md) (`tech_physics_interphased_105`)
 
 ## Resources
 
@@ -57,9 +57,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-10 Chromodynamic Covariant Mk. VII Shields](REQUIRED_DEFENSE_SHIELD_A_7_J.md) (`REQUIRED_DEFENSE_SHIELD_A_7_J`)
-- **Upgraded from:** [Type-10 Covariant Shields V](REQUIRED_DEFENSE_SHIELD_A_5_J.md) (`REQUIRED_DEFENSE_SHIELD_A_5_J`)
-- **Upgrade path from here:** Type-10 Covariant Shields VI -> [Type-10 Chromodynamic Covariant Mk. VII Shields](REQUIRED_DEFENSE_SHIELD_A_7_J.md) (`REQUIRED_DEFENSE_SHIELD_A_7_J`) -> [Type-10 Chromodynamic Covariant Mk. VIII Shields](REQUIRED_DEFENSE_SHIELD_A_8_J.md) (`REQUIRED_DEFENSE_SHIELD_A_8_J`) -> [Type-10 Temporal Shields v1a](REQUIRED_DEFENSE_SHIELD_A_9_J.md) (`REQUIRED_DEFENSE_SHIELD_A_9_J`)
+- **Upgrades to:** [Type-10 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_J.md) (`REQUIRED_DEFENSE_SHIELD_A_7_J`)
+- **Upgraded from:** [Type-10 Covariant Shields V](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_5_J.md) (`REQUIRED_DEFENSE_SHIELD_A_5_J`)
+- **Upgrade path from here:** Type-10 Covariant Shields VI -> [Type-10 Chromodynamic Covariant Mk. VII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_7_J.md) (`REQUIRED_DEFENSE_SHIELD_A_7_J`) -> [Type-10 Chromodynamic Covariant Mk. VIII Shields](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_8_J.md) (`REQUIRED_DEFENSE_SHIELD_A_8_J`) -> [Type-10 Temporal Shields v1a](https://www.stnewhorizons.org/ai/components/REQUIRED_DEFENSE_SHIELD_A_9_J.md) (`REQUIRED_DEFENSE_SHIELD_A_9_J`)
 
 ## Same component set
 
@@ -67,4 +67,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

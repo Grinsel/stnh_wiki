@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_184`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_184](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_184)
 
 ## Properties
@@ -26,8 +26,8 @@ Utilising chroniton particles we can project a shell around our vessels that wil
 
 All of these must be researched first:
 
-- [Manheim Gravity/Time interactions](tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
-- [Spatial Displacement Cloaking](tech_physics_field_manipulation_183.md) (`tech_physics_field_manipulation_183`)
+- [Manheim Gravity/Time interactions](https://www.stnewhorizons.org/ai/tech/tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
+- [Spatial Displacement Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_183.md) (`tech_physics_field_manipulation_183`)
 
 ## Leads to
 
@@ -49,9 +49,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Temporal Energy Cloak](../components/required_science_generic_cloak_3.md) (`required_science_generic_cloak_3`)
-- [Temporal Energy Cloak](../components/required_tactical_generic_cloak_3.md) (`required_tactical_generic_cloak_3`)
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/components/required_science_generic_cloak_3.md) (`required_science_generic_cloak_3`)
+- [Temporal Energy Cloak](https://www.stnewhorizons.org/ai/components/required_tactical_generic_cloak_3.md) (`required_tactical_generic_cloak_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

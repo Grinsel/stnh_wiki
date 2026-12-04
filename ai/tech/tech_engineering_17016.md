@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_17016`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_17016](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_17016)
 
 ## Properties
@@ -36,8 +36,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +900 Ship Hull Points (`ship_hull_add` = `900`; via component [Chroniton Displacement Shielding](../components/utility_small_forcefield_7.md) (`utility_small_forcefield_7`))
-- +1500 Shield Hit Points (`ship_shield_add` = `1500`; via component [Chroniton Displacement Shielding](../components/utility_small_forcefield_7.md) (`utility_small_forcefield_7`))
+- +900 Ship Hull Points (`ship_hull_add` = `900`; via component [Chroniton Displacement Shielding](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_7.md) (`utility_small_forcefield_7`))
+- +1500 Shield Hit Points (`ship_shield_add` = `1500`; via component [Chroniton Displacement Shielding](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_7.md) (`utility_small_forcefield_7`))
 
 ## Unlocks
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Chroniton Displacement Shielding](../components/utility_small_forcefield_7.md) (`utility_small_forcefield_7`)
+- [Chroniton Displacement Shielding](https://www.stnewhorizons.org/ai/components/utility_small_forcefield_7.md) (`utility_small_forcefield_7`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_RESONANCE_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_RESONANCE_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_RESONANCE_TORPEDO_1)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Resonance Torpedo: 10 Isotons
 
 Technologies required to use this component:
 
-- [Resonance Torpedo](../tech/tech_engineering_rocketry_1681.md) (`tech_engineering_rocketry_1681`)
+- [Resonance Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1681.md) (`tech_engineering_rocketry_1681`)
 
 ## Resources
 
@@ -47,9 +47,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Harmonic Resonance Torpedo](TORPEDO_B_RESONANCE_TORPEDO_2.md) (`TORPEDO_B_RESONANCE_TORPEDO_2`)
-- **Upgrade path from here:** Light Resonance Torpedo -> [Light Harmonic Resonance Torpedo](TORPEDO_B_RESONANCE_TORPEDO_2.md) (`TORPEDO_B_RESONANCE_TORPEDO_2`) -> [Light Calabi-Yau Manifold Torpedo](TORPEDO_B_RESONANCE_TORPEDO_3.md) (`TORPEDO_B_RESONANCE_TORPEDO_3`) -> [Light Hyper-Harmonics Torpedo](TORPEDO_B_RESONANCE_TORPEDO_4.md) (`TORPEDO_B_RESONANCE_TORPEDO_4`)
+- **Upgrades to:** [Light Harmonic Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_RESONANCE_TORPEDO_2.md) (`TORPEDO_B_RESONANCE_TORPEDO_2`)
+- **Upgrade path from here:** Light Resonance Torpedo -> [Light Harmonic Resonance Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_RESONANCE_TORPEDO_2.md) (`TORPEDO_B_RESONANCE_TORPEDO_2`) -> [Light Calabi-Yau Manifold Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_RESONANCE_TORPEDO_3.md) (`TORPEDO_B_RESONANCE_TORPEDO_3`) -> [Light Hyper-Harmonics Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_B_RESONANCE_TORPEDO_4.md) (`TORPEDO_B_RESONANCE_TORPEDO_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

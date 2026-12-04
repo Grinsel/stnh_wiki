@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_mobile_409`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_mobile_409](https://www.stnewhorizons.org/tech.html?focus=tech_society_mobile_409)
 
 ## Properties
@@ -26,13 +26,13 @@ Due to our constant studies of field repairs we think we have made a significant
 
 All of these must be researched first:
 
-- [Tricyclic Life Support System](tech_society_02260.md) (`tech_society_02260`)
+- [Tricyclic Life Support System](https://www.stnewhorizons.org/ai/tech/tech_society_02260.md) (`tech_society_02260`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Emergency Command Hologram](tech_society_02261.md) (`tech_society_02261`)
+- [Emergency Command Hologram](https://www.stnewhorizons.org/ai/tech/tech_society_02261.md) (`tech_society_02261`)
 
 ## Effects (9)
 
@@ -40,18 +40,18 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +7.50 Daily Hull Regen (`ship_hull_regen_add_static` = `7.5`; via component [Crew Suites](../components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.002`; via component [Crew Suites](../components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
-- +500% Docked Ship Hull Repair Speed (`ship_repair_hull_mult` = `5`; via component [Crew Suites](../components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
-- +9.00 Daily Armor Regen (`ship_armor_regen_add_static` = `9`; via component [Operations Station III](../components/utility_aux_operation_3.md) (`utility_aux_operation_3`))
-- +9.00 Daily Hull Regen (`ship_hull_regen_add_static` = `9`; via component [Operations Station III](../components/utility_aux_operation_3.md) (`utility_aux_operation_3`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Operations Station III](../components/utility_aux_operation_3.md) (`utility_aux_operation_3`))
-- +3.00 Daily Hull Regen (`ship_hull_regen_add_static` = `3`; via component [Mobile Repair Depot](../components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`))
-- +3.00 Daily Armor Regen (`ship_armor_regen_add_static` = `3`; via component [Mobile Repair Depot](../components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`))
+- +7.50 Daily Hull Regen (`ship_hull_regen_add_static` = `7.5`; via component [Crew Suites](https://www.stnewhorizons.org/ai/components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.002`; via component [Crew Suites](https://www.stnewhorizons.org/ai/components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
+- +500% Docked Ship Hull Repair Speed (`ship_repair_hull_mult` = `5`; via component [Crew Suites](https://www.stnewhorizons.org/ai/components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
+- +9.00 Daily Armor Regen (`ship_armor_regen_add_static` = `9`; via component [Operations Station III](https://www.stnewhorizons.org/ai/components/utility_aux_operation_3.md) (`utility_aux_operation_3`))
+- +9.00 Daily Hull Regen (`ship_hull_regen_add_static` = `9`; via component [Operations Station III](https://www.stnewhorizons.org/ai/components/utility_aux_operation_3.md) (`utility_aux_operation_3`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Operations Station III](https://www.stnewhorizons.org/ai/components/utility_aux_operation_3.md) (`utility_aux_operation_3`))
+- +3.00 Daily Hull Regen (`ship_hull_regen_add_static` = `3`; via component [Mobile Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`))
+- +3.00 Daily Armor Regen (`ship_armor_regen_add_static` = `3`; via component [Mobile Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`))
 
 ### Economy
 
-- -5% Ships Energy Upkeep (`ships_energy_upkeep_mult` = `-0.05`; via component [Crew Suites](../components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
+- -5% Ships Energy Upkeep (`ships_energy_upkeep_mult` = `-0.05`; via component [Crew Suites](https://www.stnewhorizons.org/ai/components/utility_aux_crew_4.md) (`utility_aux_crew_4`))
 
 ## Unlocks
 
@@ -65,10 +65,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Mobile Repair Depot](../components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`)
-- [Crew Suites](../components/utility_aux_crew_4.md) (`utility_aux_crew_4`)
-- [Operations Station III](../components/utility_aux_operation_3.md) (`utility_aux_operation_3`)
+- [Mobile Repair Depot](https://www.stnewhorizons.org/ai/components/required_aura_battleship_repair_2.md) (`required_aura_battleship_repair_2`)
+- [Crew Suites](https://www.stnewhorizons.org/ai/components/utility_aux_crew_4.md) (`utility_aux_crew_4`)
+- [Operations Station III](https://www.stnewhorizons.org/ai/components/utility_aux_operation_3.md) (`utility_aux_operation_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

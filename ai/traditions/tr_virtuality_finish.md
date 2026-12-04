@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_virtuality_finish`
-- **Listed in:** [Traditions > Virtuality Traditions](index.md)
+- **Listed in:** [Traditions > Virtuality Traditions](https://www.stnewhorizons.org/ai/traditions/groups/virtuality-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_virtuality_finish](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_virtuality_finish)
 
 ## Properties
@@ -17,9 +17,9 @@
 
 The whole tree:
 
-- Adoption bonus: [Virtuality Traditions](tr_virtuality_adopt.md) (`tr_virtuality_adopt`)
-- Completion bonus: [Virtuality Traditions Finished](tr_virtuality_finish.md) (`tr_virtuality_finish`)
+- Adoption bonus: [Virtuality Traditions](https://www.stnewhorizons.org/ai/traditions/tr_virtuality_adopt.md) (`tr_virtuality_adopt`)
+- Completion bonus: [Virtuality Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_virtuality_finish.md) (`tr_virtuality_finish`)
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

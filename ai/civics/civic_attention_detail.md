@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_attention_detail`
-- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > New Horizons civics (sth_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/new-horizons-civics-sth-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_attention_detail](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_attention_detail)
 
 ## Properties
@@ -38,15 +38,15 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Corporatocracy](../governments/gov_sheliak_corporate.md) (`gov_sheliak_corporate`) - in: requirements
+- [Corporatocracy](https://www.stnewhorizons.org/ai/governments/gov_sheliak_corporate.md) (`gov_sheliak_corporate`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Medusan Corporium](../empires/MedusanCorporium.md) (`MedusanCorporium`) - as civic
-- [Sheliak Corporate](../empires/SheliakCorporate.md) (`SheliakCorporate`) - as civic
+- [Medusan Corporium](https://www.stnewhorizons.org/ai/empires/MedusanCorporium.md) (`MedusanCorporium`) - as civic
+- [Sheliak Corporate](https://www.stnewhorizons.org/ai/empires/SheliakCorporate.md) (`SheliakCorporate`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

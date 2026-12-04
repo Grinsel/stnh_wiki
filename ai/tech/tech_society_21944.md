@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21944`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21944](https://www.stnewhorizons.org/tech.html?focus=tech_society_21944)
 
 ## Properties
@@ -26,14 +26,14 @@ Utilising the entirity of a solid world for biomass production requires new tech
 
 All of these must be researched first:
 
-- [Inter-dimensional Breach extension](tech_society_21943.md) (`tech_society_21943`)
-- [Hatching Chamber](tech_society_21936.md) (`tech_society_21936`)
+- [Inter-dimensional Breach extension](https://www.stnewhorizons.org/ai/tech/tech_society_21943.md) (`tech_society_21943`)
+- [Hatching Chamber](https://www.stnewhorizons.org/ai/tech/tech_society_21936.md) (`tech_society_21936`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Inter-dimensional Breach Stability](tech_society_21945.md) (`tech_society_21945`)
+- [Inter-dimensional Breach Stability](https://www.stnewhorizons.org/ai/tech/tech_society_21945.md) (`tech_society_21945`)
 
 ## Effects
 
@@ -45,4 +45,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

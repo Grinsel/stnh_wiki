@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_resource_silo_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resource_silo_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_resource_silo_1)
 
 ## Properties
@@ -24,16 +24,16 @@ Resource Building A large storage facility with built in transfer pads, filled w
 
 All of these technologies must be researched before the building becomes available:
 
-- [Zero Compression Techniques](../tech/tech_engineering_zero_583.md) (`tech_engineering_zero_583`)
+- [Zero Compression Techniques](https://www.stnewhorizons.org/ai/tech/tech_engineering_zero_583.md) (`tech_engineering_zero_583`)
 
 ## Upgrades To
 
-- [Bank of Bolias Branch](building_bolias_bank_2.md) (`building_bolias_bank_2`)
+- [Bank of Bolias Branch](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_2.md) (`building_bolias_bank_2`)
 
 ## Upgrade chain (2 levels)
 
-1. [Storage Silo](building_resource_silo_1.md) (`building_resource_silo_1`) (this building)
-2. [Bank of Bolias Branch](building_bolias_bank_2.md) (`building_bolias_bank_2`)
+1. [Storage Silo](https://www.stnewhorizons.org/ai/buildings/building_resource_silo_1.md) (`building_resource_silo_1`) (this building)
+2. [Bank of Bolias Branch](https://www.stnewhorizons.org/ai/buildings/building_bolias_bank_2.md) (`building_bolias_bank_2`)
 
 ## Resources
 
@@ -49,13 +49,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Custodian Drone](../jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
+- [Custodian Drone](https://www.stnewhorizons.org/ai/jobs/maintenance_drone_robot.md) (`maintenance_drone_robot`): +100 (triggered planet modifier, only while its condition is met)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -77,4 +77,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

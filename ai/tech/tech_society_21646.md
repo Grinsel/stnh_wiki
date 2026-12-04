@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21646`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21646](https://www.stnewhorizons.org/tech.html?focus=tech_society_21646)
 
 ## Properties
@@ -26,13 +26,13 @@ The harmful radiation and rays of energy weaponry require a thicker, more viscou
 
 All of these must be researched first:
 
-- [Self-Aware Ship Material](tech_society_02495.md) (`tech_society_02495`)
+- [Self-Aware Ship Material](https://www.stnewhorizons.org/ai/tech/tech_society_02495.md) (`tech_society_02495`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Chitin Hull](tech_society_02496.md) (`tech_society_02496`)
+- [Chitin Hull](https://www.stnewhorizons.org/ai/tech/tech_society_02496.md) (`tech_society_02496`)
 
 ## Effects
 
@@ -44,4 +44,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

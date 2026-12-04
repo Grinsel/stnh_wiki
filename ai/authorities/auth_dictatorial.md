@@ -2,7 +2,7 @@
 
 - **Type:** Authority
 - **ID:** `auth_dictatorial`
-- **Listed in:** [Authorities](index.md)
+- **Listed in:** [Authorities](https://www.stnewhorizons.org/ai/authorities/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_dictatorial](https://www.stnewhorizons.org/governments.html?tab=authorities&select=auth_dictatorial)
 
 ## Properties
@@ -48,53 +48,53 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (17)
 
-- [Bandit Kingdom](../governments/gov_bandit_kingdom.md) (`gov_bandit_kingdom`) - in: requirements
-- [Constitutional Dictatorship](../governments/gov_constitutional_dictatorship.md) (`gov_constitutional_dictatorship`) - in: requirements
-- [Dictatorial Alignment](../governments/gov_cyber_dictatorial_collectivist.md) (`gov_cyber_dictatorial_collectivist`) - in: requirements
-- [Dictatorial Cybervision](../governments/gov_cyber_dictatorial_individualist.md) (`gov_cyber_dictatorial_individualist`) - in: requirements
-- [Dictatorial Indoctrination](../governments/gov_synth_dictatorship_virtual.md) (`gov_synth_dictatorship_virtual`) - in: requirements
-- [Dictatorial Manifold](../governments/gov_synth_dictatorship_physical.md) (`gov_synth_dictatorship_physical`) - in: requirements
-- [Divine Technocracy](../governments/gov_cyber_creed_dictatorship.md) (`gov_cyber_creed_dictatorship`) - in: requirements
-- [Elective Monarchy](../governments/gov_elective_monarchy.md) (`gov_elective_monarchy`) - in: requirements
-- [Irenic Dictatorship](../governments/gov_irenic_dictatorship.md) (`gov_irenic_dictatorship`) - in: requirements
-- [Kazon Sects](../governments/gov_kazon_sects.md) (`gov_kazon_sects`) - in: requirements
-- [Martial Dictatorship](../governments/gov_martial_dictatorship.md) (`gov_martial_dictatorship`) - in: requirements
-- [Military Dictatorship](../governments/gov_military_dictatorship.md) (`gov_military_dictatorship`) - in: requirements
-- [Purity Order](../governments/gov_purity_order.md) (`gov_purity_order`) - in: requirements
-- [Son'a Command](../governments/gov_sona_command.md) (`gov_sona_command`) - in: requirements
-- [Technocratic Dictatorship](../governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`) - in: requirements
-- [Theocratic Dictatorship](../governments/gov_theocratic_dictatorship.md) (`gov_theocratic_dictatorship`) - in: requirements
-- [Totalitarian Regime](../governments/gov_totalitarian_regime.md) (`gov_totalitarian_regime`) - in: requirements
+- [Bandit Kingdom](https://www.stnewhorizons.org/ai/governments/gov_bandit_kingdom.md) (`gov_bandit_kingdom`) - in: requirements
+- [Constitutional Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_constitutional_dictatorship.md) (`gov_constitutional_dictatorship`) - in: requirements
+- [Dictatorial Alignment](https://www.stnewhorizons.org/ai/governments/gov_cyber_dictatorial_collectivist.md) (`gov_cyber_dictatorial_collectivist`) - in: requirements
+- [Dictatorial Cybervision](https://www.stnewhorizons.org/ai/governments/gov_cyber_dictatorial_individualist.md) (`gov_cyber_dictatorial_individualist`) - in: requirements
+- [Dictatorial Indoctrination](https://www.stnewhorizons.org/ai/governments/gov_synth_dictatorship_virtual.md) (`gov_synth_dictatorship_virtual`) - in: requirements
+- [Dictatorial Manifold](https://www.stnewhorizons.org/ai/governments/gov_synth_dictatorship_physical.md) (`gov_synth_dictatorship_physical`) - in: requirements
+- [Divine Technocracy](https://www.stnewhorizons.org/ai/governments/gov_cyber_creed_dictatorship.md) (`gov_cyber_creed_dictatorship`) - in: requirements
+- [Elective Monarchy](https://www.stnewhorizons.org/ai/governments/gov_elective_monarchy.md) (`gov_elective_monarchy`) - in: requirements
+- [Irenic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_irenic_dictatorship.md) (`gov_irenic_dictatorship`) - in: requirements
+- [Kazon Sects](https://www.stnewhorizons.org/ai/governments/gov_kazon_sects.md) (`gov_kazon_sects`) - in: requirements
+- [Martial Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_martial_dictatorship.md) (`gov_martial_dictatorship`) - in: requirements
+- [Military Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_military_dictatorship.md) (`gov_military_dictatorship`) - in: requirements
+- [Purity Order](https://www.stnewhorizons.org/ai/governments/gov_purity_order.md) (`gov_purity_order`) - in: requirements
+- [Son'a Command](https://www.stnewhorizons.org/ai/governments/gov_sona_command.md) (`gov_sona_command`) - in: requirements
+- [Technocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_technocratic_dictatorship.md) (`gov_technocratic_dictatorship`) - in: requirements
+- [Theocratic Dictatorship](https://www.stnewhorizons.org/ai/governments/gov_theocratic_dictatorship.md) (`gov_theocratic_dictatorship`) - in: requirements
+- [Totalitarian Regime](https://www.stnewhorizons.org/ai/governments/gov_totalitarian_regime.md) (`gov_totalitarian_regime`) - in: requirements
 
 ### Civics (5)
 
-- [Exalted Priesthood](../civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
-- [Feudal Society](../civics/civic_feudal_realm.md) (`civic_feudal_realm`) - in: requirements
-- [Great Houses](../civics/civic_great_houses.md) (`civic_great_houses`) - in: requirements
-- [Philosopher King](../civics/civic_philosopher_king.md) (`civic_philosopher_king`) - in: requirements
-- [Shadow Council](../civics/civic_shadow_council.md) (`civic_shadow_council`) - in: requirements
+- [Exalted Priesthood](https://www.stnewhorizons.org/ai/civics/civic_exalted_priesthood.md) (`civic_exalted_priesthood`) - in: requirements
+- [Feudal Society](https://www.stnewhorizons.org/ai/civics/civic_feudal_realm.md) (`civic_feudal_realm`) - in: requirements
+- [Great Houses](https://www.stnewhorizons.org/ai/civics/civic_great_houses.md) (`civic_great_houses`) - in: requirements
+- [Philosopher King](https://www.stnewhorizons.org/ai/civics/civic_philosopher_king.md) (`civic_philosopher_king`) - in: requirements
+- [Shadow Council](https://www.stnewhorizons.org/ai/civics/civic_shadow_council.md) (`civic_shadow_council`) - in: requirements
 
 ## Empires starting with this (16)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Confederation of Earth](../empires/ConfederationEarth.md) (`ConfederationEarth`) - as authority
-- [Devore Imperium](../empires/DevoreImperium.md) (`DevoreImperium`) - as authority
-- [Haakonian Order](../empires/HaakonianOrder.md) (`HaakonianOrder`) - as authority
-- [Hazari Tuatara](../empires/HazariTuatara.md) (`HazariTuatara`) - as authority
-- [Holy Order of the Kinshaya](../empires/KinshayaHolyOrder.md) (`KinshayaHolyOrder`) - as authority
-- [Hydran Kingdom](../empires/HydranKingdom.md) (`HydranKingdom`) - as authority
-- [Kazon Sects](../empires/KazonSects.md) (`KazonSects`) - as authority
-- [Lyridian Diaspora](../empires/LyridianDiaspora.md) (`LyridianDiaspora`) - as authority
-- [Rakhari Third Imperium](../empires/RakharianFreeStates.md) (`RakharianFreeStates`) - as authority
-- [Son'a Command](../empires/SonaCommand.md) (`SonaCommand`) - as authority
-- [Suliban Cabal](../empires/SulibanCabal.md) (`SulibanCabal`) - as authority
-- [T'Rogoran Empire](../empires/TRogoranEmpire.md) (`TRogoranEmpire`) - as authority
-- [Trabe Alliance](../empires/TrabeAlliance.md) (`TrabeAlliance`) - as authority
-- [Turei Commonwealth](../empires/TureiCommonwealth.md) (`TureiCommonwealth`) - as authority
-- [Vaadwaur Supremacy](../empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - as authority
-- [Zahl Technocracy](../empires/ZahlTechnocracy.md) (`ZahlTechnocracy`) - as authority
+- [Confederation of Earth](https://www.stnewhorizons.org/ai/empires/ConfederationEarth.md) (`ConfederationEarth`) - as authority
+- [Devore Imperium](https://www.stnewhorizons.org/ai/empires/DevoreImperium.md) (`DevoreImperium`) - as authority
+- [Haakonian Order](https://www.stnewhorizons.org/ai/empires/HaakonianOrder.md) (`HaakonianOrder`) - as authority
+- [Hazari Tuatara](https://www.stnewhorizons.org/ai/empires/HazariTuatara.md) (`HazariTuatara`) - as authority
+- [Holy Order of the Kinshaya](https://www.stnewhorizons.org/ai/empires/KinshayaHolyOrder.md) (`KinshayaHolyOrder`) - as authority
+- [Hydran Kingdom](https://www.stnewhorizons.org/ai/empires/HydranKingdom.md) (`HydranKingdom`) - as authority
+- [Kazon Sects](https://www.stnewhorizons.org/ai/empires/KazonSects.md) (`KazonSects`) - as authority
+- [Lyridian Diaspora](https://www.stnewhorizons.org/ai/empires/LyridianDiaspora.md) (`LyridianDiaspora`) - as authority
+- [Rakhari Third Imperium](https://www.stnewhorizons.org/ai/empires/RakharianFreeStates.md) (`RakharianFreeStates`) - as authority
+- [Son'a Command](https://www.stnewhorizons.org/ai/empires/SonaCommand.md) (`SonaCommand`) - as authority
+- [Suliban Cabal](https://www.stnewhorizons.org/ai/empires/SulibanCabal.md) (`SulibanCabal`) - as authority
+- [T'Rogoran Empire](https://www.stnewhorizons.org/ai/empires/TRogoranEmpire.md) (`TRogoranEmpire`) - as authority
+- [Trabe Alliance](https://www.stnewhorizons.org/ai/empires/TrabeAlliance.md) (`TrabeAlliance`) - as authority
+- [Turei Commonwealth](https://www.stnewhorizons.org/ai/empires/TureiCommonwealth.md) (`TureiCommonwealth`) - as authority
+- [Vaadwaur Supremacy](https://www.stnewhorizons.org/ai/empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - as authority
+- [Zahl Technocracy](https://www.stnewhorizons.org/ai/empires/ZahlTechnocracy.md) (`ZahlTechnocracy`) - as authority
 
 ---
 
-[Authorities index](index.md) | [All areas](../index.md)
+[Authorities index](https://www.stnewhorizons.org/ai/authorities/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

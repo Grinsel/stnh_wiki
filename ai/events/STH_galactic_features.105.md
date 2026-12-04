@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.105`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.105](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.105)
 
 ## Properties
@@ -124,7 +124,7 @@ Executed as soon as the event fires, before the player picks an option:
       - Set fleet flag *"altamidFleet"*
       - Remember this globally as target *"altamidFleet"*
       - Set Leader: AltamidLeader
-      - Trigger event [STH_galactic_features.106](STH_galactic_features.106.md) after 15 days
+      - Trigger event [STH_galactic_features.106](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md) after 15 days
 
 ## Options (1)
 
@@ -138,23 +138,23 @@ Button text key: `STH_galactic_features.105.a`
 
 Events that fire this event:
 
-- [`STH_galactic_features.112`](STH_galactic_features.112.md) - via its own effects (not a specific option)
+- [`STH_galactic_features.112`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.112.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_galactic_features.106`](STH_galactic_features.106.md) - from the event's own effects (not a specific option)
+- [`STH_galactic_features.106`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.112`](STH_galactic_features.112.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_galactic_features.112`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.112.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_galactic_features.112`](STH_galactic_features.112.md)
-- depth 1: [The Swarm](STH_galactic_features.105.md) (`STH_galactic_features.105`) <- **this event**
-- depth 2: [`STH_galactic_features.106`](STH_galactic_features.106.md)
+- depth 0: [`STH_galactic_features.112`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.112.md)
+- depth 1: [The Swarm](https://www.stnewhorizons.org/ai/events/STH_galactic_features.105.md) (`STH_galactic_features.105`) <- **this event**
+- depth 2: [`STH_galactic_features.106`](https://www.stnewhorizons.org/ai/events/STH_galactic_features.106.md)
 
 ## Flags set by this event
 
@@ -162,4 +162,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

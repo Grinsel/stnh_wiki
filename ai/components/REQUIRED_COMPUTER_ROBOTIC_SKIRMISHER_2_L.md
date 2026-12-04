@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_L`
-- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 3)](groups/utility.small.component-set-required-computer.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_computer (part 1 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-computer.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_L](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_2_L)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Main Plexus](../tech/tech_physics_11043.md) (`tech_physics_11043`)
+- [Main Plexus](https://www.stnewhorizons.org/ai/tech/tech_physics_11043.md) (`tech_physics_11043`)
 
 ## Resources
 
@@ -55,9 +55,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-14 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L`)
-- **Upgraded from:** [Type-14 AI Core](REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_L`)
-- **Upgrade path from here:** Type-14 Main AI Core II -> [Type-14 Central AI Core III](REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L`) -> [Type-14 High Capacity AI Core IV](REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_L`) -> [Type-14 Distributed AI Core V](REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_L`) -> [Type-14 Entangled AI Core VI](REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_L`) -> [Type-14 Full Entangled AI Core VII](REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_L`)
+- **Upgrades to:** [Type-14 Central AI Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L`)
+- **Upgraded from:** [Type-14 AI Core](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_1_L`)
+- **Upgrade path from here:** Type-14 Main AI Core II -> [Type-14 Central AI Core III](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_3_L`) -> [Type-14 High Capacity AI Core IV](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_4_L`) -> [Type-14 Distributed AI Core V](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_5_L`) -> [Type-14 Entangled AI Core VI](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_6_L`) -> [Type-14 Full Entangled AI Core VII](https://www.stnewhorizons.org/ai/components/REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_L.md) (`REQUIRED_COMPUTER_ROBOTIC_SKIRMISHER_7_L`)
 
 ## Same component set
 
@@ -65,4 +65,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

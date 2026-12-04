@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_hive_stone_palace`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_stone_palace](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_hive_stone_palace)
 
 ## Properties
@@ -42,4 +42,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

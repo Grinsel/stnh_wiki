@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_undine_story.35`
-- **Listed in:** [Events > STH_undine_story](groups/sth-undine-story.md)
+- **Listed in:** [Events > STH_undine_story](https://www.stnewhorizons.org/ai/events/groups/sth-undine-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.35](https://www.stnewhorizons.org/events.html?namespace=STH_undine_story&selectedEvent=STH_undine_story.35)
 
 ## Properties
@@ -56,12 +56,12 @@ Button text key: `STH_undine_story.35.a`
     - **Modifier:**
       - `add = -27`
       - Country flag *"undine_relic_1"* is set
-    - Trigger event [STH_undine_story.36](STH_undine_story.36.md) after 1 days
+    - Trigger event [STH_undine_story.36](https://www.stnewhorizons.org/ai/events/STH_undine_story.36.md) after 1 days
   - **30:**
     - **Modifier:**
       - `add = -27`
       - Country flag *"undine_relic_2"* is set
-    - Trigger event [STH_undine_story.37](STH_undine_story.37.md) after 1 days
+    - Trigger event [STH_undine_story.37](https://www.stnewhorizons.org/ai/events/STH_undine_story.37.md) after 1 days
   - **10:**
     - **Modifier:**
       - `add = 20`
@@ -72,26 +72,26 @@ Button text key: `STH_undine_story.35.a`
 
 ### Triggers events
 
-- [A new Behemoth Spawned](STH_undine_story.36.md) (`STH_undine_story.36`)
-- [A new Infester Spawned](STH_undine_story.37.md) (`STH_undine_story.37`)
+- [A new Behemoth Spawned](https://www.stnewhorizons.org/ai/events/STH_undine_story.36.md) (`STH_undine_story.36`)
+- [A new Infester Spawned](https://www.stnewhorizons.org/ai/events/STH_undine_story.37.md) (`STH_undine_story.37`)
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [A new Behemoth Spawned](STH_undine_story.36.md) (`STH_undine_story.36`) - from option 1
-- [A new Infester Spawned](STH_undine_story.37.md) (`STH_undine_story.37`) - from option 1
+- [A new Behemoth Spawned](https://www.stnewhorizons.org/ai/events/STH_undine_story.36.md) (`STH_undine_story.36`) - from option 1
+- [A new Infester Spawned](https://www.stnewhorizons.org/ai/events/STH_undine_story.37.md) (`STH_undine_story.37`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Bio-Packet Activated](STH_undine_story.35.md) (`STH_undine_story.35`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [Bio-Packet Activated](https://www.stnewhorizons.org/ai/events/STH_undine_story.35.md) (`STH_undine_story.35`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Bio-Packet Activated](STH_undine_story.35.md) (`STH_undine_story.35`) <- **this event**
-- depth 1: [A new Behemoth Spawned](STH_undine_story.36.md) (`STH_undine_story.36`)
-- depth 1: [A new Infester Spawned](STH_undine_story.37.md) (`STH_undine_story.37`)
+- depth 0: [Bio-Packet Activated](https://www.stnewhorizons.org/ai/events/STH_undine_story.35.md) (`STH_undine_story.35`) <- **this event**
+- depth 1: [A new Behemoth Spawned](https://www.stnewhorizons.org/ai/events/STH_undine_story.36.md) (`STH_undine_story.36`)
+- depth 1: [A new Infester Spawned](https://www.stnewhorizons.org/ai/events/STH_undine_story.37.md) (`STH_undine_story.37`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

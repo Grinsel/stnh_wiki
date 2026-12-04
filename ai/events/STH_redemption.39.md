@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.39`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.39](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.39)
 
 ## Properties
@@ -56,7 +56,7 @@ Button text key: `STH_redemption.39.a`
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set OR Country flag *"romulan_star_empire"* is set
     - Set country flag *"redemption_event_gowron"*
-    - Trigger event [STH_redemption.40](STH_redemption.40.md) after 2 days
+    - Trigger event [STH_redemption.40](https://www.stnewhorizons.org/ai/events/STH_redemption.40.md) after 2 days
 
 ### AI weight
 
@@ -68,7 +68,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Gowron the Heir to the Empire](STH_redemption.40.md) (`STH_redemption.40`)
+- [Gowron the Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.40.md) (`STH_redemption.40`)
 
 ### Flags set
 
@@ -87,7 +87,7 @@ Button text key: `STH_redemption.39.b`
     - **Where:**
       - Country flag *"united_federation_of_planets"* is set OR Country flag *"romulan_star_empire"* is set
     - Set country flag *"redemption_event_duras"*
-    - Trigger event [STH_redemption.41](STH_redemption.41.md) after 2 days
+    - Trigger event [STH_redemption.41](https://www.stnewhorizons.org/ai/events/STH_redemption.41.md) after 2 days
 
 ### AI weight
 
@@ -98,7 +98,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Duras Heir to the Empire](STH_redemption.41.md) (`STH_redemption.41`)
+- [Duras Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.41.md) (`STH_redemption.41`)
 
 ### Flags set
 
@@ -108,25 +108,25 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`) - via option 1 "Gowron is the innocent party.", option 2 "Duras is the innocent party."
-- [Time to Decide](STH_redemption.38.md) (`STH_redemption.38`) - via option 1 "Gowron is the innocent party.", option 2 "Duras is the innocent party."
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`) - via option 1 "Gowron is the innocent party.", option 2 "Duras is the innocent party."
+- [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.38.md) (`STH_redemption.38`) - via option 1 "Gowron is the innocent party.", option 2 "Duras is the innocent party."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Gowron the Heir to the Empire](STH_redemption.40.md) (`STH_redemption.40`) - from option 1
-- [Duras Heir to the Empire](STH_redemption.41.md) (`STH_redemption.41`) - from option 2
+- [Gowron the Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.40.md) (`STH_redemption.40`) - from option 1
+- [Duras Heir to the Empire](https://www.stnewhorizons.org/ai/events/STH_redemption.41.md) (`STH_redemption.41`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](STH_fix.266.md); this event is at depth 2.
+Part of a chain of 26 events linked by triggering. Chain start: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_fix.266`](STH_fix.266.md)
-- depth 1: [Time to Decide](STH_redemption.37.md) (`STH_redemption.37`)
-- depth 2: [The Arbiter Has Spoken](STH_redemption.39.md) (`STH_redemption.39`) <- **this event**
+- depth 0: [`STH_fix.266`](https://www.stnewhorizons.org/ai/events/STH_fix.266.md)
+- depth 1: [Time to Decide](https://www.stnewhorizons.org/ai/events/STH_redemption.37.md) (`STH_redemption.37`)
+- depth 2: [The Arbiter Has Spoken](https://www.stnewhorizons.org/ai/events/STH_redemption.39.md) (`STH_redemption.39`) <- **this event**
 
 ## Flags set by this event
 
@@ -134,4 +134,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

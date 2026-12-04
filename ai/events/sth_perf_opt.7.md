@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_perf_opt.7`
-- **Listed in:** [Events > sth_perf_opt](groups/sth-perf-opt.md)
+- **Listed in:** [Events > sth_perf_opt](https://www.stnewhorizons.org/ai/events/groups/sth-perf-opt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=sth_perf_opt&selectedEvent=sth_perf_opt.7](https://www.stnewhorizons.org/events.html?namespace=sth_perf_opt&selectedEvent=sth_perf_opt.7)
 
 ## Properties
@@ -26,7 +26,7 @@ The event can only fire if:
 Executed as soon as the event fires, before the player picks an option:
 
 - Set country flag *"sth_perf_undine_scan_wrapper_cooldown"* (180 days)
-- Trigger event [STH_performance.7](STH_performance.7.md)
+- Trigger event [STH_performance.7](https://www.stnewhorizons.org/ai/events/STH_performance.7.md)
 
 ## Triggered by On-Actions
 
@@ -38,16 +38,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [`STH_performance.7`](STH_performance.7.md) - from the event's own effects (not a specific option)
+- [`STH_performance.7`](https://www.stnewhorizons.org/ai/events/STH_performance.7.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`sth_perf_opt.7`](sth_perf_opt.7.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`sth_perf_opt.7`](https://www.stnewhorizons.org/ai/events/sth_perf_opt.7.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`sth_perf_opt.7`](sth_perf_opt.7.md) <- **this event**
-- depth 1: [`STH_performance.7`](STH_performance.7.md)
+- depth 0: [`sth_perf_opt.7`](https://www.stnewhorizons.org/ai/events/sth_perf_opt.7.md) <- **this event**
+- depth 1: [`STH_performance.7`](https://www.stnewhorizons.org/ai/events/STH_performance.7.md)
 
 ## Flags set by this event
 
@@ -55,4 +55,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

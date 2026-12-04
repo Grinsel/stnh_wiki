@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_PYLON_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Dedicated Antimatter Pylon Turret II: 240 Megawatts
 
 Technologies required to use this component:
 
-- [Antiproton Pylon](../tech/tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
+- [Antiproton Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_279.md) (`tech_physics_anti-proton_279`)
 
 ## Resources
 
@@ -49,10 +49,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Antimatter Pylon Turret III](POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`)
-- **Upgraded from:** [Anti-Proton Beam Turret](POINT_DEFENCE_SPREAD_ANTI_1.md) (`POINT_DEFENCE_SPREAD_ANTI_1`), [Bio-Pulse Weapon Turret](POINT_DEFENCE_BIO_ANTI_1.md) (`POINT_DEFENCE_BIO_ANTI_1`), [Cutting Beam Turret](POINT_DEFENCE_BORG_ANTI_1.md) (`POINT_DEFENCE_BORG_ANTI_1`), [Metreon Energy Weapon Turret](POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`), [Subspace Radiation Weapon Turret](POINT_DEFENCE_SUBSPACE_ANTI_1.md) (`POINT_DEFENCE_SUBSPACE_ANTI_1`)
-- **Upgrade path from here:** Dedicated Antimatter Pylon Turret II -> [Dedicated Antimatter Pylon Turret III](POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
+- **Upgrades to:** [Dedicated Antimatter Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`)
+- **Upgraded from:** [Anti-Proton Beam Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_SPREAD_ANTI_1.md) (`POINT_DEFENCE_SPREAD_ANTI_1`), [Bio-Pulse Weapon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BIO_ANTI_1.md) (`POINT_DEFENCE_BIO_ANTI_1`), [Cutting Beam Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_BORG_ANTI_1.md) (`POINT_DEFENCE_BORG_ANTI_1`), [Metreon Energy Weapon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`), [Subspace Radiation Weapon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_SUBSPACE_ANTI_1.md) (`POINT_DEFENCE_SUBSPACE_ANTI_1`)
+- **Upgrade path from here:** Dedicated Antimatter Pylon Turret II -> [Dedicated Antimatter Pylon Turret III](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_3.md) (`POINT_DEFENCE_PYLON_ANTI_3`) -> [Dedicated Antimatter Pylon Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `GaridianRepublic`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=GaridianRepublic](https://www.stnewhorizons.org/empires.html?tab=empires&select=GaridianRepublic)
 
 ## Overview
@@ -28,8 +28,8 @@ The Garidians are very similar to Romulans, however they have genetically pure w
 
 ## Info
 
-- **Authority:** [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`)
-- **Government:** [Romulan Senate](../governments/gov_romulan_senate.md) (`gov_romulan_senate`)
+- **Authority:** [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`)
+- **Government:** [Romulan Senate](https://www.stnewhorizons.org/ai/governments/gov_romulan_senate.md) (`gov_romulan_senate`)
 - **Origin:** A Final Unity (`origin_garidian`)
 - **Ship Prefix:** GRS
 - **Culture:** `romulan`
@@ -45,8 +45,8 @@ The Garidians are very similar to Romulans, however they have genetically pure w
 
 ## Civics
 
-- [Meritocracy](../civics/civic_meritocracy.md) (`civic_meritocracy`)
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [Meritocracy](https://www.stnewhorizons.org/ai/civics/civic_meritocracy.md) (`civic_meritocracy`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
 
 ## Species
 
@@ -70,10 +70,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Enduring](../traits/trait_enduring.md) (`trait_enduring`)
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Enduring](https://www.stnewhorizons.org/ai/traits/trait_enduring.md) (`trait_enduring`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -115,4 +115,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `bio_trophy_unemployment`
-- **Listed in:** [Jobs > bio_trophy_unemployment](index.md)
+- **Listed in:** [Jobs > bio_trophy_unemployment](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=bio_trophy_unemployment](https://www.stnewhorizons.org/economy.html?tab=jobs&select=bio_trophy_unemployment)
 
 ## Info
@@ -50,4 +50,4 @@ How strongly pops are drawn to this job (`weight`):
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

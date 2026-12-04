@@ -2,7 +2,7 @@
 
 - **Type:** Relic
 - **ID:** `r_abronath_full`
-- **Listed in:** [Relics](index.md)
+- **Listed in:** [Relics](https://www.stnewhorizons.org/ai/relics/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=relics&select=r_abronath_full](https://www.stnewhorizons.org/economy.html?tab=relics&select=r_abronath_full)
 
 ## Description
@@ -59,4 +59,4 @@ Description: The fully reassembled and activated Abronath, able to provide a pow
 
 ---
 
-[Relics index](index.md) | [All areas](../index.md)
+[Relics index](https://www.stnewhorizons.org/ai/relics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

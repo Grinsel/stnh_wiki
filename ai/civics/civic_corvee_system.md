@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corvee_system`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corvee_system](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corvee_system)
 
 ## Properties
@@ -60,11 +60,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Free Haven](civic_free_haven.md) (`civic_free_haven`) - in: requirements
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) (`civic_free_haven`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (2)
 
@@ -72,18 +72,18 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Free Haven](civic_free_haven.md) (`civic_free_haven`) - in: requirements
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) (`civic_free_haven`) - in: requirements
 
 ### Councilors (1)
 
-- [Employment Commissioner](../councilors/councilor_corvee_system.md) (`councilor_corvee_system`) - in: civic
+- [Employment Commissioner](https://www.stnewhorizons.org/ai/councilors/councilor_corvee_system.md) (`councilor_corvee_system`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Tzenkethi Coalition](../empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - as civic
+- [Tzenkethi Coalition](https://www.stnewhorizons.org/ai/empires/TzenkethiCoalition.md) (`TzenkethiCoalition`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

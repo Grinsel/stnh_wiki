@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_B_POLARON_TORPEDO_6a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_POLARON_TORPEDO_6a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_B_POLARON_TORPEDO_6a)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Rapid TI-polaron Decay Torpedo: 80 Isotons
 
 Technologies required to use this component:
 
-- [Rapid Ti-polaron decay Torpedo](../tech/tech_engineering_rapid_681.md) (`tech_engineering_rapid_681`)
+- [Rapid Ti-polaron decay Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rapid_681.md) (`tech_engineering_rapid_681`)
 
 ## Resources
 
@@ -48,8 +48,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Light Rapid Polaron Torpedo Launcher](TORPEDO_B_POLARON_TORPEDO_5a.md) (`TORPEDO_B_POLARON_TORPEDO_5a`)
+- **Upgraded from:** [Light Rapid Polaron Torpedo Launcher](https://www.stnewhorizons.org/ai/components/TORPEDO_B_POLARON_TORPEDO_5a.md) (`TORPEDO_B_POLARON_TORPEDO_5a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

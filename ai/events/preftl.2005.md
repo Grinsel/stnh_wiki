@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.2005`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2005](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.2005)
 
 ## Properties
@@ -31,32 +31,32 @@ Executed as soon as the event fires, before the player picks an option:
     - Trigger: Has Country Flag
     - **Apocalypse Now:**
       - **The previous scope:**
-        - Trigger event [preftl.2051](preftl.2051.md)
+        - Trigger event [preftl.2051](https://www.stnewhorizons.org/ai/events/preftl.2051.md)
     - **Eyes Wide Open:**
       - **The previous scope:**
-        - Trigger event [preftl.2065](preftl.2065.md)
+        - Trigger event [preftl.2065](https://www.stnewhorizons.org/ai/events/preftl.2065.md)
     - **Fervent Belief:**
       - **The previous scope:**
-        - Trigger event [preftl.2070](preftl.2070.md)
+        - Trigger event [preftl.2070](https://www.stnewhorizons.org/ai/events/preftl.2070.md)
     - **Lords Of The Battlefield:**
       - **The previous scope:**
-        - Trigger event [preftl.2075](preftl.2075.md)
+        - Trigger event [preftl.2075](https://www.stnewhorizons.org/ai/events/preftl.2075.md)
     - **Overwhelming Demand:**
       - **The previous scope:**
-        - Trigger event [preftl.2080](preftl.2080.md)
+        - Trigger event [preftl.2080](https://www.stnewhorizons.org/ai/events/preftl.2080.md)
     - **Power Of Faith:**
       - **The previous scope:**
-        - Trigger event [preftl.2085](preftl.2085.md)
+        - Trigger event [preftl.2085](https://www.stnewhorizons.org/ai/events/preftl.2085.md)
     - **Enhanced Immunity:**
       - **The previous scope:**
-        - Trigger event [preftl.2090](preftl.2090.md)
+        - Trigger event [preftl.2090](https://www.stnewhorizons.org/ai/events/preftl.2090.md)
     - **True Prophet:**
       - **The previous scope:**
-        - Trigger event [preftl.2026](preftl.2026.md)
+        - Trigger event [preftl.2026](https://www.stnewhorizons.org/ai/events/preftl.2026.md)
     - **Brilliant Banner:**
       - **The previous scope:**
-        - Trigger event [preftl.2031](preftl.2031.md)
+        - Trigger event [preftl.2031](https://www.stnewhorizons.org/ai/events/preftl.2031.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

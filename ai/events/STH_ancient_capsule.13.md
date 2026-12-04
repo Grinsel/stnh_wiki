@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_ancient_capsule.13`
-- **Listed in:** [Events > STH_ancient_capsule](groups/sth-ancient-capsule.md)
+- **Listed in:** [Events > STH_ancient_capsule](https://www.stnewhorizons.org/ai/events/groups/sth-ancient-capsule.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_ancient_capsule&selectedEvent=STH_ancient_capsule.13](https://www.stnewhorizons.org/events.html?namespace=STH_ancient_capsule&selectedEvent=STH_ancient_capsule.13)
 
 ## Properties
@@ -70,22 +70,22 @@ Button text key: `STH_ancient_capsule.13.a`
 
 Events that fire this event:
 
-- [Investigate the Capsule](STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`) - via option 1 "Awaken the capsule occupants.", option 3 "Repair the capsule occupants."
+- [Investigate the Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`) - via option 1 "Awaken the capsule occupants.", option 3 "Repair the capsule occupants."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Ancient Capsule](STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Ancient Capsule](STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`)
-- depth 1: [Investigate the Capsule](STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
-- depth 2: [Ancient Capsule](STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`) <- **this event**
-- depth 2: [Ancient Capsule](STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
+- depth 0: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.1.md) (`STH_ancient_capsule.1`)
+- depth 1: [Investigate the Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.2.md) (`STH_ancient_capsule.2`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.10.md) (`STH_ancient_capsule.10`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.11.md) (`STH_ancient_capsule.11`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.12.md) (`STH_ancient_capsule.12`)
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.13.md) (`STH_ancient_capsule.13`) <- **this event**
+- depth 2: [Ancient Capsule](https://www.stnewhorizons.org/ai/events/STH_ancient_capsule.21.md) (`STH_ancient_capsule.21`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

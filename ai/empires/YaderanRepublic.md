@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `YaderanRepublic`
-- **Listed in:** [Empires > Gamma Quadrant](index.md)
+- **Listed in:** [Empires > Gamma Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=YaderanRepublic](https://www.stnewhorizons.org/empires.html?tab=empires&select=YaderanRepublic)
 
 ## Overview
@@ -24,8 +24,8 @@ The Yaderans are a reclusive, technologically advanced species that resides in t
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Moral Democracy](../governments/gov_moral_democracy.md) (`gov_moral_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Moral Democracy](https://www.stnewhorizons.org/ai/governments/gov_moral_democracy.md) (`gov_moral_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Culture:** `generic_04`
 - **Homeworld:** Yadera Prime
@@ -40,8 +40,8 @@ The Yaderans are a reclusive, technologically advanced species that resides in t
 
 ## Civics
 
-- [Holographic Virtuoso](../civics/civic_virtuoso.md) (`civic_virtuoso`)
-- [Inward Perfection](../civics/civic_inwards_perfection.md) (`civic_inwards_perfection`)
+- [Holographic Virtuoso](https://www.stnewhorizons.org/ai/civics/civic_virtuoso.md) (`civic_virtuoso`)
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`)
 
 ## Species
 
@@ -65,10 +65,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Intelligent](../traits/trait_intelligent.md) (`trait_intelligent`)
-- [Communal](../traits/trait_communal.md) (`trait_communal`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Communal](https://www.stnewhorizons.org/ai/traits/trait_communal.md) (`trait_communal`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -85,7 +85,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Colynen
-- **Ruler trait:** [Mining Rush](../traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
+- **Ruler trait:** [Mining Rush](https://www.stnewhorizons.org/ai/traits/trait_ruler_industrialist.md) (`trait_ruler_industrialist`)
 - **Ruler title:** `President`
 
 ## Galaxy maps
@@ -109,4 +109,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

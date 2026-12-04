@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mars.153`
-- **Listed in:** [Events > STH_mars](groups/sth-mars.md)
+- **Listed in:** [Events > STH_mars](https://www.stnewhorizons.org/ai/events/groups/sth-mars.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mars&selectedEvent=STH_mars.153](https://www.stnewhorizons.org/events.html?namespace=STH_mars&selectedEvent=STH_mars.153)
 
 ## Properties
@@ -28,4 +28,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

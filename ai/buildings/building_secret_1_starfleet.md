@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_1_starfleet`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_starfleet](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_starfleet)
 
 ## Properties
@@ -24,16 +24,16 @@ Government Facility Starfleet Intelligence is a law enforcement and intelligence
 
 All of these technologies must be researched before the building becomes available:
 
-- [Starfleet Intelligence](../tech/tech_society_14057.md) (`tech_society_14057`)
+- [Starfleet Intelligence](https://www.stnewhorizons.org/ai/tech/tech_society_14057.md) (`tech_society_14057`)
 
 ## Upgrades To
 
-- [Advanced Starfleet Intelligence HQ](building_secret_2_starfleet.md) (`building_secret_2_starfleet`)
+- [Advanced Starfleet Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_starfleet.md) (`building_secret_2_starfleet`)
 
 ## Upgrade chain (2 levels)
 
-1. [Starfleet Intelligence HQ](building_secret_1_starfleet.md) (`building_secret_1_starfleet`) (this building)
-2. [Advanced Starfleet Intelligence HQ](building_secret_2_starfleet.md) (`building_secret_2_starfleet`)
+1. [Starfleet Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_1_starfleet.md) (`building_secret_1_starfleet`) (this building)
+2. [Advanced Starfleet Intelligence HQ](https://www.stnewhorizons.org/ai/buildings/building_secret_2_starfleet.md) (`building_secret_2_starfleet`)
 
 ## Resources
 
@@ -49,13 +49,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Security Officer](../jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
+- [Security Officer](https://www.stnewhorizons.org/ai/jobs/enforcer.md) (`enforcer`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Unity](../resources/unity.md) (`unity`) +2
+- **Produces:** [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +2
 
 ## Modifiers
 
@@ -89,4 +89,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

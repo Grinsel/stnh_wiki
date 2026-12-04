@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `theFederation.90`
-- **Listed in:** [Events > theFederation](groups/thefederation.md)
+- **Listed in:** [Events > theFederation](https://www.stnewhorizons.org/ai/events/groups/thefederation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.90](https://www.stnewhorizons.org/events.html?namespace=theFederation&selectedEvent=theFederation.90)
 
 ## Properties
@@ -120,7 +120,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.112](theFederation.112.md)
+  - Trigger event [theFederation.112](https://www.stnewhorizons.org/ai/events/theFederation.112.md)
 
 ### AI weight
 
@@ -130,7 +130,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.112.md) (`theFederation.112`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.112.md) (`theFederation.112`)
 
 ## Option 2 of 12: Begin accession talks with potential member worlds.
 
@@ -167,7 +167,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.91](theFederation.91.md)
+  - Trigger event [theFederation.91](https://www.stnewhorizons.org/ai/events/theFederation.91.md)
 
 ### AI weight
 
@@ -177,7 +177,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.91.md) (`theFederation.91`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.91.md) (`theFederation.91`)
 
 ## Option 3 of 12: Begin accession talks with potential member worlds.
 
@@ -199,7 +199,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.93](theFederation.93.md)
+  - Trigger event [theFederation.93](https://www.stnewhorizons.org/ai/events/theFederation.93.md)
 
 ### AI weight
 
@@ -209,7 +209,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.93.md) (`theFederation.93`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.93.md) (`theFederation.93`)
 
 ## Option 4 of 12: Expand diplomatic outreach to neighbouring worlds.
 
@@ -237,7 +237,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.95](theFederation.95.md)
+  - Trigger event [theFederation.95](https://www.stnewhorizons.org/ai/events/theFederation.95.md)
 
 ### AI weight
 
@@ -247,7 +247,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.95.md) (`theFederation.95`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.95.md) (`theFederation.95`)
 
 ## Option 5 of 12: Offer to mediate a dispute.
 
@@ -290,7 +290,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.120](theFederation.120.md)
+  - Trigger event [theFederation.120](https://www.stnewhorizons.org/ai/events/theFederation.120.md)
 
 ### AI weight
 
@@ -300,7 +300,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.120.md) (`theFederation.120`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.120.md) (`theFederation.120`)
 
 ## Option 6 of 12: React to a galactic conflict.
 
@@ -320,7 +320,7 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.96](theFederation.96.md)
+  - Trigger event [theFederation.96](https://www.stnewhorizons.org/ai/events/theFederation.96.md)
 
 ### AI weight
 
@@ -330,7 +330,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.96.md) (`theFederation.96`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.96.md) (`theFederation.96`)
 
 ## Option 7 of 12: Establish a Neutral Zone.
 
@@ -365,7 +365,7 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.150](theFederation.150.md)
+  - Trigger event [theFederation.150](https://www.stnewhorizons.org/ai/events/theFederation.150.md)
 
 ### AI weight
 
@@ -375,7 +375,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`)
 
 ## Option 8 of 12: Renew a Neutral Zone.
 
@@ -398,7 +398,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.170](theFederation.170.md)
+  - Trigger event [theFederation.170](https://www.stnewhorizons.org/ai/events/theFederation.170.md)
 
 ### AI weight
 
@@ -408,7 +408,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.170.md) (`theFederation.170`)
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.170.md) (`theFederation.170`)
 
 ## Option 9 of 12: Re-Negotiate a Neutral Zone.
 
@@ -441,7 +441,7 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [theFederation.190](theFederation.190.md)
+  - Trigger event [theFederation.190](https://www.stnewhorizons.org/ai/events/theFederation.190.md)
 
 ### AI weight
 
@@ -451,7 +451,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Re-negotiate a Neutral Zone](theFederation.190.md) (`theFederation.190`)
+- [Re-negotiate a Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.190.md) (`theFederation.190`)
 
 ## Option 10 of 12: Address the Federation Council directly.
 
@@ -470,7 +470,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"theFederation_came_from_90"* (30 days)
-  - Trigger event [STH_federation_council.102](STH_federation_council.102.md)
+  - Trigger event [STH_federation_council.102](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md)
 
 ### AI weight
 
@@ -480,7 +480,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
 
 ### Flags set
 
@@ -502,7 +502,7 @@ The option is only shown if:
 
 - ***Behind the scenes:***
   - Set country flag *"theFederation_came_from_90"* (30 days)
-  - Trigger event [STH_policy.10](STH_policy.10.md)
+  - Trigger event [STH_policy.10](https://www.stnewhorizons.org/ai/events/STH_policy.10.md)
 
 ### AI weight
 
@@ -512,7 +512,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`)
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`)
 
 ### Flags set
 
@@ -532,51 +532,51 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) - via option 12 "Return to Previous Menu."
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - via option 12 "Return to Previous Menu."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.91.md) (`theFederation.91`) - via option 7 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.93.md) (`theFederation.93`) - via option 5 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.95.md) (`theFederation.95`) - via option 6 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.96.md) (`theFederation.96`) - via option 6 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.112.md) (`theFederation.112`) - via option 7 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.120.md) (`theFederation.120`) - via option 6 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`) - via option 5 "Back."
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.170.md) (`theFederation.170`) - via option 5 "Back."
-- [Re-negotiate a Neutral Zone](theFederation.190.md) (`theFederation.190`) - via option 5 "Back."
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) - via option 12 "Return to Previous Menu."
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - via option 12 "Return to Previous Menu."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.91.md) (`theFederation.91`) - via option 7 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.93.md) (`theFederation.93`) - via option 5 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.95.md) (`theFederation.95`) - via option 6 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.96.md) (`theFederation.96`) - via option 6 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.112.md) (`theFederation.112`) - via option 7 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.120.md) (`theFederation.120`) - via option 6 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`) - via option 5 "Back."
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.170.md) (`theFederation.170`) - via option 5 "Back."
+- [Re-negotiate a Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.190.md) (`theFederation.190`) - via option 5 "Back."
 
 ## Triggers (11)
 
 Events this event fires:
 
-- [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`) - from option 10
-- [Galactic Politics](STH_policy.10.md) (`STH_policy.10`) - from option 11
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.91.md) (`theFederation.91`) - from option 2
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.93.md) (`theFederation.93`) - from option 3
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.95.md) (`theFederation.95`) - from option 4
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.96.md) (`theFederation.96`) - from option 6
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.112.md) (`theFederation.112`) - from option 1
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.120.md) (`theFederation.120`) - from option 5
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.150.md) (`theFederation.150`) - from option 7
-- [\[Root.GetSpecialCountryAdjective\] Council](theFederation.170.md) (`theFederation.170`) - from option 8
-- [Re-negotiate a Neutral Zone](theFederation.190.md) (`theFederation.190`) - from option 9
+- [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`) - from option 10
+- [Galactic Politics](https://www.stnewhorizons.org/ai/events/STH_policy.10.md) (`STH_policy.10`) - from option 11
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.91.md) (`theFederation.91`) - from option 2
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.93.md) (`theFederation.93`) - from option 3
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.95.md) (`theFederation.95`) - from option 4
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.96.md) (`theFederation.96`) - from option 6
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.112.md) (`theFederation.112`) - from option 1
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.120.md) (`theFederation.120`) - from option 5
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.150.md) (`theFederation.150`) - from option 7
+- [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.170.md) (`theFederation.170`) - from option 8
+- [Re-negotiate a Neutral Zone](https://www.stnewhorizons.org/ai/events/theFederation.190.md) (`theFederation.190`) - from option 9
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 10.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 10.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [Federation Council Session](STH_federation_council.102.md) (`STH_federation_council.102`)
-- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](theFederation.90.md) (`theFederation.90`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [Federation Council Session](https://www.stnewhorizons.org/ai/events/STH_federation_council.102.md) (`STH_federation_council.102`)
+- depth 10: [\[Root.GetSpecialCountryAdjective\] Council](https://www.stnewhorizons.org/ai/events/theFederation.90.md) (`theFederation.90`) <- **this event**
 
 ## Flags set by this event
 
@@ -584,4 +584,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

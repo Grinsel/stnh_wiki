@@ -2,7 +2,7 @@
 
 - **Type:** Ascension perk
 - **ID:** `ap_borg_assimilation_drive`
-- **Listed in:** [Ascension perks](index.md)
+- **Listed in:** [Ascension perks](https://www.stnewhorizons.org/ai/ascension_perks/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_borg_assimilation_drive](https://www.stnewhorizons.org/governments.html?tab=perks&select=ap_borg_assimilation_drive)
 
 ## Properties
@@ -31,7 +31,7 @@ Conditions for this perk to be shown at all (potential):
 
 Tradition entries that must be adopted:
 
-- [Assimilation Traditions Finished](../traditions/tr_assimilation_finish.md) (`tr_assimilation_finish`)
+- [Assimilation Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_finish.md) (`tr_assimilation_finish`)
 
 ## Required ascension perks
 
@@ -61,8 +61,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Assimilation Traditions Finished](../traditions/tr_assimilation_finish.md) (`tr_assimilation_finish`) - in: requirements
+- [Assimilation Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_assimilation_finish.md) (`tr_assimilation_finish`) - in: requirements
 
 ---
 
-[Ascension perks index](index.md) | [All areas](../index.md)
+[Ascension perks index](https://www.stnewhorizons.org/ai/ascension_perks/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Policy
 - **ID:** `war_doctrine`
-- **Listed in:** [Policies](index.md)
+- **Listed in:** [Policies](https://www.stnewhorizons.org/ai/policies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=policies&select=war_doctrine](https://www.stnewhorizons.org/governments.html?tab=policies&select=war_doctrine)
 
 ## Properties
@@ -191,8 +191,8 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Traditions (1)
 
-- [Supremacy Traditions Finished](../traditions/tr_supremacy_finish.md) (`tr_supremacy_finish`) - in: potential
+- [Supremacy Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_supremacy_finish.md) (`tr_supremacy_finish`) - in: potential
 
 ---
 
-[Policies index](index.md) | [All areas](../index.md)
+[Policies index](https://www.stnewhorizons.org/ai/policies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

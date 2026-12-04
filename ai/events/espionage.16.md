@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `espionage.16`
-- **Listed in:** [Events > espionage](groups/espionage.md)
+- **Listed in:** [Events > espionage](https://www.stnewhorizons.org/ai/events/groups/espionage.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.16](https://www.stnewhorizons.org/events.html?namespace=espionage&selectedEvent=espionage.16)
 
 ## Properties
@@ -37,4 +37,4 @@ Button text key: `SCUM`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

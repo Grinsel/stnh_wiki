@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.2010`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2010](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.2010)
 
 ## Properties
@@ -88,22 +88,22 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`enclave.275`](enclave.275.md) - via its own effects (not a specific option)
+- [`enclave.275`](https://www.stnewhorizons.org/ai/events/enclave.275.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`enclave.275`](enclave.275.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`enclave.275`](https://www.stnewhorizons.org/ai/events/enclave.275.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`enclave.275`](enclave.275.md)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2000.md) (`enclave.2000`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2005.md) (`enclave.2005`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2010.md) (`enclave.2010`) <- **this event**
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2015.md) (`enclave.2015`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2020.md) (`enclave.2020`)
-- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](enclave.2025.md) (`enclave.2025`)
+- depth 0: [`enclave.275`](https://www.stnewhorizons.org/ai/events/enclave.275.md)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2000.md) (`enclave.2000`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2005.md) (`enclave.2005`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2010.md) (`enclave.2010`) <- **this event**
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2015.md) (`enclave.2015`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2020.md) (`enclave.2020`)
+- depth 1: [The \[mercenary_enclave_country.GetName\] Enclave Pays Dividends](https://www.stnewhorizons.org/ai/events/enclave.2025.md) (`enclave.2025`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

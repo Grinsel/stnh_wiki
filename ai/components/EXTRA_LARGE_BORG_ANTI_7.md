@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `EXTRA_LARGE_BORG_ANTI_7`
-- **Listed in:** [Ship components > Weapon > Extra Large](groups/weapon.extra-large.md)
+- **Listed in:** [Ship components > Weapon > Extra Large](https://www.stnewhorizons.org/ai/components/groups/weapon.extra-large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BORG_ANTI_7](https://www.stnewhorizons.org/ships.html?tab=components&select=EXTRA_LARGE_BORG_ANTI_7)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Resonance Cutting Beam VII: 20670 Gigawatts
 
 Technologies required to use this component:
 
-- [Resonance Cutting Beam](../tech/tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
+- [Resonance Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_14009.md) (`tech_physics_field_manipulation_14009`)
 
 ## Resources
 
@@ -49,8 +49,8 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Very Heavy Resonance Cutting Beam VI](EXTRA_LARGE_BORG_ANTI_6.md) (`EXTRA_LARGE_BORG_ANTI_6`)
+- **Upgraded from:** [Very Heavy Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_6.md) (`EXTRA_LARGE_BORG_ANTI_6`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

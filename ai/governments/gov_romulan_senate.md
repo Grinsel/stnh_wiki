@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_romulan_senate`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_romulan_senate](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_romulan_senate)
 
 ## Properties
@@ -34,15 +34,15 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (1)
 
-- [Tal Shiar](../civics/civic_born_of_order.md) (`civic_born_of_order`) - in: requirements
+- [Tal Shiar](https://www.stnewhorizons.org/ai/civics/civic_born_of_order.md) (`civic_born_of_order`) - in: requirements
 
 ## Empires starting with this (2)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Garidian Republic](../empires/GaridianRepublic.md) (`GaridianRepublic`) - as government
-- [Romulan Star Empire](../empires/RomulanStarEmpire.md) (`RomulanStarEmpire`) - as government
+- [Garidian Republic](https://www.stnewhorizons.org/ai/empires/GaridianRepublic.md) (`GaridianRepublic`) - as government
+- [Romulan Star Empire](https://www.stnewhorizons.org/ai/empires/RomulanStarEmpire.md) (`RomulanStarEmpire`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hero_mechanics.164`
-- **Listed in:** [Events > STH_hero_mechanics](groups/sth-hero-mechanics.md)
+- **Listed in:** [Events > STH_hero_mechanics](https://www.stnewhorizons.org/ai/events/groups/sth-hero-mechanics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.164](https://www.stnewhorizons.org/events.html?namespace=STH_hero_mechanics&selectedEvent=STH_hero_mechanics.164)
 
 ## Properties
@@ -42,39 +42,39 @@ Button text key: `STH_hero_mechanics.164.a`
 - Gain Influence +100, Unity +200, Energy Credits +2000, Minerals +500, Alloys +4000
 - Gain 25 intel on Target "united federation of planets"
 - **Target "united federation of planets":**
-  - Trigger event [STH_hero_mechanics.165](STH_hero_mechanics.165.md) after 2 days
+  - Trigger event [STH_hero_mechanics.165](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.md) after 2 days
 
 ### Triggers events
 
-- [Response from Cardassia](STH_hero_mechanics.165.md) (`STH_hero_mechanics.165`)
+- [Response from Cardassia](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.md) (`STH_hero_mechanics.165`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Meeting with Orta](STH_hero_mechanics.160.md) (`STH_hero_mechanics.160`) - via option 1 "Turn Orta over to the Cardassians."
+- [Meeting with Orta](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.160.md) (`STH_hero_mechanics.160`) - via option 1 "Turn Orta over to the Cardassians."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Response from Cardassia](STH_hero_mechanics.165.md) (`STH_hero_mechanics.165`) - from option 1
+- [Response from Cardassia](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.md) (`STH_hero_mechanics.165`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 8 events linked by triggering. Chain start: [Contact made with Bajorans](STH_hero_mechanics.157.md) (`STH_hero_mechanics.157`); this event is at depth 2.
+Part of a chain of 8 events linked by triggering. Chain start: [Contact made with Bajorans](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.157.md) (`STH_hero_mechanics.157`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Contact made with Bajorans](STH_hero_mechanics.157.md) (`STH_hero_mechanics.157`)
-- depth 1: [Dead End...](STH_hero_mechanics.158.md) (`STH_hero_mechanics.158`)
-- depth 1: [Meeting with Orta](STH_hero_mechanics.160.md) (`STH_hero_mechanics.160`)
-- depth 2: [Message from Starfleet](STH_hero_mechanics.161.md) (`STH_hero_mechanics.161`)
-- depth 2: [Report from Starfleet](STH_hero_mechanics.164.md) (`STH_hero_mechanics.164`) <- **this event**
-- depth 3: [Response from Cardassia](STH_hero_mechanics.162.md) (`STH_hero_mechanics.162`)
-- depth 3: [Response from Cardassia](STH_hero_mechanics.165.md) (`STH_hero_mechanics.165`)
-- depth 4: [The Future of Ensign Ro](STH_hero_mechanics.163.md) (`STH_hero_mechanics.163`)
+- depth 0: [Contact made with Bajorans](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.157.md) (`STH_hero_mechanics.157`)
+- depth 1: [Dead End...](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.158.md) (`STH_hero_mechanics.158`)
+- depth 1: [Meeting with Orta](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.160.md) (`STH_hero_mechanics.160`)
+- depth 2: [Message from Starfleet](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.161.md) (`STH_hero_mechanics.161`)
+- depth 2: [Report from Starfleet](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.164.md) (`STH_hero_mechanics.164`) <- **this event**
+- depth 3: [Response from Cardassia](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.162.md) (`STH_hero_mechanics.162`)
+- depth 3: [Response from Cardassia](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.165.md) (`STH_hero_mechanics.165`)
+- depth 4: [The Future of Ensign Ro](https://www.stnewhorizons.org/ai/events/STH_hero_mechanics.163.md) (`STH_hero_mechanics.163`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

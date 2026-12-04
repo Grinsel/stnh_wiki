@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_BORG_ANTI_2`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BORG_ANTI_2](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_BORG_ANTI_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Sustained Cutting Beam II: 16 Gigawatts
 
 Technologies required to use this component:
 
-- [Enhanced Cutting Beam](../tech/tech_physics_particles_703.md) (`tech_physics_particles_703`)
+- [Enhanced Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_703.md) (`tech_physics_particles_703`)
 
 ## Resources
 
@@ -48,17 +48,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Reinforced Cutting Beam III](MEDIUM_BORG_ANTI_3.md) (`MEDIUM_BORG_ANTI_3`)
-- **Upgraded from:** [Medium Cutting Beam](MEDIUM_BORG_ANTI_1.md) (`MEDIUM_BORG_ANTI_1`)
-- **Upgrade path from here:** Medium Sustained Cutting Beam II -> [Medium Reinforced Cutting Beam III](MEDIUM_BORG_ANTI_3.md) (`MEDIUM_BORG_ANTI_3`) -> [Medium Reinforced Cutting Beam IV](MEDIUM_BORG_ANTI_4.md) (`MEDIUM_BORG_ANTI_4`) -> [Medium Resonance Cutting Beam V](MEDIUM_BORG_ANTI_5.md) (`MEDIUM_BORG_ANTI_5`) -> [Medium Resonance Cutting Beam VI](MEDIUM_BORG_ANTI_6.md) (`MEDIUM_BORG_ANTI_6`) -> [Medium Resonance Cutting Beam VII](MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`)
+- **Upgrades to:** [Medium Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_3.md) (`MEDIUM_BORG_ANTI_3`)
+- **Upgraded from:** [Medium Cutting Beam](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_1.md) (`MEDIUM_BORG_ANTI_1`)
+- **Upgrade path from here:** Medium Sustained Cutting Beam II -> [Medium Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_3.md) (`MEDIUM_BORG_ANTI_3`) -> [Medium Reinforced Cutting Beam IV](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_4.md) (`MEDIUM_BORG_ANTI_4`) -> [Medium Resonance Cutting Beam V](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_5.md) (`MEDIUM_BORG_ANTI_5`) -> [Medium Resonance Cutting Beam VI](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_6.md) (`MEDIUM_BORG_ANTI_6`) -> [Medium Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`)
 
 ## Same component set (2)
 
 Other components in set `BORG_ANTI_2`:
 
-- [Heavy Sustained Cutting Beam II](LARGE_BORG_ANTI_2.md) (`LARGE_BORG_ANTI_2`) - Large
-- [Light Sustained Cutting Beam II](SMALL_BORG_ANTI_2.md) (`SMALL_BORG_ANTI_2`) - Small
+- [Heavy Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_2.md) (`LARGE_BORG_ANTI_2`) - Large
+- [Light Sustained Cutting Beam II](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_2.md) (`SMALL_BORG_ANTI_2`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

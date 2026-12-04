@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_learning_algorithms`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_learning_algorithms](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_learning_algorithms)
 
 ## Description
@@ -27,8 +27,8 @@ Sophisticated, self-learning algorithms that stimulate the rapid evolution of a 
 
 Cannot be combined with:
 
-- [Neural Limiters](trait_cyborg_neural_limiters.md) (`trait_cyborg_neural_limiters`)
+- [Neural Limiters](https://www.stnewhorizons.org/ai/traits/trait_cyborg_neural_limiters.md) (`trait_cyborg_neural_limiters`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

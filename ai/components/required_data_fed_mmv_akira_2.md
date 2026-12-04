@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_mmv_akira_2`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 3 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-3.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_mmv_akira_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_mmv_akira_2)
 
 ## Properties
@@ -82,7 +82,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Future-Tech Overhaul](../tech/tech_engineering_03524.md) (`tech_engineering_03524`)
+- [Future-Tech Overhaul](https://www.stnewhorizons.org/ai/tech/tech_engineering_03524.md) (`tech_engineering_03524`)
 
 ## Resources
 
@@ -103,17 +103,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Proteus-Class Refit](required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`)
-- **Upgraded from:** [Akira-Class Heavy Long-Range Striker](required_data_fed_mmv_akira_1.md) (`required_data_fed_mmv_akira_1`)
+- **Upgrades to:** [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`)
+- **Upgraded from:** [Akira-Class Heavy Long-Range Striker](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_1.md) (`required_data_fed_mmv_akira_1`)
 
 ## Same component set (3)
 
 Other components in set `required_data_fed_mmv_akira`:
 
-- [Akira-Class Heavy Long-Range Striker](required_data_fed_mmv_akira_1.md) (`required_data_fed_mmv_akira_1`) - Small
-- [Alita-Class](required_data_fed_mmv_akira_4.md) (`required_data_fed_mmv_akira_4`) - Small
-- [Proteus-Class Refit](required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`) - Small
+- [Akira-Class Heavy Long-Range Striker](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_1.md) (`required_data_fed_mmv_akira_1`) - Small
+- [Alita-Class](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_4.md) (`required_data_fed_mmv_akira_4`) - Small
+- [Proteus-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_mmv_akira_3.md) (`required_data_fed_mmv_akira_3`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

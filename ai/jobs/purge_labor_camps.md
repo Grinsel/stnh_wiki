@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `purge_labor_camps`
-- **Listed in:** [Jobs > purge](index.md)
+- **Listed in:** [Jobs > purge](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=purge_labor_camps](https://www.stnewhorizons.org/economy.html?tab=jobs&select=purge_labor_camps)
 
 ## Info
@@ -29,7 +29,7 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Food](../resources/food.md) (`food`) +3, [Minerals](../resources/minerals.md) (`minerals`) +3
+- **Produces:** [Food](https://www.stnewhorizons.org/ai/resources/food.md) (`food`) +3, [Minerals](https://www.stnewhorizons.org/ai/resources/minerals.md) (`minerals`) +3
 
 ## Modifiers
 
@@ -84,4 +84,4 @@ Tooltip texts attached to the conditions above (shown in game when a condition a
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

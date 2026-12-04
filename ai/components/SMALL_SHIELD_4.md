@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_SHIELD_4`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 2)](groups/utility.small.other-component-sets.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SHIELD_4](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_SHIELD_4)
 
 ## Properties
@@ -42,17 +42,17 @@ None (no technology required).
 
 ## Upgrade path
 
-- **Upgrades to:** [Small Hyper Shields](SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`)
-- **Upgraded from:** [Small Shields](SMALL_SHIELD_3.md) (`SMALL_SHIELD_3`)
-- **Upgrade path from here:** Small Advanced Shields -> [Small Hyper Shields](SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`) -> [Small Dark Matter Deflectors](SMALL_DARK_MATTER_DEFLECTOR.md) (`SMALL_DARK_MATTER_DEFLECTOR`)
+- **Upgrades to:** [Small Hyper Shields](https://www.stnewhorizons.org/ai/components/SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`)
+- **Upgraded from:** [Small Shields](https://www.stnewhorizons.org/ai/components/SMALL_SHIELD_3.md) (`SMALL_SHIELD_3`)
+- **Upgrade path from here:** Small Advanced Shields -> [Small Hyper Shields](https://www.stnewhorizons.org/ai/components/SMALL_SHIELD_5.md) (`SMALL_SHIELD_5`) -> [Small Dark Matter Deflectors](https://www.stnewhorizons.org/ai/components/SMALL_DARK_MATTER_DEFLECTOR.md) (`SMALL_DARK_MATTER_DEFLECTOR`)
 
 ## Same component set (2)
 
 Other components in set `SHIELD_4`:
 
-- [Large Advanced Shields](LARGE_SHIELD_4.md) (`LARGE_SHIELD_4`) - Large
-- [Medium Advanced Shields](MEDIUM_SHIELD_4.md) (`MEDIUM_SHIELD_4`) - Medium
+- [Large Advanced Shields](https://www.stnewhorizons.org/ai/components/LARGE_SHIELD_4.md) (`LARGE_SHIELD_4`) - Large
+- [Medium Advanced Shields](https://www.stnewhorizons.org/ai/components/MEDIUM_SHIELD_4.md) (`MEDIUM_SHIELD_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Government
 - **ID:** `gov_trade_league`
-- **Listed in:** [Governments](index.md)
+- **Listed in:** [Governments](https://www.stnewhorizons.org/ai/governments/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_trade_league](https://www.stnewhorizons.org/governments.html?tab=governments&select=gov_trade_league)
 
 ## Properties
@@ -40,21 +40,21 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (3)
 
-- [Corporate Dominion](../civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: requirements
-- [Free Traders](../civics/civic_free_traders.md) (`civic_free_traders`) - in: requirements
-- [Trading Posts](../civics/civic_trading_posts.md) (`civic_trading_posts`) - in: requirements
+- [Corporate Dominion](https://www.stnewhorizons.org/ai/civics/civic_corporate_dominion.md) (`civic_corporate_dominion`) - in: requirements
+- [Free Traders](https://www.stnewhorizons.org/ai/civics/civic_free_traders.md) (`civic_free_traders`) - in: requirements
+- [Trading Posts](https://www.stnewhorizons.org/ai/civics/civic_trading_posts.md) (`civic_trading_posts`) - in: requirements
 
 ### Authorities (2)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
-- [Oligarchic](../authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: requirements
+- [Oligarchic](https://www.stnewhorizons.org/ai/authorities/auth_oligarchic.md) (`auth_oligarchic`) - in: requirements
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Xepolite Guilds](../empires/XepoliteGuilds.md) (`XepoliteGuilds`) - as government
+- [Xepolite Guilds](https://www.stnewhorizons.org/ai/empires/XepoliteGuilds.md) (`XepoliteGuilds`) - as government
 
 ---
 
-[Governments index](index.md) | [All areas](../index.md)
+[Governments index](https://www.stnewhorizons.org/ai/governments/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

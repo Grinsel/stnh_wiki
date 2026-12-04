@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_thrusters_1`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_thrusters_1](https://www.stnewhorizons.org/tech.html?focus=tech_thrusters_1)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Breakthrough in Propulsion Design](tech_specialization_thruster.md) (`tech_specialization_thruster`)
+- [Breakthrough in Propulsion Design](https://www.stnewhorizons.org/ai/tech/tech_specialization_thruster.md) (`tech_specialization_thruster`)
 
 ## Effects (1)
 
@@ -39,21 +39,21 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 ### Ships
 
 - -50% Base Ship Speed (`ship_base_speed_mult` = `-0.5`) - carried by each of these 15 components separately; the bonus belongs to each component on its own and is not cumulative for the technology (not 15 times this value):
-  - [Type-1 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_A.md) (`REQUIRED_THRUSTER_BASIC_1_A`)
-  - [Type-2 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_B.md) (`REQUIRED_THRUSTER_BASIC_1_B`)
-  - [Type-3 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_C.md) (`REQUIRED_THRUSTER_BASIC_1_C`)
-  - [Type-4 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_D.md) (`REQUIRED_THRUSTER_BASIC_1_D`)
-  - [Type-5 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_E.md) (`REQUIRED_THRUSTER_BASIC_1_E`)
-  - [Type-6 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_F.md) (`REQUIRED_THRUSTER_BASIC_1_F`)
-  - [Type-7 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_G.md) (`REQUIRED_THRUSTER_BASIC_1_G`)
-  - [Type-8 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_H.md) (`REQUIRED_THRUSTER_BASIC_1_H`)
-  - [Type-9 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_I.md) (`REQUIRED_THRUSTER_BASIC_1_I`)
-  - [Type-10 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_J.md) (`REQUIRED_THRUSTER_BASIC_1_J`)
-  - [Type-12 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_K.md) (`REQUIRED_THRUSTER_BASIC_1_K`)
-  - [Type-14 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_L.md) (`REQUIRED_THRUSTER_BASIC_1_L`)
-  - [Type-16 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_M.md) (`REQUIRED_THRUSTER_BASIC_1_M`)
-  - [Type-18 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_N.md) (`REQUIRED_THRUSTER_BASIC_1_N`)
-  - [Type-20 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_O.md) (`REQUIRED_THRUSTER_BASIC_1_O`)
+  - [Type-1 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_A.md) (`REQUIRED_THRUSTER_BASIC_1_A`)
+  - [Type-2 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_B.md) (`REQUIRED_THRUSTER_BASIC_1_B`)
+  - [Type-3 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_C.md) (`REQUIRED_THRUSTER_BASIC_1_C`)
+  - [Type-4 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_D.md) (`REQUIRED_THRUSTER_BASIC_1_D`)
+  - [Type-5 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_E.md) (`REQUIRED_THRUSTER_BASIC_1_E`)
+  - [Type-6 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_F.md) (`REQUIRED_THRUSTER_BASIC_1_F`)
+  - [Type-7 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_G.md) (`REQUIRED_THRUSTER_BASIC_1_G`)
+  - [Type-8 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_H.md) (`REQUIRED_THRUSTER_BASIC_1_H`)
+  - [Type-9 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_I.md) (`REQUIRED_THRUSTER_BASIC_1_I`)
+  - [Type-10 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_J.md) (`REQUIRED_THRUSTER_BASIC_1_J`)
+  - [Type-12 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_K.md) (`REQUIRED_THRUSTER_BASIC_1_K`)
+  - [Type-14 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_L.md) (`REQUIRED_THRUSTER_BASIC_1_L`)
+  - [Type-16 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_M.md) (`REQUIRED_THRUSTER_BASIC_1_M`)
+  - [Type-18 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_N.md) (`REQUIRED_THRUSTER_BASIC_1_N`)
+  - [Type-20 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_O.md) (`REQUIRED_THRUSTER_BASIC_1_O`)
 
 ## Unlocks
 
@@ -67,22 +67,22 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (15)
 
-- [Type-1 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_A.md) (`REQUIRED_THRUSTER_BASIC_1_A`)
-- [Type-2 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_B.md) (`REQUIRED_THRUSTER_BASIC_1_B`)
-- [Type-3 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_C.md) (`REQUIRED_THRUSTER_BASIC_1_C`)
-- [Type-4 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_D.md) (`REQUIRED_THRUSTER_BASIC_1_D`)
-- [Type-5 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_E.md) (`REQUIRED_THRUSTER_BASIC_1_E`)
-- [Type-6 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_F.md) (`REQUIRED_THRUSTER_BASIC_1_F`)
-- [Type-7 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_G.md) (`REQUIRED_THRUSTER_BASIC_1_G`)
-- [Type-8 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_H.md) (`REQUIRED_THRUSTER_BASIC_1_H`)
-- [Type-9 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_I.md) (`REQUIRED_THRUSTER_BASIC_1_I`)
-- [Type-10 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_J.md) (`REQUIRED_THRUSTER_BASIC_1_J`)
-- [Type-12 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_K.md) (`REQUIRED_THRUSTER_BASIC_1_K`)
-- [Type-14 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_L.md) (`REQUIRED_THRUSTER_BASIC_1_L`)
-- [Type-16 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_M.md) (`REQUIRED_THRUSTER_BASIC_1_M`)
-- [Type-18 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_N.md) (`REQUIRED_THRUSTER_BASIC_1_N`)
-- [Type-20 Micro-Fusion Thrusters](../components/REQUIRED_THRUSTER_BASIC_1_O.md) (`REQUIRED_THRUSTER_BASIC_1_O`)
+- [Type-1 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_A.md) (`REQUIRED_THRUSTER_BASIC_1_A`)
+- [Type-2 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_B.md) (`REQUIRED_THRUSTER_BASIC_1_B`)
+- [Type-3 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_C.md) (`REQUIRED_THRUSTER_BASIC_1_C`)
+- [Type-4 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_D.md) (`REQUIRED_THRUSTER_BASIC_1_D`)
+- [Type-5 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_E.md) (`REQUIRED_THRUSTER_BASIC_1_E`)
+- [Type-6 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_F.md) (`REQUIRED_THRUSTER_BASIC_1_F`)
+- [Type-7 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_G.md) (`REQUIRED_THRUSTER_BASIC_1_G`)
+- [Type-8 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_H.md) (`REQUIRED_THRUSTER_BASIC_1_H`)
+- [Type-9 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_I.md) (`REQUIRED_THRUSTER_BASIC_1_I`)
+- [Type-10 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_J.md) (`REQUIRED_THRUSTER_BASIC_1_J`)
+- [Type-12 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_K.md) (`REQUIRED_THRUSTER_BASIC_1_K`)
+- [Type-14 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_L.md) (`REQUIRED_THRUSTER_BASIC_1_L`)
+- [Type-16 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_M.md) (`REQUIRED_THRUSTER_BASIC_1_M`)
+- [Type-18 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_N.md) (`REQUIRED_THRUSTER_BASIC_1_N`)
+- [Type-20 Micro-Fusion Thrusters](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BASIC_1_O.md) (`REQUIRED_THRUSTER_BASIC_1_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `preftl.1020`
-- **Listed in:** [Events > preftl](groups/preftl.md)
+- **Listed in:** [Events > preftl](https://www.stnewhorizons.org/ai/events/groups/preftl.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1020](https://www.stnewhorizons.org/events.html?namespace=preftl&selectedEvent=preftl.1020)
 
 ## Properties
@@ -62,18 +62,18 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [`preftl.1015`](preftl.1015.md) - via its own effects (not a specific option)
+- [`preftl.1015`](https://www.stnewhorizons.org/ai/events/preftl.1015.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1010`](preftl.1010.md); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [`preftl.1010`](https://www.stnewhorizons.org/ai/events/preftl.1010.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`preftl.1010`](preftl.1010.md)
-- depth 1: [`preftl.1015`](preftl.1015.md)
-- depth 2: [Robotic Uprising](preftl.1020.md) (`preftl.1020`) <- **this event**
+- depth 0: [`preftl.1010`](https://www.stnewhorizons.org/ai/events/preftl.1010.md)
+- depth 1: [`preftl.1015`](https://www.stnewhorizons.org/ai/events/preftl.1015.md)
+- depth 2: [Robotic Uprising](https://www.stnewhorizons.org/ai/events/preftl.1020.md) (`preftl.1020`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

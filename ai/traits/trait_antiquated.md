@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_antiquated`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_antiquated](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_antiquated)
 
 ## Description
@@ -28,11 +28,11 @@ None.
 
 ## Pre-scripted empires with this trait (4)
 
-- [Vaadwaur Supremacy](../empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - species trait
-- [Vau N'Akat Order](../empires/VauNakatOrder.md) (`VauNakatOrder`) - species trait
-- [Voth Theocracy](../empires/VothTheocracy.md) (`VothTheocracy`) - species trait
-- [Voth Theocracy](../empires/VothTheocracyB.md) (`VothTheocracyB`) - species trait
+- [Vaadwaur Supremacy](https://www.stnewhorizons.org/ai/empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - species trait
+- [Vau N'Akat Order](https://www.stnewhorizons.org/ai/empires/VauNakatOrder.md) (`VauNakatOrder`) - species trait
+- [Voth Theocracy](https://www.stnewhorizons.org/ai/empires/VothTheocracy.md) (`VothTheocracy`) - species trait
+- [Voth Theocracy](https://www.stnewhorizons.org/ai/empires/VothTheocracyB.md) (`VothTheocracyB`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

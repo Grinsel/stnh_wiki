@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_theAndroid_event.1`
-- **Listed in:** [Events > STH_theAndroid_event](groups/sth-theandroid-event.md)
+- **Listed in:** [Events > STH_theAndroid_event](https://www.stnewhorizons.org/ai/events/groups/sth-theandroid-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&selectedEvent=STH_theAndroid_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_theAndroid_event&selectedEvent=STH_theAndroid_event.1)
 
 ## Properties
@@ -251,11 +251,11 @@ Button text key: `STH_theAndroid_event.1.a`
 - **The owner:**
   - Set country flag *"STH_theAndroid_started"*
 - ***Behind the scenes:***
-  - Trigger event [STH_theAndroid_event.10](STH_theAndroid_event.10.md) after 2 days
+  - Trigger event [STH_theAndroid_event.10](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.md) after 2 days
 
 ### Triggers events
 
-- [The Android](STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`)
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`)
 
 ### Flags set
 
@@ -272,14 +272,14 @@ Button text key: `STH_theAndroid_event.1.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **90:**
-      - Trigger event [STH_theAndroid_event.20](STH_theAndroid_event.20.md) after 2 days
+      - Trigger event [STH_theAndroid_event.20](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.md) after 2 days
     - **10:**
-      - Trigger event [STH_theAndroid_event.21](STH_theAndroid_event.21.md) after 2 days
+      - Trigger event [STH_theAndroid_event.21](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.md) after 2 days
 
 ### Triggers events
 
-- [The Android](STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`)
-- [The Android](STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`)
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`)
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`)
 
 ### Flags set
 
@@ -294,11 +294,11 @@ Button text key: `STH_theAndroid_event.1.c`
 - **The owner:**
   - Set country flag *"STH_theAndroid_started"*
 - ***Behind the scenes:***
-  - Trigger event [STH_theAndroid_event.30](STH_theAndroid_event.30.md) after 2 days
+  - Trigger event [STH_theAndroid_event.30](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.md) after 2 days
 
 ### Triggers events
 
-- [The Android](STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
 
 ### Flags set
 
@@ -308,36 +308,36 @@ Button text key: `STH_theAndroid_event.1.c`
 
 Events that fire this event:
 
-- [`STH_fix.3`](STH_fix.3.md) - via its own effects (not a specific option)
-- [`STH_fix.81`](STH_fix.81.md) - via its own effects (not a specific option)
-- [`STH_theAndroid_event.1001`](STH_theAndroid_event.1001.md) - via its own effects (not a specific option)
+- [`STH_fix.3`](https://www.stnewhorizons.org/ai/events/STH_fix.3.md) - via its own effects (not a specific option)
+- [`STH_fix.81`](https://www.stnewhorizons.org/ai/events/STH_fix.81.md) - via its own effects (not a specific option)
+- [`STH_theAndroid_event.1001`](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1001.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [The Android](STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`) - from option 1
-- [The Android](STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`) - from option 2
-- [The Android](STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`) - from option 2
-- [The Android](STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`) - from option 3
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`) - from option 1
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`) - from option 2
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`) - from option 2
+- [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 11 events linked by triggering. Chain start: [`STH_fix.3`](STH_fix.3.md); this event is at depth 1.
+Part of a chain of 11 events linked by triggering. Chain start: [`STH_fix.3`](https://www.stnewhorizons.org/ai/events/STH_fix.3.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_fix.3`](STH_fix.3.md)
-- depth 1: [The Android](STH_theAndroid_event.1.md) (`STH_theAndroid_event.1`) <- **this event**
-- depth 2: [The Android](STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`)
-- depth 2: [The Android](STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`)
-- depth 2: [The Android](STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`)
-- depth 2: [The Android](STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
-- depth 3: [The Android](STH_theAndroid_event.11.md) (`STH_theAndroid_event.11`)
-- depth 3: [The Android](STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`)
-- depth 4: [The Android](STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`)
-- depth 2: [`STH_fix.81`](STH_fix.81.md)
-- depth 2: [`STH_theAndroid_event.1001`](STH_theAndroid_event.1001.md)
+- depth 0: [`STH_fix.3`](https://www.stnewhorizons.org/ai/events/STH_fix.3.md)
+- depth 1: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1.md) (`STH_theAndroid_event.1`) <- **this event**
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.10.md) (`STH_theAndroid_event.10`)
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.20.md) (`STH_theAndroid_event.20`)
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.21.md) (`STH_theAndroid_event.21`)
+- depth 2: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.30.md) (`STH_theAndroid_event.30`)
+- depth 3: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.11.md) (`STH_theAndroid_event.11`)
+- depth 3: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.31.md) (`STH_theAndroid_event.31`)
+- depth 4: [The Android](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.32.md) (`STH_theAndroid_event.32`)
+- depth 2: [`STH_fix.81`](https://www.stnewhorizons.org/ai/events/STH_fix.81.md)
+- depth 2: [`STH_theAndroid_event.1001`](https://www.stnewhorizons.org/ai/events/STH_theAndroid_event.1001.md)
 
 ## Flags set by this event
 
@@ -345,4 +345,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

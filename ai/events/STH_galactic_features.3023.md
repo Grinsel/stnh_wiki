@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_galactic_features.3023`
-- **Listed in:** [Events > STH_galactic_features](groups/sth-galactic-features.md)
+- **Listed in:** [Events > STH_galactic_features](https://www.stnewhorizons.org/ai/events/groups/sth-galactic-features.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3023](https://www.stnewhorizons.org/events.html?namespace=STH_galactic_features&selectedEvent=STH_galactic_features.3023)
 
 ## Properties
@@ -68,21 +68,21 @@ Button text key: `STH_galactic_features.3023.a`
 
 Events that fire this event:
 
-- [Time is the fire in which we burn](STH_galactic_features.3021.md) (`STH_galactic_features.3021`) - via option 1 "Attempt to Stop him."
+- [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.md) (`STH_galactic_features.3021`) - via option 1 "Attempt to Stop him."
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Observatory Under Attack](STH_galactic_features.3020.md) (`STH_galactic_features.3020`); this event is at depth 2.
+Part of a chain of 7 events linked by triggering. Chain start: [Observatory Under Attack](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.md) (`STH_galactic_features.3020`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Observatory Under Attack](STH_galactic_features.3020.md) (`STH_galactic_features.3020`)
-- depth 1: [Time is the fire in which we burn](STH_galactic_features.3021.md) (`STH_galactic_features.3021`)
-- depth 2: [The Doctor Escapes](STH_galactic_features.3022.md) (`STH_galactic_features.3022`)
-- depth 2: [Crew Member Wounded](STH_galactic_features.3023.md) (`STH_galactic_features.3023`) <- **this event**
-- depth 2: [\[amargosa_ship_leader.GetName\] Killed](STH_galactic_features.3024.md) (`STH_galactic_features.3024`)
-- depth 2: [Star Explodes](STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
-- depth 3: [An Appointment with Eternity](STH_galactic_features.3026.md) (`STH_galactic_features.3026`)
+- depth 0: [Observatory Under Attack](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3020.md) (`STH_galactic_features.3020`)
+- depth 1: [Time is the fire in which we burn](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3021.md) (`STH_galactic_features.3021`)
+- depth 2: [The Doctor Escapes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3022.md) (`STH_galactic_features.3022`)
+- depth 2: [Crew Member Wounded](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3023.md) (`STH_galactic_features.3023`) <- **this event**
+- depth 2: [\[amargosa_ship_leader.GetName\] Killed](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3024.md) (`STH_galactic_features.3024`)
+- depth 2: [Star Explodes](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3025.md) (`STH_galactic_features.3025`)
+- depth 3: [An Appointment with Eternity](https://www.stnewhorizons.org/ai/events/STH_galactic_features.3026.md) (`STH_galactic_features.3026`)
 
 ## Flags set by this event
 
@@ -90,4 +90,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

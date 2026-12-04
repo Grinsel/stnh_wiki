@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12614`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12614](https://www.stnewhorizons.org/tech.html?focus=tech_society_12614)
 
 ## Properties
@@ -26,8 +26,8 @@ The creation of a new subcontinent by creating land out of the Mid-Atlantic Ridg
 
 All of these must be researched first:
 
-- [Mastery of Nature](tech_society_new_worlds_1118.md) (`tech_society_new_worlds_1118`)
-- [The Mars Initiative](tech_society_mars_503.md) (`tech_society_mars_503`)
+- [Mastery of Nature](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1118.md) (`tech_society_new_worlds_1118`)
+- [The Mars Initiative](https://www.stnewhorizons.org/ai/tech/tech_society_mars_503.md) (`tech_society_mars_503`)
 
 ## Leads to
 
@@ -51,4 +51,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

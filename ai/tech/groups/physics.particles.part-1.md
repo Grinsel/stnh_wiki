@@ -1,0 +1,316 @@
+# Technologies > Physics > Particles (part 1 of 2)
+
+308 entries.
+
+Grouped by research area and category; within a group sorted by tier, then name. Each line: name, ID, tier, research cost, flags.
+
+Up: [Technologies > Physics > Particles](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.md) | [Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
+
+- [Anti-Proton Beam](https://www.stnewhorizons.org/ai/tech/tech_antiproton_cannon_1.md) - `tech_antiproton_cannon_1` - tier 0, cost 0
+- [Antimatter Weaponry Principles](https://www.stnewhorizons.org/ai/tech/tech_physics_11932.md) - `tech_physics_11932` - tier 0, cost 0
+- [Bio-Pulse Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01945.md) - `tech_physics_01945` - tier 0, cost 0
+- [Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_763.md) - `tech_physics_particles_763` - tier 0, cost 0
+- [Co-Efficient Phasers](https://www.stnewhorizons.org/ai/tech/tech_andorian_phaser_1.md) - `tech_andorian_phaser_1` - tier 0, cost 0
+- [Dervish Device](https://www.stnewhorizons.org/ai/tech/tech_physics_dervish_149.md) - `tech_physics_dervish_149` - tier 0, cost 0, rare
+- [Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_disruptor_cannon_1.md) - `tech_disruptor_cannon_1` - tier 0, cost 0
+- [Disruptor Technology Principles](https://www.stnewhorizons.org/ai/tech/tech_physics_11703.md) - `tech_physics_11703` - tier 0, cost 0
+- [Energy Dissipator](https://www.stnewhorizons.org/ai/tech/tech_physics_energy_134.md) - `tech_physics_energy_134` - tier 0, cost 0
+- [Laser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_300.md) - `tech_physics_particles_300` - tier 0, cost 0
+- [Metreon Energy Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01936.md) - `tech_physics_01936` - tier 0, cost 0
+- [Particle Phasers](https://www.stnewhorizons.org/ai/tech/tech_particle_phaser_1.md) - `tech_particle_phaser_1` - tier 0, cost 0
+- [Phasers](https://www.stnewhorizons.org/ai/tech/tech_phaser_1.md) - `tech_phaser_1` - tier 0, cost 0
+- [Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_plasma_cannon_1.md) - `tech_plasma_cannon_1` - tier 0, cost 0
+- [Plasma Disruptor](https://www.stnewhorizons.org/ai/tech/tech_plasma_disruptor_beam_1.md) - `tech_plasma_disruptor_beam_1` - tier 0, cost 0
+- [Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_polaron_beam_1.md) - `tech_polaron_beam_1` - tier 0, cost 0
+- [Pulse Cannons](https://www.stnewhorizons.org/ai/tech/tech_phaser_cannon_1.md) - `tech_phaser_cannon_1` - tier 0, cost 0
+- [Quantum Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_747.md) - `tech_physics_particles_747` - tier 0, cost 0
+- [Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01955.md) - `tech_physics_01955` - tier 0, cost 0
+- [Tetryonic Cannon](https://www.stnewhorizons.org/ai/tech/tech_tetryon_cannon_1.md) - `tech_tetryon_cannon_1` - tier 0, cost 0
+- [Tetryonic Disruptors](https://www.stnewhorizons.org/ai/tech/tech_disruptor_klingon_cannon_1.md) - `tech_disruptor_klingon_cannon_1` - tier 0, cost 0
+- [Tetryonic Weapon Principles](https://www.stnewhorizons.org/ai/tech/tech_physics_12122.md) - `tech_physics_12122` - tier 0, cost 0
+- [Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_755.md) - `tech_physics_particles_755` - tier 0, cost 0
+- [Wave Disruptors](https://www.stnewhorizons.org/ai/tech/tech_cardassian_phaser_1.md) - `tech_cardassian_phaser_1` - tier 0, cost 0
+- [Weaponised Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_cutting_beam_1.md) - `tech_cutting_beam_1` - tier 0, cost 0
+- [Advanced Co-Efficient Phasers](https://www.stnewhorizons.org/ai/tech/tech_physics_dual-bank_163.md) - `tech_physics_dual-bank_163` - tier 1, cost 550
+- [Advanced Compression Beam Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_compression_167.md) - `tech_physics_compression_167` - tier 1, cost 550
+- [Antimatter Spread](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-matter_274.md) - `tech_physics_anti-matter_274` - tier 1, cost 550
+- [Bio-Pulse Beam Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01946.md) - `tech_physics_01946` - tier 1, cost 550
+- [Chronometric Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_764.md) - `tech_physics_particles_764` - tier 1, cost 550
+- [Enhanced Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_703.md) - `tech_physics_particles_703` - tier 1, cost 550
+- [Enriched Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_756.md) - `tech_physics_particles_756` - tier 1, cost 550
+- [Lower-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01956.md) - `tech_physics_01956` - tier 1, cost 550
+- [Metreon Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01937.md) - `tech_physics_01937` - tier 1, cost 550
+- [Modulated Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_203.md) - `tech_physics_modulated_203` - tier 1, cost 550
+- [Modulating Plasma Pulse Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulating_241.md) - `tech_physics_modulating_241` - tier 1, cost 550
+- [Nadion Coherent Particle-Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_413.md) - `tech_physics_particles_413` - tier 1, cost 550
+- [Nadion Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_nadion_159.md) - `tech_physics_nadion_159` - tier 1, cost 550
+- [Neutronic Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_neutronic_299.md) - `tech_physics_neutronic_299` - tier 1, cost 550
+- [Phase Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_phase_202.md) - `tech_physics_phase_202` - tier 1, cost 550
+- [Phase Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phase_156.md) - `tech_physics_phase_156` - tier 1, cost 550
+- [Phaser Technology Principles](https://www.stnewhorizons.org/ai/tech/tech_phaser_tech.md) - `tech_phaser_tech` - tier 1, cost 0
+- [Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_748.md) - `tech_physics_particles_748` - tier 1, cost 550
+- [Secondary Plasmadyne Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_01503.md) - `tech_physics_01503` - tier 1, cost 550
+- [Tetryonic Pulse Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_321.md) - `tech_physics_tetryon_321` - tier 1, cost 550
+- [Tetryonic Pulse Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_503.md) - `tech_physics_particles_503` - tier 1, cost 550
+- [Antiproton Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_279.md) - `tech_physics_anti-proton_279` - tier 2, cost 1,500
+- [EPS Manifold](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_301.md) - `tech_physics_particles_301` - tier 2, cost 1,500
+- [Hadron Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_swivel_204.md) - `tech_physics_swivel_204` - tier 2, cost 1,500
+- [Magnetic-Constraint Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_magnetic-constraint_246.md) - `tech_physics_magnetic-constraint_246` - tier 2, cost 1,500
+- [Main Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_20902.md) - `tech_physics_20902` - tier 2, cost 1,500
+- [Organic Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_20916.md) - `tech_physics_20916` - tier 2, cost 1,500
+- [Phase-Modulated Particle Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-modulated_157.md) - `tech_physics_phase-modulated_157` - tier 2, cost 1,500
+- [Phaser Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_158.md) - `tech_physics_phaser_158` - tier 2, cost 1,500
+- [Polaron Pylon](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_301.md) - `tech_physics_polaron_301` - tier 2, cost 1,500
+- [Space-Fitted Blas Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_11750.md) - `tech_physics_11750` - tier 2, cost 1,500
+- [Tetryon Turret](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_330.md) - `tech_physics_tetryon_330` - tier 2, cost 1,500
+- [Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_aceton_133.md) - `tech_physics_aceton_133` - tier 3, cost 3,200
+- [Anti-Coagulant Enriched Polaron Bolt](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-coagulant_307.md) - `tech_physics_anti-coagulant_307` - tier 3, cost 3,200
+- [Antimatter Automated Defense Battery](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-matter_282.md) - `tech_physics_anti-matter_282` - tier 3, cost 3,200, rare
+- [Antiphoton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-photon_285.md) - `tech_physics_anti-photon_285` - tier 3, cost 3,200, rare
+- [Antiproton Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_anti.md) - `tech_specialization_anti` - tier 3, cost 3,200
+- [Armor Damage Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01506.md) - `tech_physics_01506` - tier 3, cost 3,200, rare
+- [Atalskes Phase Handheld Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_atalskes_180.md) - `tech_physics_atalskes_180` - tier 3, cost 3,200
+- [Bach'Hich Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_space-fitted_205.md) - `tech_physics_space-fitted_205` - tier 3, cost 3,200
+- [Bio Proton Pulse Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01947.md) - `tech_physics_01947` - tier 3, cost 3,200
+- [Breaching Tetryonic Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_338.md) - `tech_physics_tunneling_338` - tier 3, cost 3,200, rare
+- [Burst Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01660.md) - `tech_physics_01660` - tier 3, cost 3,200
+- [Charged Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_310.md) - `tech_physics_phased_310` - tier 3, cost 3,200, rare
+- [Co-Efficient Phaser Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser_164.md) - `tech_physics_phaser_164` - tier 3, cost 3,200
+- [Compressed Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_compressed_257.md) - `tech_physics_compressed_257` - tier 3, cost 3,200, rare
+- [Compression Phaser Rifles](https://www.stnewhorizons.org/ai/tech/tech_physics_compression_181.md) - `tech_physics_compression_181` - tier 3, cost 3,200, rare
+- [CRM 114 Cryonic Rifle](https://www.stnewhorizons.org/ai/tech/tech_physics_crm_221.md) - `tech_physics_crm_221` - tier 3, cost 3,200
+- [Disruptor Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_disruptor.md) - `tech_specialization_disruptor` - tier 3, cost 3,200
+- [Enhanced Phase Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_01758.md) - `tech_physics_01758` - tier 3, cost 3,200
+- [Graviton-Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_187.md) - `tech_physics_tunneling_187` - tier 3, cost 3,200, rare
+- [Harmonic Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_750.md) - `tech_physics_particles_750` - tier 3, cost 3,200
+- [Higher-Subspace Radiation Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01957.md) - `tech_physics_01957` - tier 3, cost 3,200
+- [Hull Damage Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01507.md) - `tech_physics_01507` - tier 3, cost 3,200, rare
+- [Metreon Plasma Launcher](https://www.stnewhorizons.org/ai/tech/tech_physics_01938.md) - `tech_physics_01938` - tier 3, cost 3,200
+- [Modulated Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_184.md) - `tech_physics_modulated_184` - tier 3, cost 3,200, rare
+- [Modulated Tetryonic Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_337.md) - `tech_physics_modulated_337` - tier 3, cost 3,200, rare
+- [Mounted Heavy Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01667.md) - `tech_physics_01667` - tier 3, cost 3,200
+- [Multiphased Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_modular_186.md) - `tech_physics_modular_186` - tier 3, cost 3,200, rare
+- [Neural Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_334.md) - `tech_physics_tetryon_334` - tier 3, cost 3,200
+- [Neutral Particle Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_neutral_311.md) - `tech_physics_neutral_311` - tier 3, cost 3,200, rare
+- [Neutronic Polarized Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_neutronic_300.md) - `tech_physics_neutronic_300` - tier 3, cost 3,200
+- [Paralithium-Powered Disruptor Pistol](https://www.stnewhorizons.org/ai/tech/tech_physics_11822.md) - `tech_physics_11822` - tier 3, cost 3,200
+- [Phase Interlocker Customisation](https://www.stnewhorizons.org/ai/tech/tech_phase_interlocker_spec.md) - `tech_phase_interlocker_spec` - tier 3, cost 3,200
+- [Phaser Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_phaser.md) - `tech_specialization_phaser` - tier 3, cost 3,200
+- [Phaser-Disruptor Handheld Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser-disruptor_182.md) - `tech_physics_phaser-disruptor_182` - tier 3, cost 3,200
+- [Phaser-Mount Automated Defence Systems](https://www.stnewhorizons.org/ai/tech/tech_physics_phaser-mount_183.md) - `tech_physics_phaser-mount_183` - tier 3, cost 3,200, rare
+- [Plasma Disruptor Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_227.md) - `tech_physics_plasma_227` - tier 3, cost 3,200, rare
+- [Plasma Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_226.md) - `tech_physics_plasma_226` - tier 3, cost 3,200, rare
+- [Plasma Thrower](https://www.stnewhorizons.org/ai/tech/tech_physics_plasmatic_242.md) - `tech_physics_plasmatic_242` - tier 3, cost 3,200
+- [Plasma Wave](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_251.md) - `tech_physics_plasma_251` - tier 3, cost 3,200
+- [Plasma Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_plasma_cannon.md) - `tech_specialization_plasma_cannon` - tier 3, cost 3,200
+- [Plasma Whip](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_332.md) - `tech_physics_plasma_332` - tier 3, cost 3,200
+- [Plasma-Phaser Technology](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma-phaser_171.md) - `tech_physics_plasma-phaser_171` - tier 3, cost 3,200
+- [Platform-Mounted Heavy Antimatter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01917.md) - `tech_physics_01917` - tier 3, cost 3,200
+- [Platform-Mounted Heavy Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_01755.md) - `tech_physics_01755` - tier 3, cost 3,200
+- [Platform-Mounted Heavy Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01832.md) - `tech_physics_01832` - tier 3, cost 3,200
+- [Platform-Mounted Heavy Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02027.md) - `tech_physics_02027` - tier 3, cost 3,200
+- [Polaron Automated Defense Battery](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_305.md) - `tech_physics_polaron_305` - tier 3, cost 3,200, rare
+- [Polaron Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_polaron_beam.md) - `tech_specialization_polaron_beam` - tier 3, cost 3,200
+- [Positronic Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_208.md) - `tech_physics_anti-proton_208` - tier 3, cost 3,200
+- [Proton Rifles](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_281.md) - `tech_physics_proton_281` - tier 3, cost 3,200, rare
+- [Reinforced Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_705.md) - `tech_physics_particles_705` - tier 3, cost 3,200
+- [Reinforced Nadion Spinner](https://www.stnewhorizons.org/ai/tech/tech_physics_01662.md) - `tech_physics_01662` - tier 3, cost 3,200
+- [Shield Damage Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01505.md) - `tech_physics_01505` - tier 3, cost 3,200, rare
+- [Spiral-Wave Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_spiral-wave_169.md) - `tech_physics_spiral-wave_169` - tier 3, cost 3,200
+- [Superheated Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_758.md) - `tech_physics_particles_758` - tier 3, cost 3,200
+- [Tetryon-Mount Automated Defence Battery](https://www.stnewhorizons.org/ai/tech/tech_physics_mobile_333.md) - `tech_physics_mobile_333` - tier 3, cost 3,200, rare
+- [Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_322.md) - `tech_physics_tetryonic_322` - tier 3, cost 3,200
+- [Tetryonic Pulse Disruptor Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_225.md) - `tech_physics_tetryonic_225` - tier 3, cost 3,200, rare
+- [Tetryonic Pulse Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_224.md) - `tech_physics_tetryonic_224` - tier 3, cost 3,200, rare
+- [Tetryonic Weaponry Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_tetryon.md) - `tech_specialization_tetryon` - tier 3, cost 3,200
+- [Time-Shifted Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_766.md) - `tech_physics_particles_766` - tier 3, cost 3,200
+- [Tunneling Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_coherent_185.md) - `tech_physics_coherent_185` - tier 3, cost 3,200, rare
+- [Tunneling Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_256.md) - `tech_physics_phased_256` - tier 3, cost 3,200, rare
+- [Tunneling Proton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_286.md) - `tech_physics_proton_286` - tier 3, cost 3,200, rare
+- [Turbo-Tetryon Emplacement](https://www.stnewhorizons.org/ai/tech/tech_physics_02149.md) - `tech_physics_02149` - tier 3, cost 3,200
+- [Varon-T Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_varon-t_220.md) - `tech_physics_varon-t_220` - tier 3, cost 3,200
+- [Weaponised Medical Scanner](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_884.md) - `tech_physics_particles_884` - tier 3, cost 3,200
+- [Advanced Energy Dissipator](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_322.md) - `tech_physics_particles_322` - tier 4, cost 5,500
+- [Assault Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_type-1_215.md) - `tech_physics_type-1_215` - tier 4, cost 5,500
+- [Assault phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_assault_175.md) - `tech_physics_assault_175` - tier 4, cost 5,500
+- [Beam Weapons Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_beam_132.md) - `tech_physics_beam_132` - tier 4, cost 5,500, rare
+- [Burst Phaser Mk. II](https://www.stnewhorizons.org/ai/tech/tech_physics_01670.md) - `tech_physics_01670` - tier 4, cost 5,500
+- [Cannon Weapons Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_cannon_135.md) - `tech_physics_cannon_135` - tier 4, cost 5,500, rare
+- [Coherent Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_250.md) - `tech_physics_plasma_250` - tier 4, cost 5,500
+- [Directed Energy Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01951.md) - `tech_physics_01951` - tier 4, cost 5,500
+- [Disruptor Barbette](https://www.stnewhorizons.org/ai/tech/tech_physics_disruptor_212.md) - `tech_physics_disruptor_212` - tier 4, cost 5,500
+- [Dual-Intermix Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_319.md) - `tech_physics_particles_319` - tier 4, cost 5,500, rare
+- [Explosive Weapons Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_explosive_136.md) - `tech_physics_explosive_136` - tier 4, cost 5,500, rare
+- [Extended Antimatter Spread](https://www.stnewhorizons.org/ai/tech/tech_physics_01908.md) - `tech_physics_01908` - tier 4, cost 5,500
+- [Focused Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_focused_296.md) - `tech_physics_focused_296` - tier 4, cost 5,500
+- [Forced Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_forced_247.md) - `tech_physics_forced_247` - tier 4, cost 5,500
+- [Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_graviton_326.md) - `tech_physics_graviton_326` - tier 4, cost 5,500
+- [Heavy Tetryonic Gatling Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02154.md) - `tech_physics_02154` - tier 4, cost 5,500
+- [High-Energy Collimator](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_320.md) - `tech_physics_particles_320` - tier 4, cost 5,500, rare
+- [Hull-Breacher Phasers](https://www.stnewhorizons.org/ai/tech/tech_physics_compressed_176.md) - `tech_physics_compressed_176` - tier 4, cost 5,500
+- [Mobile Antimatter Bomb Artillery](https://www.stnewhorizons.org/ai/tech/tech_physics_01926.md) - `tech_physics_01926` - tier 4, cost 5,500, rare
+- [Mobile Heavy-Duty Phaser Artillery](https://www.stnewhorizons.org/ai/tech/tech_physics_01642.md) - `tech_physics_01642` - tier 4, cost 5,500, rare
+- [Mobile Heavy-Duty Polaron Artillery](https://www.stnewhorizons.org/ai/tech/tech_physics_02016.md) - `tech_physics_02016` - tier 4, cost 5,500, rare
+- [Mobile Heavy-Duty Tetryon Artillery](https://www.stnewhorizons.org/ai/tech/tech_physics_02139.md) - `tech_physics_02139` - tier 4, cost 5,500, rare
+- [Phase-Resonance Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_phase-resonance_213.md) - `tech_physics_phase-resonance_213` - tier 4, cost 5,500
+- [Phaser Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_burst_160.md) - `tech_physics_burst_160` - tier 4, cost 5,500
+- [Positron Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_positron_270.md) - `tech_physics_positron_270` - tier 4, cost 5,500
+- [Secondary Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_20904.md) - `tech_physics_20904` - tier 4, cost 5,500
+- [Sheathed AM Penetrators](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_275.md) - `tech_physics_sheathed_275` - tier 4, cost 5,500
+- [Tetryon Barbette](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_331.md) - `tech_physics_tetryon_331` - tier 4, cost 5,500
+- [Warp-Age Weaponry Design Breakthrough](https://www.stnewhorizons.org/ai/tech/tech_specialization_weapon.md) - `tech_specialization_weapon` - tier 4, cost 5,500
+- [Antiphoton Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-photon_287.md) - `tech_physics_anti-photon_287` - tier 5, cost 8,400
+- [Bio Antiproton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01948.md) - `tech_physics_01948` - tier 5, cost 8,400
+- [Breaching Tetryonic Dual-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_342.md) - `tech_physics_tunneling_342` - tier 5, cost 8,400
+- [Burst Phaser Mk. III](https://www.stnewhorizons.org/ai/tech/tech_physics_01671.md) - `tech_physics_01671` - tier 5, cost 8,400
+- [Charged Polaron Beam Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_312.md) - `tech_physics_phased_312` - tier 5, cost 8,400
+- [Chronometric Capacitor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_768.md) - `tech_physics_particles_768` - tier 5, cost 8,400
+- [Co-Efficient Dual-Bank Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_411.md) - `tech_physics_particles_411` - tier 5, cost 8,400
+- [Composite Hadron Collider](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_523.md) - `tech_physics_particles_523` - tier 5, cost 8,400
+- [Compressed Plasma Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_compressed_261.md) - `tech_physics_compressed_261` - tier 5, cost 8,400
+- [Dedicated Oscillating Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_01626.md) - `tech_physics_01626` - tier 5, cost 8,400
+- [Focused Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01939.md) - `tech_physics_01939` - tier 5, cost 8,400
+- [Gravimetric Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_kang_206.md) - `tech_physics_kang_206` - tier 5, cost 8,400
+- [Graviton-Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_191.md) - `tech_physics_tunneling_191` - tier 5, cost 8,400
+- [Heavy Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01514.md) - `tech_physics_01514` - tier 5, cost 8,400, rare
+- [Hyperonic Radiation Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_514.md) - `tech_physics_particles_514` - tier 5, cost 8,400
+- [Integrated Targeting Sensor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_304.md) - `tech_physics_particles_304` - tier 5, cost 8,400, rare
+- [Light Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01513.md) - `tech_physics_01513` - tier 5, cost 8,400, rare
+- [Medium Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01532.md) - `tech_physics_01532` - tier 5, cost 8,400, rare
+- [Modulated Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_707.md) - `tech_physics_particles_707` - tier 5, cost 8,400
+- [Modulated Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_188.md) - `tech_physics_modulated_188` - tier 5, cost 8,400
+- [Modulated Tetryonic Dual-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_341.md) - `tech_physics_modulated_341` - tier 5, cost 8,400
+- [Multiphased Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_modular_190.md) - `tech_physics_modular_190` - tier 5, cost 8,400
+- [Nadion-Enriched Plasma Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_nadion_172.md) - `tech_physics_nadion_172` - tier 5, cost 8,400
+- [Neutral Particle Weapon Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_particle_313.md) - `tech_physics_particle_313` - tier 5, cost 8,400
+- [Neutronic Reverse-Polarity Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_806.md) - `tech_physics_particles_806` - tier 5, cost 8,400
+- [Plasma Arc Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_244.md) - `tech_physics_plasma_244` - tier 5, cost 8,400
+- [Plasma Disruptor Beam Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_231.md) - `tech_physics_plasma_231` - tier 5, cost 8,400
+- [Plasma Fog](https://www.stnewhorizons.org/ai/tech/tech_physics_miasma_254.md) - `tech_physics_miasma_254` - tier 5, cost 8,400
+- [Polaron Emitter](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_302.md) - `tech_physics_polaron_302` - tier 5, cost 8,400
+- [Quantum Manifold Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_752.md) - `tech_physics_particles_752` - tier 5, cost 8,400
+- [Rapid Antimatter Breeder Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_280.md) - `tech_physics_anti-proton_280` - tier 5, cost 8,400
+- [Reinforced Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_01807.md) - `tech_physics_01807` - tier 5, cost 8,400
+- [Reinforced Plasma Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_230.md) - `tech_physics_plasma_230` - tier 5, cost 8,400
+- [Secondary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_344.md) - `tech_physics_tetryon_344` - tier 5, cost 8,400
+- [Secondary Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_11554.md) - `tech_physics_11554` - tier 5, cost 8,400, rare
+- [Spiral-Wave Disruptor Miniaturisation](https://www.stnewhorizons.org/ai/tech/tech_physics_spiral-wave_170.md) - `tech_physics_spiral-wave_170` - tier 5, cost 8,400
+- [Subspace Disruption Field Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_01958.md) - `tech_physics_01958` - tier 5, cost 8,400
+- [Tetryonic Disruptor Beam Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_229.md) - `tech_physics_tetryonic_229` - tier 5, cost 8,400
+- [Tetryonic Pulse Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_228.md) - `tech_physics_tetryonic_228` - tier 5, cost 8,400
+- [Tunneling Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_coherent_189.md) - `tech_physics_coherent_189` - tier 5, cost 8,400
+- [Tunneling Plasma Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_260.md) - `tech_physics_phased_260` - tier 5, cost 8,400
+- [Tunneling Proton Beam Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_288.md) - `tech_physics_proton_288` - tier 5, cost 8,400
+- [Warp-Age Weapon Miniaturisation](https://www.stnewhorizons.org/ai/tech/tech_weapon_slot_size_spec.md) - `tech_weapon_slot_size_spec` - tier 5, cost 8,400
+- [White-Hole Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_760.md) - `tech_physics_particles_760` - tier 5, cost 8,400
+- [Anti-Armour Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01516.md) - `tech_physics_01516` - tier 6, cost 12,000, rare
+- [Anti-Hull Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01519.md) - `tech_physics_01519` - tier 6, cost 12,000, rare
+- [Anti-Shield Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01517.md) - `tech_physics_01517` - tier 6, cost 12,000, rare
+- [Artillery Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01518.md) - `tech_physics_01518` - tier 6, cost 12,000, rare
+- [Auto-Phaser Interlock](https://www.stnewhorizons.org/ai/tech/tech_physics_01665.md) - `tech_physics_01665` - tier 6, cost 12,000
+- [Charged Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_255.md) - `tech_physics_plasma_255` - tier 6, cost 12,000
+- [Co-Variant Phaser Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_compressed_174.md) - `tech_physics_compressed_174` - tier 6, cost 12,000, rare
+- [Compressed Phase Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_pulse_177.md) - `tech_physics_pulse_177` - tier 6, cost 12,000
+- [Directed Bio Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_01952.md) - `tech_physics_01952` - tier 6, cost 12,000
+- [Disruptor Gatling](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_521.md) - `tech_physics_particles_521` - tier 6, cost 12,000
+- [Focused System-5 Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_system-5_217.md) - `tech_physics_system-5_217` - tier 6, cost 12,000
+- [Graviton Beam Emplacement](https://www.stnewhorizons.org/ai/tech/tech_physics_02150.md) - `tech_physics_02150` - tier 6, cost 12,000
+- [Harmonics Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_531.md) - `tech_physics_particles_531` - tier 6, cost 12,000
+- [Modulated Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_heavy_327.md) - `tech_physics_heavy_327` - tier 6, cost 12,000
+- [Mounted Forced Plasma Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01833.md) - `tech_physics_01833` - tier 6, cost 12,000
+- [Mounted Heavy Muon Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01922.md) - `tech_physics_01922` - tier 6, cost 12,000
+- [Mounted Multi-Polar Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02028.md) - `tech_physics_02028` - tier 6, cost 12,000
+- [Mounted Oscillating Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01668.md) - `tech_physics_01668` - tier 6, cost 12,000
+- [Mounted Resonance Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_01756.md) - `tech_physics_01756` - tier 6, cost 12,000
+- [Multi-Polar Charged Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_multi-polar_297.md) - `tech_physics_multi-polar_297` - tier 6, cost 12,000
+- [Muon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-positronic_272.md) - `tech_physics_anti-positronic_272` - tier 6, cost 12,000
+- [Point Defense Weapons Specialisation](https://www.stnewhorizons.org/ai/tech/tech_physics_01520.md) - `tech_physics_01520` - tier 6, cost 12,000, rare
+- [Regenerative Phaser Weaponry](https://www.stnewhorizons.org/ai/tech/tech_physics_regenerative_161.md) - `tech_physics_regenerative_161` - tier 6, cost 12,000
+- [Sheathed AM Gauss Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_276.md) - `tech_physics_sheathed_276` - tier 6, cost 12,000
+- [Sustained Heat Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_sustained_248.md) - `tech_physics_sustained_248` - tier 6, cost 12,000
+- [Tetryon Gatling](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryon_343.md) - `tech_physics_tetryon_343` - tier 6, cost 12,000
+- [Thoron Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_thoron_324.md) - `tech_physics_thoron_324` - tier 6, cost 12,000
+- [Warp Plasma Infused EPS Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_20906.md) - `tech_physics_20906` - tier 6, cost 12,000
+- [Warp-Age Weapon Research and Design](https://www.stnewhorizons.org/ai/tech/tech_weapon_mod_spec.md) - `tech_weapon_mod_spec` - tier 6, cost 12,000
+- [Antiphoton Array](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-photon_289.md) - `tech_physics_anti-photon_289` - tier 7, cost 16,300
+- [Atomic Disruption Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01527.md) - `tech_physics_01527` - tier 7, cost 16,300
+- [Biogenic Radiation Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_515.md) - `tech_physics_particles_515` - tier 7, cost 16,300
+- [Breaching Tetryonic Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_881.md) - `tech_physics_particles_881` - tier 7, cost 16,300
+- [Charged Polaron Array](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_314.md) - `tech_physics_phased_314` - tier 7, cost 16,300
+- [Chronometric Focusing Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_769.md) - `tech_physics_particles_769` - tier 7, cost 16,300, rare
+- [Co-Efficient Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_412.md) - `tech_physics_particles_412` - tier 7, cost 16,300
+- [Compressed Phased Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_auto-phaser_173.md) - `tech_physics_auto-phaser_173` - tier 7, cost 16,300
+- [Compressed Plasma Hyper-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_633.md) - `tech_physics_particles_633` - tier 7, cost 16,300
+- [Excited Dark Matter Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01940.md) - `tech_physics_01940` - tier 7, cost 16,300
+- [Fluidic Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01949.md) - `tech_physics_01949` - tier 7, cost 16,300
+- [FTL Scattershot Pattern](https://www.stnewhorizons.org/ai/tech/tech_physics_01528.md) - `tech_physics_01528` - tier 7, cost 16,300
+- [Gravimetric Disruptor Battery](https://www.stnewhorizons.org/ai/tech/tech_physics_crescent-wave_207.md) - `tech_physics_crescent-wave_207` - tier 7, cost 16,300
+- [Graviton-Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_tunneling_195.md) - `tech_physics_tunneling_195` - tier 7, cost 16,300
+- [Harmonic Resonance Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_709.md) - `tech_physics_particles_709` - tier 7, cost 16,300
+- [Hyper-Thermic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_761.md) - `tech_physics_particles_761` - tier 7, cost 16,300
+- [Intermix-Dampening Enhanced Dissipator](https://www.stnewhorizons.org/ai/tech/tech_physics_01555.md) - `tech_physics_01555` - tier 7, cost 16,300
+- [Isolytic Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_01961.md) - `tech_physics_01961` - tier 7, cost 16,300
+- [Miniaturised Aceton Assimilator](https://www.stnewhorizons.org/ai/tech/tech_physics_01548.md) - `tech_physics_01548` - tier 7, cost 16,300
+- [Modulated Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_modulated_192.md) - `tech_physics_modulated_192` - tier 7, cost 16,300
+- [Modulated Tetryonic Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_880.md) - `tech_physics_particles_880` - tier 7, cost 16,300
+- [Multiphased Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_modular_194.md) - `tech_physics_modular_194` - tier 7, cost 16,300
+- [Particle Weapon Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particle_315.md) - `tech_physics_particle_315` - tier 7, cost 16,300
+- [Phased Neutronic-Polaron Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02004.md) - `tech_physics_02004` - tier 7, cost 16,300
+- [Phaser Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_407.md) - `tech_physics_particles_407` - tier 7, cost 16,300
+- [Plasma Arc Launcher](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_245.md) - `tech_physics_plasma_245` - tier 7, cost 16,300
+- [Plasma Disruptor Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_235.md) - `tech_physics_plasma_235` - tier 7, cost 16,300
+- [Plasma Disruptor Type-2 Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_plasma_234.md) - `tech_physics_plasma_234` - tier 7, cost 16,300
+- [Plasma Miasma](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_622.md) - `tech_physics_particles_622` - tier 7, cost 16,300
+- [Quantum Matrix Resonance Charge](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_753.md) - `tech_physics_particles_753` - tier 7, cost 16,300
+- [Quantum Plasmadyne Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_01526.md) - `tech_physics_01526` - tier 7, cost 16,300
+- [Red Field](https://www.stnewhorizons.org/ai/tech/tech_physics_01909.md) - `tech_physics_01909` - tier 7, cost 16,300
+- [Secondary Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_01541.md) - `tech_physics_01541` - tier 7, cost 16,300
+- [Spiral Cresting-Wave Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_423.md) - `tech_physics_particles_423` - tier 7, cost 16,300
+- [Subspace Surge Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_01959.md) - `tech_physics_01959` - tier 7, cost 16,300, rare
+- [Temporal Wake Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02152.md) - `tech_physics_02152` - tier 7, cost 16,300, dangerous
+- [Tetryonic Disruptor Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_233.md) - `tech_physics_tetryonic_233` - tier 7, cost 16,300
+- [Tetryonic Type-2 Disruptor Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_tetryonic_232.md) - `tech_physics_tetryonic_232` - tier 7, cost 16,300
+- [Tunneling Phaser Array](https://www.stnewhorizons.org/ai/tech/tech_physics_coherent_193.md) - `tech_physics_coherent_193` - tier 7, cost 16,300
+- [Tunneling Plasma Hyper-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_632.md) - `tech_physics_particles_632` - tier 7, cost 16,300
+- [Tunneling Proton Beam Array](https://www.stnewhorizons.org/ai/tech/tech_physics_proton_290.md) - `tech_physics_proton_290` - tier 7, cost 16,300
+- [Warp Plasma Infused EPS Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_11555.md) - `tech_physics_11555` - tier 7, cost 16,300, rare
+- [Antimatter Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_727.md) - `tech_physics_particles_727` - tier 8, cost 21,400
+- [Artificial Hadron Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_01717.md) - `tech_physics_01717` - tier 8, cost 21,400
+- [Co-Variant Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_co-variant_166.md) - `tech_physics_co-variant_166` - tier 8, cost 21,400
+- [Co-Variant Reinforced Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_01637.md) - `tech_physics_01637` - tier 8, cost 21,400
+- [Directed Fluidic Pulse](https://www.stnewhorizons.org/ai/tech/tech_physics_01954.md) - `tech_physics_01954` - tier 8, cost 21,400
+- [Disruptor Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_522.md) - `tech_physics_particles_522` - tier 8, cost 21,400
+- [Exographic Targeting Sensor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_306.md) - `tech_physics_particles_306` - tier 8, cost 21,400
+- [Gluon Blaster Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_717.md) - `tech_physics_particles_717` - tier 8, cost 21,400
+- [High-Focusing Time-Crystal Array](https://www.stnewhorizons.org/ai/tech/tech_physics_20908.md) - `tech_physics_20908` - tier 8, cost 21,400
+- [Metreon Cascade](https://www.stnewhorizons.org/ai/tech/tech_physics_01943.md) - `tech_physics_01943` - tier 8, cost 21,400, dangerous
+- [Photonic Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_532.md) - `tech_physics_particles_532` - tier 8, cost 21,400
+- [Planck Temperature Heat Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_612.md) - `tech_physics_particles_612` - tier 8, cost 21,400
+- [Planck-Temperature Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_01808.md) - `tech_physics_01808` - tier 8, cost 21,400
+- [Planet Ravager](https://www.stnewhorizons.org/ai/tech/tech_physics_20929.md) - `tech_physics_20929` - tier 8, cost 21,400
+- [Plasmatic Pulsar Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_617.md) - `tech_physics_particles_617` - tier 8, cost 21,400
+- [Polaron Modulator Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_polaron_303.md) - `tech_physics_polaron_303` - tier 8, cost 21,400
+- [Pulse Compression Wave Phaser](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_435.md) - `tech_physics_particles_435` - tier 8, cost 21,400
+- [Quad-Interlinked Phaser Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_quad-interlinked_162.md) - `tech_physics_quad-interlinked_162` - tier 8, cost 21,400
+- [Reverse-Polarity Charged Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_reverse-polarity_298.md) - `tech_physics_reverse-polarity_298` - tier 8, cost 21,400
+- [Shearing Graviton Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_859.md) - `tech_physics_particles_859` - tier 8, cost 21,400
+- [Sheathed AM Hyperluminal Railgun](https://www.stnewhorizons.org/ai/tech/tech_physics_sheathed_277.md) - `tech_physics_sheathed_277` - tier 8, cost 21,400
+- [Subatomic Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_527.md) - `tech_physics_particles_527` - tier 8, cost 21,400
+- [Tertiary Subspace Manifold Extruder](https://www.stnewhorizons.org/ai/tech/tech_physics_02122.md) - `tech_physics_02122` - tier 8, cost 21,400
+- [Tetryon Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_867.md) - `tech_physics_particles_867` - tier 8, cost 21,400
+- [Thalaron Weapons](https://www.stnewhorizons.org/ai/tech/tech_physics_thalaron_211.md) - `tech_physics_thalaron_211` - tier 8, cost 21,400, dangerous
+- [Thoron Autocannon](https://www.stnewhorizons.org/ai/tech/tech_physics_gatling_325.md) - `tech_physics_gatling_325` - tier 8, cost 21,400
+- [Undine Planet Killer](https://www.stnewhorizons.org/ai/tech/tech_physics_01953.md) - `tech_physics_01953` - tier 8, cost 21,400
+- [Antiphoton Higher-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_743.md) - `tech_physics_particles_743` - tier 9, cost 27,200
+- [Breaching Tetryonic Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_883.md) - `tech_physics_particles_883` - tier 9, cost 27,200
+- [Carpe Diem'-type Chroniton Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_770.md) - `tech_physics_particles_770` - tier 9, cost 27,200, rare
+- [Compressed Plasma Autocannon Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_635.md) - `tech_physics_particles_635` - tier 9, cost 27,200
+- [Extradimensional Antiproton Weapon](https://www.stnewhorizons.org/ai/tech/tech_physics_01950.md) - `tech_physics_01950` - tier 9, cost 27,200
+- [Fixed-Mount Gluon Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_01923.md) - `tech_physics_01923` - tier 9, cost 27,200
+- [Fixed-Mount Reverse Polarity Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02029.md) - `tech_physics_02029` - tier 9, cost 27,200
+- [Graviton-Phaser Rotating-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_463.md) - `tech_physics_particles_463` - tier 9, cost 27,200
+- [High-Dimension Particle Weapon Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_828.md) - `tech_physics_particles_828` - tier 9, cost 27,200
+- [High-Dimension Phased Polaron Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_827.md) - `tech_physics_particles_827` - tier 9, cost 27,200
+- [High-Focusing Time-Crystal Array](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_310.md) - `tech_physics_particles_310` - tier 9, cost 27,200
+- [Inverted Plasmadyne Relay](https://www.stnewhorizons.org/ai/tech/tech_physics_01529.md) - `tech_physics_01529` - tier 9, cost 27,200
+- [Metreon Fountain](https://www.stnewhorizons.org/ai/tech/tech_physics_01941.md) - `tech_physics_01941` - tier 9, cost 27,200

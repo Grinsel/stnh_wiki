@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `colony.58`
-- **Listed in:** [Events > colony](groups/colony.md)
+- **Listed in:** [Events > colony](https://www.stnewhorizons.org/ai/events/groups/colony.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.58](https://www.stnewhorizons.org/events.html?namespace=colony&selectedEvent=colony.58)
 
 ## Properties
@@ -35,17 +35,17 @@ Button text key: `colony.58.a`
 
 Events that fire this event:
 
-- [Defeat on \[From.From.GetName\]!](colony.57.md) (`colony.57`) - via option 1 "On screen."
+- [Defeat on \[From.From.GetName\]!](https://www.stnewhorizons.org/ai/events/colony.57.md) (`colony.57`) - via option 1 "On screen."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Defeat on \[From.From.GetName\]!](colony.57.md) (`colony.57`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [Defeat on \[From.From.GetName\]!](https://www.stnewhorizons.org/ai/events/colony.57.md) (`colony.57`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Defeat on \[From.From.GetName\]!](colony.57.md) (`colony.57`)
-- depth 1: [Incoming Transmission](colony.58.md) (`colony.58`) <- **this event**
+- depth 0: [Defeat on \[From.From.GetName\]!](https://www.stnewhorizons.org/ai/events/colony.57.md) (`colony.57`)
+- depth 1: [Incoming Transmission](https://www.stnewhorizons.org/ai/events/colony.58.md) (`colony.58`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

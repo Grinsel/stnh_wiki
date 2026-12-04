@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cardassian_flavour.10`
-- **Listed in:** [Events > STH_cardassian_flavour](groups/sth-cardassian-flavour.md)
+- **Listed in:** [Events > STH_cardassian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-cardassian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.10](https://www.stnewhorizons.org/events.html?namespace=STH_cardassian_flavour&selectedEvent=STH_cardassian_flavour.10)
 
 ## Properties
@@ -28,9 +28,9 @@ Executed as soon as the event fires, before the player picks an option:
   - **Pick a random owned fleet:**
     - **Where:**
       - The leader exists
-    - Trigger event [STH_cardassian_flavour.11](STH_cardassian_flavour.11.md) after 1000 days (random delay up to 720 days)
+    - Trigger event [STH_cardassian_flavour.11](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.11.md) after 1000 days (random delay up to 720 days)
 - **Otherwise:**
-  - Trigger event [STH_cardassian_flavour.10](STH_cardassian_flavour.10.md) after 7000 days (random delay up to 4500 days)
+  - Trigger event [STH_cardassian_flavour.10](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.10.md) after 7000 days (random delay up to 4500 days)
 
 ## Triggered by On-Actions
 
@@ -42,31 +42,31 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events that fire this event:
 
-- [`STH_cardassian_flavour.10`](STH_cardassian_flavour.10.md) - via its own effects (not a specific option)
-- [Obsidian Order Trial](STH_cardassian_flavour.12.md) (`STH_cardassian_flavour.12`) - via option 1 "Acknowledged."
-- [Obsidian Order Trial](STH_cardassian_flavour.13.md) (`STH_cardassian_flavour.13`) - via option 1 "There is no other choice."
+- [`STH_cardassian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.10.md) - via its own effects (not a specific option)
+- [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.12.md) (`STH_cardassian_flavour.12`) - via option 1 "Acknowledged."
+- [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.13.md) (`STH_cardassian_flavour.13`) - via option 1 "There is no other choice."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [`STH_cardassian_flavour.10`](STH_cardassian_flavour.10.md) - from the event's own effects (not a specific option)
-- [Obsidian Order Investigation](STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`) - from the event's own effects (not a specific option)
+- [`STH_cardassian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.10.md) - from the event's own effects (not a specific option)
+- [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Obsidian Order Investigation](STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Obsidian Order Investigation](STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`)
-- depth 1: [Obsidian Order Trial](STH_cardassian_flavour.12.md) (`STH_cardassian_flavour.12`)
-- depth 1: [Obsidian Order Trial](STH_cardassian_flavour.13.md) (`STH_cardassian_flavour.13`)
-- depth 1: [`STH_cardassian_flavour.10`](STH_cardassian_flavour.10.md) <- **this event**
-- depth 2: [Obsidian Order Investigation](STH_cardassian_flavour.14.md) (`STH_cardassian_flavour.14`)
-- depth 3: [Obsidian Order Trial](STH_cardassian_flavour.15.md) (`STH_cardassian_flavour.15`)
-- depth 3: [Obsidian Order Trial](STH_cardassian_flavour.16.md) (`STH_cardassian_flavour.16`)
+- depth 0: [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.11.md) (`STH_cardassian_flavour.11`)
+- depth 1: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.12.md) (`STH_cardassian_flavour.12`)
+- depth 1: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.13.md) (`STH_cardassian_flavour.13`)
+- depth 1: [`STH_cardassian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.10.md) <- **this event**
+- depth 2: [Obsidian Order Investigation](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.14.md) (`STH_cardassian_flavour.14`)
+- depth 3: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.15.md) (`STH_cardassian_flavour.15`)
+- depth 3: [Obsidian Order Trial](https://www.stnewhorizons.org/ai/events/STH_cardassian_flavour.16.md) (`STH_cardassian_flavour.16`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

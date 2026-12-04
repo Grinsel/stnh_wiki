@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `research_station`
-- **Listed in:** [Ship types > Research Station](groups/research-station.md)
+- **Listed in:** [Ship types > Research Station](https://www.stnewhorizons.org/ai/ships/groups/research-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=research_station](https://www.stnewhorizons.org/ships.html?tab=ships&select=research_station)
 
 ## Properties
@@ -29,7 +29,7 @@
 
 Technologies required to build this ship type:
 
-- [Relativistic Mechanics](../tech/tech_physics_11001.md) (`tech_physics_11001`)
+- [Relativistic Mechanics](https://www.stnewhorizons.org/ai/tech/tech_physics_11001.md) (`tech_physics_11001`)
 
 ## Resources
 
@@ -57,4 +57,4 @@ No 3D model in the wiki for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

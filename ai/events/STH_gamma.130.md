@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamma.130`
-- **Listed in:** [Events > STH_gamma](groups/sth-gamma.md)
+- **Listed in:** [Events > STH_gamma](https://www.stnewhorizons.org/ai/events/groups/sth-gamma.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.130](https://www.stnewhorizons.org/events.html?namespace=STH_gamma&selectedEvent=STH_gamma.130)
 
 ## Properties
@@ -127,14 +127,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_gamma.131](STH_gamma.131.md) after 3 days
+      - Trigger event [STH_gamma.131](https://www.stnewhorizons.org/ai/events/STH_gamma.131.md) after 3 days
     - **20:**
-      - Trigger event [STH_gamma.132](STH_gamma.132.md) after 3 days
+      - Trigger event [STH_gamma.132](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) after 3 days
 
 ### Triggers events
 
-- [Asteroid Facility](STH_gamma.131.md) (`STH_gamma.131`)
-- [Asteroid Facility](STH_gamma.132.md) (`STH_gamma.132`)
+- [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.131.md) (`STH_gamma.131`)
+- [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) (`STH_gamma.132`)
 
 ## Option 3 of 7: Accept the invitation.
 
@@ -151,11 +151,11 @@ The option is only shown if:
 
 - **The leader:**
   - +150 Add Experience
-- Trigger event [STH_gamma.133](STH_gamma.133.md) after 3 days
+- Trigger event [STH_gamma.133](https://www.stnewhorizons.org/ai/events/STH_gamma.133.md) after 3 days
 
 ### Triggers events
 
-- [Asteroid Colony](STH_gamma.133.md) (`STH_gamma.133`)
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.133.md) (`STH_gamma.133`)
 
 ## Option 4 of 7: Accept the invitation.
 
@@ -175,14 +175,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **80:**
-      - Trigger event [STH_gamma.134](STH_gamma.134.md) after 3 days
+      - Trigger event [STH_gamma.134](https://www.stnewhorizons.org/ai/events/STH_gamma.134.md) after 3 days
     - **20:**
-      - Trigger event [STH_gamma.132](STH_gamma.132.md) after 3 days
+      - Trigger event [STH_gamma.132](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) after 3 days
 
 ### Triggers events
 
-- [Asteroid Facility](STH_gamma.132.md) (`STH_gamma.132`)
-- [Asteroid Colony](STH_gamma.134.md) (`STH_gamma.134`)
+- [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) (`STH_gamma.132`)
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.134.md) (`STH_gamma.134`)
 
 ## Option 5 of 7: We will leave you alone.
 
@@ -202,14 +202,14 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **70:**
-      - Trigger event [STH_gamma.134](STH_gamma.134.md) after 3 days
+      - Trigger event [STH_gamma.134](https://www.stnewhorizons.org/ai/events/STH_gamma.134.md) after 3 days
     - **30:**
-      - Trigger event [STH_gamma.135](STH_gamma.135.md) after 3 days
+      - Trigger event [STH_gamma.135](https://www.stnewhorizons.org/ai/events/STH_gamma.135.md) after 3 days
 
 ### Triggers events
 
-- [Asteroid Colony](STH_gamma.134.md) (`STH_gamma.134`)
-- [Asteroid Colony](STH_gamma.135.md) (`STH_gamma.135`)
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.134.md) (`STH_gamma.134`)
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.135.md) (`STH_gamma.135`)
 
 ## Option 6 of 7: Red Alert.
 
@@ -235,14 +235,14 @@ The option is only shown if:
         - `factor = 2`
         - **The leader:**
           - Is Hero: **yes**
-      - Trigger event [STH_gamma.136](STH_gamma.136.md) after 3 days
+      - Trigger event [STH_gamma.136](https://www.stnewhorizons.org/ai/events/STH_gamma.136.md) after 3 days
     - **30:**
-      - Trigger event [STH_gamma.137](STH_gamma.137.md) after 3 days
+      - Trigger event [STH_gamma.137](https://www.stnewhorizons.org/ai/events/STH_gamma.137.md) after 3 days
 
 ### Triggers events
 
-- [Fleet Under Attack](STH_gamma.136.md) (`STH_gamma.136`)
-- [Fleet Under Attack](STH_gamma.137.md) (`STH_gamma.137`)
+- [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.136.md) (`STH_gamma.136`)
+- [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.137.md) (`STH_gamma.137`)
 
 ## Option 7 of 7: Ignore and continue the mission.
 
@@ -264,48 +264,48 @@ Button text key: `STH_gamma.130.g`
   - **The fleet:**
     - Fleet flag *"gamma_mission_3"* is set
 - **Then do:**
-  - Trigger event [STH_gamma.400](STH_gamma.400.md) after 360 days (random delay up to 30 days)
+  - Trigger event [STH_gamma.400](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) after 360 days (random delay up to 30 days)
 
 ### Triggers events
 
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`)
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`)
 
 ## Triggered By (9)
 
 Events that fire this event:
 
-- [`STH_gamma.101`](STH_gamma.101.md) - via its own effects (not a specific option)
-- [`STH_gamma.102`](STH_gamma.102.md) - via its own effects (not a specific option)
-- [`STH_gamma.103`](STH_gamma.103.md) - via its own effects (not a specific option)
-- [`STH_gamma.201`](STH_gamma.201.md) - via its own effects (not a specific option)
-- [`STH_gamma.202`](STH_gamma.202.md) - via its own effects (not a specific option)
-- [`STH_gamma.203`](STH_gamma.203.md) - via its own effects (not a specific option)
-- [`STH_gamma.301`](STH_gamma.301.md) - via its own effects (not a specific option)
-- [`STH_gamma.302`](STH_gamma.302.md) - via its own effects (not a specific option)
-- [`STH_gamma.303`](STH_gamma.303.md) - via its own effects (not a specific option)
+- [`STH_gamma.101`](https://www.stnewhorizons.org/ai/events/STH_gamma.101.md) - via its own effects (not a specific option)
+- [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md) - via its own effects (not a specific option)
+- [`STH_gamma.103`](https://www.stnewhorizons.org/ai/events/STH_gamma.103.md) - via its own effects (not a specific option)
+- [`STH_gamma.201`](https://www.stnewhorizons.org/ai/events/STH_gamma.201.md) - via its own effects (not a specific option)
+- [`STH_gamma.202`](https://www.stnewhorizons.org/ai/events/STH_gamma.202.md) - via its own effects (not a specific option)
+- [`STH_gamma.203`](https://www.stnewhorizons.org/ai/events/STH_gamma.203.md) - via its own effects (not a specific option)
+- [`STH_gamma.301`](https://www.stnewhorizons.org/ai/events/STH_gamma.301.md) - via its own effects (not a specific option)
+- [`STH_gamma.302`](https://www.stnewhorizons.org/ai/events/STH_gamma.302.md) - via its own effects (not a specific option)
+- [`STH_gamma.303`](https://www.stnewhorizons.org/ai/events/STH_gamma.303.md) - via its own effects (not a specific option)
 
 ## Triggers (8)
 
 Events this event fires:
 
-- [Asteroid Facility](STH_gamma.131.md) (`STH_gamma.131`) - from option 2
-- [Asteroid Facility](STH_gamma.132.md) (`STH_gamma.132`) - from option 2, option 4
-- [Asteroid Colony](STH_gamma.133.md) (`STH_gamma.133`) - from option 3
-- [Asteroid Colony](STH_gamma.134.md) (`STH_gamma.134`) - from option 4, option 5
-- [Asteroid Colony](STH_gamma.135.md) (`STH_gamma.135`) - from option 5
-- [Fleet Under Attack](STH_gamma.136.md) (`STH_gamma.136`) - from option 6
-- [Fleet Under Attack](STH_gamma.137.md) (`STH_gamma.137`) - from option 6
-- [Time to return home](STH_gamma.400.md) (`STH_gamma.400`) - from option 7
+- [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.131.md) (`STH_gamma.131`) - from option 2
+- [Asteroid Facility](https://www.stnewhorizons.org/ai/events/STH_gamma.132.md) (`STH_gamma.132`) - from option 2, option 4
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.133.md) (`STH_gamma.133`) - from option 3
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.134.md) (`STH_gamma.134`) - from option 4, option 5
+- [Asteroid Colony](https://www.stnewhorizons.org/ai/events/STH_gamma.135.md) (`STH_gamma.135`) - from option 5
+- [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.136.md) (`STH_gamma.136`) - from option 6
+- [Fleet Under Attack](https://www.stnewhorizons.org/ai/events/STH_gamma.137.md) (`STH_gamma.137`) - from option 6
+- [Time to return home](https://www.stnewhorizons.org/ai/events/STH_gamma.400.md) (`STH_gamma.400`) - from option 7
 
 ## Event Chain
 
-Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 2.
+Part of a chain of 66 events linked by triggering. Chain start: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Expedition to the Gamma Quadrant](STH_gamma.4.md) (`STH_gamma.4`)
-- depth 1: [`STH_gamma.102`](STH_gamma.102.md)
-- depth 2: [Unusual Asteroid Detected](STH_gamma.130.md) (`STH_gamma.130`) <- **this event**
+- depth 0: [Expedition to the Gamma Quadrant](https://www.stnewhorizons.org/ai/events/STH_gamma.4.md) (`STH_gamma.4`)
+- depth 1: [`STH_gamma.102`](https://www.stnewhorizons.org/ai/events/STH_gamma.102.md)
+- depth 2: [Unusual Asteroid Detected](https://www.stnewhorizons.org/ai/events/STH_gamma.130.md) (`STH_gamma.130`) <- **this event**
 
 ## Flags set by this event
 
@@ -313,4 +313,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

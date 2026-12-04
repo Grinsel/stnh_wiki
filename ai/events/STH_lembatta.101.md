@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_lembatta.101`
-- **Listed in:** [Events > STH_lembatta](groups/sth-lembatta.md)
+- **Listed in:** [Events > STH_lembatta](https://www.stnewhorizons.org/ai/events/groups/sth-lembatta.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.101](https://www.stnewhorizons.org/events.html?namespace=STH_lembatta&selectedEvent=STH_lembatta.101)
 
 ## Properties
@@ -29,11 +29,11 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **The owner:**
   - Set country flag *"lembatta_site_outer_buoy_complete"*
-  - Trigger event [STH_lembatta.161](STH_lembatta.161.md) after 1 days
+  - Trigger event [STH_lembatta.161](https://www.stnewhorizons.org/ai/events/STH_lembatta.161.md) after 1 days
   - **If the following is true:**
     - Country flag *"lembatta_stage_2_reached"* is set
   - **Then do:**
-    - Trigger event [STH_lembatta.110](STH_lembatta.110.md)
+    - Trigger event [STH_lembatta.110](https://www.stnewhorizons.org/ai/events/STH_lembatta.110.md)
 
 ## Options (2)
 
@@ -61,29 +61,29 @@ Button text key: `STH_lembatta.101.b`
 
 Events this event fires:
 
-- [`STH_lembatta.110`](STH_lembatta.110.md) - from the event's own effects (not a specific option)
-- [Opportunity: Acheron Relay Observatory](STH_lembatta.161.md) (`STH_lembatta.161`) - from the event's own effects (not a specific option)
+- [`STH_lembatta.110`](https://www.stnewhorizons.org/ai/events/STH_lembatta.110.md) - from the event's own effects (not a specific option)
+- [Opportunity: Acheron Relay Observatory](https://www.stnewhorizons.org/ai/events/STH_lembatta.161.md) (`STH_lembatta.161`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 14 events linked by triggering. Chain start: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`) (this event); this event is at depth 0.
+Part of a chain of 14 events linked by triggering. Chain start: [The Beacon Speaks](https://www.stnewhorizons.org/ai/events/STH_lembatta.101.md) (`STH_lembatta.101`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Beacon Speaks](STH_lembatta.101.md) (`STH_lembatta.101`) <- **this event**
-- depth 1: [`STH_lembatta.110`](STH_lembatta.110.md)
-- depth 1: [Opportunity: Acheron Relay Observatory](STH_lembatta.161.md) (`STH_lembatta.161`)
-- depth 2: [New Flight Corridor](STH_lembatta.20.md) (`STH_lembatta.20`)
-- depth 2: [Lembatta Expedition Log](STH_lembatta.160.md) (`STH_lembatta.160`)
-- depth 3: [Opportunity: Stabilize the Veil Relay](STH_lembatta.162.md) (`STH_lembatta.162`)
-- depth 3: [Opportunity: Establish a Havenfall Monitor](STH_lembatta.163.md) (`STH_lembatta.163`)
-- depth 4: [The Veil Relay](STH_lembatta.104.md) (`STH_lembatta.104`)
-- depth 4: [Havenfall](STH_lembatta.105.md) (`STH_lembatta.105`)
-- depth 5: [`STH_lembatta.140`](STH_lembatta.140.md)
-- depth 5: [`STH_lembatta.150`](STH_lembatta.150.md)
-- depth 5: [The Onferin Revelation](STH_lembatta.107.md) (`STH_lembatta.107`)
-- depth 6: [The Quarantine Horizon](STH_lembatta.50.md) (`STH_lembatta.50`)
-- depth 6: [The Heart of the Veil](STH_lembatta.60.md) (`STH_lembatta.60`)
+- depth 0: [The Beacon Speaks](https://www.stnewhorizons.org/ai/events/STH_lembatta.101.md) (`STH_lembatta.101`) <- **this event**
+- depth 1: [`STH_lembatta.110`](https://www.stnewhorizons.org/ai/events/STH_lembatta.110.md)
+- depth 1: [Opportunity: Acheron Relay Observatory](https://www.stnewhorizons.org/ai/events/STH_lembatta.161.md) (`STH_lembatta.161`)
+- depth 2: [New Flight Corridor](https://www.stnewhorizons.org/ai/events/STH_lembatta.20.md) (`STH_lembatta.20`)
+- depth 2: [Lembatta Expedition Log](https://www.stnewhorizons.org/ai/events/STH_lembatta.160.md) (`STH_lembatta.160`)
+- depth 3: [Opportunity: Stabilize the Veil Relay](https://www.stnewhorizons.org/ai/events/STH_lembatta.162.md) (`STH_lembatta.162`)
+- depth 3: [Opportunity: Establish a Havenfall Monitor](https://www.stnewhorizons.org/ai/events/STH_lembatta.163.md) (`STH_lembatta.163`)
+- depth 4: [The Veil Relay](https://www.stnewhorizons.org/ai/events/STH_lembatta.104.md) (`STH_lembatta.104`)
+- depth 4: [Havenfall](https://www.stnewhorizons.org/ai/events/STH_lembatta.105.md) (`STH_lembatta.105`)
+- depth 5: [`STH_lembatta.140`](https://www.stnewhorizons.org/ai/events/STH_lembatta.140.md)
+- depth 5: [`STH_lembatta.150`](https://www.stnewhorizons.org/ai/events/STH_lembatta.150.md)
+- depth 5: [The Onferin Revelation](https://www.stnewhorizons.org/ai/events/STH_lembatta.107.md) (`STH_lembatta.107`)
+- depth 6: [The Quarantine Horizon](https://www.stnewhorizons.org/ai/events/STH_lembatta.50.md) (`STH_lembatta.50`)
+- depth 6: [The Heart of the Veil](https://www.stnewhorizons.org/ai/events/STH_lembatta.60.md) (`STH_lembatta.60`)
 
 ## Flags set by this event
 
@@ -91,4 +91,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_02488`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_02488](https://www.stnewhorizons.org/tech.html?focus=tech_society_02488)
 
 ## Properties
@@ -26,13 +26,13 @@ One suggestion to deal with undisciplined sentients is the agony booth, a device
 
 All of these must be researched first:
 
-- [Institute for Slave Labour](tech_society_that_487.md) (`tech_society_that_487`)
+- [Institute for Slave Labour](https://www.stnewhorizons.org/ai/tech/tech_society_that_487.md) (`tech_society_that_487`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Agony Chambers](tech_society_21634.md) (`tech_society_21634`)
+- [Agony Chambers](https://www.stnewhorizons.org/ai/tech/tech_society_21634.md) (`tech_society_21634`)
 
 ## Effects (1)
 
@@ -40,7 +40,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0.15 Ship Weapons Damage (`ship_weapon_damage` = `0.15`; via component [Agony Booth](../components/required_tactical_agony.md) (`required_tactical_agony`))
+- +0.15 Ship Weapons Damage (`ship_weapon_damage` = `0.15`; via component [Agony Booth](https://www.stnewhorizons.org/ai/components/required_tactical_agony.md) (`required_tactical_agony`))
 
 ## Unlocks
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Agony Booth](../components/required_tactical_agony.md) (`required_tactical_agony`)
+- [Agony Booth](https://www.stnewhorizons.org/ai/components/required_tactical_agony.md) (`required_tactical_agony`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

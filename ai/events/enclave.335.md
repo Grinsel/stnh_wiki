@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.335`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.335](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.335)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:salvager_enclave_system`
-- **Based on event:** [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) (inherits its definition)
+- **Based on event:** [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) (inherits its definition)
 - **Picture:** `salvagers_room` ([image](https://www.stnewhorizons.org/pictures/salvagers_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -40,11 +40,11 @@ Button text key: `enclave.335.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.305](enclave.305.md)
+  - Trigger event [enclave.305](https://www.stnewhorizons.org/ai/events/enclave.305.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
 
 ## Option 2 of 4: It's a deal!
 
@@ -84,11 +84,11 @@ The option can only be picked if:
     - +1440 Days From Present
     - +1440 Expires
   - Set country flag *"salvager_enclave_bought_salvager_overdrive"*
-  - Trigger event [enclave.325](enclave.325.md)
+  - Trigger event [enclave.325](https://www.stnewhorizons.org/ai/events/enclave.325.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.325.md) (`enclave.325`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.325.md) (`enclave.325`)
 
 ### Flags set
 
@@ -116,11 +116,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.305](enclave.305.md)
+  - Trigger event [enclave.305](https://www.stnewhorizons.org/ai/events/enclave.305.md)
 
 ### Triggers events
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
 
 ## Option 4 of 4: Goodbye.
 
@@ -136,18 +136,18 @@ Executed after the player has picked an option (whichever it is):
 
 Events this event fires:
 
-- [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`) - from option 1, option 3
-- [\[salvager_enclave_country.GetName\]](enclave.325.md) (`enclave.325`) - from option 2
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`) - from option 1, option 3
+- [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.325.md) (`enclave.325`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](enclave.300.md); this event is at depth 2.
+Part of a chain of 18 events linked by triggering. Chain start: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`enclave.300`](enclave.300.md)
-- depth 1: [\[salvager_enclave_country.GetName\]](enclave.305.md) (`enclave.305`)
-- depth 2: [\[salvager_enclave_country.GetName\]](enclave.335.md) (`enclave.335`) <- **this event**
+- depth 0: [`enclave.300`](https://www.stnewhorizons.org/ai/events/enclave.300.md)
+- depth 1: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.305.md) (`enclave.305`)
+- depth 2: [\[salvager_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.335.md) (`enclave.335`) <- **this event**
 
 ## Flags set by this event
 
@@ -155,4 +155,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

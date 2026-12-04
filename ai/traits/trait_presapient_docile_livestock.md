@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_presapient_docile_livestock`
-- **Listed in:** [Traits > Species traits > Species traits presapients](index.md)
+- **Listed in:** [Traits > Species traits > Species traits presapients](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-presapients.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_docile_livestock](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_presapient_docile_livestock)
 
 ## Description
@@ -31,12 +31,12 @@ Docile and delicious, this species has had its higher brain functions geneticall
 
 Cannot be combined with:
 
-- [Intelligent](trait_intelligent.md) (`trait_intelligent`)
-- [Erudite](trait_erudite.md) (`trait_erudite`)
-- [Natural Engineers](trait_natural_engineers.md) (`trait_natural_engineers`)
-- [Natural Physicists](trait_natural_physicists.md) (`trait_natural_physicists`)
-- [Natural Sociologists](trait_natural_sociologists.md) (`trait_natural_sociologists`)
+- [Intelligent](https://www.stnewhorizons.org/ai/traits/trait_intelligent.md) (`trait_intelligent`)
+- [Erudite](https://www.stnewhorizons.org/ai/traits/trait_erudite.md) (`trait_erudite`)
+- [Natural Engineers](https://www.stnewhorizons.org/ai/traits/trait_natural_engineers.md) (`trait_natural_engineers`)
+- [Natural Physicists](https://www.stnewhorizons.org/ai/traits/trait_natural_physicists.md) (`trait_natural_physicists`)
+- [Natural Sociologists](https://www.stnewhorizons.org/ai/traits/trait_natural_sociologists.md) (`trait_natural_sociologists`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

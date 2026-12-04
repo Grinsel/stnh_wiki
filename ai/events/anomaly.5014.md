@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.5014`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5014](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.5014)
 
 ## Properties
@@ -57,18 +57,18 @@ Button text key: `anomaly.5014.b`
 
 Events that fire this event:
 
-- [Revolutionary Front](anomaly.5013.md) (`anomaly.5013`) - via option 3 "We are not getting involved in your internal dispute."
+- [Revolutionary Front](https://www.stnewhorizons.org/ai/events/anomaly.5013.md) (`anomaly.5013`) - via option 3 "We are not getting involved in your internal dispute."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Special Project Completed](anomaly.5012.md) (`anomaly.5012`); this event is at depth 2.
+Part of a chain of 3 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5012.md) (`anomaly.5012`); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Special Project Completed](anomaly.5012.md) (`anomaly.5012`)
-- depth 1: [Revolutionary Front](anomaly.5013.md) (`anomaly.5013`)
-- depth 2: [Baldarak Responds](anomaly.5014.md) (`anomaly.5014`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/anomaly.5012.md) (`anomaly.5012`)
+- depth 1: [Revolutionary Front](https://www.stnewhorizons.org/ai/events/anomaly.5013.md) (`anomaly.5013`)
+- depth 2: [Baldarak Responds](https://www.stnewhorizons.org/ai/events/anomaly.5014.md) (`anomaly.5014`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_observation.153`
-- **Listed in:** [Events > STH_observation](groups/sth-observation.md)
+- **Listed in:** [Events > STH_observation](https://www.stnewhorizons.org/ai/events/groups/sth-observation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_observation&selectedEvent=STH_observation.153](https://www.stnewhorizons.org/events.html?namespace=STH_observation&selectedEvent=STH_observation.153)
 
 ## Properties
@@ -155,18 +155,18 @@ The option is only shown if:
 
 Events that fire this event:
 
-- [Hidden Dealings](STH_observation.152.md) (`STH_observation.152`) - via option 1 "Send as many as is required.", option 2 "Send for the Eliminators! Pay what it takes to stop them!", option 3 "Send a large kemocite shipment. Hit every target.", option 4 "Cure this disease and provide a large amount of medical supplies."
+- [Hidden Dealings](https://www.stnewhorizons.org/ai/events/STH_observation.152.md) (`STH_observation.152`) - via option 1 "Send as many as is required.", option 2 "Send for the Eliminators! Pay what it takes to stop them!", option 3 "Send a large kemocite shipment. Hit every target.", option 4 "Cure this disease and provide a large amount of medical supplies."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Hidden Dealings](STH_observation.152.md) (`STH_observation.152`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Hidden Dealings](https://www.stnewhorizons.org/ai/events/STH_observation.152.md) (`STH_observation.152`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Hidden Dealings](STH_observation.152.md) (`STH_observation.152`)
-- depth 1: [Impact of Hidden Deals](STH_observation.153.md) (`STH_observation.153`) <- **this event**
-- depth 1: [Impact of Hidden Deals](STH_observation.154.md) (`STH_observation.154`)
+- depth 0: [Hidden Dealings](https://www.stnewhorizons.org/ai/events/STH_observation.152.md) (`STH_observation.152`)
+- depth 1: [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.153.md) (`STH_observation.153`) <- **this event**
+- depth 1: [Impact of Hidden Deals](https://www.stnewhorizons.org/ai/events/STH_observation.154.md) (`STH_observation.154`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_aura_destroyer_borg_adaptive_4`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_destroyer_borg_adaptive_4](https://www.stnewhorizons.org/ships.html?tab=components&select=required_aura_destroyer_borg_adaptive_4)
 
 ## Properties
@@ -30,7 +30,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Neural-Coordinated Triaxilating Field](../tech/tech_physics_field_manipulation_228.md) (`tech_physics_field_manipulation_228`)
+- [Neural-Coordinated Triaxilating Field](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_228.md) (`tech_physics_field_manipulation_228`)
 
 ## Resources
 
@@ -43,17 +43,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Multi-Adaptive Plexus III](required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`)
+- **Upgraded from:** [Multi-Adaptive Plexus III](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`)
 
 ## Same component set (4)
 
 Other components in set `required_plexus`:
 
-- [Multi-Adaptive Plexus](required_aura_destroyer_borg_adaptive_0.md) (`required_aura_destroyer_borg_adaptive_0`) - Medium
-- [Multi-Adaptive Plexus I](required_aura_destroyer_borg_adaptive_1.md) (`required_aura_destroyer_borg_adaptive_1`) - Medium
-- [Multi-Adaptive Plexus II](required_aura_destroyer_borg_adaptive_2.md) (`required_aura_destroyer_borg_adaptive_2`) - Medium
-- [Multi-Adaptive Plexus III](required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`) - Medium
+- [Multi-Adaptive Plexus](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_0.md) (`required_aura_destroyer_borg_adaptive_0`) - Medium
+- [Multi-Adaptive Plexus I](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_1.md) (`required_aura_destroyer_borg_adaptive_1`) - Medium
+- [Multi-Adaptive Plexus II](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_2.md) (`required_aura_destroyer_borg_adaptive_2`) - Medium
+- [Multi-Adaptive Plexus III](https://www.stnewhorizons.org/ai/components/required_aura_destroyer_borg_adaptive_3.md) (`required_aura_destroyer_borg_adaptive_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01048`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01048](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01048)
 
 ## Properties
@@ -26,15 +26,15 @@ Integrating a holomatrix into the design of key buildings allows for holograms t
 
 All of these must be researched first:
 
-- [Android Assembly](tech_engineering_buildable_599.md) (`tech_engineering_buildable_599`)
-- [Holodeck](tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
+- [Android Assembly](https://www.stnewhorizons.org/ai/tech/tech_engineering_buildable_599.md) (`tech_engineering_buildable_599`)
+- [Holodeck](https://www.stnewhorizons.org/ai/tech/tech_physics_holodeck_26.md) (`tech_physics_holodeck_26`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Direct Synaptic Connection](tech_physics_computing_9.md) (`tech_physics_computing_9`)
-- [Holographic Command Centre](tech_society_statecraft_965.md) (`tech_society_statecraft_965`)
+- [Direct Synaptic Connection](https://www.stnewhorizons.org/ai/tech/tech_physics_computing_9.md) (`tech_physics_computing_9`)
+- [Holographic Command Centre](https://www.stnewhorizons.org/ai/tech/tech_society_statecraft_965.md) (`tech_society_statecraft_965`)
 
 ## Effects
 
@@ -54,20 +54,20 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (14)
 
-- [Type-2 Holographic Crew](../components/REQUIRED_CREW_HOLO_B.md) (`REQUIRED_CREW_HOLO_B`)
-- [Type-3 Holographic Crew](../components/REQUIRED_CREW_HOLO_C.md) (`REQUIRED_CREW_HOLO_C`)
-- [Type-4 Holographic Crew](../components/REQUIRED_CREW_HOLO_D.md) (`REQUIRED_CREW_HOLO_D`)
-- [Type-5 Holographic Crew](../components/REQUIRED_CREW_HOLO_E.md) (`REQUIRED_CREW_HOLO_E`)
-- [Type-6 Holographic Crew](../components/REQUIRED_CREW_HOLO_F.md) (`REQUIRED_CREW_HOLO_F`)
-- [Type-7 Holographic Crew](../components/REQUIRED_CREW_HOLO_G.md) (`REQUIRED_CREW_HOLO_G`)
-- [Type-8 Holographic Crew](../components/REQUIRED_CREW_HOLO_H.md) (`REQUIRED_CREW_HOLO_H`)
-- [Type-9 Holographic Crew](../components/REQUIRED_CREW_HOLO_I.md) (`REQUIRED_CREW_HOLO_I`)
-- [Type-10 Holographic Crew](../components/REQUIRED_CREW_HOLO_J.md) (`REQUIRED_CREW_HOLO_J`)
-- [Type-12 Holographic Crew](../components/REQUIRED_CREW_HOLO_K.md) (`REQUIRED_CREW_HOLO_K`)
-- [Type-14 Holographic Crew](../components/REQUIRED_CREW_HOLO_L.md) (`REQUIRED_CREW_HOLO_L`)
-- [Type-16 Holographic Crew](../components/REQUIRED_CREW_HOLO_M.md) (`REQUIRED_CREW_HOLO_M`)
-- [Type-18 Holographic Crew](../components/REQUIRED_CREW_HOLO_N.md) (`REQUIRED_CREW_HOLO_N`)
-- [Type-20 Holographic Crew](../components/REQUIRED_CREW_HOLO_O.md) (`REQUIRED_CREW_HOLO_O`)
+- [Type-2 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_B.md) (`REQUIRED_CREW_HOLO_B`)
+- [Type-3 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_C.md) (`REQUIRED_CREW_HOLO_C`)
+- [Type-4 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_D.md) (`REQUIRED_CREW_HOLO_D`)
+- [Type-5 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_E.md) (`REQUIRED_CREW_HOLO_E`)
+- [Type-6 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_F.md) (`REQUIRED_CREW_HOLO_F`)
+- [Type-7 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_G.md) (`REQUIRED_CREW_HOLO_G`)
+- [Type-8 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_H.md) (`REQUIRED_CREW_HOLO_H`)
+- [Type-9 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_I.md) (`REQUIRED_CREW_HOLO_I`)
+- [Type-10 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_J.md) (`REQUIRED_CREW_HOLO_J`)
+- [Type-12 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_K.md) (`REQUIRED_CREW_HOLO_K`)
+- [Type-14 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_L.md) (`REQUIRED_CREW_HOLO_L`)
+- [Type-16 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_M.md) (`REQUIRED_CREW_HOLO_M`)
+- [Type-18 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_N.md) (`REQUIRED_CREW_HOLO_N`)
+- [Type-20 Holographic Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_HOLO_O.md) (`REQUIRED_CREW_HOLO_O`)
 
 ## Faction availability
 
@@ -77,4 +77,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

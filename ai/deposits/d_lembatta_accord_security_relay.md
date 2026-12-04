@@ -2,7 +2,7 @@
 
 - **Type:** Deposit
 - **ID:** `d_lembatta_accord_security_relay`
-- **Listed in:** [Deposits > No category (part 1 of 2)](groups/no-category.part-1.md)
+- **Listed in:** [Deposits > No category (part 2 of 2)](https://www.stnewhorizons.org/ai/deposits/groups/no-category.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_lembatta_accord_security_relay](https://www.stnewhorizons.org/economy.html?tab=deposits&select=d_lembatta_accord_security_relay)
 
 ## Info
@@ -30,7 +30,7 @@ Production (and cost to clear, for blockers):
 
 How this deposit appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +1, [Energy Credits](../resources/energy.md) (`energy`) +2
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +1, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) +2
 
 ## Potential
 
@@ -46,4 +46,4 @@ How likely the deposit is to be generated (`drop_weight`):
 
 ---
 
-[Deposits index](index.md) | [All areas](../index.md)
+[Deposits index](https://www.stnewhorizons.org/ai/deposits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_11054`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_11054](https://www.stnewhorizons.org/tech.html?focus=tech_physics_11054)
 
 ## Properties
@@ -26,13 +26,13 @@ Understanding the limitations of a unit and allowing for it to decide where its 
 
 All of these must be researched first:
 
-- [Space Combat Node Superiority](tech_physics_11104.md) (`tech_physics_11104`)
+- [Space Combat Node Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_11104.md) (`tech_physics_11104`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Research Drone Academic Optimization](tech_physics_11103.md) (`tech_physics_11103`)
+- [Research Drone Academic Optimization](https://www.stnewhorizons.org/ai/tech/tech_physics_11103.md) (`tech_physics_11103`)
 
 ## Effects (2)
 
@@ -40,8 +40,8 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Interlink Node III](../components/utility_large_borg_tracking_3.md) (`utility_large_borg_tracking_3`))
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Interlink Node III](../components/utility_large_borg_tracking_3.md) (`utility_large_borg_tracking_3`))
+- +100 Armor Hit Points (`ship_armor_add` = `100`; via component [Interlink Node III](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_3.md) (`utility_large_borg_tracking_3`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Interlink Node III](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_3.md) (`utility_large_borg_tracking_3`))
 
 ## Unlocks
 
@@ -53,8 +53,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Interlink Node III](../components/utility_large_borg_tracking_3.md) (`utility_large_borg_tracking_3`)
+- [Interlink Node III](https://www.stnewhorizons.org/ai/components/utility_large_borg_tracking_3.md) (`utility_large_borg_tracking_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

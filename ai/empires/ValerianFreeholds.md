@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ValerianFreeholds`
-- **Listed in:** [Empires > Alpha Quadrant](index.md)
+- **Listed in:** [Empires > Alpha Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ValerianFreeholds](https://www.stnewhorizons.org/empires.html?tab=empires&select=ValerianFreeholds)
 
 ## Overview
@@ -24,8 +24,8 @@ The Valerians are a humanoid species, which supplies buyers with weapons-grade d
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Assembly of Clans](../governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Assembly of Clans](https://www.stnewhorizons.org/ai/governments/gov_assembly_of_clans.md) (`gov_assembly_of_clans`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** VCS
 - **Culture:** `generic_02`
@@ -41,8 +41,8 @@ The Valerians are a humanoid species, which supplies buyers with weapons-grade d
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Mining Guilds](../civics/civic_mining_guilds.md) (`civic_mining_guilds`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Mining Guilds](https://www.stnewhorizons.org/ai/civics/civic_mining_guilds.md) (`civic_mining_guilds`)
 
 ## Species
 
@@ -64,8 +64,8 @@ Resolved:
 
 ### Species traits (2)
 
-- [Thrifty](../traits/trait_thrifty.md) (`trait_thrifty`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Thrifty](https://www.stnewhorizons.org/ai/traits/trait_thrifty.md) (`trait_thrifty`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -82,7 +82,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Ala
-- **Ruler trait:** [Logistic Understanding](../traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
+- **Ruler trait:** [Logistic Understanding](https://www.stnewhorizons.org/ai/traits/trait_ruler_logistic_understanding.md) (`trait_ruler_logistic_understanding`)
 - **Ruler title:** `Councillor`
 
 ## Galaxy maps
@@ -105,4 +105,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

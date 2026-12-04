@@ -2,7 +2,7 @@
 
 - **Type:** Anomaly
 - **ID:** `undine_space_anomaly_category`
-- **Listed in:** [Anomalies > Level 1](index.md)
+- **Listed in:** [Anomalies > Level 1](https://www.stnewhorizons.org/ai/anomalies/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=undine_space_anomaly_category](https://www.stnewhorizons.org/exploration.html?tab=anomalies&select=undine_space_anomaly_category)
 
 ## Description
@@ -22,7 +22,7 @@ When the anomaly is researched successfully, one of these events fires (chosen b
 
 ### Outcome 1
 
-- Event: [A disturbance in the Fluidic Realm](../events/STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`) - leads to: [A disturbance in the Fluidic Realm](../events/STH_undine_anomaly.2.md) (`STH_undine_anomaly.2`), [A disturbance in the Fluidic Realm](../events/STH_undine_anomaly.3.md) (`STH_undine_anomaly.3`)
+- Event: [A disturbance in the Fluidic Realm](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.1.md) (`STH_undine_anomaly.1`) - leads to: [A disturbance in the Fluidic Realm](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.2.md) (`STH_undine_anomaly.2`), [A disturbance in the Fluidic Realm](https://www.stnewhorizons.org/ai/events/STH_undine_anomaly.3.md) (`STH_undine_anomaly.3`)
 - Base weight: 0
 
 #### Weight changes
@@ -51,4 +51,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Anomalies index](index.md) | [All areas](../index.md)
+[Anomalies index](https://www.stnewhorizons.org/ai/anomalies/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

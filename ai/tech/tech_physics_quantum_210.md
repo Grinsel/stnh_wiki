@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_quantum_210`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_quantum_210](https://www.stnewhorizons.org/tech.html?focus=tech_physics_quantum_210)
 
 ## Properties
@@ -26,14 +26,14 @@ By guiding particles along a carrier-wave, they might become broken down to thei
 
 All of these must be researched first:
 
-- [Biogenic Radiation Disruptors](tech_physics_particles_515.md) (`tech_physics_particles_515`)
-- [Artificial Hadron Generator](tech_physics_01717.md) (`tech_physics_01717`)
+- [Biogenic Radiation Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_515.md) (`tech_physics_particles_515`)
+- [Artificial Hadron Generator](https://www.stnewhorizons.org/ai/tech/tech_physics_01717.md) (`tech_physics_01717`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Thalaron Blaster](tech_physics_01754.md) (`tech_physics_01754`)
+- [Thalaron Blaster](https://www.stnewhorizons.org/ai/tech/tech_physics_01754.md) (`tech_physics_01754`)
 
 ## Effects
 
@@ -49,11 +49,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (4)
 
-- [Very Heavy Plasma Disruptor VI](../components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6`)
-- [`LARGE_ANTIPROTON_DISRUPTOR_6`](../components/LARGE_ANTIPROTON_DISRUPTOR_6.md)
-- [Medium Quantum-Wave Disruptor VI](../components/MEDIUM_ANTIPROTON_DISRUPTOR_6.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_6`)
-- [Light Quantum-Wave Disruptor VI](../components/SMALL_ANTIPROTON_DISRUPTOR_6.md) (`SMALL_ANTIPROTON_DISRUPTOR_6`)
+- [Very Heavy Plasma Disruptor VI](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6.md) (`EXTRA_LARGE_ANTIPROTON_DISRUPTOR_6`)
+- [`LARGE_ANTIPROTON_DISRUPTOR_6`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_6.md)
+- [Medium Quantum-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_6.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_6`)
+- [Light Quantum-Wave Disruptor VI](https://www.stnewhorizons.org/ai/components/SMALL_ANTIPROTON_DISRUPTOR_6.md) (`SMALL_ANTIPROTON_DISRUPTOR_6`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `kdf_warship_roj`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 2 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=kdf_warship_roj](https://www.stnewhorizons.org/ships.html?tab=ships&select=kdf_warship_roj)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [Warship Blueprints](../tech/tech_engineering_03608.md) (`tech_engineering_03608`)
+- [Warship Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03608.md) (`tech_engineering_03608`)
 
 ## Resources
 
@@ -64,4 +64,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

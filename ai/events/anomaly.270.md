@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `anomaly.270`
-- **Listed in:** [Events > anomaly](groups/anomaly.md)
+- **Listed in:** [Events > anomaly](https://www.stnewhorizons.org/ai/events/groups/anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.270](https://www.stnewhorizons.org/events.html?namespace=anomaly&selectedEvent=anomaly.270)
 
 ## Properties
@@ -44,7 +44,7 @@ Button text key: `anomaly.270.a`
 
 - ***Behind the scenes:***
   - **The owner:**
-    - Trigger event [story.5](story.5.md) after 30 days
+    - Trigger event [story.5](https://www.stnewhorizons.org/ai/events/story.5.md) after 30 days
 - ***Behind the scenes:***
   - **The source:**
     - Apply modifier **"Circuits in the Dust"** for -1 days
@@ -52,24 +52,24 @@ Button text key: `anomaly.270.a`
 
 ### Triggers events
 
-- [Contact Report: Remnants](story.5.md) (`story.5`)
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Contact Report: Remnants](story.5.md) (`story.5`) - from option 1
+- [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
+Part of a chain of 79 events linked by triggering. Chain start: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Lost in Space](STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
-- depth 1: [Contact Report: Remnants](story.5.md) (`story.5`)
-- depth 2: [Fender Bender](anomaly.270.md) (`anomaly.270`) <- **this event**
+- depth 0: [Lost in Space](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.500.md) (`STH_minor_anomaly.500`)
+- depth 1: [Contact Report: Remnants](https://www.stnewhorizons.org/ai/events/story.5.md) (`story.5`)
+- depth 2: [Fender Bender](https://www.stnewhorizons.org/ai/events/anomaly.270.md) (`anomaly.270`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `utility_aux_cargo_2`
-- **Listed in:** [Ship components > Utility > Aux](groups/utility.aux.md)
+- **Listed in:** [Ship components > Utility > Aux](https://www.stnewhorizons.org/ai/components/groups/utility.aux.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_cargo_2](https://www.stnewhorizons.org/ships.html?tab=components&select=utility_aux_cargo_2)
 
 ## Properties
@@ -32,7 +32,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Space Training](../tech/tech_society_21248.md) (`tech_society_21248`)
+- [Space Training](https://www.stnewhorizons.org/ai/tech/tech_society_21248.md) (`tech_society_21248`)
 
 ## Resources
 
@@ -55,4 +55,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

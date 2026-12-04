@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `sth_chase_dig_site_category`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sth_chase_dig_site_category](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=sth_chase_dig_site_category)
 
 ## Description
@@ -20,11 +20,11 @@ A dying archaeologist left behind random number blocks, which are theorised to b
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [The Chase](../events/sth_chase_dig_site.1.md) (`sth_chase_dig_site.1`) (difficulty 1, icon `GFX_archaeology_runes_B1`)
-- Stage 2: event [The Chase](../events/sth_chase_dig_site.2.md) (`sth_chase_dig_site.2`) (difficulty 4, icon `GFX_archaeology_runes_B2`)
-- Stage 3: event [The Chase](../events/sth_chase_dig_site.3.md) (`sth_chase_dig_site.3`) (difficulty 6, icon `GFX_archaeology_runes_B3`)
-- Stage 4: event [The Chase](../events/sth_chase_dig_site.4.md) (`sth_chase_dig_site.4`) (difficulty 5, icon `GFX_archaeology_runes_B3`)
-- Stage 5: event [The Chase](../events/sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) (difficulty 5, icon `GFX_archaeology_runes_B3`) - leads to: [The Chase](../events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
+- Stage 1: event [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.1.md) (`sth_chase_dig_site.1`) (difficulty 1, icon `GFX_archaeology_runes_B1`)
+- Stage 2: event [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.2.md) (`sth_chase_dig_site.2`) (difficulty 4, icon `GFX_archaeology_runes_B2`)
+- Stage 3: event [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.3.md) (`sth_chase_dig_site.3`) (difficulty 6, icon `GFX_archaeology_runes_B3`)
+- Stage 4: event [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.4.md) (`sth_chase_dig_site.4`) (difficulty 5, icon `GFX_archaeology_runes_B3`)
+- Stage 5: event [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) (difficulty 5, icon `GFX_archaeology_runes_B3`) - leads to: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -56,4 +56,4 @@ Full definition (the summary above omits the conditions of some entries):
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

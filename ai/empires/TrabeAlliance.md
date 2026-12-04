@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `TrabeAlliance`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=TrabeAlliance](https://www.stnewhorizons.org/empires.html?tab=empires&select=TrabeAlliance)
 
 ## Overview
@@ -26,8 +26,8 @@ Outsiders, such as the Talaxians, know the Trabe as a highly cultured species as
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Martial Empire](../governments/gov_martial_empire.md) (`gov_martial_empire`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) (`gov_martial_empire`)
 - **Origin:** Material Wealth (`origin_materialists`)
 - **Ship Prefix:** TNV
 - **Culture:** `trabe_01`
@@ -43,8 +43,8 @@ Outsiders, such as the Talaxians, know the Trabe as a highly cultured species as
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Cutthroat Politics](../civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Cutthroat Politics](https://www.stnewhorizons.org/ai/civics/civic_cutthroat_politics.md) (`civic_cutthroat_politics`)
 
 ## Species
 
@@ -68,10 +68,10 @@ Resolved:
 
 ### Species traits (4)
 
-- [Slow Learners](../traits/trait_slow_learners.md) (`trait_slow_learners`)
-- [Migratory](../traits/trait_nomadic.md) (`trait_nomadic`)
-- [Adaptive](../traits/trait_adaptive.md) (`trait_adaptive`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Slow Learners](https://www.stnewhorizons.org/ai/traits/trait_slow_learners.md) (`trait_slow_learners`)
+- [Migratory](https://www.stnewhorizons.org/ai/traits/trait_nomadic.md) (`trait_nomadic`)
+- [Adaptive](https://www.stnewhorizons.org/ai/traits/trait_adaptive.md) (`trait_adaptive`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -88,7 +88,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Tabus
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `Chancellor`
 
 ## Galaxy maps
@@ -114,4 +114,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

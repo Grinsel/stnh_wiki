@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_PLASMA_TORPEDO_6a`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PLASMA_TORPEDO_6a](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_PLASMA_TORPEDO_6a)
 
 ## Properties
@@ -30,7 +30,7 @@ Very Heavy Phased Torpedo VI: 8850 Isotons
 
 Technologies required to use this component:
 
-- [Polarity-Charged Plasma Torpedo](../tech/tech_engineering_rocketry_1645.md) (`tech_engineering_rocketry_1645`)
+- [Polarity-Charged Plasma Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1645.md) (`tech_engineering_rocketry_1645`)
 
 ## Resources
 
@@ -48,10 +48,10 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Phased Torpedo VII](TORPEDO_E_PLASMA_TORPEDO_7a.md) (`TORPEDO_E_PLASMA_TORPEDO_7a`)
-- **Upgraded from:** [Very Heavy Phased Torpedo V](TORPEDO_E_PLASMA_TORPEDO_5a.md) (`TORPEDO_E_PLASMA_TORPEDO_5a`)
-- **Upgrade path from here:** Very Heavy Phased Torpedo VI -> [Very Heavy Phased Torpedo VII](TORPEDO_E_PLASMA_TORPEDO_7a.md) (`TORPEDO_E_PLASMA_TORPEDO_7a`) -> [Very Heavy Phased Torpedo VIII](TORPEDO_E_PLASMA_TORPEDO_8a.md) (`TORPEDO_E_PLASMA_TORPEDO_8a`)
+- **Upgrades to:** [Very Heavy Phased Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_7a.md) (`TORPEDO_E_PLASMA_TORPEDO_7a`)
+- **Upgraded from:** [Very Heavy Phased Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_5a.md) (`TORPEDO_E_PLASMA_TORPEDO_5a`)
+- **Upgrade path from here:** Very Heavy Phased Torpedo VI -> [Very Heavy Phased Torpedo VII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_7a.md) (`TORPEDO_E_PLASMA_TORPEDO_7a`) -> [Very Heavy Phased Torpedo VIII](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_8a.md) (`TORPEDO_E_PLASMA_TORPEDO_8a`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

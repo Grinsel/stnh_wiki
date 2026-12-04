@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_cpm_factory_1`
-- **Listed in:** [Buildings > Manufacturing](groups/manufacturing.md)
+- **Listed in:** [Buildings > Manufacturing](https://www.stnewhorizons.org/ai/buildings/groups/manufacturing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cpm_factory_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_cpm_factory_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Manufacturing Building Chromodynamic Power Modules, or CPMs, can be created in s
 
 All of these technologies must be researched before the building becomes available:
 
-- [Chromodynamic Power Battery](../tech/tech_society_12735.md) (`tech_society_12735`)
+- [Chromodynamic Power Battery](https://www.stnewhorizons.org/ai/tech/tech_society_12735.md) (`tech_society_12735`)
 
 ## Upgrades To
 
-- [CPM Manufactury II](building_cpm_factory_2.md) (`building_cpm_factory_2`)
+- [CPM Manufactury II](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_2.md) (`building_cpm_factory_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [CPM Manufactury I](building_cpm_factory_1.md) (`building_cpm_factory_1`) (this building)
-2. [CPM Manufactury II](building_cpm_factory_2.md) (`building_cpm_factory_2`)
-3. [CPM Manufactury III](building_cpm_factory_3.md) (`building_cpm_factory_3`)
-4. [CPM Manufactury IV](building_cpm_factory_4.md) (`building_cpm_factory_4`)
+1. [CPM Manufactury I](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_1.md) (`building_cpm_factory_1`) (this building)
+2. [CPM Manufactury II](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_2.md) (`building_cpm_factory_2`)
+3. [CPM Manufactury III](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_3.md) (`building_cpm_factory_3`)
+4. [CPM Manufactury IV](https://www.stnewhorizons.org/ai/buildings/building_cpm_factory_4.md) (`building_cpm_factory_4`)
 
 ## Resources
 
@@ -51,13 +51,13 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [CPM Manufacturer](../jobs/chromodynamic_drone.md) (`chromodynamic_drone`): +100 (planet modifier)
+- [CPM Manufacturer](https://www.stnewhorizons.org/ai/jobs/chromodynamic_drone.md) (`chromodynamic_drone`): +100 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -75,4 +75,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

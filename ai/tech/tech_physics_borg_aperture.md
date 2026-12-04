@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_borg_aperture`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_borg_aperture](https://www.stnewhorizons.org/tech.html?focus=tech_physics_borg_aperture)
 
 ## Properties
@@ -51,10 +51,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Megastructures (4)
 
-- [Borg Transwarp Aperture Mainframe](../megastructures/STH_borg_catapult_0.md) (`STH_borg_catapult_0`)
-- [Borg Transwarp Aperture I](../megastructures/STH_borg_catapult_1.md) (`STH_borg_catapult_1`)
-- [Borg Transwarp Aperture II](../megastructures/STH_borg_catapult_2.md) (`STH_borg_catapult_2`)
-- [Borg Transwarp Aperture Hub](../megastructures/STH_borg_catapult_3.md) (`STH_borg_catapult_3`)
+- [Borg Transwarp Aperture Mainframe](https://www.stnewhorizons.org/ai/megastructures/STH_borg_catapult_0.md) (`STH_borg_catapult_0`)
+- [Borg Transwarp Aperture I](https://www.stnewhorizons.org/ai/megastructures/STH_borg_catapult_1.md) (`STH_borg_catapult_1`)
+- [Borg Transwarp Aperture II](https://www.stnewhorizons.org/ai/megastructures/STH_borg_catapult_2.md) (`STH_borg_catapult_2`)
+- [Borg Transwarp Aperture Hub](https://www.stnewhorizons.org/ai/megastructures/STH_borg_catapult_3.md) (`STH_borg_catapult_3`)
 
 ## Faction availability
 
@@ -64,4 +64,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

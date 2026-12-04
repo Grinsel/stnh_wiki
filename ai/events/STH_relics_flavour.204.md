@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.204`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.204](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.204)
 
 ## Properties
@@ -36,22 +36,22 @@ Button text key: `STH_relics_flavour.204.a`
 
 Events that fire this event:
 
-- [Doomsday Machine Fragment](STH_relics_flavour.201.md) (`STH_relics_flavour.201`) - via its own effects (not a specific option)
-- [Doomsday Machine Fragment](STH_relics_flavour.202.md) (`STH_relics_flavour.202`) - via its own effects (not a specific option)
-- [Doomsday Machine Fragment](STH_relics_flavour.203.md) (`STH_relics_flavour.203`) - via its own effects (not a specific option)
+- [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.201.md) (`STH_relics_flavour.201`) - via its own effects (not a specific option)
+- [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.202.md) (`STH_relics_flavour.202`) - via its own effects (not a specific option)
+- [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.203.md) (`STH_relics_flavour.203`) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 5 events linked by triggering. Chain start: [`STH_relics_flavour.200`](STH_relics_flavour.200.md); this event is at depth 2.
+Part of a chain of 5 events linked by triggering. Chain start: [`STH_relics_flavour.200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.200.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_relics_flavour.200`](STH_relics_flavour.200.md)
-- depth 1: [Doomsday Machine Fragment](STH_relics_flavour.201.md) (`STH_relics_flavour.201`)
-- depth 1: [Doomsday Machine Fragment](STH_relics_flavour.202.md) (`STH_relics_flavour.202`)
-- depth 1: [Doomsday Machine Fragment](STH_relics_flavour.203.md) (`STH_relics_flavour.203`)
-- depth 2: [Doomsday fragment destroyed](STH_relics_flavour.204.md) (`STH_relics_flavour.204`) <- **this event**
+- depth 0: [`STH_relics_flavour.200`](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.200.md)
+- depth 1: [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.201.md) (`STH_relics_flavour.201`)
+- depth 1: [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.202.md) (`STH_relics_flavour.202`)
+- depth 1: [Doomsday Machine Fragment](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.203.md) (`STH_relics_flavour.203`)
+- depth 2: [Doomsday fragment destroyed](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.204.md) (`STH_relics_flavour.204`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

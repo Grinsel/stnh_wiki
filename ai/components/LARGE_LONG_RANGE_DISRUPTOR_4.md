@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_LONG_RANGE_DISRUPTOR_4`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_LONG_RANGE_DISRUPTOR_4](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_LONG_RANGE_DISRUPTOR_4)
 
 ## Properties
@@ -34,7 +34,7 @@ Medium Subspace Fracture Projector: 410 Gigawatts
 
 Technologies required to use this component:
 
-- [Subatomic System-6 Disruptor](../tech/tech_physics_particles_533.md) (`tech_physics_particles_533`)
+- [Subatomic System-6 Disruptor](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_533.md) (`tech_physics_particles_533`)
 
 ## Resources
 
@@ -53,14 +53,14 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgraded from:** [Heavy Sub-Atomic Disruptor](LARGE_LONG_RANGE_DISRUPTOR_3.md) (`LARGE_LONG_RANGE_DISRUPTOR_3`)
+- **Upgraded from:** [Heavy Sub-Atomic Disruptor](https://www.stnewhorizons.org/ai/components/LARGE_LONG_RANGE_DISRUPTOR_3.md) (`LARGE_LONG_RANGE_DISRUPTOR_3`)
 
 ## Same component set (1)
 
 Other components in set `LONG_RANGE_DISRUPTOR_4`:
 
-- [Medium Sub-Atomic System-6 Disruptor](MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`) - Medium
+- [Medium Sub-Atomic System-6 Disruptor](https://www.stnewhorizons.org/ai/components/MEDIUM_LONG_RANGE_DISRUPTOR_4.md) (`MEDIUM_LONG_RANGE_DISRUPTOR_4`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

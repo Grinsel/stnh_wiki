@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1102`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1102](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1102)
 
 ## Properties
@@ -26,15 +26,15 @@ The colonisation of alien worlds has opened up an entirely new field of biomedic
 
 All of these must be researched first:
 
-- [Cordrazine](tech_society_12697.md) (`tech_society_12697`)
-- [Streamlined Planetary Bureaucracy](tech_society_21201.md) (`tech_society_21201`)
+- [Cordrazine](https://www.stnewhorizons.org/ai/tech/tech_society_12697.md) (`tech_society_12697`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Drone Reprogramming Regime](tech_deassimilate_1.md) (`tech_deassimilate_1`)
-- [Medical Nano-bots](tech_society_21803.md) (`tech_society_21803`)
+- [Drone Reprogramming Regime](https://www.stnewhorizons.org/ai/tech/tech_deassimilate_1.md) (`tech_deassimilate_1`)
+- [Medical Nano-bots](https://www.stnewhorizons.org/ai/tech/tech_society_21803.md) (`tech_society_21803`)
 
 ## Effects
 
@@ -64,15 +64,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (5)
 
-- [Hospital Complex](../buildings/building_frontier_clinic_2.md) (`building_frontier_clinic_2`)
-- [Vogt Health Centre](../buildings/building_frontier_clinic_2_acamar.md) (`building_frontier_clinic_2_acamar`)
-- [Ilvian Healthcare Hub](../buildings/building_frontier_clinic_2_bajor.md) (`building_frontier_clinic_2_bajor`)
-- [Starfleet Advanced Medical Unit](../buildings/building_frontier_clinic_2_earth.md) (`building_frontier_clinic_2_earth`)
-- [Vulcan Advanced Healing Centre](../buildings/building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`)
+- [Hospital Complex](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2.md) (`building_frontier_clinic_2`)
+- [Vogt Health Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_acamar.md) (`building_frontier_clinic_2_acamar`)
+- [Ilvian Healthcare Hub](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_bajor.md) (`building_frontier_clinic_2_bajor`)
+- [Starfleet Advanced Medical Unit](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_earth.md) (`building_frontier_clinic_2_earth`)
+- [Vulcan Advanced Healing Centre](https://www.stnewhorizons.org/ai/buildings/building_frontier_clinic_2_vulcan.md) (`building_frontier_clinic_2_vulcan`)
 
 ### Edicts (1)
 
-- [Healthcare Reforms](../edicts/edict_healthcare_campaign.md) (`edict_healthcare_campaign`)
+- [Healthcare Reforms](https://www.stnewhorizons.org/ai/edicts/edict_healthcare_campaign.md) (`edict_healthcare_campaign`)
 
 ## Faction availability
 
@@ -82,4 +82,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

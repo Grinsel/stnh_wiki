@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_field_manipulation_14009`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_14009](https://www.stnewhorizons.org/tech.html?focus=tech_physics_field_manipulation_14009)
 
 ## Properties
@@ -26,7 +26,7 @@ By combining the technology assimilated from Species 2204 and Species 4228 we ha
 
 All of these must be researched first:
 
-- [Coherent Cutting Beam](tech_physics_field_manipulation_227.md) (`tech_physics_field_manipulation_227`)
+- [Coherent Cutting Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_227.md) (`tech_physics_field_manipulation_227`)
 
 ## Leads to
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Very Heavy Resonance Cutting Beam VII](../components/EXTRA_LARGE_BORG_ANTI_7.md) (`EXTRA_LARGE_BORG_ANTI_7`)
-- [Heavy Resonance Cutting Beam VII](../components/LARGE_BORG_ANTI_7.md) (`LARGE_BORG_ANTI_7`)
-- [Medium Resonance Cutting Beam VII](../components/MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`)
-- [Light Resonance Cutting Beam VII](../components/SMALL_BORG_ANTI_7.md) (`SMALL_BORG_ANTI_7`)
-- [Mounted Resonance Cutting Beam VII](../components/STARBASE_BORG_ANTI_7.md) (`STARBASE_BORG_ANTI_7`)
+- [Very Heavy Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_7.md) (`EXTRA_LARGE_BORG_ANTI_7`)
+- [Heavy Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_7.md) (`LARGE_BORG_ANTI_7`)
+- [Medium Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_7.md) (`MEDIUM_BORG_ANTI_7`)
+- [Light Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_7.md) (`SMALL_BORG_ANTI_7`)
+- [Mounted Resonance Cutting Beam VII](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_7.md) (`STARBASE_BORG_ANTI_7`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

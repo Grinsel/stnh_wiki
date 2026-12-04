@@ -2,7 +2,7 @@
 
 - **Type:** Archaeological site
 - **ID:** `vaadwaur_ruins_1`
-- **Listed in:** [Archaeological sites](index.md)
+- **Listed in:** [Archaeological sites](https://www.stnewhorizons.org/ai/archaeology/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=vaadwaur_ruins_1](https://www.stnewhorizons.org/exploration.html?tab=archaeology&select=vaadwaur_ruins_1)
 
 ## Description
@@ -20,8 +20,8 @@ After scanning the ruins on and under the surface from orbit, a number of intact
 
 Excavation chapters in order; each fires its event when the stage is completed. Direct follow-up events are listed after "leads to":
 
-- Stage 1: event [Ancient Ruins](../events/STH_vaadwaur_story.110.md) (`STH_vaadwaur_story.110`) (difficulty 2, icon `GFX_archaeology_runes_F1`)
-- Stage 2: event [`STH_vaadwaur_story.120`](../events/STH_vaadwaur_story.120.md) (difficulty 3, icon `GFX_archaeology_runes_F2`) - leads to: [The Vaadwaur](../events/STH_vaadwaur_story.121.md) (`STH_vaadwaur_story.121`), [The Vaadwaur](../events/STH_vaadwaur_story.122.md) (`STH_vaadwaur_story.122`), [The Vaadwaur](../events/STH_vaadwaur_story.123.md) (`STH_vaadwaur_story.123`)
+- Stage 1: event [Ancient Ruins](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.110.md) (`STH_vaadwaur_story.110`) (difficulty 2, icon `GFX_archaeology_runes_F1`)
+- Stage 2: event [`STH_vaadwaur_story.120`](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.120.md) (difficulty 3, icon `GFX_archaeology_runes_F2`) - leads to: [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.121.md) (`STH_vaadwaur_story.121`), [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.122.md) (`STH_vaadwaur_story.122`), [The Vaadwaur](https://www.stnewhorizons.org/ai/events/STH_vaadwaur_story.123.md) (`STH_vaadwaur_story.123`)
 
 ## Weight (how likely the site is to spawn)
 
@@ -44,4 +44,4 @@ Excavation chapters in order; each fires its event when the stage is completed. 
 
 ---
 
-[Archaeological sites index](index.md) | [All areas](../index.md)
+[Archaeological sites index](https://www.stnewhorizons.org/ai/archaeology/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

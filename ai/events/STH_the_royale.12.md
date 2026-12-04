@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_the_royale.12`
-- **Listed in:** [Events > STH_the_royale](groups/sth-the-royale.md)
+- **Listed in:** [Events > STH_the_royale](https://www.stnewhorizons.org/ai/events/groups/sth-the-royale.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.12](https://www.stnewhorizons.org/events.html?namespace=STH_the_royale&selectedEvent=STH_the_royale.12)
 
 ## Properties
@@ -36,11 +36,11 @@ Button text key: `STH_the_royale.12.a`
 
 ### Effects
 
-- Trigger event [STH_the_royale.13](STH_the_royale.13.md) after 15 days
+- Trigger event [STH_the_royale.13](https://www.stnewhorizons.org/ai/events/STH_the_royale.13.md) after 15 days
 
 ### Triggers events
 
-- [Stuck inside](STH_the_royale.13.md) (`STH_the_royale.13`)
+- [Stuck inside](https://www.stnewhorizons.org/ai/events/STH_the_royale.13.md) (`STH_the_royale.13`)
 
 ## Option 2 of 2: Abandon the away team to their fate and leave.
 
@@ -58,24 +58,24 @@ Button text key: `STH_the_royale.12.b`
 
 Events that fire this event:
 
-- [A structure found on the planet's surface](STH_the_royale.11.md) (`STH_the_royale.11`) - via option 1 "Send an away team to find out what is inside."
+- [A structure found on the planet's surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.11.md) (`STH_the_royale.11`) - via option 1 "Send an away team to find out what is inside."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Stuck inside](STH_the_royale.13.md) (`STH_the_royale.13`) - from option 1
+- [Stuck inside](https://www.stnewhorizons.org/ai/events/STH_the_royale.13.md) (`STH_the_royale.13`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](STH_the_royale.1.md); this event is at depth 2.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_the_royale.1`](STH_the_royale.1.md)
-- depth 1: [A structure found on the planet's surface](STH_the_royale.11.md) (`STH_the_royale.11`)
-- depth 2: [The structure on the surface](STH_the_royale.12.md) (`STH_the_royale.12`) <- **this event**
+- depth 0: [`STH_the_royale.1`](https://www.stnewhorizons.org/ai/events/STH_the_royale.1.md)
+- depth 1: [A structure found on the planet's surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.11.md) (`STH_the_royale.11`)
+- depth 2: [The structure on the surface](https://www.stnewhorizons.org/ai/events/STH_the_royale.12.md) (`STH_the_royale.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

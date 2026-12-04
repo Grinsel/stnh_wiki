@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_02892`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02892](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_02892)
 
 ## Properties
@@ -26,14 +26,14 @@ Congruent sturdy shapes form the pinnacle of the Borg. The triangle being the st
 
 All of these must be researched first:
 
-- [The Agility of the Cone](tech_engineering_02931.md) (`tech_engineering_02931`)
-- [Deep Space Construction](tech_engineering_12846.md) (`tech_engineering_12846`)
+- [The Agility of the Cone](https://www.stnewhorizons.org/ai/tech/tech_engineering_02931.md) (`tech_engineering_02931`)
+- [Deep Space Construction](https://www.stnewhorizons.org/ai/tech/tech_engineering_12846.md) (`tech_engineering_12846`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [The Perfection of the Sphere](tech_engineering_industry_1251.md) (`tech_engineering_industry_1251`)
+- [The Perfection of the Sphere](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1251.md) (`tech_engineering_industry_1251`)
 
 ## Effects
 
@@ -65,14 +65,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Borg Nano Pod](../components/HANGAR_BORG_1_LARGE.md) (`HANGAR_BORG_1_LARGE`)
-- [Borg Nano Pod](../components/HANGAR_BORG_1_MEDIUM.md) (`HANGAR_BORG_1_MEDIUM`)
-- [Borg Nano Pod](../components/HANGAR_BORG_1_SMALL.md) (`HANGAR_BORG_1_SMALL`)
+- [Borg Nano Pod](https://www.stnewhorizons.org/ai/components/HANGAR_BORG_1_LARGE.md) (`HANGAR_BORG_1_LARGE`)
+- [Borg Nano Pod](https://www.stnewhorizons.org/ai/components/HANGAR_BORG_1_MEDIUM.md) (`HANGAR_BORG_1_MEDIUM`)
+- [Borg Nano Pod](https://www.stnewhorizons.org/ai/components/HANGAR_BORG_1_SMALL.md) (`HANGAR_BORG_1_SMALL`)
 
 ### Ship types (1)
 
-- [Pyramid](../ships/borg_pyramid.md) (`borg_pyramid`)
+- [Pyramid](https://www.stnewhorizons.org/ai/ships/borg_pyramid.md) (`borg_pyramid`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_undine_thruster_6`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_undine_thruster_6](https://www.stnewhorizons.org/tech.html?focus=tech_undine_thruster_6)
 
 ## Properties
@@ -26,13 +26,13 @@ Using chemical processes produced naturally by the bioships Undine vessels are a
 
 All of these must be researched first:
 
-- [Bio Propulsion Directional Array](tech_undine_thruster_5.md) (`tech_undine_thruster_5`)
+- [Bio Propulsion Directional Array](https://www.stnewhorizons.org/ai/tech/tech_undine_thruster_5.md) (`tech_undine_thruster_5`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Bio Propulsion Compound Array](tech_undine_thruster_7.md) (`tech_undine_thruster_7`)
+- [Bio Propulsion Compound Array](https://www.stnewhorizons.org/ai/tech/tech_undine_thruster_7.md) (`tech_undine_thruster_7`)
 
 ## Effects
 
@@ -50,15 +50,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (8)
 
-- [Type-1 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_A.md) (`REQUIRED_THRUSTER_BIO_6_A`)
-- [Type-4 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_D.md) (`REQUIRED_THRUSTER_BIO_6_D`)
-- [Type-10 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_J.md) (`REQUIRED_THRUSTER_BIO_6_J`)
-- [Type-12 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_K.md) (`REQUIRED_THRUSTER_BIO_6_K`)
-- [Type-14 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_L.md) (`REQUIRED_THRUSTER_BIO_6_L`)
-- [Type-16 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_M.md) (`REQUIRED_THRUSTER_BIO_6_M`)
-- [Type-18 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_N.md) (`REQUIRED_THRUSTER_BIO_6_N`)
-- [Type-20 Bio Propulsion High-Gain Impulse Array](../components/REQUIRED_THRUSTER_BIO_6_O.md) (`REQUIRED_THRUSTER_BIO_6_O`)
+- [Type-1 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_A.md) (`REQUIRED_THRUSTER_BIO_6_A`)
+- [Type-4 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_D.md) (`REQUIRED_THRUSTER_BIO_6_D`)
+- [Type-10 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_J.md) (`REQUIRED_THRUSTER_BIO_6_J`)
+- [Type-12 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_K.md) (`REQUIRED_THRUSTER_BIO_6_K`)
+- [Type-14 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_L.md) (`REQUIRED_THRUSTER_BIO_6_L`)
+- [Type-16 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_M.md) (`REQUIRED_THRUSTER_BIO_6_M`)
+- [Type-18 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_N.md) (`REQUIRED_THRUSTER_BIO_6_N`)
+- [Type-20 Bio Propulsion High-Gain Impulse Array](https://www.stnewhorizons.org/ai/components/REQUIRED_THRUSTER_BIO_6_O.md) (`REQUIRED_THRUSTER_BIO_6_O`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

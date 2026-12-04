@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_secret_1_generic`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_generic](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_secret_1_generic)
 
 ## Properties
@@ -24,7 +24,7 @@ Government Facility It takes exceptional people to do what we do - To share glor
 
 All of these technologies must be researched before the building becomes available:
 
-- [Basic Espionage](../tech/tech_society_14056.md) (`tech_society_14056`)
+- [Basic Espionage](https://www.stnewhorizons.org/ai/tech/tech_society_14056.md) (`tech_society_14056`)
 
 ## Resources
 
@@ -60,4 +60,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

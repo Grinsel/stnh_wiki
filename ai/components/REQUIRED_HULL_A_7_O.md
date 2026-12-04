@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_HULL_A_7_O`
-- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 1 of 2)](groups/utility.small.component-set-required-hull.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_hull (part 2 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-hull.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_A_7_O](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_HULL_A_7_O)
 
 ## Properties
@@ -36,7 +36,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Magnesite-Monotanium Hull](../tech/tech_engineering_monotanium_617.md) (`tech_engineering_monotanium_617`)
+- [Magnesite-Monotanium Hull](https://www.stnewhorizons.org/ai/tech/tech_engineering_monotanium_617.md) (`tech_engineering_monotanium_617`)
 
 ## Resources
 
@@ -56,9 +56,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-20 Light Magnesite-Tritanium Hull](REQUIRED_HULL_A_8_O.md) (`REQUIRED_HULL_A_8_O`)
-- **Upgraded from:** [Type-20 Magnesite-Paricium Hull](REQUIRED_HULL_A_6_O.md) (`REQUIRED_HULL_A_6_O`)
-- **Upgrade path from here:** Type-20 Magnesite-Monotanium Hull -> [Type-20 Light Magnesite-Tritanium Hull](REQUIRED_HULL_A_8_O.md) (`REQUIRED_HULL_A_8_O`) -> [Type-20 Light Trititanium-Victurium Hull](REQUIRED_HULL_A_9_O.md) (`REQUIRED_HULL_A_9_O`)
+- **Upgrades to:** [Type-20 Light Magnesite-Tritanium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_8_O.md) (`REQUIRED_HULL_A_8_O`)
+- **Upgraded from:** [Type-20 Magnesite-Paricium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_6_O.md) (`REQUIRED_HULL_A_6_O`)
+- **Upgrade path from here:** Type-20 Magnesite-Monotanium Hull -> [Type-20 Light Magnesite-Tritanium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_8_O.md) (`REQUIRED_HULL_A_8_O`) -> [Type-20 Light Trititanium-Victurium Hull](https://www.stnewhorizons.org/ai/components/REQUIRED_HULL_A_9_O.md) (`REQUIRED_HULL_A_9_O`)
 
 ## Same component set
 
@@ -66,4 +66,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

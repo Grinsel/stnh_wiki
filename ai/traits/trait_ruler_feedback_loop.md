@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_ruler_feedback_loop`
-- **Listed in:** [Traits > Leader traits](index.md)
+- **Listed in:** [Traits > Leader traits](https://www.stnewhorizons.org/ai/traits/groups/leader-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_feedback_loop](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_ruler_feedback_loop)
 
 ## Description
@@ -40,9 +40,9 @@ Cannot be combined with:
 
 ## Pre-scripted empires with this trait (2)
 
-- [Cravic Imperative](../empires/CravicImperative.md) (`CravicImperative`) - ruler trait
-- [Pralor Auxiliary](../empires/PralorAuxiliary.md) (`PralorAuxiliary`) - ruler trait
+- [Cravic Imperative](https://www.stnewhorizons.org/ai/empires/CravicImperative.md) (`CravicImperative`) - ruler trait
+- [Pralor Auxiliary](https://www.stnewhorizons.org/ai/empires/PralorAuxiliary.md) (`PralorAuxiliary`) - ruler trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

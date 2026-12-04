@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `MEDIUM_SPREAD_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 1 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SPREAD_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=MEDIUM_SPREAD_ANTI_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Medium Antimatter Spread II: 140 Gigawatts
 
 Technologies required to use this component:
 
-- [Extended Antimatter Spread](../tech/tech_physics_01908.md) (`tech_physics_01908`)
+- [Extended Antimatter Spread](https://www.stnewhorizons.org/ai/tech/tech_physics_01908.md) (`tech_physics_01908`)
 
 ## Resources
 
@@ -49,16 +49,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Medium Muon Cannon](MEDIUM_POSITRON_CANNON_ANTI_2.md) (`MEDIUM_POSITRON_CANNON_ANTI_2`)
-- **Upgraded from:** [Medium Antimatter Spread](MEDIUM_SPREAD_ANTI_2.md) (`MEDIUM_SPREAD_ANTI_2`)
-- **Upgrade path from here:** Medium Antimatter Spread II -> [Medium Muon Cannon](MEDIUM_POSITRON_CANNON_ANTI_2.md) (`MEDIUM_POSITRON_CANNON_ANTI_2`) -> [Medium Gluon Cannon](MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`)
+- **Upgrades to:** [Medium Muon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_2.md) (`MEDIUM_POSITRON_CANNON_ANTI_2`)
+- **Upgraded from:** [Medium Antimatter Spread](https://www.stnewhorizons.org/ai/components/MEDIUM_SPREAD_ANTI_2.md) (`MEDIUM_SPREAD_ANTI_2`)
+- **Upgrade path from here:** Medium Antimatter Spread II -> [Medium Muon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_2.md) (`MEDIUM_POSITRON_CANNON_ANTI_2`) -> [Medium Gluon Cannon](https://www.stnewhorizons.org/ai/components/MEDIUM_POSITRON_CANNON_ANTI_3.md) (`MEDIUM_POSITRON_CANNON_ANTI_3`)
 
 ## Same component set (1)
 
 Other components in set `SPREAD_ANTI_3`:
 
-- [Heavy Antimatter Spread II](LARGE_SPREAD_ANTI_3.md) (`LARGE_SPREAD_ANTI_3`) - Large
+- [Heavy Antimatter Spread II](https://www.stnewhorizons.org/ai/components/LARGE_SPREAD_ANTI_3.md) (`LARGE_SPREAD_ANTI_3`) - Large
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

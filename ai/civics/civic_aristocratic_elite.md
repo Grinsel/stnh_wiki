@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_aristocratic_elite`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_aristocratic_elite](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_aristocratic_elite)
 
 ## Properties
@@ -43,26 +43,26 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (2)
 
-- [Mercantile Foundation](../governments/gov_karemman_foundation.md) (`gov_karemman_foundation`) - in: requirements
-- [Qomarian Dignitatum](../governments/gov_qomar_dignitatum.md) (`gov_qomar_dignitatum`) - in: requirements
+- [Mercantile Foundation](https://www.stnewhorizons.org/ai/governments/gov_karemman_foundation.md) (`gov_karemman_foundation`) - in: requirements
+- [Qomarian Dignitatum](https://www.stnewhorizons.org/ai/governments/gov_qomar_dignitatum.md) (`gov_qomar_dignitatum`) - in: requirements
 
 ### Civics (4)
 
-- [Byzantine Bureaucracy](civic_byzantine_bureaucracy.md) (`civic_byzantine_bureaucracy`) - in: requirements
-- [Merchant Guilds](civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
-- [Technocracy](civic_technocracy.md) (`civic_technocracy`) - in: requirements
-- [Technological Revolution](civic_technological_revolution.md) (`civic_technological_revolution`) - in: requirements
+- [Byzantine Bureaucracy](https://www.stnewhorizons.org/ai/civics/civic_byzantine_bureaucracy.md) (`civic_byzantine_bureaucracy`) - in: requirements
+- [Merchant Guilds](https://www.stnewhorizons.org/ai/civics/civic_merchant_guilds.md) (`civic_merchant_guilds`) - in: requirements
+- [Technocracy](https://www.stnewhorizons.org/ai/civics/civic_technocracy.md) (`civic_technocracy`) - in: requirements
+- [Technological Revolution](https://www.stnewhorizons.org/ai/civics/civic_technological_revolution.md) (`civic_technological_revolution`) - in: requirements
 
 ### Councilors (1)
 
-- [Lord Steward](../councilors/councilor_aristocratic_elite.md) (`councilor_aristocratic_elite`) - in: civic
+- [Lord Steward](https://www.stnewhorizons.org/ai/councilors/councilor_aristocratic_elite.md) (`councilor_aristocratic_elite`) - in: civic
 
 ## Empires starting with this (1)
 
 Predefined empires whose start setup uses this entry (assets/cross\_references.json, empire\_refs):
 
-- [Sovereign Dynasty of Krios Prime](../empires/KriosDynasty.md) (`KriosDynasty`) - as civic
+- [Sovereign Dynasty of Krios Prime](https://www.stnewhorizons.org/ai/empires/KriosDynasty.md) (`KriosDynasty`) - as civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

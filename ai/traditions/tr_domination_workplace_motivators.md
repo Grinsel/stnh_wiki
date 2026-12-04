@@ -2,7 +2,7 @@
 
 - **Type:** Tradition
 - **ID:** `tr_domination_workplace_motivators`
-- **Listed in:** [Traditions > Domination Traditions](index.md)
+- **Listed in:** [Traditions > Domination Traditions](https://www.stnewhorizons.org/ai/traditions/groups/domination-traditions.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_domination_workplace_motivators](https://www.stnewhorizons.org/governments.html?tab=traditions&select=tr_domination_workplace_motivators)
 
 ## Properties
@@ -50,17 +50,17 @@ Replacement versions of this tradition for empires matching the trigger:
 
 Unlocks after (arrows into this tradition):
 
-- [Privy Council](tr_domination_grand_council.md) (`tr_domination_grand_council`)
+- [Privy Council](https://www.stnewhorizons.org/ai/traditions/tr_domination_grand_council.md) (`tr_domination_grand_council`)
 
 The whole tree:
 
-- Adoption bonus: [Domination Traditions](tr_domination_adopt.md) (`tr_domination_adopt`)
-- Level 1: [Colonial Viceroys](tr_domination_colonial_viceroys.md) (`tr_domination_colonial_viceroys`)
-- Level 1: [Privy Council](tr_domination_grand_council.md) (`tr_domination_grand_council`)
-- Level 2: [Imperious Architecture](tr_domination_imperious_architecture.md) (`tr_domination_imperious_architecture`) - after Colonial Viceroys
-- Level 2: [Vassal Acculturation](tr_domination_judgment_corps.md) (`tr_domination_judgment_corps`) - after Privy Council
-- Level 2: [Workplace Motivators](tr_domination_workplace_motivators.md) (`tr_domination_workplace_motivators`) - after Privy Council
-- Completion bonus: [Domination Traditions Finished](tr_domination_finish.md) (`tr_domination_finish`)
+- Adoption bonus: [Domination Traditions](https://www.stnewhorizons.org/ai/traditions/tr_domination_adopt.md) (`tr_domination_adopt`)
+- Level 1: [Colonial Viceroys](https://www.stnewhorizons.org/ai/traditions/tr_domination_colonial_viceroys.md) (`tr_domination_colonial_viceroys`)
+- Level 1: [Privy Council](https://www.stnewhorizons.org/ai/traditions/tr_domination_grand_council.md) (`tr_domination_grand_council`)
+- Level 2: [Imperious Architecture](https://www.stnewhorizons.org/ai/traditions/tr_domination_imperious_architecture.md) (`tr_domination_imperious_architecture`) - after Colonial Viceroys
+- Level 2: [Vassal Acculturation](https://www.stnewhorizons.org/ai/traditions/tr_domination_judgment_corps.md) (`tr_domination_judgment_corps`) - after Privy Council
+- Level 2: [Workplace Motivators](https://www.stnewhorizons.org/ai/traditions/tr_domination_workplace_motivators.md) (`tr_domination_workplace_motivators`) - after Privy Council
+- Completion bonus: [Domination Traditions Finished](https://www.stnewhorizons.org/ai/traditions/tr_domination_finish.md) (`tr_domination_finish`)
 
 ## AI weight
 
@@ -74,11 +74,11 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Authorities (1)
 
-- [Machine Intelligence](../authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: tradition swaps
+- [Machine Intelligence](https://www.stnewhorizons.org/ai/authorities/auth_machine_intelligence.md) (`auth_machine_intelligence`) - in: tradition swaps
 
 ### Traditions (1)
 
-- [Privy Council](tr_domination_grand_council.md) (`tr_domination_grand_council`) - in: requirements
+- [Privy Council](https://www.stnewhorizons.org/ai/traditions/tr_domination_grand_council.md) (`tr_domination_grand_council`) - in: requirements
 
 ## Referenced by (1)
 
@@ -86,8 +86,8 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Edicts (1)
 
-- [Extended Shifts](../edicts/extended_shifts.md) (`extended_shifts`) - in: potential
+- [Extended Shifts](https://www.stnewhorizons.org/ai/edicts/extended_shifts.md) (`extended_shifts`) - in: potential
 
 ---
 
-[Traditions index](index.md) | [All areas](../index.md)
+[Traditions index](https://www.stnewhorizons.org/ai/traditions/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_espionage_mechanic.10`
-- **Listed in:** [Events > STH_espionage_mechanic](groups/sth-espionage-mechanic.md)
+- **Listed in:** [Events > STH_espionage_mechanic](https://www.stnewhorizons.org/ai/events/groups/sth-espionage-mechanic.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.10](https://www.stnewhorizons.org/events.html?namespace=STH_espionage_mechanic&selectedEvent=STH_espionage_mechanic.10)
 
 ## Properties
@@ -92,7 +92,7 @@ The option can only be picked if:
         - `add = 25`
         - **The root scope:**
           - Has Espionage Policy Special: **yes**
-      - Trigger event [STH_espionage_mechanic.24](STH_espionage_mechanic.24.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.24](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.24.md) after 90 days
     - **10:**
       - **Modifier:**
         - `add = 5`
@@ -114,12 +114,12 @@ The option can only be picked if:
         - The owner exists
         - **The owner:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_espionage_mechanic.26](STH_espionage_mechanic.26.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.26](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.26.md) after 90 days
 
 ### Triggers events
 
-- [Leader Killed!](STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`)
-- [Assassination Attempt Prevented](STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`)
+- [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`)
+- [Assassination Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`)
 
 ### Flags set
 
@@ -170,7 +170,7 @@ The option can only be picked if:
         - `add = 25`
         - **The root scope:**
           - Has Espionage Policy Special: **yes**
-      - Trigger event [STH_espionage_mechanic.24](STH_espionage_mechanic.24.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.24](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.24.md) after 90 days
     - **10:**
       - **Modifier:**
         - `add = 5`
@@ -192,12 +192,12 @@ The option can only be picked if:
         - The owner exists
         - **The owner:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_espionage_mechanic.26](STH_espionage_mechanic.26.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.26](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.26.md) after 90 days
 
 ### Triggers events
 
-- [Leader Killed!](STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`)
-- [Assassination Attempt Prevented](STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`)
+- [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`)
+- [Assassination Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`)
 
 ### Flags set
 
@@ -248,7 +248,7 @@ The option can only be picked if:
         - `add = 25`
         - **The root scope:**
           - Has Espionage Policy Special: **yes**
-      - Trigger event [STH_espionage_mechanic.24](STH_espionage_mechanic.24.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.24](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.24.md) after 90 days
     - **10:**
       - **Modifier:**
         - `add = 5`
@@ -270,12 +270,12 @@ The option can only be picked if:
         - The owner exists
         - **The owner:**
           - Has Counter Espionage Special: **yes**
-      - Trigger event [STH_espionage_mechanic.26](STH_espionage_mechanic.26.md) after 90 days
+      - Trigger event [STH_espionage_mechanic.26](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.26.md) after 90 days
 
 ### Triggers events
 
-- [Leader Killed!](STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`)
-- [Assassination Attempt Prevented](STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`)
+- [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`)
+- [Assassination Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`)
 
 ### Flags set
 
@@ -288,35 +288,35 @@ Button text key: `STH_espionage_mechanic.10.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_espionage_mechanic.9](STH_espionage_mechanic.9.md)
+  - Trigger event [STH_espionage_mechanic.9](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md)
 
 ### Triggers events
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - via option 1 "Target the \[leaderKillCandidatePrior.GetName\].", option 2 "Target the \[leaderKillCandidate1.GetName\].", option 3 "Target the \[leaderKillCandidate2.GetName\].", option 4 "Target the \[leaderKillCandidate3.GetName\].", option 5 "Target the \[leaderKillCandidate4.GetName\]."
-- [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`) - via option 1 "Target the \[leaderKillCandidatePrior.GetName\]."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - via option 1 "Target the \[leaderKillCandidatePrior.GetName\].", option 2 "Target the \[leaderKillCandidate1.GetName\].", option 3 "Target the \[leaderKillCandidate2.GetName\].", option 4 "Target the \[leaderKillCandidate3.GetName\].", option 5 "Target the \[leaderKillCandidate4.GetName\]."
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`) - via option 1 "Target the \[leaderKillCandidatePrior.GetName\]."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Intelligence Oversight Committee](STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - from option 4
-- [Leader Killed!](STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`) - from option 1, option 2, option 3
-- [Assassination Attempt Prevented](STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`) - from option 1, option 2, option 3
+- [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.9.md) (`STH_espionage_mechanic.9`) - from option 4
+- [Leader Killed!](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.24.md) (`STH_espionage_mechanic.24`) - from option 1, option 2, option 3
+- [Assassination Attempt Prevented](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.26.md) (`STH_espionage_mechanic.26`) - from option 1, option 2, option 3
 
 ## Event Chain
 
-Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 1.
+Part of a chain of 41 events linked by triggering. Chain start: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`); this event is at depth 1.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Intelligence Oversight Committee](STH_operation.1902.md) (`STH_operation.1902`)
-- depth 1: [Intelligence Oversight Committee](STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`) <- **this event**
+- depth 0: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_operation.1902.md) (`STH_operation.1902`)
+- depth 1: [Intelligence Oversight Committee](https://www.stnewhorizons.org/ai/events/STH_espionage_mechanic.10.md) (`STH_espionage_mechanic.10`) <- **this event**
 
 ## Flags set by this event
 
@@ -324,4 +324,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

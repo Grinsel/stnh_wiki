@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SPACE_STATION_COMPONENT_MOBILE_COMMAND_HUB_2`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SPACE_STATION_COMPONENT_MOBILE_COMMAND_HUB_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SPACE_STATION_COMPONENT_MOBILE_COMMAND_HUB_2)
 
 ## Properties
@@ -46,9 +46,9 @@ None (no technology required).
 
 Other components in set `space_station_component`:
 
-- [Station Repair Bay](SPACE_STATION_COMPONENT_REPAIR_BAY_1.md) (`SPACE_STATION_COMPONENT_REPAIR_BAY_1`) - Medium
-- [Station Warp Inhibitor](SPACE_STATION_COMPONENT_WARP_INHIBITOR_3.md) (`SPACE_STATION_COMPONENT_WARP_INHIBITOR_3`) - Medium
+- [Station Repair Bay](https://www.stnewhorizons.org/ai/components/SPACE_STATION_COMPONENT_REPAIR_BAY_1.md) (`SPACE_STATION_COMPONENT_REPAIR_BAY_1`) - Medium
+- [Station Warp Inhibitor](https://www.stnewhorizons.org/ai/components/SPACE_STATION_COMPONENT_WARP_INHIBITOR_3.md) (`SPACE_STATION_COMPONENT_WARP_INHIBITOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

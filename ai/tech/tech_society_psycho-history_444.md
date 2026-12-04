@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_psycho-history_444`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_psycho-history_444](https://www.stnewhorizons.org/tech.html?focus=tech_society_psycho-history_444)
 
 ## Properties
@@ -26,7 +26,7 @@ The earth-shattering discoveries we have made about the foundational building bl
 
 All of these must be researched first:
 
-- [Memory Alpha](tech_society_12456.md) (`tech_society_12456`)
+- [Memory Alpha](https://www.stnewhorizons.org/ai/tech/tech_society_12456.md) (`tech_society_12456`)
 
 ## Leads to
 
@@ -44,4 +44,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

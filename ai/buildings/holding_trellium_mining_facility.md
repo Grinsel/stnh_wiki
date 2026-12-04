@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `holding_trellium_mining_facility`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_trellium_mining_facility](https://www.stnewhorizons.org/economy.html?tab=buildings&select=holding_trellium_mining_facility)
 
 ## Properties
@@ -23,7 +23,7 @@ Overlord Building Trellium that is mined across the planet is gathered at this f
 
 All of these technologies must be researched before the building becomes available:
 
-- [Trellium-D Distillation](../tech/tech_engineering_materials_1420.md) (`tech_engineering_materials_1420`)
+- [Trellium-D Distillation](https://www.stnewhorizons.org/ai/tech/tech_engineering_materials_1420.md) (`tech_engineering_materials_1420`)
 
 ## Resources
 
@@ -41,10 +41,10 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Trellium-D](../resources/sr_trellium.md) (`sr_trellium`) +1
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Produces:** [Trellium-D](https://www.stnewhorizons.org/ai/resources/sr_trellium.md) (`sr_trellium`) +1
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 - **Modifies resources (1):**
-  - +5% Output of [Trellium-D](../resources/sr_trellium.md) (`sr_trellium`) (`country_sr_trellium_produces_mult`, country modifier)
+  - +5% Output of [Trellium-D](https://www.stnewhorizons.org/ai/resources/sr_trellium.md) (`sr_trellium`) (`country_sr_trellium_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -63,4 +63,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_03510`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03510](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_03510)
 
 ## Properties
@@ -26,17 +26,17 @@ Further enhancements to cruiser technology have led to multiple options for the 
 
 All of these must be researched first:
 
-- [Heavy Cruiser Blueprints](tech_engineering_03509.md) (`tech_engineering_03509`)
+- [Heavy Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03509.md) (`tech_engineering_03509`)
 
 ## Leads to (5)
 
 Technologies that list this one as a prerequisite:
 
-- [Ares Project](tech_engineering_12508.md) (`tech_engineering_12508`)
-- [Class F Shuttlecraft](tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
-- [Displacement Hub Spore Drive](tech_physics_field_manipulation_243.md) (`tech_physics_field_manipulation_243`)
-- [Holographic Projection Grid](tech_physics_20292b.md) (`tech_physics_20292b`)
-- [The Imperial Throne](tech_engineering_22342.md) (`tech_engineering_22342`)
+- [Ares Project](https://www.stnewhorizons.org/ai/tech/tech_engineering_12508.md) (`tech_engineering_12508`)
+- [Class F Shuttlecraft](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1303.md) (`tech_engineering_industry_1303`)
+- [Displacement Hub Spore Drive](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_243.md) (`tech_physics_field_manipulation_243`)
+- [Holographic Projection Grid](https://www.stnewhorizons.org/ai/tech/tech_physics_20292b.md) (`tech_physics_20292b`)
+- [The Imperial Throne](https://www.stnewhorizons.org/ai/tech/tech_engineering_22342.md) (`tech_engineering_22342`)
 
 ## Effects
 
@@ -74,15 +74,15 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (8)
 
-- [Advanced Cruiser](../ships/fed_advanced_cruiser_crossfield.md) (`fed_advanced_cruiser_crossfield`)
-- [Explorer IIb](../ships/fed_explorer_cardenas.md) (`fed_explorer_cardenas`)
-- [Explorer IIa](../ships/fed_explorer_hoover.md) (`fed_explorer_hoover`)
-- [Flagship I](../ships/fed_flagship_constitution.md) (`fed_flagship_constitution`)
-- [Heavy Cruiser IV](../ships/fed_heavy_cruiser_constitution.md) (`fed_heavy_cruiser_constitution`)
-- [Exploratory Starship II](../ships/fed_hero_ship_constitution.md) (`fed_hero_ship_constitution`)
-- [Exploratory Starship I](../ships/fed_hero_ship_crossfield.md) (`fed_hero_ship_crossfield`)
-- [Shuttle II](../ships/fed_shuttle_class_c_shuttle.md) (`fed_shuttle_class_c_shuttle`)
+- [Advanced Cruiser](https://www.stnewhorizons.org/ai/ships/fed_advanced_cruiser_crossfield.md) (`fed_advanced_cruiser_crossfield`)
+- [Explorer IIb](https://www.stnewhorizons.org/ai/ships/fed_explorer_cardenas.md) (`fed_explorer_cardenas`)
+- [Explorer IIa](https://www.stnewhorizons.org/ai/ships/fed_explorer_hoover.md) (`fed_explorer_hoover`)
+- [Flagship I](https://www.stnewhorizons.org/ai/ships/fed_flagship_constitution.md) (`fed_flagship_constitution`)
+- [Heavy Cruiser IV](https://www.stnewhorizons.org/ai/ships/fed_heavy_cruiser_constitution.md) (`fed_heavy_cruiser_constitution`)
+- [Exploratory Starship II](https://www.stnewhorizons.org/ai/ships/fed_hero_ship_constitution.md) (`fed_hero_ship_constitution`)
+- [Exploratory Starship I](https://www.stnewhorizons.org/ai/ships/fed_hero_ship_crossfield.md) (`fed_hero_ship_crossfield`)
+- [Shuttle II](https://www.stnewhorizons.org/ai/ships/fed_shuttle_class_c_shuttle.md) (`fed_shuttle_class_c_shuttle`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

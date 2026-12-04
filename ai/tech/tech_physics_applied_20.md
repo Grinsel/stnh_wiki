@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_applied_20`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_applied_20](https://www.stnewhorizons.org/tech.html?focus=tech_physics_applied_20)
 
 ## Properties
@@ -26,23 +26,23 @@ The seemingly erratic behavior of tiny things can dramatically alter the way we 
 
 All of these must be researched first:
 
-- [Advanced Quantum Theory](tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
+- [Advanced Quantum Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
 
 ## Leads to (11)
 
 Technologies that list this one as a prerequisite:
 
-- [Carbon Reaction Fusion](tech_physics_carbon_56.md) (`tech_physics_carbon_56`)
-- [Graf S-2 Matrix Restoration Coil](tech_physics_field_manipulation_151.md) (`tech_physics_field_manipulation_151`)
-- [Gravitic Sensors](tech_sensors_2.md) (`tech_sensors_2`)
-- [Isolinear Computers](tech_physics_isolinear_6.md) (`tech_physics_isolinear_6`)
-- [Raider Prototype Cloaking](tech_physics_11283.md) (`tech_physics_11283`)
-- [Space Combat Node Superiority](tech_physics_11104.md) (`tech_physics_11104`)
-- [Space-Time Theory](tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
-- [Starbase Central Shield Generator](tech_engineering_spaceport_564.md) (`tech_engineering_spaceport_564`)
-- [Temporary Fluidic Space Gate](tech_physics_01346.md) (`tech_physics_01346`)
-- [Transwarp Aperture Projector](tech_physics_field_manipulation_174.md) (`tech_physics_field_manipulation_174`)
-- [Triple Coleopteric Ring Arrangement](tech_physics_field_manipulation_162.md) (`tech_physics_field_manipulation_162`)
+- [Carbon Reaction Fusion](https://www.stnewhorizons.org/ai/tech/tech_physics_carbon_56.md) (`tech_physics_carbon_56`)
+- [Graf S-2 Matrix Restoration Coil](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_151.md) (`tech_physics_field_manipulation_151`)
+- [Gravitic Sensors](https://www.stnewhorizons.org/ai/tech/tech_sensors_2.md) (`tech_sensors_2`)
+- [Isolinear Computers](https://www.stnewhorizons.org/ai/tech/tech_physics_isolinear_6.md) (`tech_physics_isolinear_6`)
+- [Raider Prototype Cloaking](https://www.stnewhorizons.org/ai/tech/tech_physics_11283.md) (`tech_physics_11283`)
+- [Space Combat Node Superiority](https://www.stnewhorizons.org/ai/tech/tech_physics_11104.md) (`tech_physics_11104`)
+- [Space-Time Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_space-time_21.md) (`tech_physics_space-time_21`)
+- [Starbase Central Shield Generator](https://www.stnewhorizons.org/ai/tech/tech_engineering_spaceport_564.md) (`tech_engineering_spaceport_564`)
+- [Temporary Fluidic Space Gate](https://www.stnewhorizons.org/ai/tech/tech_physics_01346.md) (`tech_physics_01346`)
+- [Transwarp Aperture Projector](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_174.md) (`tech_physics_field_manipulation_174`)
+- [Triple Coleopteric Ring Arrangement](https://www.stnewhorizons.org/ai/tech/tech_physics_field_manipulation_162.md) (`tech_physics_field_manipulation_162`)
 
 ## Effects
 
@@ -54,4 +54,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

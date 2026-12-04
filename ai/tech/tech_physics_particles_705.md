@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_705`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_705](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_705)
 
 ## Properties
@@ -26,13 +26,13 @@ Sustained cutting beams have proven a worthy investment, increasing our efficien
 
 All of these must be researched first:
 
-- [Main Tactical Node](tech_physics_20902.md) (`tech_physics_20902`)
+- [Main Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_20902.md) (`tech_physics_20902`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Secondary Tactical Node](tech_physics_20904.md) (`tech_physics_20904`)
+- [Secondary Tactical Node](https://www.stnewhorizons.org/ai/tech/tech_physics_20904.md) (`tech_physics_20904`)
 
 ## Effects
 
@@ -48,11 +48,11 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Very Heavy Reinforced Cutting Beam III](../components/EXTRA_LARGE_BORG_ANTI_3.md) (`EXTRA_LARGE_BORG_ANTI_3`)
-- [Heavy Reinforced Cutting Beam III](../components/LARGE_BORG_ANTI_3.md) (`LARGE_BORG_ANTI_3`)
-- [Medium Reinforced Cutting Beam III](../components/MEDIUM_BORG_ANTI_3.md) (`MEDIUM_BORG_ANTI_3`)
-- [Light Reinforced Cutting Beam III](../components/SMALL_BORG_ANTI_3.md) (`SMALL_BORG_ANTI_3`)
-- [Mounted Reinforced Cutting Beam III](../components/STARBASE_BORG_ANTI_3.md) (`STARBASE_BORG_ANTI_3`)
+- [Very Heavy Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_BORG_ANTI_3.md) (`EXTRA_LARGE_BORG_ANTI_3`)
+- [Heavy Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/LARGE_BORG_ANTI_3.md) (`LARGE_BORG_ANTI_3`)
+- [Medium Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/MEDIUM_BORG_ANTI_3.md) (`MEDIUM_BORG_ANTI_3`)
+- [Light Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/SMALL_BORG_ANTI_3.md) (`SMALL_BORG_ANTI_3`)
+- [Mounted Reinforced Cutting Beam III](https://www.stnewhorizons.org/ai/components/STARBASE_BORG_ANTI_3.md) (`STARBASE_BORG_ANTI_3`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

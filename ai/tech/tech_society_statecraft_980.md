@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_980`
-- **Listed in:** [Technologies > Society > Statecraft](groups/society.statecraft.md)
+- **Listed in:** [Technologies > Society > Statecraft](https://www.stnewhorizons.org/ai/tech/groups/society.statecraft.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_980](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_980)
 
 ## Properties
@@ -26,15 +26,15 @@ The ability to locate optimal approach avenues allows for the consolidation of d
 
 All of these must be researched first:
 
-- [Special Forces Training](tech_society_special_395.md) (`tech_society_special_395`)
-- [Modular Armada Formations](tech_society_modular_416.md) (`tech_society_modular_416`)
-- [Foundations of an Empire](tech_society_foundations_359.md) (`tech_society_foundations_359`)
+- [Special Forces Training](https://www.stnewhorizons.org/ai/tech/tech_society_special_395.md) (`tech_society_special_395`)
+- [Modular Armada Formations](https://www.stnewhorizons.org/ai/tech/tech_society_modular_416.md) (`tech_society_modular_416`)
+- [Foundations of an Empire](https://www.stnewhorizons.org/ai/tech/tech_society_foundations_359.md) (`tech_society_foundations_359`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Interdimensional Communication Array System](tech_society_12263.md) (`tech_society_12263`)
+- [Interdimensional Communication Array System](https://www.stnewhorizons.org/ai/tech/tech_society_12263.md) (`tech_society_12263`)
 
 ## Effects
 
@@ -52,4 +52,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_agency.201`
-- **Listed in:** [Events > STH_agency](groups/sth-agency.md)
+- **Listed in:** [Events > STH_agency](https://www.stnewhorizons.org/ai/events/groups/sth-agency.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.201](https://www.stnewhorizons.org/events.html?namespace=STH_agency&selectedEvent=STH_agency.201)
 
 ## Properties
@@ -108,11 +108,11 @@ The option can only be picked if:
 - Gain Unity +10, Time Crystal +1, Energy Credits +500
 - ***Behind the scenes:***
   - Set country flag *"32"* (180 days)
-  - Trigger event [STH_agency.202](STH_agency.202.md) after 1 days
+  - Trigger event [STH_agency.202](https://www.stnewhorizons.org/ai/events/STH_agency.202.md) after 1 days
 
 ### Triggers events
 
-- [Fleet from the Future](STH_agency.202.md) (`STH_agency.202`)
+- [Fleet from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.202.md) (`STH_agency.202`)
 
 ## Option 4 of 8: Recruit a medium fleet.
 
@@ -133,11 +133,11 @@ The option can only be picked if:
 - Gain Unity +15, Time Crystal +1, Energy Credits +750
 - ***Behind the scenes:***
   - Set country flag *"32"* (250 days)
-  - Trigger event [STH_agency.203](STH_agency.203.md) after 1 days
+  - Trigger event [STH_agency.203](https://www.stnewhorizons.org/ai/events/STH_agency.203.md) after 1 days
 
 ### Triggers events
 
-- [Fleet from the Future](STH_agency.203.md) (`STH_agency.203`)
+- [Fleet from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.203.md) (`STH_agency.203`)
 
 ## Option 5 of 8: Recruit a large fleet.
 
@@ -158,11 +158,11 @@ The option can only be picked if:
 - Gain Unity +20, Time Crystal +1, Energy Credits +1000
 - ***Behind the scenes:***
   - Set country flag *"32"* (360 days)
-  - Trigger event [STH_agency.204](STH_agency.204.md) after 1 days
+  - Trigger event [STH_agency.204](https://www.stnewhorizons.org/ai/events/STH_agency.204.md) after 1 days
 
 ### Triggers events
 
-- [Fleet from the Future](STH_agency.204.md) (`STH_agency.204`)
+- [Fleet from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.204.md) (`STH_agency.204`)
 
 ## Option 6 of 8: Recruit 32nd Century Heroes.
 
@@ -172,11 +172,11 @@ Button text key: `STH_agency.201.f`
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.205](STH_agency.205.md) after 1 days
+  - Trigger event [STH_agency.205](https://www.stnewhorizons.org/ai/events/STH_agency.205.md) after 1 days
 
 ### Triggers events
 
-- [Heroes from the Future](STH_agency.205.md) (`STH_agency.205`)
+- [Heroes from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.205.md) (`STH_agency.205`)
 
 ## Option 7 of 8: Transfer Fleets.
 
@@ -195,11 +195,11 @@ The option can only be picked if:
 
 - Custom Gui: Enclave Curator Option
 - ***Behind the scenes:***
-  - Trigger event [STH_agency.220](STH_agency.220.md) after 1 days
+  - Trigger event [STH_agency.220](https://www.stnewhorizons.org/ai/events/STH_agency.220.md) after 1 days
 
 ### Triggers events
 
-- [Transfer Fleet Command](STH_agency.220.md) (`STH_agency.220`)
+- [Transfer Fleet Command](https://www.stnewhorizons.org/ai/events/STH_agency.220.md) (`STH_agency.220`)
 
 ## Option 8 of 8: Back
 
@@ -221,38 +221,38 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [`STH_agency.200`](STH_agency.200.md) - via its own effects (not a specific option)
-- [Heroes from the Future](STH_agency.205.md) (`STH_agency.205`) - via option 8 "Back."
-- [Transfer Fleet Command](STH_agency.220.md) (`STH_agency.220`) - via option 5 "Back."
-- [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`) - via option 16 "32nd Century Starfleet."
+- [`STH_agency.200`](https://www.stnewhorizons.org/ai/events/STH_agency.200.md) - via its own effects (not a specific option)
+- [Heroes from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.205.md) (`STH_agency.205`) - via option 8 "Back."
+- [Transfer Fleet Command](https://www.stnewhorizons.org/ai/events/STH_agency.220.md) (`STH_agency.220`) - via option 5 "Back."
+- [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`) - via option 16 "32nd Century Starfleet."
 
 ## Triggers (5)
 
 Events this event fires:
 
-- [Fleet from the Future](STH_agency.202.md) (`STH_agency.202`) - from option 3
-- [Fleet from the Future](STH_agency.203.md) (`STH_agency.203`) - from option 4
-- [Fleet from the Future](STH_agency.204.md) (`STH_agency.204`) - from option 5
-- [Heroes from the Future](STH_agency.205.md) (`STH_agency.205`) - from option 6
-- [Transfer Fleet Command](STH_agency.220.md) (`STH_agency.220`) - from option 7
+- [Fleet from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.202.md) (`STH_agency.202`) - from option 3
+- [Fleet from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.203.md) (`STH_agency.203`) - from option 4
+- [Fleet from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.204.md) (`STH_agency.204`) - from option 5
+- [Heroes from the Future](https://www.stnewhorizons.org/ai/events/STH_agency.205.md) (`STH_agency.205`) - from option 6
+- [Transfer Fleet Command](https://www.stnewhorizons.org/ai/events/STH_agency.220.md) (`STH_agency.220`) - from option 7
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 9.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [Available Starship designs](STH_shipyards.29.md) (`STH_shipyards.29`)
-- depth 7: [Advanced Starship Design Bureau](STH_shipyards.10.md) (`STH_shipyards.10`)
-- depth 8: [Advance Diplomacy Menu](STH_policy.999.md) (`STH_policy.999`)
-- depth 9: [32nd Century Starfleet Outpost](STH_agency.201.md) (`STH_agency.201`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.29.md) (`STH_shipyards.29`)
+- depth 7: [Advanced Starship Design Bureau](https://www.stnewhorizons.org/ai/events/STH_shipyards.10.md) (`STH_shipyards.10`)
+- depth 8: [Advance Diplomacy Menu](https://www.stnewhorizons.org/ai/events/STH_policy.999.md) (`STH_policy.999`)
+- depth 9: [32nd Century Starfleet Outpost](https://www.stnewhorizons.org/ai/events/STH_agency.201.md) (`STH_agency.201`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

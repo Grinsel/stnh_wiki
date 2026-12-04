@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_biology_1048`
-- **Listed in:** [Technologies > Society > Biology](groups/society.biology.md)
+- **Listed in:** [Technologies > Society > Biology](https://www.stnewhorizons.org/ai/tech/groups/society.biology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1048](https://www.stnewhorizons.org/tech.html?focus=tech_society_biology_1048)
 
 ## Properties
@@ -26,14 +26,14 @@ Our vessels continue to encounter dangerous and new spatial anomalies as we expa
 
 All of these must be researched first:
 
-- [Advanced Scientific Method](tech_scientific_method.md) (`tech_scientific_method`)
-- [Streamlined Planetary Bureaucracy](tech_society_21201.md) (`tech_society_21201`)
+- [Advanced Scientific Method](https://www.stnewhorizons.org/ai/tech/tech_scientific_method.md) (`tech_scientific_method`)
+- [Streamlined Planetary Bureaucracy](https://www.stnewhorizons.org/ai/tech/tech_society_21201.md) (`tech_society_21201`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Interstellar Academic Board](tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
+- [Interstellar Academic Board](https://www.stnewhorizons.org/ai/tech/tech_society_interstellar_446.md) (`tech_society_interstellar_446`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ None listed.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

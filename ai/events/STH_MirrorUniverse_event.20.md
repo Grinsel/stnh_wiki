@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_MirrorUniverse_event.20`
-- **Listed in:** [Events > STH_MirrorUniverse_event](groups/sth-mirroruniverse-event.md)
+- **Listed in:** [Events > STH_MirrorUniverse_event](https://www.stnewhorizons.org/ai/events/groups/sth-mirroruniverse-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.20](https://www.stnewhorizons.org/events.html?namespace=STH_MirrorUniverse_event&selectedEvent=STH_MirrorUniverse_event.20)
 
 ## Properties
@@ -57,14 +57,14 @@ Button text key: `STH_MirrorUniverse_event.20.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **70:**
-      - Trigger event [STH_MirrorUniverse_event.21](STH_MirrorUniverse_event.21.md)
+      - Trigger event [STH_MirrorUniverse_event.21](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.21.md)
     - **30:**
-      - Trigger event [STH_MirrorUniverse_event.22](STH_MirrorUniverse_event.22.md)
+      - Trigger event [STH_MirrorUniverse_event.22](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.22.md)
 
 ### Triggers events
 
-- [Renegade Victory](STH_MirrorUniverse_event.21.md) (`STH_MirrorUniverse_event.21`)
-- [Renegade Defeat](STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`)
+- [Renegade Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.21.md) (`STH_MirrorUniverse_event.21`)
+- [Renegade Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`)
 
 ## Option 2 of 2: Capture Engineering!
 
@@ -75,40 +75,40 @@ Button text key: `STH_MirrorUniverse_event.20.b`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **30:**
-      - Trigger event [STH_MirrorUniverse_event.23](STH_MirrorUniverse_event.23.md)
+      - Trigger event [STH_MirrorUniverse_event.23](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.23.md)
     - **70:**
-      - Trigger event [STH_MirrorUniverse_event.24](STH_MirrorUniverse_event.24.md)
+      - Trigger event [STH_MirrorUniverse_event.24](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.24.md)
 
 ### Triggers events
 
-- [Renegade Victory](STH_MirrorUniverse_event.23.md) (`STH_MirrorUniverse_event.23`)
-- [Renegade Defeat](STH_MirrorUniverse_event.24.md) (`STH_MirrorUniverse_event.24`)
+- [Renegade Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.23.md) (`STH_MirrorUniverse_event.23`)
+- [Renegade Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.24.md) (`STH_MirrorUniverse_event.24`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) - via option 1 "We need this technology!"
+- [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`) - via option 1 "We need this technology!"
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [Renegade Victory](STH_MirrorUniverse_event.21.md) (`STH_MirrorUniverse_event.21`) - from option 1
-- [Renegade Defeat](STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`) - from option 1
-- [Renegade Victory](STH_MirrorUniverse_event.23.md) (`STH_MirrorUniverse_event.23`) - from option 2
-- [Renegade Defeat](STH_MirrorUniverse_event.24.md) (`STH_MirrorUniverse_event.24`) - from option 2
+- [Renegade Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.21.md) (`STH_MirrorUniverse_event.21`) - from option 1
+- [Renegade Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.22.md) (`STH_MirrorUniverse_event.22`) - from option 1
+- [Renegade Victory](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.23.md) (`STH_MirrorUniverse_event.23`) - from option 2
+- [Renegade Defeat](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.24.md) (`STH_MirrorUniverse_event.24`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 3.
+Part of a chain of 19 events linked by triggering. Chain start: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [The Mirror Darkens](STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
-- depth 1: [Restored Faith](STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
-- depth 2: [Dented Morale](STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
-- depth 3: [Renegade Mutiny](STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`) <- **this event**
+- depth 0: [The Mirror Darkens](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.51.md) (`STH_MirrorUniverse_event.51`)
+- depth 1: [Restored Faith](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.17.md) (`STH_MirrorUniverse_event.17`)
+- depth 2: [Dented Morale](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.18.md) (`STH_MirrorUniverse_event.18`)
+- depth 3: [Renegade Mutiny](https://www.stnewhorizons.org/ai/events/STH_MirrorUniverse_event.20.md) (`STH_MirrorUniverse_event.20`) <- **this event**
 
 ## Flags set by this event
 
@@ -116,4 +116,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

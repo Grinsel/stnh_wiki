@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gamestersOfTriskelion_event.1`
-- **Listed in:** [Events > STH_gamestersOfTriskelion_event](groups/sth-gamestersoftriskelion-event.md)
+- **Listed in:** [Events > STH_gamestersOfTriskelion_event](https://www.stnewhorizons.org/ai/events/groups/sth-gamestersoftriskelion-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&selectedEvent=STH_gamestersOfTriskelion_event.1](https://www.stnewhorizons.org/events.html?namespace=STH_gamestersOfTriskelion_event&selectedEvent=STH_gamestersOfTriskelion_event.1)
 
 ## Properties
@@ -40,4 +40,4 @@ Button text key: `STH_gamestersOfTriskelion_event.1.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

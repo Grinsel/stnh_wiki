@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_particles_562`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_562](https://www.stnewhorizons.org/tech.html?focus=tech_physics_particles_562)
 
 ## Properties
@@ -26,7 +26,7 @@ By manipulating tetryonic energy fields, a tetryonic disruptor grid employs a un
 
 All of these must be researched first:
 
-- [Tetryonic Disruptor Matrix](tech_physics_particles_558.md) (`tech_physics_particles_558`)
+- [Tetryonic Disruptor Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_558.md) (`tech_physics_particles_558`)
 
 ## Leads to
 
@@ -46,10 +46,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Pulse Disruptor Cannon V](../components/LARGE_PULSE_DISRUPTOR_5.md) (`LARGE_PULSE_DISRUPTOR_5`)
-- [Medium Pulse Disruptor Cannon V](../components/MEDIUM_PULSE_DISRUPTOR_5.md) (`MEDIUM_PULSE_DISRUPTOR_5`)
-- [Light Pulse Disruptor Cannon V](../components/SMALL_PULSE_DISRUPTOR_5.md) (`SMALL_PULSE_DISRUPTOR_5`)
+- [Heavy Pulse Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/LARGE_PULSE_DISRUPTOR_5.md) (`LARGE_PULSE_DISRUPTOR_5`)
+- [Medium Pulse Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/MEDIUM_PULSE_DISRUPTOR_5.md) (`MEDIUM_PULSE_DISRUPTOR_5`)
+- [Light Pulse Disruptor Cannon V](https://www.stnewhorizons.org/ai/components/SMALL_PULSE_DISRUPTOR_5.md) (`SMALL_PULSE_DISRUPTOR_5`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

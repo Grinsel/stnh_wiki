@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `VaadwaurSupremacy`
-- **Listed in:** [Empires > Delta Quadrant](index.md)
+- **Listed in:** [Empires > Delta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=VaadwaurSupremacy](https://www.stnewhorizons.org/empires.html?tab=empires&select=VaadwaurSupremacy)
 
 ## Overview
@@ -28,8 +28,8 @@ The Vaadwaur were once masters of subspace tunnels called the Underspace which e
 
 ## Info
 
-- **Authority:** [Dictatorial](../authorities/auth_dictatorial.md) (`auth_dictatorial`)
-- **Government:** [Martial Empire](../governments/gov_martial_empire.md) (`gov_martial_empire`)
+- **Authority:** [Dictatorial](https://www.stnewhorizons.org/ai/authorities/auth_dictatorial.md) (`auth_dictatorial`)
+- **Government:** [Martial Empire](https://www.stnewhorizons.org/ai/governments/gov_martial_empire.md) (`gov_martial_empire`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Ship Prefix:** VSV
 - **Culture:** `vaadwaur_01`
@@ -45,8 +45,8 @@ The Vaadwaur were once masters of subspace tunnels called the Underspace which e
 
 ## Civics
 
-- [Warrior Culture](../civics/civic_warrior_culture.md) (`civic_warrior_culture`)
-- [Police State](../civics/civic_police_state.md) (`civic_police_state`)
+- [Warrior Culture](https://www.stnewhorizons.org/ai/civics/civic_warrior_culture.md) (`civic_warrior_culture`)
+- [Police State](https://www.stnewhorizons.org/ai/civics/civic_police_state.md) (`civic_police_state`)
 
 ## Species
 
@@ -71,11 +71,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Trained Warriors](../traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Apocalypse Survivors](../traits/trait_resilient_vaadwaar.md) (`trait_resilient_vaadwaar`)
-- [Orthodox](../traits/trait_antiquated.md) (`trait_antiquated`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Trained Warriors](https://www.stnewhorizons.org/ai/traits/trait_consummate_warriors.md) (`trait_consummate_warriors`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Apocalypse Survivors](https://www.stnewhorizons.org/ai/traits/trait_resilient_vaadwaar.md) (`trait_resilient_vaadwaar`)
+- [Orthodox](https://www.stnewhorizons.org/ai/traits/trait_antiquated.md) (`trait_antiquated`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -92,7 +92,7 @@ Resolved:
 Resolved:
 
 - **Ruler name:** Kedrin
-- **Ruler trait:** [Charismatic](../traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
+- **Ruler trait:** [Charismatic](https://www.stnewhorizons.org/ai/traits/trait_ruler_charismatic.md) (`trait_ruler_charismatic`)
 - **Ruler title:** `General`
 
 ## Galaxy maps
@@ -117,4 +117,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

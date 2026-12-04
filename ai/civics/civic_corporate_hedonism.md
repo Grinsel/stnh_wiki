@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_corporate_hedonism`
-- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Corporate civics (03_corporate_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/corporate-civics-03-corporate-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_hedonism](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_corporate_hedonism)
 
 ## Properties
@@ -51,14 +51,14 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (4)
 
-- [Corporate Sovereign](civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
-- [Indentured Assets](civic_indentured_assets.md) (`civic_indentured_assets`) - in: requirements
-- [Pleasure Seekers](civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
-- [Slaver Guilds](civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
+- [Corporate Sovereign](https://www.stnewhorizons.org/ai/civics/civic_galactic_sovereign_megacorp.md) (`civic_galactic_sovereign_megacorp`) - in: potential
+- [Indentured Assets](https://www.stnewhorizons.org/ai/civics/civic_indentured_assets.md) (`civic_indentured_assets`) - in: requirements
+- [Pleasure Seekers](https://www.stnewhorizons.org/ai/civics/civic_pleasure_seekers.md) (`civic_pleasure_seekers`) - in: requirements
+- [Slaver Guilds](https://www.stnewhorizons.org/ai/civics/civic_slaver_guilds.md) (`civic_slaver_guilds`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (3)
 
@@ -66,13 +66,13 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (2)
 
-- [Indentured Assets](civic_indentured_assets.md) (`civic_indentured_assets`) - in: requirements
-- [Worker Cooperative](civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
+- [Indentured Assets](https://www.stnewhorizons.org/ai/civics/civic_indentured_assets.md) (`civic_indentured_assets`) - in: requirements
+- [Worker Cooperative](https://www.stnewhorizons.org/ai/civics/civic_worker_coop.md) (`civic_worker_coop`) - in: requirements
 
 ### Councilors (1)
 
-- [Chief Morale Officer](../councilors/councilor_corporate_hedonism.md) (`councilor_corporate_hedonism`) - in: civic
+- [Chief Morale Officer](https://www.stnewhorizons.org/ai/councilors/councilor_corporate_hedonism.md) (`councilor_corporate_hedonism`) - in: civic
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

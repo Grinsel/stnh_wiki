@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_redemption.81`
-- **Listed in:** [Events > STH_redemption](groups/sth-redemption.md)
+- **Listed in:** [Events > STH_redemption](https://www.stnewhorizons.org/ai/events/groups/sth-redemption.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.81](https://www.stnewhorizons.org/events.html?namespace=STH_redemption&selectedEvent=STH_redemption.81)
 
 ## Properties
@@ -34,17 +34,17 @@ Button text key: `STH_redemption.75.a`
 
 Events that fire this event:
 
-- [The Klingon Civil War](STH_redemption.80.md) (`STH_redemption.80`) - via option 1 "Qapla'.", option 2 "Qapla'."
+- [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.80.md) (`STH_redemption.80`) - via option 1 "Qapla'.", option 2 "Qapla'."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Klingon Civil War](STH_redemption.80.md) (`STH_redemption.80`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.80.md) (`STH_redemption.80`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Klingon Civil War](STH_redemption.80.md) (`STH_redemption.80`)
-- depth 1: [The Klingon Civil War](STH_redemption.81.md) (`STH_redemption.81`) <- **this event**
+- depth 0: [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.80.md) (`STH_redemption.80`)
+- depth 1: [The Klingon Civil War](https://www.stnewhorizons.org/ai/events/STH_redemption.81.md) (`STH_redemption.81`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_tomed.2`
-- **Listed in:** [Events > STH_tomed](groups/sth-tomed.md)
+- **Listed in:** [Events > STH_tomed](https://www.stnewhorizons.org/ai/events/groups/sth-tomed.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.2](https://www.stnewhorizons.org/events.html?namespace=STH_tomed&selectedEvent=STH_tomed.2)
 
 ## Properties
@@ -93,11 +93,11 @@ The option is only shown if:
 
 ### Effects
 
-- Trigger event [STH_tomed.2](STH_tomed.2.md) after 360 days (random delay up to 10 days)
+- Trigger event [STH_tomed.2](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) after 360 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`)
 
 ## Option 3 of 4: This is not in our interests.
 
@@ -145,38 +145,38 @@ The option is only shown if:
         - Leader flag *"tomed_romulan_leader"* is set
   - Set Location: Event Target:Tomed Incident Planet
 - **Target "united federation of planets":**
-  - Trigger event [STH_tomed.3](STH_tomed.3.md) after 15 days (random delay up to 7 days)
+  - Trigger event [STH_tomed.3](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) after 15 days (random delay up to 7 days)
 
 ### Triggers events
 
-- [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`)
+- [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`)
 
 ## Triggered By (3)
 
 Events that fire this event:
 
-- [`STH_tng.11`](STH_tng.11.md) - via its own effects (not a specific option)
-- [`STH_tomed.1`](STH_tomed.1.md) - via its own effects (not a specific option)
-- [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`) - via option 2 "Now is not the time."
+- [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md) - via its own effects (not a specific option)
+- [`STH_tomed.1`](https://www.stnewhorizons.org/ai/events/STH_tomed.1.md) - via its own effects (not a specific option)
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`) - via option 2 "Now is not the time."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`) - from option 2
-- [Starfleet Security Report](STH_tomed.3.md) (`STH_tomed.3`) - from option 4
+- [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`) - from option 2
+- [Starfleet Security Report](https://www.stnewhorizons.org/ai/events/STH_tomed.3.md) (`STH_tomed.3`) - from option 4
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 4.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [Tal Shiar Report](STH_tomed.2.md) (`STH_tomed.2`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [Tal Shiar Report](https://www.stnewhorizons.org/ai/events/STH_tomed.2.md) (`STH_tomed.2`) <- **this event**
 
 ## Flags set by this event
 
@@ -184,4 +184,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_temporal_64`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_temporal_64](https://www.stnewhorizons.org/tech.html?focus=tech_physics_temporal_64)
 
 ## Properties
@@ -26,16 +26,16 @@ Temporal Mechanics, or temporal science is an advanced field of research involvi
 
 All of these must be researched first:
 
-- [Deuterium/Tritium Reaction Reactor](tech_physics_pure_57.md) (`tech_physics_pure_57`)
-- [Micro Wormhole Time Travel Suit](tech_physics_20221.md) (`tech_physics_20221`)
+- [Deuterium/Tritium Reaction Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_pure_57.md) (`tech_physics_pure_57`)
+- [Micro Wormhole Time Travel Suit](https://www.stnewhorizons.org/ai/tech/tech_physics_20221.md) (`tech_physics_20221`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Chroniton Torpedo](tech_engineering_rocketry_1678.md) (`tech_engineering_rocketry_1678`)
-- [Manheim Gravity/Time interactions](tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
-- [Temporal Wake Cannon](tech_physics_02152.md) (`tech_physics_02152`)
+- [Chroniton Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1678.md) (`tech_engineering_rocketry_1678`)
+- [Manheim Gravity/Time interactions](https://www.stnewhorizons.org/ai/tech/tech_physics_manheim_62.md) (`tech_physics_manheim_62`)
+- [Temporal Wake Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_02152.md) (`tech_physics_02152`)
 
 ## Effects (1)
 
@@ -43,7 +43,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Ships
 
-- +30% Sublight Speed (`ship_speed_mult` = `0.3`; via component [Temporal Rewinder](../components/required_tactical_rewinder.md) (`required_tactical_rewinder`))
+- +30% Sublight Speed (`ship_speed_mult` = `0.3`; via component [Temporal Rewinder](https://www.stnewhorizons.org/ai/components/required_tactical_rewinder.md) (`required_tactical_rewinder`))
 
 ## Unlocks
 
@@ -57,9 +57,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (2)
 
-- [Temporal Rewinder](../components/required_tactical_rewinder.md) (`required_tactical_rewinder`)
-- [Temporal Spitfire](../components/required_tactical_spitfire.md) (`required_tactical_spitfire`)
+- [Temporal Rewinder](https://www.stnewhorizons.org/ai/components/required_tactical_rewinder.md) (`required_tactical_rewinder`)
+- [Temporal Spitfire](https://www.stnewhorizons.org/ai/components/required_tactical_spitfire.md) (`required_tactical_spitfire`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

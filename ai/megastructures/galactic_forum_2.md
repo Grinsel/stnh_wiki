@@ -2,7 +2,7 @@
 
 - **Type:** Megastructure
 - **ID:** `galactic_forum_2`
-- **Listed in:** [Megastructures > STNH megastructures](index.md)
+- **Listed in:** [Megastructures > STNH megastructures](https://www.stnewhorizons.org/ai/megastructures/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=megastructures&select=galactic_forum_2](https://www.stnewhorizons.org/economy.html?tab=megastructures&select=galactic_forum_2)
 
 ## Description
@@ -54,7 +54,7 @@ No technology prerequisites in the data.
 
 The data has no explicit "upgrade from" link for this entry; these relations are read from its IDs and effects:
 
-- Same series (`galactic_forum_N`, usually the construction stages in order): [Galactic Forum](galactic_forum_1.md) (`galactic_forum_1`) -> **this entry** (`galactic_forum_2`)
+- Same series (`galactic_forum_N`, usually the construction stages in order): [Galactic Forum](https://www.stnewhorizons.org/ai/megastructures/galactic_forum_1.md) (`galactic_forum_1`) -> **this entry** (`galactic_forum_2`)
 
 ## 3D Model
 
@@ -70,4 +70,4 @@ Flags that this megastructure's scripts set (useful to find events that check th
 
 ---
 
-[Megastructures index](index.md) | [All areas](../index.md)
+[Megastructures index](https://www.stnewhorizons.org/ai/megastructures/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

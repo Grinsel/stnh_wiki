@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_vulcan_story.11`
-- **Listed in:** [Events > STH_vulcan_story](groups/sth-vulcan-story.md)
+- **Listed in:** [Events > STH_vulcan_story](https://www.stnewhorizons.org/ai/events/groups/sth-vulcan-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.11](https://www.stnewhorizons.org/events.html?namespace=STH_vulcan_story&selectedEvent=STH_vulcan_story.11)
 
 ## Properties
@@ -81,38 +81,38 @@ The option is only shown if:
 - **Pick a random owned ship:**
   - **Where:**
     - Ship class is **Military Ship**
-  - Trigger event [STH_vulcan_story.20](STH_vulcan_story.20.md) after 90 days (random delay up to 10 days)
+  - Trigger event [STH_vulcan_story.20](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.20.md) after 90 days (random delay up to 10 days)
 
 ### Triggers events
 
-- [Shadows of P'Jem](STH_vulcan_story.20.md) (`STH_vulcan_story.20`)
+- [Shadows of P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.20.md) (`STH_vulcan_story.20`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Rumours from \[FromFrom.GetName\]](STH_vulcan_story.10.md) (`STH_vulcan_story.10`) - via option 1 "\[Root.Capital.GetName\] must respond!"
+- [Rumours from \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.10.md) (`STH_vulcan_story.10`) - via option 1 "\[Root.Capital.GetName\] must respond!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Shadows of P'Jem](STH_vulcan_story.20.md) (`STH_vulcan_story.20`) - from option 2
+- [Shadows of P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.20.md) (`STH_vulcan_story.20`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Rumours from \[FromFrom.GetName\]](STH_vulcan_story.10.md) (`STH_vulcan_story.10`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Rumours from \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.10.md) (`STH_vulcan_story.10`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Rumours from \[FromFrom.GetName\]](STH_vulcan_story.10.md) (`STH_vulcan_story.10`)
-- depth 1: [Shadows of P'Jem](STH_vulcan_story.11.md) (`STH_vulcan_story.11`) <- **this event**
-- depth 2: [Shadows of P'Jem](STH_vulcan_story.20.md) (`STH_vulcan_story.20`)
-- depth 3: [Monastery on P'Jem](STH_vulcan_story.30.md) (`STH_vulcan_story.30`)
-- depth 3: [`STH_vulcan_story.50`](STH_vulcan_story.50.md)
-- depth 4: [Monastery on P'Jem](STH_vulcan_story.51.md) (`STH_vulcan_story.51`)
-- depth 5: [Monastery on P'Jem](STH_vulcan_story.52.md) (`STH_vulcan_story.52`)
+- depth 0: [Rumours from \[FromFrom.GetName\]](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.10.md) (`STH_vulcan_story.10`)
+- depth 1: [Shadows of P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.11.md) (`STH_vulcan_story.11`) <- **this event**
+- depth 2: [Shadows of P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.20.md) (`STH_vulcan_story.20`)
+- depth 3: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.30.md) (`STH_vulcan_story.30`)
+- depth 3: [`STH_vulcan_story.50`](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.50.md)
+- depth 4: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.51.md) (`STH_vulcan_story.51`)
+- depth 5: [Monastery on P'Jem](https://www.stnewhorizons.org/ai/events/STH_vulcan_story.52.md) (`STH_vulcan_story.52`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

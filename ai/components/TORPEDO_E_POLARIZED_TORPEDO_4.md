@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_E_POLARIZED_TORPEDO_4`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](groups/weapon.torpedo.part-2.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_POLARIZED_TORPEDO_4](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_E_POLARIZED_TORPEDO_4)
 
 ## Properties
@@ -32,7 +32,7 @@ Very Heavy Bilitrium Torpedo: 6780 Isotons
 
 Technologies required to use this component:
 
-- [Bilitrium Torpedo](../tech/tech_engineering_03213.md) (`tech_engineering_03213`)
+- [Bilitrium Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_03213.md) (`tech_engineering_03213`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Very Heavy Trilithium Torpedo](TORPEDO_E_POLARIZED_TORPEDO_5.md) (`TORPEDO_E_POLARIZED_TORPEDO_5`)
-- **Upgraded from:** [Very Heavy Anicium Torpedo](TORPEDO_E_POLARIZED_TORPEDO_3.md) (`TORPEDO_E_POLARIZED_TORPEDO_3`)
+- **Upgrades to:** [Very Heavy Trilithium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARIZED_TORPEDO_5.md) (`TORPEDO_E_POLARIZED_TORPEDO_5`)
+- **Upgraded from:** [Very Heavy Anicium Torpedo](https://www.stnewhorizons.org/ai/components/TORPEDO_E_POLARIZED_TORPEDO_3.md) (`TORPEDO_E_POLARIZED_TORPEDO_3`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cheronite.3`
-- **Listed in:** [Events > STH_cheronite](groups/sth-cheronite.md)
+- **Listed in:** [Events > STH_cheronite](https://www.stnewhorizons.org/ai/events/groups/sth-cheronite.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cheronite&selectedEvent=STH_cheronite.3](https://www.stnewhorizons.org/events.html?namespace=STH_cheronite&selectedEvent=STH_cheronite.3)
 
 ## Properties
@@ -51,7 +51,7 @@ Button text key: `STH_cheronite.3.a`
   - Event Chain: Last Battlefield Chain
   - **Target:** ROOT.OWNER
 - ***Behind the scenes:***
-  - Trigger event [STH_cheronite.4](STH_cheronite.4.md)
+  - Trigger event [STH_cheronite.4](https://www.stnewhorizons.org/ai/events/STH_cheronite.4.md)
 
 ### AI weight
 
@@ -61,7 +61,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [`STH_cheronite.4`](STH_cheronite.4.md)
+- [`STH_cheronite.4`](https://www.stnewhorizons.org/ai/events/STH_cheronite.4.md)
 
 ## Option 2 of 2: We are not interested.
 
@@ -82,23 +82,23 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 Events that fire this event:
 
-- [`STH_cheronite.2`](STH_cheronite.2.md) - via its own effects (not a specific option)
+- [`STH_cheronite.2`](https://www.stnewhorizons.org/ai/events/STH_cheronite.2.md) - via its own effects (not a specific option)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_cheronite.4`](STH_cheronite.4.md) - from option 1
+- [`STH_cheronite.4`](https://www.stnewhorizons.org/ai/events/STH_cheronite.4.md) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [`STH_cheronite.2`](STH_cheronite.2.md); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [`STH_cheronite.2`](https://www.stnewhorizons.org/ai/events/STH_cheronite.2.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_cheronite.2`](STH_cheronite.2.md)
-- depth 1: [The Last Battlefield](STH_cheronite.3.md) (`STH_cheronite.3`) <- **this event**
-- depth 2: [`STH_cheronite.4`](STH_cheronite.4.md)
+- depth 0: [`STH_cheronite.2`](https://www.stnewhorizons.org/ai/events/STH_cheronite.2.md)
+- depth 1: [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.3.md) (`STH_cheronite.3`) <- **this event**
+- depth 2: [`STH_cheronite.4`](https://www.stnewhorizons.org/ai/events/STH_cheronite.4.md)
 
 ## Situation log event chains
 
@@ -109,8 +109,8 @@ This event starts, advances, checks or ends these situation-log event chains (qu
 - **Title:** none in the data
 - **Picture:** `GFX_evt_nuclear_explosion`
 - **Source file:** `STH_cheronite_event_chains.txt`
-- **Other events referring to it (7):** [`STH_cheronite.4`](STH_cheronite.4.md), [The Last Battlefield](STH_cheronite.5.md) (`STH_cheronite.5`), [The Last Battlefield](STH_cheronite.6.md) (`STH_cheronite.6`), [The Last Battlefield](STH_cheronite.7.md) (`STH_cheronite.7`), [The Last Battlefield](STH_cheronite.8.md) (`STH_cheronite.8`), [The Last Battlefield](STH_cheronite.9.md) (`STH_cheronite.9`), [The Last Battlefield](STH_cheronite.10.md) (`STH_cheronite.10`)
+- **Other events referring to it (7):** [`STH_cheronite.4`](https://www.stnewhorizons.org/ai/events/STH_cheronite.4.md), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.5.md) (`STH_cheronite.5`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.6.md) (`STH_cheronite.6`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.7.md) (`STH_cheronite.7`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.8.md) (`STH_cheronite.8`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.9.md) (`STH_cheronite.9`), [The Last Battlefield](https://www.stnewhorizons.org/ai/events/STH_cheronite.10.md) (`STH_cheronite.10`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

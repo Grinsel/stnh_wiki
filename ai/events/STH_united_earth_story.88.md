@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_united_earth_story.88`
-- **Listed in:** [Events > STH_united_earth_story](groups/sth-united-earth-story.md)
+- **Listed in:** [Events > STH_united_earth_story](https://www.stnewhorizons.org/ai/events/groups/sth-united-earth-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.88](https://www.stnewhorizons.org/events.html?namespace=STH_united_earth_story&selectedEvent=STH_united_earth_story.88)
 
 ## Properties
@@ -117,19 +117,19 @@ Button text key: `STH_united_earth_story.88.d`
 
 Events that fire this event:
 
-- [`STH_united_earth_story.1002`](STH_united_earth_story.1002.md) - via its own effects (not a specific option)
+- [`STH_united_earth_story.1002`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1002.md) - via its own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_united_earth_story.1000`](STH_united_earth_story.1000.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_united_earth_story.1000`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_united_earth_story.1000`](STH_united_earth_story.1000.md)
-- depth 1: [`STH_united_earth_story.1002`](STH_united_earth_story.1002.md)
-- depth 2: [The Expanse](STH_united_earth_story.88.md) (`STH_united_earth_story.88`) <- **this event**
-- depth 2: [`STH_united_earth_story.96`](STH_united_earth_story.96.md)
+- depth 0: [`STH_united_earth_story.1000`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1000.md)
+- depth 1: [`STH_united_earth_story.1002`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.1002.md)
+- depth 2: [The Expanse](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.88.md) (`STH_united_earth_story.88`) <- **this event**
+- depth 2: [`STH_united_earth_story.96`](https://www.stnewhorizons.org/ai/events/STH_united_earth_story.96.md)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

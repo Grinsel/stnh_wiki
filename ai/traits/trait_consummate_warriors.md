@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_consummate_warriors`
-- **Listed in:** [Traits > Species traits > STNH: Species traits](index.md)
+- **Listed in:** [Traits > Species traits > STNH: Species traits](https://www.stnewhorizons.org/ai/traits/groups/species-traits.stnh-species-traits.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_consummate_warriors](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_consummate_warriors)
 
 ## Description
@@ -29,13 +29,13 @@ None.
 
 ## Pre-scripted empires with this trait (6)
 
-- [Hirogen Hunters](../empires/HirogenHunters.md) (`HirogenHunters`) - species trait
-- [Kessok Heliolatry](../empires/KessokHeliolatry.md) (`KessokHeliolatry`) - species trait
-- [Klingon Empire](../empires/KlingonEmpire.md) (`KlingonEmpire`) - species trait
-- [Kzinti Patriarchy](../empires/KzintiEmpire.md) (`KzintiEmpire`) - species trait
-- [Klingon-Cardassian Alliance (2300s)](../empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - species trait
-- [Vaadwaur Supremacy](../empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - species trait
+- [Hirogen Hunters](https://www.stnewhorizons.org/ai/empires/HirogenHunters.md) (`HirogenHunters`) - species trait
+- [Kessok Heliolatry](https://www.stnewhorizons.org/ai/empires/KessokHeliolatry.md) (`KessokHeliolatry`) - species trait
+- [Klingon Empire](https://www.stnewhorizons.org/ai/empires/KlingonEmpire.md) (`KlingonEmpire`) - species trait
+- [Kzinti Patriarchy](https://www.stnewhorizons.org/ai/empires/KzintiEmpire.md) (`KzintiEmpire`) - species trait
+- [Klingon-Cardassian Alliance (2300s)](https://www.stnewhorizons.org/ai/empires/tngKlingonCardassianAlliance.md) (`tngKlingonCardassianAlliance`) - species trait
+- [Vaadwaur Supremacy](https://www.stnewhorizons.org/ai/empires/VaadwaurSupremacy.md) (`VaadwaurSupremacy`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

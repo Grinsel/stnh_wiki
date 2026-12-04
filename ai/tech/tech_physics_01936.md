@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_01936`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_01936](https://www.stnewhorizons.org/tech.html?focus=tech_physics_01936)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Metreon Plasma Beam](tech_physics_01937.md) (`tech_physics_01937`)
+- [Metreon Plasma Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_01937.md) (`tech_physics_01937`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (6)
 
-- [Very Heavy Metreon Energy Weapon](../components/EXTRA_LARGE_METREON_ANTI_1.md) (`EXTRA_LARGE_METREON_ANTI_1`)
-- [Heavy Metreon Energy Weapon](../components/LARGE_METREON_ANTI_1.md) (`LARGE_METREON_ANTI_1`)
-- [Medium Metreon Energy Weapon](../components/MEDIUM_METREON_ANTI_1.md) (`MEDIUM_METREON_ANTI_1`)
-- [Metreon Energy Weapon Turret](../components/POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`)
-- [Light Metreon Energy Weapon](../components/SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`)
-- [Mounted Metreon Energy Weapon](../components/STARBASE_METREON_ANTI_1.md) (`STARBASE_METREON_ANTI_1`)
+- [Very Heavy Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_METREON_ANTI_1.md) (`EXTRA_LARGE_METREON_ANTI_1`)
+- [Heavy Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/LARGE_METREON_ANTI_1.md) (`LARGE_METREON_ANTI_1`)
+- [Medium Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/MEDIUM_METREON_ANTI_1.md) (`MEDIUM_METREON_ANTI_1`)
+- [Metreon Energy Weapon Turret](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_METREON_ANTI_1.md) (`POINT_DEFENCE_METREON_ANTI_1`)
+- [Light Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/SMALL_METREON_ANTI_1.md) (`SMALL_METREON_ANTI_1`)
+- [Mounted Metreon Energy Weapon](https://www.stnewhorizons.org/ai/components/STARBASE_METREON_ANTI_1.md) (`STARBASE_METREON_ANTI_1`)
 
 ## Faction availability
 
@@ -62,4 +62,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

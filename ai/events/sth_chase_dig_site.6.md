@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `sth_chase_dig_site.6`
-- **Listed in:** [Events > STH_site_iconia_probe](groups/sth-site-iconia-probe.md)
+- **Listed in:** [Events > STH_site_iconia_probe](https://www.stnewhorizons.org/ai/events/groups/sth-site-iconia-probe.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=sth_chase_dig_site.6](https://www.stnewhorizons.org/events.html?namespace=STH_site_iconia_probe&selectedEvent=sth_chase_dig_site.6)
 
 ## Properties
@@ -52,17 +52,17 @@ Button text key: `sth_chase_dig_site.6.a`
 
 Events that fire this event:
 
-- [The Chase](sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) - via option 1 "Take research for self.", option 2 "Share research freely.", option 3 "Open fire and get a head start."
+- [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`) - via option 1 "Take research for self.", option 2 "Share research freely.", option 3 "Open fire and get a head start."
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [The Chase](sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`); this event is at depth 1.
+Part of a chain of 2 events linked by triggering. Chain start: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [The Chase](sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`)
-- depth 1: [The Chase](sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`) <- **this event**
+- depth 0: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.5.md) (`sth_chase_dig_site.5`)
+- depth 1: [The Chase](https://www.stnewhorizons.org/ai/events/sth_chase_dig_site.6.md) (`sth_chase_dig_site.6`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

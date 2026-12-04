@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `SMALL_PHASED_PLASMA_2`
-- **Listed in:** [Ship components > Weapon > Small](groups/weapon.small.md)
+- **Listed in:** [Ship components > Weapon > Small](https://www.stnewhorizons.org/ai/components/groups/weapon.small.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASED_PLASMA_2](https://www.stnewhorizons.org/ships.html?tab=components&select=SMALL_PHASED_PLASMA_2)
 
 ## Properties
@@ -30,7 +30,7 @@ Light Tunneling Plasma Cannon II: 8.5 Gigawatts
 
 Technologies required to use this component:
 
-- [Tunneling Plasma Tri-Cannon](../tech/tech_physics_phased_260.md) (`tech_physics_phased_260`)
+- [Tunneling Plasma Tri-Cannon](https://www.stnewhorizons.org/ai/tech/tech_physics_phased_260.md) (`tech_physics_phased_260`)
 
 ## Resources
 
@@ -49,17 +49,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Light Tunneling Plasma Cannon III](SMALL_PHASED_PLASMA_3.md) (`SMALL_PHASED_PLASMA_3`)
-- **Upgraded from:** [Light Tunneling Plasma Cannon](SMALL_PHASED_PLASMA_1.md) (`SMALL_PHASED_PLASMA_1`)
-- **Upgrade path from here:** Light Tunneling Plasma Cannon II -> [Light Tunneling Plasma Cannon III](SMALL_PHASED_PLASMA_3.md) (`SMALL_PHASED_PLASMA_3`) -> [Light Tunneling Plasma Cannon IV](SMALL_PHASED_PLASMA_4.md) (`SMALL_PHASED_PLASMA_4`)
+- **Upgrades to:** [Light Tunneling Plasma Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_PLASMA_3.md) (`SMALL_PHASED_PLASMA_3`)
+- **Upgraded from:** [Light Tunneling Plasma Cannon](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_PLASMA_1.md) (`SMALL_PHASED_PLASMA_1`)
+- **Upgrade path from here:** Light Tunneling Plasma Cannon II -> [Light Tunneling Plasma Cannon III](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_PLASMA_3.md) (`SMALL_PHASED_PLASMA_3`) -> [Light Tunneling Plasma Cannon IV](https://www.stnewhorizons.org/ai/components/SMALL_PHASED_PLASMA_4.md) (`SMALL_PHASED_PLASMA_4`)
 
 ## Same component set (2)
 
 Other components in set `PHASED_PLASMA_2`:
 
-- [Heavy Tunneling Plasma Cannon II](LARGE_PHASED_PLASMA_2.md) (`LARGE_PHASED_PLASMA_2`) - Large
-- [Medium Tunneling Plasma Cannon II](MEDIUM_PHASED_PLASMA_2.md) (`MEDIUM_PHASED_PLASMA_2`) - Medium
+- [Heavy Tunneling Plasma Cannon II](https://www.stnewhorizons.org/ai/components/LARGE_PHASED_PLASMA_2.md) (`LARGE_PHASED_PLASMA_2`) - Large
+- [Medium Tunneling Plasma Cannon II](https://www.stnewhorizons.org/ai/components/MEDIUM_PHASED_PLASMA_2.md) (`MEDIUM_PHASED_PLASMA_2`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

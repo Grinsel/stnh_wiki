@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_synthetics.7`
-- **Listed in:** [Events > STH_synthetics](groups/sth-synthetics.md)
+- **Listed in:** [Events > STH_synthetics](https://www.stnewhorizons.org/ai/events/groups/sth-synthetics.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.7](https://www.stnewhorizons.org/events.html?namespace=STH_synthetics&selectedEvent=STH_synthetics.7)
 
 ## Properties
@@ -46,37 +46,37 @@ Button text key: `STH_synthetics.7.a`
 ### Effects
 
 - Small Fixed Influence Cost: **yes**
-- Trigger event [STH_synthetics.8](STH_synthetics.8.md) after 2 days
+- Trigger event [STH_synthetics.8](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) after 2 days
 
 ### Triggers events
 
-- [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`)
+- [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`) - via option 1 "Travel to the National Archives.", option 2 "Travel to the Starport."
+- [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`) - via option 1 "Travel to the National Archives.", option 2 "Travel to the Starport."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`) - from option 1
+- [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Remembrance](STH_synthetics.5.md) (`STH_synthetics.5`)
-- depth 1: [Dahj Asha Recruited](STH_synthetics.6.md) (`STH_synthetics.6`)
-- depth 1: [Dahj Asha Dies!](STH_synthetics.7.md) (`STH_synthetics.7`) <- **this event**
-- depth 2: [The La Sirena](STH_synthetics.8.md) (`STH_synthetics.8`)
-- depth 3: [`STH_synthetics.9`](STH_synthetics.9.md)
-- depth 4: [Stardust City Rag](STH_synthetics.10.md) (`STH_synthetics.10`)
-- depth 4: [Stardust City Rag](STH_synthetics.11.md) (`STH_synthetics.11`)
+- depth 0: [Remembrance](https://www.stnewhorizons.org/ai/events/STH_synthetics.5.md) (`STH_synthetics.5`)
+- depth 1: [Dahj Asha Recruited](https://www.stnewhorizons.org/ai/events/STH_synthetics.6.md) (`STH_synthetics.6`)
+- depth 1: [Dahj Asha Dies!](https://www.stnewhorizons.org/ai/events/STH_synthetics.7.md) (`STH_synthetics.7`) <- **this event**
+- depth 2: [The La Sirena](https://www.stnewhorizons.org/ai/events/STH_synthetics.8.md) (`STH_synthetics.8`)
+- depth 3: [`STH_synthetics.9`](https://www.stnewhorizons.org/ai/events/STH_synthetics.9.md)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.10.md) (`STH_synthetics.10`)
+- depth 4: [Stardust City Rag](https://www.stnewhorizons.org/ai/events/STH_synthetics.11.md) (`STH_synthetics.11`)
 
 ## Flags set by this event
 
@@ -84,4 +84,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

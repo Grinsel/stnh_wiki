@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_mining_network_1`
-- **Listed in:** [Buildings > Resource](groups/resource.md)
+- **Listed in:** [Buildings > Resource](https://www.stnewhorizons.org/ai/buildings/groups/resource.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mining_network_1](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_mining_network_1)
 
 ## Properties
@@ -24,18 +24,18 @@ Mining Network After centuries of primitive and dangerous mining methods we have
 
 All of these technologies must be researched before the building becomes available:
 
-- [Industrial Mining](../tech/tech_basic_industry.md) (`tech_basic_industry`)
+- [Industrial Mining](https://www.stnewhorizons.org/ai/tech/tech_basic_industry.md) (`tech_basic_industry`)
 
 ## Upgrades To
 
-- [Deep Mining Network](building_mining_network_2.md) (`building_mining_network_2`)
+- [Deep Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_2.md) (`building_mining_network_2`)
 
 ## Upgrade chain (4 levels)
 
-1. [Mining Network](building_mining_network_1.md) (`building_mining_network_1`) (this building)
-2. [Deep Mining Network](building_mining_network_2.md) (`building_mining_network_2`)
-3. [Stratified Mining Complex](building_mining_network_3.md) (`building_mining_network_3`)
-4. [Particle Impeller Mining Network](building_mining_network_4.md) (`building_mining_network_4`)
+1. [Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_1.md) (`building_mining_network_1`) (this building)
+2. [Deep Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_2.md) (`building_mining_network_2`)
+3. [Stratified Mining Complex](https://www.stnewhorizons.org/ai/buildings/building_mining_network_3.md) (`building_mining_network_3`)
+4. [Particle Impeller Mining Network](https://www.stnewhorizons.org/ai/buildings/building_mining_network_4.md) (`building_mining_network_4`)
 
 ## Resources
 
@@ -56,8 +56,8 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Alloys](../resources/alloys.md) (`alloys`) +2
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -1
+- **Produces:** [Alloys](https://www.stnewhorizons.org/ai/resources/alloys.md) (`alloys`) +2
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -1
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions for the building to appear in the build list (`potential`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

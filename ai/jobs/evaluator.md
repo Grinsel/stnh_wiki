@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `evaluator`
-- **Listed in:** [Jobs > complex_drone](index.md)
+- **Listed in:** [Jobs > complex_drone](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=evaluator](https://www.stnewhorizons.org/economy.html?tab=jobs&select=evaluator)
 
 ## Info
@@ -31,8 +31,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +1.5, [Unity](../resources/unity.md) (`unity`) +4
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1.5, [Unity](https://www.stnewhorizons.org/ai/resources/unity.md) (`unity`) +4
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2
 
 ## Modifiers
 
@@ -78,11 +78,11 @@ Buildings, districts and deposits whose modifiers add this job (`job_evaluator_a
 
 ### Buildings (4)
 
-- [Uplink Node](../buildings/building_alpha_hub_1.md) (`building_alpha_hub_1`): +200 (planet modifier)
-- [Network Junction](../buildings/building_alpha_hub_2.md) (`building_alpha_hub_2`): +300 (planet modifier)
-- [System Conflux](../buildings/building_alpha_hub_3.md) (`building_alpha_hub_3`): +400 (planet modifier)
-- [Alpha Hub](../buildings/building_alpha_hub_4.md) (`building_alpha_hub_4`): +500 (planet modifier)
+- [Uplink Node](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_1.md) (`building_alpha_hub_1`): +200 (planet modifier)
+- [Network Junction](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_2.md) (`building_alpha_hub_2`): +300 (planet modifier)
+- [System Conflux](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_3.md) (`building_alpha_hub_3`): +400 (planet modifier)
+- [Alpha Hub](https://www.stnewhorizons.org/ai/buildings/building_alpha_hub_4.md) (`building_alpha_hub_4`): +500 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

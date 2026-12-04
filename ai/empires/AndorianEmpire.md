@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `AndorianEmpire`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=AndorianEmpire](https://www.stnewhorizons.org/empires.html?tab=empires&select=AndorianEmpire)
 
 ## Overview
@@ -28,8 +28,8 @@ In the polar regions of Andoria, there exists a small subspecies of Andorians wi
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Constitutional Empire](../governments/gov_constitutional_empire.md) (`gov_constitutional_empire`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Constitutional Empire](https://www.stnewhorizons.org/ai/governments/gov_constitutional_empire.md) (`gov_constitutional_empire`)
 - **Origin:** Militaristic (`origin_militaristic`)
 - **Ship Prefix:** PRESCRIPTED_ship_prefix_AndorianEmpire
 - **Culture:** `andorian_01`
@@ -45,8 +45,8 @@ In the polar regions of Andoria, there exists a small subspecies of Andorians wi
 
 ## Civics
 
-- [Imperial Guard](../civics/civic_imperial_guard.md) (`civic_imperial_guard`)
-- [Nationalistic Zeal](../civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
+- [Imperial Guard](https://www.stnewhorizons.org/ai/civics/civic_imperial_guard.md) (`civic_imperial_guard`)
+- [Nationalistic Zeal](https://www.stnewhorizons.org/ai/civics/civic_nationalistic_zeal.md) (`civic_nationalistic_zeal`)
 
 ## Species
 
@@ -71,11 +71,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Talented](../traits/trait_talented.md) (`trait_talented`)
-- [Industrious](../traits/trait_industrious.md) (`trait_industrious`)
-- [Slow Breeders](../traits/trait_slow_breeders.md) (`trait_slow_breeders`)
-- [Solitary](../traits/trait_solitary.md) (`trait_solitary`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Talented](https://www.stnewhorizons.org/ai/traits/trait_talented.md) (`trait_talented`)
+- [Industrious](https://www.stnewhorizons.org/ai/traits/trait_industrious.md) (`trait_industrious`)
+- [Slow Breeders](https://www.stnewhorizons.org/ai/traits/trait_slow_breeders.md) (`trait_slow_breeders`)
+- [Solitary](https://www.stnewhorizons.org/ai/traits/trait_solitary.md) (`trait_solitary`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -112,4 +112,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

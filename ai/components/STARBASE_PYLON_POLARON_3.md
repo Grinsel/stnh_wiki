@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_PYLON_POLARON_3`
-- **Listed in:** [Ship components > Weapon > Medium](groups/weapon.medium.md)
+- **Listed in:** [Ship components > Weapon > Medium (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.medium.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_PYLON_POLARON_3](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_PYLON_POLARON_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Mounted Stabilized Polaron Emitter III: 4290 Gigawatts
 
 Technologies required to use this component:
 
-- [Mounted Multi-Polar Beam](../tech/tech_physics_02028.md) (`tech_physics_02028`)
+- [Mounted Multi-Polar Beam](https://www.stnewhorizons.org/ai/tech/tech_physics_02028.md) (`tech_physics_02028`)
 
 ## Resources
 
@@ -49,9 +49,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Mounted Stabilized Polaron Emitter IV](STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
-- **Upgraded from:** [Mounted Stabilized Polaron Emitter II](STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`)
+- **Upgrades to:** [Mounted Stabilized Polaron Emitter IV](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_4.md) (`STARBASE_PYLON_POLARON_4`)
+- **Upgraded from:** [Mounted Stabilized Polaron Emitter II](https://www.stnewhorizons.org/ai/components/STARBASE_PYLON_POLARON_2.md) (`STARBASE_PYLON_POLARON_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

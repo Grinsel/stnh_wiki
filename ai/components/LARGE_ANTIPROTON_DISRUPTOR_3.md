@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `LARGE_ANTIPROTON_DISRUPTOR_3`
-- **Listed in:** [Ship components > Weapon > Large](groups/weapon.large.md)
+- **Listed in:** [Ship components > Weapon > Large](https://www.stnewhorizons.org/ai/components/groups/weapon.large.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ANTIPROTON_DISRUPTOR_3](https://www.stnewhorizons.org/ships.html?tab=components&select=LARGE_ANTIPROTON_DISRUPTOR_3)
 
 ## Properties
@@ -49,7 +49,7 @@ Further values in the data:
 
 Technologies required to use this component:
 
-- [Positronic Disruptors](../tech/tech_physics_anti-proton_208.md) (`tech_physics_anti-proton_208`)
+- [Positronic Disruptors](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_208.md) (`tech_physics_anti-proton_208`)
 
 ## Resources
 
@@ -67,17 +67,17 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [`LARGE_ANTIPROTON_DISRUPTOR_4`](LARGE_ANTIPROTON_DISRUPTOR_4.md)
-- **Upgraded from:** [`LARGE_ANTIPROTON_DISRUPTOR_2`](LARGE_ANTIPROTON_DISRUPTOR_2.md)
-- **Upgrade path from here:** LARGE_ANTIPROTON_DISRUPTOR_3 -> [`LARGE_ANTIPROTON_DISRUPTOR_4`](LARGE_ANTIPROTON_DISRUPTOR_4.md) -> [`LARGE_ANTIPROTON_DISRUPTOR_5`](LARGE_ANTIPROTON_DISRUPTOR_5.md) -> [`LARGE_ANTIPROTON_DISRUPTOR_6`](LARGE_ANTIPROTON_DISRUPTOR_6.md)
+- **Upgrades to:** [`LARGE_ANTIPROTON_DISRUPTOR_4`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_4.md)
+- **Upgraded from:** [`LARGE_ANTIPROTON_DISRUPTOR_2`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_2.md)
+- **Upgrade path from here:** LARGE_ANTIPROTON_DISRUPTOR_3 -> [`LARGE_ANTIPROTON_DISRUPTOR_4`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_4.md) -> [`LARGE_ANTIPROTON_DISRUPTOR_5`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_5.md) -> [`LARGE_ANTIPROTON_DISRUPTOR_6`](https://www.stnewhorizons.org/ai/components/LARGE_ANTIPROTON_DISRUPTOR_6.md)
 
 ## Same component set (2)
 
 Other components in set `ANTIPROTON_DISRUPTOR_3`:
 
-- [Light Positronic Disruptor III](SMALL_ANTIPROTON_DISRUPTOR_3.md) (`SMALL_ANTIPROTON_DISRUPTOR_3`) - Small
-- [Medium Positronic Disruptor III](MEDIUM_ANTIPROTON_DISRUPTOR_3.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_3`) - Medium
+- [Light Positronic Disruptor III](https://www.stnewhorizons.org/ai/components/SMALL_ANTIPROTON_DISRUPTOR_3.md) (`SMALL_ANTIPROTON_DISRUPTOR_3`) - Small
+- [Medium Positronic Disruptor III](https://www.stnewhorizons.org/ai/components/MEDIUM_ANTIPROTON_DISRUPTOR_3.md) (`MEDIUM_ANTIPROTON_DISRUPTOR_3`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

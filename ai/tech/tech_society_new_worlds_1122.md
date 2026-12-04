@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1122`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1122](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1122)
 
 ## Properties
@@ -26,14 +26,14 @@ To remove pollutants from the atmosphere of our worlds we have theorised a barys
 
 All of these must be researched first:
 
-- [M-Class Colonization](tech_society_21830.md) (`tech_society_21830`)
+- [M-Class Colonization](https://www.stnewhorizons.org/ai/tech/tech_society_21830.md) (`tech_society_21830`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Breen All-Weather Thermal Suit](tech_society_new_worlds_1149.md) (`tech_society_new_worlds_1149`)
-- [Terraforming](tech_terraforming_base_1.md) (`tech_terraforming_base_1`)
+- [Breen All-Weather Thermal Suit](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1149.md) (`tech_society_new_worlds_1149`)
+- [Terraforming](https://www.stnewhorizons.org/ai/tech/tech_terraforming_base_1.md) (`tech_terraforming_base_1`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Edicts (1)
 
-- [Ecological Campaign](../edicts/edict_recycling_campaign.md) (`edict_recycling_campaign`)
+- [Ecological Campaign](https://www.stnewhorizons.org/ai/edicts/edict_recycling_campaign.md) (`edict_recycling_campaign`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

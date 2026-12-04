@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_mirror_invasion.18`
-- **Listed in:** [Events > STH_mirror_invasion](groups/sth-mirror-invasion.md)
+- **Listed in:** [Events > STH_mirror_invasion](https://www.stnewhorizons.org/ai/events/groups/sth-mirror-invasion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.18](https://www.stnewhorizons.org/events.html?namespace=STH_mirror_invasion&selectedEvent=STH_mirror_invasion.18)
 
 ## Properties
@@ -39,7 +39,7 @@ Executed after the player has picked an option (whichever it is):
 
 - ***Behind the scenes:***
   - **Target "mirror universe target":**
-    - Trigger event [STH_mirror_invasion.19](STH_mirror_invasion.19.md)
+    - Trigger event [STH_mirror_invasion.19](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.19.md)
 
 ## Triggered by On-Actions
 
@@ -51,17 +51,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Broken Mirror](STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`) - from the event's own effects (not a specific option)
+- [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_mirror_invasion.18`](STH_mirror_invasion.18.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_mirror_invasion.18`](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.18.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_mirror_invasion.18`](STH_mirror_invasion.18.md) <- **this event**
-- depth 1: [Broken Mirror](STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`)
+- depth 0: [`STH_mirror_invasion.18`](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.18.md) <- **this event**
+- depth 1: [Broken Mirror](https://www.stnewhorizons.org/ai/events/STH_mirror_invasion.19.md) (`STH_mirror_invasion.19`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.910`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.910](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.910)
 
 ## Properties
@@ -57,12 +57,12 @@ The option can only be picked if:
 
 ### Effects
 
-- Trigger event [STH_federation_story.912](STH_federation_story.912.md) after 3 days
+- Trigger event [STH_federation_story.912](https://www.stnewhorizons.org/ai/events/STH_federation_story.912.md) after 3 days
 - Remove country flag *"federation_vengeance_war"*
 
 ### Triggers events
 
-- [Incoming hail from the Enterprise](STH_federation_story.912.md) (`STH_federation_story.912`)
+- [Incoming hail from the Enterprise](https://www.stnewhorizons.org/ai/events/STH_federation_story.912.md) (`STH_federation_story.912`)
 
 ## Option 2 of 2: We may never know.
 
@@ -90,17 +90,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Incoming hail from the Enterprise](STH_federation_story.912.md) (`STH_federation_story.912`) - from option 1
+- [Incoming hail from the Enterprise](https://www.stnewhorizons.org/ai/events/STH_federation_story.912.md) (`STH_federation_story.912`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [USS Vengeance Defeated](STH_federation_story.910.md) (`STH_federation_story.910`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [USS Vengeance Defeated](https://www.stnewhorizons.org/ai/events/STH_federation_story.910.md) (`STH_federation_story.910`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [USS Vengeance Defeated](STH_federation_story.910.md) (`STH_federation_story.910`) <- **this event**
-- depth 1: [Incoming hail from the Enterprise](STH_federation_story.912.md) (`STH_federation_story.912`)
+- depth 0: [USS Vengeance Defeated](https://www.stnewhorizons.org/ai/events/STH_federation_story.910.md) (`STH_federation_story.910`) <- **this event**
+- depth 1: [Incoming hail from the Enterprise](https://www.stnewhorizons.org/ai/events/STH_federation_story.912.md) (`STH_federation_story.912`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

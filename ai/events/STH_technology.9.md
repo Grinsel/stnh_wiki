@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.9`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.9](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.9)
 
 ## Properties
@@ -30,7 +30,7 @@ Executed as soon as the event fires, before the player picks an option:
   - Has researched **Shield Technology Breakthrough**
   - **Not:** Country flag *"decision_tech_specialization_shield"* is set
 - **Then do:**
-  - Trigger event [STH_technology.1001](STH_technology.1001.md) after 2 days
+  - Trigger event [STH_technology.1001](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) after 2 days
   - Set country flag *"decision_tech_specialization_shield"*
 
 ## Triggered by On-Actions
@@ -43,16 +43,16 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Shield Technology Breakthrough](STH_technology.1001.md) (`STH_technology.1001`) - from the event's own effects (not a specific option)
+- [Shield Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) (`STH_technology.1001`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_technology.9`](STH_technology.9.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_technology.9`](https://www.stnewhorizons.org/ai/events/STH_technology.9.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.9`](STH_technology.9.md) <- **this event**
-- depth 1: [Shield Technology Breakthrough](STH_technology.1001.md) (`STH_technology.1001`)
+- depth 0: [`STH_technology.9`](https://www.stnewhorizons.org/ai/events/STH_technology.9.md) <- **this event**
+- depth 1: [Shield Technology Breakthrough](https://www.stnewhorizons.org/ai/events/STH_technology.1001.md) (`STH_technology.1001`)
 
 ## Flags set by this event
 
@@ -60,4 +60,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

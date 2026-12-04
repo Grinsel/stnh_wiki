@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_diplomatic_corps`
-- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Standard civics (00_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/standard-civics-00-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_diplomatic_corps](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_diplomatic_corps)
 
 ## Properties
@@ -57,12 +57,12 @@ Other wiki entries whose IDs appear in this entry's conditions, effects or weigh
 
 ### Civics (2)
 
-- [Fanatic Purifiers](civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
-- [Inward Perfection](civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
+- [Fanatic Purifiers](https://www.stnewhorizons.org/ai/civics/civic_fanatic_purifiers.md) (`civic_fanatic_purifiers`) - in: requirements
+- [Inward Perfection](https://www.stnewhorizons.org/ai/civics/civic_inwards_perfection.md) (`civic_inwards_perfection`) - in: requirements
 
 ### Authorities (1)
 
-- [Corporate](../authorities/auth_corporate.md) (`auth_corporate`) - in: potential
+- [Corporate](https://www.stnewhorizons.org/ai/authorities/auth_corporate.md) (`auth_corporate`) - in: potential
 
 ## Referenced by (3)
 
@@ -70,13 +70,13 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Civics (1)
 
-- [Public Relations Specialists](civic_public_relations_specialists.md) (`civic_public_relations_specialists`) - in: requirements
+- [Public Relations Specialists](https://www.stnewhorizons.org/ai/civics/civic_public_relations_specialists.md) (`civic_public_relations_specialists`) - in: requirements
 
 ### Councilors (2)
 
-- [High Ambassador](../councilors/councilor_diplomatic_corps.md) (`councilor_diplomatic_corps`) - in: civic
-- [Senior Ambassador](../councilors/councilor_chief_ambassador.md) (`councilor_chief_ambassador`) - in: civic, requirements
+- [High Ambassador](https://www.stnewhorizons.org/ai/councilors/councilor_diplomatic_corps.md) (`councilor_diplomatic_corps`) - in: civic
+- [Senior Ambassador](https://www.stnewhorizons.org/ai/councilors/councilor_chief_ambassador.md) (`councilor_chief_ambassador`) - in: civic, requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

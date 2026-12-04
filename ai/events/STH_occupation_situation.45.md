@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_occupation_situation.45`
-- **Listed in:** [Events > STH_occupation_situation](groups/sth-occupation-situation.md)
+- **Listed in:** [Events > STH_occupation_situation](https://www.stnewhorizons.org/ai/events/groups/sth-occupation-situation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.45](https://www.stnewhorizons.org/events.html?namespace=STH_occupation_situation&selectedEvent=STH_occupation_situation.45)
 
 ## Properties
@@ -39,27 +39,27 @@ Button text key: `sth_understood`
 
 - Sth Bajoran Occupation Set Gallitep: **yes**
 - **Target "bajoran republic":**
-  - Trigger event [STH_occupation_situation.46](STH_occupation_situation.46.md) after 6 days
+  - Trigger event [STH_occupation_situation.46](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.46.md) after 6 days
 
 ### Triggers events
 
-- [Gallitep labor camp](STH_occupation_situation.46.md) (`STH_occupation_situation.46`)
+- [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.46.md) (`STH_occupation_situation.46`)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Gallitep labor camp](STH_occupation_situation.46.md) (`STH_occupation_situation.46`) - from option 1
+- [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.46.md) (`STH_occupation_situation.46`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Gallitep labor camp](STH_occupation_situation.45.md) (`STH_occupation_situation.45`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.45.md) (`STH_occupation_situation.45`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Gallitep labor camp](STH_occupation_situation.45.md) (`STH_occupation_situation.45`) <- **this event**
-- depth 1: [Gallitep labor camp](STH_occupation_situation.46.md) (`STH_occupation_situation.46`)
+- depth 0: [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.45.md) (`STH_occupation_situation.45`) <- **this event**
+- depth 1: [Gallitep labor camp](https://www.stnewhorizons.org/ai/events/STH_occupation_situation.46.md) (`STH_occupation_situation.46`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

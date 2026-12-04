@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.3`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.3](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.3)
 
 ## Properties
@@ -33,19 +33,19 @@ Button text key: `STH_cause_effect.3.a`
 
 Events that fire this event:
 
-- [Cause and Effect](STH_cause_effect.1.md) (`STH_cause_effect.1`) - via option 2 "We have no time for this."
+- [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.1.md) (`STH_cause_effect.1`) - via option 2 "We have no time for this."
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [`STH_cause_effect.100`](STH_cause_effect.100.md); this event is at depth 2.
+Part of a chain of 4 events linked by triggering. Chain start: [`STH_cause_effect.100`](https://www.stnewhorizons.org/ai/events/STH_cause_effect.100.md); this event is at depth 2.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_cause_effect.100`](STH_cause_effect.100.md)
-- depth 1: [Cause and Effect](STH_cause_effect.1.md) (`STH_cause_effect.1`)
-- depth 2: [Cause and Effect](STH_cause_effect.2.md) (`STH_cause_effect.2`)
-- depth 2: [Cause and Effect](STH_cause_effect.3.md) (`STH_cause_effect.3`) <- **this event**
+- depth 0: [`STH_cause_effect.100`](https://www.stnewhorizons.org/ai/events/STH_cause_effect.100.md)
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.1.md) (`STH_cause_effect.1`)
+- depth 2: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.2.md) (`STH_cause_effect.2`)
+- depth 2: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.3.md) (`STH_cause_effect.3`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

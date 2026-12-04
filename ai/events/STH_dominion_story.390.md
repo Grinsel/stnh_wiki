@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_story.390`
-- **Listed in:** [Events > STH_dominion_story](groups/sth-dominion-story.md)
+- **Listed in:** [Events > STH_dominion_story](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.390](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_story&selectedEvent=STH_dominion_story.390)
 
 ## Properties
@@ -62,9 +62,9 @@ Button text key: `STH_dominion_story.390.a`
     - Transfer ownership to: Target "cardassian union"
   - Destroy country: yes
 - **Target "united federation of planets":**
-  - Trigger event [STH_dominion_story.391](STH_dominion_story.391.md) after 1 days
+  - Trigger event [STH_dominion_story.391](https://www.stnewhorizons.org/ai/events/STH_dominion_story.391.md) after 1 days
 - **Target "the dominion":**
-  - Trigger event [STH_dominion_story.392](STH_dominion_story.392.md) after 2 days
+  - Trigger event [STH_dominion_story.392](https://www.stnewhorizons.org/ai/events/STH_dominion_story.392.md) after 2 days
 
 ### AI weight
 
@@ -75,8 +75,8 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Cardassia United against the Dominion](STH_dominion_story.391.md) (`STH_dominion_story.391`)
-- [Cardassia Rebels against the Dominion](STH_dominion_story.392.md) (`STH_dominion_story.392`)
+- [Cardassia United against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.391.md) (`STH_dominion_story.391`)
+- [Cardassia Rebels against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.392.md) (`STH_dominion_story.392`)
 
 ## Option 2 of 2: We stand with the Founders.
 
@@ -86,19 +86,19 @@ Button text key: `STH_dominion_story.390.b`
 
 Events this event fires:
 
-- [Cardassia United against the Dominion](STH_dominion_story.391.md) (`STH_dominion_story.391`) - from option 1
-- [Cardassia Rebels against the Dominion](STH_dominion_story.392.md) (`STH_dominion_story.392`) - from option 1
+- [Cardassia United against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.391.md) (`STH_dominion_story.391`) - from option 1
+- [Cardassia Rebels against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.392.md) (`STH_dominion_story.392`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [A second class Cardassia?](STH_dominion_story.390.md) (`STH_dominion_story.390`) (this event); this event is at depth 0.
+Part of a chain of 3 events linked by triggering. Chain start: [A second class Cardassia?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.390.md) (`STH_dominion_story.390`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [A second class Cardassia?](STH_dominion_story.390.md) (`STH_dominion_story.390`) <- **this event**
-- depth 1: [Cardassia United against the Dominion](STH_dominion_story.391.md) (`STH_dominion_story.391`)
-- depth 1: [Cardassia Rebels against the Dominion](STH_dominion_story.392.md) (`STH_dominion_story.392`)
+- depth 0: [A second class Cardassia?](https://www.stnewhorizons.org/ai/events/STH_dominion_story.390.md) (`STH_dominion_story.390`) <- **this event**
+- depth 1: [Cardassia United against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.391.md) (`STH_dominion_story.391`)
+- depth 1: [Cardassia Rebels against the Dominion](https://www.stnewhorizons.org/ai/events/STH_dominion_story.392.md) (`STH_dominion_story.392`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

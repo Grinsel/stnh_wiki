@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_war_story.52`
-- **Listed in:** [Events > STH_war_story](groups/sth-war-story.md)
+- **Listed in:** [Events > STH_war_story](https://www.stnewhorizons.org/ai/events/groups/sth-war-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.52](https://www.stnewhorizons.org/events.html?namespace=STH_war_story&selectedEvent=STH_war_story.52)
 
 ## Properties
@@ -49,36 +49,36 @@ Button text key: `STH_war_story.52.a`
     - **Not:** Global flag *"battle_of_cheron_started"* is set
     - **Not:** Global flag *"battle_of_cheron_finished"* is set
   - **Then do:**
-    - Trigger event [STH_war_story.120](STH_war_story.120.md) after 45 days (random delay up to 20 days)
+    - Trigger event [STH_war_story.120](https://www.stnewhorizons.org/ai/events/STH_war_story.120.md) after 45 days (random delay up to 20 days)
 
 ### Triggers events
 
-- [Romulan Operational Briefing](STH_war_story.120.md) (`STH_war_story.120`)
+- [Romulan Operational Briefing](https://www.stnewhorizons.org/ai/events/STH_war_story.120.md) (`STH_war_story.120`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`) - via option 1 "We will defend ourselves."
-- [Confront the Romulans](STH_war_story.51.md) (`STH_war_story.51`) - via option 2 "We declare War!"
+- [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`) - via option 1 "We will defend ourselves."
+- [Confront the Romulans](https://www.stnewhorizons.org/ai/events/STH_war_story.51.md) (`STH_war_story.51`) - via option 2 "We declare War!"
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Romulan Operational Briefing](STH_war_story.120.md) (`STH_war_story.120`) - from option 1
+- [Romulan Operational Briefing](https://www.stnewhorizons.org/ai/events/STH_war_story.120.md) (`STH_war_story.120`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
+Part of a chain of 34 events linked by triggering. Chain start: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`); this event is at depth 3.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Failed to Defend our Planet](STH_war_story.41.md) (`STH_war_story.41`)
-- depth 1: [Weak Federation](STH_war_story.43.md) (`STH_war_story.43`)
-- depth 2: [Romulans Declare War](STH_war_story.44.md) (`STH_war_story.44`)
-- depth 3: [Message from Earth](STH_war_story.52.md) (`STH_war_story.52`) <- **this event**
+- depth 0: [Failed to Defend our Planet](https://www.stnewhorizons.org/ai/events/STH_war_story.41.md) (`STH_war_story.41`)
+- depth 1: [Weak Federation](https://www.stnewhorizons.org/ai/events/STH_war_story.43.md) (`STH_war_story.43`)
+- depth 2: [Romulans Declare War](https://www.stnewhorizons.org/ai/events/STH_war_story.44.md) (`STH_war_story.44`)
+- depth 3: [Message from Earth](https://www.stnewhorizons.org/ai/events/STH_war_story.52.md) (`STH_war_story.52`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

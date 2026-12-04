@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_22342`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22342](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_22342)
 
 ## Properties
@@ -26,13 +26,13 @@ The rule of an interstellar empire requires a palace that is as mobile as it is 
 
 All of these must be researched first:
 
-- [Advanced Cruiser Blueprints](tech_engineering_03510.md) (`tech_engineering_03510`)
+- [Advanced Cruiser Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_03510.md) (`tech_engineering_03510`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Super-Mycelial Reactor](tech_physics_01341.md) (`tech_physics_01341`)
+- [Super-Mycelial Reactor](https://www.stnewhorizons.org/ai/tech/tech_physics_01341.md) (`tech_physics_01341`)
 
 ## Effects
 
@@ -55,7 +55,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Mothership](../ships/fed_mobile_throne_charon.md) (`fed_mobile_throne_charon`)
+- [Mothership](https://www.stnewhorizons.org/ai/ships/fed_mobile_throne_charon.md) (`fed_mobile_throne_charon`)
 
 ## Faction availability
 
@@ -65,4 +65,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

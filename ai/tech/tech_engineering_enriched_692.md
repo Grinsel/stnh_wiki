@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_enriched_692`
-- **Listed in:** [Technologies > Engineering > Propulsion](groups/engineering.propulsion.md)
+- **Listed in:** [Technologies > Engineering > Propulsion](https://www.stnewhorizons.org/ai/tech/groups/engineering.propulsion.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_enriched_692](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_enriched_692)
 
 ## Properties
@@ -30,7 +30,7 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Radon Plasma Warhead](tech_engineering_radon_690.md) (`tech_engineering_radon_690`)
+- [Radon Plasma Warhead](https://www.stnewhorizons.org/ai/tech/tech_engineering_radon_690.md) (`tech_engineering_radon_690`)
 
 ## Effects
 
@@ -46,12 +46,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (5)
 
-- [Miniaturised Charged Torpedo IV](../components/TORPEDO_A_PLASMA_TORPEDO_4b.md) (`TORPEDO_A_PLASMA_TORPEDO_4b`)
-- [Light Charged Torpedo IV](../components/TORPEDO_B_PLASMA_TORPEDO_4b.md) (`TORPEDO_B_PLASMA_TORPEDO_4b`)
-- [Medium Charged Torpedo IV](../components/TORPEDO_C_PLASMA_TORPEDO_4b.md) (`TORPEDO_C_PLASMA_TORPEDO_4b`)
-- [Heavy Charged Torpedo IV](../components/TORPEDO_D_PLASMA_TORPEDO_4b.md) (`TORPEDO_D_PLASMA_TORPEDO_4b`)
-- [Very Heavy Charged Torpedo IV](../components/TORPEDO_E_PLASMA_TORPEDO_4b.md) (`TORPEDO_E_PLASMA_TORPEDO_4b`)
+- [Miniaturised Charged Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_A_PLASMA_TORPEDO_4b.md) (`TORPEDO_A_PLASMA_TORPEDO_4b`)
+- [Light Charged Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_B_PLASMA_TORPEDO_4b.md) (`TORPEDO_B_PLASMA_TORPEDO_4b`)
+- [Medium Charged Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_C_PLASMA_TORPEDO_4b.md) (`TORPEDO_C_PLASMA_TORPEDO_4b`)
+- [Heavy Charged Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_D_PLASMA_TORPEDO_4b.md) (`TORPEDO_D_PLASMA_TORPEDO_4b`)
+- [Very Heavy Charged Torpedo IV](https://www.stnewhorizons.org/ai/components/TORPEDO_E_PLASMA_TORPEDO_4b.md) (`TORPEDO_E_PLASMA_TORPEDO_4b`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_13554`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 2 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13554](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_13554)
 
 ## Properties
@@ -26,8 +26,8 @@ Taking the concept of the Delta Flyer type shuttle to its logical conclusion pro
 
 All of these must be researched first:
 
-- [Peregrine Assault Fighter](tech_engineering_industry_1304.md) (`tech_engineering_industry_1304`)
-- [Delta Flyer Prototype](tech_engineering_industry_1305.md) (`tech_engineering_industry_1305`)
+- [Peregrine Assault Fighter](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1304.md) (`tech_engineering_industry_1304`)
+- [Delta Flyer Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1305.md) (`tech_engineering_industry_1305`)
 
 ## Leads to
 
@@ -51,14 +51,14 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [SC-Type Shuttlecraft Wing](../components/HANGAR_FEDERATION_5_LARGE.md) (`HANGAR_FEDERATION_5_LARGE`)
-- [SC-Type Shuttlecraft Wing](../components/HANGAR_FEDERATION_5_MEDIUM.md) (`HANGAR_FEDERATION_5_MEDIUM`)
-- [SC-Type Shuttlecraft Wing](../components/HANGAR_FEDERATION_5_SMALL.md) (`HANGAR_FEDERATION_5_SMALL`)
+- [SC-Type Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_5_LARGE.md) (`HANGAR_FEDERATION_5_LARGE`)
+- [SC-Type Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_5_MEDIUM.md) (`HANGAR_FEDERATION_5_MEDIUM`)
+- [SC-Type Shuttlecraft Wing](https://www.stnewhorizons.org/ai/components/HANGAR_FEDERATION_5_SMALL.md) (`HANGAR_FEDERATION_5_SMALL`)
 
 ### Ship types (1)
 
-- [Fighter Wing III](../ships/fed_attack_wing_gryphon.md) (`fed_attack_wing_gryphon`)
+- [Fighter Wing III](https://www.stnewhorizons.org/ai/ships/fed_attack_wing_gryphon.md) (`fed_attack_wing_gryphon`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

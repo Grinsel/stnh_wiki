@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_99999`
-- **Listed in:** [Technologies > Physics > Computing](groups/physics.computing.md)
+- **Listed in:** [Technologies > Physics > Computing](https://www.stnewhorizons.org/ai/tech/groups/physics.computing.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_99999](https://www.stnewhorizons.org/tech.html?focus=tech_physics_99999)
 
 ## Properties
@@ -26,7 +26,7 @@ Timelines are extremely fragile. We have to observe them to correct any changes 
 
 All of these must be researched first:
 
-- [Advanced Quantum Theory](tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
+- [Advanced Quantum Theory](https://www.stnewhorizons.org/ai/tech/tech_physics_advanced_19.md) (`tech_physics_advanced_19`)
 
 ## Leads to
 
@@ -38,7 +38,7 @@ Effects "via component" are modifiers of that ship component (the wiki data coll
 
 ### Combat
 
-- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Temporal Science Lab](../components/utility_temporal_lab.md) (`utility_temporal_lab`))
+- +0% Armor Hit Points (`ship_armor_mult` = `0.001`; via component [Temporal Science Lab](https://www.stnewhorizons.org/ai/components/utility_temporal_lab.md) (`utility_temporal_lab`))
 
 ## Unlocks
 
@@ -52,12 +52,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Temporal Defense Authority](../buildings/temporal_defense_agency_1.md) (`temporal_defense_agency_1`)
+- [Temporal Defense Authority](https://www.stnewhorizons.org/ai/buildings/temporal_defense_agency_1.md) (`temporal_defense_agency_1`)
 
 ### Ship components (1)
 
-- [Temporal Science Lab](../components/utility_temporal_lab.md) (`utility_temporal_lab`)
+- [Temporal Science Lab](https://www.stnewhorizons.org/ai/components/utility_temporal_lab.md) (`utility_temporal_lab`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

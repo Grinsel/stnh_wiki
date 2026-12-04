@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_maquis_dmz_story.12`
-- **Listed in:** [Events > STH_maquis_dmz_story](groups/sth-maquis-dmz-story.md)
+- **Listed in:** [Events > STH_maquis_dmz_story](https://www.stnewhorizons.org/ai/events/groups/sth-maquis-dmz-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.12](https://www.stnewhorizons.org/events.html?namespace=STH_maquis_dmz_story&selectedEvent=STH_maquis_dmz_story.12)
 
 ## Properties
@@ -38,18 +38,18 @@ Button text key: `STH_maquis_dmz_story.12.a`
 
 Events that fire this event:
 
-- [Tensions in the DMZ](STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`) - via option 3 "Condemn the acts of violence."
+- [Tensions in the DMZ](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`) - via option 3 "Condemn the acts of violence."
 
 ## Event Chain
 
-Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md); this event is at depth 2.
+Part of a chain of 16 events linked by triggering. Chain start: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md); this event is at depth 2.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_maquis_dmz_story.1`](STH_maquis_dmz_story.1.md)
-- depth 1: [Tensions in the DMZ](STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`)
-- depth 2: [Tension in the DMZ Continues](STH_maquis_dmz_story.12.md) (`STH_maquis_dmz_story.12`) <- **this event**
+- depth 0: [`STH_maquis_dmz_story.1`](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.1.md)
+- depth 1: [Tensions in the DMZ](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.2.md) (`STH_maquis_dmz_story.2`)
+- depth 2: [Tension in the DMZ Continues](https://www.stnewhorizons.org/ai/events/STH_maquis_dmz_story.12.md) (`STH_maquis_dmz_story.12`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

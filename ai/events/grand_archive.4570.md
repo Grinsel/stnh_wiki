@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `grand_archive.4570`
-- **Listed in:** [Events > grand_archive](groups/grand-archive.md)
+- **Listed in:** [Events > grand_archive](https://www.stnewhorizons.org/ai/events/groups/grand-archive.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.4570](https://www.stnewhorizons.org/events.html?namespace=grand_archive&selectedEvent=grand_archive.4570)
 
 ## Properties
@@ -43,7 +43,7 @@ Executed as soon as the event fires, before the player picks an option:
           - Remove planet flag *"has_megastructure"*
       - Remove Megastructure: This
     - Remember this as target *"megastructure_system"*
-- Trigger event [grand_archive.4555](grand_archive.4555.md)
+- Trigger event [grand_archive.4555](https://www.stnewhorizons.org/ai/events/grand_archive.4555.md)
 
 ## Triggered by On-Actions
 
@@ -55,17 +55,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Grand Archive Dismantled](grand_archive.4555.md) (`grand_archive.4555`) - from the event's own effects (not a specific option)
+- [Grand Archive Dismantled](https://www.stnewhorizons.org/ai/events/grand_archive.4555.md) (`grand_archive.4555`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`grand_archive.4570`](grand_archive.4570.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`grand_archive.4570`](https://www.stnewhorizons.org/ai/events/grand_archive.4570.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`grand_archive.4570`](grand_archive.4570.md) <- **this event**
-- depth 1: [Grand Archive Dismantled](grand_archive.4555.md) (`grand_archive.4555`)
+- depth 0: [`grand_archive.4570`](https://www.stnewhorizons.org/ai/events/grand_archive.4570.md) <- **this event**
+- depth 1: [Grand Archive Dismantled](https://www.stnewhorizons.org/ai/events/grand_archive.4555.md) (`grand_archive.4555`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

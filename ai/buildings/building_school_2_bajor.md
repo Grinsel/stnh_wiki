@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_school_2_bajor`
-- **Listed in:** [Buildings > Research](groups/research.md)
+- **Listed in:** [Buildings > Research](https://www.stnewhorizons.org/ai/buildings/groups/research.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_2_bajor](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_school_2_bajor)
 
 ## Properties
@@ -24,22 +24,22 @@ Research Facility The University of Bajor's reputation has grown, drawing in mor
 
 All of these technologies must be researched before the building becomes available:
 
-- [Advanced Scientific Method](../tech/tech_scientific_method.md) (`tech_scientific_method`)
+- [Advanced Scientific Method](https://www.stnewhorizons.org/ai/tech/tech_scientific_method.md) (`tech_scientific_method`)
 
 ## Upgrades To
 
-- [University of Bajor III](building_school_3_bajor.md) (`building_school_3_bajor`)
+- [University of Bajor III](https://www.stnewhorizons.org/ai/buildings/building_school_3_bajor.md) (`building_school_3_bajor`)
 
 ## Upgraded from
 
-- [University of Bajor I](building_school_1_bajor.md) (`building_school_1_bajor`)
+- [University of Bajor I](https://www.stnewhorizons.org/ai/buildings/building_school_1_bajor.md) (`building_school_1_bajor`)
 
 ## Upgrade chain (4 levels)
 
-1. [University of Bajor I](building_school_1_bajor.md) (`building_school_1_bajor`)
-2. [University of Bajor II](building_school_2_bajor.md) (`building_school_2_bajor`) (this building)
-3. [University of Bajor III](building_school_3_bajor.md) (`building_school_3_bajor`)
-4. [University of Bajor IV](building_school_4_bajor.md) (`building_school_4_bajor`)
+1. [University of Bajor I](https://www.stnewhorizons.org/ai/buildings/building_school_1_bajor.md) (`building_school_1_bajor`)
+2. [University of Bajor II](https://www.stnewhorizons.org/ai/buildings/building_school_2_bajor.md) (`building_school_2_bajor`) (this building)
+3. [University of Bajor III](https://www.stnewhorizons.org/ai/buildings/building_school_3_bajor.md) (`building_school_3_bajor`)
+4. [University of Bajor IV](https://www.stnewhorizons.org/ai/buildings/building_school_4_bajor.md) (`building_school_4_bajor`)
 
 ## Resources
 
@@ -55,15 +55,15 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Academic](../jobs/student.md) (`student`): +300 (planet modifier)
+- [Academic](https://www.stnewhorizons.org/ai/jobs/student.md) (`student`): +300 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -2.5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -2.5
 - **Modifies resources (1):**
-  - +3% Output of [Society Research](../resources/society_research.md) (`society_research`) (`planet_researchers_society_research_produces_mult`, country modifier)
+  - +3% Output of [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) (`planet_researchers_society_research_produces_mult`, country modifier)
 
 ## Modifiers
 
@@ -87,4 +87,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

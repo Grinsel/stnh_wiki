@@ -2,7 +2,7 @@
 
 - **Type:** Empire (pre-scripted)
 - **ID:** `ChelarianSovereignty`
-- **Listed in:** [Empires > Beta Quadrant](index.md)
+- **Listed in:** [Empires > Beta Quadrant](https://www.stnewhorizons.org/ai/empires/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=empires&select=ChelarianSovereignty](https://www.stnewhorizons.org/empires.html?tab=empires&select=ChelarianSovereignty)
 
 ## Overview
@@ -24,8 +24,8 @@ Originally hailing from the Rigel system and having migrated to their new home o
 
 ## Info
 
-- **Authority:** [Democratic](../authorities/auth_democratic.md) (`auth_democratic`)
-- **Government:** [Representative Democracy](../governments/gov_representative_democracy.md) (`gov_representative_democracy`)
+- **Authority:** [Democratic](https://www.stnewhorizons.org/ai/authorities/auth_democratic.md) (`auth_democratic`)
+- **Government:** [Representative Democracy](https://www.stnewhorizons.org/ai/governments/gov_representative_democracy.md) (`gov_representative_democracy`)
 - **Origin:** Galactic Explorers (`origin_galactic_explorers`)
 - **Ship Prefix:** CSS
 - **Culture:** `generic_06`
@@ -41,8 +41,8 @@ Originally hailing from the Rigel system and having migrated to their new home o
 
 ## Civics
 
-- [Anglers](../civics/civic_anglers.md) (`civic_anglers`)
-- [Free Haven](../civics/civic_free_haven.md) (`civic_free_haven`)
+- [Anglers](https://www.stnewhorizons.org/ai/civics/civic_anglers.md) (`civic_anglers`)
+- [Free Haven](https://www.stnewhorizons.org/ai/civics/civic_free_haven.md) (`civic_free_haven`)
 
 ## Species
 
@@ -67,11 +67,11 @@ Resolved:
 
 ### Species traits (5)
 
-- [Aquatic](../traits/trait_aquatic.md) (`trait_aquatic`)
-- [Venerable](../traits/trait_venerable.md) (`trait_venerable`)
-- [Sedentary](../traits/trait_sedentary.md) (`trait_sedentary`)
-- [Strong](../traits/trait_strong.md) (`trait_strong`)
-- [Organic](../traits/trait_organic.md) (`trait_organic`)
+- [Aquatic](https://www.stnewhorizons.org/ai/traits/trait_aquatic.md) (`trait_aquatic`)
+- [Venerable](https://www.stnewhorizons.org/ai/traits/trait_venerable.md) (`trait_venerable`)
+- [Sedentary](https://www.stnewhorizons.org/ai/traits/trait_sedentary.md) (`trait_sedentary`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [Organic](https://www.stnewhorizons.org/ai/traits/trait_organic.md) (`trait_organic`)
 
 ## Ruler
 
@@ -110,4 +110,4 @@ Galaxy maps whose data list this empire (the interactive map may hide entries ou
 
 ---
 
-[Empires index](index.md) | [All areas](../index.md)
+[Empires index](https://www.stnewhorizons.org/ai/empires/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

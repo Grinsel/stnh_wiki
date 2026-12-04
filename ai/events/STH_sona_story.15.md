@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_sona_story.15`
-- **Listed in:** [Events > STH_sona_story](groups/sth-sona-story.md)
+- **Listed in:** [Events > STH_sona_story](https://www.stnewhorizons.org/ai/events/groups/sth-sona-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.15](https://www.stnewhorizons.org/events.html?namespace=STH_sona_story&selectedEvent=STH_sona_story.15)
 
 ## Properties
@@ -34,22 +34,22 @@ Button text key: `STH_sona_story.15.a`
 
 Events that fire this event:
 
-- [Scientist gone rogue](STH_sona_story.14.md) (`STH_sona_story.14`) - via option 1 "Send a ship to the Briar Patch."
+- [Scientist gone rogue](https://www.stnewhorizons.org/ai/events/STH_sona_story.14.md) (`STH_sona_story.14`) - via option 1 "Send a ship to the Briar Patch."
 
 ## Event Chain
 
-Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](STH_sona_story.1.md); this event is at depth 6.
+Part of a chain of 19 events linked by triggering. Chain start: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_sona_story.1`](STH_sona_story.1.md)
-- depth 1: [Fountain of Youth](STH_sona_story.2.md) (`STH_sona_story.2`)
-- depth 2: [Joint Venture within the Briar Patch](STH_sona_story.3.md) (`STH_sona_story.3`)
-- depth 3: [The Ba'ku mission has been approved](STH_sona_story.4.md) (`STH_sona_story.4`)
-- depth 4: [`STH_sona_story.19`](STH_sona_story.19.md)
-- depth 5: [Scientist gone rogue](STH_sona_story.14.md) (`STH_sona_story.14`)
-- depth 6: [Betrayal on Ba'ku](STH_sona_story.15.md) (`STH_sona_story.15`) <- **this event**
+- depth 0: [`STH_sona_story.1`](https://www.stnewhorizons.org/ai/events/STH_sona_story.1.md)
+- depth 1: [Fountain of Youth](https://www.stnewhorizons.org/ai/events/STH_sona_story.2.md) (`STH_sona_story.2`)
+- depth 2: [Joint Venture within the Briar Patch](https://www.stnewhorizons.org/ai/events/STH_sona_story.3.md) (`STH_sona_story.3`)
+- depth 3: [The Ba'ku mission has been approved](https://www.stnewhorizons.org/ai/events/STH_sona_story.4.md) (`STH_sona_story.4`)
+- depth 4: [`STH_sona_story.19`](https://www.stnewhorizons.org/ai/events/STH_sona_story.19.md)
+- depth 5: [Scientist gone rogue](https://www.stnewhorizons.org/ai/events/STH_sona_story.14.md) (`STH_sona_story.14`)
+- depth 6: [Betrayal on Ba'ku](https://www.stnewhorizons.org/ai/events/STH_sona_story.15.md) (`STH_sona_story.15`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

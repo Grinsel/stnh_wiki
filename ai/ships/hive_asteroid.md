@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `hive_asteroid`
-- **Listed in:** [Ship types > Military Station](groups/military-station.md)
+- **Listed in:** [Ship types > Military Station](https://www.stnewhorizons.org/ai/ships/groups/military-station.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=hive_asteroid](https://www.stnewhorizons.org/ships.html?tab=ships&select=hive_asteroid)
 
 ## Properties
@@ -50,4 +50,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

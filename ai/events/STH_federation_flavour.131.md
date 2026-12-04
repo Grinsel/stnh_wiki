@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_flavour.131`
-- **Listed in:** [Events > STH_federation_flavour](groups/sth-federation-flavour.md)
+- **Listed in:** [Events > STH_federation_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-federation-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.131](https://www.stnewhorizons.org/events.html?namespace=STH_federation_flavour&selectedEvent=STH_federation_flavour.131)
 
 ## Properties
@@ -76,7 +76,7 @@ The option can only be picked if:
 - Gain Unity -250
 - ***Behind the scenes:***
   - **From:**
-    - Trigger event [STH_federation_flavour.132](STH_federation_flavour.132.md) after 7 days (random delay up to 2 days)
+    - Trigger event [STH_federation_flavour.132](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.md) after 7 days (random delay up to 2 days)
     - Set country flag *"situation_federation_membership_fund_education"*
     - Set country flag *"situation_federation_membership_criminal"*
 - **FromFrom:**
@@ -84,7 +84,7 @@ The option can only be picked if:
 
 ### Triggers events
 
-- [Criminal Underworld Concerns](STH_federation_flavour.132.md) (`STH_federation_flavour.132`)
+- [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.md) (`STH_federation_flavour.132`)
 
 ### Flags set
 
@@ -98,7 +98,7 @@ Button text key: `STH_federation_flavour.131.b`
 
 - ***Behind the scenes:***
   - **From:**
-    - Trigger event [STH_federation_flavour.133](STH_federation_flavour.133.md) after 7 days (random delay up to 2 days)
+    - Trigger event [STH_federation_flavour.133](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.md) after 7 days (random delay up to 2 days)
     - Set country flag *"situation_federation_membership_fund_demand"*
     - Set country flag *"situation_federation_membership_criminal"*
 - **FromFrom:**
@@ -106,7 +106,7 @@ Button text key: `STH_federation_flavour.131.b`
 
 ### Triggers events
 
-- [\[temp_target.GetName\] agrees to remove crime](STH_federation_flavour.133.md) (`STH_federation_flavour.133`)
+- [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.md) (`STH_federation_flavour.133`)
 
 ### Flags set
 
@@ -131,11 +131,11 @@ Button text key: `STH_federation_flavour.131.c`
         - **Where:**
           - Country type is **Ufp Member World**
         - Set country flag *"member_world_objection"* (30 days)
-      - Trigger event [STH_federation_flavour.136](STH_federation_flavour.136.md) after 7 days (random delay up to 2 days)
+      - Trigger event [STH_federation_flavour.136](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.md) after 7 days (random delay up to 2 days)
 
 ### Triggers events
 
-- [Message from Member World](STH_federation_flavour.136.md) (`STH_federation_flavour.136`)
+- [Message from Member World](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.md) (`STH_federation_flavour.136`)
 
 ### Flags set
 
@@ -145,26 +145,26 @@ Button text key: `STH_federation_flavour.131.c`
 
 Events this event fires:
 
-- [Criminal Underworld Concerns](STH_federation_flavour.132.md) (`STH_federation_flavour.132`) - from option 1
-- [\[temp_target.GetName\] agrees to remove crime](STH_federation_flavour.133.md) (`STH_federation_flavour.133`) - from option 2
-- [Message from Member World](STH_federation_flavour.136.md) (`STH_federation_flavour.136`) - from option 3
+- [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.md) (`STH_federation_flavour.132`) - from option 1
+- [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.md) (`STH_federation_flavour.133`) - from option 2
+- [Message from Member World](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.md) (`STH_federation_flavour.136`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [Criminal Underworld Concerns](STH_federation_flavour.131.md) (`STH_federation_flavour.131`) (this event); this event is at depth 0.
+Part of a chain of 10 events linked by triggering. Chain start: [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.md) (`STH_federation_flavour.131`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Criminal Underworld Concerns](STH_federation_flavour.131.md) (`STH_federation_flavour.131`) <- **this event**
-- depth 1: [Criminal Underworld Concerns](STH_federation_flavour.132.md) (`STH_federation_flavour.132`)
-- depth 1: [\[temp_target.GetName\] agrees to remove crime](STH_federation_flavour.133.md) (`STH_federation_flavour.133`)
-- depth 1: [Message from Member World](STH_federation_flavour.136.md) (`STH_federation_flavour.136`)
-- depth 2: [Bribe Requested](STH_federation_flavour.134.md) (`STH_federation_flavour.134`)
-- depth 2: [\[temp_target.GetName\] refuse to change](STH_federation_flavour.135.md) (`STH_federation_flavour.135`)
-- depth 2: [Slaving Concerns](STH_federation_flavour.137.md) (`STH_federation_flavour.137`)
-- depth 3: [Slaving Concerns](STH_federation_flavour.138.md) (`STH_federation_flavour.138`)
-- depth 4: [\[temp_target.GetName\] agrees to remove crime](STH_federation_flavour.139.md) (`STH_federation_flavour.139`)
-- depth 4: [\[temp_target.GetName\] refuses to change](STH_federation_flavour.140.md) (`STH_federation_flavour.140`)
+- depth 0: [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.131.md) (`STH_federation_flavour.131`) <- **this event**
+- depth 1: [Criminal Underworld Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.132.md) (`STH_federation_flavour.132`)
+- depth 1: [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.133.md) (`STH_federation_flavour.133`)
+- depth 1: [Message from Member World](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.136.md) (`STH_federation_flavour.136`)
+- depth 2: [Bribe Requested](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.134.md) (`STH_federation_flavour.134`)
+- depth 2: [\[temp_target.GetName\] refuse to change](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.135.md) (`STH_federation_flavour.135`)
+- depth 2: [Slaving Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.137.md) (`STH_federation_flavour.137`)
+- depth 3: [Slaving Concerns](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.138.md) (`STH_federation_flavour.138`)
+- depth 4: [\[temp_target.GetName\] agrees to remove crime](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.139.md) (`STH_federation_flavour.139`)
+- depth 4: [\[temp_target.GetName\] refuses to change](https://www.stnewhorizons.org/ai/events/STH_federation_flavour.140.md) (`STH_federation_flavour.140`)
 
 ## Flags set by this event
 
@@ -172,4 +172,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

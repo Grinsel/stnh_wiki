@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_cyborg_streamlined_protocols`
-- **Listed in:** [Traits > Species traits > Species traits cyborg](index.md)
+- **Listed in:** [Traits > Species traits > Species traits cyborg](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-cyborg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_streamlined_protocols](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_cyborg_streamlined_protocols)
 
 ## Description
@@ -26,8 +26,8 @@ Extensively batched AI processes allow these units to scale greatly with minimal
 
 Cannot be combined with:
 
-- [High Bandwidth](trait_cyborg_high_bandwidth.md) (`trait_cyborg_high_bandwidth`)
+- [High Bandwidth](https://www.stnewhorizons.org/ai/traits/trait_cyborg_high_bandwidth.md) (`trait_cyborg_high_bandwidth`)
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

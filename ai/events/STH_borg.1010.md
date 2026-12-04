@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_borg.1010`
-- **Listed in:** [Events > STH_borg](groups/sth-borg.md)
+- **Listed in:** [Events > STH_borg](https://www.stnewhorizons.org/ai/events/groups/sth-borg.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1010](https://www.stnewhorizons.org/events.html?namespace=STH_borg&selectedEvent=STH_borg.1010)
 
 ## Properties
@@ -53,22 +53,22 @@ Executed as soon as the event fires, before the player picks an option:
 - **Every Owned Megastructure:**
   - Remember this as target *"megastructure"*
   - **Target "borg":**
-    - Trigger event [STH_borg.1001](STH_borg.1001.md)
+    - Trigger event [STH_borg.1001](https://www.stnewhorizons.org/ai/events/STH_borg.1001.md)
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [`STH_borg.1001`](STH_borg.1001.md) - from the event's own effects (not a specific option)
+- [`STH_borg.1001`](https://www.stnewhorizons.org/ai/events/STH_borg.1001.md) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_borg.1010`](STH_borg.1010.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_borg.1010`](https://www.stnewhorizons.org/ai/events/STH_borg.1010.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_borg.1010`](STH_borg.1010.md) <- **this event**
-- depth 1: [`STH_borg.1001`](STH_borg.1001.md)
+- depth 0: [`STH_borg.1010`](https://www.stnewhorizons.org/ai/events/STH_borg.1010.md) <- **this event**
+- depth 1: [`STH_borg.1001`](https://www.stnewhorizons.org/ai/events/STH_borg.1001.md)
 
 ## Flags set by this event
 
@@ -76,4 +76,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

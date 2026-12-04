@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_deep_558`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_deep_558](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_deep_558)
 
 ## Properties
@@ -26,15 +26,15 @@ These massive defensive outposts provide extensive protection against enemy incu
 
 All of these must be researched first:
 
-- [Central Structural Integrity Field](tech_engineering_central_565.md) (`tech_engineering_central_565`)
+- [Central Structural Integrity Field](https://www.stnewhorizons.org/ai/tech/tech_engineering_central_565.md) (`tech_engineering_central_565`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Outer Solar Defense Perimeter](tech_engineering_spaceport_562.md) (`tech_engineering_spaceport_562`)
-- [Pakled Grapping Hooks](tech_physics_particles_14014.md) (`tech_physics_particles_14014`)
-- [Supercarrier Blueprints](tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`)
+- [Outer Solar Defense Perimeter](https://www.stnewhorizons.org/ai/tech/tech_engineering_spaceport_562.md) (`tech_engineering_spaceport_562`)
+- [Pakled Grapping Hooks](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_14014.md) (`tech_physics_particles_14014`)
+- [Supercarrier Blueprints](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1222.md) (`tech_engineering_industry_1222`)
 
 ## Effects
 
@@ -54,8 +54,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship types (1)
 
-- [Drydock](../ships/military_station_large.md) (`military_station_large`)
+- [Drydock](https://www.stnewhorizons.org/ai/ships/military_station_large.md) (`military_station_large`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

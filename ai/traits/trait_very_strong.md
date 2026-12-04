@@ -2,7 +2,7 @@
 
 - **Type:** Trait
 - **ID:** `trait_very_strong`
-- **Listed in:** [Traits > Species traits > Species traits (general)](index.md)
+- **Listed in:** [Traits > Species traits > Species traits (general)](https://www.stnewhorizons.org/ai/traits/groups/species-traits.species-traits-general.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_very_strong](https://www.stnewhorizons.org/empires.html?tab=traits&select=trait_very_strong)
 
 ## Description
@@ -27,15 +27,15 @@ Members of this species possess a strength that almost defies the laws of physic
 
 Cannot be combined with:
 
-- [Weak](trait_weak.md) (`trait_weak`)
-- [Strong](trait_strong.md) (`trait_strong`)
-- [The Teplan blight](trait_quickening.md) (`trait_quickening`)
+- [Weak](https://www.stnewhorizons.org/ai/traits/trait_weak.md) (`trait_weak`)
+- [Strong](https://www.stnewhorizons.org/ai/traits/trait_strong.md) (`trait_strong`)
+- [The Teplan blight](https://www.stnewhorizons.org/ai/traits/trait_quickening.md) (`trait_quickening`)
 
 ## Pre-scripted empires with this trait (2)
 
-- [Gorn Hegemony](../empires/GornEmpire.md) (`GornEmpire`) - species trait
-- [Nausicaan Tribes](../empires/NausicaanTribes.md) (`NausicaanTribes`) - species trait
+- [Gorn Hegemony](https://www.stnewhorizons.org/ai/empires/GornEmpire.md) (`GornEmpire`) - species trait
+- [Nausicaan Tribes](https://www.stnewhorizons.org/ai/empires/NausicaanTribes.md) (`NausicaanTribes`) - species trait
 
 ---
 
-[Traits index](index.md) | [All areas](../index.md)
+[Traits index](https://www.stnewhorizons.org/ai/traits/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

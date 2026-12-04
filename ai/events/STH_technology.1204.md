@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_technology.1204`
-- **Listed in:** [Events > STH_technology](groups/sth-technology.md)
+- **Listed in:** [Events > STH_technology](https://www.stnewhorizons.org/ai/events/groups/sth-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1204](https://www.stnewhorizons.org/events.html?namespace=STH_technology&selectedEvent=STH_technology.1204)
 
 ## Properties
@@ -110,7 +110,7 @@ Button text key: `STH_remind_6_months`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_technology.1204](STH_technology.1204.md) after 180 days
+  - Trigger event [STH_technology.1204](https://www.stnewhorizons.org/ai/events/STH_technology.1204.md) after 180 days
 
 ### AI weight
 
@@ -120,38 +120,38 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Advanced Cruiser Prototype](STH_technology.1204.md) (`STH_technology.1204`)
+- [Advanced Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1204.md) (`STH_technology.1204`)
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_technology.3`](STH_technology.3.md) - via its own effects (not a specific option)
-- [Advanced Cruiser Prototype](STH_technology.1204.md) (`STH_technology.1204`) - via option 5 "Ask again in six months."
+- [`STH_technology.3`](https://www.stnewhorizons.org/ai/events/STH_technology.3.md) - via its own effects (not a specific option)
+- [Advanced Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1204.md) (`STH_technology.1204`) - via option 5 "Ask again in six months."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Advanced Cruiser Prototype](STH_technology.1204.md) (`STH_technology.1204`) - from option 5
+- [Advanced Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1204.md) (`STH_technology.1204`) - from option 5
 
 ## Event Chain
 
-Part of a chain of 10 events linked by triggering. Chain start: [`STH_technology.3`](STH_technology.3.md); this event is at depth 1.
+Part of a chain of 10 events linked by triggering. Chain start: [`STH_technology.3`](https://www.stnewhorizons.org/ai/events/STH_technology.3.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_technology.3`](STH_technology.3.md)
-- depth 1: [Light Cruiser Prototype](STH_technology.1200.md) (`STH_technology.1200`)
-- depth 1: [Long-Range Explorer Prototype](STH_technology.1201.md) (`STH_technology.1201`)
-- depth 1: [Multi-Mission Vessel Prototype](STH_technology.1202.md) (`STH_technology.1202`)
-- depth 1: [Heavy Cruiser Prototype](STH_technology.1203.md) (`STH_technology.1203`)
-- depth 1: [Advanced Cruiser Prototype](STH_technology.1204.md) (`STH_technology.1204`) <- **this event**
-- depth 1: [Exploration Cruiser Prototype](STH_technology.1205.md) (`STH_technology.1205`)
-- depth 1: [Heavy Escort Prototype](STH_technology.1206.md) (`STH_technology.1206`)
-- depth 1: [`STH_technology.1500`](STH_technology.1500.md)
-- depth 2: [Virtuoso](STH_technology.1501.md) (`STH_technology.1501`)
+- depth 0: [`STH_technology.3`](https://www.stnewhorizons.org/ai/events/STH_technology.3.md)
+- depth 1: [Light Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1200.md) (`STH_technology.1200`)
+- depth 1: [Long-Range Explorer Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1201.md) (`STH_technology.1201`)
+- depth 1: [Multi-Mission Vessel Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1202.md) (`STH_technology.1202`)
+- depth 1: [Heavy Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1203.md) (`STH_technology.1203`)
+- depth 1: [Advanced Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1204.md) (`STH_technology.1204`) <- **this event**
+- depth 1: [Exploration Cruiser Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1205.md) (`STH_technology.1205`)
+- depth 1: [Heavy Escort Prototype](https://www.stnewhorizons.org/ai/events/STH_technology.1206.md) (`STH_technology.1206`)
+- depth 1: [`STH_technology.1500`](https://www.stnewhorizons.org/ai/events/STH_technology.1500.md)
+- depth 2: [Virtuoso](https://www.stnewhorizons.org/ai/events/STH_technology.1501.md) (`STH_technology.1501`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

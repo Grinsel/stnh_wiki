@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_nomads.1`
-- **Listed in:** [Events > STH_nomads](groups/sth-nomads.md)
+- **Listed in:** [Events > STH_nomads](https://www.stnewhorizons.org/ai/events/groups/sth-nomads.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_nomads&selectedEvent=STH_nomads.1](https://www.stnewhorizons.org/events.html?namespace=STH_nomads&selectedEvent=STH_nomads.1)
 
 ## Properties
@@ -35,4 +35,4 @@ Executed as soon as the event fires, before the player picks an option:
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

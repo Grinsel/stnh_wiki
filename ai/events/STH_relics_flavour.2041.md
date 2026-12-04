@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_relics_flavour.2041`
-- **Listed in:** [Events > STH_relics_flavour](groups/sth-relics-flavour.md)
+- **Listed in:** [Events > STH_relics_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-relics-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2041](https://www.stnewhorizons.org/events.html?namespace=STH_relics_flavour&selectedEvent=STH_relics_flavour.2041)
 
 ## Properties
@@ -37,22 +37,22 @@ Button text key: `STH_relics_flavour.2041.a`
 
 Events that fire this event:
 
-- [Stone of Gol](STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`) - via option 1 "Strike first!"
+- [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`) - via option 1 "Strike first!"
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [Stone of Gol](STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Stone of Gol](STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`) <- **this event**
-- depth 1: [Stone of Gol](STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`)
-- depth 1: [Stone of Gol](STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`)
+- depth 0: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2032.md) (`STH_relics_flavour.2032`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2041.md) (`STH_relics_flavour.2041`) <- **this event**
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2042.md) (`STH_relics_flavour.2042`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2043.md) (`STH_relics_flavour.2043`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2044.md) (`STH_relics_flavour.2044`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2045.md) (`STH_relics_flavour.2045`)
+- depth 1: [Stone of Gol](https://www.stnewhorizons.org/ai/events/STH_relics_flavour.2046.md) (`STH_relics_flavour.2046`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

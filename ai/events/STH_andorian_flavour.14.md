@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_andorian_flavour.14`
-- **Listed in:** [Events > STH_andorian_flavour](groups/sth-andorian-flavour.md)
+- **Listed in:** [Events > STH_andorian_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-andorian-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.14](https://www.stnewhorizons.org/events.html?namespace=STH_andorian_flavour&selectedEvent=STH_andorian_flavour.14)
 
 ## Properties
@@ -65,7 +65,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **None of these:**
       - Is the same as Target "vulcan high command"
       - Is the same as Target "andorian empire"
-  - Trigger event [STH_andorian_flavour.15](STH_andorian_flavour.15.md)
+  - Trigger event [STH_andorian_flavour.15](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.15.md)
 
 ## Options (2)
 
@@ -88,7 +88,7 @@ Button text key: `STH_andorian_flavour.14.a`
 - **Pick a random country:**
   - **Where:**
     - Is an Earth story empire
-  - Trigger event [STH_andorian_flavour.24](STH_andorian_flavour.24.md) after 2 days
+  - Trigger event [STH_andorian_flavour.24](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.md) after 2 days
 
 ### AI weight
 
@@ -100,7 +100,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Incoming communication from Vulcan](STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`)
+- [Incoming communication from Vulcan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`)
 
 ### Flags set
 
@@ -127,20 +127,20 @@ Button text key: `STH_andorian_flavour.14.b`
         - **Pick a random country:**
           - **Where:**
             - Country flag *"andorian_empire"* is set
-          - Trigger event [STH_andorian_flavour.16](STH_andorian_flavour.16.md) after 20 days
+          - Trigger event [STH_andorian_flavour.16](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.16.md) after 20 days
         - **Pick a random owned ship:**
           - **Where:**
             - Ship class is **Military Ship**
-          - Trigger event [STH_andorian_flavour.19](STH_andorian_flavour.19.md) after 20 days
+          - Trigger event [STH_andorian_flavour.19](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.19.md) after 20 days
       - **10:**
         - **Pick a random country:**
           - **Where:**
             - Country flag *"andorian_empire"* is set
-          - Trigger event [STH_andorian_flavour.22](STH_andorian_flavour.22.md) after 20 days
+          - Trigger event [STH_andorian_flavour.22](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.22.md) after 20 days
         - **Pick a random owned ship:**
           - **Where:**
             - Ship class is **Military Ship**
-          - Trigger event [STH_andorian_flavour.21](STH_andorian_flavour.21.md) after 20 days
+          - Trigger event [STH_andorian_flavour.21](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.21.md) after 20 days
   - **If the following is true:**
     - Is player-controlled
   - **Then do:**
@@ -150,10 +150,10 @@ Button text key: `STH_andorian_flavour.14.b`
 
 ### Triggers events
 
-- [Vulcan escalates Weytahn conflict](STH_andorian_flavour.16.md) (`STH_andorian_flavour.16`)
-- [Raid unsuccessful](STH_andorian_flavour.19.md) (`STH_andorian_flavour.19`)
-- [Andorian forces captured](STH_andorian_flavour.21.md) (`STH_andorian_flavour.21`)
-- [Our forces removed from Weytahn](STH_andorian_flavour.22.md) (`STH_andorian_flavour.22`)
+- [Vulcan escalates Weytahn conflict](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.16.md) (`STH_andorian_flavour.16`)
+- [Raid unsuccessful](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.19.md) (`STH_andorian_flavour.19`)
+- [Andorian forces captured](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.21.md) (`STH_andorian_flavour.21`)
+- [Our forces removed from Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.22.md) (`STH_andorian_flavour.22`)
 
 ### Flags set
 
@@ -163,30 +163,30 @@ Button text key: `STH_andorian_flavour.14.b`
 
 Events that fire this event:
 
-- [Weytahn request rejected](STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`) - via option 2 "Approve the action.", option 3 "Approve the action."
+- [Weytahn request rejected](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`) - via option 2 "Approve the action.", option 3 "Approve the action."
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [Andor seizes former colony](STH_andorian_flavour.15.md) (`STH_andorian_flavour.15`) - from the event's own effects (not a specific option)
-- [Vulcan escalates Weytahn conflict](STH_andorian_flavour.16.md) (`STH_andorian_flavour.16`) - from option 2
-- [Raid unsuccessful](STH_andorian_flavour.19.md) (`STH_andorian_flavour.19`) - from option 2
-- [Andorian forces captured](STH_andorian_flavour.21.md) (`STH_andorian_flavour.21`) - from option 2
-- [Our forces removed from Weytahn](STH_andorian_flavour.22.md) (`STH_andorian_flavour.22`) - from option 2
-- [Incoming communication from Vulcan](STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`) - from option 1
+- [Andor seizes former colony](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.15.md) (`STH_andorian_flavour.15`) - from the event's own effects (not a specific option)
+- [Vulcan escalates Weytahn conflict](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.16.md) (`STH_andorian_flavour.16`) - from option 2
+- [Raid unsuccessful](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.19.md) (`STH_andorian_flavour.19`) - from option 2
+- [Andorian forces captured](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.21.md) (`STH_andorian_flavour.21`) - from option 2
+- [Our forces removed from Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.22.md) (`STH_andorian_flavour.22`) - from option 2
+- [Incoming communication from Vulcan](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.24.md) (`STH_andorian_flavour.24`) - from option 1
 
 ## Event Chain
 
-Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md); this event is at depth 4.
+Part of a chain of 25 events linked by triggering. Chain start: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_andorian_flavour.10`](STH_andorian_flavour.10.md)
-- depth 1: [Weytahn](STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
-- depth 2: [Incoming Message from Andorian Empire](STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
-- depth 3: [Weytahn request rejected](STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
-- depth 4: [Andorian troops on Paan Mokar](STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`) <- **this event**
+- depth 0: [`STH_andorian_flavour.10`](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.10.md)
+- depth 1: [Weytahn](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.11.md) (`STH_andorian_flavour.11`)
+- depth 2: [Incoming Message from Andorian Empire](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.12.md) (`STH_andorian_flavour.12`)
+- depth 3: [Weytahn request rejected](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.13.md) (`STH_andorian_flavour.13`)
+- depth 4: [Andorian troops on Paan Mokar](https://www.stnewhorizons.org/ai/events/STH_andorian_flavour.14.md) (`STH_andorian_flavour.14`) <- **this event**
 
 ## Flags set by this event
 
@@ -194,4 +194,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

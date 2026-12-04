@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_religious_capital_4`
-- **Listed in:** [Buildings > Government](groups/government.md)
+- **Listed in:** [Buildings > Government](https://www.stnewhorizons.org/ai/buildings/groups/government.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_religious_capital_4](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_religious_capital_4)
 
 ## Properties
@@ -24,17 +24,17 @@ Capitol Building The holy temples are those that religions consider to be of spe
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgraded from
 
-- [Holy Shrine](building_religious_capital_3.md) (`building_religious_capital_3`)
+- [Holy Shrine](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_3.md) (`building_religious_capital_3`)
 
 ## Upgrade chain (3 levels)
 
-1. [Holy Site](building_religious_capital_2.md) (`building_religious_capital_2`)
-2. [Holy Shrine](building_religious_capital_3.md) (`building_religious_capital_3`)
-3. [Holy Temple](building_religious_capital_4.md) (`building_religious_capital_4`) (this building)
+1. [Holy Site](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_2.md) (`building_religious_capital_2`)
+2. [Holy Shrine](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_3.md) (`building_religious_capital_3`)
+3. [Holy Temple](https://www.stnewhorizons.org/ai/buildings/building_religious_capital_4.md) (`building_religious_capital_4`) (this building)
 
 ## Resources
 
@@ -50,14 +50,14 @@ Cost to build, upkeep and production:
 
 Job slots this building adds through its modifiers (the same values appear as "... Jobs" lines under Modifiers):
 
-- [Abbot](../jobs/abbot.md) (`abbot`): +400 (planet modifier)
-- [Monk](../jobs/preacher.md) (`preacher`): +200 (planet modifier)
+- [Abbot](https://www.stnewhorizons.org/ai/jobs/abbot.md) (`abbot`): +400 (planet modifier)
+- [Monk](https://www.stnewhorizons.org/ai/jobs/preacher.md) (`preacher`): +200 (planet modifier)
 
 ## Resource links
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Energy Credits](../resources/energy.md) (`energy`) -5
+- **Upkeep:** [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -5
 
 ## Modifiers
 
@@ -93,4 +93,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

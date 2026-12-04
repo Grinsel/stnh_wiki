@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `STARBASE_AURA_DRYDOCK`
-- **Listed in:** [Ship components > Utility > Medium](groups/utility.medium.md)
+- **Listed in:** [Ship components > Utility > Medium](https://www.stnewhorizons.org/ai/components/groups/utility.medium.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_AURA_DRYDOCK](https://www.stnewhorizons.org/ships.html?tab=components&select=STARBASE_AURA_DRYDOCK)
 
 ## Properties
@@ -47,17 +47,17 @@ None (no technology required).
 
 Other components in set `ftl_inhibitor`:
 
-- [ECM Jammer](STARBASE_AURA_JAMMER.md) (`STARBASE_AURA_JAMMER`) - Medium
-- [Gorn Jammer](STARBASE_AURA_GORN_JAMMER.md) (`STARBASE_AURA_GORN_JAMMER`) - Medium
-- [Main Command Hub](STARBASE_AURA_COMMAND.md) (`STARBASE_AURA_COMMAND`) - Medium
-- [Mounted Aceton Assimilator](STARBASE_AURA_DISRUPTION.md) (`STARBASE_AURA_DISRUPTION`) - Medium
-- [Mounted Tractor Beam](STARBASE_AURA_TRACTOR.md) (`STARBASE_AURA_TRACTOR`) - Medium
-- [No FTL Inhibitor](EMPTY_FTL_INHIBITOR.md) (`EMPTY_FTL_INHIBITOR`) - Medium
-- [Nuclear Mines](STARBASE_AURA_MINES_1.md) (`STARBASE_AURA_MINES_1`) - Medium
-- [Self-Replicating Mines](STARBASE_AURA_MINES_2.md) (`STARBASE_AURA_MINES_2`) - Medium
-- [Traffic Command](STARBASE_AURA_TRAFFIC.md) (`STARBASE_AURA_TRAFFIC`) - Medium
-- [Warp Inhibitor](STARBASE_AURA_INHIBITOR.md) (`STARBASE_AURA_INHIBITOR`) - Medium
+- [ECM Jammer](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_JAMMER.md) (`STARBASE_AURA_JAMMER`) - Medium
+- [Gorn Jammer](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_GORN_JAMMER.md) (`STARBASE_AURA_GORN_JAMMER`) - Medium
+- [Main Command Hub](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_COMMAND.md) (`STARBASE_AURA_COMMAND`) - Medium
+- [Mounted Aceton Assimilator](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_DISRUPTION.md) (`STARBASE_AURA_DISRUPTION`) - Medium
+- [Mounted Tractor Beam](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_TRACTOR.md) (`STARBASE_AURA_TRACTOR`) - Medium
+- [No FTL Inhibitor](https://www.stnewhorizons.org/ai/components/EMPTY_FTL_INHIBITOR.md) (`EMPTY_FTL_INHIBITOR`) - Medium
+- [Nuclear Mines](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_MINES_1.md) (`STARBASE_AURA_MINES_1`) - Medium
+- [Self-Replicating Mines](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_MINES_2.md) (`STARBASE_AURA_MINES_2`) - Medium
+- [Traffic Command](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_TRAFFIC.md) (`STARBASE_AURA_TRAFFIC`) - Medium
+- [Warp Inhibitor](https://www.stnewhorizons.org/ai/components/STARBASE_AURA_INHIBITOR.md) (`STARBASE_AURA_INHIBITOR`) - Medium
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

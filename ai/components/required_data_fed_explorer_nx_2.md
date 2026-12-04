@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `required_data_fed_explorer_nx_2`
-- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 2)](groups/utility.small.other-component-sets.part-1.md)
+- **Listed in:** [Ship components > Utility > Small > Other component sets (part 1 of 3)](https://www.stnewhorizons.org/ai/components/groups/utility.small.other-component-sets.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_explorer_nx_2](https://www.stnewhorizons.org/ships.html?tab=components&select=required_data_fed_explorer_nx_2)
 
 ## Properties
@@ -82,7 +82,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Long-Range Explorer Advanced Prototype](../tech/tech_engineering_03505.md) (`tech_engineering_03505`)
+- [Long-Range Explorer Advanced Prototype](https://www.stnewhorizons.org/ai/tech/tech_engineering_03505.md) (`tech_engineering_03505`)
 
 ## Resources
 
@@ -101,16 +101,16 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Endeavour-Class Refit](required_data_fed_explorer_nx_3.md) (`required_data_fed_explorer_nx_3`)
-- **Upgraded from:** [NX-Class Explorer](required_data_fed_explorer_nx_1.md) (`required_data_fed_explorer_nx_1`)
+- **Upgrades to:** [Endeavour-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_nx_3.md) (`required_data_fed_explorer_nx_3`)
+- **Upgraded from:** [NX-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_nx_1.md) (`required_data_fed_explorer_nx_1`)
 
 ## Same component set (2)
 
 Other components in set `required_data_fed_explorer_nx`:
 
-- [Endeavour-Class Refit](required_data_fed_explorer_nx_3.md) (`required_data_fed_explorer_nx_3`) - Small
-- [NX-Class Explorer](required_data_fed_explorer_nx_1.md) (`required_data_fed_explorer_nx_1`) - Small
+- [Endeavour-Class Refit](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_nx_3.md) (`required_data_fed_explorer_nx_3`) - Small
+- [NX-Class Explorer](https://www.stnewhorizons.org/ai/components/required_data_fed_explorer_nx_1.md) (`required_data_fed_explorer_nx_1`) - Small
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

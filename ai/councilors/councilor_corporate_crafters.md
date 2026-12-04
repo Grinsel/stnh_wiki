@@ -2,13 +2,13 @@
 
 - **Type:** Council position
 - **ID:** `councilor_corporate_crafters`
-- **Listed in:** [Council positions > Granted by a civic](index.md)
+- **Listed in:** [Council positions > Granted by a civic](https://www.stnewhorizons.org/ai/councilors/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_corporate_crafters](https://www.stnewhorizons.org/governments.html?tab=councilors&select=councilor_corporate_crafters)
 
 ## Properties
 
 - **Leader classes:** official
-- **Civic:** [Mastercraft Inc.](../civics/civic_corporate_crafters.md) (`civic_corporate_crafters`) (the data ties this position to this civic)
+- **Civic:** [Mastercraft Inc.](https://www.stnewhorizons.org/ai/civics/civic_corporate_crafters.md) (`civic_corporate_crafters`) (the data ties this position to this civic)
 - **Required:** No
 - **File:** `00_councilors.txt`
 - **Icon:** `civic_corporate_crafters`
@@ -32,4 +32,4 @@ Which leaders can be appointed (is_leader_possible):
 
 ---
 
-[Council positions index](index.md) | [All areas](../index.md)
+[Council positions index](https://www.stnewhorizons.org/ai/councilors/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.908`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.908](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.908)
 
 ## Properties
@@ -57,17 +57,17 @@ Button text key: `STH_federation_story.908.a`
 
 Events that fire this event:
 
-- [Incoming Communication](STH_federation_story.907.md) (`STH_federation_story.907`) - via option 2 "We cannot allow you to destroy this ship."
+- [Incoming Communication](https://www.stnewhorizons.org/ai/events/STH_federation_story.907.md) (`STH_federation_story.907`) - via option 2 "We cannot allow you to destroy this ship."
 
 ## Event Chain
 
-Part of a chain of 3 events linked by triggering. Chain start: [Incoming Communication](STH_federation_story.907.md) (`STH_federation_story.907`); this event is at depth 1.
+Part of a chain of 3 events linked by triggering. Chain start: [Incoming Communication](https://www.stnewhorizons.org/ai/events/STH_federation_story.907.md) (`STH_federation_story.907`); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Incoming Communication](STH_federation_story.907.md) (`STH_federation_story.907`)
-- depth 1: [The Vengeance turns its weapons on us](STH_federation_story.908.md) (`STH_federation_story.908`) <- **this event**
-- depth 1: [Send a crew to the Enterprise](STH_federation_story.909.md) (`STH_federation_story.909`)
+- depth 0: [Incoming Communication](https://www.stnewhorizons.org/ai/events/STH_federation_story.907.md) (`STH_federation_story.907`)
+- depth 1: [The Vengeance turns its weapons on us](https://www.stnewhorizons.org/ai/events/STH_federation_story.908.md) (`STH_federation_story.908`) <- **this event**
+- depth 1: [Send a crew to the Enterprise](https://www.stnewhorizons.org/ai/events/STH_federation_story.909.md) (`STH_federation_story.909`)
 
 ## Flags set by this event
 
@@ -75,4 +75,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

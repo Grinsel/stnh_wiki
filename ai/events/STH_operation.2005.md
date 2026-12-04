@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_operation.2005`
-- **Listed in:** [Events > STH_operation](groups/sth-operation.md)
+- **Listed in:** [Events > STH_operation](https://www.stnewhorizons.org/ai/events/groups/sth-operation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.2005](https://www.stnewhorizons.org/events.html?namespace=STH_operation&selectedEvent=STH_operation.2005)
 
 ## Properties
@@ -261,56 +261,56 @@ Executed after the player has picked an option (whichever it is):
       - Set country flag *"STH_operation_complete_sabotage_starbase"*
   - **The source -> Target -> The owner:**
     - Set country flag *"sabotaged_starbase_alert"* (1440 days)
-    - Trigger event [STH_operation.2010](STH_operation.2010.md)
+    - Trigger event [STH_operation.2010](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md)
 - Destroy Espionage Operation: From
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`) - from the event's own effects (not a specific option)
+- [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`) (this event); this event is at depth 0.
+Part of a chain of 35 events linked by triggering. Chain start: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [\[root.GetSabotagedStarbaseTitle\]](STH_operation.2005.md) (`STH_operation.2005`) <- **this event**
-- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](STH_operation.2010.md) (`STH_operation.2010`)
-- depth 2: [A Surprise Catch](espionage.1040.md) (`espionage.1040`)
-- depth 3: [Anti-Cloak Equipment Sabotaged at \[target.GetName\]](STH_operation.2016.md) (`STH_operation.2016`)
-- depth 3: [\[target_country.GetAdj\] Operations Disrupted](STH_operation.2575.md) (`STH_operation.2575`)
-- depth 3: [Branch Office Removed!](STH_operation.3024.md) (`STH_operation.3024`)
-- depth 3: [`espionage.2`](espionage.2.md)
-- depth 3: [Contact Lost](operation.5000.md) (`operation.5000`)
-- depth 3: [Multi-Phasic Force Fields](operation.5016.md) (`operation.5016`)
-- depth 4: [\[fromfrom.GetName\] Starbase Cloak Detection Sabotaged](STH_operation.2014.md) (`STH_operation.2014`)
-- depth 4: [`STH_operation.2574`](STH_operation.2574.md)
-- depth 4: [Operations Disrupted](STH_operation.2576.md) (`STH_operation.2576`)
-- depth 4: [Remove Criminal Organsation](STH_operation.3023.md) (`STH_operation.3023`)
-- depth 4: [`espionage.1000`](espionage.1000.md)
-- depth 4: [Hiding in Vivid Sight](espionage.1030.md) (`espionage.1030`)
-- depth 4: [Finders Keepers](espionage.1050.md) (`espionage.1050`)
-- depth 4: [Stray Communiqué](espionage.1060.md) (`espionage.1060`)
-- depth 4: [Contact Re-Established](operation.5001.md) (`operation.5001`)
-- depth 4: [Contact Confirmed Lost](operation.5002.md) (`operation.5002`)
-- depth 4: [Multi-Phasic Force Fields](operation.5015.md) (`operation.5015`)
-- depth 5: [`STH_operation.3022`](STH_operation.3022.md)
-- depth 5: [An Operative Resurfaces](espionage.1001.md) (`espionage.1001`)
-- depth 6: [Operation Canceled](STH_operation.3025.md) (`STH_operation.3025`)
-- depth 6: [An Insistent Former Operative](espionage.1005.md) (`espionage.1005`)
-- depth 6: [`espionage.1020`](espionage.1020.md)
-- depth 6: [`espionage.1025`](espionage.1025.md)
-- depth 7: [`espionage.1010`](espionage.1010.md)
-- depth 7: [`espionage.1015`](espionage.1015.md)
-- depth 7: [The Phantom Operative](espionage.1017.md) (`espionage.1017`)
-- depth 7: [Disavowed Operative Returned](espionage.1021.md) (`espionage.1021`)
-- depth 7: [It's a Ploy!](espionage.1022.md) (`espionage.1022`)
-- depth 8: [Disavowal Holds](espionage.1011.md) (`espionage.1011`)
-- depth 8: [Burned Bridges](espionage.1012.md) (`espionage.1012`)
-- depth 8: [Burned Bridges](espionage.1013.md) (`espionage.1013`)
-- depth 8: [Final Disavowal](espionage.1016.md) (`espionage.1016`)
+- depth 0: [\[root.GetSabotagedStarbaseTitle\]](https://www.stnewhorizons.org/ai/events/STH_operation.2005.md) (`STH_operation.2005`) <- **this event**
+- depth 1: [\[root.GetSabotagedStarbaseTitle\] in the \[sabotaged_starbase_system.GetName\] System!](https://www.stnewhorizons.org/ai/events/STH_operation.2010.md) (`STH_operation.2010`)
+- depth 2: [A Surprise Catch](https://www.stnewhorizons.org/ai/events/espionage.1040.md) (`espionage.1040`)
+- depth 3: [Anti-Cloak Equipment Sabotaged at \[target.GetName\]](https://www.stnewhorizons.org/ai/events/STH_operation.2016.md) (`STH_operation.2016`)
+- depth 3: [\[target_country.GetAdj\] Operations Disrupted](https://www.stnewhorizons.org/ai/events/STH_operation.2575.md) (`STH_operation.2575`)
+- depth 3: [Branch Office Removed!](https://www.stnewhorizons.org/ai/events/STH_operation.3024.md) (`STH_operation.3024`)
+- depth 3: [`espionage.2`](https://www.stnewhorizons.org/ai/events/espionage.2.md)
+- depth 3: [Contact Lost](https://www.stnewhorizons.org/ai/events/operation.5000.md) (`operation.5000`)
+- depth 3: [Multi-Phasic Force Fields](https://www.stnewhorizons.org/ai/events/operation.5016.md) (`operation.5016`)
+- depth 4: [\[fromfrom.GetName\] Starbase Cloak Detection Sabotaged](https://www.stnewhorizons.org/ai/events/STH_operation.2014.md) (`STH_operation.2014`)
+- depth 4: [`STH_operation.2574`](https://www.stnewhorizons.org/ai/events/STH_operation.2574.md)
+- depth 4: [Operations Disrupted](https://www.stnewhorizons.org/ai/events/STH_operation.2576.md) (`STH_operation.2576`)
+- depth 4: [Remove Criminal Organsation](https://www.stnewhorizons.org/ai/events/STH_operation.3023.md) (`STH_operation.3023`)
+- depth 4: [`espionage.1000`](https://www.stnewhorizons.org/ai/events/espionage.1000.md)
+- depth 4: [Hiding in Vivid Sight](https://www.stnewhorizons.org/ai/events/espionage.1030.md) (`espionage.1030`)
+- depth 4: [Finders Keepers](https://www.stnewhorizons.org/ai/events/espionage.1050.md) (`espionage.1050`)
+- depth 4: [Stray Communiqué](https://www.stnewhorizons.org/ai/events/espionage.1060.md) (`espionage.1060`)
+- depth 4: [Contact Re-Established](https://www.stnewhorizons.org/ai/events/operation.5001.md) (`operation.5001`)
+- depth 4: [Contact Confirmed Lost](https://www.stnewhorizons.org/ai/events/operation.5002.md) (`operation.5002`)
+- depth 4: [Multi-Phasic Force Fields](https://www.stnewhorizons.org/ai/events/operation.5015.md) (`operation.5015`)
+- depth 5: [`STH_operation.3022`](https://www.stnewhorizons.org/ai/events/STH_operation.3022.md)
+- depth 5: [An Operative Resurfaces](https://www.stnewhorizons.org/ai/events/espionage.1001.md) (`espionage.1001`)
+- depth 6: [Operation Canceled](https://www.stnewhorizons.org/ai/events/STH_operation.3025.md) (`STH_operation.3025`)
+- depth 6: [An Insistent Former Operative](https://www.stnewhorizons.org/ai/events/espionage.1005.md) (`espionage.1005`)
+- depth 6: [`espionage.1020`](https://www.stnewhorizons.org/ai/events/espionage.1020.md)
+- depth 6: [`espionage.1025`](https://www.stnewhorizons.org/ai/events/espionage.1025.md)
+- depth 7: [`espionage.1010`](https://www.stnewhorizons.org/ai/events/espionage.1010.md)
+- depth 7: [`espionage.1015`](https://www.stnewhorizons.org/ai/events/espionage.1015.md)
+- depth 7: [The Phantom Operative](https://www.stnewhorizons.org/ai/events/espionage.1017.md) (`espionage.1017`)
+- depth 7: [Disavowed Operative Returned](https://www.stnewhorizons.org/ai/events/espionage.1021.md) (`espionage.1021`)
+- depth 7: [It's a Ploy!](https://www.stnewhorizons.org/ai/events/espionage.1022.md) (`espionage.1022`)
+- depth 8: [Disavowal Holds](https://www.stnewhorizons.org/ai/events/espionage.1011.md) (`espionage.1011`)
+- depth 8: [Burned Bridges](https://www.stnewhorizons.org/ai/events/espionage.1012.md) (`espionage.1012`)
+- depth 8: [Burned Bridges](https://www.stnewhorizons.org/ai/events/espionage.1013.md) (`espionage.1013`)
+- depth 8: [Final Disavowal](https://www.stnewhorizons.org/ai/events/espionage.1016.md) (`espionage.1016`)
 
 ## Flags set by this event
 
@@ -318,4 +318,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

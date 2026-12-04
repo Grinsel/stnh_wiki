@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_prodigy.127`
-- **Listed in:** [Events > STH_prodigy](groups/sth-prodigy.md)
+- **Listed in:** [Events > STH_prodigy](https://www.stnewhorizons.org/ai/events/groups/sth-prodigy.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.127](https://www.stnewhorizons.org/events.html?namespace=STH_prodigy&selectedEvent=STH_prodigy.127)
 
 ## Properties
@@ -72,7 +72,7 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"prodigy_dal_recruited"*
-- Trigger event [STH_prodigy.127](STH_prodigy.127.md)
+- Trigger event [STH_prodigy.127](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md)
 - **Create a new leader:**
   - Class: Commander
   - Species: Event Target:HumanSpecies
@@ -95,7 +95,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`)
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`)
 
 ### Flags set
 
@@ -114,7 +114,7 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"prodigy_gwyndala_recruited"*
-- Trigger event [STH_prodigy.127](STH_prodigy.127.md)
+- Trigger event [STH_prodigy.127](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md)
 - **Create a new leader:**
   - Class: Commander
   - Species: Event Target:Vau NakatSpecies
@@ -136,7 +136,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`)
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`)
 
 ### Flags set
 
@@ -155,7 +155,7 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"prodigy_rok_tok_recruited"*
-- Trigger event [STH_prodigy.127](STH_prodigy.127.md)
+- Trigger event [STH_prodigy.127](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md)
 - **Create a new leader:**
   - Class: Scientist
   - Species: Event Target:BrikarianSpecies
@@ -178,7 +178,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`)
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`)
 
 ### Flags set
 
@@ -197,7 +197,7 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"prodigy_jankom_recruited"*
-- Trigger event [STH_prodigy.127](STH_prodigy.127.md)
+- Trigger event [STH_prodigy.127](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md)
 - **Create a new leader:**
   - Class: Scientist
   - Species: Event Target:TellariteSpecies
@@ -219,7 +219,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`)
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`)
 
 ### Flags set
 
@@ -238,7 +238,7 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"prodigy_zero_recruited"*
-- Trigger event [STH_prodigy.127](STH_prodigy.127.md)
+- Trigger event [STH_prodigy.127](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md)
 - **Create a new leader:**
   - Class: Scientist
   - Species: Event Target:MedusanSpecies
@@ -259,7 +259,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`)
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`)
 
 ### Flags set
 
@@ -278,7 +278,7 @@ The option is only shown if:
 ### Effects
 
 - Set country flag *"prodigy_murf_recruited"*
-- Trigger event [STH_prodigy.127](STH_prodigy.127.md)
+- Trigger event [STH_prodigy.127](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md)
 - **Create a new leader:**
   - Class: Commander
   - Species: Event Target:MellanoidSpecies
@@ -299,7 +299,7 @@ The option is only shown if:
 
 ### Triggers events
 
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`)
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`)
 
 ### Flags set
 
@@ -313,26 +313,26 @@ Button text key: `CONTINUE`
 
 Events that fire this event:
 
-- [`STH_prodigy.120`](STH_prodigy.120.md) - via its own effects (not a specific option)
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`) - via option 1 "Recruit Dal.", option 2 "Recruit Gwyndala.", option 3 "Recruit Rok-Tahk.", option 4 "Recruit Jankom Pog.", option 5 "Recruit Zero.", option 6 "Recruit Murf."
+- [`STH_prodigy.120`](https://www.stnewhorizons.org/ai/events/STH_prodigy.120.md) - via its own effects (not a specific option)
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`) - via option 1 "Recruit Dal.", option 2 "Recruit Gwyndala.", option 3 "Recruit Rok-Tahk.", option 4 "Recruit Jankom Pog.", option 5 "Recruit Zero.", option 6 "Recruit Murf."
 
 ## Triggers (1)
 
 Events this event fires:
 
-- [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`) - from option 1, option 2, option 3, option 4, option 5, option 6
+- [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`) - from option 1, option 2, option 3, option 4, option 5, option 6
 
 ## Event Chain
 
-Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 4.
+Part of a chain of 58 events linked by triggering. Chain start: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Special Project Completed](STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
-- depth 1: [First Contact](action.1.md) (`action.1`)
-- depth 2: [Harsh Words from Solum](STH_prodigy.123.md) (`STH_prodigy.123`)
-- depth 3: [`STH_prodigy.120`](STH_prodigy.120.md)
-- depth 4: [Prodigy](STH_prodigy.127.md) (`STH_prodigy.127`) <- **this event**
+- depth 0: [Special Project Completed](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.502.md) (`STH_minor_anomaly.502`)
+- depth 1: [First Contact](https://www.stnewhorizons.org/ai/events/action.1.md) (`action.1`)
+- depth 2: [Harsh Words from Solum](https://www.stnewhorizons.org/ai/events/STH_prodigy.123.md) (`STH_prodigy.123`)
+- depth 3: [`STH_prodigy.120`](https://www.stnewhorizons.org/ai/events/STH_prodigy.120.md)
+- depth 4: [Prodigy](https://www.stnewhorizons.org/ai/events/STH_prodigy.127.md) (`STH_prodigy.127`) <- **this event**
 
 ## Flags set by this event
 
@@ -340,4 +340,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

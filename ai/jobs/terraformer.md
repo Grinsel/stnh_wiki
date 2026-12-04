@@ -2,7 +2,7 @@
 
 - **Type:** Job
 - **ID:** `terraformer`
-- **Listed in:** [Jobs > specialist](index.md)
+- **Listed in:** [Jobs > specialist](https://www.stnewhorizons.org/ai/jobs/index.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=jobs&select=terraformer](https://www.stnewhorizons.org/economy.html?tab=jobs&select=terraformer)
 
 ## Info
@@ -30,8 +30,8 @@ What this job produces and consumes:
 
 How this job appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Produces:** [Society Research](../resources/society_research.md) (`society_research`) +1.5
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -2
+- **Produces:** [Society Research](https://www.stnewhorizons.org/ai/resources/society_research.md) (`society_research`) +1.5
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -2
 
 ## Modifiers
 
@@ -71,8 +71,8 @@ Buildings, districts and deposits whose modifiers add this job (`job_terraformer
 
 ### Buildings (1)
 
-- [Verteron Array](../buildings/building_verteron_array.md) (`building_verteron_array`): +100 (planet modifier)
+- [Verteron Array](https://www.stnewhorizons.org/ai/buildings/building_verteron_array.md) (`building_verteron_array`): +100 (planet modifier)
 
 ---
 
-[Jobs index](index.md) | [All areas](../index.md)
+[Jobs index](https://www.stnewhorizons.org/ai/jobs/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

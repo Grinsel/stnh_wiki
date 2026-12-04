@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_engineering_superfluid_575`
-- **Listed in:** [Technologies > Engineering > Materials](groups/engineering.materials.md)
+- **Listed in:** [Technologies > Engineering > Materials](https://www.stnewhorizons.org/ai/tech/groups/engineering.materials.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_engineering_superfluid_575](https://www.stnewhorizons.org/tech.html?focus=tech_engineering_superfluid_575)
 
 ## Properties
@@ -26,15 +26,15 @@ The production and understanding of superfluid are of immeasurable value to any 
 
 All of these must be researched first:
 
-- [Stratified Mining Complex](tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/tech/tech_engineering_stratified_579.md) (`tech_engineering_stratified_579`)
 
 ## Leads to (3)
 
 Technologies that list this one as a prerequisite:
 
-- [Ancient Forging Techniques](tech_engineering_03119.md) (`tech_engineering_03119`)
-- [Mineral Isolation](tech_engineering_mineral_582.md) (`tech_engineering_mineral_582`)
-- [Particle Impeller Mining](tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
+- [Ancient Forging Techniques](https://www.stnewhorizons.org/ai/tech/tech_engineering_03119.md) (`tech_engineering_03119`)
+- [Mineral Isolation](https://www.stnewhorizons.org/ai/tech/tech_engineering_mineral_582.md) (`tech_engineering_mineral_582`)
+- [Particle Impeller Mining](https://www.stnewhorizons.org/ai/tech/tech_engineering_particle_580.md) (`tech_engineering_particle_580`)
 
 ## Effects
 
@@ -55,9 +55,9 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (2)
 
-- [Stratified Mining Complex](../buildings/building_mining_network_3.md) (`building_mining_network_3`)
-- [Stratified Astro-Mining Complex](../buildings/space_building_mining_network_2.md) (`space_building_mining_network_2`)
+- [Stratified Mining Complex](https://www.stnewhorizons.org/ai/buildings/building_mining_network_3.md) (`building_mining_network_3`)
+- [Stratified Astro-Mining Complex](https://www.stnewhorizons.org/ai/buildings/space_building_mining_network_2.md) (`space_building_mining_network_2`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

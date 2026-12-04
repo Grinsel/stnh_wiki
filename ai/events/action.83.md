@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `action.83`
-- **Listed in:** [Events > action](groups/action.md)
+- **Listed in:** [Events > action](https://www.stnewhorizons.org/ai/events/groups/action.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.83](https://www.stnewhorizons.org/events.html?namespace=action&selectedEvent=action.83)
 
 ## Properties
@@ -33,4 +33,4 @@ Button text key: `EXCELLENT`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

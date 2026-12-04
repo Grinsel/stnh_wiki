@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dangerous_technology.27`
-- **Listed in:** [Events > STH_dangerous_technology](groups/sth-dangerous-technology.md)
+- **Listed in:** [Events > STH_dangerous_technology](https://www.stnewhorizons.org/ai/events/groups/sth-dangerous-technology.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.27](https://www.stnewhorizons.org/events.html?namespace=STH_dangerous_technology&selectedEvent=STH_dangerous_technology.27)
 
 ## Properties
@@ -50,7 +50,7 @@ Button text key: `STH_dangerous_technology.27.a`
 ### Effects
 
 - **Target "romulan star empire":**
-  - Trigger event [STH_dangerous_technology.28](STH_dangerous_technology.28.md)
+  - Trigger event [STH_dangerous_technology.28](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.28.md)
 
 ### AI weight
 
@@ -60,7 +60,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [Federation Reject Our Demand!](STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`)
+- [Federation Reject Our Demand!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`)
 
 ## Option 2 of 2: Issue an apology.
 
@@ -74,11 +74,11 @@ Button text key: `STH_dangerous_technology.27.b`
   - **Where:**
     - Country flag *"romulan_star_empire"* is set
   - Apply opinion modifier *"opinion_small_boost"* towards Target "united federation of planets"
-  - Trigger event [STH_dangerous_technology.32](STH_dangerous_technology.32.md) after 1 days
+  - Trigger event [STH_dangerous_technology.32](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.32.md) after 1 days
 
 ### Triggers events
 
-- [Romulans Backdown](STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`)
+- [Romulans Backdown](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`)
 
 ### Flags set
 
@@ -88,27 +88,27 @@ Button text key: `STH_dangerous_technology.27.b`
 
 Events that fire this event:
 
-- [Urgent Message from the Tal Shiar](STH_dangerous_technology.26.md) (`STH_dangerous_technology.26`) - via option 1 "Confront!"
+- [Urgent Message from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.26.md) (`STH_dangerous_technology.26`) - via option 1 "Confront!"
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [Federation Reject Our Demand!](STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`) - from option 1
-- [Romulans Backdown](STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`) - from option 2
+- [Federation Reject Our Demand!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`) - from option 1
+- [Romulans Backdown](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 6 events linked by triggering. Chain start: [Interphase Cloaking](STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`); this event is at depth 3.
+Part of a chain of 6 events linked by triggering. Chain start: [Interphase Cloaking](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`); this event is at depth 3.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Interphase Cloaking](STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`)
-- depth 1: [Romulan Warbird Spotted!](STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`)
-- depth 2: [Urgent Message from the Tal Shiar](STH_dangerous_technology.26.md) (`STH_dangerous_technology.26`)
-- depth 3: [Inbound Message from Romulus](STH_dangerous_technology.27.md) (`STH_dangerous_technology.27`) <- **this event**
-- depth 4: [Federation Reject Our Demand!](STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`)
-- depth 4: [Romulans Backdown](STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`)
+- depth 0: [Interphase Cloaking](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.24.md) (`STH_dangerous_technology.24`)
+- depth 1: [Romulan Warbird Spotted!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.25.md) (`STH_dangerous_technology.25`)
+- depth 2: [Urgent Message from the Tal Shiar](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.26.md) (`STH_dangerous_technology.26`)
+- depth 3: [Inbound Message from Romulus](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.27.md) (`STH_dangerous_technology.27`) <- **this event**
+- depth 4: [Federation Reject Our Demand!](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.28.md) (`STH_dangerous_technology.28`)
+- depth 4: [Romulans Backdown](https://www.stnewhorizons.org/ai/events/STH_dangerous_technology.32.md) (`STH_dangerous_technology.32`)
 
 ## Flags set by this event
 
@@ -116,4 +116,4 @@ All members in chain order (start first, then along "triggers" links; depth = li
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

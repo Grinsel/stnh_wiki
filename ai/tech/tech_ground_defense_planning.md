@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_ground_defense_planning`
-- **Listed in:** [Technologies > Engineering > Industry](groups/engineering.industry.md)
+- **Listed in:** [Technologies > Engineering > Industry (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/engineering.industry.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_ground_defense_planning](https://www.stnewhorizons.org/tech.html?focus=tech_ground_defense_planning)
 
 ## Properties
@@ -40,4 +40,4 @@ None.
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

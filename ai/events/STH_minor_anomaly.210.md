@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_minor_anomaly.210`
-- **Listed in:** [Events > STH_minor_anomaly](groups/sth-minor-anomaly.md)
+- **Listed in:** [Events > STH_minor_anomaly](https://www.stnewhorizons.org/ai/events/groups/sth-minor-anomaly.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.210](https://www.stnewhorizons.org/events.html?namespace=STH_minor_anomaly&selectedEvent=STH_minor_anomaly.210)
 
 ## Properties
@@ -55,13 +55,13 @@ Button text key: `STH_minor_anomaly.210.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_minor_anomaly.211](STH_minor_anomaly.211.md) after 5 days
+  - Trigger event [STH_minor_anomaly.211](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.md) after 5 days
   - **FROM:**
     - Remove modifier **"Intermittent Power Absorption"**
 
 ### Triggers events
 
-- [Graviton Crystal](STH_minor_anomaly.211.md) (`STH_minor_anomaly.211`)
+- [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.md) (`STH_minor_anomaly.211`)
 
 ## Option 2 of 3: Beam the crystal into deep space.
 
@@ -77,13 +77,13 @@ The option can only be picked if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_minor_anomaly.212](STH_minor_anomaly.212.md) after 5 days
+  - Trigger event [STH_minor_anomaly.212](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.md) after 5 days
   - **FROM:**
     - Remove modifier **"Intermittent Power Absorption"**
 
 ### Triggers events
 
-- [Graviton Crystal](STH_minor_anomaly.212.md) (`STH_minor_anomaly.212`)
+- [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.md) (`STH_minor_anomaly.212`)
 
 ## Option 3 of 3: Destroy it.
 
@@ -92,33 +92,33 @@ Button text key: `STH_minor_anomaly.210.c`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_minor_anomaly.213](STH_minor_anomaly.213.md) after 5 days
+  - Trigger event [STH_minor_anomaly.213](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.md) after 5 days
   - **FROM:**
     - Remove modifier **"Intermittent Power Absorption"**
 
 ### Triggers events
 
-- [Graviton Crystal](STH_minor_anomaly.213.md) (`STH_minor_anomaly.213`)
+- [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.md) (`STH_minor_anomaly.213`)
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Graviton Crystal](STH_minor_anomaly.211.md) (`STH_minor_anomaly.211`) - from option 1
-- [Graviton Crystal](STH_minor_anomaly.212.md) (`STH_minor_anomaly.212`) - from option 2
-- [Graviton Crystal](STH_minor_anomaly.213.md) (`STH_minor_anomaly.213`) - from option 3
+- [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.md) (`STH_minor_anomaly.211`) - from option 1
+- [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.md) (`STH_minor_anomaly.212`) - from option 2
+- [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.md) (`STH_minor_anomaly.213`) - from option 3
 
 ## Event Chain
 
-Part of a chain of 4 events linked by triggering. Chain start: [Powergrid Failures on \[From.GetName\]](STH_minor_anomaly.210.md) (`STH_minor_anomaly.210`) (this event); this event is at depth 0.
+Part of a chain of 4 events linked by triggering. Chain start: [Powergrid Failures on \[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.210.md) (`STH_minor_anomaly.210`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Powergrid Failures on \[From.GetName\]](STH_minor_anomaly.210.md) (`STH_minor_anomaly.210`) <- **this event**
-- depth 1: [Graviton Crystal](STH_minor_anomaly.211.md) (`STH_minor_anomaly.211`)
-- depth 1: [Graviton Crystal](STH_minor_anomaly.212.md) (`STH_minor_anomaly.212`)
-- depth 1: [Graviton Crystal](STH_minor_anomaly.213.md) (`STH_minor_anomaly.213`)
+- depth 0: [Powergrid Failures on \[From.GetName\]](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.210.md) (`STH_minor_anomaly.210`) <- **this event**
+- depth 1: [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.211.md) (`STH_minor_anomaly.211`)
+- depth 1: [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.212.md) (`STH_minor_anomaly.212`)
+- depth 1: [Graviton Crystal](https://www.stnewhorizons.org/ai/events/STH_minor_anomaly.213.md) (`STH_minor_anomaly.213`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

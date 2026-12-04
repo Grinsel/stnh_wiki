@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_new_worlds_1168`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1168](https://www.stnewhorizons.org/tech.html?focus=tech_society_new_worlds_1168)
 
 ## Properties
@@ -26,14 +26,14 @@ By modifying the minds of those under therapy, we can potentially remove deviati
 
 All of these must be researched first:
 
-- [Distributed Local Governance](tech_society_distributed_390.md) (`tech_society_distributed_390`)
+- [Distributed Local Governance](https://www.stnewhorizons.org/ai/tech/tech_society_distributed_390.md) (`tech_society_distributed_390`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Privatised Administration](tech_society_12427.md) (`tech_society_12427`)
-- [Psychotectic Treatments](tech_society_21959.md) (`tech_society_21959`)
+- [Privatised Administration](https://www.stnewhorizons.org/ai/tech/tech_society_12427.md) (`tech_society_12427`)
+- [Psychotectic Treatments](https://www.stnewhorizons.org/ai/tech/tech_society_21959.md) (`tech_society_21959`)
 
 ## Effects
 
@@ -51,8 +51,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Psychotectic Rehabilitation Centre](../buildings/building_police_3.md) (`building_police_3`)
+- [Psychotectic Rehabilitation Centre](https://www.stnewhorizons.org/ai/buildings/building_police_3.md) (`building_police_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

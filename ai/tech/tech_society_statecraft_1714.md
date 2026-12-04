@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_statecraft_1714`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1714](https://www.stnewhorizons.org/tech.html?focus=tech_society_statecraft_1714)
 
 ## Properties
@@ -26,8 +26,8 @@ A Queen allows for situational improvements in the allocation of drones. Improve
 
 All of these must be researched first:
 
-- [Accelerated Growth](tech_society_biology_1717.md) (`tech_society_biology_1717`)
-- [Fourth-Generation Nanites](tech_society_12732.md) (`tech_society_12732`)
+- [Accelerated Growth](https://www.stnewhorizons.org/ai/tech/tech_society_biology_1717.md) (`tech_society_biology_1717`)
+- [Fourth-Generation Nanites](https://www.stnewhorizons.org/ai/tech/tech_society_12732.md) (`tech_society_12732`)
 
 ## Leads to
 
@@ -49,7 +49,7 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Nursery](../buildings/space_building_nursery_4.md) (`space_building_nursery_4`)
+- [Nursery](https://www.stnewhorizons.org/ai/buildings/space_building_nursery_4.md) (`space_building_nursery_4`)
 
 ## Faction availability
 
@@ -59,4 +59,4 @@ The data marks this technology for these factions:
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

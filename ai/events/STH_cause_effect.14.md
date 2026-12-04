@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_cause_effect.14`
-- **Listed in:** [Events > STH_cause_effect](groups/sth-cause-effect.md)
+- **Listed in:** [Events > STH_cause_effect](https://www.stnewhorizons.org/ai/events/groups/sth-cause-effect.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.14](https://www.stnewhorizons.org/events.html?namespace=STH_cause_effect&selectedEvent=STH_cause_effect.14)
 
 ## Properties
@@ -52,17 +52,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **65:**
-      - Trigger event [STH_cause_effect.15](STH_cause_effect.15.md)
+      - Trigger event [STH_cause_effect.15](https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.md)
     - **30:**
-      - Trigger event [STH_cause_effect.16](STH_cause_effect.16.md)
+      - Trigger event [STH_cause_effect.16](https://www.stnewhorizons.org/ai/events/STH_cause_effect.16.md)
     - **5:**
-      - Trigger event [STH_cause_effect.17](STH_cause_effect.17.md)
+      - Trigger event [STH_cause_effect.17](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md)
 
 ### Triggers events
 
-- [Back to the future](STH_cause_effect.15.md) (`STH_cause_effect.15`)
-- [Free from the loop](STH_cause_effect.16.md) (`STH_cause_effect.16`)
-- [The final destruction](STH_cause_effect.17.md) (`STH_cause_effect.17`)
+- [Back to the future](https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.md) (`STH_cause_effect.15`)
+- [Free from the loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.16.md) (`STH_cause_effect.16`)
+- [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md) (`STH_cause_effect.17`)
 
 ## Option 2 of 4: Blow the shuttle bay doors.
 
@@ -80,17 +80,17 @@ The option is only shown if:
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **65:**
-      - Trigger event [STH_cause_effect.15](STH_cause_effect.15.md)
+      - Trigger event [STH_cause_effect.15](https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.md)
     - **30:**
-      - Trigger event [STH_cause_effect.16](STH_cause_effect.16.md)
+      - Trigger event [STH_cause_effect.16](https://www.stnewhorizons.org/ai/events/STH_cause_effect.16.md)
     - **5:**
-      - Trigger event [STH_cause_effect.17](STH_cause_effect.17.md)
+      - Trigger event [STH_cause_effect.17](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md)
 
 ### Triggers events
 
-- [Back to the future](STH_cause_effect.15.md) (`STH_cause_effect.15`)
-- [Free from the loop](STH_cause_effect.16.md) (`STH_cause_effect.16`)
-- [The final destruction](STH_cause_effect.17.md) (`STH_cause_effect.17`)
+- [Back to the future](https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.md) (`STH_cause_effect.15`)
+- [Free from the loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.16.md) (`STH_cause_effect.16`)
+- [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md) (`STH_cause_effect.17`)
 
 ## Option 3 of 4: The tractor beam has never failed us.
 
@@ -99,11 +99,11 @@ Button text key: `STH_cause_effect.14.c`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.17](STH_cause_effect.17.md)
+  - Trigger event [STH_cause_effect.17](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md)
 
 ### Triggers events
 
-- [The final destruction](STH_cause_effect.17.md) (`STH_cause_effect.17`)
+- [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md) (`STH_cause_effect.17`)
 
 ## Option 4 of 4: Full reverse has to be the answer.
 
@@ -112,43 +112,43 @@ Button text key: `STH_cause_effect.14.d`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_cause_effect.17](STH_cause_effect.17.md)
+  - Trigger event [STH_cause_effect.17](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md)
 
 ### Triggers events
 
-- [The final destruction](STH_cause_effect.17.md) (`STH_cause_effect.17`)
+- [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md) (`STH_cause_effect.17`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`) - via option 1 "Run a Level 3 diagnostic."
+- [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`) - via option 1 "Run a Level 3 diagnostic."
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Back to the future](STH_cause_effect.15.md) (`STH_cause_effect.15`) - from option 1, option 2
-- [Free from the loop](STH_cause_effect.16.md) (`STH_cause_effect.16`) - from option 1, option 2
-- [The final destruction](STH_cause_effect.17.md) (`STH_cause_effect.17`) - from option 1, option 2, option 3, option 4
+- [Back to the future](https://www.stnewhorizons.org/ai/events/STH_cause_effect.15.md) (`STH_cause_effect.15`) - from option 1, option 2
+- [Free from the loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.16.md) (`STH_cause_effect.16`) - from option 1, option 2
+- [The final destruction](https://www.stnewhorizons.org/ai/events/STH_cause_effect.17.md) (`STH_cause_effect.17`) - from option 1, option 2, option 3, option 4
 
 ## Event Chain
 
-Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 9.
+Part of a chain of 17 events linked by triggering. Chain start: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`); this event is at depth 9.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Cause and Effect](STH_cause_effect.4.md) (`STH_cause_effect.4`)
-- depth 1: [Cause and Effect](STH_cause_effect.5.md) (`STH_cause_effect.5`)
-- depth 2: [Deja Vu](STH_cause_effect.6.md) (`STH_cause_effect.6`)
-- depth 3: [Deja Vu](STH_cause_effect.7.md) (`STH_cause_effect.7`)
-- depth 4: [Deja Vu](STH_cause_effect.8.md) (`STH_cause_effect.8`)
-- depth 5: [Caught in a time loop](STH_cause_effect.9.md) (`STH_cause_effect.9`)
-- depth 6: [Caught in a time loop](STH_cause_effect.10.md) (`STH_cause_effect.10`)
-- depth 7: [Caught in a time loop](STH_cause_effect.11.md) (`STH_cause_effect.11`)
-- depth 8: [Caught in a time loop](STH_cause_effect.12.md) (`STH_cause_effect.12`)
-- depth 9: [The law of three](STH_cause_effect.14.md) (`STH_cause_effect.14`) <- **this event**
+- depth 0: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.4.md) (`STH_cause_effect.4`)
+- depth 1: [Cause and Effect](https://www.stnewhorizons.org/ai/events/STH_cause_effect.5.md) (`STH_cause_effect.5`)
+- depth 2: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.6.md) (`STH_cause_effect.6`)
+- depth 3: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.7.md) (`STH_cause_effect.7`)
+- depth 4: [Deja Vu](https://www.stnewhorizons.org/ai/events/STH_cause_effect.8.md) (`STH_cause_effect.8`)
+- depth 5: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.9.md) (`STH_cause_effect.9`)
+- depth 6: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.10.md) (`STH_cause_effect.10`)
+- depth 7: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.11.md) (`STH_cause_effect.11`)
+- depth 8: [Caught in a time loop](https://www.stnewhorizons.org/ai/events/STH_cause_effect.12.md) (`STH_cause_effect.12`)
+- depth 9: [The law of three](https://www.stnewhorizons.org/ai/events/STH_cause_effect.14.md) (`STH_cause_effect.14`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

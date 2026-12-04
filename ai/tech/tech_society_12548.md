@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_12548`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_12548](https://www.stnewhorizons.org/tech.html?focus=tech_society_12548)
 
 ## Properties
@@ -26,14 +26,14 @@ Reinforced interlocks and modular design allow for large prefabricated structure
 
 All of these must be researched first:
 
-- [Quasicrystal Preservation Techniques](tech_society_21849.md) (`tech_society_21849`)
+- [Quasicrystal Preservation Techniques](https://www.stnewhorizons.org/ai/tech/tech_society_21849.md) (`tech_society_21849`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Perfected Magma Sculpting](tech_society_new_worlds_1143.md) (`tech_society_new_worlds_1143`)
-- [Twinned Tholian Pairing](tech_society_21854.md) (`tech_society_21854`)
+- [Perfected Magma Sculpting](https://www.stnewhorizons.org/ai/tech/tech_society_new_worlds_1143.md) (`tech_society_new_worlds_1143`)
+- [Twinned Tholian Pairing](https://www.stnewhorizons.org/ai/tech/tech_society_21854.md) (`tech_society_21854`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

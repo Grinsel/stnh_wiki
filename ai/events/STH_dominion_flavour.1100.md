@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_dominion_flavour.1100`
-- **Listed in:** [Events > STH_dominion_flavour](groups/sth-dominion-flavour.md)
+- **Listed in:** [Events > STH_dominion_flavour](https://www.stnewhorizons.org/ai/events/groups/sth-dominion-flavour.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1100](https://www.stnewhorizons.org/events.html?namespace=STH_dominion_flavour&selectedEvent=STH_dominion_flavour.1100)
 
 ## Properties
@@ -27,7 +27,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **The source:**
   - Root Get Exfiltration Bonus: **yes**
 - **The source's source:**
-  - Trigger event [STH_dominion_flavour.1102](STH_dominion_flavour.1102.md) after 1 days
+  - Trigger event [STH_dominion_flavour.1102](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1102.md) after 1 days
 
 ## Options (1)
 
@@ -41,17 +41,17 @@ Button text key: `STH_dominion_flavour.1100.a`
 
 Events this event fires:
 
-- [Infiltrator Found](STH_dominion_flavour.1102.md) (`STH_dominion_flavour.1102`) - from the event's own effects (not a specific option)
+- [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1102.md) (`STH_dominion_flavour.1102`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [Infiltrator Found](STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [Infiltrator Found](STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`) <- **this event**
-- depth 1: [Infiltrator Found](STH_dominion_flavour.1102.md) (`STH_dominion_flavour.1102`)
+- depth 0: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1100.md) (`STH_dominion_flavour.1100`) <- **this event**
+- depth 1: [Infiltrator Found](https://www.stnewhorizons.org/ai/events/STH_dominion_flavour.1102.md) (`STH_dominion_flavour.1102`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

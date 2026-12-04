@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_power_plant_1`
-- **Listed in:** [Technologies > Physics > Field Manipulation](groups/physics.field-manipulation.md)
+- **Listed in:** [Technologies > Physics > Field Manipulation](https://www.stnewhorizons.org/ai/tech/groups/physics.field-manipulation.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_power_plant_1](https://www.stnewhorizons.org/tech.html?focus=tech_power_plant_1)
 
 ## Properties
@@ -30,9 +30,9 @@ None (starting technology or no tech requirement).
 
 Technologies that list this one as a prerequisite:
 
-- [Fluidic Generator](tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
-- [Mass Scale Matter Enrichment](tech_physics_20201.md) (`tech_physics_20201`)
-- [Renewable Energy](tech_power_hub_1.md) (`tech_power_hub_1`)
+- [Fluidic Generator](https://www.stnewhorizons.org/ai/tech/tech_undine_reactor_1.md) (`tech_undine_reactor_1`)
+- [Mass Scale Matter Enrichment](https://www.stnewhorizons.org/ai/tech/tech_physics_20201.md) (`tech_physics_20201`)
+- [Renewable Energy](https://www.stnewhorizons.org/ai/tech/tech_power_hub_1.md) (`tech_power_hub_1`)
 
 ## Effects
 
@@ -52,12 +52,12 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Buildings (1)
 
-- [Fusion Reactors](../buildings/building_power_plant_1.md) (`building_power_plant_1`)
+- [Fusion Reactors](https://www.stnewhorizons.org/ai/buildings/building_power_plant_1.md) (`building_power_plant_1`)
 
 ### Districts (1)
 
-- [Reactor Arrays](../districts/district_ark_generator.md) (`district_ark_generator`)
+- [Reactor Arrays](https://www.stnewhorizons.org/ai/districts/district_ark_generator.md) (`district_ark_generator`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

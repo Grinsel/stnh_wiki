@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_federation_story.701`
-- **Listed in:** [Events > STH_federation_story](groups/sth-federation-story.md)
+- **Listed in:** [Events > STH_federation_story](https://www.stnewhorizons.org/ai/events/groups/sth-federation-story.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.701](https://www.stnewhorizons.org/events.html?namespace=STH_federation_story&selectedEvent=STH_federation_story.701)
 
 ## Properties
@@ -63,7 +63,7 @@ Button text key: `STH_federation_story.701.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.800](STH_federation_story.800.md) after 5 days (random delay up to 2 days)
+  - Trigger event [STH_federation_story.800](https://www.stnewhorizons.org/ai/events/STH_federation_story.800.md) after 5 days (random delay up to 2 days)
 
 ### AI weight
 
@@ -73,7 +73,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Mycelial Network](STH_federation_story.800.md) (`STH_federation_story.800`)
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.800.md) (`STH_federation_story.800`)
 
 ## Option 3 of 5: Research the drive system. (Science Version)
 
@@ -82,7 +82,7 @@ Button text key: `STH_federation_story.701.e`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_federation_story.799](STH_federation_story.799.md) after 5 days (random delay up to 2 days)
+  - Trigger event [STH_federation_story.799](https://www.stnewhorizons.org/ai/events/STH_federation_story.799.md) after 5 days (random delay up to 2 days)
 
 ### AI weight
 
@@ -92,7 +92,7 @@ How likely an AI empire is to pick this option (ai_chance; factors multiply, fac
 
 ### Triggers events
 
-- [The Mycelial Network](STH_federation_story.799.md) (`STH_federation_story.799`)
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.799.md) (`STH_federation_story.799`)
 
 ## Option 4 of 5: Research the reactor system.
 
@@ -120,29 +120,29 @@ Button text key: `STH_federation_story.701.d`
 
 Events that fire this event:
 
-- [Desperate Times](STH_federation_story.700.md) (`STH_federation_story.700`) - via option 1 "Fund the projects."
-- [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`) - via option 2 "USS Discovery NCC-1031."
+- [Desperate Times](https://www.stnewhorizons.org/ai/events/STH_federation_story.700.md) (`STH_federation_story.700`) - via option 1 "Fund the projects."
+- [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`) - via option 2 "USS Discovery NCC-1031."
 
 ## Triggers (2)
 
 Events this event fires:
 
-- [The Mycelial Network](STH_federation_story.799.md) (`STH_federation_story.799`) - from option 3
-- [The Mycelial Network](STH_federation_story.800.md) (`STH_federation_story.800`) - from option 2
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.799.md) (`STH_federation_story.799`) - from option 3
+- [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.800.md) (`STH_federation_story.800`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](STH_tng.6.md); this event is at depth 6.
+Part of a chain of 1,079 events linked by triggering. Chain start: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md); this event is at depth 6.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`STH_tng.6`](STH_tng.6.md)
-- depth 1: [`STH_tng.1`](STH_tng.1.md)
-- depth 2: [Galaxy Creation - Minor Empires](sth_start.1005.md) (`sth_start.1005`)
-- depth 3: [`STH_tng.11`](STH_tng.11.md)
-- depth 4: [USS Titan NCC-1777 Commissioned](STH_shipyards.528.md) (`STH_shipyards.528`)
-- depth 5: [Available Starship designs](STH_shipyards.30.md) (`STH_shipyards.30`)
-- depth 6: [The Mycelial Network](STH_federation_story.701.md) (`STH_federation_story.701`) <- **this event**
+- depth 0: [`STH_tng.6`](https://www.stnewhorizons.org/ai/events/STH_tng.6.md)
+- depth 1: [`STH_tng.1`](https://www.stnewhorizons.org/ai/events/STH_tng.1.md)
+- depth 2: [Galaxy Creation - Minor Empires](https://www.stnewhorizons.org/ai/events/sth_start.1005.md) (`sth_start.1005`)
+- depth 3: [`STH_tng.11`](https://www.stnewhorizons.org/ai/events/STH_tng.11.md)
+- depth 4: [USS Titan NCC-1777 Commissioned](https://www.stnewhorizons.org/ai/events/STH_shipyards.528.md) (`STH_shipyards.528`)
+- depth 5: [Available Starship designs](https://www.stnewhorizons.org/ai/events/STH_shipyards.30.md) (`STH_shipyards.30`)
+- depth 6: [The Mycelial Network](https://www.stnewhorizons.org/ai/events/STH_federation_story.701.md) (`STH_federation_story.701`) <- **this event**
 
 ## Flags set by this event
 
@@ -150,4 +150,4 @@ Full member list: see the chain start's page. Shortest link path from the start 
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

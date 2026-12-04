@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `REQUIRED_CREW_DOM_1_K`
-- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 3)](groups/utility.small.component-set-required-crew.part-2.md)
+- **Listed in:** [Ship components > Utility > Small > Component set required_crew (part 2 of 4)](https://www.stnewhorizons.org/ai/components/groups/utility.small.component-set-required-crew.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_DOM_1_K](https://www.stnewhorizons.org/ships.html?tab=components&select=REQUIRED_CREW_DOM_1_K)
 
 ## Properties
@@ -36,7 +36,7 @@ Power: negative values consume ship power, positive values provide it.
 
 Technologies required to use this component:
 
-- [Jem'Hadar](../tech/tech_jem_hadar_cloning.md) (`tech_jem_hadar_cloning`)
+- [Jem'Hadar](https://www.stnewhorizons.org/ai/tech/tech_jem_hadar_cloning.md) (`tech_jem_hadar_cloning`)
 
 ## Resources
 
@@ -55,7 +55,7 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Type-12 Alpha Jem'Hadar Crew](REQUIRED_CREW_DOM_2_K.md) (`REQUIRED_CREW_DOM_2_K`)
+- **Upgrades to:** [Type-12 Alpha Jem'Hadar Crew](https://www.stnewhorizons.org/ai/components/REQUIRED_CREW_DOM_2_K.md) (`REQUIRED_CREW_DOM_2_K`)
 
 ## Same component set
 
@@ -63,4 +63,4 @@ Technologies required to use this component:
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

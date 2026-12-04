@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_gomtuu.27`
-- **Listed in:** [Events > STH_gomtuu](groups/sth-gomtuu.md)
+- **Listed in:** [Events > STH_gomtuu](https://www.stnewhorizons.org/ai/events/groups/sth-gomtuu.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.27](https://www.stnewhorizons.org/events.html?namespace=STH_gomtuu&selectedEvent=STH_gomtuu.27)
 
 ## Properties
@@ -31,7 +31,7 @@ Executed as soon as the event fires, before the player picks an option:
 - **Pick a random country:**
   - **Where:**
     - Country flag *"sth_gomtuu_visit"* is set
-  - Trigger event [STH_gomtuu.28](STH_gomtuu.28.md) after 10 days (random delay up to 5 days)
+  - Trigger event [STH_gomtuu.28](https://www.stnewhorizons.org/ai/events/STH_gomtuu.28.md) after 10 days (random delay up to 5 days)
 - **The source:**
   - Destroy country: yes
 
@@ -45,17 +45,17 @@ The game fires this event from these on_action hooks (game situations such as ga
 
 Events this event fires:
 
-- [Pirates defeated](STH_gomtuu.28.md) (`STH_gomtuu.28`) - from the event's own effects (not a specific option)
+- [Pirates defeated](https://www.stnewhorizons.org/ai/events/STH_gomtuu.28.md) (`STH_gomtuu.28`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 2 events linked by triggering. Chain start: [`STH_gomtuu.27`](STH_gomtuu.27.md) (this event); this event is at depth 0.
+Part of a chain of 2 events linked by triggering. Chain start: [`STH_gomtuu.27`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.27.md) (this event); this event is at depth 0.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_gomtuu.27`](STH_gomtuu.27.md) <- **this event**
-- depth 1: [Pirates defeated](STH_gomtuu.28.md) (`STH_gomtuu.28`)
+- depth 0: [`STH_gomtuu.27`](https://www.stnewhorizons.org/ai/events/STH_gomtuu.27.md) <- **this event**
+- depth 1: [Pirates defeated](https://www.stnewhorizons.org/ai/events/STH_gomtuu.28.md) (`STH_gomtuu.28`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

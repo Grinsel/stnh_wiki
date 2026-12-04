@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `enclave.240`
-- **Listed in:** [Events > enclave](groups/enclave.md)
+- **Listed in:** [Events > enclave](https://www.stnewhorizons.org/ai/events/groups/enclave.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.240](https://www.stnewhorizons.org/events.html?namespace=enclave&selectedEvent=enclave.240)
 
 ## Properties
@@ -14,7 +14,7 @@
 - **Hidden:** No (shows an event window)
 - **Fires only once:** No
 - **Location scope:** `event_target:mercenary_enclave_system`
-- **Based on event:** [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) (inherits its definition)
+- **Based on event:** [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) (inherits its definition)
 - **Picture:** `mercenary_enclave_room` ([image](https://www.stnewhorizons.org/pictures/mercenary_enclave_room.webp))
 - **Source file:** `overlord_enclaves_events.txt`
 
@@ -76,11 +76,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.245](enclave.245.md)
+  - Trigger event [enclave.245](https://www.stnewhorizons.org/ai/events/enclave.245.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.245.md) (`enclave.245`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.245.md) (`enclave.245`)
 
 ## Option 2 of 16: The Gray Tempest
 
@@ -108,11 +108,11 @@ The option is only shown if:
 - Gain Energy Credits -1500
 - Apply modifier **"Mercenary Tactics: The Gray Tempest"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [enclave.250](enclave.250.md)
+  - Trigger event [enclave.250](https://www.stnewhorizons.org/ai/events/enclave.250.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.250.md) (`enclave.250`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.250.md) (`enclave.250`)
 
 ## Option 3 of 16: The Gray Tempest
 
@@ -130,11 +130,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.250](enclave.250.md)
+  - Trigger event [enclave.250](https://www.stnewhorizons.org/ai/events/enclave.250.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.250.md) (`enclave.250`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.250.md) (`enclave.250`)
 
 ## Option 4 of 16: Tactics vs the Borg.
 
@@ -162,11 +162,11 @@ The option is only shown if:
 - Colossal Fixed Energy Cost: **yes**
 - Apply modifier **"Tactics Vs Borg"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 5 of 16: Tactics vs the Borg.
 
@@ -184,11 +184,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 6 of 16: Tactics vs the Undine.
 
@@ -216,11 +216,11 @@ The option is only shown if:
 - Colossal Fixed Energy Cost: **yes**
 - Apply modifier **"Tactics Vs Undine"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 7 of 16: Tactics vs the Undine.
 
@@ -238,11 +238,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 8 of 16: Tactics vs Regular.
 
@@ -270,11 +270,11 @@ The option is only shown if:
 - Colossal Fixed Energy Cost: **yes**
 - Apply modifier **"Tactics Vs Common"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 9 of 16: Tactics vs Regular.
 
@@ -292,11 +292,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 10 of 16: The Prethoryn Swarm
 
@@ -324,11 +324,11 @@ The option is only shown if:
 - Colossal Fixed Energy Cost: **yes**
 - Apply modifier **"Mercenary Tactics: The Prethoryns"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 11 of 16: The Prethoryn Swarm
 
@@ -346,11 +346,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.255](enclave.255.md)
+  - Trigger event [enclave.255](https://www.stnewhorizons.org/ai/events/enclave.255.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`)
 
 ## Option 12 of 16: The Extradimensional Invaders
 
@@ -378,11 +378,11 @@ The option is only shown if:
 - Colossal Fixed Energy Cost: **yes**
 - Apply modifier **"Mercenary Tactics: Extradimensionals"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [enclave.260](enclave.260.md)
+  - Trigger event [enclave.260](https://www.stnewhorizons.org/ai/events/enclave.260.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.260.md) (`enclave.260`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.260.md) (`enclave.260`)
 
 ## Option 13 of 16: The Extradimensional Invaders
 
@@ -400,11 +400,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.260](enclave.260.md)
+  - Trigger event [enclave.260](https://www.stnewhorizons.org/ai/events/enclave.260.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.260.md) (`enclave.260`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.260.md) (`enclave.260`)
 
 ## Option 14 of 16: The Contingency AI
 
@@ -432,11 +432,11 @@ The option is only shown if:
 - Colossal Fixed Energy Cost: **yes**
 - Apply modifier **"Mercenary Tactics: The Contingency"** for -1 days
 - ***Behind the scenes:***
-  - Trigger event [enclave.265](enclave.265.md)
+  - Trigger event [enclave.265](https://www.stnewhorizons.org/ai/events/enclave.265.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.265.md) (`enclave.265`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.265.md) (`enclave.265`)
 
 ## Option 15 of 16: The Contingency AI
 
@@ -454,11 +454,11 @@ The option is only shown if:
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.265](enclave.265.md)
+  - Trigger event [enclave.265](https://www.stnewhorizons.org/ai/events/enclave.265.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.265.md) (`enclave.265`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.265.md) (`enclave.265`)
 
 ## Option 16 of 16: We'd like to discuss another matter.
 
@@ -467,11 +467,11 @@ Button text key: `enclave.215.a`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [enclave.205](enclave.205.md)
+  - Trigger event [enclave.205](https://www.stnewhorizons.org/ai/events/enclave.205.md)
 
 ### Triggers events
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
 
 ## After Effects
 
@@ -484,38 +484,38 @@ Executed after the player has picked an option (whichever it is):
 
 Events that fire this event:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) - via option 4 "We are looking for tactical insight into formidable foes."
-- [\[mercenary_enclave_country.GetName\]](enclave.211.md) (`enclave.211`) - via option 4 "We are looking for tactical insight into formidable foes."
-- [\[mercenary_enclave_country.GetName\]](enclave.225.md) (`enclave.225`) - via option 4 "We are looking for tactical insight into formidable foes."
-- [\[mercenary_enclave_country.GetName\]](enclave.245.md) (`enclave.245`) - via option 4 "We are looking for tactical insight into formidable foes."
-- [\[mercenary_enclave_country.GetName\]](enclave.250.md) (`enclave.250`) - via option 4 "We are looking for tactical insight into formidable foes."
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`) - via option 4 "We are looking for tactical insight into formidable foes."
-- [\[mercenary_enclave_country.GetName\]](enclave.260.md) (`enclave.260`) - via option 4 "We are looking for tactical insight into formidable foes."
-- [\[mercenary_enclave_country.GetName\]](enclave.265.md) (`enclave.265`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.211.md) (`enclave.211`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.225.md) (`enclave.225`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.245.md) (`enclave.245`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.250.md) (`enclave.250`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.260.md) (`enclave.260`) - via option 4 "We are looking for tactical insight into formidable foes."
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.265.md) (`enclave.265`) - via option 4 "We are looking for tactical insight into formidable foes."
 
 ## Triggers (6)
 
 Events this event fires:
 
-- [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`) - from option 16
-- [\[mercenary_enclave_country.GetName\]](enclave.245.md) (`enclave.245`) - from option 1
-- [\[mercenary_enclave_country.GetName\]](enclave.250.md) (`enclave.250`) - from option 2, option 3
-- [\[mercenary_enclave_country.GetName\]](enclave.255.md) (`enclave.255`) - from option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11
-- [\[mercenary_enclave_country.GetName\]](enclave.260.md) (`enclave.260`) - from option 12, option 13
-- [\[mercenary_enclave_country.GetName\]](enclave.265.md) (`enclave.265`) - from option 14, option 15
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`) - from option 16
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.245.md) (`enclave.245`) - from option 1
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.250.md) (`enclave.250`) - from option 2, option 3
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.255.md) (`enclave.255`) - from option 4, option 5, option 6, option 7, option 8, option 9, option 10, option 11
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.260.md) (`enclave.260`) - from option 12, option 13
+- [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.265.md) (`enclave.265`) - from option 14, option 15
 
 ## Event Chain
 
-Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](sth_start.14.md); this event is at depth 4.
+Part of a chain of 36 events linked by triggering. Chain start: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md); this event is at depth 4.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [`sth_start.14`](sth_start.14.md)
-- depth 1: [Mercenary Enclave Foundation](enclave.2.md) (`enclave.2`)
-- depth 2: [`enclave.21`](enclave.21.md)
-- depth 3: [\[mercenary_enclave_country.GetName\]](enclave.205.md) (`enclave.205`)
-- depth 4: [\[mercenary_enclave_country.GetName\]](enclave.240.md) (`enclave.240`) <- **this event**
+- depth 0: [`sth_start.14`](https://www.stnewhorizons.org/ai/events/sth_start.14.md)
+- depth 1: [Mercenary Enclave Foundation](https://www.stnewhorizons.org/ai/events/enclave.2.md) (`enclave.2`)
+- depth 2: [`enclave.21`](https://www.stnewhorizons.org/ai/events/enclave.21.md)
+- depth 3: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.205.md) (`enclave.205`)
+- depth 4: [\[mercenary_enclave_country.GetName\]](https://www.stnewhorizons.org/ai/events/enclave.240.md) (`enclave.240`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

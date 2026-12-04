@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `federations.type`
-- **Listed in:** [Events > federations](groups/federations.md)
+- **Listed in:** [Events > federations](https://www.stnewhorizons.org/ai/events/groups/federations.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=federations&selectedEvent=federations.type](https://www.stnewhorizons.org/events.html?namespace=federations&selectedEvent=federations.type)
 
 ## Properties
@@ -126,4 +126,4 @@ Button text key: `sth_nevermind`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

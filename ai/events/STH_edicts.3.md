@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_edicts.3`
-- **Listed in:** [Events > STH_edicts](groups/sth-edicts.md)
+- **Listed in:** [Events > STH_edicts](https://www.stnewhorizons.org/ai/events/groups/sth-edicts.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_edicts&selectedEvent=STH_edicts.3](https://www.stnewhorizons.org/events.html?namespace=STH_edicts&selectedEvent=STH_edicts.3)
 
 ## Properties
@@ -42,4 +42,4 @@ Button text key: `STH_edicts.3.a`
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_modular_194`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_modular_194](https://www.stnewhorizons.org/tech.html?focus=tech_physics_modular_194)
 
 ## Properties
@@ -26,13 +26,13 @@ Phasers have traditionally been arranged into banks of a small number of phaser 
 
 All of these must be researched first:
 
-- [Multiphased Phaser Bank](tech_physics_modular_190.md) (`tech_physics_modular_190`)
+- [Multiphased Phaser Bank](https://www.stnewhorizons.org/ai/tech/tech_physics_modular_190.md) (`tech_physics_modular_190`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Multiphase Phaser Rotating-Freq Matrix](tech_physics_particles_462.md) (`tech_physics_particles_462`)
+- [Multiphase Phaser Rotating-Freq Matrix](https://www.stnewhorizons.org/ai/tech/tech_physics_particles_462.md) (`tech_physics_particles_462`)
 
 ## Effects
 
@@ -48,10 +48,10 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (3)
 
-- [Heavy Multiphased Phaser III](../components/LARGE_COHERENT_PHASER_3.md) (`LARGE_COHERENT_PHASER_3`)
-- [Medium Multiphased Phaser III](../components/MEDIUM_COHERENT_PHASER_3.md) (`MEDIUM_COHERENT_PHASER_3`)
-- [Light Multiphased Phaser III](../components/SMALL_COHERENT_PHASER_3.md) (`SMALL_COHERENT_PHASER_3`)
+- [Heavy Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/LARGE_COHERENT_PHASER_3.md) (`LARGE_COHERENT_PHASER_3`)
+- [Medium Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/MEDIUM_COHERENT_PHASER_3.md) (`MEDIUM_COHERENT_PHASER_3`)
+- [Light Multiphased Phaser III](https://www.stnewhorizons.org/ai/components/SMALL_COHERENT_PHASER_3.md) (`SMALL_COHERENT_PHASER_3`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

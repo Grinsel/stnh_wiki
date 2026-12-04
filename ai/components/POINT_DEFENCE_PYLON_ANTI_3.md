@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `POINT_DEFENCE_PYLON_ANTI_3`
-- **Listed in:** [Ship components > Weapon > Point Defence](groups/weapon.point-defence.md)
+- **Listed in:** [Ship components > Weapon > Point Defence](https://www.stnewhorizons.org/ai/components/groups/weapon.point-defence.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_ANTI_3](https://www.stnewhorizons.org/ships.html?tab=components&select=POINT_DEFENCE_PYLON_ANTI_3)
 
 ## Properties
@@ -30,7 +30,7 @@ Dedicated Antimatter Pylon Turret III: 1250 Megawatts
 
 Technologies required to use this component:
 
-- [Rapid Antimatter Breeder Chamber](../tech/tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
+- [Rapid Antimatter Breeder Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_anti-proton_280.md) (`tech_physics_anti-proton_280`)
 
 ## Resources
 
@@ -50,9 +50,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Dedicated Antimatter Pylon Turret VI](POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
-- **Upgraded from:** [Dedicated Antimatter Pylon Turret II](POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
+- **Upgrades to:** [Dedicated Antimatter Pylon Turret VI](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_4.md) (`POINT_DEFENCE_PYLON_ANTI_4`)
+- **Upgraded from:** [Dedicated Antimatter Pylon Turret II](https://www.stnewhorizons.org/ai/components/POINT_DEFENCE_PYLON_ANTI_2.md) (`POINT_DEFENCE_PYLON_ANTI_2`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

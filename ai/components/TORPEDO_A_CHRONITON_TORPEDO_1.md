@@ -2,7 +2,7 @@
 
 - **Type:** Ship component
 - **ID:** `TORPEDO_A_CHRONITON_TORPEDO_1`
-- **Listed in:** [Ship components > Weapon > Torpedo (part 1 of 2)](groups/weapon.torpedo.part-1.md)
+- **Listed in:** [Ship components > Weapon > Torpedo (part 2 of 2)](https://www.stnewhorizons.org/ai/components/groups/weapon.torpedo.part-2.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_CHRONITON_TORPEDO_1](https://www.stnewhorizons.org/ships.html?tab=components&select=TORPEDO_A_CHRONITON_TORPEDO_1)
 
 ## Properties
@@ -32,7 +32,7 @@ Miniaturised Chroniton Torpedo: 24 Isotons
 
 Technologies required to use this component:
 
-- [Chroniton Torpedo](../tech/tech_engineering_rocketry_1678.md) (`tech_engineering_rocketry_1678`)
+- [Chroniton Torpedo](https://www.stnewhorizons.org/ai/tech/tech_engineering_rocketry_1678.md) (`tech_engineering_rocketry_1678`)
 
 ## Resources
 
@@ -56,9 +56,9 @@ Technologies required to use this component:
 
 ## Upgrade path
 
-- **Upgrades to:** [Miniaturised Chroniton Torpedo II](TORPEDO_A_CHRONITON_TORPEDO_2.md) (`TORPEDO_A_CHRONITON_TORPEDO_2`)
-- **Upgraded from:** [Miniaturised Temporal Torpedo V](TORPEDO_A_TEMPORAL_TORPEDO_5.md) (`TORPEDO_A_TEMPORAL_TORPEDO_5`)
+- **Upgrades to:** [Miniaturised Chroniton Torpedo II](https://www.stnewhorizons.org/ai/components/TORPEDO_A_CHRONITON_TORPEDO_2.md) (`TORPEDO_A_CHRONITON_TORPEDO_2`)
+- **Upgraded from:** [Miniaturised Temporal Torpedo V](https://www.stnewhorizons.org/ai/components/TORPEDO_A_TEMPORAL_TORPEDO_5.md) (`TORPEDO_A_TEMPORAL_TORPEDO_5`)
 
 ---
 
-[Ship components index](index.md) | [All areas](../index.md)
+[Ship components index](https://www.stnewhorizons.org/ai/components/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

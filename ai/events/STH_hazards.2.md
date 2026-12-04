@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_hazards.2`
-- **Listed in:** [Events > STH_hazards](groups/sth-hazards.md)
+- **Listed in:** [Events > STH_hazards](https://www.stnewhorizons.org/ai/events/groups/sth-hazards.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_hazards&selectedEvent=STH_hazards.2](https://www.stnewhorizons.org/events.html?namespace=STH_hazards&selectedEvent=STH_hazards.2)
 
 ## Properties
@@ -39,7 +39,7 @@ Executed as soon as the event fires, before the player picks an option:
 
 - **Randomly choose one of:**
   - **60:**
-    - Trigger event [STH_hazards.2](STH_hazards.2.md) after 10 days
+    - Trigger event [STH_hazards.2](https://www.stnewhorizons.org/ai/events/STH_hazards.2.md) after 10 days
   - **30:**
     - **Modifier:**
       - `factor = 3`
@@ -47,7 +47,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 2`
       - Is Medium Ship Size: **yes**
-    - Trigger event [STH_hazards.3](STH_hazards.3.md) after 10 days
+    - Trigger event [STH_hazards.3](https://www.stnewhorizons.org/ai/events/STH_hazards.3.md) after 10 days
   - **10:**
     - **Modifier:**
       - `factor = 4`
@@ -55,7 +55,7 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 2`
       - Is Medium Ship Size: **yes**
-    - Trigger event [STH_hazards.4](STH_hazards.4.md) after 10 days
+    - Trigger event [STH_hazards.4](https://www.stnewhorizons.org/ai/events/STH_hazards.4.md) after 10 days
   - **1:**
     - **Modifier:**
       - `factor = 5`
@@ -63,38 +63,38 @@ Executed as soon as the event fires, before the player picks an option:
     - **Modifier:**
       - `factor = 2`
       - Is Medium Ship Size: **yes**
-    - Trigger event [STH_hazards.5](STH_hazards.5.md) after 10 days
+    - Trigger event [STH_hazards.5](https://www.stnewhorizons.org/ai/events/STH_hazards.5.md) after 10 days
 
 ## Triggered By (2)
 
 Events that fire this event:
 
-- [`STH_hazards.1`](STH_hazards.1.md) - via its own effects (not a specific option)
-- [`STH_hazards.2`](STH_hazards.2.md) - via its own effects (not a specific option)
+- [`STH_hazards.1`](https://www.stnewhorizons.org/ai/events/STH_hazards.1.md) - via its own effects (not a specific option)
+- [`STH_hazards.2`](https://www.stnewhorizons.org/ai/events/STH_hazards.2.md) - via its own effects (not a specific option)
 
 ## Triggers (4)
 
 Events this event fires:
 
-- [`STH_hazards.2`](STH_hazards.2.md) - from the event's own effects (not a specific option)
-- [\[badlands_ship_damaged_minor.GetName\] damaged in Hostile Region](STH_hazards.3.md) (`STH_hazards.3`) - from the event's own effects (not a specific option)
-- [\[badlands_ship_damaged_major.GetName\] suffers serious damage in the Badlands](STH_hazards.4.md) (`STH_hazards.4`) - from the event's own effects (not a specific option)
-- [\[badlands_ship_destroyed.GetName\] lost in the Badlands](STH_hazards.5.md) (`STH_hazards.5`) - from the event's own effects (not a specific option)
+- [`STH_hazards.2`](https://www.stnewhorizons.org/ai/events/STH_hazards.2.md) - from the event's own effects (not a specific option)
+- [\[badlands_ship_damaged_minor.GetName\] damaged in Hostile Region](https://www.stnewhorizons.org/ai/events/STH_hazards.3.md) (`STH_hazards.3`) - from the event's own effects (not a specific option)
+- [\[badlands_ship_damaged_major.GetName\] suffers serious damage in the Badlands](https://www.stnewhorizons.org/ai/events/STH_hazards.4.md) (`STH_hazards.4`) - from the event's own effects (not a specific option)
+- [\[badlands_ship_destroyed.GetName\] lost in the Badlands](https://www.stnewhorizons.org/ai/events/STH_hazards.5.md) (`STH_hazards.5`) - from the event's own effects (not a specific option)
 
 ## Event Chain
 
-Part of a chain of 7 events linked by triggering. Chain start: [`STH_hazards.1`](STH_hazards.1.md); this event is at depth 1.
+Part of a chain of 7 events linked by triggering. Chain start: [`STH_hazards.1`](https://www.stnewhorizons.org/ai/events/STH_hazards.1.md); this event is at depth 1.
 
 All members in chain order (start first, then along "triggers" links; depth = link steps from the start):
 
-- depth 0: [`STH_hazards.1`](STH_hazards.1.md)
-- depth 1: [`STH_hazards.2`](STH_hazards.2.md) <- **this event**
-- depth 1: [\[badlands_ship_damaged_minor.GetName\] damaged in Hostile Region](STH_hazards.3.md) (`STH_hazards.3`)
-- depth 1: [\[badlands_ship_damaged_major.GetName\] suffers serious damage in the Badlands](STH_hazards.4.md) (`STH_hazards.4`)
-- depth 1: [\[badlands_ship_destroyed.GetName\] lost in the Badlands](STH_hazards.5.md) (`STH_hazards.5`)
-- depth 1: [Ship Lost in the Badlands](STH_hazards.7.md) (`STH_hazards.7`)
-- depth 2: [Crew Recovered](STH_hazards.6.md) (`STH_hazards.6`)
+- depth 0: [`STH_hazards.1`](https://www.stnewhorizons.org/ai/events/STH_hazards.1.md)
+- depth 1: [`STH_hazards.2`](https://www.stnewhorizons.org/ai/events/STH_hazards.2.md) <- **this event**
+- depth 1: [\[badlands_ship_damaged_minor.GetName\] damaged in Hostile Region](https://www.stnewhorizons.org/ai/events/STH_hazards.3.md) (`STH_hazards.3`)
+- depth 1: [\[badlands_ship_damaged_major.GetName\] suffers serious damage in the Badlands](https://www.stnewhorizons.org/ai/events/STH_hazards.4.md) (`STH_hazards.4`)
+- depth 1: [\[badlands_ship_destroyed.GetName\] lost in the Badlands](https://www.stnewhorizons.org/ai/events/STH_hazards.5.md) (`STH_hazards.5`)
+- depth 1: [Ship Lost in the Badlands](https://www.stnewhorizons.org/ai/events/STH_hazards.7.md) (`STH_hazards.7`)
+- depth 2: [Crew Recovered](https://www.stnewhorizons.org/ai/events/STH_hazards.6.md) (`STH_hazards.6`)
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

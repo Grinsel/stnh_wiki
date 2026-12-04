@@ -2,7 +2,7 @@
 
 - **Type:** Civic
 - **ID:** `civic_ancient_preservers`
-- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](index.md)
+- **Listed in:** [Civics and origins > Special civics (01_special_civics.txt)](https://www.stnewhorizons.org/ai/civics/groups/special-civics-01-special-civics-txt.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_ancient_preservers](https://www.stnewhorizons.org/governments.html?tab=civics&select=civic_ancient_preservers)
 
 ## Properties
@@ -34,12 +34,12 @@ Governance entries (governments, civics, authorities, policies, edicts, councilo
 
 ### Governments (1)
 
-- [Curator Enclave](../governments/gov_curator_enclave.md) (`gov_curator_enclave`) - in: requirements
+- [Curator Enclave](https://www.stnewhorizons.org/ai/governments/gov_curator_enclave.md) (`gov_curator_enclave`) - in: requirements
 
 ### Civics (1)
 
-- [Death Cult](civic_death_cult.md) (`civic_death_cult`) - in: requirements
+- [Death Cult](https://www.stnewhorizons.org/ai/civics/civic_death_cult.md) (`civic_death_cult`) - in: requirements
 
 ---
 
-[Civics and origins index](index.md) | [All areas](../index.md)
+[Civics and origins index](https://www.stnewhorizons.org/ai/civics/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

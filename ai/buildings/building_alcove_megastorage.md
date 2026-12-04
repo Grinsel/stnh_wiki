@@ -2,7 +2,7 @@
 
 - **Type:** Building
 - **ID:** `building_alcove_megastorage`
-- **Listed in:** [Buildings > Amenity](groups/amenity.md)
+- **Listed in:** [Buildings > Amenity](https://www.stnewhorizons.org/ai/buildings/groups/amenity.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_alcove_megastorage](https://www.stnewhorizons.org/economy.html?tab=buildings&select=building_alcove_megastorage)
 
 ## Properties
@@ -24,16 +24,16 @@ Amenity Building An improved facility providing row after row of Borg Alcoves al
 
 All of these technologies must be researched before the building becomes available:
 
-- [Colonial Authority](../tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
+- [Colonial Authority](https://www.stnewhorizons.org/ai/tech/tech_society_colonial_357.md) (`tech_society_colonial_357`)
 
 ## Upgraded from
 
-- [Borg Alcove Facility](building_alcove_storage.md) (`building_alcove_storage`)
+- [Borg Alcove Facility](https://www.stnewhorizons.org/ai/buildings/building_alcove_storage.md) (`building_alcove_storage`)
 
 ## Upgrade chain (2 levels)
 
-1. [Borg Alcove Facility](building_alcove_storage.md) (`building_alcove_storage`)
-2. [Large Borg Alcove Facility](building_alcove_megastorage.md) (`building_alcove_megastorage`) (this building)
+1. [Borg Alcove Facility](https://www.stnewhorizons.org/ai/buildings/building_alcove_storage.md) (`building_alcove_storage`)
+2. [Large Borg Alcove Facility](https://www.stnewhorizons.org/ai/buildings/building_alcove_megastorage.md) (`building_alcove_megastorage`) (this building)
 
 ## Resources
 
@@ -51,7 +51,7 @@ Cost to build, upkeep and production:
 
 How this building appears in the wiki's resource index (each resource page lists it as producer, consumer or modifier):
 
-- **Upkeep:** [Supplies](../resources/consumer_goods.md) (`consumer_goods`) -1, [Energy Credits](../resources/energy.md) (`energy`) -3
+- **Upkeep:** [Supplies](https://www.stnewhorizons.org/ai/resources/consumer_goods.md) (`consumer_goods`) -1, [Energy Credits](https://www.stnewhorizons.org/ai/resources/energy.md) (`energy`) -3
 
 ## Modifiers
 
@@ -80,4 +80,4 @@ Conditions that must be met to build it (`allow`):
 
 ---
 
-[Buildings index](index.md) | [All areas](../index.md)
+[Buildings index](https://www.stnewhorizons.org/ai/buildings/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

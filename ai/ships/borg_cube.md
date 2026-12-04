@@ -2,7 +2,7 @@
 
 - **Type:** Ship type
 - **ID:** `borg_cube`
-- **Listed in:** [Ship types > Military](groups/military.md)
+- **Listed in:** [Ship types > Military (part 1 of 2)](https://www.stnewhorizons.org/ai/ships/groups/military.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_cube](https://www.stnewhorizons.org/ships.html?tab=ships&select=borg_cube)
 
 ## Properties
@@ -33,7 +33,7 @@
 
 Technologies required to build this ship type:
 
-- [The Solidity of the Cube](../tech/tech_engineering_industry_1253.md) (`tech_engineering_industry_1253`)
+- [The Solidity of the Cube](https://www.stnewhorizons.org/ai/tech/tech_engineering_industry_1253.md) (`tech_engineering_industry_1253`)
 
 ## Resources
 
@@ -69,4 +69,4 @@ The interactive page has a 3D viewer for this ship type.
 
 ---
 
-[Ship types index](index.md) | [All areas](../index.md)
+[Ship types index](https://www.stnewhorizons.org/ai/ships/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

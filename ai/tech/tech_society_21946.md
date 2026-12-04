@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_society_21946`
-- **Listed in:** [Technologies > Society > New Worlds](groups/society.new-worlds.md)
+- **Listed in:** [Technologies > Society > New Worlds](https://www.stnewhorizons.org/ai/tech/groups/society.new-worlds.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_society_21946](https://www.stnewhorizons.org/tech.html?focus=tech_society_21946)
 
 ## Properties
@@ -26,15 +26,15 @@ The anchored burning balls of gas that these gravity dwellers survive upon provi
 
 All of these must be researched first:
 
-- [Inter-dimensional Breach Stability](tech_society_21945.md) (`tech_society_21945`)
-- [Hatching Complex](tech_society_21938.md) (`tech_society_21938`)
+- [Inter-dimensional Breach Stability](https://www.stnewhorizons.org/ai/tech/tech_society_21945.md) (`tech_society_21945`)
+- [Hatching Complex](https://www.stnewhorizons.org/ai/tech/tech_society_21938.md) (`tech_society_21938`)
 
 ## Leads to (2)
 
 Technologies that list this one as a prerequisite:
 
-- [Advances in Biomass Production](tech_society_21939.md) (`tech_society_21939`)
-- [Inter-dimensional Breach Permanency](tech_society_21947.md) (`tech_society_21947`)
+- [Advances in Biomass Production](https://www.stnewhorizons.org/ai/tech/tech_society_21939.md) (`tech_society_21939`)
+- [Inter-dimensional Breach Permanency](https://www.stnewhorizons.org/ai/tech/tech_society_21947.md) (`tech_society_21947`)
 
 ## Effects
 
@@ -50,4 +50,4 @@ The in-game tooltip of this technology has a hand-written unlock entry (game scr
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

@@ -4,110 +4,110 @@
 
 Grouped by event namespace (the part of the event ID before the dot); within a namespace sorted by ID number. Each line: name, ID, event type, number of options, flags. Events without a localised title are named by their ID.
 
-Up: [Events](../index.md) | [All areas](../../index.md)
+Up: [Events](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
 
-- [observation.0](../observation.0.md) - `observation.0` - Situation event, 0 options, hidden, triggered only
-- [observation.1](../observation.1.md) - `observation.1` - Country event, 0 options, hidden, triggered only
-- [Asteroid Approaching \[pre_ftl_planet.GetName\]](../observation.2.md) - `observation.2` - Country event, 1 option, triggered only
-- [observation.3](../observation.3.md) - `observation.3` - Country event, 0 options, hidden, triggered only
-- [Asteroid Impacts \[pre_ftl_planet.GetName\]](../observation.4.md) - `observation.4` - Country event, 1 option, triggered only
-- [Observation Post Destroyed](../observation.5.md) - `observation.5` - Country event, 1 option, triggered only
-- [observation.6](../observation.6.md) - `observation.6` - Country event, 0 options, hidden, triggered only
-- [Asteroid Destroyed](../observation.7.md) - `observation.7` - Country event, 1 option, triggered only
-- [Asteroid Destroyed](../observation.8.md) - `observation.8` - Country event, 1 option, triggered only
-- [Asteroid Destroyed](../observation.9.md) - `observation.9` - Country event, 1 option, triggered only
-- [Asteroid Diverted](../observation.10.md) - `observation.10` - Country event, 1 option, triggered only
-- [observation.100](../observation.100.md) - `observation.100` - Situation event, 0 options, hidden, triggered only
-- [Missing Scientist](../observation.101.md) - `observation.101` - Country event, 1 option, triggered only
-- [Scientist Found Dead](../observation.102.md) - `observation.102` - Country event, 1 option, triggered only
-- [Strange Reports from \[pre_ftl_planet.GetName\]](../observation.103.md) - `observation.103` - Country event, 1 option, triggered only
-- [Incoming Transmission](../observation.104.md) - `observation.104` - Country event, 4 options, triggered only
-- [Rogue Scientist Consolidates Power](../observation.105.md) - `observation.105` - Country event, 2 options, triggered only
-- [Successful Extraction](../observation.106.md) - `observation.106` - Ship event, 1 option, triggered only
-- [Religious Conflicts on \[pre_ftl_planet.GetName\]](../observation.107.md) - `observation.107` - Country event, 1 option, triggered only
-- [Situation Calms on \[pre_ftl_planet.GetName\]](../observation.108.md) - `observation.108` - Country event, 1 option, triggered only
-- [Missile Strikes Observation Post!](../observation.109.md) - `observation.109` - Country event, 1 option, triggered only
-- [Incoming Transmission](../observation.110.md) - `observation.110` - Country event, 4 options, triggered only
-- [Incoming Transmission](../observation.111.md) - `observation.111` - Country event, 1 option, triggered only
-- [Missile Strikes Observation Post!](../observation.112.md) - `observation.112` - Country event, 1 option, triggered only
-- [observation.200](../observation.200.md) - `observation.200` - Situation event, 0 options, hidden, triggered only
-- [Shuttle Crash on \[pre_ftl_planet.GetName\]](../observation.201.md) - `observation.201` - Country event, 1 option, triggered only
-- [Operatives Rescued on \[pre_ftl_planet.GetName\]](../observation.202.md) - `observation.202` - Ship event, 1 option, triggered only
-- [Operatives Captured on \[pre_ftl_planet.GetName\]](../observation.203.md) - `observation.203` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](../observation.205.md) - `observation.205` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](../observation.206.md) - `observation.206` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](../observation.207.md) - `observation.207` - Country event, 1 option, triggered only
-- [New Weapons on \[pre_ftl_planet.GetName\]](../observation.209.md) - `observation.209` - Country event, 1 option, triggered only
-- [Hostage Deal](../observation.211.md) - `observation.211` - Country event, 3 options, triggered only
-- [Hostages Executed](../observation.212.md) - `observation.212` - Country event, 1 option, triggered only
-- [observation.300](../observation.300.md) - `observation.300` - Situation event, 0 options, hidden, triggered only
-- [Smuggler Outpost](../observation.301.md) - `observation.301` - Country event, 1 option, triggered only
-- [Raid on Smugglers](../observation.302.md) - `observation.302` - Ship event, 1 option, triggered only
-- [Smuggler Weapons Trade](../observation.303.md) - `observation.303` - Country event, 1 option, triggered only
-- [observation.1000](../observation.1000.md) - `observation.1000` - Situation event, 0 options, hidden, triggered only
-- [Abduction Proposal](../observation.1001.md) - `observation.1001` - Country event, 2 options, triggered only
-- [Abduction Successful](../observation.1002.md) - `observation.1002` - Ship event, 1 option, triggered only
-- [Abduction Failed](../observation.1003.md) - `observation.1003` - Ship event, 1 option, triggered only
-- [Breakthrough on \[pre_ftl_planet.GetName\]!](../observation.1004.md) - `observation.1004` - Country event, 1 option, triggered only
-- [observation.1100](../observation.1100.md) - `observation.1100` - Situation event, 0 options, hidden, triggered only
-- [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](../observation.1101.md) - `observation.1101` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\]: Task Force Activities](../observation.1102.md) - `observation.1102` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\]: Observation Post Lost](../observation.1103.md) - `observation.1103` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\]: Task Force Disbanded](../observation.1104.md) - `observation.1104` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\]: Surgical Strike](../observation.1105.md) - `observation.1105` - Country event, 2 options, triggered only
-- [\[pre_ftl_planet.GetName\]: Successful Strike](../observation.1106.md) - `observation.1106` - Ship event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\]: Failed Strike](../observation.1107.md) - `observation.1107` - Ship event, 1 option, triggered only
-- [observation.1200](../observation.1200.md) - `observation.1200` - Situation event, 0 options, hidden, triggered only
-- [\[pre_ftl_planet.GetName\]: Implant Malfunctions](../observation.1201.md) - `observation.1201` - Country event, 2 options, triggered only
-- [\[pre_ftl_planet.GetName\]: Implants Removed](../observation.1202.md) - `observation.1202` - Ship event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\]: Implants Not Removed](../observation.1203.md) - `observation.1203` - Country event, 1 option, triggered only
-- [observation.1204](../observation.1204.md) - `observation.1204` - Country event, 0 options, hidden, triggered only
-- [\[pre_ftl_planet.GetName\]: Implants Embraced](../observation.1205.md) - `observation.1205` - Country event, 1 option, triggered only
-- [observation.1300](../observation.1300.md) - `observation.1300` - Situation event, 0 options, hidden, triggered only
-- [\[pre_ftl_planet.GetName\]: Ethic Changes](../observation.1301.md) - `observation.1301` - Country event, 1 option, triggered only
-- [observation.1400](../observation.1400.md) - `observation.1400` - Situation event, 0 options, hidden, triggered only
-- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](../observation.1402.md) - `observation.1402` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](../observation.1404.md) - `observation.1404` - Country event, 1 option, triggered only
-- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](../observation.1406.md) - `observation.1406` - Country event, 1 option, triggered only
-- [observation.1500](../observation.1500.md) - `observation.1500` - Situation event, 0 options, hidden, triggered only
-- [Research Proposal](../observation.1501.md) - `observation.1501` - Country event, 2 options, triggered only
-- [Special Project Completed](../observation.1502.md) - `observation.1502` - Ship event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2011.md) - `observation.2011` - Country event, 1 option, triggered only
-- [Technological Development: Progress on \[pre_ftl_planet.GetName\]](../observation.2014.md) - `observation.2014` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2016.md) - `observation.2016` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2018.md) - `observation.2018` - Country event, 1 option, triggered only
-- [Technological Development: Progress on \[pre_ftl_planet.GetName\]](../observation.2020.md) - `observation.2020` - Country event, 1 option, triggered only
-- [Technological Development: Progress on \[pre_ftl_planet.GetName\]](../observation.2022.md) - `observation.2022` - Country event, 1 option, triggered only
-- [observation.2029](../observation.2029.md) - `observation.2029` - Country event, 0 options, hidden, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2030.md) - `observation.2030` - Country event, 1 option, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2031.md) - `observation.2031` - Country event, 1 option, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2032.md) - `observation.2032` - Country event, 1 option, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2033.md) - `observation.2033` - Country event, 1 option, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2034.md) - `observation.2034` - Country event, 1 option, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2035.md) - `observation.2035` - Country event, 1 option, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2036.md) - `observation.2036` - Country event, 1 option, triggered only
-- [Ethical changes on \[pre_ftl_planet.GetName\]](../observation.2037.md) - `observation.2037` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2038.md) - `observation.2038` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2039.md) - `observation.2039` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2040.md) - `observation.2040` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2041.md) - `observation.2041` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2042.md) - `observation.2042` - Country event, 1 option, triggered only
-- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](../observation.2043.md) - `observation.2043` - Country event, 1 option, triggered only
-- [observation.3138](../observation.3138.md) - `observation.3138` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3139.md) - `observation.3139` - Country event, 1 option, triggered only
-- [observation.3140](../observation.3140.md) - `observation.3140` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3141.md) - `observation.3141` - Country event, 1 option, triggered only
-- [observation.3142](../observation.3142.md) - `observation.3142` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3143.md) - `observation.3143` - Country event, 1 option, triggered only
-- [observation.3144](../observation.3144.md) - `observation.3144` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3145.md) - `observation.3145` - Country event, 1 option, triggered only
-- [observation.3146](../observation.3146.md) - `observation.3146` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3147.md) - `observation.3147` - Country event, 1 option, triggered only
-- [observation.3148](../observation.3148.md) - `observation.3148` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3149.md) - `observation.3149` - Country event, 1 option, triggered only
-- [observation.3150](../observation.3150.md) - `observation.3150` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3151.md) - `observation.3151` - Country event, 1 option, triggered only
-- [observation.3152](../observation.3152.md) - `observation.3152` - Country event, 0 options, hidden, triggered only
-- [\[From.GetSpeciesAdj\] Societal Shift](../observation.3153.md) - `observation.3153` - Country event, 1 option, triggered only
-- [observation.3200](../observation.3200.md) - `observation.3200` - Country event, 0 options, hidden, triggered only
-- [observation.13011](../observation.13011.md) - `observation.13011` - Country event, 0 options, hidden, triggered only
+- [observation.0](https://www.stnewhorizons.org/ai/events/observation.0.md) - `observation.0` - Situation event, 0 options, hidden, triggered only
+- [observation.1](https://www.stnewhorizons.org/ai/events/observation.1.md) - `observation.1` - Country event, 0 options, hidden, triggered only
+- [Asteroid Approaching \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2.md) - `observation.2` - Country event, 1 option, triggered only
+- [observation.3](https://www.stnewhorizons.org/ai/events/observation.3.md) - `observation.3` - Country event, 0 options, hidden, triggered only
+- [Asteroid Impacts \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.4.md) - `observation.4` - Country event, 1 option, triggered only
+- [Observation Post Destroyed](https://www.stnewhorizons.org/ai/events/observation.5.md) - `observation.5` - Country event, 1 option, triggered only
+- [observation.6](https://www.stnewhorizons.org/ai/events/observation.6.md) - `observation.6` - Country event, 0 options, hidden, triggered only
+- [Asteroid Destroyed](https://www.stnewhorizons.org/ai/events/observation.7.md) - `observation.7` - Country event, 1 option, triggered only
+- [Asteroid Destroyed](https://www.stnewhorizons.org/ai/events/observation.8.md) - `observation.8` - Country event, 1 option, triggered only
+- [Asteroid Destroyed](https://www.stnewhorizons.org/ai/events/observation.9.md) - `observation.9` - Country event, 1 option, triggered only
+- [Asteroid Diverted](https://www.stnewhorizons.org/ai/events/observation.10.md) - `observation.10` - Country event, 1 option, triggered only
+- [observation.100](https://www.stnewhorizons.org/ai/events/observation.100.md) - `observation.100` - Situation event, 0 options, hidden, triggered only
+- [Missing Scientist](https://www.stnewhorizons.org/ai/events/observation.101.md) - `observation.101` - Country event, 1 option, triggered only
+- [Scientist Found Dead](https://www.stnewhorizons.org/ai/events/observation.102.md) - `observation.102` - Country event, 1 option, triggered only
+- [Strange Reports from \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.103.md) - `observation.103` - Country event, 1 option, triggered only
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.104.md) - `observation.104` - Country event, 4 options, triggered only
+- [Rogue Scientist Consolidates Power](https://www.stnewhorizons.org/ai/events/observation.105.md) - `observation.105` - Country event, 2 options, triggered only
+- [Successful Extraction](https://www.stnewhorizons.org/ai/events/observation.106.md) - `observation.106` - Ship event, 1 option, triggered only
+- [Religious Conflicts on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.107.md) - `observation.107` - Country event, 1 option, triggered only
+- [Situation Calms on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.108.md) - `observation.108` - Country event, 1 option, triggered only
+- [Missile Strikes Observation Post!](https://www.stnewhorizons.org/ai/events/observation.109.md) - `observation.109` - Country event, 1 option, triggered only
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.110.md) - `observation.110` - Country event, 4 options, triggered only
+- [Incoming Transmission](https://www.stnewhorizons.org/ai/events/observation.111.md) - `observation.111` - Country event, 1 option, triggered only
+- [Missile Strikes Observation Post!](https://www.stnewhorizons.org/ai/events/observation.112.md) - `observation.112` - Country event, 1 option, triggered only
+- [observation.200](https://www.stnewhorizons.org/ai/events/observation.200.md) - `observation.200` - Situation event, 0 options, hidden, triggered only
+- [Shuttle Crash on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.201.md) - `observation.201` - Country event, 1 option, triggered only
+- [Operatives Rescued on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.202.md) - `observation.202` - Ship event, 1 option, triggered only
+- [Operatives Captured on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.203.md) - `observation.203` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](https://www.stnewhorizons.org/ai/events/observation.205.md) - `observation.205` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](https://www.stnewhorizons.org/ai/events/observation.206.md) - `observation.206` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](https://www.stnewhorizons.org/ai/events/observation.207.md) - `observation.207` - Country event, 1 option, triggered only
+- [New Weapons on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.209.md) - `observation.209` - Country event, 1 option, triggered only
+- [Hostage Deal](https://www.stnewhorizons.org/ai/events/observation.211.md) - `observation.211` - Country event, 3 options, triggered only
+- [Hostages Executed](https://www.stnewhorizons.org/ai/events/observation.212.md) - `observation.212` - Country event, 1 option, triggered only
+- [observation.300](https://www.stnewhorizons.org/ai/events/observation.300.md) - `observation.300` - Situation event, 0 options, hidden, triggered only
+- [Smuggler Outpost](https://www.stnewhorizons.org/ai/events/observation.301.md) - `observation.301` - Country event, 1 option, triggered only
+- [Raid on Smugglers](https://www.stnewhorizons.org/ai/events/observation.302.md) - `observation.302` - Ship event, 1 option, triggered only
+- [Smuggler Weapons Trade](https://www.stnewhorizons.org/ai/events/observation.303.md) - `observation.303` - Country event, 1 option, triggered only
+- [observation.1000](https://www.stnewhorizons.org/ai/events/observation.1000.md) - `observation.1000` - Situation event, 0 options, hidden, triggered only
+- [Abduction Proposal](https://www.stnewhorizons.org/ai/events/observation.1001.md) - `observation.1001` - Country event, 2 options, triggered only
+- [Abduction Successful](https://www.stnewhorizons.org/ai/events/observation.1002.md) - `observation.1002` - Ship event, 1 option, triggered only
+- [Abduction Failed](https://www.stnewhorizons.org/ai/events/observation.1003.md) - `observation.1003` - Ship event, 1 option, triggered only
+- [Breakthrough on \[pre_ftl_planet.GetName\]!](https://www.stnewhorizons.org/ai/events/observation.1004.md) - `observation.1004` - Country event, 1 option, triggered only
+- [observation.1100](https://www.stnewhorizons.org/ai/events/observation.1100.md) - `observation.1100` - Situation event, 0 options, hidden, triggered only
+- [\[pre_ftl_planet.GetName\]: Anti-Alien Task Force](https://www.stnewhorizons.org/ai/events/observation.1101.md) - `observation.1101` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\]: Task Force Activities](https://www.stnewhorizons.org/ai/events/observation.1102.md) - `observation.1102` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\]: Observation Post Lost](https://www.stnewhorizons.org/ai/events/observation.1103.md) - `observation.1103` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\]: Task Force Disbanded](https://www.stnewhorizons.org/ai/events/observation.1104.md) - `observation.1104` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\]: Surgical Strike](https://www.stnewhorizons.org/ai/events/observation.1105.md) - `observation.1105` - Country event, 2 options, triggered only
+- [\[pre_ftl_planet.GetName\]: Successful Strike](https://www.stnewhorizons.org/ai/events/observation.1106.md) - `observation.1106` - Ship event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\]: Failed Strike](https://www.stnewhorizons.org/ai/events/observation.1107.md) - `observation.1107` - Ship event, 1 option, triggered only
+- [observation.1200](https://www.stnewhorizons.org/ai/events/observation.1200.md) - `observation.1200` - Situation event, 0 options, hidden, triggered only
+- [\[pre_ftl_planet.GetName\]: Implant Malfunctions](https://www.stnewhorizons.org/ai/events/observation.1201.md) - `observation.1201` - Country event, 2 options, triggered only
+- [\[pre_ftl_planet.GetName\]: Implants Removed](https://www.stnewhorizons.org/ai/events/observation.1202.md) - `observation.1202` - Ship event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\]: Implants Not Removed](https://www.stnewhorizons.org/ai/events/observation.1203.md) - `observation.1203` - Country event, 1 option, triggered only
+- [observation.1204](https://www.stnewhorizons.org/ai/events/observation.1204.md) - `observation.1204` - Country event, 0 options, hidden, triggered only
+- [\[pre_ftl_planet.GetName\]: Implants Embraced](https://www.stnewhorizons.org/ai/events/observation.1205.md) - `observation.1205` - Country event, 1 option, triggered only
+- [observation.1300](https://www.stnewhorizons.org/ai/events/observation.1300.md) - `observation.1300` - Situation event, 0 options, hidden, triggered only
+- [\[pre_ftl_planet.GetName\]: Ethic Changes](https://www.stnewhorizons.org/ai/events/observation.1301.md) - `observation.1301` - Country event, 1 option, triggered only
+- [observation.1400](https://www.stnewhorizons.org/ai/events/observation.1400.md) - `observation.1400` - Situation event, 0 options, hidden, triggered only
+- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](https://www.stnewhorizons.org/ai/events/observation.1402.md) - `observation.1402` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](https://www.stnewhorizons.org/ai/events/observation.1404.md) - `observation.1404` - Country event, 1 option, triggered only
+- [\[pre_ftl_planet.GetName\] Descends Into Nuclear War](https://www.stnewhorizons.org/ai/events/observation.1406.md) - `observation.1406` - Country event, 1 option, triggered only
+- [observation.1500](https://www.stnewhorizons.org/ai/events/observation.1500.md) - `observation.1500` - Situation event, 0 options, hidden, triggered only
+- [Research Proposal](https://www.stnewhorizons.org/ai/events/observation.1501.md) - `observation.1501` - Country event, 2 options, triggered only
+- [Special Project Completed](https://www.stnewhorizons.org/ai/events/observation.1502.md) - `observation.1502` - Ship event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2011.md) - `observation.2011` - Country event, 1 option, triggered only
+- [Technological Development: Progress on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2014.md) - `observation.2014` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2016.md) - `observation.2016` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2018.md) - `observation.2018` - Country event, 1 option, triggered only
+- [Technological Development: Progress on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2020.md) - `observation.2020` - Country event, 1 option, triggered only
+- [Technological Development: Progress on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2022.md) - `observation.2022` - Country event, 1 option, triggered only
+- [observation.2029](https://www.stnewhorizons.org/ai/events/observation.2029.md) - `observation.2029` - Country event, 0 options, hidden, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2030.md) - `observation.2030` - Country event, 1 option, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2031.md) - `observation.2031` - Country event, 1 option, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2032.md) - `observation.2032` - Country event, 1 option, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2033.md) - `observation.2033` - Country event, 1 option, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2034.md) - `observation.2034` - Country event, 1 option, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2035.md) - `observation.2035` - Country event, 1 option, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2036.md) - `observation.2036` - Country event, 1 option, triggered only
+- [Ethical changes on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2037.md) - `observation.2037` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2038.md) - `observation.2038` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2039.md) - `observation.2039` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2040.md) - `observation.2040` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2041.md) - `observation.2041` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2042.md) - `observation.2042` - Country event, 1 option, triggered only
+- [Technological Development: Setback on \[pre_ftl_planet.GetName\]](https://www.stnewhorizons.org/ai/events/observation.2043.md) - `observation.2043` - Country event, 1 option, triggered only
+- [observation.3138](https://www.stnewhorizons.org/ai/events/observation.3138.md) - `observation.3138` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3139.md) - `observation.3139` - Country event, 1 option, triggered only
+- [observation.3140](https://www.stnewhorizons.org/ai/events/observation.3140.md) - `observation.3140` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3141.md) - `observation.3141` - Country event, 1 option, triggered only
+- [observation.3142](https://www.stnewhorizons.org/ai/events/observation.3142.md) - `observation.3142` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3143.md) - `observation.3143` - Country event, 1 option, triggered only
+- [observation.3144](https://www.stnewhorizons.org/ai/events/observation.3144.md) - `observation.3144` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3145.md) - `observation.3145` - Country event, 1 option, triggered only
+- [observation.3146](https://www.stnewhorizons.org/ai/events/observation.3146.md) - `observation.3146` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3147.md) - `observation.3147` - Country event, 1 option, triggered only
+- [observation.3148](https://www.stnewhorizons.org/ai/events/observation.3148.md) - `observation.3148` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3149.md) - `observation.3149` - Country event, 1 option, triggered only
+- [observation.3150](https://www.stnewhorizons.org/ai/events/observation.3150.md) - `observation.3150` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3151.md) - `observation.3151` - Country event, 1 option, triggered only
+- [observation.3152](https://www.stnewhorizons.org/ai/events/observation.3152.md) - `observation.3152` - Country event, 0 options, hidden, triggered only
+- [\[From.GetSpeciesAdj\] Societal Shift](https://www.stnewhorizons.org/ai/events/observation.3153.md) - `observation.3153` - Country event, 1 option, triggered only
+- [observation.3200](https://www.stnewhorizons.org/ai/events/observation.3200.md) - `observation.3200` - Country event, 0 options, hidden, triggered only
+- [observation.13011](https://www.stnewhorizons.org/ai/events/observation.13011.md) - `observation.13011` - Country event, 0 options, hidden, triggered only

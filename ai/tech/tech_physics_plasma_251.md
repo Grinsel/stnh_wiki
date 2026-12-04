@@ -2,7 +2,7 @@
 
 - **Type:** Technology
 - **ID:** `tech_physics_plasma_251`
-- **Listed in:** [Technologies > Physics > Particles](groups/physics.particles.md)
+- **Listed in:** [Technologies > Physics > Particles (part 1 of 2)](https://www.stnewhorizons.org/ai/tech/groups/physics.particles.part-1.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_251](https://www.stnewhorizons.org/tech.html?focus=tech_physics_plasma_251)
 
 ## Properties
@@ -26,13 +26,13 @@ Initial research into the idea of projecting a wave of plasma into a magneticall
 
 All of these must be researched first:
 
-- [Magnetic-Constraint Plasma Chamber](tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
+- [Magnetic-Constraint Plasma Chamber](https://www.stnewhorizons.org/ai/tech/tech_physics_magnetic-constraint_246.md) (`tech_physics_magnetic-constraint_246`)
 
 ## Leads to (1)
 
 Technologies that list this one as a prerequisite:
 
-- [Plasma Fog](tech_physics_miasma_254.md) (`tech_physics_miasma_254`)
+- [Plasma Fog](https://www.stnewhorizons.org/ai/tech/tech_physics_miasma_254.md) (`tech_physics_miasma_254`)
 
 ## Effects
 
@@ -48,8 +48,8 @@ These entries need this technology (they list it as a prerequisite):
 
 ### Ship components (1)
 
-- [Very Heavy Plasma Wave](../components/EXTRA_LARGE_WAVE_PLASMA_1.md) (`EXTRA_LARGE_WAVE_PLASMA_1`)
+- [Very Heavy Plasma Wave](https://www.stnewhorizons.org/ai/components/EXTRA_LARGE_WAVE_PLASMA_1.md) (`EXTRA_LARGE_WAVE_PLASMA_1`)
 
 ---
 
-[Technologies index](index.md) | [All areas](../index.md)
+[Technologies index](https://www.stnewhorizons.org/ai/tech/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)

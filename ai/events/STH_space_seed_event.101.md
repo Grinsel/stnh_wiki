@@ -2,7 +2,7 @@
 
 - **Type:** Event
 - **ID:** `STH_space_seed_event.101`
-- **Listed in:** [Events > STH_space_seed_event](groups/sth-space-seed-event.md)
+- **Listed in:** [Events > STH_space_seed_event](https://www.stnewhorizons.org/ai/events/groups/sth-space-seed-event.md)
 - **Interactive wiki page:** [https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.101](https://www.stnewhorizons.org/events.html?namespace=STH_space_seed_event&selectedEvent=STH_space_seed_event.101)
 
 ## Properties
@@ -46,14 +46,14 @@ Button text key: `STH_space_seed_event.101.a`
 - ***Behind the scenes:***
   - **Randomly choose one of:**
     - **15:**
-      - Trigger event [STH_space_seed_event.11](STH_space_seed_event.11.md) after 2 days
+      - Trigger event [STH_space_seed_event.11](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.11.md) after 2 days
     - **85:**
-      - Trigger event [STH_space_seed_event.12](STH_space_seed_event.12.md) after 2 days
+      - Trigger event [STH_space_seed_event.12](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.12.md) after 2 days
 
 ### Triggers events
 
-- [Space Seed](STH_space_seed_event.11.md) (`STH_space_seed_event.11`)
-- [Space Seed](STH_space_seed_event.12.md) (`STH_space_seed_event.12`)
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.11.md) (`STH_space_seed_event.11`)
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.12.md) (`STH_space_seed_event.12`)
 
 ## Option 2 of 2: The risk is too great, convene a Court-Martial.
 
@@ -62,42 +62,42 @@ Button text key: `STH_space_seed_event.101.b`
 ### Effects
 
 - ***Behind the scenes:***
-  - Trigger event [STH_space_seed_event.13](STH_space_seed_event.13.md) after 2 days
+  - Trigger event [STH_space_seed_event.13](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.13.md) after 2 days
 
 ### Triggers events
 
-- [Space Seed](STH_space_seed_event.13.md) (`STH_space_seed_event.13`)
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.13.md) (`STH_space_seed_event.13`)
 
 ## Triggered By (1)
 
 Events that fire this event:
 
-- [Space Seed](STH_space_seed_event.10.md) (`STH_space_seed_event.10`) - via option 1 "What happened?"
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.10.md) (`STH_space_seed_event.10`) - via option 1 "What happened?"
 
 ## Triggers (3)
 
 Events this event fires:
 
-- [Space Seed](STH_space_seed_event.11.md) (`STH_space_seed_event.11`) - from option 1
-- [Space Seed](STH_space_seed_event.12.md) (`STH_space_seed_event.12`) - from option 1
-- [Space Seed](STH_space_seed_event.13.md) (`STH_space_seed_event.13`) - from option 2
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.11.md) (`STH_space_seed_event.11`) - from option 1
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.12.md) (`STH_space_seed_event.12`) - from option 1
+- [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.13.md) (`STH_space_seed_event.13`) - from option 2
 
 ## Event Chain
 
-Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 8.
+Part of a chain of 32 events linked by triggering. Chain start: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`); this event is at depth 8.
 
 Full member list: see the chain start's page. Shortest link path from the start to this event (each step is a "triggers" link in either direction):
 
-- depth 0: [Unknown Vessel](STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
-- depth 1: [Space Seed](STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
-- depth 2: [Space Seed](STH_space_seed_event.5.md) (`STH_space_seed_event.5`)
-- depth 3: [Space Seed](STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
-- depth 4: [Space Seed](STH_space_seed_event.71.md) (`STH_space_seed_event.71`)
-- depth 5: [Space Seed](STH_space_seed_event.72.md) (`STH_space_seed_event.72`)
-- depth 6: [Space Seed](STH_space_seed_event.73.md) (`STH_space_seed_event.73`)
-- depth 7: [Space Seed](STH_space_seed_event.10.md) (`STH_space_seed_event.10`)
-- depth 8: [Space Seed](STH_space_seed_event.101.md) (`STH_space_seed_event.101`) <- **this event**
+- depth 0: [Unknown Vessel](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.1.md) (`STH_space_seed_event.1`)
+- depth 1: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.3.md) (`STH_space_seed_event.3`)
+- depth 2: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.5.md) (`STH_space_seed_event.5`)
+- depth 3: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.7.md) (`STH_space_seed_event.7`)
+- depth 4: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.71.md) (`STH_space_seed_event.71`)
+- depth 5: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.72.md) (`STH_space_seed_event.72`)
+- depth 6: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.73.md) (`STH_space_seed_event.73`)
+- depth 7: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.10.md) (`STH_space_seed_event.10`)
+- depth 8: [Space Seed](https://www.stnewhorizons.org/ai/events/STH_space_seed_event.101.md) (`STH_space_seed_event.101`) <- **this event**
 
 ---
 
-[Events index](index.md) | [All areas](../index.md)
+[Events index](https://www.stnewhorizons.org/ai/events/index.md) | [All areas](https://www.stnewhorizons.org/ai/index.md)
